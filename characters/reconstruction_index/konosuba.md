@@ -663,6 +663,60 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:metal-mora@trpg-advanced-supplied-scenario#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_TRPG_METAL_MORA_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:mitsurugi-kyouya@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/mitsurugi-kyouya@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/mitsurugi-kyouya@original-light-novel.jsonl)
+
+<a id="konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-01"></a>
+
+#### Assessment `konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:mitsurugi-kyouya`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_MITSURUGI\_CHARACTER\_MONOGRAPH.md \(21,247 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; scope MITSURUGI\_CURRENT\_AUTHORITY\_20261026\), a monograph on Mitsurugi Kyouya as a capable, relationship-weighted protector, located by volume, chapter and paragraph in its chronology table and by unit elsewhere. Its declared boundary is 5,026 known BASE paragraph slots across thirty-five text members and nineteen native objects plus five reference images, which the monograph says include blanks and other actors and are neither Mitsurugi decisions nor a new whole-edition, ruby, residual or image-set pass. Per the discovery row, this subject relies on the main-novel and Dust plane only; the Fantastic Days novelization, the Yorimichi redo branch and editorial/TRPG reference are excluded, and no claim here rests on them. Dust, whom the monograph calls a hostile, self-excusing narrator, narrates the DUST material; the monograph identifies no passage of Mitsurugi's own focalization. The linked reconstruction model and evidence index are not curated on this subject; no claim rests on them. Every claim inherits the active\_provisional label. No primary source was inspected for this assessment.
+- Temporal boundary: Main-novel states from MAIN01 C3 P560-817 to MAIN17 C2/C3/Final as ordered in the monograph's chronology table, with DUST01 p-004 P84-135 and P251-313 and DUST01 p-005 P222 beside them: MAIN01 \(rescue inference, grip, wager, loss of Gram\), DUST01 \(harassment stopped, Gram regained by payment\), MAIN03 C1 P413-418, MAIN06 C3/C5 \(gifts, challenge, masked loss, decoys\), MAIN09 C4 P32-56/130-144, MAIN14 C3 P49-71, MAIN16 C1/I4/Final \(accepts Kazuma's level-one limitation; presses Aqua onward\) and MAIN17 C2/C3/Final \(releases on a cue, accepts a return decision, healing, later urgent treatment, transport\). Knowledge is not backdated: through MAIN16 he knows of one defeat by Kazuma. DUST07's retelling is not a separate state, and appearances outside the monograph's cited units are not sequenced.
+- Basis commit: `08da738a70cc3207b6727a82d766e3c61c433ccc`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `af36bd216c195dd0b69e47d9cffe094de92594342212514496c1e7cfe067cfd3`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation.
+  - `DIALOGUE` condition: 僕 as the default with 私 available in a polite explanation; Aqua-sama for Aqua; courteous introductions, correction of his own name when misnamed, reassurance and task declarations, fairness complaints and emotional protest when rejected or unrecognized.
+  - `DIALOGUE` condition: No line taken from the Fantastic Days novelization, the Yorimichi redo or reference material; no audio performance is implied.
+  - `CROSS_SCENARIO` condition: State whether the scenario falls before or after the MAIN06 decoys and before or after MAIN16; through MAIN16 he knows of only one defeat by Kazuma, and he never holds Aqua's unspoken fear.
+  - `CROSS_SCENARIO` condition: State whether he has Gram; without it, or under a hostage condition or against a Teleporting foe, predict reduced reach rather than a fixed capacity.
+  - `CROSS_SCENARIO` condition: Predict intervention when weaker people, including his own companions, appear threatened, and acceptance of a companion's correction or a declared limitation.
+  - `CROSS_SCENARIO` condition: A claim linking Aqua to a place or need reweights his priorities; give alternatives rather than one outcome when an explicit wish to stop or return conflicts with mission stakes, since MAIN16 and MAIN17 go different ways.
+  - `CROSS_SCENARIO` condition: Predict countermeasures to a technique he already knows, not to an adjacent one.
+  - `CROSS_SCENARIO` condition: Anger may reach grabbing or drawing his sword; do not predict a strike, a universal nonviolence rule or a rule to kill any demon on sight.
+  - `CROSS_SCENARIO` condition: Transfer to an unsampled companion or ally is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: Exclude any romance outcome, the final medical outcome after MAIN17 and any feat from the Fantastic Days novelization, the redo branch or reference material.
+  - `CROSS_SCENARIO` bounds: chronology Main-novel state after the MAIN06 decoys and up to MAIN16 by default, knowing one defeat by Kazuma and holding Gram; a MAIN17 state only when named, with Kazuma's newly displayed skills known to him.; interlocutor Aqua as the person he favors and wants to protect, Kazuma as rival, his two companions as comrades, Yunyun as an ally who refused membership; any other partner is a lower-confidence transfer.; settings Canonical-comic KonoSuba adventuring and the Demon Lord campaign with actual magic and Gram as a specific resource.; No imported level, skill list or feat beyond the located main and Dust evidence.; No romance content and no decision that turns on his unweighted motives.
+  - `MUNDANE_SOCIAL` condition: Introductions, offers of help or party membership, gifts and payment with Aqua, Kazuma, his companions and Yunyun; courteous manner with visible hurt at being forgotten or misnamed and recovery to continue a task.
+  - `MUNDANE_SOCIAL` condition: No invented food, entertainment or income preferences.
+  - `ETHICAL_DELIBERATION` condition: Located positions only: opposition to visible coercion or harassment of weaker people; action on a legible first reading of a situation, with possible persistence after correction.
+  - `ETHICAL_DELIBERATION` condition: Where another person's expressed wish conflicts with his protective or mission frame, give both the MAIN16 and the MAIN17 outcome as alternatives.
+  - `ETHICAL_DELIBERATION` condition: No new dilemma resolved on the basis of an inferred general ethic.
+  - `PROFESSIONAL_CONTEXT` condition: Sword work with Gram and the named Rune of Saber; tactical guidance and feasible search planning; sending companions away from danger by his own report; acceptance of a declared low-level limitation in a partner.
+  - `PROFESSIONAL_CONTEXT` condition: Effectiveness conditioned on Gram, hostages, opponent reach and known techniques; no level, class detail or feat beyond the located main and Dust evidence.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `companions-unassigned` (evidence-backed limitation): His two companions are named フィオ and クレメア only at MAIN17 C3 P54, and P57 says Kazuma does not know which name belongs to which woman; their speech keeps separate attribution limits.
+  - `deciding-motive-open` (evidence-backed limitation): Tactical urgency, real casualties, affection, rivalry and wanted recognition jointly explain his MAIN16 Final pressure on Aqua to continue; the text identifies no exclusive cause, and his MAIN17 acceptance of a return decision is a real contrary case that is not smoothed into either a permanent controlling disposition or a repaired ethic.
+  - `final-outcome-unshown` (evidence-backed limitation): MAIN17 shows healing, later urgent treatment and transport; no final medical outcome is shown.
+  - `generic-protector-rival` (evidence-backed limitation): A generic earnest protector with a favored person can explain much of the same evidence; the monograph keeps it as a serious rival rather than claiming unique psychological identification.
+  - `gram-dependency` (evidence-backed limitation): Gram is a specific goddess-given resource that increases his strength; what he can do without it is not isolated.
+  - `knowledge-boundaries` (evidence-backed limitation): The masked MAIN06 opponent's identity is not his knowledge at MAIN16, where he knows of one defeat by Kazuma; Aqua's private fear and Kazuma's later reading of her expression are not available to him.
+  - `losses-method-specific` (evidence-backed limitation): His two losses to Kazuma use different mechanisms \(Steal; frozen scabbard and water/Freeze control\); they establish neither general incompetence nor mastery of adjacent tricks.
+  - `model-not-curated` (evidence gap): The linked reconstruction model and evidence index are not curated on this subject, so no rule-level claim from them is used.
+  - `no-audio` (evidence-backed limitation): Voice evidence is written Japanese pragmatics; full ruby, acoustic timing and native-human Japanese generation are not certified.
+  - `no-private-focalization` (evidence gap): No main or Dust passage gives his own focalization, so his weighing of motives is not directly observed.
+  - `no-tastes` (evidence gap): No favorite food, general entertainment preference or audited continuing income is established.
+  - `planes-excluded` (evidence-backed limitation): The Fantastic Days novelization, the Yorimichi redo branch and editorial or TRPG reference are separate planes; this subject relies on the main and Dust plane only.
+- Evidence at basis commit:
+  - [`konosuba:mitsurugi-kyouya@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MITSURUGI_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:ozuma@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/ozuma@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/ozuma@original-light-novel.jsonl)
@@ -842,6 +896,56 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `vanir-threshold-open` (evidence-backed limitation): The threshold at which she challenges Vanir, and their values under irreversible conflict, are not established; wanting to share the shop is not assent to his practices.
 - Evidence at basis commit:
   - [`konosuba:wiz@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/0b5993ec76a6019104a109cf09ea8b0d385e57ef/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_WIZ_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:wolbach@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/wolbach@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/wolbach@original-light-novel.jsonl)
+
+<a id="konosuba-wolbach-original-light-novel-monograph-20261128-01"></a>
+
+#### Assessment `konosuba-wolbach-original-light-novel-monograph-20261128-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:wolbach`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_WOLBACH\_CHARACTER\_MONOGRAPH.md \(19,923 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; scope WOLBACH\_CURRENT\_AUTHORITY\_20261026\), a monograph on Wolbach as a considerate but committed and fallible actor, located by work, unit and paragraph or image. Its declared boundary is 3,093 known BASE context slots across twenty text members and seven native objects plus eight integral EXP03 prose images inspected with visible ruby; the monograph says slots include other actors, blanks, reports and speculation and are not independent decisions or new global coverage. The evidence spans EXP01 \(the hooded rescuer\), EXP03 \(the carriage woman, through Yunyun's viewpoint\), MAIN04 and MAIN09, seen through others' viewpoints \(Yunyun in EXP03, Kazuma in MAIN04 and MAIN09, with Megumin's inferences kept as hers\); the monograph identifies no passage of Wolbach's own focalization. The linked reconstruction model and evidence index are not curated on this subject; no claim rests on them. Every claim inherits the active\_provisional label. No primary source was inspected for this assessment.
+- Temporal boundary: Located encounters: the EXP01 rescue and resealing \(U014/U016; stages distinguished at U043 P570-572\); the EXP03 carriage encounter \(IMG032-039\); the MAIN04 bath and warning \(C3 P103-116; naming cue C3 continuation p-010 P53\); and MAIN09 from the C3 bath \(P371-425\) through the C4 Aqua dispute and siege \(P136-143, P242-298\) to the final chapter \(F P54-99, P152-154, P179-182, P288-363, P499-509, P564-565\). Later recognitions are not moved into earlier scenes, and her memory state at each denial is not assumed. The order of the EXP01 and EXP03 encounters relative to the main volumes is taken from the monograph's chronology without independent dating, and nothing after her disappearance is sequenced.
+- Basis commit: `08da738a70cc3207b6727a82d766e3c61c433ccc`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `9051008744e9c229ef8918ebf9d82d096d2b2723f4d4f074b375f9421cd3da4d`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation.
+  - `DIALOGUE` condition: 私 with occasional situational お姉さん; gentle questions, hesitation and softened refusals with strangers and acquaintances; indignant direct address when her divinity is taunted; formal self-naming and direct assertion in a military confrontation.
+  - `DIALOGUE` condition: Do not flatten her into motherly reassurance or villainous grandeur; no audio performance is implied.
+  - `CROSS_SCENARIO` condition: Name the state: before MAIN04 with incomplete power recovery, the MAIN09 siege, or the final encounter with a faded hand and depletion.
+  - `CROSS_SCENARIO` condition: With a person she has talked with in ordinary circumstances, predict modest finite help, food, company or a warning, and acceptance of that person's decision not to continue; not adoption, permanent protection or an unconditional offer.
+  - `CROSS_SCENARIO` condition: Predict classification from incomplete or flattering reports, possible misjudgment, and updating on visible contrary evidence; not infallible recognition.
+  - `CROSS_SCENARIO` condition: Predict that she will decline to explain why she serves the army, and give guarded rather than confessional answers about past recognition.
+  - `CROSS_SCENARIO` condition: In a war context where Chomusuke's power or repeated losses are at stake, predict chosen hostility toward acquaintances with stated discomfort, and refusal of conditional nonaggression.
+  - `CROSS_SCENARIO` condition: Transfer to an unsampled acquaintance is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: Exclude her allegiance motive, what she remembers at each denial, the complete divine mechanism, any deliberate death plan and any continuity after her disappearance.
+  - `CROSS_SCENARIO` bounds: chronology The MAIN09 state by default, with incomplete recovery, her search for Chomusuke unresolved and her role in the siege; an earlier state \(EXP01 rescue, EXP03 carriage, MAIN04 bath\) only when named, without later recognitions.; interlocutor Yunyun, Kazuma or Megumin as people she has talked with and who end up opposing her; Aqua as a disputing divinity; Chomusuke as her separately acting half; any other partner is a lower-confidence transfer.; settings Canonical KonoSuba with hot springs, the Demon King's army and actual Explosion and Teleport magic with finite recovery.; No imported divine mechanism, memory content or command structure beyond the located evidence.; No romance content and no decision that turns on her withheld allegiance motive.
+  - `MUNDANE_SOCIAL` condition: Hot springs, treatment, travel conversation, a modest food gift and an invitation with a stranger or acquaintance, ending in accepted separation.
+  - `MUNDANE_SOCIAL` condition: Embarrassment and a request for privacy under staring or sexual comments; no invented household, finances or tastes.
+  - `ETHICAL_DELIBERATION` condition: Located positions only: stated dislike of fighting people she has talked with together with the decision to fight them after repeated losses; refusal of release where Chomusuke's power is at stake.
+  - `ETHICAL_DELIBERATION` condition: No new dilemma resolved on the basis of an inferred allegiance motive or hidden benevolence.
+  - `PROFESSIONAL_CONTEXT` condition: Siege by long-range Explosion with Teleport retreat under military protection; investigation of defeated generals; seeking out raiders after repeated losses; ultimatum.
+  - `PROFESSIONAL_CONTEXT` condition: Finite recovery and possible failure against repaired defenses; no imported command structure or occupation history.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `allegiance-motive-withheld` (evidence-backed limitation): Her reason for joining the Demon King's army is explicitly withheld; hidden benevolence, revenge, political necessity and a wish to die are all unestablished.
+  - `chomusuke-distinct` (evidence-backed limitation): Chomusuke is called her half, partner and another self, but has separately observed resistance, approaches and vulnerabilities; closeness does not establish identical interests, assent or ownership.
+  - `divine-mechanism-open` (evidence-backed limitation): Her faded right hand is observed, while her account that depletion leads to absorption into the other half is her statement; the full relation among divided divinity, body, memory and power is unresolved \(MAIN09 F P501-504\).
+  - `identity-backjoins` (evidence-backed limitation): The hooded rescuer and the carriage woman are joined to her by later recognition \(MAIN04; MAIN09 F P179-182\); named recognition is not backdated into the earlier scenes, and appearance alone is insufficient because Arnes shares her hair and eye colors.
+  - `memory-at-denials-open` (evidence-backed limitation): What she remembers at each recognition denial is unresolved; Megumin's recognition inference is Megumin's, and the denials are not rewritten as knowing deception.
+  - `model-not-curated` (evidence gap): The linked reconstruction model and evidence index are not curated on this subject, so no rule-level claim from them is used.
+  - `no-audio` (evidence-backed limitation): Voice evidence is written BASE pragmatics plus eight EXP03 images with visible ruby; no full Japanese traversal or native-human adequacy judgment is claimed.
+  - `post-disappearance` (evidence gap): Her continuity after her disappearance is not established.
+  - `reported-siege-casts` (evidence-backed limitation): The siege's initial castings and departures are reported by Mitsurugi and inferred from damage and sounds; Kazuma does not watch each one \(MAIN09 C4 P136-143\).
+  - `rivals-undefeated` (evidence-backed limitation): Ordinary hospitality, gratitude and practical interest, generic finite-resource tactics and generic misleading reports remain undefeated rivals to the monograph's distinctive readings.
+- Evidence at basis commit:
+  - [`konosuba:wolbach@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_WOLBACH_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:yorimichi04-retired-dark-stalker@original-light-novel`
 
