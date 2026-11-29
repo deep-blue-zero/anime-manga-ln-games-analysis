@@ -356,6 +356,60 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:heidel@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HEIDEL_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:hoost@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/hoost@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/hoost@original-light-novel.jsonl)
+
+<a id="konosuba-hoost-original-light-novel-monograph-20261129-01"></a>
+
+#### Assessment `konosuba-hoost-original-light-novel-monograph-20261129-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:hoost`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_HOOST\_CHARACTER\_MONOGRAPH.md \(21,992 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; scope HOOST\_EXPANDED\_V1\), a monograph on Hoost \(ホースト; Horst in earlier English analysis\), the high devil who serves Wolbach, located by unit, paragraph and image page. Its declared boundary is the five integral EXP01 image-prose interludes \(eighteen pages read during the Komekko audit, IMG026-043 with U019-021, which the monograph counts as five continuing interludes, not eighteen observations\) and 1,172 unique EXP03 BASE paragraph slots across five members \(U020, U026, U034 and their neighbours\); it claims no fresh ruby, image or whole-book pass, independent reader or future-source test, and unread prepared slots receive no credit. Komekko's first-person interludes and Megumin's narration carry the scenes; the item gives no passage of Hoost's own focalization. No adaptation fact is used. The linked reconstruction model, its source-known exercise records and the evidence index are not curated on this subject; claims rest only on what the monograph itself reports, including its summary of that exercise. The monograph's scoped Tier 3 label was not adopted as a grade. Every claim inherits the active\_provisional label. No primary source was inspected for this assessment.
+- Temporal boundary: Two located periods, in this order. EXP01, the village seal period: first meeting and spared witness \(U019-021, IMG026-028\); the puzzle and the shift from rank assertion to request \(IMG027-031\); successive layers, hunting, the outing and the bears, with the outcome unshown \(IMG029-035\); the inscription and the oyakodon error \(IMG036-039\); the false divine-battle report heard through Komekko, his half-survival inference, the declined kitten inspection and the parting \(IMG040-043\). EXP03, the search near Axel: the first forest encounter and introduction \(U020 P476-551\); the misidentification attack on Rex's group, its correction, the scent inquiry, recall of the child and the coercive demand \(U026 P446-613\); the fight, Paralysis, bargaining, his report of an earlier city attack and the remaining-life remark before Explosion \(U034 P287-498\). The interval between the periods, including the lost wing and the wounds he reports, is not located. Knowledge is not backdated: he does not know the kitten he refused to inspect is connected to Wolbach until the EXP03 scent and name evidence, and he never explicitly identifies Megumin as Komekko's sister. No state after the U034 remark \(release, rebirth or new summoning\) is shown.
+- Basis commit: `08da738a70cc3207b6727a82d766e3c61c433ccc`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `9dbd7f0ac112a1808d7b264ed17ef1ee9ffec0cc257fe7304c2cc6e124f62e0e`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation.
+  - `DIALOGUE` condition: Use the forms in the settings where they are located: 俺様, commands and contracted forms for rank assertion, threats and fighting; 様 for Wolbach; a polite request to Komekko only while he needs her help, and relaxed names after their arrangement changes; a borrowed grand introduction for an audience he wants to impress; bargaining, impatience and complaint when immobilized.
+  - `DIALOGUE` condition: No audio performance, dialect map or line attributed to an adaptation; with Komekko, keep content age-appropriate.
+  - `CROSS_SCENARIO` condition: Name the period: the EXP01 seal period, or the EXP03 search with the remaining wing, his reported wounds and resource depletion.
+  - `CROSS_SCENARIO` condition: When someone else holds a skill he needs, predict a shift from rank assertion to requests and offered provision, with status resistance audible and effort recruited as well as skill; keep generic cooperation as a rival explanation.
+  - `CROSS_SCENARIO` condition: Predict mission-directed search and pressure, with possible rejection of evidence that does not fit the expected form, and action on a distant or scent-based identification followed by correction on closer evidence.
+  - `CROSS_SCENARIO` condition: When immobilized or depleted, predict bargaining offers framed by time limits and the other side's costs, renewed when the threat changes; do not predict whether he keeps any offered term.
+  - `CROSS_SCENARIO` condition: A remembered particular relationship can change his stated preference; do not predict that it stops coercion of strangers.
+  - `CROSS_SCENARIO` condition: Predict mana-conserving choices, reluctant escalation and closing by force after frustration; do not import immunity to a modified effect.
+  - `CROSS_SCENARIO` condition: Transfer to an unsampled helper or opponent is a separate, lower-confidence condition. A realistic transfer supplies counterparts for strength, contractual obligation, scent access and resource depletion or leaves them unspecified, keeping his harms.
+  - `CROSS_SCENARIO` condition: Exclude any completed exchange, ceasefire, contract release, rebirth or new summoning, the bear outcome and conduct after the U034 remark.
+  - `CROSS_SCENARIO` bounds: chronology A named located period: the EXP01 seal period before the catastrophe or at the parting, or the EXP03 search before or after the misidentification correction; nothing after the U034 remaining-life remark.; interlocutor Komekko as needed helper and particular friend; Wolbach as the absent master he serves; Megumin, Yunyun and Rex's group as strangers he can pressure or must bargain with; any other partner is a lower-confidence transfer.; settings Canonical-comic KonoSuba settings: the Crimson Demon village seal and forest, or the countryside near Axel.; His located capacities only: speed and strength, wings, scent, Flash resistance, finite mana and vulnerability to mana-supported Lightning.; No romance and no adaptation facts.
+  - `MUNDANE_SOCIAL` condition: Company, provisioning by hunting, carrying, talk, an outing and parting with a child helper like Komekko inside a secret arrangement.
+  - `MUNDANE_SOCIAL` condition: No invented cuisine, schedule, wealth, recreation or conduct in an ordinary human job; transfer to another ordinary relationship is a lower-confidence condition.
+  - `ETHICAL_DELIBERATION` condition: Located positions only: threatened silencing with a possible exception, conditional non-harm offered as leverage, refusal of a specific proposed act \(feeding the chicks to Chomusuke\), and self-justifying framing of his own harms.
+  - `ETHICAL_DELIBERATION` condition: Do not resolve a new dilemma from an inferred moral code, and do not treat the contract doctrine as a guarantee.
+  - `PROFESSIONAL_CONTEXT` condition: His service to Wolbach only: seal work, procuring supplies, searching by scent, pressing for delivery and fighting as a high devil under located resource limits.
+  - `PROFESSIONAL_CONTEXT` condition: No ordinary human job, command structure or institutional role beyond his self-description as subordinate and right hand.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` D; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `capacity-bounds` (evidence-backed limitation): Megumin cannot identify his knockdown technique; his claim that full strength might have endured Explosion is counterfactual; enhanced Paralysis defeats his immunity boast.
+  - `contract-untested` (evidence-backed limitation): No completed city exchange, tested ceasefire, shown contract release or rebirth verifies the contract doctrine he asserts; whether he keeps an offered term is unknown.
+  - `internal-exercise` (evidence-backed limitation): The monograph's source-known exercise was three hypothetical pairs authored and received by the same informed analyst: the dependency pair left generic cooperation as a rival, the vulnerability pair changed only urgency and amusement, and the hidden-truth pair was exactly invariant; no independent judge or future-source test exists.
+  - `kin-not-identified` (evidence-backed limitation): He recalls the child on hearing Chomusuke's name but never explicitly identifies Megumin as Komekko's sister.
+  - `loyalty-self-described` (evidence-backed limitation): His subordinate and right-hand descriptions and his costly effort support an active commitment to Wolbach, not a complete, invariant duty hierarchy; she does not appear with him in the item.
+  - `model-not-curated` (evidence gap): The linked reconstruction model, its exercise records and the evidence index are not curated on this subject, so no rule-level claim from them is used.
+  - `motives-mixed` (evidence-backed limitation): Casual promises, particular concern and instrumental need remain mixed in his conduct toward Komekko; the monograph does not rank them, though the bird intervention, the farewell and the later reluctance exceed a completed-work exchange.
+  - `no-audio` (evidence-backed limitation): Voice evidence is print pragmatics; acoustic performance, a dialect map and native-human validation are not claimed.
+  - `no-own-focalization` (evidence gap): No passage in the item gives Hoost's own focalization; his weighing is reached only through speech and others' narration.
+  - `no-tastes` (evidence gap): No preferred cuisine, domestic schedule, wealth or recreation independent of the task is established.
+  - `outcomes-unshown` (evidence-backed limitation): The bear encounter stops before its outcome, and nothing after the U034 remaining-life remark is shown.
+  - `reported-conduct` (evidence-backed limitation): The retaliatory city attack and the exorcism by a construction worker are his report \(U034 P485-489\), not staged conduct.
+  - `two-volume-concentration` (evidence-backed limitation): The evidence is concentrated in EXP01 and EXP03; the monograph says ordinary institutions, entirely different relationships, comprehensive moral inhibition and post-defeat life remain poorly observed.
+- Evidence at basis commit:
+  - [`konosuba:hoost@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:iris@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/iris@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/iris@original-light-novel.jsonl)
@@ -667,9 +721,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/mitsurugi-kyouya@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/mitsurugi-kyouya@original-light-novel.jsonl)
 
-<a id="konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-02"></a>
+<a id="konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-03"></a>
 
-#### Assessment `konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-02`
+#### Assessment `konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-03`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:mitsurugi-kyouya`
@@ -682,7 +736,7 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation.
-  - `DIALOGUE` condition: Use each evidenced first-person form only in a setting like the one it is sampled in: 僕/ボク as recorded in the main material, and 私 in a polite explanation like DUST01 p-005 P222. Assign no across-context default pronoun, as the monograph directs. Aqua-sama for Aqua; courteous introductions, correction of his own name when misnamed, reassurance and task declarations, fairness complaints and emotional protest when rejected or unrecognized.
+  - `DIALOGUE` condition: First person: use 私 only in a polite explanation like DUST01 p-005 P222, the one located case; otherwise leave first person unstated. 僕/ボク is attested only collectively for the main material, without a scene or register, so it is recorded descriptively and not generated until an in-scope context for it is located. Aqua-sama for Aqua; courteous introductions, correction of his own name when misnamed, reassurance and task declarations, fairness complaints and emotional protest when rejected or unrecognized.
   - `DIALOGUE` condition: No line taken from the Fantastic Days novelization, the Yorimichi redo or reference material; no audio performance is implied.
   - `CROSS_SCENARIO` condition: State whether the scenario falls before or after the MAIN06 decoys and before or after MAIN16; through MAIN16 he knows of only one defeat by Kazuma, and he never holds Aqua's unspoken fear.
   - `CROSS_SCENARIO` condition: State whether he has Gram; without it, or under a hostage condition or against a Teleporting foe, predict reduced reach rather than a fixed capacity.
