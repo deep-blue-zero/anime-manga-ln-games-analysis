@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-11-26'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: Existing V2 semantic corpus through S3E08; V2.4 inspection records not yet populated
+source_boundary: Existing V2 semantic corpus through S3E08; independent AV run LLS-V24-IND-AV-01 activated on S1E01 preflight probe (0 accepted units yet)
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -30,8 +30,7 @@ Append a row only for an actual artifact or inspection transaction. The complete
 
 | Run / unit | Actual source and profile reference | Principal coverage | Independent specialist / critic references | Observation-freeze and exposure record | Required gaps | Unit receipt / authority | Claim transitions / write-through |
 |---|---|---|---|---|---|---|---|
-
-No rows at initialization. Do not prefill 36 successful episodes, `VERIFIED` capabilities or empty passing reviews.
+| `LLS-V24-IND-AV-01` / `PREFLIGHT_S1E01_PROBE` | S1E01 dual-audio BD MKV (`343,250,222` B, SHA-256 `17aebd29...`, `1423.126` s) matched to `LLS_s01e01_screenshots.zip` (`fc0efe0e...`) + `subtitles/S01E01.ja.corrected.ass` (`25e843be...`); clean MP4 probe `00:00:18.000–00:00:45.000` (`742592da...`, Japanese Stream `#2` `0:a:1` 48 kHz AAC only, English dub/subtitles excluded; observed `1.0 fps` video + continuous audio; 1080p frame anchors verified for full horizontal width and subsecond cuts) | Principal (`856b0b4d`, Carbon inherited; requested Neon/Extra, subagent effort unexposed) verified `CONTINUOUS_AV` audible/visible J-cut timing (`00:00:37.2–00:00:39.2`), private output SHA-256 `ae73c958...` (`2026-11-29T19:15:39Z`) | `spec_music` (`e5076b43`, `87e73061...`, `19:16:36Z`); `spec_voice` (`2e3cad1f`, `5c34252d...`, `19:16:52Z`); `spec_visual` (`23ad29a1`, `643519d8...`, `19:20:35Z`); `spec_sound` (`68fd997a`, `464427c3...`, `19:17:54Z`, `AM` 50 ms RMS verified); `spec_jpn_char` (`cd2d3598`, `8c39dda2...`, `19:18:11Z`); `critic` (`4db46204`, Carbon/High parent picker, `a0d89680...`, `19:16:10Z`) | All 7 private probe receipts written and read-back verified in isolated worker directories before full-episode release (`blind_order_achieved: true`; no repository, legacy V2, or English translation exposure) | Full-episode S1E01 viewing pending (`PENDING` until pilot transaction closes) | Preflight & activation receipt (`ACTIVE`, 0 accepted episodes) | None (`draft_noncurrent` independent lane; five V2 ledgers untouched) |
 
 Each linked unit record must preserve the following responsibilities:
 

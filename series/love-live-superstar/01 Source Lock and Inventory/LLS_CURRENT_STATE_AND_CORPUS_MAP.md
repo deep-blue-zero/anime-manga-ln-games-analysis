@@ -17,19 +17,29 @@ project_initialization:
   method_status: canonical
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: PREPARE_AV_RUN
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: S1E01
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: episode
+  authorized_start: S1E01
+  terminal_boundary: S3E12
+  committed_high_water_mark: NONE_INDEPENDENT_AV_START
+  next_candidate_operation: S1E01
+  confirmation_between_units: false
+  run_state: active
 independent_av_run:
-  state: NOT_STARTED
-  proposed_scope: S1E01-S3E12
+  run_id: LLS-V24-IND-AV-01
+  state: ACTIVE
+  authorized_scope: S1E01-S3E12
   accepted_units: 0
-  source_capability: UNVERIFIED
-  activation: PENDING_BOUND_RUN_INSTRUCTION_AND_PREFLIGHT
+  source_capability: VERIFIED_ON_S1E01_PROBE
+  activation: ACTIVE_CONTINUOUS_SEQUENTIAL_INDEPENDENT_LANE
 ---
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-Current phase: **V2.4 architecture adopted; independent audiovisual run prepared but NOT_STARTED. Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
+Current phase: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` ACTIVE (`continuous_sequential` across S1E01–S3E12 in the `draft_noncurrent` independent lane, starting at pilot `S1E01` after verified S1E01 preflight and 7-worker capability probes; 0 accepted independent units yet). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
 
 ## Current authority
 
@@ -54,8 +64,8 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 - Musical-dramaturgy backfill: **S1E01–S3E02 complete, 26/32 admitted episodes**. Remaining backfill: **S3E03–S3E08, six episodes**.
 - Frozen Season-1 horizon: **S1E01–S1E12**. Frozen Season-2 horizon: **S1E01–S2E12**. Neither checkpoint is rewritten by this amendment.
 - **S3E09 continuation hold: ACTIVE.** Its existing backfill-plus-audit release condition remains binding.
-- **Prospective architecture gate: CLOSED.** The `project_initialization` block records the single gate spelling. This is preparation for future execution, not a terminal closure, source rejection, or retroactive invalidation of the 32 accepted readings. No new run is represented as active or completed.
-- **Independent AV candidate: NOT_STARTED; accepted units 0; capability UNVERIFIED.** The proposed scope is all 36 TV episodes. Its actual bounds, source identity, neutral packets, per-worker inspection capability and contamination controls must be verified before activation under the execution plan.
+- **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Activated for the owner-authorized independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, starting high-water mark `NONE_INDEPENDENT_AV_START`, next unit `S1E01`) while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
+- **Independent AV candidate (`LLS-V24-IND-AV-01`): ACTIVE; accepted units 0; capability VERIFIED on S1E01 probe.** Authorized scope is all 36 TV episodes (`S1E01–S3E12`) in the noncurrent independent lane, with S1E01 as the substantive pilot. Japanese main-program audio (`Stream #2`, 48 kHz AAC) with English dub and English subtitles excluded, neutral packet isolation, and per-worker channel/readback probes are verified for the principal, five specialists, and independent critic.
 - Newly accepted interpretations use **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN** transitions. Existing readings, checkpoints and ledgers remain recoverable; AV observations are contestable evidence rather than automatic corrections.
 
 ## Existing musical-dramaturgy backfill
@@ -163,7 +173,7 @@ The recoverable first-pass transcript-derived corpus is preserved under:
 
 ## Next operations and limits
 
-1. **Current scaffolding operation: `PREPARE_AV_RUN`.** Bind the proposed independent run to an actual execution instruction, source identities, an evidence workspace, accountable roles and per-worker capability/independence checks under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md). No source episode is started by this amendment. The candidate full-season scope is S1E01–S3E12, with S1E01 as the capability/reading pilot; none is accepted in the new lane.
+1. **Current active independent-lane operation: `S1E01` substantive pilot (`LLS-V24-IND-AV-01`, `continuous_sequential` `S1E01–S3E12`).** Preflight source lock, Japanese stream selection, clean media workspace isolation, and 7-worker capability/readback probes are verified under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) and [AV evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md). Close each episode atomically before opening the next, freeze each independent season checkpoint before the next season, and freeze the full independent S1–S3 retrospective before cross-run V2 comparison.
 2. **Next existing-lane analytical candidate: S3E03 musical-dramaturgy backfill.** The remaining backfill is S3E03–S3E08, in order, using already admitted evidence and each historical episode's original prospective horizon. Continue only within the recovered execution scope; record later significance separately. The new prospective gate does not invalidate historical readings or bar scoped correction/backfill within the admitted corpus.
 3. **Forward V2 reading remains held at S3E08.** S3E09 is not the next permitted reading. Removing the original continuation hold requires backfill through S3E08 and the integration/readback audit; any subsequent reading also needs the applicable OPEN architecture gate, actual authorized bounds and capability checks. An independent-run folder, a provider reset, or a noncurrent label does not by itself admit S3E09–S3E12 or bypass this hold.
 
