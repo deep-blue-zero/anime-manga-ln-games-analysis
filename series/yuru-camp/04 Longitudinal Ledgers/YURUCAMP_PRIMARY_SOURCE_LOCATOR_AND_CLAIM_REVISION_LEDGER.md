@@ -6,7 +6,7 @@ series: YURUCAMP
 status: active_provisional
 source_boundary: Japanese main manga V01-V19 only
 continuation_operation: V19_PROSPECTIVE_TERMINAL_SOURCE_TRANSACTION
-updated: '2026-11-28'
+updated: '2026-11-29'
 operation: V01–V15_RETROSPECTIVE_LEDGER_BACKFILL
 supersedes: []
 superseded_by: []
@@ -438,7 +438,7 @@ The source run stays completed through V19 with OPEN lock and both next source o
 
 ## Blind-source audit reconciliation corrections — 2026-11-28 (CR57–CR131)
 
-An independent, image-first blind audit of V01–V19 was frozen before any comparison with this corpus; ten comparators then tested the published artifacts against it, and an independent reviewer re-inspected every claimed error on the original Japanese pages. The [reconciliation record](../09%20Audits%20and%20Reviews/YURUCAMP_BLIND_AUDIT_RECONCILIATION.md) publishes 56 errata, ER-007–ER-062, covering 63 uncorrected source errors, and confirms ER-001–006. The rows below route those errata, overlay the affected E and CR rows, add two composite claim revisions and close two residual targets of ER-003 and ER-006. They are scoped corrections of current use. Frozen readings, checkpoints, observation identifiers, locators and verification labels remain unchanged; where a row says a certification "does not extend" to a clause, the E row's other clauses keep their status. No E observation is added. Totals become 144E = 122 PRIMARY_VERIFIED + 22 ANALYSIS_EXTRACTED and 131 CR; derived row counts are unchanged.
+The image-first Stage A audit of V01–V19 was frozen before Stage B compared it with this corpus. Ten comparators then tested the published artifacts against it, and a reviewer from neither earlier stage re-inspected every claimed error on the original Japanese pages. The audit was run as blind, but its readers, batches and agent instructions departed from the task in ways that limit its independence. ER-005 and ER-006 get no independent credit. The corrections rest on the page checks, not on agreement among blind agents; see Part 1.5 of the reconciliation record. [updated 2026-11-29] The [reconciliation record](../09%20Audits%20and%20Reviews/YURUCAMP_BLIND_AUDIT_RECONCILIATION.md) publishes 56 errata, ER-007–ER-062, covering 63 uncorrected source errors, and confirms ER-001–006. The rows below route those errata, overlay the affected E and CR rows, add two composite claim revisions and close two residual targets of ER-003 and ER-006. They are scoped corrections of current use. Frozen readings, checkpoints, observation identifiers, locators and verification labels remain unchanged; where a row says a certification "does not extend" to a clause, the E row's other clauses keep their status. No E observation is added. Totals become 144E = 122 PRIMARY_VERIFIED + 22 ANALYSIS_EXTRACTED and 131 CR; derived row counts are unchanged.
 
 | Revision / claim ID | Older formulation and original boundary | Transition | Current bounded disposition | Evidence | Class / verification limits |
 | --- | --- | --- | --- | --- | --- |

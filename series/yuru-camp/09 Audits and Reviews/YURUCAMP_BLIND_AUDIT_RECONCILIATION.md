@@ -13,11 +13,11 @@ created: '2026-11-28'
 
 # Yuru Camp△ blind-source audit reconciliation, V01–V19
 
-This record reconciles the independent, image-first blind audit of the Japanese main manga 『ゆるキャン△』 Volumes 01–19 with the published V1 analytical corpus. It is a new attributable review layer under `09 Audits and Reviews/`, not a V2 rewrite. It does not replace any sequential reading, checkpoint, ledger or synthesis. Frozen readings, checkpoints and the frozen blind record keep their bytes. Corrections enter current use only through the errata below (ER-007 onward), the claim-revision rows proposed for the locator ledger (CR57 onward) and tagged sentence-level repairs in current mutable artifacts.
+This record reconciles an image-first audit of the Japanese main manga 『ゆるキャン△』 Volumes 01–19 with the published V1 analytical corpus. It was run as a blind audit, but departed from its task in ways that limit its independence. Part 1.5 lists these departures and limits every description of the audit as "blind" or "independent" in this record. It is a new attributable review layer under `09 Audits and Reviews/`, not a V2 rewrite. It does not replace any sequential reading, checkpoint, ledger or synthesis. Frozen readings, checkpoints and the frozen blind record keep their bytes. Corrections enter current use only through the errata below (ER-007 onward), the claim-revision rows proposed for the locator ledger (CR57 onward) and tagged sentence-level repairs in current mutable artifacts.
 
 Companion record: [YURUCAMP_BLIND_SOURCE_AUDIT_V01-V19.md](YURUCAMP_BLIND_SOURCE_AUDIT_V01-V19.md), the verbatim frozen Stage A body. Existing correction authority: [YURUCAMP_CONTINUATION_REPAIR_AUDIT.md](YURUCAMP_CONTINUATION_REPAIR_AUDIT.md) (ER-001–006). First-read route: [current-state map](../CURRENT_STATE_AND_CORPUS_MAP.md).
 
-**State of this record.** Drafted and independently page-reviewed (RECON-REVIEW, 2026-11-28). Not yet committed, published, integration-audited or merged; those states must be read from their own receipts. Nothing here authorizes Volume 20 or later, a definitive release, a simulation, a readiness grade or a global registry edit.
+**State of this record (snapshot).** When composed on 2026-11-28, this record had been drafted, and RECON-REVIEW had checked the claimed errors on the page; it had not yet been committed. It was amended on 2026-11-29 UTC (Part 1.5). For its current status, see [PR #753](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/753). Commit and push, the audit of an exact head, and merge into `main` are separate states. This text does not certify any of them. Nothing here authorizes Volume 20 or later, a definitive release, a simulation, a readiness grade or a global registry edit.
 
 **Short artifact names used below.** "V01 reading" … "V19 reading" = `03 Volume Deep Readings/YURUCAMP_Vnn_DEEP_READING.md`. "CP03", "CP06", "CP09", "CP12", "CP15", "CP18" = the six checkpoints `YURUCAMP_V01-V03_CHECKPOINT.md` … `YURUCAMP_V16-V18_CHECKPOINT.md`. "Locator ledger" = `04 Longitudinal Ledgers/YURUCAMP_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md`; "CS", "RS", "JV", "CM" rows are in the Character State, Relationship State, Japanese Voice and Camping Competence and Material Culture ledgers. "Doc02" … "Doc12" = the files in `05 Full-Series Synthesis/`. "Map" = `CURRENT_STATE_AND_CORPUS_MAP.md`. Line numbers ("l.") are retrieval aids against the files at the reconciliation date; filename, section and quoted wording are the durable anchors.
 
@@ -36,12 +36,12 @@ Companion record: [YURUCAMP_BLIND_SOURCE_AUDIT_V01-V19.md](YURUCAMP_BLIND_SOURCE
 | C — reconciliation review | An independent reviewer that took part in neither earlier stage re-inspected every claimed error on the page | `stageC/RECON_REVIEW.json`, frozen 2026-11-28T16:58:27Z | record SHA-256 `aa3064605f69f6c0f589d4caa83d499b0aa2dc223948292efa1b273dad115b03`; files digest `ea8db1500f4d4ccd4a2d8a67f202f46188259a5ec3e2cf6a7f990be2ceb795b6` |
 | C — composition | RECON-COMPOSE wrote this record, the proposed CR rows and the proposed sentence repairs | this file and two companions in `stageC/` | — |
 
-Stage A was frozen batch by batch before any V1 artifact was shown to any Stage A context. Stage B comparators drafted their matrices before opening the correction layer (ER-001–006, CR01–CR56) and saved those drafts; only their "Already corrected?" cells were completed afterwards.
+Each Stage A record was frozen, and the whole of Stage A was frozen before Stage B began. No Stage A agent was given a V1 artifact. However, later batches started before earlier ones were frozen, and some instructions were not neutral (Part 1.5). Stage B comparators drafted their matrices before opening the correction layer (ER-001–006, CR01–CR56) and saved those drafts; only their "Already corrected?" cells were completed afterwards.
 
 ### 1.2 Independence and exposure
 
-1. **The coordinator was not blind.** A Claude Code session (model configured as claude-opus-5-5) inspected repository governance, the current-state map, source records and ledger counts before launching the audit, and performed no blind reading. Subagents were launched as `general-purpose` agents with no model override; their runtime model was not independently observed.
-2. **Isolation was by instruction, not a technical sandbox.** Agents ran on one workstation with filesystem tools. Prompts named only the audit directory and forbade other paths, web and Git; each agent wrote an exposure declaration. The method briefs contained no character names, conclusions, errata or disputed claims.
+1. **The coordinator was not blind.** A Claude Code session (model configured as claude-opus-5-5) inspected repository governance, the current-state map, source records and ledger counts before launching the audit, and performed no blind reading. The coordinator also had the task's list of known corrections, and wrote every brief and prompt except those RECON-REVIEW wrote for its forks (Part 1.5). Subagents were launched as `general-purpose` agents with no model override; their runtime model was not independently observed.
+2. **Isolation was by instruction, not a technical sandbox.** Agents ran on one workstation with filesystem tools. Prompts named only the audit directory and forbade other paths, web and Git; each agent wrote an exposure declaration. The Stage A briefs contained no character names. However, the shared brief contained rules that matched known corrections and published positions, and several prompts pointed agents to particular subjects (Part 1.5).
 3. **Prior familiarity was declared by every agent.** All had general training-data familiarity with the manga or anime (premise, main cast, and for many the given names 桜, 美波, チクワ, あかり or Rin's bookshop job). Integrators used a remembered fact only where a page attested it. One outside-knowledge intrusion was caught in Stage A (a campsite name written from memory, corrected on the page; blind record §2).
 4. **Incidental exposures were declared and not used.** Directory listings showed sibling or later-batch file names; the session harness displayed the workspace `AGENTS.md`, a memory index and an unrelated Git status; one specialist saw the headings of its own role's aborted partial; two agents wrote and deleted transient copies of their own text outside the audit folder. In Stage B, ledger searches by CMP-B3, CMP-B4 and CMP-B5 displayed fragments of later-volume rows, and CMP-LEDGER and CMP-CHAR knew the topics of ER-001–006 before reading the repair audit, because the ledgers and documents name them. No comparator used these fragments to judge an earlier-volume claim.
 5. **Excluded material.** Two aborted partial specialist records from 2026-11-17 (S-F-B2, S-DE-B2) were stopped at the owner's weekly-usage rule, renamed read-only and never used as evidence.
@@ -87,6 +87,51 @@ Publication rule applied here:
 - Other comparator elements the reviewer rejected or narrowed are listed in Part 3.12 and are not carried forward as stated.
 - Omissions, weak inferences, thematic inflation, supported improvements, legitimate alternatives, editorial defects and governance gaps that Stage C did not itself re-inspect are reported with the label **comparator-only**. They carry proposed dispositions (STRENGTHEN, DOWNGRADE, OPEN and so on) but no erratum, and they change no current authority until separately verified.
 
+### 1.5 Departures from the task and limits on independence (added 2026-11-29 UTC)
+
+This section corrects this record's earlier account of the audit's independence. On 2026-11-29 UTC the coordinator read all 84 instructions sent from the main session (77 launch prompts and 7 follow-up messages), the six Stage A briefs, the two Stage B briefs and the seven prompts that RECON-REVIEW wrote for its forks. The specialist brief was amended once, on 2026-11-17; only the amended version was read. Exact copies of the prompts are kept with the audit, outside Git: `prompts/INDEX.tsv` (SHA-256 `f6eef091bae739113e83629d7896ef4eb2cf420ed77952016a4909827f33377f`) and `prompts/recon_review_forks/INDEX_FORKS.tsv` (SHA-256 `076e3962148cf3e67857fb39cf73b9e8d93162fb77437d9d352631786fb3d64e`). The shared brief, `00_BLIND_METHOD_BRIEF.md`, has SHA-256 `92b919633de48a4ac4227c7790f8451394b8b8f1b604f7fc02e66ba6cdfe7c9d`.
+
+Apart from RECON-REVIEW's fork prompts, these problems come from the coordinator's planning, briefs and prompts. The coordinator had read the current-state map and had the task's list of known corrections. No frozen record was changed.
+
+**Owner decision pending.** As of 2026-11-29 UTC, the owner had not accepted these departures or asked for the affected work to be rerun. This section discloses them; it does not make the audit match its task.
+
+1. **Reading order.** The task asked for one principal reader to read V01–V19 in order, and for each batch to be frozen before the next began. Instead, 19 readers each read one volume, and batches overlapped. P-V04 to P-V06 were launched at 06:19 UTC on 2026-11-17, before any B1 record was frozen, and their records were frozen that day; batch B1 was frozen 11 days later. All other times here are UTC on 2026-11-28. By 10:23 all 19 readers had been launched, but only B1 was frozen (B1 09:49; B2 10:46; B3 11:55; B4 13:04; B5 13:54; B6 15:01; B7 15:12). All 19 reader records were frozen by 11:03, before B3. The specialists also overlapped batches: for example, S-F-B7 was frozen at 12:11, before B4. Each specialist role worked through the batches in order, using its own earlier records; in eight cases the next launch was logged about a second before the previous record's freeze time. PL-B7 was launched at 14:33, before PL-B6 was frozen. No Stage A agent read the whole series in order; continuity across volumes comes from the specialists' and integrators' records.
+2. **Comparators.** The task expected the relevant blind agents to make the Stage B comparison. Ten new agents made it instead. CMP-CHAR and CMP-REL were also given defects that earlier comparators had found, so their agreement on those defects is not independent.
+3. **Shared-brief rules that match known corrections.** Every Stage A agent received the shared brief.
+   - **ER-006.** Brief section 4 says "a remembered remark belongs to the person remembered, not the person recalling it". The task told its voice specialist not to assign "a dialect, maxim or sentence" to someone who merely reports or repeats it without checking the original scene. The shared brief gave every agent a stronger general rule, even though the task listed the ER-006 distinction as a regression test and said not to give blind agents the answers.
+   - **ER-005.** Brief section 1 tells agents to cite the raw member number, "which is **not** the printed page", and uses a V05 locator as its example. Agents needed a locator system, but printed-page and source-member numbering was also on the task's regression list.
+4. **Shared-brief rules that match published positions.** The brief says not to pathologize independent activity, that intensity, familiarity or aesthetic framing alone is not romantic evidence, that competence is domain-specific, that seniority is not expertise, that a quiet reaction does not prove a particular belief, and that a landscape is not automatically symbolic. These follow the task, the project's method or its reconstruction specification; the romance rule also closely resembles the current-state map's published wording. The task asked for the method to be preserved, so giving agents these cautions is not itself a departure. But agreement with a rule the agents were given is not independent confirmation.
+5. **Supplied themes.** Brief `50_RETROSPECTIVE_PRINCIPAL.md` gave PR-RETRO the task's nine readings to test. Its rejections answer a supplied list; they are not unprompted findings.
+6. **Cues in individual prompts.** The following wording went beyond neutral role instructions or stressed particular subjects for one batch. Some of these categories also appear in the task. P-V17 had already reported the V17 dreams, and P-V18 the date conflict, so some cues may have come from blind records. The saved prompts do not show where each cue came from.
+
+   | Agent(s) | Prompt wording | Subjects affected |
+   |---|---|---|
+   | S-C-B5 | "pay particular attention to lines whose speaker could be confused between similar-looking or newly introduced characters" (the prompt also mentions newly prominent speakers and "junior/senior forms") | Speakers in V13–V15, including ER-001 |
+   | S-AB-B4; S-C-B4 | "note any newly introduced recurring characters with the evidence for their identity"; "note any newly introduced recurring speakers" | New people and speakers in V10–V12 |
+   | S-AB-B5 | "establish each newly prominent character's identity from page evidence, distinguish what is planned, reported, imagined or completed" | Identities and event modes in V13–V15, including ER-001 |
+   | S-AB-B6; S-AB-B7 | "separate dreams, memories, reports and plans from enacted events, note what one character knows that another does not"; "separate dreams, memories, reports, plans and enacted events" | Event modes in V16–V19; who knows what in V16–V18 |
+   | S-C-B6; S-C-B7 | Attention to "chibi-only exchanges, dreams, messages and any newly prominent speakers" and "separate reported, remembered and dreamt speech from live speech"; "separate live speech, thought, messages, recalled speech, dreams and projections" | Speakers and speech modes in V16–V19 |
+   | S-F-B6; S-F-B7 | Coverage of "dream/imagined sequences"; "dream and imagined sequences" | Dreams and imagined scenes in V16–V19 |
+   | S-DE-B6; S-DE-B7 | "record routes, closures, detours, transport, cost and weather exactly as shown", then separate "planned, attempted, abandoned and completed journeys"; S-DE-B7 adds "reported" and "what remains unshown at the V19 boundary" | Routes and journey outcomes in V16–V19 |
+   | R-B6 | "Pay particular attention to the boundaries of dreams, memories and projections, and to dates and calendars." | These subjects in V16–V18. The cue came before its page-first phase, although its packet was content-free |
+   | R-B7 | "Pay particular attention to dream boundaries, projections, dates and identities of unnamed figures." | These subjects in V19. The cue came before its page-first phase, although its packet was content-free |
+
+7. **Other directions.**
+   - On 2026-11-28, the four B2 specialists launched that day (two of them relaunches) were told "Usage is tight", and R-B1 was told "Usage is tight tonight" when resumed. This may have reduced coverage; S-F-B2 opened only 35 full pages.
+   - R-B1's resume message repeated four points that R-B1 had raised itself. R-B2 and PL-B2 were told about S-F-B2's 35-page coverage, and later S-F agents were told that it had opened few pages at full resolution.
+   - PL-B4 to PL-B7 were directed to coverage gaps, or to disputed or unchecked findings. PL-B6 and PL-B7 were also told to reconcile the calendar, and PR-RETRO to reconcile their different calendars. These roles were meant to read earlier records. CMP-B6 was told that the Stage A calendar reconciliation superseded PL-B6's open calendar.
+   - RECON-REVIEW and its forks knew each comparator claim. The fork prompts also named likely duplicates and rows needing close inspection. The V18–V19 fork prompt described Rin as having "short/light hair, flat eyes" and "Aya" (Ayano) as having "long dark hair"; it told the fork to check those designs on the pages before relying on them. Stage C was therefore a separate page check, not a blind one.
+
+**How to use the findings.**
+
+- "Independent credit" here means only that an agent had seen neither V1 nor a cue on that point. All agents had declared general knowledge of the manga or anime (item 3 in Part 1.2).
+- ER-005 and ER-006 get no independent credit. Part 5.1 gives the result for each of ER-001 to ER-006.
+- For the subjects in item 6, the named agents get no independent or prospective credit, and nor does any later claim that relies on their records. This is the default for every Stage A claim on those subjects unless this record names another agent's uncued page reading.
+- The only other uncued readings traced for this amendment are P-V17's identification of both V17 dreams, P-V18's record of the conflict between the 5月2日 permit and the 05/02 camera image, and P-V19's identification of Ayano's V19 dream. Their prompts had no cue on these points, although every agent used the shared brief's general mode labels. R-B6, which had been cued, corrected P-V17's account of how the V17 dreams are marked; the marked sleep-onset panel at V17/s150 therefore gets no independent credit. Neither does the calendar reconciliation. No uncued support was traced for identifying 小谷 and 小川.
+- Other claims on these subjects were not traced one by one.
+- The corrections in Part 4 rest on Stage C page checks, not on agreement among blind agents. This amendment does not reopen them. Those checks support the corrections but do not restore blindness.
+- BA-089 in the frozen blind record grades its whole V15/0157–0160 entry VERIFIED. Treat the V15/0160 line "興味あるなら一回やってみたら分かると思うよ" as PROBABLE, as in PL-B5-063. The frozen row is unchanged. ER-001 has its own evidence in the repair audit and was checked again in Stage C.
+
 ---
 
 ## Part 2 — Participation
@@ -106,6 +151,8 @@ Publication rule applied here:
 | C | RECON-COMPOSE | This record and the proposed ledger and sentence repairs | No page opened | — |
 
 Run history: launched 2026-11-17; paused at the owner's 80 % weekly-usage rule; an owner-authorized early run on 2026-11-27; resumed after the 2026-11-28 reset. Stage A was frozen at 15:45 UTC, Stage B at 16:42 UTC and the Stage C review at 16:58 UTC on 2026-11-28. The coordination log in the audit environment records each launch, completion and freeze.
+
+Part 1.5 qualifies this table. Nineteen single-volume readers replaced the one continuous reader the task called for; the R-B6 and R-B7 prompts named particular subjects before the page-first phase; PL-B7 started before PL-B6 was frozen; and Stage B used new comparators instead of the blind agents.
 
 ---
 
@@ -315,6 +362,8 @@ All comparator-only. None is an erratum.
 | Where V1 is better than the blind record | V02/0045 (Rin opens the night-view exchange); V03/0037 (南部町); V07/0119–0127 (the hiding); V08/0037–0043 (the relay); V11/0051, 0099; V13/0011, 0051–0053, 0146; V16/s022; V18/s024; V19/s039–s040 (recipe hands); V07/0136 (debrief to Aoi); V14/0077 | CMP-B1-19, -20; CMP-B3 C10, C17; CMP-B4 C14, C15, C31; CMP-B5-01; CMP-B6-02, -10; CMP-B7-07; CHAR-29, -30 | V1 more precise | PRESERVE |
 | Legitimate alternatives | V04/0121–0122 (tone of the repeated 分かった); V12/0155–0158 (coda identities); V18/s152; V19/s066–s072 (dream-figure labels); the V19 loss theme; V03/0146 (Chiaki's family memory plus photo inference); covert care read as a consent cost or as benign | CMP-B2-06; CMP-B4 C28; CMP-B6-17; CMP-B7-10, -22; L13; CHAR-19; CMP-REL R18 | Both readings defensible | PRESERVE V1, stating both readings |
 
+"Blind improvement" says which record a point came from, not that it was found independently. The rows on 小谷 and 小川, the calendar and the V17 sleep-onset panel cover subjects named in later prompts. Part 1.5 states what was and was not traced to uncued readings.
+
 ### 3.9 Retrieval and editorial defects
 
 Comparator-only; for a later editorial transaction. None changes an actor except where noted.
@@ -346,14 +395,14 @@ Comparator-only; for a later editorial transaction. None changes an actor except
 | PRIMARY_VERIFIED rows that fail on the page | E04-06, CS89, CM130, RS90 (ER-017); E11-02, CM19 (ER-041); E13-04, RS24 (ER-051); E19-01, CS78, CM102 (ER-056); E19-14, RS85, CM126 (ER-061); E19-18, CS84, CM125 (ER-062); CM105 (ER-057); JV06, JV08 (ER-014); JV17 (ER-041); JV18 (ER-047); JV59 (ER-057) | Corrected through Part 4, CR57–CR129 and the sentence repairs; see Part 5.3 |
 | Correction-layer statements no longer true for current use | Repair audit l.104 ("no additional identity defect is asserted") and l.118 ("no unresolved attribution conflict"); locator ledger l.392 (resolved conflicts listed as ER-001–006); Map l.326 ("No disputed attribution is asserted…") | The historical statements are preserved; current use is routed through this record by the map overlay |
 | Inspection windows missed the error pages, and some in-window checks certified errors | 9 of 11 B3 errors lie outside every logged window; V08/0059 and V09/0153 were inside windows and missed; E01-02's window covers the ER-008 and ER-009 pages; E11-02's window covers and certifies ER-041; E12-03 is right but unpropagated; the V19 root sample of 23 originals omitted the ch.105 opening, where five of the nine V19 errors sit; CP12 §26 routes at least seven misattributed locators; CP09 §30 routes V09/0025 as a high-value anchor | OPEN: anchor-level image check of every routing anchor before high-consequence reuse (Part 5.4) |
-| ANALYSIS_EXTRACTED rows that span uncorrected errors | E09-01, E10-04, E11-03, E13-01, E14-05. Of the 22 extracted rows, 15 are supported, 4 narrowed (E05-03, E11-01, E12-01, E14-05) and 2 contradicted (E09-01, E13-01) (CMP-LEDGER §A) | CR83, CR90, CR99, CR105, CR116; others OPEN |
+| ANALYSIS_EXTRACTED rows that span uncorrected errors | E09-01, E10-04, E11-03, E13-01, E14-05. Of the 22 extracted rows, 16 are supported, 4 narrowed (E05-03, E11-01, E12-01, E14-05) and 2 contradicted (E09-01, E13-01) (CMP-LEDGER §A table). E13-02 is supported but incomplete: it omits the V13/0049–0050 recall (L12). CMP-LEDGER's prose summary gives 15 because it omits E13-02; this row repeated that error until 2026-11-29 | CR83, CR90, CR99, CR105, CR116; others OPEN |
 | No §5.5.1 qualification record exists for any character | CHAR-33 | OPEN; due before Documents 07–11 (Part 6.3) |
 | The global registry holds a CANDIDATE tier-D Rin record built from Doc02 alone | CHAR-34 | Report only; no registry edit |
 | CR03 widens a V12 disposition against CP12; the CP15 entering freeze recovered accepted analysis without a source reread, so E14-05's error entered V16 | CMP-B4 R10; CMP-B5 regression table | OPEN (comparator-only) |
 
 ### 3.11 No substantive change — preserved findings
 
-These V1 findings survived independent testing by the blind record and the comparators' page checks. PRESERVE.
+These V1 findings stand after comparison with the Stage A record and the comparators' checks. PRESERVE. Agreement is not independent confirmation where the agents' instructions stated a similar rule or supplied the theme to test. This includes items 1, 2, 5, 8 and 9 (Part 1.5).
 
 1. Chosen solitude is positive and compatible with companionship; there is no cure narrative (CR01, CR19, CR47; blind TH1, BA-134).
 2. Romance is unsupported (CR12, CR22, CR46, CR53; blind BA-135).
@@ -927,16 +976,16 @@ Field key: **Source** gives the archive SHA-256 and the 16-hex prefix of the dec
 
 ### 5.1 ER-001–006
 
-The blind agents were never told these corrections. Stage B tested them only after drafting, and Stage C re-inspected the five that overlap the error rows.
+No Stage A agent was given the errata. However, the shared brief stated the distinctions behind ER-005 and ER-006, so neither gets independent credit. The second column was revised on 2026-11-29 after checking the cited entries in the agents' records; Part 1.5 defines independent credit. Stage B tested them only after drafting, and Stage C re-inspected the five that overlap the error rows.
 
 | Erratum | Reached independently by the blind audit? | Page re-check | Accurate? | Propagation and residuals |
 |---|---|---|---|---|
-| ER-001 / CR09 — V15 advice is Rin's, not Ena's | Yes (BA-089; Ema's recall of Rin's words at V16/s010) | Stage C R65; CMP-LEDGER; CMP-B5 | Yes | Propagated to CS36, RS30, JV24, E15-05, Docs 02/04/05/06/10, Map. Several CP15 passages are covered only by the audit's catch-all "related synthesis passages" |
-| ER-002 / CR10 — Akari is Aoi's younger sister | Yes (B3 names list; BA-057) | Stage C R31 | Yes, including the withdrawal of V08/0058 | Frozen CP09 §18.8 heading preserved by design; the surname is an inferred label, as ER-002 itself says |
-| ER-003 / CR23 — V05 liquor-store worker is Chiaki | Yes (PR-RETRO §4.3; V03/0027 also places Chiaki at 酒の川本; V19/s021 recalls her shifts there) | Stage C R14 | Yes | Residual: V05/0022 shows Rin at the 武田書店 counter, so the caveat "these pages do not establish Rin's employer" is true only of 0017–0020; V05 §3.5 l.284 and §18.2 l.1588–1590 were not reviewed (CR130). Root cause partly a V03 coverage gap |
-| ER-004 / CR24 — V08 mitigation is Chiaki's; Toba permits | Partly (the blind audit did not name the mitigation's author) | Stage C R26 | Yes | Frozen originals keep the error by design; V08 §1, V08-E005 and CP09 l.2121 are correct |
-| ER-005 / CR25 — V05 literal members 0126/0127 | Yes (blind locators are raw members throughout) | CMP-LEDGER | Yes | Residual folio-for-member slips remain in V05-E26, V05-E27 and §30.15, and the same failure class appears unflagged in V01 (0033→0035, 0034→0036) (comparator-only) |
-| ER-006 / CR54 — V04 maxim is the grandmother's | Yes (PR-RETRO §4.4) | Stage C R11 | Yes | Residual: V04 §24.3 l.1193–1195 still presents the maxim as Aoi's dialect vehicle and is not among ER-006's six targets (CR131) |
+| ER-001 / CR09 — V15 advice is Rin's, not Ena's | Partly, at PROBABLE. P-V15 and R-B5's page-first phase had no speaker cue. Each read the key V15/0160 line as PROBABLE Rin, and R-B5 recorded a counter-reading. BA-089 says VERIFIED for the whole entry, but PL-B5-063 keeps this line PROBABLE. No credit for S-AB-B5 (VERIFIED), which was told to establish newly prominent characters' identities, or for S-C-B5, which had the speaker cue but opened none of V15/0157–0160. V16/s010 adds no credit: P-V16 gave no source for the remembered line, and PL-B6 A-11 links it to V15 only as PROBABLE | Stage C R65; CMP-LEDGER; CMP-B5 | Yes | Propagated to CS36, RS30, JV24, E15-05, Docs 02/04/05/06/10, Map. Several CP15 passages are covered only by the audit's catch-all "related synthesis passages" |
+| ER-002 / CR10 — Akari is Aoi's younger sister | Yes, on the page; prior knowledge limits one reading. S-AB-B3-024 identifies Akari as Aoi's younger sister (V08/0007–0010, VERIFIED), and S-AB-B3 did not declare knowing this beforehand. P-V08 had already declared knowing it, and R-B3 saw V08/0007–0009 only on contact sheets. BA-057, cited here before, concerns V09/0136 and does not show the relationship | Stage C R31 | Yes, including the withdrawal of V08/0058 | Frozen CP09 §18.8 heading preserved by design; the surname is an inferred label, as ER-002 itself says |
+| ER-003 / CR23 — V05 liquor-store worker is Chiaki | Yes. P-V05 records Chiaki working at the liquor shop and reporting full shifts through the 4th (V05/0017–0018); no prompt pointed to this scene. (PR-RETRO §4.3 agrees; V03/0027 also places Chiaki at 酒の川本; V19/s021 recalls her shifts there) | Stage C R14 | Yes | Residual: V05/0022 shows Rin at the 武田書店 counter, so the caveat "these pages do not establish Rin's employer" is true only of 0017–0020; V05 §3.5 l.284 and §18.2 l.1588–1590 were not reviewed (CR130). Root cause partly a V03 coverage gap |
+| ER-004 / CR24 — V08 mitigation is Chiaki's; Toba permits | Yes, in the agent records. P-V08, S-AB-B3, S-DE-B3 and R-B3's page-first phase (D019) all credit the proposal to Chiaki, and no prompt pointed to it. PL-B3-019 and the consolidated Stage A record omit who proposed it | Stage C R26 | Yes | Frozen originals keep the error by design; V08 §1, V08-E005 and CP09 l.2121 are correct |
+| ER-005 / CR25 — V05 literal members 0126/0127 | No independent credit. The shared brief told every agent to use raw member numbers and said they are not printed pages. Using them shows only that the agents followed that rule | CMP-LEDGER | Yes | Residual folio-for-member slips remain in V05-E26, V05-E27 and §30.15, and the same failure class appears unflagged in V01 (0033→0035, 0034→0036) (comparator-only) |
+| ER-006 / CR54 — V04 maxim is the grandmother's | No independent credit. P-V04, S-AB-B2, S-C-B2 and R-B2 all attribute the maxim to the grandmother in Aoi's recollection. But the shared brief told every agent that a remembered remark belongs to the person remembered | Stage C R11 | Yes | Residual: V04 §24.3 l.1193–1195 still presents the maxim as Aoi's dialect vehicle and is not among ER-006's six targets (CR131) |
 
 All six errata are accurate on the page. None survives unqualified in Documents 02–06, 10 or 12 or in the map (CMP-LEDGER targeted searches). The present audit does not merely rediscover them: the 63 errors it adds are uncorrected, and four of them sit inside the correction layer itself.
 
@@ -984,7 +1033,7 @@ These defects sit in the mutable correction layer (E rows, CR rows and derived l
 | JV03 | V01/0081 and 0105 roles swapped | Comparator-only editorial defect |
 | V05-E26, V05-E27, §30.15 | ER-005 residual locators | Comparator-only editorial defect |
 
-**PRIMARY_VERIFIED rows that fail.** Six of the 122 PRIMARY_VERIFIED E rows are wrong in at least one certified clause: E04-06, E11-02, E13-04, E19-01, E19-14 and E19-18. CMP-LEDGER's independent sample found 3 failures in 30 (E13-04, E19-01, and an over-graded identity in E19-14). Seventeen PRIMARY_VERIFIED derived rows inherit or repeat failures: CS78, CS84, CS89, RS24, RS85, RS90, CM19, CM102, CM105, CM125, CM126, CM130, JV06, JV08, JV17, JV18 and JV59. Of the 22 ANALYSIS_EXTRACTED rows, two are contradicted (E09-01, E13-01) and four narrowed (E05-03, already routed by ER-005; E11-01; E12-01; E14-05, whose Ema clause ER-054 now refutes).
+**PRIMARY_VERIFIED rows that fail.** Six of the 122 PRIMARY_VERIFIED E rows are wrong in at least one certified clause: E04-06, E11-02, E13-04, E19-01, E19-14 and E19-18. CMP-LEDGER's own sample found 3 failures in 30 (E13-04, E19-01, and an over-graded identity in E19-14). Seventeen PRIMARY_VERIFIED derived rows inherit or repeat failures: CS78, CS84, CS89, RS24, RS85, RS90, CM19, CM102, CM105, CM125, CM126, CM130, JV06, JV08, JV17, JV18 and JV59. Of the 22 ANALYSIS_EXTRACTED rows, two are contradicted (E09-01, E13-01) and four narrowed (E05-03, already routed by ER-005; E11-01; E12-01; E14-05, whose Ema clause ER-054 now refutes).
 
 **Verification labels.** This record does not change any row's verification label. The CR rows state, for each failing row, that its certification does not extend to the refuted clause. This follows the CR38 precedent, which corrected mutable summaries without changing identifiers, locators or verification scope.
 
@@ -1062,7 +1111,7 @@ Assessed by subject × time × domain × situation × output mode (CMP-CHAR §E,
 - **Chiaki, Aoi, Ena.** Retrieval provisional; in-sample provisional only in narrow domains (Chiaki: planning and craft; Aoi: cooking and beginner cycling; Ena: selective participation and knowledge relay); dialogue insufficient (JV18 must be corrected before Aoi's samples are used).
 - **Ayano, Sakura, Toba, Ema, Mei, the grandfather.** Retrieval only, through Documents 02–05; no modelling.
 - **Abstain** for every subject on conflict, romance, unshown interiority, post-V19 states and the licence outcome. The blind record's absence findings (no romance, no pathologised loneliness, no sustained conflict, across full principal coverage) support abstention rather than generation.
-- **Validation.** No held-out scenes exist. The frozen blind record is a separately produced reading of the same pages; it cannot supply unseen scenes, but it can serve as an independent attribution and identity audit, and as a comparison set for evaluators who have not read V1.
+- **Validation.** No held-out scenes exist. The frozen blind record is a separately produced reading of the same pages; it cannot supply unseen scenes. Within the limits in Part 1.5, it can serve as a separate attribution and identity check, and as a comparison set for evaluators who have not read V1.
 
 ---
 
@@ -1093,6 +1142,8 @@ Constant throughout: the cold open before the title; an impersonal polite explan
 | Overextended; downgraded or re-based here | CP09's "change without self-repudiation" with Rin's own words as its pillar (ER-032). V13 configuration flexibility (ER-049, ER-050). The V10 research-versus-discovery thesis and YC-FAM-01's Saki strand (ER-038). V12 "doing together is the appeal" (ER-046). V11 supported-autonomy exemplar (ER-041). Familiarity yielding Rin's wrong prediction (direction reversed, ER-056). CP06's risk-sensitive competence as very strong RP (comparator-only) |
 | Unresolved and correctly held | Ordinary flourishing (HOLD; blind: weak). Changed or closed places (emerging, local to V18–V19). Formal promotion and the V12 firewood transfer. The V18–V19 calendar's two contrary anchors |
 | Unnecessary | Romance (no distinct evidence across full coverage). Landscape as symbol |
+
+The Stage A theme tests used readings supplied by the task. Their rejections, including those for romance and landscape symbolism, are not unprompted findings (Part 1.5).
 
 Two disciplines need tightening. First, several theses are vocabulary-led: Doc06's coined terms and the consent-cost thesis rest on a small set of E-records re-cited across documents, while the pages offer more distinct observations than V1 uses (CMP-REL). Second, a thesis is only as strong as its anchor scenes: the most-cited anchors in CP09 and CP12 contained several of the errors corrected here.
 
@@ -1169,7 +1220,7 @@ Measured against the governing task's definition of success (§16), after these 
 
 ### 8.4 Status and next steps
 
-The record is drafted and independently page-reviewed. Publication requires the repository's own validation sequence, an exact-path commit and the protected pull-request procedure; integration and verification on `main` are separate later states. Preconditions for Documents 07, 08, 09 and 11 are in Part 7.3. No final-series completion, definitive release, simulation, readiness grade or Volume 20 access follows from this record.
+This section is also a snapshot. When composed, the record had been drafted, and RECON-REVIEW had checked the claimed errors on the page. For its current status, see [PR #753](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/753). As of 2026-11-29 UTC, the owner had not accepted the departures in Part 1.5 or asked for a rerun. Publication requires the repository's own validation sequence, an exact-path commit and the protected pull-request procedure; integration and verification on `main` are separate later states. Preconditions for Documents 07, 08, 09 and 11 are in Part 7.3. No final-series completion, definitive release, simulation, readiness grade or Volume 20 access follows from this record.
 
 ---
 
@@ -1186,3 +1237,10 @@ RECON-COMPOSE performed a bounded check of this record before handoff, as the ha
   - Naming consistency: Ayano is used throughout, following V1's convention; the blind records' short form "Aya" is not used.
   - `INCORRECT_IDENTITY_OR_ATTRIBUTION`: none found in this record's own prose. Each attribution follows RECON-REVIEW's verdict, including the narrower formulations for R08, R21, R27 and R66, and the rejected L04/CHAR-08 claim is reported only as rejected.
   - No `UNNECESSARY_GENERICIZATION` or `AMBIGUOUS_REFERENT` requiring repair remained after the check.
+
+**Amendment of 2026-11-29 UTC.** The coordinator made a bounded check of every passage changed in this amendment: the opening and status note; Parts 1.1, 1.2, 1.5, 2, 3.8, 3.10, 3.11, 5.1, 5.3, 6.4, 7.2 and 8.4; and the matching changes in the companion record, the locator ledger and the current-state map. The check used the questions above.
+
+- `JUSTIFIED_ROLE_REFERENCE`: "the grandmother" in the ER-006 row means Aoi's grandmother, who is not named in that scene.
+- Naming: Part 1.5 quotes one prompt's short form "Aya" and identifies her as Ayano. Akari is identified as Aoi's younger sister. 小谷 and 小川 keep the identity grades given in Part 3.8.
+- Attribution: where the V15/0160 speaker is discussed, the PROBABLE grade is stated. Agent IDs identify audit roles, not characters.
+- No `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION` was found in the amended passages.
