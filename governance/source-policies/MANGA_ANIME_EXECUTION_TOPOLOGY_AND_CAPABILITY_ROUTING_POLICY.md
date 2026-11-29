@@ -2,11 +2,11 @@
 title: Manga / Anime Execution Topology and Capability Routing Policy
 artifact_id: MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY
 artifact_type: execution_topology_capability_policy
-version: "1.2"
+version: "1.3"
 status: canonical
 scope: corpus-wide execution-stage allocation, capability verification, operator responsibilities, and multi-agent analytical participation in source readings
 created: 2026-09-13
-last_updated: 2026-11-15
+last_updated: 2026-11-28
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -67,6 +67,8 @@ For long-series work, the owner's preferred arrangement is:
 The detailed phase gates are owned by the long-series protocol rather than duplicated here. Either environment can design architecture when adequately supplied. A cloud session is not restricted to outlining or drafting summaries; it may be the substantive analytical author.
 
 Owning a stage makes a session its accountable principal and integrator; it does not make a substantive source reading a single-agent task. Section 4.1 sets the analytical participation every such reading requires, in any arrangement.
+
+Routine orchestration and intellectual integration are separate responsibilities even when one session performs both. Dispatch, status tracking and pacing normally need assignments, artifact references and blockers; reconciliation needs the relevant source evidence, findings and counterarguments. Keep routine coordination lightweight and retrieve analytical material when a decision requires it. Splitting these responsibilities does not require another agent or change the principal's accountability. Resolve their model and effort separately under reasoning policy Sections 4.1 and 13.1.
 
 A Git-capable local integrator is the default ordinary writer for this topology, not a replacement for existing specialized owners. In particular, character discovery and its outputs, the `characters/registry/` partitions plus the generated `CHARACTER_ANALYSIS_INDEX.md` and `characters/index/` pages, remain with the authorized curation agent. Housekeeping-owned outputs remain with their designated maintenance process. The integrator coordinates necessary repairs instead of acquiring those responsibilities silently.
 
@@ -142,6 +144,10 @@ A substantive source-reading transaction is not semantically complete merely bec
 8. accurate source, authority and exposure boundaries.
 
 Only the principal is required to inspect the whole unit; each other participant's source inspection is proportional to its assigned responsibility. Publication follows the existing procedures. A multi-agent review receipt is evidence of process, not proof of literary correctness, and neither it nor a passing validator substitutes for semantic acceptance.
+
+Proportional inspection must remain capable of finding evidence the principal missed. Specialists and reviewers have access to surrounding material and may expand inspection when relevance, attribution, chronology or counterevidence is uncertain. A structural index can route pages, spreads or intervals; semantic tags and principal-selected packets are fallible selection aids, not exhaustive relevance filters. When testing coverage, the reviewer selects some evidence outside the initial claim or issue list, with scope matched to the assignment, and reports remaining coverage limits. Preserve ordinary-life and other low-salience evidence under Section 4.1.9.
+
+Reduce redundant source loading and overlapping general summaries within this arrangement. Do not defer a substantive unit's required independent participation, reconciliation or state updates to a later batch or whole-series retrospective; the [long-series protocol](MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) Section 5 retains unit-close review. A batch label does not redefine the governing completion boundary. Required review and correction of accepted units are different responsibilities, so targeted audit sampling never retroactively proves a complete new source reading.
 
 #### 4.1.7 Unavailable capability and exceptions
 
@@ -220,6 +226,8 @@ Do not duplicate an asserted universal Drive limit here. Apply the episode-bundl
 
 Prefer the smallest faithful evidence object that preserves the question. Chunking must retain chronology, source mappings, overlap where needed, and cross-clip context. Supplying many small files does not guarantee that all were read; account for retrieval and inspection coverage.
 
+Select overview, ordinary analytical views and diagnostic detail under inspection-lane Section 2.2. Retain verified routes to originals and surrounding context. Reuse stable evidence identifiers and retrieval manifests across participants where appropriate, while keeping independent interpretive observations separate. Fresh contexts follow reasoning policy Section 18: reset at coherent boundaries when useful, preserving durable state and accounting for transfer cost rather than imposing a reset after every dispatch.
+
 ## 8. Three storage and authority planes
 
 Maintain the distinction established by the project source map and live authority records:
@@ -271,6 +279,10 @@ Changes to source fidelity, stage ownership, or promotion responsibility require
 - [O5] OpenAI Help Center, *File Uploads FAQ*, checked 2026-09-13: `https://help.openai.com/en/articles/8555545-file-uploads-faq`
 
 ## Changelog
+
+### v1.3 - 2026-11-28 - Proportional inspection and coordination
+
+Separates routine orchestration from intellectual integration without adding a role requirement, explains proportional specialist and reviewer inspection with independent selection and expansion access, and preserves review at each substantive unit's close. Routes evidence delivery and context decisions to their owning policies. No participation minimum, acceptance standard, source boundary or publication control is reduced.
 
 ### v1.2 - 2026-11-15 - Multi-agent source reading
 

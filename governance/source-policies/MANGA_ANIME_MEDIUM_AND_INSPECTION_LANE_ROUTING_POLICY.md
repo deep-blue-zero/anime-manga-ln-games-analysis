@@ -2,10 +2,11 @@
 title: Manga / Anime Medium and Inspection-Lane Routing Policy
 artifact_id: MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY
 artifact_type: medium_inspection_lane_routing_policy
-version: "1.0"
+version: "1.1"
 status: canonical
 scope: corpus-wide routing of source media to reference methods, inspection lanes, lane claim permissions, and series adoption of continuous audiovisual analysis
 created: 2026-10-24
+last_updated: 2026-11-28
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -70,6 +71,20 @@ execution_profile:
 `CONTINUOUS_AV` means the model perceives video and audio together on one timeline. It does not guarantee frame-complete vision. Some AV-capable models ingest video at a reduced sampling rate (on some surfaces, around one frame per second by default) while hearing the audio continuously. Record the effective visual sampling rate when it is known, or `UNKNOWN`, and bound motion, editing, and timing claims by it. A claim about an event shorter than the sampling interval needs a measurement, a higher-rate inspection, or a targeted clip. Holding `CONTINUOUS_AV` capability is therefore necessary but not sufficient for a fine-grained visual or synchronization claim (generic continuous-AV method, Sections 5–6).
 
 Opening a video with ffmpeg, extracting frames, or running an ASR model is not `CONTINUOUS_AV` (topology Section 6).
+
+### 2.2 Evidence delivery within a lane
+
+Choose delivery fidelity for the assigned claims, retaining verified access to the source and its surrounding context. The following are delivery choices within the existing lanes, not new lanes or universal resolution settings:
+
+| Delivery choice | Use | Limit |
+|---|---|---|
+| Overview | Navigation, page/spread structure, interval selection and broad layout triage | Does not establish fine lettering, expression, attribution, motion or timing |
+| Ordinary analytical view | Required source inspection at a fidelity demonstrated adequate for the role, language and source characteristics | Unresolved detail must be reinspected; opening an object is not complete coverage |
+| Diagnostic detail | Native or sharper source crops, surrounding pages, targeted clips, higher-rate inspection or measurements for a particular uncertainty | Preserve page/spread or temporal context; a crop can omit a speaker cue and a still cannot supply an uninspected channel |
+
+Lower-resolution delivery is acceptable only where the relevant evidence remains adequate. It must not turn a full principal reading into index or OCR review. Small lettering, speaker tails, subtle expressions, signs, maps, silent pages and other material detail require sufficient inspection regardless of their salience to an initial hypothesis. OCR, transcripts and structural indexes assist retrieval; they do not replace the source channel needed for a claim. Record unreadability or uninspected required detail as an evidence gap rather than inferring its content.
+
+Preserve source/derivative identity, page or time locators, reading order, crop boundaries and relevant neighboring context. Record submitted settings and effective resolution or sampling separately when exposed, leaving unknown runtime transformations unknown. Before adopting lower-fidelity delivery as a standing analytical configuration, establish its adequacy through the role-specific calibration of reasoning policy Section 17. Ordinary selection of a faithful crop or clip follows the existing capability and evidence requirements. Changing image resolution, compression or AV sampling is an evidence change, not merely a reasoning-effort change; required channel permissions and source coverage remain unchanged.
 
 ## 3. Medium routing
 
@@ -160,6 +175,10 @@ This mapping shows how one mature method would split. It is illustrative and is 
 This policy creates no validator, schema, workflow, or new evidence object. It does not change episode-bundle semantics, video-escalation states, repository roles, or the reasoning policy's provider snapshot. It does not authorize any source acquisition, paid service, or new tool.
 
 ## Changelog
+
+### v1.1 - 2026-11-28 - Claim-appropriate evidence delivery
+
+Adds overview, ordinary analytical inspection and diagnostic detail as delivery choices within existing lanes. Requires adequate fidelity for the assigned claim, recoverable source context and truthful coverage, while keeping OCR and indexes supplementary. Links scoped calibration and distinguishes submitted from effective delivery settings. No inspection lane or claim permission changes.
 
 ### v1.0 - 2026-10-24 - Initial policy
 
