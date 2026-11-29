@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 278; `SUPERSEDED` 44
+- Recorded totals: `CANDIDATE` 276; `STALE` 2; `SUPERSEDED` 44
 
 ## Namespaces
 
@@ -135,7 +135,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:amaryllis@original-light-novel` | [`konosuba-amaryllis-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-amaryllis-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:angie@original-light-novel` | [`konosuba-angie-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-angie-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:aqua@original-light-novel` | [`konosuba-aqua-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-aqua-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
-| `konosuba:cecily@original-light-novel` | [`konosuba-cecily-original-light-novel-monograph-20261129-01`](reconstruction_index/konosuba.md#konosuba-cecily-original-light-novel-monograph-20261129-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `konosuba:cecily@original-light-novel` | [`konosuba-cecily-original-light-novel-monograph-20261129-02`](reconstruction_index/konosuba.md#konosuba-cecily-original-light-novel-monograph-20261129-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:chris-eris@original-light-novel` | [`konosuba-chris-eris-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-chris-eris-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `B` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `konosuba:darkness@original-light-novel` | [`konosuba-darkness-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-darkness-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:demon-king@original-light-novel` | [`konosuba-demon-king-ln-main17-u013-u014-monograph-20261026-01`](reconstruction_index/konosuba.md#konosuba-demon-king-ln-main17-u013-u014-monograph-20261026-01) | `CANDIDATE` | `E` | `c1ce63553e42527cebd7e6e4a665429c69619c88` |
@@ -391,6 +391,6 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `tomozaki:umayahara-mitsu@light-novel` | [`tomozaki-umayahara-mitsu-ln-v12-model-20261109-01`](reconstruction_index/tomozaki.md#tomozaki-umayahara-mitsu-ln-v12-model-20261109-01) | `CANDIDATE` | `D` | `f582dbbb2a5c31c60868c7e39898268f54e8a6bb` |
 | `wuthering-waves:augusta@game` | [`wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `wuthering-waves:iuno@game` | [`wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `75f290763feaa7bfef41770ed3991e4245358905` |
-| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `CANDIDATE` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
+| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `STALE` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
 | `yuru-camp:kagamihara-nadeshiko@manga` | [`yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`](reconstruction_index/yuru-camp.md#yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01) | `CANDIDATE` | `C` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
-| `yuru-camp:shima-rin@manga` | [`yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`](reconstruction_index/yuru-camp.md#yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
+| `yuru-camp:shima-rin@manga` | [`yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`](reconstruction_index/yuru-camp.md#yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01) | `STALE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |

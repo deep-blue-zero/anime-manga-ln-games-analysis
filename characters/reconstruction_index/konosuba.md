@@ -108,9 +108,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/cecily@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/cecily@original-light-novel.jsonl)
 
-<a id="konosuba-cecily-original-light-novel-monograph-20261129-01"></a>
+<a id="konosuba-cecily-original-light-novel-monograph-20261129-02"></a>
 
-#### Assessment `konosuba-cecily-original-light-novel-monograph-20261129-01`
+#### Assessment `konosuba-cecily-original-light-novel-monograph-20261129-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:cecily`
@@ -131,14 +131,15 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `CROSS_SCENARIO` condition: Predict inventive work and sales pitches with ambiguous phrasing and overconfident claims about a product's safety or her own creation, and quick attachment to the prospect of profit.
   - `CROSS_SCENARIO` condition: Predict warmth and service toward Aqua alongside wanted leisure and protection, and a relation to Zesta that varies with leadership availability and her own access.
   - `CROSS_SCENARIO` condition: Do not predict which of enjoyment, attachment and faith decides a choice, or whether a hesitation vetoes an act; a generic indulgent sect member and ordinary opportunism remain rival accounts.
-  - `CROSS_SCENARIO` condition: Conduct toward an unsampled recipient is a separate, lower-confidence condition; exclude completed payments, conversions, sales outcomes, arrests and loans, and any sexualized content involving young characters.
+  - `CROSS_SCENARIO` condition: The one located sales outcome is a group result: the food-powder stock sells out at CONTEXP01 U015 P253, with Megumin, Iris and Yunyun doing the sales work. Do not predict the outcome of a new sale, and do not infer buyer understanding, conversion or payment from that sell-out.
+  - `CROSS_SCENARIO` condition: Conduct toward an unsampled recipient is a separate, lower-confidence condition; exclude completed payments, conversions, arrests and loans, and any sexualized content involving young characters.
   - `CROSS_SCENARIO` bounds: chronology One named located context: EXP02 before the move to Axel, MAIN08 or CONTEXP01/02 as head of the Axel church, or MAIN16 travel with Aqua; nothing outside these contexts.; interlocutor Megumin, Yunyun and Iris as wanted company who refuse or limit her; Aqua as the goddess-like figure she serves; Zesta as superior, collaborator and rival; police officers, Claire, Arnes, the merchant association and Eris believers as officials, targets or opponents; Kazuma as an organizer she labels; any other partner is a lower-confidence transfer.; settings Canonical-comic KonoSuba settings: Axis Church premises, Axel streets and festival, and the travel and slime contexts named in the monograph.; Her located capacities only: church office, product modification, a correct local magical observation and a real Blessing.; No romance, no adaptation facts and no sexualized content involving young characters.
   - `MUNDANE_SOCIAL` condition: Located items only: limited salary, the food powder she likes, hunger and church meals, avoiding a cleaning assignment, product tinkering, sales work and outings with Megumin's group, and wanting company.
   - `MUNDANE_SOCIAL` condition: Conduct in another ordinary relationship is a lower-confidence alternative; no invented schedule, wealth or hobbies.
   - `ETHICAL_DELIBERATION` condition: Located positions only: weighing a scheme against her sense of herself and the Axis image; taking the refused bread; refusing Zesta's mixed-bathing proposal; discomfort at Iris's thanks without a change of course; deliberate public deception.
   - `ETHICAL_DELIBERATION` condition: Do not resolve a new dilemma from an inferred moral code, and do not treat a hesitation or particular limit as a reliable veto.
   - `PROFESSIONAL_CONTEXT` condition: Her Axis Church office only: commissioning an investigation, offering sales work at the stated occasional work and ten-percent terms \(CONTEXP01 U015 P138-145\), modifying and marketing the food powder, festival negotiation and stall work with conversion forms \(MAIN08 U013-U014\).
-  - `PROFESSIONAL_CONTEXT` condition: Kazuma's festival strategy and others' stalls are not hers; no completed commission payment, conversion or institutional role beyond the named office and Zesta's hierarchy.
+  - `PROFESSIONAL_CONTEXT` condition: Kazuma's festival strategy and others' stalls are not hers. The food-powder sell-out at CONTEXP01 U015 P253 is a located group outcome of sales work by Megumin, Iris and Yunyun, not a guide to a new sale's result; no completed commission payment, conversion or institutional role beyond the named office and Zesta's hierarchy.
 - Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
 - Known limits:
   - `boundary-content` (evidence-backed limitation): Her unwanted conduct toward young characters is retained without sexualized description; a recipient's gratitude, address or continued contact does not supply permission for her next act.
@@ -151,7 +152,7 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `no-reliable-veto` (evidence-backed limitation): Her hesitations, cost awareness, particular limits and discomfort at Iris's thanks are located but do not reliably stop the wanted act \(the taken bread; the next pitch\).
   - `no-routine` (evidence gap): No daily schedule, budget or recreation beyond the located items is established.
   - `others-actions` (evidence-backed limitation): Kazuma's festival strategy, the collective stalls, Aqua's lizard sale and pyramid scheme, Chris's lottery and Darkness's repayment report are not Cecily's actions.
-  - `outcomes-uncompleted` (evidence-backed limitation): No completed commission payment, slime sale, conversion, loan, arrest, accepted hush agreement or tadpole disposal is shown.
+  - `outcomes-uncompleted` (evidence-backed limitation): No completed commission payment, sale of the black slime, conversion, loan, arrest, accepted hush agreement or tadpole disposal is shown. The food-powder stock does sell out at CONTEXP01 U015 P253, with Megumin, Iris and Yunyun doing the sales work; that group outcome shows neither that buyers understood the pitch nor that promised payments were made.
   - `reported-and-inaudible` (evidence-backed limitation): The MAIN16 retelling is not a second pursuit or proof that a prophecy chose her; the whispered advice at MAIN16 U017 P39 is inaudible; Kazuma's inference that she recognizes Aqua is not her confession.
   - `retrospective-not-census` (evidence-backed limitation): The monograph is a retrospective scoped reconstruction by an author who knew the outcomes and is not an all-appearance census; EXP03, DUST continuation/DUST05, FD and YORI04 remain at earlier scopes.
 - Evidence at basis commit:
