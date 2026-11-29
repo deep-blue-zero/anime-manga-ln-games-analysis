@@ -1035,7 +1035,7 @@ These defects sit in the mutable correction layer (E rows, CR rows and derived l
 
 **PRIMARY_VERIFIED rows that fail.** Six of the 122 PRIMARY_VERIFIED E rows are wrong in at least one certified clause: E04-06, E11-02, E13-04, E19-01, E19-14 and E19-18. CMP-LEDGER's own sample found 3 failures in 30 (E13-04, E19-01, and an over-graded identity in E19-14). Seventeen PRIMARY_VERIFIED derived rows inherit or repeat failures: CS78, CS84, CS89, RS24, RS85, RS90, CM19, CM102, CM105, CM125, CM126, CM130, JV06, JV08, JV17, JV18 and JV59. Of the 22 ANALYSIS_EXTRACTED rows, two are contradicted (E09-01, E13-01) and four narrowed (E05-03, already routed by ER-005; E11-01; E12-01; E14-05, whose Ema clause ER-054 now refutes).
 
-**Verification labels.** This record does not change any row's verification label. The CR rows state, for each failing row, that its certification does not extend to the refuted clause. This follows the CR38 precedent, which corrected mutable summaries without changing identifiers, locators or verification scope.
+**Verification labels.** This record does not change any row's verification label, except that it withdraws JV17, whose quoted line does not occur (ER-041); that row's label now reads `WITHDRAWN (was PRIMARY_VERIFIED)` and its identifier is kept. [corrected 2026-11-29] The CR rows state, for each failing row, that its certification does not extend to the refuted clause. This follows the CR38 precedent, which corrected mutable summaries without changing identifiers, locators or verification scope.
 
 ### 5.4 Why the correction layer missed these errors
 
