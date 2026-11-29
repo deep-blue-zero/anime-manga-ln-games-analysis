@@ -215,9 +215,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/claire@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/claire@original-light-novel.jsonl)
 
-<a id="konosuba-claire-original-light-novel-monograph-20261129-01"></a>
+<a id="konosuba-claire-original-light-novel-monograph-20261129-02"></a>
 
-#### Assessment `konosuba-claire-original-light-novel-monograph-20261129-01`
+#### Assessment `konosuba-claire-original-light-novel-monograph-20261129-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:claire`
@@ -238,7 +238,7 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `CROSS_SCENARIO` condition: Predict institutional work actually performed \(reports, guest procedures, rewards, information requests, command\) and office limiting a prolonged absence; an avowal ranking Iris above the country is speech, not enacted abandonment of duty.
   - `CROSS_SCENARIO` condition: Predict a first appraisal by class, reputation and appearance, revised by demonstrated capacity or set aside after Rain's reminder for Iris's sake; the revision is uneven and is not an egalitarian conversion.
   - `CROSS_SCENARIO` condition: Predict overconfident field appraisal from labels or impressive displays, with real skill \(sword, levitation, alarm response, resources\) and real acknowledgment of carelessness; no successful retry is supplied.
-  - `CROSS_SCENARIO` condition: Predict immediate force when Iris is struck; do not attribute intent beyond the act or treat an unheard stop call as a knowingly ignored plea.
+  - `CROSS_SCENARIO` condition: One located protective strike, the observed case: in MAIN06 C1/U012 P578-638, when Darkness strikes Iris at the first court encounter, Claire draws and actually wounds Darkness; the stop call is narrated as not reaching her, which differs from a knowingly ignored plea, and the intent to sever an arm is Kazuma's inference, not hers. Keep that scene as observed. In a new confrontation, with another assailant or another harm to Iris, immediate resort to force is an explicit lower-confidence possibility, not the default; do not attribute intent beyond the act.
   - `CROSS_SCENARIO` condition: One located case of chosen coercion: toward Kazuma after the MAIN11 request to leave, she ordered capture and directed harm over Rain's warning and Iris's objection; protective claims and fear do not cancel the harm and the weights of her motives stay open. Do not drop this capacity from the model; its transfer to another feared or unwanted person is a separate, lower-confidence condition.
   - `CROSS_SCENARIO` condition: With Rain, predict heeding, pressure on her prospects, an offer of compensation or taking over the act, without predicting which; Rain can redirect her and remains an independent actor.
   - `CROSS_SCENARIO` condition: Conduct toward an unsampled recipient is a separate, lower-confidence condition; exclude assassination, completed payment, permanent memory loss, romance, family genealogy and broad unfamiliar contexts.
