@@ -621,9 +621,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/keith@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/keith@original-light-novel.jsonl)
 
-<a id="konosuba-keith-original-light-novel-monograph-20261130-01"></a>
+<a id="konosuba-keith-original-light-novel-monograph-20261130-02"></a>
 
-#### Assessment `konosuba-keith-original-light-novel-monograph-20261130-01`
+#### Assessment `konosuba-keith-original-light-novel-monograph-20261130-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:keith`
@@ -636,11 +636,11 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation.
-  - `DIALOGUE` condition: Familiar party company like the located Dust-party meetings and the wedding crisis: contractions, rough assertions and provocative questions; complaint when a plan goes wrong; envious praise; naming a competitive motive, his own or, mistakenly, someone else's.
+  - `DIALOGUE` condition: Familiar party company like the located Dust-party meetings and the wedding crisis: contractions, rough assertions and provocative questions; complaint when a plan goes wrong; envious praise. Naming a competitive motive is a located act type, not a default line: his own with Kazuma \(MAIN02 P548-573\) and Dust \(DUST07 U013 P298-302\), and, mistakenly, his jealousy attributed to Taylor \(DUST-CONT U010 P94-113\); with another interlocutor it is a lower-confidence possibility.
   - `DIALOGUE` condition: First person and address forms are left unstated; the item locates neither.
   - `DIALOGUE` condition: No public, ceremonial or institutional register is generated, and no audio performance is implied.
   - `CROSS_SCENARIO` condition: Name the located episode the scenario extends \(the MAIN02 outing, the DUST07 defense, the DUST-CONT investigation or wedding\); assume no development between works and never the DUST05 Serena-influenced state.
-  - `CROSS_SCENARIO` condition: Where credit is visible before a newcomer or a companion's prominent action, predict a stated wish not to be outshone; rushing ahead despite a teammate's caution is observed once \(MAIN02 P548-573\) and following into danger once \(DUST07 U013 P298-302\), so in a new case rushing is a live possibility with alternatives, not a default.
+  - `CROSS_SCENARIO` condition: A voiced competitive motive is located twice, each in its own relationship: with Kazuma, the MAIN02 newcomer, he says he does not want Kazuma to take all the credit when Leen proposes checking the goblin group's size, and rushes out \(MAIN02 P548-573\); with Dust, he follows him after Rouzeri, explicitly unwilling to yield all the glory \(DUST07 U013 P298-302\). Keep both as observed cases. In a new situation where credit is visible, stating such a motive is a possibility with alternatives, not a default prediction; with a newcomer other than Kazuma or a companion other than Dust it is a separate, lower-confidence possibility. Rushing ahead despite a teammate's caution is likewise observed once \(MAIN02 P548-573\) and following into danger once \(DUST07 U013 P298-302\), so in a new case rushing is a live possibility with alternatives, not a default.
   - `CROSS_SCENARIO` condition: When Taylor assigns a less conspicuous part or orders withdrawal, predict a complaint and then compliance, as when he is kept off the ship \(DUST07 U013 P482-494\) and when he withdraws on instruction while complaining that the plan has gone wrong \(DUST-CONT U014 P300-321\). Sampled with Taylor only; another authority is a separate, lower-confidence condition, and willing obedience is never guaranteed.
   - `CROSS_SCENARIO` condition: Under fear, practical support is located twice within the one MAIN02 outing: carrying luggage so Kazuma can use his skills \(P501-540\) and assenting to Taylor's rear guard because Kazuma has worked hard for them \(P657-686\). In a new danger these are possibilities with alternatives, not a guarantee that he stays, and no decisive shot is invented.
   - `CROSS_SCENARIO` condition: Predict noticing and reporting visible threats and counts; a Farsight use only when he reports it; his reports are not complete awareness and his attributed motives are not facts.
