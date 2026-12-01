@@ -1150,9 +1150,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/sena@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/sena@original-light-novel.jsonl)
 
-<a id="konosuba-sena-original-light-novel-monograph-20261201-01"></a>
+<a id="konosuba-sena-original-light-novel-monograph-20261201-02"></a>
 
-#### Assessment `konosuba-sena-original-light-novel-monograph-20261201-01`
+#### Assessment `konosuba-sena-original-light-novel-monograph-20261201-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:sena`
@@ -1170,7 +1170,8 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `DIALOGUE` condition: Formal public ceremony: 貴殿 and titles \(§9\).
   - `DIALOGUE` condition: The blunt repeated ありません is a located act type from the partner-question scene \(S06\), not a default reply to personal questions with another person. No audio performance is implied.
   - `CROSS_SCENARIO` condition: Name the located context the scenario extends \(interrogation, trial, field observation, investigation request, award or the later admiring visit\); carry no development past MAIN04.
-  - `CROSS_SCENARIO` condition: Questioning a suspect: predict attention to available evidence and devices as behavior, notes and forceful questions \(S03-S07\). Revising her stance with an apology and polite address after a precise narrow distinction is observed once, with Kazuma \(S03-S07\); in a new case it is a possibility, not a guarantee.
+  - `CROSS_SCENARIO` condition: Questioning a suspect: predict watching available evidence and devices such as the bell, and forceful questions \(S03-S07\); note-taking is located in the later field observation, not in questioning. Revising her stance with an apology and polite address after a precise narrow distinction is observed once, with Kazuma \(S03-S07\); in a new case it is a possibility, not a guarantee.
+  - `CROSS_SCENARIO` condition: Field observation: bringing the guild's report, observing working adventurers and taking notes is located \(§2, §8\), and she retains an acting-to-deceive hypothesis after it \(S17\).
   - `CROSS_SCENARIO` condition: Presenting a case: selecting confirming testimony and cutting off qualifying context is observed with Chris, and acknowledging a narrowed acquaintance answer's limit while continuing the larger case is observed in her argument about Dust \(S08-S12\). Which prevails when new exculpatory context is offered is not predicted.
   - `CROSS_SCENARIO` condition: Requesting help: giving an operational reason for an investigation is located \(§3\); accepting a refusal and leaving is observed once \(§7\), and later pressure through admiring expectations and a quoted civic-duty declaration is located \(§6\). Which prevails with a new recipient is not predicted.
   - `CROSS_SCENARIO` condition: Physical danger: protesting as a civilian against being used as bait \(S16/S20\) and remaining under protection; no combat role.
