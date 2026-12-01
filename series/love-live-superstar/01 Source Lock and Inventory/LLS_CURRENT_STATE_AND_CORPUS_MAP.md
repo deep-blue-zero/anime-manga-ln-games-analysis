@@ -18,21 +18,21 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
-  next_permitted_operation: S3E02
+  next_permitted_operation: S3E03
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: S1E01
   terminal_boundary: S3E12
-  committed_high_water_mark: S3E01
-  next_candidate_operation: S3E02
+  committed_high_water_mark: S3E02
+  next_candidate_operation: S3E03
   confirmation_between_units: false
   run_state: active
 independent_av_run:
   run_id: LLS-V24-IND-AV-01
   state: ACTIVE
   authorized_scope: S1E01-S3E12
-  accepted_units: 25
+  accepted_units: 26
   pilot_status: PASSED_AND_CLOSED_S1E01
   source_capability: VERIFIED_ON_S1E01_PILOT
   activation: ACTIVE_CONTINUOUS_SEQUENTIAL_INDEPENDENT_LANE
@@ -40,7 +40,7 @@ independent_av_run:
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-Current phase: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` ACTIVE (`continuous_sequential` across S1E01–S3E12 in the `draft_noncurrent` independent lane; substantive pilot `S1E01` PASSED, 25/36 independent units accepted through `S3E01`, next candidate `S3E02`). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
+Current phase: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` ACTIVE (`continuous_sequential` across S1E01–S3E12 in the `draft_noncurrent` independent lane; substantive pilot `S1E01` PASSED, 26/36 independent units accepted through `S3E02`, next candidate `S3E03`). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
 
 ## Current authority
 
@@ -65,8 +65,8 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 - Musical-dramaturgy backfill: **S1E01–S3E02 complete, 26/32 admitted episodes**. Remaining backfill: **S3E03–S3E08, six episodes**.
 - Frozen Season-1 horizon: **S1E01–S1E12**. Frozen Season-2 horizon: **S1E01–S2E12**. Neither checkpoint is rewritten by this amendment.
 - **S3E09 continuation hold: ACTIVE.** Its existing backfill-plus-audit release condition remains binding.
-- **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Activated for the owner-authorized independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, committed independent high-water mark `S3E01`, next unit `S3E02`) while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
-- **Independent AV candidate (`LLS-V24-IND-AV-01`): ACTIVE; accepted units 25/36 (through `S3E01`); capability VERIFIED.** Candidate readings are stored under [02 Episode Deep Readings/Independent AV V2.4](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) as `draft_noncurrent` (`do_not_use_as_current_authority: true`). Five canonical V2 ledgers remain untouched prior to the full S1–S3 independent freeze.
+- **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Activated for the owner-authorized independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, committed independent high-water mark `S3E02`, next unit `S3E03`) while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
+- **Independent AV candidate (`LLS-V24-IND-AV-01`): ACTIVE; accepted units 26/36 (through `S3E02`); capability VERIFIED.** Candidate readings are stored under [02 Episode Deep Readings/Independent AV V2.4](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) as `draft_noncurrent` (`do_not_use_as_current_authority: true`). Five canonical V2 ledgers remain untouched prior to the full S1–S3 independent freeze.
 - Newly accepted interpretations use **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN** transitions. Existing readings, checkpoints and ledgers remain recoverable; AV observations are contestable evidence rather than automatic corrections.
 
 ## Existing musical-dramaturgy backfill
@@ -174,7 +174,7 @@ The recoverable first-pass transcript-derived corpus is preserved under:
 
 ## Next operations and limits
 
-1. **Current active independent-lane operation: `S3E02` (`LLS-V24-IND-AV-01`, `continuous_sequential` `S1E01–S3E12`, high-water mark `S3E01`).** Substantive pilot [LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md) passed full 7-worker blind freeze, specialist integration, adversarial critical source verification, and readback under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) and [AV evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md). Close each episode atomically before opening the next, freeze each independent season checkpoint before the next season, and freeze the full independent S1–S3 retrospective before cross-run V2 comparison.
+1. **Current active independent-lane operation: `S3E03` (`LLS-V24-IND-AV-01`, `continuous_sequential` `S1E01–S3E12`, high-water mark `S3E02`).** Substantive pilot [LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md) passed full 7-worker blind freeze, specialist integration, adversarial critical source verification, and readback under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) and [AV evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md). Close each episode atomically before opening the next, freeze each independent season checkpoint before the next season, and freeze the full independent S1–S3 retrospective before cross-run V2 comparison.
 2. **Next existing-lane analytical candidate: S3E03 musical-dramaturgy backfill.** The remaining backfill is S3E03–S3E08, in order, using already admitted evidence and each historical episode's original prospective horizon. Continue only within the recovered execution scope; record later significance separately. The new prospective gate does not invalidate historical readings or bar scoped correction/backfill within the admitted corpus.
 3. **Forward V2 reading remains held at S3E08.** S3E09 is not the next permitted reading. Removing the original continuation hold requires backfill through S3E08 and the integration/readback audit; any subsequent reading also needs the applicable OPEN architecture gate, actual authorized bounds and capability checks. An independent-run folder, a provider reset, or a noncurrent label does not by itself admit S3E09–S3E12 or bypass this hold.
 
