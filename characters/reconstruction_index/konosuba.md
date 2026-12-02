@@ -339,9 +339,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/doreck@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/doreck@original-light-novel.jsonl)
 
-<a id="konosuba-doreck-original-light-novel-expanded-model-20261201-01"></a>
+<a id="konosuba-doreck-original-light-novel-expanded-model-20261201-02"></a>
 
-#### Assessment `konosuba-doreck-original-light-novel-expanded-model-20261201-01`
+#### Assessment `konosuba-doreck-original-light-novel-expanded-model-20261201-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:doreck`
@@ -372,7 +372,7 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `ordinary-life-absent` (evidence-backed limitation): Household budget, education, independent workday, outside friendships and a reliable current account of his parents are not supplied.
   - `proxy-performance-excluded` (evidence-backed limitation): The castle groom's speech, eating, grip, fluency and administrative competence are Gaibil's impersonation; they are not Doreck's observed abilities or voice.
   - `recipient-agency-absent` (evidence-backed limitation): Rionor's own meaning and present wishes are not in his memory or the evidence; the two men's agreement supplies no consent or acceptance from her.
-  - `reported-lenience-and-public-story` (evidence-backed limitation): The king's lenience is reported through Doreck, and the public brainwashing story reverses the private explanation; neither is a separately witnessed event.
+  - `reported-lenience-and-public-story` (evidence-backed limitation): The king's lenience is Doreck's later report \(U016 P14\), not a separately witnessed royal hearing. The public brainwashing story is located: Gaibil publicly claims brainwashing and listeners express sympathy \(U014 P544-552; U015 P7-10\). That establishes the claim and its reception, not that brainwashing occurred; the claim reverses the private explanation, and Doreck later thanks Gaibil for taking the blame \(U016 P21-26\).
   - `sensory-link-bounds` (evidence-backed limitation): The shared link is one eye and one ear and is disclosed only after Dust approaches to capture him; it is not complete mutual knowledge.
   - `uncurated-index-provenance-and-exercises` (evidence gap): The cohort 40 evidence index, native provenance, JSON rule inventory, Gaibil's monograph and model and any later project exercise records are not curated on this subject, so they were not read as evidence.
 - Evidence at basis commit:
