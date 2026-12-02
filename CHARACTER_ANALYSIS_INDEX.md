@@ -32,6 +32,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`kimishinu`](characters/index/kimishinu.md) | 3 |
 | [`konosuba`](characters/index/konosuba.md) | 137 |
 | [`legend-of-the-galactic-heroes`](characters/index/legend-of-the-galactic-heroes.md) | 2 |
+| [`love-live-superstar`](characters/index/love-live-superstar.md) | 11 |
 | [`lycoris-recoil`](characters/index/lycoris-recoil.md) | 21 |
 | [`maebashi-witches`](characters/index/maebashi-witches.md) | 7 |
 | [`mass-effect`](characters/index/mass-effect.md) | 2 |
@@ -102,6 +103,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aqua](characters/index/konosuba.md#aqua) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:aqua@original-light-novel` | — |
 | [Aragaki Ayase](characters/index/oreimo.md#aragaki-ayase) | Oreimo original light novels | `oreimo:aragaki-ayase@original-light-novels` | — |
 | [Araragi Koyomi](characters/index/monogatari-series.md#araragi-koyomi) | Monogatari Series original light novels | `monogatari-series:araragi-koyomi@original-light-novels` | — |
+| [Arashi Chisato](characters/index/love-live-superstar.md#arashi-chisato) | Love Live! Superstar!! television anime | `love-live-superstar:arashi-chisato@television-anime` | 嵐千砂都 |
 | [Arato Hisako](characters/index/shokugeki-no-soma.md#arato-hisako) | Shokugeki no Soma manga | `shokugeki-no-soma:arato-hisako@manga` | — |
 | [Arimura Mao](characters/index/the-idolmaster.md#arimura-mao) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:arimura-mao@mobile-game-phase-3-core` | 有村麻央 |
 | [Armin Arlert](characters/index/attack-on-titan.md#armin-arlert) | Attack on Titan manga | `attack-on-titan:armin-arlert@manga` | — |
@@ -260,6 +262,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hayama Akira](characters/index/shokugeki-no-soma.md#hayama-akira) | Shokugeki no Soma manga | `shokugeki-no-soma:hayama-akira@manga` | — |
 | [Hayami Kanade](characters/index/the-idolmaster.md#hayami-kanade) | Cinderella Girls mobile games | `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | — |
 | [Hayasaka Mei](characters/index/idoly-pride.md#hayasaka-mei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hayasaka-mei@v2-cross-media` | — |
+| [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
+| [Heanna Sumire](characters/index/love-live-superstar.md#heanna-sumire) | Love Live! Superstar!! television anime | `love-live-superstar:heanna-sumire@television-anime` | 平安名すみれ |
 | [Heidel](characters/index/konosuba.md#heidel) | Original light-novel continuity, scoped cohort monograph | `konosuba:heidel@original-light-novel` | — |
 | [Helmeted noble](characters/index/konosuba.md#helmeted-noble) | Original light-novel continuity, bounded character study | `konosuba:helmeted-noble@original-light-novel` | — |
 | [Hifumi](characters/index/blue-archive.md#hifumi) | Blue Archive game | `blue-archive:hifumi@game` | — |
@@ -501,6 +505,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Okamura Tamaki](characters/index/cornered-mouse.md#okamura-tamaki) | Japanese manga continuity | `cornered-mouse:okamura-tamaki@manga` | 岡村たまき |
 | [Okina](characters/index/konosuba.md#okina) | Authored TRPG component, unplayed source-specific scope | `konosuba:okina@trpg-core-supplied-scenario` | オキナ |
 | [Okuyama Sumire](characters/index/idoly-pride.md#okuyama-sumire) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:okuyama-sumire@v2-cross-media` | — |
+| [Onitsuka Natsumi](characters/index/love-live-superstar.md#onitsuka-natsumi) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-natsumi@television-anime` | 鬼塚夏美 |
+| [Onitsuka Tomari](characters/index/love-live-superstar.md#onitsuka-tomari) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-tomari@television-anime` | 鬼塚冬毬 |
 | [Origasa Ayumu](characters/index/tokyo-7th-sisters.md#origasa-ayumu) | Tokyo 7th Sisters game | `tokyo-7th-sisters:origasa-ayumu@game` | — |
 | [Original Nice](characters/index/to-be-hero-x.md#original-nice) | To Be Hero X animated series | `to-be-hero-x:original-nice@animated-series` | — |
 | [Oscar Stauffenberg](characters/index/harmony.md#oscar-stauffenberg) | Original Japanese novel continuity | `harmony:oscar-stauffenberg@original-novel` | — |
@@ -568,6 +574,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Saki](characters/index/project-sekai.md#saki) | Project SEKAI game — Leo/need | `project-sekai:saki@game` | — |
 | [Saku Chitose](characters/index/chiramune.md#saku-chitose) | Chiramune light novel | `chiramune:saku-chitose@light-novel` | — |
 | [Sakura](characters/index/tokyo-7th-sisters.md#sakura-child) | Tokyo 7th Sisters game | `tokyo-7th-sisters:sakura-child@game` | — |
+| [Sakurakoji Kinako](characters/index/love-live-superstar.md#sakurakoji-kinako) | Love Live! Superstar!! television anime | `love-live-superstar:sakurakoji-kinako@television-anime` | 桜小路きな子 |
 | [Saori](characters/index/blue-archive.md#saori) | Blue Archive game | `blue-archive:saori@game` | — |
 | [Sara](characters/index/mushoku-tensei.md#sara) | Japanese light-novel continuity | `mushoku-tensei:sara@light-novel` | — |
 | [Sato](characters/index/shine-post.md#sato) | SHINE POST television anime | `shine-post:sato@television-anime` | サトウ; 佐藤慎子 |
@@ -586,6 +593,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Setsuna](characters/index/shiboyugi.md#setsuna) | Japanese light-novel continuity | `shiboyugi:setsuna@light-novel` | 雪乃七見; 雪名; Yukino Nanami |
 | [Shaula](characters/index/re-zero.md#shaula) | Re:Zero main light novel | `re-zero:shaula@light-novel` | シャウラ |
 | [Shiba Seki master](characters/index/blue-archive.md#shiba-seki-master) | Blue Archive game | `blue-archive:shiba-seki-master@game` | — |
+| [Shibuya Kanon](characters/index/love-live-superstar.md#shibuya-kanon) | Love Live! Superstar!! television anime | `love-live-superstar:shibuya-kanon@television-anime` | 澁谷かのん |
 | [Shiden Iida](characters/index/86-eighty-six.md#shiden-iida) | 86 - Eighty-Six original light novels | `86-eighty-six:shiden-iida@original-light-novels` | シデン・イーダ |
 | [Shigaraki Tomura](characters/index/my-hero-academia.md#shigaraki-tomura) | My Hero Academia manga | `my-hero-academia:shigaraki-tomura@manga` | — |
 | [Shiho](characters/index/project-sekai.md#shiho) | Project SEKAI game — Leo/need | `project-sekai:shiho@game` | — |
@@ -642,6 +650,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tamaki Kyoka](characters/index/shine-post.md#tamaki-kyoka) | SHINE POST television anime | `shine-post:tamaki-kyoka@television-anime` | — |
 | [Tamasaka Makoto](characters/index/tokyo-7th-sisters.md#tamasaka-makoto) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tamasaka-makoto@game` | — |
 | [Tamura Manami](characters/index/oreimo.md#tamura-manami) | Oreimo original light novels | `oreimo:tamura-manami@original-light-novels` | — |
+| [Tang Keke](characters/index/love-live-superstar.md#tang-keke) | Love Live! Superstar!! television anime | `love-live-superstar:tang-keke@television-anime` | 唐可可 |
 | [Taylor](characters/index/konosuba.md#taylor) | Original light-novel continuity, bounded character study | `konosuba:taylor@original-light-novel` | テイラー |
 | [Temiren](characters/index/konosuba.md#temiren) | Edited TRPG replay continuity, bounded character study | `konosuba:temiren@trpg-edited-replay` | てみれん |
 | [Tendo Rui](characters/index/idoly-pride.md#tendo-rui) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:tendo-rui@v2-cross-media` | — |
@@ -676,10 +685,12 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Vice](characters/index/konosuba.md#vice) | Original light-novel continuity, scoped cohort monograph | `konosuba:vice@original-light-novel` | バイス |
 | [Viktor Idinarohk](characters/index/86-eighty-six.md#viktor-idinarohk) | 86 - Eighty-Six original light novels | `86-eighty-six:viktor-idinarohk@original-light-novels` | Vika; ヴィークトル・イディナローク |
 | [Vladilena Milizé](characters/index/86-eighty-six.md#vladilena-milize) | 86 - Eighty-Six original light novels | `86-eighty-six:vladilena-milize@original-light-novels` | ヴラディレーナ・ミリーゼ |
+| [Wakana Shiki](characters/index/love-live-superstar.md#wakana-shiki) | Love Live! Superstar!! television anime | `love-live-superstar:wakana-shiki@television-anime` | 若菜四季 |
 | [Wakaouji Rui](characters/index/tokyo-7th-sisters.md#wakaouji-rui) | Tokyo 7th Sisters game | `tokyo-7th-sisters:wakaouji-rui@game` | — |
 | [Wallet-wager veteran (Yorimichi 1)](characters/index/konosuba.md#yorimichi01-wallet-wager-veteran) | Original light-novel continuity, bounded character study | `konosuba:yorimichi01-wallet-wager-veteran@original-light-novel` | — |
 | [Wanibuchi Emoco](characters/index/tokyo-7th-sisters.md#wanibuchi-emoco) | Tokyo 7th Sisters game | `tokyo-7th-sisters:wanibuchi-emoco@game` | — |
 | [White-tiger mother](characters/index/konosuba.md#yorimichi02-white-tiger-mother) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi02-white-tiger-mother@original-light-novel` | — |
+| [Wien Margarete](characters/index/love-live-superstar.md#wien-margarete) | Love Live! Superstar!! television anime | `love-live-superstar:wien-margarete@television-anime` | ウィーン・マルガレーテ |
 | [Wilhelm van Astrea](characters/index/re-zero.md#wilhelm-van-astrea) | Re:Zero main light novel | `re-zero:wilhelm-van-astrea@light-novel` | ヴィルヘルム・ヴァン・アストレア |
 | [Wiz](characters/index/konosuba.md#wiz) | Original light-novel continuity, scoped current monograph | `konosuba:wiz@original-light-novel` | ウィズ |
 | [Wolbach](characters/index/konosuba.md#wolbach) | Original light-novel continuity, scoped current monograph | `konosuba:wolbach@original-light-novel` | ウォルバク |
@@ -695,6 +706,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yaoyorozu Momo](characters/index/my-hero-academia.md#yaoyorozu-momo) | My Hero Academia manga | `my-hero-academia:yaoyorozu-momo@manga` | — |
 | [Yinlin](characters/index/wuthering-waves.md#yinlin) | Wuthering Waves game | `wuthering-waves:yinlin@game` | — |
 | [YonaiP (U149 Producer)](characters/index/the-idolmaster.md#yonai-p) | U149 anime Producer | `the-idolmaster:yonai-p@u149-anime` | 米内P; YonaiP; U149P; プロデューサー; 471P |
+| [Yoneme Mei](characters/index/love-live-superstar.md#yoneme-mei) | Love Live! Superstar!! television anime | `love-live-superstar:yoneme-mei@television-anime` | 米女メイ |
 | [Yoo Jinho](characters/index/solo-leveling.md#yoo-jinho) | Solo Leveling original Korean novel | `solo-leveling:yoo-jinho@original-korean-novel` | — |
 | [Yorimichi 2 dryad](characters/index/konosuba.md#yorimichi02-dryad) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi02-dryad@original-light-novel` | — |
 | [Yorimichi 2 noble dinner host](characters/index/konosuba.md#yorimichi02-noble-dinner-host) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi02-noble-dinner-host@original-light-novel` | — |
