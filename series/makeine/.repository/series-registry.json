@@ -1,0 +1,17 @@
+{
+  "series_id": "makeine",
+  "stable_slug": "makeine",
+  "canonical_title": "Makeine: Too Many Losing Heroines! / 負けヒロインが多すぎる！",
+  "media": [
+    "LIGHT_NOVEL",
+    "ANIME"
+  ],
+  "repository_path": "series/makeine/",
+  "canonical_entrypoint": "series/makeine/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_UNREVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOOTSTRAP_20261201",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light-novel analysis followed by an independently observed anime complement; prose focalization, character and directed relationships, ordinary life, language and audiovisual form. Manga is excluded."
+}
