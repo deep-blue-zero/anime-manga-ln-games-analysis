@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 285; `STALE` 2; `SUPERSEDED` 44
+- Recorded totals: `CANDIDATE` 286; `STALE` 2; `SUPERSEDED` 44
 
 ## Namespaces
 
@@ -37,7 +37,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 36 | 36 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 37 | 37 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 1 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -143,6 +143,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:doreck@original-light-novel` | [`konosuba-doreck-original-light-novel-expanded-model-20261201-02`](reconstruction_index/konosuba.md#konosuba-doreck-original-light-novel-expanded-model-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:duke@original-light-novel` | [`konosuba-duke-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-duke-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `konosuba:dust@original-light-novel` | [`konosuba-dust-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-dust-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
+| `konosuba:gaibil@original-light-novel` | [`konosuba-gaibil-original-light-novel-expanded-model-20261202-01`](reconstruction_index/konosuba.md#konosuba-gaibil-original-light-novel-expanded-model-20261202-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:heidel@original-light-novel` | [`konosuba-heidel-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-heidel-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:hoost@original-light-novel` | [`konosuba-hoost-original-light-novel-monograph-20261129-02`](reconstruction_index/konosuba.md#konosuba-hoost-original-light-novel-monograph-20261129-02) | `CANDIDATE` | `B` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:iris@original-light-novel` | [`konosuba-iris-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-iris-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `B` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
