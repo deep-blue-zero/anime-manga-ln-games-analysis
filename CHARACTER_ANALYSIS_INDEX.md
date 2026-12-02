@@ -45,6 +45,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`oreimo`](characters/index/oreimo.md) | 8 |
 | [`peach-girl`](characters/index/peach-girl.md) | 6 |
 | [`project-sekai`](characters/index/project-sekai.md) | 20 |
+| [`psycho-pass`](characters/index/psycho-pass.md) | 5 |
 | [`re-zero`](characters/index/re-zero.md) | 30 |
 | [`rent-a-girlfriend`](characters/index/rent-a-girlfriend.md) | 12 |
 | [`sayonara-lara`](characters/index/sayonara-lara.md) | 5 |
@@ -233,6 +234,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Gentle Criminal](characters/index/my-hero-academia.md#gentle-criminal) | My Hero Academia manga | `my-hero-academia:gentle-criminal@manga` | — |
 | [Ghostblade](characters/index/to-be-hero-x.md#ghostblade) | To Be Hero X animated series | `to-be-hero-x:ghostblade@animated-series` | — |
 | [Gilbert](characters/index/konosuba.md#gilbert) | Edited TRPG replay continuity, bounded character study | `konosuba:gilbert@trpg-edited-replay` | クラリオン・ヒート・ギルバート |
+| [Ginoza Nobuchika](characters/index/psycho-pass.md#ginoza-nobuchika) | Psycho-Pass anime | `psycho-pass:ginoza-nobuchika@anime` | 宜野座伸元 |
 | [Gionji Yukine](characters/index/shine-post.md#gionji-yukine) | SHINE POST television anime | `shine-post:gionji-yukine@television-anime` | — |
 | [Go Gunhee](characters/index/solo-leveling.md#go-gunhee) | Solo Leveling original Korean novel | `solo-leveling:go-gunhee@original-korean-novel` | — |
 | [Goeidō](characters/index/watayuri.md#goeido) | Japanese manga continuity | `watayuri:goeido@manga` | 五影堂; 葉子 |
@@ -386,6 +388,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kyoichi Otomo](characters/index/cornered-mouse.md#kyoichi-otomo) | Japanese manga continuity | `cornered-mouse:kyoichi-otomo@manga` | 大伴恭一 |
 | [Kyouka](characters/index/maebashi-witches.md#kyouka) | Maebashi Witches anime | `maebashi-witches:kyouka@anime` | — |
 | [Kōenji Rokusuke](characters/index/classroom-of-the-elite.md#koenji-rokusuke) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2` | — |
+| [Kōgami Shinya](characters/index/psycho-pass.md#kogami-shinya) | Psycho-Pass anime | `psycho-pass:kogami-shinya@anime` | 狡噛慎也 |
 | [Kōsaka Kirino](characters/index/oreimo.md#kosaka-kirino) | Oreimo original light novels | `oreimo:kosaka-kirino@original-light-novels` | — |
 | [Kōsaka Kyousuke](characters/index/oreimo.md#kosaka-kyousuke) | Oreimo original light novels | `oreimo:kosaka-kyousuke@original-light-novels` | — |
 | [Lady Nagant / Tsutsumi Kaina](characters/index/my-hero-academia.md#lady-nagant) | My Hero Academia manga | `my-hero-academia:lady-nagant@manga` | — |
@@ -425,10 +428,12 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Majima](characters/index/lycoris-recoil.md#majima) | Lycoris Recoil television anime | `lycoris-recoil:majima@television-anime` | — |
 | [Makino Kouhei](characters/index/idoly-pride.md#makino-kouhei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:makino-kouhei@v2-cross-media` | — |
 | [Makishima Saori](characters/index/oreimo.md#makishima-saori) | Oreimo original light novels | `oreimo:makishima-saori@original-light-novels` | Saori Bajeena |
+| [Makishima Shōgo](characters/index/psycho-pass.md#makishima-shogo) | Psycho-Pass anime | `psycho-pass:makishima-shogo@anime` | 槙島聖護 |
 | [Mami Nanami](characters/index/rent-a-girlfriend.md#mami-nanami) | Main manga continuity | `rent-a-girlfriend:mami-nanami@manga` | — |
 | [Mamiya Kanoko](characters/index/watayuri.md#mamiya-kanoko) | Japanese manga | `watayuri:mamiya-kanoko@manga` | — |
 | [Mammon](characters/index/konosuba.md#mammon) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:mammon@original-light-novel` | マモン |
 | [Mari Otsu](characters/index/sayonara-lara.md#mari-otsu) | Television anime continuity | `sayonara-lara:mari-otsu@anime` | — |
+| [Masaoka Tomomi](characters/index/psycho-pass.md#masaoka-tomomi) | Psycho-Pass anime | `psycho-pass:masaoka-tomomi@anime` | 征陸智己 |
 | [Mashiro Yu](characters/index/the-idolmaster.md#mashiro-yu) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:mashiro-yu@mobile-game` | 真城優 |
 | [Masked gatekeeper (Main 17)](characters/index/konosuba.md#main17-masked-gatekeeper) | Original light-novel continuity, bounded character study | `konosuba:main17-masked-gatekeeper@original-light-novel` | — |
 | [Maxwell](characters/index/konosuba.md#maxwell) | Original light-novel continuity, scoped current monograph | `konosuba:maxwell@original-light-novel` | マクス; マクスウェル |
@@ -671,6 +676,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tsukasa Akeuraji](characters/index/medalist.md#tsukasa-akeuraji) | Japanese manga | `medalist:tsukasa-akeuraji@manga` | 明浦路司; Akeuraji Tsukasa |
 | [Tsukasa Eishi](characters/index/shokugeki-no-soma.md#tsukasa-eishi) | Shokugeki no Soma manga | `shokugeki-no-soma:tsukasa-eishi@manga` | — |
 | [Tsukimori Kizuna](characters/index/fx-fighter-kurumi-chan.md#tsukimori-kizuna) | Japanese manga | `fx-fighter-kurumi-chan:tsukimori-kizuna@manga` | 月森きずな; Tsukimori Kizuna |
+| [Tsunemori Akane](characters/index/psycho-pass.md#tsunemori-akane) | Psycho-Pass anime | `psycho-pass:tsunemori-akane@anime` | 常守朱 |
 | [Tsunomori Rona](characters/index/tokyo-7th-sisters.md#tsunomori-rona) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tsunomori-rona@game` | — |
 | [Tuan Kirie](characters/index/harmony.md#tuan-kirie) | Original novel, bounded comparative ethics | `harmony:tuan-kirie@original-novel` | — |
 | [Tuuli](characters/index/ascendance-of-a-bookworm.md#tuuli) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:tuuli@light-novel` | — |
