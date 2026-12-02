@@ -1255,9 +1255,9 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/rouzeri@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/rouzeri@original-light-novel.jsonl)
 
-<a id="konosuba-rouzeri-original-light-novel-expanded-model-20261202-01"></a>
+<a id="konosuba-rouzeri-original-light-novel-expanded-model-20261202-02"></a>
 
-#### Assessment `konosuba-rouzeri-original-light-novel-expanded-model-20261202-01`
+#### Assessment `konosuba-rouzeri-original-light-novel-expanded-model-20261202-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `konosuba:rouzeri`
@@ -1274,7 +1274,7 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `DIALOGUE` condition: No invented catchphrase, executive title, Japanese or acoustic fidelity claim, or dragon voice beyond the written direct mental voice.
   - `CROSS_SCENARIO` condition: Before predicting, fix what she knows about the danger, the authority or compact she credits, the routes actually available, and the role cost she attributes to each; if any is unknown, keep the choice uncertain or show her trying to learn, and invent no superior's punishment or safe escape.
   - `CROSS_SCENARIO` condition: ROU-R01, role-preserving branch: under a credible superior threat she can seek an available means that keeps both life and the campaign, a possibility with the model's moderate local warrant, not a default; sampled twice in one encounter, as the neutrality argument while Vanir threatened \(P398-416\) and flight beyond his reach once Wiz collapsed \(P428-457\). Which means she picks is not predicted.
-  - `CROSS_SCENARIO` condition: ROU-R01, role-destroying branch: an offered exit that costs her army affiliation and standing draws resistance or negotiation over that cost, alongside a stated wish to flee; sampled once, as Dust's withdrawal-and-job offer to the human side \(P527-532\). Acceptance is not predicted, and her response to an exit that keeps the affiliation is never shown.
+  - `CROSS_SCENARIO` condition: ROU-R01, role-destroying branch: an offered exit that costs her army affiliation and standing draws resistance or negotiation over that cost rather than automatic acceptance; sampled once, as Dust's withdrawal-and-job offer to the human side \(P529-532\), which she refused. Her stated wish to run under management and campaign pressure came before that offer \(P527\) and is not part of the predicted response: a wish to flee can coexist with refusing a particular exit, a possibility, not a default. Acceptance is not predicted, and her response to an exit that keeps the affiliation is never shown.
   - `CROSS_SCENARIO` condition: Her threat to kill residents to repair an embarrassment \(P323-325\), her recruitment of a desired dragon knight and the force threat after refusal are located single events: in a new campaign they are possibilities the evidence does not exclude, not defaults, and no completed massacre is predicted.
   - `CROSS_SCENARIO` condition: Keep recipients apart: fear and resentment toward Vanir, respect and terms toward Wiz, praise, recruitment and contest toward Dust. Another strong opponent, officer or desired partner is a separate, lower-confidence transfer.
   - `CROSS_SCENARIO` condition: Abstain on a superior threat with no feasible route, a role-preserving reassignment offer, an exit that leaves the army without joining humans, a direct order from a superior, dealings with subordinates and any state after the fall.
