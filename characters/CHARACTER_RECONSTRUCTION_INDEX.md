@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 286; `STALE` 2; `SUPERSEDED` 44
+- Recorded totals: `CANDIDATE` 287; `STALE` 2; `SUPERSEDED` 44
 
 ## Namespaces
 
@@ -37,7 +37,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 37 | 37 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 38 | 38 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 1 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -160,6 +160,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:ozuma@original-light-novel` | [`konosuba-ozuma-ln-yori01-u024-monograph-20261025-01`](reconstruction_index/konosuba.md#konosuba-ozuma-ln-yori01-u024-monograph-20261025-01) | `CANDIDATE` | `E` | `2f77b3877760403413fd45de6564ce018cedaf66` |
 | `konosuba:pickles@original-light-novel` | [`konosuba-pickles-ln-yori01-u012-monograph-20261025-01`](reconstruction_index/konosuba.md#konosuba-pickles-ln-yori01-u012-monograph-20261025-01) | `CANDIDATE` | `E` | `2f77b3877760403413fd45de6564ce018cedaf66` |
 | `konosuba:rain@original-light-novel` | [`konosuba-rain-original-light-novel-monograph-20261130-02`](reconstruction_index/konosuba.md#konosuba-rain-original-light-novel-monograph-20261130-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `konosuba:rouzeri@original-light-novel` | [`konosuba-rouzeri-original-light-novel-expanded-model-20261202-01`](reconstruction_index/konosuba.md#konosuba-rouzeri-original-light-novel-expanded-model-20261202-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:satou-kazuma@original-light-novel` | [`konosuba-satou-kazuma-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-satou-kazuma-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:sena@original-light-novel` | [`konosuba-sena-original-light-novel-monograph-20261201-02`](reconstruction_index/konosuba.md#konosuba-sena-original-light-novel-monograph-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:taylor@original-light-novel` | [`konosuba-taylor-original-light-novel-monograph-20261130-02`](reconstruction_index/konosuba.md#konosuba-taylor-original-light-novel-monograph-20261130-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
