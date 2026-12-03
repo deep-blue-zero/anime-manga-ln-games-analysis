@@ -462,3 +462,18 @@ These rows record host-track states only (GKM-SAA-048); they do not merge tracks
 | Hataya Misuzu P1 Q577 | `adv_event_025_main-03` · 45/CX1 | Misuzu asks why, gives the time-sparing rationale, volunteers for the menu and names her own and others’ interests. L345 is outside. |
 
 Zero extra credit applies to comparison-only participants. Misuzu Q577 is independent; her CX2 offers are context. Neither any H07 presence for China nor Q779 own-person credit for Kotone is entered. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Hiro’s guarded participation keys — 2026-12-03
+
+| Exact part | Active and referenced roles within these guards |
+| --- | --- |
+| Event 002 part 01 | Hiro, China and Ume have distinct turns. L233 China/Hiro, L342 Ume/Hiro. |
+| Support 2-0068 part 01 | Hiro proposes and China responds. The Hanami sisters’ relation supplies a comparison. |
+| Support 3-0088 part 03 | Hiro voices the imagined China. China gives a separate real answer. L67 is China and Ume. |
+| Support 2-0021 part 01 | Hiro and Temari speak. The aid is reported by Hiro. |
+| Support 3-0050 part 03 | Hiro and China are discernible in the selected mix. Ume’s six outward turns remain authored and captioned. |
+| Event 006 part 04 | Hiro answers, Ume and China respond and share L284. Rinami is recalled by China in the guard. |
+| Support 3-0010 part 01 | China hosts, Ume answers, and Hiro seeks clarity. A maid is mentioned. |
+| Support 3-0016 part 02 | Hiro and Misuzu speak and have identifiable nonlexical cues. China’s following part is outside. |
+
+Only Hiro gains own-person credit in this transaction. Publicly received China parts retain their separate identity. [Recording and person-part index](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)

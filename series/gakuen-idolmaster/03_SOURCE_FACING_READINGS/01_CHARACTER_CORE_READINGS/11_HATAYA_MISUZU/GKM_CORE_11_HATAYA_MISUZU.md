@@ -1109,7 +1109,7 @@ Misuzu's offer is generative, but later Rinha-owned evidence must determine how 
 
 A one-night reunion can be healthy. A major commercial incentive to restore the unit permanently would create a harder test.
 
-*Phase-5 evidence (2026-11-15, GKM-SAA-108):* after the reconciliation, Temari says that not everything has returned to how it was; Misuzu agrees that she will no longer ask Temari to sing together or try to be her "wings", and will make Temari shine in her own way (`adv_csprt-3-0033_01.txt` L101–L137; Support Series 3 Part 026–050 §9, with its HSCA-097 speaker correction). This is continuity without restoration in a support track (C4). The commercial-reunion test is still absent, so the question stays OPEN.
+*Phase-5 evidence (2026-11-15, GKM-SAA-108):* after the reconciliation, Temari says that not everything has returned to how it was; Misuzu agrees that she will no longer ask Temari to sing together or try to be her "wings", and says she will use a method of her own to make Temari shine (`adv_csprt-3-0033_01.txt` L101–L157; Support Series 3 Part 026–050 §9, with its HSCA-097 speaker correction). This is continuity without restoration in a support track (C4). The commercial-reunion test is still absent, so the question stays OPEN.
 
 ## OPEN-MISUZU-09 — Does Prima Stella change how others experience her pace?
 
@@ -1219,7 +1219,7 @@ Misuzu recognizes the two-person assignment, anticipates agreement with Ume, and
 
 ## Recorded moon-viewing and its remembered quarrel
 
-Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still plans to make Temari shine in her own way. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. [Guarded moon-viewing adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md#misuzu-gives-up-one-role-and-keeps-an-aim).
+Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still intends to use her own method to make Temari shine. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. [Guarded moon-viewing adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md#misuzu-gives-up-one-role-and-keeps-an-aim).
 
 ## Five guarded SyngUp support scenes
 

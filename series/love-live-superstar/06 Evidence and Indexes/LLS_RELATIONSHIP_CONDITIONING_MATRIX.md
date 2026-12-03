@@ -224,7 +224,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - **State:** chosen performance partner whose dream Kanon now fears she may damage.
 - **What Keke activates:** effort and hope, but also moralized burden anxiety when Kanon believes Keke's future depends on her competence.
 - **Behavior:** repeatedly tries to solve the block; later attempts self-removal (`足手まとい`) as a protective act toward Keke.
-- **Relational correction:** Keke's disclosure that Kanon herself is part of the dream makes self-removal logically incompatible with protecting Keke's actual values.
+- **Relational correction:** Keke's disclosure that sharing the stage with Kanon is one of her dreams challenges the assumption that removing Kanon protects what Keke values. The first-place condition and other aims still matter; reciprocal appreciation/choice need not mean identical explicit star/dream labels.
 - **Speech effect:** after receiving Keke's elevated `スター` / `夢` valuation, Kanon asks for reduced address distance: `かのんでいい / かのんって呼んでよ`.
 - **Confidence:** high.
 
@@ -234,7 +234,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - **What Kanon activates:** both aspirational admiration and practical caregiving/adaptation.
 - **Behavior:** stops forcing singing when it fails; offers to carry all vocals; insists Kanon still stand beside her; directly counters self-denigration; discloses personal history to explain why Kanon matters.
 - **Asymmetry:** `スター` / `夢` language elevates Kanon, but Keke simultaneously demonstrates realistic knowledge of her current limitation.
-- **Open point:** bare-name uptake has been requested by Kanon but is not yet audibly evidenced from Keke within S1E03.
+- **Open point:** G's specific onstage report identifies Keke using C316「かのん」and C317「見て」after the request. Local uptake is supported as attributed AV; everyday permanence remains open.
 - **Confidence:** high.
 
 ### Kanon → Chisato @ S1E03
@@ -247,7 +247,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 ### Chisato → Kanon @ S1E03
 
 - **State:** supportive friend/coach who understands Kanon's performance history.
-- **Behavior:** proposes a testable pressure hypothesis and exposure exercise, accepts its failure, continues practical support, and later leaves the pair alone so they can build the actual stage relation.
+- **Behavior:** offers the early trying/time/permission reply (G attribution), proposes the customer-gaze experiment, acknowledges its failure and continues coaching. She joins fashion/photo play, later values pair time and brings material light support while retaining her own dinner/practice and dance priorities.
 - **Relational function:** support includes experimentation, encouragement, and intentional non-intrusion.
 - **Confidence:** high.
 
@@ -267,7 +267,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 ### Kanon → audience @ S1E03
 
 - **State:** audience attention begins as evaluative threat and later becomes experienced as support.
-- **Behavioral effect:** sparse gaze does not solve the block once stakes are high; full public exposure becomes tolerable only after the audience is re-read through visible support/co-presence.
+- **Behavioral effect:** sparse gaze does not solve the block once stakes are high; the successful full-public case follows changed light/support presentation, partner contact/attention and prior preparation. Kanon names not-being-alone; this supports a relational reading without proving that audience reinterpretation was necessary or sufficient.
 - **Speech marker:** `歌える / 一人じゃないから`.
 - **Confidence:** high for episode-local change; causal sufficiency remains open.
 
@@ -288,10 +288,16 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - **State:** first direct performance under an imposed first-place gate.
 - **Outcome:** newcomer special award but not first place; possible continuation failure remains real.
-- **Relational meaning:** the pair nonetheless judge the live as worth doing, separating institutional ranking from their internal performance value.
+- **Relational meaning:** Kanon narrates no regret and fulfillment of the promised best live. Paired visible celebration/shared-stage fulfillment is separate evidence. The newcomer award/not-first result does not establish an exact second rank or identical inward judgments.
 - **Confidence:** high.
 
 ---
+
+### S1E03 differentiated support and spectators
+
+Chisato's chosen coaching and reported bag/light action, Keke's handmade preparation, Sumire's reported accidental disruption/repair and the crowd's later lights are distinct contributions. Proposed distribution plus later payoff does not establish every recipient, manufacturer or exclusive activation chain. Aria/family, ordinary café/customer listeners, Chisato, Sumire, Ren and Sunny Passion are not one inwardly homogeneous audience. G reports Ren's watch/exit before the later outcome narration and Sunny Passion's deferred approach; private conversion, award awareness, a mentorship or future-rival contract do not follow.
+
+The duet remains a chosen relation between two active performers. Reaching/hand attention before entry, G's reported subsequent coordination/contact, the later joint star/finger formation and ordinary held hands are separate acts. POST_G_STAGE3 F1099 at 21:02.355 shows the duo's lowered inner hands joined inside the final lyric-caption block; K first selected that native witness and the principal subsequently rechecked it in the bounded return. F1109 at 21:15.530 is a distinct later held-glove closeup. Neither proves first touch or uninterrupted contact between samples. The disputed firm completed F1002 clasp, unique initiator and proof of the agreed start signal remain unadopted.
 
 ## S1E04 directional updates
 

@@ -341,6 +341,8 @@ When Hiro asks why Misuzu confided in her alone, Misuzu says the pair have cause
 
 ### Event 002 thesis
 
+**Guarded receiving for Hiro · 2026-12-03.** Q466 draws on existing guard 43/RA, already public for China. Hiro’s reassurance makes the low result a shared start, with a moment of comic disappointment at second from bottom. The after-news gasp at L233 is China and Hiro. The later L342 voiced answer about having fun is Ume and Hiro. Her written and practical entrance marks are separate from this overall rank. The Unit Story differs in who gives the Worst Three its name. [Guarded Hiro Q466](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q466-the-entrance-results-become-a-shared-start)
+
 > **Class 1-2 creates solidarity by making weakness, eccentricity, and social trouble survivable inside explicit friendship.**
 
 This is not simply “the nice class” opposite the “competitive class.” Ume is intensely competitive, Hiro actively wants hardship, Misuzu is possessive and noncompliant, and China enforces norms. The difference is that their default relational claim is inclusion rather than conditional cooperation.

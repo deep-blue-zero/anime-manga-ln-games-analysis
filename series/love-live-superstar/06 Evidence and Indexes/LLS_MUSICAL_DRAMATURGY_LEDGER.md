@@ -880,11 +880,11 @@ She is not asking merely for access to the composition; she asks for **embodied 
 **Primary source:** `LLS_s01e03_screenshots.zip`, Drive ID `1JnR3TjTyx-fyTcip2ArVAKVgOuw85ks_`  
 **Source SHA-256:** `f0cfbcf201be8e566676df5c99e6dc297aedec367e2676f1807f06270669b3a4`  
 **Complete-audio SHA-256:** `4b604e158f5fad532e926b7b29164799567910c04e10cf13f81236507a0d2e2e`  
-**Reacquisition verification:** source ZIP and complete MP3 hash-match the canonical V2.2 source lock; MP3 is 48 kHz stereo, 1423.128 s, 28,463,359 bytes.
+**Reacquisition verification:** source ZIP and complete MP3 hash-match the canonical V2.2 source lock; the current strict full decode is48kHz stereo,1423.089667s and28,463,359bytes. Historical1423.128s prose is a different duration witness. Hash/decode/three5s waveform windows do not establish hearing, global subtitle synchronization or principal visual coverage.
 
 #### Episode musical-dramaturgy screen
 
-- M0/M1 ordinary score and standard OP/ED material remain unpromoted absent a distinct episode-local longitudinal function.
+- Present episode-local function determines significance. Diagnostic attempts, meaningful quiet, reproduced music, score/voice joins and OP/ED framing retain proportionate M2/M3 duties. G's M0 sometimes means no underscore, not no analytical importance. No later recurrence is needed to discuss their current function.
 - **M2:** morning singing attempt that fails to become song despite sparse public conditions.
 - **M2:** Keke's fallback performance contract, later repeated backstage: Kanon may stand onstage even if Keke must carry the vocal performance alone.
 - **M3:** technical disruption -> audience-light support field -> `歌える / 一人じゃないから` -> `Tiny Stars` -> newcomer award / first-place failure.
@@ -899,23 +899,23 @@ The episode's musical center is therefore not merely "Kanon finally sings." It f
 **Significance:** M2 - diagnostic  
 **Envelope:** `00:00:41.640-00:00:57.240`  
 **Performers:** intended Kanon vocal; Keke as requested listener/partner  
-**Evidence status:** direct AV + JT + AM
+**Evidence status:** historical direct-AV/AM declaration; current direct Japanese text/technical AM, attributed G hearing, initial K/L still reports and later principal POST_G_STAGE3 ordered still/native observations remain distinct. Root judges the declared personal visual duty satisfied; no GPT hearing or continuous AV is claimed.
 
 **Pre-event state.** S1E02 ended with a completed jointly authored song but an unresolved embodiment question: Kanon could compose, record, finish, and offer the music as data while remaining unsure she could sing it publicly. S1E03 immediately tests whether the earlier S1E01 breakthrough has generalized.
 
-**Event.** Keke prompts Kanon to sing. Kanon apologizes, insists she was only surprised, and says `歌うよ`; the attempt nevertheless does not become sustained indexed singing before Keke begins `かのんさん もしかして…`. Retained frames place the pair in an ordinary outdoor morning environment with other people present but no judging panel and no formal stage.
+**Event.** Keke prompts Kanon to sing. Kanon apologizes, insists she was only surprised, and says `歌うよ`; the attempt nevertheless does not become sustained indexed singing before Keke begins `かのんさん もしかして…`. Retained frames place the pair in an ordinary outdoor morning environment with other people present but no judging panel and no formal stage. G ME02 specifically reports brief strained/nonlexical attempted entry, exposed street/vehicle/bird ambience and no discernible underscore. Intended singing fails to become a sustained song; this is not absence of all phonation or a physiological closure diagnosis.
 
-The canonical V2.2 acoustic audit measured the `00:47.1-00:51.5` interval after `歌うよ` at about -34.6 dBFS RMS with a 100 ms median around -41.0 dBFS. The source re-verifies exactly; no new physiological or subjective-vocal claim is added.
+The canonical V2.2 acoustic audit measured the `00:47.1-00:51.5` interval after `歌うよ` at about -34.6 dBFS RMS with a 100 ms median around -41.0 dBFS. The source hashes match; these are historical mixed-track measurements, not new remeasurement of this interval. No physiological or subjective-vocal claim is added.
 
-**Musical-dramaturgical function.** This directly pressures the S1E01 model "ordinary/sparse context = singable." The relevant variable is no longer raw audience size. The coming festival and first-place gate have changed what an otherwise ordinary attempt **means**. S1E03 therefore narrows Kanon's block from audience-count sensitivity to **anticipated-consequence / evaluative-meaning sensitivity**.
+**Musical-dramaturgical function.** This directly pressures the S1E01 model "ordinary/sparse context = singable." Raw audience size alone does not explain this sparse public failure. The approaching festival and first-place gate support an **anticipated-consequence / evaluative-meaning** interpretation: stakes can affect how an ordinary attempt is experienced. This is a source-bounded working model, not a uniquely exposed inner mechanism or completed narrowing of all causes.
 
-**Causal status:** **demonstrates** the expanded block; it does not by itself enact a new recovery.
+**Causal status:** **demonstrates** failed entry in a sparse public context and **supports** a contextual meaning-sensitive interpretation; it does not isolate all causes or enact a new recovery.
 
-**Claim transition:** **STRENGTHEN / REVISE.** Preserve the S1E01 distinction between evaluative and ordinary singing, but revise any location- or crowd-size-only formulation. The stronger V2.3 rule is: consequential interpretation can contaminate preparation before the formal stage exists.
+**Claim transition:** **STRENGTHEN / REVISE.** Preserve the S1E01 distinction between evaluative and ordinary singing, but revise any location- or crowd-size-only formulation. The bounded working model is that consequential interpretation can affect preparation before the formal stage; the episode does not prove an exclusive trigger.
 
 **Compact synthesis:**
 
-> The first musical fact of S1E03 is an absent song. Kanon intends to sing in a relatively ordinary morning setting, but the coming festival has already made the act consequential. The failure therefore shows that performance meaning can travel backward from a future evaluation and reorganize present vocal possibility.
+> The first musical fact of S1E03 is an absent song. Kanon intends to sing in a relatively ordinary morning setting, but the coming festival has already made the act consequential. The sparse public failure under approaching stakes supports the interpretation that anticipated evaluation can affect present vocal possibility, without isolating a unique causal mechanism.
 
 ---
 
@@ -926,7 +926,7 @@ The canonical V2.2 acoustic audit measured the `00:47.1-00:51.5` interval after 
 **Primary envelope:** `00:06:40.660-00:06:55.720`  
 **Backstage reinforcement:** `00:16:11.650-00:16:19.530`  
 **Performers:** Kanon; Keke  
-**Evidence status:** direct AV + JT
+**Evidence status:** historical direct-AV declaration; current direct Japanese text, attributed G voice/score, initial K/L stills and later principal picture context (including native F437) remain distinct. The picture situates Keke's local pose near the offer; it neither hears the promise nor demonstrates solo-performance capacity. No principal hearing or continuous AV is claimed.
 
 **Problem state.** Attempts to solve Kanon as an individual deficit have failed. Generic exposure to being watched and costume-mediated confidence do not restore singing. If the performance remains binary - Kanon sings successfully or destroys Keke's chance to continue - the stage reproduces the moral geometry of the entrance audition at larger interpersonal stakes.
 
@@ -943,11 +943,11 @@ Immediately before the actual live, she operationalizes the same contract:
 - if she cannot, remain onstage confidently;
 - Keke will sing.
 
-**Performance ideology.** This is a major refinement of what counts as valuable performance participation. Keke no longer makes Kanon's successful vocal output a precondition for belonging onstage. **Co-presence itself becomes part of the desired performance.** She has already said that standing on the same stage with Kanon is one of her dreams; the fallback converts that statement into executable staging policy.
+**Performance ideology.** This is a major refinement of what counts as valuable performance participation. Keke no longer makes Kanon's successful vocal output a precondition for belonging onstage. **Co-presence itself becomes part of the desired performance.** The initial fallback around06:40 precedes the explicit one-shared-stage-dream disclosure around14:40. The16:11backstage exchange later reinforces/coordinates that contingency. These acts make continued stage participation one valued end; the first offer is not caused by the later speech.
 
 This also prevents "support" from meaning reduced effort. The girls continue training, the song remains complete, and Keke prepares to shoulder the entire vocal load if necessary. The accommodation changes **failure conditions**, not the seriousness of the live.
 
-**Causal status:** primarily **reframes / demonstrates**. It makes the eventual breakthrough possible by lowering the moral cost of failure, but does not itself make Kanon sing.
+**Causal status:** primarily **reframes / demonstrates**. The offer can lower the perceived moral cost of failure and change the shared task. It is not proved necessary/sufficient, does not itself make Kanon sing and does not establish Keke's actual capacity to carry the whole live alone.
 
 **Claim transition:** **STRENGTHEN.** V2.2 already recognized the contingency. V2.3 promotes it as performance-form evidence: the live is redesigned from a binary test into a multi-state shared task before the audience transformation occurs.
 
@@ -962,29 +962,30 @@ This also prevents "support" from meaning reduced effort. The girls continue tra
 **Event class:** `competition_performance` + `formal_live_performance` + `hybrid`  
 **Significance:** M3 - state-changing  
 **Performance-threshold envelope:** `00:17:33.650-00:18:53.350`  
-**Song envelope:** `00:18:53.350-00:21:10.000`  
+**Core song/lyric-analysis window (retained historical AM scope):** `00:18:53.350-00:21:10.000`<br>
+**Full reported number/reception tail:** G's account continues through the ringing coda, brief hush and applause to about `00:21:21.600`. This fuller dramaturgical coverage does not extend or remeasure the historical AM window.
 **Outcome envelope:** `00:21:52.610-00:22:12.510`  
 **Performers:** Kanon; Keke  
 **Audience:** festival crowd; known supporters including Chisato and Aria; other school/festival observers  
 **Formal result:** newcomer special award; Sunny Passion first place  
-**Primary credit identification:** Japanese end credits directly identify `挿入歌「Tiny Stars」` and credit `歌：澁谷かのん / 唐 可可`.  
-**Evidence status:** direct AV + JT + AM + direct Japanese end-credit title/performer credit; exact singer-by-singer line allocation remains OPEN under current audition limits
+**Primary credit identification:** principal POST_G_STAGE3 native F1250 directly reads「Tiny Stars」, 作詞 宮嶋淳子, 作曲・編曲 秋浦智裕, 弦編曲 兼松衆, and 歌 澁谷かのん(CV.伊達さゆり)／唐可可(CV.Liyuu). This corroborates G's earlier documentary report. Production writing, heard phrase allocation and in-world/legal authorship remain separate.<br>
+**Evidence status:** direct Japanese text, typed historical/current AM, initial K/L still observations, later principal POST_G_STAGE3 discrete pictures/credit writing and attributed G AV remain distinct. G's foreground phrase allocation supports bounded sung dialogue; isolated stems, every syllable and unique exact harmony remain unproved. Root has answered the declared visual duty at the stated fidelity.
 
 ##### Pre-performance dramatic state and authorship
 
-The live publicly embodies the collaborative song produced in S1E02's Keke-words -> Kanon-composition -> Chisato-choreography workflow. Narrative continuity strongly establishes this as the prepared festival song; the Japanese end credits independently and directly identify the insert as `Tiny Stars`, credited to Kanon and Keke. Creative authority is therefore already distributed before the stage begins.
+The live embodies the prepared festival song. Accepted S1E02 retains Keke's worked bilingual resource, Kanon's composition/draft/revision and Chisato's evaluation/coaching. It does not identify every annotation hand/translation stage, uninterrupted all-nighter, exclusive choreography or legal ownership. G's credit report is now also corroborated by the principal's direct native F1250 production-writing check identifying「Tiny Stars」and the two credited singing roles. Production roles and these in-world contributions remain distinct; creative labor is distributed.
 
 The immediate question is not first place but **whether Kanon can enter the song at all**. Keke's fallback means the live can proceed even if the answer is no.
 
 ##### Internal segmentation
 
 **A. `00:17:33.650-00:18:26.939` - the evaluative crowd is re-rendered as support.**  
-A technical-area disruption involving Sumire coincides with the stage entering a dark/blue-toned state. The sequence should not overclaim exact mechanism. What is directly visible is that the darkened stage allows the crowd's distributed colored lights to become the dominant visual field. After the prompt `見て`, roughly eighteen seconds pass without explanatory dialogue before `きれいですぅ`; the soundtrack remains active. The crowd has not disappeared. Its visual grammar has changed from mass scrutiny to individually held lights.
+A technical-area disruption involving Sumire coincides with the stage entering a dark/blue-toned state. The sequence should not overclaim exact mechanism. Prior K/L images and G's report show darkening and distributed lights becoming salient. G additionally reports Sumire's accidental cable disruption/later repair, Chisato's bag/initial-light action and Keke's bare-name call/look. Proposed blade distribution and later lights do not prove every recipient or a sole activation chain. After the prompt `見て`, roughly eighteen seconds pass without explanatory dialogue before `きれいですぅ`; the soundtrack remains active. The crowd has not disappeared. Its visual grammar has changed from mass scrutiny to individually held lights. Later principal native F958 directly shows Chisato opening the brown-strap bag with a long white/pink-banded stick visible, retaining a concrete carried contribution without an inventory or universal handout/manufacturer claim.
 
 This is crucially **maximum public exposure**, not audience reduction. The solution is not fewer eyes but a different social ontology of being seen.
 
 **B. `00:18:30.660-00:18:53.350` - recognition becomes capability.**  
-Cheering follows. Kanon reaches `歌える / 一人じゃないから`. The statement names relation as causal support rather than as contamination of achievement. The approximately 2.71 seconds between the end of `一人じゃないから` and the first indexed lyric remain acoustically active; fresh bounded measurements give the support-field window roughly -23.8 dB mean volume and the bridge into song roughly -23.7 dB. The song emerges from an already energized relational/audience field rather than from an isolated declaration.
+Cheering follows. Kanon reaches `歌える / 一人じゃないから`. The statement names relation as causal support rather than as contamination of achievement. The approximately2.71s last-declaration-caption→first-lyric-caption bridge includes C323's repair utterance and is not dialogue-free. Historical bounded mixed-track measurements give roughly−23.8dB support-field and−23.7dB bridge mean volume. These are not isolated score, fresh unheard remeasurement or exact electrical/vocal simultaneity. The song emerges from an already energized relational/audience field rather than from an isolated declaration. Later principal natives F1016 at 18:52.340 and F1017 at 18:52.923 show separated prongs/gap with drawn arcs and then joined connector housings in Sumire's hands. Those endpoints support depicted recoupling, not measured electrical continuity, continuous insertion motion or exact restored-sound timing.
 
 **C. `00:18:53.350-00:19:15.460` - diegetic event becomes stylized performance space without erasing its production context.**  
 The first lyric, `駆け抜けるシューティングスター`, begins while retained frames still show Sumire at the technical area. By approximately `00:18:56.885` the visual space has expanded into the bright pink stylized stage presentation. Audience lights continue to occupy foreground/depth in wide shots. The number therefore does not seal itself off as a detachable MV: real event contingency, nonperformer labor/accident, performers, and audience remain linked across the transition.
@@ -1004,7 +1005,7 @@ The refrain returns to pursuit and motion. At `00:20:08.800`, `ひとりじゃ�
 `信じてる それだけじゃ / 叶うわけないよ / 叶うまで 走るしかない / 暗闇つきぬけて` is the episode's clearest correction to any pure feelings-only ideology. Retained frames keep Kanon and Keke facing/approaching one another, then shift them into a dark star-field presentation as the lyric reaches `暗闇つきぬけて`. The performance does not only **say** that belief must become action; its choreography turns relation into locomotion through the dark visual field.
 
 **H. `00:20:38.000-00:21:10.000` - relational future is enacted before it is named.**  
-The final sequence returns to the bright stage and builds toward `いつまでも一緒に / 同じ夢見続けたいから / かたく手と手つないで行こう Tiny Stars`. Direct hand-contact choreography is visible by approximately `00:20:50.624`, almost nine seconds before the explicit `かたく手と手つないで` lyric begins at `00:20:59.600`; by approximately `00:21:02.355` they are visibly holding hands as the line continues. As in the later S3E08 pilot, the **body enacts the relational proposition before the lyric fully names it**.
+The final sequence returns to the bright stage and builds toward `いつまでも一緒に / 同じ夢見続けたいから / かたく手と手つないで行こう Tiny Stars`. The joint star/finger formation around 20:50.624 differs from ordinary held hands directly visible in F1099 at 21:02.355 inside the later hand-in-hand caption window (caption starts 20:59.600). K selected that native witness, subsequently directly rechecked by the principal. F1109 at 21:15.530 is another later held-glove closeup in the tail, not the first or only ordinary contact. This supports embodied shared-future interpretation without first-touch, uninterrupted-duration, heard-syllable or exact-phase proof. Earlier pre-entry reaching/attention remains separate; a firm F1002 clasp, unique initiator and proved start signal are not adopted. The **earlier star/finger motif anticipates shared-future imagery, while literal held hands are visible within the later caption block and again in a distinct tail closeup**.
 
 Audience lights remain visible in the wide performance image. The final unit is therefore performer + partner + audience, not an isolated recovery showcase.
 
@@ -1018,15 +1019,15 @@ Load-bearing lines:
 - `信じてる それだけじゃ / 叶うわけないよ` - belief alone is explicitly insufficient;
 - `叶うまで 走るしかない` - desire becomes sustained labor;
 - `いつまでも一緒に / 同じ夢見続けたいから` - shared future desire enters performance content;
-- `かたく手と手つないで行こう Tiny Stars` - the choreography has already begun to realize the line before it is sung.
+- `かたく手と手つないで行こう Tiny Stars` - the earlier star/finger motif and later literal handholding develop its shared-future image; exact held-hand precedence is unproved.
 
 Lyrics are not treated as literal biography sentence-by-sentence. Their diagnostic force comes from convergence with the episode's already established labor, contingency, relationship, and audience structures.
 
 ##### Vocal and audible construction limits
 
-The current source environment confirms a continuous mixed soundtrack and the two-person visual/performance object. It does **not** justify exact line-by-line singer assignment, harmony description, instrumentation naming, or subjective timbre claims. Camera focus is not used as a proxy for singer identity.
+Current GPT roles did not hear the number. Existing G supplies specific full-number foreground voice, arrangement and reception reports adequate at bounded scale. Camera focus is not singer evidence; foreground roles are not isolated undoubled stems or every syllable's identity. Exact harmony, hardware and emotion do not follow from mixed-track estimators.
 
-Fresh bounded mixed-track measurement places the full indexed song block around -21.7 dB mean volume; this is used only as an acoustic continuity check, not as a musicological interpretation.
+Historical bounded mixed-track song-block measurement is about−21.7dB mean volume. It remains technical provenance, not current listening or a musicological interpretation; current full decode/three waveform windows do not repeat every historical AM figure.
 
 ##### Performance ideology and outcomes
 
@@ -1047,7 +1048,7 @@ The newcomer special award provides external evidence that the performance had r
 
 **Keke.** Her support philosophy matures from praise/recruitment into performance design: she can value Kanon's stage presence independently of output, prepare to carry the vocal load, and still preserve the seriousness of the shared live.
 
-**Kanon/Keke.** The dyad moves from making a song together to **becoming a performance unit**. Their relation is not merely represented by `Tiny Stars`; paired blocking, audience integration, dark-field locomotion, and anticipatory hand contact materially enact it.
+**Kanon/Keke.** The dyad moves from making a song together to **becoming a performance unit**. Their relation is not merely represented by `Tiny Stars`; paired blocking, audience integration, dark-field locomotion, shared star/finger gestures and later handholding materially develop it.
 
 **Chisato/support network.** Coaching authority becomes audience/support participation rather than hidden authorship of the live. The performance can contain non-member contribution without absorbing that contributor into the performing unit.
 
@@ -1056,7 +1057,7 @@ The newcomer special award provides external evidence that the performance had r
 ##### Claim transitions
 
 - **STRENGTHEN:** "the meaning of the gaze changes from solitary evaluation to shared participation." V2.3 shows the mechanism: contingency first makes failure survivable; darkening makes distributed audience lights perceptually dominant; the song then preserves those lights inside its stylized performance image.
-- **STRENGTHEN:** "Tiny Stars is a two-person performance rather than Kanon's recovery showcase." V2.3 adds repeated paired geometry, observer cutaways, dark-field joint movement, and anticipatory hand-contact choreography.
+- **STRENGTHEN:** "Tiny Stars is a two-person performance rather than Kanon's recovery showcase." V2.3 adds repeated paired geometry, observer cutaways, dark-field joint movement, shared star/finger gestures and later literal handholding.
 - **STRENGTHEN:** "belief becomes work." The lyric explicitly rejects belief-alone sufficiency while the choreography translates the line into continued joint motion through darkness.
 - **STRENGTHEN / refine:** star imagery operates as transmitted aspiration: Keke's `スター` naming, audience lights, shooting-star lyrics, and the title/material form one cross-modal system at this boundary.
 - **PRESERVE:** good/transformative performance != first place. The newcomer award and no-regret judgment coexist with Sunny Passion's first-place result.
@@ -1064,7 +1065,7 @@ The newcomer special award provides external evidence that the performance had r
 
 **Compact synthesis:**
 
-> S1E03 does not cure Kanon by reducing exposure. It redesigns what public performance is allowed to mean. Keke first makes failure survivable by preserving Kanon's place onstage even if she cannot sing. A contingent darkening then turns the full crowd into a field of individually held lights; Kanon names the resulting capability `一人じゃないから`; `Tiny Stars` repeats that rule in song, expands it through known witnesses, rejects belief without labor, moves the pair together through a dark star field, and physically joins their hands before the final lyric explicitly asks them to go hand in hand. The performance therefore enacts relational capability under maximum exposure while the festival result separately preserves competitive failure. Successful art, successful relation, successful public embodiment, and first place are four different things.
+> S1E03 does not cure Kanon by reducing exposure. It redesigns what public performance is allowed to mean. Keke first makes failure survivable by preserving Kanon's place onstage even if she cannot sing. A contingent darkening then turns the full crowd into a field of individually held lights; Kanon names the resulting capability `一人じゃないから`; `Tiny Stars` repeats that rule in song, expands it through known witnesses, rejects belief without labor, moves the pair together through a dark star field, and develops shared-future imagery through an earlier joint star/finger motif and later literal held hands during the hand-in-hand lyric. The performance therefore enacts relational capability under maximum exposure while the festival result separately preserves competitive failure. Successful art, successful relation, successful public embodiment, and first place are four different things.
 
 ---
 
@@ -1081,7 +1082,7 @@ The newcomer special award provides external evidence that the performance had r
 
 #### Cross-ledger write decision
 
-No rewrite of the four character/model ledgers is required. The V2.3 findings sharpen **how performance form produces states already represented there**: Kanon's meaning-sensitive performance rule, Keke's contingency-based support, the Kanon/Keke relational configuration, and Chisato's bounded support role are all already present in the canonical model-facing infrastructure. The frozen Season-1 checkpoint remains untouched.
+**Historical V2.3 decision, superseded by this reconciliation:** the former no-rewrite judgment is retained as history. The current scoped corrections change named reply/expectation speakers, actual stage uptake, rank/narrator attribution and causal limits in all four character/model homes. Frozen Season-1 checkpoint bytes remain untouched; mandatory season closure uses an attributable delta at the appropriate boundary.
 
 #### Open musical questions after S1E03
 
@@ -1094,6 +1095,68 @@ No rewrite of the four character/model ledgers is required. The V2.3 findings sh
 #### Episode backfill synthesis
 
 > **S1E03 is the first episode where the new ledger demonstrates why performance dramaturgy must be tracked separately from plot. The plot-level result is simple: Kanon and Keke perform well, receive a newcomer award, and lose first place. The performance form is more specific. A failed morning attempt shows that future evaluative meaning can contaminate ordinary singing. Keke then redesigns failure by allowing Kanon to occupy the stage even if she remains silent. The live converts a full evaluative crowd into a distributed support field, and `Tiny Stars` proceeds as a hybrid event/presentation-space duet whose lyrics, witness cutaways, spatial transformations, and hand choreography repeatedly make relation actionable. The song's most important claim is therefore not "believe and win" but "anxious people can move because relation, work, and shared performance make movement possible" - while the scoreboard remains free to say they still did not win.**
+
+#### V2.4 performed interior and reception — MD03 continuation
+
+This nine-part crosswalk supplements useful A–H visual/lyric analysis. All auditory claims remain attributed to existing G ME23, its whole-number discussion and focused re-views. Direct Japanese lyrics, initial K/L still reports, separately frozen later principal POST_G_STAGE3 picture/credit observations and POST_G Comment verification are distinct witnesses. No new GPT hearing or continuous AV is claimed; later picture receipt is not pre-G corroboration.
+
+1. **Spare entry/foreground relay, from18:53.35.** After declaration/repair/restoration, G reports a comparatively spare alternating-solo opening. Sumire's technical space remains linked to the move into stylized performance. Two active singers supply the duet.
+2. **Expansion around「煌めけ」, caption19:00.40.** G reports full-band entry and enlarged energy. The arrangement changes the performance's scale without an exact140.00BPM or unique key being required.
+3. **Multilingual layers and short sung exchange.** G reports an earlier「小星星」pocket and later「Hello」calls around/leading into「My Dream」. Three non-display Comment windows were directly checked only POST_G:19:06.85–19:10.56,19:42.47–19:43.39 and19:43.39–19:44.18. The second Hello text window overlaps MyDream's19:43.78caption start by0.40s; that is text arithmetic, not measured audible overlap. Night-sky/received-courage lines develop transmitted aspiration without celebrity ranking or every author's identity.
+4. **Beginning with anxiety.** G describes「不安でも」and「行ける 平気」as exchanged foreground phrases before fuller joint singing. The lyric permits beginning while anxious, without proving a cured bodily state.
+5. **Joint refrain and differentiated listeners.** The refrain repeats not-being-alone/standing up and joins the pair with light-field depth and observer cuts, including Chisato. Reported vocal joining and pictured reception have different evidence bases; no all-crowd shared inward judgment follows.
+6. **Belief/work bridge, caption20:23.94 onward.**「信じてる それだけじゃ / 叶うわけないよ / 叶うまで 走るしかない」rejects belief-alone sufficiency. Joint dark-field movement makes effort and relation part of development without exact foot/beat phase or exclusive choreography.
+7. **Reduced reversed foreground relay.** G reports a thinner return with prior foreground order reversed. It redistributes audible initiative within the duet; camera focus is not a stem label.
+8. **Returning joint refrain/shared future and distinct contact gestures.** G reports the fuller return toward「いつまでも一緒に」/shared dream. The separate star/finger formation precedes ordinary held hands directly visible at F1099, 21:02.355 inside the final lyric-caption block, with the principal's later native recheck preserving K's selection provenance. The still does not establish first touch, continuous duration, the disputed early F1002 clasp or heard-syllable/gesture synchronization.
+9. **Ringing coda, quiet and reception.** G reports accompaniment ringing/decaying, a brief hush and applause in the full number/reception tail to about 21:21.6. Sumire's later「Galaxy」is a distinct voiced reaction. Principal native F1109 at 21:15.530 is a later held-glove closeup, distinct from F1099's earlier in-song contact. Ren's watch/exit, Sunny Passion's deferred approach, paired delight, newcomer award/not-first and Kanon's own no-regret narration remain distinct. This extends dramaturgical coverage, not the historical AM window. Exact hush minima, everybody's held breath, irreversible conversion and exact second rank remain unestablished.
+
+An attributed Cadd9/open-chord tonal reading remains attributed musical interpretation beside conventional pop closure; it does not predict institutional permission. The ED enters under narration and uses the reported two-role version. Production credit, lyric narrator, foreground singer, camera subject and in-world creator remain separate roles.
+
+#### `LLS-MD-S1E03-04` — ordinary expression, attempted remedies and consequential quiet
+
+**Class/significance:** grouped score/ambience/voice joins, M2 diagnostic. **Intervals:**café/courtyard02:31–03:15; work/style/photo03:26–06:00; parting/private guilt08:28.7–08:51. **Sources:**G ME04–07/12, CLM03–06/09; direct Japanese and prior K/L images.
+
+G reports an exposed café opening, lighter woodwind/pizzicato domestic cue, tenser courtyard music, comic work/fashion accompaniment and cutoff at Kanon's deletion demand. The parting and private guilt retain quiet street sound. Aria supplies assent/morning expectation, Chisato the trying/time/permission reply and Ren the reputation warning. Takoyaki work, customer gaze, greeting comedy and Keke's food-muffled reply test a remedy while preserving appetite and ordinary expression. Kanon likes the clothes and poses, then refuses image circulation; helper accessory/photo play and G-attributed Keke slang/Chisato posting proposal retain distinct agency. No upload/consent or accessory-speaker chart is asserted. Principal native F364/F402/F409 separately verifies the smiling accessory helpers, Kanon's active PHOTO-mode pose and the red-Chisato/blue-Keke phone bindings; these images do not hear individual turns or show an upload.
+
+These joins make pressure, pleasure and a boundary audible; quiet is not direct inner truth. Work/exposure/fashion fail to transfer simply into singing, without proving a clinical singing-only law. G's specific no-score report is hearing evidence; Side alone is not a music-absence test. No unseen source musician/composer is invented.
+
+#### `LLS-MD-S1E03-05` — admired reproduced music becomes a competitive problem
+
+**Class/significance:**news/fandom and diegetic playback, M2 diagnostic. **Intervals:**08:51.5–09:55.5news/room;09:55.9–10:21relevant playback; later recognition/panic into practice. **Sources:**G ME13–15, CLM10/SDS07; corrected C184 names last year's Tokyo representatives.
+
+G describes tension→eyecatch→fan comedy, then a dance-pop/beat/voice fragment with close-screen and three-viewer room perspectives. Keke's reverence, Kanon/Chisato reception and delayed recognition of the first-place obstacle are distinct listener actions. Displayed Sunny Passion performers differ from the room's camera subjects; exact lyric narrator, every singer and production writer are not supplied by attention. Heard lyric content remains an attributed AV witness, not a silent ASS repair. Principal native F574 directly shows Keke's face-in-hands enthusiasm, Kanon's concentrated tablet-facing look and Chisato's small/nervous smile with sweat. These different pictured receptions do not establish a shared inward quality judgment.
+
+Admiration and competition coexist. No objective superiority, defending-champion title, full-song identification, monaural hardware theorem or future-rival contract follows. Reported perspective changes make listening material without exact stereo-decibel proof.
+
+#### `LLS-MD-S1E03-06` — separate goals, a worried sister and chosen shared-stage desire
+
+**Class/significance:**voice/score/ambience sequence; M2 boundary/call, M3 consequential disclosure. **Intervals:**departure/refusal within10:26–12:13.8;call12:14–12:48.5;disclosure12:48.6–15:13;address15:13–15:20.56. **Sources:**G ME15–18, CLM11–14; direct Japanese goal/capacity/dinner/practice and disclosure/name turns.
+
+Chisato acknowledges interest while naming current dance results, capacity and seriousness; own lateness/dinner/practice coexist with pair time. G reports ringing,「喂」and distant speech before the worried-sister account. C230 remains empty with actualASSend12:21.04; heard continuation is a different witness. Caller location, full conversation, deliberate pretext and a family monolith are unproved.
+
+The burden→embrace/countervaluation→memory/expression→trying sequence has G-reported piano, a short exposed reply and fuller return. Keke explicitly calls Kanon star/dream and a shared stage one aim; Kanon answers through appreciation, effort, chosen participation and closer address. The softened/withdrawn score and quiet name-scene join matter without unique digital-zero proof. Historical interline1.96s and G post-request1.76s are different windows. Pronoun/breath/quiet does not certify sincerity, emotional purity or a sole necessary cure. G later reports actual stage bare-name uptake.
+
+#### `LLS-MD-S1E03-07` — practical preparation, audience materials and pre-stage coordination
+
+**Class/significance:**craft, embodied rehearsal, counts and preparation, M2 diagnostic with MD03's M3 crisis continuation. **Intervals:**props07:28–08:06.5;venue08:09–08:28.5;exercise/limits within10:26–12:13.8;montage15:20.8–15:58.5;pre-stage15:59–16:32.2;waiting/crisis16:32.3–18:09.3. **Sources:**G ME10–11/15/19–21, CLM08/15–17; direct Japanese naming/pleasure, effort and contingency.
+
+G's comic/fanfare-like prop cue accompanies Keke's making/naming pleasure, large Kuu Kaa sign, skeptical reservation and supporter blades. Venue/first-place pressure precede parting/private guilt and only then rival news. Props have practical preparation as well as symbolic force; no every-recipient handout history or precise Chinese phonological mechanism is proved by クー＋カー.
+
+Counted exercise, partial improvement/fatigue, vowel/media practice, rehearsal, calendar/day compression and coaching provide work. G reports a driving montage near140BPM; instructor pulse/film sequence do not establish perfect individual foot phase, first complete synchronized unit or exclusive choreography. Keke's effort, limits and stage vulnerability coexist. Principal native F792 reads フェスまで／あと4日／がんばるぞ〜!!; F805's voice-training poster labels あ・い・う・え・お・ん. These are six pictured mouth/phonation examples, not a newly heard phoneme sequence or permanent regimen.
+
+MC/crowd expectation, Keke's signal/standing-proudly fallback, known family/coach/rival placements and waiting pad/ambience lead into MD03's mishap, bag/light/call, shared attention, repair and entry. Masked MC words and every electrical instant remain unasserted. Offered solo performance is not tested capacity. No exact sound-system hardware follows from perspective/Side. Native F884 at 16:38.000 places costumed Sunny Passion beside trees/guardrail as watchers; nearby F879 at 16:32.325 shows Kanon/Keke on the lit stage. This is venue/attention context, not another demonstrated Sunny Passion stage performance or new heard music cue.
+
+#### `LLS-MD-S1E03-08` — recap, OP and duet ED frame the current pair
+
+**Class/significance:**recap/preview M1 screen;OP/ED framing/joins M2. **Intervals:**recap00:01–00:30.2;OP01:01–02:30;ED under story narration about22:00.2→23:35.3;preview23:35.998onward is paratext. **Sources:**G ME01/03/24,CLM22;accepted MD-S1E02-08;all17 current OP lyric events;G insert/ED and prior L native ED credit report, now supplemented by principal POST_G_STAGE3 native OP/ED/cast/naming writing (F183/F1236/F1173/F1179/F1214).
+
+Bright rhythmic recap music carries Keke's retrospective voice/prior quotes, not a new E3 achievement. Energetic ensemble/five-person OP imagery supplies dream/abundance around the narrative pair without proving current membership/future outcome. Accepted prior OP evidence and current G support that bounded claim without fresh broad listening or novel variation.
+
+The ED enters beneath Kanon's outcome narration, then a reported Kanon/Keke two-role version frames the pair in another song/image object. Newcomer award, not-first, possible continuation risk and Kanon's no-regret remain distinct from harmonic closure. Focus, lyric narrator, singing, production authors and in-world work differ. Standard images/lyrics and preview supply no later episode fact, joining, cure or permission. Principal native F183 reads START!! True dreams / 畑亜貴 / 小幡康裕 / 山下洋介 / Liella!; F1236 reads 未来は風のように with 畑亜貴 / 山田智和 / 久保田真悟 (Jazzin'park) / 兼松衆 and the Kanon/Keke role/CV singing credits. F1214's グループ名考案 とら is production naming credit, not proof of in-world Kuu/Kaa naming authorship or present membership. Credit writing does not independently hear the recorded version or allocate every sung word.
+
+#### S1E03 source/evidence reconciliation trace
+
+MD01–08 map all G ME01–24:01/03→MD08;02→MD01;04–07/12→MD04;08–09→MD02;10–11/19–20→MD07;13–14→MD05;15→MD07exercise/MD06departure;16–18→MD06;21→MD07context/MD03crisis;22–23→MD03;24→MD08/MD03outcomejoin. Existing MD01–03 and the historical six-row claim table remain preserved. These scoped corrections strengthen ordinary life/performed form and revise chronology, speakers/uptake/rank/narrator, credits/channels/precision. Root has answered the declared Q01 visual duty after 911 ordered overview images and 61 initial native details, followed by four bounded-return deliveries with two first expansions, for 63 distinct native frames overall. Historical pre-G 0/911 remains historical; no GPT hearing or continuous AV is claimed. The current-home/104-record/index/status write-through retains these source bounds; commit, push, an exact-head audit and main-branch integration are separate recorded actions.
 
 
 ### S1E04 - `街角ギャラクシー☆彡`
