@@ -885,3 +885,7 @@ Temari’s request to Hiro, Misuzu’s own decision about lunch, Sena’s two di
 ## Events 017 and 018 recording follow-up — 2026-11-30
 
 **STRENGTHEN.** Sena’s comic request and quieter ordinary-life theory are both recorded, alongside her later account of practiced discipline. Mao’s inward comparison and public advice separate, and in rehearsal she proposes adapting the work. Rinami voices her earlier doubts and the closing answer. Hiro’s authored narration, in-role surprise and non-stage disclosure have different audiences. Sumika speaks for her own capacity and later qualifies what she believes about Hiro. These are scene-specific states. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## Saki in seven further guarded scenes — 2026-12-02
+
+**STRENGTHEN** the current Saki model through her own performance in Q536, Q593, Q649, Q793, Q492, Q580 and Q718. She moves among planning, insistent volunteering, ordinary praise, role-specific judgment, an exception for a sister's cake, inherited repertoire and a vulnerable friendship claim. Each scene preserves its own state. These observations establish no single event-to-support chronology, stable motive or completed future plan. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#verification-and-interpretation)

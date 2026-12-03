@@ -1574,3 +1574,17 @@ The exact source identifiers and original/child clocks attach to each of the fiv
 ## Events 017 and 018 recording follow-up — 2026-11-30
 
 At Source Lock 1.2 revision 88, N01/N02 join Event 017 main-03, N03/N04 main-04, N05/N06 main-05. N07 joins Event 018 main-02, N08 main-04 and N09/N10 main-05. The report links the pinned Japanese and exact original clocks independently of extraction filenames. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#recording-and-script-location)
+
+## Saki's seven scoped primary locators — 2026-12-02
+
+| Saki question | Source Lock 1.2 revision-88 script | Reviewed primary span |
+| --- | --- | --- |
+| Q536 | adv_event_019_main-03.txt | L300–460 |
+| Q593 | adv_csprt-1-0001_02.txt | L8–137 |
+| Q649 | adv_csprt-2-0041_02.txt | L9–131 |
+| Q793 | adv_csprt-3-0089_03.txt | L4–147 |
+| Q492 | adv_event_009_main-05.txt | L107–240 (F03); L251–480 (F04 context) |
+| Q580 | adv_event_026_main-03.txt | L137 partial onset and L151–307 |
+| Q718 | adv_csprt-3-0000_02.txt | L4–117 |
+
+[Exact recording guards and pinned script links](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#recorded-windows). Q580's shared L204 belongs to Ume and Kotone, L254 to Saki, and L307 is her completed final call. Q718's later Part 01 meal is excluded.

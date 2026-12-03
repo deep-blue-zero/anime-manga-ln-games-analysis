@@ -58,7 +58,7 @@ Relevant Carbon propositions are `PROP-0029`, `PROP-0227`, `PROP-0300`.
 
 ## Completion boundary
 
-Individual Gate E remains open. The Phase 3 report records the earlier delivery. The later support receipt below answers the previously open 2-0018 part 02 question within the reviewed scene. [Package file map](README.md) · [AV verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md).
+Individual Gate E is satisfied at Source Lock 1.2 revision 88 following the separate musical, scoped-recording and full-portrait reviews recorded on 2026-12-02. The Phase 3 report records the earlier delivery. The later support receipt below answers the 2-0018 part 02 question within its reviewed scene. [Current seven-scene evidence](GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Accepted definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md) [Package file map](README.md) · [AV verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md).
 
 ## Recorded Event 016 parts 2 and 5 — 2026-11-25
 
@@ -68,7 +68,7 @@ The [new targeted Event 016 receipt](GKM_EVENT016_HANAMI_SISTERS_PERCEPTUAL_ADJU
 
 **REVISE.** In support 2-0018 part 02, かちこちストレッチ, Saki offers a break and Temari declines. After the stumble Saki warns that a sprain can worsen if ignored and says she will do the taping (L93–111). On 6olQr2D94ZA, the warning is around 134.5–138.8 s and the taping instruction around 140.8–144.8 s. The cut shifts to a desk-side view of the same dance room. The injury, tape and application remain outside the frame. L116 assigns a fumble effect that the listeners did not securely locate in the mix. Completion of the taping is **OPEN**.
 
-Saki apologizes for pushing Temari. She accepts Temari’s self-assessment, then renews the challenge. The light chuckle at about 170–173 s gives their competitive answer an audible warmth (L120–169). The turn establishes how Saki combines a safety response with accountability and rivalry. Whether her agreement was simple candor or deliberate provocation remains **OPEN**. Individual Gate E remains open. [Recorded support adjudication](../GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+Saki apologizes for pushing Temari. She accepts Temari’s self-assessment, then renews the challenge. The light chuckle at about 170–173 s gives their competitive answer an audible warmth (L120–169). The turn establishes how Saki combines a safety response with accountability and rivalry. Whether her agreement was simple candor or deliberate provocation remains **OPEN**. At this 2026-11-25 support checkpoint, individual Gate E remained open; the current completion boundary above records the later acceptance. [Recorded support adjudication](../GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
 
 ## Guarded comparisons of the Hanami sisters — 2026-11-25
 
@@ -85,3 +85,7 @@ Saki projects her call and criticizes the inefficiency she has been watching as 
 ## Ume’s proposals, relationship labels and terms of approach
 
 **Saki P1 Q660.** Saki brightly affirms that Lilja is her friend, then answers Ume in a more matter-of-fact register by naming her as her sister. The content and delivery distinguish the two responses. A motive to exclude Ume remains open. [Guarded Ume adjudication](../GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md#asking-to-be-a-friend-and-proposing-a-contest).
+
+## Care, peer planning and repertoire in speech — 2026-12-02
+
+The seven-scene report **STRENGTHENS** the current character model through different performed responses. Saki's flattered answer to Kotone's rehearsal tease differs from her startled cry and insistence on friendship in the lunch scene. She makes a food-rule exception for Ume, receives Rinami's report eagerly, assesses Temari's endurance and addresses Sena with a role-specific judgment. The trainer controls turn allocation in the lesson. Saki's short pitched quotation and final dorm-room call put her view of inherited repertoire into dialogue. These scopes preserve each speaker's initiative and leave the proposed plans' implementation open. [Exact scenes and limits](GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)

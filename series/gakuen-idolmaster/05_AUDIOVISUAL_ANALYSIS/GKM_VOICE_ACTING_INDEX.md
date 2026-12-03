@@ -78,3 +78,7 @@ Five matched guards distinguish direct speech, heard inward language, telephone 
 ## Recorded voices in Events 017 and 018
 
 Mao’s voiced inward comparison and her spoken advice have different audiences. The closing interview separates a narration label, an assigned Mao voice cue and Rinami’s answer. Hiro moves from narration to the added role, then asks about the change after the play. The stage voices prompted differing reports of reverberation. [The advice and its listeners](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).
+
+## Saki's praise, surprise and assertion — 2026-12-02
+
+Saki's flattered, singsong rehearsal answer, eager reception of news about Ume, bright closing answer to Sena and extended startled cry at the rejected friend label supply distinct ordinary spoken performances. The report distinguishes Temari's inward reactions from Saki's audible initiative and the peers' overt replies. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)

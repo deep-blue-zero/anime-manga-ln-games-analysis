@@ -96,3 +96,7 @@ The current perceptual and historical baselines cover the distributed voice-anal
 [Carbon propagation](GKM_CARBON_PROPAGATION.md) links the current reading for all fifteen character packages. The [proposition register](GKM_CARBON_PROPAGATION_REGISTER.tsv) gives the exact claim routes. Follow the [claim transitions](GKM_CARBON_CLAIM_TRANSITIONS.tsv) to the scoped decisions and the [recording crosswalk](GKM_CARBON_RECORDING_IDENTITY_CROSSWALK.tsv) to editions, hashes and clocks.
 
 [Café, cinema and nickname follow-up](GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md) records three later excerpts beyond the sealed Carbon accounting.
+
+## Hanami Saki's seven-scene review and individual sufficiency — 2026-12-02
+
+Four further P0 and three central P1 answers cover rehearsal planning, practice turns, food and praise, Sena's role, cake and peer networks, quoted repertoire and a lunch invitation. Saki's individual Gate E and definitive portrait passed separate reviews. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)

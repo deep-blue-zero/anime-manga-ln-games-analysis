@@ -1193,3 +1193,17 @@ The guarded receiving answers Temari, Hiro and Misuzu Q766, Temari, Misuzu and S
 ## Events 017 and 018 recording follow-up — 2026-11-30
 
 Received P0 answers are Sena Q527, Mao and Sena Q528, Rinami Q529, Hiro Q532, and Hiro and Sumika Q533. P1 Q531 is answered separately for Mao and Sumika. N01/N02, N03/N04, N05/N06 and N09/N10 each give one answer per eligible person. Q530 remains separate. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#accepted-person-and-part-scopes)
+
+## Hanami Saki's seven remaining recorded questions — 2026-12-02
+
+| Received own-person scope | Matched part | Protected window | Accepted question |
+| --- | --- | --- | --- |
+| Hanami Saki P0 Q536 | Event 019 main-03 | A | Temari's arrangement appraisal; Saki's backup and recovery plan. |
+| Hanami Saki P0 Q593 | Support 1-0001 part 02 | B | Volunteering, trainer allocation and Saki's priority claim. |
+| Hanami Saki P0 Q649 | Support 2-0041 part 02 | C | Ingredients and Saki's response to Rinami's report. |
+| Hanami Saki P0 Q793 | Support 3-0089 part 03 | D | Role-specific recognition and no immediate intervention. |
+| Hanami Saki P1 Q492 | Event 009 main-05 | F03; F04 comparison-only | Cake exception, appraisal and peer closeness. |
+| Hanami Saki P1 Q580 | Event 026 main-03 | R04 | Saki's own short quotation and final call. |
+| Hanami Saki P1 Q718 | Support 3-0000 part 02 | A in Saki/Kotone packet | The friend label and final self-declared lunch plan. |
+
+Eight received windows add seven Saki answers, bringing the dated receiving total from 75/94 to 83 windows and 101 person-specific answers. F04 has no Saki turn and supplies comparison context. Q660 retains its earlier separate decision. The original selection rows document the questions as asked. Their present Saki dispositions are bounded by this report. Individual Gate E is satisfied at the admitted boundary. [Exact guards and unresolved claims](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)

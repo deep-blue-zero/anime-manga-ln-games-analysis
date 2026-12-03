@@ -67,3 +67,7 @@ Temari declines being produced, then accepts an assessment and a shared song. Se
 ## Score and staged speech in Events 017 and 018
 
 Sena gives a spoken account of how an idol sings ordinary feelings. The reported score gap at the table still contains voices and breaths. The Osaka play uses authored backing and audience-response cues, with differing reports of how the stage voices sound. The guards contain no sung example. [The counter and the table](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).
+
+## GO MY WAY!! in Saki's dorm-room dialogue — 2026-12-02
+
+Ume and Kotone have their own short quotes before Saki's emphatic L254 quotation. Ume proposes their version, then Saki rejects mere imitation and makes the closing L307 call. The brief pitched or chanted dialogue retains its existing underscore and gives no full rendition or isolated Saki take. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)

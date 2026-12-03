@@ -1007,3 +1007,7 @@ Misuzu says she also had fun and Hiro describes the effort in her own terms. Hir
 ## Events 017 and 018 recording follow-up — 2026-11-30
 
 **STRENGTHEN.** Mao keeps her inward comparison private while she advises Sena about the smile. Mao proposes simplifying rehearsal and Sumika answers the concern Hiro has raised. Hiro discloses to both Mao and Sumika before the separate conversation about avoidance and styling. Sumika’s impression concerns the difficulty of lying to Hiro, and her offer concerns future help. Stage uptake, an implemented routine, Mao’s earshot and a completed makeover remain open. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## Saki's care, trust and friendship claims — 2026-12-02
+
+**STRENGTHEN** Saki's differentiated conduct toward peers. She assigns recovery time and a useful turn in rehearsal, presses the trainer for priority, accepts praise and news about Ume from Rinami, and makes an exception for Ume's cake. She recognizes Sena as president while reserving judgment on her producing and promising no immediate intervention. Temari and Kotone answer for themselves before Saki's final lunch declaration. Her friend label supplies no additional agreement. The F04 peers' conversation supplies no Saki response. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#caring-praise-and-boundaries)
