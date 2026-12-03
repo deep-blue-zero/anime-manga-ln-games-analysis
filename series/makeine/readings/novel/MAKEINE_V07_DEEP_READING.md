@@ -1,7 +1,7 @@
 ---
 title: "Makeine Volume 7 (MK-LN-V07) — Source-Grounded Deep Reading"
 artifact_id: MAKEINE_V07_DEEP_READING
-artifact_type: unit_reading
+artifact_type: deep_reading
 series: makeine
 version: "1.0"
 status: canonical

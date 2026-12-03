@@ -1,3 +1,28 @@
+---
+title: "Makeine ARTWORKS BOOKWALKER Bonus (MK-BW-ARTWORKS) — Source-Grounded Deep Reading"
+artifact_id: MAKEINE_BW_ARTWORKS_DEEP_READING
+artifact_type: deep_reading
+series: makeine
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: false
+authority_generation: MAKEINE-NOVEL-RUN-01
+run_id: MK-NOVEL-RUN-01
+unit_id: BW_ARTWORKS
+source_stream: NOVEL
+work_id: MK-WK-BW-ARTWORKS
+witness_id: MK-WIT-BW-ARTWORKS-JA
+package_key: MK-BW-ARTWORKS
+source_boundary: "MK-NOVEL-RUN-01 Unit 14/16: BW_ARTWORKS (MK-BW-ARTWORKS@a85912df3dd9, spines s001-s003, 2,757 plain chars across 103 narrative paragraphs, 2 admitted JPEGs); standalone BOOKWALKER prose bonus released 2026-01-26"
+canonical_home: series/makeine/readings/novel/MAKEINE_BW_ARTWORKS_DEEP_READING.md
+created: 2026-12-03
+last_updated: 2026-12-03
+recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
+---
+
 # Makeine Deep Reading — Unit `14 / 16`: ARTWORKS BOOK☆WALKER Bonus (`MK-BW-ARTWORKS`)
 
 - **Run ID:** `MK-NOVEL-RUN-01` (`continuous_sequential`, `V01` → `BW_V09`)

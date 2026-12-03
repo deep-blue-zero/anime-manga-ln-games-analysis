@@ -1,3 +1,28 @@
+---
+title: "Makeine Volume 8.5 (MK-LN-V08_5) — Source-Grounded Deep Reading"
+artifact_id: MAKEINE_V08_5_DEEP_READING
+artifact_type: deep_reading
+series: makeine
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: false
+authority_generation: MAKEINE-NOVEL-RUN-01
+run_id: MK-NOVEL-RUN-01
+unit_id: V08_5
+source_stream: NOVEL
+work_id: MK-WK-LN-V08_5
+witness_id: MK-WIT-LN-V08_5-JA-EB
+package_key: MK-LN-V08_5
+source_boundary: "MK-NOVEL-RUN-01 Unit 12/16: V08_5 (MK-LN-V08_5@1fc31fb0980f, spines s001-s051, 17 admitted JPEGs; 8 post-colophon Gaho ad spines s052-s059 excluded); original anthology + base-edition post-afterword story after frozen V01-V08, SSS, BW_V07, and BW_V08"
+canonical_home: series/makeine/readings/novel/MAKEINE_V08_5_DEEP_READING.md
+created: 2026-12-03
+last_updated: 2026-12-03
+recommended_reasoning_class: DEEP_SYNTHESIS
+---
+
 # Makeine Deep Reading — Unit `12 / 16`: Volume 8.5 (`MK-LN-V08_5`)
 
 - **Run ID:** `MK-NOVEL-RUN-01` (`continuous_sequential`, `V01` → `BW_V09`)

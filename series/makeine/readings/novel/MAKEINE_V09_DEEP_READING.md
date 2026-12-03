@@ -1,3 +1,28 @@
+---
+title: "Makeine Volume 9 (MK-LN-V09) — Source-Grounded Deep Reading"
+artifact_id: MAKEINE_V09_DEEP_READING
+artifact_type: deep_reading
+series: makeine
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: false
+authority_generation: MAKEINE-NOVEL-RUN-01
+run_id: MK-NOVEL-RUN-01
+unit_id: V09
+source_stream: NOVEL
+work_id: MK-WK-LN-V09
+witness_id: MK-WIT-LN-V09-JA-EB
+package_key: MK-LN-V09
+source_boundary: "MK-NOVEL-RUN-01 Unit 15/16: V09 (MK-LN-V09@edb673d25b09, spines s001-s044, 18 admitted JPEGs; 13 post-colophon Gaho ad spines s045-s057 excluded); Year Two Term 1 culmination and Hibari-Hiroto-Koharu triad resolution after frozen V01-V08_5, SSS, BW_V07, BW_V08, BW_V08_5, and BW_ARTWORKS"
+canonical_home: series/makeine/readings/novel/MAKEINE_V09_DEEP_READING.md
+created: 2026-12-03
+last_updated: 2026-12-03
+recommended_reasoning_class: DEEP_SYNTHESIS
+---
+
 # Makeine Deep Reading — Unit 15 / 16: Light Novel Volume 9 (`V09` / `MK-LN-V09`)
 
 - **Series:** `負けヒロインが多すぎる！` (`makeine`)

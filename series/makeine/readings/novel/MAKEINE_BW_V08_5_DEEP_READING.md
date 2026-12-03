@@ -1,3 +1,28 @@
+---
+title: "Makeine Volume 8.5 BOOKWALKER Bonus (MK-BW-V08_5) — Source-Grounded Deep Reading"
+artifact_id: MAKEINE_BW_V08_5_DEEP_READING
+artifact_type: deep_reading
+series: makeine
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: false
+authority_generation: MAKEINE-NOVEL-RUN-01
+run_id: MK-NOVEL-RUN-01
+unit_id: BW_V08_5
+source_stream: NOVEL
+work_id: MK-WK-BW-V08_5
+witness_id: MK-WIT-BW-V08_5-JA
+package_key: MK-BW-V08_5
+source_boundary: "MK-NOVEL-RUN-01 Unit 13/16: BW_V08_5 (MK-BW-V08_5@0f5a166d6058, spines s001-s003, 11,652 plain chars across 480 narrative paragraphs, 2 admitted JPEGs); post-V08_5 BOOKWALKER substantial standalone bonus"
+canonical_home: series/makeine/readings/novel/MAKEINE_BW_V08_5_DEEP_READING.md
+created: 2026-12-03
+last_updated: 2026-12-03
+recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
+---
+
 # Makeine Deep Reading — Unit `13 / 16`: Volume 8.5 BOOK☆WALKER Bonus (`MK-BW-V08_5`)
 
 - **Run ID:** `MK-NOVEL-RUN-01` (`continuous_sequential`, `V01` → `BW_V09`)

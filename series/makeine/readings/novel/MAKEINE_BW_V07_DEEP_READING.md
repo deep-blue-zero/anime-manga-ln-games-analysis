@@ -1,7 +1,7 @@
 ---
 title: "Makeine Volume 7 / SSS BOOKWALKER Bonus (MK-BW-V07 & MK-BW-SSS) — Source-Grounded Deep Reading"
 artifact_id: MAKEINE_BW_V07_DEEP_READING
-artifact_type: unit_reading
+artifact_type: deep_reading
 series: makeine
 version: "1.0"
 status: canonical
