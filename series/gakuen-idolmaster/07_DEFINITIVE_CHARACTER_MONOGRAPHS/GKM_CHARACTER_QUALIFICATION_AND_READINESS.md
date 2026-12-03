@@ -8,7 +8,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.2, including historical Source Lock 1.
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — three-support readiness; 2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Character qualification and evidence readiness
@@ -251,3 +251,11 @@ The principal accepted the exact independently reviewed portrait and companion a
 ## Amaya Tsubame — exact character acceptance, 2026-12-03
 
 The principal adopted the independently reviewed [portrait](25_AMAYA_TSUBAME.md) at Source Lock 1.2 revision 88 after the distinct standalone, fidelity and sonic sufficiency checks. The [source and scope companion](GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance) identifies all applicable numbered dialogue dispositions and the four representative song editions. The assessment totals 28 complete, ten pending numbered portraits and eleven evidence deferrals among 49 individuals. The original Phase 3 roster remains the historical thirteen.
+
+## Three-support readiness changes — 2026-12-03
+
+**STRENGTHEN — five bounded P0 answers; individual Gate E remains OPEN for all four characters.** Three exact recorded support windows add China Q645 and Q708, Rinami Q708, Sena Q765 and Hiro Q765. The dated public receiving milestone advances from 95 recording windows and 111 person-specific answers to 98 windows and 116 answers. [Three-support adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
+China’s answers concern her request for continued strictness from Temari and her own selection of Rinami as an idol model. In Q708 China’s comparison with Sena and speculation about fan agreement remain China’s viewpoint. Rinami’s answer and voiced private resolution have separate scope. Q765 distinguishes Hiro’s own joke and later borrowing of a phrase from Sena’s unsettled judgment, stated response to Hiro’s singing, refusal to describe the proposed help as scouting, and consideration of student-council support. Sena reports the earlier live. This recording does not supply its sung performance or a completed council decision.
+
+The current character packages, source-facing readings, evidence tests and ledgers receive the dated findings and limitations. These five answers do not close the four characters’ other requests, sonic sufficiency or full definitive acceptance, and do not place four new canonical monographs. Ume, Saki and Tsubame retain their existing individual decisions; the qualification totals remain 28 complete, ten numbered obligations pending and eleven evidence deferrals among 49 people. Gates F and G remain OPEN. The original thirteen-character Phase 3 accounting is unchanged. Tsubame’s source companion records the state of routing at her exact earlier acceptance; this later transaction files its own public write-through without revising those acceptance bytes.

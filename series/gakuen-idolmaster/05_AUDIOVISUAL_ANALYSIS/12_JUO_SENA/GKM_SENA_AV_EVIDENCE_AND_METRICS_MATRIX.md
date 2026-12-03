@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-16'
+last_updated: '2026-08-16; 2026-12-03 — Manifest 41 scoped support receiving'
 artifact_type: evidence_matrix
 scope: CHARACTER_JUO_SENA_PHASE3_AV
 character: Juo Sena / 十王星南
@@ -114,3 +114,15 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 - recipient-side event/support evidence testing whether Sena's interventions feel empowering or coercive;
 - a rendered `Cosmetic` performance if one is later canonically produced;
 - official isolated stems if ever released.
+
+## Separate Q765 evaluator-state answer — 2026-12-03
+
+SENA-AV-08 names a risk of premature evaluative closure, not an inevitable act. Q765 supplies a case in which Sena explicitly withholds a settled appraisal while retaining a demanding threshold. It does not measure stat vision or change a separate domain claim, and it does not establish that her developmental judgment is objectively correct. Existing defeat/recipient-side questions retain their own governing core and addendum corrections; this non-defeat conversation does not answer them or reclassify the old Phase 3 proposition set.
+
+| New scene-scoped row | Own evidence | Counterpressure | Transition |
+| --- | --- | --- | --- |
+| M41-SENA-Q765 | Sena reports an earlier live, calls it barely viable, says Hiro’s singing moved her and separately judges Hiro appealing; tentative support, rejected scouting label and an ability/popularity demand are distinct. | Earlier singing is uninspected; no official rating or support agreement. Apparent complacency is her hedged reading. Musical quiet is qualitative hearing, not measured silence. | STRENGTHEN differentiated appraisal; PRESERVE reported-versus-observed boundaries; OPEN judgment accuracy and outcomes. |
+
+The accepted Q788/Q789 person scopes remain bounded by their separate parts/guards; no discernible sung unison or proven earshot follows. Q516/Q517 and Q793 remain individual receiving questions. A subsequent signed adoption separately received Q798 part 01’s own Sena interview and resolved part 02 as comparative-only Tsubame/Yu, with zero Sena own voice. Retiring the duplicate own-delivery obligation neither rejects whole Q798 nor creates a new M41 answer. All four individual Gate E decisions remain OPEN.
+
+[Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.

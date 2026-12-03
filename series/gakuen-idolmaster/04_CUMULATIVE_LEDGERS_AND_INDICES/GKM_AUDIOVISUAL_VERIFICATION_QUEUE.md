@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — five guarded support answers from Manifest 41; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated"
@@ -1222,7 +1222,7 @@ The two exact Sena-ending guards now have three frozen media-first accounts per 
 
 ## Amaya Tsubame — new guarded person scopes, 2026-12-03
 
-The preceding dated subtotal of 84 recording windows and 102 person answers advances here to **95 and 111** on the 189-window dispatch. The separate subsequent Manifest 41 local receiving state reaches 98 and 116 and awaits its own write-through. This dated distribution counts only Tsubame's own person answers.
+The preceding dated subtotal of 84 recording windows and 102 person answers advances here to **95 and 111** on the 189-window dispatch. At that checkpoint the subsequent local Manifest 41 receiving state had reached 98 windows and 116 answers. Its distributed write-through is recorded below. This dated distribution counts only Tsubame's own person answers.
 
 | Logical question | Attended window | Received effect and residual |
 | --- | --- | --- |
@@ -1238,3 +1238,17 @@ The preceding dated subtotal of 84 recording windows and 102 person answers adva
 | P1 Q808 | #34 D, support 3-0108 part 03 | Particular coaching, sampled real cheek contact and the return to a changed appraisal. Hidden reasons and subsequent non-inquiry open. |
 
 [Exact source, guard and observing records](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). The individual portrait decision covers this scope with the earlier resolved arcade, council, Event 021 and other paired cases. Other participants’ own scopes are outside this distribution.
+
+## Five guarded support answers for China, Rinami, Sena and Hiro — 2026-12-03
+
+The issued P0 questions above preserve their commissioning language and priority. Manifest 41 adopts three matched recording windows and five person-specific answers. The dated public dispatch total moves from 95 windows and 111 person-specific answers after the Tsubame tranche to 98 windows and 116 answers. Other windows and the later local receiving totals have their own dispositions.
+
+| Received own-person scope | Matched revision 88 support and guard | Scoped answer and remaining limit |
+| --- | --- | --- |
+| Kuramoto China P0 Q645 | 2-0029 part 02, A | **STRENGTHEN** China’s move from brief deflation to an earnest account of Temari’s kindness and request for continued correction. Temari first qualifies closeness, then permits China’s stronger formulation, later disputes her account and offers no apology. The earlier harsh exchange, warning affect and final reverberation decay remain open within this recording. Temari’s final inner speech is player-heard. |
+| Kuramoto China P0 Q708 | 3-0006 part 03, B | **STRENGTHEN** China’s expressed choice of Rinami as a model and the comparison China defends. Her prediction about fans remains her own. Her earlier opinion’s cause and a multi-day montage chronology remain open. |
+| Himesaki Rinami P0 Q708 | 3-0006 part 03, B | **STRENGTHEN** Rinami’s move from modest outward deflection to outward acknowledgment and a distinct inward resolve at L140/L142. China hears the outward answer. Relative weights of uncertainty and politeness, the subsequent outcome, and a continuously observed second fade remain open. |
+| Juo Sena P0 Q765 | 3-0066 part 03, C | **STRENGTHEN** Sena’s distinction between being moved by Hiro’s singing, finding Hiro appealing as an idol, and asking that ability catch up with popularity. The earlier live is reported. A formal rating, finalized council support and any intent behind Hiro’s first pleased response remain open. |
+| Shinosawa Hiro P0 Q765 | 3-0066 part 03, C | **STRENGTHEN** Hiro’s pleased response to her own possible dismissal, her later pleased borrowing of Sena’s actual phrase, and her outward invocation of responsibility and request to consult again. Humor, deflection and attraction to difficulty remain possible. Hiro’s closing words are intelligible with final vocal release open at the cap. |
+
+Broad character sufficiency and all four individual Gate E decisions retain their separate requirements. Temari and Hiro are contextual in A. Sena and the fans are absent in B, and China and Ume are absent in C. Rinami’s earlier Q515 and Sena’s earlier Q788/Q789 remain separately received. Sena’s Q516, Q517 and Q793 remain separate pending scopes. Sena’s own Q798 part 01 was received locally in the separate Manifest 25 transaction. Q798 part 02 is comparative Tsubame and Yu material with zero Sena own-delivery obligation. Both Q798 parts fall outside this dated Manifest 41 public answer set. [Exact source, guard and observing records](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)

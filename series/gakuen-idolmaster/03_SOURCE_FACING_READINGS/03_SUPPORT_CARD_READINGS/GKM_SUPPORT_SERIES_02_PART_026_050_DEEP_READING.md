@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
-version: "1.2"
-revised: "2026-12-03"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), a consistency fix of the §14 dance-trainer pronoun, and REVISE of the Sena–Tsubame 'semantic mismatch' framing in §25, §27, §28 and §30.4 (HSCA-068). 2026-12-03: Receive Q652 K03: separate rankings, spoken comparison and partial final voice; preserve HSCA-068 as the earlier textual interpretation."
+version: '1.3'
+revised: '2026-12-03 — Manifest 41 scoped support reception'
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), a consistency fix of the §14 dance-trainer pronoun, and REVISE of the Sena–Tsubame 'semantic mismatch' framing in §25, §27, §28 and §30.4 (HSCA-068). 2026-12-03: Receive Q652 K03: separate rankings, spoken comparison and partial final voice; preserve HSCA-068 as the earlier textual interpretation. 2026-12-03 Manifest 41: Q645 adds the guarded China answer and qualifies attribution in 2-0029 part 02."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -210,20 +210,22 @@ Temari is struggling with an acting assignment because she cannot understand the
 
 China is delighted because this is a chance to repay Temari's previous kindness.
 
-After the performance, Temari credits China. Hiro asks whether the two are very close friends. China answers enthusiastically; Temari initially says “not *that* close,” sees China's disappointment, and backs down: `別に、いいよ。すごくでも、なんでも。`
+In part 2 Temari credits China for her help. Hiro asks whether the two are very close. China agrees emphatically (L46). Temari qualifies the degree (L54), China asks again in a subdued delivery (L64), and Temari recoils (L71) before expressly permitting the stronger label at L78: `別に、いいよ。すごくでも、なんでも。`
 
-China then says she has gradually come to understand Temari: frightening and mean on the surface, but fundamentally kind. Temari resists the flattering simplification—if she were truly kind, she would not speak that way, and she has no intention of apologizing. China nevertheless asks Temari to keep being strict because she understands the intent.
+China says she has gradually come to understand Temari as someone who seems frightening and mean and whom she considers kind (L85–116). Temari disputes that assessment and says she does not intend to apologize (L123/L129). China takes the earlier words as being for her benefit (L135) and asks Temari to keep being strict (L140). The prior harsh exchange itself falls outside this part’s attended recording.
+
+**Q645 guarded answer, 2026-12-03.** Native listeners distinguish China’s emphatic opening, brief deflation and earnest account. The concession to the friendship label precedes the later warning and refusal to apologize. Temari’s final L146/147 thought is heard by the player, with exact reverberation decay open. China receives the concession and the later spoken pushback. The warning can carry exasperation or irritation. China’s interpretation of Temari gives evidence about how China receives severity within this relationship. The private reason for Temari’s concession and the intended force of the earlier remark remain open. Part 1 supplies the separate written acting-help sequence. [Pinned part 2](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0029_02.txt#L37-L147) · [Guarded China adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Claim transitions
 
 - **China ↔ Temari — PROMOTE/STRENGTHEN:** the relation is now explicitly reciprocal; China contributes expertise and sees herself as returning prior help.
 - **Temari — STRENGTHEN:** she resists having harshness erased by benevolent interpretation. Care does not make every delivery choice “nice.”
 - **China — STRENGTHEN:** receptive trust includes accepting difficult feedback without requiring the giver to perform softness.
-- **Temari — STRENGTHEN:** friendship-label resistance can yield when she recognizes that the label itself matters to the other person.
+- **Temari — STRENGTHEN:** the initial qualification yields to explicit permission after China’s subdued question. Whether Temari intends reassurance, an end to the awkwardness or both stays open.
 
 ### Japanese-register note
 
-Temari's `別に、いいよ。すごくでも、なんでも。` is a useful low-stakes intimacy signature: concession is often delivered as reluctant permission rather than positive declaration.
+Temari's `別に、いいよ。すごくでも、なんでも。` is a useful low-stakes intimacy signature: concession is often delivered as reluctant permission rather than positive declaration. The recorded Q645 contrast concerns China’s reception. Temari and Hiro provide context within that guard.
 
 ---
 
@@ -1032,6 +1034,8 @@ Administrative and rivalry speech share imperative force, but her readiness to t
 
 2. **`story_0029/part_02` — China declares “very close”; Temari relents**  
    Verify delay, embarrassment, and whether the concession reads as comic resistance or emotionally meaningful acceptance.
+
+   **2026-12-03 bounded answer — China Q645.** The registered part 2 parent guard is [113.500, 196.500) s and its attended child is [5.501, 88.499) s. [Received delivery, role and remaining affect limits](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md).
 
 3. **`story_0033/part_02` — Mao `――お姫様` / Sumika surprise**  
    Discriminate deliberate prince performance from genuine flirtatious/playful overflow.

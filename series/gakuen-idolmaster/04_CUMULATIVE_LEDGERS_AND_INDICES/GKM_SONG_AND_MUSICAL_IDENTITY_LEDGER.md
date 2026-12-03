@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -582,3 +582,13 @@ Sena remembers being overwhelmed by one song after Shuka’s professional debut.
 ## Tsubame’s audience address across recorded song editions — 2026-12-03
 
 The admitted repertoire comparison uses three retained rendered solos, the separately authored *理論武装して* MV and the 144.453-second publisher game solo of *ガラクタロード* with selected stage joins. Rock challenge, a bright collective school song and beckoning personal address describe realized settings and staging. The short *Garakuta Road* stage gives the strongest phrase-level audio example: shouts in the break and the emphatic sung ピッカーン！ after a repeated build. Tsubame's spoken Q798 appeal offers a parallel. The Q750 practice-room discussion explains the academy’s duty to a generation and contains no realized sung rendition. PEND-020 and PEND-038 retain the separate track 14 comparison. [Recorded repertoire and limits](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#representative-musical-evidence-and-exact-edition-limits)
+
+## Dialogue score and reported singing in three guarded support scenes — 2026-12-03
+
+| Support scene | Authored cue and reported listening | Musical consequence and limit |
+| --- | --- | --- |
+| 2-0029 part 02, Q645 | A1 assigns daily-002 at L20, stops it at L106 and assigns pretty-001 at L120. The native reports distinguish Temari’s exposed warning from the backing around China’s account of her kindness. | The score supports the contrast in the exchange. Temari’s motive and precise acoustic cutoff remain open. |
+| 3-0006 part 03, Q708 | A1 assigns daily-001 at L3, a stop at L63 and pretty-001 at L76 around China’s declaration. The listeners report two breaths during the exposed passage. | China’s greetings and declaration, Rinami’s outward reply and her inward resolve remain distinct spoken acts. The cue evidence adds no rendition of either idol’s singing. |
+| 3-0066 part 03, Q765 | A1 assigns daily-001 at L3 and a stop at L75. The authored pretty-001 cue at L90 and Sena’s refusal message at L98 start at the same scenario time, 62.3648122387 s. The L99 refusal voice cue starts at 62.4648122387 s. Native listeners report roughly eleven seconds without perceptible music. The exact cutoffs in the recording remain open. | Sena says Hiro’s singing moved her and separately says Hiro struck her as an appealing idol. The earlier unnamed live is related through Sena’s words. Its rendition, technical particulars and mix remain unverified here. |
+
+All three stops author one-second fades. The native listens support qualitative receding and entering music. Exact acoustic cutoffs and the level during the musical gaps remain unmeasured. The shared pretty-001 assignment accompanies different spoken acts. [Guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Authored cue and observed sound separation](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md)

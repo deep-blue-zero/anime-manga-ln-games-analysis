@@ -9,7 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-15'
+last_updated: '2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence'
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): supplements RINAMI-C10, scopes C04, C19 and C20, narrows C15 (HSCA-040), strengthens the evidence of C01, C07, C12, C14, C16, C18, C21 and C25, and adds the OPEN row RINAMI-C31 on the Producer's side"
@@ -127,3 +127,9 @@ The Event 010 Q494 disposition strengthens the scene-specific linkage between Ri
 | Core §23, first-year class case; OQ-RINAMI-10 | Event 013 main-01 L470–616, with the closing fade separately at L624. Inward concern, hesitant approach, forceful interruption, steadier explanation and final acknowledgment have matched sound. | **STRENGTHEN** within Q515's exact guard. | Psychological cause, the final register's balance, classmates' private reasons, class-wide effects and subsecond movement remain open. L623's present-day testimony is excluded from perceptual coverage. |
 
 [Exact edition, guards and unresolved claims](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md)
+
+## Guarded support comparison — 2026-12-03
+
+**Q708/B, local comparison relevant to RINAMI-C07.** Rinami accepts the encouragement specifically enough to say she should answer it, then resolves inwardly to try (L132/L140). Her earlier hesitation and modest redirection (L81/L88/L104) permit several weights of modesty and self-doubt. This is praise received and a prospective internal response. It supplies neither a completed action nor a long-term test of whether receiving becomes debt. C07’s original falsifier and status remain intact. It does not settle C12’s childhood-memory model, C15’s ambition chronology or a musical-performance question. The already-received Q515 command remains a separate question. China expresses the comparison with Sena; absent fans provide no testimony. `adv_csprt-3-0006_03.txt` L30–51 and L71–142.
+
+The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. All four individual Gate E decisions remain OPEN. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

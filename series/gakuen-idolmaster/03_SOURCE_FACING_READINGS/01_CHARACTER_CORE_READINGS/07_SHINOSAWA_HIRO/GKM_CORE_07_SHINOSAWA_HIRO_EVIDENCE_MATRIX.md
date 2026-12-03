@@ -9,7 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-15'
+last_updated: '2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence'
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 records the source-to-analysis audit 2026-11-15 claim transitions (STRENGTHEN / REVISE / PRESERVE / OPEN; no claim rejected) for HIRO-C01, C03–C06, C08, C09, C11–C15, C17–C19, C22, C23, C27, C29 and C30, narrows one AV-withheld item and adds HIRO-R86-C03, with the Source Lock 1.0 rows kept as the historical assessment"
@@ -130,3 +130,11 @@ The received person scopes are Q766/A. The edition, lines, guard, supported obse
 ## Shinosawa Hiro in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN within the accepted intervals.** Q532 supports her narrated and in-role contributions plus later questioning under the play guard. Q533 supports the two different disclosed audiences. The recording does not establish offstage romance or a diagnostic ability. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Guarded support comparison — 2026-12-03
+
+**Q765/C, STRENGTHEN HIRO-C06/C10 within the encounter.** Hiro’s bright question about being beneath discussion (L35) precedes Sena’s rejection of that reading; Hiro later borrows different wording (L108), recalls China’s maxim about responsibility, and outwardly asks to consult (L130–136). Humor, enjoyment of harsh evaluation and deflection remain possible. The exchange shows a stated next step. C06’s audience-harm and C10’s fan-harm falsifiers remain open. C04’s motive weighting remains open. The separately received Q601 answer still covers Hiro’s delivered request for harsher advice. The requested criticism, Hiro’s response to actually receiving it, and precise room access remain open in that guard. This conversation neither tests crisis-linked performance (C07) nor closes crisis-production governance (C19). A completed intervention and the exact terminal vowel/breath offset remain open. `adv_csprt-3-0066_03.txt` L29–45, L98–137.
+
+**Q765/C, PRESERVE HIRO-C17’s attribution correction.** Sena’s view of the earlier live is her report (L9, L50–67). C separately corroborates a technical reservation and a personal experience of appeal. It supplies no direct test of the previous performance or the D-HIRO concept’s acoustic or visual signature.
+
+The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. All four individual Gate E decisions remain OPEN. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -770,3 +770,11 @@ The written extended MC, extravagant introduction, apology and junior-facing enc
 ## Tsubame’s directed speech in school and before the fans — 2026-12-03
 
 K01 pairs Tsubame's scheduled routine at L44/61 with 泣き虫星南ちゃん at L152. W16 C marks the mid-word correction from enjoyment to study at L166. W16 D assigns 多分 to Kotone's formally inward thought before her outward request. Tsubame states health as a professional obligation at L128. Q806 distinguishes the L87 貴様 addressed to Ume from the gentler pet-directed L97/L102. The L146 appeal to seniority goes to Ume. At R05 L148 the low rising ほう remains audible with multiple possible affects. A1 措置 and 濫用 resolve orthography in the adjudication. In Q808 戻った belongs to Tsubame's own corrected assessment of Sumika. The Japanese lines, native renditions and their recipients retain their separate scopes. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Address, acknowledgment and evaluation in three guarded support scenes — 2026-12-03
+
+- **China, 2-0029 part 02 (Q645 A).** Her emphatic 「すっごく仲良しですわ」 at L46 gives way to the subdued but still polite 「……そうなのですか？」 at L64. After Temari’s concession at L71/L78, China returns to 「わたくし」, names her reading of Temari’s kindness and uses polite request grammar for continued strictness at L140. Temari’s warning at L109 and refusal to apologize at L129 are outward speech. Her L146/147 closing judgment has inner marking, a separate voice cue and reverberant player-facing delivery. China’s kindness reading belongs to China.
+- **China and Rinami, 3-0006 part 03 (Q708 B).** China’s two 「お姉さま」 addresses carry distinct functions. 「莉波お姉さま」 names the idol China wants to resemble at L71. 「星南お姉さま」 supplies China’s comparison at L101, with fan agreement voiced as a prediction at L111. Rinami’s hesitant 「他にもっと……」 at L81 and 「恐れ多くて、困っちゃうよ」 at L104 precede her outward acknowledgment at L132. 「がんばらないとだよ、私」 at L140 is Rinami’s marked inward self-address, with its voice cue at L142. China receives the separate outward answer.
+- **Sena and Hiro, 3-0066 part 03 (Q765 C).** Sena’s 「評価が定まらない」 (L29), personal response to the song and to Hiro’s appeal (L57), exploratory 「検討している」 (L82) and hedged 「節がある」 (L118) differ in certainty and function. Hiro voices the possible dismissal 「論ずるに値しない、ってこと？」 at L35 before Sena rejects it at L45. Hiro later borrows Sena’s actual phrase 「辛うじてアイドルをしている」 at L108 and cites China’s account of professional responsibility at L130. Her request at L136 is outward. The last words remain intelligible at the edge, with the exact final vocal release open.
+
+The cited wording is pinned at Source Lock 1.2 revision 88. Delivery comes from the scoped native reports and separately attributed verification. [Guarded register and voice-role evidence](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)

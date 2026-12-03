@@ -8,7 +8,7 @@ source_boundary: Source Lock 1.2 and separately identified Carbon audiovisual wi
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25'
+last_updated: '2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving'
 ---
 
 # Kuramoto China audiovisual reconciliation
@@ -37,3 +37,11 @@ A quiet reply to Hiro turns into a wider class appeal in Event 014. Saki’s lat
 ## Council responsibility and the incoming role — 2026-11-26
 
 China accepts responsibility for the paperwork lapse and explains Ume’s assistance. She later asks the seniors for a chance for all three juniors to answer their concerns. The two guarded scenes distinguish her earlier apology from the later request. China promises to become a dependable president by spring and then asks Ume and Misuzu for continued help. The proposal to widen their group and invite Hiro is prospective. [Guarded Event 025 adjudication](../GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, China’s own Q645 and Q708 scene scopes. In support 2-0029 part 02, China’s emphatic claim of closeness briefly gives way to a subdued question. Temari recoils and then allows even “very close” before later resisting China’s kindness account and refusing an apology. China explicitly credits benevolent intent and asks for continued strictness. Her interpretation remains her own, and Temari’s closing inward thought reaches the player rather than China. The earlier harsh exchange and its motive are outside this guard.
+
+In support 3-0006 part 03 China chooses Rinami as an idol model and sustains her own comparison with Sena. Native accounts report two exposed breaths before the declaration. China predicts fan agreement and reports a changed earlier view; neither supplies independent fan testimony or the cause of that change. Rinami’s outward acknowledgment is available to China; Rinami’s following inward resolve is not. The location montage establishes neither singing nor elapsed days. **PRESERVE** local role/register distinctions; **OPEN** the motives and out-of-window claims. This is not a test of coercive authority, family-resource fairness or hostile fan reception, and it closes none of those falsification targets.
+
+[Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Source Lock 1.2 rev88 only. The distinct three-scene native hearing and source/frame scopes do not alter historical inspection or release records. Individual Gate E remains OPEN.
