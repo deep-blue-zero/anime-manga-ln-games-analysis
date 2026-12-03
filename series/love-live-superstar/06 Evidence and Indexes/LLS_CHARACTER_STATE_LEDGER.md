@@ -186,13 +186,13 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - **Stated desire:** wants to make the festival live work with Keke; after the relational turning point commits to 「ギリギリまで自分を信じて　やれることを精いっぱい頑張る」.
 - **Enacted desire:** repeatedly attempts to solve the singing block, trains through the deadline, goes onstage despite uncertainty, ultimately sings `Tiny Stars` with Keke.
-- **Primary fear / avoidance:** the performance block now activates even in a sparsely populated morning context because the act is linked to the first-place requirement; failure is experienced not only as self-disappointment but as possible destruction of Keke's dream and damage to Yuigaoka's reputation.
+- **Primary fear / avoidance:** the sparse morning attempt fails under the approaching festival condition. Consequential evaluation is a supported contextual explanation. Ren voices the school-reputation warning; Kanon later explicitly fears harming Keke's dream. G assigns the morning/fewer-people expectation to Aria and the trying/time/permission reply to Chisato, so those replies are not Kanon's stated private thoughts.
 - **Self-conception under stress:** privileges negative evidence as identity-defining: the earlier successful song was 「たまたま」 while 「今の姿が本当の私なんだよ　きっと」. Later globalizes weakness into 「足手まといにしかならない」.
 - **Defensive strategy / moralized withdrawal:** attempts to remove herself when she believes her presence harms another person's important goal. This can present as altruistic responsibility while also ending exposure to the feared test.
 - **Relationship correction:** Keke's disclosure that Kanon herself is `スター` / `夢` undermines the premise that removing Kanon protects Keke's dream.
 - **New capacity:** can accept relational scaffolding as a legitimate condition of agency. Onstage she explicitly says 「歌える / 一人じゃないから」 rather than claiming fear has vanished.
-- **Intimacy/address change:** asks Keke to use bare 「かのん」 instead of 「かのんさん」; uptake by Keke is not yet evidenced inside S1E03.
-- **Demonstrated performance capacity:** can sing a high-stakes public duet under a configuration with trusted co-presence, an explicit fallback plan, visible supporter presence, and an audience experienced as supportive rather than solely evaluative.
+- **Intimacy/address change:** asks Keke to use bare 「かのん」 instead of 「かのんさん」; G specifically reports Keke's later onstage C316「かのん」 and C317「見て」. That attributed AV evidence supports current uptake; daily permanence and lifetime-first use remain unestablished.
+- **Demonstrated performance capacity:** enters and sustains a high-stakes public duet in a local configuration including prior work, the fallback plan, Keke's co-presence, visible supporters and a changed presentation of the audience. Her「一人じゃないから」supports a relational interpretation; one case does not identify necessary or sufficient conditions or every spectator's thoughts.
 - **Not established:** durable cure; equivalent ability in later solo/evaluative contexts; that relational support alone is sufficient without preparation/training.
 - **High-value evidence:** `02:31–03:09`; `12:38–13:48`; `14:52–15:18`; `16:11–16:21`; `18:06–18:53`; `Tiny Stars`.
 - **Confidence:** high for episode-local mechanism; longitudinal durability open.
@@ -205,7 +205,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - **Practical support:** when repeated pressure is not working, stops insisting that Kanon sing immediately, offers to carry all vocals, and preserves Kanon's onstage participation.
 - **Competence:** short-term training gains are visible enough for Chisato to praise progress; stamina weakness remains but is no longer the only salient physical fact.
 - **Blind spot:** Sunny Passion admiration briefly overwhelms strategic processing; she initially delights in their participation before recognizing that their presence makes the first-place requirement far harder.
-- **Relationship state:** Kanon has become more than recruited talent or collaborator; Keke's project is partly person-specific. She receives a request for less formal address distance, but verbal uptake remains unobserved within the episode.
+- **Relationship state:** Kanon has become more than recruited talent or collaborator; Keke's project is partly person-specific. She receives the request to drop「さん」and, according to G's anchored stage report, later uses bare「かのん」. Kanon reciprocates appreciation, effort, closer address and chosen partnership; only Keke explicitly predicates「スター」/「夢」.
 - **Unresolved:** degree to which `スター` / `夢` language will remain compatible with realistic appraisal; family expectations beyond this disclosure; institutional response to losing first place.
 - **High-value evidence:** `06:39–07:05`; `09:18–10:32`; `13:50–14:48`; `16:11–16:21`.
 - **Confidence:** high.
@@ -214,7 +214,8 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - **Stated desire:** explicitly says she **is** interested in school idols (`あるよ`) but identifies achieving results in dance as her current highest goal.
 - **Boundary logic:** declines membership because she lacks bandwidth to pursue both seriously and because Kanon's own seriousness makes casual participation inappropriate.
-- **Support role:** continues coaching; proposes a pressure-exposure experiment; later deliberately leaves Kanon and Keke alone because they are the people who will actually stand onstage.
+- **Support role:** continues chosen coaching, gives the early trying/time/permission reply (G attribution), proposes the customer-gaze experiment, joins fashion/photo play and later speaks for pair time. Her reported bag/light action and later audience participation are practical support; they do not prove every blade's handout route.
+- **Own current life:** her lateness, dinner and own practice coexist with coaching; she explicitly identifies dance results, bandwidth and seriousness as her present membership boundary. Support does not exhaust her interests or establish an unmixed hidden motive.
 - **Autonomy clarification:** her own explanation is more specific than Kanon's earlier assumption that music-course status itself makes participation impossible.
 - **Demonstrated capacity:** can support a valued alternative without subordinating her chosen primary goal to it.
 - **Unresolved:** whether priorities change; whether Kanon adjusts her tendency to answer on Chisato's behalf.
@@ -226,18 +227,26 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - **Stated/enacted priority:** continues to interpret school-idol performance through Yuigaoka's reputation and quality standards.
 - **New evidence:** immediately warns that a failed festival performance would affect the school's reputation after observing Kanon's renewed singing difficulty.
 - **Revision:** strengthens the S1E02 model of representational/institutional stakes; little new evidence about private motive.
-- **Unresolved:** response to the newcomer award/second-place outcome is not established within the episode evidence used here.
+- **Unresolved:** G reports her watching and leaving before the later result narration. Her knowledge of or response to the newcomer special award is unknown; the duo is not first, but exact second place is not established.
 - **Confidence:** high for institutional logic; low/medium for deeper motive.
 
 ### Heanna Sumire @ S1E03
 
-- **Public orientation:** remains highly attentive to scouting/visibility around the festival environment.
-- **Behavioral contour:** moves into/around the event's technical space and reacts theatrically when her interaction with equipment changes the situation (`やっちゃった`).
-- **Model limit:** retained frames support involvement around the technical disruption, but exact intent/mechanical causality should remain narrowly stated.
+- **Public orientation:** performs for possible visibility in the festival environment; scout interest is a contextual reading, not an established scout encounter or career.
+- **Behavioral contour:** G specifically reports the accidental cable disruption and later repair, as well as Sumire's theatrical reaction and post-number「Galaxy」. The resulting practical contribution need not have been a planned rescue.
+- **Model limit:** keep accident/repair at event scale. Exact electrical simultaneity, a deliberate savior plan, private envy or future membership are not established.
 - **Unresolved:** private motivations, school-idol aspiration, and stable relationship modes remain insufficiently established.
 - **Confidence:** medium.
 
 ---
+
+### Ordinary people and practices retained at S1E03
+
+Kanon reads/drinks with domestic listeners, does customer-facing takoyaki work, likes the clothes, hesitates about wearing them, actively poses and later demands deletion/refuses circulation. Keke eats and speaks with food in her mouth, enjoys making/naming the props and voices her preferences; exercise improvement coexists with fatigue and later pictured vulnerability. These are concrete pleasures, choices and limits. No upload, permanent habit or general cure follows.
+
+Aria contributes assent and the morning/few-people expectation in G's specific café voice report. Keke's sister is reported as worried, alongside Keke's educational-family account. Neither family becomes a single repressive mind. Kanon's own no-regret narration, paired visible celebration and institutional newcomer award/not-first result remain separate kinds of evidence.
+
+Later principal POST_G_STAGE3 native details directly show Chisato and Keke smiling with accessories among fabrics (F364), Keke's phone-at-ear/downward-gaze/narrow-smile presentation without a resolved tear (F676), and Chisato's invested listener pose with colored lights (F1062). These are local acts and expressions, not transparent motives, permanent traits or a decision to join.
 
 ## S1E04 boundary
 
