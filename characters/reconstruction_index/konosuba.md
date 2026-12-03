@@ -1249,6 +1249,53 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:ozuma@original-light-novel#expanded-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2f77b3877760403413fd45de6564ce018cedaf66/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_OZUMA_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:perie@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/perie@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/perie@original-light-novel.jsonl)
+
+<a id="konosuba-perie-original-light-novel-expanded-monograph-20261203-01"></a>
+
+#### Assessment `konosuba-perie-original-light-novel-expanded-monograph-20261203-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:perie`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_PERIE\_CHARACTER\_MONOGRAPH.md \(19,323 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false\), the expanded monograph of Perie \(ペリエ\), the demon-army attacker of DUST06. Its declared boundary is the DUST06 encounter contexts and the complete DUST06 epilogue, with a bounded DUST07 retrospective comparison that supplies no new encounter; it binds its reading to 622 paragraph slots across four members of two Japanese EPUBs, one of them complete, and claims no new whole-edition, image, acoustic or independent reading. Its locators are DUST06 U012/U013 paragraph numbers and DUST07 U011P518. It keeps actors apart: Dust's interpretations, Rionor's clothing hypotheses and wing observation, the paralysis cast by Rionor and Small, Dust's exposure attempt, the patrons' forced drinking and the reported superior, original assignee and Cure priest are not Perie's acts. The linked cohort evidence index, native provenance file and compact profiles are not curated on this subject and no claim rests on them. The monograph's 'Tier 2 monograph' label is a project-local designation, not adopted here, and it states that it creates no generative model, rule inventory or scenario inputs. Every claim inherits the active\_provisional label. No primary source was inspected for this assessment.
+- Temporal boundary: The DUST06 sequence in the monograph's order, with no development beyond it: the first encounter, from concealment through the clothing discussion, her name \(U012P336\), her demand and the paralysis \(U012P289-406\); the guild encounter with the added jacket, the drinking rebuke, the forced drinking and her request for more \(U013P54-102\); the pursuit, her account of the mission and the revelation that the targets had no plan \(U013P127-170\); then, after Dust's false claim about the hostage's value, the switch to killing, her contradictory accounts of responsibility, the fight and her defeat on the planted spear \(U013P174-254\). DUST07 U011P518 is a retrospective comparison by Dust and adds no state of hers. Her fate after the fight is not established.
+- Basis commit: `15cfe45a1905336d6092325dec87738002dca227`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `67ed7936607fcf95d283948e8485db4dad0182c7cfa398764a65827bdcaa5170`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation; no audio performance is implied.
+  - `DIALOGUE` condition: First person あたい with rough conversational forms \(§9\).
+  - `DIALOGUE` condition: Located speech acts only: grand self-naming, complaints of being ignored and attempts to retake the floor, a conditional assurance, an everyday-propriety rebuke, an explanation of military leverage, and threats to named people \(U012P336-353; U013P81, P170, P200\).
+  - `DIALOGUE` condition: Paralysis-disrupted and intoxicated wording belong to those states and are not a default idiolect \(§9\).
+  - `CROSS_SCENARIO` condition: A demon-army assignment against a target in a comparable comic-fantasy setting: predict that she announces her business, offers conditional assurances and uses bystander leverage while she believes the target strategically prepared \(U012P347-370, U013P63-75, U013P127-156\).
+  - `CROSS_SCENARIO` condition: Criticism of her clothing: predict that she defends her own liking and tries to redirect the conversation \(U012P326, §4\).
+  - `CROSS_SCENARIO` condition: When a mission becomes burdensome or worthless and she is frustrated: escalation beyond instructions, including killing, is a located possibility \(P200, P219\), not a rule; the monograph says the cause is confounded \(§6, §11\).
+  - `CROSS_SCENARIO` condition: Combat: fast claw attacks and aerial withdrawal; a committed dive is a located vulnerability \(§5\).
+  - `CROSS_SCENARIO` condition: Exclude her magic, her superior's reaction, her fate after the fight, romance, family and any second encounter.
+  - `CROSS_SCENARIO` bounds: chronology Within or immediately like the DUST06 mission, before her defeat; nothing after the fight is assumed.; interlocutor Targets, pursuers or bystanders she meets on an assignment, as Rionor, Dust, Small, Yunyun and the guild patrons were; her reported superior only as a reported authority. Transfer to an ally or friend is not supported.; settings Canonical-comic KonoSuba world, with a demon army and a royal Bridol target as in DUST06.; Her magic, rank powers and resources beyond the located claws, reach and flight are unknown.; Coercion against her and her own threats keep separate owners.
+  - `PROFESSIONAL_CONTEXT` condition: Her demon-army assignment as located: a hostage mission, its stated military rationale and her negotiation and combat in pursuit of it \(U013P127-254\).
+  - `PROFESSIONAL_CONTEXT` condition: Her executive-candidate standing, quoted endorsement and seizure of another's task are her reports, not witnessed \(P225\).
+  - `PROFESSIONAL_CONTEXT` condition: Exclude her standing in the army, her superior's response, other missions and her magic.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `biography-unestablished` (evidence gap): Her childhood, age, family, finances, intimate relationships and social circle are not established by the item.
+  - `coercion-owners` (evidence-backed limitation): The paralysis is Rionor's and Small's, the exposure attempt is Dust's and the forced drinking is the patrons'; incapacity is not assent, and her own threats remain hers \(§2, §7, §10\).
+  - `escalation-confounded` (evidence-backed limitation): Perceived utility, irritation, prior humiliation, task difficulty and defended standing change together before the switch to killing; the monograph says the escalation is causally informative but confounded and identifies no reliable policy \(§6, §11\).
+  - `jacket-cause-open` (evidence-backed limitation): The jacket is a real change in presentation, but criticism, unwanted attention, the exposure attempt and convenience all preceded it; its cause is not confessed \(§4, §11\).
+  - `language-limits` (evidence-backed limitation): Voice evidence is written Japanese pragmatics; no acoustic or native-human voice certification is claimed \(§9\).
+  - `magic-unknown` (evidence-backed limitation): Dust observes she does not use magic in this fight; her magic, level, training and repertoire are unknown \(P230, §5\).
+  - `model-not-curated` (evidence gap): The cohort evidence index, native provenance file and compact profiles are not curated on this subject, so no claim rests on them.
+  - `outcome-unchecked` (evidence-backed limitation): No final examination, death, recovery or hostage delivery is established, and DUST07 recalls her without a new appearance \(§10\).
+  - `reported-roles` (evidence-backed limitation): Her superior, the original assignee, the Cure priest, her executive-candidate standing and the quoted endorsement are known only through her speech \(§1, §5, §7\).
+  - `responsibility-contradiction` (evidence-backed limitation): She blames her superior's choice and calls herself poor at thinking \(P205\), then says she took the task from someone else by force \(P225\); Dust notices the inconsistency \(§3\).
+  - `species-not-imported` (evidence-backed limitation): The demon or devil identification does not assign other devils' contract mechanics, lifespan, emotion preferences or allegiance to her \(§1\).
+- Evidence at basis commit:
+  - [`konosuba:perie@original-light-novel#expanded-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/15cfe45a1905336d6092325dec87738002dca227/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_PERIE_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:pickles@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/pickles@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/pickles@original-light-novel.jsonl)
