@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — five guarded support answers from Manifest 41; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — nineteen Mao, Lilja and Sumika answers; 2026-12-03 — Kotone nine guarded person-part answers; 2026-12-03 — five guarded support answers from Manifest 41; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated"
@@ -1252,3 +1252,49 @@ The issued P0 questions above preserve their commissioning language and priority
 | Shinosawa Hiro P0 Q765 | 3-0066 part 03, C | **STRENGTHEN** Hiro’s pleased response to her own possible dismissal, her later pleased borrowing of Sena’s actual phrase, and her outward invocation of responsibility and request to consult again. Humor, deflection and attraction to difficulty remain possible. Hiro’s closing words are intelligible with final vocal release open at the cap. |
 
 Broad character sufficiency and all four individual Gate E decisions retain their separate requirements. Temari and Hiro are contextual in A. Sena and the fans are absent in B, and China and Ume are absent in C. Rinami’s earlier Q515 and Sena’s earlier Q788/Q789 remain separately received. Sena’s Q516, Q517 and Q793 remain separate pending scopes. Sena’s own Q798 part 01 was received locally in the separate Manifest 25 transaction. Q798 part 02 is comparative Tsubame and Yu material with zero Sena own-delivery obligation. Both Q798 parts fall outside this dated Manifest 41 public answer set. [Exact source, guard and observing records](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
+## Fujita Kotone’s received P0/P1 dialogue scopes — 2026-12-03
+
+The stable request keys, issued priorities and original commissioning rows retain their history. The dated public subtotal advances from 98 windows and 116 answers to 107 windows and 125 answers. Nine new person-part answers are all Kotone’s. The inherited published answers are P0 Q618, P0 Q555 and P1 Q572. Together the two sets cover six active P0 and six active P1 person-parts. Later local totals remain a distinct record.
+
+| Own-person scope | Admitted part and exact guard | Current bounded answer |
+| --- | --- | --- |
+| P0 Q683 | 2-0079 part 02 / D | **STRENGTHEN** the permission objection, a formally inward qualified guess, an outward request for advice and later thanks. Entry permission, objective sleep and improvement remain separate. D’s recording already appears in Tsubame’s scope. |
+| P0 Q619 | 2-0015 part 02 / K02 | **STRENGTHEN** the practical meal proposal and actual peer response. Temari acknowledges the suggestion, then questions why they would eat together. Completed dining and final assent remain open, along with the precise valence of the exchange. |
+| P0 Q676 | 2-0058 part 01 / K04 | **STRENGTHEN** the move from a depleted greeting to a temporary younger-sister role. **DOWNGRADE** claims of rendered head contact, joint bench contact and recovery. The later cookies belong to part 02. |
+| P0 Q712 | 3-0014 part 03 / K05 | **REVISE** Kotone’s exact wording to 騙されておこっかな. Sena’s earlier lines are recalled. Kotone gives a temporary accommodation and a decision to try the next week. An accepted production contract remains unestablished. |
+| P1 Q661 | 2-0050 part 01 / B661 | **STRENGTHEN** the price claim, Saki joke, surprise, acceptance and approval. Temari asks for one piece of tatsuta-age to be taken and supplies the L181 reply. App persistence, rendered handoff and a single motive remain open. |
+| P1 Q490 | Event 008 part 04 / R01 | **STRENGTHEN** the protest, response to resting and ambition. L311/L436 are quiet outward speech. **REJECT** spoken delivery for the four printed crowd lines within this guard. |
+| P1 Q490 | Event 008 part 05 / R02 | **STRENGTHEN** Kotone’s reported return of energy, audience preparation and thanks. Her actual condition and subsequent dancing or massage remain open. |
+| P1 Q491 | Event 009 part 04 / F01 and F02 | **STRENGTHEN** Kotone’s reassurance and single cream-piping prompt, and distinguish the L570 comment from inward L579/L611. The two guards support one person-part. Full continuous piping remains outside the observations. |
+| P1 Q579 | Event 026 part 02 / R03 | **STRENGTHEN** the difference between costume recognition, obligation, pressure and excitement. The evidence covers preparation and projected singing. Ume’s view of pressure, actual costume work and the performed song remain separate. |
+
+The F03/F04 and R04 comparisons add no new Kotone or other person credit. The exact playable Garakuta Road card encounter is a separate OPEN-SOURCE residual and does not block the supported musical portrait. [Kotone guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Received Mao, Lilja and Sumika person-part answers — 2026-12-03
+
+The dated public subtotal moves from 107 windows and 125 answers to 120 windows and 144 answers. These nineteen newly filed answers belong to Mao (six), Lilja (six) and Sumika (seven). Count F01–F04 only in their prior public window total. Count Mao’s historical 30/D as one new guard outside the numbered answers, and Sumika’s J01 once in each total. The original request keys and priorities preserve the commissioning record.
+
+| Own-person scope | Exact part and guards | Current bounded answer |
+| --- | --- | --- |
+| Mao P0 Q497 | adv_event_011_main-04 · 26/H07, 26/H08 | **STRENGTHEN** Mao’s stated casting preference, duty, question about permission and thanks. China proposes the switch and offers to ask. Temari’s L419 is between H07 and H08. |
+| Mao P1 Q498 | adv_event_011_main-05 · 26/H09 | **STRENGTHEN** Mao’s retrospective account of troupe work and audiences. The organizer’s written report precedes the guard. At L338 only 分かった is heard. |
+| Mao P0 Q644 | adv_csprt-2-0027_01 · 30/A | **STRENGTHEN** Mao’s quieter acceptance and thanks to Rinami. Sena comments on 表情. Motive, taste and physical transfer remain open. |
+| Mao P0 Q681 | adv_csprt-2-0075_02 · 30/B | **STRENGTHEN** Mao’s heard offer to demonstrate and later acceptance of joint practice. Rinami’s early thoughts are inward. Mao’s attempt is elided. |
+| Mao P1 Q600 | adv_csprt-1-0003_01 · 30/C | **STRENGTHEN** Mao’s change in delivery after a request for maximal cuteness. The first pose is elided, and the final L125/L127 question is complete. A second pose and lasting response remain open. |
+| Mao P0 Q646 | adv_csprt-2-0033_02 · 42/M01 | **STRENGTHEN** Mao’s added princess address and subsequent comment on Sumika’s core. The waist contact remains out of the crop, and tone admits more than one reading. |
+| Lilja P0 Q538 | adv_event_020_main-02 · 26/H10 | **STRENGTHEN** Lilja’s reply to Sumika’s proposal and her stated prior assumption. The opening straddles the cap entry. The itinerary and show remain prospective. |
+| Lilja P0 Q540 | adv_event_020_main-05 · 26/H11 | **STRENGTHEN** Lilja’s narrated translator future and outward call to choose a shared present aim. Sumika owns her different dream. Achieved careers and future events remain open. |
+| Lilja P1 Q491 | adv_event_009_main-04 · 31/F01, 31/F02 | **STRENGTHEN** Lilja’s offer, her speaking the absent Sumika’s name aloud while alone and her response to Kotone’s help. One answer across both guards. The single cream prompt does not establish full continuous piping or a completed tasting. |
+| Lilja P1 Q492 | adv_event_009_main-05 · 31/F03, 31/F04 | **STRENGTHEN** Lilja’s acknowledgment of Ume and her direct welcome and protest to Sumika. Saki’s reaction and Kotone’s joke remain separate acts. No duplicated guard credit. |
+| Lilja P0 Q647 | adv_csprt-2-0036_02 · 42/M02 | **STRENGTHEN** Lilja’s use of Sumika’s advice, photo praise and reply to the teasing. Kotone announces filming and reveals the caller. A save, full earshot and relation category stay open. |
+| Lilja P0 Q761 | adv_csprt-3-0055_03 · 42/M03 | **STRENGTHEN** Lilja’s check-in, insistence after the school objection and later invitation at the shore. Transit, school attendance and water entry remain unobserved. |
+| Sumika P0 Q538 | adv_event_020_main-02 · 26/H10 | **STRENGTHEN** Sumika’s own concert proposal and her account of what changed her view of Sweden. The earlier hardship is retrospective, and the trip and concert remain prospective. |
+| Sumika P0 Q540 | adv_event_020_main-05 · 26/H11 | **STRENGTHEN** Sumika’s narrated makeup future and present commitment. Lilja narrates the translation future. No career outcome follows. |
+| Sumika P1 Q492 | adv_event_009_main-05 · 31/F04 | **STRENGTHEN** Sumika’s thanks and validation before the tease. Kotone is outward at L320 and inward at L270/L312/L375. Sumika’s own evidence is in F04. |
+| Sumika P0 Q646 | adv_csprt-2-0033_02 · 42/M01 | **STRENGTHEN** Sumika’s pose request, startled objection and hedge in the marked inward turn. Mao owns the added address. Contact, physiological state and private motive remain open. |
+| Sumika P0 Q647 | adv_csprt-2-0036_02 · 42/M02 | **STRENGTHEN** Sumika’s filtered unnamed turns, teasing reply and qualified account of hearing the praise. Exact earshot, call mode, arrival on the call and a saved file remain open. |
+| Sumika P0 Q761 | adv_csprt-3-0055_03 · 42/M03 | **STRENGTHEN** Sumika’s voiced dream narration, waking protest and later reflection. The pictured field is dark during the dream. Present injury, treatment or recovery remain open. |
+| Sumika P0 Q470 | adv_event_004_main-04 · 35/J01 | **STRENGTHEN** Sumika’s cheer, observation about Lilja and Saki, and call about the approaching result. L43 and the later rematch are outside J01. Temari L14 is comparative. |
+
+Individual Gate E stays open for Mao, Lilja and Sumika. Other speakers’ own answers and later local receipts retain their separate disposition. [Arimura Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Katsuragi Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Shiun Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).

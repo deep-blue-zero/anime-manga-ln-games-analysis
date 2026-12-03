@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -778,3 +778,25 @@ K01 pairs Tsubame's scheduled routine at L44/61 with 泣き虫星南ちゃん at
 - **Sena and Hiro, 3-0066 part 03 (Q765 C).** Sena’s 「評価が定まらない」 (L29), personal response to the song and to Hiro’s appeal (L57), exploratory 「検討している」 (L82) and hedged 「節がある」 (L118) differ in certainty and function. Hiro voices the possible dismissal 「論ずるに値しない、ってこと？」 at L35 before Sena rejects it at L45. Hiro later borrows Sena’s actual phrase 「辛うじてアイドルをしている」 at L108 and cites China’s account of professional responsibility at L130. Her request at L136 is outward. The last words remain intelligible at the edge, with the exact final vocal release open.
 
 The cited wording is pinned at Source Lock 1.2 revision 88. Delivery comes from the scoped native reports and separately attributed verification. [Guarded register and voice-role evidence](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
+## Fujita Kotone’s guarded addressees and register choices — 2026-12-03
+
+- **Q683 and Q619.** At D L51 「許可してないんですケド」 voices an objection. L65 「多分」 qualifies an inward reading of concern. L72 asks for advice aloud, and L178 voices thanks. K02 gives the brisk seat offer and Temari’s separate 「なるほど」 followed by an objection to the presupposed company.
+
+- **Q676 and Q712.** At K04 L118 she corrects 「ちびたち」 to 「いもーとたち」. The drawn-out 「莉波先輩の妹になるぅ」 at L197 accepts Rinami’s temporary offer. In K05 L103 「騙されておこっかな」 retains the speaker’s tentative form. Sena’s recalled voice has a separate source role.
+
+- **Q661 and Q490.** Kotone reports being upset at even a one-yen difference in Q661 L50. 「冗談で言ったのに」 at L119 identifies her own Saki suggestion as a joke. Her L170 「いいと思うよ。マジで」 is heard with warmer emphasis. In Event 008 part 04, quiet L311 and L436 remain outward. Part 05 gives reported readiness and a distinct outward thanks to Temari and Saki at L444.
+
+- **Q491 and Q579.** The request at F02 L511/L515 concerns finishing cream. L570 is outward. L579/L611 are formally inward. In R03 the native listeners hear 765 Pro as ナムコプロ at L186, then Kotone recognizes others’ preparation, asks whether her peers feel pressure and voices excitement about singing.
+
+These shifts delimit recipient, role and stance in the named scenes. Exact motive, lasting habits and actual subsequent performance have separate evidentiary tests. [Guarded register evidence](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Mao, Lilja and Sumika’s guarded address and register — 2026-12-03
+
+- **Mao.** Sena’s 「表情」 at Q644 L134 concerns Mao’s face. Mao keeps her explanation private when Sena asks why she gave thanks. In Dear 022 the native accounts distinguish earlier polite speech, the shift into regional lexical insults such as 「ボケナスのドアホ」 and the full force of the later shout. This supports a contrast in that breakdown. It leaves habitual dialect phonology and one settled comic intention open.
+
+- **Lilja.** In Q491 she says 「清夏ちゃん」 aloud while alone. When she thanks Kotone and agrees to go back, the tease and secrecy request have yet to come. Her plainer reply in the cream sequence remains local. In Q647 「好き」 and 「尊敬」 state affection and respect as Lilja resists Kotone’s stronger reading. Sumika’s presence is disclosed afterward.
+
+- **Sumika.** Her Q646 outward L141 precedes the formally inward hedge at L148. In Q647 her initially unnamed filtered voice precedes the reveal. Her later 「から？」 qualifies where she thinks she heard the praise. Q761’s speech over darkness has spatial coloring, with the source’s inner flag absent. These sound and source distinctions leave in-world audience and private motive governed by the particular scene.
+
+The pinned written role and reported voice quality remain separate. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).

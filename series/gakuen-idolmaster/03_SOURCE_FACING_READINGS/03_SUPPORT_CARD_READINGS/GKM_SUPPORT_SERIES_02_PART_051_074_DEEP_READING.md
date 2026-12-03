@@ -314,9 +314,7 @@ Rinami sees Kotone visibly depleted during summer. Kotone's exhaustion is not re
 
 Rinami understands immediately because she is also an older sister. The similarity matters more than socioeconomic symmetry. Their circumstances differ, but they share the experience of being a child who is routinely expected to think about younger children.
 
-Rinami buys Kotone ice cream, listens, validates the strain, and then makes an explicitly temporary offer: for this moment, Kotone can stop being the older sister and become Rinami's younger sister instead.
-
-Kotone accepts with exaggerated sweetness rather than rejecting the dependency as humiliating.
+Rinami sees Kotone and then offers her ice cream in dialogue (L68). Kotone’s initially strained greeting L31 gives way to lively gratitude and relief L80/90. She describes the heat and concurrent school and family demands, correcting her own term for her sisters at L118. Rinami offers the explicitly temporary younger-sister role at L186, and Kotone accepts with exaggerated sweetness at L197. The received K04 window supplies the heard shift and sampled setting. The blue popsicle drawn in an upload border is outside the game viewport, contact with head or bench is not established, and the cap precedes part 02’s greeting and cookies. [Kotone Q676](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 This is a strong addition to both characters. Kotone's resistance to being controlled does not imply resistance to receiving care. She accepts care when it is **bounded, freely offered, and does not create debt or claim authority over her future**.
 
@@ -875,11 +873,13 @@ Part 2 is much more important for continuity. It is explicitly a first-year scen
 
 Mao volunteers.
 
-Mao's performance goes poorly. Mao says this is not her “real” self and falls back into the old height logic: once she grows taller, she will become the cool Mao she imagines.
+The recording elides Mao’s attempt. In the next setting she calls it a failure and connects the coolness she wants to growing taller. That is Mao’s own assessment of what happened. The listeners hear her initial aloud offer and the subsequent disappointment, with Rinami’s earlier admiration and hesitation carried in distinctly inward turns.
 
 Rinami tells Mao that Mao is already cool.
 
 Then Rinami asks Mao to practice with her because she also wants to catch Sena and Tsubame.
+
+**Q681 — 2026-12-03.** Rinami names her own goal of catching Sena and Tsubame. Mao accepts warmly. The last words are completely heard before an end-card blend. Their agreement to practise is an immediate choice, with Mao’s actual attempt and any lasting self-acceptance outside the guard. [Mao’s exact scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 This is a major Phase-6 promotion. Rinami's affirmation is not late-stage reassurance after Mao's identity reconstruction. It exists **inside the earlier insecure period**, while Mao still believes physical growth will solve the gap between desired and actual self.
 
@@ -978,11 +978,11 @@ Tsubame says Sena’s singing seems to have improved, and insists that they are 
 
 This is a valuable complement to the event-corpus rivalry model. Admiration does not weaken competitive legitimacy. It supplies evidence of what the rival has become.
 
-In part 02 Tsubame says that she has come to watch Kotone’s lesson. Kotone objects to the lack of permission. After objecting that she never gave permission, Kotone privately guesses that Tsubame is probably concerned. Kotone outwardly asks for dance advice. Tsubame credits a correction, then asks whether Kotone is sleeping enough.
+In part 02 Tsubame says she has come to watch Kotone’s lesson. Kotone objects to the lack of permission at L51. Her L65 probable guess that Tsubame is concerned is formally inner and heard by the player. Kotone outwardly asks for dance advice at L72. The montage elides part of the practice. Tsubame credits a correction, then asks whether Kotone is sleeping enough.
 
 Kotone says she is fine.
 
-Tsubame calls health an idol’s capital and argues that poor health can burden other people. She ends the lesson on her own stated appraisal. The listeners distinguish her forceful entry from later warmer turns. Kotone objects twice, later declines to oppose and thanks her. The initial objection, the hedged inner guess and the later cooperation all remain part of the exchange.
+Tsubame calls health an idol’s capital and argues that poor health can burden other people. She ends the lesson on her own stated appraisal. The listeners distinguish her forceful entry from later warmer turns. Kotone objects twice and eventually says she will no longer oppose the decision before thanking Tsubame at L178. D closes before its trailing padding. Initial permission, Kotone’s hedged attribution, Tsubame’s separate stated motive, and later cooperation each keep their own scope. Actual condition and objective training gain are open. [Kotone Q683 in the previously public Tsubame guard](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 This is health-sensitive mentorship in a harder register than Rinami's hospitality or Misuzu's anticipatory environmental design.
 

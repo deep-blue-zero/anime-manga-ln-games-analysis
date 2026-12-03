@@ -156,7 +156,7 @@ The closing reference to a student-council meeting “tomorrow” places the vig
 
 Part 1 quietly deepens Mao/Rinami. Mao is drinking black coffee. Rinami notices, asks to exchange it for her own sweetened coffee because she suddenly “wants black,” and Mao thanks *her* for making the trade. Sena immediately notices the unusually soft expression on Mao's face and asks why the person doing the favor is the one expressing gratitude.
 
-The implication is bounded but strong: Rinami understands Mao well enough to create an excuse that saves Mao from openly admitting a preference or difficulty, and Mao understands what she has done.
+The offer can spare Mao the need to explain a preference or difficulty. Rinami also may literally want black coffee. Q644 distinguishes Mao’s ordinary speech with Sena from her softer acceptance and thanks to Rinami. Sena’s own observation concerns facial expression, and Mao keeps her reason private. Neither an enduring dislike nor Rinami’s concealed rescue intention follows. The central pictures supply no visible cup transfer. [Mao’s guarded comparison](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 Part 2 shifts to Sena's fixation on Kotone. Sena calls Kotone a giant diamond in the rough, offers to buy her tea, and declares them “partners and friends” so they can discuss future production. Kotone's answer is revealingly double-negative: she does not *entirely* deny friendship, and free food tempts her, but she still escapes the production conversation.
 
@@ -164,7 +164,7 @@ Mao's reaction is useful observer triangulation. She has known Sena as a high-fu
 
 ### Claim transitions
 
-- **Mao ↔ Rinami — STRENGTHEN:** reciprocal care can operate through face-saving indirection; Rinami knows when to solve a problem without naming it.
+- **Mao ↔ Rinami — STRENGTHEN:** reciprocal care can operate through face-saving indirection; Rinami’s offer can make accepting care possible without naming a problem.
 - **Mao — STRENGTHEN:** her composed prince/senior surface is observably more permeable around Rinami.
 - **Sena — STRENGTHEN:** Kotone pursuit is experienced by established peers as a genuine departure in intensity, not merely normal presidential enthusiasm.
 - **Kotone ↔ Sena — STRENGTHEN:** Kotone permits some friendship language while still rejecting Sena's attempt to convert relational access into production agreement.
@@ -308,9 +308,9 @@ Part 2 turns to school performance. China happily describes learning alongside f
 
 Sumika directs Mao through pose work and asks for a “prince-like” version. Mao gives her a full `子猫ちゃん♪` line, then discovers Sumika was also recording video for publicity rather than only taking the assignment photograph. Mao is mortified and tries to stop its use.
 
-By part 2, the video is successful. Mao continues participating because increasing Sumika's fans would make Mao happy too. The hierarchy reverses: Sumika is the domain expert in short-form publicity, while Mao supplies the performance asset.
+In part 02 L5–18 Sumika reports that the preceding clip drew many views. The current pose exercise gives her a professional role she directs: Mao continues because increasing Sumika’s fans would make her happy too. The later guarded picture does not establish whether this second exercise was recorded or saved.
 
-Then Mao becomes genuinely playful. When Sumika asks for a pose with Mao's hand at Sumika's waist, Mao adds `――お姫様`, surprising Sumika enough that she privately admits she may actually be flustered. Mao explains that she “got carried away.”
+Sumika directs the sidelong look and asks for a hand at her waist. Mao adds the princess address and later says she got carried away. Proximity is visible in the scoped pictures and the point of contact is below the crop. Sumika’s L141 outward catch precedes L148’s explicitly inward response about a possibly racing heart. The playful reading and Mao’s appraisal of Sumika’s core strength do not settle precise motive. [Mao’s own turn](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#a-prince-address-on-sumikas-brief) · [Sumika’s own turn](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#directing-a-pose-and-leaving-a-reaction-private)
 
 ### Claim transitions
 
@@ -383,9 +383,9 @@ Part 2 begins with Ume's childhood wish to become Santa because she wanted to ma
 
 Lilja asks Kotone for help because the trainer says her smile looks stiff. Kotone initially disclaims expertise but agrees after Lilja sincerely praises her smile. The first attempt is comically frightening.
 
-In part 2 Kotone records Lilja for self-review and quietly brings Sumika into the room as an observer. Lilja begins discussing Sumika's selfie techniques and social-media posts. While looking at Sumika's images, she starts smiling naturally.
+In part 02 Kotone announces filming for study and keeps Sumika on a concealed phone call. Lilja tries Sumika’s selfie-angle advice, then praises her photographs with audible warmth and a sampled smile. Sumika's initially unnamed filtered L15/16 and L98/100 contributions and the visible phone establish remote participation. No in-room Sumika sprite or saved recording is established.
 
-Kotone immediately notices the difference. She then teases Lilja with the common line that a girl becomes cuter when thinking about `好きな人`. Lilja says she certainly likes and respects Sumika but denies Kotone's stronger implication. Sumika reveals she has heard the exchange and mock-threatens Kotone for bullying “our Lilja.”
+Kotone notices the smile and supplies the attraction-coded tease. Lilja says she likes and respects Sumika and objects to the stronger meaning. Kotone reveals Sumika’s presence at L119. Sumika’s protective joke L127 is her own and her L139 answer hesitantly locates hearing the praise. The earlier contributions show she was on the call earlier, while the intelligible content of each turn and Lilja’s knowledge remain separate. [Lilja’s scope](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener) · [Sumika’s scope](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendly-jokes-and-limited-earshot)
 
 ### Claim transitions
 
@@ -723,7 +723,7 @@ Sena's tone on `未完成` versus Tsubame's interpretation is a high-priority vo
 
 Kotone and Temari shop together. Kotone is astonished by Temari's volume of purchases; Temari says that in middle school she sometimes bought more than she could carry alone. The line is an ordinary consumer-history clue, but it does not establish household wealth or motive.
 
-Temari is now using a calorie/step-tracking app recommended by Sumika. She likes receiving scores, comments, and praise. Kotone jokes that Saki could perform the same function, then sincerely tells Temari that her strict self-management is admirable. Temari is visibly pleased despite presenting it as obvious.
+The part 01 diner scene gives Temari’s own account of the tracking app and its feedback. Kotone plainly says she regrets paying even one yen more (L50), then jokes that Saki could perform the feedback function (L104). She sounds startled when Temari takes the suggestion seriously and names it as a joke (L119). Temari asks Kotone to eat one piece of tatsuta-age (L149). Kotone accepts aloud (L157), says she tends to give up similar apps after three days (L163), and voices warm approval of Temari’s discipline (L170). Temari’s L181 reply belongs to Temari. The register permits genuine approval alongside familiarity and teasing. The guard carries no completed food transfer, proof of long-term use or access to one private motive. [Kotone Q661](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 Part 2 begins as an errand for Mao's dorm supplies. Saki originally agreed to help but was diverted by a trainer, leaving Kotone and Temari to complete the shopping. Kotone repeatedly revisits stores to secure the lowest price. Once the duty is done, they voluntarily continue into clothes shopping.
 
@@ -731,9 +731,9 @@ They understand one another's taste well enough to recommend items. Temari tells
 
 ### Claim transitions
 
-- **Kotone — STRENGTHEN:** comparison shopping is pervasive everyday practice and a source of satisfaction, not only emergency austerity.
+- **Kotone — STRENGTHEN:** her immediate price concern in part 01 and repeated comparison in the part 02 text characterize frugality during ordinary time with a friend. The guarded recording covers part 01 alone, despite its upload order.
 - **Temari — STRENGTHEN:** externalized praise systems can support self-regulation; she is not purely self-motivated in an affective sense even when discipline is internally endorsed.
-- **Kotone ↔ Temari — PROMOTE/STRENGTHEN:** ordinary friendship includes errands, food division, style advice, consumer observation, and sincere praise.
+- **Kotone ↔ Temari — STRENGTHEN:** the ordinary friendship has room for shopping, style advice, a verbal request to share a portion, teasing and warmer spoken approval. The part 02 errands and advice have their separate scripted evidence.
 - **Sumika → Temari — STRENGTHEN:** Sumika's practical social influence extends into Temari's daily self-management tools.
 
 ### Caution
