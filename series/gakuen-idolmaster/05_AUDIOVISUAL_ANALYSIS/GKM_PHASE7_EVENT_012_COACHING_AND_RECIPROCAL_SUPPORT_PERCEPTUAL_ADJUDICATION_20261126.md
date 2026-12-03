@@ -4,11 +4,11 @@ series: "GKM"
 artifact_type: "audiovisual_documentation"
 generation: "V2"
 status: "canonical"
-source_boundary: "Source Lock 1.2 revision 88; guarded Japanese Event 012 dialogue, parts 02, 03 and 05"
+source_boundary: "Source Lock 1.2 revision 88; guarded Japanese Event 012 dialogue, parts 02, 03 and 05, with a dated part 04 addition"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 ---
 
 # Coaching and reciprocal support in Event 012
@@ -26,7 +26,7 @@ Six guarded windows compare what Saki offers as a coach with what Lilja and Sumi
 | Katsuragi Lilja | P0 Q502 | K05 and K06. Lilja’s proposed deferral, request for guidance and distinct pre-live and inward lines. |
 | Shiun Sumika | P0 Q502 | K05 and K06. Sumika’s support request, response and distinct pre-live and later inward lines. |
 
-The separate part 04 request, Q501, remains open.
+The six P0 scopes above are the 2026-11-26 intake. Part 04 was outside that intake. [Recorded P1 Q501 scopes](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
 
 ## Recording and guarded intervals
 
@@ -84,3 +84,22 @@ The last included K05 picture at parent 1608.991 s is already on a transition. T
 Both first listeners hear a layered voice in the sky sequence. The caption assigns the first line to 一同. The written script marks it inward and assigns a Lilja take and a Sumika take to the two audio channels at L486–487. The two first listeners suggest the mix might also include Saki. The media-only challenger also hears a blend and reports that the voice count cannot be established. The scenario assigns two named takes. The mixed sound leaves individual contributions unresolved. The pinned L490 prints 「はるか遠くで」. The listeners write 「遠くで」 and 「遠くて」 respectively. The final two inward boxes at L495 and L497 are named for Lilja and Sumika. Their audio is assigned in the separate L496 and L498 voice directives. The last original picture inside K06, parent 1736.985 s, displays Sumika’s complete L497. The first listeners estimate the spoken ending near child 67.8–68.0 s. Its exact acoustic release and the others’ in-story access to the narration remain open. Early in the episode, Lilja describes running as what permitted her to stay beside Sumika. In the later inward line Sumika gives being beside someone as her reason to keep running (part 02 L255 and part 05 L497). The later clause leaves its companion unnamed. This change of speaker and reason forms a thematic return in performed speech. Sung performance and its reception are separate evidence.
 
 *K05 uses parent 1501.0–1609.0 s and child 5.256–113.256 s. K06 uses parent 1675.0–1737.0 s and child 6.133–68.133 s. Upper endpoints are excluded. Each listener reports a mixed recording and sampled pictures.*
+
+## Event 012 part 04 — Q501
+
+The December 3 Manifest 43 receiving decision covers two complementary guards of the same Japanese original, Jzu7bW8VXvA, provider streams 298+251. Each person has one accepted P1 Q501 answer for part 04 across both guards. The respective studio and hallway turns determine scope. Saki’s instruction and Ume’s challenge serve as comparison. The existing K01–K06 answers above concern parts 02, 03 and 05.
+
+| Guard | Original parent seconds | Playback child seconds | Exact child SHA-256 |
+| --- | --- | --- | --- |
+| RC | [1166.800, 1325.292) | [5.123, 163.615) | `2412bf886e3adefd3d070bd81f0e6c082d47c42e3ab92c1f81b1788be9ef8c3f` |
+| RD | [1330.864, 1482.500) | [4.689, 156.325) | `779f5394cb53908d7908d6a95997f47ab141e9fc7b479033d53521798f4a8b93` |
+
+The parent is 337,253,777 bytes with SHA-256 `ea867ebaa014f8372b875cb64c5d73b2750632fb8436c14124b5dc12f2d1304a`. The RC and RD children are 37,473,461 and 31,072,140 bytes. All four bounds are half-open. The Japanese script is `adv_event_012_main-04.txt`, SHA-256 `0e5ee6041138d576a20b05c39037f60ddda55b0a14dd1e3654b2ab61fe525fda`, Git blob `a34cbd5466ad6a863640f4bf08ec5be02ecf1520`. The custody identities are Manifest 43 seal `7f2287177406c197b1be2fc8ffa23a9de0d7bd76ea8a266d10f339394fa3754f`, source-aware verification `0d1190d01e2bf6a9ad4ebaa7ddb957b04157f6b29e8e60f01a2c14fd7262c1a6` and independent source-role binding `eeefe0a0edf1a5c836424dca32aa94a8f699d4e629ea05e1f5c7a2c31e35988b`. [Pinned part 04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-04.txt#L179-L779)
+
+**Katsuragi Lilja.** The accepted hearing distinguishes the how-question and assent to Saki’s method (L196/L211) from Lilja’s startled L305 and determined answer to Ume at L338. The L305 caption names Lilja, and the heard response agrees with the `kllj-008` cue at L307, whose `actorId` is absent. Lilja recognizes Sumika’s selected achievement (L426/449). She then confirms Saki chose the song, thanks her, regrets delaying her offer and takes encouragement before starting her pledge to Sumika (L478–564, L613). The pledge stops at the collapse. Lilja’s direct recorded scope ends in the studio. The L515 `hski-020` cue and capped hearing give the hum to Saki. [Coaching and challenge](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-04.txt#L185-L338) · [Gratitude and interrupted pledge](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-04.txt#L478-L627)
+
+**Shiun Sumika.** The accepted hearing distinguishes panting and a request for respite (L220/L345), her reasoning about trying despite fear (L361–390), her own lower-intensity qualification (L438/445) and her expectation for the show (L459). The selected instrumental montage and Saki’s L430 appraisal support one completed local run-through. Under RC-C7, picture samples leave continuous choreography, bodily steadiness and durable recovery open. The verifier heard the L283 backing continue across the wipe into a softer section, the L400 stop and instrumental montage, with no audible clap at L430. [Studio turns](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-04.txt#L220-L459)
+
+**Collapse and corridor.** The capped RD witness distinguishes a thud, one Sumika cry at L624/L627, then the transition, door and steps. Saki’s fever statement (L633), Sumika’s likely-cold assessment and report of medicine and bed (L660), and Saki’s concern about the lesson (L668) are separately attributed. RD-C7 leaves fall mechanics, off-frame contact, diagnosis and Saki’s deeper reason for limiting her watch open. Sumika’s doubt (L700–731) and voiced ordinary-register decision about honesty and continuing (L743–776) address Saki. The accepted hearing reaches the end of the lexical turn. Part 05 carries the later mutually directed requests, with their own evidence. [Collapse and hallway](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-04.txt#L613-L779) · [Later written requests](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-05.txt#L151-L223)
+
+RC enters amid transition material associated with L179, with zero audible L179 assent inside the guard. L470 and L479 fall between the guards. RD excludes the next episode. The received observations distinguish written commands, sampled images and capped mixed audio. Subsequent performance, cause of collapse and fulfillment of either commitment remain open. Manifest 43 already received both recording objects and both own-person answers locally. This is their first public receiving entry. RC and RD add two physical guards to the public union once. The two public person-part additions are Katsuragi Lilja P1 Q501 and Shiun Sumika P1 Q501, each for Event 012 part 04. The public checkpoint moves from 136 guards and 163 answers to 138 guards and 165 answers. The separate local checkpoint remains at 158 guards and 203 answers. The Manifest 43 RA entry for Q466 is already public, and RB’s Q489 has its own receiving route.

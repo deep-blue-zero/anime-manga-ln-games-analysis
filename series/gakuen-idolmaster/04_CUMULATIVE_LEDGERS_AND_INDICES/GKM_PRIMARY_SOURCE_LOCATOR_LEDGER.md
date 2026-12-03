@@ -1553,7 +1553,7 @@ Event 026 parts 04 and 05 are distinct guards of the exact `8Nh2Uxg0XUI` edition
 
 [Guarded Event 012 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
-Keep original Q499/Q500/Q502 selection rows and route only actual named advances. Q501 remains a separate part-04 request. No transfer of Lilja or Sumika’s K06 evidence to Saki.
+Keep original Q499/Q500/Q502 selection rows and route only actual named advances. Part 04 was outside this intake. Manifest 43 subsequently answered P1 Q501 for Katsuragi Lilja and Shiun Sumika separately across RC and RD of `adv_event_012_main-04`. [Guarded Event 012 part 04](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501). No transfer of Lilja or Sumika’s K06 evidence to Saki.
 
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
