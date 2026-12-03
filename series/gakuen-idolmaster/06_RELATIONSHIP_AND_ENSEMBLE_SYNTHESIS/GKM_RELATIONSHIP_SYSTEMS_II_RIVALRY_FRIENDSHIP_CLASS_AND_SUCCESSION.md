@@ -12,10 +12,10 @@ source_revision: 32
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
-version: '2.3'
+version: '2.4'
 created: '2026-08-24'
-revised: '2026-11-25 — Carbon write-through'
-revision_note: '2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable'
+revised: '2026-12-03 — Tsubame relationship scope'
+revision_note: '2026-12-03. Qualifies the Dear retirement and wager chronology, Event 005 objections and rehearsal permission and health acts. 2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -28,6 +28,8 @@ do_not_use_as_current_authority: false
 The exact 3-0086 support recording preserves Sena’s teasing frame, direct spoken liking and Tsubame's delivered response and boundary. Apply this scene to the variety of their dyad. Their relationship category remains OPEN. [Paired adjudication](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_TSUBAME_SUPPORT_3_0086_PERCEPTUAL_ADJUDICATION_20261125.md).
 
 China's household interactions on the Episode 0 recordings give another relationship context for her careful decision to leave Kanae a choice. China's later shared Producer assignment with Kanae still belongs to its own authored state. At a separate failed China selection, a Kanae-coded narrator sound match leaves the displayed generic narration role and the in-world speaker question intact. [China recording update](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_CARBON_AV_UPDATE_20261125.md).
+
+> **Revision v2.4, 2026-12-03.** Qualifies the November findings on Sena and Tsubame in §§5.3, 5.6, 5.8, 5.9 and 5.11 using the pinned Dear, Event 005 and support readings. The source boundary of the original synthesis and earlier dated revision records remain in force.
 
 > **Revision v2.3, 2026-11-25.** The source-specific protection against merging Producer routes still governs. Under Source Lock 1.2, Kanae’s Produce 001 school event establishes another explicit shared assignment, distinct from Re;IRIS in Unit Story. See §9.2.3.
 
@@ -607,7 +609,7 @@ Systems II therefore preserves both propositions:
 
 Tsubame matures when admiration can survive a Sena who is no longer safely perfect.
 
-**Retirement stages and Sena's counter-voice (`D-TSUBAME`; 2026-11-15; GKM-SAA-029, GKM-SAA-148).** The late retirement conflict has an early stage that must not be erased. When Sena announces that she will quit, Tsubame answers '……私は、嫌だ' (`adv_dear_atbm_003.txt` L360–L364), and her goal becomes blocking the retirement by defeating Sena (L440). By Dear 010 the aim works through the joy of rivalry: 'だから、アイドルは辞めさせない', so as to make Sena realise that competing with her as professionals is the greatest joy (`adv_dear_atbm_010.txt` L322–L338). Accepting the retirement is a late development, which Tsubame herself calls 'ただの私のエゴ' when she says she wants Sena to continue (`adv_dear_atbm_024.txt` L250). The premise that idolhood was imposed on Sena is what Tsubame perceived. Sena answers that aiming to be an idol was also her own will (`adv_dear_atbm_024.txt` L512) and that Tsubame always overestimates her (`adv_dear_atbm_012.txt` L314); in Event 021 she marks Tsubame's ideal of her as Tsubame's ('燕にとっては、そうでしょうね', `adv_event_021_main-03.txt` L243).
+**Retirement stages and Sena's counter-voice (`D-TSUBAME`; 2026-11-15; GKM-SAA-029, GKM-SAA-148).** The late retirement conflict has an early stage that must not be erased. When Sena announces that she will quit, Tsubame answers '……私は、嫌だ' (`adv_dear_atbm_003.txt` L360–L364), and her goal becomes blocking the retirement by defeating Sena (L440). By Dear 010 the aim works through the joy of rivalry: 'だから、アイドルは辞めさせない', so as to make Sena realise that competing with her as professionals is the greatest joy (`adv_dear_atbm_010.txt` L322–L338). Tsubame calls her own wish for Sena to continue 'ただの私のエゴ' (`adv_dear_atbm_024.txt` L250). At L305 she separately says that she will respect a genuine decision to retire. This 2026-12-03 correction distinguishes the object of the ego admission from the later allowance. The premise that idolhood was imposed on Sena is what Tsubame perceived. Sena answers that aiming to be an idol was also her own will (`adv_dear_atbm_024.txt` L512) and that Tsubame always overestimates her (`adv_dear_atbm_012.txt` L314); in Event 021 she marks Tsubame's ideal of her as Tsubame's ('燕にとっては、そうでしょうね', `adv_event_021_main-03.txt` L243).
 
 ## 5.4 Rivalry fails when the rival becomes unreachable
 
@@ -643,7 +645,7 @@ This is a broader corpus principle: role permeability is not mask exposure.
 
 Tsubame is one of the strongest controls on Sena's tendency to convert developmental vision into jurisdiction.
 
-When Sena proposes the student-council pseudo-agency, Tsubame immediately identifies the contradiction: will Sena spend herself producing juniors instead of remaining a worthy rival?
+In Event 005 part 01, Tsubame first asks whether Sena thinks she can produce juniors and still beat her (L128/136/148). Rinami then raises a distinct procedural question about the dual role (L154–166). Tsubame questions the special authorization and eventually names the headmaster’s relationship to Sena (L183/221/249/255). Sena reports her own conditions; later enforcement and the affect of Tsubame’s quieter L148 stay open. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 When succession or mentorship becomes a substitute for Sena's own development, Tsubame objects.
 
@@ -675,7 +677,7 @@ This is important: Sena/Tsubame are not a complete governing dyad.
 
 Support evidence significantly revises any "always push harder" model.
 
-During Hiro’s run, Tsubame first encourages persistence. After noticing a change in Hiro’s color, she calls for rest, checks whether Hiro can hear and offers water. Hiro later asks for greater severity and maintains that she can continue. Changed evidence redirects Tsubame’s actions while Hiro still wants more. In a separate rehearsal Tsubame asks Kotone about her sleep and health, then ends the lesson on her own assessment while Kotone says she is energetic.
+During Hiro’s run, Tsubame first encourages persistence. After noticing a change in Hiro’s color, she calls for rest, checks whether Hiro can hear and offers water. Hiro later asks for greater severity and maintains that she can continue. Changed evidence redirects Tsubame’s actions while Hiro still wants more. In a separate rehearsal Tsubame says she came to watch. Kotone objects to the lack of permission and guesses privately that Tsubame is probably concerned before asking aloud for advice. Tsubame asks about sleep and health later, then ends the lesson on her own assessment while Kotone says she is energetic. Kotone’s later cooperation and thanks leave the initial permission objection intact.
 
 Her care can be directive and unwelcome while still being recipient-sensitive.
 
@@ -697,9 +699,9 @@ It creates the next contest.
 
 That is **renewable rivalry** at a vocational scale.
 
-**The wager frees the choice, not the outcome (`D-TSUBAME`; 2026-11-15; HSCA-019).** The wager follows Tsubame's acceptance in Dear 024 that Sena may retire. In Dear 027 Tsubame says she no longer trusts Sena's word, so Sena must promise: if Sena wins the winter H.I.F. she may do as she likes; if Tsubame wins, Sena joins 100 Pro after graduation and keeps fighting her as a same-agency rival 'until her soul burns out' (`adv_dear_atbm_027.txt` L285–L308). Sena accepts: Tsubame, who saved her, has the right to ask this, and entrusting her future to their contest is not bad (L424–L433). The wager does not dictate Sena's future; it makes the choice answerable to a contest Sena consents to.
+**Commitment before terms (`D-TSUBAME`; HSCA-019, corrected 2026-12-03).** Tsubame allows a genuine retirement in Dear 024. In Dear 027 Sena says she will continue before Tsubame sets the wager (L274/279). In Dear 027 Tsubame says she no longer trusts Sena's word, so Sena must promise: if Sena wins the winter H.I.F. she may do as she likes; if Tsubame wins, Sena joins 100 Pro after graduation and keeps fighting her as a same-agency rival 'until her soul burns out' (`adv_dear_atbm_027.txt` L285–L308). Sena accepts: Tsubame, who saved her, has the right to ask this, and entrusting her future to their contest is not bad (L424–L433). The wager does not dictate Sena's future; it makes the choice answerable to a contest Sena consents to.
 
-**A cross-track invariant (2026-11-15; GKM-SAA-285).** Sena's plan to retire is turned back in each track by someone whose agency differs by track. In `U1` she plans to retire from Begrazia (`adv_unit_01-04_14.txt` L381) and retracts it after Re;IRIS defeats Begrazia (`04_23` L93; §8.7.1); Ume's declared wish to keep performing with her (`04_14` L617–L700) and the Re;IRIS defeat both bear on the turn. In `D-TSUBAME` it is Tsubame, through the wager above. In `D-SENA` Sena recalls that she had resolved to retire, lamenting her lack of talent (`adv_dear_jsna_009.txt` L343), and after winning with the Producer she keeps the producer goal but defers it 'much further' (`adv_dear_jsna_010.txt` L177–L182). The invariant is the turning-back; who turns her back is bound to the track.
+**A cross-track invariant (2026-11-15; GKM-SAA-285).** Sena's plan to retire is turned back in each track by someone whose agency differs by track. In `U1` she plans to retire from Begrazia (`adv_unit_01-04_14.txt` L381) and retracts it after Re;IRIS defeats Begrazia (`04_23` L93; §8.7.1); Ume's declared wish to keep performing with her (`04_14` L617–L700) and the Re;IRIS defeat both bear on the turn. In `D-TSUBAME` Sena credits Tsubame’s performance, declares her own commitment before the wager (Dear 027 L274/279) and later accepts the terms (L408–433). The order is the 2026-12-03 correction to attributing her commitment to the wager. In `D-SENA` Sena recalls that she had resolved to retire, lamenting her lack of talent (`adv_dear_jsna_009.txt` L343), and after winning with the Producer she keeps the producer goal but defers it 'much further' (`adv_dear_jsna_010.txt` L177–L182). The invariant is the turning-back; who turns her back is bound to the track.
 
 ## 5.10 Succession must not turn Tsubame into "the next Sena"
 
@@ -725,10 +727,10 @@ The institution loses information if it treats succession as cloning.
 - **REJECT:** private imperfection proves Sena's idol form fraudulent.
 - **PROMOTE:** renewable rivalry is a chosen future architecture.
 - **OPEN:** how much of the bond later monographs should describe using romance-coded language beyond the textually secure language of love, jealousy, and lifelong contest.
-- **REVISE (2026-11-15):** in `D-TSUBAME`, Tsubame first refuses Sena's retirement; acceptance is a late development she calls ego; the 'imposed idolhood' premise is Tsubame's perception, which Sena contests (§5.3 note; GKM-SAA-029, GKM-SAA-148).
+- **REVISE (2026-12-03 qualification of the 2026-11-15 result):** in `D-TSUBAME`, Tsubame initially refuses Sena’s retirement. In Dear 024 she calls her wish that Sena continue her own ego (L250), then allows a genuine decision to retire (L305). The imposed-idolhood premise is Tsubame’s perception, which Sena contests (§5.3, GKM-SAA-029 and GKM-SAA-148).
 - **STRENGTHEN (2026-11-15):** unreachability fails in both directions, and the `D-TSUBAME` crisis turns on a misheard offer of shared burden (§5.4 note; GKM-SAA-093, GKM-SAA-251).
 - **STRENGTHEN WITH BOUNDARY (2026-11-15):** Tsubame's knowledge of Sena is real but bounded in Event 021 (§5.5 note; GKM-SAA-030).
-- **REVISE (2026-11-15):** the winter wager frees Sena's choice, not its outcome; Sena's retirement is turned back in every track by a track-specific agent (§5.9 notes; HSCA-019, GKM-SAA-285).
+- **REVISE (2026-12-03 qualification of the 2026-11-15 result):** in Dear 027 Sena first commits to continuing (L274/L279), then separately accepts Tsubame’s terms and chooses to stake her future on the contest (L408–433). The turning-back of retirement still follows different people and circumstances in each track (§5.9, HSCA-019 and GKM-SAA-285).
 
 ## 5.12 Reconstruction rules
 

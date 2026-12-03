@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 ---
 
 # Amaya Tsubame — audiovisual analysis
@@ -21,7 +21,9 @@ Tsubame directs Ume to finish collecting the paperwork. Her recorded recollectio
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
-Start with the integrated baseline. Use the textual core and AV addendum together for the character reading.
+Start with the [current guarded dialogue and musical adjudication](GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). Its [recording index](GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json) carries the exact source and edition bindings, packet scope, and dispositions. The earlier Phase 3 baseline, voice and music specialist files, original evidence matrix and release metrics are the source histories for this work. The current report supplies the newer dialogue and sung-edition findings beside those records. The public portrait has a separate [source and scope companion](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md).
+
+**Phase 3 Dear 021 erratum, 2026-12-03.** The historical baseline §5.1 (L243) describes leniency as Tsubame’s first reaction to the retirement announcement. The locked chronology puts the council conduct at L57–335 and enjoyable training at L374–414 before Sena announces early retirement at L497–569. The Producer’s inward “empty shell” assessment at L793 concerns the aftermath. The earlier leniency’s cause remains open. The archived audiovisual study retains its original bytes. [Pinned Dear 021](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_atbm_021.txt#L57-L800) · [Dated correction and recording routes](GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#dear-021-baseline-erratum)
 
 | Purpose | Files |
 | --- | --- |

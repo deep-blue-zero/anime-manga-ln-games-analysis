@@ -501,7 +501,7 @@ Phase-4 relationship hypothesis promoted for Phase 6 testing: relation produces 
 | Hiro ↔ China / Ume | **STRENGTHEN** | Hiro actively hosts board-game play and evaluates effort by their enjoyment |
 | Saki ↔ Lilja | **PROMOTE** | Saki explicitly calls Lilja `友達`; rivalry functions as pedagogy and reciprocal motivation |
 | Kotone ↔ Sumika | **PROMOTE** | mutual styling, budget/fashion exchange, shared dessert and peer-image messaging |
-| Sena ↔ Tsubame | **PROMOTE** | ranking rivalry plus recurrent mismatch between developmental praise and perceived condescension; the friction also includes deliberate rank provocation from Sena that Tsubame recognises as habitual, so it is mutual sport as well as misreading (`adv_csprt-2-0049_02` L113) (HSCA-068; RS-II §5) |
+| Sena ↔ Tsubame | **PROMOTE** | ranking rivalry, stated potential for growth and perceived condescension. Tsubame calls Sena a habitual provocateur in the separately written part 02 (`adv_csprt-2-0049_02` L113). The 2026-12-03 K03 comparison keeps the intent open (HSCA-068 historical; RS-II §5) |
 | Kotone ↔ Temari | **PROMOTE / STRENGTHEN** | errands, price comparison, calorie talk, clothes advice, sincere praise and voluntary continued shopping |
 
 **Phase-6 routing note:** relationship depth should track practical access permissions—who may correct, tease, feed, teach, see fear, choose clothes, manage food, or join private rituals—not friendship labels alone.
@@ -849,7 +849,7 @@ Rows above that carried a demonstrated error, or a question the audit closed, no
 | Phase 4 E001–005, `Sena ↔ Misuzu` | — (qualified) | motive OPEN with bearing evidence and competing readings | GKM-SAA-106; E001–005 §7.6, §13.10; RS-I §12.3 |
 | Phase 4 E006–012, `China ↔ Temari` | — (qualified) | verbal recognition cut off in E007 and received in E011; behavioural recognition received in E007 | GKM-SAA-268; E006–012 §3.4, §10.4 |
 | Phase 4 E013–020, `Sena ↔ Mao` | — (qualified) | not a progression; event order OPEN | GKM-SAA-157; E013–020 §1.2, §6.5, §12 |
-| Phase 5 S2 026–050, `Sena ↔ Tsubame` | — (qualified) | adds Sena's deliberate, habitual rank provocation | HSCA-068; S02b §25, §28 |
+| Phase 5 S2 026–050, `Sena ↔ Tsubame` | — (qualified) | Earlier formulation: deliberate habitual provocation. Superseded for purpose by the 2026-12-03 K03 judgment. | HSCA-068 historical; S02b §25, §28 |
 | Phase 5 S3 001–025, `Mao ↔ Lilja` | "Lilja reads him as prince-like senior" | "Lilja reads her as a prince-like senior"; wording only, per MAO-C14 | GKM-SAA-013 |
 
 ### New and extended relation states
@@ -1019,3 +1019,15 @@ Misuzu says she also had fun and Hiro describes the effort in her own terms. Hir
 ## Shuka’s differentiated professional relationships — 2026-12-02
 
 Sena is the school victor whom Shuka would rather avoid in an audition and the named recipient of her recorded congratulations. Misuzu receives an apology before a test of her ability, then challenges Shuka alongside Temari and later receives permission to enter professional life at her own pace. Those juniors report actual instruction after Shuka initially objects. Rinha prompts Shuka to voice her own pre-contest wish. In Hiro’s ending Oboro gives the individual closing address. The alternatives are not one biography. Shuka’s Sena waiting remark establishes personal anticipation, without verified earshot, reply or institutional hiring. [Branch-specific source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s7)
+
+## Tsubame — directed recognition, authority and a partner's choice, 2026-12-03
+
+| Relation | Local transition | Limit |
+| --- | --- | --- |
+| Tsubame ↔ Sena | Q596 gives Tsubame a routine Sena wants to learn and a nickname capable of unsettling her. Q652 shows Tsubame take developmental appraisal as condescension. Q750 shows a new contest emerging from agreement about representative responsibility. | These are different conversations. Teasing, sincerity and superiority can coexist. No private belief or title award is inferred. |
+| Tsubame → Kotone | Q682 admires a shared rival; Q683 begins with asserted authority, ends with a rest decision and receives thanks. | Kotone's inward concern-reading is hedged. The permission issue and objective physical state remain distinct. |
+| Tsubame ↔ Mao | Q694 includes the repair request, raised objection, explanation, offer to replace and qualified acceptance. | Tsubame's actual reason and ongoing consent to later design changes are open. |
+| Tsubame → Ume and animal | Q806 combines concern about over-attention, a softened animal address, embarrassed denial and a return to senior correction. | Reported cat contact and lasting preference remain open. |
+| Sumika ↔ Tsubame | Q808 present contact and feedback frame an earlier refusal to disclose. Tsubame recognizes a change and elects to end her inquiry. | Scope is this encounter. The cause of Sumika's past absence and any later reconsideration remain open. |
+
+[Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)

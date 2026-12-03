@@ -10,11 +10,15 @@ source_boundary: AV revision of GKM_CORE_13_AMAYA_TSUBAME.md based on the comple
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25 — Carbon write-through'
+last_updated: "2026-12-03 — scoped evidence extension"
 title: GKM Core 13 — Amaya Tsubame AV Revision Addendum
 ---
 
 # GKM CORE 13 — AMAYA TSUBAME AV REVISION ADDENDUM
+
+## Guarded extension under Source Lock 1.2 — 2026-12-03
+
+The new clause-level transitions and exact clocks are in the [guarded adjudication](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). Its relationship, speech and performance effects are now part of the living source-facing core and its dated evidence tests. Q694's wider scope strengthens the registered answer, and W16 A contextualizes Q798 without granting a second answer. The Phase 3 claims and earlier recorded amendments below retain their historical boundaries. The four works reviewed for Tsubame's portrait cover mixed and rendered editions. The studio CD track and nuanced private causes remain open.
 
 ## Carbon carry-forward — 2026-11-25
 

@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: "1.2"
-revised: "2026-11-25"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), and REVISE (narrowing) of the story_0071 Sena–Kotone consent critique in §20, §28.12 and §33.7 (HSCA-067). November 25: STRENGTHEN §15 with guarded, exact recorded delivery in the costume exchange."
+version: "1.3"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), and REVISE (narrowing) of the story_0071 Sena–Kotone consent critique in §20, §28.12 and §33.7 (HSCA-067). November 25: STRENGTHEN §15 with guarded, exact recorded delivery in the costume exchange. 2026-12-03: Receive W16 C/D for Tsubame's public fan correction and school authority, and enlarge the accepted Q694 context. Keep the separate Kotone own-person decision out of this receiving tranche."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -58,7 +58,7 @@ The key development is not merely more care. It is **better reading**.
 - Rinami reads Kotone's exhaustion as older-sister overload and temporarily offers her permission to stop performing that role.
 - Mao and Rinami can disagree about a dance, remember earlier disagreements, and treat friction as part of a durable relation rather than evidence that the relation has failed.
 - Tsubame recognizes that Hiro's request for greater severity is precisely when severity must be constrained by physical reality.
-- Kotone reads Tsubame's intrusive training check as concern and thanks her even while complaining about the intrusion.
+- Kotone objects to Tsubame’s entry, privately guesses that she is probably worried and later thanks her.
 - China and Misuzu exchange cultural expertise without either reducing the other to “wealthy beginner” or “lazy girl.”
 - Lilja and Hiro discover that superficially similar physical weakness rests on very different motivational grammars, then design a low-intensity activity that can accommodate both.
 - Sena's peers and juniors increasingly see the person behind the institutional role without needing to declare the role false.
@@ -565,7 +565,7 @@ Tsubame asks Mao to repair a torn costume. Mao uses embroidery to disguise the d
 
 Then Mao explains why she chose it: Tsubame's stage looked to Mao like a golden ascending dragon, forcefully climbing into the sky.
 
-Mao offers to change the embroidery. Tsubame chooses to keep it and allows that it might be good after all. One historical observer reports a pause. Sampled pictures show her gaze averted. [Costume exchange on the original recording](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#the-gold-dragon-on-tsubames-costume).
+Mao offers to replace the embroidery if Tsubame dislikes it. Tsubame chooses to keep it and allows that it might be good after all. The broader guarded original adds her admission that she tore the fabric through carelessness and Rinami’s mediation. Native listeners distinguish a raised objection from the hushed and qualified acceptance. Sampled pictures show averted gaze and crossed arms. The words and offer allow a new choice; Tsubame’s precise motive and the backing during the assent remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) [Costume exchange on the original recording](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#the-gold-dragon-on-tsubames-costume).
 
 This scene is a compact statement of Mao's artistic process. Craft is not merely technical repair. She interprets another performer, materializes the interpretation, and then offers it back to the performer as an object.
 
@@ -974,15 +974,15 @@ Kotone attends Sena's live to “study.” Tsubame is also there, in disguise, a
 
 Both are fans.
 
-Tsubame praises Sena's improved singing and performance, then immediately converts the admiration back into rivalry: they cannot fall behind because she is a rival before she is only an object of fandom.
+Tsubame says Sena’s singing seems to have improved, and insists that they are rivals before they are fans. The native listeners hear her abort enjoyment mid-word and describe the concert as instructive. She gives avoiding a commotion as the reason for her disguise. The singing assessment belongs to her after the omitted set. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 This is a valuable complement to the event-corpus rivalry model. Admiration does not weaken competitive legitimacy. It supplies evidence of what the rival has become.
 
-Part 2 has Tsubame enter Kotone's practice without invitation to check her condition. Kotone correctly infers that the intrusion is probably concern. She asks for dance advice; Tsubame gives it effectively; then she asks whether Kotone is sleeping enough.
+In part 02 Tsubame says that she has come to watch Kotone’s lesson. Kotone objects to the lack of permission. After objecting that she never gave permission, Kotone privately guesses that Tsubame is probably concerned. Kotone outwardly asks for dance advice. Tsubame credits a correction, then asks whether Kotone is sleeping enough.
 
 Kotone says she is fine.
 
-Tsubame does not accept self-report alone. She makes her own judgment from the observed condition and ends the lesson early. Kotone complains but ultimately accepts the call and thanks her.
+Tsubame calls health an idol’s capital and argues that poor health can burden other people. She ends the lesson on her own stated appraisal. The listeners distinguish her forceful entry from later warmer turns. Kotone objects twice, later declines to oppose and thanks her. The initial objection, the hedged inner guess and the later cooperation all remain part of the exchange.
 
 This is health-sensitive mentorship in a harder register than Rinami's hospitality or Misuzu's anticipatory environmental design.
 
@@ -990,7 +990,7 @@ This is health-sensitive mentorship in a harder register than Rinami's hospitali
 
 - **Tsubame — STRENGTHEN:** fandom and rivalry are not opposites; she can openly admire Sena's growth while treating it as competitive data.
 - **Tsubame → Kotone — PROMOTE:** mentorship includes technical correction plus willingness to override a junior's training preference when health appears at risk.
-- **Kotone — STRENGTHEN:** she can distinguish intrusive concern from exploitative control and accept the former when the evidence is good.
+- **Kotone — STRENGTHEN:** her local guess of concern, her expressed objection and her later thanks each supply a different response to the same intervention.
 - **Kotone ↔ Tsubame — PROMOTE:** complaint, trust, correction, and gratitude can coexist in one short interaction.
 - **Tsubame — STRENGTHEN:** health is explicitly framed as professional capital whose loss imposes costs on others.
 
@@ -1286,7 +1286,7 @@ The text is sufficient for factual structure but several claims depend on degree
 7. `story_0071/part_02` — Sena's ordinary food awkwardness and embarrassment at Temari's “cute” evaluation.
 8. `story_0075/part_02` — first-year Mao failure, height-based self-criticism, and Rinami's `カッコいい` affirmation.
 9. `story_0079/part_01` — Tsubame's attempt to disguise fandom as study/rivalry.
-10. `story_0079/part_02` — Kotone's complaint → recognition of concern → acceptance/gratitude toward Tsubame.
+10. `story_0079/part_02` — Kotone’s complaint, hedged inward guess, outward request for advice and later cooperation and thanks. Tsubame’s initial instruction and later health rationale have separate placements.
 
 ## P1
 

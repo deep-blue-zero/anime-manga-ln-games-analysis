@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), a consistency fix of the §14 dance-trainer pronoun, and REVISE of the Sena–Tsubame 'semantic mismatch' framing in §25, §27, §28 and §30.4 (HSCA-068)."
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031), a consistency fix of the §14 dance-trainer pronoun, and REVISE of the Sena–Tsubame 'semantic mismatch' framing in §25, §27, §28 and §30.4 (HSCA-068). 2026-12-03: Receive Q652 K03: separate rankings, spoken comparison and partial final voice; preserve HSCA-068 as the earlier textual interpretation."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -687,11 +687,13 @@ They then share a giant parfait because Sumika wanted it but could not finish on
 
 A dance test again places Sena first and Tsubame second. Tsubame immediately demands a rematch. Sena tells her she is focusing too much on Sena's performance and should be more natural. Then Sena says Tsubame is still unfinished—and that this is wonderful because it means she can continue growing.
 
-Tsubame hears condescension. Mao and Rinami understand that Sena is trying to praise potential but observe that it sounds like provocation.
+Tsubame hears condescension. Rinami interprets Sena as conveying the possibility she sees in Tsubame. Mao says it sounds like provocation.
+
+**Guarded part 01, 2026-12-03.** The trainer gives the test ranking and Mao gives the rematch verdict. Both dances are skipped. Tsubame presses for a reason and the challenge sharpens across Sena’s assessment of her current dancing and capacity to grow. Mao's complete last sentence is in A1, with only partial heard coverage of L149/L150 at the approved cap. Part 02 supplies independent written context. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 This is an important Sena/Tsubame communication mismatch: Sena's own history makes “unfinished” developmentally precious, but Tsubame's rival orientation hears rank dominance.
 
-**Qualification (HSCA-068; REVISE of the mismatch framing, 2026-11-15).** The scene does not show Tsubame simply mishearing developmental praise. In the same exchange Sena makes explicit superiority claims: she has no intention of losing to Tsubame yet (`adv_csprt-2-0049_01` L32), the result would be the same however many times they danced (L44), and her own dance is the more complete (L102). She then laughs at Tsubame's anger (L136). In part 2 Tsubame names this as Sena's habitual skill at provocation, `相変わらず人を煽るのが上手い女だ` (`_02` L113), and Sena again pairs praise with rank by calling Tsubame the academy's No.2, after herself (L123). Sena's speech therefore combines sincere valuation of Tsubame's growth with knowing, playful rank provocation that Tsubame recognizes as habitual; the friction is mutual sport as well as misreading. Rinami's reading that Sena wants to convey talent (`_01` L143) and Mao's verdict that it sounds only like provocation (L149) are observer judgments, and the two readings can coexist. Relationship Systems II §5 already models the pair as adversarial intimacy. The tone itself remains AV-gated.
+**Qualification (HSCA-068; REVISE of the mismatch framing, 2026-11-15).** The scene does not show Tsubame simply mishearing developmental praise. In the same exchange Sena makes explicit superiority claims: she has no intention of losing to Tsubame yet (`adv_csprt-2-0049_01` L32), the result would be the same however many times they danced (L44), and her own dance is the more complete (L102). She then laughs at Tsubame's anger (L136). In part 2 Tsubame names this as Sena's habitual skill at provocation, `相変わらず人を煽るのが上手い女だ` (`_02` L113), and Sena again pairs praise with rank by calling Tsubame the academy's No.2, after herself (L123). The wording combines a statement that Tsubame can grow with explicit superiority claims. The 2026-12-03 K03 readback leaves sincere encouragement, condescension and deliberate provocation as live interpretations. Rinami's reading that Sena wants to convey talent (`_01` L143) and Mao's verdict that it sounds only like provocation (L149) are observer judgments, and the two readings can coexist. Relationship Systems II §5 already models the pair as adversarial intimacy. The heard escalation now supports Tsubame’s local reception at Q652. Sena’s mixture of goodwill, habitual play and condescension remains interpretive.
 
 Part 2 moves to council administration. Sena and Tsubame process documents with intimidating speed. Tsubame tells Ume and China they will be responsible for this work next year. Sena says not to worry because they will be taught—by Tsubame. When Tsubame objects, Sena praises her as more capable outside idol work, then identifies her as the academy's No.2 idol as well.
 
@@ -699,7 +701,7 @@ Ume's surprised reaction irritates Tsubame enough that she promises very thoroug
 
 ### Claim transitions
 
-- **Sena ↔ Tsubame — PROMOTE/STRENGTHEN, wording REVISED 2026-11-15 (HSCA-068):** Sena pairs sincere valuation of Tsubame's growth with deliberate, playful rank provocation that Tsubame recognizes as habitual (`相変わらず人を煽るのが上手い`); the friction is mutual sport as well as misreading. Earlier wording: “rivalry contains a systematic mismatch between Sena's developmental praise and Tsubame's sensitivity to hierarchy.”
+- **Sena ↔ Tsubame — REVISE, 2026-12-03 (K03, qualifying HSCA-068):** Sena presents incompletion as room for growth and speaks from a position of superiority. Tsubame hears the remark as looking down on her; in the following written part she says Sena habitually provokes. Encouragement and play remain possible alongside unintended condescension. Earlier wording: “rivalry contains a systematic mismatch between Sena's developmental praise and Tsubame's sensitivity to hierarchy.”
 - **Sena — STRENGTHEN:** she values incompletion because it preserves growth; this is consistent with her own fear of developmental closure.
 - **Tsubame — STRENGTHEN:** administrative competence is elite and highly trusted by Sena.
 - **Student council — PROMOTE:** succession includes explicit skills transfer from current leaders to Ume and China, not merely appointment to titles.
@@ -879,7 +881,7 @@ Temari's remembered shopping volume is not enough to infer a socioeconomic profi
 | Hiro ↔ China/Ume | **STRENGTHEN** | Hiro actively hosts friend-play and values their enjoyment |
 | Saki ↔ Lilja | **PROMOTE** | explicit `友達`; rivalry pedagogy and reciprocal motivation |
 | Kotone ↔ Sumika | **PROMOTE** | mutual styling, budget/fashion exchange, dessert sharing |
-| Sena ↔ Tsubame | **PROMOTE** | rank rivalry plus persistent misreading of “unfinished” praise, alongside Sena's deliberate rank provocation that Tsubame names as habitual (HSCA-068; §25) |
+| Sena ↔ Tsubame | **PROMOTE** | rank rivalry, Sena’s stated growth potential and superiority, and perceived condescension in K03. Encouragement, playful provocation and rank assertion remain live readings. Tsubame’s comment about habitual provocation comes from the separate written Part 02 (HSCA-068 and §25) |
 | Kotone ↔ Temari | **PROMOTE/STRENGTHEN** | errands, shopping, diet talk, clothes recommendations, sincere praise |
 
 ---
@@ -951,7 +953,7 @@ This matters for simulation because the likely advice-giver depends on the domai
 
 ## 30.4 Incompletion as developmental value
 
-**STRENGTHEN.** Sena's praise of Tsubame as unfinished clarifies a major Sena motif: an unfinished person remains capable of becoming more. The tragedy is that this compliment arrives in language a rival hears as domination. (Qualified 2026-11-15, HSCA-068: the same scene pairs the compliment with Sena's knowing rank provocation, which Tsubame calls habitual (`adv_csprt-2-0049_02` L113), so the friction is partly mutual sport rather than only a tragic mishearing; see §25.)
+**STRENGTHEN.** In K03 Sena describes unfinished ability as room to grow while declaring her own superiority. Rinami hears an attempt to recognize talent, and Mao’s full pinned line describes the effect as provocation. Tsubame receives the phrasing as condescension. Encouragement, playful provocation and rank assertion remain live readings of Sena’s intent (HSCA-068, 2026-11-15, qualified by the 2026-12-03 K03 adjudication in §25). Tsubame’s description of Sena as habitually provoking people is from the separate written Part 02 (`adv_csprt-2-0049_02` L113), outside K03’s heard guard.
 
 ## 30.5 Ordinary pleasure as relational infrastructure
 
@@ -1013,7 +1015,7 @@ Soft formal/polite language can coexist with remarkably detailed practical plann
 
 ### Sena
 
-Hyperbolic Kotone statements are delivered as factual self-description from Sena's perspective. Praise of Tsubame likewise arrives in language she considers plain truth even when others experience it as provocation.
+Hyperbolic Kotone statements are delivered as factual self-description from Sena's perspective. Sena voices an appraisal of Tsubame’s potential. Rinami reads it as praise, Mao calls it provocation, and the guard leaves Sena’s appraisal motive open.
 
 ### Tsubame
 

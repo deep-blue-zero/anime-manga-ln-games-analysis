@@ -64,7 +64,9 @@ In their first encounter one student identifies Sena as the Prima Stella and ano
 
 ## Completion boundary
 
-Individual Gate E remains open. The recorded date experiment resolves the 3-0086-03 performance question. The arcade recognition now has a named source and interval. Other applicable requests keep their separate dispositions. The Phase 3 report records the earlier delivery. The separate reviews supply the hearing and sampled-picture evidence for the named support scenes. [Package file map](README.md) · [AV verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md).
+The document's original completion state, open individual Gate E, applied when the initial Carbon routes below were received. The separate 3-0086-03 and arcade reviews supplied their own named delivery answers. The Phase 3 report records the earlier delivery. The separate reviews supply the hearing and sampled-picture evidence for the named support scenes. [Package file map](README.md) · [AV verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md).
+
+The [2026-12-03 current adjudication](GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) receives five further numbered P0s and four core P1s at their exact scopes, with Q694 refined rather than counted again. Its admitted four-song corpus supports the individual Gate E decision at the scoped editions. Exact commercial/CD matching stays open. The original listening and edition commitments used below retain their own clocks.
 
 ## The gold dragon on Tsubame’s costume
 
