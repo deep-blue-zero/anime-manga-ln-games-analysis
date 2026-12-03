@@ -1,0 +1,2940 @@
+{
+  "series": "GKM",
+  "artifact_type": "audiovisual_recording_index",
+  "character": "Fujita Kotone / 藤田ことね",
+  "source_lock": "1.2 revision 88",
+  "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "context": "Exact guard and source-scope index accompanying the 2026-12-03 adjudication. Native opinions and technical paths preserve their contribution boundaries.",
+  "proposed_public_receiving": {
+    "archived_published_predecessor": {
+      "native_windows": 98,
+      "person_scope_answers": 116
+    },
+    "new_unique_guards": 9,
+    "new_kotone_answers": 9,
+    "successor_if_adopted": {
+      "native_windows": 107,
+      "person_scope_answers": 125
+    },
+    "formal_local_separate": {
+      "native_windows": 132,
+      "person_scope_answers": 173
+    }
+  },
+  "native_record_receipts": {
+    "M25": {
+      "manifest_sha256": "b2a3f40c50e3ff63efae414fdf4c7b5305f11382dfe15e58931d75102d8901e4",
+      "scoped_disposition_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "native_verification_reports": [
+        "83e80623c71881e9de16da8eaec828e67f754d5f46cd0af265ceb3f5e44c74d4"
+      ],
+      "historically_verified_sealed_payloads_rehashed": 21
+    },
+    "M28": {
+      "manifest_sha256": "7c1c83483ef2655fc0434fe64dad788b45e5ee763c66b59b7fede0b25d2875f7",
+      "scoped_disposition_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "native_verification_reports": [
+        "a715b0107b95b559e72044a1175b8aeab75a0e1b820142170289150217306cd4"
+      ],
+      "historically_verified_sealed_payloads_rehashed": 21
+    },
+    "M31": {
+      "manifest_sha256": "fba41266f6fb34571619cda56e6c149c32d7ae0f5a75b6cdd57f7bbf5ce4b50c",
+      "scoped_disposition_sha256": "0c2e4b77bcc0bf028d7a8788823a91bfdcea02ddfdd21e7906c4955cc12541cb",
+      "native_verification_reports": [
+        "3e3f918d4fd4dac336a9479a9acc6c33c05ddce109c75dee14b3a21975df6b29"
+      ],
+      "historically_verified_sealed_payloads_rehashed": 21
+    },
+    "M32": {
+      "manifest_sha256": "ef9ac6fd2d15fb60d63f037a70be58ad65f85eb6ee7932a6d085c32527279f26",
+      "scoped_disposition_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "native_verification_reports": [
+        "6f526d940f326cf3470ab9fe3305fa476983a4ca06a52e30301c3110cb95e08b"
+      ],
+      "historically_verified_sealed_payloads_rehashed": 29
+    },
+    "M33": {
+      "manifest_sha256": "9201e98c7b7c9fb2e415370a3a140d7f64ad8574a70884dde2ee3315d24acce6",
+      "scoped_disposition_sha256": "3d1c10aedf854b8ce163e76de080314055e61c89f758bbcbc4124617d1197f31",
+      "native_verification_reports": [
+        "e22aea8d768541708259beed9c1d4cbb09570e37db500cc3707afb3e3d6a4b54"
+      ],
+      "historically_verified_sealed_payloads_rehashed": 13
+    }
+  },
+  "recordings": [
+    {
+      "window": "D",
+      "provider_id": "b-ExNeF5KGE",
+      "provider_format": "399+251",
+      "public_video": "https://www.youtube.com/watch?v=b-ExNeF5KGE",
+      "parent_half_open_s": [
+        99.4,
+        205.34
+      ],
+      "child_half_open_s": [
+        5.583,
+        111.523
+      ],
+      "parent_sha256": "4c8d6d39e5874eea2e2ee53c904ba8a61571afa709db8079174250f880ac3991",
+      "child_sha256": "c588ebb070c7ee68780cf6b427a8c86e2123d5b36e1264f7102e14147e73c333",
+      "rev88_source": {
+        "path": "Resource/adv_csprt-2-0079_02.txt",
+        "blob": "b16fd44099d772f87cc7909b04f5dceccfb0546b",
+        "lf_sha256": "fed94219d5e579530e7788f14668f0d852e627ab7406794eeaa63fecc54eef43",
+        "bytes_in_git": 104638,
+        "physical_lines": 184
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 683,
+        "priority": "P0",
+        "part": "adv_csprt-2-0079_02",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 0,
+      "manifest": "M25",
+      "native_selector": "D",
+      "media_first_returns": [
+        {
+          "observation_id": "01c_blind_CD_observer_1:D",
+          "pointer": "/clips/D",
+          "frozen_return_sha256": "7199913eaeb64d04aadbbb407221fbb3fe0ef1ac4f70e8faa3b3159c062b17e1",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_CD_observer_2:D",
+          "pointer": "/clips/D",
+          "frozen_return_sha256": "f8096d2a2cd7e200f2132acbc7a3007453eff1c349166782f28fb6395e80bca0",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "03c_challenger_CD_stage1_blind:D",
+          "pointer": "/windows/WINDOW_D",
+          "frozen_return_sha256": "769204e124f6f6493286f34f52ddb645767672265fbf88eb003d5b65d972baef",
+          "role": "media-first challenger"
+        }
+      ],
+      "bound_stage2_sha256": "dd51f7640a2063036a8bbc955451c54822c110d7609890a17285728b1966cba0",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "Q683-C01",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0079_02.txt L5-L26,L29,L41,L51,L57 / CAPTION_ANCHOR_READBACK.json D rows / 03d D1",
+          "source_lines_mentioned": [
+            5,
+            26,
+            29,
+            41,
+            51,
+            57
+          ],
+          "native_predicate": "Tsubame barges dramatically into Kotone's dance studio to observe uninvited (L5-41), met by Kotone's explicit permission objection (L51) and Tsubame's brusque directive (L57).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D1",
+              "pointer": "/propositions/16"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C02",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0079_02.txt L61-L68 / CAPTION_ANCHOR_READBACK.json D L65 (122.0/28.183 s) / 01c / 01d / 03c / 03d D2",
+          "source_lines_mentioned": [
+            61,
+            65,
+            68
+          ],
+          "native_predicate": "Kotone's conditional recognition of concern at L65 ('（あ～、心配してくれてんだナ～多分）') is separately marked as an audience-audible interior thought/aside NOT addressed to Tsubame.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D2",
+              "pointer": "/propositions/17"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C03",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0079_02.txt L72-L110 / 01c / 01d / 03c / 03d D3",
+          "source_lines_mentioned": [
+            72,
+            110
+          ],
+          "native_predicate": "Kotone explicitly requests dance advice (L72), initiating a bounded non-vocal practice montage (L86-91) and breathless improvement (L94-109) with ZERO singing and without crediting out-of-window performance.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D3",
+              "pointer": "/propositions/18"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C04",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0079_02.txt L116-L183 / CAPTION_ANCHOR_READBACK.json D L128,L159,L168,L178 / 03d D4-D7",
+          "source_lines_mentioned": [
+            116,
+            128,
+            159,
+            168,
+            178,
+            183
+          ],
+          "native_predicate": "Across L116-L178, deliberate silence, a caring sigh cueing warm score, unilateral protective dismissal, and Kotone's yielding acceptance and thanks show surprise, tactical cooperation, independent resolve, and mutual care coexisting.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D4",
+              "pointer": "/propositions/19"
+            },
+            {
+              "native_adjudication_id": "D5",
+              "pointer": "/propositions/20"
+            },
+            {
+              "native_adjudication_id": "D6",
+              "pointer": "/propositions/21"
+            },
+            {
+              "native_adjudication_id": "D7",
+              "pointer": "/propositions/22"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C05",
+          "native_disposition": "REVISE",
+          "script_anchor": "adv_csprt-2-0079_02.txt L10,L63-L64,L74,L85,L89,L106,L127,L138 / 03d Section 4",
+          "source_lines_mentioned": [
+            10,
+            63,
+            64,
+            74,
+            85,
+            89,
+            106,
+            127,
+            138
+          ],
+          "native_predicate": "Single-BGM pre-silence descriptions, absence of 2D sweat-drops, and Stage 1 03c's omission of the paraffin vignette/box styling require precision alignment with rev-88.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "consolidated_receipt_scope": "Native coordinator’s cross-observer music, sweat and vignette cue reconciliation in the scoped disposition. No single historical stage-two proposition ID asserted."
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C06",
+          "native_disposition": "DOWNGRADE",
+          "script_anchor": "adv_csprt-2-0079_02.txt L41,L65,L128,L159,L168 / GEMINI_SENA_TSUBAME_KOTONE_FOUR_WINDOWS.md L11 / 03d D10",
+          "source_lines_mentioned": [
+            11,
+            41,
+            65,
+            128,
+            159,
+            168
+          ],
+          "native_predicate": "Kotone's conditional inner thought (L65 '多分') and fond teasing (L168 '相変わらず心配性ですね') establish Tsubame's declared motive or prior off-screen history.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D10",
+              "pointer": "/propositions/25"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C07",
+          "native_disposition": "REJECT",
+          "script_anchor": "adv_csprt-2-0079_02.txt L51,L94,L116,L120,L159,L168,L178 / REV1_REVIEWER_BOUNDARY/RECEIVER_SOURCE_MAP.md L28 / 03d D8-D9",
+          "source_lines_mentioned": [
+            28,
+            51,
+            94,
+            116,
+            120,
+            159,
+            168,
+            178
+          ],
+          "native_predicate": "Kotone's final lack of opposition (L168) and thanks (L178) retroactively prove initial consent at L51, OR Tsubame's observation judgment (L159) and Kotone's panting (L94) certify an objective medical diagnosis.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D8",
+              "pointer": "/propositions/23"
+            },
+            {
+              "native_adjudication_id": "D9",
+              "pointer": "/propositions/24"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "Q683-C08",
+          "native_disposition": "OPEN",
+          "script_anchor": "02_REV1_EXACT_FOUR_WINDOW_ACCEPTANCE.json L2,L27,L103 / 03d D9,D10,X3",
+          "source_lines_mentioned": [
+            2,
+            27,
+            103
+          ],
+          "native_predicate": "Off-screen trigger prompting Tsubame's studio sprint (L5), Kotone's objective sleep/medical condition, any subsequent out-of-window performance, and individual Gate E status.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "D9",
+              "pointer": "/propositions/24"
+            },
+            {
+              "native_adjudication_id": "D10",
+              "pointer": "/propositions/25"
+            },
+            {
+              "native_adjudication_id": "X3",
+              "pointer": "/propositions/2"
+            }
+          ]
+        }
+      ],
+      "prior_public_recording": {
+        "question": "Q683",
+        "guard": "D",
+        "edition_group": "cumulative 25",
+        "source": {
+          "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "path": "Resource/adv_csprt-2-0079_02.txt",
+          "lines": [
+            5,
+            183
+          ],
+          "git_blob": "b16fd44099d772f87cc7909b04f5dceccfb0546b",
+          "lf_sha256": "fed94219d5e579530e7788f14668f0d852e627ab7406794eeaa63fecc54eef43",
+          "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0079_02.txt#L5-L183"
+        },
+        "parent": {
+          "public_recording_id": "b-ExNeF5KGE",
+          "sha256": "4c8d6d39e5874eea2e2ee53c904ba8a61571afa709db8079174250f880ac3991",
+          "nominal_half_open_s": [
+            99.4,
+            205.34
+          ]
+        },
+        "child": {
+          "sha256": "c588ebb070c7ee68780cf6b427a8c86e2123d5b36e1264f7102e14147e73c333",
+          "half_open_s": [
+            5.583,
+            111.523
+          ]
+        },
+        "scope": "P0 own-person. Coda guard excludes pad; Kotone's own answer outside this adoption.",
+        "cue_join_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de",
+        "stream_mapping": {
+          "signed_parent_minus_child_exact_s": "93817/1000",
+          "signed_parent_minus_child_s": 93.817,
+          "v0_matched_packets": 6699,
+          "a0_matched_packets": 5582,
+          "max_pts_residual_s": 0.0
+        }
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "Her explicit initial permission objection, audience-audible formally inner probably-worried aside, outward request for advice, later protest at ending early, non-opposition and closing thanks remain distinct. The three first accounts support the heard interior/exterior contrast and a less resistant, warmer close.",
+        "scope_qualifications": [
+          "The formal inner assignment, hedged 多分 and sampled closed-mouth pictures support audience access rather than an outward message to Tsubame. Do not turn omitted actorId or 1fps stills into uninterrupted lip-motion proof.",
+          "Her later cooperation and thanks do not retroactively supply permission at the start, establish Tsubame private motive, or prove objective sleep/medical condition.",
+          "The depicted practice is sampled and its coaching partly elided. No continuous full dance or independently measured improvement is received. Closing thanks is scoped before child111.523; excluded trailing pad receives no credit."
+        ]
+      }
+    },
+    {
+      "window": "K02",
+      "provider_id": "L4H3WtfYUHk",
+      "provider_format": "137+251",
+      "public_video": "https://www.youtube.com/watch?v=L4H3WtfYUHk",
+      "parent_half_open_s": [
+        66.2,
+        141.4
+      ],
+      "child_half_open_s": [
+        4.633,
+        79.833
+      ],
+      "parent_sha256": "9519edc0170e293dcdf2751f067e1f4dcf8907e6fb75a960e2f78a8300a8392c",
+      "child_sha256": "5a2d731c3c618596eda2260c4ca38a873e7195451fbebef30f523bcabd84a51e",
+      "rev88_source": {
+        "path": "Resource/adv_csprt-2-0015_02.txt",
+        "blob": "0aadc3bd46d2be97cb1ee58a3bc779a0365667de",
+        "lf_sha256": "05c8b20b5905740832bb18e5e5e4ab41907d6c1e7900f91f1e47caedd3f7fbff",
+        "bytes_in_git": 91684,
+        "physical_lines": 161
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 619,
+        "priority": "P0",
+        "part": "adv_csprt-2-0015_02",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M28",
+      "native_selector": "K02",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_Y_stage1_blind:K02",
+          "pointer": "/windows_analysis/K02",
+          "frozen_return_sha256": "94db06235d4871e745bb6ef854d6eb103629d04c069c6c81bc126b604624ba0c",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_Y_observer_1:K02",
+          "pointer": "/windows/K02",
+          "frozen_return_sha256": "286adbd61aed258105f4a9ad87231a653e5254c090b439f7dacf73b174be4453",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_Y_observer_2:K02",
+          "pointer": "/windows/0",
+          "frozen_return_sha256": "4299d5bc34a0fd324f0d711ca3526c9b000c1453d492cb717606a89da31b4ad5",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "3fe191b3300b23bc45b1229665c1399064f61784ae1c5c2eefb8dfd05ef3c495",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "KY-01",
+          "native_disposition": "PRESERVE",
+          "script_anchor": "adv_csprt-2-0015_02 L5-L156 (excluding pre-guard adv_csprt-2-0015_01 L133)",
+          "source_lines_mentioned": [
+            5,
+            133,
+            156
+          ],
+          "native_predicate": "Part 02 cafeteria scope isolation, strict exclusion of Part 01 classroom shared-earphone encounter and L133 familiarity rebuke, and refutation of generic MKV 'eng' language tag.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-01",
+              "pointer": "/six_label_adjudication/0"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-02",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0015_02 L5-L89 (voice ttmr-001..009, fktn-001..003; BGM comical-001 -> stop L64 -> panic-001 L77)",
+          "source_lines_mentioned": [
+            5,
+            64,
+            77,
+            89
+          ],
+          "native_predicate": "Temari's voiced inward calorie-vs-craving deliberation (L5-L28, isInner=true, paraffin L13), sharp voiced startle at Kotone's arrival (L31-L47), panicked accidental half-katsudon button press across BGM dropout (L64-L77), and sheepish partial concession (L89).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-02",
+              "pointer": "/six_label_adjudication/1"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-03",
+          "native_disposition": "OPEN",
+          "script_anchor": "adv_csprt-2-0015_02 L55-L156 (voice fktn-002..007, ttmr-010..013; SE L148 walk-in-02; motion L155 tereru-003_in)",
+          "source_lines_mentioned": [
+            55,
+            148,
+            155,
+            156
+          ],
+          "native_predicate": "Interpersonal valence of Kotone's interruption, separate tofu-hamburg choice, meal-splitting pitch, and seat-taking exit versus Temari's brief agreement turning into social objection (L139) and closing outcry (L156).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-03",
+              "pointer": "/six_label_adjudication/2"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-04",
+          "native_disposition": "REJECT",
+          "script_anchor": "adv_csprt-2-0015_02 L1-L3, L55-L156",
+          "source_lines_mentioned": [
+            1,
+            3,
+            55,
+            156
+          ],
+          "native_predicate": "Any claim that K02 visually depicts an exact meal (half-katsudon or tofu hamburg), a ticket machine/purchase, an act of eating together, or Temari's private acceptance—or cites the static non-diegetic left-border earphone art as diegetic dining evidence.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-04",
+              "pointer": "/six_label_adjudication/3"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "exact_shift_rational_s": "61567/1000",
+        "v0_packets": 2400,
+        "a0_packets": 4003,
+        "max_abs_pts_residual_s": 0.0
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "Temari’s private food calculation is interrupted by Kotone’s energetic practical proposal. Temari gives a brief なるほど acknowledgment then objects to the social arrangement. Kotone claims she will secure a seat; completed joint dining and final agreement are not established.",
+        "scope_qualifications": "No Part 01 earphone intimacy, rendered meal/vending prop or final assent. The brief practical acknowledgment must remain visible."
+      }
+    },
+    {
+      "window": "K04",
+      "provider_id": "PAgKJJ9XMjk",
+      "provider_format": "137+251-1",
+      "public_video": "https://www.youtube.com/watch?v=PAgKJJ9XMjk",
+      "parent_half_open_s": [
+        0.2,
+        121.06
+      ],
+      "child_half_open_s": [
+        0.233,
+        121.093
+      ],
+      "parent_sha256": "1ec8aa13361c0d418c536efe595691f792159255da73acd5989e2cd13920da0a",
+      "child_sha256": "01604318e441642c502a3c7c2fba013d03736e9de3125aae21757676c9842a7c",
+      "rev88_source": {
+        "path": "Resource/adv_csprt-2-0058_01.txt",
+        "blob": "341813732e031f90758c79a13924721d67194f2e",
+        "lf_sha256": "993de4f19428eeb7010d6a3d1b10244b9c1502ddb3e6b7390a3c6855a60ad427",
+        "bytes_in_git": 116174,
+        "physical_lines": 202
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 676,
+        "priority": "P0",
+        "part": "adv_csprt-2-0058_01",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M28",
+      "native_selector": "K04",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_Y_stage1_blind:K04",
+          "pointer": "/windows_analysis/K04",
+          "frozen_return_sha256": "94db06235d4871e745bb6ef854d6eb103629d04c069c6c81bc126b604624ba0c",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_Y_observer_1:K04",
+          "pointer": "/windows/K04",
+          "frozen_return_sha256": "286adbd61aed258105f4a9ad87231a653e5254c090b439f7dacf73b174be4453",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_Y_observer_2:K04",
+          "pointer": "/windows/1",
+          "frozen_return_sha256": "4299d5bc34a0fd324f0d711ca3526c9b000c1453d492cb717606a89da31b4ad5",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "3fe191b3300b23bc45b1229665c1399064f61784ae1c5c2eefb8dfd05ef3c495",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "KY-05",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0058_01 L5, L24-L99 (voice hrnm-001..006, fktn-001..003; BGM daily-002 -> stop L99)",
+          "source_lines_mentioned": [
+            5,
+            24,
+            99
+          ],
+          "native_predicate": "Walkway encounter (L5 voiced inward, L24-L55), park transition (L59-L60) and ice offer (L68), and Kotone's sharp voiced vitality shift before vs after the ice (gravelly slurred L31 -> exuberant gratitude L80 and rapturous relief L90).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-05",
+              "pointer": "/six_label_adjudication/4"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-06",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-2-0058_01 L107-L197 (voice fktn-004..010, hrnm-007..010; BGM pretty-001 L119; motions L178 naderu-002_lp, L196 kobiru-001_in)",
+          "source_lines_mentioned": [
+            107,
+            119,
+            178,
+            196,
+            197
+          ],
+          "native_predicate": "Kotone's attributed summer heat and concurrent school/lesson/sibling load (L107-L133), senior-junior register calibration (desu/masu + audible ちびたち->いもーとたち self-correction at L118), mutual older-sister empathy (L140-L168), and explicitly temporary, chuckled-hedged role switch (L186 -> L197).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-06",
+              "pointer": "/six_label_adjudication/5"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-07",
+          "native_disposition": "DOWNGRADE",
+          "script_anchor": "adv_csprt-2-0058_01 L3, L68-L90, L178-L197",
+          "source_lines_mentioned": [
+            3,
+            68,
+            90,
+            178,
+            197
+          ],
+          "native_predicate": "Distinguishing offered care and immediate heard relief from rendered diegetic props (ZERO ice cream/popsicle, shared bench seating, or physical head-pat contact in central viewport) and from longer-term recovery.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-07",
+              "pointer": "/six_label_adjudication/6"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-08",
+          "native_disposition": "REVISE",
+          "script_anchor": "adv_csprt-2-0058_01 L197 vs excluded post-cap adv_csprt-2-0058_02 L5, L25, L31, L44",
+          "source_lines_mentioned": [
+            5,
+            25,
+            31,
+            44,
+            197
+          ],
+          "native_predicate": "Precision seam boundary keeping L197 cleanly inside (< 121.093 s child) while excluding the 121.067 s parent / 121.100 s child cover and Part 02 hallway greeting/cookie reciprocity, and correcting blind ~1 fps quantization of the 02:01 cover still.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-08",
+              "pointer": "/six_label_adjudication/7"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "exact_shift_rational_s": "-33/1000",
+        "v0_packets": 3820,
+        "a0_packets": 6365,
+        "max_abs_pts_residual_s": 0.0
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "Rinami privately notices Kotone, approaches and offers a cool pause. Kotone reports heat and family work, then brightens into a joking temporary younger-sister role. Rinami’s manner makes this a specific response to Kotone’s circumstances; it is neither a clinical diagnosis nor proof of durable recovery.",
+        "scope_qualifications": "No central rendered popsicle, headpat contact, shared-bench contact, later cookies or post-cap greeting. Static border decoration is not diegetic evidence."
+      }
+    },
+    {
+      "window": "K05",
+      "provider_id": "OPHyCBhHQvQ",
+      "provider_format": "299+251",
+      "public_video": "https://www.youtube.com/watch?v=OPHyCBhHQvQ",
+      "parent_half_open_s": [
+        185.15,
+        270.12
+      ],
+      "child_half_open_s": [
+        6.134,
+        91.104
+      ],
+      "parent_sha256": "35e1d5da8ea361acd4449a5646095082ac54c1c90ecf76457a1a2675b064014d",
+      "child_sha256": "e359fba571b56ae4dae77739daa494a37ce74c6aa646bc5bd8dced7e696e2b6c",
+      "rev88_source": {
+        "path": "Resource/adv_csprt-3-0014_03.txt",
+        "blob": "c4fed4076a6ca2eb64b6a82063115bc1f0f0d1b4",
+        "lf_sha256": "1318190b380b1633ab2a0f40c5f6830b999dc4050bb41df8fb4f7d4f398e7d78",
+        "bytes_in_git": 60205,
+        "physical_lines": 116
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 712,
+        "priority": "P0",
+        "part": "adv_csprt-3-0014_03",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M28",
+      "native_selector": "K05",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_Y_stage1_blind:K05",
+          "pointer": "/windows_analysis/K05",
+          "frozen_return_sha256": "94db06235d4871e745bb6ef854d6eb103629d04c069c6c81bc126b604624ba0c",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_Y_observer_1:K05",
+          "pointer": "/windows/K05",
+          "frozen_return_sha256": "286adbd61aed258105f4a9ad87231a653e5254c090b439f7dacf73b174be4453",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_Y_observer_2:K05",
+          "pointer": "/windows/2",
+          "frozen_return_sha256": "4299d5bc34a0fd324f0d711ca3526c9b000c1453d492cb717606a89da31b4ad5",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "3fe191b3300b23bc45b1229665c1399064f61784ae1c5c2eefb8dfd05ef3c495",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "KY-09",
+          "native_disposition": "STRENGTHEN",
+          "script_anchor": "adv_csprt-3-0014_03 L7-L71 (excluding pre-guard adv_csprt-3-0014_02 L118 partial & L122)",
+          "source_lines_mentioned": [
+            7,
+            71,
+            118,
+            122
+          ],
+          "native_predicate": "At-home private soliloquy excluding Part 02's outdoor possessive vow (L122 in pre-guard at parent 184.500 s / child 5.484 s), evidencing Kotone's voiced repetition of her unchanged school/lesson/work cycle (L36), chronic bedtime gloom (L23), life-reversal worry (L27), and stark self-deprecation (L70) under evening-001.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-09",
+              "pointer": "/six_label_adjudication/8"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-10",
+          "native_disposition": "REJECT",
+          "script_anchor": "adv_csprt-3-0014_03 L44-L49, L59-L60, L75-L78, L89-L90 (voice 03_jsna-001, 03_jsna-002)",
+          "source_lines_mentioned": [
+            44,
+            49,
+            59,
+            60,
+            75,
+            78,
+            89,
+            90
+          ],
+          "native_predicate": "Any claim treating Sena's represented lines inside K05 (L44 私がプロデュースしてあげる。 and L75 あなたには、才能があるからよ。) as a new in-person approach, co-present dialogue, recruitment agreement, or later production outcome.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-10",
+              "pointer": "/six_label_adjudication/9"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-11",
+          "native_disposition": "REVISE",
+          "script_anchor": "adv_csprt-3-0014_03 L87-L115 (voice fktn-011..015; BGM stop L97 -> happy-001 L102; motion L113 yaruki-001_in)",
+          "source_lines_mentioned": [
+            87,
+            97,
+            102,
+            113,
+            115
+          ],
+          "native_predicate": "Three-stage audible/musical delivery pivot from bitter silent-room dismissal (L87) through silent heavy sigh and mid-line upbeat BGM lift on hedged one-night choice (L100-L103) to revitalized next-week goal (L111-L114), paired with exact orthography correction of unanimous blind slip おっかな -> おこっかな (L103).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-11",
+              "pointer": "/six_label_adjudication/10"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "KY-12",
+          "native_disposition": "OPEN",
+          "script_anchor": "adv_csprt-3-0014_03 L100-L114",
+          "source_lines_mentioned": [
+            100,
+            114
+          ],
+          "native_predicate": "Preserving the temporary, intentionally hedged character of Kotone's choice (今夜のところは…… / 騙されておこっかな。) without over-promoting it to lasting trust in Sena, settled self-belief, or absence of ambivalence.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "KY-12",
+              "pointer": "/six_label_adjudication/11"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "exact_shift_rational_s": "22377/125",
+        "v0_packets": 5471,
+        "a0_packets": 4560,
+        "max_abs_pts_residual_s": 0.0
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "Kotone’s solitary bedroom routine moves through recalled Sena speech and dismissal into a hedged willingness to trust for tonight and prepare for the coming week. Exact L103 is 騙されておこっかな. The temporary wager and lingering skepticism qualify any transformation claim.",
+        "scope_qualifications": "Sena is a voiced memory, not a live participant or additional own-person credit. No new mutual agreement, unqualified faith or pre-guard possessive future promise."
+      }
+    },
+    {
+      "window": "F01",
+      "provider_id": "dgarz9sHAd0",
+      "provider_format": "134+251",
+      "public_video": "https://www.youtube.com/watch?v=dgarz9sHAd0",
+      "parent_half_open_s": [
+        972.0,
+        1048.7
+      ],
+      "child_half_open_s": [
+        9.533,
+        86.233
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "144255b72091c5e30f62cb704ebc0b34362cd39b91413ede5a84d94bc145dccd",
+      "rev88_source": {
+        "path": "Resource/adv_event_009_main-04.txt",
+        "blob": "89914ffb402e13042502cd2a1a87c47379026771",
+        "lf_sha256": "af00fa1529f5ce8b6b23c69ab249f6b5631964cc360cd005c8bbf2cb9b9b8597",
+        "bytes_in_git": 355789,
+        "physical_lines": 613
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 491,
+        "priority": "P1",
+        "part": "adv_event_009_main-04",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M31",
+      "native_selector": "F01",
+      "media_first_returns": [
+        {
+          "observation_id": "03a_challenger_E1_stage1_blind:F01",
+          "pointer": "/clips/F01",
+          "frozen_return_sha256": "677a73f7c85e14a5c44f832b1e7c78c063c92f089289b10c7f2297047e660d1d",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01a_blind_E1_observer_1:F01",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "9bf5d535381130d2631b52d72979989039974c8b346afac282de0a9abd349b7c",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01b_blind_E1_observer_2:F01",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "a1c58a896636035136904e2b493dc2c03ae889bb33a729e1a13e4ab6571824c9",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "7c4d2a01a0db9e3c162ff8879f466743aa3accae021e6a1c2f103f1667a4199f",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "F01-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L212 (opening guard tail at parent 972.000 / child 9.533 s)",
+          "source_lines_mentioned": [
+            212
+          ],
+          "native_predicate": "F01 opens visually inside Ume's L212 caption tail while its spoken Japanese words occurred pre-guard, so only the actually heard in-window remainder (zero newly articulated L212 words) is credited as heard speech.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q1",
+              "pointer": "/adjudicated_clauses/0"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F01-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L222, L247, L251, L255, L270, L283",
+          "source_lines_mentioned": [
+            222,
+            247,
+            251,
+            255,
+            270,
+            283
+          ],
+          "native_predicate": "Ume's cake-making problems (dry sponge cake, sticky/runny cream, popping strawberries and odd cake shape) and her urgent wish to please her older sister (Saki in Part 4/event context; addressed as 'お姉ちゃん' inside F01) arrive in quick succession.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q2",
+              "pointer": "/adjudicated_clauses/1"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F01-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L229, L237, L263, L276, L290, L298",
+          "source_lines_mentioned": [
+            229,
+            237,
+            263,
+            276,
+            290,
+            298
+          ],
+          "native_predicate": "Lilja initially offers help, then struggles to answer as questions pile up, and finally asks to excuse herself to the restroom before running out.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q3",
+              "pointer": "/adjudicated_clauses/2"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F01-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L306, L313, L326, L334, L341, L353",
+          "source_lines_mentioned": [
+            306,
+            313,
+            326,
+            334,
+            341,
+            353
+          ],
+          "native_predicate": "After Lilja exits, Kotone reacts wryly, names the flood of questions as causing Lilja's confusion, reassures Ume, and tells Ume to wait before walking out.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q4",
+              "pointer": "/adjudicated_clauses/3"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F01-Q5",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "L229-L334 (adverse reading tested against L326 fear & F02 L364/L426)",
+          "source_lines_mentioned": [
+            229,
+            326,
+            334,
+            364,
+            426
+          ],
+          "native_predicate": "Adverse reading: Lilja's abrupt exit reflects personal rejection, hostility, or dislike toward Ume.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q5",
+              "pointer": "/adjudicated_clauses/4"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F01-Q6",
+          "native_disposition": "UNSUPPORTED",
+          "script_anchor": "L263-L298 (adverse diagnostic over-claim)",
+          "source_lines_mentioned": [
+            263,
+            298
+          ],
+          "native_predicate": "Adverse reading: F01 establishes a clinical anxiety disorder or formal psychological diagnosis for Lilja.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q6",
+              "pointer": "/adjudicated_clauses/5"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F01-Q7",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "L32-L210 (pre-F01 turns of adv_event_009_main-04.txt)",
+          "source_lines_mentioned": [
+            32,
+            210
+          ],
+          "native_predicate": "Scope test: Earlier baking errors (blackened whipped cream / 'secret ingredient' L91-L133), earlier cake ingredients/instructions (L32-L119), Kotone's earlier inner observation of Lilja's quietness (L157), and Saki's reported message (L179-L210) belong to F01's attended delivery.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F01-Q7",
+              "pointer": "/adjudicated_clauses/6"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "dcb01e6afdfc032f5396d5c5b14976edd835945612bb2477a1b2e8bc3b74981d",
+          "matched_packets": 2767,
+          "parent_minus_child_reference_seconds_exact": "962467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "57046c1f403a54d8247e72cb02801e1ab95787cdd634f8925fd212d2d6e1f8bf",
+          "matched_packets": 4612,
+          "parent_minus_child_reference_seconds_exact": "962467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "**Accept once for the part.** In F01 Kotone identifies the flood of questions as the immediate problem and tells Ume to wait (L306/334/353). In F02 Kotone voices reassurance, names the local conversational hurdle, names an explicitly reciprocal friendship and offers help (L406/420/433/447/450/458). At L511/515 she gives Lilja a bounded confectionery teaching prompt. L492 is spoken teasing. L570 is an outward wry aside. L579 and L611 are performed private reactions and L611 closes gently before cap. Her role is supported even though Lilja’s later change has several contributors."
+      }
+    },
+    {
+      "window": "F02",
+      "provider_id": "dgarz9sHAd0",
+      "provider_format": "134+251",
+      "public_video": "https://www.youtube.com/watch?v=dgarz9sHAd0",
+      "parent_half_open_s": [
+        1050.7,
+        1184.7
+      ],
+      "child_half_open_s": [
+        5.733,
+        139.733
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "579fb064058542e020f659d81623e428d17d06b9246a08fdd922bf8f570f5ed2",
+      "rev88_source": {
+        "path": "Resource/adv_event_009_main-04.txt",
+        "blob": "89914ffb402e13042502cd2a1a87c47379026771",
+        "lf_sha256": "af00fa1529f5ce8b6b23c69ab249f6b5631964cc360cd005c8bbf2cb9b9b8597",
+        "bytes_in_git": 355789,
+        "physical_lines": 613
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 491,
+        "priority": "P1",
+        "part": "adv_event_009_main-04",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M31",
+      "native_selector": "F02",
+      "media_first_returns": [
+        {
+          "observation_id": "03a_challenger_E1_stage1_blind:F02",
+          "pointer": "/clips/F02",
+          "frozen_return_sha256": "677a73f7c85e14a5c44f832b1e7c78c063c92f089289b10c7f2297047e660d1d",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01a_blind_E1_observer_1:F02",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "9bf5d535381130d2631b52d72979989039974c8b346afac282de0a9abd349b7c",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01b_blind_E1_observer_2:F02",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "a1c58a896636035136904e2b493dc2c03ae889bb33a729e1a13e4ab6571824c9",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "7c4d2a01a0db9e3c162ff8879f466743aa3accae021e6a1c2f103f1667a4199f",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "F02-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L356 tail, L364, L368 (vs L377)",
+          "source_lines_mentioned": [
+            356,
+            364,
+            368,
+            377
+          ],
+          "native_predicate": "Following the inbound shop transition tail at 5.733 s, Lilja alone voices a quiet self-assessment ('……上手に、お話できなかった。', L364) and utters Sumika's name ('ど、どうしよう……清夏ちゃん……。', L368) as spoken-aloud solitary speech, distinct from Kotone's subsequent arrival (L377).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q1",
+              "pointer": "/adjudicated_clauses/7"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q2",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "L368 (adverse claim of summons, arrival, or remote contact with Sumika)",
+          "source_lines_mentioned": [
+            368
+          ],
+          "native_predicate": "Adverse reading: Lilja's utterance of '清夏ちゃん……' (L368) represents a summons, phone/remote contact, arrival, or response from Sumika within F02.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q2",
+              "pointer": "/adjudicated_clauses/8"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L377, L406, L420, L433, L447, L450, L458",
+          "source_lines_mentioned": [
+            377,
+            406,
+            420,
+            433,
+            447,
+            450,
+            458
+          ],
+          "native_predicate": "Kotone arrives in the shop seating area, dismisses Lilja's guilt (L406), assesses Lilja's difficulty talking with Ume (L420), offers structured support (L433), and affirms reciprocal friendship (L447, L450, L458) with warm, sincere delivery.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q3",
+              "pointer": "/adjudicated_clauses/9"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L451, L463-L468, L474-L476, L480-L485",
+          "source_lines_mentioned": [
+            451,
+            463,
+            468,
+            474,
+            476,
+            480,
+            485
+          ],
+          "native_predicate": "Lilja exhibits clear emotional relief and brightened readiness across L467-L484 ('ことねちゃん……。 / ありがとう、ございます。' and 'はい……！'), punctuated by the BGM fade to silence and upbeat pop onset.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q4",
+              "pointer": "/adjudicated_clauses/10"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q5",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "L492-L500",
+          "source_lines_mentioned": [
+            492,
+            500
+          ],
+          "native_predicate": "Kotone's tease at L492 ('てか、ゴメンね♪ / ――清夏じゃなくて。') and Lilja's blushing reply (L499) function as lighthearted mood-breaking teasing (with zero singing performance despite '♪'), while deeper interpersonal nuance (pure warmth vs mild friendly rivalry) remains open.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q5",
+              "pointer": "/adjudicated_clauses/11"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q6",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L501-L537",
+          "source_lines_mentioned": [
+            501,
+            537
+          ],
+          "native_predicate": "Returning to the kitchen gives Lilja a bounded single-step teaching prompt from Kotone (L511/L515: finishing cream piping), which Ume takes up more cautiously (L523) and Lilja accepts with focused composure (L536).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q6",
+              "pointer": "/adjudicated_clauses/12"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q7",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "L570 vs L579, L589-L601, L611",
+          "source_lines_mentioned": [
+            570,
+            579,
+            589,
+            601,
+            611
+          ],
+          "native_predicate": "Kotone's later positive inward reaction at L611 ('（これはこれで、悪くないか）', completing L579 '（……でも、ま）') is cleanly separated in voicing mode, audience, and tone from her earlier spoken wry/tired aside at L570 ('ははは…… / 予定よりだいぶ時間かかったけどな～。').",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q7",
+              "pointer": "/adjudicated_clauses/13"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q8",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "L538-L601 (adverse claim of visible physical baking, piping, cake, or eating)",
+          "source_lines_mentioned": [
+            538,
+            601
+          ],
+          "native_predicate": "Adverse reading: F02 visually shows physical cake baking, cream piping, a visible cake, or actual physical eating/consumption by Lilja.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q8",
+              "pointer": "/adjudicated_clauses/14"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q9",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "F01 L222-L353 -> F02 L364-L601 (causal-order test for recovery)",
+          "source_lines_mentioned": [
+            222,
+            353,
+            364,
+            601
+          ],
+          "native_predicate": "Testing whether the performed order across F01-F02 supports an inferred cause of Lilja's recovery from conversational freeze/flight to composed teaching and warmer interaction.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q9",
+              "pointer": "/adjudicated_clauses/15"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q10",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "Post-cap parent >= 1184.700 s / child >= 139.733 s (Part 5 / Episode 5)",
+          "source_lines_mentioned": [],
+          "native_predicate": "Scope test: Events after 139.733 s child / 1184.700 s parent ('CONNECTING' screen at 1184.833 s and Part 5 Christmas-hall opening at 1185.400+ s, as well as Cohort E2 loci F03/F04/Q492) belong to F02's credited evidence.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q10",
+              "pointer": "/adjudicated_clauses/16"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F02-Q11",
+          "native_disposition": "INSUFFICIENT / OPEN",
+          "script_anchor": "L600 ('は、恥ずかしいよ佑芽ちゃん……！')",
+          "source_lines_mentioned": [
+            600
+          ],
+          "native_predicate": "Durability test: Lilja's plain-form casual utterance at L600 establishes a permanent/durable shift away from polite です/ます speech with Ume beyond this scene.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F02-Q11",
+              "pointer": "/adjudicated_clauses/17"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "2382dcb02546162dcac0318d220bb85fb32eee7d7576e7680a6fc22530f47908",
+          "matched_packets": 4372,
+          "parent_minus_child_reference_seconds_exact": "1044967/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "44a48ee07f607b68c29b7403219f0b229184e61909e2ea976a34ff9105c5713d",
+          "matched_packets": 7287,
+          "parent_minus_child_reference_seconds_exact": "1044967/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "**Accept once for the part.** In F01 Kotone identifies the flood of questions as the immediate problem and tells Ume to wait (L306/334/353). In F02 Kotone voices reassurance, names the local conversational hurdle, names an explicitly reciprocal friendship and offers help (L406/420/433/447/450/458). At L511/515 she gives Lilja a bounded confectionery teaching prompt. L492 is spoken teasing. L570 is an outward wry aside. L579 and L611 are performed private reactions and L611 closes gently before cap. Her role is supported even though Lilja’s later change has several contributors."
+      }
+    },
+    {
+      "window": "F03",
+      "provider_id": "dgarz9sHAd0",
+      "provider_format": "134+251",
+      "public_video": "https://www.youtube.com/watch?v=dgarz9sHAd0",
+      "parent_half_open_s": [
+        1224.3,
+        1286.667
+      ],
+      "child_half_open_s": [
+        7.2,
+        69.567
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "1679f90326b17030b3cd4e42e0c769c464e90d7454561a116c7624d4eedf76a1",
+      "rev88_source": {
+        "path": "Resource/adv_event_009_main-05.txt",
+        "blob": "da83c87a7877f4e59c32ffad1b9a5a645ae1eca7",
+        "lf_sha256": "be8b03c7102278a7ad31c9aa5e64a282d4133f86ad06277f9f7238e5d0ba7ddb",
+        "bytes_in_git": 426248,
+        "physical_lines": 726
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "relation_to_kotone": "comparative only",
+        "existing_public_question": "Q492"
+      },
+      "public_recording_delta": 0,
+      "manifest": "M31",
+      "native_selector": "F03",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_E2_stage1_blind:F03",
+          "pointer": "/clips/F03",
+          "frozen_return_sha256": "c01d5005723f7c39127962286134a00bea5f1df4fcc85da93c794fc7331723b6",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_E2_observer_1:F03",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "c81d4cded96e03a1a27263a493084301ce1e2b0b99556a299b5d0abf75fb66a4",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_E2_observer_2:F03",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "8747553bad7d8aead3d078e3282737379689a2b3665690c13f8c2a50a5e3d6b9",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "6bbc43a0893d85448905918fb183a92d659304c98d2335b700afcfda2d8c7f62",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "F03-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L107-L156",
+          "source_lines_mentioned": [
+            107,
+            156
+          ],
+          "native_predicate": "Saki visits the booth, immediately agrees to buy Ume's cake, and explicitly approves an exception to her 'not idol food' rule because Ume made it.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q1",
+              "pointer": "/scoped_adjudications/0"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F03-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L162-L198",
+          "source_lines_mentioned": [
+            162,
+            198
+          ],
+          "native_predicate": "After a musical-silence suspense beat and Ume's hushed 'どきどき……', Saki delivers a genuinely delighted, warm spoken appraisal ('うん、美味しいわ！') accompanied by uplifting BGM entry.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q2",
+              "pointer": "/scoped_adjudications/1"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F03-Q3",
+          "native_disposition": "UNSUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L165-L184 (adverse/overclaiming reading)",
+          "source_lines_mentioned": [
+            165,
+            184
+          ],
+          "native_predicate": "Adverse reading: The sampled visuals, animation cues, or dialogue text prove actual physical food consumption (visible biting, chewing, or swallowing of cake).",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q3",
+              "pointer": "/scoped_adjudications/2"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F03-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L207-L224",
+          "source_lines_mentioned": [
+            207,
+            224
+          ],
+          "native_predicate": "In the same setting, Ume immediately credits Lilja for the cake's success ('リーリヤちゃんのおかげだね！'), and Lilja modestly attributes the result to Ume's hard work ('佑芽ちゃんが頑張った成果だよ。……よかったね、佑芽ちゃん。').",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q4",
+              "pointer": "/scoped_adjudications/3"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F03-Q5",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L233 vs L240",
+          "source_lines_mentioned": [
+            233,
+            240
+          ],
+          "native_predicate": "Saki's exact appraisal of Ume and Lilja's new closeness (L233) must be distinguished from Kotone's third-party description of Saki (L240), and Saki's heard delivery at L233 departs clearly from neutrality into startled/puzzled discomfort compared with her earlier warmth.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q5",
+              "pointer": "/scoped_adjudications/4"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F03-Q6",
+          "native_disposition": "INSUFFICIENT / OPEN",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L233 (adverse/over-specifying reading)",
+          "source_lines_mentioned": [
+            233
+          ],
+          "native_predicate": "Adverse reading: The evidence fixes a single exact blend of Saki's internal motives in L233 (e.g., purely hostile/possessive jealousy with zero pride, OR purely unconflicted proud relief with zero pang of displacement).",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q6",
+              "pointer": "/scoped_adjudications/5"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F03-Q7",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, F03 tightened guard [7.200, 69.567) / parent [1224.3, 1286.667)",
+          "source_lines_mentioned": [],
+          "native_predicate": "F03 closes cleanly after L240 within tightened cap [7.200, 69.567) with 0.0 s stream residuals and zero speech truncation; outgoing wipe (parent 1286.667) and Sumika's L251 greeting (parent 1288.500) fall outside F03.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F03-Q7",
+              "pointer": "/scoped_adjudications/6"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "00eb48b473f7a27eacdfbde9081bdaef5b38c36559885d4d1ae8155473fe7dfe",
+          "matched_packets": 2268,
+          "parent_minus_child_reference_seconds_exact": "12171/10",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "7cb43befacd8b9d014f40d7458d0d7533e7011a11e25f95f9834dec1422c7148",
+          "matched_packets": 3780,
+          "parent_minus_child_reference_seconds_exact": "12171/10",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      }
+    },
+    {
+      "window": "F04",
+      "provider_id": "dgarz9sHAd0",
+      "provider_format": "134+251",
+      "public_video": "https://www.youtube.com/watch?v=dgarz9sHAd0",
+      "parent_half_open_s": [
+        1287.9,
+        1402.067
+      ],
+      "child_half_open_s": [
+        6.433,
+        120.6
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "556caab7d836a47b71e976a5cb884ace6cc5f2b3afbc8e981424bd8294a4e254",
+      "rev88_source": {
+        "path": "Resource/adv_event_009_main-05.txt",
+        "blob": "da83c87a7877f4e59c32ffad1b9a5a645ae1eca7",
+        "lf_sha256": "be8b03c7102278a7ad31c9aa5e64a282d4133f86ad06277f9f7238e5d0ba7ddb",
+        "bytes_in_git": 426248,
+        "physical_lines": 726
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "relation_to_kotone": "comparative only",
+        "existing_public_question": "Q492"
+      },
+      "public_recording_delta": 0,
+      "manifest": "M31",
+      "native_selector": "F04",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_E2_stage1_blind:F04",
+          "pointer": "/clips/F04",
+          "frozen_return_sha256": "c01d5005723f7c39127962286134a00bea5f1df4fcc85da93c794fc7331723b6",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_E2_observer_1:F04",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "c81d4cded96e03a1a27263a493084301ce1e2b0b99556a299b5d0abf75fb66a4",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_E2_observer_2:F04",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "8747553bad7d8aead3d078e3282737379689a2b3665690c13f8c2a50a5e3d6b9",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "6bbc43a0893d85448905918fb183a92d659304c98d2335b700afcfda2d8c7f62",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "F04-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L251-L304 & L336-L355",
+          "source_lines_mentioned": [
+            251,
+            304,
+            336,
+            355
+          ],
+          "native_predicate": "Sumika arrives in a separate scene after the wipe, shares warm familiar dorm-baking banter with Lilja (L251-L304), and later pairs casual sweets-eating remarks with a noticeably warmer, sincere acknowledgment of Kotone's hard work (L343-L355).",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q1",
+              "pointer": "/scoped_adjudications/7"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L270, L312, L320-L327, L362-L382",
+          "source_lines_mentioned": [
+            270,
+            312,
+            320,
+            327,
+            362,
+            382
+          ],
+          "native_predicate": "Authored inward Kotone thoughts (L270, L312, L375) have strictly private non-public audiences distinct from her voiced aloud lines (including audible muttered leak L320 overheard indistinctly by Sumika at L327, and evasive aloud denial L362 whose eye-aversion Sumika reads at L382).",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q2",
+              "pointer": "/scoped_adjudications/8"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L432-L451",
+          "source_lines_mentioned": [
+            432,
+            451
+          ],
+          "native_predicate": "Lilja reports directly to Sumika (within Kotone's hearing) that despite troubling Kotone and Ume she became friends with both and is glad she participated (L432-L442), and Sumika answers with warm, sincere validation (L450).",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q3",
+              "pointer": "/scoped_adjudications/9"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q4",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "Q492, adv_event_009_main-05.txt L457-L481",
+          "source_lines_mentioned": [
+            457,
+            481
+          ],
+          "native_predicate": "Kotone reacts bashfully to Lilja's directness (L457), Sumika pivots into a cheeky partly joking tease about not giving Lilja away to Kotone (L464), Kotone retorts 'うわ、独占欲！' (L471), and Lilja protests flusteredly (L480)—evaluating both the staged banter and its underlying affective blend.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q4",
+              "pointer": "/scoped_adjudications/10"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q5",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "Q492, Cross-window adverse reading (F04 L464 -> F03 L233)",
+          "source_lines_mentioned": [
+            233,
+            464
+          ],
+          "native_predicate": "Adverse reading: Sumika's playful teasing register or partly joking possessiveness claim ('ことねっちにはあげないよ？', F04 L464) can be transferred onto Saki's appraisal of closeness ('な、なんか仲良くなってるわね……？\n何かしら、この気持ち。複雑だわ……！', F03 L233) to treat both as the same register or attitude.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q5",
+              "pointer": "/scoped_adjudications/11"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q6",
+          "native_disposition": "UNSUPPORTED",
+          "script_anchor": "Q492, F03 & F04 adverse overreach (social state beyond the scene)",
+          "source_lines_mentioned": [],
+          "native_predicate": "Adverse reading: F03 and F04 establish a persistent or permanent social/relational state beyond the bounded scene (such as ongoing exclusion of Kotone/Ume, enduring romantic exclusivity, or lasting sisterly rift) without separate evidence.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q6",
+              "pointer": "/scoped_adjudications/12"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q7",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "Q492, F04 tightened guard [6.433, 120.600) / parent [1287.9, 1402.067) & audio language check",
+          "source_lines_mentioned": [],
+          "native_predicate": "F04 closes cleanly after L480 within tightened cap [6.433, 120.600) with 0.0 s stream residuals, zero speech clipping, and verified Japanese spoken audio despite container tag 'eng'.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q7",
+              "pointer": "/scoped_adjudications/13"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "F04-Q8",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "Out-of-window, cross-cohort, and governance exclusions",
+          "source_lines_mentioned": [],
+          "native_predicate": "Crediting pre-guard context (L001-L106), post-cap wrap (L491+), Cohort E1 windows (F01/F02, Q491), song editions, continuous physical play, or any automatic Gate E promotion decision within this Cohort E2 adjudication.",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "F04-Q8",
+              "pointer": "/scoped_adjudications/14"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "95059c3b1cc8e88adbb20383d1e956bb2335fe93dcfc05164b901e8d68f58b59",
+          "matched_packets": 3811,
+          "parent_minus_child_reference_seconds_exact": "1281467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "8f9880613560ffccd4a3fe5e134c1c9eebf828260a2d1fb497daf40b33c4278d",
+          "matched_packets": 6352,
+          "parent_minus_child_reference_seconds_exact": "1281467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      }
+    },
+    {
+      "window": "R01",
+      "provider_id": "Wv7SjawFhvc",
+      "provider_format": "399+251-1",
+      "public_video": "https://www.youtube.com/watch?v=Wv7SjawFhvc",
+      "parent_half_open_s": [
+        920.0,
+        1068.4
+      ],
+      "child_half_open_s": [
+        7.967,
+        156.367
+      ],
+      "parent_sha256": "e8d1d4e2bc7432b11fb20c3eb6cb3d0cce5a8eec7d61289c01e427fa6b5f2180",
+      "child_sha256": "4af43ce6b9f721c244e9a1f027098e5ad0a5d175edf6898e6d22d91cb8a807fd",
+      "rev88_source": {
+        "path": "Resource/adv_event_008_main-04.txt",
+        "blob": "99045b9f59072560fe06736ef29e49db40451b00",
+        "lf_sha256": "e8a7936122556afca4763163a7edfe944cee57c19c47eaea64c7f809f3d0ba8c",
+        "bytes_in_git": 323904,
+        "physical_lines": 540
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 490,
+        "priority": "P1",
+        "part": "adv_event_008_main-04",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M32",
+      "native_selector": "R01",
+      "media_first_returns": [
+        {
+          "observation_id": "03a_challenger_R1_stage1_blind:R01",
+          "pointer": "/assigned_clips/R01",
+          "frozen_return_sha256": "86681d0fa14a5fa693397e457735911a17be506c8f4dba93feacef36bd287da7",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01a_blind_R1_observer_1:R01",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "553ce35c5b5f9a8d1fba37169eecb57825dc9b2290febacdb18ad829cb9ef02e",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01b_blind_R1_observer_2:R01",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "eff4da3c791c5e471da298be358a664cb6eac244b2b0542d7263d4ee64f64861",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "3e8778226de0d6882c46ce39a3d258b6639982663014f4d49c7bc2ab15a7f761",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "R01-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            200,
+            207,
+            214,
+            228,
+            235,
+            241,
+            247,
+            258,
+            267,
+            309,
+            328,
+            345
+          ],
+          "native_predicate": "Saki explicitly voices the assessment of Kotone's fatigue aloud (L200, L207, L235, L247, L345), echoed by Temari's fatigue premise (L328) and unvoiced patron 客K (L309), while Kotone initially answers with touched surprise (L214), breezy dismissal (L228), startled reaction (L241), flustered over-energetic denial (L258), and a pragmatic pivot back to store promo talk (L267).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q1",
+              "pointer": "/scoped_adjudications/0"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            270,
+            279,
+            286,
+            293,
+            311,
+            321,
+            328,
+            336,
+            345,
+            355,
+            364,
+            373,
+            380
+          ],
+          "native_predicate": "Kotone's refusal/protest (L279, L311, L321, L336, L355) and her explicit appeals about leaving two classmates alone (L279, L373, L380) are speaker-distinct from Saki's and Temari's enforcement of the seated rest arrangement (L270, L286, L293, L328, L345, L364).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q2",
+              "pointer": "/scoped_adjudications/1"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            385,
+            398,
+            403,
+            411,
+            416,
+            421,
+            436,
+            461,
+            469,
+            476,
+            481
+          ],
+          "native_predicate": "Saki's and Temari's outward crowd call-outs (L385, L398, L411, L421) and printed audience lines (L403, L416) are distinct from Kotone's softened response to the recovery call (L436) and her own earnest declaration of team responsibility and idol ambition (L461, L469, L476, L481).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q3",
+              "pointer": "/scoped_adjudications/2"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            304,
+            308,
+            309,
+            386,
+            403,
+            416,
+            483
+          ],
+          "native_predicate": "All four printed patron/audience panels in R01 (客J L304, 客K L309, 観客たち L403, 観客たち L416) are unvoiced text panels carrying zero intelligible spoken dialogue, distinct from non-verbal crowd SFX (L308 ambient murmur, L386 laughter, L483 applause).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q4",
+              "pointer": "/scoped_adjudications/3"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q5",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            304,
+            309,
+            403,
+            416
+          ],
+          "native_predicate": "Adverse reading: The store patrons' comments (客J L304, 客K L309) or the audience's recovery chants (観客たち L403, L416) are audibly voiced/shouted on the audio track.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q5",
+              "pointer": "/scoped_adjudications/4"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q6",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            311,
+            436
+          ],
+          "native_predicate": "Adverse reading: Kotone's quiet turns (L311 'やりたくてやってんじゃないんだケドな～……' and L436 'いつの間にそんなコールが……でもちょっとうれしーカモ。') are reverberant or parenthesized inward monologues.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q6",
+              "pointer": "/scoped_adjudications/5"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q7",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            196,
+            492
+          ],
+          "native_predicate": "Boundary/scope check: Saki's preceding L196 onset/clause body (< 920.0 s P) and Temari's post-cap L492 ('……ことねの気持ちはわかった。感動したよ。根性あるね。尊敬する。', beginning at 1068.5 s P).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q7",
+              "pointer": "/scoped_adjudications/6"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R01-Q8",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Interpretive reading: Saki's intervention is driven solely by instrumental stage-optimization (or solely by disguised personal affection), and Kotone's pushback is driven solely by caretaker anxiety (or solely by idol ambition).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R01-Q8",
+              "pointer": "/scoped_adjudications/7"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "2c06741d226457e162dc0e556cdce7637a6c9813da56cd583c55e01de6faf538",
+          "matched_packets": 4859,
+          "parent_minus_child_reference_seconds_exact": "912033/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "f4a133368cc28754007444b85608a068f7fb387f5dfcbd257633cf5a3dd4465d",
+          "matched_packets": 8099,
+          "parent_minus_child_reference_seconds_exact": "912033/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "**Accept.** Kotone’s L214 surprised reception leads to breezy dismissal, protest about the seat/rest arrangement and concern about leaving Saki and Temari to address the crowd. Kotone’s softened appreciation of the recovery call at L436 and explicit group commitment and idol ambition at L461/469/476/481 are her own delivered turns. Saki voices the fatigue assessment, Temari explains rest and the audience phrase belongs to an unvoiced panel amid crowd effects. Kotone L311 and L436 are softly voiced outward turns. No Temari L492 enters the hardened guard."
+      }
+    },
+    {
+      "window": "R02",
+      "provider_id": "Wv7SjawFhvc",
+      "provider_format": "399+251-1",
+      "public_video": "https://www.youtube.com/watch?v=Wv7SjawFhvc",
+      "parent_half_open_s": [
+        1214.0,
+        1302.1
+      ],
+      "child_half_open_s": [
+        7.967,
+        96.067
+      ],
+      "parent_sha256": "e8d1d4e2bc7432b11fb20c3eb6cb3d0cce5a8eec7d61289c01e427fa6b5f2180",
+      "child_sha256": "db7286359d86764e8ae5be8964a842a3ace4b417e9e5651d67317da80727d980",
+      "rev88_source": {
+        "path": "Resource/adv_event_008_main-05.txt",
+        "blob": "edd7d934ba4529c1a47dcffcc211b6f3696b1ad3",
+        "lf_sha256": "623ed2e236842b39acef4a432a3c82c19a5aa54247ca7cd11201b7c468f26ece",
+        "bytes_in_git": 350477,
+        "physical_lines": 590
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 490,
+        "priority": "P1",
+        "part": "adv_event_008_main-05",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M32",
+      "native_selector": "R02",
+      "media_first_returns": [
+        {
+          "observation_id": "03a_challenger_R1_stage1_blind:R02",
+          "pointer": "/assigned_clips/R02",
+          "frozen_return_sha256": "86681d0fa14a5fa693397e457735911a17be506c8f4dba93feacef36bd287da7",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01a_blind_R1_observer_1:R02",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "553ce35c5b5f9a8d1fba37169eecb57825dc9b2290febacdb18ad829cb9ef02e",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01b_blind_R1_observer_2:R02",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "eff4da3c791c5e471da298be358a664cb6eac244b2b0542d7263d4ee64f64861",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "3e8778226de0d6882c46ce39a3d258b6639982663014f4d49c7bc2ab15a7f761",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "R02-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            291,
+            301,
+            307,
+            314,
+            319,
+            331,
+            340
+          ],
+          "native_predicate": "Following the mid-sequence entry on L291 ('～～～～～っ！'), Kotone gives her own spoken account after the drink—gasping (L301), reacting to extreme bad taste (L307), declaring sudden energy (L314), and reporting full recovery/readiness to dance (L340)—distinct from Saki's boast (L319) and Temari's uneasy health check-in (L331).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q1",
+              "pointer": "/scoped_adjudications/8"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            351,
+            355,
+            374,
+            382,
+            394,
+            400,
+            408,
+            409,
+            411,
+            416,
+            417,
+            420
+          ],
+          "native_predicate": "Prompted by an unvoiced staff preparation call (L351), the trio transitions to stage preparations with tense anticipation (L355-L374), delivers three distinct spoken crowd send-offs (L382-L408) answered by applause/cheer SFX (L394, L400, L409-L411), and crosses a time-skip wipe (L416-L417) to Kotone's energetic pre-stage rally (L420).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q2",
+              "pointer": "/scoped_adjudications/9"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            427,
+            444,
+            450,
+            458
+          ],
+          "native_predicate": "After Temari cautions her to rest longer (L427), Kotone explicitly addresses and thanks both Temari and Saki (L444), and the two peers give two separate, distinct replies: Temari's blushing deflection (L450) and Saki's warm acceptance plus massage offer (L458).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q3",
+              "pointer": "/scoped_adjudications/10"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q4",
+          "native_disposition": "UNSUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Adverse reading: R02 proves that the drink produced true medical or physiological recovery from Kotone's fatigue.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q4",
+              "pointer": "/scoped_adjudications/11"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q5",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            8,
+            281,
+            291,
+            469
+          ],
+          "native_predicate": "Boundary/scope check: Earlier drink preparation, naming ('SSD' / スーパースタミナドリンク), persuasion, actual drinking action (main-05.txt L8-L281, plus pre-7.967 s onset of L291), and post-cap Temari reflection (L469, >= 1302.1 s P).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q5",
+              "pointer": "/scoped_adjudications/12"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q6",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            351,
+            382,
+            408
+          ],
+          "native_predicate": "Adverse reading: R02's staff announcement (L351) is audibly voiced, or R02's crowd send-offs (L382-L408) contain audible singing or musical performance.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q6",
+              "pointer": "/scoped_adjudications/13"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q7",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Chapter separation & single-evidence-object accounting: R01 (Event 008 Part 04, [920.0, 1068.4) s P), R02 (Event 008 Part 05, [1214.0, 1302.1) s P), and the earlier admitted Event 008 Part 02 ([246.2, 404.6) s P) are three mutually distinct, non-overlapping chapters within E008_Wv7SjawFhvc.mkv.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q7",
+              "pointer": "/scoped_adjudications/14"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q8",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            450
+          ],
+          "native_predicate": "Interpretive reading: Temari's L450 ('……私は別に、なにもしてないよ。') expresses pure bashful affection rather than literal modesty over unequal tangible contribution.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q8",
+              "pointer": "/scoped_adjudications/15"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R02-Q9",
+          "native_disposition": "INSUFFICIENT / OPEN",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Outcome question: Does Kotone's physical stamina actually hold up without fatigue relapse during or after the upcoming live stage performance?",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R02-Q9",
+              "pointer": "/scoped_adjudications/16"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "1dafbf7fd5e33edf11a138bd8221ff5a8b71a5dcea49411a0057630de5c8381f",
+          "matched_packets": 3032,
+          "parent_minus_child_reference_seconds_exact": "1206033/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "9c82181a756637a6f2f86f37c8ddae4367cd51ab286de0e34a1cfccf78fa73eb",
+          "matched_packets": 5054,
+          "parent_minus_child_reference_seconds_exact": "1206033/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "**Accept.** Kotone gives the after-drink gasp and bad-taste reaction, reports feeling ready at L314/340, calls the audience to the stage and rallies herself at L388/420, then names and thanks both peers at L444. Temari’s deflection and Saki’s acceptance and massage offer have separate delivery at L450/458. The guard begins inside L291 and contains the response rather than the earlier drink act. The staff call is printed; applause and the three send-offs do not constitute stage performance."
+      }
+    },
+    {
+      "window": "R03",
+      "provider_id": "8Nh2Uxg0XUI",
+      "provider_format": "299+140",
+      "public_video": "https://www.youtube.com/watch?v=8Nh2Uxg0XUI",
+      "parent_half_open_s": [
+        294.0,
+        418.0
+      ],
+      "child_half_open_s": [
+        6.486,
+        130.483
+      ],
+      "parent_sha256": "575defd7ca22162d4eb030fed50dede56290142ac40b9418d5bd40eb48fb2f7d",
+      "child_sha256": "04eadefc7b6c451deb838afe1a2bcf85e000e8a5d5c56139260fe126b0a20654",
+      "rev88_source": {
+        "path": "Resource/adv_event_026_main-02.txt",
+        "blob": "3f73a3282629593e399ec06f0385e4710421a880",
+        "lf_sha256": "02c99494be3eadd2dbeb188fbb65790663a339e83f2bff95c59e6520973bb135",
+        "bytes_in_git": 267652,
+        "physical_lines": 441
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 579,
+        "priority": "P1",
+        "part": "adv_event_026_main-02",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M32",
+      "native_selector": "R03",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_R2_stage1_blind:R03",
+          "pointer": "/packets/0",
+          "frozen_return_sha256": "41d53f76344d544b3df9fb1ed8986ab15144c2fcd0b1d155b0ba06eeddb7eff9",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_R2_observer_1:R03",
+          "pointer": "/packets/0",
+          "frozen_return_sha256": "216bb601720c97877cb08d2f42b2a305bd0e492b9bd632a4be900ae3f7aa7fd4",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_R2_observer_2:R03",
+          "pointer": "/clips/0",
+          "frozen_return_sha256": "a50b839aa53140e3f1f0a0044caea9b0a3a3f29c80f02716c4193caedf11d7db",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "1ff945d6f9c0efd96c19b81e8ee28aebafb7c3936e62de9a11f28e2ff279f8eb",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "R03-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            113,
+            324
+          ],
+          "native_predicate": "Three-clock alignment, stream proofs, partial onset (L113), and clean pre-cap completion (L324)",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q1",
+              "pointer": "/adjudication/R03/0"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            127,
+            153,
+            179
+          ],
+          "native_predicate": "Kotone's initial awe/mirror responses (L127, L153, L179) and audible vocalization during printed ellipsis pauses",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q2",
+              "pointer": "/adjudication/R03/1"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            186,
+            208,
+            237
+          ],
+          "native_predicate": "Kotone's recognition of 765 Pro respect in costume design (L186, spoken ナムコプロ) and shared costume appreciation (L208..L237)",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q3",
+              "pointer": "/adjudication/R03/2"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            245,
+            262,
+            278
+          ],
+          "native_predicate": "Kotone's account of preparation/expectations by others (L245, L262, L278) over the BGM-to-silence shift",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q4",
+              "pointer": "/adjudication/R03/3"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q5",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            137,
+            142,
+            160,
+            165,
+            170,
+            195,
+            218,
+            226,
+            230,
+            237,
+            255,
+            269,
+            282,
+            301,
+            314
+          ],
+          "native_predicate": "Distinction between Ume's responses (L142, L160, L195, L218, L230, L282) and Saki's responses (L137, L165..L170, L226..L237, L255, L269, L301..L314)",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q5",
+              "pointer": "/adjudication/R03/4"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q6",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            278,
+            287,
+            318,
+            324
+          ],
+          "native_predicate": "Kotone's dual admission of pressure (L278, L287) and excitement (L318, L324) vs. inferred complete anxiety resolution",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q6",
+              "pointer": "/adjudication/R03/5"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q7",
+          "native_disposition": "INSUFFICIENT / OPEN",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Whether Ume personally feels comparable pressure or fear inside R03",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q7",
+              "pointer": "/adjudication/R03/6"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q8",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Adverse reading: audible labor by costume makers/staff OR an actual musical/concert performance inside R03",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q8",
+              "pointer": "/adjudication/R03/7"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R03-Q9",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            106,
+            333,
+            334
+          ],
+          "native_predicate": "Boundary & Gate E guardrail: crediting pre-guard L106, post-cap L333/L334 flashback, or granting Gate E / broader promotion",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R03-Q9",
+              "pointer": "/adjudication/R03/8"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "c241bdd3e4e973036437e30e678c2762b628dbc44768c0df27632854bb749c5a",
+          "matched_packets": 8129,
+          "parent_minus_child_reference_seconds_exact": "71879/250",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.001
+        },
+        "audio": {
+          "ordered_payload_sha256": "d8ef6937ed52f1ca5259bf722227b8b67be13f890d0ba86384276d4d9375d6e2",
+          "matched_packets": 5835,
+          "parent_minus_child_reference_seconds_exact": "7044129/24500",
+          "pts_max_residual_seconds": 0.0009931972789115646,
+          "dts_max_residual_seconds": 0.0009931972789115646
+        }
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "**Accept.** Audible breath/laugh through Kotone’s printed pauses at L127/L179 frame recognition of the peers and mirror-directed self-recognition. She identifies and voices 765 Pro as ナムコプロ (L186), articulates help and responsibility (L245/262/278), asks peers about pressure (L287) and explicitly says she is excited (L318/324). Saki answers with her own fear/weight and desire. Ume’s pressure stance remains open. Costume makers and concert activity remain reported or prospective."
+      }
+    },
+    {
+      "window": "R04",
+      "provider_id": "8Nh2Uxg0XUI",
+      "provider_format": "299+140",
+      "public_video": "https://www.youtube.com/watch?v=8Nh2Uxg0XUI",
+      "parent_half_open_s": [
+        531.0,
+        629.75
+      ],
+      "child_half_open_s": [
+        6.985,
+        105.733
+      ],
+      "parent_sha256": "575defd7ca22162d4eb030fed50dede56290142ac40b9418d5bd40eb48fb2f7d",
+      "child_sha256": "b389e9686ebc2848ab227c6f87dec3bc721d8bdb25b2a96414bdb80ec22320ab",
+      "rev88_source": {
+        "path": "Resource/adv_event_026_main-03.txt",
+        "blob": "44c9047e48e974bfc79d3cb786ea4473bb89a520",
+        "lf_sha256": "aaca3c5a526a7f8c3e68ed23b7847f021b51fa34a1c23407cef399b1ca62fbe9",
+        "bytes_in_git": 179603,
+        "physical_lines": 312
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "relation_to_kotone": "comparative only",
+        "existing_public_question": "Q580"
+      },
+      "public_recording_delta": 0,
+      "manifest": "M32",
+      "native_selector": "R04",
+      "media_first_returns": [
+        {
+          "observation_id": "03c_challenger_R2_stage1_blind:R04",
+          "pointer": "/packets/1",
+          "frozen_return_sha256": "41d53f76344d544b3df9fb1ed8986ab15144c2fcd0b1d155b0ba06eeddb7eff9",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01c_blind_R2_observer_1:R04",
+          "pointer": "/packets/1",
+          "frozen_return_sha256": "216bb601720c97877cb08d2f42b2a305bd0e492b9bd632a4be900ae3f7aa7fd4",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01d_blind_R2_observer_2:R04",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "a50b839aa53140e3f1f0a0044caea9b0a3a3f29c80f02716c4193caedf11d7db",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "1ff945d6f9c0efd96c19b81e8ee28aebafb7c3936e62de9a11f28e2ff279f8eb",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "R04-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            137,
+            180,
+            191
+          ],
+          "native_predicate": "Three-clock alignment, partial onset (L137), fan-watching reactions (L137..L180), and Saki's purpose reminder (L191)",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q1",
+              "pointer": "/adjudication/R04/0"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            210,
+            239,
+            254,
+            266,
+            286,
+            293,
+            307
+          ],
+          "native_predicate": "Explicit audible carrier attribution separating spoken vs. pitched/sung or chanted conversational lyric quotations (L210, L239, L254 vs. L266, L286, L293, L307)",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q2",
+              "pointer": "/adjudication/R04/1"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q3",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            275,
+            283
+          ],
+          "native_predicate": "Kotone's comparison-anxiety admission (L275, L283) over uninterrupted upbeat BGM (sud_bgm_adv_daily-001)",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q3",
+              "pointer": "/adjudication/R04/2"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            286,
+            293,
+            300,
+            303,
+            307
+          ],
+          "native_predicate": "Ume's proposal (L286, L293) and Saki's final collective formulation (L300, L303, L307)",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q4",
+              "pointer": "/adjudication/R04/3"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q5",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            307
+          ],
+          "native_predicate": "Exact heard extent of final L307 before cap < 105.733 s C (< 629.750 s P) without equating panel persistence to vocal offset",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q5",
+              "pointer": "/adjudication/R04/4"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q6",
+          "native_disposition": "INSUFFICIENT / OPEN",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Whether Kotone personally feels relieved or convinced by Ume's proposal and Saki's collective formulation before the cap",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q6",
+              "pointer": "/adjudication/R04/5"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q7",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [],
+          "native_predicate": "Adverse reading: treating R04 as a live concert or accompanied musical performance rather than study/rehearsal discussion",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q7",
+              "pointer": "/adjudication/R04/6"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q8",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            204
+          ],
+          "native_predicate": "Adverse reading: attributing collective nameplate '一同' (L204 'えへへ～……') to all three characters including Saki",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q8",
+              "pointer": "/adjudication/R04/7"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "R04-Q9",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "",
+          "source_lines_mentioned": [
+            132
+          ],
+          "native_predicate": "Boundary & Gate E guardrail: crediting pre-guard L132, post-cap Episode 4 cut (630.1..632.0 s P), or granting Gate E / broader promotion",
+          "attempted_transfer": "comparison only",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "R04-Q9",
+              "pointer": "/adjudication/R04/8"
+            }
+          ]
+        }
+      ],
+      "stream_alignment_proof": {
+        "video": {
+          "ordered_payload_sha256": "0807cf80cb2609ebae7d9ba06d4196de42682b4576725d8fc709269c7f7ce1d9",
+          "matched_packets": 6644,
+          "parent_minus_child_reference_seconds_exact": "65502/125",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.001
+        },
+        "audio": {
+          "ordered_payload_sha256": "f4a7fcae1d35fbfdbacd90cbe57e5d569e3f55e54a9bc8e456d7b0c08f62fbbc",
+          "matched_packets": 4769,
+          "parent_minus_child_reference_seconds_exact": "115545529/220500",
+          "pts_max_residual_seconds": 0.0005170068027210885,
+          "dts_max_residual_seconds": 0.0005170068027210885
+        }
+      }
+    },
+    {
+      "window": "B661",
+      "provider_id": "htxt9yUSSY8",
+      "provider_format": "134+140-1",
+      "public_video": "https://www.youtube.com/watch?v=htxt9yUSSY8",
+      "parent_half_open_s": [
+        110.8,
+        221.165
+      ],
+      "child_half_open_s": [
+        8.8,
+        119.165
+      ],
+      "parent_sha256": "2a91c4c0e418535f1b1628a119295cde57519f2711ddd2c5ade538a9b4c88048",
+      "child_sha256": "cdf8dc34ec3b65f3926fcee1787c6912116c51468ce8e7c1bca07b32e847577b",
+      "rev88_source": {
+        "path": "Resource/adv_csprt-2-0050_01.txt",
+        "blob": "e37e0c3ad6883d7eb904de81608f1f8a0f71e9c3",
+        "lf_sha256": "3bfabf0e6d51a32f9e108622ef5af440c21eb13c533c93bf08d24ca79a5164c4",
+        "bytes_in_git": 105390,
+        "physical_lines": 183
+      },
+      "native_access": "Continuous mixed spoken Japanese and sampled game pictures in original first returns. Some edge frames examined separately by earlier verifiers. No current replay or acoustic measurement. No continuous acting, exact lip sync or isolated vocalist evidence.",
+      "person_scope": {
+        "subject": "Fujita Kotone",
+        "Q": 661,
+        "priority": "P1",
+        "part": "adv_csprt-2-0050_01",
+        "published_scope_candidate": true
+      },
+      "public_recording_delta": 1,
+      "manifest": "M33",
+      "native_selector": "B",
+      "media_first_returns": [
+        {
+          "observation_id": "03a_challenger_SK1_stage1_blind:B",
+          "pointer": "/clips/B",
+          "frozen_return_sha256": "8ba1c2c5b41f7cf214035412e77f3497dda0e9a696782b09f93edd8e23fcec6d",
+          "role": "media-first challenger"
+        },
+        {
+          "observation_id": "01a_blind_SK1_observer_1:B",
+          "pointer": "/assigned_clips/1",
+          "frozen_return_sha256": "e58f6ee7d1545e114ddd6574f093d397652d59ad550635c4685446ae1c826f0d",
+          "role": "blind original observer"
+        },
+        {
+          "observation_id": "01b_blind_SK1_observer_2:B",
+          "pointer": "/clips/1",
+          "frozen_return_sha256": "810bc19021cd31c6ce8ce4749d00f27645feaef57808c4454f3ff456282cfb71",
+          "role": "blind original observer"
+        }
+      ],
+      "bound_stage2_sha256": "ea47de9ac1128b94fdfda587195e7cc9e50f24c143639e5d379608305a36c231",
+      "native_clause_registry": [
+        {
+          "native_clause_id": "B-Q1",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "adv_csprt-2-0050_01.txt L72, L82, L92, L96",
+          "source_lines_mentioned": [
+            72,
+            82,
+            92,
+            96
+          ],
+          "native_predicate": "Temari checks her step count and calorie burn aloud on her phone (L72) and explains that Sumika recommended an app she likes because it comments on meals/exercise and scores and praises her (L92–L96).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q1",
+              "pointer": "/scoped_adjudications/8"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q2",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "adv_csprt-2-0050_01.txt L104, L110, L119",
+          "source_lines_mentioned": [
+            104,
+            110,
+            119
+          ],
+          "native_predicate": "Kotone jokes that Saki would gladly do that anytime if asked (L104), Temari ponders it dead seriously (L110), and Kotone reacts in startled amusement clarifying she meant it as a joke (L119).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q2",
+              "pointer": "/scoped_adjudications/9"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q3",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "adv_csprt-2-0050_01.txt L131, L140, L149, L157",
+          "source_lines_mentioned": [
+            131,
+            140,
+            149,
+            157
+          ],
+          "native_predicate": "After agonizing aloud over the black-vinegar meal having four pieces of fried chicken despite walking 10,000 steps (L131, L140), Temari shyly asks Kotone to eat one piece (L149) and Kotone cheerfully accepts and thanks her (L157).",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q3",
+              "pointer": "/scoped_adjudications/10"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q4",
+          "native_disposition": "SUPPORTED",
+          "script_anchor": "adv_csprt-2-0050_01.txt L163, L170, L181",
+          "source_lines_mentioned": [
+            163,
+            170,
+            181
+          ],
+          "native_predicate": "Kotone admits she tends to quit such apps after three days (L163) and evaluates Temari's stoic side positively with マジで (L170); the closing ま、まぁ reply (L181) is Temari's own spoken utterance.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q4",
+              "pointer": "/scoped_adjudications/11"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q5",
+          "native_disposition": "MIXED / NUANCED",
+          "script_anchor": "adv_csprt-2-0050_01.txt L63, L104, L157, L163, L170",
+          "source_lines_mentioned": [
+            63,
+            104,
+            157,
+            163,
+            170
+          ],
+          "native_predicate": "Register shift test: Does Kotone's teasing register (L63, L104) shift into serious praise at L170 (いいと思うよ。マジで。), or maintain mixed playfulness and approval?",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q5",
+              "pointer": "/scoped_adjudications/12"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q6",
+          "native_disposition": "INSUFFICIENT / OPEN",
+          "script_anchor": "adv_csprt-2-0050_01.txt L72–L181",
+          "source_lines_mentioned": [
+            72,
+            181
+          ],
+          "native_predicate": "Adverse overclaim test: Inferring pure unmixed inner sincerity of Kotone, fixed enduring personality traits of either character, or actual long-term dietary/app-adherence outcomes from this single diner delivery.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q6",
+              "pointer": "/scoped_adjudications/13"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q7",
+          "native_disposition": "CONTRADICTED",
+          "script_anchor": "adv_csprt-2-0050_01.txt L104, L110, L119",
+          "source_lines_mentioned": [
+            104,
+            110,
+            119
+          ],
+          "native_predicate": "Adverse reading test: Clip B shows Saki actively supporting Temari onscreen or Kotone earnestly endorsing Saki as Temari's diet manager at L104.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q7",
+              "pointer": "/scoped_adjudications/14"
+            }
+          ]
+        },
+        {
+          "native_clause_id": "B-Q8",
+          "native_disposition": "OUT_OF_SCOPE",
+          "script_anchor": "adv_csprt-2-0050_02.txt (pre-guard < 8.800s child)",
+          "source_lines_mentioned": [],
+          "native_predicate": "Pre-guard Part 02 shopping comparison (uploaded out of numeric order before Part 01, including Mao-senpai/Saki errand backstory and Temari's isInner=true thought L197) credited as evidence for Q661.",
+          "attempted_transfer": "child-window claims with person and modality limits",
+          "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+          "stage2_locator": [
+            {
+              "native_adjudication_id": "B-Q8",
+              "pointer": "/scoped_adjudications/15"
+            }
+          ]
+        }
+      ],
+      "effective_audio_parent_half_open_s": [
+        110.800521542,
+        221.166519274
+      ],
+      "stream_alignment_proof": {
+        "video_packets": 3608,
+        "audio_packets": 5183,
+        "v_pts_residual": 0.0,
+        "a_pts_residual": 0.0004988662131519275
+      },
+      "kotone_person_disposition": {
+        "accepted_scope": "Kotone directly voices price sensitivity, her explicit joke about Saki, surprise at Temari taking it seriously, cheerful acceptance of the requested portion, her own difficulty continuing such apps, and direct approval of Temari’s effort. Her reported warmer emphasis atL170 is attributable to three original native accounts, with a casual everyday register retained. L16/22/50/63/82/104/119/157/163/170 are Kotone; finalL181 is Temari.",
+        "scope_qualifications": [
+          "No actual meal ordering, handoff or eating occurs in this guard; the portion is requested and accepted verbally.",
+          "Three-day app use is Kotone’s self-report here, not an independently measured invariant habit.",
+          "Warm heard approval is supported; unmixed private sincerity or a lasting personality change is not established.",
+          "Saki and Sumika are mentioned, not present or new own-delivery subjects. Temari’s own performance is comparative for this Kotone-specific queue row.",
+          "Part02 shopping comparison is uploaded earlier but excluded before child8.8. Do not conflate upload order with an admitted global chronology.",
+          "Source motions/facial assets are authored controls; native images approximately1fps and discrete boundaries do not establish continuous movement. No fresh root hearing, picture viewing, or acoustic measurement."
+        ]
+      }
+    }
+  ],
+  "already_published_kotone_scope_unchanged": [
+    "P0 Q618 support 2-0011 part 02",
+    "P0 Q555 Event 022 part 01",
+    "P1 Q572 Event 022 part 04"
+  ],
+  "unresolved_new_observation_requirements": "Exact playable Garakuta Road choice remains OPEN-SOURCE, nonblocking for the musically supported portrait. No new media or measurements used.",
+  "public_recording_index_links": [
+    "GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md"
+  ]
+}

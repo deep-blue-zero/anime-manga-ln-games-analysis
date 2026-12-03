@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15 corrections (GKM-SAA-104, 106, 206, 267, 272) applied by targeted edit with A1 locators, using the STRENGTHEN, OPEN, PRESERVE and REVISE transitions and keeping earlier wording recoverable."
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15 corrections (GKM-SAA-104, 106, 206, 267, 272) applied by targeted edit with A1 locators, using the STRENGTHEN, OPEN, PRESERVE and REVISE transitions and keeping earlier wording recoverable. 2026-12-03: Receive Tsubame Q474 in Event 005 part 01. Distinguish her competitive and authorization objections from Rinami's procedural question and the separately received parts 04–05."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -341,6 +341,8 @@ When Hiro asks why Misuzu confided in her alone, Misuzu says the pair have cause
 
 ### Event 002 thesis
 
+**Guarded receiving for Hiro · 2026-12-03.** Q466 draws on existing guard 43/RA, already public for China. Hiro’s reassurance makes the low result a shared start, with a moment of comic disappointment at second from bottom. The after-news gasp at L233 is China and Hiro. The later L342 voiced answer about having fun is Ume and Hiro. Her written and practical entrance marks are separate from this overall rank. The Unit Story differs in who gives the Worst Three its name. [Guarded Hiro Q466](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q466-the-entrance-results-become-a-shared-start)
+
 > **Class 1-2 creates solidarity by making weakness, eccentricity, and social trouble survivable inside explicit friendship.**
 
 This is not simply “the nice class” opposite the “competitive class.” Ume is intensely competitive, Hiro actively wants hardship, Misuzu is possessive and noncompliant, and China enforces norms. The difference is that their default relational claim is inclusion rather than conditional cooperation.
@@ -515,6 +517,8 @@ The developmental mechanism is therefore:
 
 This pattern closely resembles Saki's broader generative rivalry, but here it appears in the smallest possible setting: the festival’s shooting and ball-toss games, with distinct rounds and outcomes.
 
+**Sumika’s distinct sideline answer — 2026-12-03.** In Event 004 part 04 L8–42 Sumika cheers Lilja, observes Lilja growing closer to Saki and proposes watching from farther away. Listeners distinguish her louder encouragement and a softer rising clause about worry over unchanged upbeat backing. Temari’s L14 prompt is her own. Sumika’s final in-guard turn notes the approaching result. The verification heard that turn complete and places Temari’s L43 after the cap. The prior Saki/Lilja performance claim begins later. None of this settles a single motive or the result of the contest. [Sumika’s guarded record](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#watching-lilja-from-the-sideline)
+
 Lilja is already out of breath when Saki gives her a passing mark. Saki later asks whether she has rested and had water, then shows her how to aim in the ball-toss game.
 
 Lilja tells Kotone she is glad Saki keeps teaching her through repeated failures. After Saki declares the first ball-toss round hers, Lilja asks to try again. Kotone suggests rejoining the others. Lilja wants to continue because she feels close to getting it. Saki ends the lesson and takes her on at full strength. Lilja declares she won that round and accepts another challenge from Saki.
@@ -595,7 +599,7 @@ Class 1-1's relational language remains combative even as its behavior becomes i
 
 Sena proposes that the current student council operate as a `疑似的なアイドル事務所`. She will recruit promising freshmen and personally produce them as possible successors.
 
-The institution permits the experiment—but under explicit constraints:
+Sena says the headmaster gave permission and describes explicit constraints:
 
 - an idol-course student acting as producer cannot contractually bind assigned idols;
 - she does not receive the full benefits available to Producer Course students;
@@ -605,15 +609,15 @@ The institution permits the experiment—but under explicit constraints:
 
 This is one of the tranche's most important institutional findings.
 
-It demonstrates that Producer Course privilege is not merely cultural prestige. It includes **formal powers and resource priority**. It also demonstrates that Hatsuboshi recognizes a conflict-of-role problem when an elite idol and student-council president attempts to accumulate production authority.
+The debate treats contracts and resource priority as substantive parts of the Producer Course’s jurisdiction. Sena’s report describes how the school proposes to manage her dual role. The guarded exchange establishes what she says, with later enforcement outside the evidence.
 
-The safeguards are imperfect—Tsubame and Rinami both regard the whole arrangement as questionably permissive—but they are real.
+Sena reports these conditions as the basis on which the headmaster allowed her plan. Tsubame first challenges whether Sena could beat her while tending to other idols. Rinami poses a separate courteous question about holding both roles. Tsubame later treats the restrictions as ordinary precautions and sharply returns to the issue of the president’s kinship with the headmaster and use of a special exception. The native R05 return hears all seven Tsubame turns. The quieter rising L148 leaves its affect open. Sena’s L258 throat-clear changes the subject, with L267 excluded. Her claimed authority and conditions are explicit, while actual enforcement and private intent remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 ### Institutional transitions
 
 - **STRENGTHEN:** the Producer Course is a distinct professional jurisdiction rather than just a label for “students who give advice.”
 - **PROMOTE:** contracts, institutional benefits, and facility access are concrete components of producer authority.
-- **STRENGTHEN:** Hatsuboshi can tolerate experimental cross-role production while imposing conflict-of-interest limits.
+- **STRENGTHEN:** Sena presents the experiment as permitted under stated conflict-of-role limits.
 - **OPEN:** how consistently these safeguards are enforced outside Sena's exceptional case.
 
 ## 7.2 Sena names the project: successor before rival
@@ -1328,3 +1332,9 @@ That proposition should remain provisional until Events 006–021+ and the suppo
 `GKM_EVENTS_006_012_DEEP_READING.md`
 
 Do not begin it by assuming the relational grammar of Events 001–005 is universal. Its job is to look for confirmation, new mechanisms, and counterexamples.
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Event 002 part 01, RA/Q466. China welcomes the chance to make friends, says aloud that she feared her grades might leave her alone, uses last place as a comic boast and promises to work hard. L112 is her addressed self-report. L233 carries China and Hiro, while L342 carries Ume and Hiro. China’s insistence at L355–367 follows their answer. The handset does not establish readable rankings or a discrete tap, and exact decay and later standings remain open.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

@@ -335,3 +335,9 @@ Saki’s delivery gathers force as she moves from a judgment about the present S
 ## Ume’s proposals, relationship labels and terms of approach
 
 **STRENGTHEN SAKI-C20** for one delivered comparison of friendship and sisterhood. The paired answers distinguish what Saki explicitly calls the two relationships in that support story. A general ordering of the two relationships remains open. [Guarded Ume adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md#asking-to-be-a-friend-and-proposing-a-contest).
+
+## Seven later dialogue and repertoire scopes — 2026-12-02
+
+**STRENGTHEN** recipient-specific care, structured confidence and vulnerable friendship within Q536, Q593, Q649, Q793, Q492, Q580 and Q718. Temari owns the rehearsal's arrangement appraisal and Saki owns her assessment, backup and timing decisions. Saki's flattered answer to Kotone differs from the startled cry and assertion in the lunch invitation. The cake exception and interest in Rinami's report supply ordinary-life variation. Recognition of Sena is role-specific and non-interference is immediate. The dorm-room GO MY WAY!! quotations concern repertoire in speech.
+
+**OPEN** retains Temari's final shading, Ume's absent motives, completed lunch attendance, the larger Sena judgment and any full or isolated song performance. The report records continuous returned sound, sampled pictures and exact guards. [Seven-scene recording report](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Accepted definitive portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)

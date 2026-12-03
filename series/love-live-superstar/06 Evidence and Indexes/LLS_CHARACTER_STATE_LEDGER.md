@@ -53,24 +53,24 @@ For each materially affected character record:
 
 ### Shibuya Kanon @ S1E01
 
-- **Stated desire:** initially minimizes singing desire; eventually states 「歌が好きだ！」.
-- **Enacted desire:** repeatedly sings outside evaluative settings; moves toward Keke while singing at the episode climax.
+- **Stated desire:** earlier `嫌いじゃないけど` coexists with `大好きなんだけどね` to Keke (11:26.91), `私は歌が好き` (20:33.96) and the public `歌が好きだ！` (21:05.82).
+- **Enacted desire:** sings outside formal tests, helps recruit, returns to Keke before the first insert lyric (F1008, 20:14.755), then sings within hearing of Keke and a street audience.
 - **Primary fear / avoidance:** another personally meaningful evaluative failure and especially renewed disappointment in herself.
 - **Self-conception under stress:** interprets music-course failure as evidence that she may lack talent and should stop singing.
 - **Public role:** ordinary-course first-year; not a school idol at this boundary.
 - **Private role:** someone who still sings naturally when the act is not coded as a consequential test.
-- **Defensive strategies:** minimization (「もう気にしてないし」), substitute aspiration/joking, withdrawal from self-relevant discussion, converting participation into support for someone else's dream.
-- **Demonstrated capacities:** fluent public self-presentation when stakes are not immediate; sustained confrontation when defending another person; acute responsiveness to another person's aspiration; conditional ability to sing in public space.
-- **New capacity demonstrated:** can convert private preference into explicit self-authorization under relationally supportive, self-chosen conditions.
-- **Not established:** durable cure of evaluative-stage singing block; school-idol commitment; stable leadership role.
-- **High-value evidence:** entrance examination; Ren's direct school-idol question; 「歌が好きなのに」 silence; final 「歌が好きだ！」 / 「もしかして私…歌えた？」 sequence.
+- **Responses under pressure:** minimizes the failed route and leaves an awkward peer exchange. Cats are an actual interest. Helping Keke is useful work; avoidance is one possible benefit.
+- **Demonstrated capacities:** can speak fluently about aspirations and challenge Ren at length. She also hesitates on another person's behalf when recruiting Sumire (C308–309).
+- **New capacity demonstrated:** consciously returns and tries singing with a willing listener after voicing the prospect of failing again. C351–352 leaves the decision open; C371–372 is surprised recognition.
+- **Still open:** evaluation, responsibility to others, renewed self-disappointment and the familiarity of her listener each remain plausible conditions. No durable cure, enrollment, club or leadership result.
+- **High-value evidence:** C85–87 places her conditional pledge before the exam; C199/201, C229–234, C253–254, C327/334, C351–372; F1008, F1178, F1238/1240. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 - **Confidence:** high.
 
 ### Tang Keke @ S1E01
 
 - **Stated desire:** become a school idol in Japan and recruit others.
-- **Enacted desire:** actively searches for/recruits Kanon after hearing her sing; openly states school-idol ambition; persists after resistance.
-- **Primary fear / avoidance:** insufficient evidence at this boundary for a stable fear model.
+- **Enacted desire:** listens among other spectators before meeting Kanon, pursues the voice she heard, repeatedly invites, displays and distributes flyers and offers support even if Kanon fails again. Kanon suggests further classes (C301–302/320–321); Keke describes her earlier hesitation at C327. Her Japanese mother and departure from Shanghai give this choice a personal setting.
+- **Situation-specific worry:** says she feared imposing (`迷惑`, C327); this accompanies persistence. Its reach into other relationships remains open.
 - **Self-conception:** treats school-idol participation as open to people who genuinely want it rather than as an elite category reserved for prequalified talent.
 - **Public role:** new international student; explicit initiator of the school-idol project.
 - **Defensive strategy:** not yet securely established; enthusiasm presently functions more as forward action than concealment.
@@ -82,35 +82,37 @@ For each materially affected character record:
 ### Arashi Chisato @ S1E01
 
 - **Stated desire:** wants to keep hearing Kanon's singing.
-- **Enacted desire:** checks on Kanon's future relationship to singing without issuing a command.
-- **Self-conception / role:** pre-existing friend who knows the entrance-exam context; current school-idol relation not established at this boundary.
-- **Demonstrated relational capacity:** can express personal preference without converting it into an obligation for Kanon.
-- **Unresolved:** own ambitions, conflicts, and relation to the school-idol project remain underdetermined here.
-- **High-value evidence:** conversation about Kanon's promise to quit singing.
+- **Enacted care:** initially presumes Kanon will keep singing (C81); Kanon herself proposes starting something new (C84). Chisato then names her own wish to listen. Later invites her to the takoyaki stall.
+- **Own activity:** discusses dancing and the demands of her music-course environment. Her friendship and her work also organize the scene.
+- **Knowledge:** knows the previously stated conditional pledge and the failed admission. The exact extent of her knowledge of Kanon's past is open.
+- **Unresolved:** broader ambitions or enrollment in Keke's activity.
+- **High-value evidence:** C79–91 (05:51.95–06:31.12), the later stall conversation and night walk.
 - **Confidence:** high for the relational observation; low for broader model.
 
 ### Hazuki Ren @ S1E01
 
-- **Stated/enacted priority:** institutional order and proper authorization around school-idol activity at a school whose identity is tied to music.
-- **Public role:** music-course student positioned as an institutional challenger to Keke's unauthorized recruitment.
-- **Demonstrated capacities:** formal challenge; demands procedural legitimacy; asks a direct question that shifts Kanon's argument from defending Keke to owning or refusing her own desire.
-- **Not established:** complete motive for opposing school idols; broader personal values; whether procedural concern exhausts her position.
-- **High-value evidence:** confrontation with Keke and Kanon.
+- **Stated/enacted priority:** asks about the director's permission, objects to the activity's fit with this music-centered school and questions the seriousness of the project.
+- **Public role:** music-course student addressing peers formally. Reported family history and an armband do not establish an office or a school-wide ban.
+- **Demonstrated capacities:** moves from addressing the recruiter to addressing Kanon, asks if she wants to participate, and refers to Keke in the third person.
+- **Unresolved:** personal motive, actual approval rules, and whether the director shares her view.
+- **High-value evidence:** C92–97; the reported `らしいよ`; C160–195, particularly the change of addressee.
 - **Confidence:** high for observable institutional stance; medium/low for motive.
 
 ---
 
 ## S1E02 boundary
 
+Evidence for this S1E02 update: corrected Japanese text and clean retained stills from the fresh GPT source audit; performed voice, motion and sound details are attributed to the [existing independent S1E02 AV review](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E02_INDEPENDENT_AV_DEEP_READING_V2_4.md) (`CONTINUOUS_AV`, declared 1 fps visual sampling with native-still supplementation), not firsthand GPT audition. Qualitative timed reports are used proportionately; exact phonetics, subbeat synchronization and private motives retain their limits. See the [S1E02 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E02_GPT_AUDIT_RECONCILIATION_V2_4.md) for source locators and claim transitions.
+
 ### Shibuya Kanon @ S1E02
 
 - **Stated desire:** now admits 「本気で ちょっとスクールアイドルに興味があるの」; later defines the post-failure shift as 「でも やっと始まった」「次の私が 始まった」.
-- **Enacted desire:** challenges Ren's club refusal, joins the petition, trains, composes an original song from Keke's lyric material, runs with Keke, and prepares to sing.
-- **Primary fear / avoidance:** public/evaluative singing remains unresolved; closes the episode with 「歌えるかな」 rather than confident mastery.
+- **Enacted desire:** begins with playful domestic food singing, challenges Ren's refusal, petitions, trains and composes from Keke's accumulated lyrics. She joins Keke's already-started dawn run, then prepares to sing after offering data. Private revision, rest and family interruptions are part of the work.
+- **Primary fear / avoidance:** 「ここでなら私も 歌えるんだ」 is situated confidence; later 「人がいるから ここじゃ恥ずかしいよ」「歌えるかな」 precede the reported preparatory breath and ED join. No completed live rendition of the new song or reliable public/evaluative mastery is established.
 - **Self-conception change:** music-course failure is no longer treated as proof that all musical future is over; she now recognizes a “next self” beginning outside the failed route.
 - **Defensive strategy change:** mitigation remains (`ちょっと`, `まだちゃんと知ってるわけじゃない`) but can coexist with completed self-disclosure and action; do not equate all hedging with denial after this boundary.
-- **Decision style newly evidenced:** challenges perceived unfair institutional overreach while also checking desire against family feasibility, other clubs' dignity, and Chisato's existing obligations.
-- **Demonstrated capacities:** principled advocacy; sustained practice; songwriting/composition; cross-language engagement with Keke's lyrics; preserving another person's contribution while adding her own artistic form.
+- **Decision style newly evidenced:** first seeks exploitable weaknesses in Ren, then rejects a workaround on school-fairness, Keke's difficulty, other-club respect and personal-interest grounds. She checks transfer against family feasibility and answers Keke's invitation to Chisato on Chisato's behalf; care/presumption remains open, and music-course status is not a demonstrated idol ban.
+- **Demonstrated capacities:** advocacy, practice and interpretive composition: treasures received words, uses a household Chinese dictionary, imagines Keke's desired song, presents an unfinished headphone demo to Chisato, accepts evaluation and revises to completion. Keke supplies an already annotated bilingual notebook; individual gloss authorship and direct parental lyric translation are not established.
 - **New capacity gained:** can sustain a chosen project through ordinary labor rather than only a climactic breakthrough.
 - **Not established:** reliable public singing on demand; stable school-idol identity; correctness of her assumption that Chisato should not be recruited.
 - **High-value evidence:** `00:08:26.720` genuine-interest admission; `00:14:35–17:45` lyric-to-song collaboration; `00:20:41–21:07` ending/beginning monologue; `00:21:50` 「歌えるかな」.
@@ -122,18 +124,18 @@ For each materially affected character record:
 - **Enacted desire:** submits club application, proposes transferring after rejection, organizes petition, accepts running/dance training, supplies lyric material, asks Kanon to sing.
 - **Self-conception / governing belief:** sincerity/feeling authorizes school-idol participation; 「スクールアイドルに一番大切なものは気持ち」.
 - **Material limitation newly exposed:** severe athletic/stamina weakness; this is domain-specific rather than generalized incompetence.
-- **Competence counterevidence:** classroom performance remains strong while physically exhausted; accumulated lyric writing and some rhythmic ability are evidenced.
+- **Competence counterevidence:** gives one correct algebra answer despite sleepiness and has accumulated lyrics; 「運動以外は完璧」 is Kanon's affectionate assessment, not an exhaustive test. The AV-attributed game exchange has Chisato reject game/dance equivalence and Kanon salvage rhythmic sense. Later practice shows local progress, not guaranteed stage readiness.
 - **Action tendency:** institutional blockage prompts rapid overt counteraction that can outrun practical feasibility.
 - **Adaptability:** accepts Kanon's practical correction and Chisato's training without abandoning the underlying goal.
-- **Relational change:** Kanon has shifted from valued recruit to specifically chosen collaborator/co-author.
+- **Relational change:** Kanon becomes a specifically chosen collaborator: Keke answers her failed-helper apology by calling her kind and values their meeting. Wanting to see/hear Kanon sing after a data alternative can combine admiration and encouragement with interpersonal pressure from the repeated request.
 - **High-value evidence:** transfer proposal; petition rhetoric; 「気持ちデス」 training scene; lyric notebook; final request to hear Kanon sing.
 - **Confidence:** high.
 
 ### Arashi Chisato @ S1E02
 
-- **Stated/enacted role:** remains outside formal school-idol membership but becomes dance trainer and practical support.
+- **Stated/enacted role:** Manmaru/roundness enthusiast, music-course information-gatherer and chosen dance/choreography helper outside formal idol membership. The 「ワタシ マンマルスキ」 play and 「ないYO」 belong to Chisato, not Sumire; research returns Ren's favorable reputation rather than an exploitable weakness.
 - **Decision style:** initially prefers workaround/de-escalation over principle confrontation; once asked for expertise, commits readily.
-- **Coaching style:** diagnoses weakness, identifies usable strengths, sequences training, and refuses to lower choreography merely to match current competence when first place is required.
+- **Coaching style:** agrees 「私でよかったら喜んで」 after the tuition tease, assesses stamina, proposes progression and asks 「できる？」; Keke answers 「やりマス」. She rejects game/dance equivalence (Kanon offers the rhythmic reframing), praises effort and retains the first-place choreography standard.
 - **Relational capacity:** familiar teasing with Kanon coexists with serious instructional directness.
 - **Unresolved:** own desire toward school-idol participation remains underdetermined because Kanon answers Keke's invitation on her behalf.
 - **High-value evidence:** `00:07:47–08:24` workaround proposal; `00:11:25–14:23` coaching; `00:17:27–17:45` evaluation of Kanon/Keke's song and training standard.
@@ -143,22 +145,34 @@ For each materially affected character record:
 
 - **Stated priority:** music-related activity at Yuigaoka must be sufficiently excellent not to lower the school's value.
 - **Authority conception:** attempts to prohibit school-idol club formation under a prestige-protection rationale.
-- **New motive signal:** invokes her mother when the headmistress limits her authority, indicating inherited/familial institutional logic; deeper emotional motive remains open.
-- **Response to hierarchy:** accepts the headmistress's correction with 「はい」 rather than rejecting adult authority.
+- **New motive signal:** earlier Chisato reports Hana as the school founder and Ren's mother (S1E01 C283, 「らしいよ」, hearsay). E2 adds the reported chair/mother acquaintance and Ren's unfinished 「ですが母は…」. Neither supplies an exact maternal mandate or proves private obsession; deeper motive remains open.
+- **Response to hierarchy:** accepts correction with 「はい」; the AV review reports a softer/lower second reply and Kanon's subsequent glance. Later festival-page viewing and laptop closure show attention; monitoring, curiosity and changed valuation remain alternatives, not confirmed conversion, sabotage or loneliness.
 - **Revision from S1E01:** procedural opposition is now clearly **prestige/quality opposition**, not merely a paperwork objection.
 - **High-value evidence:** `00:03:42–04:43`; `00:09:53–10:28` headmistress correction.
 - **Confidence:** high for stated institutional logic; medium for deeper motive.
 
 ### Heanna Sumire @ S1E02
 
-- **Public role:** conspicuous self-presentational peer associated with Manmaru performance/comic public display.
-- **Demonstrated capacity:** gathers information about Ren and reports the inconvenient result that Ren appears highly capable and well regarded rather than inventing a useful weakness.
+- **Public role:** separate crêpe-street student with cream on her nose, a conspicuous pose and 「場所が悪いみたいね」.
+- **Demonstrated capacity:** the AV report identifies exaggerated high 「おいしそー」 and lower aside; nearby shoppers admire phone idols and say 「サニパ」, which she repeats as a question. Seeking notice is plausible; scouting career, deliberate cream staging, rival rank/entry and a Ren-information relation are not established. Chisato owns Manmaru play and Ren inquiry.
 - **Unresolved:** motives, school-idol desire, and deeper relational patterns remain insufficiently established.
 - **Confidence:** medium.
 
+### Shibuya family @ S1E02
+
+- **Observable contribution:** mother/Aria receive food-song cheerfulness with puzzled/deadpan replies, react to withdrawal/new idol interest, notice absorption and wonder about Chinese homework. A father's-room dictionary is available; a cropped adult appears without a complete identifying face view. No parental lyric translation is demonstrated.
+- **Ordinary care/friction:** toast, hamburger meal, cup and room-door attention accompany work; repeating a sung food preference does not prove mother intentionally answered the song. Curiosity, teasing and interruption coexist with support.
+- **Confidence:** high for acts/text; short-turn voices and motives remain bounded.
+
+### Ordinary-course classmates / practice observers @ S1E02
+
+- **Observable responses:** three classmates anticipate petition discovery/music-course attention; classroom listeners react to Keke's sleepy correct answer. The AV review also reports two music-course observers' warmer expressions at later practice.
+- **Limits:** no observed reprisal, idol contempt, majority mandate, individual clause-to-name mapping or institution-wide change follows.
+- **Confidence:** high for specific responses; wider social inference provisional.
+
 ### Yuigaoka headmistress @ S1E02
 
-- **Institutional stance:** distinguishes student right to musical interest from formal club recognition; explicitly limits Ren's authority but preserves a performance gate through the first-place task.
+- **Institutional stance:** limits Ren's power to stop ordinary-course musical interest, retains music as school pride and sets first place as an activity-permission condition. Right to try versus formal recognition is an analytical gloss; the complete administrative distinction and the gate's fairness are not established.
 - **Speech/action style:** jurisdictional correction rather than aesthetic debate; treats Ren's mother as irrelevant to present authority.
 - **Unresolved:** whether the first-place condition is pedagogical, political, prestige-protective, or some combination.
 - **Confidence:** high for observable policy stance.
@@ -172,13 +186,13 @@ For each materially affected character record:
 
 - **Stated desire:** wants to make the festival live work with Keke; after the relational turning point commits to 「ギリギリまで自分を信じて　やれることを精いっぱい頑張る」.
 - **Enacted desire:** repeatedly attempts to solve the singing block, trains through the deadline, goes onstage despite uncertainty, ultimately sings `Tiny Stars` with Keke.
-- **Primary fear / avoidance:** the performance block now activates even in a sparsely populated morning context because the act is linked to the first-place requirement; failure is experienced not only as self-disappointment but as possible destruction of Keke's dream and damage to Yuigaoka's reputation.
+- **Primary fear / avoidance:** the sparse morning attempt fails under the approaching festival condition. Consequential evaluation is a supported contextual explanation. Ren voices the school-reputation warning; Kanon later explicitly fears harming Keke's dream. G assigns the morning/fewer-people expectation to Aria and the trying/time/permission reply to Chisato, so those replies are not Kanon's stated private thoughts.
 - **Self-conception under stress:** privileges negative evidence as identity-defining: the earlier successful song was 「たまたま」 while 「今の姿が本当の私なんだよ　きっと」. Later globalizes weakness into 「足手まといにしかならない」.
 - **Defensive strategy / moralized withdrawal:** attempts to remove herself when she believes her presence harms another person's important goal. This can present as altruistic responsibility while also ending exposure to the feared test.
 - **Relationship correction:** Keke's disclosure that Kanon herself is `スター` / `夢` undermines the premise that removing Kanon protects Keke's dream.
 - **New capacity:** can accept relational scaffolding as a legitimate condition of agency. Onstage she explicitly says 「歌える / 一人じゃないから」 rather than claiming fear has vanished.
-- **Intimacy/address change:** asks Keke to use bare 「かのん」 instead of 「かのんさん」; uptake by Keke is not yet evidenced inside S1E03.
-- **Demonstrated performance capacity:** can sing a high-stakes public duet under a configuration with trusted co-presence, an explicit fallback plan, visible supporter presence, and an audience experienced as supportive rather than solely evaluative.
+- **Intimacy/address change:** asks Keke to use bare 「かのん」 instead of 「かのんさん」; G specifically reports Keke's later onstage C316「かのん」 and C317「見て」. That attributed AV evidence supports current uptake; daily permanence and lifetime-first use remain unestablished.
+- **Demonstrated performance capacity:** enters and sustains a high-stakes public duet in a local configuration including prior work, the fallback plan, Keke's co-presence, visible supporters and a changed presentation of the audience. Her「一人じゃないから」supports a relational interpretation; one case does not identify necessary or sufficient conditions or every spectator's thoughts.
 - **Not established:** durable cure; equivalent ability in later solo/evaluative contexts; that relational support alone is sufficient without preparation/training.
 - **High-value evidence:** `02:31–03:09`; `12:38–13:48`; `14:52–15:18`; `16:11–16:21`; `18:06–18:53`; `Tiny Stars`.
 - **Confidence:** high for episode-local mechanism; longitudinal durability open.
@@ -191,7 +205,7 @@ For each materially affected character record:
 - **Practical support:** when repeated pressure is not working, stops insisting that Kanon sing immediately, offers to carry all vocals, and preserves Kanon's onstage participation.
 - **Competence:** short-term training gains are visible enough for Chisato to praise progress; stamina weakness remains but is no longer the only salient physical fact.
 - **Blind spot:** Sunny Passion admiration briefly overwhelms strategic processing; she initially delights in their participation before recognizing that their presence makes the first-place requirement far harder.
-- **Relationship state:** Kanon has become more than recruited talent or collaborator; Keke's project is partly person-specific. She receives a request for less formal address distance, but verbal uptake remains unobserved within the episode.
+- **Relationship state:** Kanon has become more than recruited talent or collaborator; Keke's project is partly person-specific. She receives the request to drop「さん」and, according to G's anchored stage report, later uses bare「かのん」. Kanon reciprocates appreciation, effort, closer address and chosen partnership; only Keke explicitly predicates「スター」/「夢」.
 - **Unresolved:** degree to which `スター` / `夢` language will remain compatible with realistic appraisal; family expectations beyond this disclosure; institutional response to losing first place.
 - **High-value evidence:** `06:39–07:05`; `09:18–10:32`; `13:50–14:48`; `16:11–16:21`.
 - **Confidence:** high.
@@ -200,7 +214,8 @@ For each materially affected character record:
 
 - **Stated desire:** explicitly says she **is** interested in school idols (`あるよ`) but identifies achieving results in dance as her current highest goal.
 - **Boundary logic:** declines membership because she lacks bandwidth to pursue both seriously and because Kanon's own seriousness makes casual participation inappropriate.
-- **Support role:** continues coaching; proposes a pressure-exposure experiment; later deliberately leaves Kanon and Keke alone because they are the people who will actually stand onstage.
+- **Support role:** continues chosen coaching, gives the early trying/time/permission reply (G attribution), proposes the customer-gaze experiment, joins fashion/photo play and later speaks for pair time. Her reported bag/light action and later audience participation are practical support; they do not prove every blade's handout route.
+- **Own current life:** her lateness, dinner and own practice coexist with coaching; she explicitly identifies dance results, bandwidth and seriousness as her present membership boundary. Support does not exhaust her interests or establish an unmixed hidden motive.
 - **Autonomy clarification:** her own explanation is more specific than Kanon's earlier assumption that music-course status itself makes participation impossible.
 - **Demonstrated capacity:** can support a valued alternative without subordinating her chosen primary goal to it.
 - **Unresolved:** whether priorities change; whether Kanon adjusts her tendency to answer on Chisato's behalf.
@@ -212,18 +227,26 @@ For each materially affected character record:
 - **Stated/enacted priority:** continues to interpret school-idol performance through Yuigaoka's reputation and quality standards.
 - **New evidence:** immediately warns that a failed festival performance would affect the school's reputation after observing Kanon's renewed singing difficulty.
 - **Revision:** strengthens the S1E02 model of representational/institutional stakes; little new evidence about private motive.
-- **Unresolved:** response to the newcomer award/second-place outcome is not established within the episode evidence used here.
+- **Unresolved:** G reports her watching and leaving before the later result narration. Her knowledge of or response to the newcomer special award is unknown; the duo is not first, but exact second place is not established.
 - **Confidence:** high for institutional logic; low/medium for deeper motive.
 
 ### Heanna Sumire @ S1E03
 
-- **Public orientation:** remains highly attentive to scouting/visibility around the festival environment.
-- **Behavioral contour:** moves into/around the event's technical space and reacts theatrically when her interaction with equipment changes the situation (`やっちゃった`).
-- **Model limit:** retained frames support involvement around the technical disruption, but exact intent/mechanical causality should remain narrowly stated.
+- **Public orientation:** performs for possible visibility in the festival environment; scout interest is a contextual reading, not an established scout encounter or career.
+- **Behavioral contour:** G specifically reports the accidental cable disruption and later repair, as well as Sumire's theatrical reaction and post-number「Galaxy」. The resulting practical contribution need not have been a planned rescue.
+- **Model limit:** keep accident/repair at event scale. Exact electrical simultaneity, a deliberate savior plan, private envy or future membership are not established.
 - **Unresolved:** private motivations, school-idol aspiration, and stable relationship modes remain insufficiently established.
 - **Confidence:** medium.
 
 ---
+
+### Ordinary people and practices retained at S1E03
+
+Kanon reads/drinks with domestic listeners, does customer-facing takoyaki work, likes the clothes, hesitates about wearing them, actively poses and later demands deletion/refuses circulation. Keke eats and speaks with food in her mouth, enjoys making/naming the props and voices her preferences; exercise improvement coexists with fatigue and later pictured vulnerability. These are concrete pleasures, choices and limits. No upload, permanent habit or general cure follows.
+
+Aria contributes assent and the morning/few-people expectation in G's specific café voice report. Keke's sister is reported as worried, alongside Keke's educational-family account. Neither family becomes a single repressive mind. Kanon's own no-regret narration, paired visible celebration and institutional newcomer award/not-first result remain separate kinds of evidence.
+
+Later principal POST_G_STAGE3 native details directly show Chisato and Keke smiling with accessories among fabrics (F364), Keke's phone-at-ear/downward-gaze/narrow-smile presentation without a resolved tear (F676), and Chisato's invested listener pose with colored lights (F1062). These are local acts and expressions, not transparent motives, permanent traits or a decision to join.
 
 ## S1E04 boundary
 

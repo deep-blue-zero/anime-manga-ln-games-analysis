@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25 — Carbon write-through'
+last_updated: '2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving'
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 correction (REVISE): SN-R18 now cites the cross-route and SL1.1 defeat evidence instead of reading as evidence-absent, keeping integration and AV delivery open"
@@ -75,3 +75,15 @@ Sena answers Saki directly, then gives Tsubame a crisp refusal and calls Saki an
 ## Five guarded SyngUp support scenes
 
 The recorded support distinguishes Sena’s inward encouragement from later spoken appraisal and invitation. Misuzu speaks the greeting at L23. The duet’s written report and the absence of identifiable sung voices in this guard each have their own evidentiary use. Person scopes are Q788/B and Q789/C. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+N01/N02 differentiate insistence, embarrassment and the quieter account. N03/N04 distinguish the outward question and response from Mao’s inward line. The script’s music cue and observed backing have separate roles. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Sena’s own Q765 scope in support 3-0066 part 03. Sena reports seeing an earlier live and says her evaluation is unsettled. She calls the performance barely viable as a live, separately says Hiro’s singing moved her, and says she felt Hiro was an appealing idol. These are Sena’s reported judgments, not a newly inspected singing baseline. Tentative consideration of council support, explicit refusal of Hiro’s scouting label and the demand that ability match popularity remain distinct.
+
+Hiro’s first possible dismissal is Hiro’s own L35 proposal after Sena’s L29 uncertainty; Sena rejects it at L45. The actual L98 phrase and Hiro’s L108 borrowing occur later. **PRESERVE** speaker/viewpoint distinctions; **OPEN** Hiro’s motive, the correctness of Sena’s hedged complacency diagnosis, any official rating or finalized support/recruitment. Native hearing reports a musical pause and new backing, not measured absolute silence. Q788/Q789 already have their bounded separate answers. Q516/Q517 and Q793 retain individual receiving. In a subsequent, separately adopted local transaction, Q798 part 01’s own Sena interview was received and part 02 was retired as a duplicate Sena-delivery requirement while retaining its Tsubame/Yu comparison and zero Sena own voice. That later status correction adds no M41 answer or count.
+
+[Exact three-scene source and recording scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Component-level reconciliation](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

@@ -10,10 +10,12 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Himesaki Rinami — audiovisual analysis
+
+The [recorded first-year classroom intervention](GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md) answers Rinami's Q515 through her inward concern, hesitant appeal, forceful command and calmer explanation. The score's entrance during the shout and the final acknowledgment have exact scope. Psychological cause and the broader class effect remain open. Individual monograph readiness retains its separate assessment.
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
@@ -44,3 +46,11 @@ Retained release checksums describe historical ZIP member bytes and package path
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 Rinami leaves help available while Hiro tries to make the chocolate on her own. She checks on her later and accepts Hiro’s request to make it together. Hiro judges the first result inadequate. Rinami appraises the finish of the shared attempt. Palms, texture and the full work process have distinct written, reported and sampled-picture limits. [Current Event 010 finding](../GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#rinami-keeps-help-available-and-responds-when-asked).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+Two guards trace Rinami’s recalled doubts, project proposal and spoken definition of idolhood. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+Q708 distinguishes Rinami’s modest deflection, outward acknowledgment and player-only inward resolve. It supplies no later performance or settled cause of her modesty. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.

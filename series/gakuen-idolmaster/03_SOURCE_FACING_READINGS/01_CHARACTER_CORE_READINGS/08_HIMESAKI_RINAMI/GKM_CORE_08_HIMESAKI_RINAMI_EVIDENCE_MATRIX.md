@@ -9,7 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-15'
+last_updated: '2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence'
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): supplements RINAMI-C10, scopes C04, C19 and C20, narrows C15 (HSCA-040), strengthens the evidence of C01, C07, C12, C14, C16, C18, C21 and C25, and adds the OPEN row RINAMI-C31 on the Producer's side"
@@ -115,3 +115,21 @@ These rows record the 2026-11-15 transitions. Each earlier claim text remains in
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 The Event 010 Q494 disposition strengthens the scene-specific linkage between Rinami’s initial deference to Hiro’s choice, later availability, an accepted request and competent assessment of the shared result. RINAMI-C04 and the wider causes of her patterns of care retain separate evidence. [Performed Event 010 evidence](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#rinami-keeps-help-available-and-responds-when-asked).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q529 joins Rinami’s reappraisal in N05 to her direct camera-related reaction and closing answer in N06. The media does not settle narrator identity at the opening or establish future filming as completed. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
+## Rinami Q515, first-year intervention — 2026-12-02
+
+| Existing home | Received evidence | Disposition | Limit |
+| --- | --- | --- | --- |
+| Core §23, first-year class case; OQ-RINAMI-10 | Event 013 main-01 L470–616, with the closing fade separately at L624. Inward concern, hesitant approach, forceful interruption, steadier explanation and final acknowledgment have matched sound. | **STRENGTHEN** within Q515's exact guard. | Psychological cause, the final register's balance, classmates' private reasons, class-wide effects and subsecond movement remain open. L623's present-day testimony is excluded from perceptual coverage. |
+
+[Exact edition, guards and unresolved claims](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md)
+
+## Guarded support comparison — 2026-12-03
+
+**Q708/B, local comparison relevant to RINAMI-C07.** Rinami accepts the encouragement specifically enough to say she should answer it, then resolves inwardly to try (L132/L140). Her earlier hesitation and modest redirection (L81/L88/L104) permit several weights of modesty and self-doubt. This is praise received and a prospective internal response. It supplies neither a completed action nor a long-term test of whether receiving becomes debt. C07’s original falsifier and status remain intact. It does not settle C12’s childhood-memory model, C15’s ambition chronology or a musical-performance question. The already-received Q515 command remains a separate question. China expresses the comparison with Sena; absent fans provide no testimony. `adv_csprt-3-0006_03.txt` L30–51 and L71–142.
+
+The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

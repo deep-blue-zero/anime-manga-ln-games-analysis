@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Juo Sena — audiovisual analysis
@@ -23,7 +23,7 @@ Current claim wording and item-level completion are recorded in the [Carbon play
 
 Q560 and Q561 cover Sena's guarded proposal, reported reception and L414 changed decision. The council scene distinguishes the contest song from the victory-live song. The backstage title has speech and instrumental quotation; the Shibuya sung concert is skipped. The recorded and reported song evidence has separate scopes. `SRC-0387` answers the shared studio vocal and authored-MV portions of `AV-SENA-G03`, with exact individual backing allocation, continuous trio 3DMV blocking and Shibuya's sung performance held open. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#shibuyas-title-call-and-the-reported-circulation)
 
-Start with the integrated baseline. Use the textual core and AV addendum together for the character reading.
+The integrated baseline preserves its Phase 3 generation. For current analytical use, read the dated reconciliations with the textual core and AV addendum.
 
 | Purpose | Files |
 | --- | --- |
@@ -40,3 +40,15 @@ Retained release checksums describe historical ZIP member bytes and package path
 ## Five guarded SyngUp support scenes
 
 The latest guarded support observations cover Q788/B and Q789/C. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+Event 017 contrasts Sena’s ordinary-life excitement, spoken theory and response to Mao’s artistic advice. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)
+
+## Shuka’s Sena-ending address — 2026-12-02
+
+The supplementary [Shuka portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [two-guard comparison](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison) now distinguish her crying-style appraisal from steadier personal congratulations. The institutional waiting remark is Shuka’s address to Sena, without verified earshot, reply, hiring or recruitment outcome. This evidence belongs to Shuka’s performed voice in the Sena ending.
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+Q765 distinguishes Sena’s unsettled appraisal, being moved by Hiro’s singing, her judgment of Hiro as appealing, tentative support and a developmental standard. The reported earlier live is not inspected here. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.

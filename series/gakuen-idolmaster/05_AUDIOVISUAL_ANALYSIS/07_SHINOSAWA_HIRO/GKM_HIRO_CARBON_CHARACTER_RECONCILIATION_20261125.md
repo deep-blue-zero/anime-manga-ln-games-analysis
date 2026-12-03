@@ -8,7 +8,7 @@ source_boundary: "Source Lock 1.2 revision 88, scene- and edition-bounded paired
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Shinosawa Hiro — current audiovisual findings
@@ -46,3 +46,19 @@ In Event 010 part 04 Hiro says she wants to try making the chocolate alone when 
 ## Five guarded SyngUp support scenes
 
 Hiro’s performed question and playful claim can be attributed to her. Temari’s closing request is separately addressed. The evidence gives later acknowledgment its own requirements. The matched scope is Q766/A. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+Hiro’s cadence shifts with the role and interlocutor. The short final comment in N08 has a guarded acoustic release. Her later comic complaint yields to a direct wish to talk, and Sumika’s styling offer remains prospective. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Hiro’s own Q765 spoken scope, separately from Sena’s answer on the same object. Sena first says her evaluation remains unsettled. Hiro herself proposes, with a bright/pleased cadence, that the live might not be worth discussing; Sena rejects that possible dismissal. Later Sena calls Hiro barely an idol, and Hiro borrows that actual phrase. The returned hearing and selected smile support expressed pleasure while humor, attraction to difficulty and deflection remain alternatives.
+
+Hiro subsequently invokes China’s responsibility maxim and asks for another consultation. China’s quoted sayings and the mention of Ume use Hiro’s own voice; neither absent person gains attendance or testimony. Sena’s apparent-complacency diagnosis remains her hedged perspective. **PRESERVE** the existing responsibility reading at this modular support state; **OPEN** a unique psychological cause, the uninspected earlier live and any later improvement. C’s final lexical wording is intelligible, but exact terminal vowel/breath release remains OPEN at child 115.032 s. No new Hiro singing or acoustic measurement is admitted.
+
+[Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Source Lock 1.2 rev88 only. The distinct three-scene native hearing and source/frame scopes do not alter historical inspection or release records. Individual Gate E remains OPEN.
+
+## Eight additional Hiro guarded answers — 2026-12-03
+
+The scoped additions follow Hiro’s own contributions to entrance results, proposed and refused closeness, the difference between first asking and later accepting friendship, and her distinct account of rest and effort. The selected Q737 mix has captioned Ume turns without discernible Ume voice. Q722 records Ume’s reassurance. Q484 and Q724 are guarded dialogues with mixed score, authored cues and finite frames. The older Carbon reconciliation remains the source for M2B, the distinct late Dear caption discrepancy and music controls. [New guarded dialogue and individual sonic scope](GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact edition index](GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)

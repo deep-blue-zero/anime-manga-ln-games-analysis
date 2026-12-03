@@ -11,7 +11,7 @@ source_boundary: AV revision of GKM_CORE_06_KURAMOTO_CHINA.md based on the compl
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-21'
+last_updated: '2026-08-21; 2026-12-03 — Manifest 41 scoped support receiving'
 revised: '2026-11-25'
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE, narrowing two open items with textual A1 evidence; no AV claim changed): the Producer row and the open items on family resistance and Producer refusal carry dated narrowing notes (GKM-SAA-015, GKM-SAA-063)"
 title: GKM Core 06 — Kuramoto China AV Revision Addendum
@@ -71,10 +71,22 @@ Formal shorthand:
 - durability of China/Hiro reciprocity under serious disagreement or resource disparity;
 - stable Producer disagreement, refusal, or separation; *narrowed 2026-11-15 (GKM-SAA-015): a bounded, cost-free refusal is attested at `adv_dear_kcna_033.txt` L344–L366; refusal under risk and separation remain open (core §18, CHINA-C29);*
 - post-D-CHINA self-naming as top idol;
-- support-card evidence about casual register and ordinary friendship;
+- support-card evidence about casual register and ordinary friendship; *narrowed 2026-12-03: Q645/Q708 now supply two situated friendship/model-choice exchanges, with local delivery and role limits below; broader casual-register distribution remains open;*
 - cast-wide distributive comparison of wealth, access, production, and institutional legitimacy;
 - how habitual `ごきげんよう` is distributed across addressees beyond the Producer, for whom repeated use is already textually established.
 
 ## Guarded council dialogue — 2026-11-26
 
 China accepts responsibility for the paperwork lapse and explains Ume’s assistance. She later asks the seniors for a chance for all three juniors to answer their concerns. The two guarded scenes distinguish her earlier apology from the later request. China promises to become a dependable president by spring and then asks Ume and Misuzu for continued help. The proposal to widen their group and invite Hiro is prospective. [Guarded Event 025 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) Read the case report for caption, audition, stage and upper-edge limits.
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, China’s own Q645 and Q708 scene scopes. In support 2-0029 part 02, China’s emphatic claim of closeness briefly gives way to a subdued question. Temari recoils and then allows even “very close” before later resisting China’s kindness account and refusing an apology. China explicitly credits benevolent intent and asks for continued strictness. Her interpretation remains her own, and Temari’s closing inward thought reaches the player rather than China. The earlier harsh exchange and its motive are outside this guard.
+
+In support 3-0006 part 03 China chooses Rinami as an idol model and sustains her own comparison with Sena. Native accounts report two exposed breaths before the declaration. China predicts fan agreement and reports a changed earlier view; neither supplies independent fan testimony or the cause of that change. Rinami’s outward acknowledgment is available to China; Rinami’s following inward resolve is not. The location montage establishes neither singing nor elapsed days. **PRESERVE** local role/register distinctions; **OPEN** the motives and out-of-window claims. This is not a test of coercive authority, family-resource fairness or hostile fan reception, and it closes none of those falsification targets.
+
+[Exact three-scene source and recording scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Component-level reconciliation](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+
+## Manifest 26, 37, 43 and 45 China receiving — 2026-12-03
+
+The later evidence adds spoken turns in distinct editions and states. RA differentiates reassurance-seeking and joking among peers. H01–H05 distinguish inner alarm, an addressed reply, a gesture represented through dialogue, and Temari’s actual singing. H08 places China’s direct proposal after an earlier Mao-only comparison. A/B give the specific stimuli and carriers for the closeness joke and borrowed outlook. CX1–CX3 give spoken gratitude, group planning and a personal account with an invitation. The careful use of backing and room reactions supports contextual address and does not supply isolated vocal technique or a new song performance. Use the individual source/role table for any send-forward of these claims. [Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

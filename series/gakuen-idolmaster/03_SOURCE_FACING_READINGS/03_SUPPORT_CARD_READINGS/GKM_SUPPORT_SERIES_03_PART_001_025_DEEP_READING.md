@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031); STRENGTHEN of §13 with an inference-labelled reading of Misuzu's two unnamed estranged friends, dissent recorded (GKM-SAA-158); REVISE of the §25 enrolment-reason locator (HSCA-128) and of the §26 prediction and part-order wording (HSCA-115)."
+version: '1.2'
+revised: '2026-12-03 — Manifest 41 scoped support reception'
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031); STRENGTHEN of §13 with an inference-labelled reading of Misuzu's two unnamed estranged friends, dissent recorded (GKM-SAA-158); REVISE of the §25 enrolment-reason locator (HSCA-128) and of the §26 prediction and part-order wording (HSCA-115). 2026-12-03 Manifest 41: Q708 adds separate China and Rinami answers and distinguishes their two audiences in 3-0006 part 03."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -267,17 +267,19 @@ Rinami helps China with council work and casually identifies her as a plausible 
 
 Part 2 anchors their first meeting during student-council photography. China says she was terrified by powerful seniors and fearless peers; Rinami was the one person who felt immediately gentle. China therefore adopted `莉波お姉さま` not merely as an honorific flourish but as a relational reading: Rinami made a frightening institution inhabitable.
 
-Part 3 is even more important for Rinami's idol model. China says she wants to become an idol like Rinami and ranks Rinami's appeal alongside Sena's. Rinami tries to redirect the admiration toward “greater” idols. China refuses the downgrade and argues that anyone who says otherwise simply does not know Rinami well enough. Rinami finally accepts that admiration as something she should answer through effort.
+In part 3 China says she wants to become an idol like Rinami (L71). Rinami hesitates and suggests that there are greater idols to admire (L81/L88/L104). China keeps the comparison explicitly her own (L90/L101): for her, Rinami is as appealing as Sena. China predicts that Rinami’s fans would agree. She imagines that a dissenter has yet to know Rinami well, as she once did herself (L111–128). The cause of China’s earlier view stays open. Rinami tells China she should answer that belief (L132), then privately encourages herself to try (L140/L142).
+
+**Q708 guarded answers, 2026-12-03.** Native accounts report China gathering her voice before the declaration, with two uncaptioned breaths while the music recedes. Rinami’s warm welcome, hesitant redirection and outward acknowledgment have different deliveries. Listeners also hear her reverb-treated inner L140, delivered to the player after China receives the outward L132 response. Modesty, embarrassment and self-doubt remain possible in different degrees. Neither Sena nor fans are present to supply testimony, and the three greetings establish no fixed multi-day schedule. The second location fade is authored. The last in-cap frame is unfaded at parent 304.167 s, and the later fade and desk artwork fall past the guard. [Pinned part 3](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0006_03.txt#L58-L146) · [Guarded China and Rinami adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Claim transitions
 
-- **China ↔ Rinami — PROMOTE:** Rinami is an explicit idol-role model for China, not only a kind senior.
-- **Rinami — STRENGTHEN:** she can underestimate the idol value of relational gentleness until a recipient names it back to her.
-- **China — STRENGTHEN:** admiration is evaluative; she can reject the admired person's own self-downgrade.
+- **China ↔ Rinami — PROMOTE:** China names Rinami as the kind of idol she wants to become. Her own comparison with Sena and Rinami’s answer give that admiration separate speakers.
+- **Rinami — STRENGTHEN:** she can take a junior’s admiration seriously after trying to redirect it, then voice a distinct resolve to answer. The balance of modesty, embarrassment and doubt stays open.
+- **China — STRENGTHEN:** she makes and defends her own appraisal of Rinami after Rinami deflects it. Predicted fan agreement is part of China’s argument.
 
 ### Phase-7 implication
 
-Rinami's idol charisma should not be modeled solely through maternal/older-sister care. China explicitly experiences that care as part of what makes Rinami a desirable idol.
+China’s account of their first meeting values Rinami’s gentleness (part 2). Her part 3 declaration supplies a separate and explicit professional aspiration. These two parts show that China can admire concrete care and choose its giver as an idol model without assigning care as the sole cause of idol appeal.
 
 ---
 
@@ -337,9 +339,11 @@ Ume's room is comparatively tidy. China assumes a maid must explain it; Hiro has
 
 # 12. `story_0010` — the trio explicitly becomes “friends”
 
-China invites Ume and Hiro home and says this is the first time she has brought school friends into the house. Hiro then asks whether Ume and China are actually her friends because she has never had friends before and does not know how to classify the relationship.
+**Guarded receiving for Hiro · 2026-12-03.** China’s L43/46 describes inviting school friends home for the first time. Hiro asks at L52 and explains at L74 that she believes she has never had friends. Ume reassures her before China gives reasons of her own. At L124, Hiro says China is saying embarrassing things and asks Ume for help. L125 is voice and L130 gaze. The selected record supports a blush and differing judgments about the degree of shyness in her voice. The later 3-0050 part 03 has its own edition. [Guarded Hiro Q722](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q722-looking-for-an-answer-at-chinas-house)
 
-Ume answers immediately. China goes further, listing things she likes about Hiro until Hiro becomes embarrassed and asks Ume for rescue. The scene is important because the friendship label is not applied by narration from above; it is negotiated by participants who have unequal experience with friendship itself.
+China invites Ume and Hiro home and says this is the first time she has brought school friends into the house. Hiro asks whether Ume and China are her friends. She says she has never had friends before and gives that as her reason for being unsure.
+
+Ume answers immediately. China goes further, listing things she likes about Hiro until Hiro becomes embarrassed and asks Ume for rescue. The scene is important because the friendship label is not applied by narration from above; it is negotiated by participants who describe different firsts and give their own answers.
 
 Part 2 shows the trio's ordinary lunch rhythm and bodily inequality. Ume wants dodgeball; China refuses because she expects bodily destruction; Hiro is curious precisely because it sounds dangerous. They still eat together.
 
@@ -347,7 +351,7 @@ Part 3 closes with shared post-training exhaustion. China suddenly calls after t
 
 ### Claim transitions
 
-- **Hiro — PROMOTE/STRENGTHEN:** lack of prior friendship is explicit in this support boundary and should be treated as a real social-history claim.
+- **Hiro — REVISE:** Hiro’s account of having had no friends explains why she asks at the home visit (part 01 L52–74). In the separate Dear track, an anonymous former university classmate’s letter leads her to reconsider whether she had friends there (`adv_dear_shro_035.txt` L134–140 and L189–270).
 - **Ume ↔ China ↔ Hiro — PROMOTE:** explicit friendship cluster with shared aspiration.
 - **China — STRENGTHEN:** she verbalizes affiliation readily and can articulate reasons for liking another person.
 - **Hiro — STRENGTHEN:** direct praise from friends produces embarrassment rather than detached curiosity.
@@ -423,7 +427,7 @@ Kotone then gives a rivalry declaration: if Sena insists on raising her, Kotone 
 
 Part 2 escalates to a unit proposal. Sena physically channels Kotone against a wall, presents a plan for early large-stage exposure, and starts narrating a future before checking whether Kotone is tracking it. To Sena's credit, she eventually notices that she has rushed ahead and stops for the day—before closing with another possessive declaration.
 
-Part 3 is quiet and extremely important. Alone after another week of school, lessons, and work, Kotone fears she is making no progress. She remembers Sena saying she has talent. Kotone still thinks the claim is probably false, but chooses to be “fooled by the school's top idol” for one night and uses the belief to get herself through another week.
+Part 03 is Kotone’s solitary room scene. She voices a recurring school, lesson and work routine and doubts that it can change her life (L7–36). Sena’s heard L44 and L75 enter as recollections. Kotone initially dismisses the claim that she has talent (L87). The audience hears the pause, shift of backing and cautious choice to let the school’s top idol fool her for tonight (L100–103, 騙されておこっかな), then her resolution to try again next week (L114). The guard ends without any new encounter with Sena, agreement to be produced, or lasting conversion. The prior possessive line of part 02 remains outside K05. [Kotone Q712](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 ### Claim transitions
 
@@ -463,6 +467,8 @@ Do not generalize Sena's statement into “Hatsuboshi student council is inheren
 ---
 
 # 18. `story_0016` — Class 1-2: care can overcorrect too
+
+**Guarded receiving for Hiro · 2026-12-03.** Q724 records Hiro’s report of collapse, Misuzu’s advice and Hiro’s stated intent to return. Misuzu asks about results and then suffering. Hiro makes the enjoyment of effort clear and later invites getting along across their differences. Three sourced nonlexical turns carry positive stems despite omitted actor fields. Folded hands are visible at the bounded sample, and the final invitation has no received reply. This is one of several different ways this story tests care. [Guarded Hiro Q724](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q724-enjoying-effort-and-inviting-company)
 
 Part 1 depicts a class that has learned to manage its difficult members collectively. Ume catches Hiro before she wanders; China attempts to collect Misuzu; eventually everyone is literally walking hand in hand. Misuzu interprets the image as proof they have become close.
 
@@ -725,11 +731,11 @@ The professional “wizard” role is explicitly a **performed responsibility**,
 
 ## Hiro
 
-**PROMOTE/STRENGTHEN** — no prior friendship is explicit within this source boundary; direct praise is socially destabilizing; physical-overexertion desire remains qualitatively distinct from outcome-driven effort; academic expertise does not imply natural pedagogy.
+**REVISE / STRENGTHEN** — Hiro says she has never had friends at the home visit, and direct praise embarrasses her. Her desire for physical exertion can be distinct from pursuing results, and academic expertise does not imply natural pedagogy.
 
 ## Rinami
 
-**STRENGTHEN** — support of aspirants is part of positive vocation; institutional navigation is a care method; junior admiration can force her to update her own underestimation of idol value.
+**STRENGTHEN** — support of aspirants is part of Rinami’s positive vocation. Institutional navigation is a care method. In 0006 part 3 she moves from deflecting China’s admiration to acknowledging a responsibility to answer it and privately resolving to try.
 
 ## Sumika
 
@@ -866,6 +872,8 @@ Teacher register mixes professional instruction with playful point systems and o
 1. `story_0001/part_03` — Temari/Misuzu `夢の場所で`: determine whether delivery reads as vow, reconciliation prefigure, sadness, or mixed restraint.
 2. `story_0002/part_03` — Temari's injury/work intervention and denial after visiting Kotone's workplace.
 3. `story_0006/part_03` — Rinami receiving China's idol admiration; verify degree of self-doubt versus embarrassment.
+
+   **2026-12-03 bounded answers — China and Rinami Q708.** The distinct own-person answers share one parent guard [205.600, 304.200) s and one attended child [7.601, 106.199) s. [Received delivery, inward/outward audiences and remaining causes](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md).
 4. `story_0007/part_03` — Mao `後輩の前では完璧な王子様`: performance burden versus playful poise.
 5. `story_0012/part_03` — Temari/Misuzu nonverbal shared lesson and synchronized internal concessions.
 6. `story_0013/part_02` — Sena saying Kotone was first person she wanted to produce; measure vulnerability behind certainty.

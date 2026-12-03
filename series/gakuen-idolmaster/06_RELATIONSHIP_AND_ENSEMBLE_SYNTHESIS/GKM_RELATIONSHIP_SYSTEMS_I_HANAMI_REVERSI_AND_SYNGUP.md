@@ -434,6 +434,8 @@ The correct mature rule is:
 
 **Ume's exclusivity reflex (2026-11-15; GKM-SAA-082; owner policy: record, bounded, OPEN).** The section above models Saki's jealousy; Ume has her own, mostly comic, exclusivity reflex. In `C-UME` 009 she says she was jealous both of the Producer for getting close to Saki and of Saki, because he is 'my Producer' (`adv_cidol-hume-3-009_03.txt` L75–L99; C4). In `D-UME` she feels jealous when the Producer becomes a fan of Saki, and asks whether he likes her better than her sister (`adv_dear_hume_017.txt` L114–L142); she protests that he keeps consulting secretly with the Hanami company president, whom he has also produced, although she is his idol (`adv_dear_hume_027.txt` L61–L83). In `C-UME` 012 she pronounces Sena 'guilty' for talking with other idols for ten hours, and Sena calls her surprisingly jealous (`adv_cidol-hume-3-012_02.txt` L34–L86; C4). The reflex coexists with Ume's plural social world and does not become enclosure. Attraction-coded readings of this cluster are recorded as coding only, under §1.3 and OPEN-RS1-09. Counterweight: in Ume's Produce Series 3 material her 大好き to the Producer is immediately folded into a wish to tell the fans the same feeling (`adv_pstory_003_hume_selection-normal-02.txt` L11–L22). No romance conclusion is drawn.
 
+**Separate E009 responses — 2026-12-03.** Saki describes her feelings as complicated at part 05 L233, with startled discomfort audible. Kotone’s sister joke at L240 gives a peer’s reading. The interpretation of jealousy should remain distinct from a claim that Saki’s private mix has been established. Later, when Lilja directly says that she is glad she became closer to Kotone and Ume, Sumika validates the relationship before her own partly joking possessiveness. What Sumika could make out of Kotone’s outward mutter remains open and she has no access to Kotone’s voiced inner remarks. Earlier, alone after saying she could not speak well, Lilja utters absent Sumika’s name. Kotone makes a new offer of support and sets one concrete cream-piping question for Lilja. Neither helper substitutes for Lilja’s choice to continue. [Event 009 F01–F04](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
+
 ## 3.9 Burnout remains the principal unresolved danger
 
 The Hanami system becomes more sustainable, but it does not become noncompetitive.
@@ -510,11 +512,13 @@ This is important because V2 refuses an autonomy model in which a dream is inval
 
 **The courage ran both ways at the origin (2026-11-15; GKM-SAA-232).** Sumika's side of the origin is not only giving. In `D-SUMIKA` she says that Lilja's agreement gave her the courage too, and that without Lilja she would not have had the courage to enter Hatsuboshi (`adv_dear_ssmk_036.txt` L1044–L1053); in Sweden she was lonely until she met Lilja, who made life there enjoyable (`adv_dear_ssmk_032.txt` L339–L356). What brings Sumika back to serious performance is track-dependent: Lilja's live in `D-LILJA` (`adv_dear_kllj_010.txt` L192–L241), the Producer in `D-SUMIKA`, where Sumika credits him with staying close to her feelings (`寄り添って`, `adv_dear_ssmk_028.txt` L149). *Inference:* her own 寄り添う stance toward Lilja in that track is learned from his. Status: DIRECT for the cited lines; the tracks are not merged.
 
+**Event 020 reciprocity — 2026-12-03.** Sumika proposes a prospective Sweden concert and Lilja makes her own promise about the trip. The later accounts of dreamed careers give each a possible life outside the joint promise. Lilja describes employment in translation and imagined exclusion from the idol peers. Sumika describes working as a makeup artist with Lilja as the idol. Both choose to state a present commitment. Neither dreamed outcome happened in the scene. [Guarded homecoming and dream accounts](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-two-possible-futures)
+
 ## 4.2 Sumika's side reveals the cost of being the admired one
 
 Lilja's Phase-3 corpus begins with gratitude. Sumika's Phase-3 corpus reveals why the same relation can hurt.
 
-Sumika's childhood ballet talent was real. Injury destroys the future around which she had organized herself. She then uses unseriousness, social brightness, and strategic distance to avoid the demands attached to the old prodigy identity.
+Sumika’s childhood ballet talent was real. In Dear 010 L169–237 she says the injury interrupted a future she had wanted, her knee healed, and returning felt too late once her enthusiasm for it had gone. Idol work with Lilja excited her. Serious dance practice later brought back fear. Dear 008 L315–374 names the separate prospect that even giving everything might leave the promise unkept. The Producer gives the injury fear its own weight. This allows Sumika to use strategic distance under pressure without making injury the only cause of her change or gyaru life merely a disguise.
 
 Lilja's belief is loving.
 
@@ -565,7 +569,7 @@ This is one of the clearest examples in the corpus of intimacy deepening through
 
 The relationship becomes truly bilateral when Lilja can recognize Sumika's false "I'm fine" state and act.
 
-Phase 5 strengthens this through an injury-related distress scene. Lilja reproduces a strategy Sumika once used for her: rather than force immediate confession, she removes Sumika from the ordinary routine and creates room for the state to change.
+Support 3-0055 part 03 strengthens this through an injury-related distress scene. Sumika’s distorted recollection is narrated over darkness. Lilja gets no direct view of the injury. She proposes skipping school, presses beyond Sumika’s objection and, once they are at the shore, makes a separate invitation to play. She credits Sumika’s earlier outings as her model and answers the past-tense hero remark in the present. This is one local reversal of care that includes initiative and insistence. The experience leaves school attendance, transport and any durable effect open. [Lilja’s guarded delivery](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#going-to-the-shore)
 
 This is not role replacement.
 
@@ -1761,6 +1765,8 @@ Saki offers a practical goal and endorses a larger one Ume names. The support co
 ## Coaching and reciprocally chosen help in Event 012
 
 Lilja’s agreement to follow a mentor differs from her requests to Sumika. She and Sumika specify different forms of support, agree to them locally and keep their larger-stage promise prospective. Saki’s recalled demand for disclosure is a different intervention from the wish to help that she later describes. The two juniors’ use of her help leaves the pressure of the demand visible. [Guarded Event 012 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+Part 04 gives each girl a different act of support before the reciprocal requests. Lilja recognizes Sumika’s progress and Saki’s adjustment, regrets waiting to reach out and begins a pledge to Sumika. Sumika asks to pause and chooses to try again with both girls’ help. She reports tending to Lilja after the collapse, then speaks doubt and resolve to Saki. The initiatives have separate addressees. In part 05, the two address distinct requests for support to each other. Saki’s reason for limiting her watch and the later fulfillment of the promises remain open. [Guarded Event 012 part 04](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
 
 ## Recorded moon-viewing and its remembered quarrel
 

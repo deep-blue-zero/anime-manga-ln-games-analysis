@@ -8,7 +8,7 @@ source_boundary: "Source Lock 1.2 revision 88, scene- and edition-bounded paired
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Himesaki Rinami — current audiovisual findings
@@ -30,7 +30,7 @@ _Trace._ PROP-0065 and PROP-0225, especially affected clause PROP-0225-AV-01. M2
 
 In E021-01 the committee's work is overwhelming both senior officers. Rinami offers to make things run and formally forbids Sena and Tsubame from council work for a while. On original SRC-0407 the pair LP-RPL-0182/0290 covers 97–104, 133–158 and 190–205 s. The last window supports a smiling but firm refusal to accept the senior officers' arrangements. The old interval ending before 162 s lacks it. The scene consequently strengthens her ability to exercise practical authority over familiar colleagues while showing no lasting transfer of their formal jobs.
 
-Her D027 desire to win and spoken professional resolution, D037 statement of liking and final hidden single assent retain separate speech, thought and choice labels (GKM-SAA-128 and GKM-SAA-071). The first-year flashback command, E017 camera address and E015 reversal retain distinct questions. The specific change of acting delivery in support 1-0004 part 01 has a separate scene review below. [Live verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md)
+Her D027 desire to win and spoken professional resolution, D037 statement of liking and final hidden single assent retain separate speech, thought and choice labels (GKM-SAA-128 and GKM-SAA-071). The first-year flashback command now has the bounded Q515 recorded answer below. The E017 camera address and E015 reversal retain their separately received scopes and remaining questions. The specific change of acting delivery in support 1-0004 part 01 has a separate scene review below. [Live verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md)
 
 ## RippleSign and the two accounts of rehearsal
 
@@ -66,3 +66,19 @@ Rinami leaves help available while Hiro tries to make the chocolate on her own. 
 ## Ume’s proposals, relationship labels and terms of approach
 
 **Rinami P1 Q483.** Rinami’s own response moves from admiration of the two juniors’ ideas to an invitation under a specific future check. She keeps authority to intervene if they go too far. The scene leaves future use of that power open. [Guarded Ume adjudication](../GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md#ume-keeps-a-role-in-the-work).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+The closing answer is Rinami’s own recording. The label at L559 and the Mao cue at L560 account for distinct layers of the documentary question. Differences in reported backing around Rinami’s earlier exchange remain explicit. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
+## Inward concern, command and explanation in Q515 — 2026-12-02
+
+**STRENGTHEN** Rinami's scene-specific range. Her inward concern and resolve have a player audience. The outward approach is hesitant. The music drops away around the strained onset and exposes her breath, then a new backing enters during the sustained command. She gives the fan-centered explanation more steadily. The named classmates respond separately and Rinami ends with a throat-clear and composed acknowledgment. Interpretations of that ending and the escalation's cause remain **OPEN**. The present-day class-representative statement and any class-wide effect lie outside the perceptual answer. [Exact source, recording and dispositions](GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Rinami’s own Q708 scope in support 3-0006 part 03. Warm reception gives way to hesitant modest redirection when China chooses Rinami as her idol model. Genuine uncertainty and conventional politeness retain competing weights. Rinami’s outward response that she must answer such trust is followed by a separately marked player-heard inward exhortation to try. The source roles and native reported reverberant delivery distinguish those audiences; China does not hear the inward thought.
+
+Rinami does not adopt China’s Sena comparison as her own equal rating. Fan agreement remains China’s prediction, and no later success or singing follows. The second montage fade is authored but missed between sampled stills; post-cap fade/artwork are excluded. **OPEN** deep single-cause motives, fan testimony and future outcomes. The already-received Q515 classroom-command scope remains correct and separate; this Q708 addition supplies no second Q515 answer or Gate E closure.
+
+[Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Source Lock 1.2 rev88 only. The distinct three-scene native hearing and source/frame scopes do not alter historical inspection or release records. Individual Gate E remains OPEN.

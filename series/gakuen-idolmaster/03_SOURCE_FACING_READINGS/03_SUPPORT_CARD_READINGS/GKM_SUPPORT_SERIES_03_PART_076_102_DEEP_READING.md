@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE of the §4 'physically present' paraphrase (HSCA-008) and of the §15 provenance and speaker detail (HSCA-130), STRENGTHEN of §23 (HSCA-139), and a dated STRENGTHEN status note under §33.4 recording the owner's core-integration policy (GKM-SAA-108)."
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE of the §4 'physically present' paraphrase (HSCA-008) and of the §15 provenance and speaker detail (HSCA-130), STRENGTHEN of §23 (HSCA-139), and a dated STRENGTHEN status note under §33.4 recording the owner's core-integration policy (GKM-SAA-108). 2026-12-03: Receive Tsubame's Q798, Q806 and Q808. Revise claimed physical cat handling and keep observed cheek contact, withheld history and distinctly scoped peer responses separate."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -349,6 +349,8 @@ The dorm should be modeled as a memory-bearing institution whose continuity depe
 
 # 14. `story_0088` — China and Hiro: the other person becomes an internal behavioral model
 
+**Guarded receiving for Hiro · 2026-12-03.** In Q792 Hiro delivers the two imagined China lines herself. China separately reports imagining Hiro enjoying a hard lesson. The two voices at L67 belong to China and Ume, while Hiro’s audible final wish concerns having an imagined Ume as well. The guard already carries China’s separate public person-part. [Guarded Hiro Q792](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q792-friends-as-imagined-models)
+
 China and Hiro attempt to imitate one another as a training exercise because Ume appears to be moving ahead of them. The comedy works because each discovers that the other's visible style is harder to reproduce than expected. Hiro's “China” and China's “Hiro” are bad surface performances, but the failure produces a deeper form of learning.
 
 Kanae encourages costume exchange and, with characteristic preparedness, somehow has correctly sized versions available. After spending a longer period together, Hiro says she understands China's charm more clearly and China says the same of Hiro. Both conclude that superficial imitation cannot reproduce the other's appeal.
@@ -451,9 +453,9 @@ Part 3 confirms that both pass. Sumika immediately points out that dorm resident
 
 # 20. `story_0094` — Tsubame and Ume: a senior can learn from a junior without becoming less senior
 
-Ume rescues a cat from a tree and nearly lands on Tsubame. Tsubame's response is textbook directive care: she scolds the unnecessary risk because injury would threaten idol work. The cat immediately interrupts the lecture by seeking Tsubame's affection. Ume notices the soft expression Tsubame is trying to hide.
+Ume rescues a cat from a tree and nearly lands on Tsubame. Tsubame's response is textbook directive care: she scolds the unnecessary risk because injury would threaten idol work. The neighboring part 01 gives Ume's involvement with the cat and Tsubame's safety objection. The guarded expression and exchange with Ume below belong to part 02.
 
-Part 2 continues the contrast. Tsubame warns Ume not to over-handle the animal for the cat's sake, then allows the cat to rub against her and pets it while verbally denying that she likes cats. Ume's teasing crosses the threshold quickly enough that Tsubame reasserts senior authority.
+Part 2 continues the contrast. Tsubame warns Ume about the burden of too much attention. The meows are heard effects. Tsubame’s dialogue reports rubbing and proposes a little more petting. The sampled central image shows her gentle expression, with the visible cat confined to a decorative border. The listeners hear her softer animal address and chuckle. Ume’s comment is followed by Tsubame’s denial and appeal to junior manners. An enduring cat preference and performed contact remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 Part 3 is analytically stronger. Tsubame has been struggling with a high-motion dance. She watches Ume because, in raw physical capability, Ume exceeds her. She says this explicitly rather than wrapping the admission in false seniority. Ume offers to demonstrate movement patterns from multiple sports so Tsubame can mine them for useful embodied ideas. Tsubame thanks her.
 
@@ -600,7 +602,7 @@ Mashiro Yu interviews Sena and Tsubame before H.I.F., giving both elite idols un
 
 Sena wants a fourth consecutive `一番星` victory and admits to pressure, but says the pressure now feels good because strong challengers make competition meaningful. More important, she defines `一番星` as the title that carries the reputation of that era's Hatsuboshi. Media attention on her becomes an opportunity and burden: she wants outsiders to learn that the school contains many excellent idols, and she says every action by `一番星` can affect evaluation of the school itself. She therefore expects challengers to understand the seriousness of the title.
 
-Tsubame's interview is equally revealing. She wants to defeat Sena and discard the “school No.2” identity because she realizes she had become comfortable in it. She declines to name specific other threats and instead promises to perform fully against anyone. Her closing message to fans is not pure self-sufficiency: she tells them to trust her and also asks them to lend their strength because their presence lets her fly higher.
+Tsubame's interview is equally revealing. She wants to defeat Sena and discard the “school No.2” identity because she realizes she had become comfortable in it. She declines to name specific other threats and instead promises to perform fully against anyone. Her closing message asks fans to trust her and lend their strength because their presence lets her fly higher. In the guarded part 02, the native readers distinguish a skeptical opening to Yu, a sharper rejection of the title, a lower-key admission of her own complacency and the projected appeal. Part 01 supplies Sena’s separate contextual interview. Yu’s private freedom in giving her reply and the separate later exchange in part 03 are outside Tsubame’s answer. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 Part 3 tracks Yu's growth. She is exhausted by public interviewing but says broadcasting idol appeal has become rewarding and credits Sena's repeated pushing for helping her discover that meaning. Tsubame explicitly reminds her that refusal remains allowed.
 
@@ -632,7 +634,7 @@ Tsubame first approaches Sumika through school discipline, criticizing her short
 
 Part 2 reverses expertise. Tsubame is shopping for tea sweets her mother likes and photographs them for Sumika, but Sumika explains that product/social-media photography uses a different framing logic from idol promotional photos. Tsubame admits she has learned photography but not this application and asks Sumika to teach her SNS operation after learning that Sumika has many followers.
 
-Part 3 supplies the stronger relationship history. Tsubame remembers first encountering Sumika while Sumika was skipping dance class. Tsubame initially demanded an explanation. Sumika refused and ran. In the present, Tsubame says Sumika has become serious again—perhaps “returned” to being serious—and explicitly decides not to ask what happened. Sumika says she likes this aspect of Tsubame.
+Part 3 starts with particular corrections to dance technique. Sumika touches Tsubame’s cheek, supported by a sampled frame and authored tween. The phrase about intimidating the others is Sumika’s assessment. In the recollected encounter Tsubame moves from reprimand for missing a lesson to asking what happened. Sumika deflects and leaves the question unanswered. Back in the present, Tsubame revises “became serious” to “returned” and explicitly declines to ask about the past. Sumika says warmly that she likes this aspect of Tsubame. The undisclosed reason and what the senior might do on a later occasion remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 ### Claim transitions
 
@@ -1225,3 +1227,9 @@ Under Source Lock 1.0, Phase 5 is now complete at:
 - **Support Series 3:** complete
 
 The next canonical analytical layer is **Phase 6 — Relationship / Ensemble Synthesis**, including the mandatory distributed reconstruction of **Kaya Rinha** and the highest-priority relationship clusters sharpened by the complete support pass.
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN; REJECT a fused speaker assignment** — Support 3-0088 part 03, B/Q792. China says imagining Hiro’s smile in a difficult lesson helps her meet it more positively. Hiro performs her own two quotations of imagined China. China and Ume carry L67, despite the shared caption and the Hiro actor tag on both voice rows. The layouts identify China and Ume separately at L70 and L73. China’s encouragement does not turn Ume’s later prospective claim into existing mutual internalization.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

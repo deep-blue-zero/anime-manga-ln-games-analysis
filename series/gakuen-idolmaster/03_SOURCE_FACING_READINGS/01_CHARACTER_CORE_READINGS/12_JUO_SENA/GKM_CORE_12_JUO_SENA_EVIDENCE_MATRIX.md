@@ -9,7 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Sena character-owned textual cor
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-15 — source-to-analysis audit corrections"
+last_updated: "2026-11-15 — source-to-analysis audit corrections; 2026-12-03 — Manifest 41 guarded support evidence"
 version: "2.2"
 revised: "2026-11-25"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN): narrows SENA-C40 to reciprocal inspiration with corrected locators, revises SENA-C51 to a reportedly shared family perception, corrects the SENA-C47 locator and adds Event 024 counterpressure, strengthens SENA-C05's counterpressure with the limits of the eye, and records the revision-86 support routing for SENA-C29–C31 and C33–C34; v2.2 records the dated written source correction, with the v2.1 wording recoverable from Git history."
@@ -114,3 +114,13 @@ Claims labeled **TEXT / AV PENDING** may guide acquisition but must not be conve
 ## Five guarded SyngUp support scenes
 
 The received person scopes are Q788/B and Q789/C. The edition, lines, guard, supported observation and open alternative for each follow the paired report. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#received-person-specific-scopes).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q527 and Q528 support the comic, reflective and professionally attentive registers. The guards leave the exact performance reading of the first request divided and the effect of the advice open. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)
+
+## Guarded support comparison — 2026-12-03
+
+**Q765/C, local countercomparison for SENA-C05/C06.** Sena can withhold a settled appraisal, say Hiro’s singing moved her, regard Hiro as an appealing idol and still ask her to develop ability proportionate to popularity. She considers council support and rejects the scouting label. These are reported experience and enacted conversation. The earlier live, calibration of the eye, a formal institutional assessment and completed support remain outside the window. Keep CIDOL 011’s numerical-unit counterexample and OPEN-SENA-07 on stability under pressure. C05/C06’s original claim, status and falsifiers remain intact. No recipient-consent or possessive-scouting test (C21/C22), statistical accuracy or actual new singing edition is closed by this conversation. `adv_csprt-3-0066_03.txt` L29–67 and L82–124.
+
+The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

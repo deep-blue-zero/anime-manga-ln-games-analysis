@@ -548,15 +548,13 @@ Kotone announces that she will listen too.
 
 Temari objects to the familiarity, but does not actually leave or stop her.
 
-Part 2 is even more revealing. Temari is trapped between a low-calorie tofu-hamburger meal and the katsudon her “soul” wants. Kotone accidentally forces the choice when Temari hits the katsudon button. Kotone then proposes splitting meals so both can eat half of each and moderate the calories.
-
-Temari protests the social premise—why are they eating together?—while following the arrangement.
+In part 02 Temari privately weighs the tofu-hamburger set against the half-katsudon she wants (L5–28). After Kotone interrupts, Temari says she has pressed the katsudon button (L71). Kotone favors the tofu-hamburger set and proposes that they split both. Temari briefly acknowledges the calorie calculation at L139, then immediately protests the assumption that they will eat together. Kotone says she will get a seat, and the chapter ends on Temari’s startled protest. The received K02 window distinguishes the inward calculation, audible startle and mixed social response. It shows no meal, ticket prop or completed dining, and it excludes the part 01 earphone encounter. [Kotone Q619](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 ### Claim transitions
 
 - **Temari — STRENGTHEN:** ordinary appetite is strong enough to create elaborate self-justification around calorie discipline.
-- **Kotone — STRENGTHEN:** she resolves another person's dilemma through practical social recombination rather than moral advice.
-- **Temari ↔ Kotone — STRENGTHEN:** closeness is behavioral before declarative; Kotone takes access, Temari complains, and the relationship survives the intrusion.
+- **Kotone — STRENGTHEN:** she offers a practical way to share costs in calories and taste. The social proposal remains open at the end of the scene.
+- **Temari ↔ Kotone — REVISE:** part 01 gives the separate earphone interaction. In part 02 Temari acknowledges a practical argument before objecting to the assumed company. The recording does not show her following Kotone to the table.
 
 ### Japanese-register note
 
@@ -693,6 +691,8 @@ Part 2 provides mundane continuity. Rinami predictably buys too much beach food.
 ---
 
 # 23. `story_0021` — Hiro and Temari: “not friends” is not a behavioral description
+
+**Guarded receiving for Hiro · 2026-12-03.** Q621 gives Hiro’s joke, use of Temari’s given name, characterization of their relation, report of earlier aid and direct thanks as distinct acts. Temari’s rejection is an outward reply to the label. The breath catch and sampled blush belong to the later reply to gratitude. The earlier aid remains reported here. This guard’s public person-part answer is Hiro’s. [Guarded Hiro Q621](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q621-a-refusal-and-a-reply-to-thanks)
 
 **Sources:** 20 + 20  
 **Participants:** Hiro, Temari  

@@ -14,7 +14,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Entity aliases:
   - 雨夜燕 (ja, ORIGINAL_SCRIPT)
 
-#### Subject: Gakuen Idolmaster mobile-game Phase-3 core
+#### Subject: Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph
 
 - Analysis subject ID: `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core`
 - Series: `gakuen-idolmaster`
@@ -24,9 +24,11 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `amaya-tsubame-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through Dear 000-037, the Produce 003 final and selection branches, event, support, outing, song-communication and recorded performance states at Source Lock 1.2 revision 88. Recorded-delivery claims are limited to the identified editions and guarded windows it names; the commercial CD comparison and the timing or hidden motive of her concessions remain open.; continuity `gakuen-idolmaster-mobile-game`
   - `amaya-tsubame-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-13-amaya-tsubame` — GKM CORE 13 AMAYA TSUBAME](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME.md)
+  - [`gkm-v2-monograph-amaya-tsubame` — GKM V2 definitive monograph: Amaya Tsubame](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md)
 
 <a id="aoi-nadeshiko"></a>
 
@@ -116,6 +118,28 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Reviewed current evidence:
   - [`futaba-anzu-mobile-game-monograph` — Futaba Anzu mobile-game character monograph](../../series/the-idolmaster-cinderella-girls-mobile-games/04%20Specialist%20Synthesis/CINDERELLA_GIRLS_FUTABA_ANZU_CHARACTER_MONOGRAPH.md) — **active provisional authority**
   - [`futaba-anzu-mobile-game-monograph-audit` — Futaba Anzu mobile-game monograph audit](../../series/the-idolmaster-cinderella-girls-mobile-games/08%20Audits%20and%20Manifests/CINDERELLA_GIRLS_FUTABA_ANZU_MONOGRAPH_AUDIT.md)
+
+<a id="hanami-saki"></a>
+
+### Hanami Saki
+
+- Entity ID: `the-idolmaster:hanami-saki`
+- Entity aliases:
+  - 花海咲季 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Gakuen Idolmaster mobile-game Phase-7 definitive monograph
+
+- Analysis subject ID: `the-idolmaster:hanami-saki@mobile-game`
+- Series: `gakuen-idolmaster`
+- Continuity: `gakuen-idolmaster-mobile-game`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `hanami-saki-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through Saki's Dear Idol route (Dear 001-037), the admitted Produce branch outcomes, the first Unit Story, numbered events (including 004, 005, 012, 016 and 030), support stories and idol communications, with the music baseline and the recorded windows its locator table names, at Source Lock 1.2 revision 88. Each track keeps its own scope; Produce outcomes are conditional branches, not one sequence. Temari's closing shade, Ume's motives, actual lunch attendance and isolated song editions remain open.; continuity `gakuen-idolmaster-mobile-game`
+- Reviewed current evidence:
+  - [`gkm-v2-monograph-hanami-saki` — GKM V2 definitive monograph: Hanami Saki](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
 
 <a id="hanami-ume"></a>
 
@@ -565,6 +589,28 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
   - `mashiro-yu-v2-monograph`: GAME OTHER: Eleven admitted support-story scripts and Himesaki Rinami's RippleSign song communication at Source Lock 1.2 revision 88, each kept in its own setting. Her heard delivery, singing, family history and later career are outside the evidence.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-v2-monograph-mashiro-yu` — Mashiro Yu V2 supplementary character monograph](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MASHIRO_YU.md)
+
+<a id="murasame-shuka"></a>
+
+### Murasame Shuka
+
+- Entity ID: `the-idolmaster:murasame-shuka`
+- Entity aliases:
+  - 村雨愁佳 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Gakuen Idolmaster mobile-game V2 character monograph
+
+- Analysis subject ID: `the-idolmaster:murasame-shuka@mobile-game`
+- Series: `gakuen-idolmaster`
+- Continuity: `gakuen-idolmaster-mobile-game`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `murasame-shuka-v2-monograph`: GAME OTHER: Gakuen Idolmaster Misuzu Dear 030-034 and Sena Dear 030, the Dear 037-01 winning-route epilogues with their Misuzu-, Sena- and Hiro-specific closings, and the Event 028 part 04 attendance testimony at Source Lock 1.2 revision 88, with two guarded Sena-ending utterance pairs from SRC-0026. The earlier MC delivery, the separate Misuzu-ending delivery, her personal singing, the psychological cause of the performed contrast, the mini-live margin and any hiring outcome are outside the evidence.; continuity `gakuen-idolmaster-mobile-game`
+- Reviewed current evidence:
+  - [`gkm-v2-monograph-murasame-shuka` — Murasame Shuka V2 supplementary character monograph](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md)
 
 <a id="neo-asari"></a>
 

@@ -56,7 +56,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 4 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 1 |
-| [`the-idolmaster`](characters/index/the-idolmaster.md) | 35 |
+| [`the-idolmaster`](characters/index/the-idolmaster.md) | 37 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
@@ -91,7 +91,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aloerina](characters/index/konosuba.md#aloerina) | Original light-novel continuity, scoped current monograph | `konosuba:aloerina@original-light-novel` | アロエリーナ |
 | [Amajiki Tamaki](characters/index/my-hero-academia.md#amajiki-tamaki) | My Hero Academia manga | `my-hero-academia:amajiki-tamaki@manga` | — |
 | [Amaryllis](characters/index/konosuba.md#amaryllis) | Original light-novel continuity, scoped cohort monograph | `konosuba:amaryllis@original-light-novel` | — |
-| [Amaya Tsubame](characters/index/the-idolmaster.md#amaya-tsubame) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core` | 雨夜燕 |
+| [Amaya Tsubame](characters/index/the-idolmaster.md#amaya-tsubame) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core` | 雨夜燕 |
 | [Ami Shirakawa](characters/index/shuukura.md#ami-shirakawa) | Original Japanese light-novel continuity and author supplements | `shuukura:ami-shirakawa@original-light-novel` | 白川亜美; Shirakawa Ami |
 | [An](characters/index/project-sekai.md#an) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:an@game` | — |
 | [Anastasia Hoshin](characters/index/re-zero.md#anastasia-hoshin) | Re:Zero main light novel | `re-zero:anastasia-hoshin@light-novel` | — |
@@ -247,6 +247,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hagen](characters/index/konosuba.md#hagen) | Original light-novel continuity, scoped current monograph | `konosuba:hagen@original-light-novel` | ハーゲン |
 | [Hakushi](characters/index/shiboyugi.md#hakushi) | Japanese light-novel continuity | `shiboyugi:hakushi@light-novel` | 白津川真実; 白士; Shiratsugawa Manami |
 | [Hanako](characters/index/blue-archive.md#hanako) | Blue Archive game | `blue-archive:hanako@game` | — |
+| [Hanami Saki](characters/index/the-idolmaster.md#hanami-saki) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph | `the-idolmaster:hanami-saki@mobile-game` | 花海咲季 |
 | [Hanami Ume](characters/index/the-idolmaster.md#hanami-ume) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:hanami-ume@mobile-game-phase-3-core` | 花海佑芽 |
 | [Hanekawa Tsubasa](characters/index/monogatari-series.md#hanekawa-tsubasa) | Monogatari Series original light novels | `monogatari-series:hanekawa-tsubasa@original-light-novels` | — |
 | [Hange Zoë](characters/index/attack-on-titan.md#hange-zoe) | Attack on Titan manga | `attack-on-titan:hange-zoe@manga` | — |
@@ -472,6 +473,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Momono](characters/index/shiboyugi.md#momono) | Japanese light-novel continuity | `shiboyugi:momono@light-novel` | 桃乃 |
 | [Monica Everett](characters/index/silent-witch.md#monica-everett) | Silent Witch Japanese light novels | `silent-witch:monica-everett@light-novel` | Monica Rain; 沈黙の魔女; モニカ・エヴァレット; モニカ・ノートン |
 | [Motoya Kitsukawa](characters/index/kamakura-sho.md#motoya-kitsukawa) | Original Japanese novel continuity | `kamakura-sho:motoya-kitsukawa@original-novel` | きつかわ もとや; 吉川元哉 |
+| [Murasame Shuka](characters/index/the-idolmaster.md#murasame-shuka) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:murasame-shuka@mobile-game` | 村雨愁佳 |
 | [Mutsuki](characters/index/blue-archive.md#mutsuki) | Blue Archive game | `blue-archive:mutsuki@game` | — |
 | [Myne](characters/index/ascendance-of-a-bookworm.md#myne) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:myne@light-novel` | — |
 | [Nabatame Haru](characters/index/shine-post.md#nabatame-haru) | SHINE POST television anime | `shine-post:nabatame-haru@television-anime` | — |

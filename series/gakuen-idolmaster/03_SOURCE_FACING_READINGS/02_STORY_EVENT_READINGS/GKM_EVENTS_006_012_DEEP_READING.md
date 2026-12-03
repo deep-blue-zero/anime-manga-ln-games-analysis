@@ -204,6 +204,8 @@ The event therefore converts inherited hospitality from a background lifestyle i
 
 ### Event 006 thesis
 
+**Guarded receiving for Hiro · 2026-12-03.** Q484 covers part 04, at a different interval of the Q483 parent. Hiro’s account of tiring warmth and expression of wanting to be soothed describe the same preference. Ume first objects. China reformulates the need and recalls Rinami’s advice. China and Ume jointly say they were happy. Ume reports that she may have an idea, and Hiro accepts the thanks without understanding what has occurred to her. The earlier part and later event plan retain their separate evidentiary roles. [Guarded Hiro Q484](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q484-rest-as-what-hiro-wants-from-a-bath)
+
 > **Creative energy becomes production only when it is answerable to a recipient.**
 
 Ume provides motion, China provides resources and hospitality, Rinami provides recipient-centered method, and Hiro provides the decisive user perspective. None of the four functions is sufficient alone.
@@ -412,11 +414,15 @@ This is a strong Phase-4 correction:
 
 Kotone finally explains that she is enduring because the three agreed to challenge Sena and because she is serious about becoming an idol.
 
+**Recorded transition — 2026-12-03, Kotone Q490 part 04.** In R01 Kotone moves from surprise that Saki noticed her (L214) to a quick dismissal, protests that the others will lose the crowd without her (L279/373/380), then acknowledges that the recovery call makes her a little happy (L436). L311 and L436 are quiet outward remarks. Saki gives the fatigue assessment and Temari explains the rest arrangement. The four printed patron or crowd lines L304/309/403/416 have no intelligible spoken words amid crowd effects. Kotone gives her own commitment and ambition at L461–481. Temari’s response L492 belongs to the script outside this guard. [R01 adjudication](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
+
 Temari responds with exaggerated admiration—and immediately suggests Saki's `SSD` drink as a solution. The joke is abrasive, but the underlying movement is real: the two stronger-looking performers refuse to let Kotone's contribution remain invisible.
 
 All three drink the terrible supplement together before the live. The comic ritual turns Saki's eccentric self-maintenance technology into shared group preparation.
 
 More important is what happens after: Kotone thanks them, Saki offers a massage later, Temari worries whether they performed the store job properly, and the trio recognizes that the only thing they know for certain is that they worked as hard as they could with the situation they received.
+
+**Recorded transition — 2026-12-03, Kotone Q490 part 05.** R02 starts inside L291 and follows the earlier drink act described in the script. Kotone’s audible gasp, taste complaint, reported recovery and invitation to see her dance remain her own. The staff request L351 is a printed panel, and applause and send-offs precede the show. Kotone thanks both peers at L444. Temari deflects at L450. Saki accepts the thanks and offers the later massage at L458. Temari’s later reflection begins outside the guard. The recording supplies no completed performance, massage or independent evidence of physiological recovery. [R02 adjudication](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
 
 ### Event 008 thesis
 
@@ -438,7 +444,7 @@ The trio does not control why people arrive, but it can control what happens onc
 
 **P1:** `adv_event_008_main-03` — viral-video reaction sequence; useful for distinguishing humiliation, comic anger, and competitive opportunity capture.
 
-**P1:** `adv_event_008_main-04` and `main-05` — Kotone's fatigue, forced rest, confession of seriousness, and the trio's pre-live solidarity.
+**P1 Q490 · Kotone, received by part.** [Parts 04 and 05](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience) give two separate guarded answers for her resistance to rest, voiced ambitions, reported readiness and acknowledgment of her peers.
 
 ---
 
@@ -495,17 +501,19 @@ The event therefore gives Lilja ordinary-life agency that is not reducible to �
 
 Ume approaches Lilja with sincere enthusiasm and a barrage of technical questions because she wants to make Saki happy. Lilja overloads and leaves.
 
-Ume immediately fears she has been disliked. Kotone correctly identifies the problem as **too much input, too fast**, not rejection.
+Ume immediately fears she has been disliked. Kotone says that the questions came too quickly for Lilja to answer (F01 L334) and asks Ume to wait (L353). Lilja’s own later account concerns struggling to talk, with no statement of personal rejection.
 
 Kotone then finds Lilja, identifies what she is struggling with, and gives her a specific relational permission:
 
 > rely on me more; we're friends; I also want to know you better.
 
-She does not permanently take over the conversation. She returns with Lilja and introduces one small teaching task at a time until Lilja can directly instruct Ume herself.
+Kotone returns with Lilja and gives her one specific teaching prompt, showing Ume how to pipe the finishing cream (F02 L511/515). Lilja takes up the prompt and Ume reports success (L536/549). Kotone later voices a dry complaint about how long the work took (L570), before a gentler evaluation available privately to the player (L579/611). The material supports local help. It does not determine how much of Lilja’s change came from Kotone, Ume’s adjustment or Lilja’s own decision to keep trying.
 
 This is another excellent example of scaffolded self-authorship.
 
-**How the repair begins — 2026-11-15 (HSCA-156, STRENGTHEN).** Alone and overloaded, Lilja first calls for the absent Sumika (`ど、どうしよう……清夏ちゃん……。`, `adv_event_009_main-04` L364–L368), and Kotone arrives at that moment (L377). After giving the relational permission, Kotone teases Lilja about the reflex, `ゴメンね♪　――清夏じゃなくて` (L492), and Lilja asks her to keep it secret (L499). The expansion beyond Sumika therefore starts from a residual reflexive dependence that embarrasses Lilja, with Kotone standing in for Sumika. This qualifies the Event 009 thesis without contradicting it.
+**How the repair begins — HSCA-156, revised 2026-12-03.** Alone, Lilja says aloud that she could not speak well and utters the absent Sumika’s name (`adv_event_009_main-04` L364–368). Kotone arrives at L377. No summoned or remote response from Sumika occurs in F02. Kotone tells Lilja she also wants to be closer (L447–458), then teases her aloud at L492. At L499 Lilja asks Kotone to keep that earlier moment private. The original note called this “calling for” Sumika and interpreted Kotone as standing in for her. Lilja names Sumika during a difficult moment, and Kotone then offers help. What the utterance implies about substitution remains open. F01 ends after Kotone L353, and F02 opens on the tail of the shop wipe at L356, before Lilja’s first complete L364 turn. Ume’s L212 caption at the opening of F01 has no newly heard words. [Kotone Q491 across F01 and F02](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
+
+**Lilja’s own delivery — 2026-12-03.** Lilja’s initial willingness to help loses fluency as questions accumulate (main-04 L229–298, F01). In F02 Kotone offers help and names their wish to become closer before Lilja thanks her and agrees to go back (L433–484). The tease and secrecy request follow. Lilja’s later L600 reply to the offer of a taste becomes briefly plainer and flustered. The one cream prompt and Ume’s report of success support a local change in the exchange. [Lilja’s guarded answer](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener)
 
 **STRENGTHEN:** Kotone's social intelligence is not omniscience—she literally forgot to recruit Lilja—but it includes rapid repair once another person's difficulty becomes visible.
 
@@ -515,7 +523,7 @@ This is another excellent example of scaffolded self-authorship.
 
 Ume accepts the job partly because it sounds fun and partly because she wants to become closer to Kotone. She then becomes excited about friendship with Lilja, takes Lilja's baking instruction seriously, and agrees to bake together again later.
 
-Saki's reaction is telling. She violates her own “cake is not idol food” rule because the cake is made by Ume, then feels complicated jealousy when she notices how close Ume and Lilja have become.
+Saki makes an exception to her own “cake is not idol food” rule because Ume made the cake. Later she remarks that Ume and Lilja have grown close and calls her own feeling complicated (F03 L233). The delivery supports surprise and discomfort. Jealousy is one interpretation. The nickname joke at L240 is Kotone’s, and Saki’s exact mix of motives remains open.
 
 The scene is comic, but it confirms a structural fact: Ume's individuation involves acquiring relationships Saki cannot mediate or monopolize.
 
@@ -523,9 +531,11 @@ The scene is comic, but it confirms a structural fact: Ume's individuation invol
 
 When Sumika arrives, Lilja tells her that despite difficulty she became closer to Kotone and Ume and is glad she took the job.
 
-Sumika's response is unambiguously pleased for her.
+Sumika’s answer warmly validates Lilja’s account (F04 L450). This is a separate guard from Saki’s earlier appraisal.
 
-She later jokes to Kotone that she is not “giving” Lilja to her, prompting Kotone to call it possessiveness. The exchange is useful texture but should not be overpromoted. In this event, the operative behavior is **non-enclosure**: Sumika supported Lilja taking the risk and celebrates the new ties.
+Sumika later jokes to Kotone that she is not “giving” Lilja to her (L464), and Kotone calls it possessiveness (L471). Lilja’s flustered protest L480 completes within the tightened F04 guard. The joke permits playful protectiveness, while the validation is direct. At L320 Kotone mutters outwardly, but how much of her wording Sumika hears stays open. Kotone’s heard inner lines L270/312/375 give the player her private reactions. No spoken transfer of those inner words or permanent exclusion follows. F03/F04 are already credited comparative recording windows for Kotone. [Guarded E009 comparisons](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
+
+**Lilja and Sumika’s own parts — 2026-12-03.** In F03 Lilja returns the credit for the cake to Ume’s effort (L207–216). In F04 Sumika’s warmer L343–354 thanks are addressed to Kotone. Sumika later says Kotone’s eyes are wandering (L382). After Lilja’s own appraisal of both new ties (L432–442) and Sumika’s validation and joke (L450, L464), Lilja’s closing L480 protest addresses Sumika by name, following both jokes. F03 contains no Sumika own turn. The guarded speech provides neither continuing exclusivity nor the exact words Sumika could make out at L320. [Lilja’s answer](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener) · [Sumika’s answer](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendly-jokes-and-limited-earshot)
 
 ### Event 009 thesis
 
@@ -544,9 +554,9 @@ Sumika lets Lilja choose. Kotone bridges Lilja into a new social configuration. 
 
 ### AV requests
 
-**P1:** `adv_event_009_main-04` — Lilja's overload, flight, Kotone's private intervention, and the return to direct Ume–Lilja teaching.
+**P1 Q491 · Kotone, received.** One E009 part 04 answer across F01 and F02. The first guard covers Kotone’s recognition of social overload. The second covers reciprocal friendship, the one teaching prompt and a later inward response. [Exact native scope](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience).
 
-**P1:** `adv_event_009_main-05` — Saki's reaction to Ume/Lilja closeness and Sumika's response to Lilja's expanding friendships; useful for calibrating comic possessiveness versus genuine enclosure.
+**P1 Q492, E009 part 05.** Saki’s existing own-person answer remains in F03. F04 contains the later Sumika/Lilja scene and comparable Kotone remarks. This write-through documents the attribution and guard split. The separately received Lilja and Sumika person rows require their own publication route.
 
 ---
 
@@ -730,6 +740,8 @@ Mao is capable of playing the princess without that performance invalidating the
 
 During rehearsal, Mao's investment in the prince role becomes obvious. She knows the male-role movement grammar, gives Temari detailed instruction, and admits that she had hoped to perform that part when she first heard about theater work.
 
+**Mao’s guarded role exchange — 2026-12-03.** H07 contains her preference and professional-duty answer. Temari’s L393–419 argument from Mao’s expertise and expected audience pleasure is carried by the script between the guards. H08 begins within L423. China owns the morning/afternoon reversal proposal and her offer to ask organizers. Temari assents and asks for a demonstration. Mao explains why she learned the lines, questions organizer permission and thanks the two. The guards omit the intervening coaching and the actual performances. [Mao’s exact theatre scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#theatre-roles-and-the-audience)
+
 Temari does not tell Mao to reject the princess role. She says she wants to see Mao as the prince too because Mao's desire and expertise are real.
 
 China finds the solution: **reverse the roles between morning and afternoon performances**.
@@ -751,7 +763,7 @@ This is a meaningful ensemble strengthening of receptive authority. China can ta
 
 ## 7.6 Theater is made by everyone
 
-After the performance, China worries about mistakes. Mao rejects mistake count as the governing metric. The audience looked happy; therefore the performance succeeded.
+In main-05 L24–45 the organizer reports the actual switch between sessions, praises both parts and says the audience enjoyed the surprise. Mao thanks the organizers for accepting the proposal and at L70–72 says that the return to acting was fun and that sometimes it is nice to be carried as the princess. Later China worries about mistakes and Mao says their number does not determine the result. These are separately attributed reports and judgments. None of the described performances or audience reactions is inspected within H08/H09.
 
 Mao then says theater is made by everyone. She had to cover some junior mistakes, but Temari and China's fresh energy also supported her and reminded her of the beginning of her own acting life.
 
@@ -760,6 +772,8 @@ Later she names the origin explicitly:
 > making the people watching the stage enjoy themselves.
 
 She then distinguishes past and present without repudiation. She is not an actor now; the place she wants to shine is the idol stage they are about to enter.
+
+H09 begins within Temari’s L140 and directly supports Mao’s ensuing account of reciprocal work and the troupe experience she remembers. Mao’s L215 question is a possible explanation of the later turnout. At L338 the guard ends after her audible `分かった`; the rest of the written handoff and live launch fall outside. [Mao’s exact theatre scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#theatre-roles-and-the-audience)
 
 This is a crucial anti-binary finding:
 
@@ -907,6 +921,8 @@ For Sumika: expose the hidden constraint, consult formal trainers, choose lower-
 
 This is a sophisticated example of differentiated pedagogy. “Work harder” would worsen both situations in different ways.
 
+**Part 04, additional guarded scope — 2026-12-03.** Lilja asks how to proceed and agrees to divide the problem into smaller steps (L196–211). Saki redirects Ume’s challenge to Lilja, who first startles and then tells Ume she will not lose (L290–338). Sumika asks for a break when she feels sick, then says she can still try because Lilja is beside her and Saki is helping (L345–390). The montage and Saki’s appraisal support one selected studio run-through. Sumika herself qualifies the gain by the song’s lower-intensity dance (L410–459). Her earlier trouble at the jump belongs to the written flashback in part 03 (L284/308/313). [Part 03 flashback](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-03.txt#L274-L313) · [Guarded Event 012 part 04](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
+
 ## 8.8 Saki deliberately chooses a performance Sumika can survive
 
 In the present work state, Sumika notes that the mini-live song is not dance-intensive and that she is gradually becoming able to perform such material again.
@@ -941,13 +957,15 @@ Their bond is not mature because they have become equally strong in the same way
 
 ## 8.10 Sumika's “no more lies” needs precise interpretation
 
-After Lilja falls ill from overexertion, Saki tells Sumika that Lilja needs someone beside her. Sumika doubts she can be that person while still unable to dance properly.
+After Lilja collapses in the studio, Saki says Lilja has a fever. In the hallway Sumika says she thinks it is a cold and reports giving Lilja medicine and putting her to bed. Saki wonders whether she got carried away with the lesson, then tells Sumika that Lilja needs someone to support her. Sumika doubts she can be that person while she still struggles to dance. The cause of the collapse remains open.
 
 Saki challenges her to keep fighting. Sumika responds that she will no longer lie: she distinguishes her old concealment from the kind of self-construction she associates with Saki.
 
 This must **not** be used to flatten every Sumika performance into a true-self/fake-mask binary.
 
 The event is specifically rejecting **avoidance lies that prevent action on a known problem**. Later Sumika's authored ideal-self performance can still be genuine because it is used to fight, disclose, and create rather than to hide the existence of the wound from the people who need to know.
+
+**Separate studio and hallway decisions — 2026-12-03.** Lilja recognizes Saki’s help in choosing the song, regrets waiting to reach out to Sumika and starts a pledge to help her (part 04 L478–564, L613). The collapse interrupts that pledge. Sumika voices her doubt and decision about lying to Saki in the hallway (L700–776). Lilja has no direct turn there. The dialogue in §8.9 belongs to the next part, where each asks the other for a different kind of support. P1 Q501 contributes one existing person-part for Lilja and one for Sumika across RC and RD. [Guarded Event 012 part 04](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
 
 ## 8.11 The unnamed resemblance remains OPEN
 
@@ -980,9 +998,9 @@ Lilja must stop using exhaustion as moral proof. Sumika must stop using withdraw
 
 **P0:** `adv_event_012_main-05` — Lilja/Sumika mutual-support bargain before the live. Major Phase-6 relationship evidence.
 
-**P1:** `adv_event_012_main-04` — three-person training, Sumika's `もう、嘘はつかない`, Lilja falling ill, and Saki asking Sumika to become a sustaining partner.
+**P1:** `adv_event_012_main-04` — three-person training, Sumika's `もう、嘘はつかない`, Lilja’s collapse and the separate accounts of it, and Saki telling Sumika that Lilja needs someone to support her.
 
-**Current received scope.** The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Q501 remains a distinct part 04 request. [Guarded Event 012 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+**Guarded scope received on 2026-11-26.** The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Part 04 was outside that intake. [Guarded Event 012 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
 ---
 
@@ -1598,3 +1616,11 @@ The next tranche should preserve the same controls:
 ## Event 010 recorded evidence and source clarification — 2026-11-26
 
 In Event 010 part 04 Hiro says she wants to try making the chocolate alone when Rinami offers help. After judging her first result unsuitable for her friends, Hiro explicitly asks Rinami to make it with her. After they finish she contrasts this occasion with her usual emptiness and says it was enjoyable. The scene leaves the distinct contributions of purpose, companionship and success open. Rinami leaves help available while Hiro tries to make the chocolate on her own. She checks on her later and accepts Hiro’s request to make it together. Hiro judges the first result inadequate. Rinami appraises the finish of the shared attempt. Palms, texture and the full work process have distinct written, reported and sampled-picture limits. The game capture presents Hiro’s viewer-audible inward thanks to China, Ume and Misuzu and then the participants’ account of a live. A selected instrumental passage shares opening material with other editions of ハッピーミルフィーユ. The recorded extent gives no identified Hiro-sung phrase or complete stage. [Guarded written and performed comparison](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Event 007, H01–H05, China Q485, Q486 and Q487. China answers Temari tactfully while L431 gives the player her alarm. She proposes making room for Temari’s singing and separately tells Temari how an apparently light desire became a dream she feels responsible for. Her request to repeat L468 leaves uptake open. In the blackout China proposes sweets and asks for singing. Temari supplies the short backed solo; at the later live entrance China fears becoming a burden and Temari offers to lead. H03 opens clipped. Hand contact is represented without continuous visual proof. The guard preserves the spoken group cue and excludes the later live.
+
+**STRENGTHEN** — Event 011 part 04, H08/Q497. China turns observation of alternate-line rehearsal into a conditional reversal and offers to ask the organizers (L441–625). Temari supplies her own assent and Mao her separate objection and thanks. China is absent in H07. H08 is the same physical recording previously filed for Mao; the person-specific addition does not certify organizers’ approval or completed plays.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

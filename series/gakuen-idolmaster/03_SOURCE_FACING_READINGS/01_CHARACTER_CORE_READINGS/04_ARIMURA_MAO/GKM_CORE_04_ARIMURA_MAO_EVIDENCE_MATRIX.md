@@ -141,3 +141,7 @@ These dispositions apply findings of the source-to-analysis audit of 2026-11-15 
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Mao’s polite replies to the trainer sit between her inward last-chance thoughts and her later conviction that she cannot afford to rest. Kotone initiates care, and Mao later requests a small light. At Sena’s live, Mao distinguishes her private avoidance from what she tells Kotone afterward. The separate Event 003 summer reflection is inward and concerns the particular season she enjoyed. Guarded edges leave some complete speech, the cause of her symptoms and the effect of her future resolve open. [Guarded care and summer adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Arimura Mao in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q528 and Q531 support the contrast between inward comparison, outward performance advice and responsive rehearsal planning. No new H.I.F. result, medical status or enacted choreography follows. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)

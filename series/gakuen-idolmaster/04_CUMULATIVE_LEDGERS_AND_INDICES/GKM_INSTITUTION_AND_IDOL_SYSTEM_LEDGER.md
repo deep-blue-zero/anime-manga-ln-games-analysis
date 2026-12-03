@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Institution and Idol-System Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.7"
+version: "2.8"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Event 024 reported repertoire reception"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scoped Sena appraisal and considered support; 2026-11-25 — Event 024 reported repertoire reception"
 status: "active; cumulative through Phase 6 side-character synthesis"
 ---
 
@@ -489,7 +489,7 @@ Institutional repertoire therefore survives through **peer/senior pedagogy**, no
 
 ### Student council as coordination layer
 
-Support stories `0056`, `0061`, `0062`, `0066`, `0069`, and `0070` strengthen the council as a router between **commercial schedule, school welfare, junior development, civic duty, and personal knowledge**. Tsubame absorbs council load from overworked Sena; mentors China; evaluates first-year civic disposition; the council considers support for Hiro's popularity/readiness mismatch; it conducts festival patrol; and Kotone already receives work-related accommodations.
+Support stories `0056`, `0061`, `0062`, `0066`, `0069`, and `0070` strengthen the council as a router between **commercial schedule, school welfare, junior development, civic duty, and personal knowledge**. Tsubame absorbs council load from overworked Sena; mentors China; evaluates first-year civic disposition; Sena says she is considering student-council support for Hiro (2026-12-03 attribution qualification; no collective council decision is established); it conducts festival patrol; and Kotone already receives work-related accommodations.
 
 ### Ordinary-course contact
 
@@ -497,7 +497,7 @@ Support stories `0056`, `0061`, `0062`, `0066`, `0069`, and `0070` strengthen th
 
 ### Popularity can outrun technical readiness
 
-`story_0066` makes Hiro an institutional problem case: performance is technically marginal by Sena's standard while affective appeal and popularity are real. Support infrastructure must sometimes manage **demand generated before the performer can safely sustain it**.
+**REVISE / DOWNGRADE — 2026-12-03, Q765.** In `story_0066` part 03, Sena describes Hiro’s performance as barely sufficient for a live, says she was moved by Hiro’s singing and calls Hiro an appealing idol. Sena also reports rising popularity. These are Sena’s judgments and account of the earlier live. Sena says she is considering student-council support and distinguishes that possibility from scouting. Her admonition that an idol should develop ability commensurate with popularity is her stated norm here. The exchange establishes no completed council decision, delivered intervention, independently measured performance threshold or demonstrated inability to sustain the attention safely. Institutional support for uneven development remains a question to test across actual decisions and outcomes. [Pinned source](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L9-L137) · [Recorded scope](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Work/school time poverty
 
@@ -662,3 +662,23 @@ China accepts responsibility for the paperwork lapse and explains Ume’s assist
 Two kinds of decision have separate evidence in Event 005. Tsubame recommends recruiting Saki and Sena refuses. Later, Sena acknowledges her difficulty assessing Ume, praises Ume’s reported athletic display and makes a conditional invitation to the council. Ume accepts. Neither the initial reserve admission criterion nor the cause of Sena’s earlier excitement has a settled answer. In Event 024 part 02 Sena voices how her earlier self would have taken charge, then delegates the actual planning to Ume and Misuzu. Both contribute to the plan and choose to work together. The episode gives one local test of delegation with further work still ahead.
 
 [Guarded Event 005 and 024 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## Competition, authorization and who represents Hatsuboshi — 2026-12-03
+
+Event 005 part 01 Q474 distinguishes Tsubame's personal challenge to Sena's ability to do both jobs from her pointed objection to a special exception for a relative of the headmaster. Rinami's procedural question addresses dual role legitimacy. Sena states conditions on conflicts, contracts, facilities and benefits. Their actual future enforcement remains outside R05. Q750 has Tsubame frame a representative's *Campus mode!!* performance as evidence of a generation's quality. In Q798 B she needs fans' strength to be an effective challenger. These are directed claims about the obligations and identity of a representative, with the awards and final outcomes separately evidenced. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+<a id="m41-q765-institutional-attribution"></a>
+## Sena’s reported appraisal and considered council support — 2026-12-03
+
+These revisions govern the two `story_0066` statements in the Phase 5 section above at Source Lock 1.2 revision 88. They preserve the historical formulations and their source boundary here. [Three-support adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Pinned part 03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L9-L137)
+
+| Claim key | Earlier formulation | Current transition and bounded finding |
+| --- | --- | --- |
+| `INST-M41-Q765-ACTOR` | “the council considers support for Hiro’s popularity/readiness mismatch” | **REVISE.** At L82 Sena says she is considering support through the student council. At L88 Hiro asks whether this means scouting, and Sena answers no at L98. A collective council decision, a final offer and actual delivery of support remain **OPEN**. |
+| `INST-M41-Q765-JUDGMENT` | Performance was treated as marginal while appeal and popularity were stated as facts; the summary inferred demand beyond safe capacity. | **REVISE / DOWNGRADE.** L50/L57 and L98–124 give Sena’s performance assessment, response to Hiro’s singing, appraisal of Hiro and account of popularity. They do not supply an independent performance or safety measurement, a general school rule, or a witnessed council remedy. Those extensions remain **OPEN**. |
+
+**PRESERVE** the broader source-bounded questions about plural merit, health and authority. This correction does not invalidate other routes’ evidence or decide the school’s usual policy. Hiro’s L35 joke is her own contribution, which Sena rejects at L45; Hiro later borrows Sena’s wording at L108. Hiro’s L136 request for a later consultation is prospective. Native observers heard the guarded conversation and sampled its pictures; the earlier live is reported rather than performed in this window. No new listening or measurement is claimed by this ledger revision.
+
+## Junior work, appraisal and prospective authority — 2026-12-03
+
+Event 025 part 01’s accountability request and part 05’s spring pledge have their own prior guards. Part 03 CX1 supports China proposing shared idol-earned funding for food and Misuzu proposing menu work. Part 04 CX2 shows three juniors coordinating attention to the seniors’ preferences and receiving verbal appraisal. At L84–201 the earlier work report remains written in this transaction. Appreciation and demonstrated cooperation matter to trust, with current office, final succession and later administrative competence left at their own sources. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

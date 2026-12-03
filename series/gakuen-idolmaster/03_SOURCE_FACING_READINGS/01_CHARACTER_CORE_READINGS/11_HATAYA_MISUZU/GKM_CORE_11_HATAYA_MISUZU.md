@@ -1109,7 +1109,7 @@ Misuzu's offer is generative, but later Rinha-owned evidence must determine how 
 
 A one-night reunion can be healthy. A major commercial incentive to restore the unit permanently would create a harder test.
 
-*Phase-5 evidence (2026-11-15, GKM-SAA-108):* after the reconciliation, Temari says that not everything has returned to how it was; Misuzu agrees that she will no longer ask Temari to sing together or try to be her "wings", and will make Temari shine in her own way (`adv_csprt-3-0033_01.txt` L101–L137; Support Series 3 Part 026–050 §9, with its HSCA-097 speaker correction). This is continuity without restoration in a support track (C4). The commercial-reunion test is still absent, so the question stays OPEN.
+*Phase-5 evidence (2026-11-15, GKM-SAA-108):* after the reconciliation, Temari says that not everything has returned to how it was; Misuzu agrees that she will no longer ask Temari to sing together or try to be her "wings", and says she will use a method of her own to make Temari shine (`adv_csprt-3-0033_01.txt` L101–L157; Support Series 3 Part 026–050 §9, with its HSCA-097 speaker correction). This is continuity without restoration in a support track (C4). The commercial-reunion test is still absent, so the question stays OPEN.
 
 ## OPEN-MISUZU-09 — Does Prima Stella change how others experience her pace?
 
@@ -1219,8 +1219,12 @@ Misuzu recognizes the two-person assignment, anticipates agreement with Ume, and
 
 ## Recorded moon-viewing and its remembered quarrel
 
-Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still plans to make Temari shine in her own way. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. [Guarded moon-viewing adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md#misuzu-gives-up-one-role-and-keeps-an-aim).
+Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still intends to use her own method to make Temari shine. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. [Guarded moon-viewing adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md#misuzu-gives-up-one-role-and-keeps-an-aim).
 
 ## Five guarded SyngUp support scenes
 
 **STRENGTHEN within the named support guards.** Misuzu states her own pleasure, accepts an invitation in her own time and proposes a limited truce. In the separate dream she asks the represented Temari to provide the scolding she misses. None of these actions requires supplementing her stated aims with a fixed hidden motive. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Misuzu’s council meal proposal response — 2026-12-03
+
+**STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

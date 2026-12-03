@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — later Carbon perceptual material, Kanae package and current Rinha routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Voice acting and dialogue
@@ -21,17 +21,17 @@ Dialogue delivery, voice/register, scene acting and relation-specific performanc
 | --- | --- | --- |
 | Hanami Saki | [Specialist](01_HANAMI_SAKI/GKM_SAKI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](01_HANAMI_SAKI/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#saki-challenges-the-present-sena) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) |
 | Tsukimura Temari | [Specialist](02_TSUKIMURA_TEMARI/GKM_TEMARI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](02_TSUKIMURA_TEMARI/README.md) |
-| Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) |
-| Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) |
-| Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) |
-| Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) · [Guarded council dialogue](GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) |
-| Shinosawa Hiro | [Specialist](07_SHINOSAWA_HIRO/GKM_HIRO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](07_SHINOSAWA_HIRO/README.md) |
-| Himesaki Rinami | [Specialist](08_HIMESAKI_RINAMI/GKM_RINAMI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](08_HIMESAKI_RINAMI/README.md) |
-| Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) |
+| Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) · [Guarded Kotone exchanges](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear) |
+| Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) · [Guarded voice and listener scope](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#theatre-roles-and-the-audience) |
+| Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) · [Guarded voice and listener scope](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener) |
+| Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) · [Guarded Event 025 parts 01 and 05](GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) · [Guarded Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)  · [Event 025 parts 03 and 04 and other current China guards](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Shinosawa Hiro | [Specialist](07_SHINOSAWA_HIRO/GKM_HIRO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](07_SHINOSAWA_HIRO/README.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Guarded dialogue](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Himesaki Rinami | [Specialist](08_HIMESAKI_RINAMI/GKM_RINAMI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](08_HIMESAKI_RINAMI/README.md) · [Guarded Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
+| Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) · [Guarded voice and listener scope](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendly-jokes-and-limited-earshot) |
 | Hanami Ume | [Specialist](10_HANAMI_UME/GKM_UME_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](10_HANAMI_UME/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md) |
 | Hataya Misuzu | [Specialist](11_HATAYA_MISUZU/GKM_MISUZU_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](11_HATAYA_MISUZU/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#ume-and-misuzu-agree-to-work-together) |
-| Juo Sena | [Specialist](12_JUO_SENA/GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](12_JUO_SENA/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md) |
-| Amaya Tsubame | [Specialist](13_AMAYA_TSUBAME/GKM_TSUBAME_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Four support-scene adjudications](13_AMAYA_TSUBAME/GKM_TSUBAME_FOUR_SUPPORT_SCENE_PERCEPTUAL_ADJUDICATION_20261125.md) | [README](13_AMAYA_TSUBAME/README.md) · [Guarded council dialogue](GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) |
+| Juo Sena | [Specialist](12_JUO_SENA/GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](12_JUO_SENA/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
+| Amaya Tsubame | [Specialist](13_AMAYA_TSUBAME/GKM_TSUBAME_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Four support-scene adjudications](13_AMAYA_TSUBAME/GKM_TSUBAME_FOUR_SUPPORT_SCENE_PERCEPTUAL_ADJUDICATION_20261125.md) · [Guarded school, peer and public registers](13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#everyday-competence-rivalry-and-care) | [README](13_AMAYA_TSUBAME/README.md) · [Guarded Event 025 part 01](GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) |
 | Hiwatari Kanae (supplementary) | [Current reading](14_HIWATARI_KANAE/GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#who-gets-to-hear-her-choose) | [README](14_HIWATARI_KANAE/README.md) |
 
 [All AV files](GKM_AUDIOVISUAL_FILE_INDEX.md) · [AV home](README.md) · [Project state](../CURRENT_STATE_AND_CORPUS_MAP.md). The fourteen numbered rows contain thirteen original Phase 3 packages plus the later Kanae addition. The character READMEs give the current evidence and named corrections. The [September Hiro/Misuzu import](../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_AVE_FULL_REBUILD_IMPORT_20260910.md) preserves its documentary methods, and the [November Carbon reconciliation](GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md) records what was actually heard or seen later.
@@ -74,3 +74,45 @@ Ume’s tentative proposal to let Rinami do all the thinking gives way to renewe
 ## Five guarded SyngUp support scenes
 
 Five matched guards distinguish direct speech, heard inward language, telephone rendering and the voiced roles inside the dream. The scene that represents shared singing has its own limits and different reported score boundaries. [Guarded SyngUp adjudication](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Recorded voices in Events 017 and 018
+
+Mao’s voiced inward comparison and her spoken advice have different audiences. The closing interview separates a narration label, an assigned Mao voice cue and Rinami’s answer. Hiro moves from narration to the added role, then asks about the change after the play. The stage voices prompted differing reports of reverberation. [The advice and its listeners](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).
+
+## Saki's praise, surprise and assertion — 2026-12-02
+
+Saki's flattered, singsong rehearsal answer, eager reception of news about Ume, bright closing answer to Sena and extended startled cry at the rejected friend label supply distinct ordinary spoken performances. The report distinguishes Temari's inward reactions from Saki's audible initiative and the peers' overt replies. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami's inward concern and outward command — 2026-12-02
+
+The recorded changes distinguish inward concern from a faltering outward approach, forceful command, steadier explanation and final throat-clear/acknowledgment. The opening voice processing and whether the ending is self-conscious, poised or playful remain unsettled. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s appraisal and personal congratulations — 2026-12-02
+
+In the Sena ending, A’s high, strained crying-style speech, sniffles and softer sigh differ from B’s steadier, lower, warmer and comparatively unhurried congratulations. The independent accounts hear Juuou Pro, じゅうおうプロ, for the printed 100 Pro. This is the pronunciation of this recorded line. Private feeling, intent, earshot and a reply remain open. The earlier extended MC has no cue-specific hearing here. [Exact voice comparison](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)
+
+## Manifest 41: three support scenes, five own-person answers — 2026-12-03
+
+China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have separate bounded recorded answers. The source-aware reading preserves Temari’s concession before later disagreement, distinguishes outward response from private resolve, and separates Sena’s reported judgments from the uninspected earlier live and Hiro’s two different response stimuli. Three physical windows add five answers: after the separately published 95/111 Tsubame transaction the dated public receiving subtotal is 98/116. The earlier 84/102 checkpoint remains historical; later local operational totals and other packets are not adopted through this record. At that intake all four individual Gate E decisions remained OPEN; Source Lock 1.2 rev88 and the historical 13 Phase 3 packages are unchanged.
+
+[Substantive three-scene adjudication](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, component states and reconciliation](GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) · [Source/observation index](GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json).
+
+## Kotone’s voice in requests, reassurance and refusals — 2026-12-03
+
+The guarded delivery distinguishes Kotone’s voiced inward guess from her outward request and thanks. Quiet speech at the festival remains outward. Her joking use of a temporary younger-sister role, direct approval of Temari’s effort and call to watch her dance have different recipients and situations. Motive and subsequent outcomes retain their scene-specific limits. [Kotone guarded adjudication](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Mao, Lilja and Sumika’s spoken roles and addressees — 2026-12-03
+
+Mao’s quieter thanks to Rinami has a different recipient from her routine exchange with Sena. Lilja says Sumika’s name while alone and later receives Kotone’s help. Sumika’s initially unnamed voice on the call precedes the reveal, while her uncertain inward response to Mao’s changed pose follows an outward reaction. Keep each reported delivery and each listener within its own scene. [Arimura Mao](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Katsuragi Lilja](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Shiun Sumika](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## Kuramoto China’s guarded evidence and definitive portrait — 2026-12-03
+
+Eleven new recording guards and eleven separately scoped person-part answers bring the dated public subtotal from 120 guards and 144 answers to 131 guards and 155 answers. China receives ten new own-person answers. Misuzu receives a separate Q577 answer in the same CX1 guard as China. Event 011 H08 was already filed for Mao. China’s Q497 adds her answer there without a new physical guard. The separate local matrix recorded 148 guards and 192 own-person answers at the Manifest 45 checkpoint. Individual Gate E, source fidelity and standalone use passed for China at Source Lock 1.2 revision 88. Five numbered monographs and thirty person-level portraits are complete at their declared boundaries. The thirteen historical Phase 3 assignments and separate Gates F and G retain their scopes. [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md) · [Source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA_SOURCE_AND_SCOPE.md) · [Guarded dialogue and sonic scope](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+[Exact recording index](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Shinosawa Hiro’s guarded dialogue and definitive portrait — 2026-12-03
+
+Eight public Hiro answers use five new recording guards and three previously filed for China. The Hiro publication checkpoint reached 136 guards and 163 person-part answers. Individual Gate E and the source and standalone portrait reviews at revision 88 are distinct from this recording accounting. [Hiro guarded dialogue](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md)
+
+**Event 012 part 04 public receiving — 2026-12-03.** RC and RD add two physical guards once. They supply one public P1 Q501 answer each for Katsuragi Lilja and Shiun Sumika. The public subtotal reaches 138 guards and 165 person-part answers. [Guarded Event 012 part 04](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)

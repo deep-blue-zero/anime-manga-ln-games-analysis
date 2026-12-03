@@ -19,6 +19,8 @@ The dated claims below qualify the named passages in the Phase 3 baseline, dialo
 
 `PROP-0050` and the package parent `PROP-0222` correct the source route for `GKM-SAA-001`. The registered `SRC-0241` render places the abandonment cry around 699 s and the Kansai insult around 703 s. The compact from the same upload preserves the historical audio. The 316.635 s reference uses the episode script clock. Use `adv_dear_amao_022.txt` L424–475 for the text and this rendered-source mapping for playback. The shift into recognizable Kansai wording follows shock in the script. Tone, relative loudness and the point at which delivered humor becomes audible remain OPEN pending sufficient independent listening of this exact exchange. An existing remote or documentary specialist entry does not suffice. This leaves the relational promise and register choice in force as textual evidence.
 
+**Dated scope update — 2026-12-03.** The hold above is the November checkpoint. Independent native review now supports qualitative vocal contrast in the exact historical 480p SRC-0241 guard, including the choked breath, cry and shouted regional lexical forms. The Producer boxes remain written and unvoiced. The authored later cue and its eventual perceptibility through masking have separate evidence. Fine phonology, numerical intensity, exact hidden cue onset and motive remain open. [Exact historical-edition refinement](GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#dear-022-in-the-historical-480p-edition)
+
 The recovered range `SRC-0230–0253` contains 24 hash-recovered recordings. Its members include commus, Dear stories, solo renderings and a shared *SUGAR FLAVOR* duet. Recovery and edition confirmation do not transfer listening coverage from one performance to all twenty-four. Keep shared support `SRC-0082` and `SRC-0071` under their scene roles. No whole-package promotion follows from `PROP-0222`.
 
 ## Face Me and the professional request
@@ -38,3 +40,7 @@ Q556 tests Mao in Event 022 part 02, parent [300, 597). Japanese mixed hearing d
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Mao’s polite replies to the trainer sit between her inward last-chance thoughts and her later conviction that she cannot afford to rest. Kotone initiates care, and Mao later requests a small light. At Sena’s live, Mao distinguishes her private avoidance from what she tells Kotone afterward. The separate Event 003 summer reflection is inward and concerns the particular season she enjoyed. Guarded edges leave some complete speech, the cause of her symptoms and the effect of her future resolve open. [Guarded care and summer adjudication](../GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Arimura Mao in the guarded event recordings — 2026-11-30
+
+At N03/N04 the written cue and listening agree on differentiated speaking roles. At N07 the heard proposal remains conditional. Comparisons with the camera operator and playwright do not create additional Mao scope. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)

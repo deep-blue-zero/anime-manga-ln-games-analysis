@@ -1,0 +1,3458 @@
+{
+  "title": "Tsubame guarded recording index",
+  "series": "GKM",
+  "artifact_type": "audiovisual_documentation",
+  "status": "canonical",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": false,
+  "stage_state": "READY_FOR_HANDOFF",
+  "source_revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "windows": [
+    {
+      "question": "Q596",
+      "guard": "K01",
+      "edition_group": "cumulative 28",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-1-0012_02.txt",
+        "lines": [
+          9,
+          166
+        ],
+        "git_blob": "69c2594d1e0607d55067b2945c41f8515c7cc7f3",
+        "lf_sha256": "5583e702528397713713c150cfff354e03e5bab3a868ec56c4db21f19eb6ca4c",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0012_02.txt#L9-L166"
+      },
+      "parent": {
+        "public_recording_id": "PgW0qMAkQuE",
+        "sha256": "ab9d9aebfc681fe45ff88fa83c1d19b4b0d94e90c10e10af9e819fbe04e35266",
+        "nominal_half_open_s": [
+          109.0,
+          204.22
+        ]
+      },
+      "child": {
+        "sha256": "fe6776ba120bb7c4819589eb2be65258af1002cf73dafa6bddf008fbee1b4c0e",
+        "half_open_s": [
+          7.0,
+          102.22
+        ]
+      },
+      "scope": "P0 own-person. Prior part excluded; K01 disputed exit chime open.",
+      "cue_join_ledger_sha256": "d4314db221c32fad5ba9ed13b088a56c14950b8bf8b604813dadfa7b3e8e5d30",
+      "stream_mapping": {
+        "exact_parent_minus_child_rational_s": "102",
+        "exact_parent_minus_child_decimal_s": 102.0,
+        "v0_matched_packets": 3095,
+        "v0_ordered_payload_hash_digest": "608a71aaf48c4d5bdbe051930a801cf7aeb1c297bc3920292d1e493657477fbe",
+        "a0_matched_packets": 5160,
+        "a0_ordered_payload_hash_digest": "5f4f5288c3c9a29ebfd682ee4d4fbd8a059b15f970e9d1be4532e392ccf14ee2",
+        "max_abs_pts_residual_s": 0.0
+      }
+    },
+    {
+      "question": "Q652",
+      "guard": "K03",
+      "edition_group": "cumulative 28",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-2-0049_01.txt",
+        "lines": [
+          9,
+          150
+        ],
+        "git_blob": "b8e7c824446e457db6e4d6063767b0081a75eede",
+        "lf_sha256": "c1131a23fa18f4914fb585fd1296297b9570a13ea7bc73ce5fb94fa5170ffb04",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0049_01.txt#L9-L150"
+      },
+      "parent": {
+        "public_recording_id": "qy0nAVk5Uis",
+        "sha256": "1deb331f3f26e715f8a3b8289977d39628764fcbbb7531ad58473dfb11120392",
+        "nominal_half_open_s": [
+          0.18,
+          102.16
+        ]
+      },
+      "child": {
+        "sha256": "65e83a50c528dc1940d2a3163856e38173a99d053561edba996a80f4e4aca944",
+        "half_open_s": [
+          0.213,
+          102.193
+        ]
+      },
+      "scope": "P0 own-person. L149 message and L150 voice partially heard. Full wording pinned. Part 02 excluded.",
+      "cue_join_ledger_sha256": "d4314db221c32fad5ba9ed13b088a56c14950b8bf8b604813dadfa7b3e8e5d30",
+      "stream_mapping": {
+        "exact_parent_minus_child_rational_s": "-33/1000",
+        "exact_parent_minus_child_decimal_s": -0.033,
+        "v0_matched_packets": 3249,
+        "v0_ordered_payload_hash_digest": "2e8e681fc807106046ebdb2c1a9a3b7cc18a6eb23888d15d0ac0cb6d42fbbf64",
+        "a0_matched_packets": 5413,
+        "a0_ordered_payload_hash_digest": "acc983a8e9849d7c75ab66d91d1c2e1949d68eda0a3845025497c3996a010338",
+        "max_abs_pts_residual_s": 0.0
+      }
+    },
+    {
+      "question": "Q798-comparand",
+      "guard": "A",
+      "edition_group": "cumulative 25",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-3-0104_01.txt",
+        "lines": [
+          7,
+          123
+        ],
+        "git_blob": "c2bd1963649b73650930a4647f3e02ee2efde0bb",
+        "lf_sha256": "0b84c0e02f39820bfd9c172bf73c8a61d2691244988499c12979472a366fb9e6",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0104_01.txt#L7-L123"
+      },
+      "parent": {
+        "public_recording_id": "tsGceptpT3c",
+        "sha256": "968d4cb809594c5e875dbd28643d37431a3c369f331704c1cc50817042ea502e",
+        "nominal_half_open_s": [
+          0.15,
+          109.2
+        ]
+      },
+      "child": {
+        "sha256": "92fdf776dae6c9689d703be74a637f582ac2c8fcf32c3fcc0547e1a4ef025e7c",
+        "half_open_s": [
+          0.15,
+          109.2
+        ]
+      },
+      "scope": "Peer comparand only; no Tsubame turns, no additional person answer.",
+      "cue_join_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de",
+      "stream_mapping": {
+        "signed_parent_minus_child_exact_s": "0",
+        "signed_parent_minus_child_s": 0.0,
+        "v0_matched_packets": 6912,
+        "a0_matched_packets": 5760,
+        "max_pts_residual_s": 0.0
+      }
+    },
+    {
+      "question": "Q798",
+      "guard": "B",
+      "edition_group": "cumulative 25",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-3-0104_02.txt",
+        "lines": [
+          10,
+          118
+        ],
+        "git_blob": "42086d3d21d485ef5116b1f83a19dcf19af07496",
+        "lf_sha256": "1cf457219a6f1882bdb99c4a43a7ec4c5796fa1e922cc29d7a16a56812ee8d3d",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0104_02.txt#L10-L118"
+      },
+      "parent": {
+        "public_recording_id": "tsGceptpT3c",
+        "sha256": "968d4cb809594c5e875dbd28643d37431a3c369f331704c1cc50817042ea502e",
+        "nominal_half_open_s": [
+          109.483,
+          221.8
+        ]
+      },
+      "child": {
+        "sha256": "d907585f381806e80fb4a74c3f29f6c2e8f6114018cf2b6d7708449987ed17d2",
+        "half_open_s": [
+          9.45,
+          121.767
+        ]
+      },
+      "scope": "P0 own-person. Part 03 excluded.",
+      "cue_join_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de",
+      "stream_mapping": {
+        "signed_parent_minus_child_exact_s": "100033/1000",
+        "signed_parent_minus_child_s": 100.033,
+        "v0_matched_packets": 7666,
+        "a0_matched_packets": 6389,
+        "max_pts_residual_s": 0.0
+      }
+    },
+    {
+      "question": "Q682",
+      "guard": "C",
+      "edition_group": "cumulative 25",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-2-0079_01.txt",
+        "lines": [
+          6,
+          174
+        ],
+        "git_blob": "eb0b96dc711f1593da48f90210fd76f5955fe00e",
+        "lf_sha256": "717002df089f2bf27ca37dfd0c1d3db538fe67a845cec7872f48714dc1eba9d0",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0079_01.txt#L6-L174"
+      },
+      "parent": {
+        "public_recording_id": "b-ExNeF5KGE",
+        "sha256": "4c8d6d39e5874eea2e2ee53c904ba8a61571afa709db8079174250f880ac3991",
+        "nominal_half_open_s": [
+          0.15,
+          99.25
+        ]
+      },
+      "child": {
+        "sha256": "eda7ebefcf92ec5638ba87bb5b115abb84c14c3b98a37476abe7df29bd690d6e",
+        "half_open_s": [
+          0.15,
+          99.25
+        ]
+      },
+      "scope": "P0 own-person. Elided set; preserved authored-vs-rendered mix distinction.",
+      "cue_join_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de",
+      "stream_mapping": {
+        "signed_parent_minus_child_exact_s": "0",
+        "signed_parent_minus_child_s": 0.0,
+        "v0_matched_packets": 6315,
+        "a0_matched_packets": 5262,
+        "max_pts_residual_s": 0.0
+      }
+    },
+    {
+      "question": "Q683",
+      "guard": "D",
+      "edition_group": "cumulative 25",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-2-0079_02.txt",
+        "lines": [
+          5,
+          183
+        ],
+        "git_blob": "b16fd44099d772f87cc7909b04f5dceccfb0546b",
+        "lf_sha256": "fed94219d5e579530e7788f14668f0d852e627ab7406794eeaa63fecc54eef43",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0079_02.txt#L5-L183"
+      },
+      "parent": {
+        "public_recording_id": "b-ExNeF5KGE",
+        "sha256": "4c8d6d39e5874eea2e2ee53c904ba8a61571afa709db8079174250f880ac3991",
+        "nominal_half_open_s": [
+          99.4,
+          205.34
+        ]
+      },
+      "child": {
+        "sha256": "c588ebb070c7ee68780cf6b427a8c86e2123d5b36e1264f7102e14147e73c333",
+        "half_open_s": [
+          5.583,
+          111.523
+        ]
+      },
+      "scope": "P0 own-person. Coda guard excludes pad; Kotone's own answer outside this adoption.",
+      "cue_join_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de",
+      "stream_mapping": {
+        "signed_parent_minus_child_exact_s": "93817/1000",
+        "signed_parent_minus_child_s": 93.817,
+        "v0_matched_packets": 6699,
+        "a0_matched_packets": 5582,
+        "max_pts_residual_s": 0.0
+      }
+    },
+    {
+      "question": "Q474",
+      "guard": "R05",
+      "edition_group": "cumulative 32",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_event_005_main-01.txt",
+        "lines": [
+          111,
+          258
+        ],
+        "git_blob": "b05dd8eb9a8708e86977341f995718a6fea250ed",
+        "lf_sha256": "beb95f85b8b8f04e82d7f062bc115bcf63d30fcf9a4061b9625ccd5cfa9e0ecd",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_005_main-01.txt#L111-L258"
+      },
+      "parent": {
+        "public_recording_id": "NqK-qO4WvSo",
+        "sha256": "fc6d6e217eb2412d052a9b0f7a06cca2349827d86cf85f30b1cbdfb124e84090",
+        "nominal_half_open_s": [
+          82.0,
+          204.5
+        ]
+      },
+      "child": {
+        "sha256": "8d769ec6aeb352c5b457196549d6ca4d49fcce1ef10f77558d6359d071f0a5a0",
+        "half_open_s": [
+          9.234,
+          131.731
+        ]
+      },
+      "scope": "P1 own-person. L106 held picture zero onset. L258 complete, L267 excluded. Separate E005 Q472.",
+      "cue_join_ledger_sha256": "909a4f67d5d7cfcc18dd69771dd8485b6261d2aba3c825a5aafc8a0f4d8fb267",
+      "stream_mapping": {
+        "v0_matched_packets": 4102,
+        "v0_exact_parent_minus_child_rational_s": "72767/1000",
+        "v0_max_abs_pts_residual_s": 0.0,
+        "v0_max_abs_dts_residual_s": 0.0,
+        "v0_ordered_payload_hash_digest": "a0e4b364c0858bfea6aafe79150e9ebb0b752886567bde2bd317839510d4830a",
+        "a0_matched_packets": 5889,
+        "a0_exact_parent_minus_child_rational_s": "427873/5880",
+        "a0_max_abs_pts_residual_s": 0.0009863945578231293,
+        "a0_max_abs_dts_residual_s": 0.0009863945578231293,
+        "a0_ordered_payload_hash_digest": "62bd4ed136b6cfc08338f306be7e912c20bf81c16c90087ce47f659ad6fca0b3"
+      }
+    },
+    {
+      "question": "Q694",
+      "guard": "A",
+      "edition_group": "cumulative 34",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-2-0066_01.txt",
+        "lines": [
+          5,
+          171
+        ],
+        "git_blob": "d0265f3dca58b336f49034969f938fdefa4e03e5",
+        "lf_sha256": "59fa35e689d6b89104dab04af92f8cdd45e0ffab148f6c8dcdbfdd25f6f6c022",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0066_01.txt#L5-L171"
+      },
+      "parent": {
+        "public_recording_id": null,
+        "sha256": "b193690e76f914a8f256e1785d7283c2204d6890685f065585157b7bf605b5cf",
+        "nominal_half_open_s": [
+          0.034,
+          99.28
+        ]
+      },
+      "child": {
+        "sha256": "6d5dd8b71b8385cc8a429395a8e06bc242008f6a00d0876212842916f75b1b65",
+        "half_open_s": [
+          0.034,
+          99.28
+        ]
+      },
+      "scope": "P1 refinement only. Broader exact guard, no additional person answer.",
+      "cue_join_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc",
+      "stream_mapping": {
+        "v0_matched_packets": 6120,
+        "v0_exact_parent_minus_child_rational_s": "0",
+        "v0_max_abs_pts_residual_s": 0.0,
+        "v0_max_abs_dts_residual_s": 0.0,
+        "v0_ordered_payload_hash_digest": "1a2515605ce020326d12ab07ee7917ffc5215356a56aa2798082ed7f8fb323fb",
+        "a0_matched_packets": 4393,
+        "a0_exact_parent_minus_child_rational_s": "0",
+        "a0_max_abs_pts_residual_s": 0.0,
+        "a0_max_abs_dts_residual_s": 0.0,
+        "a0_ordered_payload_hash_digest": "8b71cca9d54073ba924a26d412e916705065fdc846e64052760f9df853d99261",
+        "child_audio_timebase": "1/44100 (44100 samples/s)"
+      }
+    },
+    {
+      "question": "Q750",
+      "guard": "B",
+      "edition_group": "cumulative 34",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-3-0046_02.txt",
+        "lines": [
+          20,
+          133
+        ],
+        "git_blob": "d8b8897c632e397e93066602f0fb4981c6dae446",
+        "lf_sha256": "eef806c1050d16d7b985a23b50d1b9aa579f77c0c91dec1e7f6ad9725663d2c1",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0046_02.txt#L20-L133"
+      },
+      "parent": {
+        "public_recording_id": "8TnMPKsZ5xs",
+        "sha256": "404bdbf55f61b349f386af64467530e88a6b47548f0611be0d1886e5f62ff42c",
+        "nominal_half_open_s": [
+          85.1,
+          177.2
+        ]
+      },
+      "child": {
+        "sha256": "6adb65534fc9b33e93c31025ba92767d7c80aaeb8926e35d41055adc4ccecdfd",
+        "half_open_s": [
+          6.734,
+          98.832
+        ]
+      },
+      "scope": "P1 own-person. Same scene as separately judged Sena role. No additional Sena answer adopted.",
+      "cue_join_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc",
+      "stream_mapping": {
+        "v0_matched_packets": 3079,
+        "v0_exact_parent_minus_child_rational_s": "78367/1000",
+        "v0_max_abs_pts_residual_s": 0.0,
+        "v0_max_abs_dts_residual_s": 0.0,
+        "v0_ordered_payload_hash_digest": "01b47230c8816fbd85c322a7a58c52e12aad2b924a78e889c532a5231884666a",
+        "a0_matched_packets": 4420,
+        "a0_exact_parent_minus_child_rational_s": "1727993/22050",
+        "a0_max_abs_pts_residual_s": 0.0004988662131519275,
+        "a0_max_abs_dts_residual_s": 0.0004988662131519275,
+        "a0_ordered_payload_hash_digest": "6a145897bf17d094439beb3a474da078ba52d44afca586c552e19407c59bc3e8",
+        "child_audio_timebase": "1/44100 (44100 samples/s)"
+      }
+    },
+    {
+      "question": "Q806",
+      "guard": "C",
+      "edition_group": "cumulative 34",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-3-0094_02.txt",
+        "lines": [
+          15,
+          156
+        ],
+        "git_blob": "198f008f73d7f58b2930645d2f600aaf735319a5",
+        "lf_sha256": "679d6c8b7b23b642140bad81261f6315f2f5aadb3a92127b2d1482f65878d305",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0094_02.txt#L15-L156"
+      },
+      "parent": {
+        "public_recording_id": null,
+        "sha256": "024a2575aa4210fb72721f0a0db688f6cecf89c53f73572859db4e8ebf169bef",
+        "nominal_half_open_s": [
+          93.267,
+          177.8
+        ]
+      },
+      "child": {
+        "sha256": "cb03ddf5134cdad8052290d13f1b9ffd67bf7d2707bc02a1265efc9354c48fcf",
+        "half_open_s": [
+          5.543,
+          90.074
+        ]
+      },
+      "scope": "P1 own-person. L156 confirmed in-cap sound. Central cat or contact absent from reviewed images.",
+      "cue_join_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc",
+      "stream_mapping": {
+        "v0_matched_packets": 5596,
+        "v0_exact_parent_minus_child_rational_s": "1347461/15360",
+        "v0_max_abs_pts_residual_s": 0.0,
+        "v0_max_abs_dts_residual_s": 0.0,
+        "v0_ordered_payload_hash_digest": "c1579c208398081ba809ea1a1e5418ac677e60930c46cd83c76923450e15c43a",
+        "a0_matched_packets": 4018,
+        "a0_exact_parent_minus_child_rational_s": "967168/11025",
+        "a0_max_abs_pts_residual_s": 0.0,
+        "a0_max_abs_dts_residual_s": 0.0,
+        "a0_ordered_payload_hash_digest": "9db780c7e3d0a531b2aaa2228f698febdffa36949e9fb1dccf7ba4ff2de4feb0",
+        "child_audio_timebase": "1/44100 (44100 samples/s)"
+      }
+    },
+    {
+      "question": "Q808",
+      "guard": "D",
+      "edition_group": "cumulative 34",
+      "source": {
+        "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "path": "Resource/adv_csprt-3-0108_03.txt",
+        "lines": [
+          4,
+          200
+        ],
+        "git_blob": "fb86fd122c93646f95bd42b4f7cd30491073ed8e",
+        "lf_sha256": "ef68677e1a3b1706b48b2af5a8108d9fe285cf953909cee39edba2d351682547",
+        "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0108_03.txt#L4-L200"
+      },
+      "parent": {
+        "public_recording_id": "Hkaso4yWKXU",
+        "sha256": "d835987bc547a110069965a21943f76fe3a51c8ae2158665e6c75b30b773bc9c",
+        "nominal_half_open_s": [
+          174.3,
+          263.365
+        ]
+      },
+      "child": {
+        "sha256": "447d09afa34912a83a72ae9c12e65a91f91e41641b3e19297fc934d83c3421bc",
+        "half_open_s": [
+          10.3,
+          99.363
+        ]
+      },
+      "scope": "P1 own-person. L200 complete. Prior SNS excluded; sampled actual cheek contact.",
+      "cue_join_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc",
+      "stream_mapping": {
+        "v0_matched_packets": 2982,
+        "v0_exact_parent_minus_child_rational_s": "164",
+        "v0_max_abs_pts_residual_s": 0.0,
+        "v0_max_abs_dts_residual_s": 0.0,
+        "v0_ordered_payload_hash_digest": "014859edd4df4e27ad48fc14b2613ef7bfbf530a8f3d3d1a50acd9d74cc50684",
+        "a0_matched_packets": 4285,
+        "a0_exact_parent_minus_child_rational_s": "7232443/44100",
+        "a0_max_abs_pts_residual_s": 0.0004988662131519275,
+        "a0_max_abs_dts_residual_s": 0.0004988662131519275,
+        "a0_ordered_payload_hash_digest": "f447bf8794a1e13658e71bff6312633bf0c70df5e15d2ca12ccaa60fefabf981",
+        "child_audio_timebase": "1/44100 (44100 samples/s)"
+      }
+    }
+  ],
+  "exact_receiving_provenance": [
+    {
+      "signed_intake_sha256": "91f7d0d3da918510f38775e3292c5f49ea5ffdad3b75dc4c1ea85eb33bbfbdf1",
+      "signed_intake_utc": "2026-11-30T20:20:10.390005+00:00",
+      "sealed_native_manifest_sha256": "b2a3f40c50e3ff63efae414fdf4c7b5305f11382dfe15e58931d75102d8901e4",
+      "manifest_number": 25
+    },
+    {
+      "signed_intake_sha256": "a9d155bc5aa1e501bcefbfc0ee71f2aac3720a97570d8d6c724b7b77c9153272",
+      "signed_intake_utc": "2026-12-03T04:55:49.726689+00:00",
+      "sealed_native_manifest_sha256": "7c1c83483ef2655fc0434fe64dad788b45e5ee763c66b59b7fede0b25d2875f7",
+      "manifest_number": 28
+    },
+    {
+      "signed_intake_sha256": "1451b3193868ddbcddb7f1a6cd93ff7da914dc598ae50b6d43e67b2aece81f23",
+      "signed_intake_utc": "2026-12-03T05:18:42.828038+00:00",
+      "sealed_native_manifest_sha256": "9b1b8187bef5af97c8f0b49a88df9bf0c1bfdb5aff8257d2d00e08c0aa1eaa66",
+      "manifest_number": 34
+    },
+    {
+      "signed_intake_sha256": "47adce58b4324893b3fee602341dcc9e49ab5bbbc8828181ec355a94da2cfaa4",
+      "signed_intake_utc": "2026-12-03T05:32:47.480950+00:00",
+      "sealed_native_manifest_sha256": "ef9ac6fd2d15fb60d63f037a70be58ad65f85eb6ee7932a6d085c32527279f26",
+      "manifest_number": 32
+    }
+  ],
+  "av_reconciliation": {
+    "route": "Pinned written and structured evidence -> independently verified continuous native sound with sampled pictures -> scoped documentary integration",
+    "av_object": "Eleven exact guarded windows. See per-window parent and child recording hashes.",
+    "clock_offset_seconds": "Per-window rational parent/child stream mapping in windows.",
+    "calibration_anchors": "Matched ordered packets, decisive caption/voiced turn joins and receiver-verified edge frames; counts and report by packet.",
+    "alignment_precision_seconds": "Guard and stream dependent; packet residuals are transport precision, not human listening or motion precision.",
+    "effective_visual_sampling": "About 1 fps native observations, supplemented by timestamped exact parent frames.",
+    "blind_order_achieved": true,
+    "blind_scope_limit": "Source/discriminant/peer isolated before freeze. Character names could appear in paths. Documentary reviewer did not directly hear material.",
+    "queue_items": 75,
+    "new_recording_windows": 11,
+    "new_Tsubame_person_answers": 9,
+    "existing_answer_strengthened": [
+      "Q694"
+    ],
+    "dated_dispatch": {
+      "submitted_windows": 189,
+      "submitted_jobs": 51,
+      "accepted_windows": 95,
+      "accepted_person_answers": 111
+    },
+    "transitions": {
+      "PRESERVE": 18,
+      "STRENGTHEN": 18,
+      "REVISE": 12,
+      "DOWNGRADE": 8,
+      "REJECT": 12,
+      "OPEN": 13
+    },
+    "new_findings_accepted": 0,
+    "contested_items": [
+      "RX28-01/02/04",
+      "W16-R01/R02/R03/R05",
+      "Q683-C06/C07/C08",
+      "R05-Q2/Q9/Q10/Q11",
+      "A-C2b",
+      "A-C4a/b",
+      "B-C2/C3/C4a/b",
+      "C-D3/D4/D5",
+      "D-D2/D3/D4/D5/D6"
+    ],
+    "verification_routes": [
+      "Four exact signed scoped receipts",
+      "Pooled native continuous Japanese audio",
+      "Independent capped terminal/core audio where reported",
+      "Exact source/message/cue joins",
+      "Sampled game viewport and boundary frames"
+    ],
+    "provisional_observations": [
+      "Mid-word shift in C and staged lesson visit and later health emphasis in D. C’s mixed texture/collective perceptions differ among accounts.",
+      "K01 actual vocal changes and disputed exit chime; K03 the voiced rebuke and approximate fade. Final K03 terminal coverage is partial.",
+      "Wider A confrontation, mediation and more hushed acceptance; exact assent backing uncertain. B delivers agreement, embarrassment and the renewed challenge.",
+      "C delivery interpretations and D reported impressions of an early studio pause remain qualified."
+    ],
+    "open_disputes": [
+      "25 Q798-C08",
+      "25 Q682-C07",
+      "25 Q682-C08",
+      "25 Q683-C08",
+      "28 KX-07",
+      "32 R05-Q11",
+      "34 A-C2b",
+      "34 B-C3",
+      "34 C-D4",
+      "34 C-D5",
+      "34 D-D5",
+      "28 RX28-02",
+      "28 RX28-01"
+    ],
+    "required_items_unresolved": [],
+    "scope_of_completion": "Tsubame numbered dialogue receipt and edition-bounded music evidence. Individual Gate E and portrait authority have separate decisions.",
+    "additional_observations_within_existing_question_scope": [
+      "K01 exact scheduled routine paired with 1:1 acted peer contrast",
+      "Q808 distinct native verifier confirms daily-002 continuity in D-CORE [62.000, 88.000) and separately identifies daily-002 under the terminal speech at [92.000, 99.363)."
+    ],
+    "queue_unit": "native clauses in the received guards, with six separately counted scoped receiving applications",
+    "scoped_questions": 10,
+    "scope_unit_note": "Nine new Tsubame answers and one already accepted answer refined; 11 guards include the Q798 comparator.",
+    "receiving_qualification_rows": 6,
+    "native_clause_counts_for_adopted_guards": {
+      "25": {
+        "REJECT": 5,
+        "PRESERVE": 2,
+        "STRENGTHEN": 11,
+        "REVISE": 3,
+        "DOWNGRADE": 3,
+        "OPEN": 4
+      },
+      "28": {
+        "STRENGTHEN": 2,
+        "REVISE": 2,
+        "REJECT": 3,
+        "PRESERVE": 1,
+        "OPEN": 1,
+        "DOWNGRADE": 1
+      },
+      "32": {
+        "SUPPORTED": 8,
+        "MIXED / NUANCED": 1,
+        "CONTRADICTED": 1,
+        "INSUFFICIENT / OPEN": 1,
+        "OUT_OF_SCOPE": 1
+      },
+      "34": {
+        "SUPPORTED": 7,
+        "MIXED / NUANCED": 4,
+        "UNSUPPORTED": 3,
+        "CONTRADICTED": 4,
+        "OUT_OF_SCOPE": 4,
+        "INSUFFICIENT / OPEN": 3
+      }
+    },
+    "late_empty_required_items_scope": "Received Tsubame scene and person evidence. Remaining motive, edge and rendition limits are represented separately.",
+    "new_findings_disposition": "No further queue-external findings promoted. Commentary on authored and reported cue differences remains inside its original claims.",
+    "subtitle_or_voice_divergence": [
+      {
+        "key": "DIVERGENCE-25-C",
+        "route": "Exact A1 and mixed-listening receipts",
+        "result": "The collective box assigns two voices. A heard crowd-like quality and mix dips do not enlarge cast or authored cue counts."
+      },
+      {
+        "key": "DIVERGENCE-25-D",
+        "route": "Exact A1, caption and frozen hearing",
+        "result": "L65 is written and voiced inner scope, followed by distinct public request L72."
+      },
+      {
+        "key": "DIVERGENCE-28-K03",
+        "route": "Capped verifier, receiver RX28-04",
+        "result": "L149 full caption/wording; L149/L150 partial hearing. Neither caption nor source voice command proves complete release."
+      },
+      {
+        "key": "DIVERGENCE-32-R05",
+        "route": "Pinned A1, native role reports and capped tail",
+        "result": "Spoken ruby/proper names and printed 措置/濫用 have their own locators. L258 audio complete, L267 excluded."
+      },
+      {
+        "key": "DIVERGENCE-34-C",
+        "route": "Pinned A1, exact C core audio and viewport edges",
+        "result": "Actual effects are L17/L55, separate from L18/L54 captions, and from described contact. L87 Ume, L97/L102 cat."
+      },
+      {
+        "key": "DIVERGENCE-34-D",
+        "route": "A1 and verified capped audio",
+        "result": "L179 is displayed exactly. D-CORE [62.000, 88.000) verifies daily-002 across recollection and return. Separate terminal audio confirms daily-002 there. The earlier daily-001 studio passage remains outside both clips."
+      }
+    ]
+  },
+  "applied_clauses": [
+    {
+      "manifest": "25",
+      "native_clause": "X01",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "Both heard Japanese speech; the parent wrapper language tag is unreliable.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "X02",
+      "native_status": "PRESERVE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Apply the exact four half-open guards and both original parent clocks.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "X03",
+      "native_status": "STRENGTHEN",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Only the active game viewport supplies in-scene pictures; uploader borders are contextual.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "X04",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "Series 2 0079 is distinct from Series 3 0079; part 03 and a gate decision lie outside this native packet.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C01",
+      "native_status": "STRENGTHEN",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Both interview parts contain outward spoken material; neither supplies a song performance.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C02",
+      "native_status": "STRENGTHEN",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Sena’s title and responsibility register supplies the A comparison only.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C03",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "The skeptical Yu exchange comes before the L27 interview opening. The interview distinguishes rank rejection, subdued self-criticism and projected appeal.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C04",
+      "native_status": "STRENGTHEN",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Different initiators and respondents explain why A contextualizes B without a second Tsubame answer.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C05",
+      "native_status": "REVISE",
+      "application_transition": "REVISE",
+      "application_rationale": "The displayed inset and caption/voice joins ground speaker identity, with image and wording limited to the checked render.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C06",
+      "native_status": "DOWNGRADE",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "Sena’s stated representative duty establishes her public account rather than a private purpose.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C07",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "The pre-interview question and Yu’s own answer settle neither coercion nor unconditional voluntariness.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q798-C08",
+      "native_status": "OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "Yu’s private experience, unnamed rivals, excluded part 03 and broader persona remain open.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C01",
+      "native_status": "PRESERVE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Sena’s platform speech is MC. Tsubame’s later assessment refers to an omitted performance.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C02",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Pre-discovery admiration and mutual surprise have distinct heard positions and public audibility.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C03",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "The stammered commotion-avoidance account, rival-before-fan statement and mid-word correction are distinct acts.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C04",
+      "native_status": "REVISE",
+      "application_transition": "REVISE",
+      "application_rationale": "Source authors one daily-001 cue and two voices for the collective. Divergent heard mix changes remain reported; no asserted extra cue or unseen actor.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C05",
+      "native_status": "DOWNGRADE",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "The equipment question and border do not establish game props. Blush claims retain their cue-specific and sampled limits.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C06",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "The guard establishes no sung technique or universal public/private split.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C07",
+      "native_status": "OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "Tsubame’s stated commotion avoidance does not settle the private purpose of disguise.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q682-C08",
+      "native_status": "OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "The fan/rival wording and comic reserve remain local.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C01",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Tsubame says she came to watch, Kotone objects and she insists on continuing. Physical entry trajectory and offscreen cause remain open.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C02",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Kotone’s guess is qualified and formally inner. Audience access does not give Tsubame a listener's knowledge.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C03",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Kotone asks aloud for advice; montage, reaction and Tsubame’s reported improvement are calibrated without measured improvement.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C04",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Health rationale and a decision to stop follow the earlier invitation dispute. Later thanks coexist with that dispute; register does not identify intention uniquely.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C05",
+      "native_status": "REVISE",
+      "application_transition": "REVISE",
+      "application_rationale": "Authored three music placements and sweat parameters have separate limits from heard backing, effects and stills.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C06",
+      "native_status": "DOWNGRADE",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "Kotone’s hedge and later joke cannot establish Tsubame’s private reason or an unseen event.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C07",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "Gratitude does not retroactively supply entry permission; voiced breath and reassurance give no diagnosis.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "Q683-C08",
+      "native_status": "OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "Trigger, actual sleep, clinical condition and later results remain outside the guard.",
+      "observation_references": [
+        "25-CD-A",
+        "25-CD-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-CD"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-01",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Preserve the reported academic placement, daily habit and contrast between confident instruction and puzzlement.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-02",
+      "native_status": "REVISE",
+      "application_transition": "REVISE",
+      "application_rationale": "Distinguish Sena’s proposal, Rinami’s endorsement and Tsubame’s stern reaction from claims of next results or a completed session.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-03",
+      "native_status": "STRENGTHEN",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "The childhood nickname in K01 follows the competitive study vow; affectionate teasing and tactical needling remain plausible.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-04",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "Part 01’s recommendation, completed group study and chronic embarrassment do not follow from this guard.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-05",
+      "native_status": "PRESERVE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "The trainer judges the test; Mao judges the different rematch. Both dances are omitted.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-06",
+      "native_status": "REVISE",
+      "application_transition": "REVISE",
+      "application_rationale": "Tsubame takes offense, Rinami reads praise, and Mao’s pinned response supports perceived provocation. RX28-04 caps what is heard at L149/L150.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-07",
+      "native_status": "OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "Sena’s intention and the relative weight of affection or tactics in K01 and K03 remain open.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-08",
+      "native_status": "DOWNGRADE",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "Only spoken rankings and results carry evidentiary weight here. The dance and comparative technique retain zero direct visual support.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-09",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "Part 02’s paperwork and the uploader's Ume edition label give no Ume or China evidence in K03.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "KX-10",
+      "native_status": "REJECT",
+      "application_transition": "REJECT",
+      "application_rationale": "Japanese speech overrides generic container language; unrelated editions, songs and gate decisions receive no transfer credit.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q1",
+      "native_status": "SUPPORTED",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Sena announces a proposed pseudo-agency and successor aim. L106 held panel carries no new onset.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q2",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "The first contest objection and low rising question precede the different authorization challenge. L148 affect remains nonunique.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q3",
+      "native_status": "SUPPORTED",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Rinami poses a separate polite procedure question. No additional person receipt follows.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q4",
+      "native_status": "SUPPORTED",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Sena describes permission and enumerates restrictions; this is her report of authorization, not observed enforcement.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q5",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Later objections question special permission and name headmaster kinship beyond the personal rivalry.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q6",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Tsubame’s objection and Rinami’s mediation differ in wording, reported delivery and role.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q7",
+      "native_status": "SUPPORTED",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Capped native terminal check hears L255 and L258 with L267 excluded.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q8",
+      "native_status": "SUPPORTED",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Static portraits are overlay. Part 04 and part 05 guards are disjoint.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q9",
+      "native_status": "MIXED / NUANCED",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "Rinami's tactful L228 admits critique or play without establishing an unequivocal accusation.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q10",
+      "native_status": "CONTRADICTED",
+      "application_transition": "REJECT",
+      "application_rationale": "All attended turns are spoken outward. The cue and Sena’s throat-clear pivot undermine a uniform earnest-crisis description.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q11",
+      "native_status": "INSUFFICIENT / OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "Sena’s private sincerity and actual institutional enforcement remain open.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "32",
+      "native_clause": "R05-Q12",
+      "native_status": "OUT_OF_SCOPE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Exclude earlier onset and subsequent scouting, and keep the native guard separate from person acceptance and Gate E.",
+      "observation_references": [
+        "32-R3-A",
+        "32-R3-P"
+      ],
+      "native04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "custody_context": "32-R3"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C1",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "The wider guard separates the opening confrontation, admitted fault and repair request from the renewed specific objection.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C2a",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Mao’s explanation and conditional replacement offer precede the hushed qualified decision. This refines Q694 with zero new answer.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C2b",
+      "native_status": "MIXED / NUANCED",
+      "application_transition": "OPEN",
+      "application_rationale": "Embarrassment, pleasure or consideration may contribute to acceptance. The backing at the exact assent remains disputed.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C3",
+      "native_status": "SUPPORTED",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Rinami mediates early; her L171 closing thought is formally inner and heard before the cap.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C4a",
+      "native_status": "UNSUPPORTED",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "The image of the ascending dragon is Mao’s appraisal. Repair, costume in use and stage performance remain unobserved.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C4b",
+      "native_status": "CONTRADICTED",
+      "application_transition": "REJECT",
+      "application_rationale": "The sampled main picture does not depict the embroidery or tear. The lost wardrobe surface cannot be supplied by dialogue.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "A-C5",
+      "native_status": "OUT_OF_SCOPE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "No opener onset or later movie outing enters A past its precise bounds.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "B-C1",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Practice perfection, representative duty and the later competitive bid have separate outward places in B.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "B-C2",
+      "native_status": "MIXED / NUANCED",
+      "application_transition": "REVISE",
+      "application_rationale": "Tsubame’s local fluster turns into a bid. Sena explicitly says she is glad; warmth, play and attitude remain locally interpretive.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "B-C3",
+      "native_status": "INSUFFICIENT / OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "Prediction and challenge do not establish the actual Prima Stella award.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "B-C4a",
+      "native_status": "UNSUPPORTED",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "The discussion offers neither an isolated rendition nor any cross-edition song comparison.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "B-C4b",
+      "native_status": "CONTRADICTED",
+      "application_transition": "REJECT",
+      "application_rationale": "The exact B guard contains no sung duet or rendered dance rehearsal.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "B-C5",
+      "native_status": "OUT_OF_SCOPE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Exclude the other two chapter portions and decorative chrome; the shared scene carries one Tsubame answer.",
+      "observation_references": [
+        "34-T1-A",
+        "34-T1-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T1"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "C-D1",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Welfare concern, described rubbing, an offer to pet, Ume’s comment, denial and etiquette shift are sequential; L156 finishes inside the cap.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "C-D2",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "L87 貴様 goes to Ume; the gentle voice and chuckle at L97/L102 are pet-directed. L146 reasserts junior manners to Ume.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "C-D3",
+      "native_status": "CONTRADICTED",
+      "application_transition": "REJECT",
+      "application_rationale": "Tsubame describes the leg rub at L62 and offers petting at L97. The reviewed images do not support rendered contact. The meows are audible effects.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "C-D4",
+      "native_status": "MIXED / NUANCED",
+      "application_transition": "OPEN",
+      "application_rationale": "Conscientiousness, fondness and senior-role embarrassment are competing local readings.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "C-D5",
+      "native_status": "INSUFFICIENT / OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "A stable preference and physical handling remain open. The unrendered contact report cannot supply a visible gesture.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "C-D6",
+      "native_status": "OUT_OF_SCOPE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "Exclude part 01 inward speech, part 03 and static outer cat art from the central character finding.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "D-D1",
+      "native_status": "SUPPORTED",
+      "application_transition": "STRENGTHEN",
+      "application_rationale": "Sumika’s contact, the change to listening, reorientation at 戻った and L189 cessation occupy discrete positions; L200 is in-cap.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "D-D2",
+      "native_status": "MIXED / NUANCED",
+      "application_transition": "REVISE",
+      "application_rationale": "Preserve the qualitative shift and one occasion of restraint while leaving motive open.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "D-D3",
+      "native_status": "CONTRADICTED",
+      "application_transition": "REVISE",
+      "application_rationale": "Direct native verification confirms continuous daily-002 in child D-CORE [62.000, 88.000) across recollection and return, and a separate terminal listen hears daily-002 at [92.000, 99.363). The earlier L28–43 present-studio passage is outside those clips. Pinned A1 starts daily-001 at L14 and has no stop at L28–43. A reported studio pause remains a scoped first-pass perception.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "D-D4",
+      "native_status": "UNSUPPORTED",
+      "application_transition": "DOWNGRADE",
+      "application_rationale": "Sumika reports the peers’ unease. No hidden injury, durable non-inquiry or general response to evasions follows.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "D-D5",
+      "native_status": "INSUFFICIENT / OPEN",
+      "application_transition": "OPEN",
+      "application_rationale": "The earlier reason for skipping and Tsubame’s future response remain open.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "D-D6",
+      "native_status": "OUT_OF_SCOPE",
+      "application_transition": "PRESERVE",
+      "application_rationale": "The earlier SNS reply, exterior artifacts, a screened-only lead and Q474 are out of D’s attended scope.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "RX28-02",
+      "native_status": "RECEIVING_QUALIFICATION",
+      "application_transition": "OPEN",
+      "application_rationale": "The final K01 chime has competing reports; source command absence does not prove a silent mix.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "RX28-01",
+      "native_status": "RECEIVING_QUALIFICATION",
+      "application_transition": "OPEN",
+      "application_rationale": "Approximate rendered fade landmarks differ; authorship of L97 alone cannot give the recording’s exact fade clock.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "28",
+      "native_clause": "RX28-04",
+      "native_status": "RECEIVING_QUALIFICATION",
+      "application_transition": "REVISE",
+      "application_rationale": "In K03 full caption and written L149 are distinct from the partial heard L149/L150 terminal edge.",
+      "observation_references": [
+        "28-X-A",
+        "28-X-P"
+      ],
+      "native04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "custody_context": "28-X"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "W16-R01/R02",
+      "native_status": "RECEIVING_QUALIFICATION",
+      "application_transition": "REVISE",
+      "application_rationale": "Authored score and joint voice assignments do not settle exact rendered mix, perceived crowd or element isolation.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "25",
+      "native_clause": "W16-R03/R05",
+      "native_status": "RECEIVING_QUALIFICATION",
+      "application_transition": "REVISE",
+      "application_rationale": "Keep authored motion and shader, visible still, inferred concern and later tactical cooperation separate.",
+      "observation_references": [
+        "25-AB-A",
+        "25-AB-P"
+      ],
+      "native04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "custody_context": "25-AB"
+    },
+    {
+      "manifest": "34",
+      "native_clause": "RX34-03/RX34-04",
+      "native_status": "RECEIVING_QUALIFICATION",
+      "application_transition": "REVISE",
+      "application_rationale": "Preserve sample/guard precision, the separate cat effect attribution, and the direct verifier’s continuous D backing result.",
+      "observation_references": [
+        "34-T2-A",
+        "34-T2-P"
+      ],
+      "native04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "custody_context": "34-T2"
+    }
+  ],
+  "raw_native_packet_counts_all_cases": {
+    "25": {
+      "REJECT": 5,
+      "PRESERVE": 2,
+      "STRENGTHEN": 11,
+      "REVISE": 3,
+      "DOWNGRADE": 3,
+      "OPEN": 4
+    },
+    "28": {
+      "STRENGTHEN": 6,
+      "REVISE": 4,
+      "REJECT": 5,
+      "PRESERVE": 2,
+      "OPEN": 3,
+      "DOWNGRADE": 2
+    },
+    "32": {
+      "SUPPORTED": 25,
+      "CONTRADICTED": 7,
+      "OUT_OF_SCOPE": 5,
+      "MIXED / NUANCED": 5,
+      "UNSUPPORTED": 1,
+      "INSUFFICIENT / OPEN": 4
+    },
+    "34": {
+      "SUPPORTED": 7,
+      "MIXED / NUANCED": 4,
+      "UNSUPPORTED": 3,
+      "CONTRADICTED": 4,
+      "OUT_OF_SCOPE": 4,
+      "INSUFFICIENT / OPEN": 3
+    }
+  },
+  "native_clauses_for_this_scope": {
+    "25": {
+      "REJECT": 5,
+      "PRESERVE": 2,
+      "STRENGTHEN": 11,
+      "REVISE": 3,
+      "DOWNGRADE": 3,
+      "OPEN": 4
+    },
+    "28": {
+      "STRENGTHEN": 2,
+      "REVISE": 2,
+      "REJECT": 3,
+      "PRESERVE": 1,
+      "OPEN": 1,
+      "DOWNGRADE": 1
+    },
+    "32": {
+      "SUPPORTED": 8,
+      "MIXED / NUANCED": 1,
+      "CONTRADICTED": 1,
+      "INSUFFICIENT / OPEN": 1,
+      "OUT_OF_SCOPE": 1
+    },
+    "34": {
+      "SUPPORTED": 7,
+      "MIXED / NUANCED": 4,
+      "UNSUPPORTED": 3,
+      "CONTRADICTED": 4,
+      "OUT_OF_SCOPE": 4,
+      "INSUFFICIENT / OPEN": 3
+    }
+  },
+  "original_role_execution": [
+    {
+      "public_role_key": "25-AB-01a_blind_AB_observer_1",
+      "cohort": "AB",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T20:51:06Z",
+      "system_message_delivery_utc": "2026-11-26T20:57:51Z",
+      "first_actual_read_utc": "2026-11-26T20:57:51Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:09:44Z",
+      "transcript_sha256": "a232f07c81c0d28cbf0db3fc4895d592fdef09bdf47e2f0dc375659e46da567d",
+      "frozen_payloads": [
+        {
+          "key": "01a_blind_AB_observer_1.json",
+          "sha256": "13890387c4a25526ed72c16e955025863b0533e0726d0e99903b3b5acaf29c97",
+          "bytes": 45764
+        },
+        {
+          "key": "01a_blind_AB_observer_1.md",
+          "sha256": "b9f82999e9949403e22088ac8e5063253c0aaf7827f03b710679adbec88d3c7a",
+          "bytes": 28034
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-AB-01b_blind_AB_observer_2",
+      "cohort": "AB",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T20:51:08Z",
+      "system_message_delivery_utc": "2026-11-26T20:57:51Z",
+      "first_actual_read_utc": "2026-11-26T20:57:51Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:09:44Z",
+      "transcript_sha256": "8ce7ba3a21eb9301f74e98a2f258b68405671fc9cd0bdf09b46218c43e154c1f",
+      "frozen_payloads": [
+        {
+          "key": "01b_blind_AB_observer_2.json",
+          "sha256": "23633dd14943030250989b10414d9d2c585684b6a02c51c73374ffaeb7aef6be",
+          "bytes": 41159
+        },
+        {
+          "key": "01b_blind_AB_observer_2.md",
+          "sha256": "0dabfdc97c0996ef7669c567e9cba221b9b9b1a490b188969bb4b7881d222695",
+          "bytes": 27401
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-CD-01c_blind_CD_observer_1",
+      "cohort": "CD",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T20:51:10Z",
+      "system_message_delivery_utc": "2026-11-26T20:57:51Z",
+      "first_actual_read_utc": "2026-11-26T20:57:51Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:09:44Z",
+      "transcript_sha256": "3496af3cab0161c52038f3aef2662da0fbff25d1cd098b707a3f1da6f51417a1",
+      "frozen_payloads": [
+        {
+          "key": "01c_blind_CD_observer_1.json",
+          "sha256": "7199913eaeb64d04aadbbb407221fbb3fe0ef1ac4f70e8faa3b3159c062b17e1",
+          "bytes": 46253
+        },
+        {
+          "key": "01c_blind_CD_observer_1.md",
+          "sha256": "580e141dc7ffaa06b62013289dcc95a31cedcce9b6ad9c61c565b400f85b52ab",
+          "bytes": 29864
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-CD-01d_blind_CD_observer_2",
+      "cohort": "CD",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T20:51:13Z",
+      "system_message_delivery_utc": "2026-11-26T20:57:51Z",
+      "first_actual_read_utc": "2026-11-26T20:57:51Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:09:44Z",
+      "transcript_sha256": "487e36c6ade5f6dbb3c350fc8e2035f03a741072f09e87cb717599ae2de01292",
+      "frozen_payloads": [
+        {
+          "key": "01d_blind_CD_observer_2.json",
+          "sha256": "f8096d2a2cd7e200f2132acbc7a3007453eff1c349166782f28fb6395e80bca0",
+          "bytes": 40982
+        },
+        {
+          "key": "01d_blind_CD_observer_2.md",
+          "sha256": "eb0187e61491f3294a0d06540dde4152dbbbeff25072e6745e372cf990dfa56b",
+          "bytes": 28473
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-AB-03a_challenger_AB_stage1_blind",
+      "cohort": "AB",
+      "mode": "stage1",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T21:10:11Z",
+      "system_message_delivery_utc": "2026-11-26T21:14:59Z",
+      "first_actual_read_utc": "2026-11-26T21:14:59Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:25:46Z",
+      "transcript_sha256": "079e1d1ff2662e3e40b940c37a621862d68a88646e890971261ddcf9cb8de622",
+      "frozen_payloads": [
+        {
+          "key": "03a_challenger_AB_stage1_blind.json",
+          "sha256": "7f20aff38cac5e11e350c4b261f95723406123c97e93a86a0557a6cd62767951",
+          "bytes": 49526
+        },
+        {
+          "key": "03a_challenger_AB_stage1_blind.md",
+          "sha256": "206304bd421a8d9a6276ce2580571141f11442126f2ea4693e0b8de1b9e8904a",
+          "bytes": 27550
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-CD-03c_challenger_CD_stage1_blind",
+      "cohort": "CD",
+      "mode": "stage1",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T21:10:13Z",
+      "system_message_delivery_utc": "2026-11-26T21:14:59Z",
+      "first_actual_read_utc": "2026-11-26T21:14:59Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:25:46Z",
+      "transcript_sha256": "a35931a7c022b88b83b530afe16e4ecf08b77f3cffb8a17da1ef90b25fb27602",
+      "frozen_payloads": [
+        {
+          "key": "03c_challenger_CD_stage1_blind.json",
+          "sha256": "769204e124f6f6493286f34f52ddb645767672265fbf88eb003d5b65d972baef",
+          "bytes": 44817
+        },
+        {
+          "key": "03c_challenger_CD_stage1_blind.md",
+          "sha256": "08bf5b471e0c4b4a103ff6eb739551b0673b8c31f586d430314b2455568b09b1",
+          "bytes": 26310
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-AB-03b_challenger_AB_stage2_adjudication",
+      "cohort": "AB",
+      "mode": "stage2",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T21:26:45Z",
+      "system_message_delivery_utc": "2026-11-26T21:31:54Z",
+      "first_actual_read_utc": "2026-11-26T21:31:55Z",
+      "fresh_av_reads": 0,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:42:18Z",
+      "transcript_sha256": "079e1d1ff2662e3e40b940c37a621862d68a88646e890971261ddcf9cb8de622",
+      "frozen_payloads": [
+        {
+          "key": "03b_challenger_AB_stage2_adjudication.json",
+          "sha256": "3765bcd914a306c645d5958cbf86b0fcec7abaa0f7994da236c96516dda80182",
+          "bytes": 27111
+        },
+        {
+          "key": "03b_challenger_AB_stage2_adjudication.md",
+          "sha256": "37dbb6dad64fc4148cee605bcbf85079a3c7aa40131fc802f6b980452e1e247a",
+          "bytes": 17357
+        }
+      ]
+    },
+    {
+      "public_role_key": "25-CD-03d_challenger_CD_stage2_adjudication",
+      "cohort": "CD",
+      "mode": "stage2",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-26T21:26:47Z",
+      "system_message_delivery_utc": "2026-11-26T21:31:54Z",
+      "first_actual_read_utc": "2026-11-26T21:31:56Z",
+      "fresh_av_reads": 0,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-26T21:42:18Z",
+      "transcript_sha256": "a35931a7c022b88b83b530afe16e4ecf08b77f3cffb8a17da1ef90b25fb27602",
+      "frozen_payloads": [
+        {
+          "key": "03d_challenger_CD_stage2_adjudication.json",
+          "sha256": "dd51f7640a2063036a8bbc955451c54822c110d7609890a17285728b1966cba0",
+          "bytes": 42338
+        },
+        {
+          "key": "03d_challenger_CD_stage2_adjudication.md",
+          "sha256": "45baec7f48b16fb3fcb49c48de555ae82e3a77ce39d31476c535fa3b04e72814",
+          "bytes": 27231
+        }
+      ]
+    },
+    {
+      "public_role_key": "28-X-01a_blind_X_observer_1",
+      "cohort": "X",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T02:51:36Z",
+      "system_message_delivery_utc": "2026-11-27T03:02:22Z",
+      "first_actual_read_utc": "2026-11-27T03:02:23Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T03:16:42Z",
+      "transcript_sha256": "7ae9dd54356505c520999de09b8fd83aea99029f28086fc89a71509f1ae47b27",
+      "frozen_payloads": [
+        {
+          "key": "01a_blind_X_observer_1.json",
+          "sha256": "db9af3bce0e7cbbbf6773c0ae8c6f281e95910302f93d39762e7f938bbaeff14",
+          "bytes": 59433
+        },
+        {
+          "key": "01a_blind_X_observer_1.md",
+          "sha256": "b652fc02d0815a590d08b386515db07aa2912788ad5c1a3b215f0176e1c47d38",
+          "bytes": 38228
+        }
+      ]
+    },
+    {
+      "public_role_key": "28-X-01b_blind_X_observer_2",
+      "cohort": "X",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T02:51:37Z",
+      "system_message_delivery_utc": "2026-11-27T03:02:22Z",
+      "first_actual_read_utc": "2026-11-27T03:02:23Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T03:16:42Z",
+      "transcript_sha256": "b499654afcdcdf0bac6499320a17d11507f234e52d45ceb8f6e4288c8465267d",
+      "frozen_payloads": [
+        {
+          "key": "01b_blind_X_observer_2.json",
+          "sha256": "450d5273ff67226dfb2078bd2e175ca432cc8bc350ab07333f196ea5646d424e",
+          "bytes": 60607
+        },
+        {
+          "key": "01b_blind_X_observer_2.md",
+          "sha256": "003b0538c5263d443bd69f02581fe5d299f15058ce1b514b3f427c4809c04691",
+          "bytes": 37300
+        }
+      ]
+    },
+    {
+      "public_role_key": "28-X-03a_challenger_X_stage1_blind",
+      "cohort": "X",
+      "mode": "stage1",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T02:51:39Z",
+      "system_message_delivery_utc": "2026-11-27T03:02:22Z",
+      "first_actual_read_utc": "2026-11-27T03:02:23Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T03:16:42Z",
+      "transcript_sha256": "50bb0012a14b1b32e7fcde27b24873e98f52cdf93f776cfc625beab0af10e446",
+      "frozen_payloads": [
+        {
+          "key": "03a_challenger_X_stage1_blind.json",
+          "sha256": "e833c2e964cbecea99e484f00e465e514a5975cb55e2fac385d9341415faf9c8",
+          "bytes": 47652
+        },
+        {
+          "key": "03a_challenger_X_stage1_blind.md",
+          "sha256": "61b60023d5b0a0dfe213259e9f26b0b9d0af1986ed967a0afb871a9949cd502b",
+          "bytes": 30997
+        }
+      ]
+    },
+    {
+      "public_role_key": "28-X-03b_challenger_X_stage2_adjudication",
+      "cohort": "X",
+      "mode": "stage2",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T03:17:45Z",
+      "system_message_delivery_utc": "2026-11-27T03:22:13Z",
+      "first_actual_read_utc": "2026-11-27T03:22:14Z",
+      "fresh_av_reads": 0,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T03:36:47Z",
+      "transcript_sha256": "50bb0012a14b1b32e7fcde27b24873e98f52cdf93f776cfc625beab0af10e446",
+      "frozen_payloads": [
+        {
+          "key": "03b_challenger_X_stage2_adjudication.json",
+          "sha256": "566b5025e066c4dac6f718a748ebc625283668e1026cb85098d259ecf75f97be",
+          "bytes": 50833
+        },
+        {
+          "key": "03b_challenger_X_stage2_adjudication.md",
+          "sha256": "6fb13fbc8631fb1a04af422d9ae6a01a23dbecc19eb174758cf310e7ee7c7855",
+          "bytes": 31638
+        }
+      ]
+    },
+    {
+      "public_role_key": "32-R3-blind_R3_observer_1",
+      "cohort": "R3",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T08:44:17Z",
+      "system_message_delivery_utc": "2026-11-27T09:00:43Z",
+      "first_actual_read_utc": "2026-11-27T09:00:43Z",
+      "fresh_av_reads": 1,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T09:17:54Z",
+      "transcript_sha256": "84865caf38da0d96df8ebb53b2b58663e7403f6a2558526ce09f5f327e3b20dc",
+      "frozen_payloads": [
+        {
+          "key": "01e_blind_R3_observer_1.json",
+          "sha256": "f32e0eae9541624c0de87980992d7cb45cb3733c98350793329cac58d8fc8c02",
+          "bytes": 50559
+        },
+        {
+          "key": "01e_blind_R3_observer_1.md",
+          "sha256": "062ba0b0c3d427d26d6d2f3d7334b244126520885e796016bf6fcbd03705ec1f",
+          "bytes": 28965
+        }
+      ]
+    },
+    {
+      "public_role_key": "32-R3-blind_R3_observer_2",
+      "cohort": "R3",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T08:46:11Z",
+      "system_message_delivery_utc": "2026-11-27T09:02:50Z",
+      "first_actual_read_utc": "2026-11-27T09:02:50Z",
+      "fresh_av_reads": 1,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T09:17:54Z",
+      "transcript_sha256": "d956e50f6383254435e3250f30015f6d7cee5116afff077d857c1095ad84536e",
+      "frozen_payloads": [
+        {
+          "key": "01f_blind_R3_observer_2.json",
+          "sha256": "e64797e5a870c702ec99aa701003f97ddf14331e18708496828397f12fa13a45",
+          "bytes": 46770
+        },
+        {
+          "key": "01f_blind_R3_observer_2.md",
+          "sha256": "3102fb5a85a3b7c2e5550095e3b923e365078f9ffd09e4a2e888887237954cba",
+          "bytes": 26056
+        }
+      ]
+    },
+    {
+      "public_role_key": "32-R3-challenger_R3_stage1_blind",
+      "cohort": "R3",
+      "mode": "stage1",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T08:48:48Z",
+      "system_message_delivery_utc": "2026-11-27T09:04:12Z",
+      "first_actual_read_utc": "2026-11-27T09:04:12Z",
+      "fresh_av_reads": 1,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T09:17:54Z",
+      "transcript_sha256": "523bf8edd097e5f02d7cb820fc5858cf5922728b675cae0fc8c84d21dcc3fea7",
+      "frozen_payloads": [
+        {
+          "key": "03e_challenger_R3_stage1_blind.json",
+          "sha256": "aeb59a613a24ffca439289d768cddd240d2a952f152de6a4ccbb0c64e12826b5",
+          "bytes": 44091
+        },
+        {
+          "key": "03e_challenger_R3_stage1_blind.md",
+          "sha256": "7ec6117fcc554a73845ecff22363c3c98800c8b10b0294fb4387ab31617cfeb8",
+          "bytes": 24671
+        }
+      ]
+    },
+    {
+      "public_role_key": "32-R3-challenger_R3_stage2_adjudication",
+      "cohort": "R3",
+      "mode": "stage2",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T09:19:07Z",
+      "system_message_delivery_utc": "2026-11-27T09:25:44Z",
+      "first_actual_read_utc": "2026-11-27T09:25:47Z",
+      "fresh_av_reads": 0,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T09:34:39Z",
+      "transcript_sha256": "523bf8edd097e5f02d7cb820fc5858cf5922728b675cae0fc8c84d21dcc3fea7",
+      "frozen_payloads": [
+        {
+          "key": "03f_challenger_R3_stage2_adjudication.json",
+          "sha256": "6d7a7bf977643f529ab32c0a3645831827e1d8babe6339881f851ea467bdb92d",
+          "bytes": 45926
+        },
+        {
+          "key": "03f_challenger_R3_stage2_adjudication.md",
+          "sha256": "c6ae21c0086f70f31814595cf150af1373f4dd002fe247db6030437f115a25ea",
+          "bytes": 26120
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T1-T1_obs1",
+      "cohort": "T1",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T10:33:47Z",
+      "system_message_delivery_utc": "2026-11-27T10:47:28Z",
+      "first_actual_read_utc": "2026-11-27T10:47:28Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:01:06Z",
+      "transcript_sha256": "ba4a9f826fa8ecb4f41179754cccfaa91bea2d495b0acdc2b7142df2b125ba4e",
+      "frozen_payloads": [
+        {
+          "key": "01a_blind_T1_observer_1.json",
+          "sha256": "4719611f7b54a01eb9e76b78a256854edf1e8dc4de2cd8cde3974e8c446734a4",
+          "bytes": 59628
+        },
+        {
+          "key": "01a_blind_T1_observer_1.md",
+          "sha256": "8bd63fd3768e2d4591b3d5a8613cabf3ccd305da29b213703212a503c2e0d791",
+          "bytes": 34685
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T1-T1_obs2",
+      "cohort": "T1",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T10:33:50Z",
+      "system_message_delivery_utc": "2026-11-27T10:47:27Z",
+      "first_actual_read_utc": "2026-11-27T10:47:27Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:01:06Z",
+      "transcript_sha256": "d90be2f7ea1ad4c83bb7f28eb1c31ecdff931f3aeeab532a596110d0893dbb04",
+      "frozen_payloads": [
+        {
+          "key": "01b_blind_T1_observer_2.json",
+          "sha256": "81445b268970bf5d7d30ec102b759dfa6413973fc07ff73b803c05f8f3c7a679",
+          "bytes": 72763
+        },
+        {
+          "key": "01b_blind_T1_observer_2.md",
+          "sha256": "a863cd9855026c4d2984b98e822fbc819ce80b52fe993466fa9db5efcc2ef78a",
+          "bytes": 33978
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T1-T1_chal_s1",
+      "cohort": "T1",
+      "mode": "stage1",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T10:33:52Z",
+      "system_message_delivery_utc": "2026-11-27T10:47:28Z",
+      "first_actual_read_utc": "2026-11-27T10:47:28Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:01:06Z",
+      "transcript_sha256": "1f64c42e119a39d2b534373f89e17228af390a25a8c7ad363b0798134d5d0b8d",
+      "frozen_payloads": [
+        {
+          "key": "03a_challenger_T1_stage1_blind.json",
+          "sha256": "87ef7a2606994600ebae18ffc3e4808da4a2d58252996a77966389bfedcdcd1e",
+          "bytes": 72458
+        },
+        {
+          "key": "03a_challenger_T1_stage1_blind.md",
+          "sha256": "af4e3afef4ccc4a79feb90953bd7063c506323e3e0c7e966fb6f4546ec7d4e24",
+          "bytes": 37495
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T2-T2_obs1",
+      "cohort": "T2",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T10:33:55Z",
+      "system_message_delivery_utc": "2026-11-27T10:47:28Z",
+      "first_actual_read_utc": "2026-11-27T10:47:28Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:01:06Z",
+      "transcript_sha256": "53853bf9e7b725f9fcb0de069fde582aece99f261c1f5aa9b82465326c78d1af",
+      "frozen_payloads": [
+        {
+          "key": "01c_blind_T2_observer_1.json",
+          "sha256": "cc44de5a3c30a6b5b48c5d7b4e8f7eef4233d1a21b1f8c90a58bc6f9eea24e90",
+          "bytes": 68375
+        },
+        {
+          "key": "01c_blind_T2_observer_1.md",
+          "sha256": "861a1147bb3e74c65e2708a217593bf4f7ad1a636b5d8d56cb515f3d5ae975e8",
+          "bytes": 40330
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T2-T2_obs2",
+      "cohort": "T2",
+      "mode": "blind",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T10:33:58Z",
+      "system_message_delivery_utc": "2026-11-27T10:47:27Z",
+      "first_actual_read_utc": "2026-11-27T10:47:27Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:01:06Z",
+      "transcript_sha256": "e980cc492d636a1ff06824663604e5468471865896a7daa4bd5e1d79cf5ef8dc",
+      "frozen_payloads": [
+        {
+          "key": "01d_blind_T2_observer_2.json",
+          "sha256": "9a39c962c2efa3588663e7e2f9cfbbe5fc768ea6b2afec2d9ce01ba3637616e6",
+          "bytes": 65516
+        },
+        {
+          "key": "01d_blind_T2_observer_2.md",
+          "sha256": "675802a6e4363aa96f0b4cf0ab61b71c2572ac0e196fd4323efef411becf4250",
+          "bytes": 38610
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T2-T2_chal_s1",
+      "cohort": "T2",
+      "mode": "stage1",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T10:34:02Z",
+      "system_message_delivery_utc": "2026-11-27T10:47:27Z",
+      "first_actual_read_utc": "2026-11-27T10:47:27Z",
+      "fresh_av_reads": 2,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:01:07Z",
+      "transcript_sha256": "e7978e699a71e33d8dc7437ec1703ee659b7abe7d4246b82da983b4be83cda8c",
+      "frozen_payloads": [
+        {
+          "key": "03c_challenger_T2_stage1_blind.json",
+          "sha256": "a165b4bb2a8527b8a8b03bfb1e1bec694dfb432ca8aeb3dc1dd880f6b9163a8d",
+          "bytes": 49234
+        },
+        {
+          "key": "03c_challenger_T2_stage1_blind.md",
+          "sha256": "3e9389c5e50d1f1497719869d4c73bebbe15ad2f2771cba2e9aca4c296842e6f",
+          "bytes": 30162
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T1-T1_chal_s2",
+      "cohort": "T1",
+      "mode": "stage2",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T11:02:05Z",
+      "system_message_delivery_utc": "2026-11-27T11:06:44Z",
+      "first_actual_read_utc": "2026-11-27T11:06:44Z",
+      "fresh_av_reads": 0,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:20:34Z",
+      "transcript_sha256": "1f64c42e119a39d2b534373f89e17228af390a25a8c7ad363b0798134d5d0b8d",
+      "frozen_payloads": [
+        {
+          "key": "03b_challenger_T1_stage2_adjudication.json",
+          "sha256": "3b4e8225bef78b13d2196d64be5294d661617873c28d5bde65f9d4674418df42",
+          "bytes": 49497
+        },
+        {
+          "key": "03b_challenger_T1_stage2_adjudication.md",
+          "sha256": "79ad13f8fdb9d66658925d1e50e20f47ca35c5451f53ba9050e93061e9609b6b",
+          "bytes": 32841
+        }
+      ]
+    },
+    {
+      "public_role_key": "34-T2-T2_chal_s2",
+      "cohort": "T2",
+      "mode": "stage2",
+      "native_surface": "Google Antigravity desktop",
+      "observed_model_labels": [
+        "gemini-4-neon-xhigh"
+      ],
+      "separate_effort": "UNKNOWN",
+      "dispatch_envelope_sent_utc": "2026-11-27T11:02:06Z",
+      "system_message_delivery_utc": "2026-11-27T11:06:44Z",
+      "first_actual_read_utc": "2026-11-27T11:06:44Z",
+      "fresh_av_reads": 0,
+      "read_paths_resolved": true,
+      "freeze_utc": "2026-11-27T11:20:34Z",
+      "transcript_sha256": "e7978e699a71e33d8dc7437ec1703ee659b7abe7d4246b82da983b4be83cda8c",
+      "frozen_payloads": [
+        {
+          "key": "03d_challenger_T2_stage2_adjudication.json",
+          "sha256": "33865d00458f32f48f3f66bbc9249670035627b6579b5436d9b69e7324c7e1c1",
+          "bytes": 51750
+        },
+        {
+          "key": "03d_challenger_T2_stage2_adjudication.md",
+          "sha256": "51f68dea0c922bd48b90b5c1c195b2a1a55a61f0261aa1e2efd490f792f1d427",
+          "bytes": 30427
+        }
+      ]
+    }
+  ],
+  "final_verification_roles": [
+    {
+      "public_key": "25-final-verifier",
+      "report_sha256": "83e80623c71881e9de16da8eaec828e67f754d5f46cd0af265ceb3f5e44c74d4",
+      "execution_surface": "Google Antigravity desktop",
+      "observed_model": "gemini-4-neon-xhigh",
+      "observed_effort": "UNKNOWN",
+      "native_verifier_transcript_sha256": "abef300e734300c97bd6237fa3c05078dea9674ddc6f43e4ce097ee491cedae4",
+      "verified_capped_audio": [],
+      "mode": "Audited custody, cue/guard matches and native reports. No independently attributed replay in the documentary intake."
+    },
+    {
+      "public_key": "28-final-verifier",
+      "report_sha256": "a715b0107b95b559e72044a1175b8aeab75a0e1b820142170289150217306cd4",
+      "execution_surface": "Google Antigravity desktop",
+      "observed_model": "gemini-4-neon-xhigh",
+      "observed_effort": "UNKNOWN",
+      "native_verifier_transcript_sha256": "b59d8e622f8a1bc550b03a1dcd263e08ed56c0dbdbdb92351f8f8b424bbbb3f2",
+      "verified_capped_audio": [],
+      "mode": "Distinct verifier reopened K03/K04/K05. K01 relies on the three frozen first passes."
+    },
+    {
+      "public_key": "32-final-verifier",
+      "report_sha256": "6f526d940f326cf3470ab9fe3305fa476983a4ca06a52e30301c3110cb95e08b",
+      "execution_surface": "Google Antigravity desktop",
+      "observed_model": "gemini-4-neon-xhigh",
+      "observed_effort": "UNKNOWN",
+      "native_verifier_transcript_sha256": "9fd4190592ef3110221be3a816fba99964ce594e5aed704cb75981bf864179f5",
+      "verified_capped_audio": [
+        {
+          "name": "R05_tail_125p0_131p731.m4a",
+          "sha256": "27a7cb7f852a9a1604e531043e0b5cc3fbce8ff7828a9ecb6458daaaf88b9e07",
+          "bytes": 165682
+        }
+      ],
+      "mode": "Distinct verifier directly hears capped R05 tail [125.000,131.731), rather than a new whole-scene first pass."
+    },
+    {
+      "public_key": "34-final-verifier",
+      "report_sha256": "223ffbdabcfca9d9e2a65a747665bbce5431f608ec3940d0736c0e84721c3a31",
+      "execution_surface": "Google Antigravity desktop",
+      "observed_model": "gemini-4-neon-xhigh",
+      "observed_effort": "UNKNOWN",
+      "native_verifier_transcript_sha256": "e8bbe93a3f82fa557bc66cf652341c1e8c389d782474eab4ea040e5d7f1fe9fb",
+      "verified_capped_audio": [
+        {
+          "name": "A_tail_92_99p280.m4a",
+          "sha256": "7a908bb9316cb09ad16d1bb689f7155e8c3d17990fe15595a2c729e0f66dfbd1",
+          "bytes": 180372
+        },
+        {
+          "name": "B_tail_92_98p832.m4a",
+          "sha256": "bd89489d80dee8b620305fcc310072079f11af9b43ad0838df3d6c3b43bd09d4",
+          "bytes": 168037
+        },
+        {
+          "name": "C_tail_85_90p074.m4a",
+          "sha256": "fad167f0b83de7d74d8653110ab5590cf1c562f3689326361b35d5721ac92ba7",
+          "bytes": 124912
+        },
+        {
+          "name": "C_soft_50_62.m4a",
+          "sha256": "55abd07caef9a654aa5ca018ffbe0a2fe979457f060fc0ad271c25a1d25b0f0d",
+          "bytes": 295949
+        },
+        {
+          "name": "D_tail_92_99p363.m4a",
+          "sha256": "15345b97269bc4324ef9aa5e9dbd094d6316f594d9696d7bcc0249ac3ee47878",
+          "bytes": 183993
+        },
+        {
+          "name": "D_flashback_bgm_62_88.m4a",
+          "sha256": "94473ec13e0d4fd51b813eb35d633e25ada4b33580189a9538d259d379b76d0d",
+          "bytes": 635748
+        }
+      ],
+      "mode": "Distinct verifier checks six capped terminal/core audio returns and exact stills. D core and C softly addressed audio track separately."
+    }
+  ],
+  "frozen_observations": [
+    {
+      "key": "25-AB-A",
+      "evidence_state": "REPORTED",
+      "observation": "A/B native sound and sampled expressions, including Tsubame’s rejection, admission and rallying appeal in B. The A subject is Sena.",
+      "frozen_role_refs": [
+        "25-AB-01a_blind_AB_observer_1",
+        "25-AB-01b_blind_AB_observer_2",
+        "25-AB-03a_challenger_AB_stage1_blind",
+        "25-AB-03b_challenger_AB_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "25-AB-P",
+      "evidence_state": "ANCHORED",
+      "observation": "Exact half-open guard joins, pinned names and L27 interview commencement, separate B closing turns and post-cap part 03.",
+      "frozen_role_refs": [
+        "25-AB-01a_blind_AB_observer_1",
+        "25-AB-01b_blind_AB_observer_2",
+        "25-AB-03a_challenger_AB_stage1_blind",
+        "25-AB-03b_challenger_AB_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "25-CD-A",
+      "evidence_state": "REPORTED / DISPUTED",
+      "observation": "Mid-word shift in C and staged lesson visit and later health emphasis in D. C’s mixed texture/collective perceptions differ among accounts.",
+      "frozen_role_refs": [
+        "25-CD-01c_blind_CD_observer_1",
+        "25-CD-01d_blind_CD_observer_2",
+        "25-CD-03c_challenger_CD_stage1_blind",
+        "25-CD-03d_challenger_CD_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "25-CD-P",
+      "evidence_state": "ANCHORED",
+      "observation": "C images and assigned collective voices have separate roles. D's source proves the formal inner flag and separate outward response. Exact cap and selected frame checks bind the part.",
+      "frozen_role_refs": [
+        "25-CD-01c_blind_CD_observer_1",
+        "25-CD-01d_blind_CD_observer_2",
+        "25-CD-03c_challenger_CD_stage1_blind",
+        "25-CD-03d_challenger_CD_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "28-X-A",
+      "evidence_state": "REPORTED / DISPUTED",
+      "observation": "K01 actual vocal changes and disputed exit chime; K03 the voiced rebuke and approximate fade. Final K03 terminal coverage is partial.",
+      "frozen_role_refs": [
+        "28-X-01a_blind_X_observer_1",
+        "28-X-01b_blind_X_observer_2",
+        "28-X-03a_challenger_X_stage1_blind",
+        "28-X-03b_challenger_X_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "28-X-P",
+      "evidence_state": "ANCHORED",
+      "observation": "Capped original pictures and source establish K01 current part, K03 elisions and caption L149 different from heard release.",
+      "frozen_role_refs": [
+        "28-X-01a_blind_X_observer_1",
+        "28-X-01b_blind_X_observer_2",
+        "28-X-03a_challenger_X_stage1_blind",
+        "28-X-03b_challenger_X_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "32-R3-A",
+      "evidence_state": "REPORTED",
+      "observation": "First accounts support sharp rivalry and governance objections. L148’s choice of affect is interpretive and unresolved.",
+      "frozen_role_refs": [
+        "32-R3-blind_R3_observer_1",
+        "32-R3-blind_R3_observer_2",
+        "32-R3-challenger_R3_stage1_blind",
+        "32-R3-challenger_R3_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "32-R3-P",
+      "evidence_state": "ANCHORED",
+      "observation": "Seven Tsubame turns, Rinami’s procedure question excluded from Tsubame credit; L255 and L258 confirmed by the separate capped listen. Held L106 and excluded L267 have no new onset.",
+      "frozen_role_refs": [
+        "32-R3-blind_R3_observer_1",
+        "32-R3-blind_R3_observer_2",
+        "32-R3-challenger_R3_stage1_blind",
+        "32-R3-challenger_R3_stage2_adjudication"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "34-T1-A",
+      "evidence_state": "REPORTED / DISPUTED",
+      "observation": "Wider A confrontation, mediation and more hushed acceptance; exact assent backing uncertain. B delivers agreement, embarrassment and the renewed challenge.",
+      "frozen_role_refs": [
+        "34-T1-T1_obs1",
+        "34-T1-T1_obs2",
+        "34-T1-T1_chal_s1",
+        "34-T1-T1_chal_s2"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "34-T1-P",
+      "evidence_state": "ANCHORED",
+      "observation": "A L171 is formal inner and its tail is covered. B’s actual award, a sung duet and performed dance lie outside the evidence.",
+      "frozen_role_refs": [
+        "34-T1-T1_obs1",
+        "34-T1-T1_obs2",
+        "34-T1-T1_chal_s1",
+        "34-T1-T1_chal_s2"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "34-T2-A",
+      "evidence_state": "REPORTED / DISPUTED",
+      "observation": "Exact C-CORE checks the softer animal-directed delivery. In D, exact D-CORE [62.000, 88.000) checks daily-002 in recollection and return. The earlier present-studio pause belongs to a disputed first account.",
+      "frozen_role_refs": [
+        "34-T2-T2_obs1",
+        "34-T2-T2_obs2",
+        "34-T2-T2_chal_s1",
+        "34-T2-T2_chal_s2"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    },
+    {
+      "key": "34-T2-P",
+      "evidence_state": "ANCHORED",
+      "observation": "C effect cues and sampled expression. Pinned dialogue describes the leg rub (L62) and offers petting (L97). Rendered cat contact is unsupported. D pairs sampled Sumika-to-Tsubame cheek contact with the authored tween, pinned return wording and capped terminal speech.",
+      "frozen_role_refs": [
+        "34-T2-T2_obs1",
+        "34-T2-T2_obs2",
+        "34-T2-T2_chal_s1",
+        "34-T2-T2_chal_s2"
+      ],
+      "capability_note": "Reported native sound is qualitative; anchored claims refer to verified source, calibrated picture or technical limits."
+    }
+  ],
+  "recording_anchor_samples": [
+    {
+      "group": "25",
+      "guard": "A",
+      "join_rows": {
+        "window_guard_rev1": 1,
+        "decoded_edge_frame_proof": 3,
+        "caption_anchor_join": 7,
+        "authored_dialogue_turn": 20,
+        "authored_structural_or_audio_cue": 1
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "EDGE-01-A-150",
+          "parent_s": 0.15,
+          "child_s": 0.15,
+          "line": null,
+          "row_type": "decoded_edge_frame_proof",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "CAP-05-A-L76",
+          "parent_s": 63.0,
+          "child_s": 63.0,
+          "line": 76,
+          "row_type": "caption_anchor_join",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "EDGE-03-A-109183",
+          "parent_s": 109.183,
+          "child_s": 109.183,
+          "line": null,
+          "row_type": "decoded_edge_frame_proof",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de"
+    },
+    {
+      "group": "25",
+      "guard": "B",
+      "join_rows": {
+        "window_guard_rev1": 1,
+        "decoded_edge_frame_proof": 5,
+        "caption_anchor_join": 8,
+        "authored_dialogue_turn": 20,
+        "authored_structural_or_audio_cue": 2
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "EDGE-05-B-109483",
+          "parent_s": 109.483,
+          "child_s": 9.45,
+          "line": null,
+          "row_type": "decoded_edge_frame_proof",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "CAP-11-B-L70",
+          "parent_s": 168.0,
+          "child_s": 67.967,
+          "line": 70,
+          "row_type": "caption_anchor_join",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "CAP-15-B-L116",
+          "parent_s": 218.0,
+          "child_s": 117.967,
+          "line": 116,
+          "row_type": "caption_anchor_join",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de"
+    },
+    {
+      "group": "25",
+      "guard": "C",
+      "join_rows": {
+        "window_guard_rev1": 1,
+        "decoded_edge_frame_proof": 3,
+        "caption_anchor_join": 9,
+        "authored_dialogue_turn": 20,
+        "authored_structural_or_audio_cue": 6
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "EDGE-09-C-150",
+          "parent_s": 0.15,
+          "child_s": 0.15,
+          "line": null,
+          "row_type": "decoded_edge_frame_proof",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "CAP-19-C-L92",
+          "parent_s": 56.0,
+          "child_s": 56.0,
+          "line": 92,
+          "row_type": "caption_anchor_join",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "CAP-24-C-L166",
+          "parent_s": 98.0,
+          "child_s": 98.0,
+          "line": 166,
+          "row_type": "caption_anchor_join",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de"
+    },
+    {
+      "group": "25",
+      "guard": "D",
+      "join_rows": {
+        "window_guard_rev1": 1,
+        "decoded_edge_frame_proof": 7,
+        "caption_anchor_join": 8,
+        "authored_dialogue_turn": 20,
+        "authored_structural_or_audio_cue": 15
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "EDGE-12-D-99400",
+          "parent_s": 99.4,
+          "child_s": 5.583,
+          "line": null,
+          "row_type": "decoded_edge_frame_proof",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "CAP-28-D-L72",
+          "parent_s": 127.5,
+          "child_s": 33.683,
+          "line": 72,
+          "row_type": "caption_anchor_join",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "EDGE-16-D-205333",
+          "parent_s": 205.333,
+          "child_s": 111.516,
+          "line": null,
+          "row_type": "decoded_edge_frame_proof",
+          "scope": "check signed edge role",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "65b0b8dd1b7c4a461c168a93dfffd9b50038636057cdf5af241e89ea729150de"
+    },
+    {
+      "group": "28",
+      "guard": "K01",
+      "join_rows": {
+        "window_guard": 1,
+        "paired_decoded_frame_sample": 7,
+        "rev88_script_cue_join": 41,
+        "excluded_neighbor_guard": 1
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "28-K01-join4",
+          "parent_s": 109.0,
+          "child_s": 7.0,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "28-K01-join6",
+          "parent_s": 135.5,
+          "child_s": 33.5,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "28-K01-join8",
+          "parent_s": 203.5,
+          "child_s": 101.5,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "d4314db221c32fad5ba9ed13b088a56c14950b8bf8b604813dadfa7b3e8e5d30"
+    },
+    {
+      "group": "28",
+      "guard": "K03",
+      "join_rows": {
+        "window_guard": 1,
+        "paired_decoded_frame_sample": 17,
+        "rev88_script_cue_join": 47,
+        "excluded_neighbor_guard": 1
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "28-K03-join10",
+          "parent_s": 2.0,
+          "child_s": 2.033,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "28-K03-join14",
+          "parent_s": 101.9,
+          "child_s": 101.933,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "28-K03-join21",
+          "parent_s": 102.133,
+          "child_s": 102.166,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "d4314db221c32fad5ba9ed13b088a56c14950b8bf8b604813dadfa7b3e8e5d30"
+    },
+    {
+      "group": "32",
+      "guard": "R05",
+      "join_rows": {
+        "window_guard": 1,
+        "critic_sampled_parent_frame": 9,
+        "matched_native_panel_anchor": 13,
+        "rev88_script_cue_join": 60,
+        "excluded_boundary_guard": 1
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "32-R05-join4",
+          "parent_s": 86.0,
+          "child_s": 13.233,
+          "line": null,
+          "row_type": "critic_sampled_parent_frame",
+          "scope": "in_guard",
+          "child_anchor_method": "exact parent PTS minus video rational shift"
+        },
+        {
+          "anchor_id": "32-R05-join7",
+          "parent_s": 198.5,
+          "child_s": 125.733,
+          "line": null,
+          "row_type": "critic_sampled_parent_frame",
+          "scope": "in_guard",
+          "child_anchor_method": "exact parent PTS minus video rational shift"
+        },
+        {
+          "anchor_id": "32-R05-join9",
+          "parent_s": 204.467,
+          "child_s": 131.7,
+          "line": null,
+          "row_type": "critic_sampled_parent_frame",
+          "scope": "in_guard",
+          "child_anchor_method": "exact parent PTS minus video rational shift"
+        }
+      ],
+      "source_ledger_sha256": "909a4f67d5d7cfcc18dd69771dd8485b6261d2aba3c825a5aafc8a0f4d8fb267"
+    },
+    {
+      "group": "34",
+      "guard": "A",
+      "join_rows": {
+        "window_guard": 1,
+        "paired_decoded_frame_sample": 4,
+        "sampled_native_frame_point": 12,
+        "rev88_script_cue_join": 46,
+        "excluded_neighbor_or_external_guard": 1
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "34-A-join21",
+          "parent_s": 0.05,
+          "child_s": 0.05,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-A-join25",
+          "parent_s": 56.0,
+          "child_s": 56.0,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-A-join28",
+          "parent_s": 99.1,
+          "child_s": 99.1,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc"
+    },
+    {
+      "group": "34",
+      "guard": "B",
+      "join_rows": {
+        "window_guard": 1,
+        "paired_decoded_frame_sample": 4,
+        "sampled_native_frame_point": 12,
+        "rev88_script_cue_join": 44,
+        "excluded_neighbor_or_external_guard": 2
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "34-B-join9",
+          "parent_s": 85.133,
+          "child_s": 6.766,
+          "line": null,
+          "row_type": "paired_decoded_frame_sample",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-B-join39",
+          "parent_s": 146.0,
+          "child_s": 67.633,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-B-join42",
+          "parent_s": 177.167,
+          "child_s": 98.8,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc"
+    },
+    {
+      "group": "34",
+      "guard": "C",
+      "join_rows": {
+        "window_guard": 1,
+        "paired_decoded_frame_sample": 4,
+        "sampled_native_frame_point": 16,
+        "rev88_script_cue_join": 42,
+        "excluded_neighbor_or_external_guard": 2
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "34-C-join47",
+          "parent_s": 93.283333,
+          "child_s": 5.558007,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-C-join52",
+          "parent_s": 140.9,
+          "child_s": 53.174674,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-C-join57",
+          "parent_s": 177.783333,
+          "child_s": 90.058007,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc"
+    },
+    {
+      "group": "34",
+      "guard": "D",
+      "join_rows": {
+        "window_guard": 1,
+        "paired_decoded_frame_sample": 4,
+        "sampled_native_frame_point": 12,
+        "rev88_script_cue_join": 55,
+        "excluded_neighbor_or_external_guard": 2
+      },
+      "selected_recorded_frame_anchors": [
+        {
+          "anchor_id": "34-D-join63",
+          "parent_s": 174.3,
+          "child_s": 10.3,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-D-join68",
+          "parent_s": 242.0,
+          "child_s": 78.0,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        },
+        {
+          "anchor_id": "34-D-join72",
+          "parent_s": 263.333,
+          "child_s": 99.333,
+          "line": null,
+          "row_type": "sampled_native_frame_point",
+          "scope": "in_guard",
+          "child_anchor_method": "native paired clock join"
+        }
+      ],
+      "source_ledger_sha256": "dffa880b1b9e8e0c1db4fb2eb4783ee4800d17e42f1a3323f359327ada7f9adc"
+    }
+  ],
+  "native_custody_sha256": {
+    "25": {
+      "native_session_log_sha256": "72e4a0a3b8893ec447634b86479f469fbdba78f8c124a65085579005e8527ca7",
+      "native_04_sha256": "bc39b33e07e0365899f5a11b8249c02f6e8328da74b64547a232e06719b7d827",
+      "native_05_sha256": "83e80623c71881e9de16da8eaec828e67f754d5f46cd0af265ceb3f5e44c74d4",
+      "native_06_sha256": "b2a3f40c50e3ff63efae414fdf4c7b5305f11382dfe15e58931d75102d8901e4"
+    },
+    "28": {
+      "native_session_log_sha256": "ace03773d77cece0f555604ab2fdb5bfae5020ba5abbcef343f2ce7644a8ab66",
+      "native_04_sha256": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "native_05_sha256": "a715b0107b95b559e72044a1175b8aeab75a0e1b820142170289150217306cd4",
+      "native_06_sha256": "7c1c83483ef2655fc0434fe64dad788b45e5ee763c66b59b7fede0b25d2875f7"
+    },
+    "32": {
+      "native_session_log_sha256": "0ceb37a9b0df3c0971a2fe38bcca1b7be8bc142d33ec3c0712259c38dad93521",
+      "native_04_sha256": "8055a2b70d65f5953da76b93c78cebe32f7ce12faba257f225bd72549b9d0c08",
+      "native_05_sha256": "6f526d940f326cf3470ab9fe3305fa476983a4ca06a52e30301c3110cb95e08b",
+      "native_06_sha256": "ef9ac6fd2d15fb60d63f037a70be58ad65f85eb6ee7932a6d085c32527279f26"
+    },
+    "34": {
+      "native_session_log_sha256": "b600398cdddd62f3674068b98d7ac9ab3f3f24b436419c51b46a3e2f4a401748",
+      "native_04_sha256": "e5700bcdbb4971706963171ecac4b6186bfa5d71d4b89397b9eba5d23ab90e9c",
+      "native_05_sha256": "223ffbdabcfca9d9e2a65a747665bbce5431f608ec3940d0736c0e84721c3a31",
+      "native_06_sha256": "9b1b8187bef5af97c8f0b49a88df9bf0c1bfdb5aff8257d2d00e08c0aa1eaa66"
+    }
+  },
+  "channel_coverage_for_each_guard": [
+    {
+      "group": "28",
+      "guard": "K01",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Three blind first passes. Exit chime unresolved; independent verifier did not reopen K01."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "28",
+      "guard": "K03",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "L149/L150 partially heard at the cap. Ending fade approximate. Independent verifier reopened K03."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "25",
+      "guard": "A",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Sena-only comparand; no own-person answer transfer."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "25",
+      "guard": "B",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Tentative fine delivery in the closing turns. Part 03 out of scope."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "25",
+      "guard": "C",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Mixed collective profiles disputed. Script roles and cues remain separate. Omitted performance outside guard."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "25",
+      "guard": "D",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Formal inner voice at L65, public request at L72. Padded coda outside guard."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "32",
+      "guard": "R05",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "L148 affect unresolved. Native verifier directly checks the capped child interval [125.000,131.731)."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "34",
+      "guard": "A",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Scoped costume dialogue and final inward tail. Assent backing remains unresolved."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "34",
+      "guard": "B",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Scoped dialogue and playful release. No performed dance, singing or retained award outcome."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "34",
+      "guard": "C",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "Verified C core and terminal sound; leg rubbing and proposed petting are reported. No central image of contact."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    },
+    {
+      "group": "34",
+      "guard": "D",
+      "attended_scope": "Exact parent and child half-open intervals in matching windows entry",
+      "mixed_audio": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE_WITH_EDGES_AND_DISSENT",
+        "case_limit": "D-CORE [62.000, 88.000) and separate terminal [92.000, 99.363) were heard by the distinct verifier. Earlier L28–43 remains bounded by pinned A1 and original reports. The picture sample corroborates Sumika’s contact without resolving fine motion."
+      },
+      "game_picture_and_captions": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SAMPLING_SCOPE",
+        "case_limit": "Approximately 1 fps native observations plus selected decoded frames and caption joins. No full-motion reconstruction."
+      },
+      "pinned_source_and_clock_checks": {
+        "requirement": "REQUIRED",
+        "inspection": "COMPLETE_FOR_DECLARED_SCOPE",
+        "case_limit": "One pinned source and scoped stream mapping per window with verified cue joins and scene-cap continuity."
+      },
+      "other_intervals_and_unmixed_channels": {
+        "requirement": "OUT_OF_SCOPE",
+        "inspection": "NOT_APPLICABLE",
+        "case_limit": "Between-guard and post-cap material, stems, reconstructed choreography and alternate commercial editions."
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+---
+series: GKM
+artifact_type: character_core_reading
+scope: Shiun Sumika, dated core-to-audiovisual claim addendum
+generation: V2
+status: canonical
+source_boundary: "GAKUMAS V2 Source Lock 1.2, Japanese revision 88. Each recording retains its own edition and guard."
+last_updated: "2026-12-03"
+---
+
+# Shiun Sumika — scoped audiovisual addendum
+
+This dated addendum links the [living core](GKM_CORE_09_SHIUN_SUMIKA.md) to the December guarded evidence. The [original addendum](GKM_CORE_09_SHIUN_SUMIKA_AV_REVISION_ADDENDUM.md) and [original evidence matrix](GKM_CORE_09_SHIUN_SUMIKA_EVIDENCE_MATRIX.md) retain their historical boundaries. [Dialogue and sonic scope](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json)
+
+The selected exchanges distinguish Sumika’s professional initiative, willing support for a peer’s new ties, and the occasions when she receives a friend’s care.
+
+## Claim and evidence matrix
+
+| Priority | Exact part | Guard | Supported finding | Limits |
+| --- | --- | --- | --- | --- |
+| P0 Q538 | `adv_event_020_main-02.txt` | 26/H10 | Sumika proposes a Sweden homecoming concert and explains how loneliness and meeting Lilja changed what Sweden meant to her. | Earlier hardship is Sumika’s account and the proposed itinerary remains future. |
+| P0 Q540 | `adv_event_020_main-05.txt` | 26/H11 | Sumika narrates a dream of doing makeup for Lilja as an idol and joins Lilja’s commitment to a shared stage ambition. | Lilja owns the narration about translation. No enacted dream scene, achieved occupation or guarantee against fear follows. |
+| P1 Q492 | `adv_event_009_main-05.txt` | 31/F04 | Sumika thanks Kotone, sincerely welcomes Lilja’s wider friendships, then makes a teasing claim of possession. | L320 is outward and intelligibility is open. Kotone’s L270/L312/L375 are player-facing. Saki’s reaction in F03 adds no Sumika scope. |
+| P0 Q646 | `adv_csprt-2-0033_02.txt` | 42/M01 | Sumika asks for the pose, startles and objects to Mao’s surprise. An outward catch precedes her hedged inner reaction. | The extra address belongs to Mao. Contact is below the crop. No physiological measurement or private romantic motive follows. |
+| P0 Q647 | `adv_csprt-2-0036_02.txt` | 42/M02 | Sumika’s initially unnamed filtered turns precede the reveal, mock-protective reply and qualified account of hearing praise. | Presence on the call, exact earshot and Lilja’s awareness are separate. There is no in-room Sumika sprite or confirmed save. |
+| P0 Q761 | `adv_csprt-3-0055_03.txt` | 42/M03 | Sumika narrates the dream over darkness, pivots to school preparations, objects to skipping and later assesses her former care at the shore. | The dream describes a distorted recollection without a depicted knee. The local warming establishes neither diagnosis nor recovery. |
+| P0 Q470 | `adv_event_004_main-04.txt` | 35/J01 | Sumika cheers Lilja, voices concern about Lilja growing closer to Saki without her, suggests watching from afar and calls attention to the approaching outcome. | Temari’s in-guard question is comparative. L43 and the later rematch are outside J01. Affection, exclusion, face-saving and comedy remain viable. |
+| P1 Q501 | `adv_event_012_main-04.txt` | 43/RC, 43/RD | Sumika asks for a pause, chooses to try again and later identifies the dance as less intense. She cries out once when Lilja collapses and states her decision to Saki in the hallway. | A selected run-through and reported care. Diagnosis, continuous motion and lasting recovery remain open. |
+
+P0 Q674, Q735 and Q763 and central P1 Q471 and Q747 remain open at this report’s dated public evidence boundary. [P1 Q501 exact caps](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501). Q747 uses support 3-0036 part 02, which has its own question and source. Gate E stays open.

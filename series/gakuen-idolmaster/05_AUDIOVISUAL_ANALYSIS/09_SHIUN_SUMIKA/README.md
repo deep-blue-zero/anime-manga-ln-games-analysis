@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
+last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing"
 ---
 
 # Shiun Sumika — audiovisual analysis
@@ -19,7 +19,7 @@ last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
-Begin with the [current Carbon update](GKM_SUMIKA_CARBON_AV_UPDATE_20261125.md) for later source bindings, dialogue and performance limits and current sufficiency. The original specialists and controls below preserve the Phase 3 delivery.
+The [December 3 guarded dialogue and sonic scope](GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [recording index](GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json) file the later scene observations and their limits. The [claim addendum and evidence matrix](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/09_SHIUN_SUMIKA/GKM_CORE_09_SHIUN_SUMIKA_SCOPED_AV_ADDENDUM_20261203.md) connects them to the living core. The [November Carbon update](GKM_SUMIKA_CARBON_AV_UPDATE_20261125.md), the original dialogue and music studies, and the controls below retain their dated evidence boundaries.
 
 The later [Beach-restaurant repair](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#repair-at-the-beach-restaurant) review follows Sumika’s account of family work, her reciprocal apology and the return to familiar address.
 
@@ -44,3 +44,7 @@ Retained release checksums describe historical ZIP member bytes and package path
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 The Event 003 part 05 clip separately presents the shutter, Sumika’s account of photographing Mao’s expression, and her suggestion of a group photo. Mao’s response to the description and later swimsuit embarrassment are distinct. Permission and the pictured result remain open. The later group photo and sharing have separate written locators. This is contextual support for Sumika's conduct. [Guarded care and summer adjudication](../GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#maos-summer-and-sumikas-camera)
+
+## Shiun Sumika in the guarded event recordings — 2026-11-30
+
+Two Event 018 parts locate Sumika’s recorded rehearsal response, qualified apprehension and styling offer. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences)

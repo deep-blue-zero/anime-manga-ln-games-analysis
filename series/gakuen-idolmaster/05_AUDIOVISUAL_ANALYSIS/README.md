@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-26 — added guarded SyngUp support comparisons"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Audiovisual analysis
@@ -25,16 +25,16 @@ Start with the character's home for current findings and the original analytical
 | --- | --- |
 | Hanami Saki | [01_HANAMI_SAKI](01_HANAMI_SAKI/README.md) |
 | Tsukimura Temari | [02_TSUKIMURA_TEMARI](02_TSUKIMURA_TEMARI/README.md) |
-| Fujita Kotone | [03_FUJITA_KOTONE](03_FUJITA_KOTONE/README.md) |
-| Arimura Mao | [04_ARIMURA_MAO](04_ARIMURA_MAO/README.md) |
-| Katsuragi Lilja | [05_KATSURAGI_LILJA](05_KATSURAGI_LILJA/README.md) |
-| Kuramoto China | [06_KURAMOTO_CHINA](06_KURAMOTO_CHINA/README.md) |
-| Shinosawa Hiro | [07_SHINOSAWA_HIRO](07_SHINOSAWA_HIRO/README.md) |
-| Himesaki Rinami | [08_HIMESAKI_RINAMI](08_HIMESAKI_RINAMI/README.md) |
-| Shiun Sumika | [09_SHIUN_SUMIKA](09_SHIUN_SUMIKA/README.md) |
+| Fujita Kotone | [03_FUJITA_KOTONE](03_FUJITA_KOTONE/README.md) · [Guarded dialogue and sonic evidence](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Arimura Mao | [04_ARIMURA_MAO](04_ARIMURA_MAO/README.md) · [Guarded dialogue and score](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Katsuragi Lilja | [05_KATSURAGI_LILJA](05_KATSURAGI_LILJA/README.md) · [Guarded dialogue and score](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Kuramoto China | [06_KURAMOTO_CHINA](06_KURAMOTO_CHINA/README.md) · [Guarded Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)  · [Current China adjudication](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Shinosawa Hiro | [07_SHINOSAWA_HIRO](07_SHINOSAWA_HIRO/README.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
+| Himesaki Rinami | [08_HIMESAKI_RINAMI](08_HIMESAKI_RINAMI/README.md) · [Guarded Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
+| Shiun Sumika | [09_SHIUN_SUMIKA](09_SHIUN_SUMIKA/README.md) · [Guarded dialogue and score](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
 | Hanami Ume | [10_HANAMI_UME](10_HANAMI_UME/README.md) |
 | Hataya Misuzu | [11_HATAYA_MISUZU](11_HATAYA_MISUZU/README.md) |
-| Juo Sena | [12_JUO_SENA](12_JUO_SENA/README.md) |
+| Juo Sena | [12_JUO_SENA](12_JUO_SENA/README.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Amaya Tsubame | [13_AMAYA_TSUBAME](13_AMAYA_TSUBAME/README.md) |
 | Hiwatari Kanae | [14_HIWATARI_KANAE](14_HIWATARI_KANAE/README.md) · supplementary |
 | Kaya Rinha | [Current distributed AV reading](KAYA_RINHA/GKM_KAYA_RINHA_CARBON_CHARACTER_RECONCILIATION_20261125.md) |
@@ -43,9 +43,11 @@ Supporting measurements live in `SUPPORTING_DATA/` where data exist. Textual-cor
 
 Five guarded SyngUp support scenes add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. The comparison records Sena’s voiced inner encouragement, the score and represented duet, and the separate terms of the telephone truce. The dispute over Misuzu’s pronunciation, the continuity of the first backing and the audibility of the ringtone remain visible. [Guarded SyngUp comparison](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
+Two retained Japanese game uploads support ten intervals and nine person-specific answers. The report locates the independent listening, sampled pictures, cue joins and open edges. [Scoped recording adjudication](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
 [Subsequent story-event playback](GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md) covers five guarded parts of Events 002, 003, 004 and 008. It records scoped corrections to performed dialogue, music placement and staging.
 
-The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Q501 remains a distinct part 04 request. [Guarded Event 012 adjudication](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Part 04 was outside the six-window intake. Manifest 43 later received P1 Q501 separately for Katsuragi Lilja and Shiun Sumika across RC and RD. [Exact part 04 scopes](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501). [Guarded Event 012 adjudication](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
 The scoped accepted answers are Hanami Saki P0 Q472, Juo Sena P0 Q472, Hanami Ume P0 Q473, Juo Sena P0 Q473, Hanami Ume P1 Q576, Hataya Misuzu P1 Q576. Other individual requests and readiness requirements retain their own dispositions. [Guarded Event 005 and 024 adjudication](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
 
@@ -94,3 +96,45 @@ The current perceptual and historical baselines cover the distributed voice-anal
 [Carbon propagation](GKM_CARBON_PROPAGATION.md) links the current reading for all fifteen character packages. The [proposition register](GKM_CARBON_PROPAGATION_REGISTER.tsv) gives the exact claim routes. Follow the [claim transitions](GKM_CARBON_CLAIM_TRANSITIONS.tsv) to the scoped decisions and the [recording crosswalk](GKM_CARBON_RECORDING_IDENTITY_CROSSWALK.tsv) to editions, hashes and clocks.
 
 [Café, cinema and nickname follow-up](GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md) records three later excerpts beyond the sealed Carbon accounting.
+
+## Hanami Saki's seven-scene review and individual sufficiency — 2026-12-02
+
+Four further P0 and three central P1 answers cover rehearsal planning, practice turns, food and praise, Sena's role, cake and peer networks, quoted repertoire and a lunch invitation. Saki's individual Gate E and definitive portrait passed separate reviews. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami's first-year classroom intervention — 2026-12-02
+
+One guarded recording resolves Rinami's P0 Q515. It distinguishes inward concern, hesitant mediation, a forceful interruption and the subsequent fan-centered explanation. The command's exposed opening and scored continuation have separate backing positions. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s two backstage registers and individual sufficiency — 2026-12-02
+
+Shuka’s [accepted supplementary portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison) provide her character-specific retrieval route. Two exact Sena-ending guards distinguish crying-style appraisal from steadier congratulations. This available speech comparison satisfies individual Gate E for the bounded portrait. The earlier MC and separate Misuzu welcome retain written scope, while her personal singing and the cause of the contrast remain open. These supplementary guards do not change the thirteen historical Phase 3 packages or numbered dispatch counts.
+
+## Amaya Tsubame's guarded dialogue and musical evidence — 2026-12-03
+
+Eleven exact guards carry nine new own-person answers and one refinement of a historical answer. The dated published subtotal reaches 95 windows and 111 answers within the 189-window dispatch. At that Tsubame publication checkpoint, the separate Manifest 41 reception still awaited write-through; the dated Manifest 41 section below provides its scoped receiving and propagation record. Tsubame's school register, care under authority, interview with Mashiro Yu and representative use of repertoire have distinct recorded witnesses. The individual music review uses the three historical rendered solos and the later complete Garakuta Road game solo, leaving the CD comparison open. [Guarded Tsubame adjudication](13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Amaya Tsubame](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md)
+
+## Manifest 41: three support scenes, five own-person answers — 2026-12-03
+
+China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have separate bounded recorded answers. The source-aware reading preserves Temari’s concession before later disagreement, distinguishes outward response from private resolve, and separates Sena’s reported judgments from the uninspected earlier live and Hiro’s two different response stimuli. Three physical windows add five answers: after the separately published 95/111 Tsubame transaction the dated public receiving subtotal is 98/116. The earlier 84/102 checkpoint remains historical; later local operational totals and other packets are not adopted through this record. At that intake all four individual Gate E decisions remained OPEN; Source Lock 1.2 rev88 and the historical 13 Phase 3 packages are unchanged.
+
+[Substantive three-scene adjudication](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, component states and reconciliation](GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) · [Source/observation index](GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json).
+
+## Fujita Kotone’s guarded dialogue and sonic evidence — 2026-12-03
+
+Nine additional recording guards and nine Kotone person-part answers bring the dated public subtotal to 107 windows and 125 answers. The Q683 answer reuses Tsubame’s recorded guard, Q490 covers two Event 008 parts, and Q491 uses two guards for one answer. All twelve active Kotone P0/P1 person-parts are answered. Earlier direct music inspections and the current recorded dialogue support her individual Gate E decision at Source Lock 1.2 revision 88. The exact playable Garakuta Road card encounter remains open. [Kotone guarded adjudication](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive Kotone portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md)
+
+## Guarded dialogue for Mao, Lilja and Sumika — 2026-12-03
+
+This tranche adds thirteen recording windows and nineteen person-part answers. Mao’s six distinguish her casting preference, help from peers and responses to unfamiliar directions. Lilja’s six and Sumika’s seven distinguish separately narrated futures, the people who can hear an exchange and what actually happens in the guarded scene. The dated public subtotal reaches 120 windows and 144 answers. Individual Gate E remains open for each of the three. The original Phase 3 packages and their historical inspection counts retain their own terms. [Arimura Mao](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Katsuragi Lilja](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Shiun Sumika](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## Kuramoto China’s guarded evidence and definitive portrait — 2026-12-03
+
+Eleven new recording guards and eleven separately scoped person-part answers bring the dated public subtotal from 120 guards and 144 answers to 131 guards and 155 answers. China receives ten new own-person answers. Misuzu receives a separate Q577 answer in the same CX1 guard as China. Event 011 H08 was already filed for Mao. China’s Q497 adds her answer there without a new physical guard. The separate local matrix recorded 148 guards and 192 own-person answers at the Manifest 45 checkpoint. Individual Gate E, source fidelity and standalone use passed for China at Source Lock 1.2 revision 88. Five numbered monographs and thirty person-level portraits are complete at their declared boundaries. The thirteen historical Phase 3 assignments and separate Gates F and G retain their scopes. [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md) · [Source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA_SOURCE_AND_SCOPE.md) · [Guarded dialogue and sonic scope](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+[Exact recording index](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Shinosawa Hiro’s guarded dialogue and definitive portrait — 2026-12-03
+
+Eight public Hiro answers use five new recording guards and three previously filed for China. The Hiro publication checkpoint reached 136 guards and 163 person-part answers. Individual Gate E and the source and standalone portrait reviews at revision 88 are distinct from this recording accounting. [Hiro guarded dialogue](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md)
+
+**Event 012 part 04 public receiving — 2026-12-03.** RC and RD add two physical guards once. They supply one public P1 Q501 answer each for Katsuragi Lilja and Shiun Sumika. The public subtotal reaches 138 guards and 165 person-part answers. [Guarded Event 012 part 04](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)

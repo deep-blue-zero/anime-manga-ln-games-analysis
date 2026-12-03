@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Shinosawa Hiro — audiovisual analysis
@@ -50,3 +50,15 @@ In Event 010 part 04 Hiro says she wants to try making the chocolate alone when 
 ## Five guarded SyngUp support scenes
 
 The latest guarded support observations cover Q766/A. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+Two Event 018 parts cover Hiro’s delivery in the altered ending and separate disclosures to peers. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+Q765 separates Hiro’s own first joking possible dismissal, Sena’s rejection and Hiro’s later borrowing of Sena’s actual phrase. Pleasure and recalled responsibility coexist; deep motive and final acoustic release stay open. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.
+
+## Hiro’s current guarded dialogue and definitive portrait — 2026-12-03
+
+Hiro has twelve P0 and five P1 scoped recording answers. The eight new public joins include three physical guards already filed for China. Rest, asking for reassurance, actual thanks, care and exertion have different recorded settings. [Definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md) · [Source and scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md) · [Guarded dialogue and sonic scope](GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)

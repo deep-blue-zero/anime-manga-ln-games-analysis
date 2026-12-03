@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE (qualified) of the §26 'age-near family' reading (GKM-SAA-161); REVISE by narrowing of the §31 Lilja register model (GKM-SAA-107); locator and provenance REVISE in §22 (HSCA-123) and §15 (HSCA-168, to inference)."
+version: '1.2'
+revised: '2026-12-03 — Manifest 41 scoped support reception'
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE (qualified) of the §26 'age-near family' reading (GKM-SAA-161); REVISE by narrowing of the §31 Lilja register model (GKM-SAA-107); locator and provenance REVISE in §22 (HSCA-123) and §15 (HSCA-168, to inference). 2026-12-03 Manifest 41: Q765 adds separate Sena and Hiro answers, distinguishes the reported live from the guarded appraisal, and keeps council support prospective."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -56,7 +56,7 @@ This brokerage is visible repeatedly:
 - Kotone refuses to become a passive front for Misuzu's cooking, then turns the proposal into shared labor and lets Temari receive Misuzu's care without pretending the estrangement has already ended.
 - Rinami sees through Sumika's joking request for comfort, identifies the prosocial motive underneath it, and later gives Sumika language for stage fear by disclosing her own post-unit fear.
 - Mao converts China's attempt to imitate the Hanami sisters' stair-running into a safer, recipient-appropriate training route rather than praising imitation for its own sake.
-- Sena cannot classify Hiro through her normal talent-reading model, but she keeps gathering testimony, watches the live, and eventually tries to translate Hiro's unconventional appeal into institutional support and professional responsibility.
+- Sena says she cannot see conventional idol talent in Hiro in 0066 part 2. She asks China about Hiro’s development, reports seeing Hiro’s live in part 3 and considers council support. Hiro’s own response links the discussion to professional responsibility.
 - Tsubame translates severe standards into labor-intensive mentoring for China and practical concern for Kotone, even when the surface register remains harsh.
 - Lilja mirrors a care method once used by Sumika: when Sumika is trapped in injury-related distress, Lilja takes her out of the ordinary routine rather than demanding an immediate verbal explanation.
 - Saki, Temari, and Kotone turn friendship into a distributed skill exchange: physical conditioning and recovery, vocal instruction, dance, fanservice, cooking correction, and mundane monitoring move among all three.
@@ -223,7 +223,7 @@ The entrance-day memory is simple but important. Lilja is overwhelmed by Hatsubo
 
 Part 2 shows domestic asymmetry without resentment. Lilja can lecture enthusiastically about a favorite robot anime, rewind scenes, and articulate character relationships while Sumika—exhausted from moving—falls asleep. Lilja's annoyance is affectionate rather than catastrophic; shared life does not require identical enthusiasm.
 
-Part 3 reverses the care direction. Sumika has a recurring nightmare in which the remembered knee injury is visually exaggerated. She recognizes it as a dream because the real injury was less grotesque, but the psychological residue is obvious. Lilja notices the aftermath and, instead of demanding an explanation, proposes skipping school and going to the sea. She explicitly says she is copying what Sumika used to do when Lilja was suffering: take her somewhere else. Sumika briefly frames the earlier self as a “hero”; Lilja corrects the tense—Sumika still is one.
+Part 03 reverses the care direction. Sumika narrates a recurring dream that exaggerates the remembered movement of her knee. The guard shows darkness in the central viewport, supplies spatial color on the voiced narration and gives no depiction of a knee. Sumika wakes and rushes back to school preparations. Lilja proposes skipping, presses past Sumika’s voiced objection and, after the scene changes to the shore, separately invites her to play. Lilja says she is copying earlier outings Sumika arranged when she was hurting. Sumika briefly casts her former self as a hero and Lilja answers in the present tense. The changed location is part of the scene. The transit, water entry, attendance and durable effects remain open. [Lilja’s scope](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#going-to-the-shore) · [Sumika’s scope](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#the-dream-the-waking-voice-and-the-shore)
 
 ### Claim transitions
 
@@ -425,18 +425,22 @@ Sena does not dismiss her. She becomes interested.
 
 The second part shows Sena gathering relational evidence through China. China can speak at length about Hiro as a friend, while Sena asks a narrower producer question: how is Hiro developing as an idol? China's claim that Hiro is now roughly at her own level is technically alarming, but Sena's attention persists because she finds both girls strongly attractive in a broader sense. The internal difficulty is explicit: Sena cannot *see* conventional idol talent in Hiro, yet Hiro remains compelling.
 
-After watching a live, Sena gives the cleanest formulation. Hiro's performance is barely viable on conventional technical terms, and nevertheless it reaches Sena emotionally. Rather than resolving the contradiction rhetorically, Sena treats it as a real anomaly. She considers student-council support because Hiro's popularity is rising faster than her ability, creating a professional risk. Hiro, prompted in part by China's language of responsibility, agrees that popularity creates obligations and asks to consult further.
+In part 3 Sena reports having seen Hiro’s live and says her own appraisal is unsettled (L9/L29). Hiro herself asks, with audible pleasure in the native accounts, whether the show was beneath discussion (L35). Sena rejects that suggestion (L45), says the performance barely constituted a live (L50), and then gives two personal judgments (L57): Hiro’s singing moved her and Hiro struck her as an appealing idol. Sena wants to see more (L67).
+
+Sena says she is considering student-council support (L82) and rejects Hiro’s scouting analogy (L88/L98). Her formulation that Hiro is barely managing as an idol and that popularity is rising (L98/L102) gives Hiro the actual words she later borrows with pleasure (L108). Sena hedges her reading that Hiro seems satisfied with her current situation, then says an idol needs ability commensurate with popularity (L118/L124). Hiro invokes China’s account of responsibility and asks to consult Sena again (L130/L136).
+
+**Q765 guarded answers, 2026-12-03.** Pinned wording keeps Hiro’s pleased question about whether the live was beneath discussion separate from her later pleasure in Sena’s actual phrasing. Humor, challenge and deflection remain possible. China speaks in part 2 and is quoted by Hiro in part 3. China and Ume are absent from the guarded conversation. The native return gives both speakers’ outward delivery and an audible drop in the score near the support discussion. The earlier performance lies outside the guard. Its vocal technique, Hiro’s private motives and the outcome of the support proposal remain open. Hiro’s final request is lexically intelligible at the cap, with the exact vowel or breath endpoint open. [Pinned part 3](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L9-L137) · [Guarded Sena and Hiro adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Claim transitions
 
 - **Sena ↔ Hiro — PROMOTE:** Hiro is a serious stress test for Sena's talent ontology and producer judgment.
 - **Sena — REVISE/STRENGTHEN:** immediate talent perception is powerful but incomplete. She can recognize that her existing model fails and continue gathering evidence rather than forcing Hiro into a familiar category.
-- **Hiro — STRENGTHEN:** delight in difficulty does not eliminate professional responsibility; when popularity creates obligations, she can accept the need to improve.
-- **China → Hiro/Sena bridge — STRENGTHEN:** China's friendship testimony becomes part of Sena's attempt to understand Hiro rather than a substitute for direct observation.
+- **Hiro — STRENGTHEN:** Hiro takes pleasure in the exchange and separately says she must take her responsibility seriously and ask for more advice. The record does not determine what drives the pleased responses or what she does after the request.
+- **China → Hiro/Sena bridge — STRENGTHEN:** China speaks as a friend in the written part 2. In the guarded part 3 Hiro draws on China’s account of responsibility and speaks the quotation herself.
 
 ### Phase-8 implication
 
-Hiro provides evidence that Hatsuboshi's idol economy contains forms of appeal not reducible to conventional technical readiness. The institution must eventually decide how to support charisma that arrives before the body can safely sustain its demand.
+Sena’s appraisal and Hiro’s answer show why a school may need to assess appeal and readiness separately. Sena voices a possible route for help and Hiro asks to talk again. The earlier live’s technical profile and whatever support the council may have given require their own evidence.
 
 ---
 
@@ -787,8 +791,8 @@ Lilja can miss her parents intensely while choosing life in Japan. Kotone can le
 ## Juo Sena — REVISE/STRENGTHEN
 
 - Producer observation remains strong in games, training, and ordinary life.
-- Hiro demonstrates a real blind spot in conventional talent perception.
-- Sena can hold technical skepticism and emotional attraction simultaneously instead of collapsing one into the other.
+- Sena’s early appraisal of Hiro’s talent exposes a blind spot in her criteria. Hiro remains appealing to Sena even when those criteria give her little to go on.
+- Sena reports technical reservations about the live, a personal response to Hiro’s singing and a separate judgment of Hiro’s appeal as an idol (§17, Q765).
 - Public No.1 status coexists with fandom, food lapses, sentimental school attachment, and reliance on Tsubame/Rinami for infrastructure.
 
 ## Amaya Tsubame — PROMOTE/STRENGTHEN
@@ -836,7 +840,7 @@ This tranche strengthens the council's function as more than an administrative b
 - workload away from overextended Sena;
 - first-year training toward Tsubame;
 - academic/work accommodations toward Kotone;
-- developmental support toward Hiro;
+- Sena’s proposed developmental support for Hiro, with its implementation open;
 - civic participation through festival patrol;
 - high-effort mentoring toward China.
 
@@ -927,6 +931,8 @@ This tranche supplies several high-value register distinctions for downstream sp
 4. `adv_csprt-3-0064_03` — Sumika's fear of dancing and Rinami's `Love☆しすたぁず` disclosure.
 5. `adv_csprt-3-0065_03` — Temari's reverse jealousy, recognition of Misuzu's cooking, and Kotone's brokerage.
 6. `adv_csprt-3-0066_03` — Sena saying Hiro's barely viable live nevertheless reached her emotionally.
+
+   **2026-12-03 bounded answers — Sena and Hiro Q765.** The original commissioning summary compresses Sena’s separate statements. The approved parent guard [214.400, 320.100) s and child [9.334, 115.032) s match their conversation, including Hiro’s two distinct replies. [Received scope and vocal-edge limit](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md).
 7. `adv_csprt-3-0067_01` — Hiro/Misuzu closeness, Misuzu’s appeal for help, and Temari’s closing address to Hiro, with motive and receipt open.
 8. `adv_csprt-3-0070_03` — Kotone asking whether Tsubame waited, Tsubame’s stated concern, and the `シルヴェスタ` gift reveal.
 9. `adv_csprt-3-0071_03` — Tsubame's No.2 recognition anxiety followed by direct recognition from a student.
@@ -1082,3 +1088,9 @@ The next architecture-defined support boundary is `support_series_3_part_076-102
 ## Later Source Lock 1.2 reading of the arcade recognition — 2026-11-25
 
 In `adv_csprt-3-0071_03`, Tsubame reports winning and asks whether Sena held back. The native extent leaves the game and score display outside the shown evidence. After separate students identify Sena and request her autograph, another student recognizes Tsubame and praises their dance. The student recognitions are printed. Tsubame’s own thanks is audible. The result qualifies a categorical reading of invisibility while leaving general public recognition and Sena’s intent open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

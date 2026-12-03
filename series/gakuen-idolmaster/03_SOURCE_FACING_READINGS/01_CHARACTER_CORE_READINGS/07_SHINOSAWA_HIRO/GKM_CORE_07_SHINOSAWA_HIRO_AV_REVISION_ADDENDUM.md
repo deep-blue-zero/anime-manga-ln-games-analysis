@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25 — Carbon write-through'
+last_updated: '2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro Phase-3 AV Revision Addendum
 parent_authority: GKM_CORE_07_SHINOSAWA_HIRO.md
 ---
@@ -146,3 +146,19 @@ The game capture presents Hiro’s viewer-audible inward thanks to China, Ume an
 ## Five guarded SyngUp support scenes
 
 Hiro’s performed question and playful claim can be attributed to her. Temari’s closing request is separately addressed. The evidence gives later acknowledgment its own requirements. Person scopes are Q766/A. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+N08 distinguishes performed narration from the added role and later questioning. The accounts disagree on speech reverberation. N09/N10 distinguish Hiro’s report to two peers from her direct invitation to talk to Sumika. The rest of the confession and Mao’s earshot remain unverified. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Hiro’s own Q765 spoken scope, separately from Sena’s answer on the same object. Sena first says her evaluation remains unsettled. Hiro herself proposes, with a bright/pleased cadence, that the live might not be worth discussing; Sena rejects that possible dismissal. Later Sena calls Hiro barely an idol, and Hiro borrows that actual phrase. The returned hearing and selected smile support expressed pleasure while humor, attraction to difficulty and deflection remain alternatives.
+
+Hiro subsequently invokes China’s responsibility maxim and asks for another consultation. China’s quoted sayings and the mention of Ume use Hiro’s own voice; neither absent person gains attendance or testimony. Sena’s apparent-complacency diagnosis remains her hedged perspective. **PRESERVE** the existing responsibility reading at this modular support state; **OPEN** a unique psychological cause, the uninspected earlier live and any later improvement. C’s final lexical wording is intelligible, but exact terminal vowel/breath release remains OPEN at child 115.032 s. No new Hiro singing or acoustic measurement is admitted.
+
+[Exact three-scene source and recording scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Component-level reconciliation](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+
+## Hiro’s rest, social reassurance and effort — 2026-12-03
+
+Compared in their actual editions, the eight new Hiro answers give two small group-to-individual reallocations (Q466 and Q792), an understated explanation of pretence (Q679), and a refusal followed by Temari’s separate reply to gratitude (Q621). Q722 has an immediate Ume affirmation, while Q737’s particular program leaves her six authored turns captioned without discernible Ume audio. Q484 records changing delivery around a consistent wish for rest. Q724 contains positively attributable punctuation-only sounds and an invitation without assent. The three latter recording scopes use continuous audio, finite pictures and separate authored cues. [Perceptual adjudication and exact limits](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)

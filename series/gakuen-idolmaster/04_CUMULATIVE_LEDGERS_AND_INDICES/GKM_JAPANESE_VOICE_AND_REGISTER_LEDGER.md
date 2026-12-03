@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through; written Event 023 revision"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -735,6 +735,8 @@ In Event 005 part 04, Sena’s L487 is printed `敵よ` and heard as `てきよ`
 
 The spoken echo of 免罪符 connects Lilja’s inward account and Saki’s explicit condition in different guarded moments. Sumika’s written ぼきり and the listeners’ ぽきり retain distinct phonetic evidence. K06 marks 一同 as inward and assigns two named takes. Viewer-audible layering leaves the actual audible contributions, the spoken particle near the end of the line and the characters’ earshot open. [Guarded Event 012 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
+**Part 04 — 2026-12-03.** Lilja asks Saki `どうすれば` and answers `はい` at L196/211. Her plain `負けないよ` at L338 answers Ume, following the startled L305 performance. Sumika’s separately voiced ordinary-register `嘘はつかない` and `もう足は止めない` at L768/776 address Saki. The printed lines give the register and speaker. The capped reports corroborate the local sounds and lexical completion. The L307 and L515 asset and hearing checks resolve the voice owners despite omitted actor IDs. [Guarded Event 012 part 04](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
+
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 Hiro’s part 04 renewed request and part 05 viewer-audible marked inward dedication occupy different relationships. Rinami’s assent belongs to the joint work, while Temari’s outward hesitation and marked inward alarm in 1-0005 part 01 surround a distinct request for advice. [Scoped register comparison](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md).
@@ -750,3 +752,61 @@ Ume’s suggestion 全部考えてもらった方が早いかも in Event 006 qu
 ## Five guarded SyngUp support scenes
 
 A’s pinned printed ruby とうかい over 韜晦 survives the precise original check. The first two reports give a different hearing, which remains visible. In B Sena’s encouragement is explicitly inward. C distinguishes Temari’s hidden display cues from her separately marked inward L144. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Guarded register distinctions in Events 017 and 018
+
+The earlier summary called Sena’s reaction food confusion. In the recording Sena makes a request to Kotone and protests after Mao redirects the order. Listeners differ on whether the request sounds playful or earnest. Mao’s comparison in Event 017 part 04 is marked inward. She speaks her advice about Sena’s smile to Sena. The documentary question displays 「ナレーション」, carries Mao’s assigned cue and precedes Rinami’s separate answer. Sumika says she had felt lies would not work on Hiro. Hiro’s mock lament and wish to talk are separate turns. [The counter and the table](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table) · [The advice and its listeners](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [Two disclosures with different audiences](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences).
+
+## Saki's relationship labels and projected speech — 2026-12-02
+
+**STRENGTHEN** the distinction between Saki's confident labels and another person's uptake. In support 3-0000 part 02, Saki defends calling the two peers her friends after their denials, then declares the meal plan settled after Temari and Kotone's exchange. Her extended surprised delivery and emphatic answer are recorded. The rehearsal's appreciative inward turn belongs to Kotone, and the lesson's private reactions belong to Temari. Saki's GO MY WAY!! phrase remains a short conversational performance. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Inward resolve and outward address in Q515 — 2026-12-02
+
+**STRENGTHEN** the distinction between Rinami's inward language at L470/L479, her hesitant approach at L484/L501 and the later directive. The player hears the inward turns. Rinami's steadier explanation names the audience and fans as the people idols should entertain. Her classmates' separately assigned replies and her final acknowledgment have their own speakers. The explanation does not establish each listener's private reason for apologizing. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s written courtesies and heard institutional name — 2026-12-02
+
+The written extended MC, extravagant introduction, apology and junior-facing encouragement retain their speaker and branch distinctions. Printed speed settings and remarks about breathing do not measure Shuka’s actual earlier delivery. In the separately heard Sena-ending closing line, all three first accounts and the verifier hear Juuou Pro, じゅうおうプロ, for 100 Pro. This gives a line-specific pronunciation, without a performed profile of the Misuzu welcome or earlier MC. [Authored and heard voice](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s8)
+
+## Tsubame’s directed speech in school and before the fans — 2026-12-03
+
+K01 pairs Tsubame's scheduled routine at L44/61 with 泣き虫星南ちゃん at L152. W16 C marks the mid-word correction from enjoyment to study at L166. W16 D assigns 多分 to Kotone's formally inward thought before her outward request. Tsubame states health as a professional obligation at L128. Q806 distinguishes the L87 貴様 addressed to Ume from the gentler pet-directed L97/L102. The L146 appeal to seniority goes to Ume. At R05 L148 the low rising ほう remains audible with multiple possible affects. A1 措置 and 濫用 resolve orthography in the adjudication. In Q808 戻った belongs to Tsubame's own corrected assessment of Sumika. The Japanese lines, native renditions and their recipients retain their separate scopes. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Address, acknowledgment and evaluation in three guarded support scenes — 2026-12-03
+
+- **China, 2-0029 part 02 (Q645 A).** Her emphatic 「すっごく仲良しですわ」 at L46 gives way to the subdued but still polite 「……そうなのですか？」 at L64. After Temari’s concession at L71/L78, China returns to 「わたくし」, names her reading of Temari’s kindness and uses polite request grammar for continued strictness at L140. Temari’s warning at L109 and refusal to apologize at L129 are outward speech. Her L146/147 closing judgment has inner marking, a separate voice cue and reverberant player-facing delivery. China’s kindness reading belongs to China.
+- **China and Rinami, 3-0006 part 03 (Q708 B).** China’s two 「お姉さま」 addresses carry distinct functions. 「莉波お姉さま」 names the idol China wants to resemble at L71. 「星南お姉さま」 supplies China’s comparison at L101, with fan agreement voiced as a prediction at L111. Rinami’s hesitant 「他にもっと……」 at L81 and 「恐れ多くて、困っちゃうよ」 at L104 precede her outward acknowledgment at L132. 「がんばらないとだよ、私」 at L140 is Rinami’s marked inward self-address, with its voice cue at L142. China receives the separate outward answer.
+- **Sena and Hiro, 3-0066 part 03 (Q765 C).** Sena’s 「評価が定まらない」 (L29), personal response to the song and to Hiro’s appeal (L57), exploratory 「検討している」 (L82) and hedged 「節がある」 (L118) differ in certainty and function. Hiro voices the possible dismissal 「論ずるに値しない、ってこと？」 at L35 before Sena rejects it at L45. Hiro later borrows Sena’s actual phrase 「辛うじてアイドルをしている」 at L108 and cites China’s account of professional responsibility at L130. Her request at L136 is outward. The last words remain intelligible at the edge, with the exact final vocal release open.
+
+The cited wording is pinned at Source Lock 1.2 revision 88. Delivery comes from the scoped native reports and separately attributed verification. [Guarded register and voice-role evidence](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
+## Fujita Kotone’s guarded addressees and register choices — 2026-12-03
+
+- **Q683 and Q619.** At D L51 「許可してないんですケド」 voices an objection. L65 「多分」 qualifies an inward reading of concern. L72 asks for advice aloud, and L178 voices thanks. K02 gives the brisk seat offer and Temari’s separate 「なるほど」 followed by an objection to the presupposed company.
+
+- **Q676 and Q712.** At K04 L118 she corrects 「ちびたち」 to 「いもーとたち」. The drawn-out 「莉波先輩の妹になるぅ」 at L197 accepts Rinami’s temporary offer. In K05 L103 「騙されておこっかな」 retains the speaker’s tentative form. Sena’s recalled voice has a separate source role.
+
+- **Q661 and Q490.** Kotone reports being upset at even a one-yen difference in Q661 L50. 「冗談で言ったのに」 at L119 identifies her own Saki suggestion as a joke. Her L170 「いいと思うよ。マジで」 is heard with warmer emphasis. In Event 008 part 04, quiet L311 and L436 remain outward. Part 05 gives reported readiness and a distinct outward thanks to Temari and Saki at L444.
+
+- **Q491 and Q579.** The request at F02 L511/L515 concerns finishing cream. L570 is outward. L579/L611 are formally inward. In R03 the native listeners hear 765 Pro as ナムコプロ at L186, then Kotone recognizes others’ preparation, asks whether her peers feel pressure and voices excitement about singing.
+
+These shifts delimit recipient, role and stance in the named scenes. Exact motive, lasting habits and actual subsequent performance have separate evidentiary tests. [Guarded register evidence](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Mao, Lilja and Sumika’s guarded address and register — 2026-12-03
+
+- **Mao.** Sena’s 「表情」 at Q644 L134 concerns Mao’s face. Mao keeps her explanation private when Sena asks why she gave thanks. In Dear 022 the native accounts distinguish earlier polite speech, the shift into regional lexical insults such as 「ボケナスのドアホ」 and the full force of the later shout. This supports a contrast in that breakdown. It leaves habitual dialect phonology and one settled comic intention open.
+
+- **Lilja.** In Q491 she says 「清夏ちゃん」 aloud while alone. When she thanks Kotone and agrees to go back, the tease and secrecy request have yet to come. Her plainer reply in the cream sequence remains local. In Q647 「好き」 and 「尊敬」 state affection and respect as Lilja resists Kotone’s stronger reading. Sumika’s presence is disclosed afterward.
+
+- **Sumika.** Her Q646 outward L141 precedes the formally inward hedge at L148. In Q647 her initially unnamed filtered voice precedes the reveal. Her later 「から？」 qualifies where she thinks she heard the praise. Q761’s speech over darkness has spatial coloring, with the source’s inner flag absent. These sound and source distinctions leave in-world audience and private motive governed by the particular scene.
+
+The pinned written role and reported voice quality remain separate. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## Kuramoto China across familiar peers and formal exchanges — 2026-12-03
+
+China’s outward L112 self-report in RA, the wordplay of best friends’ `痴話げんか` in Support 2-0068, her B account of an imagined Hiro, the juniors’ earned-money proposal and her gracious reception of council appraisal share cultivated language across different purposes. E007 L431 is an inward line from China, not part of her outward encouragement. In CX3 the emphasis on `家族` names no relative. Kotone’s L117 shows ten ellipsis glyphs, thirty rendered dots and no trailing period. The fktn-007 audio assignment and the historically heard nonlexical response do not make it a stated thought. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Hiro’s outward phrasing, quoted voice and recorded pauses — 2026-12-03
+
+Hiro’s compact clarification of pretence in Q679 names a goal of closeness. China’s playful tiff term remains China’s. In Q792 Hiro animates a remembered or imagined speaker’s polite forms in her own voice. Q621 keeps given-name familiarity, contested friend label and direct gratitude as different turns. In Q722 her L124 names China in the third person and appeals to Ume, with voice L125 and gaze L130. Her general definition in Q737 emphasizes いま, and only later does she address both girls as あなたたち. The authored outward Ume captions are distinct from the selected voice track. Q484 gives a shift from refusal to explanation and wanting soothing. Q724’s punctuation-only L96/L121/L129 have separate positively attributed cues. Punctuation, assignment and recorded affect supply different evidence. [Exact speech and attribution limits](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)

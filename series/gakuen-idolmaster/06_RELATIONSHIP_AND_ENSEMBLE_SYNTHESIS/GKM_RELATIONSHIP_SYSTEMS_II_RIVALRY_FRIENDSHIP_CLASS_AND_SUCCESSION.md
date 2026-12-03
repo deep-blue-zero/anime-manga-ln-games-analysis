@@ -12,10 +12,10 @@ source_revision: 32
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
-version: '2.3'
+version: '2.5'
 created: '2026-08-24'
-revised: '2026-11-25 — Carbon write-through'
-revision_note: '2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable'
+revised: '2026-12-03 — Tsubame relationship scope and Manifest 41 support comparisons'
+revision_note: '2026-12-03. Qualifies the Dear retirement and wager chronology, Event 005 objections and rehearsal permission and health acts. 2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable. 2026-12-03. Adds three locally bounded support scenes to §§4.4, 8.5 and 10.3 under Source Lock 1.2 revision 88.'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -28,6 +28,10 @@ do_not_use_as_current_authority: false
 The exact 3-0086 support recording preserves Sena’s teasing frame, direct spoken liking and Tsubame's delivered response and boundary. Apply this scene to the variety of their dyad. Their relationship category remains OPEN. [Paired adjudication](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_TSUBAME_SUPPORT_3_0086_PERCEPTUAL_ADJUDICATION_20261125.md).
 
 China's household interactions on the Episode 0 recordings give another relationship context for her careful decision to leave Kanae a choice. China's later shared Producer assignment with Kanae still belongs to its own authored state. At a separate failed China selection, a Kanae-coded narrator sound match leaves the displayed generic narration role and the in-world speaker question intact. [China recording update](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_CARBON_AV_UPDATE_20261125.md).
+
+> **Revision v2.5, 2026-12-03.** Adds guarded support-card cases on the reception of criticism, a junior’s choice of model and the status of proposed help. These Source Lock 1.2 revision 88 additions are local to the named scenes. The original synthesis and earlier revision notes retain their boundaries.
+
+> **Revision v2.4, 2026-12-03.** Qualifies the November findings on Sena and Tsubame in §§5.3, 5.6, 5.8, 5.9 and 5.11 using the pinned Dear, Event 005 and support readings. The source boundary of the original synthesis and earlier dated revision records remain in force.
 
 > **Revision v2.3, 2026-11-25.** The source-specific protection against merging Producer routes still governs. Under Source Lock 1.2, Kanae’s Produce 001 school event establishes another explicit shared assignment, distinct from Re;IRIS in Unit Story. See §9.2.3.
 
@@ -348,6 +352,8 @@ That limit is analytically valuable. Peer intervention remains easier to refuse,
 
 The trio therefore demonstrates that developmental work need not be monopolized by the Producer role.
 
+**Proposals and rest in two different scenes — 2026-12-03.** Support 2-0015 part 02 gives Kotone’s lunch proposal and Temari’s brief recognition of the arithmetic before an outward social objection. Support 2-0050 part 01 gives a different act of sharing, which Temari requests before Kotone assents. In the Animate assignment Saki notices fatigue and Temari backs a specific stop. Kotone contests the arrangement, admits pleasure at the collective encouragement and later thanks both peers by name. These cases support shared work with uneven and changing permissions. No lunch outcome, exact private motive or dance readiness follows from the received guards. [Q619/Q661](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear) · [Q490](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
+
 ## 3.9 Saki/Temari/Kotone claim transitions
 
 - **STRENGTHEN:** the trio is an explicit friendship system, not merely U1 coworkers or recurring event partners.
@@ -452,6 +458,8 @@ Her development toward professional responsibility becomes more intelligible onc
 **E014 tests the limit (2026-11-15; HSCA-085).** In Event 014 Hiro says she had always expected that her hobby would one day hold someone back, and had resolved to accept it; but she has made friends, and holding a friend back is something she cannot bear (`adv_event_014_main-03.txt` L300–L331). She adds that she does not like this kind of suffering (L459). In event continuity, shared stakes override her preferred difficulty when a friend would bear the cost (OPEN-RS2-05 is narrowed accordingly).
 
 **Scope of the Producer conclusions (2026-11-15; GKM-SAA-219).** Outside Hiro's own tracks, Sena semi-produces her: in `D-CHINA` Hiro says Sena has been doing 'producer-like' work for her, including making her goods (`adv_dear_kcna_014.txt` L39–L91), and in `D-TEMARI` Temari describes Hiro as half-produced by the council president (`adv_dear_ttmr_029.txt` L69). Conclusions about the Hiro–Producer relation are therefore scoped to Hiro's tracks.
+
+**A distinct support consultation (2026-12-03, SL1.2 rev88, C4, Q765).** The two Dear accounts above are reports in their respective tracks. In support 3-0066 part 03, Sena tells Hiro that her earlier performance barely held together as a live and that she nevertheless found both the singing moving and Hiro appealing as an idol. Those are Sena’s judgments about the prior live, which is outside the guard. Native listeners distinguish Hiro’s early pleased question about whether the performance was beneath comment from her later pleasure at Sena’s phrase about barely managing to be an idol. Sena is considering help from the student council and disavows the scouting comparison. She says Hiro seems to be satisfied with her current situation. Hiro recalls China’s words about an idol’s responsibility while China is absent and asks Sena to continue the consultation. A council decision, actual support and Hiro’s private reasons for finding the appraisal pleasing remain open. [Pinned support part 03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L29-L137) · [Recorded consultation](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ## 4.5 China learns that hospitality must model the recipient
 
@@ -607,7 +615,7 @@ Systems II therefore preserves both propositions:
 
 Tsubame matures when admiration can survive a Sena who is no longer safely perfect.
 
-**Retirement stages and Sena's counter-voice (`D-TSUBAME`; 2026-11-15; GKM-SAA-029, GKM-SAA-148).** The late retirement conflict has an early stage that must not be erased. When Sena announces that she will quit, Tsubame answers '……私は、嫌だ' (`adv_dear_atbm_003.txt` L360–L364), and her goal becomes blocking the retirement by defeating Sena (L440). By Dear 010 the aim works through the joy of rivalry: 'だから、アイドルは辞めさせない', so as to make Sena realise that competing with her as professionals is the greatest joy (`adv_dear_atbm_010.txt` L322–L338). Accepting the retirement is a late development, which Tsubame herself calls 'ただの私のエゴ' when she says she wants Sena to continue (`adv_dear_atbm_024.txt` L250). The premise that idolhood was imposed on Sena is what Tsubame perceived. Sena answers that aiming to be an idol was also her own will (`adv_dear_atbm_024.txt` L512) and that Tsubame always overestimates her (`adv_dear_atbm_012.txt` L314); in Event 021 she marks Tsubame's ideal of her as Tsubame's ('燕にとっては、そうでしょうね', `adv_event_021_main-03.txt` L243).
+**Retirement stages and Sena's counter-voice (`D-TSUBAME`; 2026-11-15; GKM-SAA-029, GKM-SAA-148).** The late retirement conflict has an early stage that must not be erased. When Sena announces that she will quit, Tsubame answers '……私は、嫌だ' (`adv_dear_atbm_003.txt` L360–L364), and her goal becomes blocking the retirement by defeating Sena (L440). By Dear 010 the aim works through the joy of rivalry: 'だから、アイドルは辞めさせない', so as to make Sena realise that competing with her as professionals is the greatest joy (`adv_dear_atbm_010.txt` L322–L338). Tsubame calls her own wish for Sena to continue 'ただの私のエゴ' (`adv_dear_atbm_024.txt` L250). At L305 she separately says that she will respect a genuine decision to retire. This 2026-12-03 correction distinguishes the object of the ego admission from the later allowance. The premise that idolhood was imposed on Sena is what Tsubame perceived. Sena answers that aiming to be an idol was also her own will (`adv_dear_atbm_024.txt` L512) and that Tsubame always overestimates her (`adv_dear_atbm_012.txt` L314); in Event 021 she marks Tsubame's ideal of her as Tsubame's ('燕にとっては、そうでしょうね', `adv_event_021_main-03.txt` L243).
 
 ## 5.4 Rivalry fails when the rival becomes unreachable
 
@@ -643,7 +651,7 @@ This is a broader corpus principle: role permeability is not mask exposure.
 
 Tsubame is one of the strongest controls on Sena's tendency to convert developmental vision into jurisdiction.
 
-When Sena proposes the student-council pseudo-agency, Tsubame immediately identifies the contradiction: will Sena spend herself producing juniors instead of remaining a worthy rival?
+In Event 005 part 01, Tsubame first asks whether Sena thinks she can produce juniors and still beat her (L128/136/148). Rinami then raises a distinct procedural question about the dual role (L154–166). Tsubame questions the special authorization and eventually names the headmaster’s relationship to Sena (L183/221/249/255). Sena reports her own conditions; later enforcement and the affect of Tsubame’s quieter L148 stay open. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 When succession or mentorship becomes a substitute for Sena's own development, Tsubame objects.
 
@@ -675,7 +683,7 @@ This is important: Sena/Tsubame are not a complete governing dyad.
 
 Support evidence significantly revises any "always push harder" model.
 
-During Hiro’s run, Tsubame first encourages persistence. After noticing a change in Hiro’s color, she calls for rest, checks whether Hiro can hear and offers water. Hiro later asks for greater severity and maintains that she can continue. Changed evidence redirects Tsubame’s actions while Hiro still wants more. In a separate rehearsal Tsubame asks Kotone about her sleep and health, then ends the lesson on her own assessment while Kotone says she is energetic.
+During Hiro’s run, Tsubame first encourages persistence. After noticing a change in Hiro’s color, she calls for rest, checks whether Hiro can hear and offers water. Hiro later asks for greater severity and maintains that she can continue. Changed evidence redirects Tsubame’s actions while Hiro still wants more. In a separate rehearsal Tsubame says she came to watch. Kotone objects to the lack of permission and guesses privately that Tsubame is probably concerned before asking aloud for advice. Tsubame asks about sleep and health later, then ends the lesson on her own assessment while Kotone says she is energetic. Kotone’s later cooperation and thanks leave the initial permission objection intact.
 
 Her care can be directive and unwelcome while still being recipient-sensitive.
 
@@ -697,9 +705,9 @@ It creates the next contest.
 
 That is **renewable rivalry** at a vocational scale.
 
-**The wager frees the choice, not the outcome (`D-TSUBAME`; 2026-11-15; HSCA-019).** The wager follows Tsubame's acceptance in Dear 024 that Sena may retire. In Dear 027 Tsubame says she no longer trusts Sena's word, so Sena must promise: if Sena wins the winter H.I.F. she may do as she likes; if Tsubame wins, Sena joins 100 Pro after graduation and keeps fighting her as a same-agency rival 'until her soul burns out' (`adv_dear_atbm_027.txt` L285–L308). Sena accepts: Tsubame, who saved her, has the right to ask this, and entrusting her future to their contest is not bad (L424–L433). The wager does not dictate Sena's future; it makes the choice answerable to a contest Sena consents to.
+**Commitment before terms (`D-TSUBAME`; HSCA-019, corrected 2026-12-03).** Tsubame says she will respect a genuine retirement in Dear 024. Sena has returned to idol work and says she will keep standing alongside Tsubame before the winter H.I.F. wager is proposed (Dear 027 L264–279). Tsubame says she no longer trusts Sena's word. Her first terms leave Sena free to do as she wishes if she wins, while a Tsubame victory would require Sena to join 100 Pro after graduation and keep competing with her as a same-agency rival 'until her soul burns out' (L285–308). Sena objects that her own victory would earn her practically nothing. Tsubame adds that she will do whatever Sena asks if Sena wins, and Sena says the offer holds little appeal (L325–372). She ultimately accepts because Tsubame's live gave her hope, saying Tsubame has earned the right to ask this much and that she is willing to stake her future on their contest (L408–433). Sena contests the terms before accepting. Her stated reason grants Tsubame standing to make this particular request. [Prior commitment, terms and assent](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_atbm_027.txt#L264-L433) · [Tsubame allows genuine retirement](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_atbm_024.txt#L239-L318).
 
-**A cross-track invariant (2026-11-15; GKM-SAA-285).** Sena's plan to retire is turned back in each track by someone whose agency differs by track. In `U1` she plans to retire from Begrazia (`adv_unit_01-04_14.txt` L381) and retracts it after Re;IRIS defeats Begrazia (`04_23` L93; §8.7.1); Ume's declared wish to keep performing with her (`04_14` L617–L700) and the Re;IRIS defeat both bear on the turn. In `D-TSUBAME` it is Tsubame, through the wager above. In `D-SENA` Sena recalls that she had resolved to retire, lamenting her lack of talent (`adv_dear_jsna_009.txt` L343), and after winning with the Producer she keeps the producer goal but defers it 'much further' (`adv_dear_jsna_010.txt` L177–L182). The invariant is the turning-back; who turns her back is bound to the track.
+**A cross-track invariant (2026-11-15; GKM-SAA-285).** Sena's plan to retire is turned back in each track by someone whose agency differs by track. In `U1` she plans to retire from Begrazia (`adv_unit_01-04_14.txt` L381) and retracts it after Re;IRIS defeats Begrazia (`04_23` L93; §8.7.1); Ume's declared wish to keep performing with her (`04_14` L617–L700) and the Re;IRIS defeat both bear on the turn. In `D-TSUBAME` Sena credits Tsubame’s performance, declares her own commitment before the wager (Dear 027 L274/279) and later accepts the terms (L408–433). The order is the 2026-12-03 correction to attributing her commitment to the wager. In `D-SENA` Sena recalls that she had resolved to retire, lamenting her lack of talent (`adv_dear_jsna_009.txt` L343), and after winning with the Producer she keeps the producer goal but defers it 'much further' (`adv_dear_jsna_010.txt` L177–L182). The invariant is the turning-back; who turns her back is bound to the track.
 
 ## 5.10 Succession must not turn Tsubame into "the next Sena"
 
@@ -725,10 +733,10 @@ The institution loses information if it treats succession as cloning.
 - **REJECT:** private imperfection proves Sena's idol form fraudulent.
 - **PROMOTE:** renewable rivalry is a chosen future architecture.
 - **OPEN:** how much of the bond later monographs should describe using romance-coded language beyond the textually secure language of love, jealousy, and lifelong contest.
-- **REVISE (2026-11-15):** in `D-TSUBAME`, Tsubame first refuses Sena's retirement; acceptance is a late development she calls ego; the 'imposed idolhood' premise is Tsubame's perception, which Sena contests (§5.3 note; GKM-SAA-029, GKM-SAA-148).
+- **REVISE (2026-12-03 qualification of the 2026-11-15 result):** in `D-TSUBAME`, Tsubame initially refuses Sena’s retirement. In Dear 024 she calls her wish that Sena continue her own ego (L250), then allows a genuine decision to retire (L305). The imposed-idolhood premise is Tsubame’s perception, which Sena contests (§5.3, GKM-SAA-029 and GKM-SAA-148).
 - **STRENGTHEN (2026-11-15):** unreachability fails in both directions, and the `D-TSUBAME` crisis turns on a misheard offer of shared burden (§5.4 note; GKM-SAA-093, GKM-SAA-251).
 - **STRENGTHEN WITH BOUNDARY (2026-11-15):** Tsubame's knowledge of Sena is real but bounded in Event 021 (§5.5 note; GKM-SAA-030).
-- **REVISE (2026-11-15):** the winter wager frees Sena's choice, not its outcome; Sena's retirement is turned back in every track by a track-specific agent (§5.9 notes; HSCA-019, GKM-SAA-285).
+- **REVISE (2026-12-03 qualification of the 2026-11-15 result):** in Dear 027 Sena first commits to continuing (L274/L279), then separately accepts Tsubame’s terms and chooses to stake her future on the contest (L408–433). The turning-back of retirement still follows different people and circumstances in each track (§5.9, HSCA-019 and GKM-SAA-285).
 
 ## 5.12 Reconstruction rules
 
@@ -1003,6 +1011,8 @@ It includes:
 This is one of the strongest Phase-5 conclusions:
 
 > **Institutional memory is often a person remembering how someone treated them, then reproducing the useful function for a later recipient.**
+
+**The junior chooses an example (2026-12-03, SL1.2 rev88, C4, Q708).** In a separate council support scene China tells Rinami she wants to become an idol like her. She gives her own comparison with Sena, imagines her view being shared by Rinami’s fans and acknowledges how little she herself used to know of Rinami’s appeal. China can determine what she learns from each senior, and voicing that choice can encourage the senior in turn. Rinami deflects and then tells China she should respond to such confidence. The recorded inner resolve that follows is for the player. Sena and the fans are absent, and the comparison is China’s. The scene licenses a chosen model and reciprocal encouragement within this exchange. It leaves Rinami’s private reason for deflecting and any later institutional transfer open. [Pinned support part 03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0006_03.txt#L58-L146) · [Recorded China and Rinami exchange](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ## 8.6 Rivalry can be a better succession relation than inheritance
 
@@ -1358,6 +1368,8 @@ A reconstruction model should therefore track:
 - access actually granted;
 - obligation implied by the label;
 - and whether the label lags behind or exceeds the behavior.
+
+**The degree of closeness can be renegotiated in one exchange (2026-12-03, SL1.2 rev88, C4, Q645).** Hiro asks China whether she and Temari are very close. China affirms the degree, Temari qualifies it, and native listeners report a subdued question from China before Temari permits the stronger term. The scene then shifts from naming closeness to arguing about conduct. China says she has come to see Temari as kind. Temari challenges that account and declines to apologize. China describes the earlier remark as intended to help her and asks Temari to continue being strict. Temari’s final overwhelmed thought is voiced for the player. The earlier harsh remark lies outside this guard. Temari’s reason for the concession and China’s response to repeated or coercive correction remain open. [Pinned support part 02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0029_02.txt#L37-L147) · [Recorded friendship exchange](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ## 10.4 Rivalry is a permission to matter after loss
 
@@ -1917,3 +1929,23 @@ Event 005 gives Sena two relationships with different stakes. Saki still recogni
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 Hiro’s decision to ask Rinami to make the gift with her qualifies a reading of difficulty as the sole criterion. She says she wants to please friends and calls this jointly finished work enjoyable. In part 05, she names China, Ume and Misuzu inwardly. The case supplies observable choices without establishing which element caused the enjoyment. The wider friendship and continuity questions retain their existing boundaries. [Recorded Event 010 comparison](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#hiro-changes-the-criterion-for-finishing).
+
+## China’s reciprocal friendships, gratitude and invitation — 2026-12-03
+
+**STRENGTHEN** — Event 002 part 01, RA/Q466. China welcomes the chance to make friends, says aloud that she feared her grades might leave her alone, uses last place as a comic boast and promises to work hard. L112 is her addressed self-report. L233 carries China and Hiro, while L342 carries Ume and Hiro. China’s insistence at L355–367 follows their answer. The handset does not establish readable rankings or a discrete tap, and exact decay and later standings remain open.
+
+**STRENGTHEN** — Support 2-0068 part 01, A/Q679. China applies the proverb from the observed sibling quarrel, reacts to Hiro’s proposal with alarm, then confirms it is pretend and eagerly calls it a tiff between best friends. The comic idiom carries a lovers’ tiff shade and an explicit close-friend framing. An actual quarrel, completed experiment and romance remain outside the guard.
+
+**STRENGTHEN; REJECT a fused speaker assignment** — Support 3-0088 part 03, B/Q792. China says imagining Hiro’s smile in a difficult lesson helps her meet it more positively. Hiro performs her own two quotations of imagined China. China and Ume carry L67, despite the shared caption and the Hiro actor tag on both voice rows. The layouts identify China and Ume separately at L70 and L73. China’s encouragement does not turn Ume’s later prospective claim into existing mutual internalization.
+
+**STRENGTHEN** — Event 025 part 03, CX1/Q577. China proposes a meal they make using the juniors’ idol earnings, explains gratitude and reassurance, says she can make only simple dishes and warmly praises Misuzu. Misuzu independently raises the seniors’ time, offers menu initiative and names both important people and herself in her motivation. Ume’s support supplies context. The menu and payment remain open; L345 is outside this guard.
+
+**STRENGTHEN** — Event 025 part 04, CX2/Q578. China remembers Tsubame’s matcha dessert and Rinami’s stated tastes, recommends black tea flavor to Sena and gives her own thanks for Tsubame’s evaluation. Ume credits all three with discussing nutrition, Misuzu adds choices, and Sena recognizes the tailoring. Ume’s earlier L343 attribution of the idea to Misuzu and the earlier work report L84–201 remain written comparisons. The two unisons assign all three junior voices. Praise concerns their work, with no cooking, eating or formal succession established under this cap.
+
+**STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts.
+
+[Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Hiro’s friendship questions and reciprocal agency — 2026-12-03
+
+Friendship takes different work at China’s home, in the bath discussion, and in the infirmary. In Q722 Hiro needs China and Ume to say what they think. In Q737 she can value the relationship in the present without requiring a permanent forecast. In Q484 Hiro’s useful input is the need she expresses and Ume and China are the people who recall the relevant visit and infer an idea. In Q724 she can welcome further company while finding another person’s values puzzling. Temari’s Q621 refusal shows that the other person may still answer a different part of the exchange. This preserves the distinction between a friendship Hiro proposes, one another person affirms, a useful practical answer and mutual consent to an undertaking. [Guarded comparisons](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
