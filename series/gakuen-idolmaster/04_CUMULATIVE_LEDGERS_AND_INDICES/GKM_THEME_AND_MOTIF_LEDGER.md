@@ -601,7 +601,7 @@ Evidence clusters:
 - Saki/Kotone deferred reciprocity rather than immediate repayment;
 - Ume/China/Hiro exchange unequal physical, academic, social, and material capabilities;
 - Misuzu scales anti-overwork care from Temari to Class 1-2;
-- Rinami routes Kotone toward hardship assistance rather than treating poverty as a personality problem;
+- Rinami gives Kotone the choice to review a possible hardship program together, keeping the cause of the study problem and the outcome of the offer open. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 - Asari routes producer improvement through peer networks;
 - dorm and student-council structures create legitimate access between people who cannot solve every problem privately.
 

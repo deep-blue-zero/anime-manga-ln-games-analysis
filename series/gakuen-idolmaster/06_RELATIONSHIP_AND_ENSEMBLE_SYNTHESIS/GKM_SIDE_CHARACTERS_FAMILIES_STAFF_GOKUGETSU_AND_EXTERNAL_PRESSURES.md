@@ -1586,6 +1586,8 @@ That is the difference between a socially embedded character model and a protago
 
 **Current status.** [Phase 6 is closed at Source Lock 1.2](../CURRENT_STATE_AND_CORPUS_MAP.md#phase-6-completion-at-source-lock-12--2026-11-25). The [Rinha dossier](GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) is the person-level input for the separate Temari and Misuzu monograph readiness decisions.
 
+Readers can follow the comparison of help, authority and rivalry in [Document 26](../09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md). Its [sources and scope](../09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md) give the relevant Japanese evidence and portrait routes. This Phase 6 synthesis continues to provide the source-facing analyses and historical record.
+
 **Historical planning checkpoint.** When this side-character synthesis was completed, the major relationship syntheses were also complete. Kaya Rinha's distributed-character reconstruction was the remaining Phase 6 branch.
 
 The first required deliverable at that checkpoint was:
