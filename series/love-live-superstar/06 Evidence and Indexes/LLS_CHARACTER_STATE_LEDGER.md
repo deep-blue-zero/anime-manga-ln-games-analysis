@@ -253,65 +253,69 @@ Later principal POST_G_STAGE3 native details directly show Chisato and Keke smil
 ### Heanna Sumire @ S1E04
 
 - **Stated desire:** wants the central role/spotlight; joins school idols after seeing the scale/fame potential of Love Live and later explicitly ties continued membership to center status.
-- **Longitudinal backstory now established:** has auditioned since childhood, wanted main roles, worked hard as a child entertainer, and repeatedly ended in minor/background parts.
-- **Entry motive:** initially interprets school idols as an amateur/easier route through which fame and center recognition may finally be attainable.
-- **Actual competence:** strong dance fundamentals, rapid choreography uptake, television/show-business experience; her confidence is not merely performative bluff.
-- **Primary wound:** repeated inability to convert effort/skill into central recognition.
+- **Longitudinal backstory now established:** describes childhood auditions, effort and main-role aspiration, with repeated minor/costume assignments that she considers unimportant. Low role prestige is distinct from literal camera periphery: the bird costume is foregrounded in one memory image (C259–271; F812).
+- **Entry motive:** frames school idols as amateur/easier, then sees the duo clip, and later reacts to the finals stage and fame potential. C061's amateur definition precedes the first phone playback; recognition and opportunity assessment follow it (C061–064, C108–115; G §2.3B). Practical ambition is real without being the only motive.
+- **Actual competence:** strong fundamentals and rapid uptake in two modeled dance tasks receive praise before the center dispute; Keke later acknowledges the repeated task despite their conflict (C123–132; C299–304). Her earlier show-business experience supports useful knowledge, not present ongoing paid employment or a universal superiority ranking.
+- **Recognition problem:** her account makes repeated failure to convert effort/skill into a central role a major source of frustration. Calling this her primary wound is an interpretation, not a diagnosis or an exhaustive cause of her conduct (C259–271).
 - **Self-conception under rejection:** `私はさ そういう星のもとに生まれているの` / `どんなに頑張っても 真ん中で輝くことはできない`; repeated peripheral outcome is converted into destiny.
-- **Defensive strategies:** theatrical self-branding (`ギャラクシー`), status comparison, abrasive preemption around scouting, categorical exit when center is denied, fatalistic generalization, comedy/aggression around embarrassing exposure, transactional joking when emotionally recruited.
-- **Behavioral counterevidence to fatalism:** continues walking the scouting route, accepts peripheral entertainment work, remains highly responsive to visibility metrics, and already carries the same shrine charm she later dismisses as ineffective.
-- **Membership transition:** quits after a 34/2/0 center vote gives her zero; later returns when Kanon specifically scouts her skills and makes center an ongoing contest rather than a consolation prize.
-- **Group contribution at ending:** begins instructing the others from her show-business experience; pride/ambition are preserved as usable expertise.
+- **Observed responses and possible defenses:** theatrical self-branding (`ギャラクシー`), status comparison, abrupt scouting language, categorical exit after center denial, fatalistic generalization, coercive amnesia comedy around exposure, and contractual joking during recruitment. Pride protection is plausible; comic performance, practical ambition and ordinary bargaining remain compatible explanations. The chair restraint is shown; the book prescription is not proof that all listed acts occur (C215–217, C222–253, C267–271, C345–351).
+- **Behavioral counterevidence to fatalism:** reports taking the daily scouting route, reacts to an actual scout's unwanted passerby/extra offer and to visibility metrics, tries school idols, and carries a charm of the design later offered by Kanon. Earlier roles do not prove current paid work. The charm may express hope, habit or local/family affiliation; neither its acquisition nor exclusive meaning is established (C024–033, C108–115, C350–358).
+- **Membership transition:** exits after the displayed local vote gives Kanon 34, Keke 2 and her 0. She later accepts a specific invitation for her knowledge/skills with center left contestable, rather than guaranteed. This is an observed sequence, not proof the invitation is the sole or necessary cause of return (C181–198, C326–360).
+- **Positive initiative and reception:** attends Keke's summoned roof, offers Kanon a bottle before disclosing her history, and privately extends/poses an arm and smiles during the public replay before Kanon arrives; self-comparison remains present. Kanon finds the isopod part cute and remembers it. G reports current Sumire a cappella, memory overlays and a later replay imitation; those are attributed listening observations, not fresh hearing here (C220, C242–246, C256–271, C285–304, C324; F797–800, F982; G §2.6–2.9, CLM-07/08/11).
+- **Group contribution at ending:** takes an instructive stance using her show-business experience, with turn/pose/`ギャラクシー`; pride and ambition remain usable resources. No full taught routine, durable coach appointment or teaching effectiveness is yet established (C361–365). G reports her featured ED lead; that episode form does not transfer the in-world center role (G §3.4, CLM-14).
 - **Not established:** stable willingness to remain without center; durability of constructive rivalry; deeper family/shrine meaning.
-- **High-value evidence:** `00:50–01:18`; `06:39–08:31`; `08:31–11:06`; `15:20–16:11`; `20:04–21:44`; `21:48–22:14`.
-- **Confidence:** high.
+- **High-value evidence:** C019 at 00:52.20–00:54.00 precedes the scout approach; C030–033 follow the unwanted offer. Also `06:39–08:31`; `08:31–11:06`; `15:20–16:18`; `19:22–19:55`; `20:04–21:44`; `21:57–22:14`.
+- **Confidence:** high for stated aims, task praise and participation; motive/defense and durable-change interpretations remain bounded.
 
 ### Shibuya Kanon @ S1E04
 
 - **School-idol identity:** explicitly refuses Ren's alternative-activity offer because performing made her conclude that school idols themselves are wonderful; wants better lives and better singing even after failing first place.
-- **Center state:** initially accepts the vote only tentatively and is willing to give the role to Sumire to prevent her quitting; after understanding Sumire's motive, chooses to try being center and makes the role contestable.
-- **Leadership development:** moves from self-sacrificial concession to motive investigation and a tailored recruitment strategy that recognizes Sumire's skill, preserves her center ambition, and asks her to compete rather than accept pity.
+- **Center state:** is embarrassed at nomination and objects to automatically becoming leader; later proposes giving center to Sumire to retain her. After inquiry, peer input and reflection, she chooses to try center herself and invites competition. Her own role choice is explicit, not merely service to Sumire (C175, C185, C205–207, C316–322, C337–340).
+- **Leadership development:** moves from proposed concession through Keke's objection and inquiry to a tailored invitation recognizing skills and preserving ambition. The concession is never tried on Sumire and shown to fail. Care for participation, discomfort with spotlight and avoidance of an unwanted role are competing explanations for the first proposal (C205–211, C259–271, C326–344).
 - **Empathic resource:** explicitly maps Sumire's fate logic onto her own prior belief that inability to sing meant continuing was pointless.
-- **Boundary-regulation role:** slows Keke's attempt to convert Sumire's tentative interest immediately into membership.
-- **Newly demonstrated capacity:** can use strategic register/role-play (`scout`) to meet another person's psychological need without affirming the person's fatalistic conclusion.
+- **Recruitment exchange:** Kanon clearly addresses Keke at C102; C103 supplies a pace-check whose actor is disputed. G assigns it to Chisato, so it does not categorically establish a Kanon-only boundary-regulation act. Kanon's separate role objections, questions and eventual choice remain clear (C102–103, C175, C185, C205–207, C337–340; G §2.3C).
+- **Newly demonstrated capacity:** uses formal recruiter role-play, then familiar direct challenge, to request Sumire's knowledge and skills without accepting her fatalistic conclusion. This resembles the opening scout script for the viewer; Kanon is not shown hearing that adult and cannot be credited with deliberately copying her pronunciation (C326–344; G DIV-06).
 - **Unresolved:** whether center remains a stable self-chosen role; whether adaptive one-to-one interventions generalize to whole-group governance.
-- **High-value evidence:** `03:48–04:24`; `06:08–06:35`; `11:39–11:56`; `18:42–19:07`; `20:04–20:45`.
+- **Positive aim and influence:** stage pleasure supports her wish for better live performances and songs, beyond preserving another person's participation (C052–056). G attributes Chisato's prompt at C319–320 and Sumire's remembered voice at C321; Kanon's own comparison and claim to be able to understand Sumire bracket those inputs (C316–322; G §2.7E).
+- **High-value evidence:** `03:48–04:24`; `06:08–06:35`; `11:39–11:56`; `18:36–19:07`; `20:04–20:45`.
 - **Confidence:** high.
 
 ### Tang Keke @ S1E04
 
-- **Address/intimacy state:** confirms uptake of Kanon's S1E03 request by repeatedly using bare `かのん`; no story-dialogue return to `かのんさん` is observed.
+- **Address/intimacy state:** continues the already accepted S1E03 local uptake of Kanon's request, with repeated everyday bare `かのん`; no S1E04 story-dialogue return to `かのんさん` is observed. This is continuity, not a new first uptake or a permanent future law.
 - **School-idol value state:** treats school idols as a practice whose seriousness must be defended; reacts to Sumire's `amateur/easy-route` framing as insult/blasphemy.
-- **Recruitment tendency:** still accelerates faster than the recruit's stated commitment; Kanon has to slow her when Sumire asks only to learn more.
-- **Center theory:** technical skill matters but is insufficient; `カリスマ性` / `オーラ` / `華` are treated as relevant. This judgment is relationship-conditioned by Keke's prior elevation of Kanon.
-- **Conflict adaptation:** acknowledges Sumire's real dance competence instead of denying evidence, but rejects the pejorative meaning of `アマチュア`.
+- **Recruitment tendency:** accelerates from Sumire's tentative interest/request for information to declaration/form. Kanon's address C102 and an anonymous pace-check C103 occur in response; G assigns C103 to Chisato. A form is shown unsigned, which does not prove no paperwork occurs offscreen (C092–103).
+- **Center theory:** argues that skill alone is insufficient and uses `カリスマ性` / `オーラ` / `華`. Her `恐らく` makes the post-vote aura explanation a conjecture; preference for Kanon and familiarity are plausible influences, not measured voter causes (C168–171, C191–192).
+- **Conflict adaptation and practical agency:** organizes recruitment and materials, praises skill before the quarrel, defends a practice she has worked hard to enter, and acknowledges Sumire's repeated dance while objecting to `アマチュア` as devaluation. Her effort and fan pleasure coexist with anger (C092–117, C123–132, C272–304). Sumire asks Kanon to relay her apology at C272; Kanon reports it at C278, and Sumire reiterates it at C294. Kanon's C273 summary omits C266's amateur wording, but protective intent is not proved.
 - **Unresolved:** whether Keke can respect Sumire's ambition without treating center rivalry as disrespect to Kanon; how their conflict style develops.
 - **Confidence:** high.
 
 ### Arashi Chisato @ S1E04
 
-- **Role:** remains non-member specialist supporter/coach.
-- **Support boundary:** continues giving substantial time by choice and tells Kanon she wants to help, while no evidence overturns dance as her primary goal.
-- **Assessment role:** helps verify Sumire's strong fundamentals and participates in center discussion without asserting authority over membership.
+- **Role and own life:** remains a non-member dance specialist/supporter with her own dance aim, recalled at C011. White/silver double buns identify Chisato in coaching context; the gray/lavender bob belongs to Keke. Support does not establish membership (C011, C123–132).
+- **Support boundary:** chooses to help and explicitly answers Kanon's concern about the time she gives; her own dancing remains meaningful (C201–204). Prank/play, later seasonal celebration and shoulder-leaning pleasure are also part of her relation to the activity (F1069).
+- **Assessment and influence:** models increasingly difficult steps and praises Sumire; participates in center discussion. G attributes the recap voice, doorway finding at C297, and later reminder C319–320 to her. These support specific influence, not sole authorship of Kanon's choice; C162 remains unassigned, and categorical election-host wording remains student emcee (C123–132; G §2.1, §2.7C/E).
 - **Unresolved:** duration/cost of continued support and whether her non-member role remains sustainable.
 - **Confidence:** medium-high.
 
 ### Hazuki Ren @ S1E04
 
-- **Domain specificity strengthened:** explicitly says she could support Kanon/Keke freely if their activity were something other than school idols.
-- **Competitive skepticism:** tells them she cannot imagine their current form winning Love Live.
+- **Domain specificity strengthened:** explicitly says she could support Kanon/Keke freely if their activity were something other than school idols (C049–051).
+- **Competitive skepticism:** tells them she cannot imagine their current form winning Love Live (C057–058).
 - **Institutional conflict:** questions rooftop access; headmistress rejects taking practice space from people trying to work.
-- **Maternal inheritance pressure:** headmistress asks whether Ren's mother would not agree with the effort/space principle, complicating Ren's earlier use of maternal legacy.
-- **Not established:** why school idols are uniquely unacceptable; whether mother's memory will change Ren's stance.
+- **Maternal invocation:** the headmistress asks whether Ren's mother would agree with the effort/space principle. This may put pressure on Ren's use of maternal legacy, but the question is not factual testimony about her mother's will or proof of Ren's conversion (C309–313).
+- **Not established:** why school idols are uniquely unacceptable; the old sign/second key and mother's history; whether the maternal invocation will change Ren's stance. These remain OPEN hypotheses, not current source debts.
 - **Confidence:** high for observable stance; medium/low for deeper motive.
 
 ### Yuigaoka headmistress @ S1E04
 
-- **Institutional stance:** newcomer-award/public-response evidence is sufficient to authorize a `同好会`, room, and rooftop despite failure to win first place.
+- **Institutional stance:** student retrospective explanation links the special award/public response to recognition as a `同好会`; room/key and rooftop access are shown despite the non-first result. These are real resources, without a complete unseen administrative ruling or proof of an exhaustive followers-only cause. Kanon still promises results (C010, C034–047, C332–334).
 - **Current ethical rule:** `努力しようとする者からその場を奪うのが良いことだとは思いません`. Effort can justify access to space without guaranteeing competitive success.
 - **Inheritance handling:** distinguishes present authority from maternal legacy while still invoking the mother's presumed values as moral argument.
 - **Confidence:** high.
 
+
+**Source limit:** C anchors refer to current Japanese text; all Dialogue Name fields are empty. Frame anchors identify still witnesses, not continuous motion or heard voices. G anchors retain attributed completed AV observations; no new hearing is claimed. Customers, a distinct dark-haired shrine attendant and a passerby asking station directions keep their ordinary purposes; the attendant's relationship to Sumire is unknown (C215–217, C254–257). OP/ED shared everyday pleasure is presentation, not proof of a plot-day outing or future membership.
 
 ---
 
