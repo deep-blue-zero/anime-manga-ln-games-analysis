@@ -214,8 +214,9 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 #### Intimacy/address request
 
 - `かのんでいい / かのんって呼んでよ` explicitly requests a reduction from `かのんさん` to bare-name address.
-- A roughly 1.96 s low-level acoustic interval separates the two Kanon lines; 100 ms median mixed-track level is approximately −65.2 dBFS.
-- **Do not record Keke's uptake yet:** Keke does not produce a later audible `かのん` in S1E03 after the request.
+- The historical approximately1.96s interline mixed-track interval (about15:15.01–15:16.97; reported100ms median approximately−65.2dBFS) is distinct from G's reported1.76s post-request quiet (about15:18.80–15:20.56). They are different windows. Their levels are not isolated voice/score or proof of uniquely digital zero.
+- Under the current declared method, the915.01–916.97s interline100ms median is−62.932dBFS for pooled stereo and−63.702dBFS for arithmetic mono. The historical approximately−65.2dBFS value was not reproduced under that configuration; this does not refute every other estimator and is separate from G's918.80–920.56s post-request window.
+- **Current uptake, attributed AV:** G specifically identifies Keke's later stage C316「かのん」/C317「見て」. This corrects the old categorical absence. Bare given-name address is shown at this encounter; daily permanence/lifetime-first use remains open.「見て」is a te-form request/directive, not morphological命令形, and no deletion of a previously spoken「ください」is established.
 
 #### Performance-capability statement
 
@@ -228,7 +229,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - When continued pressure is counterproductive, Keke can reverse tactics explicitly: `今は無理に歌おうとするのはやめましょう`.
 - She then gives a concrete contingency: she will sing; Kanon need only stand onstage; they can work on singing again afterward.
-- This mode is directive but protective rather than demanding.
+- This mode can protect participation while remaining directive and potentially pressuring. Earlier misattunement and the failed remedies remain counterevidence to a uniformly soothing voice model.
 
 #### Counter-self-denigration mode
 
@@ -278,6 +279,14 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - Evidence still favors a conspicuous public/performance register; private baseline remains underdetermined.
 
 ---
+
+### S1E03 performed registers and actor-specific reception
+
+The current GPT roles did not hear the episode. Performed voice/quiet and sung allocation here remain G-attributed, alongside directly read Japanese text and earlier technical AM. G assigns Aria's assent/morning expectation, Chisato's trying/time/permission reply, Keke's excited「たまんねえ」and Chisato's upload suggestion; F0/centroid is not a voice-identity certificate. Kanon's later apology and guilt remain hers. Keke's food-muffled reply, Mandarin greeting/distant call, fan「様」, reflective autobiographical speech, stage call and sung participation are distinct contexts. Self-name「可可」is pragmatic first-person reference; polite/plain switching does not measure sincerity, fluency or inner status.
+
+G reports strained Kanon self-reassurance before entry, Keke's call/look and two active singers in the number. The foreground relay,「不安でも」/「行ける 平気」exchange, shared refrain, reduced reversed relay and return to joint singing supply musical interaction; they do not prove isolated undoubled stems or every syllable's performer. Non-display Comment text「小星星」and two「Hello」windows was directly checked only POST_G_TEXT_REVIEW. Audibility and singer attribution remain G reports; empty subtitle Name fields do not identify voices.
+
+Later principal native F1173/F1179 directly supplies production role–cast writing; F1236/F1250 credits the Kanon (CV.伊達さゆり) / Keke (CV.Liyuu) singing roles. This documentary participation evidence is separate from G's heard actor/foreground reports and does not identify every sung word. The current GPT roles still have no hearing or continuous AV.
 
 ## S1E04 voice updates
 
