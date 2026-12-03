@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.5"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Manifest 41 guarded support editions; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Kotone guarded original and child source routes; 2026-12-03 — Manifest 41 guarded support editions; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-15"
 revision_note: "v2.5 correction (source-to-analysis audit 2026-11-15; transitions REVISE in scope and STRENGTHEN): the SUGAR FLAVOR commu row now names both non-additive C4 commu versions (GKM-SAA-076); AV-HKNE-R88-05 records the Kanae step backgrounds as AV-C staging evidence (GKM-SAA-265); no media identity changed"
 status: "active; Phase-3 character audiovisual crosswalk complete at 13/13"
@@ -602,3 +602,22 @@ Three distinct original Japanese game recordings bind to three already admitted 
 | C | [adv_csprt-3-0066_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt), Sena Q765 and Hiro Q765 | [4AJf773uU4Y](https://www.youtube.com/watch?v=4AJf773uU4Y), retained 360p30 game capture | [214.400, 320.100) / [9.334, 115.032) |
 
 In B the last in-cap picture is unfaded at original 304.167 s. The fade at 304.367 s and desk artwork at 304.600 s are outside the guard. In C the retained native Japanese words govern the audio identity despite the parent audio stream’s English tag. Hiro’s closing words are intelligible, with exact final vocal release open at the child cap.
+
+## Fujita Kotone’s guarded original and child editions — 2026-12-03
+
+Ten matched guard records carry nine new Kotone answers. D already appears in Tsubame’s public evidence and supplies a newly filed Kotone person scope. F03, F04 and R04 remain already filed comparison guards. The other nine guard records add nine unique windows. The source commit, full parent and child hashes, native observation identifiers, cue matches and stream-specific limits are bound in the accompanying index. [Exact recording and observation index](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json) · [Kotone guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+| Guard | Pinned script and own-person scope | Original edition | Nominal original / attended child, half-open seconds | Guard count change |
+| --- | --- | --- | --- | --- |
+| D | [adv_csprt-2-0079_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0079_02.txt), Fujita Kotone P0 Q683 | [b-ExNeF5KGE](https://www.youtube.com/watch?v=b-ExNeF5KGE) | [99.400, 205.340) / [5.583, 111.523) | 0, already filed for Tsubame |
+| K02 | [adv_csprt-2-0015_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0015_02.txt), Fujita Kotone P0 Q619 | [L4H3WtfYUHk](https://www.youtube.com/watch?v=L4H3WtfYUHk) | [66.200, 141.400) / [4.633, 79.833) | 1 |
+| K04 | [adv_csprt-2-0058_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0058_01.txt), Fujita Kotone P0 Q676 | [PAgKJJ9XMjk](https://www.youtube.com/watch?v=PAgKJJ9XMjk) | [0.200, 121.060) / [0.233, 121.093) | 1 |
+| K05 | [adv_csprt-3-0014_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0014_03.txt), Fujita Kotone P0 Q712 | [OPHyCBhHQvQ](https://www.youtube.com/watch?v=OPHyCBhHQvQ) | [185.150, 270.120) / [6.134, 91.104) | 1 |
+| F01 | [adv_event_009_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_009_main-04.txt), Fujita Kotone P1 Q491 (one part across F01/F02) | [dgarz9sHAd0](https://www.youtube.com/watch?v=dgarz9sHAd0) | [972.000, 1048.700) / [9.533, 86.233) | 1 |
+| F02 | [adv_event_009_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_009_main-04.txt), Fujita Kotone P1 Q491 (one part across F01/F02) | [dgarz9sHAd0](https://www.youtube.com/watch?v=dgarz9sHAd0) | [1050.700, 1184.700) / [5.733, 139.733) | 1 |
+| R01 | [adv_event_008_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_008_main-04.txt), Fujita Kotone P1 Q490 | [Wv7SjawFhvc](https://www.youtube.com/watch?v=Wv7SjawFhvc) | [920.000, 1068.400) / [7.967, 156.367) | 1 |
+| R02 | [adv_event_008_main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_008_main-05.txt), Fujita Kotone P1 Q490 | [Wv7SjawFhvc](https://www.youtube.com/watch?v=Wv7SjawFhvc) | [1214.000, 1302.100) / [7.967, 96.067) | 1 |
+| R03 | [adv_event_026_main-02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_026_main-02.txt), Fujita Kotone P1 Q579 | [8Nh2Uxg0XUI](https://www.youtube.com/watch?v=8Nh2Uxg0XUI) | [294.000, 418.000) / [6.486, 130.483) | 1 |
+| B661 | [adv_csprt-2-0050_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0050_01.txt), Fujita Kotone P1 Q661 | [htxt9yUSSY8](https://www.youtube.com/watch?v=htxt9yUSSY8) | video [110.800, 221.165) / [8.800, 119.165) | 1 |
+
+In B661 the original audio projects to [110.800521542, 221.166519274) seconds. The video uses the separate limits in the table. The voice, picture, sound effects and score retain their own observation limits. Shared provider identifiers across event parts do not merge disjoint guards.

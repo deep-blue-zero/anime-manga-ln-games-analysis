@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — five guarded support answers from Manifest 41; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Kotone nine guarded person-part answers; 2026-12-03 — five guarded support answers from Manifest 41; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated"
@@ -1252,3 +1252,21 @@ The issued P0 questions above preserve their commissioning language and priority
 | Shinosawa Hiro P0 Q765 | 3-0066 part 03, C | **STRENGTHEN** Hiro’s pleased response to her own possible dismissal, her later pleased borrowing of Sena’s actual phrase, and her outward invocation of responsibility and request to consult again. Humor, deflection and attraction to difficulty remain possible. Hiro’s closing words are intelligible with final vocal release open at the cap. |
 
 Broad character sufficiency and all four individual Gate E decisions retain their separate requirements. Temari and Hiro are contextual in A. Sena and the fans are absent in B, and China and Ume are absent in C. Rinami’s earlier Q515 and Sena’s earlier Q788/Q789 remain separately received. Sena’s Q516, Q517 and Q793 remain separate pending scopes. Sena’s own Q798 part 01 was received locally in the separate Manifest 25 transaction. Q798 part 02 is comparative Tsubame and Yu material with zero Sena own-delivery obligation. Both Q798 parts fall outside this dated Manifest 41 public answer set. [Exact source, guard and observing records](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
+## Fujita Kotone’s received P0/P1 dialogue scopes — 2026-12-03
+
+The stable request keys, issued priorities and original commissioning rows retain their history. The dated public subtotal advances from 98 windows and 116 answers to 107 windows and 125 answers. Nine new person-part answers are all Kotone’s. The inherited published answers are P0 Q618, P0 Q555 and P1 Q572. Together the two sets cover six active P0 and six active P1 person-parts. Later local totals remain a distinct record.
+
+| Own-person scope | Admitted part and exact guard | Current bounded answer |
+| --- | --- | --- |
+| P0 Q683 | 2-0079 part 02 / D | **STRENGTHEN** the permission objection, a formally inward qualified guess, an outward request for advice and later thanks. Entry permission, objective sleep and improvement remain separate. D’s recording already appears in Tsubame’s scope. |
+| P0 Q619 | 2-0015 part 02 / K02 | **STRENGTHEN** the practical meal proposal and actual peer response. Temari acknowledges the suggestion, then questions why they would eat together. Completed dining and final assent remain open, along with the precise valence of the exchange. |
+| P0 Q676 | 2-0058 part 01 / K04 | **STRENGTHEN** the move from a depleted greeting to a temporary younger-sister role. **DOWNGRADE** claims of rendered head contact, joint bench contact and recovery. The later cookies belong to part 02. |
+| P0 Q712 | 3-0014 part 03 / K05 | **REVISE** Kotone’s exact wording to 騙されておこっかな. Sena’s earlier lines are recalled. Kotone gives a temporary accommodation and a decision to try the next week. An accepted production contract remains unestablished. |
+| P1 Q661 | 2-0050 part 01 / B661 | **STRENGTHEN** the price claim, Saki joke, surprise, acceptance and approval. Temari asks for one piece of tatsuta-age to be taken and supplies the L181 reply. App persistence, rendered handoff and a single motive remain open. |
+| P1 Q490 | Event 008 part 04 / R01 | **STRENGTHEN** the protest, response to resting and ambition. L311/L436 are quiet outward speech. **REJECT** spoken delivery for the four printed crowd lines within this guard. |
+| P1 Q490 | Event 008 part 05 / R02 | **STRENGTHEN** Kotone’s reported return of energy, audience preparation and thanks. Her actual condition and subsequent dancing or massage remain open. |
+| P1 Q491 | Event 009 part 04 / F01 and F02 | **STRENGTHEN** Kotone’s reassurance and single cream-piping prompt, and distinguish the L570 comment from inward L579/L611. The two guards support one person-part. Full continuous piping remains outside the observations. |
+| P1 Q579 | Event 026 part 02 / R03 | **STRENGTHEN** the difference between costume recognition, obligation, pressure and excitement. The evidence covers preparation and projected singing. Ume’s view of pressure, actual costume work and the performed song remain separate. |
+
+The F03/F04 and R04 comparisons add no new Kotone or other person credit. The exact playable Garakuta Road card encounter is a separate OPEN-SOURCE residual and does not block the supported musical portrait. [Kotone guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json)

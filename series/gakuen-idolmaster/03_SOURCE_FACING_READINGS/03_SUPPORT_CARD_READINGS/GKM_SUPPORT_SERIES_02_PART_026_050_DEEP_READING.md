@@ -723,7 +723,7 @@ Sena's tone on `未完成` versus Tsubame's interpretation is a high-priority vo
 
 Kotone and Temari shop together. Kotone is astonished by Temari's volume of purchases; Temari says that in middle school she sometimes bought more than she could carry alone. The line is an ordinary consumer-history clue, but it does not establish household wealth or motive.
 
-Temari is now using a calorie/step-tracking app recommended by Sumika. She likes receiving scores, comments, and praise. Kotone jokes that Saki could perform the same function, then sincerely tells Temari that her strict self-management is admirable. Temari is visibly pleased despite presenting it as obvious.
+The part 01 diner scene gives Temari’s own account of the tracking app and its feedback. Kotone plainly says she regrets paying even one yen more (L50), then jokes that Saki could perform the feedback function (L104). She sounds startled when Temari takes the suggestion seriously and names it as a joke (L119). Temari asks Kotone to eat one piece of tatsuta-age (L149). Kotone accepts aloud (L157), says she tends to give up similar apps after three days (L163), and voices warm approval of Temari’s discipline (L170). Temari’s L181 reply belongs to Temari. The register permits genuine approval alongside familiarity and teasing. The guard carries no completed food transfer, proof of long-term use or access to one private motive. [Kotone Q661](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 Part 2 begins as an errand for Mao's dorm supplies. Saki originally agreed to help but was diverted by a trainer, leaving Kotone and Temari to complete the shopping. Kotone repeatedly revisits stores to secure the lowest price. Once the duty is done, they voluntarily continue into clothes shopping.
 
@@ -731,9 +731,9 @@ They understand one another's taste well enough to recommend items. Temari tells
 
 ### Claim transitions
 
-- **Kotone — STRENGTHEN:** comparison shopping is pervasive everyday practice and a source of satisfaction, not only emergency austerity.
+- **Kotone — STRENGTHEN:** her immediate price concern in part 01 and repeated comparison in the part 02 text characterize frugality during ordinary time with a friend. The guarded recording covers part 01 alone, despite its upload order.
 - **Temari — STRENGTHEN:** externalized praise systems can support self-regulation; she is not purely self-motivated in an affective sense even when discipline is internally endorsed.
-- **Kotone ↔ Temari — PROMOTE/STRENGTHEN:** ordinary friendship includes errands, food division, style advice, consumer observation, and sincere praise.
+- **Kotone ↔ Temari — STRENGTHEN:** the ordinary friendship has room for shopping, style advice, a verbal request to share a portion, teasing and warmer spoken approval. The part 02 errands and advice have their separate scripted evidence.
 - **Sumika → Temari — STRENGTHEN:** Sumika's practical social influence extends into Temari's daily self-management tools.
 
 ### Caution

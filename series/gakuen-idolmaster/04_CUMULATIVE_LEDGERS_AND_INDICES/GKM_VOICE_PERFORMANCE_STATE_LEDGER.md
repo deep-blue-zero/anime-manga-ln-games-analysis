@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -564,3 +564,9 @@ The short recorded *Garakuta Road* stage gives stronger phrase-level evidence th
 | Hiro Q765, C | Listeners hear pleasure first when Hiro suggests her own possible dismissal and later when she borrows Sena’s actual wording. A steadier closing request follows her invocation of responsibility. | Neither delivery establishes a unique motive. The final lexical wording is intelligible in the capped verification, with the final vowel reaching the edge and exact release open. |
 
 Three original media-first accounts and the distinct verifier’s capped audio support these heard contrasts. Pinned Japanese and selected frames supply separate role and staging anchors. The evidence remains qualitative and scene-specific. [Guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Role, clip and disagreement records](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md)
+
+## Heard permission, ordinary care and audience address in Kotone’s scenes — 2026-12-03
+
+Native media-first accounts distinguish D’s permission objection from an audibly softened inward guess and a later spoken request and thanks. The latter acts concern the later situation. K02’s brisk practical proposal and K04’s move from depleted greeting to warmer play have different addressees. In K05 the earlier Sena voice is recalled, while Kotone moves from drier dismissal to her own tentative resolve. In B661 her cheerful acceptance and warmer approval carry separate functions. The pressure, concern and teasing readings retain their limits.
+
+In R01 printed crowd lines remain separate from heard effects and quiet outward Kotone speech at L311/L436. Her reported readiness, call and thanks in R02 give three other local placements. F02 distinguishes Lilja’s speech while alone, Kotone’s outward request and her player-heard inward response. R03 supplies Kotone’s spoken costume appraisal, awareness of preparation and excitement before the projected performance. These are qualitative guard-limited comparisons, with authorship, sampled images and reported hearing separately attributed. [Kotone guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json)

@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Music, MVs and visual performance
@@ -21,7 +21,7 @@ Songs, authored MVs, rendered performances, choreography and visual presentation
 | --- | --- | --- |
 | Hanami Saki | [Specialist](01_HANAMI_SAKI/GKM_SAKI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](01_HANAMI_SAKI/README.md) |
 | Tsukimura Temari | [Specialist](02_TSUKIMURA_TEMARI/GKM_TEMARI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](02_TSUKIMURA_TEMARI/README.md) |
-| Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) |
+| Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) · [Musical evidence and exact edition limit](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#music-and-the-extent-of-sufficiency) |
 | Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) |
 | Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) |
 | Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) · [Dialogue score Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
@@ -87,3 +87,7 @@ China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have s
 [Substantive three-scene adjudication](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, component states and reconciliation](GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) · [Source/observation index](GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json).
 
 The new material is spoken dialogue with scored punctuation and testimony about an earlier song. It adds no inspected singing, solo repertoire edition, isolated stem, measured silence or continuous choreography.
+
+## Kotone’s repertoire and inherited performance work — 2026-12-03
+
+The edition-bounded comparison ties Kotone’s audience address to the rendered forms of 世界一可愛い私, Yellow Big Bang! and 自己肯定感爆上げ↑↑しゅきしゅきソング. The domestic presentation of ふわふわ and the group-scale Campus mode!! and Re;IRIS comparisons give distinct settings. Event 026 distinguishes her recognition of preparation and prospective singing in Q579 from the short spoken or pitched quotation and comparison anxiety in the already filed Q580 guard. The exact Kotone playable Garakuta Road card encounter remains open. [Recorded musical evidence](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#music-and-the-extent-of-sufficiency)

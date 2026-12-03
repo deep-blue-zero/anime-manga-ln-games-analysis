@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
+last_updated: "2026-12-03 — guarded dialogue and sonic scope"
 ---
 
 # Fujita Kotone — audiovisual analysis
@@ -19,7 +19,7 @@ last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
 
 Q572 tests Kotone in Event 022 part 04, parent [1176, 1248). The Japanese mixed-audio accounts separate her hesitant older-friend formulation from Mao's quiet response and overt welcome. The sampled reaction and measured pauses and score remain separate from inferred feelings. Digital-silence checks qualify the continuous-frying report. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#kotone-describes-an-older-friend)
 
-Begin with the [current Carbon update](GKM_KOTONE_CARBON_AV_UPDATE_20261125.md) for later source bindings, dialogue and performance limits and current sufficiency. The original specialists and controls below preserve the Phase 3 delivery.
+Start with the [guarded dialogue and sonic adjudication](GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and its [exact recording and observation index](GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json). This dated successor carries the current dialogue answer, speech and song limits, and sufficiency assessment across the earlier audio and performance studies. The [Carbon update](GKM_KOTONE_CARBON_AV_UPDATE_20261125.md) retains the earlier same-edition tests and [the portrait’s source and scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md) binds the twelve own-person parts.
 
 Kotone asks the festival players to stop as a crowd gathers. In the separate Animate scene she moves from a customer-facing offer to a quiet peer prompt. [Festival game](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-coach-becomes-an-opponent) · [Animate fan encounter](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-fan-and-the-idol-image)
 
@@ -29,13 +29,13 @@ Start with the integrated baseline. Use the textual core and AV addendum togethe
 | --- | --- |
 | Integrated analysis | [Baseline](GKM_KOTONE_COMPLETE_AUDIOVISUAL_BASELINE.md) |
 | Specialist readings | [Dialogue and acting](GKM_KOTONE_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Music and performance](GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) |
-| Evidence and measurements | [Evidence matrix](GKM_KOTONE_AV_EVIDENCE_AND_METRICS_MATRIX.md) |
+| Evidence and measurements | [Historical evidence matrix](GKM_KOTONE_AV_EVIDENCE_AND_METRICS_MATRIX.md) · [Current guarded evidence and source index](GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json) |
 | Source records | [Source manifest](GKM_PHASE3_KOTONE_AUDIOVISUAL_SOURCE_MANIFEST.json) · [Requests and acquisition history](GKM_KOTONE_AUDIOVISUAL_BASELINE_AND_REQUESTS.md) |
 | Completion records | [Completion report](GKM_PHASE3_KOTONE_AUDIOVISUAL_COMPLETION_REPORT.md) · [Delivery audit](GKM_PHASE3_KOTONE_AV_DELIVERY_AUDIT.md) |
 | Release records | [Artifact checksums](GKM_PHASE3_KOTONE_AUDIOVISUAL_ARTIFACT_CHECKSUMS.sha256) · [Archive checksum](GAKUEN_IDOLMASTER_PHASE3_KOTONE_COMPLETE_AUDIOVISUAL_BASELINE.zip.sha256) |
 | Textual authority | [Character core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE.md) · [Core evidence](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md) · [AV revision addendum](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_AV_REVISION_ADDENDUM.md) |
 
-Retain the documented text-aligned Dear 011–020 and remote-metadata-only `GO MY WAY!!` source qualifications when using the baseline.
+The original text-aligned Dear 011–020 and remote-metadata-only `GO MY WAY!!` accounting stays with Phase 3. The dated successors indicate exactly what later compact or recovery work established. A later recovered edition has its own evidence status. The playable `ガラクタロード` festival-card choice still lacks an authenticated Kotone witness.
 
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 

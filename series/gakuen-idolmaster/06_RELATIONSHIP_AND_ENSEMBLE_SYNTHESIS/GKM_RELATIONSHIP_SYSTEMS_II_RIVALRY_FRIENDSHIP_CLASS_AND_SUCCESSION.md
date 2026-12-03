@@ -352,6 +352,8 @@ That limit is analytically valuable. Peer intervention remains easier to refuse,
 
 The trio therefore demonstrates that developmental work need not be monopolized by the Producer role.
 
+**Proposals and rest in two different scenes — 2026-12-03.** Support 2-0015 part 02 gives Kotone’s lunch proposal and Temari’s brief recognition of the arithmetic before an outward social objection. Support 2-0050 part 01 gives a different act of sharing, which Temari requests before Kotone assents. In the Animate assignment Saki notices fatigue and Temari backs a specific stop. Kotone contests the arrangement, admits pleasure at the collective encouragement and later thanks both peers by name. These cases support shared work with uneven and changing permissions. No lunch outcome, exact private motive or dance readiness follows from the received guards. [Q619/Q661](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear) · [Q490](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
+
 ## 3.9 Saki/Temari/Kotone claim transitions
 
 - **STRENGTHEN:** the trio is an explicit friendship system, not merely U1 coworkers or recurring event partners.

@@ -24,6 +24,8 @@ revision_note: "v2.1, source-to-analysis audit 2026-11-15: REVISE (attribution, 
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** This is the first explicit version field; the Phase-3 text, issued with the v2.0 Phase-3 pass report, and the 2026-11-12 Source Lock 1.1 pointer at the end are unchanged except where listed. Under the owner's 2026-11-15 policy that event and support evidence enters the character cores, dated additions marked `(2026-11-15, GKM-SAA-nnn)` now sit in the sections they bear on, and the new section *Phase-4/5 integration pointers* (after §19) indexes them. Transitions: **REVISE** GKM-SAA-122 (§3.2.17: the 超自信…超自信がない formula is the Producer's; earlier heading "H.I.F. anxiety returns as luck anxiety"; earlier text "Before H.I.F., Kotone worries that N.I.A. success may have been situational luck. She describes herself as both highly confident and highly unconfident."); **REVISE** GKM-SAA-009 (§3.2.14; earlier text "When the Producer brings family into the performance environment, Kotone becomes emotionally unstable in a way that pure ranking pressure does not produce."); **REVISE** GKM-SAA-185 (§3.2.15; earlier text "the route contains **strong reciprocal romantic coding and exclusivity**, while the Phase-3 corpus does not establish a formally declared canonical dating relationship."); **REVISE** GKM-SAA-010 (§10.3; earlier heading "Kotone refuses inheritance without refusing love"); **REVISE** GKM-SAA-191 (§1.4 scope narrowed; the original list is kept); **STRENGTHEN** GKM-SAA-009, 011, 050, 051, 052, 053, 054, 104, 108, 112, 156, 186, 187, 188, 189, 190, 267, 282 and HSCA-025 as dated additions; **OPEN** retained for formal romance status (owner decision 2) and for institutional asymmetry. No audiovisual evidence was used. Claim-level transitions are recorded in the evidence matrix.
 
+> **Source-boundary update — 2026-12-03.** The dated additions use Source Lock 1.2 rev 88 and retained exact native support and event guards. The historical textual baseline and count remain as recorded. The new observations stay inside their stated edition and role. [Current Kotone AV scope](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
 ## 0. Executive thesis
 
 Fujita Kotone is easy to reduce to a very effective comic pitch: the cute girl who loves money, works too much, complains loudly, and becomes increasingly affectionate toward the Producer who keeps paying attention to her. The source corpus does support every part of that description. It also makes the description radically insufficient.
@@ -1227,6 +1229,8 @@ Saki and Kotone can both be intensely disciplined, but their material relationsh
 
 Kotone's route is one of the clearest reminders that equal effort does not imply equal margin for failure.
 
+**Ordinary proximity and permission — 2026-12-03.** Kotone’s proposal to split lunch gives Temari a useful answer to a calorie calculation but presumes company that Temari questions (Q619 L55–156). In a different story Temari actually asks for a portion to be shared. Kotone accepts, admits her own difficulty sustaining tracking apps and praises Temari’s discipline (Q661 L149–181). The cooperation differs because Temari’s request differs. With Rinami, the younger-sister role is accepted as a reprieve for now (Q676 L186–197). When Tsubame arrives to watch practice, Kotone’s initial objection and later thanks both survive (Q683 L51–178). In the room alone, her later use of Sena’s remembered praise gives temporary motivational help without removing her skepticism (Q712 L7–114). The boundaries are part of the character evidence. [Guarded supports](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
+
 ## 12.2 Temari: technical prestige versus social/practical competence
 
 Temari often occupies the specialized singer/cool-idol pole. Kotone is especially useful beside her because the contrast makes broader professional competence visible.
@@ -1268,6 +1272,8 @@ A useful preliminary map is:
 Event 001 offers a heard example of Kotone teasing a peer to challenge the pace of getting familiar in class. When Temari wants the whole class to use nicknames, Kotone objects to getting close so quickly (part 05 L211–219). She proposes ordinary names and playfully threatens to call Temari `てまりん` (L258). Temari laughs. Kotone tells her to stop looking so pleased, and Temari admits she does not dislike having a nickname (L267–278). Kotone can test a proposal in the other direction and find her own joke received differently than its warning suggests. [Paired nickname scene, SRC-0039, 1174–1225 s](../../../05_AUDIOVISUAL_ANALYSIS/GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md#c-proposing-a-nickname-and-actually-using-it)
 
 At the Animate counter Kotone can reassure the customer in public, quietly prompt Temari, and return to customer-facing politeness within the same exchange. She offers the opportunity to hear Temari sing and gets the customer’s assent. Temari herself voices the invitation. Kotone’s later joke about winning the fan for herself comes after this assistance. [Animate fan encounter](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-fan-and-the-idol-image)
+
+**Guarded labor and peer help — 2026-12-03.** Kotone’s Animate encounter after the fan invitation now has two additional parts. Saki notices fatigue and Temari explains why Kotone needs to sit. Kotone objects publicly before admitting that the recovery call is welcome and saying why surpassing Sena matters to her. In the next part she reports that she can dance, invites the audience and thanks both classmates. The native record preserves the distinction between the peers’ practical choices and Kotone’s own commitment. The staff and crowd panels have separate evidence from the cheering and effect tracks, and the guards contain no test of sustained recovery. The two parts are independent Q490 answers. [Received E008 guards](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
 
 ## 13.2 `おカネ`
 
@@ -1322,6 +1328,8 @@ This is why “rest” is not a soft thematic add-on. It is prerequisite product
 ## 14.3 Food is care without being Kotone's singular motif
 
 The Producer brings food and monitors condition, but food should not be over-read into the same central role it has for Saki or Temari. In Kotone's route, the larger category is **material maintenance**.
+**A named friendship and its limits — 2026-12-03.** After Ume’s questioning shuts the exchange down, Kotone tells her to wait and explains that too many questions came at once. She then assures Lilja that wanting to be closer is reciprocal, introduces the one current problem with finishing cream and lets Lilja take it up (F01 L306–353 and F02 L406–536). Lilja has spoken absent Sumika’s name aloud to herself earlier in F02. Kotone’s later banter is heard by the other characters, while her L579/611 appreciation is private. Later F04 preserves Kotone’s audience-only reactions versus the mutter Sumika notices. The scene supports choosing a helpful next step. It leaves open how much causation is Kotone’s and how any friendship develops beyond the episode. [Q491 and comparative part 05](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
+
 
 ## 14.4 Labor literacy can become professional advantage
 
@@ -1393,6 +1401,8 @@ Kotone's comfort with commerciality does not settle those structural questions.
 This is perhaps the most Kotone-specific labor proposition.
 
 She wants the work to be good enough that the fee feels earned.
+
+**Acknowledging design and expectation — 2026-12-03.** In E026-02 Kotone names the 765 Production tribute and praises the checks. Saki names the respect for predecessors, while Ume points out their own image colors. Kotone says she cannot take that work for granted, asks the others about pressure and says she is excited to sing. Saki voices fear for herself. Ume’s pressure stance stays open. Later Kotone’s brief lyric quotation and voiced comparison anxiety come before the others’ ideas for their rendering. Nothing in that guard supplies her further response or a full recorded musical take. [Q579 and the comparative R04](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#inherited-work-and-prospective-performance)
 
 ## 16.4 Audience pleasure is not reducible to sales data
 

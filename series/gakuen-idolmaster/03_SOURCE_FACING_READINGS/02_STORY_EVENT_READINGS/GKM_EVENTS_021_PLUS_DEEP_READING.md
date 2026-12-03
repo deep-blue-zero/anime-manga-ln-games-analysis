@@ -842,13 +842,15 @@ This is mature competitive professionalism: envy is not denied, but jurisdiction
 
 ## 7.2 The costume turns backstage labor into moral pressure for Kotone
 
-When the 765-inspired costumes arrive, Kotone becomes emotional. She notices the historical design references, the trio's own image colors, and the fact that many people invested work in preparing them.
+When the 765-inspired costumes arrive, Kotone becomes emotional. She identifies 765 Pro and praises the checked pattern (L186/215). Saki says the design shows respect for earlier idols (L226), and Ume points out the trio’s own image colors (L230). Kotone then considers the work that went into preparing the costumes and what the performers owe to the people supporting them (L245/262/278).
 
 Her conclusion is not merely aesthetic appreciation: being given this much support makes a half-hearted performance unacceptable.
 
 This is consistent with Kotone's worker-idol worldview. She perceives production labor and therefore experiences support as responsibility.
 
-Saki names the same feeling more broadly: the expectation is heavy and frightening, but fear is only one component. Excitement is equally real.
+Saki describes the responsibility as heavy and frightening at L301–314, with another desire still present. Kotone asks about pressure at L287 and says she is excited at L318/324.
+
+**Recorded comparison — 2026-12-03, Kotone Q579.** R03 begins during Saki L113 and keeps the complete Kotone L324. The received mixed audio has breath and a little laugh around Kotone’s visually sparse pauses at L127/179, and her L186 renders 765 Pro as ナムコプロ. The comments about labor come from Kotone. The costume-makers’ own work and the later performance are described or anticipated rather than shown in the guard. Ume acknowledges the preparations and compliments Kotone. Her own pressure position remains open. [R03 adjudication](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#inherited-work-and-prospective-performance)
 
 **STRENGTHEN — Kotone:** professional gratitude operates through labor visibility. She often understands value by noticing the people and work embedded in an object or opportunity.
 
@@ -868,6 +870,7 @@ They can:
 - then return to the production question.
 
 Professionalization is not disenchantment.
+**Recorded quotation control — 2026-12-03.** E026 part 03 R04 has Ume and Kotone alone on the early collective L204. Ume quotes L210, Kotone briefly pitches the line about loving oneself at L239, and Saki quotes L254. Kotone voices comparison anxiety at L283 before Ume’s proposal and Saki’s response. No later Kotone reply occurs in the guard. These lines belong to discussion with ordinary scene score, not a full song or live performance. [R04 comparative control](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#inherited-work-and-prospective-performance)
 
 ## 7.4 `MY WAY` cannot be found by reproducing the predecessor
 
