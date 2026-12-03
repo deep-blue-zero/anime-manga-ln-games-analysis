@@ -129,6 +129,8 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 
 **Negative-finding limit:** “no dedicated credit located” means only that none was found in the retained end-credit frames reviewed from the canonical episode bundle. It does not assert that the musical object lacks an official title in external franchise metadata.
 
+**Later correction to the S1E01 row — 2026-12-02 (`LLS-GPT-AUDIT-REC-01`; [`LLS-CR-0047`](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md)).** The S1E01 audit/reconciliation located the credit that this 2026-08-26 pass did not: F1024–1025 name the insert, 作詞 宮嶋淳子, 作曲 EFFY, 編曲 山下洋介 and 歌 Liella! with five cast names. Credited performer finding: production performer credit; no character-by-character line allocation or current in-story group follows. Transition: **REVISE** title/production authority; preserve diegetic limits. The S1E01 row above remains the 2026-08-26 result. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
+
 **Frozen-authority impact:** none. These corrections change source-identification/evidence status in this mutable ledger and the current corpus map; they do not alter the Season-1 prospective character/relationship endpoint frozen in `LLS_SEASON1_FROZEN_CHECKPOINT.md`.
 
 ## 9. Longitudinal indexes
@@ -137,10 +139,15 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 
 | ID | Scope | Event | Performers | Class | Significance | Primary dramatic function | Evidence |
 |---|---|---|---|---|---|---|---|
-| `LLS-MD-S1E01-01` | S1E01 | pre-exam opening song fragment | Kanon | `informal_singing` | M2 | establishes available non-evaluative voice and pre-failure musical self | direct AV + JT |
-| `LLS-MD-S1E01-02` | S1E01 | entrance-audition acoustic vacancy | Kanon | `audition_or_evaluation` + `silence_or_music_withdrawal` | M3 | enacts contextual voice failure and self-exclusion trigger | direct AV + JT + AM |
-| `LLS-MD-S1E01-03` | S1E01 | post-failure reprise heard by Keke | Kanon | `reprise_or_callback` + `informal_singing` | M3 | preserves musical identity while initiating the Kanon-Keke listener relation | direct AV + JT + AM |
-| `LLS-MD-S1E01-04` | S1E01 | `未来予報ハレルヤ！` finale | Kanon; hybrid presentation-space ensemble imagery | `hybrid` | M3 | turns unfinished self-description into sung action and a conditional successful performance | direct AV + JT + AM |
+| `LLS-MD-S1E01-01` | S1E01 | earlier-uniform opening song fragment | Kanon | `informal_singing` | M2 | presents a musically available earlier self before the episode depicts the exam | attributed historic AV + JT + stills |
+| `LLS-MD-S1E01-02` | S1E01 | entrance-audition acoustic vacancy | Kanon | `audition_or_evaluation` + `silence_or_music_withdrawal` | M3 | enacts contextual voice failure under a previously made conditional pledge | historic AV + JT/stills + mixed-track AM |
+| `LLS-MD-S1E01-03` | S1E01 | post-failure reprise heard by Keke | Kanon | `reprise_or_callback` + `informal_singing` | M3 | preserves musical identity while initiating the Kanon-Keke listener relation | historic AV + JT/stills + mixed-track AM |
+| `LLS-MD-S1E01-04` | S1E01 | `未来予報ハレルヤ！` finale | Kanon; hybrid presentation-space ensemble imagery | `hybrid` | M3 | turns unfinished self-description into sung action and a conditional successful performance | historic AV + JT/stills + mixed-track AM |
+| `LLS-MD-S1E01-05` | S1E01 | Credit montage and the city as an audience | Kanon, Keke and public spectators | `credit_sequence + subjective_listening` | M2 | places personal headphone use beside a public performance and its audience | historic AV + JT/stills; mapped audio where specified |
+| `LLS-MD-S1E01-06` | S1E01 | Ren's question and the thinning of the confrontation score | Ren, Kanon and Keke | `underscore + music_withdrawal` | M2 | gives different musical weight to advocacy and an unfinished personal answer | historic AV + JT/stills; mapped audio where specified |
+| `LLS-MD-S1E01-07` | S1E01 | Childhood choir and the two-voice disclosure | younger Kanon, ensemble, current Keke | `choral_performance + absent_entry + score_transition` | M2 | recalls a missing individual part within a continuing collective obligation | historic AV + JT/stills; mapped audio where specified |
+| `LLS-MD-S1E01-08` | S1E01 | Unseen night exercise and Kanon as listener | unidentified singer, Kanon listening | `offscreen_vocal_practice + listening` | M2 | makes the protagonist a listener before she chooses to sing | historic AV + JT/stills; mapped audio where specified |
+| `LLS-MD-S1E01-09` | S1E01 | Flyers, mutual fear of imposing, and the invitation to try | Kanon and Keke | `underscore + interrupted_argument + renewed_invitation` | M2 | exposes recruiting labor and the change from refusal to a conditional invitation | historic AV + JT/stills; mapped audio where specified |
 | `LLS-MD-S1E02-01` | S1E02 | casual food-song fragment at home | Kanon | `informal_singing` | M2 | shows post-breakthrough singing becoming playful everyday self-expression rather than only exceptional catharsis | direct AV + JT |
 | `LLS-MD-S1E02-02` | S1E02 | Keke lyric handoff -> Kanon translation/composition -> unnamed recorded demo -> completion | Keke; Kanon; Chisato as evaluator/trainer | `composition_songwriting` + `musical_demonstration` + `choreography_or_performance_preparation` | M3 | creates the first shared original musical artifact and enacts differentiated co-authorship through translation, technique, and iterative labor | direct AV + JT + AM |
 | `LLS-MD-S1E02-03` | S1E02 | completed-song data vs requested live singing threshold | Kanon; Keke | `hybrid` + `silence_or_music_withdrawal` | M2 | exposes the split between Kanon's secure authorship of a transmissible song-object and her still-insecure public vocal embodiment | direct AV + JT + AM |
@@ -322,7 +329,7 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 **Bundle SHA-256:** `fc0efe0e3986a8b6472d426299de29285e4eef7654487957f07a64f869887d41` - reverified.  
 **ZIP CRC:** PASS - reverified.  
 **Audio:** `audio/s01e01.complete-audio.mp3`, SHA-256 `67abe6040d26e360c1d369a315cf7c21a2744da6a4751a3196f6c9ae93721f81`, 48 kHz stereo MP3, 1423.152 s by `ffprobe` - reverified.  
-**Visual/text source:** 832 retained frames, 42 contact sheets, corrected Japanese ASS, 400-row dialogue index.
+**Visual/text source:** 832 retained still frames; historical contact sheets and chronological cue index. Current audit used 408 file-order events of the corrected Japanese ASS, including blank Chinese spans and appended opening/reprise lyrics. Historical CUE numbers and ASS row numbers require a time-and-text crosswalk. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 
 #### Episode musical thesis
 
@@ -336,11 +343,16 @@ The V2.1 deep reading already identified the contextual performance block and th
 
 | Event | Significance | Decision |
 |---|---:|---|
-| pre-exam opening song fragment | M2 | full entry: establishes the non-evaluative baseline and a deliberate public singing mode |
-| entrance-audition failed song / acoustic vacancy | M3 | full entry: the absent performance materially creates the episode's state problem |
+| earlier-uniform opening song fragment | M2 | full entry 01; represented non-evaluative performance; the 00:39–00:55 public dream→exam contrast is an M2 hinge shared with 02 |
+| entrance-audition failed solo | M3 | full entry 02; the expected vocal entry fails under a pledge previously made |
 | post-failure reprise heard by Keke | M3 | full entry: same musical identity persists and directly initiates the listener relationship |
 | `未来予報ハレルヤ！` finale | M3 | full entry: self-authorization is enacted through a hybrid diegetic/presentation-space musical sequence |
-| ordinary background score outside these envelopes | M0/M1 | no standalone entry; only event-local silence/continuity measurements are retained where load-bearing |
+| Credit montage and the city as an audience | M2 | dedicated entry accepted; 02:15–03:16; earcup/C33 at 02:25.21–26.62; city/credits to about 03:15 |
+| Ren's question and the thinning of the confrontation score | M2 | dedicated entry accepted; 08:31–11:57; focal 09:38.76–11:56.8, including C188–195 |
+| Childhood choir and the two-voice disclosure | M2 | dedicated entry accepted; 12:47–14:32.97; café score withdrawal and role question, then school/choir from ~13:37.8 to ~14:05.7, then quiet room C249–255 and offer of help |
+| Unseen night exercise and Kanon as listener | M2 | dedicated entry accepted; 15:49–16:09; C285 16:01.27; F780–794 |
+| Flyers, mutual fear of imposing, and the invitation to try | M2 | dedicated entry accepted; 18:11.5–19:37; C325–352; F934–966 |
+| remaining household, class, stall, comic pursuit, ceremony, eyecatch and scene-change cues | M0/M1 context | screened at S1E01 horizon. M2 hinges: public dream→exam (~00:39–00:55) inside 01/02, café score withdrawal (~12:47–13:38) and return (~14:05–14:33) in 07. Return/reversal belongs in 04. |
 
 ---
 
@@ -348,11 +360,11 @@ The V2.1 deep reading already identified the contextual performance block and th
 
 **Event class:** `informal_singing`  
 **Significance:** M2 - diagnostic  
-**Envelope:** `00:00:06.570-00:00:35.550`  
-**Diegesis:** direct diegetic singing  
-**Performer:** Kanon; she is visibly singing while playing a guitar. Exact audible instrument balance is not asserted.
+**Envelope:** prior to the spoken introduction, from G's guitar introduction (approximately 00:03.8), followed by voice; four captioned lines 00:06.57–00:35.55.
+**Diegesis:** represented public performance in an earlier uniform; the framing allows remembered or idealized aspiration. The exact occasion is unspecified.
+**Performer:** Kanon with visible guitar and represented hearers. Historical AV and focused C01 hear singing and strumming with brief praise. The number or identity of praising voices, precise chord/voicing and historical reality of every element remain open.
 
-**Pre-event state.** The episode has not yet shown the entrance-exam failure. Kanon's musical aspiration is still behaviorally available rather than organized around self-exclusion.
+**Pre-event state.** The sequence presents an earlier-uniform Kanon able to sing before the episode depicts the entrance audition. The framing allows a remembered or idealized performance; its literal chronology remains unspecified.
 
 **Audience configuration.** The event takes place in a bright, open public setting. Kanon is not facing a judging panel. Bystanders watch and explicitly praise the voice with `すごーい` and `きれいな声`. Their presence is social recognition without institutional consequence.
 
@@ -362,11 +374,11 @@ The V2.1 deep reading already identified the contextual performance block and th
 
 **Performance ideology.** Singing appears as accessible expressive and social action. It can be public without being a test.
 
-**Causal status:** **demonstrates** the baseline state; it does not itself cause a transition.
+**Causal status:** **presents** a musical and social baseline for the ensuing contrast, independently of whether every opening image depicts a literal earlier event.
 
 **Consequence.** The event establishes that the episode's later failure cannot be treated as general incapacity to produce song.
 
-**Evidence/confidence.** Visual staging, lyric text, and bystander response: `direct_av`, High. Subjective vocal timbre and exact instrumentation: not claimed.
+**Evidence/confidence.** Corrected Japanese prints `時なんだ`; the historical AV and focused C01 hear a conditional `時なら`. Retain the text for quotation, and the performed variant as attributed. F17 supports hand/guitar position. It does not establish key, open chord, artist identity for all accompaniment or arrangement credit.
 
 **Compact synthesis:**
 
@@ -378,26 +390,26 @@ The V2.1 deep reading already identified the contextual performance block and th
 
 **Event class:** `audition_or_evaluation` + `silence_or_music_withdrawal`  
 **Significance:** M3 - state-changing  
-**Envelope:** `00:00:59.160-00:01:25.600`; load-bearing acoustic vacancy `00:01:06.750-00:01:08.500`  
+**Envelope:** narration/introduction and audition threshold 00:54–01:18; low mixed-energy window 01:06.75–01:08.50; phone-game revelation F42 at 01:19.413 is outside the exam picture. Name calls and transitions continue across the cut.
 **Diegesis:** direct diegetic audition failure
 
 **Pre-event state.** Kanon has just articulated a clear musical future: enter Yuigaoka's music course and make people smile through song.
 
-**Authority and audience.** The performance is externally required and evaluated. Seated judges, a microphone, a hard spotlight, and a darkened/empty-seeming auditorium replace the diffuse bystanders of the opening fragment. The audience is no longer a community of listeners; it is an institutional gate.
+**Authority and audience.** An examiner requests the performance, Kanon answers, a microphone is visible, and blue-lit tiers isolate her in F33/36/38. The institution evaluates admission; a fully visible mass of faceless judges is not established by those frames.
 
-**Musical fact through absence.** Kanon answers `はい`, but the required solo never begins. Reverified audio matches the original V2.1 audit: after the reply, the combined track contains a near-silent interval around -57 to -59 dBFS before low-level underscore and the judges' later intervention. Current `silencedetect` recheck also finds sub-threshold gaps inside the same audition window. The important fact is not a precise loudness number but that **the soundtrack reserves temporal space for music that does not arrive**.
+**Musical fact through absence.** The required pitched solo fails to enter. The median across 50 ms mixed-track RMS bins at 01:06.75–01:08.50 is about −57.1 dBFS. The existing AV account and focused C02 describe sparse piano and breath around attempted entry. A failed vocal entry can coexist with audible piano. The precise boundary between hall, memory and game effects stays open.
 
-**Visual dramaturgy.** Frames `000031`, `000033`, `000036`, `000038`, and `000042` isolate Kanon against dark blue stage space, foreground the microphone, and place evaluators around a narrowly lit body. The spatial openness of Event 01 collapses into an evaluative tunnel.
+**Visual dramaturgy.** F31/33/36/38 place Kanon against the performance space and show the microphone. F42 instead anchors the subsequent phone game.
 
 **Performance ideology.** In this context song has been converted from self-authored expression into proof of worth before an institution. The episode does not establish that evaluation is inherently illegitimate; it establishes that this configuration is precisely where Kanon's action fails.
 
-**Formal result.** The attempted required solo fails to begin; same-episode dialogue subsequently establishes that Kanon did not enter the music course.
+**Formal result.** The required solo fails and she does not enter the music course. C85–87 dates her conditional pledge before the exam. In her later account disappointment in herself and concern about affecting others both matter.
 
-**Causal status:** **enacts** the state transition. The absence of song is itself the decisive performance event that converts aspiration into the later rule `だからもう歌はおしまい`.
+**Causal status:** **enacts** an admission failure under a rule Kanon had already set herself (C85–87). The contrast with the opening makes the required solo's missing entry consequential; the audition does not originate the pledge.
 
 **Claim transition:** **STRENGTHEN.** The existing V2 claim that Kanon's problem is contextual rather than a global inability is strengthened by the combined sonic/spatial inversion between Events 01 and 02.
 
-**Evidence/confidence.** Audition action, staging, missing vocal entry: `direct_av`, High. Mixed-track silence timing: AM, High within stated measurement limits.
+**Evidence/confidence.** The exam request and lack of the required sung response are corroborated by corrected Japanese, stills F33/36/38 and the historic AV and focused clip C02 accounts. The mixture retains piano and breaths by attributed hearing. AM measures quiet levels in a bounded window.
 
 **Compact synthesis:**
 
@@ -412,7 +424,7 @@ The V2.1 deep reading already identified the contextual performance block and th
 **Envelope:** song `00:04:23.160-00:04:52.890`; immediate Keke encounter continues through approximately `00:05:13`  
 **Diegesis:** direct diegetic singing
 
-**Backward link:** `LLS-MD-S1E01-01`. The prior local-audio audit found chroma-profile cosine similarity of approximately 0.979 between the two song windows, and the exact lyric sequence repeats. Current source and audio hashes match the audited objects.
+**Backward link:** `LLS-MD-S1E01-01`. C401–408 repeat four lyric lines, including the textual variant, and historical AV hears a return with a different texture. Current pitch-class profile comparison was .9861 against an unrelated same-unit control .9573; method/window differences preclude treating a score as an identical recording or unique proof of melody. Historical G reports sung `時なら` on the reprise against printed `時なんだ`; R012 hears the recurrence without separately discriminating that word. Opening R001 explicitly reports `時なら`.
 
 **Pre-event state.** Kanon has failed the music-course entrance examination, entered Yuigaoka's ordinary course, and verbally minimizes the wound. Her ability to sing in low-stakes conditions remains behaviorally present.
 
@@ -420,12 +432,12 @@ The V2.1 deep reading already identified the contextual performance block and th
 
 **Audience configuration.** The song begins without an intended evaluator or partner. Keke becomes a **specific unintended listener**. Retained frames from approximately `00:04:45-00:04:49` show Keke noticing the sound and turning toward Kanon. This is the first point at which Keke knows Kanon through her voice.
 
-**Lyric allocation and synchronization.** The repeated final line `手をつなごう` begins at `00:04:48.720`, during the same short visual interval in which Keke has emerged as the attentive listener. This supports a relational reading of the reprise's staging without converting the lyric into literal character dialogue.
+**Lyric allocation and listener.** `手をつなごう` begins at 04:48.72. F220/227/233/238–242 and Keke’s later explicit recognition (C137/219–220) support singing becoming an invitation for this listener. Focused C04 hears changed backing and a gasp-like sound. Source of every sound, Kanon's playback, paths and exact gaze/hand synchronization are unresolved. Kanon sings; the in-story writer and arranger are unspecified.
 
 **Visual transformation from Event 01.** The same musical material crosses the central institutional rupture:
 
-- Event 01: pre-exam, older uniform, visible guitar, deliberate stationary performance, approving diffuse bystanders;
-- Event 03: post-failure, Yuigaoka ordinary-course uniform, headphones, mobile/self-contained singing, one listener who was not being addressed.
+- Event 01: earlier uniform, visible guitar, frontal public performance and audible praise within a possibly stylized presentation.
+- Event 03: ordinary-course uniform, headphones, street singing, and a particular listener who reports hearing Kanon.
 
 The relevant continuity is therefore not "nothing changed." **The song survives while Kanon's social mode of singing contracts.**
 
@@ -435,11 +447,11 @@ The relevant continuity is therefore not "nothing changed." **The song survives 
 
 **Claim transition:** **STRENGTHEN / refine.** Preserve the V2 claim that the same musical identity returns when Keke enters Kanon's life, while refining "ordinary public singing" into two different non-evaluative audience configurations.
 
-**Evidence/confidence.** Lyric recurrence and visual staging: `direct_av`, High. Acoustic recurrence: prior same-source AM plus current byte-identity verification, High.
+**Evidence/confidence.** Repeated lyric text and the two visual environments are supported by corrected Japanese and retained stills. Historical joint AV and focused clips C01/C04 support recurrence and changed texture. AM is corroborative and nonspecific. C137/219–220 anchors Keke's testimony.
 
 **Compact synthesis:**
 
-> The reprise is not a reset to the opening. It is the same song after institutional failure, now sung inside a more self-enclosed mobile space. The music survives the failed route; what has changed is Kanon's relation to being heard. Keke enters by hearing anyway, and the final `手をつなごう` coincides with the emergence of the listener who will shortly ask Kanon to sing with her.
+> The mobile reprise makes the public song personal for an unintended listener. The final lyric about joining hands occurs in the same short sequence as Keke is shown listening; the juxtaposition and her later testimony support the relationship without a frame-exact or literal sung address.
 
 ---
 
@@ -448,8 +460,8 @@ The relevant continuity is therefore not "nothing changed." **The song survives 
 **Event class:** `hybrid` - diegetic self-directed singing embedded in end-credit/presentation-space construction  
 **Significance:** M3 - state-changing  
 **Event envelope:** spoken threshold `00:20:30.210`; song core `00:21:01.360-00:23:20.250`; recognition coda through `00:23:34.640`  
-**Song-title authority:** same-episode end-credit paratext / canonical deep-reading identification.  
-**In-story authorship/song-choice authority:** not established; no character-authorship claim is made.
+**Production credits:** F1024–1025 give `未来予報ハレルヤ！`, 作詞 宮嶋淳子, 作曲 EFFY, 編曲 山下洋介 and 歌 Liella! with five cast names.
+**In-story agency:** Kanon chooses to return and try singing; Keke listens and praises her. The production credits do not allocate individual lyric lines or document an in-story composition, organized five-member performance or vote on song choice.
 
 **Pre-event state.** Keke has returned Kanon's support logic to her. Kanon now asks whether it is acceptable to keep refusing a desire when someone explicitly loves her singing and wants to sing with her. She has not proven that she can perform reliably under evaluation.
 
@@ -457,12 +469,12 @@ The relevant continuity is therefore not "nothing changed." **The song survives 
 
 **Internal segmentation.**
 
-1. **Spoken prelude / self-authorization threshold - `00:20:30.210-00:21:01.110`.** Sky, feather, school/city imagery and Kanon's inward posture accompany the monologue `私は歌が好き` / `ずっと歌っていたい`. The event defines singing as a way to turn dark feeling into forward motion before the insert begins.
-2. **Declaration ignition - `00:21:01.360-00:21:11.330`.** Kanon's unfinished `やっぱり私…` ends; approximately 0.25 s later the first sung line enters with `大好きって いま叫ぼう`; Kanon then says `歌が好きだ！` inside the already-active musical texture. The song completes the predicate before ordinary speech does.
-3. **Self-diagnosis to change - `00:21:20.590-00:22:07.470`.** Lyrics explicitly name dissatisfaction, hidden aspiration, and the desire to change: `憧れまで隠して ごまかしちゃうほど`, then `大好きなキモチに もう 嘘はつけない`. Visuals move Kanon through recognizable city/school space while sequentially widening the presentational social field to the other introduced girls.
-4. **Failure-to-flight / collective abstraction - `00:22:07.470-00:22:24.950`.** `泣いたっていいや！` -> `追いかけるよ` -> `つまずきも羽にして` -> `飛べるさ` -> `聴こえてくるよ` -> `未来予報 ハレルヤ！`. The visuals move most strongly into colored-platform/sky abstraction with all five introduced girls visible. This is a production-level collective horizon, not a present-tense group fact.
-5. **Second ascent and return toward witnessed public space - `00:22:34.330-00:23:20.250`.** The repeated refrain again turns obstacle, tears, pursuit, stumbling, wings, hearing, and future into forward motion. The imagery alternates Kanon in city space with individual/collective presentation imagery and finally returns toward Kanon's public singing position. The lyric-free gaps `00:21:11.330-00:21:20.590` and `00:22:24.950-00:22:34.330` do not register as silence under a -45 dB / 0.20 s current recheck, supporting continuous musical rather than scene-break treatment.
-6. **Recognition coda - `00:23:26.590-00:23:34.640`.** Keke says `かのんさん スバラシイデス`; Kanon answers `もしかして私…歌えた？`. The earlier audio audit measured low-level space around the realization, preventing the sequence from collapsing into uncomplicated victory.
+1. **Return and spoken threshold, 20:00.78–21:01.11.** The historical AV report describes slowing, turning, score surge, steps and breath before the two reunite; focused C11 hears footfalls before the musical expansion. F1002 shows hand/earcup; F1008 at 20:14.755 already places Kanon with Keke. C360 `私は歌が好き` precedes the shout. Piano under reflection is audible by report. The physical transfer of belongings and fine timing of a turn remain unestablished.
+2. **Hook and declaration, 21:01.36–21:15.23.** Lyric C373 starts about 0.25 s after C367 ends and precedes spoken/shouted C368 at 21:05.82. Historic AV and focused C11/12 report overlap and fuller band. Peak level cannot isolate the speaking voice.
+3. **Verse, 21:15.23–22:00.40.** Produced arrangement, individual and shared images, and shifts in vocal texture expand the action. G proposes a named relay; focused C12/13 hears timbral differentiation/layering without resolving names. At the けどね/頑張りたい material (C377–382), the later report hears layering earlier than G. A foreground solo with subtle doubled or backing parts could accommodate part of the difference. Camera focus and cast credit do not allocate particular words.
+4. **Collective refrain, 22:00.40–22:25.59.** G reports thicker voices, accented interjections and fuller backing; JT and F1135/1138/1149–1163 put pursuit, stumbling and flight beside stylized collective imagery. This enlarges the imagined social horizon.
+5. **Street, bridge and last refrain, 22:25.59–23:20.25.** Keke has the bag (F1178/1240). A sparer solo-like passage and the return of the layered refrain have auditory support. G calls all C391 an undoubled solo; R045 hears expansion by 越えてゆくよ within that line. Neither report resolves a unique cast allocation. Establishing a wholly unaccompanied in-world performance beginning at 22:34.33, a literal handover or a named voice requires more than these observations.
+6. **Coda, 23:20.25–23:35.998.** Crowd and applause follow the number by report; F1236/1238 and Keke's praise (C369) corroborate public reception. `もしかして私…歌えた？` (C371–372, 23:31.55–34.64) registers surprise. Preview is a separate paratext.
 
 **Lyric-drama relation.** Unlike the opening fragment, the finale's lyric language is tightly coupled to the exact episode problem: hidden aspiration, lying about `大好き`, permission to cry, pursuing anyway, turning stumbling into wings, and believing in a future. The lyric is still not literal line-by-line dialogue, but the density of correspondence plus the direct spoken overlap makes it unusually load-bearing.
 
@@ -480,11 +492,56 @@ The relevant continuity is therefore not "nothing changed." **The song survives 
 
 **Claim transition:** **STRENGTHEN.** Preserve the original conclusion that the song is the form in which the choice becomes action. V2.3 adds that this happens through a hybrid structure that moves from speech failure to sung completion, from inward posture to motion, and from diegetic relational action into controlled presentation-space collectivity before returning to Keke's direct recognition.
 
-**Evidence/confidence.** Dialogue/song timing, lyrics, visual segmentation, Keke recognition: `direct_av`, High. Acoustic handoff and post-song spacing: AM, High within mixed-track limits. Exact singer-by-singer allocation, harmony, subjective timbre, and instrumentation: OPEN / not claimed.
+**Evidence/confidence.** Corrected Japanese, retained stills and credited names support text, positions and explicit recognition; historic AV supports broad movement, heard voices and accompaniment, focused audio supports local texture, and native-rate AM measures only the mixture. Peak magnitude occurred at 04:43.5131875 (−1.6930418 dBFS), with −1.6983773 dBFS across C368. The difference of ~0.00534 dB cannot support a perceptual ranking or a unique shout maximum. Exact line allocation, accompaniment-source boundaries and subsecond synchronized movement stay open. These can remain attributed interpretive uncertainties at episode granularity.
 
 **Compact synthesis:**
 
-> `未来予報ハレルヤ！` does not arrive after Kanon has finished deciding. It begins inside an unfinished sentence and supplies `大好き` before she can. The sequence then turns the episode's own language of concealment, stumbling, wings and future into bodily forward movement, while expanding from Kanon's individual act into presentation-space images of possible sociality. It ends not with mastery but with Keke's recognition and Kanon's astonished `歌えた？`. The performance therefore changes what Kanon can do without yet changing what formal evaluation can do to her.
+> The opening hook follows an unfinished spoken phrase and precedes the emphatic declaration. Kanon has previously expressed love of singing; the number turns that stated wish into a trial before listeners. Keke praises her and Kanon asks whether she really sang. The result holds in this setting.
+
+---
+
+#### `LLS-MD-S1E01-05` — Credit montage and the city as an audience
+
+**Event class and significance.** `credit_sequence + subjective_listening`, M2.
+**Source envelope.** 02:15–03:16; earcup/C33 at 02:25.21–26.62; city/credits to about 03:15.
+
+Before school, Kanon chooses to put on headphones and comments on what she can hear. The episode moves through a public music environment: players, screens, a crowd, Keke already watching (F94/103/122/124/140/143). G reports a restricted-to-full-band perspective, brass/rhythm led march, cheers and a cut to everyday sound. Focused C03/C14 independently hears birds, bare speech, rhythmic entry and a cheering crowd, but no discrete mechanical click; the reports differ on when the mix changes. Keke and other spectators have an object of interest before Kanon’s own later public performance. The city spectators and final street crowd need not be the same people. The montage also functions as the episode’s opening credits. The source of every instrument, what Kanon can hear, exact occlusion of the buskers and synchronization with earcup contact remain open. No in-story arranger or track selection is identified. The credits/music create a city-wide context for the later street listeners; they do not establish a group.
+
+---
+
+#### `LLS-MD-S1E01-06` — Ren's question and the thinning of the confrontation score
+
+**Event class and significance.** `underscore + music_withdrawal`, M2.
+**Source envelope.** 08:31–11:57; focal 09:38.76–11:56.8, including C188–195.
+
+The organizing dispute begins with recruiting activity. The score changes around Ren’s entrance and dialogue. Kanon can sustain a challenge over Keke, but is unable to complete an answer when directly asked about joining. G hears tension withdraw into dialogue and outdoor ambience; focused C05/06 hears the argument give way to bare or very sparse speech and the pond-side address. The transition exposes the pause and the changed speaker/addressee relation. A 2.67 s caption gap has independent low mixed-energy support; the caption interval is not the exact duration of a performed pause. The period of fully absent score, absolute onset and isolated vocal level remain uncertain. Production underscore; the characters hear one another, there is no evidence they hear the score or intentionally cue it. No actor-authorship inference.
+
+---
+
+#### `LLS-MD-S1E01-07` — Childhood choir and the two-voice disclosure
+
+**Event class and significance.** `choral_performance + absent_entry + score_transition`, M2.
+**Source envelope.** 12:47–14:32.97; café score withdrawal and role question, then school/choir from ~13:37.8 to ~14:05.7, then quiet room C249–255 and offer of help.
+
+Kanon describes an individual part within the choir. How it was assigned is unspecified. F674 faces the choir from the audience; F682 supplies a possible performer-facing reverse. The choir, piano and expected individual entry make an ensemble obligation audible. G hears hall applause, piano, children singing, a disruption and worried calls; focused C08 differentiates these layers and hears exposed speech back in the room. Peers respond to a child in trouble. The present-day Keke speaks the concession and Kanon answers (C253–254, 14:19.34–14:24.80); sparse warm score returns around the apology, ahead of the explicit offer of help. Their exchange allows a past failure to be recounted to a new listener. Middle-school competition failures are reported; the entrance audition is pictured separately. The group continues around the missing individual entry. Assignment procedure, song choice and composer are unspecified. Exact lyric, key, cause of collapse, score cutoff and physiological diagnosis remain open.
+
+---
+
+#### `LLS-MD-S1E01-08` — Unseen night exercise and Kanon as listener
+
+**Event class and significance.** `offscreen_vocal_practice + listening`, M2.
+**Source envelope.** 15:49–16:09; C285 16:01.27; F780–794.
+
+After the stall Kanon attends to a voice whose performer the episode leaves unnamed; a lit window is framed. The existing AV reviewer hears four exercise-like phrases and distant piano. A first whole-episode sound-only pass estimated the wrong time and reported no accompaniment. Focused C09/R028–031 revises that to faint guide piano with the exercise. Four terminal pitches under a specified estimator lie one semitone apart (MIDI 61–64); the second phrase rises and returns. No synchronization in the audio-only witness can locate the piano at the window. A practicing singer is a plausible in-world source, while the identities of singer and accompanist, title, harmonic keys, technique, and exact spatial source remain open. Kanon listens before Keke’s promise, then her hand approaches the guitar case later at home. The scene does not show her playing or establish a plan to do so.
+
+---
+
+#### `LLS-MD-S1E01-09` — Flyers, mutual fear of imposing, and the invitation to try
+
+**Event class and significance.** `underscore + interrupted_argument + renewed_invitation`, M2.
+**Source envelope.** 18:11.5–19:37; C325–352; F934–966.
+
+Keke carries and distributes individually decorated flyers. Kanon has helped recruit and proposed further classes; who made the individual designs remains open. Each refers to the burden she might place on others. Kanon names renewed disappointment in herself, Keke offers continuing support even if failure recurs and invites Kanon to try again (C349–352). Kanon next questions herself, then returns. G reports a swell, an abrupt interruption associated with the falling sheets, sparse piano and broader strings toward the promise. Focused C10 hears multipart rustling and exposed voices, with backing changing through persuasion; precise coincidence with a throw, step or hand cannot be assigned. The altered texture allows paper labor and the two replies to register. The characters hear one another and the papers may sound in-world. The underscore belongs to presentation, with no named character choosing it. This is an opportunity to act, not proof of failed-recruitment causality, an unconditional contract or cure.
 
 ---
 
@@ -493,14 +550,14 @@ The relevant continuity is therefore not "nothing changed." **The song survives 
 | Claim | Transition | Current V2.3 formulation |
 |---|---|---|
 | Kanon can sing in ordinary/non-evaluative conditions but may fail when singing becomes consequential | **STRENGTHEN** | opening, audition vacancy, and reprise establish this through contrasting musical/spatial forms rather than dialogue alone |
-| the opening song genuinely recurs when Keke enters Kanon's life | **STRENGTHEN** | the recurrence survives institutional failure but changes from deliberate public performance to headphone-mediated mobile singing; Keke becomes the first specific post-failure listener |
+| the opening song returns in the street | **STRENGTHEN** | the earlier-uniform represented performance and later mobile street singing use recurring material; Keke explicitly becomes a listener, while the first event's literal chronology remains open |
 | the finale is performance-as-action rather than decoration | **STRENGTHEN** | song and speech are interlocked; the insert internally moves from self-naming through failure-to-flight transformation to relational recognition |
 | successful finale equals cured performance anxiety | **PRESERVE REJECTION** | the final `歌えた？` and renewed acoustic space keep success conditional; formal evaluative generalization remains OPEN |
 | five-character end-credit imagery establishes a current group | **REJECT as semantic inference** | the imagery is valid presentation-space/formal evidence but cannot establish present in-story ensemble state at S1E01 |
 
 #### Cross-ledger write decision
 
-No character-state, behavior/decision, voice-model, or relationship-conditioning rewrite is required. The new findings principally sharpen **formal musical responsibility** already consistent with those ledgers: Kanon's contextual block, Keke's recognition, and conditional breakthrough were already represented. The frozen Season-1 checkpoint therefore remains untouched.
+The V2.3 decision below the original backfill was historically a music-only write. This S1E01 reconciliation integrates bounded revisions in the state, behavior/decision, voice and relationship homes for the earlier admission, action ordering, counterexamples, reciprocal `迷惑`, actual permission question, address changes and ordinary social context. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 
 #### Open musical questions after S1E01
 
@@ -511,7 +568,7 @@ No character-state, behavior/decision, voice-model, or relationship-conditioning
 
 #### Episode backfill synthesis
 
-> **S1E01's music does not simply express Kanon's feelings; it controls when her voice exists socially. Before evaluation she can sing openly. At the institutional gate, the expected song becomes an acoustic void. After failure, the same song survives inside a more self-enclosed headphone/mobile mode until Keke hears it, turning recurrence into relationship. The finale then makes song itself finish an unfinished first-person statement and converts concealed desire into forward action. V2.3 therefore preserves the original episode thesis while sharpening its formal mechanism: the drama is organized not only around whether Kanon loves singing, but around the changing conditions under which that love can become audible to other people.**
+> **The episode sets an earlier-uniform singing image beside an expected solo that fails to enter over accompaniment. A mobile street reprise brings a specific listener into Kanon's life. Kanon subsequently becomes a listener herself, returns to Keke and sings again where other people can hear. The finale acts on a love of singing that she has already named; the final question leaves future formal evaluation open.**
 
 ---
 

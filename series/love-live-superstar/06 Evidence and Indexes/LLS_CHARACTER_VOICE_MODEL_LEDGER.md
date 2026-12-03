@@ -46,23 +46,23 @@ Do not flatten a character into catchphrases. Voice is modeled as **register + p
 
 ### Defensive-minimization mode
 
-- Uses formulations that rhetorically reduce importance: `もう気にしてないし`, `普通科の方が気楽だしね`, `嫌いじゃないけど`.
-- Pragmatic pattern: indirect/minimizing phrasing when a direct admission would expose continued investment.
+- Early minimizing turns include `もう気にしてないし`, `普通科の方が気楽だしね` and `嫌いじゃないけど`. To Keke at 11:26.91 Kanon already says `大好きなんだけどね` (C199).
+- C201 concludes that singing is over. Her accounts of being unable to sing occur at C240–241 and C333. Thus admitted love coexists with a perceived limitation. C253 is Keke's concession `歌が好きなのに`; C254 is Kanon's answering `好きなのにね` (14:19.34–14:24.80). Picture and turn structure support the split; focused C08/R027 independently hears two turns.
 
 ### Other-protective confrontation mode
 
 - Speech becomes direct and sustained when defending Keke: `生半可かどうかなんて分からないでしょ`, `なんでスクールアイドルがダメか ちゃんと説明してあげなよ`.
-- This is important for simulation: “hesitant Kanon” is not a globally valid speech style.
+- C188–195 supports this local contrast. When approaching Sumire on Keke's behalf she also hesitates (C308–309).
 
 ### Self-desire under direct pressure
 
 - Ren's direct question produces `私は…` followed by non-completion.
-- Acoustic audit records a substantial response gap/energy withdrawal before this answer; use as state-conditioned hesitation evidence, not as a permanent delivery signature.
+- Low mixed-track energy in the approximately 2.67-second cue gap is consistent with withdrawal. It does not isolate vocal intensity or specify an emotion; G reports a cut before the question. Focused C05/06 (R018–020) hears sparse piano during it before later bare voices. Score thins around the exchange, with the exact onset disputed.
 
 ### Self-authorizing declaration
 
-- Climactic `歌が好きだ！` is maximally direct compared with the earlier `嫌いじゃないけど` / other-directed `歌は大好き` formulations.
-- Model implication: directness increases when Kanon stops framing desire as a proposition that requires external qualification.
+- `私は歌が好き` (C360, 20:33.96) and then public `歌が好きだ！` (C368, 21:05.82) follow earlier affirmative and concessive turns. The hook C373 has already begun during the declaration.
+- Public commitment in this particular scene carries the change. A unique grammatical form, a first admission of liking singing and a definitive recovery would all overstate it. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 
 ---
 
@@ -70,26 +70,26 @@ Do not flatten a character into catchphrases. Voice is modeled as **register + p
 
 - Publicly exposes her school-idol desire with little hedging compared with Kanon's defensive language.
 - Japanese subtitles stylize some utterances with forms such as `デス`; treat this as attested textual representation, **not** permission to caricature accent or invent phonetic errors.
-- Excitement can trigger multilingual code-switching; exact language use should be recorded case by case.
-- Recurrent functional tendency at this boundary: praise and recruitment are highly explicit rather than indirect.
-- Insufficient evidence yet for stable intimate/conflict/family voice modes.
+- Mandarin appears in two excited encounters, followed by Japanese when incomprehension is signaled. Blank Japanese ASS rows C59/61/63–65 and C126–128 cannot certify a verbatim Chinese transcript; Keke mentions her Japanese mother and Shanghai.
+- Pronoun/name use, honorifics and stylized `デス` vary by turn. She can praise, recruit insistently, apologize, jumble the cocoa expression (C208; Aria supplies 逆) and offer patient encouragement.
+- The repeated address `かのんさん` shifts in pragmatic force with the situation. Native-language psychology and acoustic pitch values are not stable voice rules.
 
 ---
 
 ## S1E01 — Arashi Chisato
 
-- With Kanon, support is phrased through self-positioning rather than imperative: `私はかのんちゃんの歌 聴いていたいけどな`.
-- The current evidence supports a familiar, non-commanding mode with Kanon.
-- Insufficient evidence at this boundary for broader voice grammar.
+- Familiar address (`かのんちゃん`; corrected ASS `ちちゃん`, reported heard `ちぃちゃん`) accompanies dancing, school and work talk as well as the wish to keep hearing Kanon sing.
+- Her `聴いていたいけどな` frames a personal preference, after a more presumptive opening suggestion. The stall invitation can be taken at face value.
+- Wider speech habits remain underdetermined.
 
 ---
 
 ## S1E01 — Hazuki Ren
 
-- Uses formal/polite register during confrontation.
-- Frames objection procedurally/institutionally rather than through casual insult.
-- Direct question `あなたもやりたいのですか スクールアイドルを` can be socially penetrating despite formal grammar.
-- Do not equate politeness with gentleness or agreement; pragmatic force and register are separate variables.
+- Polite forms coexist with a substantive objection to school idols and a demand for the director's permission.
+- She switches addressee from Keke to Kanon, asks `あなたもやりたいのですか スクールアイドルを`, and refers to Keke as `この生徒`.
+- The third-person reference follows the change in addressee; intentional degradation remains an interpretation. Kanon's unfinished `私は…` answers a question about joining, distinct from liking singing.
+- The encounter establishes neither an official title nor a rule for all of Ren's interactions.
 
 ---
 
