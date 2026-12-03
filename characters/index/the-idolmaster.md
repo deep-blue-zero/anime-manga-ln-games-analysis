@@ -80,7 +80,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 
 - Entity ID: `the-idolmaster:fujita-kotone`
 - Entity aliases:
-  - _None._
+  - 藤田ことね (ja, ORIGINAL_SCRIPT)
 
 #### Subject: Gakuen Idolmaster mobile-game audiovisual baseline
 
@@ -95,6 +95,20 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
   - `reviewed-dedicated-corpus`: GAME OTHER: Reviewed canonical V2 audiovisual baseline over the declared V1.0 character source lock, 26 newly staged objects and explicitly reused Re:IRIS material. Preserve text/metadata-only object limits, repertoire gaps and contextual performance modes; this is not a definitive Phase-7 or exhaustive-game model.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`reviewed-dedicated-analysis` — Fujita Kotone dedicated analysis](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_COMPLETE_AUDIOVISUAL_BASELINE.md)
+
+#### Subject: Gakuen Idolmaster mobile-game Phase-7 definitive monograph
+
+- Analysis subject ID: `the-idolmaster:fujita-kotone@mobile-game`
+- Series: `gakuen-idolmaster`
+- Continuity: `gakuen-idolmaster-mobile-game`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `fujita-kotone-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through Kotone's Dear Idol route (Dear 001-037), the admitted P1/P2/P3 Produce branch outcomes, the Re;IRIS unit story, Sena's Dear route as it concerns Kotone, numbered events (including 008, 009, 016, 022 and 026), support stories and idol communications, with the recorded windows its source companion names, at Source Lock 1.2 revision 88. Produce outcomes are run-conditioned alternatives, not one sequence. Exact assistance terms, family knowledge, the Producer's romantic reciprocity and the playable ガラクタロード choice remain open.; continuity `gakuen-idolmaster-mobile-game`
+- Reviewed current evidence:
+  - [`gkm-v2-monograph-fujita-kotone` — GKM V2 definitive monograph: Fujita Kotone](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md)
 
 <a id="futaba-anzu"></a>
 
