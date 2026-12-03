@@ -5,9 +5,12 @@
 recorded assessment still applies to one exact snapshot. ``work-queue`` is the
 evaluator's Git-derived work discovery, including the advisory analysis
 frontier: current analysis that has grown around an assessed subject since the
-assessment's basis without touching its evidence. Neither mode writes files,
-and neither depends on another agent's private checkpoint or on advisory
-referrals.
+assessment's basis without touching its evidence. ``evidence-gaps`` is shared
+by discovery and the evaluator: for each included subject it lists uncited
+analysis under its evidence roots, split into files discovery could enroll and
+files whose authority metadata must first be completed by their project. No
+mode writes files, and none depends on another agent's private checkpoint or
+on advisory referrals.
 """
 
 from __future__ import annotations
@@ -22,6 +25,7 @@ from typing import Any, Mapping, Sequence
 
 from character_index_core import (
     ABSENT_LAYOUT,
+    AUTHORITY_KEYS,
     CURRENT_CLAIM_STATUSES,
     RECONSTRUCTION_REGISTRY_PREFIX,
     AuthorityGraph,
@@ -54,6 +58,11 @@ WORK_TIERS = {
 # One file must gain this many mentions of a subject before the frontier counts
 # it. Mention growth only finds work; it is never evidence or readiness.
 DEFAULT_FRONTIER_MIN_MENTIONS = 10
+# An uncited file must name a subject this many times before the evidence-gap
+# report lists it, and each list keeps this many files by default. Like the
+# frontier, the threshold finds candidates for curation; it is never evidence.
+DEFAULT_GAP_MIN_MENTIONS = 25
+DEFAULT_GAP_LIMIT = 20
 # Kana and Han names are written without word spacing, so they match anywhere.
 _UNSPACED_SCRIPT = re.compile("[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff66-\uff9f]")
 _NAME_SEPARATORS = re.compile(r"[\s\u30fb\uff65(),]+")
@@ -173,15 +182,8 @@ def deferred_evidence_changes(
     return result
 
 
-def subject_mention_pattern(record: Mapping[str, Any]) -> re.Pattern[str] | None:
-    """Match a subject's registered names, or their distinctive parts, in analysis.
-
-    Analysis usually names a character by one part of the registered name
-    ("Julius" for "Julius Juukulius"), so the preferred name and each
-    unambiguous alias contribute themselves and every part of at least three
-    characters that is not a number and does not start in lower case (dropping
-    particles such as "van"). Longer names win at the same position.
-    """
+def subject_mention_terms(record: Mapping[str, Any]) -> set[str]:
+    """The names, and distinctive name parts, that ``subject_mention_pattern`` matches."""
 
     aliases = [*record.get("entity_aliases", []), *record.get("subject_aliases", [])]
     names = [record.get("preferred_name")] + [
@@ -197,6 +199,20 @@ def subject_mention_pattern(record: Mapping[str, Any]) -> re.Pattern[str] | None
             for part in _NAME_SEPARATORS.split(name)
             if len(part) >= 3 and not part[0].islower() and not part.isdigit()
         )
+    return terms
+
+
+def subject_mention_pattern(record: Mapping[str, Any]) -> re.Pattern[str] | None:
+    """Match a subject's registered names, or their distinctive parts, in analysis.
+
+    Analysis usually names a character by one part of the registered name
+    ("Julius" for "Julius Juukulius"), so the preferred name and each
+    unambiguous alias contribute themselves and every part of at least three
+    characters that is not a number and does not start in lower case (dropping
+    particles such as "van"). Longer names win at the same position.
+    """
+
+    terms = subject_mention_terms(record)
     if not terms:
         return None
     alternatives = [
@@ -208,6 +224,24 @@ def subject_mention_pattern(record: Mapping[str, Any]) -> re.Pattern[str] | None
 
 def _mention_count(pattern: re.Pattern[str], data: bytes) -> int:
     return sum(1 for _match in pattern.finditer(data.decode("utf-8", "replace")))
+
+
+def evidence_roots(record: Mapping[str, Any]) -> tuple[str, ...]:
+    """The ``series/<slug>`` or ``studies/<slug>`` roots of a row's reviewed evidence."""
+
+    return tuple(
+        sorted(
+            {
+                "/".join(item["repository_path"].split("/")[:2])
+                for item in record.get("evidence", [])
+                if isinstance(item, Mapping)
+                and item.get("review_state") == "REVIEWED"
+                and isinstance(item.get("repository_path"), str)
+                and item["repository_path"].startswith(("series/", "studies/"))
+                and item["repository_path"].count("/") >= 2
+            }
+        )
+    )
 
 
 def _git_blob_id(data: bytes, length: int) -> str:
@@ -280,19 +314,7 @@ def analysis_frontier(
         if subject not in patterns:
             patterns[subject] = subject_mention_pattern(record)
         pattern = patterns[subject]
-        roots = tuple(
-            sorted(
-                {
-                    "/".join(item["repository_path"].split("/")[:2])
-                    for item in record.get("evidence", [])
-                    if isinstance(item, Mapping)
-                    and item.get("review_state") == "REVIEWED"
-                    and isinstance(item.get("repository_path"), str)
-                    and item["repository_path"].startswith(("series/", "studies/"))
-                    and item["repository_path"].count("/") >= 2
-                }
-            )
-        )
+        roots = evidence_roots(record)
         if pattern is None or not roots:
             continue
         basis = assessments[index]["assessment_scope"]["basis_commit"]
@@ -347,6 +369,148 @@ def analysis_frontier(
                 }
             )
     return result
+
+
+def _authority_fields_present(data: bytes) -> list[str]:
+    """Top-level authority-quartet keys in a file's opening front matter, without validating it."""
+
+    if not data.startswith(b"---\n"):
+        return []
+    lines = data.decode("utf-8", "replace").split("\n")
+    closing = next((index for index in range(1, len(lines)) if lines[index] == "---"), len(lines))
+    return sorted(
+        key for key in AUTHORITY_KEYS if any(line.startswith(f"{key}:") for line in lines[1:closing])
+    )
+
+
+def evidence_gaps(
+    snapshot: GitSnapshot,
+    authority: AuthorityGraph,
+    discovery: Sequence[Mapping[str, Any]],
+    *,
+    subjects: Sequence[str] = (),
+    min_mentions: int = DEFAULT_GAP_MIN_MENTIONS,
+    limit: int = DEFAULT_GAP_LIMIT,
+) -> dict[str, Any]:
+    """List analysis about each included subject that its discovery row does not cite.
+
+    For every ``INCLUDED`` row, the tracked Markdown files under the roots of
+    its reviewed evidence that the row does not cite, and that name the
+    subject at least ``min_mentions`` times, are reported in one of two lists:
+
+    - ``eligible_unenrolled``: current authority (canonical or provisional)
+      that discovery could enroll after its usual evidence review;
+    - ``authority_metadata_debt``: files whose front matter is incomplete,
+      absent or invalid, so nothing can cite them until the project's author
+      completes it. ``authority_fields_present`` distinguishes a partial
+      quartet from none.
+
+    Superseded, historical and draft files are only counted. Mentions find
+    candidates; they never establish that a file is about the subject, that it
+    is reviewed analysis, or that it should be enrolled, which stays
+    discovery's curation judgment. ``limit`` caps each list (0 for no cap),
+    and ``omitted`` counts what the cap left out. The report writes nothing.
+    """
+
+    if min_mentions < 1:
+        raise DomainError("evidence-gap mention threshold must be at least 1")
+    if limit < 0:
+        raise DomainError("evidence-gap limit must be at least 0")
+    included = [
+        record
+        for record in discovery
+        if isinstance(record.get("analysis_subject_id"), str) and record.get("curation_status") == "INCLUDED"
+    ]
+    known = {record["analysis_subject_id"] for record in included}
+    selected = set(subjects)
+    unknown = sorted(selected - known, key=lambda value: value.encode("utf-8"))
+    if unknown:
+        raise DomainError(f"not an INCLUDED discovery subject: {unknown}")
+    cited_by: dict[str, set[str]] = {}
+    for record in included:
+        for item in record.get("evidence", []):
+            if isinstance(item, Mapping) and isinstance(item.get("repository_path"), str):
+                cited_by.setdefault(item["repository_path"], set()).add(record["analysis_subject_id"])
+    markdown: dict[str, list[str]] = {}
+    for path in sorted(snapshot.entries, key=lambda value: value.encode("utf-8")):
+        entry = snapshot.entries[path]
+        if path.startswith(("series/", "studies/")) and path.endswith(".md") and entry.qualifies_as_evidence:
+            parts = path.split("/")
+            if len(parts) >= 3:
+                markdown.setdefault("/".join(parts[:2]), []).append(path)
+    texts: dict[str, str] = {}
+    report: list[dict[str, Any]] = []
+    totals = {"authority_metadata_debt": 0, "eligible_unenrolled": 0, "noncurrent": 0}
+    for record in sorted(included, key=lambda item: item["analysis_subject_id"].encode("utf-8")):
+        subject = record["analysis_subject_id"]
+        if selected and subject not in selected:
+            continue
+        roots = evidence_roots(record)
+        pattern = subject_mention_pattern(record)
+        if pattern is None or not roots:
+            continue
+        terms = tuple(subject_mention_terms(record))
+        cited = {
+            item["repository_path"]
+            for item in record.get("evidence", [])
+            if isinstance(item, Mapping) and isinstance(item.get("repository_path"), str)
+        }
+        lists: dict[str, list[dict[str, Any]]] = {"authority_metadata_debt": [], "eligible_unenrolled": []}
+        noncurrent = 0
+        for root in roots:
+            for path in markdown.get(root, []):
+                if path in cited:
+                    continue
+                data = snapshot.entries[path].data
+                if path not in texts:
+                    texts[path] = data.decode("utf-8", "replace")
+                text = texts[path]
+                # Every match is an occurrence of some term, so the substring
+                # counts bound the match count and skip most files cheaply.
+                if sum(text.count(term) for term in terms) < min_mentions:
+                    continue
+                mentions = sum(1 for _match in pattern.finditer(text))
+                if mentions < min_mentions:
+                    continue
+                classification = authority.classification(path)
+                item: dict[str, Any] = {
+                    "authority": classification,
+                    "bytes": len(data),
+                    "enrolled_on": sorted(cited_by.get(path, ()), key=lambda value: value.encode("utf-8")),
+                    "mentions": mentions,
+                    "repository_path": path,
+                }
+                if authority.current_eligible(path):
+                    lists["eligible_unenrolled"].append(item)
+                elif classification in {"UNCLASSIFIED_LEGACY", "INVALID"}:
+                    item["authority_fields_present"] = _authority_fields_present(data)
+                    lists["authority_metadata_debt"].append(item)
+                else:
+                    noncurrent += 1
+        if not any(lists.values()) and not noncurrent:
+            continue
+        subject_report: dict[str, Any] = {
+            "analysis_subject_id": subject,
+            "cited_evidence_bytes": sum(
+                len(snapshot.entries[path].data) for path in sorted(cited) if path in snapshot.entries
+            ),
+            "evidence_roots": list(roots),
+            "noncurrent_omitted": noncurrent,
+            "omitted": {},
+        }
+        totals["noncurrent"] += noncurrent
+        for name, items in lists.items():
+            items.sort(key=lambda value: (-value["mentions"], value["repository_path"].encode("utf-8")))
+            totals[name] += len(items)
+            kept = items if limit == 0 else items[:limit]
+            subject_report[name] = kept
+            subject_report["omitted"][name] = len(items) - len(kept)
+        report.append(subject_report)
+    return {
+        "min_mentions": min_mentions,
+        "subjects": report,
+        "totals": totals,
+    }
 
 
 def work_queue(
@@ -464,7 +628,7 @@ def work_queue(
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["currentness", "work-queue"])
+    parser.add_argument("mode", choices=["currentness", "work-queue", "evidence-gaps"])
     parser.add_argument("--repo", type=Path)
     parser.add_argument("--snapshot", choices=["index", "commit"], default="commit")
     parser.add_argument("--commit")
@@ -486,13 +650,53 @@ def main(argv: Sequence[str] | None = None) -> int:
         default=DEFAULT_FRONTIER_MIN_MENTIONS,
         help="mentions of a subject one file must gain before the analysis frontier counts it",
     )
+    parser.add_argument(
+        "--subject",
+        action="append",
+        default=[],
+        help="evidence-gaps: limit the report to these INCLUDED subjects",
+    )
+    parser.add_argument(
+        "--gap-min-mentions",
+        type=int,
+        default=DEFAULT_GAP_MIN_MENTIONS,
+        help="evidence-gaps: mentions of a subject an uncited file needs before it is listed",
+    )
+    parser.add_argument(
+        "--gap-limit",
+        type=int,
+        default=DEFAULT_GAP_LIMIT,
+        help="evidence-gaps: files kept in each list per subject; 0 keeps all",
+    )
     args = parser.parse_args(argv)
     if args.deferred and not args.since:
         parser.error("--deferred requires --since, the checkpoint the deferral was recorded at")
     if args.frontier_min_mentions < 1:
         parser.error("--frontier-min-mentions must be at least 1")
+    if args.gap_min_mentions < 1:
+        parser.error("--gap-min-mentions must be at least 1")
+    if args.gap_limit < 0:
+        parser.error("--gap-limit must be at least 0")
+    if args.mode != "evidence-gaps" and args.subject:
+        parser.error("--subject is valid only with evidence-gaps")
     root = args.repo.resolve() if args.repo else Path(__file__).resolve().parents[1]
     snapshot = _snapshot(root, args.snapshot, args.commit)
+    if args.mode == "evidence-gaps":
+        # Discovery and authority only: the report does not read the
+        # reconstruction registry, so the discovery agent can run it too.
+        output = {"comparison": snapshot.identity}
+        output.update(
+            evidence_gaps(
+                snapshot,
+                AuthorityGraph(snapshot),
+                load_discovery_snapshot_records(snapshot),
+                subjects=args.subject,
+                min_mentions=args.gap_min_mentions,
+                limit=args.gap_limit,
+            )
+        )
+        print(json.dumps(output, ensure_ascii=False, sort_keys=True, indent=2))
+        return 0
     assessments, discovery, evaluation = load_state(snapshot, root)
     if evaluation.errors:
         for error in evaluation.errors:

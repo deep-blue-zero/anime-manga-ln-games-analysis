@@ -37,6 +37,7 @@ from character_index_core import (  # noqa: E402
     evidence_set_digest,
     is_discovery_output,
     is_reconstruction_output,
+    load_discovery_snapshot_records,
     load_reconstruction_policy,
     parse_evidence_ref,
     read_discovery_registry,
@@ -58,6 +59,7 @@ from reconstruction_status import (  # noqa: E402
     _discovery_at,
     analysis_frontier,
     deferred_evidence_changes,
+    evidence_gaps,
     main as reconstruction_status_main,
     subject_mention_pattern,
     work_queue,
@@ -1472,6 +1474,114 @@ class AnalysisFrontierTests(GitRepositoryFixture):
         self.assertEqual(claim["paths"], [{"mention_growth": 12, "repository_path": reading}])
         # A checkpoint older than the basis never widens the comparison.
         self.assertEqual(self._frontier(candidate(head, self.digest), since=self.commit, deferred=[SUBJECT]), {})
+
+
+@unittest.skipUnless(importlib.util.find_spec("jsonschema"), "jsonschema is not installed")
+class EvidenceGapTests(GitRepositoryFixture):
+    """Uncited analysis about an included subject is listed by what would let it be cited."""
+
+    CORE = "series/example/CORE.md"
+    LEGACY_CORE = "series/example/LEGACY_CORE.md"
+    NOTES = "series/example/NOTES.md"
+    HISTORICAL = "series/example/HISTORICAL.md"
+    PASSING = "series/example/PASSING.md"
+    ELSEWHERE = "series/other/ALICE_ELSEWHERE.md"
+
+    def _write(self, path: str, data: bytes) -> None:
+        target = self.repository / Path(path)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+
+    def setUp(self) -> None:
+        super().setUp()
+        many = b"Alice decides.\n" * 30
+        self._write(self.CORE, authority_artifact(b"# Core\n" + many))
+        self._write(self.LEGACY_CORE, b'---\nstatus: "canonical core; provisional"\n---\n# Core\n' + many)
+        self._write(self.NOTES, b"# Notes\n" + many)
+        self._write(
+            self.HISTORICAL,
+            b"---\nstatus: historical_legacy\nsupersedes: []\nsuperseded_by: []\n"
+            b"do_not_use_as_current_authority: true\n---\n# Old\n" + many,
+        )
+        self._write(self.PASSING, authority_artifact(b"# Ensemble\n" + b"Alice waves.\n" * 3))
+        self._write(self.ELSEWHERE, authority_artifact(b"# Other\n" + many))
+        self.head = self._commit(
+            "uncited analysis",
+            self.CORE, self.LEGACY_CORE, self.NOTES, self.HISTORICAL, self.PASSING, self.ELSEWHERE,
+        )
+
+    def _gaps(self, **kwargs: object) -> dict[str, object]:
+        snapshot = GitSnapshot.from_commit(self.repository, self.head)
+        records = load_discovery_snapshot_records(snapshot)
+        return evidence_gaps(snapshot, AuthorityGraph(snapshot), records, **kwargs)
+
+    def test_uncited_files_are_split_into_enrollable_and_metadata_debt(self) -> None:
+        report = self._gaps()
+        self.assertEqual(report["min_mentions"], 25)
+        self.assertEqual(
+            report["totals"], {"authority_metadata_debt": 2, "eligible_unenrolled": 1, "noncurrent": 1}
+        )
+        (subject,) = report["subjects"]
+        self.assertEqual(subject["analysis_subject_id"], SUBJECT)
+        self.assertEqual(subject["evidence_roots"], ["series/example"])
+        self.assertEqual(subject["cited_evidence_bytes"], len(authority_artifact()))
+        self.assertEqual(subject["noncurrent_omitted"], 1)
+        self.assertEqual(subject["omitted"], {"authority_metadata_debt": 0, "eligible_unenrolled": 0})
+        self.assertEqual(
+            subject["eligible_unenrolled"],
+            [
+                {
+                    "authority": "CANONICAL_CURRENT",
+                    "bytes": len((self.repository / self.CORE).read_bytes()),
+                    "enrolled_on": [],
+                    "mentions": 30,
+                    "repository_path": self.CORE,
+                }
+            ],
+        )
+        debt = {item["repository_path"]: item for item in subject["authority_metadata_debt"]}
+        self.assertEqual(set(debt), {self.LEGACY_CORE, self.NOTES})
+        self.assertEqual(debt[self.LEGACY_CORE]["authority"], "UNCLASSIFIED_LEGACY")
+        self.assertEqual(debt[self.LEGACY_CORE]["authority_fields_present"], ["status"])
+        self.assertEqual(debt[self.NOTES]["authority_fields_present"], [])
+
+    def test_threshold_limit_and_subject_selection(self) -> None:
+        self.assertEqual(self._gaps(min_mentions=31)["subjects"], [])
+        (subject,) = self._gaps(min_mentions=3)["subjects"]
+        self.assertEqual(
+            [item["repository_path"] for item in subject["eligible_unenrolled"]], [self.CORE, self.PASSING]
+        )
+        (limited,) = self._gaps(limit=1)["subjects"]
+        self.assertEqual(len(limited["authority_metadata_debt"]), 1)
+        self.assertEqual(limited["omitted"], {"authority_metadata_debt": 1, "eligible_unenrolled": 0})
+        self.assertEqual(len(self._gaps(subjects=[SUBJECT])["subjects"]), 1)
+        with self.assertRaisesRegex(DomainError, "not an INCLUDED discovery subject"):
+            self._gaps(subjects=["example:nobody@anime"])
+        with self.assertRaises(DomainError):
+            self._gaps(min_mentions=0)
+
+    def test_a_file_cited_by_another_subject_names_that_subject(self) -> None:
+        bob = discovery_record("example:bob@anime", evidence_path=self.CORE, curation_status="INCLUDED")
+        bob["character_entity_id"] = "example:bob"
+        bob["preferred_name"] = "Bob"
+        self._write_registry([self.record, bob])
+        self.head = self._commit("enroll Bob on the core", "characters/registry.jsonl")
+        (alice,) = [item for item in self._gaps()["subjects"] if item["analysis_subject_id"] == SUBJECT]
+        self.assertEqual(alice["eligible_unenrolled"][0]["enrolled_on"], ["example:bob@anime"])
+
+    def test_cli_needs_no_reconstruction_registry_and_rejects_misplaced_options(self) -> None:
+        code, output, _ = run_status(
+            "evidence-gaps", "--repo", str(self.repository), "--snapshot", "commit", "--commit", self.head
+        )
+        self.assertEqual(code, 0)
+        assert output is not None
+        self.assertEqual(output["comparison"], self.head)
+        self.assertEqual(output["totals"]["eligible_unenrolled"], 1)
+        code, _, stderr = run_status(
+            "currentness", "--repo", str(self.repository), "--commit", self.head, "--subject", SUBJECT
+        )
+        self.assertEqual(code, 2)
+        self.assertIn("--subject is valid only with evidence-gaps", stderr)
 
 
 @unittest.skipUnless(importlib.util.find_spec("jsonschema"), "jsonschema is not installed")
