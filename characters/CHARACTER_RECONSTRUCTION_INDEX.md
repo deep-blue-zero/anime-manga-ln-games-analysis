@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 288; `STALE` 2; `SUPERSEDED` 44
+- Recorded totals: `CANDIDATE` 289; `STALE` 2; `SUPERSEDED` 44
 
 ## Namespaces
 
@@ -50,6 +50,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`oreimo`](reconstruction_index/oreimo.md) | 2 | 2 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
+| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 1 | 1 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 1 | 1 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 1 | 1 |
@@ -284,6 +285,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `project-sekai:shizuku@game` | [`project-sekai-shizuku-game-generation-2-package-20261122-01`](reconstruction_index/project-sekai.md#project-sekai-shizuku-game-generation-2-package-20261122-01) | `CANDIDATE` | `B` | `2c737335c530e592df242ed5a376a57c59efd45d` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-02`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-01`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
+| `psycho-pass:tsunemori-akane@anime` | [`psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01`](reconstruction_index/psycho-pass.md#psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01) | `CANDIDATE` | `B` | `fbd2c92646d0e1098208776c6625c8648d10d0c5` |
 | `re-zero:anastasia-hoshin@light-novel` | [`re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01`](reconstruction_index/re-zero.md#re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `re-zero:beatrice@light-novel` | [`re-zero-beatrice-ln-v01-v15-model-20261029-01`](reconstruction_index/re-zero.md#re-zero-beatrice-ln-v01-v15-model-20261029-01) | `CANDIDATE` | `C` | `057a9b65f94da293f9eda5a5cefd11568839a094` |
 | `re-zero:crusch-karsten@light-novel` | [`re-zero-crusch-karsten-ln-v01-v16-model-20261023-01`](reconstruction_index/re-zero.md#re-zero-crusch-karsten-ln-v01-v16-model-20261023-01) | `CANDIDATE` | `C` | `297bc0d05040a24facbeb5440481b9c604de5568` |
