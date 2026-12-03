@@ -17,6 +17,8 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 > **Current scoped addition — 2026-12-03.** Q765 distinguishes Sena’s unsettled appraisal, being moved by Hiro’s singing, her judgment of Hiro as appealing, tentative support and a developmental standard. The reported earlier live is not inspected here. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
 
+**Manifest 49, scoped dialogue — 2026-12-03.** Measured festival address gives way to a quick gasp and eager questioning. The guarded SR park exchange shows practical recovery before a sharper stammer and privacy request after an addressed compliment. The corridor gives surprisal and congratulations, then slower musing and theatrical mock indignation with a more invested reading still possible. Each comparison keeps its addressee and cap. [Guarded Manifest 49 adjudication](../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md) · [Sena’s recording index](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json)
+
 ## 0. Evidence boundary
 
 This specialist reading focuses on performed dialogue, timing, facial state, posture, and relation-specific register. Exact semantic claims remain controlled by Source Lock 1.0. Chapter metrics are scene-level mixtures of Sena, other speakers, BGM, and interface audio; they are used only when the speaker share and visible state make the comparison meaningful.

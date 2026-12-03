@@ -312,7 +312,7 @@ Kotone prevents the trio from becoming an abstract meritocratic friendship.
 
 Saki's athletic upbringing, family resources, and self-management infrastructure give her far more margin for failure than Kotone's work-heavy life. Temari's specialized training prestige does not map cleanly onto ordinary practical competence. Kotone may admire both while living under constraints they cannot simply optimize away.
 
-Events and support stories repeatedly correct psychologizing interpretations of Kotone's exhaustion. Work hours, younger-sibling responsibility, sleep, school, retests, and institutional hardship support all matter.
+Events and support stories give practical reasons to consider alongside Kotone’s exhaustion, including work hours, younger-sibling responsibility, sleep, school and retests. In support 3-0024, Rinami raises work in a question and suggests investigating a possible hardship program with Kotone.
 
 A credible Saki/Temari/Kotone model therefore asks:
 
@@ -1949,3 +1949,7 @@ Hiro’s decision to ask Rinami to make the gift with her qualifies a reading of
 ## Hiro’s friendship questions and reciprocal agency — 2026-12-03
 
 Friendship takes different work at China’s home, in the bath discussion, and in the infirmary. In Q722 Hiro needs China and Ume to say what they think. In Q737 she can value the relationship in the present without requiring a permanent forecast. In Q484 Hiro’s useful input is the need she expresses and Ume and China are the people who recall the relevant visit and infer an idea. In Q724 she can welcome further company while finding another person’s values puzzling. Temari’s Q621 refusal shows that the other person may still answer a different part of the exchange. This preserves the distinction between a friendship Hiro proposes, one another person affirms, a useful practical answer and mutual consent to an undertaking. [Guarded comparisons](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Admiration, permission and practical help in three supports — 2026-12-03
+
+Sena’s bright reception of Kotone’s direct festival remark is compatible with admiration and still receives a clear refusal. The SR park offers another contrast. Temari’s inward experience of being pressed coexists with a spoken compliment after Sena has recovered her composure, and Sena’s final privacy request leaves the other person's answer open. In a separate corridor, Rinami proposes a joint hardship-aid inquiry after Kotone hesitates. This gives Kotone a way to accept an offer without a predetermined outcome. Sena’s pronounced reaction to Rinami’s praise from Kotone still allows both a comic reading and real investment. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

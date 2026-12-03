@@ -441,7 +441,7 @@ Asari's profession model: modern producers are both generalists and specialists,
 
 ### Hardship support
 
-`story_0024` explicitly names a `苦学生救済の制度`. Rinami offers to investigate it with Kotone after identifying that excessive paid work is undermining school performance. Exact eligibility, payment, or benefit type is not stated.
+`story_0024` part 03 L102–113 names a possible route through Rinami. She asks whether work left Kotone without time to study, recalls that a hardship program should exist and offers to look into it together. Work as the cause, the kind of work, the program terms, application and receipt remain open. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### Dormitory as developmental infrastructure
 

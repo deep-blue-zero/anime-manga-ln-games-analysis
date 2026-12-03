@@ -806,11 +806,9 @@ Kotone goes to a festival with a strict personal budget and spots Sena doing rou
 
 Then she watches Sena at a shooting stall. Sena performs extraordinarily well, gives the prizes to a child, and offers to win anything else the child wants. Kotone is surprised by the warmth because her direct experience of Sena has been persistent, demanding recruitment.
 
-Part 2 expands the observation. Vendors call out to Sena, offer food, and thank her for prior help. Kotone realizes Sena has broad local social capital and is genuinely liked.
+Part 2 extends the festival encounter. Two printed vendor turns offer food at L26–27 and Sena thanks them at L33. The boxes have no assigned voices, and the guarded hearing and sampled pictures give no corresponding attendant voices or models. Kotone’s own earlier observations at the shooting stall belong to part 01.
 
-Sena then detects Kotone nearby, becomes visibly delighted that Kotone was watching, and immediately misreads the admiration as willingness to join her.
-
-Kotone retreats.
+At the festival Sena’s measured inspection and thanks give way to bright, eager speech after Kotone addresses her about her popularity. Kotone’s earlier voiced aside has no inward flag, and who could hear it remains open. Sena asks whether Kotone was watching, hears her denial and reads the exchange as willingness to team up. Kotone explicitly declines. Sena ends by calling Kotone shy. Warm teasing and earnest misreading can overlap, and the refusal stands. The cap retains the completed closing turn and sampled exit states. The route of Kotone’s exit and her private motive remain open. **REVISE — Q622, 2026-12-03.** [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0025_02.txt#L20-L153) · [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#festival-courtesy-and-recruitment)
 
 ### Claim transitions
 
@@ -1096,7 +1094,7 @@ P0/P1 targets should focus on scenes where delivery could discriminate between c
 3. `csprt-2-0015_02` — Temari/Kotone katsudon sharing: degree of embarrassment, resistance, and comfortable familiarity.
 4. `csprt-2-0018_02` — Saki's offer to tape the injury and the subsequent return to rivalry. The 2026-11-25 paired review resolves the performed sequence. Application of tape remains open.
 5. `csprt-2-0021_01` — Hiro says `友達`; Temari says `違うから`; delivery needed to model label denial correctly.
-6. `csprt-2-0025_02` — Sena realizes Kotone has been watching her: shift from public composure to recruitment excitement.
+6. `csprt-2-0025_02` — **Q622 bounded answer for Juo Sena.** Public courtesy shifts to eagerness when Sena asks whether Kotone was watching. Kotone denies the premise and refuses teaming. [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#festival-courtesy-and-recruitment)
 
 ## P1
 

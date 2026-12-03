@@ -9,6 +9,21 @@
   "own_person_answers": [
     {
       "person": "Katsuragi Lilja",
+      "Q": "Q501",
+      "priority": "P1",
+      "part": "adv_event_012_main-04",
+      "windows": [
+        "43/RC",
+        "43/RD"
+      ],
+      "supported_scope": "Lilja asks how to tackle Saki’s lesson, assents to the smaller steps, responds to Ume as a competitor, praises Sumika and begins a pledge to help her.",
+      "limits": "The pledge is interrupted. Lilja has no direct hallway turn. No audible L179 assent inside RC.",
+      "incremental_public_person_parts": 1,
+      "incremental_local_person_parts": 0,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Katsuragi Lilja",
       "Q": "Q538",
       "priority": "P0",
       "part": "adv_event_020_main-02",
@@ -1265,6 +1280,18 @@
       ]
     }
   ],
+  "q501_shared_recordings": {
+    "windows": [
+      "43/RC",
+      "43/RD"
+    ],
+    "adjudication": "../GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501",
+    "manifest_sha256": "7f2287177406c197b1be2fc8ffa23a9de0d7bd76ea8a266d10f339394fa3754f",
+    "independent_source_role_sha256": "eeefe0a0edf1a5c836424dca32aa94a8f699d4e629ea05e1f5c7a2c31e35988b",
+    "principal_receipt_sha256": "1c1f982e39d3f7b79ca35213de4a120ddd1eaeb50960b44cae15a6ee5298c8e5",
+    "scope": "Use the shared Event 012 adjudication for original parent and exact child clocks and hashes. This is the first public projection of one already received local own person-part. Count the two recording objects once in the shared adjudication.",
+    "recording_registry": "Shared adjudication holds two physical recording objects. The same objects support one accepted person-part per character."
+  },
   "receipt_sha256": {
     "26-principal": "5cbb66f2a60b1a25c42122271428ebe6aaf725bf0c1d8c98a37ba1732aa4f683",
     "26-semantic": "d5ff0ab6d4097892256f24c59ad0fd8b4a4f4e20b0142e2d7ad68677e0d5111f",
@@ -1277,7 +1304,7 @@
     "42-custody": "a51cf006c40781690e4ee65f54722e6b8f24613c072d6894693b1c30d71caec3",
     "26-sealed-disposition": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6"
   },
-  "readiness": "P0 Q735, Q739 and Q769 and central P1 Q501, Q523 and Q658 remain open.",
+  "readiness": "P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open.",
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
