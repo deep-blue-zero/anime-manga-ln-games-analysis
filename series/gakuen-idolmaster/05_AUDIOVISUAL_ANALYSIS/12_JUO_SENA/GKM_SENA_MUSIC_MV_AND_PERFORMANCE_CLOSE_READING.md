@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-16'
+last_updated: '2026-08-16; 2026-12-03 — Manifest 41 scoped support receiving'
 artifact_type: specialist_synthesis
 scope: CHARACTER_JUO_SENA_MUSIC_MV_PERFORMANCE
 character: Juo Sena / 十王星南
@@ -14,6 +14,8 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
 
 # JUO SENA — MUSIC, MV, AND PERFORMANCE CLOSE READING
+
+> **Current recording scopes — 2026-12-03.** Read the [character-local current reconciliation](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md) for accepted edition and performance qualifications. The [three-scene support adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) adds only dialogue-score and reported-performance distinctions, with its own source/guard limits. Historical song metrics and release accounting below are unchanged.
 
 ## 0. Evidence architecture
 
@@ -168,3 +170,11 @@ Sena does not disappear when she ceases to monopolize the frame. This is the str
 ## 14. Final musical formulation
 
 > **Sena's musical identity is the disciplined modulation of attention geometry. The crown repertoire creates height, ceremony, and collective obligation. The diva repertoire creates proximity, fashion, sensuality, and bodily self-possession. Relational repertoire lets novice memory, fanhood, embarrassment, and shared center travel back toward her. None is the hidden truth behind the others. The mature Sena is powerful because she can change the mechanism of command without losing continuity—and because `赤裸々` and `Star-mine` begin to make that command answerable.**
+
+## Manifest 41 dialogue-score dramaturgy — 2026-12-03
+
+Q765 separates musical impact as testimony from an inspected musical performance. Sena says Hiro’s singing moved Sena and separately says she felt Hiro was an appealing idol, while calling the reported live barely viable. That conjunction matters to Sena’s evaluative identity: personal attraction and a developmental standard can coexist. It does not independently establish how Hiro sang or certify an official rating.
+
+The source’s daily-001 stop at L75 frames the tentative council-support proposal and Hiro’s question; pretty-001 at L90 accompanies Sena’s explicit rejection of the scouting label. Native listeners report a bare interval and piano/string re-entry. These are qualitative dramaturgical observations, not an absolute zero-energy measurement or a new song/stem identification. No completed support, scouting or later performance follows.
+
+[Source/recording identities, exact guards and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Individual Gate E remains OPEN; Source Lock 1.2 rev88 is unchanged.

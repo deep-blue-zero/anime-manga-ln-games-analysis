@@ -10,7 +10,7 @@ source_boundary: 27 logical audiovisual objects plus Source Lock 1.0 textual con
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-22'
+last_updated: '2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving'
 parent_authority: GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md
 title: Himesaki Rinami AV Evidence and Metrics Matrix
 legacy_supersession_notes:
@@ -81,3 +81,15 @@ This matrix routes earlier textual claims and AV hypotheses to current dispositi
 ## 3. Track discipline
 
 Dear 036's Prima Stella title is authoritative within D-RINAMI only. Series-3 conditional fragments remain separate. Modular song communications and common-song performances test trait, craft, and musical identity; they are not silently assembled into one total chronology.
+
+## Separate Q708 support-state answer — 2026-12-03
+
+The new scene adds an instance of receiving admiration relevant to AV-RINAMI-05’s returned attention; it does not close AV-RINAMI-06’s broader reopen condition or project a Dear endpoint into this support state. Earlier role, production and reciprocity propositions retain their own sources and falsifiers. In particular, no new sung progression, complete first-year performance or professional/romantic outcome is established here.
+
+| New scene-scoped row | Own evidence | Counterpressure | Transition |
+| --- | --- | --- | --- |
+| M41-RINAMI-Q708 | Six outward Rinami turns move from warmth through modest deflection to an acknowledgment, followed by separately source-marked player-heard inward resolve. | Genuine uncertainty/conventional modesty remain alternatives. China’s comparison/fan prediction stays China’s; she does not hear the inward thought. Second fade missed by sampled images; later fade/artwork excluded; no subsequent success. | STRENGTHEN local receiving and resolve; PRESERVE knowledge boundaries; OPEN unique cause and later result. |
+
+The separate Q515 command question is already answered within its own guard. Its present-day exclusion, affect alternatives and class-wide limits remain unchanged; it is not counted again here.
+
+[Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.

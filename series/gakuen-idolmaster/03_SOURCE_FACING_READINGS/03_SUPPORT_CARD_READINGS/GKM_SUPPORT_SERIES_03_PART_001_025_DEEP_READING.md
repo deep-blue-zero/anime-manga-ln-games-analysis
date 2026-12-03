@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031); STRENGTHEN of §13 with an inference-labelled reading of Misuzu's two unnamed estranged friends, dissent recorded (GKM-SAA-158); REVISE of the §25 enrolment-reason locator (HSCA-128) and of the §26 prediction and part-order wording (HSCA-115)."
+version: '1.2'
+revised: '2026-12-03 — Manifest 41 scoped support reception'
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031); STRENGTHEN of §13 with an inference-labelled reading of Misuzu's two unnamed estranged friends, dissent recorded (GKM-SAA-158); REVISE of the §25 enrolment-reason locator (HSCA-128) and of the §26 prediction and part-order wording (HSCA-115). 2026-12-03 Manifest 41: Q708 adds separate China and Rinami answers and distinguishes their two audiences in 3-0006 part 03."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -267,17 +267,19 @@ Rinami helps China with council work and casually identifies her as a plausible 
 
 Part 2 anchors their first meeting during student-council photography. China says she was terrified by powerful seniors and fearless peers; Rinami was the one person who felt immediately gentle. China therefore adopted `莉波お姉さま` not merely as an honorific flourish but as a relational reading: Rinami made a frightening institution inhabitable.
 
-Part 3 is even more important for Rinami's idol model. China says she wants to become an idol like Rinami and ranks Rinami's appeal alongside Sena's. Rinami tries to redirect the admiration toward “greater” idols. China refuses the downgrade and argues that anyone who says otherwise simply does not know Rinami well enough. Rinami finally accepts that admiration as something she should answer through effort.
+In part 3 China says she wants to become an idol like Rinami (L71). Rinami hesitates and suggests that there are greater idols to admire (L81/L88/L104). China keeps the comparison explicitly her own (L90/L101): for her, Rinami is as appealing as Sena. China predicts that Rinami’s fans would agree. She imagines that a dissenter has yet to know Rinami well, as she once did herself (L111–128). The cause of China’s earlier view stays open. Rinami tells China she should answer that belief (L132), then privately encourages herself to try (L140/L142).
+
+**Q708 guarded answers, 2026-12-03.** Native accounts report China gathering her voice before the declaration, with two uncaptioned breaths while the music recedes. Rinami’s warm welcome, hesitant redirection and outward acknowledgment have different deliveries. Listeners also hear her reverb-treated inner L140, delivered to the player after China receives the outward L132 response. Modesty, embarrassment and self-doubt remain possible in different degrees. Neither Sena nor fans are present to supply testimony, and the three greetings establish no fixed multi-day schedule. The second location fade is authored. The last in-cap frame is unfaded at parent 304.167 s, and the later fade and desk artwork fall past the guard. [Pinned part 3](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0006_03.txt#L58-L146) · [Guarded China and Rinami adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ### Claim transitions
 
-- **China ↔ Rinami — PROMOTE:** Rinami is an explicit idol-role model for China, not only a kind senior.
-- **Rinami — STRENGTHEN:** she can underestimate the idol value of relational gentleness until a recipient names it back to her.
-- **China — STRENGTHEN:** admiration is evaluative; she can reject the admired person's own self-downgrade.
+- **China ↔ Rinami — PROMOTE:** China names Rinami as the kind of idol she wants to become. Her own comparison with Sena and Rinami’s answer give that admiration separate speakers.
+- **Rinami — STRENGTHEN:** she can take a junior’s admiration seriously after trying to redirect it, then voice a distinct resolve to answer. The balance of modesty, embarrassment and doubt stays open.
+- **China — STRENGTHEN:** she makes and defends her own appraisal of Rinami after Rinami deflects it. Predicted fan agreement is part of China’s argument.
 
 ### Phase-7 implication
 
-Rinami's idol charisma should not be modeled solely through maternal/older-sister care. China explicitly experiences that care as part of what makes Rinami a desirable idol.
+China’s account of their first meeting values Rinami’s gentleness (part 2). Her part 3 declaration supplies a separate and explicit professional aspiration. These two parts show that China can admire concrete care and choose its giver as an idol model without assigning care as the sole cause of idol appeal.
 
 ---
 
@@ -729,7 +731,7 @@ The professional “wizard” role is explicitly a **performed responsibility**,
 
 ## Rinami
 
-**STRENGTHEN** — support of aspirants is part of positive vocation; institutional navigation is a care method; junior admiration can force her to update her own underestimation of idol value.
+**STRENGTHEN** — support of aspirants is part of Rinami’s positive vocation. Institutional navigation is a care method. In 0006 part 3 she moves from deflecting China’s admiration to acknowledging a responsibility to answer it and privately resolving to try.
 
 ## Sumika
 
@@ -866,6 +868,8 @@ Teacher register mixes professional instruction with playful point systems and o
 1. `story_0001/part_03` — Temari/Misuzu `夢の場所で`: determine whether delivery reads as vow, reconciliation prefigure, sadness, or mixed restraint.
 2. `story_0002/part_03` — Temari's injury/work intervention and denial after visiting Kotone's workplace.
 3. `story_0006/part_03` — Rinami receiving China's idol admiration; verify degree of self-doubt versus embarrassment.
+
+   **2026-12-03 bounded answers — China and Rinami Q708.** The distinct own-person answers share one parent guard [205.600, 304.200) s and one attended child [7.601, 106.199) s. [Received delivery, inward/outward audiences and remaining causes](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md).
 4. `story_0007/part_03` — Mao `後輩の前では完璧な王子様`: performance burden versus playful poise.
 5. `story_0012/part_03` — Temari/Misuzu nonverbal shared lesson and synchronized internal concessions.
 6. `story_0013/part_02` — Sena saying Kotone was first person she wanted to produce; measure vulnerability behind certainty.

@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25 — Carbon write-through'
+last_updated: '2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro Phase-3 AV Revision Addendum
 parent_authority: GKM_CORE_07_SHINOSAWA_HIRO.md
 ---
@@ -150,3 +150,11 @@ Hiro’s performed question and playful claim can be attributed to her. Temari�
 ## Shinosawa Hiro in the guarded event recordings — 2026-11-30
 
 N08 distinguishes performed narration from the added role and later questioning. The accounts disagree on speech reverberation. N09/N10 distinguish Hiro’s report to two peers from her direct invitation to talk to Sumika. The rest of the confession and Mao’s earshot remain unverified. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Hiro’s own Q765 spoken scope, separately from Sena’s answer on the same object. Sena first says her evaluation remains unsettled. Hiro herself proposes, with a bright/pleased cadence, that the live might not be worth discussing; Sena rejects that possible dismissal. Later Sena calls Hiro barely an idol, and Hiro borrows that actual phrase. The returned hearing and selected smile support expressed pleasure while humor, attraction to difficulty and deflection remain alternatives.
+
+Hiro subsequently invokes China’s responsibility maxim and asks for another consultation. China’s quoted sayings and the mention of Ume use Hiro’s own voice; neither absent person gains attendance or testimony. Sena’s apparent-complacency diagnosis remains her hedged perspective. **PRESERVE** the existing responsibility reading at this modular support state; **OPEN** a unique psychological cause, the uninspected earlier live and any later improvement. C’s final lexical wording is intelligible, but exact terminal vowel/breath release remains OPEN at child 115.032 s. No new Hiro singing or acoustic measurement is admitted.
+
+[Exact three-scene source and recording scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Component-level reconciliation](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

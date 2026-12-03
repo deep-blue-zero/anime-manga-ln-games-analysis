@@ -9,7 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — China complete character bundle;
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-15'
+last_updated: '2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence'
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections: adds a dated claim-disposition section (PRESERVE / STRENGTHEN / REVISE / OPEN) for CHINA-C01–C06, C08, C09, C13, C16, C21, C22, C29 and CHINA-R88-C01, and new claims CHINA-C31–C34, with A1 locators; the Source Lock 1.0 rows above are unchanged and keep the earlier formulations"
 ---
@@ -128,3 +128,11 @@ These rows record the claim dispositions of the source-to-analysis audit of 2026
 ## Guarded evidence for CHINA-C16 — Event 025
 
 **STRENGTHEN within the event guard.** China accepts responsibility for the paperwork lapse and explains Ume’s assistance. She later asks the seniors for a chance for all three juniors to answer their concerns. The two guarded scenes distinguish her earlier apology from the later request. China promises to become a dependable president by spring and then asks Ume and Misuzu for continued help. The proposal to widen their group and invite Hiro is prospective. [Guarded Event 025 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) Keep the written part 03 designation as a separate locator.
+
+## Guarded support comparison — 2026-12-03
+
+**Q645/A, local evidence relevant to CHINA-C03.** In `adv_csprt-2-0029_02.txt` L46–78 and L102–140, China’s proud assertion of closeness gives way to a subdued question when Temari qualifies it, then renewed confidence after Temari relents. China reads previous harshness benevolently and requests future strictness. The original harsh remark and an observed later training response fall outside this scene. CHINA-C03’s status, confidence and falsifier remain as recorded. This scene does not independently test repeated behavior under actual earlier correction, commanded affection (C09), family-resource fairness (C10) or fan obligation (C13).
+
+**Q708/B, additional role-model case.** In `adv_csprt-3-0006_03.txt` L58–128, China explains whom she wants to resemble and gives her own comparison with Sena. Her hypothetical fans and absent Sena supply no reply. CHINA-C22 retains its Dear chronology and bilateral test.
+
+The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. All four individual Gate E decisions remain OPEN. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).

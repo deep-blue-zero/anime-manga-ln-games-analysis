@@ -10,7 +10,7 @@ source_boundary: Four complete Dear compilations covering 001-037 at 720p or bet
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-22'
+last_updated: '2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving'
 parent_authority: GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md
 title: Himesaki Rinami — Dialogue, Register, and Voice-Acting Close Reading
 legacy_supersession_notes:
@@ -18,6 +18,8 @@ legacy_supersession_notes:
 ---
 
 # HIMESAKI RINAMI — DIALOGUE, REGISTER, AND VOICE-ACTING CLOSE READING
+
+> **Current scoped addition — 2026-12-03.** Q708 distinguishes Rinami’s modest deflection, outward acknowledgment and player-only inward resolve. It supplies no later performance or settled cause of her modesty. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
 
 ## 0. Scope and caution
 
@@ -200,3 +202,11 @@ Do not reconstruct Rinami as:
 ## 14. Compact model
 
 > **Rinami first makes the encounter safe. Under pressure she may overfunction, soften her own need, or activate the onee-san frame deliberately. Mature Rinami lets the frame become permeable: fear, tears, desire, rivalry, grief, and dependence can enter and remain visible; she names the want; then she reconnects it to a shared future without taking it back or pretending the destabilization never happened.**
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Rinami’s own Q708 scope in support 3-0006 part 03. Warm reception gives way to hesitant modest redirection when China chooses Rinami as her idol model. Genuine uncertainty and conventional politeness retain competing weights. Rinami’s outward response that she must answer such trust is followed by a separately marked player-heard inward exhortation to try. The source roles and native reported reverberant delivery distinguish those audiences; China does not hear the inward thought.
+
+Rinami does not adopt China’s Sena comparison as her own equal rating. Fan agreement remains China’s prediction, and no later success or singing follows. The second montage fade is authored but missed between sampled stills; post-cap fade/artwork are excluded. **OPEN** deep single-cause motives, fan testimony and future outcomes. The already-received Q515 classroom-command scope remains correct and separate; this Q708 addition supplies no second Q515 answer or Gate E closure.
+
+[Exact source/recording guards and native component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). These qualitative native returns add no voice-isolated measurements, continuous motion or whole-character Gate E closure.

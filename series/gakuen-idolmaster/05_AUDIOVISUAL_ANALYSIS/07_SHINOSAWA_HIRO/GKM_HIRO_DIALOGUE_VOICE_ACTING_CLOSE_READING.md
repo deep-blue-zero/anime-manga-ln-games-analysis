@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: '2026-09-10; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro Dialogue and Voice-Acting Close Reading
 parent_authority: GKM_HIRO_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
@@ -22,11 +22,13 @@ parent_authority: GKM_HIRO_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 # SHINOSAWA HIRO — DIALOGUE AND VOICE-ACTING CLOSE READING
 
+> **Current scoped addition — 2026-12-03.** Q765 separates Hiro’s own first joking possible dismissal, Sena’s rejection and Hiro’s later borrowing of Sena’s actual phrase. Pleasure and recalled responsibility coexist; deep motive and final acoustic release stay open. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
+
 ## 0. Scope
 
 This specialist document distinguishes three layers: frozen dialogue semantics, freshly inspected stills of displayed dialogue and acting, and inherited auditory readings. The full toolkit rebuild freshly reviewed all eleven dialogue sources within the declared sample plan. The complete point and receipt record is in [the current claim review](SUPPORTING_DATA/FULL_REBUILD_CLAIM_REVIEW.md) and [the authored observation log](SUPPORTING_DATA/FULL_REBUILD_HIRO_OBSERVATIONS.md).
 
-No direct listening or continuous playback was performed. The new native-channel measurements describe the recorded mix, including BGM, effects, other voices and edits; they cannot establish Hiro's vocal register. A displayed pause, ellipsis or typewriter transition is not an acoustic pause. Producer messages are attributed as displayed text unless actual voiced evidence is separately established.
+No direct listening or continuous playback was performed in the September rebuild. The later Q765 section below adds separately received native listening and sampled pictures without recertifying those eleven original dialogue sources. The new native-channel measurements describe the recorded mix, including BGM, effects, other voices and edits; they cannot establish Hiro's vocal register. A displayed pause, ellipsis or typewriter transition is not an acoustic pause. Producer messages are attributed as displayed text unless actual voiced evidence is separately established.
 
 ## 1. Voice thesis — micro-affective deadpan
 
@@ -159,3 +161,11 @@ Producer's raw A1 messages carry the interface sound marker `sud_se_adv_message-
 ## Prior authorized execution audio-trial outcome
 
 The common [audio-model validation report](SUPPORTING_DATA/AUDIO_MODEL_REVIEW.md) records the local software/model trials. Even after input delivery was demonstrated, freeform models repeatedly confused Japanese spoken lines with song or other languages and supplied unsupported musical descriptions. Those auditory judgments were **rejected as evidence**, without selectively keeping convenient outputs. ASR has only a retrieval/alignment role checked against frozen A1 text and visible captions. It does not establish heard affect, musical form, or delivery quality. No acoustic disposition is upgraded, and the direct-listening dependency is not closed.
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, Hiro’s own Q765 spoken scope, separately from Sena’s answer on the same object. Sena first says her evaluation remains unsettled. Hiro herself proposes, with a bright/pleased cadence, that the live might not be worth discussing; Sena rejects that possible dismissal. Later Sena calls Hiro barely an idol, and Hiro borrows that actual phrase. The returned hearing and selected smile support expressed pleasure while humor, attraction to difficulty and deflection remain alternatives.
+
+Hiro subsequently invokes China’s responsibility maxim and asks for another consultation. China’s quoted sayings and the mention of Ume use Hiro’s own voice; neither absent person gains attendance or testimony. Sena’s apparent-complacency diagnosis remains her hedged perspective. **PRESERVE** the existing responsibility reading at this modular support state; **OPEN** a unique psychological cause, the uninspected earlier live and any later improvement. C’s final lexical wording is intelligible, but exact terminal vowel/breath release remains OPEN at child 115.032 s. No new Hiro singing or acoustic measurement is admitted.
+
+[Exact source/recording guards and native component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). These qualitative native returns add no voice-isolated measurements, continuous motion or whole-character Gate E closure.

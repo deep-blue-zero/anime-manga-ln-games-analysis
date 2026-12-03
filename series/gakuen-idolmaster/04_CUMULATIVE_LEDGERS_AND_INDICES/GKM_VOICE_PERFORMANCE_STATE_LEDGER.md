@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -552,3 +552,15 @@ STRENGTHEN the scene-specific contrast between A’s crying-style positive appra
 **STRENGTHEN** school, peer and public contrasts. K01 instruction and childhood teasing occur in the same room. K03 gives a rebuke that escalates after the contested appraisal. W16 C catches what starts as enjoyment and shifts to study in a voiced false start. D takes an insistent entry and a later warmer tone into a different relationship with Kotone. In Q798 B, projection retreats for the admission of complacency, then increases for the appeal to fans. The opposite interview supplies context. Q694 pairs the raised protest with a hushed and qualified decision, Q806 places a heard pet-directed softness beside denial to Ume, and Q808 gives a situational shift as Tsubame withdraws her earlier question. Q750 embarrassment turns into a bid to sing the school's song. The R05 contrast between sharp rebuke, a low rising question and a return to the agenda leaves affect open.
 
 The short recorded *Garakuta Road* stage gives stronger phrase-level evidence than these spoken comparisons. Answering shouts and a placed sung exclamation put a musical structure beside the fan appeal. The other rendered solos give stage and arrangement comparisons. Whole-scene fine motion and isolated vocal production remain outside this coverage. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Heard delivery in three guarded support scenes — 2026-12-03
+
+| Own-person scope | Qualitative native listening in the exact guard | Attribution and ceiling |
+| --- | --- | --- |
+| China Q645, A | An emphatic affirmation of closeness gives way to a subdued question and a more earnest account of Temari. | Temari’s recoil and later permission are distinct from her warning and refusal to apologize. Exasperation and annoyance both remain possible. Temari’s final reverberant thought is player-heard, with its exact decay open. |
+| China Q708, B | The listeners describe China gathering her voice before naming Rinami as her model, with two reported uncaptioned breaths in the musical pause. | China’s later comparison and prediction about Rinami’s fans are her own outward speech. The subjective force of the breaths and what prompted her earlier change of opinion remain open. |
+| Rinami Q708, B | Warm greetings lead to a more hesitant deflection, an outward answer and a separately voiced, reverberant inward resolution. | Pinned inner marking distinguishes the final private thought from the response that China hears. The mix and timing support this local contrast while leaving the relative weight of modesty and self-doubt open. |
+| Sena Q765, C | The scene moves through unsettled assessment, admiration and a measured council proposal before Sena explicitly rejects the scouting comparison. | Sena’s stated response to Hiro’s singing is separate from her appraisal of the live and her judgment of Hiro as an idol. The live itself lies outside this recording. |
+| Hiro Q765, C | Listeners hear pleasure first when Hiro suggests her own possible dismissal and later when she borrows Sena’s actual wording. A steadier closing request follows her invocation of responsibility. | Neither delivery establishes a unique motive. The final lexical wording is intelligible in the capped verification, with the final vowel reaching the edge and exact release open. |
+
+Three original media-first accounts and the distinct verifier’s capped audio support these heard contrasts. Pinned Japanese and selected frames supply separate role and staging anchors. The evidence remains qualitative and scene-specific. [Guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Role, clip and disagreement records](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md)

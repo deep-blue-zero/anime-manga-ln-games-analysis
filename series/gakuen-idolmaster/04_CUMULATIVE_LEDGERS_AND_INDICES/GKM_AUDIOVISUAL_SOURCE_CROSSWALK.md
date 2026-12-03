@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.5"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Manifest 41 guarded support editions; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-15"
 revision_note: "v2.5 correction (source-to-analysis audit 2026-11-15; transitions REVISE in scope and STRENGTHEN): the SUGAR FLAVOR commu row now names both non-additive C4 commu versions (GKM-SAA-076); AV-HKNE-R88-05 records the Kanae step backgrounds as AV-C staging evidence (GKM-SAA-265); no media identity changed"
 status: "active; Phase-3 character audiovisual crosswalk complete at 13/13"
@@ -590,3 +590,15 @@ SRC-0026, Sena Dear 028–037, public recording jcGJEob4Was, has SHA-256 21073da
 ## Amaya Tsubame — exact guarded joins, 2026-12-03
 
 The eleven guarded observations from cumulative manifests 25, 28, 32 and 34 use parent and child SHA-256 identities and the pinned Japanese objects at Source Lock 1.2 rev 88. The search/recording edition IDs, matched packet counts and stream-specific rational shifts are in the [guarded recording index](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json). The two retained local media editions for Q694 and Q806 carry no asserted provider equivalence. Q798’s two interview guards share a captured parent but have separate subjects. Nominal parent ranges can differ from exact audio and video transforms. Subtitle and heard-edge limits belong to their own clocks. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Three guarded support editions for China, Rinami, Sena and Hiro — 2026-12-03
+
+Three distinct original Japanese game recordings bind to three already admitted Source Lock 1.2 revision 88 scripts and five received person scopes. Original exclusion bounds, attended child bounds and actual stream projections have separate clocks. Durations, complete parent and child hashes, packet-matching rational offsets and frame anchors are in the [source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json). [Guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
+| Guard | Pinned source and own-person scope | Original edition | Nominal original / attended child, half-open seconds |
+| --- | --- | --- | --- |
+| A | [adv_csprt-2-0029_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0029_02.txt), China Q645 | [L3iNJ_5trPU](https://www.youtube.com/watch?v=L3iNJ_5trPU), retained 360p30 game capture | [113.500, 196.500) / [5.501, 88.499) |
+| B | [adv_csprt-3-0006_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0006_03.txt), China Q708 and Rinami Q708 | [ATtqCFObN-A](https://www.youtube.com/watch?v=ATtqCFObN-A), retained 360p30 game capture | [205.600, 304.200) / [7.601, 106.199) |
+| C | [adv_csprt-3-0066_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt), Sena Q765 and Hiro Q765 | [4AJf773uU4Y](https://www.youtube.com/watch?v=4AJf773uU4Y), retained 360p30 game capture | [214.400, 320.100) / [9.334, 115.032) |
+
+In B the last in-cap picture is unfaded at original 304.167 s. The fade at 304.367 s and desk artwork at 304.600 s are outside the guard. In C the retained native Japanese words govern the audio identity despite the parent audio stream’s English tag. Hiro’s closing words are intelligible, with exact final vocal release open at the child cap.

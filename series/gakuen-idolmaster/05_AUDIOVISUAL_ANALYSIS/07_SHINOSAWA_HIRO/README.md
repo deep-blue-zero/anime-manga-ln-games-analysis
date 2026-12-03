@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Shinosawa Hiro — audiovisual analysis
@@ -54,3 +54,7 @@ The latest guarded support observations cover Q766/A. The comparison identifies 
 ## Shinosawa Hiro in the guarded event recordings — 2026-11-30
 
 Two Event 018 parts cover Hiro’s delivery in the altered ending and separate disclosures to peers. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+Q765 separates Hiro’s own first joking possible dismissal, Sena’s rejection and Hiro’s later borrowing of Sena’s actual phrase. Pleasure and recalled responsibility coexist; deep motive and final acoustic release stay open. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). All four character Gate E decisions remain OPEN. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.
