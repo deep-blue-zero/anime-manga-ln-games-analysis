@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.18"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Systems I + II and Kaya Rinha evidence matrix"
 ---
 
@@ -1085,3 +1085,7 @@ The earlier E001/E004 row said “secure attachment permits Lilja's independent 
 The prior Dear 022–026 ledger used “insults him in Kansai dialect and storms 100 Pro alone.” The movement and dialect limits now follow the qualified D evidence while the standing promise and two-sided production transition remain grounded in the longer written arc. The Kotone family/Producer revision and the separate Kotone/Lilja HSCA-156 wording remain in their own rows.
 
 [Mao guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## China’s friendship, family account and division of work — 2026-12-03
+
+China and Hiro’s friendship starts with a difference in how they experience poor standing (RA). China accepts play once she understands a quarrel will be pretended (A). China describes learning to meet difficulty by imagining Hiro’s smile, while Hiro’s reciprocal report and quotations stay Hiro’s (B). In CX1 and CX2 China offers purpose and remembered preferences; Misuzu takes menu initiative and Ume describes the shared work. In CX3 China responds to Kotone’s apology with a recollection, present reassurance and prospective invitation. Close-in-age family is unnamed. These exchanges do not give China access to another person’s inward line. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

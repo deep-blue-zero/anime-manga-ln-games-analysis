@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -800,3 +800,7 @@ These shifts delimit recipient, role and stance in the named scenes. Exact motiv
 - **Sumika.** Her Q646 outward L141 precedes the formally inward hedge at L148. In Q647 her initially unnamed filtered voice precedes the reveal. Her later 「から？」 qualifies where she thinks she heard the praise. Q761’s speech over darkness has spatial coloring, with the source’s inner flag absent. These sound and source distinctions leave in-world audience and private motive governed by the particular scene.
 
 The pinned written role and reported voice quality remain separate. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## Kuramoto China across familiar peers and formal exchanges — 2026-12-03
+
+China’s outward L112 self-report in RA, the wordplay of best friends’ `痴話げんか` in Support 2-0068, her B account of an imagined Hiro, the juniors’ earned-money proposal and her gracious reception of council appraisal share cultivated language across different purposes. E007 L431 is an inward line from China, not part of her outward encouragement. In CX3 the emphasis on `家族` names no relative. Kotone’s L117 shows ten ellipsis glyphs, thirty rendered dots and no trailing period. The fktn-007 audio assignment and the historically heard nonlexical response do not make it a stated thought. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

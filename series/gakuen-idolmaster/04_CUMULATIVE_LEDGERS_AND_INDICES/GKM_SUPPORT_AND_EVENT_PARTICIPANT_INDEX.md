@@ -444,3 +444,21 @@ The [revision 86 support reading](../03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_R
 | D-SENA 034 (SL1.1) | Dear (host track) | Temari regrets missing the H.I.F. (delta, verifier fix V1) | C1 @ D-SENA | `adv_dear_jsna_034.txt` L79–L493 (L457) |
 
 These rows record host-track states only (GKM-SAA-048); they do not merge tracks.
+
+## Guarded China and Misuzu participation keys — 2026-12-03
+
+| Person, priority and question | Source part and guards | Current scope and remaining limit |
+| --- | --- | --- |
+| Kuramoto China P1 Q466 | `adv_event_002_main-01` · 43/RA | China speaks anxiety aloud, jokes about last place and resolves to continue. China/Hiro carry L233 and Ume/Hiro carry L342. Later standing and exact decay stay open. |
+| Kuramoto China P0 Q485 | `adv_event_007_main-03` · 26/H01 | China’s spoken tact, player-facing L431 and turn toward Temari’s singing. L469 is a hypothetical reaction. |
+| Kuramoto China P1 Q486 | `adv_event_007_main-04` · 26/H02 | China and Temari separately answer why they wanted to be idols. China protests teasing evasion, then asks what Temari said at L468. Full uptake is open at the cut. |
+| Kuramoto China P0 Q487 | `adv_event_007_main-05` · 26/H03, 26/H04, 26/H05 | China acts practically in a blackout and admits stage fear. Temari’s short backed English solo and the later spoken group cue are distinct. |
+| Kuramoto China P0 Q497 | `adv_event_011_main-04` · 26/H08 | China offers a conditional casting reversal and says she will ask the organizers. China is absent from H07. The existing H08 recording also supports Mao separately. |
+| Kuramoto China P1 Q577 | `adv_event_025_main-03` · 45/CX1 | China proposes the juniors’ earned funds, labor and gratitude. Misuzu separately offers the menu and states her reasons. Payment and Ume’s following report plan remain outside the answer. |
+| Kuramoto China P1 Q578 | `adv_event_025_main-04` · 45/CX2 | China recalls tastes and answers Tsubame’s praise. Three juniors contribute. Misuzu’s idea and China’s earlier work report are written elsewhere. No office is conveyed. |
+| Kuramoto China P0 Q679 | `adv_csprt-2-0068_01` · 37/A | China applies the proverb, reacts with alarm and agrees to a pretend tiff between close friends. No enacted quarrel follows in the cap. |
+| Kuramoto China P1 Q779 | `adv_csprt-3-0075_02` · 45/CX3 | China recalls the past, reassures Kotone and invites her and her younger sisters. The unnamed close-in-age family reference and future outing remain bounded. |
+| Kuramoto China P0 Q792 | `adv_csprt-3-0088_03` · 37/B | China imagines Hiro enjoying difficult practice. Hiro performs her own two imagined China quotes. China and Ume are carried by the paired L67 voice assets. |
+| Hataya Misuzu P1 Q577 | `adv_event_025_main-03` · 45/CX1 | Misuzu asks why, gives the time-sparing rationale, volunteers for the menu and names her own and others’ interests. L345 is outside. |
+
+Zero extra credit applies to comparison-only participants. Misuzu Q577 is independent; her CX2 offers are context. Neither any H07 presence for China nor Q779 own-person credit for Kotone is entered. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
