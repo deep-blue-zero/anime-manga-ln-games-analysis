@@ -50,32 +50,32 @@ This is a modeling ledger, not a shipping chart. Intimacy, admiration, dependenc
 ### Kanon → Keke
 
 - **State:** newly met; Keke identifies Kanon through singing and attempts recruitment.
-- **What Keke activates:** exposure of Kanon's disowned musical desire; protective impulse when Keke is dismissed; possibility of participating through helping someone else.
-- **Behavior:** initial avoidance/resistance; later sustained defense of Keke against Ren; eventually accepts reciprocal support rather than remaining only helper.
-- **Speech effect:** can speak assertively *for Keke* while remaining hesitant about herself.
-- **Uncertainty:** no stable friendship hierarchy or dependency should yet be inferred.
+- **What Keke brings into view:** Kanon's ongoing affection for song, her wish to help someone with a specified ambition, and an opportunity to try singing with a willing listener.
+- **Behavior:** resists pursuit, asks about non-singing roles, defends Keke, recruits others, says she fears burdening them, asks herself whether to try, and returns before singing. Keke speaks the closing invitation (C349–352).
+- **Speech effect:** can speak fluently for Keke to Ren and hesitantly for Keke to Sumire.
+- **Uncertainty:** reciprocal aid is enacted; its permanence, causal necessity and any membership agreement remain open. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 - **Confidence:** high locally.
 
 ### Keke → Kanon
 
 - **State:** recruiter → unusually valued prospective collaborator.
-- **What Kanon activates:** enthusiastic recognition of singing ability and persistent recruitment.
-- **Behavior:** overt praise, pursuit, repeated invitation; challenges Kanon's attempt to declare singing “over.”
-- **Relational function:** refuses Kanon's one-way arrangement in which Kanon supports Keke but excludes herself from equivalent desire/risk.
+- **What Kanon brings into view:** Keke's ability to recognize a particular voice she wants to hear again and her willingness to do recruiting work.
+- **Behavior:** praises, pursues and keeps inviting, then apologizes and recounts her earlier worry about imposing (C327). Kanon suggests trying other classes (C301–302/320–321). Kanon reciprocates the word `迷惑` (C334).
+- **Relational function:** her offer of support even if failure recurs and invitation to begin again make an alternative to one-way help. This is a local offer, not a binding guarantee or established sole cause.
 - **Confidence:** high locally.
 
 ### Kanon → Chisato
 
 - **State:** pre-existing familiarity/friendship.
-- **Conditioning:** Kanon can discuss the entrance-exam failure and promise to quit singing with someone who already knows the context.
-- **Current evidence:** interaction does not produce the same defensive confrontation as institutional evaluation, but the sample is small.
+- **Conditioning:** discusses her previously announced pledge with a friend who knows the failed admission, listens to Chisato's dance/school news and later visits the stall.
+- **Current evidence:** familiar address, mutual interest and food/work conversation accompany the sensitive subject. The degree of access to Kanon's full prior history stays open.
 - **Confidence:** medium.
 
 ### Chisato → Kanon
 
 - **State:** familiar supportive friend.
-- **Behavior:** states desire to hear Kanon's singing without making that desire an instruction.
-- **Relational implication:** currently supports agency rather than trying to decide for Kanon.
+- **Behavior:** initially sounds as if she expects Kanon to continue, then tells her she wants to hear her sing; invites her to the takoyaki stall.
+- **Relational implication:** room for a friend's decision coexists with Chisato's own strongly stated preference.
 - **Confidence:** medium-high.
 
 ### Kanon → Ren
@@ -89,21 +89,21 @@ This is a modeling ledger, not a shipping chart. Intimacy, admiration, dependenc
 
 - **State:** institutional challenger; recognizes Kanon as an intervening party and then potential participant.
 - **Behavior:** responds to Kanon's defense by asking whether Kanon herself wants to become a school idol.
-- **Relational effect:** forces Kanon to move from third-person advocacy to first-person self-definition.
+- **Relational effect:** asks Kanon to take a first-person position on joining school idols. The unfinished answer does not disclose her answer about participation or the entirety of her wish to sing.
 - **Confidence:** high locally.
 
 ### Keke → Ren
 
-- **State:** aspiring organizer/recruiter versus student enforcing/protecting institutional procedure.
-- **Conflict axis:** Keke treats Yuigaoka's musical identity as reason school idols should belong; Ren treats the same identity as reason unauthorized activity is especially inappropriate.
-- **Behavior:** direct clash over legitimacy rather than established personal rivalry.
+- **State:** aspiring organizer/recruiter versus music-course peer claiming the need for permission.
+- **Conflict axis:** both invoke the school's music. Keke sees a reason the activity belongs; Ren questions its fit and seriousness and invokes the director.
+- **Behavior:** public disagreement; no completed application, director's decision, verified enforcement office or settled personal rivalry.
 - **Confidence:** high.
 
 ### Ren → Keke
 
-- **State:** procedural opposition to an unauthorized new activity.
-- **Behavior:** formal restriction/demand for permission; currently evaluates the activity before knowing Keke deeply.
-- **Uncertainty:** do not convert institutional opposition into a complete personal judgment of Keke.
+- **State:** Ren objects to the activity and asks if the director has approved it.
+- **Behavior:** addresses Keke directly and later refers to her in the third person while speaking to Kanon.
+- **Uncertainty:** formal register, objection and armband support a social distinction. Authority, deliberate demotion and private judgment require separate evidence.
 - **Confidence:** high for observable stance; low for deeper relational motive.
 
 ---
