@@ -56,10 +56,10 @@ Rules remain provisional until recurrence/contrast strengthens them. A single sc
 - **Trigger:** singing becomes an important formal evaluation tied to a desired future.
 - **Perceived stakes:** institutional admission plus judgment of her own adequacy.
 - **Goal/avoidance:** wants to sing/succeed; simultaneously wants to avoid another self-confirming failure.
-- **Observed response:** fragmented speech followed by inability to begin the required solo.
-- **Contrast:** she can sing in ordinary public space when the moment is not coded as consequential.
-- **Limitation:** one episode does not establish the full causal mechanism or its durability.
-- **Evidence:** entrance audition contrasted with street singing and 「何でもない時はいくらでも声が出るのに」.
+- **Observed response:** stammers at introduction; after the examiner's cue the required solo fails to enter. A childhood entry also fails, with peers calling to her. Kanon recounts middle-school competition trouble. The later entrance exam is separately pictured.
+- **Contrast:** sings within earshot of ordinary listeners; a public setting alone does not account for the block.
+- **Limitation:** her conditional promise predates this audition (C85–87). Responsibility to others and disappointment in herself recur in her own account; their relative causal roles remain open.
+- **Evidence:** 00:59–01:18; C85–87, C243–252 and C327–347; heard piano/unsuccessful breath attempts are attributed to the AV witnesses.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
@@ -69,29 +69,29 @@ Rules remain provisional until recurrence/contrast strengthens them. A single sc
 - **Perceived stakes:** another person's agency/fairness, not Kanon's own eligibility.
 - **Observed response:** sustained direct confrontation with Ren; demands explanation rather than blanket refusal.
 - **Break condition:** Ren asks whether Kanon herself wants to become a school idol.
-- **Observed shift:** fluent advocacy collapses into 「私は…」.
-- **Evidence:** Keke/Ren confrontation.
-- **Confidence:** high.
+- **Observed shift:** Kanon begins `私は…` and leaves her answer unfinished. C190–195 show a contrast within this encounter.
+- **Counterexample:** C308–309, recruitment of Sumire for Keke, is hesitant too. Speech fluency depends on the particular addressee and action.
+- **Confidence:** high for this exchange; qualification applies to predictive use. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
 ### LLS-BHV-KANON-003 — Shame can be managed by minimization and substitute goals
 
 - **Trigger:** social attention returns to the failed music-course route or her musical ambition.
 - **Perceived stakes:** pity, exposure of continued desire, renewed confrontation with failure.
-- **Observed response:** 「もう気にしてないし」 / 「普通科の方が気楽」; joking class-introduction dream of owning a cat.
-- **Alternative explanation:** ordinary humor/social awkwardness contributes; not every joke is defensive behavior.
-- **Evidence:** walk to school; class introduction after noticing Keke.
-- **Confidence:** medium-high.
+- **Observed response:** calls the ordinary course easier and jokes about keeping a cat after seeing Keke at school.
+- **Alternative explanation:** she really likes animals, thanks a visiting collared cat after leaving the peer exchange, and initiates a compliment before the subject shifts. The joke can also serve an awkward exit.
+- **Evidence:** C41–57; F199–204; self-introduction and household owl.
+- **Confidence:** high for the conduct, lower for the protective motive.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-KANON-004 — Supporting another's dream can function as a safer substitute for pursuing her own
 
 - **Trigger:** Keke's explicit school-idol desire combined with Kanon's belief that her own singing route is over.
-- **Observed response:** Kanon can endorse/help Keke while excluding herself from equivalent risk.
-- **Pressure:** Keke refuses the one-way helper arrangement and returns recognition/support to Kanon.
-- **Outcome at boundary:** Kanon explicitly owns 「歌が好きだ！」 under different conditions from the audition.
-- **Limitation:** does not yet prove a stable rescuer/leader identity.
-- **Confidence:** high for episode mechanism; low for longitudinal trait.
+- **Observed response:** offers useful non-singing help, asks about nonvocal roles (Keke echoes the proposal at C229), recruits classmates and offers to try others. Keke acknowledges multiple roles while specifically valuing Kanon's voice.
+- **Pressure:** each fears `迷惑`; Keke offers support even if failure recurs, then asks her to try again.
+- **Outcome at boundary:** Keke urges another try (C349–352); Kanon questions herself, then returns to try singing. She has already admitted `大好き` at 11:26.91.
+- **Limitation:** self-protection is a possible interpretation beside care, practical curiosity or reluctance to sing. A formal role denial and a fixed rescuer identity exceed the scene.
+- **Confidence:** high for help and reciprocal offer; lower for a single governing motive.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-KEKE-001 — Recognized affinity/ability prompts direct recruitment rather than cautious observation
@@ -100,7 +100,7 @@ Rules remain provisional until recurrence/contrast strengthens them. A single sc
 - **Trigger:** hears Kanon singing and identifies the voice as exceptional/valuable to her project.
 - **Goal:** become a school idol and find collaborators.
 - **Observed response:** immediate pursuit, overt praise, repeated direct recruitment.
-- **Counterexample:** none yet; boundary too early for stability claim.
+- **Qualification:** Keke says she had worried about imposing (C327) and apologizes after hearing the history. Trying other classes tomorrow is Kanon's suggestion (C320–321). Her pursuit can also put pressure on Kanon.
 - **Confidence:** high locally / medium longitudinally.
 - **Revision state:** OPEN.
 
@@ -108,20 +108,20 @@ Rules remain provisional until recurrence/contrast strengthens them. A single sc
 
 - **Character/state:** Chisato @ S1E01.
 - **Trigger:** Kanon says she promised herself she would quit singing after failure.
-- **Observed response:** 「私はかのんちゃんの歌 聴いていたいけどな」: states her own wish instead of telling Kanon what she must do.
-- **Model implication:** current evidence favors non-coercive supportive framing with Kanon.
-- **Limitation:** one interaction only.
+- **Observed response:** her first suggestion presumes the possibility of continuing; she then says `私はかのんちゃんの歌 聴いていたいけどな` and leaves room for Kanon to respond.
+- **Model implication:** she can frame support as a listener's wish while pursuing dancing and her stall work.
+- **Limitation:** the takoyaki invitation is concrete hospitality; a deliberate emotional rescue strategy is inferential.
 - **Confidence:** medium-high.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-REN-001 — Perceived unauthorized action prompts procedural/formal opposition
 
 - **Character/state:** Ren @ S1E01.
-- **Trigger:** Keke recruits for an unapproved school-idol activity.
-- **Perceived stakes:** seriousness/order of a music-centered school institution.
-- **Observed response:** formal challenge and demand that unauthorized activity stop.
-- **Diagnostic move:** redirects Kanon's advocacy toward Kanon's own desire by asking if she also wants to be a school idol.
-- **Limitation:** motive remains underdetermined.
+- **Trigger:** Keke publicly recruits; Ren asks whether the director has given permission.
+- **Perceived stakes:** Ren invokes the school's musical character and questions the activity's seriousness. The director's opinion is unestablished.
+- **Observed response:** challenges the activity on procedural and substantive grounds in a formal register.
+- **Diagnostic move:** asks whether the intervening Kanon also wants to be a school idol.
+- **Limitation:** prior approval policy, enforcement power and private motives are undetermined.
 - **Confidence:** high for behavior; medium/low for internal stakes.
 - **Revision state:** OPEN.
 
