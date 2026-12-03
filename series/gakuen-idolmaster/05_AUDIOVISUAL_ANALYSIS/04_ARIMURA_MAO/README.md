@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
+last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing"
 ---
 
 # Arimura Mao — audiovisual analysis
@@ -19,7 +19,7 @@ last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
 
 Q556 tests Mao in Event 022 part 02, parent [300, 597). Japanese mixed hearing distinguishes Mao's drowsy address and idol wish from Kotone's echo, and joins the remembered wallet search to a separate scene of care. Dense frames and a measured early return of backing bound the claim. The wallet deliverer and addressee Mao imagines remain open. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#mao-in-illness-and-memory)
 
-Begin with the [current Carbon update](GKM_MAO_CARBON_AV_UPDATE_20261125.md) for later source bindings, dialogue and performance limits and current sufficiency. The original specialists and controls below preserve the Phase 3 delivery.
+The [December 3 guarded dialogue and sonic scope](GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [recording index](GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json) file the later scene observations and their limits. The [claim addendum and evidence matrix](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO_SCOPED_AV_ADDENDUM_20261203.md) connects them to the living core. The [November Carbon update](GKM_MAO_CARBON_AV_UPDATE_20261125.md), the original dialogue and music studies, and the controls below retain their dated evidence boundaries.
 
 The later [Beach-restaurant repair](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#repair-at-the-beach-restaurant) review covers Mao’s apology and her promise concerning both the stage and the shop.
 

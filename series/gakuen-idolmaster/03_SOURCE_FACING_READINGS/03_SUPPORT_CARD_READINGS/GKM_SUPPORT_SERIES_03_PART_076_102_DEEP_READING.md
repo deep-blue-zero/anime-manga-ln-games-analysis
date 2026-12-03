@@ -1225,3 +1225,9 @@ Under Source Lock 1.0, Phase 5 is now complete at:
 - **Support Series 3:** complete
 
 The next canonical analytical layer is **Phase 6 — Relationship / Ensemble Synthesis**, including the mandatory distributed reconstruction of **Kaya Rinha** and the highest-priority relationship clusters sharpened by the complete support pass.
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN; REJECT a fused speaker assignment** — Support 3-0088 part 03, B/Q792. China says imagining Hiro’s smile in a difficult lesson helps her meet it more positively. Hiro performs her own two quotations of imagined China. China and Ume carry L67, despite the shared caption and the Hiro actor tag on both voice rows. The layouts identify China and Ume separately at L70 and L73. China’s encouragement does not turn Ume’s later prospective claim into existing mutual internalization.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

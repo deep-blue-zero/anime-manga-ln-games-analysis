@@ -223,7 +223,7 @@ The entrance-day memory is simple but important. Lilja is overwhelmed by Hatsubo
 
 Part 2 shows domestic asymmetry without resentment. Lilja can lecture enthusiastically about a favorite robot anime, rewind scenes, and articulate character relationships while Sumika—exhausted from moving—falls asleep. Lilja's annoyance is affectionate rather than catastrophic; shared life does not require identical enthusiasm.
 
-Part 3 reverses the care direction. Sumika has a recurring nightmare in which the remembered knee injury is visually exaggerated. She recognizes it as a dream because the real injury was less grotesque, but the psychological residue is obvious. Lilja notices the aftermath and, instead of demanding an explanation, proposes skipping school and going to the sea. She explicitly says she is copying what Sumika used to do when Lilja was suffering: take her somewhere else. Sumika briefly frames the earlier self as a “hero”; Lilja corrects the tense—Sumika still is one.
+Part 03 reverses the care direction. Sumika narrates a recurring dream that exaggerates the remembered movement of her knee. The guard shows darkness in the central viewport, supplies spatial color on the voiced narration and gives no depiction of a knee. Sumika wakes and rushes back to school preparations. Lilja proposes skipping, presses past Sumika’s voiced objection and, after the scene changes to the shore, separately invites her to play. Lilja says she is copying earlier outings Sumika arranged when she was hurting. Sumika briefly casts her former self as a hero and Lilja answers in the present tense. The changed location is part of the scene. The transit, water entry, attendance and durable effects remain open. [Lilja’s scope](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#going-to-the-shore) · [Sumika’s scope](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#the-dream-the-waking-voice-and-the-shore)
 
 ### Claim transitions
 
@@ -1088,3 +1088,9 @@ The next architecture-defined support boundary is `support_series_3_part_076-102
 ## Later Source Lock 1.2 reading of the arcade recognition — 2026-11-25
 
 In `adv_csprt-3-0071_03`, Tsubame reports winning and asks whether Sena held back. The native extent leaves the game and score display outside the shown evidence. After separate students identify Sena and request her autograph, another student recognizes Tsubame and praises their dance. The student recognitions are printed. Tsubame’s own thanks is audible. The result qualifies a categorical reading of invisibility while leaving general public recognition and Sena’s intent open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

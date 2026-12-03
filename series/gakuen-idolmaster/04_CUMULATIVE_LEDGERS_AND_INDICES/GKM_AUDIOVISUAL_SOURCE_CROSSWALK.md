@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.5"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Kotone guarded original and child source routes; 2026-12-03 — Manifest 41 guarded support editions; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Mao, Lilja and Sumika’s guarded recording identities; 2026-12-03 — Kotone guarded original and child source routes; 2026-12-03 — Manifest 41 guarded support editions; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-15"
 revision_note: "v2.5 correction (source-to-analysis audit 2026-11-15; transitions REVISE in scope and STRENGTHEN): the SUGAR FLAVOR commu row now names both non-additive C4 commu versions (GKM-SAA-076); AV-HKNE-R88-05 records the Kanae step backgrounds as AV-C staging evidence (GKM-SAA-265); no media identity changed"
 status: "active; Phase-3 character audiovisual crosswalk complete at 13/13"
@@ -621,3 +621,48 @@ Ten matched guard records carry nine new Kotone answers. D already appears in Ts
 | B661 | [adv_csprt-2-0050_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0050_01.txt), Fujita Kotone P1 Q661 | [htxt9yUSSY8](https://www.youtube.com/watch?v=htxt9yUSSY8) | video [110.800, 221.165) / [8.800, 119.165) | 1 |
 
 In B661 the original audio projects to [110.800521542, 221.166519274) seconds. The video uses the separate limits in the table. The voice, picture, sound effects and score retain their own observation limits. Shared provider identifiers across event parts do not merge disjoint guards.
+
+## Guarded source routes for Mao, Lilja and Sumika — 2026-12-03
+
+The seventeen guard records include thirteen new windows and four reused Event 009 guards. These recordings support nineteen newly filed person-part answers. The historical SRC-0241 480p guard supplies a new registered Dear 022 excerpt. The lower-resolution edition is excluded. The earlier releases retain their own parent-source accounting. [Mao recording index](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json) · [Lilja recording index](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json) · [Sumika recording index](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json).
+
+| Guard | Pinned script and own-person scope | Edition | Original / attended child, half-open seconds | New windows |
+| --- | --- | --- | --- | --- |
+| 26/H07 | [adv_event_011_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_011_main-04.txt), Mao P0 Q497 | [3P0x3La8i2c](https://www.youtube.com/watch?v=3P0x3La8i2c) | [733.500, 804.000) / [8.059, 78.559) | 1 |
+| 26/H08 | [adv_event_011_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_011_main-04.txt), Mao P0 Q497 | [3P0x3La8i2c](https://www.youtube.com/watch?v=3P0x3La8i2c) | [969.000, 1107.000) / [6.923, 144.923) | 1 |
+| 26/H09 | [adv_event_011_main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_011_main-05.txt), Mao P1 Q498 | [3P0x3La8i2c](https://www.youtube.com/watch?v=3P0x3La8i2c) | [1192.000, 1299.000) / [4.831, 111.831) | 1 |
+| 26/H10 | [adv_event_020_main-02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_020_main-02.txt), Lilja P0 Q538, Sumika P0 Q538 | [wKCUqAjZKtQ](https://www.youtube.com/watch?v=wKCUqAjZKtQ) | [438.000, 578.000) / [5.017, 145.017) | 1 |
+| 26/H11 | [adv_event_020_main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_020_main-05.txt), Lilja P0 Q540, Sumika P0 Q540 | [wKCUqAjZKtQ](https://www.youtube.com/watch?v=wKCUqAjZKtQ) | [1380.000, 1527.400) / [10.017, 157.417) | 1 |
+| 30/A | [adv_csprt-2-0027_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0027_01.txt), Mao P0 Q644 | [3yGZx4MEMxg](https://www.youtube.com/watch?v=3yGZx4MEMxg) | [0.161, 82.866) / [0.194, 82.899) | 1 |
+| 30/B | [adv_csprt-2-0075_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0075_02.txt), Mao P0 Q681 | [xyuvoN9GATM](https://www.youtube.com/watch?v=xyuvoN9GATM) | [94.250, 193.798) / [4.250, 103.798) | 1 |
+| 30/C | [adv_csprt-1-0003_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0003_01.txt), Mao P1 Q600 | [tRqZ5x6qx4s](https://www.youtube.com/watch?v=tRqZ5x6qx4s) | [2.751, 93.032) / [2.784, 93.065) | 1 |
+| 30/D | [adv_dear_amao_022](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_amao_022.txt), Mao historical Dear 022, outside numbered answers | SRC-0241, retained 480p | [607.100289062, 716.399289062) / [7.654, 116.953) | 1 |
+| 31/F01 | [adv_event_009_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_009_main-04.txt), Lilja P1 Q491 (one answer across both guards) | [dgarz9sHAd0](https://www.youtube.com/watch?v=dgarz9sHAd0) | [972.000, 1048.700) / [9.533, 86.233) | 0 |
+| 31/F02 | [adv_event_009_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_009_main-04.txt), Lilja P1 Q491 (one answer across both guards) | [dgarz9sHAd0](https://www.youtube.com/watch?v=dgarz9sHAd0) | [1050.700, 1184.700) / [5.733, 139.733) | 0 |
+| 31/F03 | [adv_event_009_main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_009_main-05.txt), Lilja P1 Q492 (F04 also contributes Lilja’s Q492 answer) | [dgarz9sHAd0](https://www.youtube.com/watch?v=dgarz9sHAd0) | [1224.300, 1286.667) / [7.200, 69.567) | 0 |
+| 31/F04 | [adv_event_009_main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_009_main-05.txt), Lilja P1 Q492, Sumika P1 Q492 | [dgarz9sHAd0](https://www.youtube.com/watch?v=dgarz9sHAd0) | [1287.900, 1402.067) / [6.433, 120.600) | 0 |
+| 42/M01 | [adv_csprt-2-0033_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0033_02.txt), Mao P0 Q646, Sumika P0 Q646 | [AjN19DYWyT4](https://www.youtube.com/watch?v=AjN19DYWyT4) | [98.800, 165.400) / [8.800, 75.398) | 1 |
+| 42/M02 | [adv_csprt-2-0036_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0036_02.txt), Lilja P0 Q647, Sumika P0 Q647 | [xH3_mbVGIX0](https://www.youtube.com/watch?v=xH3_mbVGIX0) | [119.550, 241.330) / [5.551, 127.329) | 1 |
+| 42/M03 | [adv_csprt-3-0055_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0055_03.txt), Lilja P0 Q761, Sumika P0 Q761 | [v_OOAbVb3M4](https://www.youtube.com/watch?v=v_OOAbVb3M4) | [111.550, 223.200) / [9.550, 121.197) | 1 |
+| 35/J01 | [adv_event_004_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-04.txt), Sumika P0 Q470 | [eOXV4EBQ5Cs](https://www.youtube.com/watch?v=eOXV4EBQ5Cs) | [714.200, 733.300) / [6.200, 25.300) | 1 |
+
+The normalized original and child caps do not certify continuity between windows. H07 and H08 leave Temari’s L419 outside the attended material. H09 starts within Temari’s L140 and ends after the heard opening of Mao’s L338. J01 ends at 733.300 s original. The earlier filed rematch starts at 733.500 s original. Sampling and qualitative hearing retain their respective limits. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## China’s exact new public source and clock joins — 2026-12-03
+
+| Guard | Pinned part | Edition | Parent / child half-open seconds |
+| --- | --- | --- | --- |
+| 26/H01 | `adv_event_007_main-03` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [686.0, 826.94) / [4.95, 145.89) |
+| 26/H02 | `adv_event_007_main-04` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [984.0, 1096.7) / [6.417, 119.117) |
+| 26/H03 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1097.5, 1143.0) / [4.417, 49.917) |
+| 26/H04 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1178.0, 1347.0) / [7.25, 176.25) |
+| 26/H05 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1352.0, 1422.6) / [5.917, 76.517) |
+| 26/H08 | `adv_event_011_main-04` | [3P0x3La8i2c](https://www.youtube.com/watch?v=3P0x3La8i2c) · 299+251 | [969.0, 1107.0) / [6.923, 144.923) |
+| 37/A | `adv_csprt-2-0068_01` | [qq4HwabOWLs](https://www.youtube.com/watch?v=qq4HwabOWLs) · 135+140 | [0.15, 82.7) / [0.184, 82.732) |
+| 37/B | `adv_csprt-3-0088_03` | [SMpB6riQzGM](https://www.youtube.com/watch?v=SMpB6riQzGM) · 135+140 | [187.4, 289.4) / [5.434, 107.432) |
+| 43/RA | `adv_event_002_main-01` | [usIfiHFGTcE](https://www.youtube.com/watch?v=usIfiHFGTcE) · 243+251 | [32.667, 204.68) / [10.645, 182.658) |
+| 45/CX1 | `adv_event_025_main-03` | [6OOnsdReyTM](https://www.youtube.com/watch?v=6OOnsdReyTM) · 136+251 | [728.4, 831.35) / [8.433, 111.383) |
+| 45/CX2 | `adv_event_025_main-04` | [6OOnsdReyTM](https://www.youtube.com/watch?v=6OOnsdReyTM) · 136+251 | [1098.6, 1207.22) / [6.633, 115.253) |
+| 45/CX3 | `adv_csprt-3-0075_02` | [DVlEHNxsRAw](https://www.youtube.com/watch?v=DVlEHNxsRAw) · 247+251-1 | [142.25, 223.7) / [10.217, 91.667) |
+
+H08 is the existing edition and clock. It receives a China scope without a new physical credit. Other caps are interpreted with authored timing and sampled pictures as separate witnesses. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

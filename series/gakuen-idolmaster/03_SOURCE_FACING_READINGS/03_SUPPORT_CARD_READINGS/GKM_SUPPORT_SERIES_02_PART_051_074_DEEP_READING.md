@@ -873,11 +873,13 @@ Part 2 is much more important for continuity. It is explicitly a first-year scen
 
 Mao volunteers.
 
-Mao's performance goes poorly. Mao says this is not her “real” self and falls back into the old height logic: once she grows taller, she will become the cool Mao she imagines.
+The recording elides Mao’s attempt. In the next setting she calls it a failure and connects the coolness she wants to growing taller. That is Mao’s own assessment of what happened. The listeners hear her initial aloud offer and the subsequent disappointment, with Rinami’s earlier admiration and hesitation carried in distinctly inward turns.
 
 Rinami tells Mao that Mao is already cool.
 
 Then Rinami asks Mao to practice with her because she also wants to catch Sena and Tsubame.
+
+**Q681 — 2026-12-03.** Rinami names her own goal of catching Sena and Tsubame. Mao accepts warmly. The last words are completely heard before an end-card blend. Their agreement to practise is an immediate choice, with Mao’s actual attempt and any lasting self-acceptance outside the guard. [Mao’s exact scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 This is a major Phase-6 promotion. Rinami's affirmation is not late-stage reassurance after Mao's identity reconstruction. It exists **inside the earlier insecure period**, while Mao still believes physical growth will solve the gap between desired and actual self.
 
@@ -1501,3 +1503,9 @@ Do not close Phase 5 until all architecture-defined support bundles have been re
 ## Later Source Lock 1.2 reading of Temari and Ume’s dog encounter — 2026-11-25
 
 The support `adv_csprt-2-0067_02` comparison confirms playful escalation and Ume’s own recognition of excessive teasing at the end. Bind her reaction to Temari’s spoken explanation in L150, keeping Temari’s earlier voiced private comparison separate. The cut skips the play. Dog sound and printed text supply different evidence from the static uploader image. Premeditation and Temari’s private acceptance of a relationship label remain open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 2-0068 part 01, A/Q679. China applies the proverb from the observed sibling quarrel, reacts to Hiro’s proposal with alarm, then confirms it is pretend and eagerly calls it a tiff between best friends. The comic idiom carries a lovers’ tiff shade and an explicit close-friend framing. An actual quarrel, completed experiment and romance remain outside the guard.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

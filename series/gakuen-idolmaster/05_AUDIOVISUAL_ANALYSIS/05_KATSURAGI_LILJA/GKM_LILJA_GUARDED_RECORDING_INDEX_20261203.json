@@ -1,0 +1,1285 @@
+{
+  "series": "GKM",
+  "artifact_type": "reference_index",
+  "character": "Katsuragi Lilja",
+  "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "source_lock": "GAKUMAS V2 Source Lock 1.2 revision 88",
+  "basis": "Previously sealed role and cue observations. A1 source checks and recorded-perception claims retain distinct authority.",
+  "guard_semantics": "All clock intervals in seconds are half-open. Original parent and playback child are distinct.",
+  "own_person_answers": [
+    {
+      "person": "Katsuragi Lilja",
+      "Q": "Q538",
+      "priority": "P0",
+      "part": "adv_event_020_main-02",
+      "windows": [
+        "26/H10"
+      ],
+      "supported_scope": "Lilja calls the Sweden proposal wonderful, explains why she had assumed Sumika would not want to return and imagines new memories.",
+      "limits": "The first turn straddles entry. Each woman owns her own account. The concert and itinerary remain prospective.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Katsuragi Lilja",
+      "Q": "Q540",
+      "priority": "P0",
+      "part": "adv_event_020_main-05",
+      "windows": [
+        "26/H11"
+      ],
+      "supported_scope": "Lilja narrates a translation future in which she is left out of a televised reunion, then proposes a shared present aim.",
+      "limits": "Sumika’s makeup future is a different dream. No video of future events or completed career choice follows.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Katsuragi Lilja",
+      "Q": "Q491",
+      "priority": "P1",
+      "part": "adv_event_009_main-04",
+      "windows": [
+        "31/F01",
+        "31/F02"
+      ],
+      "supported_scope": "Lilja offers to help, loses fluency, speaks the absent Sumika’s name while alone, accepts Kotone’s offer and tries the cream prompt.",
+      "limits": "Thanks and agreement to return precede teasing and secrecy. One short plainer reply supplies no lasting register change.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Katsuragi Lilja",
+      "Q": "Q492",
+      "priority": "P1",
+      "part": "adv_event_009_main-05",
+      "windows": [
+        "31/F03",
+        "31/F04"
+      ],
+      "supported_scope": "Lilja credits Ume for the cake, welcomes Sumika and appraises expanded friendship with both Kotone and Ume.",
+      "limits": "She directly addresses Sumika at L480. Saki’s puzzlement and Kotone’s joke are different turns. No duplicate window credit.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Katsuragi Lilja",
+      "Q": "Q647",
+      "priority": "P0",
+      "part": "adv_csprt-2-0036_02",
+      "windows": [
+        "42/M02"
+      ],
+      "supported_scope": "Lilja uses Sumika’s selfie advice, praises her photographs warmly, affirms affection and respect and objects to Kotone’s reading.",
+      "limits": "Kotone announces filming and reveals the hidden remote caller. A save and a relationship category remain open.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Katsuragi Lilja",
+      "Q": "Q761",
+      "priority": "P0",
+      "part": "adv_csprt-3-0055_03",
+      "windows": [
+        "42/M03"
+      ],
+      "supported_scope": "Lilja checks on Sumika, insists after the school objection, later invites play at the shore and replies in the present tense.",
+      "limits": "The shore is staged. School attendance, transit and water entry remain open. Lilja’s earlier outings are retrospective.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    }
+  ],
+  "recordings": [
+    {
+      "guard": "26/H10",
+      "script": "adv_event_020_main-02.txt",
+      "git_blob": "72f53856bc5939780fa6205de5bf3404fe05db08",
+      "script_sha256": "1438f7efb00872ab3ab2492b98782ec99b1a6d0630885016d43436faf810e500",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q538",
+          "priority": "P0",
+          "part": "adv_event_020_main-02"
+        }
+      ],
+      "comparison_and_exclusion": [],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "wKCUqAjZKtQ",
+      "parent_half_open_seconds": [
+        438.0,
+        578.0
+      ],
+      "child_half_open_seconds": [
+        5.017,
+        145.017
+      ],
+      "parent_sha256": "e61c6d929cfbeab52a4bc103c11eb26aeb2b143604c96395f65c31a7b5688d50",
+      "child_sha256": "06dd130fdb6e53030831401baae030f857e24b28bcdaedc75c48f7a888758d0c",
+      "source_frame_note": "L245_lower_straddle_and_upper_cap_578.000s_before_E020_03_mall_580.000s",
+      "matching_packets": {
+        "video": 9061,
+        "audio": 7551
+      },
+      "pts_shift_seconds_exact": "432983/1000",
+      "sealed_clauses": [
+        {
+          "id": "H10-Q538-01",
+          "decision": "REVISE",
+          "anchors": "adv_event_020_main-02.txt L245-L246, L368, L396, L401, L407",
+          "bounded_finding": "Revised on exact boundary and self-audit points: (1) L245 (トップアイドル) straddles 438.000 s lower edge (verified visually via held box 438.0-439.0 s + vocal tail; pre-438.000 s onset quarantined); (2) rev-88 L368 ([bgmstop fadeTime=1.5] -> L401 pretty-002) confirms Silence Pocket #2 at ~86.5-99.4 s child / 519.5-532.4 s parent (correcting 01i's omission and 03i's MM:SS conversion typo 126.5-139.5 s); (3) L407 is one authored message (fixing 03i's 1 fps mid-type split) and L396 has no trailing period.",
+          "alternative": "None; rev-88 commands and 01j/03i audio align unambiguously once the conversion typo is corrected."
+        },
+        {
+          "id": "H10-Q538-02",
+          "decision": "STRENGTHEN",
+          "anchors": "adv_event_020_main-02.txt L251-L470",
+          "bounded_finding": "Strongly upgraded by silence framing and score arc: two authored [bgmstop] pockets (L298, L368) frame Sumika's lonely recall (L316), turning point (L323), marked intimate pronoun shift あなたの隣があたしの居場所だった。 (L344), mutual restart choices (L349-L366), and cheek-blush bashfulness (L378/L392), before unbroken bright upbeat L401 (sud_bgm_adv_pretty-002) carries Lilja's closing happy-memories promise (L461/L469) cleanly to 578.000 s.",
+          "alternative": "Silence Pocket #2 + L407 topic shift can read as slice-of-life shyness deflation preventing melodrama while preserving sincere mutual commitment."
+        },
+        {
+          "id": "H10-Q538-03",
+          "decision": "PRESERVE",
+          "anchors": "adv_event_020_main-02.txt L245-L470",
+          "bounded_finding": "Preserved: Sweden loneliness, restarts, concerts, and sightseeing are exclusively narrated in dry external dialogue (zero inner thoughts, zero singing, zero visual flashbacks, zero physical contact, solo park viewport shots only with static 2D uploader borders strictly quarantined).",
+          "alternative": "Present emotional sincerity is directly testified in real time even though every past/future event remains purely narrated."
+        },
+        {
+          "id": "H10-Q538-04",
+          "decision": "OPEN",
+          "anchors": "adv_event_020_main-02.txt L1-L238 (outside), L316, L344, L415",
+          "bounded_finding": "Explicitly OPEN: earlier E020-02 lines and specific Sweden backstory sit outside [438.000, 578.000) s, and L344's marked pronoun shift genuinely admits either restrained literary devotion or romantic subtext without forcing an unstated label.",
+          "alternative": "Both devotional-friendship and romantic readings honor the marked acoustic/lexical prominence of L344."
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "C5",
+          "phase_labels": [
+            "01i_blind_C5_H10_H11_observer_1"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:32:03Z"
+          ]
+        },
+        {
+          "cohort": "C5",
+          "phase_labels": [
+            "01j_blind_C5_H10_H11_observer_2"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:32:03Z"
+          ]
+        },
+        {
+          "cohort": "C5",
+          "phase_labels": [
+            "03i_challenger_C5_H10_H11_stage1_blind",
+            "03j_challenger_C5_H10_H11_stage2_adjudication"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:52:57Z",
+            "2026-11-27T00:29:07Z"
+          ]
+        }
+      ],
+      "other_independently_received_roles": [
+        {
+          "person": "Shiun Sumika",
+          "Q": "Q538",
+          "priority": "P0",
+          "part": "adv_event_020_main-02",
+          "numbered_credit_in_this_character_index": 0
+        }
+      ]
+    },
+    {
+      "guard": "26/H11",
+      "script": "adv_event_020_main-05.txt",
+      "git_blob": "9ee094467898d8024849b83f55648fb158058a36",
+      "script_sha256": "9352e6bb43e6f7786ec3df3f78f969af4ff716ead425fcaf9ca40087dd5ab586",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q540",
+          "priority": "P0",
+          "part": "adv_event_020_main-05"
+        }
+      ],
+      "comparison_and_exclusion": [],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "wKCUqAjZKtQ",
+      "parent_half_open_seconds": [
+        1380.0,
+        1527.4
+      ],
+      "child_half_open_seconds": [
+        10.017,
+        157.417
+      ],
+      "parent_sha256": "e61c6d929cfbeab52a4bc103c11eb26aeb2b143604c96395f65c31a7b5688d50",
+      "child_sha256": "23d9fdf12569923cf6897bc50710dee40e61f1400999629a2cf0494bb1c787e6",
+      "source_frame_note": "strict_terminal_cap_157.417s_child_1527.400s_parent_before_final_pkts_1527.483_1527.494_EOF_1527.501",
+      "matching_packets": {
+        "video": 9449,
+        "audio": 7875
+      },
+      "pts_shift_seconds_exact": "1369983/1000",
+      "sealed_clauses": [
+        {
+          "id": "H11-Q540-01",
+          "decision": "REVISE",
+          "anchors": "adv_event_020_main-05.txt L1, L81 (outside), L454, L464, L545",
+          "bounded_finding": "Revised on three exact facts: (1) pre-guard spoken 最後の質問は (<1380.000 s) is quarantined while full caption (00:10-00:16) and quoted 「もしアイドルじゃなかった時の将来の夢」、だって。 (~1381.2-1386.2 s) are heard in dry silence; (2) 'magazine questionnaire' derives solely from unattended earlier L81; (3) L1 confirms nighttime dorm lighting (dormitory-kllj-ssmkroom-00-night, revising 01i's 'daylight' phrase) and L545 has no trailing period.",
+          "alternative": "Within H11 alone, the prompt is verified strictly as a quoted 'last question' (最後の質問)."
+        },
+        {
+          "id": "H11-Q540-02",
+          "decision": "PRESERVE",
+          "anchors": "adv_event_020_main-05.txt L481-L609",
+          "bounded_finding": "Unanimously preserved: **Lilja = anime/manga translator** (evoking Sumika, Saki, Temari, Kotone on TV while Lilja is absent); **Sumika = backstage makeup artist** after dancing difficulty (evoking popular-idol Lilja). Vivid non-past verbs sit strictly inside narrated recurring sleeping-dream frames (夢を見たことはあるよ / 夢はいつも、そこで終わるんだ) with zero visual flashbacks, zero physical contact, zero two-shots, and zero singing.",
+          "alternative": "Sumika's narrowing from アイドルじゃなかった時 (L454) to アイドルになれなかったら (L479) reads either as an early tell of her dance-failure fear (L578) or idiomatic academy phrasing."
+        },
+        {
+          "id": "H11-Q540-03",
+          "decision": "STRENGTHEN",
+          "anchors": "adv_event_020_main-05.txt L610-L647",
+          "bounded_finding": "Strengthened by dry face-to-face delivery (zero inner thoughts), pronoun progression (わたし -> わたしたち -> ふたりとも), Sumika's warm relieved chuckle opening L637, and verified completion (~1526.9 s parent / ~156.9 s child) cleanly prior to hard cap 1527.400 s (157.417 s child).",
+          "alternative": "Agreement is verified present-tense commitment; future idol attainment itself remains an aspiration rather than shown outcome."
+        },
+        {
+          "id": "H11-Q540-04",
+          "decision": "DOWNGRADE",
+          "anchors": "adv_event_020_main-05.txt L473, L610-L648",
+          "bounded_finding": "Sharply downgraded: L473 (sud_bgm_adv_end-001) sparse fragile solo piano enters at 1390.5 s (20.5 s child) and continues **completely unchanged** (zero [bgmstop], zero upbeat cue through L648) underneath both narrated fears AND L610-L637 right across 1527.400 s. Unlike H10's buoyant L401 pivot, the unchanging bittersweet piano complicates/tempers the closing commitment, leaving the quiet gravity of their shared fear audibly present.",
+          "alternative": "Quiet late-night dorm realism (dormitory-kllj-ssmkroom-00-night) explains sustaining a hushed closing piano track as grounded understated intimacy rather than unresolved doubt; BOTH readings decisively bar claiming a triumphant musical swell."
+        },
+        {
+          "id": "H11-Q540-06",
+          "decision": "OPEN",
+          "anchors": "E020-04 Q539 (unattended); E020-05 L1-L453; L479, L578, L608",
+          "bounded_finding": "Explicitly OPEN: E020-04 Q539 and pre-1380.000 s E020-05 remain strictly unwitnessed in this packet, and the psychological subtlety of L479 admits both conscious insecurity and idiomatic narrowing.",
+          "alternative": "Both readings of L479 remain coherent within H11's attended bounds without resolving external backstory."
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "C5",
+          "phase_labels": [
+            "01i_blind_C5_H10_H11_observer_1"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:32:03Z"
+          ]
+        },
+        {
+          "cohort": "C5",
+          "phase_labels": [
+            "01j_blind_C5_H10_H11_observer_2"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:32:03Z"
+          ]
+        },
+        {
+          "cohort": "C5",
+          "phase_labels": [
+            "03i_challenger_C5_H10_H11_stage1_blind",
+            "03j_challenger_C5_H10_H11_stage2_adjudication"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:52:57Z",
+            "2026-11-27T00:29:07Z"
+          ]
+        }
+      ],
+      "other_independently_received_roles": [
+        {
+          "person": "Shiun Sumika",
+          "Q": "Q540",
+          "priority": "P0",
+          "part": "adv_event_020_main-05",
+          "numbered_credit_in_this_character_index": 0
+        }
+      ]
+    },
+    {
+      "guard": "31/F01",
+      "script": "adv_event_009_main-04.txt",
+      "git_blob": "89914ffb402e13042502cd2a1a87c47379026771",
+      "script_sha256": "af00fa1529f5ce8b6b23c69ab249f6b5631964cc360cd005c8bbf2cb9b9b8597",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q491",
+          "priority": "P1",
+          "part": "adv_event_009_main-04"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Fujita Kotone: already public Q491 across F01 and F02",
+        "Hanami Ume: direct technical questions; no numbered answer here",
+        "Shiun Sumika: absent"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "dgarz9sHAd0",
+      "streams": "134+251",
+      "parent_half_open_seconds": [
+        972.0,
+        1048.7
+      ],
+      "child_half_open_seconds": [
+        9.533,
+        86.233
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "144255b72091c5e30f62cb704ebc0b34362cd39b91413ede5a84d94bc145dccd",
+      "sealed_clauses": [
+        {
+          "id": "F01-Q1",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F01-Q2",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F01-Q3",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F01-Q4",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F01-Q5",
+          "decision": "CONTRADICTED"
+        },
+        {
+          "id": "F01-Q6",
+          "decision": "UNSUPPORTED"
+        },
+        {
+          "id": "F01-Q7",
+          "decision": "OUT_OF_SCOPE"
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "E1",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:40Z"
+        },
+        {
+          "cohort": "E1",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:40Z"
+        },
+        {
+          "cohort": "E1",
+          "role": "stage1",
+          "freeze_utc": "2026-11-27T08:43:40Z"
+        },
+        {
+          "cohort": "E1",
+          "role": "stage2",
+          "freeze_utc": "2026-11-27T09:27:20Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "video": {
+          "ordered_payload_sha256": "dcb01e6afdfc032f5396d5c5b14976edd835945612bb2477a1b2e8bc3b74981d",
+          "matched_packets": 2767,
+          "parent_minus_child_reference_seconds_exact": "962467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "57046c1f403a54d8247e72cb02801e1ab95787cdd634f8925fd212d2d6e1f8bf",
+          "matched_packets": 4612,
+          "parent_minus_child_reference_seconds_exact": "962467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "reused_prior_public_window": "Kotone Q491",
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "31/F02",
+      "script": "adv_event_009_main-04.txt",
+      "git_blob": "89914ffb402e13042502cd2a1a87c47379026771",
+      "script_sha256": "af00fa1529f5ce8b6b23c69ab249f6b5631964cc360cd005c8bbf2cb9b9b8597",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q491",
+          "priority": "P1",
+          "part": "adv_event_009_main-04"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Fujita Kotone: already public Q491 across F01 and F02",
+        "Hanami Ume: reported result and direct offer to taste; no numbered answer here",
+        "Shiun Sumika: named by Lilja and absent"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "dgarz9sHAd0",
+      "streams": "134+251",
+      "parent_half_open_seconds": [
+        1050.7,
+        1184.7
+      ],
+      "child_half_open_seconds": [
+        5.733,
+        139.733
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "579fb064058542e020f659d81623e428d17d06b9246a08fdd922bf8f570f5ed2",
+      "sealed_clauses": [
+        {
+          "id": "F02-Q1",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F02-Q2",
+          "decision": "CONTRADICTED"
+        },
+        {
+          "id": "F02-Q3",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F02-Q4",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F02-Q5",
+          "decision": "MIXED / NUANCED"
+        },
+        {
+          "id": "F02-Q6",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F02-Q7",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F02-Q8",
+          "decision": "CONTRADICTED"
+        },
+        {
+          "id": "F02-Q9",
+          "decision": "MIXED / NUANCED"
+        },
+        {
+          "id": "F02-Q10",
+          "decision": "OUT_OF_SCOPE"
+        },
+        {
+          "id": "F02-Q11",
+          "decision": "INSUFFICIENT / OPEN"
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "E1",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:40Z"
+        },
+        {
+          "cohort": "E1",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:40Z"
+        },
+        {
+          "cohort": "E1",
+          "role": "stage1",
+          "freeze_utc": "2026-11-27T08:43:40Z"
+        },
+        {
+          "cohort": "E1",
+          "role": "stage2",
+          "freeze_utc": "2026-11-27T09:27:20Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "video": {
+          "ordered_payload_sha256": "2382dcb02546162dcac0318d220bb85fb32eee7d7576e7680a6fc22530f47908",
+          "matched_packets": 4372,
+          "parent_minus_child_reference_seconds_exact": "1044967/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "44a48ee07f607b68c29b7403219f0b229184e61909e2ea976a34ff9105c5713d",
+          "matched_packets": 7287,
+          "parent_minus_child_reference_seconds_exact": "1044967/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "reused_prior_public_window": "Kotone Q491",
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "31/F03",
+      "script": "adv_event_009_main-05.txt",
+      "git_blob": "da83c87a7877f4e59c32ffad1b9a5a645ae1eca7",
+      "script_sha256": "be8b03c7102278a7ad31c9aa5e64a282d4133f86ad06277f9f7238e5d0ba7ddb",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q492",
+          "priority": "P1",
+          "part": "adv_event_009_main-05"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Hanami Saki: already public own Q492 in F03, with F04 comparative",
+        "Shiun Sumika: no own turn in F03",
+        "Hanami Ume and Fujita Kotone: comparative"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "dgarz9sHAd0",
+      "streams": "134+251",
+      "parent_half_open_seconds": [
+        1224.3,
+        1286.667
+      ],
+      "child_half_open_seconds": [
+        7.2,
+        69.567
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "1679f90326b17030b3cd4e42e0c769c464e90d7454561a116c7624d4eedf76a1",
+      "sealed_clauses": [
+        {
+          "id": "F03-Q1",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F03-Q2",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F03-Q3",
+          "decision": "UNSUPPORTED"
+        },
+        {
+          "id": "F03-Q4",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F03-Q5",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F03-Q6",
+          "decision": "INSUFFICIENT / OPEN"
+        },
+        {
+          "id": "F03-Q7",
+          "decision": "SUPPORTED"
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "E2",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:41Z"
+        },
+        {
+          "cohort": "E2",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:41Z"
+        },
+        {
+          "cohort": "E2",
+          "role": "stage1",
+          "freeze_utc": "2026-11-27T08:43:41Z"
+        },
+        {
+          "cohort": "E2",
+          "role": "stage2",
+          "freeze_utc": "2026-11-27T09:22:58Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "video": {
+          "ordered_payload_sha256": "00eb48b473f7a27eacdfbde9081bdaef5b38c36559885d4d1ae8155473fe7dfe",
+          "matched_packets": 2268,
+          "parent_minus_child_reference_seconds_exact": "12171/10",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "7cb43befacd8b9d014f40d7458d0d7533e7011a11e25f95f9834dec1422c7148",
+          "matched_packets": 3780,
+          "parent_minus_child_reference_seconds_exact": "12171/10",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "reused_prior_public_window": "Saki Q492 tranche",
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "31/F04",
+      "script": "adv_event_009_main-05.txt",
+      "git_blob": "da83c87a7877f4e59c32ffad1b9a5a645ae1eca7",
+      "script_sha256": "be8b03c7102278a7ad31c9aa5e64a282d4133f86ad06277f9f7238e5d0ba7ddb",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q492",
+          "priority": "P1",
+          "part": "adv_event_009_main-05"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Fujita Kotone: comparative tease and distinct outward/inner voices, no new Q492 row",
+        "Hanami Saki: no direct own turn"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "dgarz9sHAd0",
+      "streams": "134+251",
+      "parent_half_open_seconds": [
+        1287.9,
+        1402.067
+      ],
+      "child_half_open_seconds": [
+        6.433,
+        120.6
+      ],
+      "parent_sha256": "1edaabee105922e50d07f3cae79713e1577508617e640efc4f9e65f7fc86708a",
+      "child_sha256": "556caab7d836a47b71e976a5cb884ace6cc5f2b3afbc8e981424bd8294a4e254",
+      "sealed_clauses": [
+        {
+          "id": "F04-Q1",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F04-Q2",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F04-Q3",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F04-Q4",
+          "decision": "MIXED / NUANCED"
+        },
+        {
+          "id": "F04-Q5",
+          "decision": "CONTRADICTED"
+        },
+        {
+          "id": "F04-Q6",
+          "decision": "UNSUPPORTED"
+        },
+        {
+          "id": "F04-Q7",
+          "decision": "SUPPORTED"
+        },
+        {
+          "id": "F04-Q8",
+          "decision": "OUT_OF_SCOPE"
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "E2",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:41Z"
+        },
+        {
+          "cohort": "E2",
+          "role": "blind",
+          "freeze_utc": "2026-11-27T08:43:41Z"
+        },
+        {
+          "cohort": "E2",
+          "role": "stage1",
+          "freeze_utc": "2026-11-27T08:43:41Z"
+        },
+        {
+          "cohort": "E2",
+          "role": "stage2",
+          "freeze_utc": "2026-11-27T09:22:58Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "video": {
+          "ordered_payload_sha256": "95059c3b1cc8e88adbb20383d1e956bb2335fe93dcfc05164b901e8d68f58b59",
+          "matched_packets": 3811,
+          "parent_minus_child_reference_seconds_exact": "1281467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        },
+        "audio": {
+          "ordered_payload_sha256": "8f9880613560ffccd4a3fe5e134c1c9eebf828260a2d1fb497daf40b33c4278d",
+          "matched_packets": 6352,
+          "parent_minus_child_reference_seconds_exact": "1281467/1000",
+          "pts_max_residual_seconds": 0.0,
+          "dts_max_residual_seconds": 0.0
+        }
+      },
+      "reused_prior_public_window": "Saki Q492 tranche",
+      "other_independently_received_roles": [
+        {
+          "person": "Shiun Sumika",
+          "Q": "Q492",
+          "priority": "P1",
+          "part": "adv_event_009_main-05",
+          "numbered_credit_in_this_character_index": 0
+        }
+      ]
+    },
+    {
+      "guard": "42/M02",
+      "script": "adv_csprt-2-0036_02.txt",
+      "git_blob": "936b8f04aa16b4bc42c1867a34be3f0c30d97040",
+      "script_sha256": "ccbfe96d2c615df4be05bef3b86eff94c1c04ef223b27626853a1a442af8667c",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q647",
+          "priority": "P0",
+          "part": "adv_csprt-2-0036_02"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Fujita Kotone: direct filming announcement, tease and reveal; no numbered own Q647 row",
+        "Arimura Mao: absent"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "xH3_mbVGIX0",
+      "streams": "137+140-1",
+      "parent_half_open_seconds": [
+        119.55,
+        241.33
+      ],
+      "child_half_open_seconds": [
+        5.551,
+        127.329
+      ],
+      "parent_sha256": "8c41f3e90b9372bf48fe6f05f79f496c481d59219a3b612ee3618af97de6acdf",
+      "child_sha256": "88286a0913010237c614e62caf91abee5ea6e535219eecfc05bc787b09c45745",
+      "sealed_clauses": [
+        {
+          "id": "M02-C1",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Lilja’s coaching credit and photo praise are directly performed. Kotone’s filming setup and concealed call are comparative evidence. Actual screen/recorded outcome stay open.",
+          "named_subjects": [
+            "Fujita Kotone",
+            "Katsuragi Lilja"
+          ]
+        },
+        {
+          "id": "M02-C2",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Kotone owns the smile callout and liking trope. The capped hearing and L93/L99 establish a score stop followed by the distinct panic cue.",
+          "named_subjects": [
+            "Fujita Kotone"
+          ]
+        },
+        {
+          "id": "M02-C3",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Lilja distinguishes liking and respect from Kotone’s proposed meaning. Her embarrassment and closing protest do not establish private attraction.",
+          "named_subjects": [
+            "Katsuragi Lilja"
+          ]
+        },
+        {
+          "id": "M02-C4",
+          "decision": "MIXED / NUANCED",
+          "receiver_transition": "REVISE",
+          "receiver_limit": "Replace any in-room listener or known continuous earshot with the distinct unnamed/named remote role and Sumika’s qualified account.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Fujita Kotone"
+          ]
+        },
+        {
+          "id": "M02-C5",
+          "decision": "UNSUPPORTED",
+          "receiver_transition": "REJECT",
+          "receiver_limit": "No settled romantic relation or uninterrupted exact listening history follows.",
+          "named_subjects": [
+            "Katsuragi Lilja",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M02-C6",
+          "decision": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_limit": "The teasing frame belongs to Kotone. Sumika has no studio sprite. The L99 music is panic-001, distinct from daily-002.",
+          "named_subjects": [
+            "Fujita Kotone",
+            "Katsuragi Lilja",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M02-C7",
+          "decision": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_limit": "Call mode, screens, L98 affect blend, exact start of clear listening and subtle masked effects or continuous motion.",
+          "named_subjects": [
+            "Fujita Kotone",
+            "Katsuragi Lilja",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M02-C8",
+          "decision": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_limit": "Adjacent intervals and upload art remain excluded. Prior selfie practice is Lilja’s spoken report and the current posing is a distinct action.",
+          "named_subjects": [
+            "Fujita Kotone",
+            "Katsuragi Lilja",
+            "Shiun Sumika"
+          ]
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "role": "01b_blind_MLS1_observer_2",
+          "mode": "blind",
+          "freeze_utc": "2026-12-03T06:06:01Z"
+        },
+        {
+          "role": "03a_challenger_MLS1_stage1_blind",
+          "mode": "stage1",
+          "freeze_utc": "2026-12-03T06:07:25Z"
+        },
+        {
+          "role": "01a_blind_MLS1_observer_1",
+          "mode": "blind",
+          "freeze_utc": "2026-12-03T06:08:45Z"
+        },
+        {
+          "role": "03b_challenger_MLS1_stage2_adjudication",
+          "mode": "stage2",
+          "freeze_utc": "2026-12-03T06:24:36Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "v:0": {
+          "component": {
+            "sha256": "5dbbf3e099cd2085c93c35c003da49f240b4b49ba2ac53b986d7e3882f74c4d0",
+            "bytes": 26256776
+          },
+          "coded_parent_packets": 7279,
+          "coded_child_packets": 3858,
+          "parent_start_packet": 3421,
+          "parent_minus_child_pts": {
+            "t_min": "114",
+            "t_max": "114",
+            "t_median": "114"
+          },
+          "parent_minus_child_dts": {
+            "t_min": "114",
+            "t_max": "114",
+            "t_median": "114"
+          },
+          "pts_dts_residual_seconds_exact": "0",
+          "inward_projected_parent_seconds_exact": [
+            "119551/1000",
+            "241329/1000"
+          ],
+          "ordered_child_size_payload_digest_sha256": "3c14de62765d8339b8e6e88dd7dd6bdc6a01d582d75d70dde1200dede63bb0aa"
+        },
+        "a:0": {
+          "component": {
+            "sha256": "4f2e8c2aad721bc60c4f06ac8315ef06e35dc3588a81d2114968bebdcfce9f89",
+            "bytes": 3928582
+          },
+          "coded_parent_packets": 10452,
+          "coded_child_packets": 5542,
+          "parent_start_packet": 4910,
+          "parent_minus_child_pts": {
+            "t_min": "5027377/44100",
+            "t_max": "239401/2100",
+            "t_median": "5027399/44100"
+          },
+          "parent_minus_child_dts": {
+            "t_min": "5027377/44100",
+            "t_max": "239401/2100",
+            "t_median": "5027399/44100"
+          },
+          "pts_dts_residual_seconds_exact": "11/22050",
+          "inward_projected_parent_seconds_exact": [
+            "52721761/441000",
+            "5067919/21000"
+          ],
+          "ordered_child_size_payload_digest_sha256": "68fe8a347684201af667991fe9bb665de304b310060dda161e070abdbc7d6a84"
+        }
+      },
+      "other_independently_received_roles": [
+        {
+          "person": "Shiun Sumika",
+          "Q": "Q647",
+          "priority": "P0",
+          "part": "adv_csprt-2-0036_02",
+          "numbered_credit_in_this_character_index": 0
+        }
+      ]
+    },
+    {
+      "guard": "42/M03",
+      "script": "adv_csprt-3-0055_03.txt",
+      "git_blob": "bc283b7a8621cbd905b91281f2b65a5079415f1d",
+      "script_sha256": "487d38a7b9763adb82f27ec0158401d5db47036b2ca2f749be627c385fb1e8ab",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Katsuragi Lilja",
+          "Q": "Q761",
+          "priority": "P0",
+          "part": "adv_csprt-3-0055_03"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Part 01 and part 02 surround part 03 in the parent and are excluded"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "v_OOAbVb3M4",
+      "streams": "137+140",
+      "parent_half_open_seconds": [
+        111.55,
+        223.2
+      ],
+      "child_half_open_seconds": [
+        9.55,
+        121.197
+      ],
+      "parent_sha256": "fe0e6684b86244c0f14732b8d5a043efc53c6b92a12a4652ed822676a2f80b89",
+      "child_sha256": "2df34fd22240061e61b375faa1f15eb26ba9af86b4e0f111e4a0c5a9070447bf",
+      "sealed_clauses": [
+        {
+          "id": "M03-C1",
+          "decision": "SUPPORTED",
+          "receiver_transition": "REVISE",
+          "receiver_limit": "Specify narrated dream distortion, reported past sensation and dark unillustrated center. Audible reverb does not by itself change an authored message into isInner.",
+          "named_subjects": [
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M03-C2",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Differentiate dream/waking voice and breath, Sumika’s objection, Lilja’s own pause and invitation, and actual shore setting after the transition.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Katsuragi Lilja"
+          ]
+        },
+        {
+          "id": "M03-C3",
+          "decision": "MIXED / NUANCED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Keep Lilja’s explicit imitation of past care and present-tense reassurance. Sumika’s warmed response is local.",
+          "named_subjects": [
+            "Katsuragi Lilja",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M03-C4",
+          "decision": "SUPPORTED",
+          "receiver_transition": "PRESERVE",
+          "receiver_limit": "Proved 01 → 03 → 02 compilation order and exact part 03 binding.",
+          "named_subjects": [
+            "Katsuragi Lilja",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M03-C5",
+          "decision": "UNSUPPORTED",
+          "receiver_transition": "REJECT",
+          "receiver_limit": "No present injury, diagnosis, durable recovery or proven therapeutic value of skipping.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Katsuragi Lilja"
+          ]
+        },
+        {
+          "id": "M03-C6",
+          "decision": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_limit": "No knee drawing or diegetic injury side art, and the bedroom and beach music cues are distinct.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Katsuragi Lilja"
+          ]
+        },
+        {
+          "id": "M03-C7",
+          "decision": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_limit": "Origin of the recalled incident and prior outings, off-camera movement, transit, uniform change, school aftermath and sub-second sampling.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Katsuragi Lilja"
+          ]
+        },
+        {
+          "id": "M03-C8",
+          "decision": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_limit": "Both neighboring compilation parts and static sides stay outside native scope.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Katsuragi Lilja"
+          ]
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "role": "01b_blind_MLS1_observer_2",
+          "mode": "blind",
+          "freeze_utc": "2026-12-03T06:06:01Z"
+        },
+        {
+          "role": "03a_challenger_MLS1_stage1_blind",
+          "mode": "stage1",
+          "freeze_utc": "2026-12-03T06:07:25Z"
+        },
+        {
+          "role": "01a_blind_MLS1_observer_1",
+          "mode": "blind",
+          "freeze_utc": "2026-12-03T06:08:45Z"
+        },
+        {
+          "role": "03b_challenger_MLS1_stage2_adjudication",
+          "mode": "stage2",
+          "freeze_utc": "2026-12-03T06:24:36Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "v:0": {
+          "component": {
+            "sha256": "427db8c2c25f09dbc599d297c0248009919ad530e1035c63f24fe6bfdd5e9cdc",
+            "bytes": 46781918
+          },
+          "coded_parent_packets": 10794,
+          "coded_child_packets": 3786,
+          "parent_start_packet": 3061,
+          "parent_minus_child_pts": {
+            "t_min": "102",
+            "t_max": "102",
+            "t_median": "102"
+          },
+          "parent_minus_child_dts": {
+            "t_min": "102",
+            "t_max": "102",
+            "t_median": "102"
+          },
+          "pts_dts_residual_seconds_exact": "0",
+          "inward_projected_parent_seconds_exact": [
+            "2231/20",
+            "223197/1000"
+          ],
+          "ordered_child_size_payload_digest_sha256": "7a5e3c743234293296b46429ad44bc0005305fbfcaa67bd0702cc19b654be5d8"
+        },
+        "a:0": {
+          "component": {
+            "sha256": "8b1ea920016e7d97b3e0929af2c1129e9b5fa8a12d6bcc2cda4716e5db26403b",
+            "bytes": 5824844
+          },
+          "coded_parent_packets": 15498,
+          "coded_child_packets": 5435,
+          "parent_start_packet": 4393,
+          "parent_minus_child_pts": {
+            "t_min": "4498223/44100",
+            "t_max": "4498267/44100",
+            "t_median": "99961/980"
+          },
+          "parent_minus_child_dts": {
+            "t_min": "4498223/44100",
+            "t_max": "4498267/44100",
+            "t_median": "99961/980"
+          },
+          "pts_dts_residual_seconds_exact": "11/22050",
+          "inward_projected_parent_seconds_exact": [
+            "2459689/22050",
+            "98430547/441000"
+          ],
+          "ordered_child_size_payload_digest_sha256": "7045f28fff739ea7e30a3a4b0c7d2fd38c7f1d47e7011afad9a39d06d59f5547"
+        }
+      },
+      "other_independently_received_roles": [
+        {
+          "person": "Shiun Sumika",
+          "Q": "Q761",
+          "priority": "P0",
+          "part": "adv_csprt-3-0055_03",
+          "numbered_credit_in_this_character_index": 0
+        }
+      ]
+    }
+  ],
+  "receipt_sha256": {
+    "26-principal": "5cbb66f2a60b1a25c42122271428ebe6aaf725bf0c1d8c98a37ba1732aa4f683",
+    "26-semantic": "d5ff0ab6d4097892256f24c59ad0fd8b4a4f4e20b0142e2d7ad68677e0d5111f",
+    "26-custody": "5e2f45317ab450284959408671f4182260a022ae49a159e5f80834851e610acf",
+    "31-principal": "3a99a71faab884df424f9d0c8bc1ff6b33f91c4ed80997d2d96340a9068ac76d",
+    "31-semantic": "f30dee3f3f9b4b45a2039c1ad8f97b6fdd3c00f215a4e57d4b038962ddedc5ca",
+    "31-custody": "b8312c2b4f9c0cc8dc3dc006b5f34bd433bd1584bd4e738a57a570feee967779",
+    "42-principal": "bbb8b67a21179560e4b24977697d4b5338418b386985a4cb132a7cd5e821d810",
+    "42-semantic": "fdfdbf2ce80cc45521104f9a691f1116b3b560e710d1c1fb6c48596ad6e2e87e",
+    "42-custody": "a51cf006c40781690e4ee65f54722e6b8f24613c072d6894693b1c30d71caec3",
+    "26-sealed-disposition": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6"
+  },
+  "readiness": "P0 Q735, Q739 and Q769 and central P1 Q501, Q523 and Q658 remain open.",
+  "gate_E": "OPEN",
+  "new_playback_credit": 0,
+  "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
+  "adjudication": "GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md"
+}

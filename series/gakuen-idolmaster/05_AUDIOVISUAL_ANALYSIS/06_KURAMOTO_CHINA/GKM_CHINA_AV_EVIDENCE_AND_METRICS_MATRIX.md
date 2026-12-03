@@ -99,3 +99,7 @@ These are new scene-local evidence rows, not replacements for earlier propositio
 | M41-CHINA-Q708 | China chooses Rinami as a model and maintains her own comparison; native accounts report two exposed breaths. | Fans/Sena absent; inward Rinami resolve not heard by China; no sung voice, fixed montage chronology or later achievement. | STRENGTHEN chosen model; OPEN absent testimony and chronology. |
 
 [Exact guards, source pins and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements, whole-packet coverage or Gate E acceptance follows.
+
+## Manifest 26, 37, 43 and 45 China receiving — 2026-12-03
+
+**STRENGTHEN** China’s range of performed address in RA, H01–H05/H08, A/B and CX1–CX3. Each whole source and retained guard has its own parent and child clocks and speaker assignments. **PRESERVE** the historical mix and frame measurement scope. **REJECT** exact acoustic equality from the CX2 authored +0.100 s offset or China singing from Temari’s H04 solo. **OPEN** named family identity, unrepeated praise uptake, within-mix decay and unperformed action. The new source and voice claims are indexed by person and part, with H08 already filed physically under Mao. [Exact guarded evidence](GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

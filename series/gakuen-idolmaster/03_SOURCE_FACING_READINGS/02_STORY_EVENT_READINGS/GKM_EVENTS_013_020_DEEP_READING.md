@@ -1075,6 +1075,8 @@ The scene should not be flattened into “destiny” as objective metaphysics. I
 
 Lilja then says she wants to refill Sumika's Sweden memories with happy experiences the next time they visit.
 
+**Owned turns and guarded limits — 2026-12-03.** H10 enters within Sumika’s L245 and excludes the earlier food and family passages. Sumika proposes the future show and gives her own account of changing attachment. Lilja explains what she had assumed about Sumika’s reluctance, gives her own return hypothetical and promises to make happy memories. Sumika’s loneliness and Lilja’s remembered impression remain attributed accounts. The excerpt furnishes no travelled itinerary, completed concert or durable outcome. [Lilja’s account](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-separately-owned-dreams) · [Sumika’s account](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-two-possible-futures)
+
 This is not erasure of trauma. It is **memory expansion**: painful history remains true while new shared experience prevents it from owning the entire place.
 
 ### Claim transitions
@@ -1128,6 +1130,8 @@ The final questionnaire asks what each would do if she were not an idol.
 Lilja describes a recurring dream in which she graduates without becoming an idol, works in translation spreading anime/manga internationally, and one day sees Sumika on television with Saki, Temari, and Kotone. The four are introduced as classmates. Lilja is absent.
 
 Sumika reveals a complementary dream: she never fully returns to dance, gives up idolhood, becomes a makeup artist, and eventually works on a now-famous idol Lilja. They politely reminisce as if their old promise no longer has force.
+
+**Two narrated dreams — 2026-12-03.** H11 preserves the strict terminal guard at child 157.417 s and parent 1527.400 s. Lilja owns the translation account and Sumika owns the makeup account. Each describes a possible profession and a different loss, then states a present commitment in her own turn. The dreams are heard as narration. There is no displayed occupational future, later stage or proof that their fears are resolved. Part 04 retains separate scope. [Guarded scope](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-two-possible-futures)
 
 Both alternate lives are viable. Neither is portrayed as misery or moral failure. That is why the fear is sharper.
 

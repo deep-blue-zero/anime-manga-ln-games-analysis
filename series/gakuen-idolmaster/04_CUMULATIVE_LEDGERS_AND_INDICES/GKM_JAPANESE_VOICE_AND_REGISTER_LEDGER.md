@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -790,3 +790,17 @@ The cited wording is pinned at Source Lock 1.2 revision 88. Delivery comes from 
 - **Q491 and Q579.** The request at F02 L511/L515 concerns finishing cream. L570 is outward. L579/L611 are formally inward. In R03 the native listeners hear 765 Pro as ナムコプロ at L186, then Kotone recognizes others’ preparation, asks whether her peers feel pressure and voices excitement about singing.
 
 These shifts delimit recipient, role and stance in the named scenes. Exact motive, lasting habits and actual subsequent performance have separate evidentiary tests. [Guarded register evidence](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Mao, Lilja and Sumika’s guarded address and register — 2026-12-03
+
+- **Mao.** Sena’s 「表情」 at Q644 L134 concerns Mao’s face. Mao keeps her explanation private when Sena asks why she gave thanks. In Dear 022 the native accounts distinguish earlier polite speech, the shift into regional lexical insults such as 「ボケナスのドアホ」 and the full force of the later shout. This supports a contrast in that breakdown. It leaves habitual dialect phonology and one settled comic intention open.
+
+- **Lilja.** In Q491 she says 「清夏ちゃん」 aloud while alone. When she thanks Kotone and agrees to go back, the tease and secrecy request have yet to come. Her plainer reply in the cream sequence remains local. In Q647 「好き」 and 「尊敬」 state affection and respect as Lilja resists Kotone’s stronger reading. Sumika’s presence is disclosed afterward.
+
+- **Sumika.** Her Q646 outward L141 precedes the formally inward hedge at L148. In Q647 her initially unnamed filtered voice precedes the reveal. Her later 「から？」 qualifies where she thinks she heard the praise. Q761’s speech over darkness has spatial coloring, with the source’s inner flag absent. These sound and source distinctions leave in-world audience and private motive governed by the particular scene.
+
+The pinned written role and reported voice quality remain separate. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## Kuramoto China across familiar peers and formal exchanges — 2026-12-03
+
+China’s outward L112 self-report in RA, the wordplay of best friends’ `痴話げんか` in Support 2-0068, her B account of an imagined Hiro, the juniors’ earned-money proposal and her gracious reception of council appraisal share cultivated language across different purposes. E007 L431 is an inward line from China, not part of her outward encouragement. In CX3 the emphasis on `家族` names no relative. Kotone’s L117 shows ten ellipsis glyphs, thirty rendered dots and no trailing period. The fktn-007 audio assignment and the historically heard nonlexical response do not make it a stated thought. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
