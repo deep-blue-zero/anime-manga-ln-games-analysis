@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -592,3 +592,9 @@ The admitted repertoire comparison uses three retained rendered solos, the separ
 | 3-0066 part 03, Q765 | A1 assigns daily-001 at L3 and a stop at L75. The authored pretty-001 cue at L90 and Sena’s refusal message at L98 start at the same scenario time, 62.3648122387 s. The L99 refusal voice cue starts at 62.4648122387 s. Native listeners report roughly eleven seconds without perceptible music. The exact cutoffs in the recording remain open. | Sena says Hiro’s singing moved her and separately says Hiro struck her as an appealing idol. The earlier unnamed live is related through Sena’s words. Its rendition, technical particulars and mix remain unverified here. |
 
 All three stops author one-second fades. The native listens support qualitative receding and entering music. Exact acoustic cutoffs and the level during the musical gaps remain unmeasured. The shared pretty-001 assignment accompanies different spoken acts. [Guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Authored cue and observed sound separation](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md)
+
+## Fujita Kotone’s recorded audience address and prospective repertoire — 2026-12-03
+
+**STRENGTHEN** Kotone’s ability to work direct audience address across several realized settings. The received music route keeps the authored and game versions of 世界一可愛い私, the named game takes and communication for Yellow Big Bang!, and the placed invitation in SRC-0142 for 自己肯定感爆上げ↑↑しゅきしゅきソング at their exact editions. The more domestic ふわふわ, group-scale Campus mode!! and Re;IRIS comparisons give different performance settings. Full mixes, stage framing and song communications give different evidence about agency, participation and vocal choices.
+
+**STRENGTHEN** the spoken relation to inherited repertoire. Event 026 Q579 records Kotone’s recognition of the preparation others undertook and her anticipation of singing GO MY WAY!!. Already filed Q580 separates her brief quotation and voiced comparison anxiety from Ume’s proposal and Saki’s own formulation. The exchange supplies no full sung take. The recovered 4K cover retains its earlier inspection status. Exact Kotone playable ガラクタロード choice, conditions and performed outcome remain OPEN-SOURCE. [Musical sources and exact edition limits](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#music-and-the-extent-of-sufficiency)

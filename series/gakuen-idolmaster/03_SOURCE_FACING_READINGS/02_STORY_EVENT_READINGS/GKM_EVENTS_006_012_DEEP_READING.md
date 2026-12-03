@@ -412,11 +412,15 @@ This is a strong Phase-4 correction:
 
 Kotone finally explains that she is enduring because the three agreed to challenge Sena and because she is serious about becoming an idol.
 
+**Recorded transition — 2026-12-03, Kotone Q490 part 04.** In R01 Kotone moves from surprise that Saki noticed her (L214) to a quick dismissal, protests that the others will lose the crowd without her (L279/373/380), then acknowledges that the recovery call makes her a little happy (L436). L311 and L436 are quiet outward remarks. Saki gives the fatigue assessment and Temari explains the rest arrangement. The four printed patron or crowd lines L304/309/403/416 have no intelligible spoken words amid crowd effects. Kotone gives her own commitment and ambition at L461–481. Temari’s response L492 belongs to the script outside this guard. [R01 adjudication](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
+
 Temari responds with exaggerated admiration—and immediately suggests Saki's `SSD` drink as a solution. The joke is abrasive, but the underlying movement is real: the two stronger-looking performers refuse to let Kotone's contribution remain invisible.
 
 All three drink the terrible supplement together before the live. The comic ritual turns Saki's eccentric self-maintenance technology into shared group preparation.
 
 More important is what happens after: Kotone thanks them, Saki offers a massage later, Temari worries whether they performed the store job properly, and the trio recognizes that the only thing they know for certain is that they worked as hard as they could with the situation they received.
+
+**Recorded transition — 2026-12-03, Kotone Q490 part 05.** R02 starts inside L291 and follows the earlier drink act described in the script. Kotone’s audible gasp, taste complaint, reported recovery and invitation to see her dance remain her own. The staff request L351 is a printed panel, and applause and send-offs precede the show. Kotone thanks both peers at L444. Temari deflects at L450. Saki accepts the thanks and offers the later massage at L458. Temari’s later reflection begins outside the guard. The recording supplies no completed performance, massage or independent evidence of physiological recovery. [R02 adjudication](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience)
 
 ### Event 008 thesis
 
@@ -438,7 +442,7 @@ The trio does not control why people arrive, but it can control what happens onc
 
 **P1:** `adv_event_008_main-03` — viral-video reaction sequence; useful for distinguishing humiliation, comic anger, and competitive opportunity capture.
 
-**P1:** `adv_event_008_main-04` and `main-05` — Kotone's fatigue, forced rest, confession of seriousness, and the trio's pre-live solidarity.
+**P1 Q490 · Kotone, received by part.** [Parts 04 and 05](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience) give two separate guarded answers for her resistance to rest, voiced ambitions, reported readiness and acknowledgment of her peers.
 
 ---
 
@@ -495,17 +499,17 @@ The event therefore gives Lilja ordinary-life agency that is not reducible to �
 
 Ume approaches Lilja with sincere enthusiasm and a barrage of technical questions because she wants to make Saki happy. Lilja overloads and leaves.
 
-Ume immediately fears she has been disliked. Kotone correctly identifies the problem as **too much input, too fast**, not rejection.
+Ume immediately fears she has been disliked. Kotone says that the questions came too quickly for Lilja to answer (F01 L334) and asks Ume to wait (L353). Lilja’s own later account concerns struggling to talk, with no statement of personal rejection.
 
 Kotone then finds Lilja, identifies what she is struggling with, and gives her a specific relational permission:
 
 > rely on me more; we're friends; I also want to know you better.
 
-She does not permanently take over the conversation. She returns with Lilja and introduces one small teaching task at a time until Lilja can directly instruct Ume herself.
+Kotone returns with Lilja and gives her one specific teaching prompt, showing Ume how to pipe the finishing cream (F02 L511/515). Lilja takes up the prompt and Ume reports success (L536/549). Kotone later voices a dry complaint about how long the work took (L570), before a gentler evaluation available privately to the player (L579/611). The material supports local help. It does not determine how much of Lilja’s change came from Kotone, Ume’s adjustment or Lilja’s own decision to keep trying.
 
 This is another excellent example of scaffolded self-authorship.
 
-**How the repair begins — 2026-11-15 (HSCA-156, STRENGTHEN).** Alone and overloaded, Lilja first calls for the absent Sumika (`ど、どうしよう……清夏ちゃん……。`, `adv_event_009_main-04` L364–L368), and Kotone arrives at that moment (L377). After giving the relational permission, Kotone teases Lilja about the reflex, `ゴメンね♪　――清夏じゃなくて` (L492), and Lilja asks her to keep it secret (L499). The expansion beyond Sumika therefore starts from a residual reflexive dependence that embarrasses Lilja, with Kotone standing in for Sumika. This qualifies the Event 009 thesis without contradicting it.
+**How the repair begins — HSCA-156, revised 2026-12-03.** Alone, Lilja says aloud that she could not speak well and utters the absent Sumika’s name (`adv_event_009_main-04` L364–368). Kotone arrives at L377. No summoned or remote response from Sumika occurs in F02. Kotone tells Lilja she also wants to be closer (L447–458), then teases her aloud at L492. At L499 Lilja asks Kotone to keep that earlier moment private. The original note called this “calling for” Sumika and interpreted Kotone as standing in for her. Lilja names Sumika during a difficult moment, and Kotone then offers help. What the utterance implies about substitution remains open. F01 ends after Kotone L353, and F02 opens on the tail of the shop wipe at L356, before Lilja’s first complete L364 turn. Ume’s L212 caption at the opening of F01 has no newly heard words. [Kotone Q491 across F01 and F02](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
 
 **STRENGTHEN:** Kotone's social intelligence is not omniscience—she literally forgot to recruit Lilja—but it includes rapid repair once another person's difficulty becomes visible.
 
@@ -515,7 +519,7 @@ This is another excellent example of scaffolded self-authorship.
 
 Ume accepts the job partly because it sounds fun and partly because she wants to become closer to Kotone. She then becomes excited about friendship with Lilja, takes Lilja's baking instruction seriously, and agrees to bake together again later.
 
-Saki's reaction is telling. She violates her own “cake is not idol food” rule because the cake is made by Ume, then feels complicated jealousy when she notices how close Ume and Lilja have become.
+Saki makes an exception to her own “cake is not idol food” rule because Ume made the cake. Later she remarks that Ume and Lilja have grown close and calls her own feeling complicated (F03 L233). The delivery supports surprise and discomfort. Jealousy is one interpretation. The nickname joke at L240 is Kotone’s, and Saki’s exact mix of motives remains open.
 
 The scene is comic, but it confirms a structural fact: Ume's individuation involves acquiring relationships Saki cannot mediate or monopolize.
 
@@ -523,9 +527,9 @@ The scene is comic, but it confirms a structural fact: Ume's individuation invol
 
 When Sumika arrives, Lilja tells her that despite difficulty she became closer to Kotone and Ume and is glad she took the job.
 
-Sumika's response is unambiguously pleased for her.
+Sumika’s answer warmly validates Lilja’s account (F04 L450). This is a separate guard from Saki’s earlier appraisal.
 
-She later jokes to Kotone that she is not “giving” Lilja to her, prompting Kotone to call it possessiveness. The exchange is useful texture but should not be overpromoted. In this event, the operative behavior is **non-enclosure**: Sumika supported Lilja taking the risk and celebrates the new ties.
+Sumika later jokes to Kotone that she is not “giving” Lilja to her (L464), and Kotone calls it possessiveness (L471). Lilja’s flustered protest L480 completes within the tightened F04 guard. The joke permits playful protectiveness, while the validation is direct. At L320 Kotone mutters outwardly, but how much of her wording Sumika hears stays open. Kotone’s heard inner lines L270/312/375 give the player her private reactions. No spoken transfer of those inner words or permanent exclusion follows. F03/F04 are already credited comparative recording windows for Kotone. [Guarded E009 comparisons](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
 
 ### Event 009 thesis
 
@@ -544,9 +548,9 @@ Sumika lets Lilja choose. Kotone bridges Lilja into a new social configuration. 
 
 ### AV requests
 
-**P1:** `adv_event_009_main-04` — Lilja's overload, flight, Kotone's private intervention, and the return to direct Ume–Lilja teaching.
+**P1 Q491 · Kotone, received.** One E009 part 04 answer across F01 and F02. The first guard covers Kotone’s recognition of social overload. The second covers reciprocal friendship, the one teaching prompt and a later inward response. [Exact native scope](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience).
 
-**P1:** `adv_event_009_main-05` — Saki's reaction to Ume/Lilja closeness and Sumika's response to Lilja's expanding friendships; useful for calibrating comic possessiveness versus genuine enclosure.
+**P1 Q492, E009 part 05.** Saki’s existing own-person answer remains in F03. F04 contains the later Sumika/Lilja scene and comparable Kotone remarks. This write-through documents the attribution and guard split. The separately received Lilja and Sumika person rows require their own publication route.
 
 ---
 

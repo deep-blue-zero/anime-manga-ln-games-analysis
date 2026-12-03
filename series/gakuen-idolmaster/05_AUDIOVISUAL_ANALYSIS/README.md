@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Audiovisual analysis
@@ -25,7 +25,7 @@ Start with the character's home for current findings and the original analytical
 | --- | --- |
 | Hanami Saki | [01_HANAMI_SAKI](01_HANAMI_SAKI/README.md) |
 | Tsukimura Temari | [02_TSUKIMURA_TEMARI](02_TSUKIMURA_TEMARI/README.md) |
-| Fujita Kotone | [03_FUJITA_KOTONE](03_FUJITA_KOTONE/README.md) |
+| Fujita Kotone | [03_FUJITA_KOTONE](03_FUJITA_KOTONE/README.md) · [Guarded dialogue and sonic evidence](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
 | Arimura Mao | [04_ARIMURA_MAO](04_ARIMURA_MAO/README.md) |
 | Katsuragi Lilja | [05_KATSURAGI_LILJA](05_KATSURAGI_LILJA/README.md) |
 | Kuramoto China | [06_KURAMOTO_CHINA](06_KURAMOTO_CHINA/README.md) · [Guarded Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
@@ -118,3 +118,7 @@ Eleven exact guards carry nine new own-person answers and one refinement of a hi
 China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have separate bounded recorded answers. The source-aware reading preserves Temari’s concession before later disagreement, distinguishes outward response from private resolve, and separates Sena’s reported judgments from the uninspected earlier live and Hiro’s two different response stimuli. Three physical windows add five answers: after the separately published 95/111 Tsubame transaction the dated public receiving subtotal is 98/116. The earlier 84/102 checkpoint remains historical; later local operational totals and other packets are not adopted through this record. All four individual Gate E decisions remain OPEN; Source Lock 1.2 rev88 and the historical 13 Phase 3 packages are unchanged.
 
 [Substantive three-scene adjudication](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, component states and reconciliation](GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) · [Source/observation index](GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json).
+
+## Fujita Kotone’s guarded dialogue and sonic evidence — 2026-12-03
+
+Nine additional recording guards and nine Kotone person-part answers bring the dated public subtotal to 107 windows and 125 answers. The Q683 answer reuses Tsubame’s recorded guard, Q490 covers two Event 008 parts, and Q491 uses two guards for one answer. All twelve active Kotone P0/P1 person-parts are answered. Earlier direct music inspections and the current recorded dialogue support her individual Gate E decision at Source Lock 1.2 revision 88. The exact playable Garakuta Road card encounter remains open. [Kotone guarded adjudication](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive Kotone portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md)

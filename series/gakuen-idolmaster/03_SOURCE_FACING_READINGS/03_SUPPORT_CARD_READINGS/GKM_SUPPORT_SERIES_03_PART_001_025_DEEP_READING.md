@@ -425,7 +425,7 @@ Kotone then gives a rivalry declaration: if Sena insists on raising her, Kotone 
 
 Part 2 escalates to a unit proposal. Sena physically channels Kotone against a wall, presents a plan for early large-stage exposure, and starts narrating a future before checking whether Kotone is tracking it. To Sena's credit, she eventually notices that she has rushed ahead and stops for the day—before closing with another possessive declaration.
 
-Part 3 is quiet and extremely important. Alone after another week of school, lessons, and work, Kotone fears she is making no progress. She remembers Sena saying she has talent. Kotone still thinks the claim is probably false, but chooses to be “fooled by the school's top idol” for one night and uses the belief to get herself through another week.
+Part 03 is Kotone’s solitary room scene. She voices a recurring school, lesson and work routine and doubts that it can change her life (L7–36). Sena’s heard L44 and L75 enter as recollections. Kotone initially dismisses the claim that she has talent (L87). The audience hears the pause, shift of backing and cautious choice to let the school’s top idol fool her for tonight (L100–103, 騙されておこっかな), then her resolution to try again next week (L114). The guard ends without any new encounter with Sena, agreement to be produced, or lasting conversion. The prior possessive line of part 02 remains outside K05. [Kotone Q712](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear)
 
 ### Claim transitions
 
