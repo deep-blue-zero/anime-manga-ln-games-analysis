@@ -1,3 +1,19 @@
+---
+title: "Events 017 and 018 audiovisual adjudication"
+series: GKM
+artifact_type: audiovisual_documentation
+generation: V2
+status: canonical
+source_boundary: "Source Lock 1.2 revision 88; Event 017 parts 03–05 and Event 018 parts 02, 04–05; ten guarded Japanese recording windows with nine person-scoped answers. Q530 is separate."
+source_lock: "GAKUMAS V2 Source Lock 1.2"
+source_commit: f8ff5ef7b243f2f7e3b2723def31072874539ca9
+source_revision: 88
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+last_updated: "2026-12-03"
+---
+
 # Events 017 and 018 audiovisual adjudication
 
 This comparison supports nine character-specific answers from ten half-open intervals in six admitted story parts. The two original Japanese-voice editions are the complete Event 017 and Event 018 game uploads. Each window has two first observers and a third independent media-first account. That third reviewer received the pinned Japanese comparison only after the first accounts froze. A separate verifier checked the inputs, guards, frozen reports and source joins. The comparison draws on continuous audio, sampled stills and selected exact original frames. The story text is Source Lock 1.2 revision 88.
@@ -69,9 +85,11 @@ After this intake the local record contains 75 accepted recording windows and 94
 
 ## Unresolved claims
 
-The accepted portions leave six claim limits in place. Q527 leaves the first entry tails and far-edge replies bounded to the verified fragment or caption. Q528 leaves the unnamed comparison and future H.I.F. result open. Q529 leaves the completed camera handoff and final film unverified. Q531 leaves the elided past context and later implementation open. Q532 leaves the mix mechanism and final utterance release open. Q533 leaves the unheard content of Hiro's account and the downstream course of the styling offer open.
+The accepted portions leave six claim limits in place. Q527 leaves the first entry tails and far-edge replies bounded to the verified fragment or caption. Q528 leaves the unnamed comparison and future H.I.F. result open. Q529 leaves the completed camera handoff and final film unverified. Q531 establishes the rehearsal proposal and Sumika’s self-report. Clinical status, actual performance of a revised routine, and a complete hearing of Hiro’s final response remain unverified. Q532 leaves the mix mechanism and final utterance release open. Q533 leaves the portion of Hiro’s university account skipped by the N09 time transition, Mao’s possible earshot in N10, and fulfillment of Sumika’s styling offer open.
 
 ## Verification
+
+The [Wave 15 reconciliation record](GKM_PHASE7_EVENT017_EVENT018_AV_RECONCILIATION_20261203.md) identifies the exact parent and child recordings, the media-to-source calibration, the frozen observation scope and all 36 clause transitions. Its receiving erratum assigns the skipped portion of Hiro’s account to Q533-C05 and records Q531-C04’s rehearsal limits separately.
 
 The final verifier matched 104,978 coded packets with zero presentation-time residual and checked the distinct receiving limits for N06 and N10. Independent local intake matched 106 original-picture readings to the exact pinned Japanese lines. A timestamped picture may establish the displayed box when speech coverage differs. The accepted views are bounded to these editions, guards and inspection methods.
 

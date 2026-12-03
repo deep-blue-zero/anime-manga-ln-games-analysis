@@ -8,13 +8,14 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — dedicated story-event tranche ev
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
 source_revision: 32
+reinspection_boundary: "Events 017–018 written corrections and Wave 15 follow-up at Source Lock 1.2 revision 88 (f8ff5ef7b243f2f7e3b2723def31072874539ca9); Event 017 parts 03–05 and Event 018 parts 02, 04–05 have ten admitted recording guards."
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
-version: "1.3"
-revised: "2026-11-25"
-revision_note: "Corrects the division of work, speech and observation in the written Hiroshima escort-program event, with a narrower Event 014 paraphrase. Earlier revisions remain recorded below."
+version: "1.4"
+revised: "2026-12-03"
+revision_note: "Records the December Events 017 and 018 corrections from the scoped Wave 15 review and their effect on relationship attribution. The original tranche retains its Source Lock 1.0 boundary."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -27,6 +28,8 @@ do_not_use_as_current_authority: false
 > **Revision record — v1.2, 2026-11-25 (Event 014 written-source correction).** **REVISE** the object of Hiro's choice, the speaker of Ume's reported advice, and the audience of China's resolution. **REJECT** the direction and timing of the earlier MVP paraphrase. **REVISE** the account of the post-loss smile and the attribution of the closing words. **PRESERVE** the reciprocal-friendship finding and original replay priorities. The pinned Japanese files for parts 03–05 match byte for byte between Source Locks 1.0 and 1.2. The locators in §3 refer to those written files. Performance coverage follows the [current verification queue](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md).
 
 > **Revision record — v1.3, 2026-11-25 (Events 014 and 015 written source).** **REVISE** Misuzu's post-race question, the speakers in the two castle conversations, the jump across the audience song, and the scope of Rinami's eventual recognition. **PRESERVE** the reciprocal-support finding. All five Event 015 files are byte-identical between Source Locks 1.0 and 1.2. §4 cites the written scenes. The recording review follows the linked verification queue.
+
+> **Revision record — v1.4 (2026-12-03), Events 017–018.** The December 2 Wave 15 write-through **REVISES** who speaks and who receives each turn in Sena’s cafe and smile-advice scenes, Rinami’s proposed camera-role reversal and interview, and the Osaka rehearsal and disclosures (§§6.4–6.6, 7.1–7.4 and §12). It **STRENGTHENS** the bounded distinction between Hiro’s narration, revised stage role and authorship (§7.3). The rehearsal decision is prospective, the university account skips some detail, and the styling offer remains prospective. The base tranche remains Source Lock 1.0 revision 32. The later written corrections and six-part Wave 15 recording comparison use Source Lock 1.2 revision 88, f8ff5ef7b243f2f7e3b2723def31072874539ca9, with nine accepted person-scoped answers across ten guards. [Wave 15 reconciliation record](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_AV_RECONCILIATION_20261203.md).
 
 ## 0. Scope, method, and principal finding
 

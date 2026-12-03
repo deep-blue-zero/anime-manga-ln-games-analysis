@@ -1,3 +1,19 @@
+---
+title: "Hanami Saki’s seven recorded dialogue and performance scopes"
+series: GKM
+artifact_type: audiovisual_documentation
+generation: V2
+status: canonical
+source_boundary: "Source Lock 1.2 revision 88; Hanami Saki: Events 009 part 05, 019 part 03 and 026 part 03, and four support parts (1-0001_02, 2-0041_02, 3-0089_03, 3-0000_02); eight recording guards, seven accepted Saki answers, with F04 peer context."
+source_lock: "GAKUMAS V2 Source Lock 1.2"
+source_commit: f8ff5ef7b243f2f7e3b2723def31072874539ca9
+source_revision: 88
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+last_updated: "2026-12-03"
+---
+
 # Hanami Saki’s seven recorded dialogue and performance scopes
 
 Seven matched questions describe Saki's speech and actions across three event parts and four support parts. Two independent first observers and a separate media-first challenger recorded their own accounts before comparison with the pinned Japanese text. Distinct final verifiers checked the guarded recordings and sealed returns. A subsequent independent reader checked the 84 sealed files, exact guards, attribution and source joins. Direct perceptual evidence consists of continuous returned sound and sampled images or selected original frames. Whole-scene motion, unrecorded parts and unisolated parts of a mix retain their separate limits.

@@ -1,3 +1,19 @@
+---
+title: "Himesaki Rinami’s intervention in the first-year classroom"
+series: GKM
+artifact_type: audiovisual_documentation
+generation: V2
+status: canonical
+source_boundary: "Source Lock 1.2 revision 88; Himesaki Rinami Q515, Event 013 part 01, guarded Japanese dialogue L470–616 in recording A, with L624 as written transition context."
+source_lock: "GAKUMAS V2 Source Lock 1.2"
+source_commit: f8ff5ef7b243f2f7e3b2723def31072874539ca9
+source_revision: 88
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+last_updated: "2026-12-03"
+---
+
 # Himesaki Rinami’s intervention in the first-year classroom
 
 Rinami’s opening concern, hesitant appeal, forceful interruption and calmer explanation occupy different vocal registers within the same exchange. The recording lets the listener distinguish those changes while preserving uncertainty about why she raises her voice and how she understands the final acknowledgment.
