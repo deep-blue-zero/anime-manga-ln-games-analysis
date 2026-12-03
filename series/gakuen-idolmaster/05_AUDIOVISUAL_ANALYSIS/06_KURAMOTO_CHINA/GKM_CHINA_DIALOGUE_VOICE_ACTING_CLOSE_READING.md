@@ -10,11 +10,13 @@ source_boundary: Complete Dear 001-037 plus six complete acted song communicatio
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-21'
+last_updated: '2026-08-21; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Kuramoto China — Dialogue, Register, and Voice-Acting Close Reading
 ---
 
 # GKM — KURAMOTO CHINA DIALOGUE, REGISTER, AND VOICE-ACTING CLOSE READING
+
+> **Current scoped addition — 2026-12-03.** Q645 preserves China’s brief deflation, Temari’s concession and later separate disagreement. Q708 shows China choosing Rinami as a model while her fan prediction remains her own. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
 
 ## 0. Scope and limits
 
@@ -352,7 +354,7 @@ A plausible China in a new situation should usually preserve the following:
 
 # 11. Open voice/register questions
 
-- Does the support-card corpus show systematic pronoun or politeness shifts with particular friends?
+- Does the support-card corpus show systematic pronoun or politeness shifts with particular friends? *Narrowed 2026-12-03: Q645/Q708 add two peer encounters with situated delivery while retaining cultivated forms; systematic distribution beyond these scenes remains open.*
 - How does China handle genuine anger at a peer rather than exasperation toward family power?
 - Does office produce a flatter, more bureaucratic register over time?
 - Can she sustain authority when the audience is hostile rather than admiring?
@@ -371,3 +373,11 @@ China’s performed dialogue does not divide into “real casual girl” and “
 `わたくし` survives panic. `ですわ` survives command. `ふにゃ` survives title. `きり` survives the admission that it takes effort.
 
 Her mature voice is therefore not the elimination of fluster. It is the ability to let fluster register, determine what the situation requires, and make an answer that other people can trust without pretending the answer came from her alone.
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+**STRENGTHEN**, China’s own Q645 and Q708 scene scopes. In support 2-0029 part 02, China’s emphatic claim of closeness briefly gives way to a subdued question. Temari recoils and then allows even “very close” before later resisting China’s kindness account and refusing an apology. China explicitly credits benevolent intent and asks for continued strictness. Her interpretation remains her own, and Temari’s closing inward thought reaches the player rather than China. The earlier harsh exchange and its motive are outside this guard.
+
+In support 3-0006 part 03 China chooses Rinami as an idol model and sustains her own comparison with Sena. Native accounts report two exposed breaths before the declaration. China predicts fan agreement and reports a changed earlier view; neither supplies independent fan testimony or the cause of that change. Rinami’s outward acknowledgment is available to China; Rinami’s following inward resolve is not. The location montage establishes neither singing nor elapsed days. **PRESERVE** local role/register distinctions; **OPEN** the motives and out-of-window claims. This is not a test of coercive authority, family-resource fairness or hostile fan reception, and it closes none of those falsification targets.
+
+[Exact source/recording guards and native component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). These qualitative native returns add no voice-isolated measurements, continuous motion or whole-character Gate E closure.

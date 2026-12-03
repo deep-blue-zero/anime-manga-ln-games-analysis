@@ -9,7 +9,7 @@ source_boundary: "AVE-FULL-20260910: 33 source recordings computationally proces
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: '2026-09-10; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Gakuen Idolmaster V2 — Shinosawa Hiro AV Evidence and Metrics Matrix
 parent_authority: GKM_HIRO_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
@@ -178,3 +178,13 @@ At that prior stage, the 20 disposition categories stayed unchanged. Those added
 ## Prior authorized execution audio-trial outcome
 
 The common [audio-model validation report](SUPPORTING_DATA/AUDIO_MODEL_REVIEW.md) records the local software/model trials. Even after input delivery was demonstrated, freeform models repeatedly confused Japanese spoken lines with song or other languages and supplied unsupported musical descriptions. Those auditory judgments were **rejected as evidence**, without selectively keeping convenient outputs. ASR has only a retrieval/alignment role checked against frozen A1 text and visible captions. It does not establish heard affect, musical form, or delivery quality. No acoustic disposition is upgraded, and the direct-listening dependency is not closed.
+
+## Separate Q765 support-state hearing — 2026-12-03
+
+The twenty September rebuild dispositions and their counts above retain their historical source/mode boundary. This new scene supplies no fresh hearing of those thirty-three original recordings. H-AV-001’s spine-wide low-force hypothesis remains qualified. H-AV-002’s nonexhaustive comic model is preserved: the Q765 response has its own reported lilt and source order, without resolving all earlier joke timings. H-AV-015’s ordinary fan-labor test, H-AV-006’s crisis ethics and H-AV-020’s sustainable-floor question remain open; invoking a responsibility maxim is not an enacted longitudinal outcome.
+
+| New scene-scoped row | Own evidence | Counterpressure | Transition |
+| --- | --- | --- | --- |
+| M41-HIRO-Q765 | Hiro formulates the initial possible dismissal after Sena’s uncertainty; Sena rejects it. Hiro later borrows Sena’s actual phrase and invokes China’s responsibility maxim before requesting consultation. | Heard pleasure admits humor, challenge and deflection. Quotes/mentions use Hiro’s voice. Earlier live is uninspected; exact final vowel/breath release remains OPEN. | STRENGTHEN local response and attribution; PRESERVE prior bounded model; OPEN unique motive, performance baseline and ending precision. |
+
+[Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.

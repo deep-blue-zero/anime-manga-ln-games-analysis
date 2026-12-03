@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — Carbon clip, edition and claim routing"
+last_updated: "2026-11-25 — Carbon clip, edition and claim routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Kuramoto China — audiovisual analysis
@@ -23,7 +23,7 @@ Begin with the [current Carbon update](GKM_CHINA_CARBON_AV_UPDATE_20261125.md) f
 
 China accepts responsibility for the paperwork lapse and explains Ume’s assistance. She later asks the seniors for a chance for all three juniors to answer their concerns. The two guarded scenes distinguish her earlier apology from the later request. China promises to become a dependable president by spring and then asks Ume and Misuzu for continued help. The proposal to widen their group and invite Hiro is prospective. [Guarded Event 025 adjudication](../GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md)
 
-Start with the integrated baseline. Use the textual core and AV addendum together for the character reading.
+The integrated baseline preserves its Phase 3 generation. For current analytical use, read the dated reconciliations with the textual core and AV addendum.
 
 | Purpose | Files |
 | --- | --- |
@@ -38,3 +38,7 @@ Start with the integrated baseline. Use the textual core and AV addendum togethe
 | Textual authority | [Character core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/06_KURAMOTO_CHINA/GKM_CORE_06_KURAMOTO_CHINA.md) · [Core evidence](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/06_KURAMOTO_CHINA/GKM_CORE_06_KURAMOTO_CHINA_EVIDENCE_MATRIX.md) · [AV revision addendum](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/06_KURAMOTO_CHINA/GKM_CORE_06_KURAMOTO_CHINA_AV_REVISION_ADDENDUM.md) |
 
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
+
+## Manifest 41 recorded support scope — 2026-12-03
+
+Q645 preserves China’s brief deflation, Temari’s concession and later separate disagreement. Q708 shows China choosing Rinami as a model while her fan prediction remains her own. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). All four character Gate E decisions remain OPEN. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.

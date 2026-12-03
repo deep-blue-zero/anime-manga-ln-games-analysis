@@ -12,10 +12,10 @@ source_revision: 32
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
-version: '2.4'
+version: '2.5'
 created: '2026-08-24'
-revised: '2026-12-03 — Tsubame relationship scope'
-revision_note: '2026-12-03. Qualifies the Dear retirement and wager chronology, Event 005 objections and rehearsal permission and health acts. 2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable'
+revised: '2026-12-03 — Tsubame relationship scope and Manifest 41 support comparisons'
+revision_note: '2026-12-03. Qualifies the Dear retirement and wager chronology, Event 005 objections and rehearsal permission and health acts. 2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable. 2026-12-03. Adds three locally bounded support scenes to §§4.4, 8.5 and 10.3 under Source Lock 1.2 revision 88.'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -28,6 +28,8 @@ do_not_use_as_current_authority: false
 The exact 3-0086 support recording preserves Sena’s teasing frame, direct spoken liking and Tsubame's delivered response and boundary. Apply this scene to the variety of their dyad. Their relationship category remains OPEN. [Paired adjudication](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_TSUBAME_SUPPORT_3_0086_PERCEPTUAL_ADJUDICATION_20261125.md).
 
 China's household interactions on the Episode 0 recordings give another relationship context for her careful decision to leave Kanae a choice. China's later shared Producer assignment with Kanae still belongs to its own authored state. At a separate failed China selection, a Kanae-coded narrator sound match leaves the displayed generic narration role and the in-world speaker question intact. [China recording update](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_CARBON_AV_UPDATE_20261125.md).
+
+> **Revision v2.5, 2026-12-03.** Adds guarded support-card cases on the reception of criticism, a junior’s choice of model and the status of proposed help. These Source Lock 1.2 revision 88 additions are local to the named scenes. The original synthesis and earlier revision notes retain their boundaries.
 
 > **Revision v2.4, 2026-12-03.** Qualifies the November findings on Sena and Tsubame in §§5.3, 5.6, 5.8, 5.9 and 5.11 using the pinned Dear, Event 005 and support readings. The source boundary of the original synthesis and earlier dated revision records remain in force.
 
@@ -454,6 +456,8 @@ Her development toward professional responsibility becomes more intelligible onc
 **E014 tests the limit (2026-11-15; HSCA-085).** In Event 014 Hiro says she had always expected that her hobby would one day hold someone back, and had resolved to accept it; but she has made friends, and holding a friend back is something she cannot bear (`adv_event_014_main-03.txt` L300–L331). She adds that she does not like this kind of suffering (L459). In event continuity, shared stakes override her preferred difficulty when a friend would bear the cost (OPEN-RS2-05 is narrowed accordingly).
 
 **Scope of the Producer conclusions (2026-11-15; GKM-SAA-219).** Outside Hiro's own tracks, Sena semi-produces her: in `D-CHINA` Hiro says Sena has been doing 'producer-like' work for her, including making her goods (`adv_dear_kcna_014.txt` L39–L91), and in `D-TEMARI` Temari describes Hiro as half-produced by the council president (`adv_dear_ttmr_029.txt` L69). Conclusions about the Hiro–Producer relation are therefore scoped to Hiro's tracks.
+
+**A distinct support consultation (2026-12-03, SL1.2 rev88, C4, Q765).** The two Dear accounts above are reports in their respective tracks. In support 3-0066 part 03, Sena tells Hiro that her earlier performance barely held together as a live and that she nevertheless found both the singing moving and Hiro appealing as an idol. Those are Sena’s judgments about the prior live, which is outside the guard. Native listeners distinguish Hiro’s early pleased question about whether the performance was beneath comment from her later pleasure at Sena’s phrase about barely managing to be an idol. Sena is considering help from the student council and disavows the scouting comparison. She says Hiro seems to be satisfied with her current situation. Hiro recalls China’s words about an idol’s responsibility while China is absent and asks Sena to continue the consultation. A council decision, actual support and Hiro’s private reasons for finding the appraisal pleasing remain open. [Pinned support part 03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt#L29-L137) · [Recorded consultation](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ## 4.5 China learns that hospitality must model the recipient
 
@@ -1006,6 +1010,8 @@ This is one of the strongest Phase-5 conclusions:
 
 > **Institutional memory is often a person remembering how someone treated them, then reproducing the useful function for a later recipient.**
 
+**The junior chooses an example (2026-12-03, SL1.2 rev88, C4, Q708).** In a separate council support scene China tells Rinami she wants to become an idol like her. She gives her own comparison with Sena, imagines her view being shared by Rinami’s fans and acknowledges how little she herself used to know of Rinami’s appeal. China can determine what she learns from each senior, and voicing that choice can encourage the senior in turn. Rinami deflects and then tells China she should respond to such confidence. The recorded inner resolve that follows is for the player. Sena and the fans are absent, and the comparison is China’s. The scene licenses a chosen model and reciprocal encouragement within this exchange. It leaves Rinami’s private reason for deflecting and any later institutional transfer open. [Pinned support part 03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0006_03.txt#L58-L146) · [Recorded China and Rinami exchange](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+
 ## 8.6 Rivalry can be a better succession relation than inheritance
 
 Sena's mature route repeatedly converts succession into rivalry.
@@ -1360,6 +1366,8 @@ A reconstruction model should therefore track:
 - access actually granted;
 - obligation implied by the label;
 - and whether the label lags behind or exceeds the behavior.
+
+**The degree of closeness can be renegotiated in one exchange (2026-12-03, SL1.2 rev88, C4, Q645).** Hiro asks China whether she and Temari are very close. China affirms the degree, Temari qualifies it, and native listeners report a subdued question from China before Temari permits the stronger term. The scene then shifts from naming closeness to arguing about conduct. China says she has come to see Temari as kind. Temari challenges that account and declines to apologize. China describes the earlier remark as intended to help her and asks Temari to continue being strict. Temari’s final overwhelmed thought is voiced for the player. The earlier harsh remark lies outside this guard. Temari’s reason for the concession and China’s response to repeated or coercive correction remain open. [Pinned support part 02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0029_02.txt#L37-L147) · [Recorded friendship exchange](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ## 10.4 Rivalry is a permission to matter after loss
 

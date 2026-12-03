@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Music, MVs and visual performance
@@ -24,13 +24,13 @@ Songs, authored MVs, rendered performances, choreography and visual presentation
 | Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) |
 | Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) |
 | Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) |
-| Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) |
-| Shinosawa Hiro | [Specialist](07_SHINOSAWA_HIRO/GKM_HIRO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](07_SHINOSAWA_HIRO/README.md) |
-| Himesaki Rinami | [Specialist](08_HIMESAKI_RINAMI/GKM_RINAMI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](08_HIMESAKI_RINAMI/README.md) |
+| Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) · [Dialogue score Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
+| Shinosawa Hiro | [Specialist](07_SHINOSAWA_HIRO/GKM_HIRO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](07_SHINOSAWA_HIRO/README.md) · [Dialogue score Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
+| Himesaki Rinami | [Specialist](08_HIMESAKI_RINAMI/GKM_RINAMI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](08_HIMESAKI_RINAMI/README.md) · [Dialogue score Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) |
 | Hanami Ume | [Specialist](10_HANAMI_UME/GKM_UME_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](10_HANAMI_UME/README.md) |
 | Hataya Misuzu | [Specialist](11_HATAYA_MISUZU/GKM_MISUZU_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](11_HATAYA_MISUZU/README.md) |
-| Juo Sena | [Specialist](12_JUO_SENA/GKM_SENA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](12_JUO_SENA/README.md) |
+| Juo Sena | [Specialist](12_JUO_SENA/GKM_SENA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](12_JUO_SENA/README.md) · [Dialogue score Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Amaya Tsubame | [Specialist](13_AMAYA_TSUBAME/GKM_TSUBAME_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) · [Four edition-bounded performances](13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#representative-musical-evidence-and-exact-edition-limits) | [README](13_AMAYA_TSUBAME/README.md) |
 | Hiwatari Kanae (supplementary) | [Current reading](14_HIWATARI_KANAE/GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#a-song-chosen-with-her-and-claimed-by-her) | [README](14_HIWATARI_KANAE/README.md) |
 
@@ -79,3 +79,11 @@ The backing drops away around the strained onset, exposing the breath. A new bac
 ## Backing around Shuka’s backstage speech — 2026-12-02
 
 The two Sena-ending guards contain speech, with contextual backing and audience sound. A has an authored inst-jsna-004 assignment whose apparent phrasing change is described differently by the listeners. B has authored serios-002 and low-level cheers, heard with differing salience. No stems or calibrated loudness were measured. Sena’s recollection of one song and the juniors’ report of shared singing establish testimony about Shuka’s musical work, without supplying an identified personal sung sample. [Score context and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)
+
+## Manifest 41: three support scenes, five own-person answers — 2026-12-03
+
+China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have separate bounded recorded answers. The source-aware reading preserves Temari’s concession before later disagreement, distinguishes outward response from private resolve, and separates Sena’s reported judgments from the uninspected earlier live and Hiro’s two different response stimuli. Three physical windows add five answers: after the separately published 95/111 Tsubame transaction the dated public receiving subtotal is 98/116. The earlier 84/102 checkpoint remains historical; later local operational totals and other packets are not adopted through this record. All four individual Gate E decisions remain OPEN; Source Lock 1.2 rev88 and the historical 13 Phase 3 packages are unchanged.
+
+[Substantive three-scene adjudication](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, component states and reconciliation](GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) · [Source/observation index](GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json).
+
+The new material is spoken dialogue with scored punctuation and testimony about an earlier song. It adds no inspected singing, solo repertoire edition, isolated stem, measured silence or continuous choreography.

@@ -14,7 +14,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Entity aliases:
   - 雨夜燕 (ja, ORIGINAL_SCRIPT)
 
-#### Subject: Gakuen Idolmaster mobile-game Phase-3 core
+#### Subject: Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph
 
 - Analysis subject ID: `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core`
 - Series: `gakuen-idolmaster`
@@ -24,9 +24,11 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `amaya-tsubame-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through Dear 000-037, the Produce 003 final and selection branches, event, support, outing, song-communication and recorded performance states at Source Lock 1.2 revision 88. Recorded-delivery claims are limited to the identified editions and guarded windows it names; the commercial CD comparison and the timing or hidden motive of her concessions remain open.; continuity `gakuen-idolmaster-mobile-game`
   - `amaya-tsubame-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-13-amaya-tsubame` — GKM CORE 13 AMAYA TSUBAME](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME.md)
+  - [`gkm-v2-monograph-amaya-tsubame` — GKM V2 definitive monograph: Amaya Tsubame](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md)
 
 <a id="aoi-nadeshiko"></a>
 

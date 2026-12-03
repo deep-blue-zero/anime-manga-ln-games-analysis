@@ -10,7 +10,7 @@ source_boundary: Claim routing across the 21-object canonical China AV packet, c
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-21'
+last_updated: '2026-08-21; 2026-12-03 — Manifest 41 scoped support receiving'
 title: Kuramoto China — AV Evidence and Metrics Matrix
 ---
 
@@ -88,3 +88,14 @@ Evidence codes:
 4. Post-office material showing the `きり` role has become rigid and non-permeable.
 5. Fan-conflict material showing that constitutive fanhood destabilizes China’s agency.
 6. A later authoritative self-definition that cleanly completes or rejects top-idol self-naming.
+
+## Two support-state scope additions — 2026-12-03
+
+These are new scene-local evidence rows, not replacements for earlier proposition IDs or their falsification tests. Q645/Q708 are consistent with the receptive-response pattern of CHINA-AV02 and add situated delivery evidence relevant to CHINA-AV06. They do not prove the broad pattern, close CHINA-AV01’s coercion question, establish fan consensus for CHINA-AV11 or test later institutional fairness. The six principal falsification targets above remain unchanged.
+
+| Source-scoped row | Accepted observation and inference | Counterevidence and limit | Disposition |
+| --- | --- | --- | --- |
+| M41-CHINA-Q645 | China’s emphatic closeness, brief deflation and earnest kindness reading; Temari concedes the closeness wording before later disagreement. | China’s standpoint is not objective motive proof; inward closing thought is not an apology to her; earlier criticism and exact tail remain unverified. | STRENGTHEN local response; PRESERVE roles; OPEN motive/omitted context. |
+| M41-CHINA-Q708 | China chooses Rinami as a model and maintains her own comparison; native accounts report two exposed breaths. | Fans/Sena absent; inward Rinami resolve not heard by China; no sung voice, fixed montage chronology or later achievement. | STRENGTHEN chosen model; OPEN absent testimony and chronology. |
+
+[Exact guards, source pins and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements, whole-packet coverage or Gate E acceptance follows.

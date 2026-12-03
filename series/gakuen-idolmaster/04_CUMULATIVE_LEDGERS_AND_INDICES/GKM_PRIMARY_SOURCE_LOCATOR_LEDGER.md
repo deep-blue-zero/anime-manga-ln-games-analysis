@@ -1608,3 +1608,15 @@ The twenty-object revision-88 census separates the four central chapter objects,
 | Q806 and Q808 | support 3-0094 part 02 L15–156 and 3-0108 part 03 L4–200 | Heard effects, reported cat conduct and sampled human contact are independent. |
 
 [Full A1 blob and clock bindings](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json) · [Broader portrait source map](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md)
+
+## Manifest 41 exact support locators — 2026-12-03
+
+These are recording locators for existing Source Lock 1.2 revision 88 scenario entries. Each row ties one physical window to its accepted person scopes. Both time ranges use seconds and exclude their upper bound.
+
+| Locator and accepted scope | Pinned Japanese scenario anchors | Recording guards |
+| --- | --- | --- |
+| LOC-M41-A-Q645 · China | [`adv_csprt-2-0029_02.txt`](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0029_02.txt). China L5/23/46/64/85/90/102/116/135/140. Temari's L54 qualification, L71 hesitation, L78 concession, L123 disagreement, L129 refusal to apologize and L146/147 player-heard thought are contextual. Hiro's L37 question is contextual. | `L3iNJ_5trPU`, parent `[113.500,196.500)`, child `[5.501,88.499)`. |
+| LOC-M41-B-Q708 · China and Rinami separately | [`adv_csprt-3-0006_03.txt`](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0006_03.txt). China L6/14/22 greetings, L58/71 preparation and aspiration, L90/101 personal comparison and L111/118/121/128 fan argument. Rinami outward L30/51/81/88/104/132 and player-heard inward L140/142. | `ATtqCFObN-A`, parent `[205.600,304.200)`, child `[7.601,106.199)`. The later rendered fade and desk artwork are beyond the guard. |
+| LOC-M41-C-Q765 · Sena and Hiro separately | [`adv_csprt-3-0066_03.txt`](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0066_03.txt). Sena L9/29/45/50/57/67/82/98/102/114/118/124. Hiro L17/20/35/73/88/108/130/136. The L29–45 appraisal exchange and the L98/L108 phrase exchange have different wording. | `4AJf773uU4Y`, parent `[214.400,320.100)`, child `[9.334,115.032)`. Hiro's closing words are intelligible. The precise final vowel and breath release remain **OPEN**. |
+
+Part 01 of 2-0029 and part 02 of 3-0006 and 3-0066 supply separate written context. Sena's account of having watched the earlier live is reported dialogue in C. Exact source and recording hashes, stream offsets, sampled poses and the accepted mixed-audio observations are identified in the index. [Guarded China, Rinami, Sena and Hiro adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_SOURCE_AND_OBSERVATION_INDEX_20261203.json) · [Receiving and component dispositions](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md)

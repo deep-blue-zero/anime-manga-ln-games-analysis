@@ -10,7 +10,7 @@ source_boundary: Seven complete song communications, ten 3DMVs, four authored of
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-22'
+last_updated: '2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving'
 parent_authority: GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md
 title: Himesaki Rinami — Music, MV, and Performance Close Reading
 legacy_supersession_notes:
@@ -18,6 +18,8 @@ legacy_supersession_notes:
 ---
 
 # HIMESAKI RINAMI — MUSIC, MV, AND PERFORMANCE CLOSE READING
+
+> **Current recording scopes — 2026-12-03.** Read the [character-local current reconciliation](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md) for accepted edition and performance qualifications. The [three-scene support adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) adds only dialogue-score and reported-performance distinctions, with its own source/guard limits. Historical song metrics and release accounting below are unchanged.
 
 ## 0. Source-form discipline
 
@@ -215,3 +217,11 @@ Sparse whole-frame descriptors are retained in the technical appendix. They can 
 ## 13. Final musical formulation
 
 > **Rinami's music does not move from fake role to true voice. It moves from protected disclosure toward a repertoire in which desire can become pleasurable, forward, institutionally authored, physically forceful, and peer-shared. The stable continuity is relational address; the major development is that the performer increasingly remains one of the people the address is allowed to serve.**
+
+## Manifest 41 dialogue-score dramaturgy — 2026-12-03
+
+Q708 adds a scored encounter in which admiration is received, not a new Rinami song edition. The authored daily-001 stop at L63 and pretty-001 entry at L76 accompany China’s gathered declaration that Rinami is her model. Native accounts report two exposed breaths and new warm backing. Their precision and psychological cause remain qualitative. Rinami’s six outward turns and subsequent inward resolve have different audiences, supported by authored roles and separately reported delivery; no private thought is converted into a room-directed promise.
+
+The three location calls are spoken. The second montage fade is source-authored but missed between native stills, and the closing fade/artwork lie after the cap. These limits do not modify the inherited repertoire, measure improvement or establish a subsequent achieved performance. Current stage-edition and RippleSign qualifications retain their governing Carbon route.
+
+[Source/recording identities, exact guards and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). Individual Gate E remains OPEN; Source Lock 1.2 rev88 is unchanged.
