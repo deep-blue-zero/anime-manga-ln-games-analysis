@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 
 #### Assessment `yuru-camp-inuyama-aoi-manga-document04-20261123-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `yuru-camp:inuyama-aoi`
 - Scope: continuity `yuru-camp-manga`
 - Source boundary: Only yuru-camp:inuyama-aoi@manga\#reviewed-synthesis-document04-aoi, the active\_provisional Document04 shared synthesis of Ōgaki Chiaki, Inuyama Aoi and Saitō Ena \(Japanese main manga V01-V19\) at basis\_commit, read in full as reviewed repository analysis. Claims about Aoi \(Inuyama Aoi\) are drawn from §3 and from the passages of §§1-2 and 4-7 that name her; §§2 and 4 are not otherwise used. The project's corpus map and character reconstruction specification were read for method, authority and scope only; the specification's statement that no subject has a readiness determination is an input, not a conclusion. The volume readings, the five longitudinal ledgers, Documents02-03, 05-06, 10 and 12, the checkpoints and the Japanese source images are not curated evidence on this subject, and nothing is borrowed from them. No anime, anthology or post-V19 material is included, and the evaluator inspected no primary source.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 - Basis commit: `7784263021a705eb404494d08711dfc22a6f8d89`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `516c92ce58e0c45e8eb42028e987663482977a8ece3bf494bcb63c768283e279`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
   - `DIALOGUE` condition: Illustrative Japanese only, never quotation, in short turns whose purpose and recipient are fixed before wording: a peer task request, a reply to thanks, a greeting, a beginner's self-positioning or provisional proposal to a junior, an admission that a joke was detected.
   - `DIALOGUE` condition: Regional forms follow the attested samples \(for example へん, や, とった, もうた, ろか\) at a bounded level; no exaggerated generic Kansai and no frequency claim.
@@ -51,6 +51,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
   - `v19-provisional-horizon` (evidence-backed limitation): The evidence is an active\_provisional synthesis through the Japanese main manga V19, the end of the authorized reading run and not the manga's ending. No state after V19 is established, and the anime and anthologies are excluded.
 - Evidence at basis commit:
   - [`yuru-camp:inuyama-aoi@manga#reviewed-synthesis-document04-aoi`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7784263021a705eb404494d08711dfc22a6f8d89/series/yuru-camp/05%20Full-Series%20Synthesis/04_OGAKI_CHIAKI_INUYAMA_AOI_AND_SAITOU_ENA.md)
+- Stale reason: reconstruction\_status.py currentness at main 6516919f2620e65a0c85da193dd64b680c895cf5 reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#753 \(commit ebc09ab9, Yuru Camp blind source audit and reconciliation errata ER-007–ER-062, merged at 6516919f\) changed the bytes of the cited evidence yuru-camp:inuyama-aoi@manga\#reviewed-synthesis-document04-aoi \(05 Full-Series Synthesis/04\_OGAKI\_CHIAKI\_INUYAMA\_AOI\_AND\_SAITOU\_ENA.md\). The discovery row, evidence membership and coverage are unchanged, but this assessment's evidence-set digest no longer matches the current evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `yuru-camp:kagamihara-nadeshiko@manga`
 
@@ -107,7 +108,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 
 #### Assessment `yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `yuru-camp:shima-rin`
 - Scope: continuity `yuru-camp-manga`
 - Source boundary: Only yuru-camp:shima-rin@manga\#reviewed-synthesis-document02, the active\_provisional full-series character synthesis 02\_SHIMA\_RIN\_CHARACTER\_VOICE\_SOLITUDE\_AND\_RELATIONSHIPS.md at basis\_commit, read in full as reviewed repository analysis of the Japanese main manga V01-V19, with its 26 claim routes \(122 PRIMARY\_VERIFIED and 22 ANALYSIS\_EXTRACTED records in the project register\) taken as the synthesis reports them. The Yuru Camp current-state and corpus map was read for method, authority order and scope only. The volume deep readings, checkpoints, ledgers, correction overlays, the project reconstruction specification and synthesis document 04 are not curated evidence on this subject and nothing is borrowed from them. No anime, spin-off or post-V19 material is included, and the evaluator performed no primary-source inspection.
@@ -115,7 +116,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 - Basis commit: `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `12e3039a064fe0407d1436bcf532487441fab482a9cbf195f04f36b7f5966111`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Overall tier: historical `D` — substantial distributed evidence without a strong operational model
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
   - `CROSS_SCENARIO` bounds: chronology Any V01-V19 period the synthesis describes; no post-V19 state.; interlocutor Any counterpart, including Nadeshiko, Ena, Ayano and the Shima family as the synthesis describes them; the refusal does not depend on the partner.; settings Crossover, counterfactual or materially novel contexts beyond the located V01-V19 episodes; Behavioral or dialogue simulation rather than bounded canon description
 - Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
@@ -129,3 +130,4 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
   - `voice-and-ordinary-life-sampled` (evidence-backed limitation): Self-reference and address distributions are not exhaustive, and school, a full working day, wider reading and noncamp domestic routines have bounded samples rather than coverage.
 - Evidence at basis commit:
   - [`yuru-camp:shima-rin@manga#reviewed-synthesis-document02`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7a78b2072ed6a322d3c90cf0cedf511685d3e1e8/series/yuru-camp/05%20Full-Series%20Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md)
+- Stale reason: reconstruction\_status.py currentness at main 6516919f2620e65a0c85da193dd64b680c895cf5 reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#753 \(commit ebc09ab9, Yuru Camp blind source audit and reconciliation errata ER-007–ER-062, merged at 6516919f\) changed the bytes of the cited evidence yuru-camp:shima-rin@manga\#reviewed-synthesis-document02 \(05 Full-Series Synthesis/02\_SHIMA\_RIN\_CHARACTER\_VOICE\_SOLITUDE\_AND\_RELATIONSHIPS.md\). The discovery row, evidence membership and coverage are unchanged, but this assessment's evidence-set digest no longer matches the current evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
