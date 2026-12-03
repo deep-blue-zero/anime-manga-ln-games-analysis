@@ -1340,3 +1340,11 @@ The public subtotal advances from **131 guards / 155 answers** to **136 guards /
 | Shiun Sumika P1 Q501 | `adv_event_012_main-04` | 43/RC and 43/RD |
 
 This public entry adds the shared physical guards once and each named person-part once, reaching **138 guards / 165 answers**. Both person-parts were previously received locally within the 158/203 checkpoint. The Q466 RA evidence is already public. Q489 RB is a separate transfer. [Guarded Event 012 part 04](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
+
+## Event 008 part 03 public receiving — 2026-12-03
+
+| Accepted own person-part | Japanese source | Recording guard |
+| --- | --- | --- |
+| Tsukimura Temari P1 Q489 | `adv_event_008_main-03` | 43/RB, parent [690.550, 793.132) s and child [4.317, 106.899) s |
+
+The separate RB transaction adds one guard and one own-person answer to the preceding Event 012 checkpoint, reaching **139 guards / 166 answers**. The local 158/203 already includes this answer. Saki and Kotone supply comparison. Temari’s separate part 02 and Kotone’s Q490 parts retain their individual scopes. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)

@@ -1738,3 +1738,11 @@ Misuzu has a second Q577 answer in the same Event 025 part 03 and CX1, with L234
 | Written control H31 | `Resource/adv_csprt-3-0073_03.txt` L143–180 | Sumika gives recognition at L160, Hiro celebrates at L171, and Sumika explains the disposition at L180. No new performance claim. |
 
 [Complete indexed edition and source object keys](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive body coordinates](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md#source-coordinates)
+
+## Event 008 part 03 · Guarded P1 Q489 — 2026-12-03
+
+| Own person-part | Admitted Japanese source | Guard |
+| --- | --- | --- |
+| Tsukimura Temari P1 Q489 | `adv_event_008_main-03.txt` L331/352/387/444/494/521/541/551. L562/572–574 retain group framing and written voice assignment at a separate evidence level. | 43/RB · Wv7SjawFhvc 399+251-1 · parent [690.550, 793.132) s · child [4.317, 106.899) s |
+
+The earlier invitation (part 02) and the customer dialogue from part 04 are outside the RB guard. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips) · [Exact recording index](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json)

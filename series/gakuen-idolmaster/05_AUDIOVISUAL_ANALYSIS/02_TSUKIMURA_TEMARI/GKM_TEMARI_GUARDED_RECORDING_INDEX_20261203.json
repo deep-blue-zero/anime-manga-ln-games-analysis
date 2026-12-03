@@ -1,0 +1,70 @@
+{
+  "series": "GKM",
+  "artifact_type": "reference_index",
+  "character": "Tsukimura Temari",
+  "source_lock": "GAKUMAS V2 Source Lock 1.2 revision 88",
+  "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "guard_semantics": "All parent and child intervals are half-open. Recorded packet offset is distinct from authored script time and heard onset.",
+  "own_person_answers": [
+    {
+      "person": "Tsukimura Temari",
+      "priority": "P1",
+      "Q": "Q489",
+      "part": "adv_event_008_main-03",
+      "windows": [
+        "43/RB"
+      ],
+      "incremental_public_person_parts": 1,
+      "incremental_local_person_parts": 0,
+      "separate_individual_gate": "OPEN",
+      "scope": "Outward notice and dismissal, recognition of footage, embarrassment, alarm, two quoted comments and conditional visitor inference. L562 framing and authored slot establish participation at their respective evidence levels.",
+      "open": "RB-C7. Temari's independently discernible voice at L562, phone figures and the detailed tone of Saki's L464/474 readings remain open. No verified cause or magnitude of arrivals."
+    }
+  ],
+  "recordings": [
+    {
+      "guard": "43/RB",
+      "recording_key": "Retained Events 002/008/012/RB",
+      "provider_id": "Wv7SjawFhvc",
+      "provider_formats": "399+251-1",
+      "selected_language": "ja",
+      "script": "Resource/adv_event_008_main-03.txt",
+      "git_blob": "e52d97d2c83158de7ae5e0781e3de6f5b385aa76",
+      "script_bytes": 345200,
+      "script_sha256": "ab5d3ff116cb522e81fc779d591093da6bdf8cffe8e164e9091cdb5f986c72cf",
+      "parent_interval_seconds": [
+        690.55,
+        793.132
+      ],
+      "child_interval_seconds": [
+        4.317,
+        106.899
+      ],
+      "superseded_child_interval_seconds": [
+        4.317,
+        107.567
+      ],
+      "parent_bytes": 149110442,
+      "parent_sha256": "e8d1d4e2bc7432b11fb20c3eb6cb3d0cce5a8eec7d61289c01e427fa6b5f2180",
+      "child_bytes": 11414515,
+      "child_sha256": "b9d5d9824ee8cad7216a58be527a954e3fe6a505d27238d7fe66ff298c0cc9ad",
+      "parent_minus_child_packet_offset_seconds": 686.233,
+      "parent_child_match_residual_seconds": 0,
+      "incremental_public_physical_guards": 1,
+      "incremental_local_physical_guards": 0
+    }
+  ],
+  "receipt_sha256": {
+    "43-manifest": "7f2287177406c197b1be2fc8ffa23a9de0d7bd76ea8a266d10f339394fa3754f",
+    "43-independent-receiving": "8c2b91dc0aacf431bd5c4fc7dc93cea13b018eb0e511a7266ea0b2e1d8017fb6",
+    "43-source-and-role": "eeefe0a0edf1a5c836424dca32aa94a8f699d4e629ea05e1f5c7a2c31e35988b",
+    "43-principal": "1c1f982e39d3f7b79ca35213de4a120ddd1eaeb50960b44cae15a6ee5298c8e5",
+    "43-RB-source-aware-challenger": "9080d6da836523507bef3538592d612a66527a43b5f166a4813d368b6371ccaf",
+    "43-verifier": "0d1190d01e2bf6a9ad4ebaa7ddb957b04157f6b29e8e60f01a2c14fd7262c1a6"
+  },
+  "readiness": "P0 Q677, Q739, Q740 and Q794 and P1 Q747 remain open.",
+  "gate_E": "OPEN",
+  "new_playback_credit": 0,
+  "public_scope_note": "One previously received local guard and one local answer are projected publicly. No earlier part-02, part-04 or part-05 recording or answer is credited again.",
+  "adjudication": "GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips"
+}

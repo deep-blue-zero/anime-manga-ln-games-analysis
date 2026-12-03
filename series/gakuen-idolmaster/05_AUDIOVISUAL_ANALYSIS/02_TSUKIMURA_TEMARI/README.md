@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 ---
 
 # Tsukimura Temari — audiovisual analysis
@@ -20,6 +20,8 @@ last_updated: "2026-11-25"
 Start with the [current audiovisual findings](GKM_TEMARI_CARBON_CHARACTER_RECONCILIATION_20261125.md). Read the recorded findings with the baseline for Sumika’s E001 interruption, Temari’s remembered and current coaching and the Dear 037 address cue. Use the textual core and AV addendum together for the character reading.
 
 The separately recorded [Animate fan encounter](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-fan-and-the-idol-image) distinguishes Temari’s invitation, an audible private thought and her competitive reply to Kotone.
+
+[Event 008 part 03 Q489](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips) follows Temari’s response to the viral clips and her conditional crowd inference in a later guard. [Exact recording index](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json).
 
 | Purpose | Files |
 | --- | --- |
