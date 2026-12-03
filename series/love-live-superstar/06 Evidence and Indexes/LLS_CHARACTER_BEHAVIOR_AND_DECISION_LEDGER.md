@@ -129,22 +129,24 @@ Rules remain provisional until recurrence/contrast strengthens them. A single sc
 
 ## S1E02 rules and revisions
 
+Evidence for this S1E02 update: corrected Japanese text and clean retained stills from the fresh GPT source audit; performed voice, motion and sound details are attributed to the [existing independent S1E02 AV review](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E02_INDEPENDENT_AV_DEEP_READING_V2_4.md) (`CONTINUOUS_AV`, declared 1 fps visual sampling with native-still supplementation), not firsthand GPT audition. Qualitative timed reports are used proportionately; exact phonetics, subbeat synchronization and private motives retain their limits. See the [S1E02 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E02_GPT_AUDIT_RECONCILIATION_V2_4.md) for source locators and claim transitions.
+
 ### LLS-BHV-KANON-001 — STRENGTHEN / NARROW
 
-The public-performance problem persists despite major gains in commitment. Kanon ends with 「歌えるかな」 when directly asked to sing in public space. S1E02 therefore strengthens the durability of the context-sensitive block while narrowing any claim that she is generally unable to act under musical pressure: she can train and compose intensely.
+The public-performance problem persists despite gains in commitment. Early 「ここでなら私も 歌えるんだ」 is situated confidence; later Kanon offers data because people are nearby and asks 「歌えるかな」. The attributed AV report adds a preparatory breath before the ED, not a completed new-song performance. She can playfully sing at home, train and compose intensely without demonstrated reliable public/evaluative mastery.
 
 ### LLS-BHV-KANON-002 — STRENGTHEN
 
 - **New trigger evidence:** Ren's refusal is no longer merely about Keke personally; Kanon interprets it as unfair institutional overreach.
-- **Observed response:** rejects a quiet workaround, argues that accepting Ren's position would let her control the school, and continues to seek another route.
+- **Observed response:** first seeks Ren's exploitable weaknesses through Chisato, receives a favorable report instead, then rejects a workaround on school-fairness, Keke's difficulty, other-club respect and personal-interest grounds; continues seeking another route.
 - **Model update:** other-protective assertiveness can generalize into explicit fairness/jurisdiction principles when Kanon's own interest is also growing.
-- **Evidence:** `00:07:47–00:08:30`.
+- **Evidence:** `00:06:49-00:08:30`.
 - **Confidence:** high.
 
 ### LLS-BHV-KANON-005 — Qualified language can coexist with committed action
 
 - **Character/state:** Kanon @ S1E02.
-- **Trigger:** trusted friend asks what Kanon herself now wants after a practical workaround is proposed.
+- **Trigger:** a trusted friend proposes a workaround; Kanon completes her own new-interest disclosure before Chisato's surprised response.
 - **Perceived stakes:** public exposure of a still-new school-idol interest without certainty about competence/outcome.
 - **Observed response:** completes 「本気で ちょっとスクールアイドルに興味があるの」 and continues acting on it.
 - **Contrast:** S1E01 minimization often supported withdrawal or denial.
@@ -167,15 +169,15 @@ The public-performance problem persists despite major gains in commitment. Kanon
 
 - **Trigger:** Keke supplies lyric material and a clear emotional purpose.
 - **Perceived stakes:** make a song capable of carrying Keke's feeling into their shared performance goal.
-- **Observed response:** values the words explicitly, seeks Chinese reference material, becomes absorbed in composition, produces a song Chisato identifies as carrying both Keke's feeling and Kanon's own style.
+- **Observed response:** treasures received words, seeks a Chinese dictionary, tentatively imagines Keke's desired song, presents an unfinished headphone demo to Chisato and accepts her dual-contributor evaluation. Private guitar work, repeated revision, domestic interruption and rest precede completion. Existing glosses do not identify every annotator, and no parental lyric translation is demonstrated.
 - **Model implication:** Kanon may respond to another person's articulated desire by building form around it rather than merely offering verbal encouragement.
-- **Evidence:** `00:14:35–17:38`.
+- **Evidence:** `00:14:35-00:17:38`; night revision/completion `00:18:51-00:20:07`.
 - **Confidence:** high locally; longitudinal stability open.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-KEKE-002 — STRENGTHEN / RELATION-SPECIFY
 
-Keke's persistence is now person-specific as well as project-specific: she explicitly wants to begin school idols **with Kanon**, not merely recruit any adequate singer.
+Keke's persistence is now person-specific as well as project-specific: she explicitly wants to begin school idols **with Kanon**, not merely recruit any adequate singer. She answers Kanon's failed-helper apology with 「かのんさんは優しいデス」「とっても優しい」 and values their meeting. The repeated final request seeks seeing/hearing live singing after offered data; enabling affection and interpersonal pressure remain credible coexisting readings.
 
 ### LLS-BHV-KEKE-003 — Institutional obstruction prompts overt escalation before accommodation
 
@@ -193,9 +195,9 @@ Keke's persistence is now person-specific as well as project-specific: she expli
 
 - **Trigger:** physical training exposes severe stamina weakness.
 - **Belief:** 「スクールアイドルに一番大切なものは気持ち」.
-- **Observed response:** accepts Chisato's running/dance regimen and continues despite repeated collapse.
+- **Observed response:** answers 「やりマス」 to the proposed regimen, repeats coached/private exercise and later runs early without an immediate collapse gag. A correct algebra answer and accumulated lyrics counter global incompetence; later paired practice supports local progress, not a complete physiological/future-stage guarantee.
 - **Counterexample to simplistic model:** Keke does not use “feelings” to reject technique or conditioning.
-- **Evidence:** `00:12:25–14:23`, later training montage.
+- **Evidence:** `00:12:25-00:14:23`, later training montage; algebra `00:16:41-00:16:55`; dawn run `00:20:11-00:20:31`.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
@@ -203,11 +205,19 @@ Keke's persistence is now person-specific as well as project-specific: she expli
 
 - **Trigger:** Kanon/Keke ask for dance help under a first-place constraint.
 - **Perceived stakes:** their ability to execute a credible performance.
-- **Observed response:** tests current ability, identifies stamina deficit, finds a positive rhythmic foothold, prescribes progression, and explicitly refuses to lower choreography to current competence.
+- **Observed response:** agrees gladly to teach, tests ability, diagnoses stamina, prescribes progression and asks for commitment; later accepts first-place choreography work. In the AV-attributed game exchange she says 「それは意味ない」; Kanon supplies 「でも リズム感はあるってことだね」. Do not transfer that optimistic turn into Chisato's diagnosis.
 - **Relationship conditioning:** teasing familiarity with Kanon does not prevent demanding instruction.
 - **Evidence:** `00:11:25–14:23`; `00:17:39–17:45`.
 - **Confidence:** high.
 - **Revision state:** OPEN.
+
+### S1E02 local observations — play, accompaniment and supporting responses
+
+- **Chisato beyond instruction:** Manmaru affection, roundness rap/「ないYO」 and Ren inquiry coexist with the workaround; favorable reputation is reported hearsay, not proof of perfection. These acts belong to Chisato, not Sumire.
+- **Kanon's renewed effort:** after fatigue/「むーりー」, the AV review reports choir listening before Kanon elects 「よし もう1セット」; at dawn she joins Keke's already-started run. Inspiration is contextual inference, not a signage trigger or identical private thoughts.
+- **Sumire's distinct sample:** crêpe, pose, location aside and high-to-low voice contrast suggest attention-seeking; nearby phone admiration concerns 「サニパ」. No Ren-research relation, scouting biography or ranked rival status follows.
+- **Everyday receivers:** family puzzlement/teasing, homework/dictionary/meal care, classmates' anticipated petition risk and sleepy-math reactions retain relational friction. Partial adult depiction does not prove parental translation, and food recurrence does not prove maternal intent.
+- **Confidence:** high for current acts/words and adequate attributed qualitative AV; private purposes and recurrence beyond this boundary remain open.
 
 ### LLS-BHV-REN-001 — REVISE / STRENGTHEN
 
@@ -216,9 +226,9 @@ S1E02 shows that Ren's opposition is not merely procedural. Her explicit stake i
 ### LLS-BHV-REN-002 — Higher recognized authority can bound Ren's rigidity
 
 - **Trigger:** headmistress states that Ren lacks authority to stop ordinary-course students from musical interest and dismisses Ren's maternal appeal.
-- **Observed response:** Ren answers 「はい」 and does not continue open defiance.
+- **Observed response:** Ren answers 「はい」 without continued open defiance; the AV report describes the second reply as softer/lower. Later festival-page viewing/closure shows attention without proving approval, sabotage, loneliness or changed policy.
 - **Model implication:** current rigidity operates inside a hierarchy Ren recognizes; do not model her as globally anti-authority.
-- **Evidence:** `00:10:13–10:28`.
+- **Evidence:** `00:10:13-00:10:30`; festival-page/closure `00:18:39-00:18:51`.
 - **Confidence:** medium-high.
 - **Revision state:** OPEN.
 
