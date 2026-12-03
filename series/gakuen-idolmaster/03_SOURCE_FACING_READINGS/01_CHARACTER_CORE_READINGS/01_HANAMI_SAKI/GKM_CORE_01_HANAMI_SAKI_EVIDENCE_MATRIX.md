@@ -120,3 +120,17 @@ Saki speaks a lyric about an unseen future, then sets an audience goal and asks 
 ## Guarded Event 012 evidence — 2026-11-26
 
 **STRENGTHEN within the named guards.** Saki projects her call and criticizes the inefficiency she has been watching as a friend. She offers instruction as an order to become her pupil, and the listeners distinguish her firm condition for withdrawing the offer. Lilja’s explicit request for Saki to teach her supplies the response in this exchange. Saki’s use of 免罪符 echoes Lilja’s inward word for the player. No in-story access follows from the echo. Saki’s recalled demand that Sumika tell her everything is direct and weighted. Later she says she had noticed the change in a respected rival and could not see its trigger. She says she wanted to help if something kept Sumika from trying despite wanting to. The listeners hear a brighter shift on calling the others her friends. The earlier pressure, the later account, and Sumika’s response have their own evidence. [Guarded Event 012 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## Seven recorded Saki scopes — 2026-12-02
+
+| Accepted question | Existing claim home | Disposition and support | Counterevidence and limit |
+| --- | --- | --- | --- |
+| Q536 | SAKI-C12 / SAKI-C20 | **STRENGTHEN** within the guard. Temari values the singing arrangement. Saki assesses endurance and offers backup, using Kotone's pre-solo turn for Temari's recovery. | Temari's final tone and the actual performance remain open. |
+| Q593 | SAKI-C20 | **STRENGTHEN** within the guard. Saki volunteers and presses for priority while the trainer allocates turns. | No song performance or access to Temari's inner reaction. |
+| Q649 | SAKI-C11 | **STRENGTHEN** within the guard. Saki explains food adaptation and eagerly receives Rinami's report. | Ume is absent and her motives remain open. |
+| Q793 | Core §12.5, role-specific trust in Sena | **STRENGTHEN** within the guard. Saki recognizes Sena as president, withholds appraisal of producing and makes no immediate intervention. | No general abdication or completed promise. |
+| Q492 | SAKI-C11 / SAKI-C20 | **STRENGTHEN** within the guard. Saki makes a sugar-rule exception for Ume's cake, praises it and voices a complicated response to Ume's closeness with Lilja. | F04 has no Saki turn. No continuous tasting or later response is established. |
+| Q580 | SAKI-C18 | **STRENGTHEN** within the guard. Saki quotes a phrase and follows Ume's proposal with the call for their own GO MY WAY!!. | No full rendition, isolated voice or proof of Kotone's private reassurance. |
+| Q718 | SAKI-C20 | **STRENGTHEN** within the guard. Saki's startled reaction becomes a defense of applying the friend label, then a self-declared lunch plan. | Temari's response and Kotone's tease precede the declaration. Attendance and inner assent remain open. |
+
+[Exact editions, script spans and guards](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)

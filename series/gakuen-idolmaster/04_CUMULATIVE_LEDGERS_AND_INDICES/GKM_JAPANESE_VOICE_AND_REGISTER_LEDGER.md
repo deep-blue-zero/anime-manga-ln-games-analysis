@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -750,3 +750,19 @@ Ume’s suggestion 全部考えてもらった方が早いかも in Event 006 qu
 ## Five guarded SyngUp support scenes
 
 A’s pinned printed ruby とうかい over 韜晦 survives the precise original check. The first two reports give a different hearing, which remains visible. In B Sena’s encouragement is explicitly inward. C distinguishes Temari’s hidden display cues from her separately marked inward L144. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Guarded register distinctions in Events 017 and 018
+
+The earlier summary called Sena’s reaction food confusion. In the recording Sena makes a request to Kotone and protests after Mao redirects the order. Listeners differ on whether the request sounds playful or earnest. Mao’s comparison in Event 017 part 04 is marked inward. She speaks her advice about Sena’s smile to Sena. The documentary question displays 「ナレーション」, carries Mao’s assigned cue and precedes Rinami’s separate answer. Sumika says she had felt lies would not work on Hiro. Hiro’s mock lament and wish to talk are separate turns. [The counter and the table](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table) · [The advice and its listeners](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [Two disclosures with different audiences](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences).
+
+## Saki's relationship labels and projected speech — 2026-12-02
+
+**STRENGTHEN** the distinction between Saki's confident labels and another person's uptake. In support 3-0000 part 02, Saki defends calling the two peers her friends after their denials, then declares the meal plan settled after Temari and Kotone's exchange. Her extended surprised delivery and emphatic answer are recorded. The rehearsal's appreciative inward turn belongs to Kotone, and the lesson's private reactions belong to Temari. Saki's GO MY WAY!! phrase remains a short conversational performance. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Inward resolve and outward address in Q515 — 2026-12-02
+
+**STRENGTHEN** the distinction between Rinami's inward language at L470/L479, her hesitant approach at L484/L501 and the later directive. The player hears the inward turns. Rinami's steadier explanation names the audience and fans as the people idols should entertain. Her classmates' separately assigned replies and her final acknowledgment have their own speakers. The explanation does not establish each listener's private reason for apologizing. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s written courtesies and heard institutional name — 2026-12-02
+
+The written extended MC, extravagant introduction, apology and junior-facing encouragement retain their speaker and branch distinctions. Printed speed settings and remarks about breathing do not measure Shuka’s actual earlier delivery. In the separately heard Sena-ending closing line, all three first accounts and the verifier hear Juuou Pro, じゅうおうプロ, for 100 Pro. This gives a line-specific pronunciation, without a performed profile of the Misuzu welcome or earlier MC. [Authored and heard voice](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s8)

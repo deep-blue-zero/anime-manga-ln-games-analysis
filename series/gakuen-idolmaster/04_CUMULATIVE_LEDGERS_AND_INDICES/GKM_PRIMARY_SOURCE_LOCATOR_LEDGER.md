@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
@@ -1570,3 +1570,29 @@ Event 006 part 03 L322–423 has original guard [684.000, 754.000) s. Support 2-
 ## Five guarded SyngUp support scenes
 
 The exact source identifiers and original/child clocks attach to each of the five named script parts. The 0021 part 02 recorded evidence belongs to Temari’s address and Misuzu’s telephone reply. The Event 016 recording and Rinha’s earlier verified work retain separate locators. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+At Source Lock 1.2 revision 88, N01/N02 join Event 017 main-03, N03/N04 main-04, N05/N06 main-05. N07 joins Event 018 main-02, N08 main-04 and N09/N10 main-05. The report links the pinned Japanese and exact original clocks independently of extraction filenames. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#recording-and-script-location)
+
+## Saki's seven scoped primary locators — 2026-12-02
+
+| Saki question | Source Lock 1.2 revision-88 script | Reviewed primary span |
+| --- | --- | --- |
+| Q536 | adv_event_019_main-03.txt | L300–460 |
+| Q593 | adv_csprt-1-0001_02.txt | L8–137 |
+| Q649 | adv_csprt-2-0041_02.txt | L9–131 |
+| Q793 | adv_csprt-3-0089_03.txt | L4–147 |
+| Q492 | adv_event_009_main-05.txt | L107–240 (F03); L251–480 (F04 context) |
+| Q580 | adv_event_026_main-03.txt | L137 partial onset and L151–307 |
+| Q718 | adv_csprt-3-0000_02.txt | L4–117 |
+
+[Exact recording guards and pinned script links](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#recorded-windows). Q580's shared L204 belongs to Ume and Kotone, L254 to Saki, and L307 is her completed final call. Q718's later Part 01 meal is excluded.
+
+## Rinami Q515 primary locators — 2026-12-02
+
+Event 013 main-01 places Rinami's inward concern and resolve at L470/L479, outward approach at L484/L501, command and authored sound changes at L533–556, fan-centered explanation at L580–589, and final acknowledgment at L612–616. The source at L568–576 assigns three contextual gasps whose authored onset order differs from numerical line order. The recording report preserves the corrected attribution and guarded fade. [Pinned script and original intervals](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s written and recorded locators — 2026-12-02
+
+The twenty-object revision-88 census separates the four central chapter objects, thirteen alternative winning epilogues, Event 028 part 04 attendance testimony and two aftermath context objects. Retrieve Sena Dear 030 L342–516 for teaching, audition avoidance, fans and game preferences. Misuzu Dear 030 L114–302 establishes the apology before a stranger proves her ability. Misuzu Dear 031 L418–583 and Misuzu Dear 032 L17–142 distinguish the unofficial result, initial reluctance and actual subsequent instruction. Misuzu Dear 034 L324–430 separates Shuka’s request from Rinha’s prompting. Sena Dear 037-01 L15–21 and L99–112 join the two recorded guards. Misuzu Dear 037-01 L99–111 and Hiro Dear 037-01 L95–110 retain distinct closing speakers and written scope. [Pinned S1–S8 locators](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s1)

@@ -146,3 +146,7 @@ The game capture presents Hiro’s viewer-audible inward thanks to China, Ume an
 ## Five guarded SyngUp support scenes
 
 Hiro’s performed question and playful claim can be attributed to her. Temari’s closing request is separately addressed. The evidence gives later acknowledgment its own requirements. Person scopes are Q766/A. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+N08 distinguishes performed narration from the added role and later questioning. The accounts disagree on speech reverberation. N09/N10 distinguish Hiro’s report to two peers from her direct invitation to talk to Sumika. The rest of the confession and Mao’s earshot remain unverified. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)

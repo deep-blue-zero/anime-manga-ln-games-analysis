@@ -1421,3 +1421,7 @@ Sena starts by inviting the two younger idols to take back a repertoire she desc
 ## Five guarded SyngUp support scenes
 
 **STRENGTHEN within the named support guards.** Sena’s inner encouragement accompanies Misuzu making her own choice. In the rehearsal she accepts Temari’s refusal of production and asks to hear her sing. Temari wants Sena’s appraisal. Sena then invites Temari to sing with her, describes their represented unison, and proposes a future live. Those are separate requests and different stages of their cooperation. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN — recorded register and agency (2026-11-30).** Sena wants the shop’s wink and later says that idols must preserve access to ordinary feelings. The guard captures the request and its differently heard tone, then the quieter spoken theory. Sena separately discusses chosen ideals with Mao and responds to the smile advice. The guards establish no fulfilled wink, demonstrative song or later stage adoption. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)

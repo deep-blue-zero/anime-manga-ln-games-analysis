@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated"
@@ -1189,3 +1189,33 @@ Three independently received original windows add 5 person-specific answers. Cum
 ## Five guarded SyngUp support scenes
 
 The guarded receiving answers Temari, Hiro and Misuzu Q766, Temari, Misuzu and Sena Q788, Temari and Sena Q789, and Temari and Misuzu separately in Q713 and Q714. The earlier cue and relationship wording in the queue remains source-specific. Five original recording windows add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. This brings the accepted totals to 65 recording windows and 85 person-specific answers. Each person’s remaining requests and readiness retain their own dispositions. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#received-person-specific-scopes).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+Received P0 answers are Sena Q527, Mao and Sena Q528, Rinami Q529, Hiro Q532, and Hiro and Sumika Q533. P1 Q531 is answered separately for Mao and Sumika. N01/N02, N03/N04, N05/N06 and N09/N10 each give one answer per eligible person. Q530 remains separate. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#accepted-person-and-part-scopes)
+
+## Hanami Saki's seven remaining recorded questions — 2026-12-02
+
+| Received own-person scope | Matched part | Protected window | Accepted question |
+| --- | --- | --- | --- |
+| Hanami Saki P0 Q536 | Event 019 main-03 | A | Temari's arrangement appraisal; Saki's backup and recovery plan. |
+| Hanami Saki P0 Q593 | Support 1-0001 part 02 | B | Volunteering, trainer allocation and Saki's priority claim. |
+| Hanami Saki P0 Q649 | Support 2-0041 part 02 | C | Ingredients and Saki's response to Rinami's report. |
+| Hanami Saki P0 Q793 | Support 3-0089 part 03 | D | Role-specific recognition and no immediate intervention. |
+| Hanami Saki P1 Q492 | Event 009 main-05 | F03; F04 comparison-only | Cake exception, appraisal and peer closeness. |
+| Hanami Saki P1 Q580 | Event 026 main-03 | R04 | Saki's own short quotation and final call. |
+| Hanami Saki P1 Q718 | Support 3-0000 part 02 | A in Saki/Kotone packet | The friend label and final self-declared lunch plan. |
+
+Eight received windows add seven Saki answers, bringing the dated receiving total from 75/94 to 83 windows and 101 person-specific answers. F04 has no Saki turn and supplies comparison context. Q660 retains its earlier separate decision. The original selection rows document the questions as asked. Their present Saki dispositions are bounded by this report. Individual Gate E is satisfied at the admitted boundary. [Exact guards and unresolved claims](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)
+
+## Rinami's first-year classroom Q515 — 2026-12-02
+
+| Accepted person scope | Matched source | Guarded window | Disposition |
+| --- | --- | --- | --- |
+| Himesaki Rinami P0 Q515 | Event 013 main-01 L470–616; authored fade at L624 | Parent [273.700, 345.600), child [10.534, 82.432) | **RESOLVED WITH QUALIFICATION / STRENGTHEN.** Inward concern, hesitant approach, forceful command, steadier fan-centered explanation and closing acknowledgment. |
+
+One accepted window adds one Rinami-specific answer after the Saki milestone of 83 windows and 101 person-specific answers. The dated total is 84 recording windows and 102 person-specific answers. Mao, Sena and Tsubame's reactions supply attributed context only. Psychological mechanism, closing shade and the class-wide effect remain open. L623's present-day report lies outside the guard. [Exact receiving scope](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)
+
+## Shuka’s supplementary available-voice comparison — 2026-12-02
+
+The two exact Sena-ending guards now have three frozen media-first accounts per guard, source-aware comparison, a distinct final verifier and independently qualified intake. The principal separately accepted individual Gate E for the bounded Shuka portrait after full-manuscript review. This is supplementary character work and adds no numbered P0/P1 Q-key or window to the 189-window dispatch. The omitted minute, earlier MC, separate Misuzu delivery, private cause and personal singing remain specific future reassessment items. [Accepted comparison and limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance)

@@ -111,3 +111,11 @@ Rinami leaves help available while Hiro tries to make the chocolate on her own. 
 ## Ume’s proposals, relationship labels and terms of approach
 
 **STRENGTHEN** the enacted contrast of appreciative delivery and explicit prospective authority in Rinami’s reply to Ume. The spoken division of labor and later action have separate evidentiary status. [Guarded Ume adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md#ume-keeps-a-role-in-the-work).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+N05 pairs Rinami’s retrospective delivery with uncertain rendered score timing. N06 gives Rinami both the initial filming offer and later startled reply. The closing question and her answer use distinct voice cues. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
+## First-year classroom intervention — Q515 — 2026-12-02
+
+**STRENGTHEN** the recorded scope of Rinami's initiative before production by her childhood acquaintance. Inward concern, hesitant outward mediation, the stronger interruption and calmer fan-centered explanation have distinct roles. The command has an exposed opening followed by new backing during its continuation. Her final acknowledgment is heard within the cap. The mechanism of the escalation, the relative closing interpretations and the wider class's reception remain **OPEN**. [Exact classroom report](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md)

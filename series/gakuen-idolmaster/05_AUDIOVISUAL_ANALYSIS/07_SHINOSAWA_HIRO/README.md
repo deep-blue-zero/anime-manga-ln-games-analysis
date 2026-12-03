@@ -50,3 +50,7 @@ In Event 010 part 04 Hiro says she wants to try making the chocolate alone when 
 ## Five guarded SyngUp support scenes
 
 The latest guarded support observations cover Q766/A. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+Two Event 018 parts cover Hiro’s delivery in the altered ending and separate disclosures to peers. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)

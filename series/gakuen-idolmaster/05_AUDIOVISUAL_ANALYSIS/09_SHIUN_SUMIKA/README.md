@@ -44,3 +44,7 @@ Retained release checksums describe historical ZIP member bytes and package path
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 The Event 003 part 05 clip separately presents the shutter, Sumika’s account of photographing Mao’s expression, and her suggestion of a group photo. Mao’s response to the description and later swimsuit embarrassment are distinct. Permission and the pictured result remain open. The later group photo and sharing have separate written locators. This is contextual support for Sumika's conduct. [Guarded care and summer adjudication](../GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#maos-summer-and-sumikas-camera)
+
+## Shiun Sumika in the guarded event recordings — 2026-11-30
+
+Two Event 018 parts locate Sumika’s recorded rehearsal response, qualified apprehension and styling offer. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences)

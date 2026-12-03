@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Hataya Misuzu — audiovisual analysis
@@ -54,3 +54,7 @@ Misuzu points to their resumed shared life and agrees it has not returned to its
 ## Five guarded SyngUp support scenes
 
 The latest guarded support observations cover Q766/A, Q788/B, Q713/D and Q714/E. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shuka’s separately recorded Sena ending — 2026-12-02
+
+The accepted [Shuka portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) distinguishes her written Misuzu welcome from the [heard Sena-ending comparison](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison). SRC-0016’s scoped Misuzu observations and sampled closing images supply no affirmative match to Shuka’s Misuzu-specific address. Its written permission to take her time remains source-supported, with that delivery unverified.

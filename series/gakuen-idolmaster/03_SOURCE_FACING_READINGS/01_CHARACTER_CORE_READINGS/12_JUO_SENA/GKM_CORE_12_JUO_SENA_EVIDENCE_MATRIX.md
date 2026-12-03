@@ -114,3 +114,7 @@ Claims labeled **TEXT / AV PENDING** may guide acquisition but must not be conve
 ## Five guarded SyngUp support scenes
 
 The received person scopes are Q788/B and Q789/C. The edition, lines, guard, supported observation and open alternative for each follow the paired report. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#received-person-specific-scopes).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q527 and Q528 support the comic, reflective and professionally attentive registers. The guards leave the exact performance reading of the first request divided and the effect of the advice open. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)

@@ -549,3 +549,7 @@ Source authority: the owner-authorized change plan of the source-to-analysis aud
 ## Five guarded SyngUp support scenes
 
 The one-night thunder exchange occurs within an ongoing quarrel. The later waking line follows a dream with incompatible school-year and uniform references. The separate lunch chapter begins from Temari’s stated perception that they have made up. None of these conditions follows automatically from support-card numbering. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+The cut before Rinami’s closing interview separates the proposed subsequent week of filming from what the guard shows. Hiro’s account to Mao and Sumika has an elapsed-time transition. The later sleeping tableau narrows the depicted addressee and leaves Mao’s earshot unverified. These are local scene boundaries and support no new calendar ordering. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)

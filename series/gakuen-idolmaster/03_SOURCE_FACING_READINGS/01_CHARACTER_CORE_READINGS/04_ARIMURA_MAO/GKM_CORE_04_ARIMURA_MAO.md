@@ -1386,3 +1386,7 @@ Mao's drowsy requests occur while Kotone tends her (Event 022 part 02 L64–70).
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Mao’s polite replies to the trainer sit between her inward last-chance thoughts and her later conviction that she cannot afford to rest. Kotone initiates care, and Mao later requests a small light. At Sena’s live, Mao distinguishes her private avoidance from what she tells Kotone afterward. The separate Event 003 summer reflection is inward and concerns the particular season she enjoyed. Guarded edges leave some complete speech, the cause of her symptoms and the effect of her future resolve open. [Guarded care and summer adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Arimura Mao in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN — recorded register and agency (2026-11-30).** Mao’s private comparison with someone she admired is delivered separately from the external exchange. She offers Sena a concrete adjustment to her smile. In the rehearsal scene she proposes a simpler arrangement and asks a conditional question about Sumika’s participation. Hiro names the knee issue and Sumika answers for herself. The recording neither identifies the comparison target nor shows the revised plan performed. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)

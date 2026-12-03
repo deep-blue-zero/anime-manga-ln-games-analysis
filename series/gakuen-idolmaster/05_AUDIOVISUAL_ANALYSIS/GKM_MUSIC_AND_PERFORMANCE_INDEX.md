@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — later Carbon perceptual material, Kanae package and current Rinha routing"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Music, MVs and visual performance
@@ -63,3 +63,19 @@ Five selected fragments of mixed backing match between the end of Event 006 part
 ## Five guarded SyngUp support scenes
 
 Temari declines being produced, then accepts an assessment and a shared song. Sena praises the represented unison. No independent listener identifies a sung voice inside the two guarded glyph passages. The authored audition cue and different reported score segments remain separate. The later invitation remains prospective. [Guarded SyngUp adjudication](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#what-the-rehearsal-lets-them-agree-to).
+
+## Score and staged speech in Events 017 and 018
+
+Sena gives a spoken account of how an idol sings ordinary feelings. The reported score gap at the table still contains voices and breaths. The Osaka play uses authored backing and audience-response cues, with differing reports of how the stage voices sound. The guards contain no sung example. [The counter and the table](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).
+
+## GO MY WAY!! in Saki's dorm-room dialogue — 2026-12-02
+
+Ume and Kotone have their own short quotes before Saki's emphatic L254 quotation. Ume proposes their version, then Saki rejects mere imitation and makes the closing L307 call. The brief pitched or chanted dialogue retains its existing underscore and gives no full rendition or isolated Saki take. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Scoring Rinami's classroom command — 2026-12-02
+
+The backing drops away around the strained onset, exposing the breath. A new backing and percussive accent enter during the sustained shout, giving the command an exposed beginning and scored continuation. Authored cue timing and listener estimates retain separate evidentiary roles. The extremely faint final music tail remains open. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Backing around Shuka’s backstage speech — 2026-12-02
+
+The two Sena-ending guards contain speech, with contextual backing and audience sound. A has an authored inst-jsna-004 assignment whose apparent phrasing change is described differently by the listeners. B has authored serios-002 and low-level cheers, heard with differing salience. No stems or calibrated loudness were measured. Sena’s recollection of one song and the juniors’ report of shared singing establish testimony about Shuka’s musical work, without supplying an identified personal sung sample. [Score context and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)

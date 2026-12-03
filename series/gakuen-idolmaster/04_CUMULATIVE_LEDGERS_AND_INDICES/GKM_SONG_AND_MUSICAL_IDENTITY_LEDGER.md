@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -562,3 +562,19 @@ Five selected fragments of mixed backing match between the end of Event 006 part
 ## Five guarded SyngUp support scenes
 
 Temari declines being produced, then accepts an assessment and a shared song. Sena praises the represented unison. No independent listener identifies a sung voice inside the two guarded glyph passages. The authored audition cue and different reported score segments remain separate. The later invitation remains prospective. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#what-the-rehearsal-lets-them-agree-to).
+
+## Spoken idol theory and the score around staged speech
+
+In N02 Sena speaks about treating ordinary feelings as material for singing. Voices and breathing continue through the reported score gap at the table. In N04 Mao’s initial advice precedes the later authored Sena cue. N05’s authored score stop and successor cue coexist with a disagreement about whether piano sustains across the change. N08 separates authored instrumental and audience-response cues from heard stage speech and disputed reverberation. None of these findings adds a song performance or establishes a singing identity. [The counter and the table](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table) · [The advice and its listeners](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [The voices of the altered ending](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).
+
+## Inherited repertoire as a conversational task — 2026-12-02
+
+**STRENGTHEN** the bounded account of Saki's authorship language. In Q580, Ume proposes their own version of GO MY WAY!! and Saki follows with rejection of mere imitation and the closing call. Their short pitched or chanted quotations are delivered over the existing backing. Ume and Kotone share the early collective response, then have separate short quotations. Saki has L254 and L307. The scene supplies no whole song, isolated take or evidence that the planned performance occurred. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Score and speech in Rinami Q515 — 2026-12-02
+
+**STRENGTHEN** the bounded account of how the scene presents her intervention. The music drops away around the strained onset and breath, then new backing and a percussive accent enter during the sustained command. The report corrects an initial media-first account that placed the new backing after the whole shout. Authored cue names alone establish no heard mood, and the faint final tail remains unsettled. The scene supplies speech-and-score evidence. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s musical testimony and available speech backing — 2026-12-02
+
+Sena remembers being overwhelmed by one song after Shuka’s professional debut. The juniors report advice, shared singing and a demonstration. These are differentiated witnesses to musical work, with no identified personal rendition or measured singing manner. The accepted Sena-ending guards supply contextual score around speech. A’s score phrasing and B’s cheers retain listener disagreement. The dated catalog screen identifies no personal song under the recorded Shuka, shu-ca, 村雨, 愁佳 and mska spellings at its declared data revision. A newly identified original song or acoustic edition would trigger targeted reassessment. [Testimony, backing and sonic limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance)
