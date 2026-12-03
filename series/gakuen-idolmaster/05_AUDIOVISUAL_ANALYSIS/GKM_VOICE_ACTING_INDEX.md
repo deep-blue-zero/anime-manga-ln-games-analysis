@@ -74,3 +74,7 @@ Ume’s tentative proposal to let Rinami do all the thinking gives way to renewe
 ## Five guarded SyngUp support scenes
 
 Five matched guards distinguish direct speech, heard inward language, telephone rendering and the voiced roles inside the dream. The scene that represents shared singing has its own limits and different reported score boundaries. [Guarded SyngUp adjudication](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Recorded voices in Events 017 and 018
+
+Mao’s voiced inward comparison and her spoken advice have different audiences. The closing interview separates a narration label, an assigned Mao voice cue and Rinami’s answer. Hiro moves from narration to the added role, then asks about the change after the play. The stage voices prompted differing reports of reverberation. [The advice and its listeners](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).

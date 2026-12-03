@@ -40,3 +40,7 @@ Retained release checksums describe historical ZIP member bytes and package path
 ## Five guarded SyngUp support scenes
 
 The latest guarded support observations cover Q788/B and Q789/C. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+Event 017 contrasts Sena’s ordinary-life excitement, spoken theory and response to Mao’s artistic advice. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)

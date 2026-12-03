@@ -75,3 +75,7 @@ Sena answers Saki directly, then gives Tsubame a crisp refusal and calls Saki an
 ## Five guarded SyngUp support scenes
 
 The recorded support distinguishes Sena’s inward encouragement from later spoken appraisal and invitation. Misuzu speaks the greeting at L23. The duet’s written report and the absence of identifiable sung voices in this guard each have their own evidentiary use. Person scopes are Q788/B and Q789/C. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Juo Sena in the guarded event recordings — 2026-11-30
+
+N01/N02 differentiate insistence, embarrassment and the quieter account. N03/N04 distinguish the outward question and response from Mao’s inward line. The script’s music cue and observed backing have separate roles. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)

@@ -115,3 +115,7 @@ These rows record the 2026-11-15 transitions. Each earlier claim text remains in
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 The Event 010 Q494 disposition strengthens the scene-specific linkage between Rinami’s initial deference to Hiro’s choice, later availability, an accepted request and competent assessment of the shared result. RINAMI-C04 and the wider causes of her patterns of care retain separate evidence. [Performed Event 010 evidence](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#rinami-keeps-help-available-and-responds-when-asked).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q529 joins Rinami’s reappraisal in N05 to her direct camera-related reaction and closing answer in N06. The media does not settle narrator identity at the opening or establish future filming as completed. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)

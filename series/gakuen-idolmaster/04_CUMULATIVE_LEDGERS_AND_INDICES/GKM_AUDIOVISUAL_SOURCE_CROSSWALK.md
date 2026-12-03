@@ -560,3 +560,7 @@ The original Japanese IDs kxKzSCJs6wA, YreLQRvK_zU and o9FocPc2k_k respectively 
 ## Five guarded SyngUp support scenes
 
 The five guards use their registered original Japanese uploads, with 0076 parts 01 and 02 and 0021 parts 02 and 03 each divided at their separate source and recording boundaries. The exact half-open original and child clocks, hashes and excluded scenes are preserved in the adjudication. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+Event 017 uses its original Japanese game upload for three parts. Event 018 uses its distinct Japanese game upload for three parts. Ten half-open guards constrain the exact answers. Two separated Event 017 gaps, excluded start/end turns and the Q530 reserve retain their own scopes. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#recording-and-script-location)

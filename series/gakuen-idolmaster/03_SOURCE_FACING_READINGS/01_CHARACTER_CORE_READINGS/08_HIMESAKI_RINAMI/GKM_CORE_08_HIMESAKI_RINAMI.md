@@ -1300,3 +1300,7 @@ At the shop Rinami does more than register Mao’s discomfort. She calls Mao’s
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 Rinami leaves help available while Hiro tries to make the chocolate on her own. She checks on her later and accepts Hiro’s request to make it together. Hiro judges the first result inadequate. Rinami appraises the finish of the shared attempt. Palms, texture and the full work process have distinct written, reported and sampled-picture limits. [Rinami’s separate Q494 scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#rinami-keeps-help-available-and-responds-when-asked).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN — recorded register and agency (2026-11-30).** Rinami’s recalled self-doubt and closing account are her own turns. She first offers to film her friends, then reacts with surprise and protest when they frame her as the subject. The question label is narration and the assigned voice cue is Mao. The cut establishes separate moments in the documentary account and leaves the intervening handoff and final film unverified. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)

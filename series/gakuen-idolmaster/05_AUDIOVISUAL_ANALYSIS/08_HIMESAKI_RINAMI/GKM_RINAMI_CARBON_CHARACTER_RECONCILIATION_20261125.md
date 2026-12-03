@@ -66,3 +66,7 @@ Rinami leaves help available while Hiro tries to make the chocolate on her own. 
 ## Ume’s proposals, relationship labels and terms of approach
 
 **Rinami P1 Q483.** Rinami’s own response moves from admiration of the two juniors’ ideas to an invitation under a specific future check. She keeps authority to intervene if they go too far. The scene leaves future use of that power open. [Guarded Ume adjudication](../GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md#ume-keeps-a-role-in-the-work).
+
+## Himesaki Rinami in the guarded event recordings — 2026-11-30
+
+The closing answer is Rinami’s own recording. The label at L559 and the Mao cue at L560 account for distinct layers of the documentary question. Differences in reported backing around Rinami’s earlier exchange remain explicit. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)

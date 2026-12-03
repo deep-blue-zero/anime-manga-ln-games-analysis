@@ -43,6 +43,8 @@ Supporting measurements live in `SUPPORTING_DATA/` where data exist. Textual-cor
 
 Five guarded SyngUp support scenes add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. The comparison records Sena’s voiced inner encouragement, the score and represented duet, and the separate terms of the telephone truce. The dispute over Misuzu’s pronunciation, the continuity of the first backing and the audibility of the ringtone remain visible. [Guarded SyngUp comparison](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
+Two retained Japanese game uploads support ten intervals and nine person-specific answers. The report locates the independent listening, sampled pictures, cue joins and open edges. [Scoped recording adjudication](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
 [Subsequent story-event playback](GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md) covers five guarded parts of Events 002, 003, 004 and 008. It records scoped corrections to performed dialogue, music placement and staging.
 
 The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Q501 remains a distinct part 04 request. [Guarded Event 012 adjudication](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)

@@ -111,3 +111,5 @@ Three independently received original windows add 5 person-specific answers. Cum
 ## Five guarded SyngUp support scenes
 
 Five original recording windows add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. This brings the accepted totals to 65 recording windows and 85 person-specific answers. Each person’s remaining requests and readiness retain their own dispositions. [Guarded SyngUp adjudication](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+Events 017 and 018 have two original Japanese game uploads, ten accepted guarded windows and six script parts. The recording report identifies exact edition URLs, parent/child clocks and independent verification. [Scoped recording adjudication](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)

@@ -396,8 +396,8 @@ The following edges are strong enough to enter the cumulative relationship ledge
 | Saki ↔ Ume | E016 | autonomous friend worlds are actively supported; separation anxiety persists without enclosure |
 | Temari ↔ Kotone | E016 | third-party testimony confirms reciprocal professional admiration beneath antagonistic banter |
 | Temari ↔ Rinha | E016 historical | Rinha's coaching language persists as Temari's later teaching repertoire |
-| Hiro ↔ Sumika | E018 | fear of being seen through becomes reciprocal disclosure and planned shared play |
-| Hiro ↔ Mao | E018 | structural recognition of prior-life discontinuity becomes direct mutual respect |
+| Hiro ↔ Sumika | E018 | Sumika recalls feeling that lies might not work on Hiro. In a separate later turn she offers Hiro a makeover; it remains prospective. |
+| Hiro ↔ Mao | E018 | Hiro says she felt a resemblance to Mao and Sumika. Mao says Hiro’s explanation makes sense and refuses the suggestion she despises her. |
 | Mao ↔ Sumika | E018 | after Hiro’s knee question and Sumika’s account, Mao calls for careful rehearsal and Sumika agrees; proposed terms and implementation remain separate *(written-source precision, 2026-11-26)* |
 | Saki ↔ Temari ↔ Kotone | E019 | **PROMOTE:** high-friction peers become travel-capable operational friends with stable domain roles |
 | Temari ↔ Misuzu | E019 | direct evidence that care can persist across physical separation and independent peer functioning |
@@ -1003,3 +1003,7 @@ Ume explicitly asks to be Saki’s friend after Saki calls Lilja one. Saki names
 ## Five guarded SyngUp support scenes
 
 Misuzu says she also had fun and Hiro describes the effort in her own terms. Hiro’s voiced claim of friendship is her own contribution. Temari later addresses a request to Hiro. The reply, acceptance of a continuing duty and precise motive remain open. Temari calls out Rinha’s name during the outage. Misuzu’s voice comes through the phone and asks if Temari is all right. Misuzu proposes a truce for tonight, and Temari agrees until thunder stops. Participation by Rinha remains unestablished. Misuzu asks the Temari she encounters in a dream to scold her. Dream-Temari also offers the infirmary earlier and later invites her to a lesson. Misuzu’s waking statement concerns readiness. The dream, actual past chronology and any later attendance keep their separate source requirements. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+**STRENGTHEN.** Mao keeps her inward comparison private while she advises Sena about the smile. Mao proposes simplifying rehearsal and Sumika answers the concern Hiro has raised. Hiro discloses to both Mao and Sumika before the separate conversation about avoidance and styling. Sumika’s impression concerns the difficulty of lying to Hiro, and her offer concerns future help. Stage uptake, an implemented routine, Mao’s earshot and a completed makeover remain open. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)

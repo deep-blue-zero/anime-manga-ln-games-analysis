@@ -1189,3 +1189,7 @@ Three independently received original windows add 5 person-specific answers. Cum
 ## Five guarded SyngUp support scenes
 
 The guarded receiving answers Temari, Hiro and Misuzu Q766, Temari, Misuzu and Sena Q788, Temari and Sena Q789, and Temari and Misuzu separately in Q713 and Q714. The earlier cue and relationship wording in the queue remains source-specific. Five original recording windows add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. This brings the accepted totals to 65 recording windows and 85 person-specific answers. Each person’s remaining requests and readiness retain their own dispositions. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#received-person-specific-scopes).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+Received P0 answers are Sena Q527, Mao and Sena Q528, Rinami Q529, Hiro Q532, and Hiro and Sumika Q533. P1 Q531 is answered separately for Mao and Sumika. N01/N02, N03/N04, N05/N06 and N09/N10 each give one answer per eligible person. Q530 remains separate. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#accepted-person-and-part-scopes)

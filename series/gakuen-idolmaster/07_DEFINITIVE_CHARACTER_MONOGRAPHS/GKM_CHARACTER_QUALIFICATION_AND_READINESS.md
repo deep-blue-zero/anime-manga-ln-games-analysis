@@ -230,3 +230,5 @@ Three independently received original windows add 5 person-specific answers. Cum
 ## Five guarded SyngUp support scenes
 
 Five original recording windows add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. This brings the accepted totals to 65 recording windows and 85 person-specific answers. Each person’s remaining requests and readiness retain their own dispositions. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#received-person-specific-scopes).
+
+Ten guarded recording windows in six Event 017 and 018 parts add nine character-specific answers for Mao, Hiro, Rinami, Sumika and Sena. The dated intake brings the accepted totals to 75 recording windows and 94 character-specific answers. Individual readiness remains separately assessed. These five characters receive only their scoped answers here. The Ume decision has separate authority. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)

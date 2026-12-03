@@ -46,3 +46,7 @@ In Event 010 part 04 Hiro says she wants to try making the chocolate alone when 
 ## Five guarded SyngUp support scenes
 
 Hiro’s performed question and playful claim can be attributed to her. Temari’s closing request is separately addressed. The evidence gives later acknowledgment its own requirements. The matched scope is Q766/A. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+Hiro’s cadence shifts with the role and interlocutor. The short final comment in N08 has a guarded acoustic release. Her later comic complaint yields to a direct wish to talk, and Sumika’s styling offer remains prospective. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)

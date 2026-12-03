@@ -63,3 +63,7 @@ Five selected fragments of mixed backing match between the end of Event 006 part
 ## Five guarded SyngUp support scenes
 
 Temari declines being produced, then accepts an assessment and a shared song. Sena praises the represented unison. No independent listener identifies a sung voice inside the two guarded glyph passages. The authored audition cue and different reported score segments remain separate. The later invitation remains prospective. [Guarded SyngUp adjudication](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#what-the-rehearsal-lets-them-agree-to).
+
+## Score and staged speech in Events 017 and 018
+
+Sena gives a spoken account of how an idol sings ordinary feelings. The reported score gap at the table still contains voices and breaths. The Osaka play uses authored backing and audience-response cues, with differing reports of how the stage voices sound. The guards contain no sung example. [The counter and the table](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).

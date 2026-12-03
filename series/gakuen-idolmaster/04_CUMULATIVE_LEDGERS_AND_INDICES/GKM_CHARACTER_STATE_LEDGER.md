@@ -881,3 +881,7 @@ Ume’s renewed initiative in Event 006, challenge in support 2-0047 and revised
 ## Five guarded SyngUp support scenes
 
 Temari’s request to Hiro, Misuzu’s own decision about lunch, Sena’s two distinct invitations and the separate dream and waking states display different permissions and consequences. Source boundaries keep a present action, a represented action, and a future proposal distinct. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+**STRENGTHEN.** Sena’s comic request and quieter ordinary-life theory are both recorded, alongside her later account of practiced discipline. Mao’s inward comparison and public advice separate, and in rehearsal she proposes adapting the work. Rinami voices her earlier doubts and the closing answer. Hiro’s authored narration, in-role surprise and non-stage disclosure have different audiences. Sumika speaks for her own capacity and later qualifies what she believes about Hiro. These are scene-specific states. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)

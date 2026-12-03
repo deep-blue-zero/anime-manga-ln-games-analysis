@@ -1570,3 +1570,7 @@ Event 006 part 03 L322–423 has original guard [684.000, 754.000) s. Support 2-
 ## Five guarded SyngUp support scenes
 
 The exact source identifiers and original/child clocks attach to each of the five named script parts. The 0021 part 02 recorded evidence belongs to Temari’s address and Misuzu’s telephone reply. The Event 016 recording and Rinha’s earlier verified work retain separate locators. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+At Source Lock 1.2 revision 88, N01/N02 join Event 017 main-03, N03/N04 main-04, N05/N06 main-05. N07 joins Event 018 main-02, N08 main-04 and N09/N10 main-05. The report links the pinned Japanese and exact original clocks independently of extraction filenames. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#recording-and-script-location)
