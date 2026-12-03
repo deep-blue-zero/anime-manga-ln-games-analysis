@@ -726,7 +726,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Entity aliases:
   - 篠澤広 (ja, ORIGINAL_SCRIPT)
 
-#### Subject: Gakuen Idolmaster mobile-game Phase-3 core
+#### Subject: Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph
 
 - Analysis subject ID: `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core`
 - Series: `gakuen-idolmaster`
@@ -736,9 +736,11 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `shinosawa-hiro-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through Hiro's Dear Idol route (Dear 001-037), the Produce 001-003 result branches, her idol communications, the Unit Story, numbered events (including 002, 006, 007, 010, 014, 018, 023 and 025), support stories and song evidence at Source Lock 1.2 revision 88. Each track keeps its own scope; Produce outcomes are conditional branches. Recorded-delivery claims are limited to the identified Japanese editions and guarded windows it names; the later event proposal, her earlier friendship history, Misuzu's reply to the infirmary invitation and the outcome of her wish to resume the lesson remain open.; continuity `gakuen-idolmaster-mobile-game`
   - `shinosawa-hiro-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-07-shinosawa-hiro` — GKM CORE 07 SHINOSAWA HIRO](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/07_SHINOSAWA_HIRO/GKM_CORE_07_SHINOSAWA_HIRO.md)
+  - [`gkm-v2-monograph-shinosawa-hiro` — GKM V2 definitive monograph: Shinosawa Hiro](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md)
 
 <a id="shirakusa-gekka"></a>
 

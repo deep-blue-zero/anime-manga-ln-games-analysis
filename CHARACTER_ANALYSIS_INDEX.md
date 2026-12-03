@@ -610,7 +610,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Shinei Nouzen](characters/index/86-eighty-six.md#shinei-nouzen) | 86 - Eighty-Six original light novels | `86-eighty-six:shinei-nouzen@original-light-novels` | シンエイ・ノウゼン |
 | [Shinobu Oshino](characters/index/monogatari-series.md#shinobu-oshino) | Monogatari Series original light novels | `monogatari-series:shinobu-oshino@original-light-novels` | Kiss-Shot Acerola-Orion Heart-Under-Blade |
 | [Shinomiya Kōjirō](characters/index/shokugeki-no-soma.md#shinomiya-kojiro) | Shokugeki no Soma manga | `shokugeki-no-soma:shinomiya-kojiro@manga` | — |
-| [Shinosawa Hiro](characters/index/the-idolmaster.md#shinosawa-hiro) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core` | 篠澤広 |
+| [Shinosawa Hiro](characters/index/the-idolmaster.md#shinosawa-hiro) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core` | 篠澤広 |
 | [Shinso Hitoshi](characters/index/my-hero-academia.md#shinso-hitoshi) | My Hero Academia manga | `my-hero-academia:shinso-hitoshi@manga` | — |
 | [Shiraishi Chisa](characters/index/idoly-pride.md#shiraishi-chisa) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-chisa@v2-cross-media` | — |
 | [Shiraishi Saki](characters/index/idoly-pride.md#shiraishi-saki) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-saki@v2-cross-media` | — |
