@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 292; `SUPERSEDED` 46
+- Recorded totals: `CANDIDATE` 294; `SUPERSEDED` 46
 
 ## Namespaces
 
@@ -37,7 +37,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 40 | 40 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 41 | 41 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 1 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -61,7 +61,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
 | [`solo-leveling`](reconstruction_index/solo-leveling.md) | 3 | 4 |
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
-| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 6 | 6 |
+| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 7 | 7 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
 | [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 2 | 2 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
@@ -133,6 +133,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `kimishinu:gagari-mimi@manga-v09-side-stories` | [`kimishinu-gagari-mimi-manga-v09-side-stories-monograph-20261122-01`](reconstruction_index/kimishinu.md#kimishinu-gagari-mimi-manga-v09-side-stories-monograph-20261122-01) | `CANDIDATE` | `B` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `kimishinu:haru@manga-v09-side-stories` | [`kimishinu-haru-manga-v09-side-stories-monograph-20261116-01`](reconstruction_index/kimishinu.md#kimishinu-haru-manga-v09-side-stories-monograph-20261116-01) | `CANDIDATE` | `B` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `kimishinu:totsuki-sheena@manga-v09-side-stories` | [`kimishinu-totsuki-sheena-manga-v09-side-stories-monograph-20261122-01`](reconstruction_index/kimishinu.md#kimishinu-totsuki-sheena-manga-v09-side-stories-monograph-20261122-01) | `CANDIDATE` | `B` | `e3571eb717f06a2fbe17b02c4a3f508a79573ede` |
+| `konosuba:aigis@original-light-novel` | [`konosuba-aigis-original-light-novel-current-monograph-20261203-01`](reconstruction_index/konosuba.md#konosuba-aigis-original-light-novel-current-monograph-20261203-01) | `CANDIDATE` | `C` | `00c4aa0ac283557ee56948ff2a71363562a2c345` |
 | `konosuba:amaryllis@original-light-novel` | [`konosuba-amaryllis-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-amaryllis-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:angie@original-light-novel` | [`konosuba-angie-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-angie-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:aqua@original-light-novel` | [`konosuba-aqua-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-aqua-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
@@ -350,6 +351,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01) | `SUPERSEDED` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
 | `solo-leveling:yoo-jinho@original-korean-novel` | [`solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01) | `CANDIDATE` | `C` | `923ee527a9f594b30e751e697c62a0b549eb77dc` |
 | `sound-euphonium:kaori-nakaseko@original-novels` | [`sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01`](reconstruction_index/sound-euphonium.md#sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
+| `the-idolmaster:hanami-saki@mobile-game` | [`the-idolmaster-hanami-saki-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-hanami-saki-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `B` | `00c4aa0ac283557ee56948ff2a71363562a2c345` |
 | `the-idolmaster:hiwatari-kanae@mobile-game` | [`the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02`](reconstruction_index/the-idolmaster.md#the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02) | `CANDIDATE` | `B` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
 | `the-idolmaster:juo-kunio@mobile-game` | [`the-idolmaster-juo-kunio-mobile-game-v2-monograph-20261126-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-juo-kunio-mobile-game-v2-monograph-20261126-01) | `CANDIDATE` | `C` | `2c80597a054882dc1e6b0e9453c8a3eb24374ad8` |
 | `the-idolmaster:juo-ryuusei@mobile-game` | [`the-idolmaster-juo-ryuusei-mobile-game-v2-monograph-20261126-02`](reconstruction_index/the-idolmaster.md#the-idolmaster-juo-ryuusei-mobile-game-v2-monograph-20261126-02) | `CANDIDATE` | `B` | `538800b43315af6a5a62219346dbbfb8194d784e` |
