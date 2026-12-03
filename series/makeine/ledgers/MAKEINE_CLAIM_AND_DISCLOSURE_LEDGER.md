@@ -3,14 +3,14 @@ title: "Makeine — Claims, disclosure and revision"
 artifact_id: MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER
 artifact_type: claim_revision_ledger
 series: makeine
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "MK-NOVEL-RUN-01: V01-V07 + SSS accepted (MK-LN-V01..V07, MK-SS-SSS reconciling MK-BW-V01..V06 & MK-BW-V05-ALT; 15/26 packages)"
+source_boundary: "MK-NOVEL-RUN-01: V01-V07 + SSS + BW_V07 accepted (MK-LN-V01..V07, MK-SS-SSS, MK-BW-V01..V07, MK-BW-V05-ALT, MK-BW-SSS; 17/26 packages)"
 canonical_home: series/makeine/ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Responsibility and present state
 
-Keep major interpretations, rival explanations, prospective forecasts and consequential corrections recoverable at their actual evidence boundaries. **Claims: 115 (`MK-CL-000001`–`MK-CL-000016` V01; `MK-CL-000017`–`MK-CL-000030` V02; `MK-CL-000031`–`MK-CL-000045` V03; `MK-CL-000046`–`MK-CL-000060` V04; `MK-CL-000061`–`MK-CL-000075` V05; `MK-CL-000076`–`MK-CL-000090` V06; `MK-CL-000091`–`MK-CL-000100` SSS; `MK-CL-000101`–`MK-CL-000115` V07). Predictions: 35 (`MK-PRED-0001`–`MK-PRED-0035`; 24 resolved/closed across V02–V07 [incl. 1 sub-branch deadline falsified on `0012`], 11 `OPEN`/partially open entering `BW_V07`/`V08`: `0001`, `0006` [friction confirmed / explicit romantic resolution open], `0021` [shuffle confirmed / `文理` untested], `0022a/b`, `0027`, `0030`, plus 5 newly frozen non-overlapping V07-native forecasts `0031`–`0035`). Post-freeze errata: 1 (`ERR-V01-01`, Komari homeroom V01 ledger drafting slip `1-C` → verified `1-A` in V03; zero new post-freeze ledger errata in V04–V07; 7 verified author-side prose inconsistencies logged transparently below).**
+Keep major interpretations, rival explanations, prospective forecasts and consequential corrections recoverable at their actual evidence boundaries. **Claims: 118 (`MK-CL-000001`–`MK-CL-000016` V01; `MK-CL-000017`–`MK-CL-000030` V02; `MK-CL-000031`–`MK-CL-000045` V03; `MK-CL-000046`–`MK-CL-000060` V04; `MK-CL-000061`–`MK-CL-000075` V05; `MK-CL-000076`–`MK-CL-000090` V06; `MK-CL-000091`–`MK-CL-000100` SSS; `MK-CL-000101`–`MK-CL-000115` V07; `MK-CL-000116`–`MK-CL-000118` BW_V07). Predictions: 35 (`MK-PRED-0001`–`MK-PRED-0035`; 24 resolved/closed across V02–V07 [incl. 1 sub-branch deadline falsified on `0012`], 11 `OPEN`/partially open entering `V08`: `0001`, `0006` [explicit romantic resolution], `0021` [`文理`], `0022a/b`, `0027`, `0030`, `0031`–`0035`; zero redundant forecasts minted at `BW_V07` exit). Post-freeze errata: 1 (`ERR-V01-01`, Komari homeroom V01 ledger drafting slip `1-C` → verified `1-A` in V03; zero new post-freeze ledger errata in V04–BW_V07; 7 verified author-side prose inconsistencies logged transparently below).**
 
 ## Claim schema
 
@@ -246,6 +246,18 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 
 ---
 
+## Active Claim Register (`NOVEL` — `BW_V07` Accepted Additions, Reconciling `MK-BW-SSS`)
+
+*All claims below carry `source_stream: NOVEL` (except packaging audit in `MK-CL-000116`), `boundary: BW_V07` (reconciling 100% text-identical duplicate `MK-BW-SSS` as one narrative work, `17/26` packages reconciled), `current_authority: MAKEINE_BW_V07_DEEP_READING.md`.*
+
+| Claim ID | Epistemic Class | Subject & Statement | Support / Counterevidence | Competing Alternatives & Discriminators | Confidence & Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-CL-000116` | `OBSERVATION` | **`MK-BW-V07` = `MK-BW-SSS` 100% Narrative Duplicate Reconciliation, Lexical Zeroes & Komari `0 / 16` Audit:** Spines `s001`–`s003` (`178` `<p>`, `4,319` plain chars, `0` `<ruby>`) are `100%` text-, tag-, and punctuation-identical across both packages (including the verbatim `V07` spoiler warning `[s002:p0002]` inside `MK-BW-SSS`), differing **solely** in lavender-gray recomposited cover sash (`7` burgundy/magenta vs. `SSS` deep-violet) & colophon header (`2024年7月18日 発行`), counted strictly once (`17/26` packages reconciled). Zero diegetic hits across all 7 meta-romcom terms (**9-unit cumulative `モブ` = `0`**); `1` `そーゆーとこ` (Lemon `[s002:p0129]`); **Komari `0 / 16` solo zero-stutter spoken lines** (`MK-NL-0034` upheld). | Support: `MK-EV-000226`, `000228`–`000229`. | Independently verified byte-for-byte & across all 4 JPEGs by Principal and `0511031a`. | Verified / `ACTIVE` |
+| `MK-CL-000117` | `OBSERVATION` / `INFERENCE` | **Four-Girl Horizontal Integration (`温水不在`), Absent-Room Privacy Ecology & Asymmetric Password Roulette (`Kazuhiko → * = UNOBSERVED`):** Without Kazuhiko on-page, Riko moves from timid newcomer (`p0006`–`p0017`) to effortlessly outmaneuvering all three seniors (`無邪気を装い` `[s002:p0105]`, alarm-clock USB discovery, wipe proposal startling Anna `[s002:p0154]`–`p0156`, password-locked selfie `[s002:p0170]`–`p0178`), while freezing momentarily over Kaju's room patrols (`[s002:p0051]`–`p0054`, Anna `OTHER_REPORT`). Asymmetric reactions: **Komari** sneaks `KOMARI` & hides (`[s002:p0130]`–`p0136`, H2 balanced by H1); **Anna** hovers twice over `Y` (`p0109`, `p0140`, H2 explicitly balanced against H1 vanity `p0162`–`p0168` & senpai policing `p0174`); **Lemon** innocently locks the USB via `NUKUMIZU` (`p0143`–`p0148`, cleanly H1) after a three-girl `肌感覚` veto on `YAKISHIO` (`p0112`–`p0119`); **`Kazuhiko → *` = `UNOBSERVED`**. | Support: `MK-EV-000227`–`000228`. | Preserves strict H1/H2 parity on both Anna and Komari while attributing room-hiding taxonomy strictly to Anna's `OTHER_REPORT`. | High (solidarity & room raid) / `OPEN` (H1 vs. H2 balance) |
+| `MK-CL-000118` | `UNRESOLVED` | **`BW_V07` Four `UNRESOLVED` Mysteries & Four Micro-Continuity Notes (No Predictions Closed):** Keeps four elements strictly **`UNRESOLVED`**: (1) wiped USB's true `名字` password (`[s002:p0092]`); (2) true USB file contents (`お宝画像` `[s002:p0042]` is solely the girls' assumption); (3) what Riko's password-locked photo depicts (`[s002:p0170]`–`p0178`); and (4) Riko's photo password (`p0171`). Logs four `OPEN` micro-continuity notes without forced harmonization: `V07 [s040:p0029]` bookshelf-manga overlap (`[s002:p0027]`–`p0037`), `V07 [s019:p0275]` `推し声優の誕生日` vs. `[s002:p0086]`–`p0087` `声優の名前`, `V07 [s040:p0034]` `焼塩さん` vs. `[s002:p0111]` `焼塩先輩`, and coined `旧入生` (`[s002:p0153]`). All 11 open entering predictions remain open entering `V08`. | Support: `MK-EV-000227`–`000228`. | Prevents premature closure of any open prediction or unverified bonus speculation. | `UNRESOLVED` / `OPEN` |
+
+---
+
 ## Frozen Prospective Predictions (`V01` Exit Boundary — Prior to Opening `V02`)
 
 *Exposure disclosure: Coordinator, specialists, and reviewer hold general pretrained-model awareness of Makeine's existence beyond V01, with strict procedural sequestration (zero non-V01 source files read). All predictions below are bounded V01-horizon procedural forecasts, not epistemically blind tests.*
@@ -346,6 +358,7 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 
 ## Revision & Errata Log
 
+- **BW_V07 Pre-Acceptance Adjudication (2026-12-03):** Distinct independent specialist & critical reviewer (`0511031a`, permitted reduced topology for 4,319-char standalone bonus; 100% prose + all 4 cover/colophon JPEGs across `MK-BW-V07` & `MK-BW-SSS` + `V07 [s019]`/`[s040]` off-list cross-checks; verdict `ACCEPT_WITH_TARGETED_REVISIONS`, zero post-`BW_V07` leakage) confirmed `100%` narrative duplication, lexical counts, and Komari `0/16` stutter count, and delivered 3 revision packages (`REV-BW-V07-01`–`03`) — all directly re-verified against primary prose and adopted into canonical `v1.0` (`V07 [s040:p0029]`/`p0203` bookshelf-manga continuity overlap, `V07 [s040:p0018]` `仮廃部` hangout anchor, `V07 [s019:p0266]`–`p0269` & `[s002:p0086]` attribution, corrected `焼塩さん`→`焼塩先輩` causality, Anna H1/H2 parity, `Kazuhiko → * = UNOBSERVED`, 4-item `UNRESOLVED` list, `OTHER_REPORT` room-taxonomy attribution, Riko `無邪気を装い` & Anna wipe recoil, and lavender-gray halftone cover recomposition; detailed in `MAKEINE_BW_V07_DEEP_READING.md` §4). Zero new post-freeze ledger errata (`1` retained: `ERR-V01-01`; `7` author-side prose inconsistencies retained).
 - **V07 Pre-Acceptance Adjudication (2026-12-03):** Distinct independent critical reviewer (`3cccbd18`, 100% prose + 18/18 JPEGs + pre-V07 cross-checks, verdict `ACCEPT_WITH_TARGETED_REVISIONS`, zero post-V07 leakage) **upheld 100% of all four Principal adjudications** (`s008` mid-right chibi = Ayano Mitsuki; `s007` blazer clash = 6th visual-prose discrepancy; Amanatsu `V03 26 → V07 28` age slip; `s042` `print_vs_ebook_exclusivity: UNRESOLVED`) and delivered 5 revision packages (`REV-V07-01`–`REV-V07-05`), all directly re-verified against `MK-LN-V07` and adopted into canonical `v1.0` (`155/155` quotes verified, `0` mismatches): eliminating prediction double-counting (`MK-PRED-0031`–`0035` strictly V07-native while leaving `0022b` & `0027` open), fixing hiragana `やせ〜` count (`9 → 10` tokens across `8` paras) and 7 off-by-one locators (`[s025:p0090]`, `[s017:p0103]`, `[s013:p0245]`, `[s021:p0035]`–`p0039`, `[s025:p0551]`–`p0553`, `[s017:p0511]`–`p0512`, `[s017:p0122]`–`p0133`, plus `[s025:p0433]`–`p0434`), tightening H1/H2 epistemic balance on Anna, Minori, Riko (`元同業者` `温蔵`, `[s035:p0015]`–`p0017`, bridal-dress adrenaline), and Shikiya, integrating all 9 off-list anchors + Kaju V05 whisper echo (`[s042:p0042]`), and executing 4 minor visual/attribution cleanups (detailed in `MAKEINE_V07_DEEP_READING.md` §8).
 - **Author-Side Source Inconsistencies Logged at V07 (2026-12-03 — Slips #5–#7 → `7` Cumulative Prose Witness Slips, Not Analytical Ledger Errata):**
   - *#5 Intra-volume Riko homeroom clash:* `MK-LN-V07 [s013:p0210]` states **`１─Ｅの白玉リコ`** vs. **`１─Ｆ`** across 6 subsequent anchors (`[s015:p0010]`, `p0013`, `[s016:p0003]`, `s008`/`[s009:p0009]`, `[s040:p0001]`, `p0211`).

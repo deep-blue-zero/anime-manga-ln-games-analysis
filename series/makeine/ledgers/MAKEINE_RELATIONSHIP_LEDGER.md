@@ -3,14 +3,14 @@ title: "Makeine — Directed relationships"
 artifact_id: MAKEINE_RELATIONSHIP_LEDGER
 artifact_type: relationship_ledger
 series: makeine
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "MK-NOVEL-RUN-01: V01-V07 + SSS accepted (15/26 packages reconciled: MK-LN-V01..V07, MK-SS-SSS, MK-BW-V01..V06, MK-BW-V05-ALT)"
+source_boundary: "MK-NOVEL-RUN-01: V01-V07 + SSS + BW_V07 accepted (17/26 packages reconciled: MK-LN-V01..V07, MK-SS-SSS, MK-BW-V01..V07, MK-BW-V05-ALT, MK-BW-SSS)"
 canonical_home: series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -21,7 +21,7 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 ## Responsibility and present state
 
-Preserve how one named person treats another, what each can know and how their conduct changes. **Relationship records: 96 directed records (`MK-REL-001`–`MK-REL-018` `V01` baseline; `MK-REL-019`–`MK-REL-028` `V02`; `MK-REL-029`–`MK-REL-040` `V03`; `MK-REL-041`–`MK-REL-052` `V04`; `MK-REL-053`–`MK-REL-064` `V05`; `MK-REL-065`–`MK-REL-078` `V06`; `MK-REL-079`–`MK-REL-084` `SSS`; `MK-REL-085`–`MK-REL-096` `V07` Year-Two opening).** Every pairing separates `A → B` from `B → A` and retains competing nonromantic and romantic explanations explicitly.
+Preserve how one named person treats another, what each can know and how their conduct changes. **Relationship records: 98 directed records (`MK-REL-001`–`MK-REL-018` `V01`; `MK-REL-019`–`MK-REL-028` `V02`; `MK-REL-029`–`MK-REL-040` `V03`; `MK-REL-041`–`MK-REL-052` `V04`; `MK-REL-053`–`MK-REL-064` `V05`; `MK-REL-065`–`MK-REL-078` `V06`; `MK-REL-079`–`MK-REL-084` `SSS`; `MK-REL-085`–`MK-REL-096` `V07`; `MK-REL-097`–`MK-REL-098` `BW_V07` post-V07 club interlude).** Every pairing separates `A → B` from `B → A` and retains competing nonromantic and romantic explanations explicitly.
 
 ## Relationship-record schema
 
@@ -208,3 +208,12 @@ The integrator closes updates with the [reading transaction](../integration/MAKE
 | `MK-REL-094` | Shiratama Riko ↔ Shiratama Minori & Minori ↔ Tanaka Yuuji *(NEW)* | Loving yet conflicted younger sister (`お姉ちゃん`) vs. sharp older sister (`のり玉ちゃん`); 7-yr married couple | *Riko → Minori:* Deep genuine sisterly love prevents Riko from destroying Minori's wedding (`全部壊して逃げだしたいのに` `[s035:p0021]`, `p0042`), yet resentment surfaces darkly in killing `美野` off in fiction (`[s040:p0087]`) and fearing Minori as a formidable rival (`お姉ちゃんには勝てませんね。この先、手ごわそうです` `[s040:p0163]`). *Minori → Riko:* Affectionate yet epistemically sharper than Yuuji — stiffens at Riko's boyfriend resemblance (`[s028:p0044]`) and carries Riko's handmade bouquet in wedding photos (`[s040:p0159]`). *Minori ↔ Yuuji:* Committed 7-yr romance (`[s028:p0012]`–`p0018`) culminating in May 8 marriage. | **Extent of Minori's Bouquet Deduction = `UNRESOLVED`:** H1 material chain (staff held abandoned bouquet `[s035:p0077]`–`p0078` + "Riko's surprise" cover `[s040:p0010]`) vs. Riko's H2 rival-mastery inference (`[s040:p0163]`). | `MK-EV-000205`, `000213`, `000215`, `000217`, `000224` / `MK-CL-000111` |
 | `MK-REL-095` | Anna & Komari → Riko (`Horizontal Senpai Protection`) & Anna ↔ Niina *(NEW)* | Wary upperclassmen → protective senpais (`白玉ちゃん`/`白玉`); outside foodie confidantes (`ヤナミン`/`新菜`) | **Anna & Komari → Riko:** Pivot from jealous suspicion (`s015`, `s021` `面談記録`) to principled protection — Komari defends Riko's belonging (`[s021:p0035]`–`p0039`), scouts 5 weddings (`[s029:p0041]`–`p0055`), and storms the lobby (`[s035:p0138]`); Anna sheds 3 kg, empathizes w/ Riko's `友人Ａ` pain (`[s027:p0293]`–`p0297`), and blows her voice disguise (`[s035:p0108]`). **Anna ↔ Niina:** Warm cross-school foodie friendship (`[s027:p0412]`–`p0440`) revealing Anna talks about Kazuhiko off-screen (`[s027:p0430]`). | **H1 Horizontal Senpai Protection & Peer Confidante Solidarity** (reinforcing *Makeine*'s non-toxic heroine solidarity across Year Two). | `MK-EV-000206`–`000207`, `000212`, `000214`–`000215` / `MK-CL-000107`, `MK-CL-000108`, `MK-CL-000111` |
 | `MK-REL-096` | Supporting Horizontal Web (`Chihaya ↔ Kaju`, `Chihaya ↔ Ayano`, `Hibari ↔ Sakurai`, `Amanatsu ↔ Konuki ↔ Minori`) | Operational spy alliance, academic/romantic couple, protective cousins, faculty drinking trio | **Chihaya ↔ Kaju:** Seamless `ツワブキ調査アドバイザー` + assistant deployment (`[s025:p0303]`–`p0305`, confirming `MK-PRED-0028`). **Chihaya ↔ Ayano:** Possessive Shikiya veto (`[s025:p0377]`–`p0382`) + competitive GW cram-camp rivalry (`[s025:p0640]`–`p0642`). **Hibari ↔ Sakurai:** Daily cousin bentos (`[s025:p0012]`) & nightly protective check-ins (`[s025:p0763]`–`p0766`). **Amanatsu ↔ Konuki ↔ Minori:** Candid university-cohort drinking trio (`s028`) exposing Konuki's boyfriend-poaching taste (`[s028:p0018]`) and faculty respect for Kazuhiko (`逸材ね` `[s028:p0039]`). | Strictly grounded non-Kazuhiko institutional, familial, romantic (Chihaya ↔ Ayano), and adult-cohort ties (`H1` / established couple). | `MK-EV-000209`, `000211`, `000213` / `MK-CL-000109`, `MK-CL-000111`, `MK-CL-000112` |
+
+---
+
+## `BW_V07` Directed Relationship Records (`MK-BW-V07` = `MK-BW-SSS` Accepted, Post-V07 `温水不在` Interlude)
+
+| Rel ID | Directed Pair | Role, Asymmetry & Address | Diagnostic `BW_V07` Conduct & Epistemic Boundary | Competing Hypotheses (H1 Nonromantic vs. H2 Romantic) | Anchors (`MK-EV` / `MK-CL`) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-REL-097` | Four Club Girls → Absent Kazuhiko (`Komari`, `Anna`, `Riko`, `Lemon` → `Kazuhiko`; **`Kazuhiko → * = UNOBSERVED`**) | Asymmetric password-roulette reactions in Kazuhiko's absence | **Komari → Kazuhiko:** Halts Anna (`p0102`–`p0103`), sneaks **`KOMARI`** (`[s002:p0130]`–`p0131`), and hides in corner (`え、えと、試しに入れて、みた` `[s002:p0135]`–`p0136`). **Anna → Kazuhiko:** Freezes at `名字` (`p0093`/`p0096`), insists `白黒はっきりさせようよ` (`p0104`), twice hovers over `Y` (`p0109`, `p0140`), recoils at wiping his USB (`p0155`–`p0156`), jumps at Riko's locked photo (`p0173`–`p0174`). **Riko → Kazuhiko:** Calmly tries `SHIRATAMA` (`p0097`–`p0100`), drives wipe/photo swap, leaves password-locked selfie (`p0170`–`p0178`). **Lemon → Kazuhiko:** Enters towel-drying hair (`p0122`), re-types `NUKUMIZU` obliviously (`p0143`–`p0148`). **`Kazuhiko → *`:** Completely **`UNOBSERVED`** (absent on-page). | *Komari → Kazuhiko:* **H2 self-consciousness reinforced** balanced by H1 curiosity/competition. *Anna → Kazuhiko:* **H2 cues balanced explicitly against H1** competitive vanity (`p0162`–`p0168`) & senpai policing (`p0174`). *Riko → Kazuhiko:* **`OPEN`** (provocative tease vs. nascent draw). *Lemon → Kazuhiko:* **Cleanly H1.** | `MK-EV-000227`–`000228` / `MK-CL-000117`, `MK-CL-000118` |
+| `MK-REL-098` | Horizontal 4-Girl Literature Club Dynamics (`Anna ↔ Komari ↔ Lemon ↔ Riko` & `Riko → Kaju` Caution) | Autonomous chaotic peer circle welcoming newcomer `Ｓさん` | Four girls sustain lively non-Kazuhiko solidarity: Lemon warmly coaches shy Komari (`[s002:p0163]`–`p0166`); Anna reads the room and tactfully drops Riko's phone-stash deflection (`[s002:p0046]`); Anna, Komari & Riko share an instinctive `肌感覚` veto on `YAKISHIO` (`[s002:p0112]`–`p0119`); Riko smoothly shifts from timid newcomer (`p0006`–`p0017`) to outmaneuvering all three seniors (`p0105`–`p0178`), while freezing momentarily at Kaju's room patrols (`[s002:p0051]`–`p0054`) and declining to pry. | **H1 Horizontal Peer Solidarity** (confirming rapid Year-2 5-member integration) paired w/ Riko's guarded wariness toward Kaju. | `MK-EV-000227`–`000228` / `MK-CL-000117` |
