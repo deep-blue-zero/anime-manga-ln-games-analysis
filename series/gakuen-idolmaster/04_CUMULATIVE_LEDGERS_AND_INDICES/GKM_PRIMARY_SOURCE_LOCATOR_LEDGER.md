@@ -1588,3 +1588,7 @@ At Source Lock 1.2 revision 88, N01/N02 join Event 017 main-03, N03/N04 main-04,
 | Q718 | adv_csprt-3-0000_02.txt | L4–117 |
 
 [Exact recording guards and pinned script links](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#recorded-windows). Q580's shared L204 belongs to Ume and Kotone, L254 to Saki, and L307 is her completed final call. Q718's later Part 01 meal is excluded.
+
+## Rinami Q515 primary locators — 2026-12-02
+
+Event 013 main-01 places Rinami's inward concern and resolve at L470/L479, outward approach at L484/L501, command and authored sound changes at L533–556, fan-centered explanation at L580–589, and final acknowledgment at L612–616. The source at L568–576 assigns three contextual gasps whose authored onset order differs from numerical line order. The recording report preserves the corrected attribution and guarded fade. [Pinned script and original intervals](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)

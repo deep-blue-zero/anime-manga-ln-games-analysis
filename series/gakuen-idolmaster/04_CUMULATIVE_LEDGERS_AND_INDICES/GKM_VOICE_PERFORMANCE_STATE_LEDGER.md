@@ -538,3 +538,7 @@ Listeners differ on the breathy onset in Mao’s inward transition. Sena’s rep
 ## Saki's seven delivered comparisons — 2026-12-02
 
 **STRENGTHEN** Saki's scene-dependent register variation. Her flattered response to Kotone's rehearsal tease, eager acceptance of Rinami's further news, role-specific address to Sena and extended startled reaction to the rejected friend label have distinct contexts. In the lunch scene, her emphatic defense follows the refusal and her settled-plan announcement follows the peers' exchange. The observed sequence supplies no further consent. Q580's short quotation retains its dialogue status. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Rinami's Q515 vocal sequence — 2026-12-02
+
+**STRENGTHEN** the scene-specific contrast among Rinami's inward concern, faltering outward appeal, forceful command, steadier explanation and closing acknowledgment. The music exposes the command's onset and re-enters during its continuation. Her throat-clear and final word complete inside the cap. The closing interpretation and precise inward-voice processing remain open. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)

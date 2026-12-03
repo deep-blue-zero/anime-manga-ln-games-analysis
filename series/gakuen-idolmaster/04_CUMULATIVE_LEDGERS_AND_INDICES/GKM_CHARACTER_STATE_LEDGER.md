@@ -889,3 +889,7 @@ Temari’s request to Hiro, Misuzu’s own decision about lunch, Sena’s two di
 ## Saki in seven further guarded scenes — 2026-12-02
 
 **STRENGTHEN** the current Saki model through her own performance in Q536, Q593, Q649, Q793, Q492, Q580 and Q718. She moves among planning, insistent volunteering, ordinary praise, role-specific judgment, an exception for a sister's cake, inherited repertoire and a vulnerable friendship claim. Each scene preserves its own state. These observations establish no single event-to-support chronology, stable motive or completed future plan. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#verification-and-interpretation)
+
+## Rinami's first-year intervention, Q515 — 2026-12-02
+
+**STRENGTHEN** the existing first-year state with Rinami's own recorded initiative. She voices concern inwardly, tries a hesitant approach, commands the others to stop and explains the audience-centered reason more steadily. This is evidence of several capacities in one exchange before her childhood acquaintance produces her. A lost-patience explanation, deliberate strategy or felt duty remains open, as does a stable new leadership identity. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)

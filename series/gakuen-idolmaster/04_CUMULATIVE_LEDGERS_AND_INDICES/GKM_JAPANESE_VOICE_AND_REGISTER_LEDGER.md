@@ -758,3 +758,7 @@ The earlier summary called Sena’s reaction food confusion. In the recording Se
 ## Saki's relationship labels and projected speech — 2026-12-02
 
 **STRENGTHEN** the distinction between Saki's confident labels and another person's uptake. In support 3-0000 part 02, Saki defends calling the two peers her friends after their denials, then declares the meal plan settled after Temari and Kotone's exchange. Her extended surprised delivery and emphatic answer are recorded. The rehearsal's appreciative inward turn belongs to Kotone, and the lesson's private reactions belong to Temari. Saki's GO MY WAY!! phrase remains a short conversational performance. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Inward resolve and outward address in Q515 — 2026-12-02
+
+**STRENGTHEN** the distinction between Rinami's inward language at L470/L479, her hesitant approach at L484/L501 and the later directive. The player hears the inward turns. Rinami's steadier explanation names the audience and fans as the people idols should entertain. Her classmates' separately assigned replies and her final acknowledgment have their own speakers. The explanation does not establish each listener's private reason for apologizing. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)

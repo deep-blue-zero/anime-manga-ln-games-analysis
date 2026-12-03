@@ -570,3 +570,7 @@ In N02 Sena speaks about treating ordinary feelings as material for singing. Voi
 ## Inherited repertoire as a conversational task — 2026-12-02
 
 **STRENGTHEN** the bounded account of Saki's authorship language. In Q580, Ume proposes their own version of GO MY WAY!! and Saki follows with rejection of mere imitation and the closing call. Their short pitched or chanted quotations are delivered over the existing backing. Ume and Kotone share the early collective response, then have separate short quotations. Saki has L254 and L307. The scene supplies no whole song, isolated take or evidence that the planned performance occurred. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Score and speech in Rinami Q515 — 2026-12-02
+
+**STRENGTHEN** the bounded account of how the scene presents her intervention. The music drops away around the strained onset and breath, then new backing and a percussive accent enter during the sustained command. The report corrects an initial media-first account that placed the new backing after the whole shout. Authored cue names alone establish no heard mood, and the faint final tail remains unsettled. The scene supplies speech-and-score evidence. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)

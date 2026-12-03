@@ -1207,3 +1207,11 @@ Received P0 answers are Sena Q527, Mao and Sena Q528, Rinami Q529, Hiro Q532, an
 | Hanami Saki P1 Q718 | Support 3-0000 part 02 | A in Saki/Kotone packet | The friend label and final self-declared lunch plan. |
 
 Eight received windows add seven Saki answers, bringing the dated receiving total from 75/94 to 83 windows and 101 person-specific answers. F04 has no Saki turn and supplies comparison context. Q660 retains its earlier separate decision. The original selection rows document the questions as asked. Their present Saki dispositions are bounded by this report. Individual Gate E is satisfied at the admitted boundary. [Exact guards and unresolved claims](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)
+
+## Rinami's first-year classroom Q515 — 2026-12-02
+
+| Accepted person scope | Matched source | Guarded window | Disposition |
+| --- | --- | --- | --- |
+| Himesaki Rinami P0 Q515 | Event 013 main-01 L470–616; authored fade at L624 | Parent [273.700, 345.600), child [10.534, 82.432) | **RESOLVED WITH QUALIFICATION / STRENGTHEN.** Inward concern, hesitant approach, forceful command, steadier fan-centered explanation and closing acknowledgment. |
+
+One accepted window adds one Rinami-specific answer after the Saki milestone of 83 windows and 101 person-specific answers. The dated total is 84 recording windows and 102 person-specific answers. Mao, Sena and Tsubame's reactions supply attributed context only. Psychological mechanism, closing shade and the class-wide effect remain open. L623's present-day report lies outside the guard. [Exact receiving scope](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)

@@ -100,3 +100,7 @@ The current perceptual and historical baselines cover the distributed voice-anal
 ## Hanami Saki's seven-scene review and individual sufficiency — 2026-12-02
 
 Four further P0 and three central P1 answers cover rehearsal planning, practice turns, food and praise, Sena's role, cake and peer networks, quoted repertoire and a lunch invitation. Saki's individual Gate E and definitive portrait passed separate reviews. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami's first-year classroom intervention — 2026-12-02
+
+One guarded recording resolves Rinami's P0 Q515. It distinguishes inward concern, hesitant mediation, a forceful interruption and the subsequent fan-centered explanation. The command's exposed opening and scored continuation have separate backing positions. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)

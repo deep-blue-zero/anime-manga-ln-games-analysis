@@ -10,10 +10,12 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-02"
 ---
 
 # Himesaki Rinami — audiovisual analysis
+
+The [recorded first-year classroom intervention](GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md) answers Rinami's Q515 through her inward concern, hesitant appeal, forceful command and calmer explanation. The score's entrance during the shout and the final acknowledgment have exact scope. Psychological cause and the broader class effect remain open. Individual monograph readiness retains its separate assessment.
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 

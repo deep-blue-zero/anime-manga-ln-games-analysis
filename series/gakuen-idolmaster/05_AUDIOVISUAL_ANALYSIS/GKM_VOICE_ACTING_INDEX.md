@@ -82,3 +82,7 @@ Mao’s voiced inward comparison and her spoken advice have different audiences.
 ## Saki's praise, surprise and assertion — 2026-12-02
 
 Saki's flattered, singsong rehearsal answer, eager reception of news about Ume, bright closing answer to Sena and extended startled cry at the rejected friend label supply distinct ordinary spoken performances. The report distinguishes Temari's inward reactions from Saki's audible initiative and the peers' overt replies. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami's inward concern and outward command — 2026-12-02
+
+The recorded changes distinguish inward concern from a faltering outward approach, forceful command, steadier explanation and final throat-clear/acknowledgment. The opening voice processing and whether the ending is self-conscious, poised or playful remain unsettled. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)

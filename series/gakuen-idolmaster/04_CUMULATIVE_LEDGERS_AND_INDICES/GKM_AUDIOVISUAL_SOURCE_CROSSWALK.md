@@ -578,3 +578,7 @@ Event 017 uses its original Japanese game upload for three parts. Event 018 uses
 | Q718 | [v6UzRQbjWHA](https://www.youtube.com/watch?v=v6UzRQbjWHA) | adv_csprt-3-0000_02 |
 
 [Original and child guards](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#recorded-windows). R04 distinguishes receiver panel anchors from the picture packet interval. The Q718 upload places Part 02 before Part 01, which lies outside the guard.
+
+## Rinami Q515 source and recording — 2026-12-02
+
+The Japanese original SpTFR02Ew64 carries parent guard [273.700, 345.600). The picture packets map the attended child [10.534, 82.432) to [273.701, 345.599) on the original clock, while sound retains its separately verified packet alignment. Source Lock 1.2 revision 88 Event 013 main-01 supplies the assigned dialogue and voices at L470–616, with fade at L624. The pre-guard collective L462 and present-day L623 receive no perceptual credit. [Exact edition and inspection accounting](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)

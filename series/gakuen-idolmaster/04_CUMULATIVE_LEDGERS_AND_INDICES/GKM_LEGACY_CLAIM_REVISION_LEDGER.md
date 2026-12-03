@@ -799,3 +799,7 @@ The following written comparisons use Source Lock 1.2 revision 88. Their individ
 ## Saki's seven later recorded tests — 2026-12-02
 
 **STRENGTHEN** the scene-bounded support for SAKI-C11, C12, C18 and C20. Ingredients and the cake exception test ordinary care. Rehearsal decisions test accommodation of a rival. The short repertoire quotation tests the language of making an inherited song their own. The lunch invitation tests boldness beside concern about friendship. These observations preserve each speaker's initiative and the distinctions among assertion, proposal and response. They reject no whole historical proposition. Individual Gate E completion has its separate readiness decision. [Exact current recorded tests](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami Q515, the available performance test — 2026-12-02
+
+**STRENGTHEN** the existing Event013 first-year case in Rinami's core §23. The written change from inward concern to directive language now has its own accepted vocal sequence and score positioning. This resolves Q515 within the guarded scene. The cause of the louder intervention, her final self-presentation and class-wide effect remain open. Earlier source and baseline generations retain their historical accounting. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)

@@ -71,3 +71,7 @@ Sena gives a spoken account of how an idol sings ordinary feelings. The reported
 ## GO MY WAY!! in Saki's dorm-room dialogue — 2026-12-02
 
 Ume and Kotone have their own short quotes before Saki's emphatic L254 quotation. Ume proposes their version, then Saki rejects mere imitation and makes the closing L307 call. The brief pitched or chanted dialogue retains its existing underscore and gives no full rendition or isolated Saki take. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Scoring Rinami's classroom command — 2026-12-02
+
+The backing drops away around the strained onset, exposing the breath. A new backing and percussive accent enter during the sustained shout, giving the command an exposed beginning and scored continuation. Authored cue timing and listener estimates retain separate evidentiary roles. The extremely faint final music tail remains open. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)

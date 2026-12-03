@@ -117,3 +117,7 @@ Events 017 and 018 have two original Japanese game uploads, ten accepted guarded
 ## Hanami Saki's seven-scene review — 2026-12-02
 
 Seven Japanese recording IDs join eight protected windows and seven named Saki questions. Event 009 F04 supplies peer context only. Original/child intervals, exclusions and dialogue-versus-whole-song scope are filed with the report. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami Q515, Event 013 part 01 — 2026-12-02
+
+The exact original Event 013 upload SpTFR02Ew64 and child guard locate Rinami's own first-year classroom answer. The other speakers' reactions remain context and the later present-day report is outside attendance. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)

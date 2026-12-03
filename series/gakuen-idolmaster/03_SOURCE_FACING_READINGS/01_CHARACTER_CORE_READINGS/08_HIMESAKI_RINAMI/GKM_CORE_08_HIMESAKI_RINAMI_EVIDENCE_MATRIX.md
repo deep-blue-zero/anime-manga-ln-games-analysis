@@ -119,3 +119,11 @@ The Event 010 Q494 disposition strengthens the scene-specific linkage between Ri
 ## Himesaki Rinami in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN within the accepted intervals.** Q529 joins Rinami’s reappraisal in N05 to her direct camera-related reaction and closing answer in N06. The media does not settle narrator identity at the opening or establish future filming as completed. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
+## Rinami Q515, first-year intervention — 2026-12-02
+
+| Existing home | Received evidence | Disposition | Limit |
+| --- | --- | --- | --- |
+| Core §23, first-year class case; OQ-RINAMI-10 | Event 013 main-01 L470–616, with the closing fade separately at L624. Inward concern, hesitant approach, forceful interruption, steadier explanation and final acknowledgment have matched sound. | **STRENGTHEN** within Q515's exact guard. | Psychological cause, the final register's balance, classmates' private reasons, class-wide effects and subsecond movement remain open. L623's present-day testimony is excluded from perceptual coverage. |
+
+[Exact edition, guards and unresolved claims](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md)

@@ -1011,3 +1011,7 @@ Misuzu says she also had fun and Hiro describes the effort in her own terms. Hir
 ## Saki's care, trust and friendship claims — 2026-12-02
 
 **STRENGTHEN** Saki's differentiated conduct toward peers. She assigns recovery time and a useful turn in rehearsal, presses the trainer for priority, accepts praise and news about Ume from Rinami, and makes an exception for Ume's cake. She recognizes Sena as president while reserving judgment on her producing and promising no immediate intervention. Temari and Kotone answer for themselves before Saki's final lunch declaration. Her friend label supplies no additional agreement. The F04 peers' conversation supplies no Saki response. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#caring-praise-and-boundaries)
+
+## Rinami's Q515 appeal to classmates — 2026-12-02
+
+**STRENGTHEN** Rinami's own intervention in the first-year dispute. Her outward appeal, command and explanation reach the named classmates, whose gasps, apologies and agreement are separately attributed context. Their responses establish what they say in the exchange. Surprise, persuasion, courtesy, private motive and the wider class's participation remain distinct unresolved questions. The later class-representative statement is outside this recorded guard. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#reactions-and-the-closing-acknowledgment)
