@@ -3,7 +3,7 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "2.4"
+version: "2.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: BOUNDED_STANDARD
 
 ## Current source state
 
-**Preparation status:** `PREPARE_NOVEL_RUN` **COMPLETE (2026-12-03)**. **Run ID:** `MK-NOVEL-RUN-01`. **Locked finite prose manifest:** **16 sequential units** (`V01` through `BW_V09`). **Accepted narrative units:** `5 / 16` (`V01`, `V02`, `V03`, `V04`, `V05` accepted; awaiting sequential transaction `V06`).
+**Preparation status:** `PREPARE_NOVEL_RUN` **COMPLETE (2026-12-03)**. **Run ID:** `MK-NOVEL-RUN-01`. **Locked finite prose manifest:** **16 sequential units** (`V01` through `BW_V09`). **Accepted narrative units:** `6 / 16` (`V01`, `V02`, `V03`, `V04`, `V05`, `V06` accepted; awaiting sequential transaction `SSS`).
 
 Direct verification of `MAKEINE_SOURCE_COLLECTION_01` on 2026-12-03 independently confirmed all **26 EPUB packages** against the local collection root, passing 26/26 ZIP CRC integrity checks, OPF/spine parsing, byte-size and SHA-256 verification (zero mismatches against the retained 2026-11-30 holdings audit), image extraction, colophon dating, and cross-package work-level concordance. The private alias-resolution receipt and extracted working derivatives are retained outside Git in the local evidence plane. No raw acquisition details, local paths, source payloads, or private receipts are published here.
 
@@ -49,7 +49,7 @@ All 26 packages passed ZIP CRC verification (`zip_crc_ok: true`) and matched the
 | `MK-LN-V03` | `MK-WIT-LN-V03-JA-EB` | 負けヒロインが多すぎる！ ３ (小学館eBooks / ガガガ文庫) | 2022-04-19 ebook / 2022-04-24 print | 2,443,491 | `44460299381d014a10fd01df7ce98606da4795a4dc3aa8cbb2934ee9b123d68c` | 54 (12 ads) | 23 | 124,720 | Admitted (`V03`, incl. in-volume post-afterword interlude `頼むよ☆ティーチャー`) |
 | `MK-LN-V04` | `MK-WIT-LN-V04-JA-EB` | 負けヒロインが多すぎる！ ４ (小学館eBooks / ガガガ文庫) | 2022-10-18 ebook / 2022-10-23 print | 2,060,698 | `253185308cf343f92675460795f725d7fda9ad50e714502937c0916250986a2c` | 50 (8 ads) | 21 | 118,406 | Admitted (`V04`, incl. in-volume post-afterword afterstory `安心の全年齢対象です`) |
 | `MK-LN-V05` | `MK-WIT-LN-V05-JA-EB-CONV` | 負けヒロインが多すぎる！ ５ (小学館eBooks / ガガガ文庫; repacked 4-spine witness, see note) | 2023-03-17 ebook / 2023-03-22 print | 5,095,667 | `5da570b24be106ba0a0416180ce669c9702d5cc20f4fb0c6f69d4ea311e2b168` | 4 (9 post-colophon ad imgs excl.) | 19 | 115,937 | Admitted (`V05`, incl. in-volume post-afterword interlude `今夜は寝かさない`) |
-| `MK-LN-V06` | `MK-WIT-LN-V06-JA-EB` | 負けヒロインが多すぎる！ ６ (小学館eBooks / ガガガ文庫) | 2023-12-18 ebook | 3,254,352 | `1cfbac2f321f00620fdcfc6934e32c5a67fa7155da17d66f2cf5ec0b7c7eef4f` | 51 (9 ads) | 18 | 122,393 | Admitted (`V06`, incl. ebook SS `ナイショ×ナイショ`) |
+| `MK-LN-V06` | `MK-WIT-LN-V06-JA-EB` | 負けヒロインが多すぎる！ ６ (小学館eBooks / ガガガ文庫) | 2023-12-18 ebook / 2023-12-23 print | 3,254,352 | `1cfbac2f321f00620fdcfc6934e32c5a67fa7155da17d66f2cf5ec0b7c7eef4f` | 51 (9 ads) | 18 | 122,393 | Admitted (`V06`, incl. in-volume post-afterword interlude `ナイショ×ナイショ`) |
 | `MK-SS-SSS` | `MK-WIT-SS-SSS-JA-EB` | 負けヒロインが多すぎる！ ＳＳＳ (小学館eBooks / ガガガ文庫) | 2024-07-18 ebook / 2024-07-23 print | 5,863,856 | `3450c59e2c3ce6222c706b111b718127e2b1ffd70ee03736586177634fecc055` | 108 (12 ads) | 60 | 83,791 | Admitted (`SSS`; reconciles BW V01–V06 reprints) |
 | `MK-LN-V07` | `MK-WIT-LN-V07-JA-EB` | 負けヒロインが多すぎる！ ７ (小学館eBooks / ガガガ文庫) | 2024-07-18 ebook | 4,055,655 | `268714d37200d0e974e0aa6c09805878505365aad047bc063f3eb0a180984faf` | 56 (12 ads) | 18 | 124,610 | Admitted (`V07`, incl. ebook SS `似たものどうしはまじわらない`) |
 | `MK-LN-V08` | `MK-WIT-LN-V08-JA-EB` | 負けヒロインが多すぎる！ ８ (小学館eBooks / ガガガ文庫) | 2025-05-19 ebook | 12,587,007 | `a3003266cb0a31b40e780b55218dd33f8976c5b87b4db53abb1cbe1d744c3d69` | 56 (12 ads) | 18 | 113,648 | Admitted (`V08`, incl. ebook SS `鈍感なんて言わせない`) |
@@ -93,7 +93,7 @@ Admission order follows verified publication order and arc/disclosure boundaries
 | 3 | `V03` | `MK-LN-V03` | — | 2022-04-19 | Full | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V03_DEEP_READING.md)) |
 | 4 | `V04` | `MK-LN-V04` | — | 2022-10-18 | Full | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V04_DEEP_READING.md)) |
 | 5 | `V05` | `MK-LN-V05` | — | 2023-03-17 | Full (with PDF-derived EPUB defect safeguards) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V05_DEEP_READING.md)) |
-| 6 | `V06` | `MK-LN-V06` | — | 2023-12-18 | Full | `PENDING` |
+| 6 | `V06` | `MK-LN-V06` | — | 2023-12-18 | Full | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V06_DEEP_READING.md)) |
 | 7 | `SSS` | `MK-SS-SSS` | `MK-BW-V01`, `MK-BW-V02`, `MK-BW-V03`, `MK-BW-V04`, `MK-BW-V05`, `MK-BW-V05-ALT`, `MK-BW-V06` | 2024-07-18 | Full (collection; never auto-reduced) | `PENDING` |
 | 8 | `V07` | `MK-LN-V07` | — | 2024-07-18 | Full | `PENDING` |
 | 9 | `BW_V07` | `MK-BW-V07` | `MK-BW-SSS` (exact text duplicate; cover/colophon sash variant) | 2024-07-18 | Reduced permitted (justified: single 4,319-char standalone bonus) | `PENDING` |
