@@ -1,0 +1,75 @@
+{
+  "series": "GKM",
+  "character": "Himesaki Rinami",
+  "scope": "Manifest 49 bounded own dialogue",
+  "source_lock": "1.2 rev88",
+  "adjudication": "../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md",
+  "exact_clause_index": "../GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json",
+  "guard_count": 1,
+  "own_answer_count": 1,
+  "guard_records": [
+    {
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0024_03.txt",
+        "blob": "c3efd49441a07b956d5a05c016db53a458cf4a84",
+        "sha256": "abe27f0886a2a3f385c754238bfb0a081df639ec3f4522f48e4819e884fc3c5a"
+      },
+      "provider_id": "CgvRGd7_-N4",
+      "provider_url": "https://www.youtube.com/watch?v=CgvRGd7_-N4",
+      "formats": "134+140",
+      "parent": {
+        "bytes": 15625340,
+        "sha256": "767eb90bfa3c6b9a80f2372ee346db49dd70bda3206a961056dcc9daa1a1c87e"
+      },
+      "reviewed_child": {
+        "bytes": 5279924,
+        "sha256": "3f1caa05a2933d482a5007edaeea71b1f575d7843a5ee98a3ff24009e79c3c89"
+      },
+      "child_half_open_seconds": [
+        "6.300",
+        "92.648"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "1923/10",
+        "34831/125"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "8480453/44100",
+        "61442219/220500"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "edition_note": "134+140 Japanese original. Corridor head L4 and tail L140 are heard complete. Final eligible parent picture 278.633; 278.667 is excluded. Two own Q715 scopes share this exact parent and child guard.",
+      "own_rows": [
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "question": "Q715",
+          "part": "adv_csprt-3-0024_03",
+          "guard": "49/C",
+          "native_row": "Q715-Rinami"
+        }
+      ],
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "278.633",
+          "child": "92.633"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "278.667",
+          "child": "92.667"
+        }
+      }
+    }
+  ],
+  "clause_ids": [
+    "M49-Q715-RINAMI-01",
+    "M49-Q715-RINAMI-02",
+    "M49-Q715-RINAMI-03",
+    "M49-Q715-RINAMI-04",
+    "M49-Q715-RINAMI-05",
+    "M49-Q715-RINAMI-06"
+  ],
+  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open."
+}

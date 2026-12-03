@@ -414,7 +414,7 @@ The architecture/routing label `051–074` is **not** a contiguous story-ID boun
 - `story_0011`: active estrangement-era Misuzu/Temari state plus early Sena scouting of Ume/Misuzu.
 - `story_0015`: explicit first meeting of Sena's current council: Sena president, Tsubame vice president, Rinami secretary, Misuzu accounting-audit (`会計監査`), plus first-year Ume/China; Sena states this year's council is a pseudo-agency.
 - `story_0017`: Sumika/Lilja move-in / early cohabitation and shared pre-/early-enrollment history.
-- `story_0024`: Kotone work burden is materially affecting school performance; hardship-student relief is named as an available institutional route.
+- `story_0024`: Kotone’s inward account names lack of study time in part 02 L59. Rinami raises work as a possible cause and proposes checking a potential hardship program together in part 03 L102–113. Their actions after the offer remain open. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### Dream / nonliteral control
 

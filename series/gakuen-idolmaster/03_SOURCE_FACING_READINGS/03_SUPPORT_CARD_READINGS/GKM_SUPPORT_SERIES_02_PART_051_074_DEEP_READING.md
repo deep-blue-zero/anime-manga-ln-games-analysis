@@ -740,9 +740,7 @@ This is an important bounded critique for Sena's character model:
 
 Temari privately wonders whether Sena is surprisingly clumsy in relationships.
 
-Part 2 humanizes the encounter without cancelling the critique. Sena successfully pressures Temari into sharing the food, respects the fact that idols should not overeat, gets sauce on her mouth, struggles with the mechanics of a hamburger, and is embarrassed when Temari calls the imperfection cute.
-
-Temari agrees to secrecy.
+**REVISE — Q680, 2026-12-03.** At the park Sena gives Temari a formal welcome and tells her she need not eat too much. Temari’s voiced thought at L24 describes feeling pressed into coming. Her outward compliment at L165 follows a separate stretch in which Sena reacts to the sauce report, thanks Temari for the mirror offer and regains her measured register. The personal compliment brings the sharper stammer and a request for privacy. Shared professional restraint and teasing can coexist. The request establishes neither Temari’s compliance nor a mutual romantic understanding. The clock wipe elides eating. Temari reports sauce and offers a mirror, with no verified transfer, wiping or amount eaten. Sena’s sentence is complete within the tighter cap, before the excluded card art. This is the SR park part. The SSR arcade Q768 is a separate object. [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0071_02.txt#L9-L182) · [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#the-park-meal-and-the-privacy-request)
 
 ### Claim transitions
 
@@ -750,7 +748,7 @@ Temari agrees to secrecy.
 - **Sena → Kotone — REVISE:** benevolence and value-recognition do not automatically make the method relationally healthy.
 - **Temari — STRENGTHEN:** she can read relational awkwardness in a senior whose public competence otherwise appears overwhelming.
 - **Sena ↔ Temari — PROMOTE:** private fallibility becomes sharable; Temari can praise Sena's cuteness and receive a secrecy request.
-- **Sena — STRENGTHEN:** ordinary-food incompetence coexists with high institutional competence without exposing the latter as fake.
+- **Sena — STRENGTHEN:** Sena’s practical awkwardness at this meal coexists with a poised welcome and a brief recovery before the more personal compliment.
 
 ### Phase-6 warning
 
@@ -1285,7 +1283,7 @@ The text is sufficient for factual structure but several claims depend on degree
 4. `story_0061/part_01` — Temari's body-anxiety reaction followed by delight under Rinami's praise.
 5. `story_0067/part_02` — Ume's deliberate teasing and Temari's escalation into embarrassed denial.
 6. `story_0068/part_01` — Hiro's explicit `友達。もっともっと仲良くなりたい` relational intent.
-7. `story_0071/part_02` — Sena's ordinary food awkwardness and embarrassment at Temari's “cute” evaluation.
+7. `story_0071/part_02` — **Q680 bounded answer for Juo Sena.** The sauce response and recovery precede the stronger stammer after Temari’s compliment. A later response to the privacy request stays open. [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#the-park-meal-and-the-privacy-request)
 8. `story_0075/part_02` — first-year Mao failure, height-based self-criticism, and Rinami's `カッコいい` affirmation.
 9. `story_0079/part_01` — Tsubame's attempt to disguise fandom as study/rivalry.
 10. `story_0079/part_02` — Kotone’s complaint, hedged inward guess, outward request for advice and later cooperation and thanks. Tsubame’s initial instruction and later health rationale have separate placements.
