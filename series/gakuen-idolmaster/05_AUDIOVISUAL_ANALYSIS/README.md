@@ -47,7 +47,7 @@ Two retained Japanese game uploads support ten intervals and nine person-specifi
 
 [Subsequent story-event playback](GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md) covers five guarded parts of Events 002, 003, 004 and 008. It records scoped corrections to performed dialogue, music placement and staging.
 
-The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Q501 remains a distinct part 04 request. [Guarded Event 012 adjudication](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Part 04 was outside the six-window intake. Manifest 43 later received P1 Q501 separately for Katsuragi Lilja and Shiun Sumika across RC and RD. [Exact part 04 scopes](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501). [Guarded Event 012 adjudication](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
 The scoped accepted answers are Hanami Saki P0 Q472, Juo Sena P0 Q472, Hanami Ume P0 Q473, Juo Sena P0 Q473, Hanami Ume P1 Q576, Hataya Misuzu P1 Q576. Other individual requests and readiness requirements retain their own dispositions. [Guarded Event 005 and 024 adjudication](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
 
@@ -135,4 +135,6 @@ Eleven new recording guards and eleven separately scoped person-part answers bri
 
 ## Shinosawa Hiro’s guarded dialogue and definitive portrait — 2026-12-03
 
-Eight public Hiro answers use five new recording guards and three previously filed for China. The project subtotal is 136 guards and 163 person-part answers. Individual Gate E and the source and standalone portrait reviews at revision 88 are distinct from this recording accounting. [Hiro guarded dialogue](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md)
+Eight public Hiro answers use five new recording guards and three previously filed for China. The Hiro publication checkpoint reached 136 guards and 163 person-part answers. Individual Gate E and the source and standalone portrait reviews at revision 88 are distinct from this recording accounting. [Hiro guarded dialogue](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md)
+
+**Event 012 part 04 public receiving — 2026-12-03.** RC and RD add two physical guards once. They supply one public P1 Q501 answer each for Katsuragi Lilja and Shiun Sumika. The public subtotal reaches 138 guards and 165 person-part answers. [Guarded Event 012 part 04](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)

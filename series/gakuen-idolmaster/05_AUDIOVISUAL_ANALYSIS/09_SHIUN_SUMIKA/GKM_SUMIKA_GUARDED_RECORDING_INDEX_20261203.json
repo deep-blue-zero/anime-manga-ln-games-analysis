@@ -9,6 +9,21 @@
   "own_person_answers": [
     {
       "person": "Shiun Sumika",
+      "Q": "Q501",
+      "priority": "P1",
+      "part": "adv_event_012_main-04",
+      "windows": [
+        "43/RC",
+        "43/RD"
+      ],
+      "supported_scope": "Sumika asks for a pause, chooses to try again and later identifies the dance as less intense. She cries out once when Lilja collapses and states her decision to Saki in the hallway.",
+      "limits": "A selected run-through and reported care. Diagnosis, continuous motion and lasting recovery remain open.",
+      "incremental_public_person_parts": 1,
+      "incremental_local_person_parts": 0,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Shiun Sumika",
       "Q": "Q538",
       "priority": "P0",
       "part": "adv_event_020_main-02",
@@ -1343,6 +1358,18 @@
       "other_independently_received_roles": []
     }
   ],
+  "q501_shared_recordings": {
+    "windows": [
+      "43/RC",
+      "43/RD"
+    ],
+    "adjudication": "../GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501",
+    "manifest_sha256": "7f2287177406c197b1be2fc8ffa23a9de0d7bd76ea8a266d10f339394fa3754f",
+    "independent_source_role_sha256": "eeefe0a0edf1a5c836424dca32aa94a8f699d4e629ea05e1f5c7a2c31e35988b",
+    "principal_receipt_sha256": "1c1f982e39d3f7b79ca35213de4a120ddd1eaeb50960b44cae15a6ee5298c8e5",
+    "scope": "Use the shared Event 012 adjudication for original parent and exact child clocks and hashes. This is the first public projection of one already received local own person-part. Count the two recording objects once in the shared adjudication.",
+    "recording_registry": "Shared adjudication holds two physical recording objects. The same objects support one accepted person-part per character."
+  },
   "receipt_sha256": {
     "26-principal": "5cbb66f2a60b1a25c42122271428ebe6aaf725bf0c1d8c98a37ba1732aa4f683",
     "26-semantic": "d5ff0ab6d4097892256f24c59ad0fd8b4a4f4e20b0142e2d7ad68677e0d5111f",
@@ -1358,7 +1385,7 @@
     "35-intake": "8ecd83da4b48d3e1e572d7b61a031d8ee538a0d66e880ca2494c4eb8bc990a2b",
     "35-proof": "17bb89efa8425e9fcc25c2b89cbbef477a2be1429bff57eeea7b54a2cde4de31"
   },
-  "readiness": "P0 Q674, Q735 and Q763 and central P1 Q471, Q501 and Q747 remain open at this dated matrix. Q747 uses support 3-0036 part 02, which has its own question and source.",
+  "readiness": "P0 Q674, Q735 and Q763 and central P1 Q471 and Q747 remain open at this dated matrix. Q747 uses support 3-0036 part 02, which has its own question and source.",
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
