@@ -315,11 +315,13 @@ Kotone's `だいしゅきぃ♪`, `サンキュ～`, elongated vowels, and rapid
 
 ## 5.1 “Cute” is difficult because Mao understands performance, not because she cannot perform
 
-The visual trainer praises Mao's physical control, then asks her to pose with maximal deliberate cuteness.
+The visual trainer praises Mao’s physical control after the first pose is elided, then asks her to pose with maximal deliberate cuteness.
 
 Mao resists. Importantly, she does not say she cannot understand acting. The trainer explicitly reminds her that idol work requires range and that Mao knows this. Mao agrees and says she practices; what she wants is **more time before showing that mode to other people**.
 
 Then she names the concern directly: too much visible cute practice may interfere with her image strategy.
+
+**Q600 — 2026-12-03.** The listening comparison follows Mao’s composed answers, her flustered discussion of range and her voiced L125/L127 final question. The trainer treats the lesson as a place where imperfection is allowed. Both the awkwardness and the comedy are locally plausible. Neither the first pose’s mechanics nor a completed second pose is shown. [Mao’s exact scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 This sharply supports the Phase-3 refractive-role model.
 

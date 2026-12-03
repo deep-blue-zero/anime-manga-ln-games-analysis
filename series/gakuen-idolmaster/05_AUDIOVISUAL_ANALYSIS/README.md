@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Audiovisual analysis
@@ -26,12 +26,12 @@ Start with the character's home for current findings and the original analytical
 | Hanami Saki | [01_HANAMI_SAKI](01_HANAMI_SAKI/README.md) |
 | Tsukimura Temari | [02_TSUKIMURA_TEMARI](02_TSUKIMURA_TEMARI/README.md) |
 | Fujita Kotone | [03_FUJITA_KOTONE](03_FUJITA_KOTONE/README.md) · [Guarded dialogue and sonic evidence](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
-| Arimura Mao | [04_ARIMURA_MAO](04_ARIMURA_MAO/README.md) |
-| Katsuragi Lilja | [05_KATSURAGI_LILJA](05_KATSURAGI_LILJA/README.md) |
+| Arimura Mao | [04_ARIMURA_MAO](04_ARIMURA_MAO/README.md) · [Guarded dialogue and score](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
+| Katsuragi Lilja | [05_KATSURAGI_LILJA](05_KATSURAGI_LILJA/README.md) · [Guarded dialogue and score](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
 | Kuramoto China | [06_KURAMOTO_CHINA](06_KURAMOTO_CHINA/README.md) · [Guarded Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Shinosawa Hiro | [07_SHINOSAWA_HIRO](07_SHINOSAWA_HIRO/README.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Himesaki Rinami | [08_HIMESAKI_RINAMI](08_HIMESAKI_RINAMI/README.md) · [Guarded Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
-| Shiun Sumika | [09_SHIUN_SUMIKA](09_SHIUN_SUMIKA/README.md) |
+| Shiun Sumika | [09_SHIUN_SUMIKA](09_SHIUN_SUMIKA/README.md) · [Guarded dialogue and score](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) |
 | Hanami Ume | [10_HANAMI_UME](10_HANAMI_UME/README.md) |
 | Hataya Misuzu | [11_HATAYA_MISUZU](11_HATAYA_MISUZU/README.md) |
 | Juo Sena | [12_JUO_SENA](12_JUO_SENA/README.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
@@ -122,3 +122,7 @@ China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have s
 ## Fujita Kotone’s guarded dialogue and sonic evidence — 2026-12-03
 
 Nine additional recording guards and nine Kotone person-part answers bring the dated public subtotal to 107 windows and 125 answers. The Q683 answer reuses Tsubame’s recorded guard, Q490 covers two Event 008 parts, and Q491 uses two guards for one answer. All twelve active Kotone P0/P1 person-parts are answered. Earlier direct music inspections and the current recorded dialogue support her individual Gate E decision at Source Lock 1.2 revision 88. The exact playable Garakuta Road card encounter remains open. [Kotone guarded adjudication](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive Kotone portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md)
+
+## Guarded dialogue for Mao, Lilja and Sumika — 2026-12-03
+
+This tranche adds thirteen recording windows and nineteen person-part answers. Mao’s six distinguish her casting preference, help from peers and responses to unfamiliar directions. Lilja’s six and Sumika’s seven distinguish separately narrated futures, the people who can hear an exchange and what actually happens in the guarded scene. The dated public subtotal reaches 120 windows and 144 answers. Individual Gate E remains open for each of the three. The original Phase 3 packages and their historical inspection counts retain their own terms. [Arimura Mao](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Katsuragi Lilja](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Shiun Sumika](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).

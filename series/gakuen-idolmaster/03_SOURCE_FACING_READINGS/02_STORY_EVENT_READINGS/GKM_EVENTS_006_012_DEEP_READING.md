@@ -511,6 +511,8 @@ This is another excellent example of scaffolded self-authorship.
 
 **How the repair begins — HSCA-156, revised 2026-12-03.** Alone, Lilja says aloud that she could not speak well and utters the absent Sumika’s name (`adv_event_009_main-04` L364–368). Kotone arrives at L377. No summoned or remote response from Sumika occurs in F02. Kotone tells Lilja she also wants to be closer (L447–458), then teases her aloud at L492. At L499 Lilja asks Kotone to keep that earlier moment private. The original note called this “calling for” Sumika and interpreted Kotone as standing in for her. Lilja names Sumika during a difficult moment, and Kotone then offers help. What the utterance implies about substitution remains open. F01 ends after Kotone L353, and F02 opens on the tail of the shop wipe at L356, before Lilja’s first complete L364 turn. Ume’s L212 caption at the opening of F01 has no newly heard words. [Kotone Q491 across F01 and F02](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
 
+**Lilja’s own delivery — 2026-12-03.** Lilja’s initial willingness to help loses fluency as questions accumulate (main-04 L229–298, F01). In F02 Kotone offers help and names their wish to become closer before Lilja thanks her and agrees to go back (L433–484). The tease and secrecy request follow. Lilja’s later L600 reply to the offer of a taste becomes briefly plainer and flustered. The one cream prompt and Ume’s report of success support a local change in the exchange. [Lilja’s guarded answer](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener)
+
 **STRENGTHEN:** Kotone's social intelligence is not omniscience—she literally forgot to recruit Lilja—but it includes rapid repair once another person's difficulty becomes visible.
 
 **STRENGTHEN:** Lilja can expand her network through mediated entry and then convert the mediated relation into direct reciprocal friendship.
@@ -530,6 +532,8 @@ When Sumika arrives, Lilja tells her that despite difficulty she became closer t
 Sumika’s answer warmly validates Lilja’s account (F04 L450). This is a separate guard from Saki’s earlier appraisal.
 
 Sumika later jokes to Kotone that she is not “giving” Lilja to her (L464), and Kotone calls it possessiveness (L471). Lilja’s flustered protest L480 completes within the tightened F04 guard. The joke permits playful protectiveness, while the validation is direct. At L320 Kotone mutters outwardly, but how much of her wording Sumika hears stays open. Kotone’s heard inner lines L270/312/375 give the player her private reactions. No spoken transfer of those inner words or permanent exclusion follows. F03/F04 are already credited comparative recording windows for Kotone. [Guarded E009 comparisons](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-joking-power-and-private-audience)
+
+**Lilja and Sumika’s own parts — 2026-12-03.** In F03 Lilja returns the credit for the cake to Ume’s effort (L207–216). In F04 Sumika’s warmer L343–354 thanks are addressed to Kotone. Sumika later says Kotone’s eyes are wandering (L382). After Lilja’s own appraisal of both new ties (L432–442) and Sumika’s validation and joke (L450, L464), Lilja’s closing L480 protest addresses Sumika by name, following both jokes. F03 contains no Sumika own turn. The guarded speech provides neither continuing exclusivity nor the exact words Sumika could make out at L320. [Lilja’s answer](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener) · [Sumika’s answer](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendly-jokes-and-limited-earshot)
 
 ### Event 009 thesis
 
@@ -734,6 +738,8 @@ Mao is capable of playing the princess without that performance invalidating the
 
 During rehearsal, Mao's investment in the prince role becomes obvious. She knows the male-role movement grammar, gives Temari detailed instruction, and admits that she had hoped to perform that part when she first heard about theater work.
 
+**Mao’s guarded role exchange — 2026-12-03.** H07 contains her preference and professional-duty answer. Temari’s L393–419 argument from Mao’s expertise and expected audience pleasure is carried by the script between the guards. H08 begins within L423. China owns the morning/afternoon reversal proposal and her offer to ask organizers. Temari assents and asks for a demonstration. Mao explains why she learned the lines, questions organizer permission and thanks the two. The guards omit the intervening coaching and the actual performances. [Mao’s exact theatre scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#theatre-roles-and-the-audience)
+
 Temari does not tell Mao to reject the princess role. She says she wants to see Mao as the prince too because Mao's desire and expertise are real.
 
 China finds the solution: **reverse the roles between morning and afternoon performances**.
@@ -755,7 +761,7 @@ This is a meaningful ensemble strengthening of receptive authority. China can ta
 
 ## 7.6 Theater is made by everyone
 
-After the performance, China worries about mistakes. Mao rejects mistake count as the governing metric. The audience looked happy; therefore the performance succeeded.
+In main-05 L24–45 the organizer reports the actual switch between sessions, praises both parts and says the audience enjoyed the surprise. Mao thanks the organizers for accepting the proposal and at L70–72 says that the return to acting was fun and that sometimes it is nice to be carried as the princess. Later China worries about mistakes and Mao says their number does not determine the result. These are separately attributed reports and judgments. None of the described performances or audience reactions is inspected within H08/H09.
 
 Mao then says theater is made by everyone. She had to cover some junior mistakes, but Temari and China's fresh energy also supported her and reminded her of the beginning of her own acting life.
 
@@ -764,6 +770,8 @@ Later she names the origin explicitly:
 > making the people watching the stage enjoy themselves.
 
 She then distinguishes past and present without repudiation. She is not an actor now; the place she wants to shine is the idol stage they are about to enter.
+
+H09 begins within Temari’s L140 and directly supports Mao’s ensuing account of reciprocal work and the troupe experience she remembers. Mao’s L215 question is a possible explanation of the later turnout. At L338 the guard ends after her audible `分かった`; the rest of the written handoff and live launch fall outside. [Mao’s exact theatre scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#theatre-roles-and-the-audience)
 
 This is a crucial anti-binary finding:
 

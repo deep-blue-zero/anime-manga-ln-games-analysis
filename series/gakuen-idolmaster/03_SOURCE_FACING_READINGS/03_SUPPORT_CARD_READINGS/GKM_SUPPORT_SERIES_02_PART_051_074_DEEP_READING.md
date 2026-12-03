@@ -873,11 +873,13 @@ Part 2 is much more important for continuity. It is explicitly a first-year scen
 
 Mao volunteers.
 
-Mao's performance goes poorly. Mao says this is not her “real” self and falls back into the old height logic: once she grows taller, she will become the cool Mao she imagines.
+The recording elides Mao’s attempt. In the next setting she calls it a failure and connects the coolness she wants to growing taller. That is Mao’s own assessment of what happened. The listeners hear her initial aloud offer and the subsequent disappointment, with Rinami’s earlier admiration and hesitation carried in distinctly inward turns.
 
 Rinami tells Mao that Mao is already cool.
 
 Then Rinami asks Mao to practice with her because she also wants to catch Sena and Tsubame.
+
+**Q681 — 2026-12-03.** Rinami names her own goal of catching Sena and Tsubame. Mao accepts warmly. The last words are completely heard before an end-card blend. Their agreement to practise is an immediate choice, with Mao’s actual attempt and any lasting self-acceptance outside the guard. [Mao’s exact scope](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#coffee-practice-and-a-new-demand)
 
 This is a major Phase-6 promotion. Rinami's affirmation is not late-stage reassurance after Mao's identity reconstruction. It exists **inside the earlier insecure period**, while Mao still believes physical growth will solve the gap between desired and actual self.
 

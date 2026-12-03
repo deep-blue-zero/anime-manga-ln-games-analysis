@@ -512,11 +512,13 @@ This is important because V2 refuses an autonomy model in which a dream is inval
 
 **The courage ran both ways at the origin (2026-11-15; GKM-SAA-232).** Sumika's side of the origin is not only giving. In `D-SUMIKA` she says that Lilja's agreement gave her the courage too, and that without Lilja she would not have had the courage to enter Hatsuboshi (`adv_dear_ssmk_036.txt` L1044–L1053); in Sweden she was lonely until she met Lilja, who made life there enjoyable (`adv_dear_ssmk_032.txt` L339–L356). What brings Sumika back to serious performance is track-dependent: Lilja's live in `D-LILJA` (`adv_dear_kllj_010.txt` L192–L241), the Producer in `D-SUMIKA`, where Sumika credits him with staying close to her feelings (`寄り添って`, `adv_dear_ssmk_028.txt` L149). *Inference:* her own 寄り添う stance toward Lilja in that track is learned from his. Status: DIRECT for the cited lines; the tracks are not merged.
 
+**Event 020 reciprocity — 2026-12-03.** Sumika proposes a prospective Sweden concert and Lilja makes her own promise about the trip. The later accounts of dreamed careers give each a possible life outside the joint promise. Lilja describes employment in translation and imagined exclusion from the idol peers. Sumika describes working as a makeup artist with Lilja as the idol. Both choose to state a present commitment. Neither dreamed outcome happened in the scene. [Guarded homecoming and dream accounts](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#sweden-and-two-possible-futures)
+
 ## 4.2 Sumika's side reveals the cost of being the admired one
 
 Lilja's Phase-3 corpus begins with gratitude. Sumika's Phase-3 corpus reveals why the same relation can hurt.
 
-Sumika's childhood ballet talent was real. Injury destroys the future around which she had organized herself. She then uses unseriousness, social brightness, and strategic distance to avoid the demands attached to the old prodigy identity.
+Sumika’s childhood ballet talent was real. In Dear 010 L169–237 she says the injury interrupted a future she had wanted, her knee healed, and returning felt too late once her enthusiasm for it had gone. Idol work with Lilja excited her. Serious dance practice later brought back fear. Dear 008 L315–374 names the separate prospect that even giving everything might leave the promise unkept. The Producer gives the injury fear its own weight. This allows Sumika to use strategic distance under pressure without making injury the only cause of her change or gyaru life merely a disguise.
 
 Lilja's belief is loving.
 
@@ -567,7 +569,7 @@ This is one of the clearest examples in the corpus of intimacy deepening through
 
 The relationship becomes truly bilateral when Lilja can recognize Sumika's false "I'm fine" state and act.
 
-Phase 5 strengthens this through an injury-related distress scene. Lilja reproduces a strategy Sumika once used for her: rather than force immediate confession, she removes Sumika from the ordinary routine and creates room for the state to change.
+Support 3-0055 part 03 strengthens this through an injury-related distress scene. Sumika’s distorted recollection is narrated over darkness. Lilja gets no direct view of the injury. She proposes skipping school, presses beyond Sumika’s objection and, once they are at the shore, makes a separate invitation to play. She credits Sumika’s earlier outings as her model and answers the past-tense hero remark in the present. This is one local reversal of care that includes initiative and insistence. The experience leaves school attendance, transport and any durable effect open. [Lilja’s guarded delivery](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#going-to-the-shore)
 
 This is not role replacement.
 
