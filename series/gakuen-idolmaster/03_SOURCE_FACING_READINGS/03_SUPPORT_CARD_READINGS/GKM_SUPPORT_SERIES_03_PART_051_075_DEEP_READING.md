@@ -1088,3 +1088,9 @@ The next architecture-defined support boundary is `support_series_3_part_076-102
 ## Later Source Lock 1.2 reading of the arcade recognition — 2026-11-25
 
 In `adv_csprt-3-0071_03`, Tsubame reports winning and asks whether Sena held back. The native extent leaves the game and score display outside the shown evidence. After separate students identify Sena and request her autograph, another student recognizes Tsubame and praises their dance. The student recognitions are printed. Tsubame’s own thanks is audible. The result qualifies a categorical reading of invisibility while leaving general public recognition and Sena’s intent open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

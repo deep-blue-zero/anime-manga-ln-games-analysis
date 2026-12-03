@@ -1330,3 +1330,9 @@ That proposition should remain provisional until Events 006–021+ and the suppo
 `GKM_EVENTS_006_012_DEEP_READING.md`
 
 Do not begin it by assuming the relational grammar of Events 001–005 is universal. Its job is to look for confirmation, new mechanisms, and counterexamples.
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Event 002 part 01, RA/Q466. China welcomes the chance to make friends, says aloud that she feared her grades might leave her alone, uses last place as a comic boast and promises to work hard. L112 is her addressed self-report. L233 carries China and Hiro, while L342 carries Ume and Hiro. China’s insistence at L355–367 follows their answer. The handset does not establish readable rankings or a discrete tap, and exact decay and later standings remain open.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

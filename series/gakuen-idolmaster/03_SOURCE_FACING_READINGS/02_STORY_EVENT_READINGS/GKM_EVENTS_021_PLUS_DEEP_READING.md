@@ -1730,3 +1730,11 @@ The event pass has generated relationship and side-character questions that Phas
 ## Source Lock 1.1 — transcript refresh, 2026-11-12
 
 The [Source Lock 1.1 numbered-event supplement](GKM_EVENTS_027_028_030_TRANSCRIPT_REFRESH.md) reads all fifteen new scripts for Events 027, 028 and 030. This release's count and its recorded absence of 027–028 describe Source Lock 1.0. The new reading gives the campaign sequence, the last school festival and the relevant character and ledger consequences.
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Event 025 part 03, CX1/Q577. China proposes a meal they make using the juniors’ idol earnings, explains gratitude and reassurance, says she can make only simple dishes and warmly praises Misuzu. Misuzu independently raises the seniors’ time, offers menu initiative and names both important people and herself in her motivation. Ume’s support supplies context. The menu and payment remain open; L345 is outside this guard.
+
+**STRENGTHEN** — Event 025 part 04, CX2/Q578. China remembers Tsubame’s matcha dessert and Rinami’s stated tastes, recommends black tea flavor to Sena and gives her own thanks for Tsubame’s evaluation. Ume credits all three with discussing nutrition, Misuzu adds choices, and Sena recognizes the tailoring. Ume’s earlier L343 attribution of the idea to Misuzu and the earlier work report L84–201 remain written comparisons. The two unisons assign all three junior voices. Praise concerns their work, with no cooking, eating or formal succession established under this cap.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

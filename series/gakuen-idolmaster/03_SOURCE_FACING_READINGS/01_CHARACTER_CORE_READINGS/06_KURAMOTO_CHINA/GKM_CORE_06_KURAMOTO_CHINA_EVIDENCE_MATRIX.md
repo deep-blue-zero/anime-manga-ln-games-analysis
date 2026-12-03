@@ -135,4 +135,16 @@ These rows record the claim dispositions of the source-to-analysis audit of 2026
 
 **Q708/B, additional role-model case.** In `adv_csprt-3-0006_03.txt` L58–128, China explains whom she wants to resemble and gives her own comparison with Sena. Her hypothetical fans and absent Sena supply no reply. CHINA-C22 retains its Dear chronology and bilateral test.
 
-The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. All four individual Gate E decisions remain OPEN. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. At that intake all four individual Gate E decisions remained OPEN. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+
+## Manifest 26, 37, 43 and 45 China receiving — 2026-12-03
+
+| Claim IDs | Transition and reason | Counterevidence and surviving limit |
+| --- | --- | --- |
+| CHINA-C01/C02/C24 | **STRENGTHEN** differentiated reception in RA/Q466: genuine fear, relief, playful last-place claim and chosen perseverance. | L233 is China/Hiro and L342 is Ume/Hiro. Neither reaction or handset detail supplies a ranking for another person. |
+| CHINA-C03/C06/C16/C24 | **STRENGTHEN** Q485/Q486/Q487/Q497. A tactful outer turn can coexist with inward alarm, a useful suggestion and a request for somebody else to lead. In another scene China conditions a casting reversal on actual preparation. | The explicit private line stays player-facing. Temari’s praise uptake, later concert and staged plays remain unresolved. H07 is not hers. |
+| CHINA-C21 | **STRENGTHEN** Q679/Q792: she checks whether a risky interaction is pretend, and uses an imagined peer response without adopting Hiro’s appetite for hardship. | **REJECT** enacted quarrel, romance as an outcome here, or actual China voice in Hiro’s quotations. L67 is China/Ume. |
+| CHINA-C13/C16/C23 | **STRENGTHEN** Q577/Q578: gratitude takes the form of proposed shared expense, labor and tailoring. Keep Misuzu’s menu work and attribution of joint nutrition distinct. | **OPEN** disbursement, sole funding, later cooking and practical tenure. **REJECT** office transfer from appraisal. |
+| CHINA-C01/C13 | **REVISE attribution** Q779: the recalled child and the present reassurance belong to China. The invitation addresses a particular family need through Kotone and her sisters. | **OPEN** who China meant by close-in-age family and how Kotone privately construed the statement. Keep separately sourced Kanae evidence and the future outing apart. |
+
+[Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

@@ -272,3 +272,7 @@ Original transition/confidence columns above are historical analytical records. 
 
 
 Historical measurement-generation note: rows001–010/028–037 were the previous execution's Windows measurements; rows011–027 retain the hash-matched incoming generation. No cross-generation pooled mean is reported. Full-frame brightness/image differences can change slightly with decoder version. Dear001 has zero P10 RMS; its floor-derived P90/P10 ratio is not meaningful dialogue dynamics. Full inputs and caveats: [current technical record](SUPPORTING_DATA/EXECUTION_MEASUREMENTS.md).
+
+## Misuzu’s council meal proposal response — 2026-12-03
+
+**STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

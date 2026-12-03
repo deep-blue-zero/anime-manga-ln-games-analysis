@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — scene soundtrack and repertoire boundaries for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scene soundtrack and repertoire boundaries for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -606,3 +606,7 @@ Mao’s Dear 022 L459 authors a closing cue at about 316.635 s on the script clo
 The reported drop in score around the Q646 surprise, the scored stop and authored panic cue in Q647, and the surf and separate backing in Q761 shape the delivery of distinct guarded exchanges. J01’s upbeat instrumental setting holds through Sumika’s concern and renewed attention, leaving the blend of worry and joking open. H10’s brighter backing accompanies future plans. H11’s two futures are spoken accounts of possible lives.
 
 The existing music studies retain their distinct sung, staged or mixed evidence. Mao’s role choices are compared across works such as Fluorite and Feel Jewel Dream. Lilja’s 白線, ガラクタロード and REVERSI, and Sumika’s Tame-Lie-One-Step, カクシタワタシ and REVERSI, supply their own edition-bounded comparisons. The newly routed guards document scene sound and spoken roles, with sung technique and separate performance editions governed by those earlier studies. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope).
+
+## China’s accepted music scope and dialogue-score controls — 2026-12-03
+
+**PRESERVE** the representative China work baseline and exact mixed SRC-0291 duet versus separately authored SRC-0292. China’s readiness here uses complete arrangements and distinct song communications. **STRENGTHEN** the dialogue score evidence in CX1 and CX2: breathing room around the proposal and return, then appraisal and later group reaction. The authored CX2 carrier offset is +0.100 s and exact recorded acoustic equality remains open. The limited E007 H04 singing is Temari’s with backing, H05 is spoken and the Hiroshima cheer is elided. Keep them outside a China vocal growth or repertoire tally. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

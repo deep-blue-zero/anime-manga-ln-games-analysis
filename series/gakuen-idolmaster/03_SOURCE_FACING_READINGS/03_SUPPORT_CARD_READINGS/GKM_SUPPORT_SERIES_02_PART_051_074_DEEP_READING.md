@@ -1503,3 +1503,9 @@ Do not close Phase 5 until all architecture-defined support bundles have been re
 ## Later Source Lock 1.2 reading of Temari and Ume’s dog encounter — 2026-11-25
 
 The support `adv_csprt-2-0067_02` comparison confirms playful escalation and Ume’s own recognition of excessive teasing at the end. Bind her reaction to Temari’s spoken explanation in L150, keeping Temari’s earlier voiced private comparison separate. The cut skips the play. Dog sound and printed text supply different evidence from the static uploader image. Premeditation and Temari’s private acceptance of a relationship label remain open. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Guarded China source correction and reception — 2026-12-03
+
+**STRENGTHEN** — Support 2-0068 part 01, A/Q679. China applies the proverb from the observed sibling quarrel, reacts to Hiro’s proposal with alarm, then confirms it is pretend and eagerly calls it a tiff between best friends. The comic idiom carries a lovers’ tiff shade and an explicit close-friend framing. An actual quarrel, completed experiment and romance remain outside the guard.
+
+[Exact guarded evidence](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
