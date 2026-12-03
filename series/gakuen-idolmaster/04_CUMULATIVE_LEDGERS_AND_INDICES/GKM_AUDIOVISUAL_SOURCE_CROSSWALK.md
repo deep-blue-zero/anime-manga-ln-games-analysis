@@ -666,3 +666,20 @@ The normalized original and child caps do not certify continuity between windows
 | 45/CX3 | `adv_csprt-3-0075_02` | [DVlEHNxsRAw](https://www.youtube.com/watch?v=DVlEHNxsRAw) · 247+251-1 | [142.25, 223.7) / [10.217, 91.667) |
 
 H08 is the existing edition and clock. It receives a China scope without a new physical credit. Other caps are interpreted with authored timing and sampled pictures as separate witnesses. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Hiro’s five new and three reused physical guards — 2026-12-03
+
+The eight joins use Source Lock 1.2 revision 88. Parent request, native video shift and packet ranges retain their own clocks.
+
+| Hiro part | Exact recording and scope | Requested parent / retained child (s) | Public guard delta |
+| --- | --- | --- | --- |
+| P1 Q466, [adv_event_002_main-01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_002_main-01.txt) · 43/RA | 1年2組のアイドルたち · [usIfiHFGTcE](https://www.youtube.com/watch?v=usIfiHFGTcE), 243+251 Japanese | [32.667, 204.680) / [10.645, 182.658) | Existing China guard |
+| P0 Q679, [adv_csprt-2-0068_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0068_01.txt) · 37/A | 仲良しの証 · [qq4HwabOWLs](https://www.youtube.com/watch?v=qq4HwabOWLs), 135+140 Japanese | [0.150, 82.700) / [0.184, 82.732) | Existing China guard |
+| P0 Q792, [adv_csprt-3-0088_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0088_03.txt) · 37/B | 思い出の宝箱だ、ね · [SMpB6riQzGM](https://www.youtube.com/watch?v=SMpB6riQzGM), 135+140 Japanese | [187.400, 289.400) / [5.434, 107.432) | Existing China guard |
+| P0 Q621, [adv_csprt-2-0021_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0021_01.txt) · 37/C | 第五種接近遭遇 · [1fYeebxeTkg](https://www.youtube.com/watch?v=1fYeebxeTkg), 135+140 Japanese | [0.150, 54.600) / [0.184, 54.632) | One new guard |
+| P0 Q737, [adv_csprt-3-0050_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0050_03.txt) · 46/A | あなたたちのことが好き · [eEVQ0nB4Jkw](https://www.youtube.com/watch?v=eEVQ0nB4Jkw), 134+140 Japanese | [199.250, 299.065) / [6.751, 106.564) | One new guard |
+| P1 Q484, [adv_event_006_main-04](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_006_main-04.txt) · 48/A | 初星温泉～木枯らしに散る～ 第4話 · [kxKzSCJs6wA](https://www.youtube.com/watch?v=kxKzSCJs6wA), 137+251-1 Japanese | [864.750, 963.950) / [6.750, 105.950) | One new guard |
+| P1 Q722, [adv_csprt-3-0010_01](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0010_01.txt) · 48/B | 可愛いと可愛いで可愛い！ · お部屋訪問ー千奈の部屋ー · [f6LSf6cW0GM](https://www.youtube.com/watch?v=f6LSf6cW0GM), 136+140 Japanese | [0.250, 84.700) / [0.284, 84.732) | One new guard |
+| P1 Q724, [adv_csprt-3-0016_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0016_02.txt) · 48/C | 1人たりとも欠ける事なく · よくわからない同士 · [1LUofvcyGy4](https://www.youtube.com/watch?v=1LUofvcyGy4), 136+140-1 Japanese | [70.000, 147.600) / [10.001, 87.599) | One new guard |
+
+Q483’s Event 006 part 03 remains public at [684, 754) s on the same parent as Q484. Q722 and Q737 have different parts and retained audio. Selected Japanese audio in 48/A overrides the parent `eng` tag, and 48/C excludes English 140-0. [Edition joins and scoped dispositions](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [AV limits](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)

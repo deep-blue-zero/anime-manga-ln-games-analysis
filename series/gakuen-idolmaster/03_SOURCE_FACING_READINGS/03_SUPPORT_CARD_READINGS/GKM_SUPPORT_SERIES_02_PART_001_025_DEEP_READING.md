@@ -692,6 +692,8 @@ Part 2 provides mundane continuity. Rinami predictably buys too much beach food.
 
 # 23. `story_0021` — Hiro and Temari: “not friends” is not a behavioral description
 
+**Guarded receiving for Hiro · 2026-12-03.** Q621 gives Hiro’s joke, use of Temari’s given name, characterization of their relation, report of earlier aid and direct thanks as distinct acts. Temari’s rejection is an outward reply to the label. The breath catch and sampled blush belong to the later reply to gratitude. The earlier aid remains reported here. This guard’s public person-part answer is Hiro’s. [Guarded Hiro Q621](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q621-a-refusal-and-a-reply-to-thanks)
+
 **Sources:** 20 + 20  
 **Participants:** Hiro, Temari  
 **Functions:** rescue, friendship denial, strict teaching, chosen difficulty
