@@ -88,7 +88,7 @@ Admission order follows verified publication order and arc/disclosure boundaries
 
 | Seq | Unit ID | Primary Package | Reconciled Secondary Witness(es) | Release Date | Multi-Agent Topology | Reading Status |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | `V01` | `MK-LN-V01` | — | 2021-07-21 | Full (Principal + ≥2 Specialists + Distinct Reviewer) | `PENDING` |
+| 1 | `V01` | `MK-LN-V01` | — | 2021-07-21 | Full (Principal + ≥2 Specialists + Distinct Reviewer) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V01_DEEP_READING.md), [checkpoint](../checkpoints/MAKEINE_NOVEL_V01_CHECKPOINT.md)) |
 | 2 | `V02` | `MK-LN-V02` | — | 2021-11-18 | Full | `PENDING` |
 | 3 | `V03` | `MK-LN-V03` | — | 2022-04-19 | Full | `PENDING` |
 | 4 | `V04` | `MK-LN-V04` | — | 2022-10-18 | Full | `PENDING` |

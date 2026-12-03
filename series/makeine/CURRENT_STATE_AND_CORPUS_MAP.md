@@ -3,14 +3,14 @@ title: "Makeine — Current state and corpus map"
 artifact_id: MAKEINE_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: makeine
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY: Japanese V01-V09, V08.5, SSS, and unique held BOOKWALKER bonuses (16 sequential units: V01..BW_V09; 0/16 accepted so far)"
+source_boundary: "LOCKED FINITE PROSE BOUNDARY: Japanese V01-V09, V08.5, SSS, and unique held BOOKWALKER bonuses (16 sequential units: V01..BW_V09; 1/16 accepted: V01)"
 canonical_home: series/makeine/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -34,7 +34,7 @@ project_initialization:
     - ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md
     - integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V01
+  next_permitted_operation: V02
 source_admission: LOCKED_FINITE_PROSE_MANIFEST_16_UNITS
 run_authorization: OWNER_AUTHORIZED_CONTINUOUS_NOVEL_RUN_20261203
 sequential_execution:
@@ -43,13 +43,13 @@ sequential_execution:
   unit_type: volume
   authorized_start: V01
   terminal_boundary: BW_V09
-  committed_high_water_mark: NONE
-  next_candidate_operation: V01
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
   confirmation_between_units: false
   run_state: active
 phase_sequence:
   current_phase: NOVEL_SEQUENTIAL_READING
-  novel_phase: IN_PROGRESS_PREP_COMPLETE
+  novel_phase: IN_PROGRESS_V01_ACCEPTED
   anime_phase: DEFERRED_UNTIL_NOVEL_BOUNDARY_ACCEPTED
   adaptation_comparison: DEFERRED_UNTIL_ANIME_NATIVE_FREEZE
   manga: EXCLUDED
@@ -74,14 +74,14 @@ execution_profile:
 
 The sole project root and continuing branch are `series/makeine`. The owner authorized the Makeine novel-first literary analysis run (`MK-NOVEL-RUN-01`, 2026-12-03) in `continuous_sequential` mode across the locked 16-unit Japanese prose boundary (`V01` through `BW_V09`), followed by novel-boundary closeout, qualified character monographs, specialist/relationship syntheses, character reconstruction/validation, and integrated literary synthesis. **Manga is excluded** and **anime analysis remains deferred** until the novel-boundary checkpoint is accepted and frozen.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN. Active run = `MK-NOVEL-RUN-01` (`continuous_sequential`, `V01` → `BW_V09`). Committed high-water mark = `NONE`. Accepted narrative units = 0 / 16. Next candidate/permitted operation = `V01`.** `PREPARE_NOVEL_RUN` completed on 2026-12-03 with direct verification of all 26 EPUB witnesses, full work-level concordance, V05 witness-defect audit, ARTWORKS paratext classification, and empirical text/image/subagent capability probes.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN. Active run = `MK-NOVEL-RUN-01` (`continuous_sequential`, `V01` → `BW_V09`). Committed high-water mark = `V01`. Accepted narrative units = 1 / 16 (`V01` accepted & post-pilot architecture review complete). Next candidate/permitted operation = `V02`.** `PREPARE_NOVEL_RUN` completed on 2026-12-03, and `V01` (`MK-LN-V01`) closed on 2026-12-03 following full Principal text/image inspection, two independent specialist packets, adversarial critical review with off-list sampling, deterministic locator verification, and synchronized updates to all five cumulative ledgers.
 
 ## Current scope and order
 
 | Phase | Intended responsibility | Present state |
 | --- | --- | --- |
 | Novel preparation (`PREPARE_NOVEL_RUN`) | Verify all 26 EPUB packages, build work-level concordance, isolate disclosure-safe unit bundles, verify text/image/subagent capabilities, open lock | **COMPLETE (2026-12-03)** — see [preparation receipt](audits/MAKEINE_NOVEL_RUN_PREPARATION_RECEIPT.md) |
-| Novel sequential pass (`MK-NOVEL-RUN-01`) | 16 disclosure-ordered units: `V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS` (reconciling `BW-V01`–`BW-V06` & `BW-V05-ALT`), `V07`, `BW_V07` (reconciling `BW-SSS`), `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, `BW_V09` | **ACTIVE** (`0 / 16` accepted; next unit `V01`) |
+| Novel sequential pass (`MK-NOVEL-RUN-01`) | 16 disclosure-ordered units: `V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS` (reconciling `BW-V01`–`BW-V06` & `BW-V05-ALT`), `V07`, `BW_V07` (reconciling `BW-SSS`), `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, `BW_V09` | **ACTIVE** (`1 / 16` accepted: [V01 reading](readings/novel/MAKEINE_V01_DEEP_READING.md), [V01 checkpoint](checkpoints/MAKEINE_NOVEL_V01_CHECKPOINT.md); next unit `V02`) |
 | Novel boundary closeout | Reconcile cumulative ledgers, audit full 26-package coverage, freeze `checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md` | Pending sequential completion |
 | Novel-boundary synthesis & reconstruction | Qualification review, self-contained character monographs, specialist/relationship syntheses, bounded reconstruction models/validations, integrated novel synthesis | Pending novel-boundary freeze |
 | Anime | Subsequent Japanese anime-native reading, with independent visual, vocal, sound and music observation | Deferred until novel boundary closeout and separate `PREPARE_ANIME_RUN` authorization |
@@ -108,11 +108,11 @@ The locked novel boundary (`V01` through `BW_V09`) is finite and does not imply 
 | Bootstrap basis, scope and verification limits | [Bootstrap manifest](audits/MAKEINE_BOOTSTRAP_MANIFEST.md) |
 | Housekeeping routing input | [Series descriptor](.repository/series-registry.json) |
 
-The five cumulative ledgers currently remain at zero literary records and will update their `source_boundary` and `do_not_use_as_literary_evidence` metadata truthfully upon accepting `V01`.
+The five cumulative ledgers now contain accepted literary evidence through `V01` (`do_not_use_as_literary_evidence: false`; 32 evidence anchors, 14 character profiles, 18 directed relationship records, 14 narrative/language records, 16 claims, and 6 frozen pre-`V02` procedural predictions).
 
 ## Next operation
 
-Execute `V01` (`MK-LN-V01`) under `MAKEINE_READING_TRANSACTION_PROTOCOL.md` with full multi-agent independent participation, direct Japanese prose and illustration inspection, critical review with off-list sampling, synchronized ledger updates, and atomic commit before continuing sequentially to `V02`.
+Execute `V02` (`MK-LN-V02`, including unique post-afterword eBook short story `s039` `俺の妹は正直○○かもしれない`) under `MAKEINE_READING_TRANSACTION_PROTOCOL.md` with full multi-agent independent participation, direct Japanese prose and illustration inspection, deterministic locator verification, critical review with off-list sampling, synchronized ledger updates, and atomic commit before continuing sequentially to `V03`.
 
 ## Exposure and authority
 
