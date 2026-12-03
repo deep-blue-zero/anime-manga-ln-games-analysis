@@ -525,7 +525,7 @@ Phase-4 relationship hypothesis promoted for Phase 6 testing: relation produces 
 | Ume ↔ Temari | **STRENGTHEN** | `0063` cold/physical care; `0067` hidden desire recognition + deliberate friendship teasing | Temari tolerates embodied closeness under sincere Ume care; Ume can read and tease attachment boundaries intentionally |
 | Mao ↔ Saki | **PROMOTE FUNCTIONAL** | `0072` Mao reframes “losing” as actor success and diagnoses Saki as a star-centered performer | useful acting/recipient-orientation bridge between their models |
 | Ume ↔ Sena | **PROMOTE** | `0077` Ume teaches Sena an unfamiliar summer game and proposes new council culture | predecessor/successor relation includes upward teaching and junior authorship |
-| Sena ↔ Temari | **PROMOTE** | `0071` Temari sees Sena's relational clumsiness and private food awkwardness; calls it cute; receives secrecy request | Sena's ordinary fallibility is accessible without lowering Temari's respect |
+| Sena ↔ Temari | **PROMOTE** | `2-0071_02` Temari inwardly feels pressed into the meeting, later speaks warmly of Sena’s ordinary side and hears her request for discretion. Any agreement remains open | Sena's ordinary fallibility is accessible without lowering Temari's respect |
 | Mao ↔ Misuzu | **PROMOTE** | `0065` Mao recognizes nap appeal but retains dorm expectations; Misuzu refuses training while respecting Mao's effort | incompatible work rhythms can be negotiated without moral hostility |
 
 **Relationship-modeling rule promoted:** intimacy should be measured partly by learned interpretation—what kinds of correction, intrusion, embarrassment, refusal, and repair a dyad can survive—not only explicit labels or dramatic sacrifice.
@@ -1099,3 +1099,14 @@ Q466 shows how China, Hiro and Ume can share an initial predicament without prom
 ## Temari reads the growing audience with Saki and Kotone — 2026-12-03
 
 Temari dismisses Saki’s guess about why more people are there, then takes up the evidence Kotone brings. Saki reads comments about Temari. Temari is embarrassed by what viewers saw but later reads different comments aloud and asks whether the people watching might be the ones arriving. Concern about exposure and cooperation over the next problem coexist. The trio’s final question is collective in the script, with Temari’s framing and assigned part corroborated at their own level. The exchange leaves individual visitor motives and durable changes to the trio’s relationship open. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)
+
+## Festival, park and corridor relationship states — 2026-12-03
+
+| People and scope | Act and response | Limit |
+| --- | --- | --- |
+| Juo Sena → Fujita Kotone, Q622 | Sena asks after Kotone’s addressed compliment about public admiration. Kotone denies the premise and refuses to pair up. Sena supplies the shyness interpretation. | No partnership or romance is enacted. Part 01 has its own observed actions in the script. |
+| Juo Sena and Tsukimura Temari, Q680 | The voiced inward pressure appraisal and outward compliment belong to Temari. The two separate reactions and privacy request belong to Sena. | The offer of a mirror and the request for discretion leave physical exchange and compliance open. |
+| Juo Sena → Himesaki Rinami and Fujita Kotone, Q715 | Sena reports that she could not help, congratulates Kotone, considers the dorm and theatrically addresses Rinami after Kotone praises her. | Only the reported account stands. No move, actual breach or uniquely determined motive. |
+| Himesaki Rinami → Fujita Kotone, then Sena, Q715 | Rinami offers an optional joint search after asking about work. Kotone thanks her. Rinami then reacts to Sena. | No diagnosis, paid benefit or readout of prior knowledge. |
+
+[Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

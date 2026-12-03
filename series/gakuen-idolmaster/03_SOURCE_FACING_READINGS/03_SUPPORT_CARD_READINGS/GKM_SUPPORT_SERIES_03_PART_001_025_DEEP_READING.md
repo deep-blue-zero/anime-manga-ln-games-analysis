@@ -58,13 +58,13 @@ The stories repeatedly show characters building or entering systems that make or
 - Sumika and Lilja turn shared domestic life into a distributed maintenance system: communication, shopping, food, photography, late-return monitoring, and small rewards.
 - Sena explicitly redesigns the student council into a quasi-production environment, while the ordinary council work simultaneously gives Misuzu a non-romanticized route back toward Temari and gives China/Ume/Misuzu structured responsibility.
 - Asari treats Producer Course peer networks, teacher support, professional persona, cooking, and practice exercises as infrastructure for producing better producers.
-- Hatsuboshi itself supplies dorm labor, hardship aid, trainers, class remediation, and cross-year senior support that redistribute problems before they become individualized moral failures.
+- Hatsuboshi provides dorm labor, trainers, class remediation and cross-year support. Rinami also recalls a possible route to hardship assistance and offers to investigate it with Kotone.
 
 The key modeling consequence is:
 
 > **A plausible Gakumas character should not solve every problem through her most famous dyad. She should route needs through the social system she actually inhabits.**
 
-Kotone can receive tutoring from Saki, socioeconomic help from Rinami, physical-care intervention from Temari, and professional pressure from Sena without any one relationship replacing the others. Ume can be physically managed by Saki, academically helped by Hiro, socially grounded by China, and institutionally developed by Sena. Temari can be irritated by Saki, cared for by Kotone, behaviorally regulated by Misuzu, and still instinctively call for Rinha when frightened.
+Kotone can receive tutoring from Saki and an invitation from Rinami to investigate possible hardship assistance, alongside physical-care intervention from Temari and professional pressure from Sena. These are different kinds of involvement. Ume can be physically managed by Saki, academically helped by Hiro, socially grounded by China, and institutionally developed by Sena. Temari can be irritated by Saki, cared for by Kotone, behaviorally regulated by Misuzu, and still instinctively call for Rinha when frightened.
 
 This tranche therefore makes **network position** a first-class character-modeling variable.
 
@@ -110,7 +110,7 @@ This matters especially for simulation: `友達`, `先輩`, `お姉さま`, `プ
 | `story_0021` | 3 | 60 | Temari, Misuzu, Rinha reference — rain, thunder, temporary truce, middle-school dream |
 | `story_0022` | 3 | 59 | Kotone, Mao — dorm labor, prince-care, work fatigue |
 | `story_0023` | 3 | 60 | Saki, Ume — rain, family/training infrastructure, fashion/body play |
-| `story_0024` | 3 | 60 | Kotone, Saki, Temari, Sena, Rinami — tutoring, work strain, institutional aid |
+| `story_0024` | 3 | 60 | Kotone, Saki, Temari, Sena, Rinami — tutoring, Kotone’s reported lack of study time, Rinami’s question about work and offer of a joint aid inquiry |
 | `story_0025` | 3 | 60 | China, Ume, Hiro — hiking, overnight friendship, nutrition tracking, study |
 | **total** | **78** | **1,534** | complete first Series-3 support tranche |
 
@@ -136,7 +136,7 @@ Strong or useful anchors include:
 - `story_0015` — explicit student-council first meeting and initial role assignment;
 - `story_0017` — Sumika/Lilja moving-in transition and pre-/early-enrollment shared history;
 - `story_0021` part 3 — explicit dream of middle-school third year, not literal present chronology;
-- `story_0024` — Kotone's workload is explicitly affecting academic performance, and institutional hardship relief is named.
+- `story_0024` — Kotone says inwardly that she had no time to study (part 02 L59). Rinami asks whether work was taking that time and suggests a joint inquiry about a hardship system (part 03 L102–113).
 
 Dream scenes remain evidence for remembered relational grammar, not literal chronology unless separately corroborated.
 
@@ -632,19 +632,21 @@ Temari verbally refuses the mutual-aid principle (`adv_csprt-3-0024_01` L126, L1
 
 Part 2 shows the same problem under Sena's attention. In content it precedes part 1: in part 2 Kotone has told no one yet (`_02` L97) and Saki tells her to ask for help early (L34), while in part 1 Saki scolds her for asking too late (`_01` L90) and the tutoring is already under way. The parts are therefore related surfaces, not an escalation in part order (HSCA-115; earlier wording: “Part 2 shows the same problem becoming dangerous under Sena's attention.”). Kotone has not told anyone about failing scores, yet Sena already knows and offers private tutoring in her room while calling herself Kotone's fan. Kotone experiences the surveillance/access as alarming rather than supportive.
 
-Part 3 supplies the most important corrective. Rinami identifies the material cause: Kotone's work burden is interfering with school. She names a **hardship-student relief system** and offers to investigate it together. Kotone accepts immediately.
+Part 3 gives the two seniors different ways of addressing the problem. When Kotone thanks Sena for her concern about the retest, Sena says she could do nothing for her and congratulates her. Rinami’s report that the shared dorm brought her and Kotone close prompts Sena to consider a move aloud. Kotone reads Sena’s face as serious. Sena later addresses Rinami by bare given name after Kotone’s praise. Her theatrical accusation and the comic backing support mock indignation, while the quieter dorm remark leaves room for sincere investment. No move, independently verified prior help or betrayal is established.
+
+Rinami praises Kotone’s effort and explains their familiarity through the shared dorm. She asks whether work kept Kotone from studying. Kotone nominates insufficient study and hesitates at the follow-up. Rinami recalls that hardship assistance should exist and asks whether Kotone would like to look into it together. Her offer is a shared next step. Kotone’s thanks and praise stop short of confirming the cause, work type, application, eligibility or receipt. Rinami’s later surprised-sounding response addresses Sena. It leaves her private knowledge open. The recorded reply is complete before the end of the cap. **REVISE — two Q715 scopes, 2026-12-03.** [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0024_03.txt#L18-L141) · [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### Claim transitions
 
-- **Kotone — PROMOTE/STRENGTHEN:** academic weakness in this state is materially linked to time poverty, not evidence of low intelligence or poor work ethic.
+- **Kotone — PROMOTE/STRENGTHEN:** Kotone’s own inward account reports too little time to study (part 02 L59). Work as the specific cause remains Rinami’s question in part 03.
 - **Saki ↔ Kotone — STRENGTHEN:** Saki's friendship model permits deferred/generalized reciprocity rather than transactional repayment.
-- **Rinami ↔ Kotone — PROMOTE:** Rinami's care includes navigating institutional resources, not only emotional support.
-- **Institution — PROMOTE:** Hatsuboshi possesses some form of hardship-student relief mechanism; exact eligibility/benefits remain unspecified.
+- **Rinami ↔ Kotone — PROMOTE:** Rinami makes the institutional option available for a shared inquiry and leaves Kotone room to decide whether to pursue it.
+- **Institution — PROMOTE:** Rinami recalls a hardship-student relief mechanism as an available possibility. The mechanism’s terms, Kotone’s eligibility and any completed assistance remain open.
 - **Sena — REVISE:** knowing a need does not guarantee the recipient experiences the proposed help as safe.
 
 ### Phase-5 infrastructure thesis
 
-This story makes the tranche thesis explicit: a problem created by socioeconomic structure should not be solved only through personal kindness. **Institutional relief is part of the care ecology.**
+The story puts a possible school resource alongside direct tutoring and concern. Practical care can include researching institutional help together while the cause of the difficulty and assistance outcome remain open.
 
 ---
 
@@ -785,9 +787,9 @@ The professional “wizard” role is explicitly a **performed responsibility**,
 
 # 31. Institutional and socioeconomic promotions
 
-### I-1 — hardship relief exists
+### I-1 — a possible hardship relief route
 
-Rinami explicitly says there is a `苦学生救済の制度` and offers to help Kotone investigate it. Do not infer exact benefit type, amount, or eligibility beyond the line.
+Rinami says she thinks there is a hardship relief system and suggests looking into it with Kotone (L113). The benefit type, eligibility, application and award remain open. [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### I-2 — current student council is a Sena-designed hybrid
 
@@ -880,7 +882,7 @@ Teacher register mixes professional instruction with playful point systems and o
 7. `story_0014/part_03` — Kotone privately choosing to be “fooled” by Sena's faith for one night.
 8. `story_0021/part_02` — thunder fear, `りんはぁ`, Misuzu's one-night truce.
 9. `story_0021/part_03` — Misuzu's middle-school dream and `一緒にレッスン行こう`.
-10. `story_0024/part_03` — Rinami identifying hardship relief and Sena reacting to Rinami/Kotone closeness.
+10. `story_0024/part_03` — **Q715 bounded answers for Juo Sena and Himesaki Rinami.** Read Sena’s self-report, the prospective dorm remark and accusation separately from Rinami’s inquiry, optional search and reply. [Guarded Manifest 49 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ## P1
 

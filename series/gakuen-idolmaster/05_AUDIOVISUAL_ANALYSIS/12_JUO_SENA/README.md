@@ -19,6 +19,8 @@ last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12
 
 Current claim wording and item-level completion are recorded in the [Carbon playback successor](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md). The baseline and Phase 3 completion report retain their original inspection boundary.
 
+**Manifest 49 support dialogue.** Sena moves from festival courtesy to eager questioning, recovers from a sauce exchange before Temari’s spoken compliment unsettles her, and gives a theatrically indignant corridor reply with her precise motive open. Kotone’s refusal, Temari’s inward appraisal and Rinami’s separate response retain their own roles. [Sena’s recording index](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json) · [Current scoped findings](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#three-distinct-sena-turns-in-the-guarded-supports--2026-12-03)
+
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
 Q560 and Q561 cover Sena's guarded proposal, reported reception and L414 changed decision. The council scene distinguishes the contest song from the victory-live song. The backstage title has speech and instrumental quotation; the Shibuya sung concert is skipped. The recorded and reported song evidence has separate scopes. `SRC-0387` answers the shared studio vocal and authored-MV portions of `AV-SENA-G03`, with exact individual backing allocation, continuous trio 3DMV blocking and Shibuya's sung performance held open. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#shibuyas-title-call-and-the-reported-circulation)
@@ -39,7 +41,7 @@ Retained release checksums describe historical ZIP member bytes and package path
 
 ## Five guarded SyngUp support scenes
 
-The latest guarded support observations cover Q788/B and Q789/C. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+That five-support comparison covers Q788/B and Q789/C. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
 
 ## Juo Sena in the guarded event recordings — 2026-11-30
 

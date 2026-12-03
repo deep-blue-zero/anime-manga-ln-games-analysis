@@ -1,0 +1,202 @@
+{
+  "series": "GKM",
+  "character": "Juo Sena",
+  "scope": "Manifest 49 bounded own dialogue",
+  "source_lock": "1.2 rev88",
+  "adjudication": "../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md",
+  "exact_clause_index": "../GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json",
+  "guard_count": 3,
+  "own_answer_count": 3,
+  "guard_records": [
+    {
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "source": {
+        "path": "Resource/adv_csprt-2-0025_02.txt",
+        "blob": "73fe6174ae60d768a3014f64c46ccebdebaf6c2f",
+        "sha256": "e7d2ef437ff04393db43f1475623e42e9df0102d9ff1634e77dd26239d8161be"
+      },
+      "provider_id": "lev501YbANY",
+      "provider_url": "https://www.youtube.com/watch?v=lev501YbANY",
+      "formats": "134+140",
+      "parent": {
+        "bytes": 5808909,
+        "sha256": "6c3a36c80995c7658258448612cbc4a00d98ea7e6809dbafef4d6715f9f382a1"
+      },
+      "reviewed_child": {
+        "bytes": 5858867,
+        "sha256": "7af587fcfc936e43b5f33d395f0066089d917ee61090dd7655c82ff6595c702b"
+      },
+      "child_half_open_seconds": [
+        "0.534",
+        "85.382"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "501/1000",
+        "85349/1000"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "7883/15750",
+        "9409783/110250"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "edition_note": "134+140 preserves the heard Japanese original despite contradictory track-language metadata. L152 completes inside the cap. Final admitted picture: parent 85.333 s, child 85.366 s. Next excluded picture: parent 85.367 s, child 85.400 s.",
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q622",
+          "part": "adv_csprt-2-0025_02",
+          "guard": "49/A",
+          "native_row": "Q622-Sena"
+        }
+      ],
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "85.333",
+          "child": "85.366"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "85.367",
+          "child": "85.400"
+        }
+      }
+    },
+    {
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "source": {
+        "path": "Resource/adv_csprt-2-0071_02.txt",
+        "blob": "524c68ec8ec9ab06ad13ff399d51bb9f6ccc2e44",
+        "sha256": "b23395ce5b20bbd1859d53d64e2cd97747107adc7877fadb5a70e546e6c33290"
+      },
+      "provider_id": "PxhXnEvaAVw",
+      "provider_url": "https://www.youtube.com/watch?v=PxhXnEvaAVw",
+      "formats": "134+140-1",
+      "parent": {
+        "bytes": 8956356,
+        "sha256": "17b0fe122c48cb42db9f267ef5468341dc9b054c8ff26fe7ff74d1e81e746d0d"
+      },
+      "reviewed_child": {
+        "bytes": 4626341,
+        "sha256": "d889324d80d53e5119104ebd38d23e7db5d540aa8d5a166ff0f41dadb36c7d1d"
+      },
+      "child_half_open_seconds": [
+        "6.900",
+        "92.998"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "969/10",
+        "91499/500"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "203491/2100",
+        "10087846/55125"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "edition_note": "134+140-1 is Japanese and excludes 140-0 English. This is the SR park edition, distinct from SSR Q768. Earlier 93.248 s is superseded. L180 is complete before 92.998 and unblended in parent frame 182.967. First art-dissolve picture at parent 183.000 is out.",
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q680",
+          "part": "adv_csprt-2-0071_02",
+          "guard": "49/B",
+          "native_row": "Q680-Sena"
+        }
+      ],
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "182.967",
+          "child": "92.967"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "183.000",
+          "child": "93.000"
+        }
+      }
+    },
+    {
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0024_03.txt",
+        "blob": "c3efd49441a07b956d5a05c016db53a458cf4a84",
+        "sha256": "abe27f0886a2a3f385c754238bfb0a081df639ec3f4522f48e4819e884fc3c5a"
+      },
+      "provider_id": "CgvRGd7_-N4",
+      "provider_url": "https://www.youtube.com/watch?v=CgvRGd7_-N4",
+      "formats": "134+140",
+      "parent": {
+        "bytes": 15625340,
+        "sha256": "767eb90bfa3c6b9a80f2372ee346db49dd70bda3206a961056dcc9daa1a1c87e"
+      },
+      "reviewed_child": {
+        "bytes": 5279924,
+        "sha256": "3f1caa05a2933d482a5007edaeea71b1f575d7843a5ee98a3ff24009e79c3c89"
+      },
+      "child_half_open_seconds": [
+        "6.300",
+        "92.648"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "1923/10",
+        "34831/125"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "8480453/44100",
+        "61442219/220500"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "edition_note": "134+140 Japanese original. Corridor head L4 and tail L140 are heard complete. Final eligible parent picture 278.633; 278.667 is excluded. Two own Q715 scopes share this exact parent and child guard.",
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q715",
+          "part": "adv_csprt-3-0024_03",
+          "guard": "49/C",
+          "native_row": "Q715-Sena"
+        }
+      ],
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "278.633",
+          "child": "92.633"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "278.667",
+          "child": "92.667"
+        }
+      }
+    }
+  ],
+  "clause_ids": [
+    "M49-Q622-SENA-01",
+    "M49-Q622-SENA-02",
+    "M49-Q622-SENA-03",
+    "M49-Q622-SENA-04",
+    "M49-Q622-SENA-05",
+    "M49-Q622-SENA-06",
+    "M49-Q622-SENA-07",
+    "M49-Q622-SENA-08",
+    "M49-Q622-SENA-09",
+    "M49-Q680-SENA-01",
+    "M49-Q680-SENA-02",
+    "M49-Q680-SENA-03",
+    "M49-Q680-SENA-04",
+    "M49-Q680-SENA-05",
+    "M49-Q680-SENA-06",
+    "M49-Q680-SENA-07",
+    "M49-Q680-SENA-08",
+    "M49-Q680-SENA-09",
+    "M49-Q715-SENA-01",
+    "M49-Q715-SENA-02",
+    "M49-Q715-SENA-03",
+    "M49-Q715-SENA-04",
+    "M49-Q715-SENA-05",
+    "M49-Q715-SENA-06",
+    "M49-Q715-SENA-07"
+  ],
+  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open."
+}
