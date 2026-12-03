@@ -1929,3 +1929,19 @@ Event 005 gives Sena two relationships with different stakes. Saki still recogni
 ## Hiro and Rinami’s recorded Event 010 and support evidence
 
 Hiro’s decision to ask Rinami to make the gift with her qualifies a reading of difficulty as the sole criterion. She says she wants to please friends and calls this jointly finished work enjoyable. In part 05, she names China, Ume and Misuzu inwardly. The case supplies observable choices without establishing which element caused the enjoyment. The wider friendship and continuity questions retain their existing boundaries. [Recorded Event 010 comparison](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#hiro-changes-the-criterion-for-finishing).
+
+## China’s reciprocal friendships, gratitude and invitation — 2026-12-03
+
+**STRENGTHEN** — Event 002 part 01, RA/Q466. China welcomes the chance to make friends, says aloud that she feared her grades might leave her alone, uses last place as a comic boast and promises to work hard. L112 is her addressed self-report. L233 carries China and Hiro, while L342 carries Ume and Hiro. China’s insistence at L355–367 follows their answer. The handset does not establish readable rankings or a discrete tap, and exact decay and later standings remain open.
+
+**STRENGTHEN** — Support 2-0068 part 01, A/Q679. China applies the proverb from the observed sibling quarrel, reacts to Hiro’s proposal with alarm, then confirms it is pretend and eagerly calls it a tiff between best friends. The comic idiom carries a lovers’ tiff shade and an explicit close-friend framing. An actual quarrel, completed experiment and romance remain outside the guard.
+
+**STRENGTHEN; REJECT a fused speaker assignment** — Support 3-0088 part 03, B/Q792. China says imagining Hiro’s smile in a difficult lesson helps her meet it more positively. Hiro performs her own two quotations of imagined China. China and Ume carry L67, despite the shared caption and the Hiro actor tag on both voice rows. The layouts identify China and Ume separately at L70 and L73. China’s encouragement does not turn Ume’s later prospective claim into existing mutual internalization.
+
+**STRENGTHEN** — Event 025 part 03, CX1/Q577. China proposes a meal they make using the juniors’ idol earnings, explains gratitude and reassurance, says she can make only simple dishes and warmly praises Misuzu. Misuzu independently raises the seniors’ time, offers menu initiative and names both important people and herself in her motivation. Ume’s support supplies context. The menu and payment remain open; L345 is outside this guard.
+
+**STRENGTHEN** — Event 025 part 04, CX2/Q578. China remembers Tsubame’s matcha dessert and Rinami’s stated tastes, recommends black tea flavor to Sena and gives her own thanks for Tsubame’s evaluation. Ume credits all three with discussing nutrition, Misuzu adds choices, and Sena recognizes the tailoring. Ume’s earlier L343 attribution of the idea to Misuzu and the earlier work report L84–201 remain written comparisons. The two unisons assign all three junior voices. Praise concerns their work, with no cooking, eating or formal succession established under this cap.
+
+**STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts.
+
+[Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

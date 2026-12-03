@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.8"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — scoped Sena appraisal and considered support; 2026-11-25 — Event 024 reported repertoire reception"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scoped Sena appraisal and considered support; 2026-11-25 — Event 024 reported repertoire reception"
 status: "active; cumulative through Phase 6 side-character synthesis"
 ---
 
@@ -678,3 +678,7 @@ These revisions govern the two `story_0066` statements in the Phase 5 section ab
 | `INST-M41-Q765-JUDGMENT` | Performance was treated as marginal while appeal and popularity were stated as facts; the summary inferred demand beyond safe capacity. | **REVISE / DOWNGRADE.** L50/L57 and L98–124 give Sena’s performance assessment, response to Hiro’s singing, appraisal of Hiro and account of popularity. They do not supply an independent performance or safety measurement, a general school rule, or a witnessed council remedy. Those extensions remain **OPEN**. |
 
 **PRESERVE** the broader source-bounded questions about plural merit, health and authority. This correction does not invalidate other routes’ evidence or decide the school’s usual policy. Hiro’s L35 joke is her own contribution, which Sena rejects at L45; Hiro later borrows Sena’s wording at L108. Hiro’s L136 request for a later consultation is prospective. Native observers heard the guarded conversation and sampled its pictures; the earlier live is reported rather than performed in this window. No new listening or measurement is claimed by this ledger revision.
+
+## Junior work, appraisal and prospective authority — 2026-12-03
+
+Event 025 part 01’s accountability request and part 05’s spring pledge have their own prior guards. Part 03 CX1 supports China proposing shared idol-earned funding for food and Misuzu proposing menu work. Part 04 CX2 shows three juniors coordinating attention to the seniors’ preferences and receiving verbal appraisal. At L84–201 the earlier work report remains written in this transaction. Appreciation and demonstrated cooperation matter to trust, with current office, final succession and later administrative competence left at their own sources. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

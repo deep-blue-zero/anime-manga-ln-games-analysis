@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -576,3 +576,17 @@ In R01 printed crowd lines remain separate from heard effects and quiet outward 
 Mao’s reserved duty statement in the theatre exchange, quieter thanks to Rinami and faltering response to the visual trainer’s new demand carry different qualities in the original native accounts. Q681’s crisp volunteer and warm acceptance bracket the elided attempt. Dear 022 has a heard catch before the cry and a forceful delivery of regional wording. Twelve Producer boxes in the registered guard are written and unvoiced.
 
 Lilja moves from stalling under technical questions to a single practicable prompt. Sumika’s F04 thanks and acknowledgment come before her possessiveness joke. Sumika has no own Q492 turn in F03. In Q646 listeners distinguish her outward catch from the marked inward reaction, and in Q647 the reveal tells Lilja that Sumika is on the call. Q761’s narrated dream and waking tempo carry separate source and delivery claims. J01’s capped verification hears Sumika’s last turn and excludes Temari L43. These are qualitative, edition- and guard-specific observations. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## Bounded China voice transitions and Misuzu’s response — 2026-12-03
+
+| Evidence | Applied state and observed contrast | Carrier or scope limit |
+| --- | --- | --- |
+| RA China Q466 | V0/V1/V2. Relief, voiced fear, rank joke and resolve occur in separate outward turns. | L233 China/Hiro, L342 Ume/Hiro. L112 is an addressed self-report. |
+| H01–H05 China Q485/Q486/Q487 | V1/V2. Tactful greeting aftermath, player-facing alarm, separate idol-origin speech and stage fear. | L431 is inward, L468 uptake stays open, H04 singing is Temari, H05 collective cue spoken. |
+| H08 China Q497 | V1/V4. Mock-grand entrance gives way to purpose, conditions and offer to ask. | H07 absent China. No staged cast rotation heard in H08. |
+| A/B China Q679/Q792 | V1/V2. Alarm then ceremonious pretend assent. Separate account of borrowing a friend’s imagined outlook. | China/Ume carry L67. Hiro voices the imagined China quotations. |
+| CX1 China Q577 and Misuzu Q577 | V1/V2. China’s earnest proposal and lighter thanks. Misuzu’s calm question and warm reaction belong to distinct turns. | Backing recedes and returns around voiced transitions; no measured vocal contour or actor intent. |
+| CX2 China Q578 | V1/V2. China addresses individuals and later gives ringing thanks. | Both authored unisons have three juniors. Tsubame’s pause, brief praise and Sena’s approval belong to their speakers. |
+| CX3 China Q779 | V1/V2. Recollection, reassurance and invitation turn to different social work. | Kotone’s two nonlexical sounds leave private meaning open. No later classroom carrier enters. |
+
+[Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

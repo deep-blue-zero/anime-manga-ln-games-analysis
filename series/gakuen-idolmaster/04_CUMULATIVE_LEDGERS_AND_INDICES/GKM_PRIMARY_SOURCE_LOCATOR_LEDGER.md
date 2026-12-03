@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
@@ -1705,3 +1705,20 @@ Parent and child intervals are half-open seconds. Each recording index binds the
 - [D-SUMIKA Dear 005 L82–114](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_ssmk_005.txt#L82-L114) gives Sumika’s own report of healing and fear when running or jumping, with the Producer’s question and her qualified agreement concerning trauma. [D-SUMIKA Dear 010 L169–237](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_ssmk_010.txt#L169-L237) distinguishes enjoyment of ballet, the injury, her report of healing, lost desire to return and renewed fear in serious idol dance. [D-SUMIKA Dear 032 L632–640](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_ssmk_032.txt#L632-L640) gives her retrospective fear when running or jumping and trouble in dance lessons. [D-SUMIKA Dear 032 L692/694](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_ssmk_032.txt#L692-L694) gives her outward public claim of overcoming the trauma and being able to dance properly again. These witnesses answer different questions about her experience. Q761 is the separate support continuity with a narrated dream and a later shore scene.
 
 [Mao guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Kuramoto China and Hataya Misuzu guarded person-part answers — 2026-12-03
+
+| Source and guard | Physical locators and counting |
+| --- | --- |
+| `adv_event_002_main-01.txt` · Q466 | L70–188, L227–240, L300–367. Parent seconds 43/RA [32.667, 204.68]. 1年2組のアイドルたち. |
+| `adv_event_007_main-03.txt` · Q485 | L381–536. Parent seconds 26/H01 [686.0, 826.94]. ハロウィン狂想曲. |
+| `adv_event_007_main-04.txt` · Q486 | L312–486. Parent seconds 26/H02 [984.0, 1096.7]. ハロウィン狂想曲. |
+| `adv_event_007_main-05.txt` · Q487 | L5–115, L196–521, L535–649. Parent seconds 26/H03 [1097.5, 1143.0], 26/H04 [1178.0, 1347.0], 26/H05 [1352.0, 1422.6]. ハロウィン狂想曲. |
+| `adv_event_011_main-04.txt` · Q497 | L423–625. Parent seconds 26/H08 [969.0, 1107.0]. とりかえばや ひな祭り. |
+| `adv_csprt-2-0068_01.txt` · Q679 | L34–134. Parent seconds 37/A [0.15, 82.7]. 仲良しの証. |
+| `adv_csprt-3-0088_03.txt` · Q792 | L53–144. Parent seconds 37/B [187.4, 289.4]. 思い出の宝箱だ、ね. |
+| `adv_event_025_main-03.txt` · Q577 | L215–343. Parent seconds 45/CX1 [728.4, 831.35]. 生徒会1年組の日常. |
+| `adv_event_025_main-04.txt` · Q578 | L386–605. Parent seconds 45/CX2 [1098.6, 1207.22]. 生徒会1年組の日常. |
+| `adv_csprt-3-0075_02.txt` · Q779 | L53–150. Parent seconds 45/CX3 [142.25, 223.7]. これは――お城ッ！！. |
+
+Misuzu has a second Q577 answer in the same Event 025 part 03 and CX1, with L234, L278/L282, L304/L324 and L339/L343 her own anchors. H07 is comparative for China and already filed for Mao. The dated public subtotal advances from **120 guards / 144 answers** to **131 guards / 155 answers**. Count 26/H08 as previously filed for Mao, with China’s Q497 an additional person-part. Q487 uses three guards for one China part. Q577 adds one physical guard and two separate answers. Earlier China answers Q520/Q521, Q562/Q563 and Q645/Q708 retain their booked scopes. The separate local matrix recorded 148 guards and 192 own-person answers at the Manifest 45 checkpoint. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
