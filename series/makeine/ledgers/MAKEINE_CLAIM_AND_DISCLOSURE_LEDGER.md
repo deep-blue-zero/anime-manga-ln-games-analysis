@@ -3,14 +3,14 @@ title: "Makeine — Claims, disclosure and revision"
 artifact_id: MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER
 artifact_type: claim_revision_ledger
 series: makeine
-version: "2.3"
+version: "2.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "MK-NOVEL-RUN-01: V01-V08_5 + SSS + BW_V07 + BW_V08 + BW_V08_5 accepted (MK-LN-V01..V08_5, MK-SS-SSS, MK-BW-V01..V08_5, MK-BW-V05-ALT, MK-BW-SSS; 21/26 packages)"
+source_boundary: "MK-NOVEL-RUN-01: V01-V08_5 + SSS + BW_V07 + BW_V08 + BW_V08_5 + BW_ARTWORKS accepted (MK-LN-V01..V08_5, MK-SS-SSS, MK-BW-V01..V08_5, MK-BW-V05-ALT, MK-BW-SSS, MK-BW-ARTWORKS; 22/26 packages)"
 canonical_home: series/makeine/ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Responsibility and present state
 
-Keep major interpretations, rival explanations, prospective forecasts and consequential corrections recoverable at their actual evidence boundaries. **Claims: 152 (`MK-CL-000001`–`MK-CL-000016` V01; `MK-CL-000017`–`MK-CL-000030` V02; `MK-CL-000031`–`MK-CL-000045` V03; `MK-CL-000046`–`MK-CL-000060` V04; `MK-CL-000061`–`MK-CL-000075` V05; `MK-CL-000076`–`MK-CL-000090` V06; `MK-CL-000091`–`MK-CL-000100` SSS; `MK-CL-000101`–`MK-CL-000115` V07; `MK-CL-000116`–`MK-CL-000118` BW_V07; `MK-CL-000119`–`MK-CL-000133` V08; `MK-CL-000134`–`MK-CL-000136` BW_V08; `MK-CL-000137`–`MK-CL-000148` V08_5; `MK-CL-000149`–`MK-CL-000152` BW_V08_5). Predictions: 44 (`MK-PRED-0001`–`MK-PRED-0044`; 29 resolved/closed across V02–V08_5, 15 `OPEN`/partially open entering `BW_ARTWORKS`: `0001`, `0006` [explicit romantic resolution], `0021` [`文理`], `0031`–`0034`, `0036`–`0037`, `0039`–`0044`; zero closed & zero redundant forecasts minted at `BW_V08_5` exit). Post-freeze errata: 1 (`ERR-V01-01`, Komari homeroom V01 ledger drafting slip `1-C` → verified `1-A` in V03; zero new post-freeze ledger errata in V04–BW_V08_5; 25 verified author-side prose inconsistencies logged transparently below).**
+Keep major interpretations, rival explanations, prospective forecasts and consequential corrections recoverable at their actual evidence boundaries. **Claims: 154 (`MK-CL-000001`–`MK-CL-000016` V01; `MK-CL-000017`–`MK-CL-000030` V02; `MK-CL-000031`–`MK-CL-000045` V03; `MK-CL-000046`–`MK-CL-000060` V04; `MK-CL-000061`–`MK-CL-000075` V05; `MK-CL-000076`–`MK-CL-000090` V06; `MK-CL-000091`–`MK-CL-000100` SSS; `MK-CL-000101`–`MK-CL-000115` V07; `MK-CL-000116`–`MK-CL-000118` BW_V07; `MK-CL-000119`–`MK-CL-000133` V08; `MK-CL-000134`–`MK-CL-000136` BW_V08; `MK-CL-000137`–`MK-CL-000148` V08_5; `MK-CL-000149`–`MK-CL-000152` BW_V08_5; `MK-CL-000153`–`MK-CL-000154` BW_ARTWORKS). Predictions: 44 (`MK-PRED-0001`–`MK-PRED-0044`; 29 resolved/closed across V02–V08_5, 15 `OPEN`/partially open entering `V09`: `0001`, `0006` [explicit romantic resolution], `0021` [`文理`], `0031`–`0034`, `0036`–`0037`, `0039`–`0044`; zero closed & zero redundant forecasts minted at `BW_ARTWORKS` exit). Post-freeze errata: 1 (`ERR-V01-01`, Komari homeroom V01 ledger drafting slip `1-C` → verified `1-A` in V03; zero new post-freeze ledger errata in V04–BW_ARTWORKS; 26 verified author-side prose inconsistencies logged transparently below).**
 
 ## Claim schema
 
@@ -328,6 +328,17 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 
 ---
 
+## Active Claim Register (`NOVEL` — `BW_ARTWORKS` Accepted Additions)
+
+*All claims below carry `source_stream: NOVEL` (except paratext/visual audit in `MK-CL-000153`), `boundary: BW_ARTWORKS` (`MK-BW-ARTWORKS`, `22 / 26` packages reconciled), `current_authority: MAKEINE_BW_ARTWORKS_DEEP_READING.md`.*
+
+| Claim ID | Epistemic Class | Subject & Statement | Support / Counterevidence | Competing Alternatives & Discriminators | Confidence & Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-CL-000153` | `OBSERVATION` | **`BW_ARTWORKS` Meta-Ekphrastic Cover Origin, `14/14` `モブ = 0`, `9`-Unit Bespoke *Gikun* Zero & Author-Side Slip `#26`:** `MK-BW-ARTWORKS` (`2,757` plain chars, `103` `<p>`, `2026-01-26`, `制作 株式会社ドワンゴ`) ingeniously dramatizes its own `s001` cover art (`[s002:p0060]`–`p0093`, pastel-pink flush-top backdrop, eyes-closed Hibari [`UNTESTED`], sideways-glaring blue-eyed Tiara w/ left-neck mole, foreground open-collar Shikiya; tight `ARTWORKS` on `s001` vs. wide-tracked `ＡＲＴＷＯＲＫＳ` on `s003`; winter attire vs. rainy post-`V08` prose noted via `INFERENCE`). Extends **`モブ = 0`** across **`14 / 14` consecutive units** (`0` diegetic hits across all tracked meta-romcom terms) and **`0` `<ruby>`** (`9`-unit bespoke *gikun* zero). Logs Slip **`#26`** (`[s002:p0025]` `志喜屋先輩に補給しながら` passive reversal + co-located narration honorific drift → `26` cumulative prose slips; `0` new ledger errata). | Support: `MK-EV-000275`–`000277`. | Directly verified across `100%` prose & both plates by Principal and `41c6b199` (`REV-BW-ARTWORKS-01`, `02`, `03`). | Verified / `ACTIVE` |
+| `MK-CL-000154` | `OBSERVATION` / `INFERENCE` | **Post-`V08` `Tiara ↔ Kazuhiko` Private-Boundary Escalation, Register Partitioning & Strict `MK-PRED-0036` Openness:** Confirms post-`V08` 3-person SC (`天愛星生徒会長、桜井副会長、白玉書記` `[s002:p0006]`) and ongoing confession limbo (`[s002:p0008, p0059]`), showcasing Kazuhiko's sharp register split (`18×` narration `天愛星さん` vs. sole spoken `馬剃さん` `[s002:p0060]` + casual plain direct speech vs. polite senior speech) alongside dense `H1` obliviousness (`[s002:p0083]`), while Tiara singles him out flushedly (`[s002:p0028]`–`p0029`) and whispers out of the seniors' earshot **`「そういうのは──二人の時だけでお願いします」`** (`[s002:p0103]`, cutting off with zero depicted Kazuhiko reply). Retains `50` unique `MK-SUBJ-*` profiles and all `15` open predictions (`MK-PRED-0036` strictly `OPEN`; `0` closed, `0` minted). | Support: `MK-EV-000276`–`000277`. | Preserves strict `A → B ≠ B → A` separation and `H1`/`H2` parity (`REV-BW-ARTWORKS-04`). | High / `ACTIVE` |
+
+---
+
 ## Frozen Prospective Predictions (`V01` Exit Boundary — Prior to Opening `V02`)
 
 *Exposure disclosure: Coordinator, specialists, and reviewer hold general pretrained-model awareness of Makeine's existence beyond V01, with strict procedural sequestration (zero non-V01 source files read). All predictions below are bounded V01-horizon procedural forecasts, not epistemically blind tests.*
@@ -455,6 +466,9 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 
 ## Revision & Errata Log
 
+- **BW_ARTWORKS Pre-Acceptance Adjudication (2026-12-03):** Distinct independent Specialist & Critical Reviewer (`41c6b199`, permitted justified reduced topology for single `2,757`-char standalone bonus; source-first audit of `100%` prose `103/103` `<p>` + `2/2` JPEGs + off-list register/character audit; verdict `ACCEPT_WITH_TARGETED_REVISIONS`, zero post-`BW_ARTWORKS` leakage, publication safety PASS) confirmed `100%` of mechanical zero counts (`14/14` `モブ=0`, `0` `<ruby>`, `9`-unit bespoke *gikun* zero), Slip `#26`, meta-ekphrastic `s001` ↔ `s002` design, `0` new subjects, and `15/15` predictions (`0` closed, `0` minted), and delivered `5` revision packages (`REV-BW-ARTWORKS-01`–`05`, `4 MAJOR` / `1 MINOR`) — all directly re-verified against primary text/plates and integrated into canonical `v1.0`: fixing `s001` backdrop margin geometry (pink flush to top edge, white left/bottom/right) + adding Tiara's blue eyes/low bun/blazer & Shikiya's blazer + `s003` wide-tracked `ＡＲＴＷＯＲＫＳ` (`REV-BW-ARTWORKS-01`), co-locating `[s002:p0025]`'s `志喜屋先輩` narration honorific drift inside Slip `#26` & removing causative `補給させながら` (`REV-BW-ARTWORKS-02`), splitting `diegetic_window` strictly into `OBSERVATION` vs. `INFERENCE` (`REV-BW-ARTWORKS-03`), tightening `[s002:p0097]` wording + adding `[s002:p0028]`–`p0029`, `18×` `天愛星さん` vs. `1×` `馬剃さん` + plain/polite register split, `[s002:p0083]` obliviousness, unshown Kazuhiko reply, and separating `Kazuhiko ↔ Hibari & Shikiya` from `Former SC Trio` (`REV-BW-ARTWORKS-04`), and refining `[s002:p0019]`/`p0021` & `[s002:p0001]` paraphrase citations (`REV-BW-ARTWORKS-05`).
+- **Author-Side Source Inconsistency Logged at BW_ARTWORKS (2026-12-03 — Slip #26 → `26` Cumulative Prose Witness Slips, Not Analytical Ledger Errata):**
+  - *#26 Active/passive voice reversal & co-located narration honorific drift (`[s002:p0025]`):* `志喜屋先輩に補給しながら、天愛星さんがカメラを差し出してくる。` — reverses passive `補給されながら` (against Tiara's protest `[s002:p0021, p0023]`) while shifting Kazuhiko's narration to `志喜屋先輩` right between `志喜屋さん` at `[s002:p0024, p0030, p0063]`. *(Zero new post-freeze ledger errata; `1` retained: `ERR-V01-01`.)*
 - **BW_V08_5 Pre-Acceptance Adjudication (2026-12-03):** Full multi-agent topology for substantial `11,652`-char standalone narrative (Principal + Independent Specialist A `6539f1cf` + Independent Specialist B `52676106` + Distinct Independent Critical Reviewer `f64ab173`, all directly inspecting `100%` prose `480/480` `<p>` + `2/2` JPEGs + `MK-LN-V08_5 [s001]` cover comparison; reviewer added `5` off-list primary-text samples & frozen `V08_5` slices `s022`/`s041`/`s042`/`s044`; verdict `ACCEPT_WITH_TARGETED_REVISIONS`, zero post-`BW_V08_5` leakage, publication safety PASS) confirmed `100%` of quantitative tallies (`13/13` `モブ=0`, `0` `<ruby>`, Komari `0/5`, Asami `2/7` `三河弁`, `倉田律子` carryover resolution, `15/15` predictions w/ `0` closed & `0` minted) and delivered `5` revision packages (`REV-BW-V08_5-01`–`05`, `2 MAJOR` / `3 MINOR`) — all directly re-verified against primary text/plates and integrated into canonical `v1.0`: reframing Hibari's family cabbages against `V08_5 [s042:p0008]` (`オクラとキュウリ`) & `[s044:p0002]`–`p0003` (fallow cabbage field, `REV-BW-V08_5-01`), fixing 3 Table 2.1 observation-vs.-inference blurs on Chihaya/Kazuhiko/Shikiya (`REV-BW-V08_5-02`), adding omitted Slip #25 Segment 11 locus `[s002:p0363]` & refining cast/Sousuke citations (`REV-BW-V08_5-03`), tightening `s001` visual wording (`REV-BW-V08_5-04`), and stripping internal script filenames + integrating 4 off-list nuances (`REV-BW-V08_5-05`).
 - **Author-Side Source Inconsistencies Logged at BW_V08_5 (2026-12-03 — Slips #22–#25 → `25` Cumulative Prose Witness Slips, Not Analytical Ledger Errata):**
   - *#22 Dropped accusative particle `を` (`[s002:p0079]`):* `天愛星が納得したの確認すると` (for `納得したのを確認すると`).
