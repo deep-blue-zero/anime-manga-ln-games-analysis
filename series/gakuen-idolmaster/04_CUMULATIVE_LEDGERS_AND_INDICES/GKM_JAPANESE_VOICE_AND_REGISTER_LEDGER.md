@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -762,3 +762,7 @@ The earlier summary called Sena’s reaction food confusion. In the recording Se
 ## Inward resolve and outward address in Q515 — 2026-12-02
 
 **STRENGTHEN** the distinction between Rinami's inward language at L470/L479, her hesitant approach at L484/L501 and the later directive. The player hears the inward turns. Rinami's steadier explanation names the audience and fans as the people idols should entertain. Her classmates' separately assigned replies and her final acknowledgment have their own speakers. The explanation does not establish each listener's private reason for apologizing. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s written courtesies and heard institutional name — 2026-12-02
+
+The written extended MC, extravagant introduction, apology and junior-facing encouragement retain their speaker and branch distinctions. Printed speed settings and remarks about breathing do not measure Shuka’s actual earlier delivery. In the separately heard Sena-ending closing line, all three first accounts and the verifier hear Juuou Pro, じゅうおうプロ, for 100 Pro. This gives a line-specific pronunciation, without a performed profile of the Misuzu welcome or earlier MC. [Authored and heard voice](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s8)

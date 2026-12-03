@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — original legacy hypotheses at Source Lock 1.2"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active cumulative ledger; source boundaries are identified by entry"
 ---
 
@@ -803,3 +803,7 @@ The following written comparisons use Source Lock 1.2 revision 88. Their individ
 ## Rinami Q515, the available performance test — 2026-12-02
 
 **STRENGTHEN** the existing Event013 first-year case in Rinami's core §23. The written change from inward concern to directive language now has its own accepted vocal sequence and score positioning. This resolves Q515 within the guarded scene. The cause of the louder intervention, her final self-presentation and class-wide effect remain open. Earlier source and baseline generations retain their historical accounting. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)
+
+## Shuka’s bounded portrait adoption and recorded revision — 2026-12-02
+
+PRESERVE the accepted written account of competition, gaming, the mistaken greeting, apology, MC, teaching and branch-specific welcomes. REVISE the prior private portrait’s inference of caring deeply to expressed admiration and heard crying-style delivery, leaving private experience and intent OPEN. STRENGTHEN the two Sena-ending registers and line-specific Juuou Pro pronunciation through accepted guarded evidence. No source or performance from an earlier analytical generation is rewritten. The prior private revision and sealed observations remain preserved locally. The principal’s separate individual Gate E accepts the present bounded portrait. The current qualification record also corrects its stale Ume-only/twelve-pending sentence to Saki and Ume complete with eleven numbered portraits pending. [Accepted portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) · [Claim dispositions and acceptance records](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#changes-from-the-accepted-private-revision)

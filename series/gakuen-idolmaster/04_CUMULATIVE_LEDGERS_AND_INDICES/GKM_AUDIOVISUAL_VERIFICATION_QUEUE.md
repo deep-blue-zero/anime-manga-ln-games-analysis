@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated"
@@ -1215,3 +1215,7 @@ Eight received windows add seven Saki answers, bringing the dated receiving tota
 | Himesaki Rinami P0 Q515 | Event 013 main-01 L470–616; authored fade at L624 | Parent [273.700, 345.600), child [10.534, 82.432) | **RESOLVED WITH QUALIFICATION / STRENGTHEN.** Inward concern, hesitant approach, forceful command, steadier fan-centered explanation and closing acknowledgment. |
 
 One accepted window adds one Rinami-specific answer after the Saki milestone of 83 windows and 101 person-specific answers. The dated total is 84 recording windows and 102 person-specific answers. Mao, Sena and Tsubame's reactions supply attributed context only. Psychological mechanism, closing shade and the class-wide effect remain open. L623's present-day report lies outside the guard. [Exact receiving scope](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)
+
+## Shuka’s supplementary available-voice comparison — 2026-12-02
+
+The two exact Sena-ending guards now have three frozen media-first accounts per guard, source-aware comparison, a distinct final verifier and independently qualified intake. The principal separately accepted individual Gate E for the bounded Shuka portrait after full-manuscript review. This is supplementary character work and adds no numbered P0/P1 Q-key or window to the 189-window dispatch. The omitted minute, earlier MC, separate Misuzu delivery, private cause and personal singing remain specific future reassessment items. [Accepted comparison and limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance)

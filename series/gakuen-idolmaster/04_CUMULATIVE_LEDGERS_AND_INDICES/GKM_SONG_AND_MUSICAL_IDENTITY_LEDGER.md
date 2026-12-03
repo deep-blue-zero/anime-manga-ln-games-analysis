@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -574,3 +574,7 @@ In N02 Sena speaks about treating ordinary feelings as material for singing. Voi
 ## Score and speech in Rinami Q515 — 2026-12-02
 
 **STRENGTHEN** the bounded account of how the scene presents her intervention. The music drops away around the strained onset and breath, then new backing and a percussive accent enter during the sustained command. The report corrects an initial media-first account that placed the new backing after the whole shout. Authored cue names alone establish no heard mood, and the faint final tail remains unsettled. The scene supplies speech-and-score evidence. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s musical testimony and available speech backing — 2026-12-02
+
+Sena remembers being overwhelmed by one song after Shuka’s professional debut. The juniors report advice, shared singing and a demonstration. These are differentiated witnesses to musical work, with no identified personal rendition or measured singing manner. The accepted Sena-ending guards supply contextual score around speech. A’s score phrasing and B’s cheers retain listener disagreement. The dated catalog screen identifies no personal song under the recorded Shuka, shu-ca, 村雨, 愁佳 and mska spellings at its declared data revision. A newly identified original song or acoustic edition would trigger targeted reassessment. [Testimony, backing and sonic limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance)

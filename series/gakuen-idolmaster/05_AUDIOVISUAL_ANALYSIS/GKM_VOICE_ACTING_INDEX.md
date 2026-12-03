@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — later Carbon perceptual material, Kanae package and current Rinha routing"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Voice acting and dialogue
@@ -86,3 +86,7 @@ Saki's flattered, singsong rehearsal answer, eager reception of news about Ume, 
 ## Rinami's inward concern and outward command — 2026-12-02
 
 The recorded changes distinguish inward concern from a faltering outward approach, forceful command, steadier explanation and final throat-clear/acknowledgment. The opening voice processing and whether the ending is self-conscious, poised or playful remain unsettled. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s appraisal and personal congratulations — 2026-12-02
+
+In the Sena ending, A’s high, strained crying-style speech, sniffles and softer sigh differ from B’s steadier, lower, warmer and comparatively unhurried congratulations. The independent accounts hear Juuou Pro, じゅうおうプロ, for the printed 100 Pro. This is the pronunciation of this recorded line. Private feeling, intent, earshot and a reply remain open. The earlier extended MC has no cue-specific hearing here. [Exact voice comparison](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)

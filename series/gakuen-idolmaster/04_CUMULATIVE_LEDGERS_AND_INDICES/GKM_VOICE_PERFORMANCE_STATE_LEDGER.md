@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -542,3 +542,7 @@ Listeners differ on the breathy onset in Mao’s inward transition. Sena’s rep
 ## Rinami's Q515 vocal sequence — 2026-12-02
 
 **STRENGTHEN** the scene-specific contrast among Rinami's inward concern, faltering outward appeal, forceful command, steadier explanation and closing acknowledgment. The music exposes the command's onset and re-enters during its continuation. Her throat-clear and final word complete inside the cap. The closing interpretation and precise inward-voice processing remain open. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s heard contrast within Sena’s ending — 2026-12-02
+
+STRENGTHEN the scene-specific contrast between A’s crying-style positive appraisal and B’s steadier, lower, warmer congratulations. Both are backstage speech in the same Sena winning ending. OPEN retains recovery, deliberate register management, a changed object of attention, score context or their coexistence as possible explanations. The missing minute prevents a continuous-transition claim. The unassigned earlier MC and the separate Misuzu welcome have no new listening credit. [Recorded voice scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)

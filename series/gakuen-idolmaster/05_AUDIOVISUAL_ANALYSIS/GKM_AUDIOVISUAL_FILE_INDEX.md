@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — later Carbon perceptual material, Kanae package and current Rinha routing"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Audiovisual file index
@@ -121,3 +121,7 @@ Seven Japanese recording IDs join eight protected windows and seven named Saki q
 ## Rinami Q515, Event 013 part 01 — 2026-12-02
 
 The exact original Event 013 upload SpTFR02Ew64 and child guard locate Rinami's own first-year classroom answer. The other speakers' reactions remain context and the later present-day report is outside attendance. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s supplementary portrait and recorded-source companion — 2026-12-02
+
+[Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) · [Source, guards and dispositions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison). SRC-0026 is the 652,245,802-byte Sena Dear 028–037 original. Guards A [4491.000, 4515.000) and B [4575.000, 4584.000) supply four Shuka placements in the Sena ending. The intervening minute and neighboring out-of-guard speakers receive no listening credit. This companion supplies the character-specific AV record without adding a numbered historical package.

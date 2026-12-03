@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Juo Sena — audiovisual analysis
@@ -44,3 +44,7 @@ The latest guarded support observations cover Q788/B and Q789/C. The comparison 
 ## Juo Sena in the guarded event recordings — 2026-11-30
 
 Event 017 contrasts Sena’s ordinary-life excitement, spoken theory and response to Mao’s artistic advice. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)
+
+## Shuka’s Sena-ending address — 2026-12-02
+
+The supplementary [Shuka portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [two-guard comparison](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison) now distinguish her crying-style appraisal from steadier personal congratulations. The institutional waiting remark is Shuka’s address to Sena, without verified earshot, reply, hiring or recruitment outcome. This evidence belongs to Shuka’s performed voice in the Sena ending.

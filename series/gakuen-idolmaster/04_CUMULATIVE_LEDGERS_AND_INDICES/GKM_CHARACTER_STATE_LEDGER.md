@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon write-through and written Event 024 attribution; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -893,3 +893,7 @@ Temari’s request to Hiro, Misuzu’s own decision about lunch, Sena’s two di
 ## Rinami's first-year intervention, Q515 — 2026-12-02
 
 **STRENGTHEN** the existing first-year state with Rinami's own recorded initiative. She voices concern inwardly, tries a hesitant approach, commands the others to stop and explains the audience-centered reason more steadily. This is evidence of several capacities in one exchange before her childhood acquaintance produces her. A lost-patience explanation, deliberate strategy or felt duty remains open, as does a stable new leadership identity. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)
+
+## Shuka’s competition, apology and encouragement — 2026-12-02
+
+PRESERVE the written distinction between protecting her reputation, remembering her fans’ sadness and enjoying the certainty of easy-mode games. Her apology to an unknown Misuzu precedes proof of the junior’s strength. Her later teaching qualifies her objection to strengthening a rival. STRENGTHEN the performed contrast between expressed admiration and brief personal congratulations in the Sena ending. The cause of that contrast and her private emotional state remain OPEN. The gaming preference supports a particular risk strategy, while family life, finances, food and romance remain unestablished. [Accepted full-person portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md)

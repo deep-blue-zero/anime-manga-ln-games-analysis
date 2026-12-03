@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.5"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-15 — source-to-analysis audit corrections (GKM-SAA-076, GKM-SAA-265); perceptual review open"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-15"
 revision_note: "v2.5 correction (source-to-analysis audit 2026-11-15; transitions REVISE in scope and STRENGTHEN): the SUGAR FLAVOR commu row now names both non-additive C4 commu versions (GKM-SAA-076); AV-HKNE-R88-05 records the Kanae step backgrounds as AV-C staging evidence (GKM-SAA-265); no media identity changed"
 status: "active; Phase-3 character audiovisual crosswalk complete at 13/13"
@@ -582,3 +582,7 @@ Event 017 uses its original Japanese game upload for three parts. Event 018 uses
 ## Rinami Q515 source and recording — 2026-12-02
 
 The Japanese original SpTFR02Ew64 carries parent guard [273.700, 345.600). The picture packets map the attended child [10.534, 82.432) to [273.701, 345.599) on the original clock, while sound retains its separately verified packet alignment. Source Lock 1.2 revision 88 Event 013 main-01 supplies the assigned dialogue and voices at L470–616, with fade at L624. The pre-guard collective L462 and present-day L623 receive no perceptual credit. [Exact edition and inspection accounting](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s two Sena-ending source joins — 2026-12-02
+
+SRC-0026, Sena Dear 028–037, public recording jcGJEob4Was, has SHA-256 21073da5e0c7ca1d2ee3198a61356c751297002cd8ea3f3900421f5af51bfae5, 652,245,802 bytes and duration 4,608.401 s. A joins original [4491.000, 4515.000) to child [4.017, 28.017), shift 4486.983 s. B joins original [4575.000, 4584.000) to child [5.435, 14.435), shift 4569.565 s. The four own turns join revision-88 Sena037-01 L15–21 and L99–112. The minute between guards remains excluded. SRC-0016 is a separate Misuzu compilation and cannot be substituted for her unverified welcome. [Full identity and scope record](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s8)

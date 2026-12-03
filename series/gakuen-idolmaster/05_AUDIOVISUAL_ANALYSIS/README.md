@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-26 — added guarded SyngUp support comparisons"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Audiovisual analysis
@@ -104,3 +104,7 @@ Four further P0 and three central P1 answers cover rehearsal planning, practice 
 ## Rinami's first-year classroom intervention — 2026-12-02
 
 One guarded recording resolves Rinami's P0 Q515. It distinguishes inward concern, hesitant mediation, a forceful interruption and the subsequent fan-centered explanation. The command's exposed opening and scored continuation have separate backing positions. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s two backstage registers and individual sufficiency — 2026-12-02
+
+Shuka’s [accepted supplementary portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison) provide her character-specific retrieval route. Two exact Sena-ending guards distinguish crying-style appraisal from steadier congratulations. This available speech comparison satisfies individual Gate E for the bounded portrait. The earlier MC and separate Misuzu welcome retain written scope, while her personal singing and the cause of the contrast remain open. These supplementary guards do not change the thirteen historical Phase 3 packages or numbered dispatch counts.

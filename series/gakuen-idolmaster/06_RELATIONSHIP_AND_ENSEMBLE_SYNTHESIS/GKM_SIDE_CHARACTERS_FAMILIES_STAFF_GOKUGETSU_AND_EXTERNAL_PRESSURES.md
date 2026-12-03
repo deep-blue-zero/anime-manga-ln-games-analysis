@@ -13,9 +13,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: '2.2'
-revised: '2026-11-25'
-revision_note: '2026-11-25. Routes Rinha’s independent purpose and her distinct roles as fan, mentor and participant to the distributed Phase 6 dossier. Earlier revision: Source-to-analysis audit 2026-11-15 targeted corrections (REVISE / STRENGTHEN / OPEN): merges the Juo father, 十王社長 and Ryuusei Juo into one entity, adds route-scoped family, staff, Gokugetsu/961 and secondary-figure evidence, and records China household gatekeeping as OPEN; all other content unchanged'
+version: '2.3'
+revised: '2026-12-02'
+revision_note: '2026-12-02. Adds bounded Shuka professional, peer and teaching evidence in section 7.9 with current supplementary portrait routing. Earlier revision: 2026-11-25. Routes Rinha’s independent purpose and her distinct roles as fan, mentor and participant to the distributed Phase 6 dossier. Earlier revision: Source-to-analysis audit 2026-11-15 targeted corrections (REVISE / STRENGTHEN / OPEN): merges the Juo father, 十王社長 and Ryuusei Juo into one entity, adds route-scoped family, staff, Gokugetsu/961 and secondary-figure evidence, and records China household gatekeeping as OPEN; all other content unchanged'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -1088,6 +1088,14 @@ Promoting each into a named dossier would reduce retrieval quality rather than i
 
 ---
 
+## 7.9 Shuka’s selective competition and chosen instruction — 2026-12-02
+
+**STRENGTHEN at Source Lock 1.2.** Shuka complicates the idea that a professional horizon acts on students only through evaluation or recruitment. She openly avoids some contests because losing hurt her fans and threatens her standing. Her easy-mode game preference makes that risk strategy unusually concrete. Yet she apologizes to an unknown Misuzu before the junior has displayed any strength, and the later aftermath reports substantive advice and shared singing after she has objected to making her rivals stronger. A concern for reputation explains important choices without explaining every act of consideration.
+
+Her relation to each junior also changes the professional encounter. Sena has beaten her at school and remains a rival she would rather meet from a position of certainty. Misuzu challenges her estimate, while Misuzu and Temari later testify that she had much to teach. Rinha has to prompt the few words Shuka brings them before the contest. In the Sena winning ending her crying-style appraisal and steadier personal congratulations now have independently accepted hearing. That contrast establishes two performed ways of giving another idol attention. Recovery, managed register and the change in context remain possible explanations.
+
+The [accepted full-person portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) gives the counterexamples and ordinary-life limits. Its [source and scope companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md) keeps twenty written objects, alternative winners and the two guarded Sena-ending utterance pairs separate. The Misuzu-specific welcome retains written scope. The Sena remark is Shuka’s personal anticipation of meeting at 100 Pro, with earshot, reply and hiring unverified. Her reported shared singing and Sena’s remembered one-song impact supply testimony about music, without a personal sung sample. The original Phase 6 priorities above remain historical. Shuka now has an independently accepted supplementary portrait at the declared boundary.
+
 # 8. External pressure taxonomy: what kind of outside force is actually acting?
 
 The filename's phrase 'external pressures' needs analytical precision.
@@ -1395,7 +1403,7 @@ Mashiro, fans, workers, vendors, ordinary-course clubs, and unnamed observers pr
 
 # 13. Priority side-character authority map
 
-The tiers record the side-character pass's original priorities. Kaya Rinha's completed reconstruction is routed below.
+The tiers record the side-character pass's original priorities. Kaya Rinha's completed reconstruction is routed below. Shuka’s later supplementary [portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [bounded source record](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md) are accepted at revision 88, without changing the original tiers.
 
 ## Tier S - dedicated Phase 6 reconstruction
 

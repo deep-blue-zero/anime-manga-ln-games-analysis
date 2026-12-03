@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — later Carbon perceptual material, Kanae package and current Rinha routing"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Music, MVs and visual performance
@@ -75,3 +75,7 @@ Ume and Kotone have their own short quotes before Saki's emphatic L254 quotation
 ## Scoring Rinami's classroom command — 2026-12-02
 
 The backing drops away around the strained onset, exposing the breath. A new backing and percussive accent enter during the sustained shout, giving the command an exposed beginning and scored continuation. Authored cue timing and listener estimates retain separate evidentiary roles. The extremely faint final music tail remains open. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Backing around Shuka’s backstage speech — 2026-12-02
+
+The two Sena-ending guards contain speech, with contextual backing and audience sound. A has an authored inst-jsna-004 assignment whose apparent phrasing change is described differently by the listeners. B has authored serios-002 and low-level cheers, heard with differing salience. No stems or calibrated loudness were measured. Sena’s recollection of one song and the juniors’ report of shared singing establish testimony about Shuka’s musical work, without supplying an identified personal sung sample. [Score context and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)

@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.18"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — SRC-0093 priority support scene adjudication; Phase 6 Rinha completion at the admitted boundary; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Systems I + II and Kaya Rinha evidence matrix"
 ---
 
@@ -1015,3 +1015,7 @@ Misuzu says she also had fun and Hiro describes the effort in her own terms. Hir
 ## Rinami's Q515 appeal to classmates — 2026-12-02
 
 **STRENGTHEN** Rinami's own intervention in the first-year dispute. Her outward appeal, command and explanation reach the named classmates, whose gasps, apologies and agreement are separately attributed context. Their responses establish what they say in the exchange. Surprise, persuasion, courtesy, private motive and the wider class's participation remain distinct unresolved questions. The later class-representative statement is outside this recorded guard. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#reactions-and-the-closing-acknowledgment)
+
+## Shuka’s differentiated professional relationships — 2026-12-02
+
+Sena is the school victor whom Shuka would rather avoid in an audition and the named recipient of her recorded congratulations. Misuzu receives an apology before a test of her ability, then challenges Shuka alongside Temari and later receives permission to enter professional life at her own pace. Those juniors report actual instruction after Shuka initially objects. Rinha prompts Shuka to voice her own pre-contest wish. In Hiro’s ending Oboro gives the individual closing address. The alternatives are not one biography. Shuka’s Sena waiting remark establishes personal anticipation, without verified earshot, reply or institutional hiring. [Branch-specific source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s7)

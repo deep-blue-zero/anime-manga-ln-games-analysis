@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
@@ -1592,3 +1592,7 @@ At Source Lock 1.2 revision 88, N01/N02 join Event 017 main-03, N03/N04 main-04,
 ## Rinami Q515 primary locators — 2026-12-02
 
 Event 013 main-01 places Rinami's inward concern and resolve at L470/L479, outward approach at L484/L501, command and authored sound changes at L533–556, fan-centered explanation at L580–589, and final acknowledgment at L612–616. The source at L568–576 assigns three contextual gasps whose authored onset order differs from numerical line order. The recording report preserves the corrected attribution and guarded fade. [Pinned script and original intervals](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s written and recorded locators — 2026-12-02
+
+The twenty-object revision-88 census separates the four central chapter objects, thirteen alternative winning epilogues, Event 028 part 04 attendance testimony and two aftermath context objects. Retrieve Sena Dear 030 L342–516 for teaching, audition avoidance, fans and game preferences. Misuzu Dear 030 L114–302 establishes the apology before a stranger proves her ability. Misuzu Dear 031 L418–583 and Misuzu Dear 032 L17–142 distinguish the unofficial result, initial reluctance and actual subsequent instruction. Misuzu Dear 034 L324–430 separates Shuka’s request from Rinha’s prompting. Sena Dear 037-01 L15–21 and L99–112 join the two recorded guards. Misuzu Dear 037-01 L99–111 and Hiro Dear 037-01 L95–110 retain distinct closing speakers and written scope. [Pinned S1–S8 locators](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s1)
