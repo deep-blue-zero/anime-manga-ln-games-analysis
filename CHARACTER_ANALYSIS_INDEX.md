@@ -375,7 +375,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
 | [Kujo Ume](characters/index/tokyo-7th-sisters.md#kujo-ume) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kujo-ume@game` | — |
 | [Kuonji Shizuka](characters/index/tokyo-7th-sisters.md#kuonji-shizuka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kuonji-shizuka@game` | — |
-| [Kuramoto China](characters/index/the-idolmaster.md#kuramoto-china) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:kuramoto-china@mobile-game-phase-3-core` | 倉本千奈 |
+| [Kuramoto China](characters/index/the-idolmaster.md#kuramoto-china) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:kuramoto-china@mobile-game-phase-3-core` | 倉本千奈 |
 | [Kuranosuke Iwanami](characters/index/chiramune.md#kuranosuke-iwanami) | Chiramune light novel | `chiramune:kuranosuke-iwanami@light-novel` | — |
 | [Kurena Kukumila](characters/index/86-eighty-six.md#kurena-kukumila) | 86 - Eighty-Six original light novels | `86-eighty-six:kurena-kukumila@original-light-novels` | クレナ・ククミラ |
 | [Kuribayashi](characters/index/rent-a-girlfriend.md#kuribayashi) | Main manga continuity | `rent-a-girlfriend:kuribayashi@manga` | — |

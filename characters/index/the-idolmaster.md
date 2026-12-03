@@ -546,7 +546,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Entity aliases:
   - 倉本千奈 (ja, ORIGINAL_SCRIPT)
 
-#### Subject: Gakuen Idolmaster mobile-game Phase-3 core
+#### Subject: Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph
 
 - Analysis subject ID: `the-idolmaster:kuramoto-china@mobile-game-phase-3-core`
 - Series: `gakuen-idolmaster`
@@ -556,9 +556,11 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `kuramoto-china-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through China's Dear Idol route (Dear 001-037), the Produce 003 final and selection branches, Kanae's Dear route in the China-winning state, numbered events (including 002, 007, 011 and 025), support stories and song communications at Source Lock 1.2 revision 88. Each track keeps its own scope; Produce outcomes are conditional branches. Recorded-delivery claims are limited to the identified Japanese editions and guarded windows it names; individual duet takes, organizers' approval and her conduct after a sustained rupture with family or Producer remain open.; continuity `gakuen-idolmaster-mobile-game`
   - `kuramoto-china-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-06-kuramoto-china` — GKM CORE 06 KURAMOTO CHINA](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/06_KURAMOTO_CHINA/GKM_CORE_06_KURAMOTO_CHINA.md)
+  - [`gkm-v2-monograph-kuramoto-china` — GKM V2 definitive monograph: Kuramoto China](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md)
 
 <a id="kuroi"></a>
 
