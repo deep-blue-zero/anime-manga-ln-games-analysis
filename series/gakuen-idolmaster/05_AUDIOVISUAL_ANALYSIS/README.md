@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-26 — added guarded SyngUp support comparisons"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Audiovisual analysis
@@ -42,6 +42,8 @@ Start with the character's home for current findings and the original analytical
 Supporting measurements live in `SUPPORTING_DATA/` where data exist. Textual-core AV revision addenda remain beside the [textual analyses](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/). The [current-state map](../CURRENT_STATE_AND_CORPUS_MAP.md) governs project progress; the [rebuild register](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TARGETED_REBUILD_CANDIDATES.md) records the closed Hiro/Misuzu documentary and measurement scope alongside their remaining perceptual dependencies.
 
 Five guarded SyngUp support scenes add twelve separately scoped P0 answers for Temari, Misuzu, Hiro and Sena. The comparison records Sena’s voiced inner encouragement, the score and represented duet, and the separate terms of the telephone truce. The dispute over Misuzu’s pronunciation, the continuity of the first backing and the audibility of the ringtone remain visible. [Guarded SyngUp comparison](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+Two retained Japanese game uploads support ten intervals and nine person-specific answers. The report locates the independent listening, sampled pictures, cue joins and open edges. [Scoped recording adjudication](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
 
 [Subsequent story-event playback](GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md) covers five guarded parts of Events 002, 003, 004 and 008. It records scoped corrections to performed dialogue, music placement and staging.
 
@@ -94,3 +96,15 @@ The current perceptual and historical baselines cover the distributed voice-anal
 [Carbon propagation](GKM_CARBON_PROPAGATION.md) links the current reading for all fifteen character packages. The [proposition register](GKM_CARBON_PROPAGATION_REGISTER.tsv) gives the exact claim routes. Follow the [claim transitions](GKM_CARBON_CLAIM_TRANSITIONS.tsv) to the scoped decisions and the [recording crosswalk](GKM_CARBON_RECORDING_IDENTITY_CROSSWALK.tsv) to editions, hashes and clocks.
 
 [Café, cinema and nickname follow-up](GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md) records three later excerpts beyond the sealed Carbon accounting.
+
+## Hanami Saki's seven-scene review and individual sufficiency — 2026-12-02
+
+Four further P0 and three central P1 answers cover rehearsal planning, practice turns, food and praise, Sena's role, cake and peer networks, quoted repertoire and a lunch invitation. Saki's individual Gate E and definitive portrait passed separate reviews. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami's first-year classroom intervention — 2026-12-02
+
+One guarded recording resolves Rinami's P0 Q515. It distinguishes inward concern, hesitant mediation, a forceful interruption and the subsequent fan-centered explanation. The command's exposed opening and scored continuation have separate backing positions. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#recording-and-inspection-scope)
+
+## Shuka’s two backstage registers and individual sufficiency — 2026-12-02
+
+Shuka’s [accepted supplementary portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#received-sena-backstage-comparison) provide her character-specific retrieval route. Two exact Sena-ending guards distinguish crying-style appraisal from steadier congratulations. This available speech comparison satisfies individual Gate E for the bounded portrait. The earlier MC and separate Misuzu welcome retain written scope, while her personal singing and the cause of the contrast remain open. These supplementary guards do not change the thirteen historical Phase 3 packages or numbered dispatch counts.

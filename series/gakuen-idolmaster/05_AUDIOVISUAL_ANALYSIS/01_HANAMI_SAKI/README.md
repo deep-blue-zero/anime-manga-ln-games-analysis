@@ -10,10 +10,12 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25"
+last_updated: "2026-12-02"
 ---
 
 # Hanami Saki — audiovisual analysis
+
+**Current sufficiency — 2026-12-02.** Saki's individual Gate E is satisfied at Source Lock 1.2 revision 88. Independent review separately passed the definitive portrait's self-containment and source fidelity. [Read Hanami Saki](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md). The [seven-scene recording report](GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) files four further P0 and three central P1 answers across eight guarded windows, with peer-only F04 identified. The song baseline retains its edition and isolated-voice limits.
 
 **Current Event 012 evidence.** Saki projects her call and criticizes the inefficiency she has been watching as a friend. She offers instruction as an order to become her pupil, and the listeners distinguish her firm condition for withdrawing the offer. Lilja’s explicit request for Saki to teach her supplies the response in this exchange. Saki’s use of 免罪符 echoes Lilja’s inward word for the player. No in-story access follows from the echo. Saki’s recalled demand that Sumika tell her everything is direct and weighted. Later she says she had noticed the change in a respected rival and could not see its trigger. She says she wanted to help if something kept Sumika from trying despite wanting to. The listeners hear a brighter shift on calling the others her friends. The earlier pressure, the later account, and Sumika’s response have their own evidence. [Guarded Event 012 adjudication](../GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
@@ -25,7 +27,7 @@ Two later event scenes distinguish Saki’s shift from coach to opponent and her
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
-Start with the integrated baseline. Use the textual core and AV addendum together for the character reading.
+Use the current recording report and Carbon successor alongside the integrated baseline. The definitive monograph synthesizes the character model, and the textual core and AV addendum retain its source-facing development.
 
 | Purpose | Files |
 | --- | --- |

@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.17"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon write-through and written Event 024 attribution; written Event 023 revision"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -881,3 +881,19 @@ Ume’s renewed initiative in Event 006, challenge in support 2-0047 and revised
 ## Five guarded SyngUp support scenes
 
 Temari’s request to Hiro, Misuzu’s own decision about lunch, Sena’s two distinct invitations and the separate dream and waking states display different permissions and consequences. Source boundaries keep a present action, a represented action, and a future proposal distinct. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Events 017 and 018 recording follow-up — 2026-11-30
+
+**STRENGTHEN.** Sena’s comic request and quieter ordinary-life theory are both recorded, alongside her later account of practiced discipline. Mao’s inward comparison and public advice separate, and in rehearsal she proposes adapting the work. Rinami voices her earlier doubts and the closing answer. Hiro’s authored narration, in-role surprise and non-stage disclosure have different audiences. Sumika speaks for her own capacity and later qualifies what she believes about Hiro. These are scene-specific states. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+## Saki in seven further guarded scenes — 2026-12-02
+
+**STRENGTHEN** the current Saki model through her own performance in Q536, Q593, Q649, Q793, Q492, Q580 and Q718. She moves among planning, insistent volunteering, ordinary praise, role-specific judgment, an exception for a sister's cake, inherited repertoire and a vulnerable friendship claim. Each scene preserves its own state. These observations establish no single event-to-support chronology, stable motive or completed future plan. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#verification-and-interpretation)
+
+## Rinami's first-year intervention, Q515 — 2026-12-02
+
+**STRENGTHEN** the existing first-year state with Rinami's own recorded initiative. She voices concern inwardly, tries a hesitant approach, commands the others to stop and explains the audience-centered reason more steadily. This is evidence of several capacities in one exchange before her childhood acquaintance produces her. A lost-patience explanation, deliberate strategy or felt duty remains open, as does a stable new leadership identity. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#disposition-and-remaining-limits)
+
+## Shuka’s competition, apology and encouragement — 2026-12-02
+
+PRESERVE the written distinction between protecting her reputation, remembering her fans’ sadness and enjoying the certainty of easy-mode games. Her apology to an unknown Misuzu precedes proof of the junior’s strength. Her later teaching qualifies her objection to strengthening a rival. STRENGTHEN the performed contrast between expressed admiration and brief personal congratulations in the Sena ending. The cause of that contrast and her private emotional state remain OPEN. The gaming preference supports a particular risk strategy, while family life, finances, food and romance remain unestablished. [Accepted full-person portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md)

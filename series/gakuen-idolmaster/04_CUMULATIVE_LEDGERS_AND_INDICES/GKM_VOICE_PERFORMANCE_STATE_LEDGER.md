@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -530,3 +530,19 @@ Ume is tentative in proposing delegation and more eager when renewing her work. 
 ## Five guarded SyngUp support scenes
 
 The guarded voice evidence includes Misuzu’s own statement of enjoyment, the hesitant invitation and answer, Sena’s heard inner encouragement, Temari’s distinct inward surprise, the telephone-rendered reply and the contrasted voices of the dream. In-story earshot remains a separate question where it is not established. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Guarded delivery in Events 017 and 018
+
+Listeners differ on the breathy onset in Mao’s inward transition. Sena’s reply belongs to the separate overt exchange. The closing interview’s narration label and Mao-assigned cue are distinct from Rinami’s answer. One listener kept the narration role separate while noting the resemblance to Mao. At the rehearsal boundary, Hiro’s full caption is visible at child 97.600 s. The audio reports support only a possible onset within the guard. Later Hiro’s mock lament gives way to a plain wish to talk after Sumika explains her earlier avoidance. Mao’s depicted sleep leaves her earshot open. [The advice and its listeners](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [Who proposes changing rehearsal](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#who-proposes-changing-rehearsal) · [Two disclosures with different audiences](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences).
+
+## Saki's seven delivered comparisons — 2026-12-02
+
+**STRENGTHEN** Saki's scene-dependent register variation. Her flattered response to Kotone's rehearsal tease, eager acceptance of Rinami's further news, role-specific address to Sena and extended startled reaction to the rejected friend label have distinct contexts. In the lunch scene, her emphatic defense follows the refusal and her settled-plan announcement follows the peers' exchange. The observed sequence supplies no further consent. Q580's short quotation retains its dialogue status. [Scoped evidence and limits](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
+## Rinami's Q515 vocal sequence — 2026-12-02
+
+**STRENGTHEN** the scene-specific contrast among Rinami's inward concern, faltering outward appeal, forceful command, steadier explanation and closing acknowledgment. The music exposes the command's onset and re-enters during its continuation. Her throat-clear and final word complete inside the cap. The closing interpretation and precise inward-voice processing remain open. [Exact recorded intervention](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s heard contrast within Sena’s ending — 2026-12-02
+
+STRENGTHEN the scene-specific contrast between A’s crying-style positive appraisal and B’s steadier, lower, warmer congratulations. Both are backstage speech in the same Sena winning ending. OPEN retains recovery, deliberate register management, a changed object of attention, score context or their coexistence as possible explanations. The missing minute prevents a continuous-transition claim. The unassigned earlier MC and the separate Misuzu welcome have no new listening credit. [Recorded voice scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)

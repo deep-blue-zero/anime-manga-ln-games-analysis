@@ -126,3 +126,7 @@ HIRO-C09 stays moderate–strong with its route-specific counterexamples. Event 
 ## Five guarded SyngUp support scenes
 
 The received person scopes are Q766/A. The edition, lines, guard, supported observation and open alternative for each follow the paired report. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#received-person-specific-scopes).
+
+## Shinosawa Hiro in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q532 supports her narrated and in-role contributions plus later questioning under the play guard. Q533 supports the two different disclosed audiences. The recording does not establish offstage romance or a diagnostic ability. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending)

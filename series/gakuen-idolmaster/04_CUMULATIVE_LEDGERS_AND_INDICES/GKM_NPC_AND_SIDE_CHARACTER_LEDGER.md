@@ -5,13 +5,15 @@ document_type: "persistent ledger"
 version: "2.7"
 source_lock: "GAKUMAS V2 Source Lock 1.0"
 initialized: "2026-08-13"
-last_updated: "2026-11-15 — source-to-analysis audit corrections, including the Juo Ryuusei entity merge"
-status: "active; Rinha source/text, selected-mix and sampled-still pass delivered; listening, motion and dossier gate open"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+status: "active; historical source generations retained; accepted Rinha dossier and supplementary Shuka portrait routed"
 ---
 
 # NPC AND SIDE-CHARACTER LEDGER
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
+
+**Current routing — 2026-12-02.** The older dated Rinha paragraphs below record their original checkpoints. Her [accepted dossier](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) and [current AV reconciliation](../05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_CARBON_CHARACTER_RECONCILIATION_20261125.md) govern the later bounded completion. Shuka’s new accepted portrait is routed in the final dated entry.
 
 ## Schema
 
@@ -567,3 +569,7 @@ These rows mirror the corrected [side-character synthesis](../06_RELATIONSHIP_AN
 ## Five guarded SyngUp support scenes
 
 Temari calls out Rinha’s name during the outage. Misuzu’s voice comes through the phone and asks if Temari is all right. Misuzu proposes a truce for tonight, and Temari agrees until thunder stops. Participation by Rinha remains unestablished. This is Temari’s contextual address only for Rinha, whose accepted distributed dossier and recorded source limits have their own entries. [Guarded SyngUp adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#a-telephone-truce-through-thunder).
+
+## Murasame Shuka’s accepted person-level portrait — 2026-12-02
+
+The supplementary [full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA.md) and [source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance) now fulfill Shuka’s independently reviewed person-level responsibility at Source Lock 1.2 revision 88. Her public bravado, fan-conscious defeat avoidance and game preference coexist with an early stranger apology and substantive later teaching. The two Sena-ending utterance pairs add a heard expressive contrast, with its private cause OPEN. The unofficial margin, personal repertoire, separate Misuzu delivery and ordinary-life unknowns remain bounded. Event 028 attendance testimony gives her no scouting action. Earlier dated ledger rows retain their own source and analytical generation.

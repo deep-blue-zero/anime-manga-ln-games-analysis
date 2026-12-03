@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-11-25 — later Carbon perceptual material, Kanae package and current Rinha routing"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
 ---
 
 # Voice acting and dialogue
@@ -74,3 +74,19 @@ Ume’s tentative proposal to let Rinami do all the thinking gives way to renewe
 ## Five guarded SyngUp support scenes
 
 Five matched guards distinguish direct speech, heard inward language, telephone rendering and the voiced roles inside the dream. The scene that represents shared singing has its own limits and different reported score boundaries. [Guarded SyngUp adjudication](GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Recorded voices in Events 017 and 018
+
+Mao’s voiced inward comparison and her spoken advice have different audiences. The closing interview separates a narration label, an assigned Mao voice cue and Rinami’s answer. Hiro moves from narration to the added role, then asks about the change after the play. The stage voices prompted differing reports of reverberation. [The advice and its listeners](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners) · [The camera turns toward Rinami](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami) · [The voices of the altered ending](GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-voices-of-the-altered-ending).
+
+## Saki's praise, surprise and assertion — 2026-12-02
+
+Saki's flattered, singsong rehearsal answer, eager reception of news about Ume, bright closing answer to Sena and extended startled cry at the rejected friend label supply distinct ordinary spoken performances. The report distinguishes Temari's inward reactions from Saki's audible initiative and the peers' overt replies. [Recorded Saki scopes](01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+
+## Rinami's inward concern and outward command — 2026-12-02
+
+The recorded changes distinguish inward concern from a faltering outward approach, forceful command, steadier explanation and final throat-clear/acknowledgment. The opening voice processing and whether the ending is self-conscious, poised or playful remain unsettled. [Recorded classroom review](08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
+
+## Shuka’s appraisal and personal congratulations — 2026-12-02
+
+In the Sena ending, A’s high, strained crying-style speech, sniffles and softer sigh differ from B’s steadier, lower, warmer and comparatively unhurried congratulations. The independent accounts hear Juuou Pro, じゅうおうプロ, for the printed 100 Pro. This is the pronunciation of this recorded line. Private feeling, intent, earshot and a reply remain open. The earlier extended MC has no cue-specific hearing here. [Exact voice comparison](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#what-the-contrast-supports)

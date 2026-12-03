@@ -744,6 +744,8 @@ The mature rule is:
 
 The correction remains incomplete. She still enjoys directing people and can fold care back into competitive goals.
 
+**STRENGTHEN — recorded care and a chosen exception (2026-12-02, Q649 and Q492).** In support 2-0041 part 02, Saki explains how she varies ingredients for Ume's circumstances. Rinami reports what Ume has said at council. Saki's eager response and acceptance of further news make the praise personally valuable, while the perfect-older-sister gloss belongs to Saki. Ume is absent and her motives remain open. In Event 009 part 05, Saki explicitly makes an exception to her sugar rule because Ume made the cake. Her warm appraisal gives way to unsettled speech about Ume's closeness with Lilja. Kotone supplies the teasing description. The peer conversation in F04 occurs without Saki. The sample establishes no continuous tasting gesture or later response to that conversation. [Recorded caring and boundary cases](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#caring-praise-and-boundaries)
+
 ## 6.3 Overtraining is not simple recklessness
 
 Saki often knows more than the people around her about training and recovery. Her dangerous behavior arises when the emotional urgency of the goal overrides the model she otherwise understands. The throat injury is important because she diagnoses the mistake accurately after making it.
@@ -1120,6 +1122,8 @@ The trio’s friendship is made from correction, teasing, food, massage, singing
 
 The friends correct the process while affirming the relation. Reciprocal specialization is a stable friendship form for Saki, not a lesser one.
 
+**STRENGTHEN — planning, rivalry and the friendship label (2026-12-02, Q536, Q593 and Q718).** The recorded Event 019 rehearsal keeps each contribution distinct. Temari says that concentrating on singing reassures and motivates her. Saki assesses Temari's endurance and offers backup. She gives Kotone the pre-solo opportunity to use her dancing and audience work while Temari recovers. Kotone's appreciative appraisal is inward, followed by an audible tease. Saki answers with the flattered, singsong delivery the listeners describe. Temari's closing remark permits affectionate and irritated readings, and the enacted performance remains open. In support 1-0001 part 02, Saki volunteers after Temari and presses to go first. The trainer allocates the turns, and Temari's private reactions have a player audience. In support 3-0000 part 02, Temari declines lunch and Kotone states her cafeteria habit before Saki offers boxed lunches. Both peers reject the friend label. Saki's prolonged startled response gives way to defending her own use of it. Temari tells her to think what she likes, Kotone teases, Temari denies embarrassment and Saki then declares the plan settled. Her announcement supplies no further assent or attendance. [Rehearsal and training](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#rehearsal-and-training) · [Repertoire and shared time](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
+
 ## 12.4 Rinha is a distorted mirror
 
 Rinha’s accusation that Saki is fake touches the exact shame Saki already carries. Their later alliance suggests that the conflict is not simply protagonist versus villain. Rinha exposes a possible Saki without secure relationships; Saki exposes what Rinha cannot obtain by copying technique.
@@ -1140,6 +1144,8 @@ Sena is Saki’s idol origin and later training ally. Her collapse after produci
 - **Role-specific trust (support 3-0089, C4).** Saki inspects Sena as Ume's producer, declines to judge her producing ability yet, and calls her a fine student-council president and `わたしが期待していた十王星南` (`adv_csprt-3-0089_03.txt` L45–L57). Disappointment in one role does not erase respect in another (§22 target 7, in part).
 
 The wording here is coordinated with the narrowing of the Sena core §25 / SENA-C40 (GKM-SAA-027), which belongs to the Sena core.
+
+**STRENGTHEN — trust is specific to the role (2026-12-02, Q793).** The support 3-0089 part 03 recording distinguishes Saki's recognition of the president she hoped to see from her still-open judgment of Sena as Ume's Producer. Saki says she does not intend to stop the arrangement immediately. Sena draws the earlier-disappointment implication, thanks her and returns to their promise. Saki answers as a junior and renews her own promise. The bright terminal declaration is heard before the cap. The prior incident, general non-interference and eventual fulfillment remain unestablished. [Recorded recognition and its limits](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#caring-praise-and-boundaries)
 
 ## 12.6 Tsubame makes Saki prove individuality
 
@@ -1187,6 +1193,8 @@ This is only a hypothesis. It could be falsified if the actual compositions and 
 Saki’s language around non-personal songs is aggressive: take, challenge, make mine, sing my version. The text treats authorship as performance transformation rather than ownership of composition. She becomes herself not by avoiding common repertoire, but by making comparison unavoidable.
 
 *(2026-11-15, GKM-SAA-178; cross-reference.)* Saki also takes part in authorship for others: she helps shape Ume's challenge song and, in D-UME, commissions a later song for Ume with Sena (§9.4).
+
+**STRENGTHEN — repertoire used in dialogue (2026-12-02, Q580).** In the Event 026 part 03 dorm-room discussion, Ume and Kotone share the early collective line and each has a short quotation. Saki owns the emphatic quotation at L254. Ume proposes finding their own version. Saki agrees, rejects mere imitation and makes the closing GO MY WAY!! call at L307, heard before the upper guard. The brief pitched or chanted dialogue over the existing backing establishes how she frames an inherited song as a task for the group. It supplies no full rendition or isolated Saki vocal take. [Quoted repertoire in the recorded discussion](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md#repertoire-in-conversation-and-making-time-for-peers)
 
 ## 13.5 Vulnerability remains staged
 
@@ -1667,6 +1675,22 @@ Abbreviations. Event readings: E001–005, E006–012, E013–020, E021+ and E02
 **Verification targets (§22) after this integration.** Answered in part by the items above: 1, 3, 4, 7, 9, 13, 15, 17 and 18. Still open: 2, 5, 6, 8, 10, 11, 12, 14 and 16. Full SL1.0 integration remains a Phase-7 monograph task.
 
 ---
+
+## Phase-4/5 recorded-evidence pointers — 2026-12-02
+
+The seven later recording answers enter the core body at their substantive homes. Each is bounded to Source Lock 1.2 revision 88 and its separately identified recording.
+
+| Received question | Body location | Limit retained |
+| --- | --- | --- |
+| Saki P0 Q536, Event 019 part 03 | §12.3 | Temari names the singing benefit. Saki gives Temari recovery time and Kotone a dance/fan-work opportunity. Performance remains prospective. |
+| Saki P0 Q593, support 1-0001 part 02 | §12.3 | The trainer allocates turns and Temari's inward reactions remain hers. |
+| Saki P0 Q649, support 2-0041 part 02 | §6.2 | Ume is reported and absent. |
+| Saki P0 Q793, support 3-0089 part 03 | §12.5 | No immediate intervention is narrower than general approval of Sena's producing. |
+| Saki P1 Q492, Event 009 part 05 | §6.2 | F03 contains Saki. F04 is peer context only. |
+| Saki P1 Q580, Event 026 part 03 | §13.4 | Short dialogue quotations, with no full song or isolated vocal take. |
+| Saki P1 Q718, support 3-0000 part 02 | §12.3 | Saki's declaration comes last and gives no additional consent. |
+
+[Exact script and original recording locators](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
 
 # 22. Event and support-card verification targets
 
