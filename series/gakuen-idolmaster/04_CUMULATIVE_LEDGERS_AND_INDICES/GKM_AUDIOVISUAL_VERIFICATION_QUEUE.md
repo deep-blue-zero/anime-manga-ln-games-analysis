@@ -327,6 +327,8 @@ Remaining Phase-3 character AV queue: **none**. All 13 character baselines are c
 
 **Minimum readiness:** D01-D03, M01-M02, **M04 (`Cosmetic`)**, G01, G03, U01, and one contrastive common-song performance. `Cosmetic` is the required counter-sample for the working two-register hypothesis: theatrical/regnant crown versus glamorous/sensual contemporary-pop diva. Acquisition should stop once command, vulnerability, Producer register, group focality, glamorous/diva counter-register, and stylistic portability are answerable.
 
+**Current AV-SENA-M04 scope — December 3, 2026.** The request above records its historical acquisition question. The official work and singer credit and the recovered full-length program correspondence are now established at the scopes in the [current source qualification](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03). Performer-specific audition, official visual lineage and a rendered in-game performance retain their own evidence requirements. See PEND-024 for the exact edition residual.
+
 ## Tsubame AV queue — acquisition gate closed, 2026-08-17
 
 **P0 acquisition: STAGED / INSPECTION PENDING.** Dear 000–027 is represented by public 親愛度 0.5 plus contiguous 1–10, 11–20, and 21–27 compilations. `理論武装して`, `Campus mode!! [雨夜燕]`, and `クライアイ` each have the required song-commu/performance evidence staged; `理論武装して` additionally has the authored official MV. The late Dear packet supplies the summer H.I.F. Sena/Tsubame acted context.

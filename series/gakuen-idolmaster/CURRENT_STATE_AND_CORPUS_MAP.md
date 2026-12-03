@@ -269,7 +269,7 @@ The AV consolidation places each character's baseline, specialists, evidence and
 | 7 — Definitive Character Monographs | IN PROGRESS — Ume, Saki, Tsubame, Kotone, China and Hiro complete; seven numbered monographs pending; 31 person-level portraits complete at their declared boundaries, including Rinha’s Phase 6 dossier | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
 | 8 — Thematic/Institutional Synthesis | PENDING | `08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/` |
 | 9 — Full-series/adversarial audit | PENDING | `09_FINAL_READER_FACING_SYNTHESIS/` |
-| 10 — Legacy reconciliation/indices/release | PENDING | `10_RELEASE_MANIFEST_AND_ARCHIVE/` |
+| 10 — Legacy reconciliation/indices/release | PENDING — Document 27 is an active provisional comparative reference | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
 
 ## Phase 3 character state
 

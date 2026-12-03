@@ -281,6 +281,9 @@ A 2160p `The Rolling Riceball` capture (Drive `12UswhS3XfELuboQMZFtUQzXRu9JwUeRE
 
 ## Juo Sena / 十王星南 Phase 3 crosswalk
 
+**Current Cosmetic recording identity — December 3, 2026.** The [NexTone-delivered 257-second full-length upload](https://www.youtube.com/watch?v=-F2atEfFnF0) and the [official 156-second Game Size lyric video](https://www.youtube.com/watch?v=gS63yuCmW50) have distinct publication clocks. Recovered SRC-0380 / LP-MEDIA-119 (SHA-256 `a691062c56c0c7b7011360b882ff26ceeb378713b78871bc187444a42e88655c`) has strong whole-program correspondence to the credited full-length audio. The stream durations differ by 20 ms and the AAC and native decoded PCM differ. The exact master or encode lineage, official visual edition and any association with episode 020 remain open. The Carbon TSV lines for SRC-0380 and LP-MEDIA-119 preserve the old attribution limit and historical custody. [Technical comparison and source limits](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
+
 | internal source family | public identity / search target | confidence | note |
 | --- | --- | --- | --- |
 | `adv_dear_jsna_001`-`010` | `学マス 十王星南 親愛度 1-10` | high | request one complete compilation |
