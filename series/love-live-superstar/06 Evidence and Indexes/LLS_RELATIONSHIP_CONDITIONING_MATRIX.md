@@ -304,84 +304,100 @@ The duet remains a chosen relation between two active performers. Reaching/hand 
 ### Kanon → Sumire @ S1E04
 
 - **State:** curious peer → witness to vulnerable history → named recruiter/rival center.
-- **What Sumire activates:** Kanon's memory of her own fatalistic response to inability; initial self-sacrificial urge to give away center; later willingness to claim center and create a contest.
-- **Behavior:** follows/asks why center matters; witnesses embarrassing labor without rejecting Sumire; listens to audition history; identifies shared fate logic; recruits by name for specific expertise; refuses pity by making center contestable.
+- **What Sumire activates:** Kanon's memory of her own fatalistic response to inability; a proposed center concession, then a decision to try the role and invite rivalry. Care for retention, embarrassment and spotlight avoidance are compatible readings of the proposal (C175, C185, C205–207, C316–342).
+- **Behavior:** follows and asks why center matters; finds the recorded isopod part cute and memorable; receives a bottle before disclosure, listens to the history, compares her own fate logic, and recruits Sumire by name for knowledge/skills. The concession is never tried and shown to fail. Contestability offers recognition without guaranteeing a lasting selection system (C220, C242–271, C316–342, C368; F797–800).
 - **Speech effect:** shifts from ordinary peer curiosity to strategic formal `scout` register, then direct `奪いに来てよ`.
-- **Relational function:** recognition through challenge rather than consolation.
+- **Relational function:** specific recognition through a challenge; her own musical pleasure and chosen role remain part of the invitation (C052–056, C337–340). Chisato's G-attributed prompt and Keke's objection influence the route without becoming proven necessary causes (C208–210, C319–320; G §2.7E).
 - **Confidence:** high.
 
 ### Sumire → Kanon @ S1E04
 
-- **State:** peer/competitor whose center status reproduces Sumire's recognition problem, then person who understands/recruits her.
+- **State:** peer/competitor whose center status reproduces Sumire's recognition problem, then listener to her history and specific recruiter/rival.
 - **What Kanon activates:** comparison and frustration, embarrassment when private/showbiz underside is seen, then renewed agency when Kanon treats center as contestable.
-- **Behavior:** challenges Kanon's center entitlement; loses vote; later discloses history to Kanon; resists recruitment but converts acceptance into contractual banter; returns as rival/contributor.
-- **Uncertainty:** trust/intimacy beyond the center/recruitment problem remains early.
+- **Behavior:** proposes skill as a center criterion, rejects the 0-vote outcome, offers Kanon a bottle, discloses her history and later answers recruitment with contractual banter; returns as rival/contributor (C164–166, C181–198, C256–271, C345–365; F797–800). C162's earlier objection remains unassigned; Kanon's center status is real without treating her entitlement as objective or Sumire's claim as automatically correct.
+- **Uncertainty:** the bottle is specific hospitality before disclosure, not proof of general kindness, repentance or deep trust. Ambition, humor, pleasure and companionship may coexist; intimacy beyond this problem remains early. Her pre-invitation replay engagement also prevents an entirely passive-rescue account (C324; F982; G CLM-11).
 - **Confidence:** high locally.
 
 ### Keke → Sumire @ S1E04
 
 - **State:** eager recruiter → offended defender of school-idol seriousness → conflict partner/member.
-- **Behavior:** rushes Sumire toward membership; argues charisma matters; reacts intensely to `amateur/easy` framing; summons her to roof; acknowledges demonstrated dance competence; ultimately accepts her return.
-- **Conditioning:** Keke becomes rougher/more punitive in speech when Sumire devalues a practice Keke treats as deeply serious.
+- **Behavior:** rushes toward membership, praises ability before the dispute, argues charisma matters, defends school idols against `amateur/easy` devaluation, summons Sumire to the roof and acknowledges the repeated task. Final co-presence supports renewed work, not proof the grievance is wholly resolved (C092–117, C123–132, C168–171, C272–304, C361–365).
+- **Conditioning:** Keke becomes rougher and threatens comic punishment when a valued practice is devalued; threats are not executed punishment. Her organizing, fan pleasure and hard practice remain ordinary purposes, not merely service to Kanon (C272–304).
 - **Confidence:** high.
 
 ### Sumire → Keke @ S1E04
 
 - **State:** initially sees Keke as less technically trained school-idol beginner; later confronts Keke as defender of the domain.
-- **Behavior:** implicitly/explicitly positions professional background above Keke's amateur status; demonstrates Keke's learned dance with ease; maintains show-business pride.
-- **Counterpressure:** Keke's refusal to accept `amateur` as `unserious` forces Sumire's professional hierarchy into open conflict with school-idol identity.
+- **Behavior:** invokes professional background and readily repeats a task Keke says she practiced hard; maintains show-business pride. This locally acknowledged skill is not a full flawless routine or universal ranking (C299–304). Sumire requests apology relay at C272, Kanon reports it at C278, and Sumire reiterates it at C294; she also attends the summons rather than simply refusing contact.
+- **Counterpressure:** Keke's refusal to equate amateur status with unseriousness brings the hierarchy into open conflict. Skill recognition and unresolved value disagreement coexist; Kanon's C273 summary omits C266's amateur phrase, which does not prove deliberate protection.
 - **Confidence:** high locally.
 
 ### Keke → Kanon @ S1E04
 
-- **Address transition:** S1E03's requested intimacy is now enacted: Keke uses bare `かのん` repeatedly.
-- **Group role conditioning:** continues to elevate Kanon as center and attribute less measurable charisma/`華`; prior `スター`/`夢` valuation is a likely relational bias and must be retained when interpreting this judgment.
-- **Complementarity:** Keke accelerates recruitment; Kanon regulates pace.
+- **Address continuity:** the accepted S1E03 local uptake continues in repeated everyday bare `かのん`. It is not a newly established first use or an unconditional future address law.
+- **Group role conditioning:** continues to prefer Kanon as center and invokes charisma/`華`. Prior `スター`/`夢` valuation makes relational preference a plausible influence; `恐らく` marks the later aura explanation as conjecture, not a measured deficiency or cause of all votes (C168–171, C191–192).
+- **Complementarity:** Keke accelerates recruitment; Kanon clearly addresses her at C102 and an anonymous pace-check follows at C103. G assigns the check to Chisato, so Kanon-only pace regulation is not secure here. Keke separately objects to the proposed center concession, influencing later discussion (C102–103, C208–210; G §2.3C).
 - **Confidence:** high.
 
 ### Kanon → Keke @ S1E04
 
 - **State:** established close collaborator.
-- **Behavior:** gently checks Keke's recruitment overreach (`ちょっと待とうか`); later shares investigation/decision-making around Sumire.
-- **Relational function:** Kanon increasingly acts as pacing/social-boundary counterweight to Keke's enthusiasm without rejecting the underlying goal.
+- **Behavior:** clearly addresses Keke at C102 during accelerated recruitment; asks and discusses Sumire's place, and later relays the apology/history. The categorical wording does not assign disputed C103 to Kanon (C102–103, C205–211, C273, C278).
+- **Relational function:** they exchange concerns about recruitment, seriousness and center rather than divide permanently into accelerator and regulator. Kanon proposes concession; Keke objects. Shared work allows reciprocal influence without proving either helper indispensable.
 - **Confidence:** high.
 
 ### Kanon → center role @ S1E04
 
-- **State:** role initially imposed/selected by others → consciously accepted because Sumire makes the role meaningful as contest.
+- **State:** nominated/selected by others, with embarrassment and resistance to automatic leadership, then consciously tried as her own role in a contest Sumire helps make meaningful (C175, C185, C337–340).
 - **Behavior:** first willing to surrender it; later says `センターやってみようって` and invites Sumire to take it.
-- **Implication:** authority/centrality becomes relationally constituted rather than pure self-promotion.
+- **Implication:** relational influence accompanies an independent role claim and already stated pleasure in performing; it does not require self-promotion to be illegitimate or her own desire to disappear (C052–056, C337–340).
 - **Confidence:** high episode-locally.
 
 ### Sumire → group @ S1E04
 
 - **Entry state:** instrumental/opportunistic—group is a route to Love Live stage/fame/center.
 - **Break state:** 0-vote result makes non-center membership feel meaningless; exits.
-- **Re-entry state:** specific skill recognition + ongoing center rivalry + group need; returns and begins teaching.
-- **Model implication:** belonging is not yet unconditional, but no longer requires immediate guaranteed centrality.
+- **Re-entry state:** specific skill recognition, contestable center and group need accompany return and an instructive stance (C326–365). Before the invitation she already attends the summoned roof, offers the bottle and privately engages with the public replay (C256–271, C285–304, C324; F797–800, F982).
+- **Model implication:** renewed work does not require an immediate guarantee of center. Practical ambition, skill, pleasure and companionship remain compatible; durable membership, an equal selection policy and teaching effectiveness are OPEN. The final seasonal cheers and Chisato's shoulder lean retain ordinary shared pleasure (F1069; C361–365).
 - **Confidence:** high.
 
 ### Headmistress → Ren @ S1E04
 
 - **State:** superior authority continuing to bound Ren's gatekeeping.
 - **Behavior:** explains rooftop access through need/effort and says taking a place from people trying to work is not good; invokes Ren's mother as presumed supporter of that principle.
-- **Effect:** separates mother's ethical memory from any claim that maternal legacy grants Ren present veto authority.
+- **Effect:** bounds Ren's current gatekeeping through an effort/place norm and presumed maternal agreement. The question is the headmistress's moral argument, not independent evidence of the mother's actual position, private history or Ren's conversion (C309–313).
 - **Confidence:** high for interaction; deeper family meaning open.
 
 ### Ren → Kanon/Keke @ S1E04
 
 - **State:** continued school-idol-specific opponent after institutional partial recognition.
 - **Behavior:** can imagine supporting the girls in another activity but not school idols; predicts they cannot currently win Love Live.
-- **Relationship distinction:** opposition is directed toward the chosen form/practice, not total rejection of the girls' effort or personhood.
+- **Relationship distinction:** her explicit conditional offer constrains a total anti-effort/person-rejection account, without resolving every private motive. Formal polite wording can still be severe and hurtful (C049–058).
 - **Confidence:** high.
 
 ### Institution → Kanon/Keke @ S1E04
 
 - **State:** conditional challengers → recognized association with space/resources despite missing first place.
-- **Evidence:** special award/public response yields `同好会`, room/key, rooftop.
-- **Implication:** institutional legitimacy is responsive to achievement but not reducible to the original single ranking threshold.
+- **Evidence:** student retrospective explanation links the special award/public response with `同好会` recognition; room/key and rooftop access are shown. This does not supply the full unseen ruling or an exhaustive followers-only cause (C034–047).
+- **Implication:** legitimacy and useful resources are not reducible to the original first-place threshold. Kanon's continuing results promise remains; this is neither unrestricted approval nor proof Ren agrees (C046–047, C332–334, C309–313).
 - **Confidence:** high.
 
+
+### Chisato → Kanon @ S1E04
+
+- **State and own purpose:** dance specialist and friend helping by choice while retaining her own dance goal (C011, C201–204).
+- **Behavior and speech:** models steps, joins play/pranks, answers Kanon's concern about her time, and later supplies a G-attributed reminder of Kanon's own earlier experience (C123–132, C201–204, C319–320; G §2.7E). G also attributes the recap and doorway finding at C297 to her, followed by Kanon C298 (G §2.1, §2.7C).
+- **Function and limit:** craft, support and companionship influence action without making her the hidden sole author of Kanon's choice. Continued time cost and future support remain OPEN.
+- **Confidence:** high for chosen help/text and visible craft; voice allocations remain G-attributed.
+
+### Kanon → Chisato @ S1E04
+
+- **State:** accepts useful expertise while recognizing Chisato has her own work and time.
+- **Behavior:** raises the burden of repeated help, receives Chisato's voluntary answer and later prompt, and shares playful/celebratory contact (C201–204, C316–322; F1069).
+- **Function and limit:** reciprocal friendship includes concern, work and pleasure; it neither makes support compulsory nor enrolls Chisato as a member. Kanon's C316–318 comparison and C322 claim to understand remain her own alongside the reported prompt; complete understanding is not independently certified.
+- **Confidence:** high for the exchange; G attribution governs the offscreen prompt.
+
+**Other ordinary relations and source limits:** the dark-haired shrine attendant is distinct from Sumire and serves customers; her relationship to Sumire is unknown. C254 is the counter charm request, C255 a separate bench remark, and C256–257 the bottle-context offer/thanks; no exact transfer instant or contents are required (F797–800; G §2.7B). A passerby asks station directions (C215–217). These people have immediate purposes beyond the core recruitment. OP/ED ordinary pleasure is presentation, not a demonstrated plot-day outing or future membership. C162 is unassigned; categorical election wording is appeal reported/student emcee, with G's Chisato allocations explicitly attributed if mentioned. Text, stills and G hearing remain separate witnesses.
 
 ---
 
