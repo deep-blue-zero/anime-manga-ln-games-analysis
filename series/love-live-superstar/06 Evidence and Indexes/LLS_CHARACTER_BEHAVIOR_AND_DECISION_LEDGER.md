@@ -239,9 +239,9 @@ S1E02 shows that Ren's opposition is not merely procedural. Her explicit stake i
 
 ### LLS-BHV-KANON-001 — STRENGTHEN / REVISE TO MEANING-SENSITIVE GENERALIZATION
 
-- **New evidence:** a sparsely populated morning attempt that Kanon expects to be safe still fails once she connects singing to the festival's first-place requirement.
+- **New evidence:** a sparse morning attempt still fails in the festival context. G assigns the later morning/fewer-people expectation to Aria. The first-place condition supplies consequential context; the evidence does not expose a single automatic inner trigger.
 - **Revision:** the trigger is not simply physical stage size or current audience count. Anticipated consequential evaluation can spread backward into preparation contexts.
-- **Current rule:** **self-relevant singing + anticipated consequential evaluation / downstream stakes → elevated risk of vocal-performance block**, even before the formal stage itself.
+- **Current rule:** **self-relevant singing with anticipated consequential evaluation / downstream stakes can raise the risk of failed entry**, including preparation before the formal stage. This is a source-bounded working model, not a diagnosis or a sufficient explanation of every attempt.
 - **Evidence:** `00:41–00:59`; `02:31–03:09`.
 - **Confidence:** high.
 
@@ -267,9 +267,9 @@ The obligation-checking tendency can become self-erasing when Kanon concludes th
 
 ### LLS-BHV-KANON-009 — Relational scaffolding can restore action without eliminating uncertainty
 
-- **Trigger:** high-stakes public performance remains unavoidable, but failure has an explicit contingency and trusted people/audience support become salient.
+- **Trigger:** Kanon chooses continued work and stage attendance after considering withdrawal; failure has an explicit contingency and partner/supporter presence becomes salient.
 - **Observed response:** moves from repeated self-reassurance to 「歌える / 一人じゃないから」 and enters the duet.
-- **Key condition:** the successful configuration includes Keke's fallback plan, Keke's physical co-presence, visible supporters, crowd light, and extensive prior practice.
+- **Key condition:** the successful local configuration includes Keke's fallback plan, co-presence and later bare-name call, visible supporters, crowd light and extensive prior practice. The plan does not prove Keke could in fact carry the entire number alone.
 - **Limitation:** do not reduce this to “friendship cures stage fright”; durability and necessary/sufficient conditions remain open.
 - **Evidence:** `16:11–16:21`; `18:06–18:53`.
 - **Confidence:** high episode-locally / medium longitudinally.
@@ -320,7 +320,7 @@ Keke's `気持ち` orientation continues to coexist with disciplined practice. C
 
 ### LLS-BHV-CHISATO-004 — Support can include deliberate withdrawal from the focal relationship
 
-- **Trigger:** Kanon/Keke have enough technical support for the moment and need to function as the actual stage pair.
+- **Trigger:** Chisato explicitly values time for the two performers; her own lateness, dinner, practice and chosen dance priority also remain part of the current context.
 - **Observed response:** Chisato leaves, explicitly saying time for the two of them matters because they will stand onstage.
 - **Model implication:** care does not require permanent proximity/control.
 - **Evidence:** `11:06–11:21`.
@@ -332,6 +332,12 @@ Keke's `気持ち` orientation continues to coexist with disciplined practice. C
 Ren immediately interprets possible public failure as reputational harm to Yuigaoka. The quality/prestige model remains the strongest current formulation.
 
 ---
+
+### S1E03 ordinary choices, limits and counterexamples
+
+Kanon can enjoy dressing/posing and still reject circulation of the images; appreciation of help does not imply consent to an upload. The helpers' accessory and photography play, Keke's rough excited「たまんねえ」and Chisato's net/likes suggestion (G attribution) make both pleasure and misattunement visible. Minor accessory-turn speakers remain generic.
+
+Keke's sign/blade craft and naming pleasure, fandom distraction, appetite, reflective disclosure, exertion/fatigue and stage vulnerability coexist. Her explicit star/dream valuation is directed to Kanon; reciprocal trying and chosen stage partnership need not copy those labels. Chisato supports while pursuing her own dance results and managing capacity; Ren monitors and leaves; Sumire's reported mishap/repair has consequences without a proved rescue intention. These local actions constrain broad behavioral rules.
 
 ## S1E04 rules and revisions
 
