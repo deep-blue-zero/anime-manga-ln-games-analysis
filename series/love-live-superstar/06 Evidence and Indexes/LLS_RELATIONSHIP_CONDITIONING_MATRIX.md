@@ -110,11 +110,13 @@ This is a modeling ledger, not a shipping chart. Intimacy, admiration, dependenc
 
 ## S1E02 directional updates
 
+Evidence for this S1E02 update: corrected Japanese text and clean retained stills from the fresh GPT source audit; performed voice, motion and sound details are attributed to the [existing independent S1E02 AV review](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E02_INDEPENDENT_AV_DEEP_READING_V2_4.md) (`CONTINUOUS_AV`, declared 1 fps visual sampling with native-still supplementation), not firsthand GPT audition. Qualitative timed reports are used proportionately; exact phonetics, subbeat synchronization and private motives retain their limits. See the [S1E02 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E02_GPT_AUDIT_RECONCILIATION_V2_4.md) for source locators and claim transitions.
+
 ### Kanon → Keke @ S1E02
 
 - **State:** emerging reciprocal collaborator/co-author/trainee partner.
 - **What Keke activates:** protective advocacy remains, but Keke now also draws out Kanon's own qualified school-idol interest and gives her creative material to translate.
-- **Behavior:** defends project, restrains Keke's impractical transfer idea, values Keke's words, composes from them, trains/runs beside her.
+- **Behavior:** defends the project, restrains transfer, apologizes for failed advocacy and receives Keke's kindness response. She treasures words, uses a dictionary, presents the unfinished demo to Chisato and revises, rests and finishes; later joins Keke's dawn run. Kanon supplies the AV-attributed positive game/rhythm reframing.
 - **Speech effect:** can thank/receive Keke's explicit person-specific choice and can admit interest with qualifiers rather than collapse into non-answer.
 - **Boundary function:** Kanon increasingly supplies feasibility, form, and social-boundary checks to Keke's forward drive.
 - **Confidence:** high.
@@ -123,42 +125,42 @@ This is a modeling ledger, not a shipping chart. Intimacy, admiration, dependenc
 
 - **State:** recruiter → specifically chosen collaborator.
 - **What Kanon activates:** Keke's school-idol project becomes person-specific; meeting Kanon becomes part of why Yuigaoka matters.
-- **Behavior:** explicitly says she wants to begin with Kanon, supplies lyrics, accepts shared training, asks to hear Kanon's singing.
-- **Speech effect:** highly direct relational statements; at performance uncertainty, answers `歌えるかな` with collective imperative `響かせましょう`.
+- **Behavior:** calls Kanon kind after the failed-helper apology, explicitly chooses beginning with her, supplies a worked bilingual notebook and accepts training. At the bridge she asks to see/hear singing here after offered data; individual annotation authorship and Keke's entire prior listening history remain unestablished.
+- **Speech effect:** explicit choice and the polite volitional/hortative `響かせましょう`, not a grammatical imperative. Repetition after embarrassment can enable and pressure; neither perfect sensitivity nor coercion is established.
 - **Confidence:** high.
 
 ### Kanon → Chisato @ S1E02
 
 - **State:** familiar friend now treated as trusted specialist.
-- **Behavior:** asks for dance instruction and relies on Chisato's expertise; also answers Keke's invitation on Chisato's behalf because Kanon sees the music course as an obligation.
+- **Behavior:** asks using familiar `ちぃちゃん`, receives willing help, commissions choreography and entrusts the unfinished headphone demo to Chisato. Kanon answers Keke's membership invitation on Chisato's behalf because of music-course status; no rule making that status incompatible with idols is demonstrated.
 - **Uncertainty:** the latter may be respectful protection or presumptive limitation; keep open.
 - **Confidence:** high for trust/expertise; medium for autonomy interpretation.
 
 ### Chisato → Kanon @ S1E02
 
 - **State:** familiar friend → coach/supporter of Kanon's active project.
-- **Behavior:** initially recommends de-escalating workaround; once asked, provides serious instruction and evaluates Kanon's composition positively.
-- **Speech:** familiar teasing remains available inside practical support.
+- **Behavior:** performs Manmaru/roundness play, researches Ren among music-course peers and returns favorable testimony; proposes a workaround, then willingly teaches and evaluates the draft as carrying Keke's feelings and Kanon's character. That is her response, not GPT's heard verification of musical identity.
+- **Speech:** tuition teasing and direct instruction coexist. After Kanon blocks the invitation, the AV report describes a small exhalation/strained smile; relief, awkwardness and possible exclusion remain alternatives, not a known wish to join.
 - **Confidence:** high.
 
 ### Keke → Chisato @ S1E02
 
 - **State:** sees Chisato as both useful expert and possible school-idol recruit.
-- **Behavior:** asks her to teach and then directly invites her to join.
+- **Behavior:** joins the teaching request with respectful `千砂都さん`, invites her to join and explicitly accepts the regimen with `やりマス`; a recruitment wish does not make Chisato a member.
 - **Conditioning:** Keke's recruitment instinct generalizes rapidly to admired/useful peers.
 - **Confidence:** medium-high.
 
 ### Chisato → Keke @ S1E02
 
 - **State:** trainer toward inexperienced aspirant.
-- **Behavior:** responds to severe stamina weakness with diagnosis/training rather than exclusion; identifies rhythm as usable strength; refuses to lower standards.
+- **Behavior:** agrees to teach, assesses stamina, proposes progression, asks commitment, praises effort and retains the first-place standard. She rejects game/dance equivalence; Kanon supplies the rhythmic reframing. Her headphone evaluation recognizes Keke's feelings, but Keke is not shown sharing an equivalent audition.
 - **Relational function:** translates Keke's motivation into a sustainable practice regime.
 - **Confidence:** high.
 
 ### Kanon → Ren @ S1E02
 
 - **State:** peer institutional conflict becomes explicit jurisdiction/merit dispute.
-- **Behavior:** challenges not only Ren's treatment of Keke but Ren's right to determine what students may do; rejects workaround because it would concede excessive control.
+- **Behavior:** first seeks exploitable weaknesses, then challenges treatment of Keke and control of students' choices. Refusing the workaround includes school fairness, Keke's need, other-club respect and personal interest. A reported later glance toward Ren is reception, not established full understanding of her motive.
 - **Speech:** direct generalized fairness argument.
 - **Confidence:** high.
 
@@ -166,7 +168,7 @@ This is a modeling ledger, not a shipping chart. Intimacy, admiration, dependenc
 
 - **State:** gatekeeper toward would-be club founders.
 - **Behavior:** evaluates them as potential representatives of Yuigaoka and demands evidence of results worthy of the school's name; tells them to go elsewhere if they insist.
-- **Relational driver:** institutional prestige precedes personal knowledge of either girl.
+- **Relational driver:** her stated argument prioritizes institutional representation. Reported peer trust and maternal reference complicate a bully account without turning reported family context into an unconditional founder-mother mandate, private obsession or personal hatred. Browsing shows attention, not conversion/sabotage.
 - **Confidence:** high.
 
 ### Ren → headmistress @ S1E02
@@ -176,10 +178,39 @@ This is a modeling ledger, not a shipping chart. Intimacy, admiration, dependenc
 - **Implication:** Ren's rigidity is bounded by a hierarchy she currently recognizes.
 - **Confidence:** medium-high.
 
+### Kanon → family @ S1E02
+
+- **Behavior:** food singing, toast and greetings enter routine; she reassures Aria about leaving school, calls composition a friend's homework and asks about the father's-room dictionary. Eating does not prove a specific emotional response to mother.
+- **Confidence:** high for words/acts; exact short-turn voices bounded.
+
+### Family → Kanon @ S1E02
+
+- **Behavior:** mother/Aria offer puzzled replies, teasing, withdrawal concern, idol-interest surprise, Chinese-homework curiosity and meal/room-door attention. Father is described as translator; a partial adult view does not establish complete face/voice identification or personal lyric translation.
+- **Relational function:** resources and care coexist with interruption/comic incomprehension, not a featureless refuge or unanimous audience.
+- **Confidence:** high for specific support; unspoken intentions open.
+
+### Kanon → ordinary-course classmates @ S1E02
+
+- **Behavior:** requests signatures under club-freedom language and insists they do nothing wrong when peers voice risk.
+- **Uncertainty:** no signed majority mandate or removal of practical exposure is demonstrated.
+- **Confidence:** high.
+
+### Ordinary-course classmates / music-course observers → Kanon/Keke @ S1E02
+
+- **Behavior:** petition witnesses anticipate discovery/music-course attention; classroom listeners react to sleepy mathematics. The AV review describes two music-course observers' warmer expressions at later practice.
+- **Uncertainty:** caution is not idol contempt, anticipated reprisal is not punishment, and a few reactions do not prove universal course attitudes or institutional conversion. Individual peer clauses remain unassigned.
+- **Confidence:** high for specific responses; wider social inference provisional.
+
+### Sumire → passersby / idol media @ S1E02
+
+- **Behavior:** poses with a crêpe, shifts from reported high self-presentation to lower location aside and reacts to shoppers naming the phone idols `サニパ`.
+- **Uncertainty:** seeking notice is plausible; scouting purpose, rival rank/entry and a Kanon-facing information relationship are not established. Manmaru play and Ren inquiry belong to Chisato.
+- **Confidence:** medium for purpose; high for the bounded scene/report.
+
 ### Headmistress → Ren @ S1E02
 
 - **State:** higher institutional authority.
-- **Behavior:** validates concern for school musical pride only after denying Ren the authority to prevent ordinary-course musical interest; severs mother's status from present decision.
+- **Behavior:** denies power to stop ordinary-course musical interest and cuts off the unfinished mother appeal, while retaining music as school pride and setting a first-place activity-permission condition. Right to try versus formal recognition is a contextual gloss, not a complete administrative code.
 - **Effect on Ren:** reduces gatekeeping jurisdiction without eliminating excellence pressure.
 - **Confidence:** high.
 

@@ -95,7 +95,15 @@ Do not flatten a character into catchphrases. Voice is modeled as **register + p
 
 ## S1E02 voice updates
 
+Evidence for this S1E02 update: corrected Japanese text and clean retained stills from the fresh GPT source audit; performed voice, motion and sound details are attributed to the [existing independent S1E02 AV review](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E02_INDEPENDENT_AV_DEEP_READING_V2_4.md) (`CONTINUOUS_AV`, declared 1 fps visual sampling with native-still supplementation), not firsthand GPT audition. Qualitative timed reports are used proportionately; exact phonetics, subbeat synchronization and private motives retain their limits. See the [S1E02 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E02_GPT_AUDIT_RECONCILIATION_V2_4.md) for source locators and claim transitions.
+
 ### Shibuya Kanon
+
+#### Everyday play, task-talk and creative reception
+
+- Food lyrics (`カフェオレ`, `焼きりんご`, `トマト`, `ハンバーグ`) and the reported outside hamburger reprise recover musical pleasure before institutional struggle; family deadpan is a response, not uniform admiration.
+- 「ここです」 is a straight polite home-location punchline; 「宿題だよ / 友達から出された」 makes creative responsibility domestic task-talk. Completion moves from reported quiet 「出来た」 to repeated/window-call celebration and 「まだ朝は寒いなあ」, returning effort to ordinary life.
+- In the AV-attributed game exchange Kanon offers 「でも リズム感はあるってことだね」 after Chisato's dismissal; the optimistic reframing belongs here.
 
 #### Qualified-ownership mode
 
@@ -120,8 +128,8 @@ Do not flatten a character into catchphrases. Voice is modeled as **register + p
 
 #### Public-performance uncertainty
 
-- `人がいるから ここじゃ恥ずかしいよ` followed by `歌えるかな` preserves a softer/uncertain mode around being asked to sing publicly.
-- The 0.33-second low-level mixed-track interval after `歌えるかな` is AM evidence of a brief acoustic hinge, not a permanent vocal-delivery signature.
+- `人がいるから ここじゃ恥ずかしいよ` and `歌えるかな` retain public uncertainty after offered data; the AV report adds a preparatory breath before the ED, not completed new-song performance.
+- About 0.33 seconds is an ASS-boundary interval, not independently measured phoneme silence or a stable signature; mixed-track level alone cannot measure uncertainty.
 
 ### Tang Keke
 
@@ -138,29 +146,35 @@ Do not flatten a character into catchphrases. Voice is modeled as **register + p
 #### Relational directness
 
 - `どうしても私はかのんさんとスクールアイドルを始めたい` is unusually explicit about the desired partner.
-- At the ending, Keke answers Kanon's capability question with collective imperative language: `響かせましょう` rather than a long reassurance argument.
+- At the ending Keke uses the polite volitional/hortative proposal `響かせましょう`, not a grammatical imperative. Repeated `歌ってくれませんか` and wanting to see/hear her here preserve encouragement and pressure as alternatives; polite form alone does not settle affect.
+
+#### Exertion, comic self-description and multilingual limits
+
+- The AV report identifies four spoken `パタリ` as comic punctuation; 「今日はこのぐらいにしておいてやるデス」 supplies face-saving bravado beside exertion. Later running breath/absence of the gag support local development, not an infallible stamina profile.
+- Reported Mandarin in exhausted/private-counting moments supplements omitted subtitle events as `SUBTITLE_DIVERGENCE_SUSPECTED`; uncertain `真的` and `Three/ソレ` remain attributed readings, not silently corrected text or proof of regression/lost Japanese capacity.
+- `私`, self-name `可可` and plural `我々` are contextual resources, not a deterministic sincerity/weakness code: `可可とかのんさんなら` is confident. Plain `とっても優しい`, `始めたい`, `見たい` can intensify immediacy but do not prove emotional purity; `聴きたいデス` remains sincere on its face.
 
 ### Arashi Chisato
 
 #### Familiar teasing mode
 
-- With Kanon: `ちぃちゃんの授業料は高いよ` uses self-nickname and playful mock-transactional framing before sincere help.
+- With Kanon: `ちぃちゃんの授業料は高いよ` uses self-nickname/mock tuition before 「私でよかったら喜んで」. The overlap 「ちぃちゃんに・千砂都さんに」 gives Kanon's familiar and Keke's polite address in one request.
 
 #### Coaching mode
 
 - Becomes concise/direct around training: `できる？`, `続けていれば 基礎体力はついてくるから`, `そのあと並行で…`, `でも 2人の実力には合わせないよ`.
 - The directness is instructional rather than hostile.
 
-#### Positive diagnostic reframing
+#### Rhythm-game exchange and ordinary rhythmic play
 
-- After Keke's rhythm-game boast, Chisato salvages a usable observation: `でも リズム感はあるってことだね`.
-- Model implication: coaching speech can convert a comic deficit into a workable strength without denying the deficit.
+- The AV review assigns Chisato `それは意味ない`; Kanon follows with `でも リズム感はあるってことだね`. Chisato's regimen and first-place standard remain hers.
+- Chisato performs the Manmaru/roundness vocal-percussion and rap-like `ワタシ マンマルスキ` passage and delayed `ないYO` punchline. This playful teacher/researcher voice belongs to Chisato, not Sumire; exact exchange counts need not be asserted.
 
 ### Hazuki Ren
 
-- Formal/polite register continues while substantive content becomes harsher: `どうしてもやりたいのであれば 他の学校に行くことですね`.
+- Predominantly polite explanation can still exclude: `どうしてもやりたいのであれば 他の学校に行くことですね`. Plain `他校に劣るわけにはいかない` interrupts that pattern; the AV report describes lowered delivery, not a revealed private motive.
 - Uses institutional-value vocabulary rather than personal insult.
-- Under headmistress correction, response compresses to compliant `はい`; current voice model should include deference to recognized higher authority.
+- Ren answers `はい`; the AV report describes a softer/lower second reply and later Kanon glance. 「ですが母は…」 is unfinished: no exact maternal policy, unconditional founder premise, mental collapse or unique empathic comprehension follows from level/pitch alone.
 
 ### Yuigaoka headmistress
 
@@ -170,8 +184,8 @@ Do not flatten a character into catchphrases. Voice is modeled as **register + p
 
 ### Heanna Sumire
 
-- Public/comic mode includes stylized English/rap-like `YO` insertions in the Manmaru sequence and report (`ないYO`).
-- This is an attested performance/persona sample, not yet enough to define her private baseline.
+- In the separate crêpe-street scene, the AV report identifies Sumire's exaggerated high `おいしそー` and lower `場所が悪いみたいね`; `サニパ？` follows nearby phone viewers' admiration.
+- Manmaru rap/`ないYO` and Ren inquiry belong to Chisato. Sumire's contrast suggests self-presentation, not a proved scouting career, fixed private baseline or unseen Kanon relationship.
 
 
 ---
