@@ -15,6 +15,8 @@ last_updated: "2026-11-25"
 
 This record brings the November 24–25 local playback handoff into the project at the registered source boundary. The [original observation questions](GKM_CARBON_AV_OBSERVATION_PACKET.md) and [adjudication packet](GKM_CARBON_AV_ADJUDICATION.md) retain their original identifiers and purpose. The admitted script boundary remains [Source Lock 1.2](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261115.md), with the earlier locks retained at their historical boundaries. A1 governs Japanese script wording. Perceptual evidence can establish a recorded departure from that wording.
 
+**Later recording identity — December 3, 2026.** The earlier PEND-024 decision and counts below record their original receiving boundary. SRC-0380 is now supported at credited full-length audio-program scope. The exact master or encode lineage and the recovered visual edition remain open. [Current source qualification](12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) · [Current residual](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md#historical-edition-and-acquisition)
+
 ## Receiver integrity and inspection
 
 The receiver verified the three manifests and every listed payload, **144 + 23 + 4 = 171 files**. Milestones 1 and 2 had a separate verifier from the playback groups. The two-session follow-up on Hiro's anonymous WAV has its own coordinator seal. At intake, the live analytical base was `bf571a7d5d47cf845f6ead633eb41b568b6e9659`. The private observer records, packet and stream receipts and uncropped evidence remain in their retained working home. The public record contains claim-level analysis, evidence identities and retrieval coordinates.

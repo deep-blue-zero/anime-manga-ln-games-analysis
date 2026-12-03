@@ -18,6 +18,10 @@ parent_authority: GKM_CORE_12_JUO_SENA.md
 
 # GKM CORE 12 — JUO SENA AV REVISION ADDENDUM
 
+## Cosmetic current-use — 2026-12-03
+
+Use SRC-0380 in SN-R03 at credited program scope. SN-R04’s stronger individual vocal and glamour-linked performance inferences require separate evidence. Episode 020 supplies written styling and an earlier unnamed cosmetics advertisement. Its link to the song remains open. [Current source qualification](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
 ## Carbon carry-forward — 2026-11-25
 
 A remembered authority figure's delivered voice, Sena's own interruption at the mirror and her actually public claims are separately aligned. The October/November corpus comparison revises the 100プロ readings to the named cue and speaker. The independently accepted 3-0086 experiment puts both deliberate joking and warm direct liking in one exchange; it leaves a durable romantic status open. [Current recorded-evidence scope](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md). Earlier accounting and source locks below describe their own revisions.
