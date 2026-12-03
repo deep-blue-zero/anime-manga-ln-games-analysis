@@ -115,7 +115,7 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 
 | Scope | Musical object | Japanese credit finding | Credited performer finding | Transition |
 |---|---|---|---|---|
-| S1E01 | `未来予報ハレルヤ！` finale | F1024–1025 name the insert, 作詞 宮嶋淳子, 作曲 EFFY, 編曲 山下洋介 and 歌 Liella! with five cast names | production performer credit; no character-by-character line allocation or current in-story group follows | **REVISE** title/production authority; preserve diegetic limits |
+| S1E01 | `未来予報ハレルヤ！` finale | no dedicated insert-song title credit located in the retained end-credit frames reviewed | no credit-based performer upgrade | **PRESERVE** existing identification; no new credit-authority claim |
 | S1E02 | unnamed recorded `Track 1` | no dedicated insert-song credit located in the retained end-credit frames reviewed | none established by credits | **PRESERVE** unnamed-demo status; do not back-project the later `Tiny Stars` title |
 | S1E03 | `Tiny Stars` | direct `挿入歌「Tiny Stars」` at ~23:14 | direct: 澁谷かのん + 唐 可可 | **STRENGTHEN** title/performer authority |
 | S1E04 | diegetic public-screen replay of `Tiny Stars` | no repeated `挿入歌` credit located in the retained S1E04 end-credit frames reviewed | performer/title identity remains inherited from the directly credited S1E03 source performance | **PRESERVE** replay identification; do not require re-crediting of short reused material |
@@ -128,6 +128,8 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | S1E12 | `Starlight Prologue` | direct `挿入歌「Starlight Prologue」` at ~23:16.35 | direct: `歌：Liella!`, with all five members listed | **REVISE** title from OPEN/`IN3-JP` locator-only identification to direct primary evidence |
 
 **Negative-finding limit:** “no dedicated credit located” means only that none was found in the retained end-credit frames reviewed from the canonical episode bundle. It does not assert that the musical object lacks an official title in external franchise metadata.
+
+**Later correction to the S1E01 row — 2026-12-02 (`LLS-GPT-AUDIT-REC-01`; [`LLS-CR-0047`](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md)).** The S1E01 audit/reconciliation located the credit that this 2026-08-26 pass did not: F1024–1025 name the insert, 作詞 宮嶋淳子, 作曲 EFFY, 編曲 山下洋介 and 歌 Liella! with five cast names. Credited performer finding: production performer credit; no character-by-character line allocation or current in-story group follows. Transition: **REVISE** title/production authority; preserve diegetic limits. The S1E01 row above remains the 2026-08-26 result. [S1E01 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E01_GPT_AUDIT_RECONCILIATION_V2_4.md)
 
 **Frozen-authority impact:** none. These corrections change source-identification/evidence status in this mutable ledger and the current corpus map; they do not alter the Season-1 prospective character/relationship endpoint frozen in `LLS_SEASON1_FROZEN_CHECKPOINT.md`.
 
