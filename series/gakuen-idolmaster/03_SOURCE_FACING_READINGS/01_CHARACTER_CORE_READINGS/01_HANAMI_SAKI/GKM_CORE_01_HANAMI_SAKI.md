@@ -13,7 +13,11 @@ governing_continuity: "GKM_CONTINUITY_AND_STORY_STATE_MAP.md"
 created: "2026-08-13"
 revised: "2026-11-15"
 revision_note: "v2.2 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no v2.1 claim rejected): applies GKM-SAA-036–041, 104, 105, 108, 109, 114, 118–120, 162, 163, 168–178 and 279 and HSCA-045, 052, 129, 131 and 136, integrating cross-track, numbered-event and support-card evidence into the body as dated, A1-located additions, adding the Phase-4/5 integration pointers section and locators SAKI-L065–L075; no audiovisual evidence used"
-status: "canonical Phase-3 source-facing artifact; provisional, not a definitive monograph"
+status: canonical
+authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: canonical Phase-3 source-facing artifact; provisional, not a definitive monograph"
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 audiovisual_status: "textual and scripted-dramaturgy analysis complete; selected music/MV and dialogue-performance evidence requested but not yet inspected"
 ---
 
