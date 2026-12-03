@@ -349,6 +349,8 @@ The dorm should be modeled as a memory-bearing institution whose continuity depe
 
 # 14. `story_0088` — China and Hiro: the other person becomes an internal behavioral model
 
+**Guarded receiving for Hiro · 2026-12-03.** In Q792 Hiro delivers the two imagined China lines herself. China separately reports imagining Hiro enjoying a hard lesson. The two voices at L67 belong to China and Ume, while Hiro’s audible final wish concerns having an imagined Ume as well. The guard already carries China’s separate public person-part. [Guarded Hiro Q792](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q792-friends-as-imagined-models)
+
 China and Hiro attempt to imitate one another as a training exercise because Ume appears to be moving ahead of them. The comedy works because each discovers that the other's visible style is harder to reproduce than expected. Hiro's “China” and China's “Hiro” are bad surface performances, but the failure produces a deeper form of learning.
 
 Kanae encourages costume exchange and, with characteristic preparedness, somehow has correctly sized versions available. After spending a longer period together, Hiro says she understands China's charm more clearly and China says the same of Hiro. Both conclude that superficial imitation cannot reproduce the other's appeal.

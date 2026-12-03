@@ -521,7 +521,7 @@ Rinami leaves help available while Hiro tries to make the chocolate on her own. 
 
 ## Recorded moon-viewing and its remembered quarrel
 
-Temari thanks Misuzu for the blanket and tea offer, admits embarrassment and later questions whether they have made up. Temari owns the reservation that their old relationship has not wholly returned. She reacts more forcefully in the remembered argument than in her later appraisal. Her final deferral leaves a further reconciliation open. Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still plans to make Temari shine in her own way. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. One backing recedes around Temari's question and another enters near Misuzu's answer in part 01. Part 02 carries its heard backing across remembered and present turns. The exact upper-bound score change is unresolved. No observed rendition of the earlier song follows. [Guarded moon-viewing adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md).
+Temari thanks Misuzu for the blanket and tea offer, admits embarrassment and later questions whether they have made up. Temari owns the reservation that their old relationship has not wholly returned. She reacts more forcefully in the remembered argument than in her later appraisal. Her final deferral leaves a further reconciliation open. Misuzu points to their resumed shared life and agrees it has not returned to its old form. She says she will stop asking Temari to sing together and gives up the aim of being Temari’s wings. Misuzu still intends to use her own method to make Temari shine. She keeps her polite address even when her remembered reply is forceful. In the present she includes her own inaction in the account of what went wrong. One backing recedes around Temari's question and another enters near Misuzu's answer in part 01. Part 02 carries its heard backing across remembered and present turns. The exact upper-bound score change is unresolved. No observed rendition of the earlier song follows. [Guarded moon-viewing adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md).
 
 ## Ume’s proposals, relationship labels and terms of approach
 
@@ -590,3 +590,17 @@ Lilja moves from stalling under technical questions to a single practicable prom
 | CX3 China Q779 | V1/V2. Recollection, reassurance and invitation turn to different social work. | Kotone’s two nonlexical sounds leave private meaning open. No later classroom carrier enters. |
 
 [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Hiro’s guarded shifts in purpose, audience and affect — 2026-12-03
+
+| Scoped stimulus and voice condition | Heard or seen within the guard | Limits and controls |
+| --- | --- | --- |
+| Q466 · surprise, competing group turns (V1/V2) | China and Hiro carry the L233 gasp, Ume and Hiro L342. Hiro’s spoken disappointment and willingness to start low are situated. | The group nameplate, displayed rank and exact decay have different warrants. |
+| Q679/Q792 · a pretend proposal and borrowed register (V1/V4) | Short audible ふり and Hiro’s own voiced imagined China establish active play. | China chooses the pretend tiff idiom. L67 in Q792 belongs to China/Ume. |
+| Q621 · a refusal followed by courtesy (V1/V2) | Temari’s voiced refusal and later breath catch and paused reply answer different prompts. The sampled blush belongs with thanks. | Hiro’s hypothesis is Hiro’s. The courtesy does not withdraw the label refusal. |
+| Q737 · general definition followed by plural address (V1/V2) | Lingering emphasis on いま and warm address. In this mix there is no discernible Ume under six authored captions. | Samples and performer assignment do not resolve an alternate audio build. |
+| Q484 · response to a question about bathing (V0/V1) | A spare refusal changes to explanation and warmer desire for soothing. Two voices answer at L284. | Hiro’s preference persists, and only Ume and China carry the shared response. |
+| Q722 · voiced appeal under embarrassment (V1/V2) | Hiro asks about friendship and directs L124 to Ume. Sampled cheek color and reported vocal shyness are separately evidenced. | Voice L125, authored gaze L130. Listener disagreement on degree remains. |
+| Q724 · effort and mutual incomprehension (V1/V2) | Reported nonlexical responses with positive Misuzu/Misuzu/Hiro stems at L97/L122/L130 and warm invitation. | The actorId omissions, second Misuzu sound disagreement, continuing bed and cap before reply remain explicit. |
+
+[Dialogue evidence and lane limits](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording identifiers](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)

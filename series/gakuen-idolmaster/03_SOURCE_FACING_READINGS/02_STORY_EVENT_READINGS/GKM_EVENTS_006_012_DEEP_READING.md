@@ -204,6 +204,8 @@ The event therefore converts inherited hospitality from a background lifestyle i
 
 ### Event 006 thesis
 
+**Guarded receiving for Hiro · 2026-12-03.** Q484 covers part 04, at a different interval of the Q483 parent. Hiro’s account of tiring warmth and expression of wanting to be soothed describe the same preference. Ume first objects. China reformulates the need and recalls Rinami’s advice. China and Ume jointly say they were happy. Ume reports that she may have an idea, and Hiro accepts the thanks without understanding what has occurred to her. The earlier part and later event plan retain their separate evidentiary roles. [Guarded Hiro Q484](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q484-rest-as-what-hiro-wants-from-a-bath)
+
 > **Creative energy becomes production only when it is answerable to a recipient.**
 
 Ume provides motion, China provides resources and hospitality, Rinami provides recipient-centered method, and Hiro provides the decisive user perspective. None of the four functions is sufficient alone.

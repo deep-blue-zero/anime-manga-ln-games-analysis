@@ -620,6 +620,8 @@ Temari's transition from guarded hesitation to internal delight, then to explosi
 
 # 17. `story_0068` — Hiro and China: intimacy experimented with as a social form
 
+**Guarded receiving for Hiro · 2026-12-03.** In Q679 China supplies the proverb and Hiro uses it to propose a pretend quarrel. The compact voiced clarification and named wish for more closeness are Hiro’s own. China’s willingness and her choice of the idiom remain the distinct response already recorded for her. The end of the cap still concerns a proposal. [Guarded Hiro Q679](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q679-a-pretend-quarrel-for-more-closeness)
+
 **Sources:** 20 + 20  
 **Participants:** Hiro, China, Ume; Saki referenced/observed  
 **Functions:** explicit friendship, imitation of conflict, social experimentation, humor
