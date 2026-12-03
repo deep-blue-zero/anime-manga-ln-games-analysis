@@ -882,3 +882,15 @@ The older formulations and V1 source remain in place. **STRENGTHEN** China’s a
 ## Misuzu’s moon-viewing pledge — 2026-12-03
 
 **REVISE** the English attribution in support 3-0033 part 01 and its Q733 analytical copies. The subject and the method at L137 belong to Misuzu. She tells Temari, “I’ll make you shine in my own way.” Temari asks what she means at L147. At L157 Misuzu says Temari need not understand and returns to the moon-viewing. **PRESERVE** HSCA-097’s attribution of the L114 reservation to Temari, the renounced proposals at L124 and L130, and both people’s own guarded P0 answers in parts 01 and 02. The actual method, Temari’s assent, its eventual outcome and OPEN-MISUZU-08’s separate commercial-reunion question remain **OPEN**. [Pinned part 01 L101–164](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0033_01.txt#L101-L164) · [Guarded Q733 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md#misuzu-gives-up-one-role-and-keeps-an-aim).
+
+## Shinosawa Hiro’s bounded recorded claims — 2026-12-03
+
+| Earlier reading under test | Transition and basis | Material limit |
+| --- | --- | --- |
+| Hiro seeks difficulty in each ordinary setting | **REVISE** through Q484 and Q724. She can prefer relief and defend enjoying exertion. | The bath is a recipient preference, not event authorship. The infirmary gives no recovered ability or Misuzu assent. |
+| Overall entrance position makes Hiro a poor pupil | **REVISE** through Q466 and Dear 001. Near-bottom overall result, perfect written and zero practical have different scopes. | The second-lowest claim is reported in the event. No readable display confirmation or later rank follows. |
+| A friend’s thoughts are available to Hiro | **COMPLICATE** through Q679, Q792 and Q621. Hiro proposes, imagines and extrapolates. Each friend can speak on different terms. | Temari’s reply to thanks leaves her label refusal in force. |
+| A first-time claim or quiet recording determines the whole friendship | **REVISE** through Q722/Q737/Dear 035. China’s home first and Hiro’s self-report differ. Hiro’s later present affection and revised understanding have separate conditions. | One edition leaves Ume’s captions without discernible Ume voice. The other gives her immediate reassurance. Adult outcomes remain open. |
+| The gyaru explanation elicits Hiro’s pleasure | **REVISE** through support 3-0073 part 03 L156/160/171/180. Sumika recognizes Hiro first, Hiro celebrates and Sumika then describes a disposition. | Written order, with no new performance claim. |
+
+[Reviewed portrait and coordinates](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md) · [Recorded test and alternatives](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)

@@ -339,9 +339,11 @@ Ume's room is comparatively tidy. China assumes a maid must explain it; Hiro has
 
 # 12. `story_0010` — the trio explicitly becomes “friends”
 
-China invites Ume and Hiro home and says this is the first time she has brought school friends into the house. Hiro then asks whether Ume and China are actually her friends because she has never had friends before and does not know how to classify the relationship.
+**Guarded receiving for Hiro · 2026-12-03.** China’s L43/46 describes inviting school friends home for the first time. Hiro asks at L52 and explains at L74 that she believes she has never had friends. Ume reassures her before China gives reasons of her own. At L124, Hiro says China is saying embarrassing things and asks Ume for help. L125 is voice and L130 gaze. The selected record supports a blush and differing judgments about the degree of shyness in her voice. The later 3-0050 part 03 has its own edition. [Guarded Hiro Q722](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q722-looking-for-an-answer-at-chinas-house)
 
-Ume answers immediately. China goes further, listing things she likes about Hiro until Hiro becomes embarrassed and asks Ume for rescue. The scene is important because the friendship label is not applied by narration from above; it is negotiated by participants who have unequal experience with friendship itself.
+China invites Ume and Hiro home and says this is the first time she has brought school friends into the house. Hiro asks whether Ume and China are her friends. She says she has never had friends before and gives that as her reason for being unsure.
+
+Ume answers immediately. China goes further, listing things she likes about Hiro until Hiro becomes embarrassed and asks Ume for rescue. The scene is important because the friendship label is not applied by narration from above; it is negotiated by participants who describe different firsts and give their own answers.
 
 Part 2 shows the trio's ordinary lunch rhythm and bodily inequality. Ume wants dodgeball; China refuses because she expects bodily destruction; Hiro is curious precisely because it sounds dangerous. They still eat together.
 
@@ -349,7 +351,7 @@ Part 3 closes with shared post-training exhaustion. China suddenly calls after t
 
 ### Claim transitions
 
-- **Hiro — PROMOTE/STRENGTHEN:** lack of prior friendship is explicit in this support boundary and should be treated as a real social-history claim.
+- **Hiro — REVISE:** Hiro’s account of having had no friends explains why she asks at the home visit (part 01 L52–74). In the separate Dear track, an anonymous former university classmate’s letter leads her to reconsider whether she had friends there (`adv_dear_shro_035.txt` L134–140 and L189–270).
 - **Ume ↔ China ↔ Hiro — PROMOTE:** explicit friendship cluster with shared aspiration.
 - **China — STRENGTHEN:** she verbalizes affiliation readily and can articulate reasons for liking another person.
 - **Hiro — STRENGTHEN:** direct praise from friends produces embarrassment rather than detached curiosity.
@@ -465,6 +467,8 @@ Do not generalize Sena's statement into “Hatsuboshi student council is inheren
 ---
 
 # 18. `story_0016` — Class 1-2: care can overcorrect too
+
+**Guarded receiving for Hiro · 2026-12-03.** Q724 records Hiro’s report of collapse, Misuzu’s advice and Hiro’s stated intent to return. Misuzu asks about results and then suffering. Hiro makes the enjoyment of effort clear and later invites getting along across their differences. Three sourced nonlexical turns carry positive stems despite omitted actor fields. Folded hands are visible at the bounded sample, and the final invitation has no received reply. This is one of several different ways this story tests care. [Guarded Hiro Q724](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q724-enjoying-effort-and-inviting-company)
 
 Part 1 depicts a class that has learned to manage its difficult members collectively. Ume catches Hiro before she wanders; China attempts to collect Misuzu; eventually everyone is literally walking hand in hand. Misuzu interprets the image as proof they have become close.
 
@@ -727,7 +731,7 @@ The professional “wizard” role is explicitly a **performed responsibility**,
 
 ## Hiro
 
-**PROMOTE/STRENGTHEN** — no prior friendship is explicit within this source boundary; direct praise is socially destabilizing; physical-overexertion desire remains qualitatively distinct from outcome-driven effort; academic expertise does not imply natural pedagogy.
+**REVISE / STRENGTHEN** — Hiro says she has never had friends at the home visit, and direct praise embarrasses her. Her desire for physical exertion can be distinct from pursuing results, and academic expertise does not imply natural pedagogy.
 
 ## Rinami
 

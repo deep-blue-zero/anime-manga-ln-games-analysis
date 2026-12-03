@@ -145,6 +145,8 @@ The text gives two answers before any crisis strategy appears. First, idol work 
 
 # 3. The body is not metaphorical: Hiro begins close to a medical/functional floor
 
+**REVISE · 2026-12-03 · Hiro guarded evidence.** An intention to keep going has different force from a bodily report. In the bath scene Hiro gives a stable preference for doing nothing, explains fatigue and voices a warmer desire to be soothed. She is contributing the recipient’s need. Ume and China connect it to their own recollection. In the infirmary Hiro reports a collapse, wants to return and explains that the difficult attempt itself is fun. Misuzu’s warning is practical, and the guard contains no return to training. Event 014 offers a third condition, in which Hiro dislikes a kind of suffering she could impose on others. [Guarded Hiro Q484](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q484-rest-as-what-hiro-wants-from-a-bath) · [Guarded Hiro Q724](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q724-enjoying-effort-and-inviting-company)
+
 Hiro's bodily unsuitability is unusually concrete.
 
 Dear 001–007 repeatedly establish:
@@ -390,13 +392,17 @@ Rivalry creates **shared stakes**.
 
 ## 9.1 Friendship evidence from events and support stories, and cross-route notes (2026-11-15, GKM-SAA-104, GKM-SAA-108, GKM-SAA-219)
 
-**STRENGTHEN (HIRO-C11, HIRO-C29).** Support stories make Hiro's prior friendlessness direct biography and trace how the friendship develops:
+**STRENGTHEN · 2026-12-03 · Hiro guarded evidence.** Hiro’s near-bottom overall entrance result gives her a shared beginning with China and Ume, while her reported practical and written scores belong to a different measure. At China’s home Hiro asks whether the others are her friends. China’s first concerns inviting school friends to her home. Hiro’s earlier life enters through her own claim. Ume immediately reassures her, and China answers in terms specific to Hiro. In a different support conversation Hiro now defines friendship through present liking and enjoyment. She can say she will care for both girls even across possible future distance. Q722 and Q737 have different recordings and distinct Ume audio evidence. Dear 035 later gives Hiro separate grounds to reconsider her own account of having had no friends. [Guarded Hiro Q466](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q466-the-entrance-results-become-a-shared-start) · [Guarded Hiro Q722](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q722-looking-for-an-answer-at-chinas-house) · [Guarded Hiro Q737](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q737-friendship-in-the-present)
 
-- At China's home Hiro asks whether China and Ume are her friends, because she has never had friends and does not know how to classify the relationship (`adv_csprt-3-0010_01.txt` L52–L74).
-- On the trio's first multiday stay she says she has never spent several days in a row with friends (`adv_csprt-3-0027_03.txt` L83). With China she later promises that they will keep making memories (`adv_csprt-3-0037_03.txt` L114–L117).
-- She later says she had been unsure what a friend was because Ume and China were her first. A friend is simply someone she enjoys being with and likes, and she will go on liking them even if work or adulthood keeps them apart (`adv_csprt-3-0050_03.txt` L79–L134).
+**REVISE / STRENGTHEN (HIRO-C11, HIRO-C29).** The support stories trace what Hiro understands about friendship and how she makes it explicit with China and Ume. Her accounts of her earlier life are her own.
+
+- At China's home Hiro asks whether China and Ume are her friends. She explains that she is unsure because, as she understands her past at this point, she has never had friends (`adv_csprt-3-0010_01.txt` L52–L74).
+- During the trio's multiday stay Hiro says this is her first time spending several days in a row with friends (`adv_csprt-3-0027_03.txt` L83). With China she later promises that they will keep making memories (`adv_csprt-3-0037_03.txt` L114–L117).
+- In a separate support conversation Hiro recalls being unsure what a friend was because she understood Ume and China to be her first friends. She now defines a friend as someone she likes and enjoys being with in the present. She tells both girls that her affection would endure even if work or adulthood were to keep them apart (`adv_csprt-3-0050_03.txt` L79–L134).
 - With China she stages a pretend quarrel, because she has heard that people who fight are close and she wants to become closer (`adv_csprt-2-0068_01.txt` L34–L120). China calls it a lovers' quarrel between best friends (`親友同士の、痴話げんか`, L134): a playful romance-coded label inside an explicitly friendship-defined scene.
 - In a late support story Hiro says that a "China" has been born in her heart and guides her when she hesitates; China says she carries an inner Hiro through hard lessons (`adv_csprt-3-0088_03.txt` L53–L125).
+
+In her own Dear track, Hiro recalls having no close university friends. An anonymous former classmate’s letter tells her how the group had been cheering her on. Hiro reconsiders and says she seems to have had friends after all (`adv_dear_shro_035.txt` L134–140 and L189–270).
 
 In Event 010 Hiro says she wants to give her important friends good chocolate (`adv_event_010_main-04` L444). In the inward dedication before the live she names China, Ume and Misuzu and says she will sing her thanks (`adv_event_010_main-05` L397–L402; Events 006–012 reading §6.6). Event 014 separately makes the Misuzu friendship mutual (§7.1). **Scope.** Support evidence is C4 against the Hiro-owned tracks. HIRO-C11's "unilateral" label now has bilateral support-track evidence; the D-HIRO reading itself remains Hiro-focalized.
 
@@ -842,6 +848,8 @@ The corpus has not fully answered that.
 
 # 22. Ordinary-life evidence: difficulty becomes social play rather than solitary extremity
 
+**COMPLICATE · 2026-12-03 · Hiro guarded evidence.** Hiro can propose a pretend quarrel because she wants greater closeness, imagine one friend’s judgment as a practical guide, and still overread a different friend’s assistance. China names the fictive lovers’ tiff. Hiro voices her imagined China herself. Temari rejects the friend label and directs her later courteous reply to Hiro’s gratitude. A breath catch and sampled blush do not reverse that answer. In the Sumika outing, Sumika recognizes Hiro as a proper gyaru before Hiro celebrates and Sumika adds her account of the disposition. The three comparisons help place Hiro’s curiosity inside a person’s right to supply their own reasons or refuse an offered label. [Guarded Hiro Q679](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q679-a-pretend-quarrel-for-more-closeness) · [Guarded Hiro Q792](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q792-friends-as-imagined-models) · [Guarded Hiro Q621](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q621-a-refusal-and-a-reply-to-thanks)
+
 Produce Events are important because they prevent Hiro from becoming only a crisis philosopher.
 
 Her preference for difficult, unusual, or poorly understood experiences appears in ordinary activities:
@@ -1027,6 +1035,8 @@ Raw A1 Drive spot checks were completed for at least `adv_dear_shro_008`, `020`,
 
 ## Phase-4/5 integration pointers — 2026-11-15 (source-to-analysis audit)
 
+**Guarded continuation — 2026-12-03.** The numbered portrait gathers the standing written and recorded evidence. This core’s added entries in §§3, 9.1 and 22 locate the eight new published Hiro answers by body, relationship and ordinary conduct. [Definitive portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md) · [Source and scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md) · [Exact guard and question join](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+
 Added under owner decision 1 as amended (GKM-SAA-104, GKM-SAA-108). The table indexes the numbered-event and support-story evidence now integrated into the body of this core, plus the cross-route items of GKM-SAA-219. It does not replace the owning readings or the character-state ledger (CSL) rows. Reading abbreviations: E001–005, E006–012, E013–020 and E021+ are the `GKM_EVENTS_*_DEEP_READING.md` files in `02_STORY_EVENT_READINGS/`; S01, S02a/b/c and S03a/b/c/d are the Support Series 1, Series 2 parts 001–025 / 026–050 / 051–074 and Series 3 parts 001–025 / 026–050 / 051–075 / 076–102 readings in `03_SUPPORT_CARD_READINGS/`. CSL rows are cited by the heading of the ledger section that holds the Shinosawa Hiro row.
 
 | event or support object | A1 locator | what it adds | owning reading section | CSL row | integrated in this core |
@@ -1047,9 +1057,9 @@ Added under owner decision 1 as amended (GKM-SAA-104, GKM-SAA-108). The table in
 | support 2-0056 | `adv_csprt-2-0056_01.txt` L101–L173; `adv_csprt-2-0056_02.txt` L10–L90 | part 01, rest ordered before her request for stricter training; part 02, a candid appraisal received as kindness | S02c §6 | Phase 5 — Support Series 2 Part 051–074 | §3.1 |
 | support 2-0059 | `adv_csprt-2-0059_01.txt` L113–L121 | self-invented trial redirected to fundamentals | S02c §8 | Phase 5 — Support Series 2 Part 051–074 | §22 |
 | support 2-0068 | `adv_csprt-2-0068_01.txt` L34–L134 | staged quarrel as a closeness experiment; romance-coded label in a friendship scene | S02c §17 | Phase 5 — Support Series 2 Part 051–074 | §9.1, §21.1(a) |
-| support 3-0010 | `adv_csprt-3-0010_01.txt` L52–L74 | has never had friends | S03a §12 | Phase 5 — Support Series 3 Part 001–025 | §9.1 |
+| support 3-0010 | `adv_csprt-3-0010_01.txt` L52–L74 | describes her earlier life as having had no friends | S03a §12 | Phase 5 — Support Series 3 Part 001–025 | §9.1 |
 | support 3-0025 | `adv_csprt-3-0025_03.txt` L40–L93 | teaching requires theory of mind | S03a §27 | Phase 5 — Support Series 3 Part 001–025 | §22 |
-| support 3-0027 | `adv_csprt-3-0027_03.txt` L83 | first multiday stay with friends | S03b §3 | Phase 5 — Support Series 3 Part 026–050 | §9.1 |
+| support 3-0027 | `adv_csprt-3-0027_03.txt` L83 | says this is her first time spending several consecutive days with friends | S03b §3 | Phase 5 — Support Series 3 Part 026–050 | §9.1 |
 | support 3-0037 | `adv_csprt-3-0037_03.txt` L114–L117 | promise to keep making memories | S03b §13 | Phase 5 — Support Series 3 Part 026–050 | §9.1 |
 | support 3-0050 | `adv_csprt-3-0050_03.txt` L79–L134 | friendship no longer needs proof | S03b §26 | Phase 5 — Support Series 3 Part 026–050 | §9.1 |
 | support 3-0066 | `adv_csprt-3-0066_01.txt` L154–L178; `adv_csprt-3-0066_02.txt` L138–L146; `adv_csprt-3-0066_03.txt` L29–L136 | withheld deepest motive; Sena's anomaly; popularity outruns ability | S03c §17 | Phase 5 — Support Series 3 Part 051–075 | §1.1, §8.1, §13 |

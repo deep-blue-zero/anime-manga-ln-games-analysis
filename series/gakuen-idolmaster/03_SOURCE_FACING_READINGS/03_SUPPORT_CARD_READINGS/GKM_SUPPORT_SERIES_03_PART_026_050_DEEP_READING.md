@@ -639,6 +639,8 @@ Temari's arrogance should be state-dependent. In an unfamiliar physical domain, 
 
 # 26. `story_0050` — Ume, China, and Hiro: friendship no longer requires proof
 
+**Guarded receiving for Hiro · 2026-12-03.** Q737 preserves Hiro’s present definition at L104 and her address to both girls at L134. She considers possible future distance and states affection now. In the selected recording Ume’s six voiced-in-script outward turns appear in captions without discernible Ume speech. China’s turn ends before the piano tail. Other recordings and future relationship events require their own scope. [Guarded Hiro Q737](../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q737-friendship-in-the-present)
+
 The trio revisits a park associated with their early friendship. China and Hiro were once unable to use the swings well; idol training has improved their bodies enough that the same ordinary activity becomes evidence of change. Hiro immediately overreaches by attempting a difficult bar maneuver and fails, preserving her resistance-seeking grammar inside a more capable body.
 
 Part 2 explicitly names the cluster's development. Ume feels as though they have not played together for a long time even though they went out the prior week; she wants everyday proximity. China says that since enrollment the three have shared training and private life. Hiro calls them probably the closest friend group at school.
