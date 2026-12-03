@@ -652,17 +652,17 @@ The normalized original and child caps do not certify continuity between windows
 
 | Guard | Pinned part | Edition | Parent / child half-open seconds |
 | --- | --- | --- | --- |
-| 26/H01 | `adv_event_007_main-03` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [686.0, 826.94] / [4.95, 145.89] |
-| 26/H02 | `adv_event_007_main-04` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [984.0, 1096.7] / [6.417, 119.117] |
-| 26/H03 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1097.5, 1143.0] / [4.417, 49.917] |
-| 26/H04 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1178.0, 1347.0] / [7.25, 176.25] |
-| 26/H05 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1352.0, 1422.6] / [5.917, 76.517] |
-| 26/H08 | `adv_event_011_main-04` | [3P0x3La8i2c](https://www.youtube.com/watch?v=3P0x3La8i2c) · 299+251 | [969.0, 1107.0] / [6.923, 144.923] |
-| 37/A | `adv_csprt-2-0068_01` | [qq4HwabOWLs](https://www.youtube.com/watch?v=qq4HwabOWLs) · 135+140 | [0.15, 82.7] / [0.184, 82.732] |
-| 37/B | `adv_csprt-3-0088_03` | [SMpB6riQzGM](https://www.youtube.com/watch?v=SMpB6riQzGM) · 135+140 | [187.4, 289.4] / [5.434, 107.432] |
-| 43/RA | `adv_event_002_main-01` | [usIfiHFGTcE](https://www.youtube.com/watch?v=usIfiHFGTcE) · 243+251 | [32.667, 204.68] / [10.645, 182.658] |
-| 45/CX1 | `adv_event_025_main-03` | [6OOnsdReyTM](https://www.youtube.com/watch?v=6OOnsdReyTM) · 136+251 | [728.4, 831.35] / [8.433, 111.383] |
-| 45/CX2 | `adv_event_025_main-04` | [6OOnsdReyTM](https://www.youtube.com/watch?v=6OOnsdReyTM) · 136+251 | [1098.6, 1207.22] / [6.633, 115.253] |
-| 45/CX3 | `adv_csprt-3-0075_02` | [DVlEHNxsRAw](https://www.youtube.com/watch?v=DVlEHNxsRAw) · 247+251-1 | [142.25, 223.7] / [10.217, 91.667] |
+| 26/H01 | `adv_event_007_main-03` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [686.0, 826.94) / [4.95, 145.89) |
+| 26/H02 | `adv_event_007_main-04` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [984.0, 1096.7) / [6.417, 119.117) |
+| 26/H03 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1097.5, 1143.0) / [4.417, 49.917) |
+| 26/H04 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1178.0, 1347.0) / [7.25, 176.25) |
+| 26/H05 | `adv_event_007_main-05` | [q7vJGR6y1eA](https://www.youtube.com/watch?v=q7vJGR6y1eA) · 299+251 | [1352.0, 1422.6) / [5.917, 76.517) |
+| 26/H08 | `adv_event_011_main-04` | [3P0x3La8i2c](https://www.youtube.com/watch?v=3P0x3La8i2c) · 299+251 | [969.0, 1107.0) / [6.923, 144.923) |
+| 37/A | `adv_csprt-2-0068_01` | [qq4HwabOWLs](https://www.youtube.com/watch?v=qq4HwabOWLs) · 135+140 | [0.15, 82.7) / [0.184, 82.732) |
+| 37/B | `adv_csprt-3-0088_03` | [SMpB6riQzGM](https://www.youtube.com/watch?v=SMpB6riQzGM) · 135+140 | [187.4, 289.4) / [5.434, 107.432) |
+| 43/RA | `adv_event_002_main-01` | [usIfiHFGTcE](https://www.youtube.com/watch?v=usIfiHFGTcE) · 243+251 | [32.667, 204.68) / [10.645, 182.658) |
+| 45/CX1 | `adv_event_025_main-03` | [6OOnsdReyTM](https://www.youtube.com/watch?v=6OOnsdReyTM) · 136+251 | [728.4, 831.35) / [8.433, 111.383) |
+| 45/CX2 | `adv_event_025_main-04` | [6OOnsdReyTM](https://www.youtube.com/watch?v=6OOnsdReyTM) · 136+251 | [1098.6, 1207.22) / [6.633, 115.253) |
+| 45/CX3 | `adv_csprt-3-0075_02` | [DVlEHNxsRAw](https://www.youtube.com/watch?v=DVlEHNxsRAw) · 247+251-1 | [142.25, 223.7) / [10.217, 91.667) |
 
 H08 is the existing edition and clock. It receives a China scope without a new physical credit. Other caps are interpreted with authored timing and sampled pictures as separate witnesses. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)

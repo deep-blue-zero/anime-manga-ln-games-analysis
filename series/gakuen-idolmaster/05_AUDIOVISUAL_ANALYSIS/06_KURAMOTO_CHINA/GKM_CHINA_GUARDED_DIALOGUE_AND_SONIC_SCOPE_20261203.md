@@ -16,7 +16,7 @@ last_updated: "2026-12-03"
 
 # Kuramoto China · Guarded dialogue and sonic scope
 
-The individual source and standalone reviews and audiovisual sufficiency decision passed at revision 88. All ten China P0 and six China P1 questions are answered at their scoped editions. This distributed public receiving places eleven new guards and eleven person-part answers beyond the dated 120/144 register. Event 011 H08 already belongs to that register from Mao’s scope. China’s Q497 answer reuses that exact guard. The separate formal local intake remains 148/192. [Exact recording index](GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json) · [Source and scope companion](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA_SOURCE_AND_SCOPE.md) · [Definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md)
+The individual source and standalone reviews and audiovisual sufficiency decision passed at revision 88. All ten China P0 and six China P1 questions are answered at their scoped editions. This distributed public receiving places eleven new guards and eleven person-part answers beyond the dated 120/144 register. Event 011 H08 already belongs to that register from Mao’s scope. China’s Q497 answer reuses that exact guard. The separate local matrix recorded 148 guards and 192 own-person answers at the Manifest 45 checkpoint. [Exact recording index](GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json) · [Source and scope companion](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA_SOURCE_AND_SCOPE.md) · [Definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md)
 
 ## Source boundary and roles
 

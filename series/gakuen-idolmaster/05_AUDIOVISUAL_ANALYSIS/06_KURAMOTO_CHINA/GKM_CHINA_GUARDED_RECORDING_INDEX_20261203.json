@@ -14,8 +14,8 @@
     "proposal_adds_own_person_parts": 11,
     "public_guards_if_exact_transaction_accepted": 131,
     "public_own_person_parts_if_exact_transaction_accepted": 155,
-    "current_local_received_guards": 148,
-    "current_local_received_own_person_parts": 192
+    "local_received_guards_at_manifest45": 148,
+    "local_received_own_person_parts_at_manifest45": 192
   },
   "guards": [
     {
@@ -430,7 +430,7 @@
     "26/H03-H05": "Entry H03 clips a syllable. Visual hand contact not continuous. H04 Temari English backed solo. H05 final spoken cue. Later team live excluded.",
     "26/H08": "H07 Mao comparison only. Mid-L423 cap starts, no theatrical performance or organizer approval here.",
     "37/A": "No pursued quarrel or romance within guard.",
-    "37/B": "China and Ume for L67 despite shro layout ids. Hiro carries her L85/L92 quotes.",
+    "37/B": "L70/L73 lay out China and Ume. The L74/L75 voice rows carry their kcna-003 and hume-004 assets with actorId=shro on both. The L67 voices are China and Ume. Hiro separately voices her imagined China quotations at L85/L92.",
     "43/RA": "China/Hiro L233, Ume/Hiro L342. L112 outward. Rankings/tap not visibly or acoustically proved. RA-C7 exact decay open.",
     "45/CX1": "China and Misuzu own separately. Ume L202 held caption no carry and L345 excluded. No payment, no final menu.",
     "45/CX2": "Authored +0.100 s voices after BGM, no measured acoustic equality. Tsubame decals empty distinct from motion or visible shading. China explicit cheek cue. L382 held, L605 complete, L609 excluded.",
