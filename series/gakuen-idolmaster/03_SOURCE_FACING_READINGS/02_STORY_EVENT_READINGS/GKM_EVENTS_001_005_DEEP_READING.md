@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15 corrections (GKM-SAA-104, 106, 206, 267, 272) applied by targeted edit with A1 locators, using the STRENGTHEN, OPEN, PRESERVE and REVISE transitions and keeping earlier wording recoverable."
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15 corrections (GKM-SAA-104, 106, 206, 267, 272) applied by targeted edit with A1 locators, using the STRENGTHEN, OPEN, PRESERVE and REVISE transitions and keeping earlier wording recoverable. 2026-12-03: Receive Tsubame Q474 in Event 005 part 01. Distinguish her competitive and authorization objections from Rinami's procedural question and the separately received parts 04–05."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -595,7 +595,7 @@ Class 1-1's relational language remains combative even as its behavior becomes i
 
 Sena proposes that the current student council operate as a `疑似的なアイドル事務所`. She will recruit promising freshmen and personally produce them as possible successors.
 
-The institution permits the experiment—but under explicit constraints:
+Sena says the headmaster gave permission and describes explicit constraints:
 
 - an idol-course student acting as producer cannot contractually bind assigned idols;
 - she does not receive the full benefits available to Producer Course students;
@@ -605,15 +605,15 @@ The institution permits the experiment—but under explicit constraints:
 
 This is one of the tranche's most important institutional findings.
 
-It demonstrates that Producer Course privilege is not merely cultural prestige. It includes **formal powers and resource priority**. It also demonstrates that Hatsuboshi recognizes a conflict-of-role problem when an elite idol and student-council president attempts to accumulate production authority.
+The debate treats contracts and resource priority as substantive parts of the Producer Course’s jurisdiction. Sena’s report describes how the school proposes to manage her dual role. The guarded exchange establishes what she says, with later enforcement outside the evidence.
 
-The safeguards are imperfect—Tsubame and Rinami both regard the whole arrangement as questionably permissive—but they are real.
+Sena reports these conditions as the basis on which the headmaster allowed her plan. Tsubame first challenges whether Sena could beat her while tending to other idols. Rinami poses a separate courteous question about holding both roles. Tsubame later treats the restrictions as ordinary precautions and sharply returns to the issue of the president’s kinship with the headmaster and use of a special exception. The native R05 return hears all seven Tsubame turns. The quieter rising L148 leaves its affect open. Sena’s L258 throat-clear changes the subject, with L267 excluded. Her claimed authority and conditions are explicit, while actual enforcement and private intent remain open. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 ### Institutional transitions
 
 - **STRENGTHEN:** the Producer Course is a distinct professional jurisdiction rather than just a label for “students who give advice.”
 - **PROMOTE:** contracts, institutional benefits, and facility access are concrete components of producer authority.
-- **STRENGTHEN:** Hatsuboshi can tolerate experimental cross-role production while imposing conflict-of-interest limits.
+- **STRENGTHEN:** Sena presents the experiment as permitted under stated conflict-of-role limits.
 - **OPEN:** how consistently these safeguards are enforced outside Sena's exceptional case.
 
 ## 7.2 Sena names the project: successor before rival

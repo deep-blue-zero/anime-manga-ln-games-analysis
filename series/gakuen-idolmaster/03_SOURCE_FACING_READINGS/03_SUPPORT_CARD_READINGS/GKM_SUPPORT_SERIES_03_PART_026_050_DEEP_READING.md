@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE of the story_0045 cohort label (GKM-SAA-160) and the §9 speaker attribution (HSCA-097); DOWNGRADE of the §17 Temari referent and transition (GKM-SAA-159); STRENGTHEN of §0/§11 (HSCA-129), §14 (HSCA-109, inference) and §25 (GKM-SAA-206, inference)."
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE of the story_0045 cohort label (GKM-SAA-160) and the §9 speaker attribution (HSCA-097); DOWNGRADE of the §17 Temari referent and transition (GKM-SAA-159); STRENGTHEN of §0/§11 (HSCA-129), §14 (HSCA-109, inference) and §25 (GKM-SAA-206, inference). 2026-12-03: Receive Tsubame's Q750 part 02 own-person answer. The other support parts and actual song performances retain separate scopes."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -559,7 +559,7 @@ Part 3 has China and Hiro confront the song's difficulty. China uses the lyrics 
 
 Mao and Rinami ask Sena and Tsubame to teach them. Tsubame initially challenges the request: after three years, they should have their own interpretation and pride. Mao and Rinami answer that they care more about mastering the song and performing it before graduation than preserving a small pride barrier. Tsubame approves the answer; Sena agrees to demanding instruction.
 
-Part 2 gives the Sena/Tsubame theory of the song. Tsubame rejects the premise that complete mastery exists and calls `Campus mode!!` Hatsuboshi itself. When Prima Stella performs it, the performance represents the quality of that generation. Sena is pleased that Tsubame shares the same institutional seriousness. Their agreement immediately becomes rivalry over who will be Prima Stella when the song is performed.
+Part 2 gives the Sena/Tsubame theory of the song. Tsubame rejects the premise that complete mastery exists and calls `Campus mode!!` Hatsuboshi itself. When Prima Stella performs it, the performance represents the quality of that generation. Sena says she is glad Tsubame feels the same way (L87). Tsubame sounds flustered when Sena says she is glad they agree. Tsubame answers by predicting that she will sing as Prima Stella. Sena declines to yield. The shared Q750 recording supports Tsubame’s movement from defining a representative duty to claiming the right to perform it. The exchange gives no winner, contest result or sung performance. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 Part 3 shows Mao and Rinami practicing critique because juniors will eventually need instruction. They admit they are inexperienced at correcting another person's individual style. Mao recalls the senior whose performance originally made her want to sing the song; Rinami says they received a baton and now must hand it onward.
 

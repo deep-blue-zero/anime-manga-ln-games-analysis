@@ -10,9 +10,9 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: '2026-08-16'
-version: "2.1"
-revised: "2026-11-15"
-revision_note: "v2.1, source-to-analysis audit 2026-11-15 (first explicit version key, matching parent core v2.1): REVISE of TSB-012, TSB-017, TSB-026, TSB-027, TSB-046 and TSB-062 (GKM-SAA-148, 092, 264, 149, 256); STRENGTHEN of TSB-013, TSB-032, TSB-037, TSB-040 and TSB-050 (GKM-SAA-148, 263, 093; HSCA-112); new TSB-067 (GKM-SAA-029); SL1.1 TSB-066 note (GKM-SAA-095); 'Gekka' for 白草月花 (GKM-SAA-261); TSB-047 PRESERVE"
+version: "2.2"
+revised: "2026-12-03"
+revision_note: "v2.1, source-to-analysis audit 2026-11-15 (first explicit version key, matching parent core v2.1): REVISE of TSB-012, TSB-017, TSB-026, TSB-027, TSB-046 and TSB-062 (GKM-SAA-148, 092, 264, 149, 256); STRENGTHEN of TSB-013, TSB-032, TSB-037, TSB-040 and TSB-050 (GKM-SAA-148, 263, 093; HSCA-112); new TSB-067 (GKM-SAA-029); SL1.1 TSB-066 note (GKM-SAA-095); 'Gekka' for 白草月花 (GKM-SAA-261); TSB-047 PRESERVE 2026-12-03: add separate tests of older claim IDs from guarded exceptions and current source-specific correction."
 ---
 
 # GKM CORE 13 — AMAYA TSUBAME EVIDENCE MATRIX
@@ -79,7 +79,7 @@ This matrix routes the claims in `GKM_CORE_13_AMAYA_TSUBAME.md` to their stronge
 | TSB-052 | She explicitly commits to continuing as an idol without Sena. | D024 raw: `私はアイドルで在り続けるぞ！` | canonical | Later repudiation. |
 | TSB-053 | She can accept genuine retirement if it is truly Sena's will. | D024 conversation. | canonical | Later refusal to honor an authentic, stable Sena retirement choice. |
 | TSB-054 | Her intervention therefore targets false resignation, not retirement as such. | D024: acceptance condition + Sena's subsequent admission of incomplete desire. | STRENGTHEN | Later source says Tsubame would have intervened regardless of Sena's actual will. |
-| TSB-067 | Early Tsubame refuses Sena's retirement; acceptance is a late development she herself calls ego. *(ADD 2026-11-15, GKM-SAA-029; placed after TSB-054, which it qualifies)* | D003 L261, L305 (Sena's plan), L364 `……私は、嫌だ`, L374–L394 (the Producer's reframing), L440 (goal: block the retirement); D010 L326 `だから、アイドルは辞めさせない` with L338 (make her realise the joy of professional rivalry); D024 L250 `ただの私のエゴ`, L305. Counter: D009 L378–L415 (a rematch demand, not a veto). | REVISE-derived (narrows the reach of TSB-053/054 and core §6) | Evidence that the D003/D010 refusals were conditional rhetoric aimed only at forcing a rematch. |
+| TSB-067 | Early Tsubame refuses Sena’s retirement. She later calls her wish for Sena to continue her ego and says she will accept a genuine decision to retire. *(ADD 2026-11-15, GKM-SAA-029; placed after TSB-054, which it qualifies)* | D003 L261, L305 (Sena's plan), L364 `……私は、嫌だ`, L374–L394 (the Producer's reframing), L440 (goal: block the retirement); D010 L326 `だから、アイドルは辞めさせない` with L338 (make her realise the joy of professional rivalry); D024 L250 `ただの私のエゴ`, L305. Counter: D009 L378–L415 (a rematch demand, not a veto). | REVISE-derived (narrows the reach of TSB-053/054 and core §6) | Evidence that the D003/D010 refusals were conditional rhetoric aimed only at forcing a rematch. |
 | TSB-055 | `貴様がいない世界で生きる覚悟` is the condition for non-coercive re-choice. | D024 raw/context. | interpretive synthesis | Later evidence that separation-readiness was rhetorical bluff. |
 | TSB-056 | Individuation here means ability to stay after proving she could leave. | D024 longitudinal relation. | interpretive synthesis | Later relapse making Sena constitutive to idol identity again. |
 | TSB-057 | Sena's return to rivalry is explicitly chosen after confrontation. | D024: Sena admits she does not truly want to give up and chooses continued rivalry. | canonical | Later source reframing decision as coerced/no genuine option. |
@@ -131,3 +131,21 @@ Earlier formulations of changed rows, kept recoverable. A1 locators are given in
 ## Guarded evidence for TSB-029 — Event 025
 
 Tsubame moves from assessing the missing work to giving Ume an actionable collection task. Her recalled address and later apprehension have their own locators. A visible physical transfer and a more general right to dictate the successors’ choices remain open. [Guarded Event 025 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Later scoped evidence and falsification tests — 2026-12-03
+
+The rows below test the existing Phase 3 claim IDs using separately admitted Source Lock 1.2 material. Earlier source metrics retain their original boundary. [Guarded Tsubame adjudication](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+| Existing claim | New test and disposition | Counterreading or remaining falsifier |
+| --- | --- | --- |
+| TSB-001; TSB-003 as limit | **STRENGTHEN** No.2 as protective rank with Q798. Tsubame says publicly she had been satisfied there. Q652 gives a separate loss and demand for a reason. TSB-003 remains the Producer’s possible-excuse interpretation, which Tsubame denies on grounds of intent (Dear 002 L180–203). | A public admission of satisfaction leaves her earlier denial of intending to train to lose intact. |
+| TSB-022, TSB-023 | **STRENGTHEN** fan-facing obligation with Q798’s request for fans’ strength and the mixed-game answering calls in the compact Garakuta rendition. | Audience uptake and isolated vocal contribution are separate. |
+| TSB-049 | **PRESERVE** the Cry Eye private-to-public address through Dear 024, rank-3 card 018 part 03 L18–73 and the separately rendered solo. | The later spoken interview and the distinctive Garakuta passage are separate comparisons. |
+| TSB-024 | **STRENGTHEN** Q750’s rejection of finite perfection and the school representative’s responsibility. | A discussion of the song is separate from the sung rendition and an actual award. |
+| TSB-029, TSB-041, TSB-042 | **STRENGTHEN** local tests of directive care and its limits. Q683 pairs her first instructions and health rationale with Kotone’s objection, private guess and later thanks. Q808 pairs exact coaching with a decision to stop asking. | Later thanks cannot supply initial permission. No unchanged or medically verified condition follows. |
+| TSB-044, TSB-045 | **STRENGTHEN** address mobility using Q596 routine and familiarity, Q474 formal scene with a competitive challenge, and Q806 L87 Ume-directed 貴様 versus the softer animal address at L97/L102. | The addressee and context govern interpretation. The warm concession and scolding do not assign one tone to 貴様. |
+| TSB-037 | **PRESERVE** paternalism as a falsifiable risk: Q683 gives instruction before consent, Q694 gives reconsideration after Mao’s conditional replacement offer, and Q808 gives one refusal to press. | More robust consent practice could limit this interpretation. These individual acts give no universal rule. |
+| TSB-050 | **REVISE** the older Phase 3 suggestion of a causal line from retirement announcement back to earlier council leniency. Dear 021 L57–335 and L374–414 precede L497–569; Producer L793 speaks afterward. | The earlier leniency’s cause remains open. |
+| TSB-053, TSB-054, TSB-067 | **PRESERVE WITH SCOPE** early opposition (Dear 003/010), later self-attribution of wanting continued rivalry as ego (Dear 024 L250), and allowance for a genuine decision (L305). | The allowance concerns Sena’s actual choice; its scope does not settle future action under a different retirement decision. |
+| TSB-065 | **STRENGTHEN AND QUALIFY** renewable professional rivalry: Sena’s declaration precedes Tsubame’s demand, and Sena’s later agreement makes the wager operative (Dear 027 L274/279, L285–308, L408–433). | The result depends on its owning track and does not decide an actual later professional career. |
+| TSB-066 | **STRENGTHEN** by Q474’s distinct competitive and authorization objections and Q682’s fan-rival register. | L148 affect and later enforcement retain their own limits. |

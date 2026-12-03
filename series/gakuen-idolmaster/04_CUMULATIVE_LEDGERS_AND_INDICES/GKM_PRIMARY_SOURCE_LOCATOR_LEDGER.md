@@ -1596,3 +1596,15 @@ Event 013 main-01 places Rinami's inward concern and resolve at L470/L479, outwa
 ## Shuka’s written and recorded locators — 2026-12-02
 
 The twenty-object revision-88 census separates the four central chapter objects, thirteen alternative winning epilogues, Event 028 part 04 attendance testimony and two aftermath context objects. Retrieve Sena Dear 030 L342–516 for teaching, audition avoidance, fans and game preferences. Misuzu Dear 030 L114–302 establishes the apology before a stranger proves her ability. Misuzu Dear 031 L418–583 and Misuzu Dear 032 L17–142 distinguish the unofficial result, initial reluctance and actual subsequent instruction. Misuzu Dear 034 L324–430 separates Shuka’s request from Rinha’s prompting. Sena Dear 037-01 L15–21 and L99–112 join the two recorded guards. Misuzu Dear 037-01 L99–111 and Hiro Dear 037-01 L95–110 retain distinct closing speakers and written scope. [Pinned S1–S8 locators](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#s1)
+
+## Amaya Tsubame — recorded claim joins at revision 88, 2026-12-03
+
+| Scope | A1 physical locations | Use |
+| --- | --- | --- |
+| Q596 and Q652 | support 1-0012 part 02 L10/44/61/125/152 and 2-0049 part 01 L18–88,95–150 | Academic routine and test/rematch distinction. K03 final heard edge remains partial. |
+| Q682, Q683 and Q798 | support 2-0079 part 01 L27–166 and part 02 L5–178, support 3-0104 part 02 L10–116 | Two Kotone encounters and public confession/appeal. Support 3-0104 part 01 is contextual. |
+| Q474 | Event 005 part 01 L128/136/148/183/221/249/255, tail L258 | Rival challenge and council accountability at own turns; held L106 has no onset credit. |
+| Q694 and Q750 | support 2-0066 part 01 L5–171 and 3-0046 part 02 L20–133 | Qualified repair acceptance and a new competitive claim after agreement. |
+| Q806 and Q808 | support 3-0094 part 02 L15–156 and 3-0108 part 03 L4–200 | Heard effects, reported cat conduct and sampled human contact are independent. |
+
+[Full A1 blob and clock bindings](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json) · [Broader portrait source map](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md)

@@ -684,7 +684,7 @@ Prefer complete support-commu segments; timestamp internally; no user-side clipp
 | `story_0071/part_02` | Sena food awkwardness + embarrassment at Temari's `可愛らしくていい` |
 | `story_0075/part_02` | first-year Mao failure/height self-theory + Rinami `カッコいい` affirmation |
 | `story_0079/part_01` | Tsubame disguised fandom rationalized as study/rivalry |
-| `story_0079/part_02` | Kotone complaint → recognition of concern → acceptance/thanks to Tsubame |
+| `story_0079/part_02` | Kotone’s objection, private hedged guess, outward request and later thanks. Tsubame gives her reason to watch first and asks about health later. |
 
 ### P1
 
@@ -1219,3 +1219,22 @@ One accepted window adds one Rinami-specific answer after the Saki milestone of 
 ## Shuka’s supplementary available-voice comparison — 2026-12-02
 
 The two exact Sena-ending guards now have three frozen media-first accounts per guard, source-aware comparison, a distinct final verifier and independently qualified intake. The principal separately accepted individual Gate E for the bounded Shuka portrait after full-manuscript review. This is supplementary character work and adds no numbered P0/P1 Q-key or window to the 189-window dispatch. The omitted minute, earlier MC, separate Misuzu delivery, private cause and personal singing remain specific future reassessment items. [Accepted comparison and limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURASAME_SHUKA_SOURCE_AND_SCOPE.md#individual-gate-e-and-boundary-acceptance)
+
+## Amaya Tsubame — new guarded person scopes, 2026-12-03
+
+The preceding dated subtotal of 84 recording windows and 102 person answers advances here to **95 and 111** on the 189-window dispatch. The separate subsequent Manifest 41 local receiving state reaches 98 and 116 and awaits its own write-through. This dated distribution counts only Tsubame's own person answers.
+
+| Logical question | Attended window | Received effect and residual |
+| --- | --- | --- |
+| P0 Q596 | K01, support 1-0012 part 02 | Study routine, stern address toward Mao, familiar nickname for Sena. Exit chime open. |
+| P0 Q652 | K03, support 2-0049 part 01 | Test and elided rematch distinct. Tsubame demands a reason, takes offense and asks again. L149/L150 partial. |
+| P0 Q682 | W16 C, support 2-0079 part 01 | Fans and rivals can both be present in Tsubame’s own claims. Heard self-correction from enjoyment toward study. Set elided. |
+| P0 Q683 | W16 D, support 2-0079 part 02 | Objection, private qualified guess, advice and firm stop keep separate voices. Objective sleep and actual gain open. |
+| P0 Q798 | W16 B, support 3-0104 part 02 | No.2 admission, calls to challenge Sena and to ask fans for support. W16 A, part 01, is one comparand window with no Tsubame speech. |
+| P1 Q474 | W23 R05, Event 005 part 01 | Rivalry objection, then authorization and privilege challenge. L148 affect and enforcement open. |
+| P1 Q694 | #34 A, support 2-0066 part 01 | Existing costume answer refined with repair request, responsibility and mediation. No extra answer credit. |
+| P1 Q750 | #34 B, support 3-0046 part 02 | Representative standards, agreement and her new challenge to sing. Award and singing unverified in the guard. |
+| P1 Q806 | #34 C, support 3-0094 part 02 | Heard soft animal address and sampled expression. Rubbing and proposed petting are in dialogue. Enduring preference open. |
+| P1 Q808 | #34 D, support 3-0108 part 03 | Particular coaching, sampled real cheek contact and the return to a changed appraisal. Hidden reasons and subsequent non-inquiry open. |
+
+[Exact source, guard and observing records](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). The individual portrait decision covers this scope with the earlier resolved arcade, council, Event 021 and other paired cases. Other participants’ own scopes are outside this distribution.

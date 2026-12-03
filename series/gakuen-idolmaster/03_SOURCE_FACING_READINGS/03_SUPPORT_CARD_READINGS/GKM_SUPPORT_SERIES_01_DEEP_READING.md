@@ -12,9 +12,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-23'
-version: "1.1"
-revised: "2026-11-15"
-revision_note: "Source-to-analysis audit 2026-11-15: STRENGTHEN of §6.1 with an inference-labelled identification of the trainer's 'circumstances' as Rinami's assigned Love☆しすたぁず little-sister persona, and a wording REVISE of the §6.1 Rinami transition (GKM-SAA-274)."
+version: "1.2"
+revised: "2026-12-03"
+revision_note: "Source-to-analysis audit 2026-11-15: STRENGTHEN of §6.1 with an inference-labelled identification of the trainer's 'circumstances' as Rinami's assigned Love☆しすたぁず little-sister persona, and a wording REVISE of the §6.1 Rinami transition (GKM-SAA-274). 2026-12-03: Receive Q596 K01 for Tsubame's own delivery and study habit, with part 01 outside the guard."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -786,6 +786,8 @@ Tsubame ranks first again academically. Sena loses to her. Rinami performs aroun
 Tsubame gives a simple prescription: study the planned material at the planned time every day. Mao says the difficulty is actually doing that consistently. Rinami identifies that consistency itself as one of Tsubame's strengths.
 
 Sena proposes a group study session so they can absorb Tsubame's knowledge and beat her next time. Tsubame agrees, warns she will be strict—especially with Mao—and finally needles Sena with the childhood nickname **“crybaby Sena-chan.”**
+
+**Guarded part 02, 2026-12-03.** Tsubame says she prepares and reviews every day (L44), asks what is difficult about doing the scheduled work (L61), and speaks more sharply when she promises strict instruction for Mao (L125). The listeners distinguish her comic surprise from the slower familiar nickname at L152. Mao’s difficulty reflects her own account of balancing lessons. Literal puzzlement and an insensitive boast are both possible. Sena’s reply belongs to Sena, with earlier council business and academic scores beyond the reported placement outside this scope. [Guarded Tsubame adjudication](../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 The scene gives the senior quartet a very useful mundane topology:
 
