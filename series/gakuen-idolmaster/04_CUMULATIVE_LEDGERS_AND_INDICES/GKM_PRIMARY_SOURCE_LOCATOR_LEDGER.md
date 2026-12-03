@@ -1738,3 +1738,21 @@ Misuzu has a second Q577 answer in the same Event 025 part 03 and CX1, with L234
 | Written control H31 | `Resource/adv_csprt-3-0073_03.txt` L143–180 | Sumika gives recognition at L160, Hiro celebrates at L171, and Sumika explains the disposition at L180. No new performance claim. |
 
 [Complete indexed edition and source object keys](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [Definitive body coordinates](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md#source-coordinates)
+
+## Event 008 part 03 · Guarded P1 Q489 — 2026-12-03
+
+| Own person-part | Admitted Japanese source | Guard |
+| --- | --- | --- |
+| Tsukimura Temari P1 Q489 | `adv_event_008_main-03.txt` L331/352/387/444/494/521/541/551. L562/572–574 retain group framing and written voice assignment at a separate evidence level. | 43/RB · Wv7SjawFhvc 399+251-1 · parent [690.550, 793.132) s · child [4.317, 106.899) s |
+
+The earlier invitation (part 02) and the customer dialogue from part 04 are outside the RB guard. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips) · [Exact recording index](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Manifest 49 exact support coordinates — 2026-12-03
+
+| Admitted Japanese | Own P0 | Physical guard |
+| --- | --- | --- |
+| [2-0025 part 02 L4–153](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0025_02.txt#L4-L153) | Juo Sena Q622 | 49/A |
+| [2-0071 part 02 L9–187](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0071_02.txt#L9-L187) | Juo Sena Q680 | 49/B, SR 140-1 |
+| [3-0024 part 03 L4–141](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0024_03.txt#L4-L141) | Juo Sena Q715 and Himesaki Rinami Q715, distinct answers | 49/C |
+
+Source Lock 1.2 revision 88. [Exact guard and clause index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json) · [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

@@ -683,3 +683,21 @@ The eight joins use Source Lock 1.2 revision 88. Parent request, native video sh
 | P1 Q724, [adv_csprt-3-0016_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0016_02.txt) · 48/C | 1人たりとも欠ける事なく · よくわからない同士 · [1LUofvcyGy4](https://www.youtube.com/watch?v=1LUofvcyGy4), 136+140-1 Japanese | [70.000, 147.600) / [10.001, 87.599) | One new guard |
 
 Q483’s Event 006 part 03 remains public at [684, 754) s on the same parent as Q484. Q722 and Q737 have different parts and retained audio. Selected Japanese audio in 48/A overrides the parent `eng` tag, and 48/C excludes English 140-0. [Edition joins and scoped dispositions](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json) · [AV limits](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
+
+## Event 008 part 03 · RB on the retained Animate edition — 2026-12-03
+
+| Guard | Person-part | Original and playback intervals |
+| --- | --- | --- |
+| 43/RB | Tsukimura Temari P1 Q489, `adv_event_008_main-03` | Wv7SjawFhvc, Japanese 399+251-1. Parent [690.550, 793.132) s. Child [4.317, 106.899) s. |
+
+The shared parent already carries the part 02 fan encounter and the two separate Kotone Q490 guards in parts 04 and 05. Their disjoint intervals and credits retain their own records. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips) · [Exact recording index](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Manifest 49 exact support sources — 2026-12-03
+
+| Guard | Exact Japanese part and own scope | Selected original | Child cap and parent clock |
+| --- | --- | --- | --- |
+| 49/A | [adv_csprt-2-0025_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0025_02.txt) · Juo Sena Q622 | [lev501YbANY](https://www.youtube.com/watch?v=lev501YbANY), Japanese 134+140 | child [0.534, 85.382) s. Parent video [501/1000, 85349/1000) s, audio [7883/15750, 9409783/110250) s |
+| 49/B | [adv_csprt-2-0071_02](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0071_02.txt) · Juo Sena Q680 | [PxhXnEvaAVw](https://www.youtube.com/watch?v=PxhXnEvaAVw), Japanese 134+140-1 | child [6.900, 92.998) s. Parent video [969/10, 91499/500) s, audio [203491/2100, 10087846/55125) s |
+| 49/C | [adv_csprt-3-0024_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0024_03.txt) · Juo Sena Q715, Himesaki Rinami Q715 | [CgvRGd7_-N4](https://www.youtube.com/watch?v=CgvRGd7_-N4), Japanese 134+140 | child [6.300, 92.648) s. Parent video [1923/10, 34831/125) s, audio [8480453/44100, 61442219/220500) s |
+
+All intervals are half-open. C is one physical guard with two own rows. B’s selected SR Japanese edition ends before the art dissolve and stays separate from the SSR Q768 arcade. [Exact object hashes and clause dispositions](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json) · [Received support interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

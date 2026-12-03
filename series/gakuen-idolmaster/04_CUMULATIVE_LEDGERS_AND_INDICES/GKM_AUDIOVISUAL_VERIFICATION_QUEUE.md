@@ -623,7 +623,7 @@ No support-card AV target blocks textual Phase-5 progression.
 | `adv_csprt-2-0015_02` | Temari/Kotone katsudon sharing — quantify protest versus comfortable familiarity |
 | `adv_csprt-2-0018_02` | Original question about care and rivalry. The 2026-11-25 paired review verifies the offer of taping and the renewed challenge. The location of the injury and actual application of tape remain open. See the dispositions below. |
 | `adv_csprt-2-0021_01` | Hiro `友達` / Temari `違うから` — critical for modeling label denial versus enacted friendship |
-| `adv_csprt-2-0025_02` | Sena realizes Kotone watched her — public composure→transparent recruitment excitement transition |
+| `adv_csprt-2-0025_02` | **Juo Sena P0 Q622, bounded answer.** Public courtesy gives way to eagerness when Sena asks whether Kotone was watching. Kotone denies the premise and refuses to team up. Sena reads her refusal as shyness. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#festival-courtesy-and-recruitment) |
 
 ### P1
 
@@ -681,7 +681,7 @@ Prefer complete support-commu segments; timestamp internally; no user-side clipp
 | `story_0061/part_01` | Temari weight/body panic → delighted reception of Rinami praise |
 | `story_0067/part_02` | Ume deliberate teasing versus Temari explosive embarrassment |
 | `story_0068/part_01` | Hiro explicit friendship / desire for greater closeness with China |
-| `story_0071/part_02` | Sena food awkwardness + embarrassment at Temari's `可愛らしくていい` |
+| `story_0071/part_02` | **Juo Sena P0 Q680, bounded answer.** SR park sauce response and recovery, then stammer and privacy request after the spoken compliment. This is separate from SSR Q768. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#the-park-meal-and-the-privacy-request) |
 | `story_0075/part_02` | first-year Mao failure/height self-theory + Rinami `カッコいい` affirmation |
 | `story_0079/part_01` | Tsubame disguised fandom rationalized as study/rivalry |
 | `story_0079/part_02` | Kotone’s objection, private hedged guess, outward request and later thanks. Tsubame gives her reason to watch first and asks about health later. |
@@ -716,7 +716,7 @@ Prefer complete support-commu segments; timestamp internally; no user-side clipp
 7. `S3-0014-03` — Kotone privately chooses to be “fooled” by Sena's belief for one night.
 8. `S3-0021-02` — thunder panic, `りんはぁ`, Misuzu one-night truce.
 9. `S3-0021-03` — Misuzu dream: old Temari scolding and `一緒にレッスン行こう`.
-10. `S3-0024-03` — Rinami hardship-support offer plus Sena reaction to Rinami/Kotone closeness.
+10. `S3-0024-03` — **Juo Sena P0 Q715 and Himesaki Rinami P0 Q715, separate bounded answers.** Sena’s concern and prospective dorm remark differ from Rinami’s non-diagnostic inquiry and offer to look into aid together. The final accusation and reply have distinct speakers. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
 
 ### P1
 11. `S3-0000-02` — Saki emphatic `友達` assertion; Temari/Kotone denial/acceptance texture.
@@ -1340,3 +1340,22 @@ The public subtotal advances from **131 guards / 155 answers** to **136 guards /
 | Shiun Sumika P1 Q501 | `adv_event_012_main-04` | 43/RC and 43/RD |
 
 This public entry adds the shared physical guards once and each named person-part once, reaching **138 guards / 165 answers**. Both person-parts were previously received locally within the 158/203 checkpoint. The Q466 RA evidence is already public. Q489 RB is a separate transfer. [Guarded Event 012 part 04](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
+
+## Event 008 part 03 public receiving — 2026-12-03
+
+| Accepted own person-part | Japanese source | Recording guard |
+| --- | --- | --- |
+| Tsukimura Temari P1 Q489 | `adv_event_008_main-03` | 43/RB, parent [690.550, 793.132) s and child [4.317, 106.899) s |
+
+The separate RB transaction adds one guard and one own-person answer to the preceding Event 012 checkpoint, reaching **139 guards / 166 answers**. The local 158/203 already includes this answer. Saki and Kotone supply comparison. Temari’s separate part 02 and Kotone’s Q490 parts retain their individual scopes. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)
+
+## Manifest 49 public support scopes — 2026-12-03
+
+| Own question | Exact Japanese part | Existing adopted guard |
+| --- | --- | --- |
+| Juo Sena P0 Q622 | `adv_csprt-2-0025_02` | 49/A |
+| Juo Sena P0 Q680 | `adv_csprt-2-0071_02` | 49/B |
+| Juo Sena P0 Q715 | `adv_csprt-3-0024_03` | 49/C |
+| Himesaki Rinami P0 Q715 | `adv_csprt-3-0024_03` | 49/C |
+
+Manifest 49 files three distinct physical guards and four own-person P0 answers. Sena receives Q622, Q680 and Q715. Rinami receives a separate Q715 on the shared corridor guard. The public subtotal moves from 139 guards and 166 answers to 142 guards and 170 answers. Local receiving already includes all four answers at 158 guards and 203 answers. The accepted negatives and uncertainties remain part of these bounded answers. Kotone and Temari provide contextual dialogue only. Sena’s Q711 and Q738 and Rinami’s four matched P0 and four matched P1 parts remain pending locally. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

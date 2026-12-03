@@ -390,7 +390,9 @@ The uploaded clips go viral for precisely the wrong reasons from the trio's pers
 - the trio's argument looks like comedy;
 - Saki reveals her bizarre glowing `SSD` stamina drink.
 
-People begin arriving to see whether the behavior is real.
+Temari asks whether people who saw the clips are now coming to the store. In part 04, customers recognize her and echo phrases heard in the earlier quotations. These are separate indications of interest. The cause and scale of the crowd increase remain open. [Part 04 customers](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_008_main-04.txt#L10-L37)
+
+**Guarded Event 008 part 03 — 2026-12-03.** Temari voices the initial observation, dismisses Saki’s conjecture and recognizes the footage Kotone brings. Saki reads the comments about Temari. Temari reacts to which moment was filmed, is alarmed by the drink clip and later reads two other comments herself. Her observation about prospective visitors becomes a conditional explanation. The group’s closing question frames Temari and assigns her a voice slot, with her separately distinguishable contribution open in the recorded mix. The part 04 customers and the earlier fan invitation are outside RB. [Temari’s guarded Q489 answer](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)
 
 The result is analytically important. The public is not attracted only to polished idol perfection. **Uncontrolled personality leakage becomes attention.** The idols' task is then to decide whether they can convert that attention into a legitimate stage encounter.
 
@@ -443,6 +445,8 @@ The trio does not control why people arrive, but it can control what happens onc
 **P0:** `adv_event_008_main-02` — Temari’s attempted exit and spoken fan invitation; her doubt about Saki’s idol-image explanation; Saki and Kotone’s fan-facing and peer-directed speech. See §4.2 for the dated textual correction. The [Recorded customer encounter](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-fan-and-the-idol-image) supports both the outward invitation and the later separately voiced inner uncertainty.
 
 **P1:** `adv_event_008_main-03` — viral-video reaction sequence; useful for distinguishing humiliation, comic anger, and competitive opportunity capture.
+
+**P1 Q489 · Temari.** RB supports her outward replies, quoted comments and conditional crowd inference. [Temari’s guarded Q489 answer](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)
 
 **P1 Q490 · Kotone, received by part.** [Parts 04 and 05](../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#rest-loyalty-and-the-audience) give two separate guarded answers for her resistance to rest, voiced ambitions, reported readiness and acknowledgment of her peers.
 

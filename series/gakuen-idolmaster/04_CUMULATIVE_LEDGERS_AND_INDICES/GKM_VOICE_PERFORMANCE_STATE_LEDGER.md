@@ -606,3 +606,13 @@ Lilja moves from stalling under technical questions to a single practicable prom
 | Q724 · effort and mutual incomprehension (V1/V2) | Reported nonlexical responses with positive Misuzu/Misuzu/Hiro stems at L97/L122/L130 and warm invitation. | The actorId omissions, second Misuzu sound disagreement, continuing bed and cap before reply remain explicit. |
 
 [Dialogue evidence and lane limits](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording identifiers](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Temari’s outward reactions and group assignment in Event 008 — 2026-12-03
+
+The RB witnesses distinguish Temari’s clipped dismissal (L352), recognition (L387), mortified outburst (L444), alarm (L494) and more measured conditional assessment (L541/551). Her own readings at L521 quote viewers. Saki and Kotone have separate reading and reaction turns. At L562, Saki and Kotone dominate the recorded mix over the ongoing instrumental cue. L573 assigns Temari a channel and an original sample frames her. RB-C7 leaves independent isolation of her voice open. [Temari’s guarded Q489 answer](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)
+
+## Sena and Rinami in the guarded supports — 2026-12-03
+
+**Sena.** Heard measured festival courtesy contrasts with the marked intake and bright question at L103–109. In the SR park scene a short practical fluster resolves by L158. Temari’s addressed L165 compliment precedes the stronger stammer at L176 and completed L180 request. The corridor contrasts a serious-sounding prospective L77 remark with the theatrical L133 address over comic score.
+
+**Rinami.** L89–114 sounds like a quiet inquiry and collaborative offer to Kotone. L140 is a higher, drawn-out surprise response to Sena, complete within the cap. Keep character knowledge, recorded mix and authored voice assignment distinct. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

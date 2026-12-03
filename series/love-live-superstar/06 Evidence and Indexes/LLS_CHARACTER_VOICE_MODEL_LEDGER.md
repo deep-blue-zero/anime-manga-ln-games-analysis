@@ -294,26 +294,26 @@ Later principal native F1173/F1179 directly supplies production role–cast writ
 
 #### Bare-name Kanon — confirmed uptake
 
-- S1E03 left `かのん` uptake open after Kanon requested `かのんって呼んでよ`.
+- The accepted S1E03 boundary already includes local uptake after Kanon requested `かのんって呼んでよ`; S1E04 continues it in ordinary interaction. Do not retain the obsolete premise that E03 uptake remained wholly open.
 - S1E04 repeatedly attests bare-name use: `かのん 怖いのデスカ`, `かのんがいいデス`, `かのんのほうが…`.
 - No story-dialogue `かのんさん` occurs.
-- **Model rule:** from the S1E04 boundary onward, default Keke→Kanon address is bare `かのん` unless a later context specifically establishes a reversion/formal shift.
+- **Model rule:** bare `かのん` is the evidenced ordinary Keke→Kanon address at this boundary. It is neither a newly discovered first use nor a permanent rule for every future context.
 
 #### Recruitment-overdrive mode
 
 - Tentative `ちょっと興味` is answered with `今日からあなたもスクールアイドルデス`.
-- Speech becomes declarative/accelerating before Sumire has actually consented; Kanon slows the interaction.
+- Speech becomes declarative before Sumire has clearly agreed. Kanon's C102 address is secure; the following C103 is a pace-check with disputed actor. Use an anonymous pace-check in categorical rules; G assigns it to Chisato (C092–103; G §2.3C).
 
 #### Sacred-domain anger mode
 
 - `それはスクールアイドルに対する侮辱デス / 冒涜デス`.
 - Rough comic imperative: `お昼休みに屋上に来やがれデス`, `いいから 来やがれデス`.
-- The coexistence of `来やがれ` with stylized `デス` is directly attested. Use only under strong value-protective anger/comic escalation.
+- The coexistence of rough `来やがれ` with stylized `デス` is directly attested; the latter does not cancel the imperative's force. Use it in the evidenced strong value-protective/comic escalation, not as a constant baseline. Punishment threats are speech, not executed acts (C272–294).
 
 #### Center-language mode
 
 - Uses `カリスマ性`, later `オーラ` / `華` to argue that center suitability exceeds visible technical skill.
-- This is conceptual vocabulary available in performance/group-governance contexts, not generic everyday speech.
+- This vocabulary belongs to the evidenced performance/group-governance context. `恐らく` marks the later aura explanation as conjecture; it is not an objective diagnosis of Sumire's missing quality (C168–171, C191–192). G reports a hesitation, but that alone does not establish an L2 lexical-search process (G DIV-03).
 
 ### Heanna Sumire
 
@@ -334,7 +334,7 @@ Recurring S1E04 examples:
 
 #### Status/directness mode
 
-- `スカウトじゃないなら 声かけないで` is unusually brusque and directly exposes preoccupation with scouting.
+- `スカウトじゃないなら 声かけないで` is brusque and exposes active attention to scouting; the passerby nevertheless has the ordinary purpose of asking station directions (C215–217). The opening adult is an actual scout offering an unwanted role. C019's generalizing complaint precedes her approach, so it is not the post-offer line (C019, C024–033).
 - `センターになれないんだったら こんなところいる意味ないもの` converts status disappointment into categorical membership language.
 
 #### Vulnerable autobiographical mode
@@ -351,7 +351,7 @@ Recurring S1E04 examples:
 #### Contractual humor as pride-protection
 
 - After Kanon's emotionally specific scouting, Sumire shifts into `いくら出すのよ` / `契約金は必要よ`.
-- The joke lets her accept being wanted without immediately answering in exposed sentimental language.
+- The contractual turn permits acceptance without a directly sentimental answer. Pride protection is a plausible function; ordinary humor, practical ambition and bargaining remain compatible explanations; no paid contract is established. It does not establish money as her only motive, a zero-value charm, or purified selflessness (C345–358).
 
 ### Shibuya Kanon
 
@@ -363,25 +363,35 @@ Recurring S1E04 examples:
 #### Recruitment-mirroring formal mode
 
 - `平安名すみれさん / 私 こういう者です / すみれさん あなたをスカウトに来ました`.
-- This is strategic formality/role-play chosen to mirror Sumire's recognition script; do not treat as baseline peer register.
+- Full name plus `さん`, `私`, `あなた` and a private card establish recruiter role-play, followed by a familiar challenge; this is not baseline peer register. G reports `わたくし` behind printed `私`, which remains a separate auditory witness. The viewer can hear/see a stock-script rhyme with the opening scout, but Kanon is not shown hearing that adult and deliberate phonetic copying is not established (C326–344; G DIV-06).
 
 #### Competitive invitation
 
 - `センターが欲しかったら 奪いに来てよ` is direct and challenging, followed by the cooperative rationale `競い合えば グループもきっと良くなる`.
-- Kanon can therefore use confrontation language affiliatively when it preserves another person's agency.
+- Kanon uses a direct challenge within an invitation, with her own `センターやってみようって` decision. It opens a possible route rather than guaranteeing a fair permanent policy or removing the possibility of hurt. G-reported interruption/quiet/score return can describe delivery without exact-zero claims (C336–340; G §2.9B).
 
 ### Hazuki Ren
 
 - Formal/polite register remains stable while content is domain-specific and severe.
-- `スクールアイドルじゃなければ いくらでも応援してあげられますから` distinguishes opposition to the activity from hostility toward the girls.
-- `今の「ラブライブ！」で あなたたちが勝てるとはとても思えません` is predictive evaluative language, not insult register.
+- `スクールアイドルじゃなければ いくらでも応援してあげられますから` makes the offer activity-specific. The benefactive offers a helper/superior footing without proving secret affection, hatred or the absence of every personal motive (C049–051).
+- `今の「ラブライブ！」で あなたたちが勝てるとはとても思えません` combines polite form with a severe, strongly negative prediction. Lack of a lexical insult does not make it harmless or disclose all private motives (C057–058).
 
 ### Yuigaoka headmistress
 
 - Continues concise institutional language.
 - `努力しようとする者からその場を奪うのが良いことだとは思いません` states a norm through general principle rather than personalized reassurance.
-- Maternal appeal is framed as a rhetorical ethical question: `そう言うと思いませんか あなたのお母さんも`.
+- Maternal appeal is framed as a rhetorical ethical question: `そう言うと思いませんか あなたのお母さんも`. It invokes presumed agreement rather than independently establishing the mother's actual position or Ren's inner response (C309–313).
 
+
+### Cross-state pragmatics and source allocations
+
+- **Seeing and reception:** `みーたーなー` (C078/C221) and `見ーちゃった` (C325) recur around seeing/exposure; text recurrence does not prove identical intonation or a common speaker. The wider `見る` chain changes footing: Kanon's cute response to a recorded part, Sumire's exposure challenge, technical recognition on the roof, and Kanon's later comparison do different work. A remembered enjoyable part can embarrass its performer without proving she dislikes all performance (C220, C242–246, C299–304, C316–324, C368).
+- **Apology and benefactive framing:** `忘れてもらう` (C229), `楽にしてあげる` (C247), `理解してあげられる` (C322) and `教えてあげる` (C363) establish different claimed relations, not a common guarantee of kindness or correct understanding. Sumire asks Kanon to relay an apology at C272; Kanon reports it at C278, and Sumire reiterates it at C294. Kanon's C273 summary omits C266's `アマチュアだし` wording. Compression/paraphrase is a serious alternative to deliberate protection. Chisato's freely chosen help answers Kanon's concern about receiving her time; it is not coerced obligation (C201–204, C272–294).
+- **Separate transactions:** C254 is a charm request to a distinct dark-haired counter attendant, C255 is a separate bench/confinement remark, and C256–257 fit Sumire's bottle offer and Kanon's thanks. Still sequence F797–800 and G corroborate that exchange; do not merge all four lines into a charm handover or infer liquid/temperature from the bottle (G §2.7B).
+- **Supported G allocations:** G reports Chisato's recap voice, current Sumire's ritual a cappella and remembered overlays, Chisato's doorway `いた` at C297 followed by Kanon C298, Chisato's prompt C319–320 and Sumire's remembered voice C321. `いた` is finding in this context, not a pain exclamation. These are attributed AV observations, not new hearing (G §2.1, §2.6–2.7E, CLM-07/08/10).
+- **Remaining actor limits:** C162 is unassigned. Keep C103 as anonymous pace-check, C190 as appeal reported, and the election host as student emcee in categorical rules. G assigns those contested functions/lines to Chisato, which may be noted with attribution; adjacent lines or camera focus do not settle them. This does not erase clear Kanon C102, her separate objections or her own later choice.
+- **Sung and nonlexical witnesses:** G reports added breaths/cheers, a surprise-sound variant, longer unprinted isopod/Tiny Stars material and the current ED's Sumire lead; retain the source/recorded/current/memory distinctions. Current text, including printed `私`, is not silently replaced by a listening report. The featured ED voice is episode presentation, not a new in-world center decision (G DIV-01–07, §3.2–3.4).
+- **Fidelity:** all current Dialogue Name fields are empty. Text gives wording and modality, not acoustic realization; stills give local image evidence, not heard voice. G pronunciation/prosody remains attributed. No full-mix pitch statistic proves psychological authenticity, chest register, training, or a clinical state, and no exact all-syllable allocation is claimed.
 
 ---
 

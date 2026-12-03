@@ -1172,31 +1172,33 @@ MD01–08 map all G ME01–24:01/03→MD08;02→MD01;04–07/12→MD04;08–09�
 **Audio:** `audio/s01e04.complete-audio.mp3`, SHA-256 `91da96cce3700428087da6977708066b2d674f4d0ec57a9d6a3e6424f08a514a`, 48 kHz stereo MP3, 1422.144 s by `ffprobe` - reverified.  
 **Visual/text source:** 726 post-dedup retained frames, 42 contact sheets, corrected Japanese ASS, 400-row dialogue index.
 
+**Current reconciliation annotation.** The COMPLETE/V2.3 and retrospective-backfill declarations above are preserved historical records. This review combines current Japanese text and received stills with the completed independent AV report and a separately frozen bounded OP observer account. Sound, performed voice and continuous movement attributed to those reports are not newly heard by the current GPT reader. Current 824 images comprise 726 retained plus 98 NEW raw-clock samples, distinct from the independent report's 738-image population. Historical AM figures are not newly reproduced. The current prose below replaces identified factual, ordering and interpretive overclaims; this annotation does not blanket-reject useful earlier observations or certify every historical measurement.
+
 #### Episode musical-dramaturgy thesis
 
-S1E04 contains no new full insert performance comparable to S1E03's `Tiny Stars`. Its performance argument is instead distributed across **evaluation, demonstration, mediation, and rehearsal**:
+S1E04 distributes its performance argument across work, evaluation, demonstration, mediation, listening and preparation. It contains no newly presented full in-world insert comparable to the prior Tiny Stars live. Instead, acquired ability is recognized before center is selected; a local vote allocates a role without measuring total skill; an earlier performance circulates into private engagement and comparison; and renewed practice gives Sumire a useful contribution without guaranteeing center.
 
-> **a role in performance is publicly measured -> technical skill proves itself without producing central recognition -> an earlier live circulates beyond its original performers and becomes comparison pressure -> professional performance capital is finally converted into task-contingent authority inside the group without granting the center as a consolation prize.**
+The four distinctions remain performance skill, public recognition, center placement and instructional authority. Two further distinctions matter: casting prestige differs from literal shot position, and a listener's pleasure need not match a performer's shame. The isopod role can delight and remain in memory while failing to satisfy Sumire's main-role desire. The public replay already elicits action before Kanon's invitation; it is not only comparison pressure or evidence that Sumire has no initiative.
 
-This structure materially sharpens the episode's recognition thesis. Sumire's problem is not that she has never been seen performing. She has substantial performance labor and real embodied competence. The problem is that she has learned to treat **central placement** as the decisive sign that skill and effort have finally counted. S1E04 then subjects that theory to four different performance systems: a popularity-based center evaluation, an embodied dance proof, mediated encounter with another pair's successful live, and a final rehearsal in which expertise matters even though center ownership remains unresolved.
-
-The most important V2.3 distinction is therefore:
-
-> **performance authority, performance skill, public recognition, and center placement are four separable things.**
-
-S1E04 does not ask Sumire to stop wanting the center. It creates the first performance form in which she can matter greatly **without center status being the admission price of belonging**.
+Kanon's own artistic desire, Keke's investment in the practice, Chisato's chosen support and dance goal, and Sumire's ambition coexist. The institution supplies a place to work after a non-first award while results pressure continues. Final participation is real and provisional; no permanent cure, fair future selection system or loss of center desire is demonstrated.
 
 #### Event screen
 
-| Event | Significance | Decision |
-|---|---:|---|
-| opening entertainment/background-role labor and scouting gag | M1 | retained as episode-level context for center/periphery recognition; no standalone musical event because the source does not establish a load-bearing musical construction |
-| early rooftop training / Sumire's strong fundamentals | M1 | supportive; later rooftop confrontation provides the stronger, conflict-bearing embodiment of the same competence |
-| center-role debate -> schoolwide appeal/election -> 34/2/0 -> Sumire quits | M3 | full entry: public performance-role evaluation materially changes Sumire's participation state |
-| rooftop dance demonstration during professional/amateur dispute | M2 | full entry: embodied competence functions as argument and separates skill from spotlight |
-| public-screen `Tiny Stars` replay in rain | M2 | full entry: first clear case of an earlier performance becoming a circulating media object for a new observer |
-| final post-recruitment practice led by Sumire | M3 | full entry: enacts her new contribution role through technical authority rather than guaranteed centrality |
-| ordinary score/weather transitions outside these envelopes | M0/M1 | no standalone event; only already-supported acoustic timing remains in the canonical episode reading |
+| Event unit | Significance / responsibility |
+|---|---|
+| Recap and represented award | M1 present re-presentation carrying an earlier M3 consequence; no new E04 victory. |
+| Earlier isopod work, recording, current reprise and memory | M2; entry 05 supplies the layered interior rather than treating all earlier work as dispensable M1. |
+| Initial mediated examples and choice | M2 media component inside a joint-scene M3 decision; entry 06. |
+| First two roof skill tests | M3 local recognized useful capacity; entry 07, with M1 accompaniment. |
+| Center evaluation and participation consequence | M3 legacy01; local 36 votes, incomplete appeal content, not schoolwide total quality. |
+| Second roof demonstration under conflict | M2 legacy02 diagnostic reuse; bounded M3 materially-demonstrates alternative is an event-unit choice. |
+| Public replay and active reception | M2 legacy03, with bounded M3 demonstrated engagement before recruitment; retain pleasure and comparison. |
+| Key handoff/refusal/owned artistic desire | M2 diagnostic sound and voice contrast; entry 10. |
+| Institutional place and companion reflection | M2 diagnostic juxtaposition/quiet/echo; entry 11. |
+| Closing practice contribution | M3 legacy04 provisional participation/task stance, not a complete newly taught number. |
+| OP | M2 presentation with full qualified visual/text/auditory development; entry 08. |
+| Current ED version | M2 featured voice and distributed presentation; production-level M3 alternative explicit; entry 09. |
+| Other supportive score, effects and boundaries | Compact M1/M0 where incidental/supportive; consequential absence/source change is classified at its diagnostic whole-event unit, not automatically M0 because no BGM exists. |
 
 ---
 
@@ -1206,17 +1208,19 @@ S1E04 does not ask Sumire to stop wanting the center. It creates the first perfo
 **Significance:** M3 - state-changing  
 **Envelope:** approximately `00:08:31.580-00:10:57.680`  
 **Candidates/performers:** Kanon, Keke, Sumire  
-**Evaluator/audience:** Yuigaoka student electorate  
-**Evidence status:** direct AV + JT; the exact musical/dance content of the offscreen/condensed `アピールタイム` remains underdetermined
+**Evaluator/audience:** students in the local Class 1-A presentation/vote; the displayed tally totals 36 votes, without establishing every student's participation or reasons.<br>
+**Historical evidence declaration (V2.3):** direct AV + JT; the exact musical/dance content of the offscreen/condensed `アピールタイム` remains underdetermined
+**Current evidence:** Japanese text/stills establish the apparatus and result; the independent AV report supplies attributed sound and continuous-performance context. Three complete equally exposed appeals are not reconstructed.
+**Creative responsibility:** the group/student procedure is shown; exact appeal repertoire, choreography/creator and equal exposure are not established. No new song is credited by this evaluation.
 
-**Pre-event state.** Adding Sumire creates the first explicit center problem. Keke favors Kanon; Sumire argues that entry order is irrelevant and that `勝つためには実力がある人が中心に立つ`. Center, in her model, should follow the strongest singer/dancer because the purpose is to win. Keke introduces a second criterion, `カリスマ性のような見えない力`, but cannot directly measure it.
+**Pre-event state.** Adding Sumire creates the first explicit center problem. Keke favors Kanon; the entry-order nomination is challenged within the exchange (C162 remains unassigned), while Sumire argues that `勝つためには実力がある人が中心に立つ`. Center, in her model, should follow the strongest singer/dancer because the purpose is to win. Keke introduces a second criterion, `カリスマ性のような見えない力`, but cannot directly measure it.
 
 ##### Evaluation architecture
 
-The group resolves that disagreement by creating a schoolwide election. The retained source makes the evaluative apparatus directly visible:
+The group converts that disagreement into a local student election in Class 1-A. The source makes the evaluative apparatus visible:
 
 - candidates wear named campaign sashes;
-- Keke publicly announces a `スクールアイドル センター選挙`;
+- a student emcee announces a `スクールアイドル センター選挙`; exact categorical ownership remains qualified, with Chisato identified separately in the independent AV report;
 - students are asked to vote for whoever appears most suitable as the school's center;
 - Sumire reassures herself that this is `オーディションやスカウトとは違う` and that she only needs to beat the other two;
 - the result board is isolated visually at `000570_shot-change_00-10-08.566.jpg`.
@@ -1233,13 +1237,13 @@ The dialogue later establishes that voters had seen an `アピールタイム`, 
 
 Unlike S1E03, where audience meaning was reorganized into support while formal competition remained external, S1E04 turns fellow students into **role assigners**. They do not merely witness performance; their preference determines who is socially ratified as center inside the group.
 
-This is especially consequential for Sumire because the measure chosen to resolve `skill vs charisma` is not technically neutral. Kanon/Keke already possess public familiarity from the festival and circulating `Tiny Stars` performance, while Sumire has only just entered the association. The vote is therefore valid evidence of **current recognition distribution**, not a clean test of singing, dancing, charisma, or future center effectiveness.
+The result establishes local preference, not a neutral test of singing, dancing, charisma or future center effectiveness. Existing public familiarity/incumbency are plausible confounds, not measured voter causes. The completed congratulations sign is shown after the result; it does not establish pre-vote preparation, campaigning or a predetermined ballot. The independent AV account reports score withheld across the result, strained breathing, comic departure and rainy aftermath. No BGM is not no sound, and that performance is not a clinical diagnosis.
 
 ##### Visual/stage dramaturgy
 
 The election transforms ordinary classroom/school space into a miniature audition/campaign environment. Named sashes place the girls in an explicitly comparative display. Sumire is visually confident during the appeal phase, then the isolated result board converts her prior qualitative fear - being passed over for the central role - into the hardest possible number: **0**.
 
-This matters because S1E04's childhood/background-role imagery already established center/periphery as literal blocking. The vote now turns periphery into public arithmetic.
+An initial reaction precedes the displayed board. The tally gives Sumire's fear a numerical form, but the analogy to earlier roles is not a universal blocking claim: an occluded tree performer and foregrounded chicken role distinguish desired billing from shot position. Neither the tally nor a single frame settles total performance value.
 
 ##### Performance ideology
 
@@ -1255,9 +1259,9 @@ The episode does not prove proposition 3 is artistically correct. It shows what 
 
 **Causal status:** strongly **enacts** the state transition. The vote does not merely symbolize Sumire's wound; its result triggers `やめる` and `センターになれないんだったら / こんなところいる意味ないもの`.
 
-**Sumire.** Technical confidence survives the result - she immediately insists that her singing/dancing were not worse - but belonging collapses because she has made center recognition the test of whether participation has meaning.
+**Sumire.** Technical confidence survives the result: she insists her singing/dancing were not worse and rejects this participation under a center condition. This local withdrawal does not certify a permanent response to every loss or a lack of all desire.
 
-**Kanon.** The event initially activates a self-sacrificial response: she is willing to hand over center if that keeps Sumire from leaving. Later evidence in the same episode changes that strategy rather than the election result itself.
+**Kanon.** She proposes yielding center to retain Sumire, but the concession is not offered and shown to fail. Role reluctance, retention and burden sensitivity remain compatible motives. Objections and inquiry precede a different invitation; the result itself is not reversed.
 
 **Group.** Center becomes a contested performance institution rather than an incidental visual position.
 
@@ -1272,7 +1276,7 @@ The episode does not prove proposition 3 is artistically correct. It shows what 
 
 **Compact synthesis:**
 
-> S1E04's first major performance event is an evaluation rather than a song. A dispute over what a center is - strongest singer/dancer, charisma-bearing focal point, or inherited incumbent - is converted into a schoolwide popularity apparatus. The 34/2/0 result gives Kanon current public recognition and Sumire none, but it does not directly measure the artistic properties invoked to justify the vote. For Sumire, the distinction is emotionally unavailable: another central role has gone elsewhere, so she exits. The event therefore shows how an evaluation system can change the meaning of performance without objectively settling performance quality.
+> A local preference apparatus makes center operational without measuring the full artistic properties invoked to justify it. The 34/2/0 result legitimizes Kanon's current role and changes Sumire's participation. Her acknowledged skill survives; selection, recognition and belonging have diverged. The scene's framing and reported scoreless aftermath give that outcome a body/sound context, while an untried concession remains a proposal rather than a failed treatment.
 
 ---
 
@@ -1283,7 +1287,9 @@ The episode does not prove proposition 3 is artistically correct. It shows what 
 **Envelope:** `00:17:11.730-00:17:55.060`  
 **Primary performer:** Sumire  
 **Primary addressee:** Keke; Kanon/Chisato are part of the surrounding witness field  
-**Evidence status:** direct AV + JT
+**Historical evidence declaration (V2.3):** direct AV + JT
+**Current evidence:** Japanese text/stills and attributed independent AV; the report describes a brief step-and-turn response with shoe sounds, followed by Chisato's finding utterance and Kanon's address. It does not establish a complete new song or total singing/dancing hierarchy.
+**Creative responsibility:** copying a practiced task does not establish its full choreographic authorship or composition.
 
 Keke confronts Sumire for having treated school idols as an easier/amateur route and insists that school idols approach the stage seriously. Sumire's decisive answer is not an abstract defense of professional credentials. She **does the dance** Keke had needed substantial practice to learn.
 
@@ -1299,7 +1305,7 @@ Sumire follows with:
 
 ##### Performance-as-argument
 
-The episode makes embodied competence carry an argument language cannot settle. Sumire's earlier claims about show-business experience could be dismissed as self-promotion; the dance cannot. At the same time, the demonstration proves **only skill transfer**. It does not prove that she should be center, nor does it make the spotlight appear.
+Keke explicitly recognizes material she had practiced hard to learn. Sumire's body supplies locally acknowledged capability beyond a credential claim. It does not prove flawless copying, no prior exposure, innate effortlessness or automatic center entitlement. Skill had already been praised in the first tests; this display reuses it under conflict.
 
 That distinction is the event's diagnostic value:
 
@@ -1307,7 +1313,7 @@ That distinction is the event's diagnostic value:
 
 ##### Visual/stage dramaturgy
 
-The rooftop is the group's practice space, so Sumire's professional skill is tested inside school-idol territory rather than on an external entertainment set. The retained sequence gives her the active dancing body while Keke becomes the observer who must update her model of Sumire. The scene thereby reverses their previous verbal hierarchy: Keke has been the defender of school-idol seriousness, but Sumire temporarily becomes the one with superior embodied ease in this specific task.
+The rooftop is the group's practice space, so Sumire's professional skill is tested inside school-idol territory rather than on an external entertainment set. The retained sequence gives Sumire the active dancing body while Keke explicitly recognizes material she had practiced hard; already praised skill is now brought into their disagreement. The scene thereby reverses their previous verbal hierarchy: Keke has been the defender of school-idol seriousness, but Sumire temporarily becomes the one with acknowledged trained ease in this specific task, without an objective measure of flawless execution.
 
 ##### Performance ideology
 
@@ -1316,9 +1322,9 @@ The dispute reveals that `プロ / アマチュア` has two meanings in play:
 - Sumire uses it as a status/training hierarchy;
 - Keke hears `アマチュア` as a denial of seriousness and labor.
 
-The dance proves that Sumire's professional-status claim has a real skill substrate, while Keke's objection preserves the idea that nonprofessional status does not imply unserious practice.
+The acknowledged dance supports a real acquired-capacity basis for Sumire's professional-status claim, while Keke's objection preserves the idea that nonprofessional status does not imply unserious practice.
 
-**Causal status:** **demonstrates** rather than changes state. It supplies decisive evidence but does not itself restore Sumire to the group.
+**Causal status/event unit:** M2 diagnostic reuse makes trained ability and incompatible meanings of professional/amateur visible together; the disagreement remains. A bounded M3 materially-demonstrates reading is legitimate if that is the chosen unit. M3 does not require reintegration or a new outlook. Supportive accompaniment can be M1 within this diagnostic whole event. Rain interrupts rather than adjudicates the clash.
 
 **Claim transitions:**
 
@@ -1329,7 +1335,7 @@ The dance proves that Sumire's professional-status claim has a real skill substr
 
 **Compact synthesis:**
 
-> Sumire's rooftop dance is performance-as-argument. It forces Keke and the viewer to distinguish status hunger from empty boasting: Sumire can reproduce movement that required Keke substantial labor, so the professional background is real embodied capital. Yet the line immediately following the proof is still `それでも私にスポットは当たらない`. The scene therefore establishes one of S1E04's governing separations: skill can be undeniable without becoming spotlight.
+> The short response makes Keke acknowledge acquired capacity that language alone could leave as boasting. It neither crowns a center nor erases Keke's serious labor. Sumire still says that skill has not brought the spotlight, while Keke disputes what amateur means. Reused competence becomes an argument without becoming a complete resolution.
 
 ---
 
@@ -1337,63 +1343,51 @@ The dance proves that Sumire's professional-status claim has a real skill substr
 
 **Event class:** `reprise_or_callback` + `diegetic_music`  
 **Significance:** M2 - diagnostic  
-**Envelope:** `00:19:22.980-00:19:51.840`  
+**Envelope:** public announcement at `00:19:22.980` through reception and Kanon's approach around `00:19:55`; navigational context, not measured musical endpoints.<br>
 **Mediated performers:** Kanon and Keke as recorded/broadcast `Tiny Stars` performers  
 **Immediate observer:** Sumire  
-**Evidence status:** direct AV + JT/MF
+**Historical evidence declaration (V2.3):** direct AV + JT/MF
+**Current evidence:** received Japanese text/stills plus attributed independent AV. Current C369 is the announcement, not an ASS transcription of replay lyrics. Reported source/excerpt/body detail is not fresh GPT audition.
 
 An announcer identifies the public-screen segment as the newcomer-special-award performance:
 
 > `続いては特別賞を受賞した クーカーの歌です`
 
-The retained frames then show the S1E03 performance playing on a street display while Sumire stands alone in rain. The performance is no longer happening **to or with** its original festival audience. It has become a recorded public object that can meet a new person in a new emotional state.
+The earlier duo appears as a public recording to another identified listener. The announcement above identifies its special-award context; that does not create a new prize or a new live here.
 
 ##### Recurrence/transformation
 
-S1E03 `Tiny Stars` functioned primarily as:
+The retained prior-event contrast remains useful: the E3 duet joined the possibility of surviving difficulty to partner co-presence and a supporting audience field:
 
 > survivable failure + partner co-presence + support-field audience -> relational public performance.
 
-S1E04 changes its function without changing its performers:
-
-> successful prior live -> media circulation -> outsider comparison pressure.
-
-This is the first strong evidence that the series treats a performance as something with an **afterlife** beyond the moment of singing.
+Early phone viewing is sampled and stopped after a prior amateur-like classification. Later street reception lasts longer and develops through looking, lowered umbrella, arm/body response, smiling hand pose, changed posture and unfinished self-comparison before Kanon's address. The independent AV account reports a longer Tiny Stars excerpt and a movement from distant/small-source perspective toward fuller music. It identifies imitation of the duo; exact lyrics, filters, stems or beat matching are not asserted. Finger shape and arm arrangement describe different features, so the different descriptions do not establish a contradiction.
 
 ##### Audience configuration
 
-The crucial audience is now one person: Sumire. She is not a cheering supporter and not a judge empowered to rank the performers. She is an aspirant who has just concluded that she is fated for periphery. The bright recorded image of Kanon/Keke is therefore received against her own isolation in rain.
-
-The aftermath is important. Sumire does not watch the successful pair and immediately become hopeful. After the segment she begins:
+Sumire is the identified immediate viewer, not an empowered judge or cheering crowd. Pleasure, participation-like action and renewed comparison coexist. Her unfinished line remains:
 
 > `やっぱり私じゃ…`
 
-The sentence remains incomplete, but in context the performance has **not** dissolved her self-exclusion. If anything, the successful image can function as comparison evidence for the very conclusion Kanon later has to challenge.
-
-This prevents a simplistic idol-anime assumption that seeing an inspiring live automatically produces inclusion. Audience meaning remains relational and state-dependent.
+Its printed start may overlap the reported music ending; do not force complete song ending before doubt. This specific reception resists both automatic inspiration and a pressure-only account.
 
 ##### Visual dramaturgy
 
-The retained sequence repeatedly alternates or juxtaposes:
+Shop/idol materials, the pair's bright Tiny Stars stage costumes, Sumire's umbrella/rain, changing viewpoint and the active body create a different setting from the original festival. No present reciprocal gaze is shown; that is weaker than certifying the performers' private knowledge. An unverified switch to ordinary broadcast material is not retained.
 
-- Sumire isolated under an umbrella/rain;
-- the saturated public display;
-- Kanon/Keke in their bright `Tiny Stars` stage costumes;
-- the screen returning to ordinary broadcast material after the song.
+##### Causal responsibility and creative authority
 
-The contrast turns mediation itself into staging. The performers do not know Sumire is watching; there is no reciprocal gaze. The performance can still act on her because media circulation removes the requirement of co-presence.
-
-**Causal status:** **represents and pressures**; it does not by itself enact Sumire's reintegration. Kanon's later named recruitment remains necessary.
+At M2 the event diagnoses continuing engagement and discouragement. At bounded M3 it materially demonstrates engagement before recruitment without a new-outlook or audition gate. It does not itself reinstate Sumire. Kanon's invitation is the observed social route into return, not a proved necessary condition in every possible history. The prior performers are Kanon/Keke; Sumire is viewer/imitator, not thereby a current playback singer. Composition, choreography, broadcast editing and shop selection are not assigned. This is a specific media afterlife, without an unsupported series-first claim.
 
 **Claim transitions:**
 
 - **STRENGTHEN / EXPAND:** `Tiny Stars` is not only a one-episode climax; it is a durable public artifact within the story world.
-- **STRENGTHEN:** performance reception depends on observer state; the same live can support one audience and intensify comparison for another.
+- **STRENGTHEN:** performance reception can combine active pleasure/participation and comparison in a new observer context; no universal inspirational or pressure-only effect follows.
 - **OPEN:** whether later songs similarly acquire changed meaning through replay, reputation, or new audiences.
 
 **Compact synthesis:**
 
-> S1E04 gives `Tiny Stars` a second dramatic life. The S1E03 duet is replayed on a public screen to an isolated Sumire who has just generalized repeated rejection into fate. The song's existence as public media makes Kanon/Keke's successful effort available to her, but availability is not the same as inspiration: Sumire's immediate self-description remains negative. Performance therefore becomes circulating evidence whose meaning is conditioned by the observer rather than fixed at the moment of creation.
+> The prior duet becomes available beyond its first live audience. Sumire responds bodily before Kanon addresses her, while self-comparison returns. Availability is neither automatic inclusion nor merely alienating pressure. The replay materially demonstrates continuing attraction and gives the later invitation something already active to answer; it does not prove sound-only conversion or necessary rescue.
 
 ---
 
@@ -1404,9 +1398,11 @@ The contrast turns mediation itself into staging. The performers do not know Sum
 **Envelope:** `00:21:57.300-00:22:13.570`  
 **Instructor/demonstrator:** Sumire  
 **Trainee/witness field:** Kanon, Keke, Chisato  
-**Evidence status:** direct AV + JT
+**Historical evidence declaration (V2.3):** direct AV + JT
+**Current evidence:** text/stills establish return, forward display and instruction declaration; independent AV supplies attributed seasonal calls/laughter, finale music, movement and ED entry. M3 concerns provisional participation/task stance, not a complete new curriculum, routine or tested long-term teaching effectiveness.
+**Creative responsibility:** Sumire begins instruction/demonstration; a complete new composition, finished choreographic authorship or monopoly on teaching is not established. Chisato's existing craft remains.
 
-The episode's final practice is brief but architecturally important. After Kanon's recruitment explicitly names Sumire's knowledge/skill as something the group needs, Sumire does not re-enter by becoming center. She re-enters by **teaching**:
+The episode's final practice is brief but architecturally important. After Kanon's recruitment explicitly names Sumire's knowledge/skill as something the group needs, Sumire does not re-enter by becoming center. She re-enters through an initial **teaching/demonstration stance**:
 
 > `さあ 始めるわよ`  
 > `今日から私が教えてあげる`  
@@ -1437,17 +1433,17 @@ Sumire preserves exactly the traits the episode might otherwise have punished:
 - competitive ambition;
 - `ギャラクシー` branding.
 
-But those traits are redirected from status proof into group capability. This is task-contingent authority: she is foregrounded because she is teaching something she knows.
+But those traits are redirected from status proof into group capability. This is task-contingent authority: she is foregrounded as she begins demonstrating and announces that she will teach what she knows. A complete lesson and its effectiveness are not established.
 
 The final practice also creates a useful distinction from Chisato. Chisato has already been the group's dance trainer/support specialist. Sumire's entrance does not erase that authority; instead, the performance system begins to support **multiple expertise sources** whose authority can vary by task.
 
 ##### Causal status and consequences
 
-**Causal status:** strongly **enacts and legitimizes** the new participation state. Kanon's verbal recruitment created the invitation; the rehearsal makes the alternative social role real in behavior.
+**Causal status:** strongly **enacts and legitimizes** the new participation state. Kanon's verbal recruitment created the invitation; the practice makes a current alternative contribution real in behavior, without proving durable authority or a cure after another loss.
 
 **Sumire.** Her expertise becomes a reason to remain and contribute before any future center victory is guaranteed. This does not erase her center desire; it makes belonging less binary.
 
-**Kanon.** Her tailored recruitment succeeds without paying Sumire the center as consolation. The group's structure changes instead.
+**Kanon.** Her specific request is followed by Sumire's contribution without a center guarantee. Kanon chooses to try center herself. This is the observed route, not proof that an untried concession had to fail.
 
 **Group.** Internal performance labor becomes more differentiated: technical/show-business expertise can produce authority alongside singing, choreography, relational leadership, and center visibility.
 
@@ -1456,16 +1452,116 @@ The final practice also creates a useful distinction from Chisato. Chisato has a
 - **REVISE:** "Sumire's meaningful performance role requires center." At S1E04, she can enact meaningful authority as instructor while center remains contestable.
 - **PRESERVE:** Sumire still wants center; the episode has not converted her into a secretly status-indifferent person.
 - **STRENGTHEN:** recognition and centrality are separable. The group can specifically value what Sumire knows without declaring her the center.
-- **STRENGTHEN:** Liella's emerging performance ecology can distribute authority by expertise rather than one fixed hierarchy.
+- **STRENGTHEN:** The current group's emerging performance ecology can distribute authority by expertise rather than one fixed hierarchy.
 - **OPEN:** whether this teaching authority persists and how it interacts with Chisato's existing dance-specialist role.
 
 **Compact synthesis:**
 
-> S1E04 ends by solving the performance problem behaviorally rather than rhetorically. Sumire is not made center, stripped of ambition, or told that professional skill is irrelevant. She takes the front of practice, demonstrates, and announces that she will teach the others the real show-business world. The framing grants her task-specific focality precisely where her expertise is useful. Performance authority therefore becomes the episode's alternative to centrality-as-worth: Sumire can matter, lead, and remain recognizably Sumire while the center remains something to contest rather than a credential that must be handed to her.
+> Sumire takes a useful forward role without being made center or asked to lose ambition. Distinct practice clothes, poses, instruction and the reported finale make renewed work concrete. Chisato's existing craft remains; ordinary sunny-roof pleasure is part of the outcome. Present task authority begins without a full curriculum, permanent hierarchy or guaranteed future ease under defeat.
 
 ---
 
-#### S1E04 claim transitions
+#### `LLS-MD-S1E04-05` — an unwanted role becomes recorded pleasure, a memory test and an audible past
+
+**Event class:** earlier production / diegetic recording / current reprise / memory overlay.<br>
+**Significance:** M2 — diagnostic layered event.<br>
+**Envelope:** discontinuous contexts around 00:30–00:45, 12:52–13:08, 14:26–14:43 and 15:35–15:41; these are not one uninterrupted performance.<br>
+**Performers/source:** earlier Sumire recording, current Sumire a cappella test and remembered fragments as identified by the independent AV report; text/stills independently supply costume, response, restraint, recurring words and disclosure.<br>
+**Listeners/audience:** production participants and original recording context are distinct from present Kanon/Sumire and from the viewer hearing memory overlays.
+
+The opening assigns a costume part and gives ordinary staff recognition, without granting the desired lead. Later photos lead to the isopod recording, Kanon's cute response and Sumire's unwanted exposure. The reported recording continues into another loop beyond displayed lyrics. After restraint and a performed amnesia claim, ritual accompaniment reportedly stops and Sumire performs the song herself. The attempt develops through one pass and another attempted loop until Kanon's remembered response exposes the failed erasure. The later confession/montage reportedly layers cat and isopod singing fragments beneath the account of repeated supporting parts.
+
+Costume/body/comic framing, performer embarrassment and listener pleasure do different work. A role can remain memorable and enjoyable while failing its performer's desired status. Tree occlusion and a foregrounded chicken role distinguish casting prestige from shot position. Actual chair binding is separate from the book's unperformed instructions; a bottle offer before disclosure is a separate ordinary act.
+
+**Creative authority:** role assignment and recording are represented; the scene does not assign composition, song selection or production control to current Sumire or Kanon. Memory does not confer authorship.<br>
+**Causal responsibility/outcome:** the layers diagnose experienced capacity and durable impression, not promotion, cure or effective magic. Reported near-pitch recurrence is not exact retained pitch or objective training proof. Her acquired ability has other independent support. No precise singer-layer chart or acoustic replication is required for this bounded account.
+
+#### `LLS-MD-S1E04-06` — short viewing and larger-stage information make an opportunity legible
+
+**Event class:** mediated performance / information / recruitment.<br>
+**Significance:** M2 component inside a joint-scene M3 joining decision; do not count one change twice.<br>
+**Envelope:** 04:32–04:50 and approximately 06:35–07:17.<br>
+**Source/participants:** earlier Kanon/Keke performance on phone; later stage/profile materials presented by Keke; Sumire evaluates, asks and chooses.<br>
+**Listeners/audience:** Sumire is the current evaluator, distinct from the prior stage audience; the episode's underscore is not automatically sound emitted by the laptop.
+
+The amateur-like definition is spoken before the phone playback. The independent AV report describes a brief small-device Tiny Stars excerpt stopped partway through, followed by recognition and「これなら」. The later room passage supplies a much larger final-stage scale and Sunny Passion's 98,000 followers. These are not the current duo's figures; Sumire's 8 followers/39 following and the duo's reported about 2,000 provide other scales, not artistic scores.
+
+**Internal form and control:** Sumire's phone stop is her control over a sample. Keke's later presentation widens the imagined route, and conversation/profile/reaction precede commitment. Exact finals-laptop music/performer is left unspecified; no visual screen proves its emitted track.<br>
+**Creative authority:** presentation and interruption are shown, not authorship of the songs, broadcast clips or choreography.<br>
+**Causal responsibility/outcome:** the whole scene links media, fame, stage scale, curiosity and choice. It does not isolate a missing lyric, a filter or one metric as sufficient cause. An independent AV hearing report enriches the source contrast; current ASS does not transcribe those phone lyrics.
+
+#### `LLS-MD-S1E04-07` — two practice tasks establish locally useful competence
+
+**Event class:** choreography/performance preparation and recognition.<br>
+**Significance:** M3 — materially demonstrated useful capacity in the local group.<br>
+**Envelope:** approximately 07:28–07:59.<br>
+**Performer/model:** Chisato demonstrates; Sumire responds. Kanon/Keke are observers and potential collaborators.<br>
+**Source:** text/stills establish task sequence, clothing/feet and explicit praise; independent AV reports continuous steps/turns and shoe sounds.
+
+The event develops rather than merely naming skill: basic model→response→harder turn task→response→surprise/praise/usefulness→biographical explanation. Uniform and loafers distinguish the newcomer from prepared practice clothing. Chisato selects and raises the task; the other girls positively recognize help they can use before the center dispute occurs. The accompaniment can be M1 while the whole task event is M3.
+
+**Creative authority:** task choice/modeling is Chisato's local work. Complete choreographic ownership, composition and prior exposure are unestablished.<br>
+**Causal responsibility/outcome:** this is a new local recognition of capacity, not a total rank or proof of effortless innate talent. Qualitative competence and task transfer do not require exact flawless replication, vocal superiority, a measured learning speed or a center award. Later conflict reuses, rather than first discovers, this positive appraisal.
+
+#### `LLS-MD-S1E04-08` — OP desire moves through a changing individual/collective presentation
+
+**Event class:** opening-theme performance/presentation.<br>
+**Significance:** M2 — diagnostic presentation; no new diegetic membership/center.<br>
+**Envelope:** roughly 01:20–02:49; current C384–400 are lyric DISPLAY landmarks. A bounded audio file with minimal lead/tail is a distinct source window, not exact song duration.<br>
+**Performers/audience:** credited five-role presentation; exact audible singer count and line allocation are unverified. No in-world OP listener is established; the episode audience receives the address.
+
+The visual interior opens through faces/stadium, formations and Chisato emphasis, then paired school/creative and filming activity, Kanon's movement, musical/school objects, school/tree ensembles and collective close. Ordinary making, filming and moving share the presentation with spectacle. Lyrics develop growing affection, communicating desire, asking what one can do, singing aloud, pleasure in purpose, a question to 君 and movement toward 僕ら/encounters between dreams.
+
+A newly frozen observer given only the bounded audio reports a group-like hook with growing density; an extended instrumental foreground moving from flowing leads to sharper punctuation/turnaround; a lighter apparent lead passage with possible timbral handoffs; rising fullness and a rhythmic build; a dense ensemble-like refrain; and opening-hook material returning at fuller intensity with an emphatic tag before cadence/decay. C385/C399 repeat「いま心が駆け出すんだ」and C400 changes to「いま全力で駆け出すんだ」, separately supporting textual return and variation.
+
+**Allocation/arrangement limits:** apparent handoffs may be register, articulation, doubling or treatment changes. Group-like density does not count five singers or every hidden harmony. Mixed timbres remain approximate, and ear-relative phase estimates are not calibrated episode onsets or beat/camera matches. OP001/012 are adjacent file context, not intentional vocal bookends. The native payload is not present in the retained trace; audition is worker-reported and root route-checked, not GPT hearing/global model qualification. The proportional form is used at this bounded grain; exact voice identities, layers and timing remain unclaimed.
+
+**Creative responsibility/outcome:** production credits and pictures do not establish that the depicted girls composed/recorded this track, that every face is its current singer, or that the story group is already named/has five members. Changing lead-like and collective-sounding form can interpretively complement distributed visual attention without settling the class vote. M3 would require an explicitly named production/presentation state, not simply reaching an opening or refrain.
+
+#### `LLS-MD-S1E04-09` — a featured ED voice shares the frame with ordinary ensemble life
+
+**Event class:** ending-theme version / distributed presentation.<br>
+**Significance:** M2 — diagnostic featured assignment; bounded M3 alternative at production level, not in-world center.<br>
+**Envelope:** approximately 22:14–23:34, with dialogue/score/picture/vocal boundaries distinguished rather than one exact 0.00s claim.<br>
+**Source/performer:** native credit names 平安名すみれ（CV.ペイトン尚未） for 未来は風のように; independent AV reports the current Sumire lead/solo version across sung sections. The credit is documentary, the heard allocation attributed.<br>
+**Audience:** episode viewers; montage is not evidence of a new current in-world performance/listener.
+
+The reported musical interior enters promptly from the roof close, moves from the future's call into freedom/desire/not giving up, then small existence/large dreams/shared flight and a guitar-like ending. These three broad developments give the version a musical interior beyond its title or featured-singer label. The whole version's featured lead does not mean uninterrupted singing throughout its instrumental coda or proof of isolated undoubled stems.
+
+City/headphone movement, Chisato selfie/crepe, Keke bench/cafe, Sumire steps, Ren street, close faces/travel, playful hands/photo poses, seasonal school tree and collective star-hand ending distribute visual life. The lyrics' collective future can be apt without becoming a literal Sumire confession or guarantee. A featured voice is a formal counterweight to earlier nonselection, not payment that proves ballot fairness or changes current center.
+
+**Creative authority/history:** the credit documents production assignment, not diegetic authorship. The controlled accepted prior excerpts establish a distinct Kanon-credited E2 ending and a Kanon/Keke-credited E3 version. Current Sumire credit and G-reported lead are separate current evidence. This changes the documented featured assignment without proving every audible layer from credit alone. The independent report's Japanese-body E2 duet claim is not retained; its derived appendix is not an independent witness. No earlier media is reopened.<br>
+**Causal responsibility/outcome:** M2 identifies meaningful presentation; M3 can name the materially granted episode-level lead voice. Neither certifies therapy, changed membership, permanent equality or creator intention.
+
+#### `LLS-MD-S1E04-10` — access, refusal and an owned artistic aim are heard against changing accompaniment
+
+**Event class:** institutional handoff / diagnostic score-and-voice contrast.<br>
+**Significance:** M2.<br>
+**Envelope:** approximately 03:26–04:31.<br>
+**Voices/context:** Ren delivers access; Kanon addresses her and states her own goal; the independent AV account supplies the reported music/quiet sequence. Kanon/Keke hear the conversation, while the underscore addresses the episode audience.
+
+The reported sequence moves from footsteps/key sound to a short conciliatory piano passage, Ren's interruption/conditional support and score cessation, room tone, then Kanon's refusal and renewed piano/strings. The material keyring and Kanon's later question about two keys (C069, 05:03.21–05:05.54) remain evidence without identifying an undisclosed lock or dating the old sign. No exact silence floor, zero-gap or instrument isolation is necessary.
+
+Kanon wants practice, better live performances and good songs because singing felt wonderful. That aim is her own, not only support for Keke or school reputation. Ren's activity-specific offer constrains generic anti-effort interpretation but does not reveal every private motive. This event diagnoses the difference between granted resources and artistic endorsement, then makes the chosen practice audible as an owned purpose.
+
+**Creative authority/outcome:** no character operates the score or is credited with this cue choice by the scene. Sound accompanies and articulates the exchange; it does not prove that a particular frequency or silence physically creates resolve. Formal access remains real without Ren's conversion or guaranteed results.
+
+#### `LLS-MD-S1E04-11` — a place for effort and a companion's prompt have distinct voices
+
+**Event class:** institutional conversation / reflection and remembered voice.<br>
+**Significance:** M2 — diagnostic juxtaposition, not one uninterrupted musical cue.<br>
+**Envelope:** atrium/office around 18:03–18:32, then rain-bound reflection through 19:09; prior rain interrupts the roof dispute rather than resolving it.<br>
+**Voices/listeners:** headmistress→Ren; later Kanon↔Chisato in the companion setting; G identifies Sumire's remembered voice over Kanon's image. The remembered line is not assigned to the visible thinker, nor assumed to be heard by all girls present.
+
+The office's reported quiet lets the headmistress's effort/place principle and maternal invocation stand without a newly granted victory. Ren reacts; the report's breath and small change do not establish nostalgia, pain, biography or conversion. The maternal ethic is invoked, not independently testified by the mother. Keys/sign/family history remain prospective questions.
+
+The later reflection develops through Kanon's own fatalistic memory of not singing, Chisato's reminder that the conclusion did not remain fixed, the prompt to convey that experience, Sumire's recalled words, and Kanon's consideration of how she can respond. G's specifically attributed source allocation preserves different agency and times. A picture of Kanon does not make every voice hers. The shared form is a diagnostic relation between interpretations of difficulty, not identical biography or proof of total understanding.
+
+**Creative authority/outcome:** the mix/echo is presentational construction, not a shown broadcast or character-composed track. Reported rain, room tone, score and remembered speech supply different layers. The exchange contributes to action without making Chisato a necessary trigger or Kanon a sole therapist. It leaves the institutional past unresolved while giving an immediate ethic and an actionable peer relation.
+
+---
+
+#### Historical V2.3 claim transitions — preserved record
 
 | Claim | Transition | Current V2.3 formulation |
 |---|---|---|
@@ -1477,11 +1573,17 @@ The final practice also creates a useful distinction from Chisato. Chisato has a
 | Sumire must stop caring about center in order to belong | **REJECT** | she retains center ambition while acquiring a second basis for belonging: task-contingent technical authority and contribution |
 | expertise and center are the same hierarchy | **REJECT** | S1E04 separates technical expertise, public recognition, center placement, and rehearsal authority into distinct currencies |
 
-#### Cross-ledger write decision
+**Current review of historical claim transitions.** The displayed 36 votes establish local preference; familiarity/incumbency are plausible rather than measured causes. Acknowledged acquired ability is positive evidence, not flawless full execution or a total hierarchy. The specific Tiny Stars afterlife includes private pleasure/action and renewed comparison, not automatic inspiration or pressure alone. Noncenter contribution preserves ambition; expertise, center and instructional authority remain distinct. These historical decisions are retained with current bounds, not a new neutral total-quality test.
+
+#### Historical V2.3 cross-ledger write decision
 
 No rewrite of the four character/model ledgers is required. S1E04's canonical V2.2 pass already records Sumire's genuine competence, center-conditioned belonging, Kanon's tailored recruitment/leadership, and the group's emerging differentiated expertise. V2.3 adds the **performance-form mechanism**: a popularity apparatus converts recognition into role allocation; dance proves competence without spotlight; `Tiny Stars` gains a media afterlife; and the final rehearsal enacts non-center technical authority. The frozen Season-1 checkpoint remains untouched.
 
+**Current reconciliation decision.** Scoped repairs/enrichments are proposed for the four character/model homes and this musical home. They correct source order, current-work/uptake assumptions, actor certainty, literal-periphery/board ordering, replay reception and evidence attribution. The historical no-rewrite decision is preserved as history, not a prohibition on the current reconciliation.
+
 #### Open musical/performance questions after S1E04
+
+These six questions are prospective models, not missing current-source proof or authorization to read later episodes.
 
 1. Does Sumire's instructor/show-business authority persist, and how is it coordinated with Chisato's dance-specialist role?
 2. Does the center continue to function as a popularity-bearing institution, or do later lives redistribute focality more flexibly?
@@ -1492,8 +1594,7 @@ No rewrite of the four character/model ledgers is required. S1E04's canonical V2
 
 #### Episode backfill synthesis
 
-> **S1E04 moves the ledger from "what makes a live possible?" to "who gets to occupy which role inside performance, and who gets to decide?" The center election makes public recognition operational: Sumire's 0 votes recreate her history of being seen but not chosen, yet the apparatus cannot legitimately be treated as a neutral measure of singing/dancing quality. On the rooftop, Sumire answers status conflict with embodied dance and proves that her professional capital is real without making the spotlight appear. `Tiny Stars` then re-enters the story as public media, showing that a successful live can outlive its original event and can become comparison pressure rather than automatic inspiration. Finally, Sumire takes the front of rehearsal as instructor and demonstrator while the center remains contestable. S1E04 therefore separates performance skill, public recognition, center placement, and technical authority - and gives Sumire a way to belong that preserves ambition without making centrality the price of existence.**
-
+> S1E04 asks who gets which role in performance and what recognition can establish. First tasks make useful capacity visible before a local vote gives Sumire none of the desired center preference. The later dance reuses acquired ability under a disagreement about professional status and serious work. Recordings give an earlier role mnemonic pleasure and a prior duet new private engagement/comparison; neither automatically cures its listener. Kanon's specific invitation acknowledges knowledge while opening a contest she now chooses to enter. Closing practice begins a contribution without guaranteed center. The OP's changing lead-like/collective texture and the ED's featured Sumire assignment broaden the presentation without changing current membership or resolving all inequality. Skill, recognition, center, instructional authority, ordinary enjoyment and desire remain related but distinct.
 
 ### S1E05 - `パッションアイランド`
 
