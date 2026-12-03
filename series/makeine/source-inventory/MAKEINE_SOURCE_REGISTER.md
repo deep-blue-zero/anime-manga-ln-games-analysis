@@ -3,7 +3,7 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "3.4"
+version: "3.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: BOUNDED_STANDARD
 
 ## Current source state
 
-**Preparation status:** `PREPARE_NOVEL_RUN` **COMPLETE (2026-12-03)**. **Run ID:** `MK-NOVEL-RUN-01`. **Locked finite prose manifest:** **16 sequential units** (`V01` through `BW_V09`). **Accepted narrative units:** `15 / 16` (`V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS`, `V07`, `BW_V07` reconciling `MK-BW-SSS`, `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09` accepted — **23 / 26 EPUB packages verified and reconciled**; awaiting terminal unit `BW_V09`).
+**Preparation status:** `PREPARE_NOVEL_RUN` **COMPLETE (2026-12-03)**. **Run ID:** `MK-NOVEL-RUN-01` (**SEQUENTIAL NOVEL PASS COMPLETE**). **Locked finite prose manifest:** **16 sequential units** (`V01` through `BW_V09`). **Accepted narrative units:** **`16 / 16` COMPLETE** (`V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS`, `V07`, `BW_V07` reconciling `MK-BW-SSS`, `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, `BW_V09` accepted — **all `24 / 26` held prose EPUB packages verified and reconciled + `MK-REF-ARTWORKS` classified non-narrative + `MK-REF-ANIME-GUIDE` withheld = `26 / 26` held packages accounted for**).
 
 Direct verification of `MAKEINE_SOURCE_COLLECTION_01` on 2026-12-03 independently confirmed all **26 EPUB packages** against the local collection root, passing 26/26 ZIP CRC integrity checks, OPF/spine parsing, byte-size and SHA-256 verification (zero mismatches against the retained 2026-11-30 holdings audit), image extraction, colophon dating, and cross-package work-level concordance. The private alias-resolution receipt and extracted working derivatives are retained outside Git in the local evidence plane. No raw acquisition details, local paths, source payloads, or private receipts are published here.
 
@@ -103,7 +103,7 @@ Admission order follows verified publication order and arc/disclosure boundaries
 | 13 | `BW_V08_5` | `MK-BW-V08_5` | — | 2026-01-26 | Full (11,652-char substantial standalone narrative) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_BW_V08_5_DEEP_READING.md)) |
 | 14 | `BW_ARTWORKS` | `MK-BW-ARTWORKS` | — | 2026-01-26 | Reduced permitted (justified: single 2,757-char standalone bonus) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_BW_ARTWORKS_DEEP_READING.md)) |
 | 15 | `V09` | `MK-LN-V09` | — | 2026-07-17 | Full | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V09_DEEP_READING.md)) |
-| 16 | `BW_V09` | `MK-BW-V09` | — | 2026-07-17 | Full (7,201-char substantial sequel to `BW_V08_5`) | `PENDING` |
+| 16 | `BW_V09` | `MK-BW-V09` | — | 2026-07-17 | Full (7,201-char substantial sequel to `BW_V08_5`) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_BW_V09_DEEP_READING.md)) |
 
 ## Reproducible locator contract
 
