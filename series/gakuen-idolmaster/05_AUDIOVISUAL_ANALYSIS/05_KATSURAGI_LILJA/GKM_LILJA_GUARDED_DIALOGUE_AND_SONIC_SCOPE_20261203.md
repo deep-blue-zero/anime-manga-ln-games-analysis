@@ -32,6 +32,10 @@ In Q647 Lilja tries the angle Sumika had shown her and warms as she praises the 
 
 Q761 begins with Sumika narrating the recurring dream over a dark viewport. Lilja checks on her and offers to skip school. The voice cue around L54 anchors Lilja’s breath near the proposal, and her L82 reply presses beyond Sumika’s objection. The edit places both at the shore, where Lilja gives a separate invitation to play. She attributes the idea to what Sumika once did for her, and answers the hero remark in the present tense. Past outings are recalled, keeping transit, later attendance and water entry open in the present case. No effect on long-term recovery is inferred.
 
+## Smaller steps and an interrupted pledge
+
+Lilja’s own coaching response is the how-question and assent at L196/L211. Her L305 surprise and L338 competitive answer distinguish how she responds to Saki’s setup and to Ume herself. The L307 cue and hearing corroborate the printed Lilja name despite the missing actor ID. Lilja praises Sumika’s local accomplishment and thanks Saki after confirming the song choice, then regrets reaching out too late. Her pledge to Sumika stops at the collapse. The heard breath or hum in the preceding exchange is Saki’s L515 cue. Lilja has no direct turn in the hallway. [Guarded Event 012 part 04](../GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
+
 ## Musical scope
 
 H10’s brighter scene backing under the ordinary return plans, M02’s distinct `panic-001` cue after the score stop and M03’s surf and differently scored shore are local scene dramaturgy. These witnesses add no song take. The [existing music study](GKM_LILJA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) compares Lilja’s different recorded roles in *白線*, *ガラクタロード*, *Atmosphere* and REVERSI. The earlier individually assigned song and spoken-bridge passages keep their original edition limits. The scene excerpts provide neither an isolated voice nor a new demonstration of a durable vocal change.
@@ -46,5 +50,6 @@ H10’s brighter scene backing under the ordinary return plans, M02’s distinct
 | P1 Q492 | `adv_event_009_main-05.txt` | 31/F03, 31/F04 | Lilja credits Ume for the cake, welcomes Sumika and appraises expanded friendship with both Kotone and Ume. | She directly addresses Sumika at L480. Saki’s puzzlement and Kotone’s joke are different turns. No duplicate window credit. |
 | P0 Q647 | `adv_csprt-2-0036_02.txt` | 42/M02 | Lilja uses Sumika’s selfie advice, praises her photographs warmly, affirms affection and respect and objects to Kotone’s reading. | Kotone announces filming and reveals the hidden remote caller. A save and a relationship category remain open. |
 | P0 Q761 | `adv_csprt-3-0055_03.txt` | 42/M03 | Lilja checks on Sumika, insists after the school objection, later invites play at the shore and replies in the present tense. | The shore is staged. School attendance, transit and water entry remain open. Lilja’s earlier outings are retrospective. |
+| P1 Q501 | `adv_event_012_main-04.txt` | 43/RC, 43/RD | Lilja asks how to tackle Saki’s lesson, assents to the smaller steps, responds to Ume as a competitor, praises Sumika and begins a pledge to help her. | The pledge is interrupted. Lilja has no direct hallway turn. No audible L179 assent inside RC. |
 
-P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open at this report’s dated public evidence boundary. The scoped P1 Q501 answer was received locally after this report’s dated public evidence boundary and awaits public write-through. Individual Gate E remains open.
+P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open at this report’s dated public evidence boundary. Individual Gate E remains open.

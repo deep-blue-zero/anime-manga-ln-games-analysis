@@ -921,6 +921,8 @@ For Sumika: expose the hidden constraint, consult formal trainers, choose lower-
 
 This is a sophisticated example of differentiated pedagogy. “Work harder” would worsen both situations in different ways.
 
+**Part 04, additional guarded scope — 2026-12-03.** Lilja asks how to proceed and agrees to divide the problem into smaller steps (L196–211). Saki redirects Ume’s challenge to Lilja, who first startles and then tells Ume she will not lose (L290–338). Sumika asks for a break when she feels sick, then says she can still try because Lilja is beside her and Saki is helping (L345–390). The montage and Saki’s appraisal support one selected studio run-through. Sumika herself qualifies the gain by the song’s lower-intensity dance (L410–459). Her earlier trouble at the jump belongs to the written flashback in part 03 (L284/308/313). [Part 03 flashback](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_012_main-03.txt#L274-L313) · [Guarded Event 012 part 04](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
+
 ## 8.8 Saki deliberately chooses a performance Sumika can survive
 
 In the present work state, Sumika notes that the mini-live song is not dance-intensive and that she is gradually becoming able to perform such material again.
@@ -955,13 +957,15 @@ Their bond is not mature because they have become equally strong in the same way
 
 ## 8.10 Sumika's “no more lies” needs precise interpretation
 
-After Lilja falls ill from overexertion, Saki tells Sumika that Lilja needs someone beside her. Sumika doubts she can be that person while still unable to dance properly.
+After Lilja collapses in the studio, Saki says Lilja has a fever. In the hallway Sumika says she thinks it is a cold and reports giving Lilja medicine and putting her to bed. Saki wonders whether she got carried away with the lesson, then tells Sumika that Lilja needs someone to support her. Sumika doubts she can be that person while she still struggles to dance. The cause of the collapse remains open.
 
 Saki challenges her to keep fighting. Sumika responds that she will no longer lie: she distinguishes her old concealment from the kind of self-construction she associates with Saki.
 
 This must **not** be used to flatten every Sumika performance into a true-self/fake-mask binary.
 
 The event is specifically rejecting **avoidance lies that prevent action on a known problem**. Later Sumika's authored ideal-self performance can still be genuine because it is used to fight, disclose, and create rather than to hide the existence of the wound from the people who need to know.
+
+**Separate studio and hallway decisions — 2026-12-03.** Lilja recognizes Saki’s help in choosing the song, regrets waiting to reach out to Sumika and starts a pledge to help her (part 04 L478–564, L613). The collapse interrupts that pledge. Sumika voices her doubt and decision about lying to Saki in the hallway (L700–776). Lilja has no direct turn there. The dialogue in §8.9 belongs to the next part, where each asks the other for a different kind of support. P1 Q501 contributes one existing person-part for Lilja and one for Sumika across RC and RD. [Guarded Event 012 part 04](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501)
 
 ## 8.11 The unnamed resemblance remains OPEN
 
@@ -994,9 +998,9 @@ Lilja must stop using exhaustion as moral proof. Sumika must stop using withdraw
 
 **P0:** `adv_event_012_main-05` — Lilja/Sumika mutual-support bargain before the live. Major Phase-6 relationship evidence.
 
-**P1:** `adv_event_012_main-04` — three-person training, Sumika's `もう、嘘はつかない`, Lilja falling ill, and Saki asking Sumika to become a sustaining partner.
+**P1:** `adv_event_012_main-04` — three-person training, Sumika's `もう、嘘はつかない`, Lilja’s collapse and the separate accounts of it, and Saki telling Sumika that Lilja needs someone to support her.
 
-**Current received scope.** The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Q501 remains a distinct part 04 request. [Guarded Event 012 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+**Guarded scope received on 2026-11-26.** The received person scopes are Hanami Saki P0 Q499, Hanami Saki P0 Q500, Katsuragi Lilja P0 Q499, Katsuragi Lilja P0 Q502, Shiun Sumika P0 Q500, Shiun Sumika P0 Q502. Part 04 was outside that intake. [Guarded Event 012 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
 
 ---
 
