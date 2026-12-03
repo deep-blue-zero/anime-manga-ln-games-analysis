@@ -515,6 +515,8 @@ The developmental mechanism is therefore:
 
 This pattern closely resembles Saki's broader generative rivalry, but here it appears in the smallest possible setting: the festival’s shooting and ball-toss games, with distinct rounds and outcomes.
 
+**Sumika’s distinct sideline answer — 2026-12-03.** In Event 004 part 04 L8–42 Sumika cheers Lilja, observes Lilja growing closer to Saki and proposes watching from farther away. Listeners distinguish her louder encouragement and a softer rising clause about worry over unchanged upbeat backing. Temari’s L14 prompt is her own. Sumika’s final in-guard turn notes the approaching result. The verification heard that turn complete and places Temari’s L43 after the cap. The prior Saki/Lilja performance claim begins later. None of this settles a single motive or the result of the contest. [Sumika’s guarded record](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#watching-lilja-from-the-sideline)
+
 Lilja is already out of breath when Saki gives her a passing mark. Saki later asks whether she has rested and had water, then shows her how to aim in the ball-toss game.
 
 Lilja tells Kotone she is glad Saki keeps teaching her through repeated failures. After Saki declares the first ball-toss round hers, Lilja asks to try again. Kotone suggests rejoining the others. Lilja wants to continue because she feels close to getting it. Saki ends the lesson and takes her on at full strength. Lilja declares she won that round and accepts another challenge from Saki.

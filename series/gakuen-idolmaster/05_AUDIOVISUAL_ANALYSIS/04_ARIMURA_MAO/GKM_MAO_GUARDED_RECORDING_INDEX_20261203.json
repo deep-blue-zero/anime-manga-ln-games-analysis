@@ -1,0 +1,1118 @@
+{
+  "series": "GKM",
+  "artifact_type": "reference_index",
+  "character": "Arimura Mao",
+  "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "source_lock": "GAKUMAS V2 Source Lock 1.2 revision 88",
+  "basis": "Previously sealed role and cue observations. A1 source checks and recorded-perception claims retain distinct authority.",
+  "guard_semantics": "All clock intervals in seconds are half-open. Original parent and playback child are distinct.",
+  "own_person_answers": [
+    {
+      "person": "Arimura Mao",
+      "Q": "Q497",
+      "priority": "P0",
+      "part": "adv_event_011_main-04",
+      "windows": [
+        "26/H07",
+        "26/H08"
+      ],
+      "supported_scope": "Mao acknowledges hoping for the male role, explains professional duty, then asks about the proposed switch and thanks both peers.",
+      "limits": "China proposes reversal and checking with organizers. H08 begins within Temari’s L423 reassurance and includes the rest of that turn. Temari’s L419 prediction enters this comparison through the written source.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Arimura Mao",
+      "Q": "Q498",
+      "priority": "P1",
+      "part": "adv_event_011_main-05",
+      "windows": [
+        "26/H09"
+      ],
+      "supported_scope": "Mao gives her own account of troupe work, reciprocal contribution and why she wanted audiences to enjoy what they came to see.",
+      "limits": "The organizer’s report of the role reversal and Mao’s thanks precede the guard. The later handoff is only audible through 分かった.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Arimura Mao",
+      "Q": "Q644",
+      "priority": "P0",
+      "part": "adv_csprt-2-0027_01",
+      "windows": [
+        "30/A"
+      ],
+      "supported_scope": "Mao’s routine exchange with Sena gives way to a quieter and gentler answer and thanks to Rinami.",
+      "limits": "Sena says 表情. A tactful offer is visible in the words, while motive, taste and physical handoff are unconfirmed.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Arimura Mao",
+      "Q": "Q681",
+      "priority": "P0",
+      "part": "adv_csprt-2-0075_02",
+      "windows": [
+        "30/B"
+      ],
+      "supported_scope": "Mao volunteers aloud and later says she failed, speaks about her height and warmly accepts Rinami’s joint practice proposal.",
+      "limits": "Rinami’s early thoughts are private. Mao’s dance is elided. Rinami has her own ambition to catch Sena and Tsubame.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Arimura Mao",
+      "Q": "Q600",
+      "priority": "P1",
+      "part": "adv_csprt-1-0003_01",
+      "windows": [
+        "30/C"
+      ],
+      "supported_scope": "The request for maximal cuteness shifts Mao from poised answers to embarrassment, a defense of image strategy and a last question.",
+      "limits": "Trainer praise follows an elided first pose. The L125 caption is still visible in the last in-guard check. Mao’s L127 voice completes the question before the cap. No second pose or lasting acceptance is shown.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    },
+    {
+      "person": "Arimura Mao",
+      "Q": "Q646",
+      "priority": "P0",
+      "part": "adv_csprt-2-0033_02",
+      "windows": [
+        "42/M01"
+      ],
+      "supported_scope": "Mao gives the Rose Prince line and adds the princess address to Sumika’s pose request.",
+      "limits": "Visible proximity, requested waist placement and actual hidden contact have different evidence. Core-strength comment permits earnest appraisal or teasing.",
+      "incremental_public_person_parts": 1,
+      "separate_individual_gate": "OPEN"
+    }
+  ],
+  "recordings": [
+    {
+      "guard": "26/H07",
+      "script": "adv_event_011_main-04.txt",
+      "git_blob": "1c6fcead70750388eb3eee39f2c87aaeaa2bd456",
+      "script_sha256": "bcb2cdd665fd23ea68461e2281790f8ce045af31359d38e3def17fea9a91a414",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q497",
+          "priority": "P0",
+          "part": "adv_event_011_main-04"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Tsukimura Temari: direct companion role, independent of Mao’s own answer",
+        "Kuramoto China: absent inside the H07 cap"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "3P0x3La8i2c",
+      "parent_half_open_seconds": [
+        733.5,
+        804.0
+      ],
+      "child_half_open_seconds": [
+        8.059,
+        78.559
+      ],
+      "parent_sha256": "cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0",
+      "child_sha256": "2138723945e60ac6038fda5952e030557d7d80f385a0c3f7f219c31e94503e2c",
+      "source_frame_note": "H07_to_H08_165.0s_gap_L121_L422_outside",
+      "matching_packets": {
+        "video": 5069,
+        "audio": 4228
+      },
+      "pts_shift_seconds_exact": "725441/1000",
+      "sealed_clauses": [
+        {
+          "id": "H07-Q497-01",
+          "decision": "STRENGTHEN",
+          "anchors": "adv_event_011_main-04.txt L2, L4-L106",
+          "bounded_finding": "Strengthened: dry spoken maiden rehearsal (L4, lower edge 733.500 s, zero script prop in L2, zero paper SFX) transitions sharply at L33 into ordinary ボク speech without treating two scripted play roles as two stable character identities; punctuation-only L60 (……――) is audibly voiced as a rueful breathy sigh (L61 amao-004, no actorId) ahead of Mao's candid admission and professional solidarity (L65-L105) over unbroken pretty-001.",
+          "alternative": "Mao's 台本のチェック / アドリブ explanation without a physical script prop (L2) and her calm 大丈夫だよ。 (L98) remain compatible with both sincere craft professionalism and gentle stoic restraint sparing Temari guilt (captured separately in H07-Q497-04 OPEN)."
+        },
+        {
+          "id": "H07-Q497-02",
+          "decision": "DOWNGRADE",
+          "anchors": "adv_event_011_main-04.txt L20, L114-L115",
+          "bounded_finding": "Downgraded: inside H07, L114 verifies strictly immediate crisp polite assent to Mao's L105 encouragement (downgrading 01f's over-claim of decisive resolution, since Temari's later advocacy L393-L419 sits outside H07 in the 165.0 s gap). Self-audit also notes rev-88 L20 authors sud_se_adv_walk-out-02 (1.652 s) masked across all 3 blind listeners, while paper/shutter SFX remain genuinely absent.",
+          "alternative": "Firm vocal delivery of ……はい！ signals momentary compliance rather than permanent abandonment of Temari's concern."
+        },
+        {
+          "id": "H07-Q497-03",
+          "decision": "PRESERVE",
+          "anchors": "adv_event_011_main-04.txt L4-L115",
+          "bounded_finding": "Preserved: H07 documents solely solo rehearsal and current-assignment discussion with zero singing; the 165.0 s omitted H07->H08 gap (L121-L419 coaching, walking demos, and Temari's explicit male-role advocacy) receives zero credit inside H07.",
+          "alternative": "None credible inside [733.500, 804.000) s."
+        },
+        {
+          "id": "H07-Q497-04",
+          "decision": "OPEN",
+          "anchors": "adv_event_011_main-04.txt L2, L33-L40, L60-L98",
+          "bounded_finding": "Explicitly OPEN: both readings remain evidentially compatible with the startled catch at L33, absence of a script prop (L2), audible sigh (L60-L61), and gentle reassurance (L98).",
+          "alternative": "Neither reading excludes the other; professional dedication and personal longing plausibly coexist."
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "C3",
+          "phase_labels": [
+            "01e_blind_C3_H06_H07_observer_1"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:12:28Z"
+          ]
+        },
+        {
+          "cohort": "C3",
+          "phase_labels": [
+            "01f_blind_C3_H06_H07_observer_2"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:12:28Z"
+          ]
+        },
+        {
+          "cohort": "C3",
+          "phase_labels": [
+            "03e_challenger_C3_H06_H07_stage1_blind",
+            "03f_challenger_C3_H06_H07_stage2_adjudication"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:52:57Z",
+            "2026-11-27T00:29:07Z"
+          ]
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "26/H08",
+      "script": "adv_event_011_main-04.txt",
+      "git_blob": "1c6fcead70750388eb3eee39f2c87aaeaa2bd456",
+      "script_sha256": "bcb2cdd665fd23ea68461e2281790f8ce045af31359d38e3def17fea9a91a414",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q497",
+          "priority": "P0",
+          "part": "adv_event_011_main-04"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Tsukimura Temari: direct locally heard assent; written L419 excluded",
+        "Kuramoto China: reversal own-role separately adopted locally; outside this person tranche"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "3P0x3La8i2c",
+      "parent_half_open_seconds": [
+        969.0,
+        1107.0
+      ],
+      "child_half_open_seconds": [
+        6.923,
+        144.923
+      ],
+      "parent_sha256": "cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0",
+      "child_sha256": "1b0ab74d20ceaf5a89ec254966b8afd5227a2d3d1f7660863add1ef2176a9d5e",
+      "source_frame_note": "mid_line_L423_entry_and_1ms_v0_DTS_offset_note_962.077_vs_962.078_uniform_PTS_962.077",
+      "matching_packets": {
+        "video": 9047,
+        "audio": 7546
+      },
+      "pts_shift_seconds_exact": "962077/1000",
+      "sealed_clauses": [
+        {
+          "id": "H08-Q497-01",
+          "decision": "REVISE",
+          "anchors": "adv_event_011_main-04.txt L423-L432 (excludes L121-L422)",
+          "bounded_finding": "Revised: H08 enters mid-line at 969.000 s (6.923 s child) on Temari's female-role reassurance L423 (excluding pre-guard opening clause, L393-L419 male-role advocacy visible at 967.016 s outside H08, and all H07->H08 teaching). Also records the 1 ms v:0 DTS offset note (962.077 vs 962.078 s; PTS uniform 962.077 s, zero presentation drift).",
+          "alternative": "Script continuity links L393-L419 directly to L423, but strict half-open guard discipline bars crediting pre-969.000 s material to H08."
+        },
+        {
+          "id": "H08-Q497-02",
+          "decision": "STRENGTHEN",
+          "anchors": "adv_event_011_main-04.txt L430, L441-L547, L649-L674",
+          "bounded_finding": "Strongly upgraded by continuous audio + blush/posture cues: L430 silence spotlights China's theatrical laugh/proposal (L441/L487) ahead of L447 audition-001; vocal shifts capture Mao's shy excuse (L510) and Temari's cool cover collapsing into blushing stammer (L536-L546) over two learnable scripted roles (NOT two stable character identities), culminating in Temari's sincere L660 request and Mao's warm L673 thanks completing cleanly before 1107.000 s.",
+          "alternative": "Both characters cite pragmatic emergency backup (L510, L527); rehearsal readiness plausibly blends diligence with unspoken mutual care."
+        },
+        {
+          "id": "H08-Q497-03",
+          "decision": "PRESERVE",
+          "anchors": "adv_event_011_main-04.txt L556-L643",
+          "bounded_finding": "Preserved strictly as an internal conditional trio proposal plus China's negotiation pledge: Temari's proud L581 (私、女優だから。 after scoff-breath ふっ) commits internally, and warm chuckle/giggle confirm L633 ぽんこつ is affectionate banter.",
+          "alternative": "L581 reads either as playful banter bravado or earnest stage pride rather than verified prior acting credentials."
+        },
+        {
+          "id": "H08-Q497-04",
+          "decision": "REJECT",
+          "anchors": "adv_event_011_main-04.txt L423-L674 vs E011-05 L8-L47",
+          "bounded_finding": "Rejected under five-state independence audit: H08 verifies ONLY internal conditional plan + modeling request + negotiation pledge. Organizer approval (E011-05 L8-L47, L8 printing at 1110.009 s) lies strictly post-1107.000 s, no demonstration or enacted play occurs inside H08, and zero singing occurs.",
+          "alternative": "Later chapter continuity confirms eventual approval, but importing post-1107.000 s content violates window guard discipline."
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "C4",
+          "phase_labels": [
+            "01g_blind_C4_H08_H09_observer_1"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:12:28Z"
+          ]
+        },
+        {
+          "cohort": "C4",
+          "phase_labels": [
+            "01h_blind_C4_H08_H09_observer_2"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:12:28Z"
+          ]
+        },
+        {
+          "cohort": "C4",
+          "phase_labels": [
+            "03g_challenger_C4_H08_H09_stage1_blind",
+            "03h_challenger_C4_H08_H09_stage2_adjudication"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:52:57Z",
+            "2026-11-27T00:29:07Z"
+          ]
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "26/H09",
+      "script": "adv_event_011_main-05.txt",
+      "git_blob": "51f372fef5b710a5c97e47741b34bde79bc91012",
+      "script_sha256": "6f6c6c48cecfd06124791be699bfc0e6e589a78772175ab72e352c73d4fbb031",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q498",
+          "priority": "P1",
+          "part": "adv_event_011_main-05"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Tsukimura Temari and Kuramoto China: direct context only in this tranche",
+        "Organizer: written earlier report; absent inside H09"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "3P0x3La8i2c",
+      "parent_half_open_seconds": [
+        1192.0,
+        1299.0
+      ],
+      "child_half_open_seconds": [
+        4.831,
+        111.831
+      ],
+      "parent_sha256": "cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0",
+      "child_sha256": "8d80f513399f099d24abb4b08714df3d51e66ace3401ec0b1c1d800e0e608c9d",
+      "source_frame_note": "mid_line_L140_entry_and_mid_turn_L338_truncation_at_111.831s_child_1299.000s_parent",
+      "matching_packets": {
+        "video": 7063,
+        "audio": 5892
+      },
+      "pts_shift_seconds_exact": "1187169/1000",
+      "sealed_clauses": [
+        {
+          "id": "H09-Q498-01",
+          "decision": "REVISE",
+          "anchors": "adv_event_011_main-05.txt L140-L141 (excludes L8-L133)",
+          "bounded_finding": "Revised: H09 enters mid-line at 1192.000 s (4.831 s child) on Temari crediting Mao (L140, pre-guard ……でも、 excluded); all of E011-05 L8-L133 (including L132 at 1187.002 s) sits strictly in the omitted 85.0 s H08->H09 gap.",
+          "alternative": "L140 + L155 imply Mao covered rough spots onstage, but specific play mistakes and staff praise remain unwitnessed inside H09."
+        },
+        {
+          "id": "H09-Q498-02",
+          "decision": "STRENGTHEN",
+          "anchors": "adv_event_011_main-05.txt L151-L315",
+          "bounded_finding": "Strengthened across all layers: warm collaborative credit (L151-L174) separates directly heard present report of past troupe-entry affect (L178) from unobserved past performance; Temari's L186 (…………………) is audibly voiced breath (L187 ttmr-005); L188-L189 bundled transition chimes + unvoiced silent ライブ直前。 card (L195) + 00:43 blackout + L207 outdoor crowd murmur (sud_se_adv_lively-01, heard by 03g/01g, missed by 01h) lead into L279 silence drop (83-86.5 s) and L286 sud_bgm_adv_inst-all-009 internal two-stage swell framing Mao's craft origin (L292/L299) vs non-actor present and imminent live stage (L307, without literally uttering アイドル).",
+          "alternative": "今のボクは役者じゃない (L299) does not repudiate theater; paired with 原点 and the swelling score, it transfers audience-delight craft to her present idol-stage calling."
+        },
+        {
+          "id": "H09-Q498-03",
+          "decision": "DOWNGRADE",
+          "anchors": "adv_event_011_main-05.txt L325-L326, L338-L339",
+          "bounded_finding": "Downgraded: following China's summons (L325), H09 truncates mid-turn at 1299.000 s (111.831 s child) strictly after Mao's spoken 分かった。 (box displays 分かった。―― at 111.50 s / 1298.669 s and partial 分かった。――行こう、手 at 111.80 s / 1298.969 s, 31 ms pre-cap); completed spotlight handoff (――行こう、手毬。キミの見せ場だ。), its audio continuation, and L349-L539 are strictly quarantined. Candid self-audit also records 03g's summary arithmetic slip (24 logged events vs 23 summary text).",
+          "alternative": "Script readers ignoring the 1299.000 s cap would fold Mao's spotlight handoff into H09; strict guard discipline bars doing so."
+        },
+        {
+          "id": "H09-Q498-04",
+          "decision": "REJECT",
+          "anchors": "adv_event_011_main-05.txt L140-L339",
+          "bounded_finding": "Rejected: zero singing or enacted live stage occurs inside H09 (backstage anticipation only), and extending H08/H09 findings to E022 or to either non-additive RippleSign history is explicitly prohibited.",
+          "alternative": "None credible within H09."
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "cohort": "C4",
+          "phase_labels": [
+            "01g_blind_C4_H08_H09_observer_1"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:12:28Z"
+          ]
+        },
+        {
+          "cohort": "C4",
+          "phase_labels": [
+            "01h_blind_C4_H08_H09_observer_2"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:12:28Z"
+          ]
+        },
+        {
+          "cohort": "C4",
+          "phase_labels": [
+            "03g_challenger_C4_H08_H09_stage1_blind",
+            "03h_challenger_C4_H08_H09_stage2_adjudication"
+          ],
+          "freeze_utc": [
+            "2026-11-26T23:52:57Z",
+            "2026-11-27T00:29:07Z"
+          ]
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "30/A",
+      "script": "adv_csprt-2-0027_01.txt",
+      "git_blob": "3b1b01648923bbb089a71d7e2521a2765af35914",
+      "script_sha256": "112497392833ea7038006d98f8c352395d401a64ea1f4050377872d6eee668da",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q644",
+          "priority": "P0",
+          "part": "adv_csprt-2-0027_01"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Himesaki Rinami: separately adopted local own answer outside this tranche",
+        "Juo Sena: facial-expression comment and counterpoint only"
+      ],
+      "observer_roles": [
+        "two independent media-first observations in the assigned subgroup",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "3yGZx4MEMxg",
+      "registered_edition": "retained 360p direct Japanese upload",
+      "historical_control_only": false,
+      "parent_half_open_seconds": [
+        0.161,
+        82.866
+      ],
+      "audio_parent_half_open_seconds": [
+        0.161006803,
+        82.866006803
+      ],
+      "child_half_open_seconds": [
+        0.194,
+        82.899
+      ],
+      "parent_sha256": "69a82fe2c06326e91ff70685841fb3c64e09d8e20d0dd3b411d15e5651911259",
+      "child_sha256": "e0490f95ee47d5acaf35f44c159e1e8cc923f9dadfbc0a05a786fb247d711bd3",
+      "source_frame_note": "The exclusive 82.899 s child cap supersedes 83.082 s. The in-guard frame at 82.833 s video parent / 82.867 s child (B0175B27) shows L153, and three native listeners and the capped verifier heard the complete turn. The separately checked opaque L153 frame at 82.867 s video parent / 82.900 s child (33FD3A72) is just outside the cap. The Sena and Mao illustration blend at 82.900 s parent / 82.933 s child (6DE9DD2F) and Part 02 L5 at 85.000 s parent (42EF9C27) are further outside.",
+      "matching_packets": {
+        "video": 2613,
+        "audio": 3749
+      },
+      "video_pts_shift_exact": "-33/1000",
+      "audio_pts_shift_exact": "-97/2940",
+      "sealed_clauses": [
+        {
+          "id": "A-Q1",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Mao conducts an ordinary, poised collegial break-time conversation with Sena (L4-L51) about dorm and student-council operations before Rinami arrives, using her cool casual-princely register (会長も休憩？, どうだい？).",
+          "review_basis": "Verified verbatim in adv_csprt-2-0027_01.txt L4-L52 and heard directly by 3/3 blind listeners (01a, 01b, 03a)."
+        },
+        {
+          "id": "A-Q2a",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Rinami's coffee-swap offer (L95-L107) is delivered and staged with a gentle, non-confrontational face-saving conversational framing (noticing repeated black coffee L95 -> coaxing swap request L103 -> breezy 'put sugar and milk in mine, suddenly wanted black' L107 + authored wink L106).",
+          "review_basis": "All 3 blind listeners independently heard the warm coaxing cadence (L103-L104) and breezy playful explanation (L107-L108) paired with the authored wink (L106, index 31 at 54.653 s), forming an observable face-saving conversational framing."
+        },
+        {
+          "id": "A-Q2b",
+          "decision": "INSUFFICIENT / OPEN",
+          "bounded_finding": "Rinami's privately intended strategy or internal motive (i.e., that she deliberately invented a fake craving as a tactical rescue because Mao secretly dislikes bitter black coffee).",
+          "review_basis": "Strictly separated from observed framing: neither adv_csprt-2-0027_01.txt nor any audible cue explicitly states Mao dislikes black coffee or confirms Rinami's craving claim is untrue. A literal lighthearted craving plus affectionate banter remains unfalsified inside [0.194, 82.899)."
+        },
+        {
+          "id": "A-Q3",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Mao's vocal delivery softens markedly (quieter, gentler, slightly bashful) when accepting and thanking Rinami (L115 '！　うん……', L120 'ありがと……') relative to her ordinary cool register with Sena (L17, L35, L42).",
+          "review_basis": "Supported exclusively by 3/3 direct blind hearings of amao-005 and amao-006 (unanimously noting softer, quieter, gentler vocal drop and surprised breathy intake matching '！'), alongside authored visual shift odoroku-001_in -> jiai1-egao1_in (L112-L114). Explicitly NOT inferred from Sena's L134 remark."
+        },
+        {
+          "id": "A-Q4a",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Sena explicitly remarks that Mao can show such a softened facial expression (L134: あなたって、そんな柔らかな表情になることもあるのね。).",
+          "review_basis": "L134 is Sena’s caption and L135 her voice cue. The caption is visible at 70.500 s parent (3E416B9C). All three native listeners heard Sena’s turn."
+        },
+        {
+          "id": "A-Q4b",
+          "decision": "UNSUPPORTED",
+          "bounded_finding": "Adverse reading check: Sena's L134 remark by itself proves Mao's voice became warmer.",
+          "review_basis": "L134 explicitly names 表情 (facial expression), never voice or vocal warmth. Vocal softening at L115-L120 rests solely on direct native hearing (A-Q3), not on Sena's L134 wording."
+        },
+        {
+          "id": "A-Q5",
+          "decision": "SUPPORTED",
+          "bounded_finding": "After Mao's brief flustered reaction (L141), Sena asks why Mao thanked the person for whom she made the swap (L147), and Mao recovers warm coy composure to keep her reason secret (L153: それは―――内緒にしておくよ。), fully heard and displayed before the exclusive cap.",
+          "review_basis": "L141–154 assigns Mao’s final caption to L153 and voice to L154. Three media-first listeners and the capped verifier heard its final ‘yo’ complete, around 82.2–82.6 s child by the first-pass estimates. The 82.833 s video-parent sample (B0175B27) shows L153 in guard. The separate opaque 82.867 s parent sample (33FD3A72) is one millisecond beyond the nominal 82.866 s video cap."
+        },
+        {
+          "id": "A-Q6",
+          "decision": "CONTRADICTED",
+          "bounded_finding": "Adverse reading check: Coffee cups or physical cup handoff are visibly depicted inside the active cafeteria scene.",
+          "review_basis": "The script contains no cup prop group or cup-handling sound cue. The original sampled central viewport shows no cup or transfer in the L95–120 exchange. The cup image is part of the static uploader art beside the active picture."
+        },
+        {
+          "id": "A-Q7",
+          "decision": "CONTRADICTED",
+          "bounded_finding": "Adverse reading check: Singing, live musical performance, or performance talk occurs in Window A.",
+          "review_basis": "Single continuous instrumental BGM (L14 sud_bgm_adv_royal-001); 3/3 listeners confirmed zero vocals/singing and zero stage-performance dialogue."
+        },
+        {
+          "id": "A-Q8",
+          "decision": "OUT_OF_SCOPE",
+          "bounded_finding": "Post-cap Part 02 L5 ('今年の新入生はどう？' at parent 85.000 s), upbeat BGM sud_bgm_adv_daily-002, and the central Sena+Mao illustration crossfade starting at parent 82.900 s.",
+          "review_basis": "The first checked illustration blend is at 82.900 s video parent / 82.933 s child (6DE9DD2F). The checked Part 02 L5 frame is at 85.000 s parent (42EF9C27). Both are outside the child guard [0.194, 82.899) and video-parent guard [0.161, 82.866)."
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "30/B",
+      "script": "adv_csprt-2-0075_02.txt",
+      "git_blob": "2f2e7c0a4f7e46775f83747c019711f380f71b6f",
+      "script_sha256": "f8dd89433df8fed23876ac1acc60f4a8f95be246311ee27d99a86870ba9c27b6",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q681",
+          "priority": "P0",
+          "part": "adv_csprt-2-0075_02"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Himesaki Rinami: separately adopted local own answer outside this tranche",
+        "Juo Sena and Amaya Tsubame: classroom context only"
+      ],
+      "observer_roles": [
+        "two independent media-first observations in the assigned subgroup",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "xyuvoN9GATM",
+      "registered_edition": "retained 360p direct Japanese upload",
+      "historical_control_only": false,
+      "parent_half_open_seconds": [
+        94.25,
+        193.798
+      ],
+      "audio_parent_half_open_seconds": [
+        94.250975057,
+        193.798975057
+      ],
+      "child_half_open_seconds": [
+        4.25,
+        103.798
+      ],
+      "parent_sha256": "679650a73d345c9af185b1b58b0ef81ffcd1d170f62db7abe37c2e1283e77581",
+      "child_sha256": "46b1244e90060fd203f0b6b78c175deef9d8f5f34debbc63d550fd5aecb13c98",
+      "source_frame_note": "The 103.798 s child cap supersedes 104.098 s. The last fully opaque checked L168 frame is at 103.733 s child / 193.733 s parent (DADD87A6). The first faint non-diegetic uploader end-card blend appears at 103.767 s child / 193.767 s parent (BB097C70), inside the cap. The stronger blend at 103.800 s child / 193.800 s parent (DBC16C41) and recognizable later art are outside. The three native listener reports and capped verification give Mao’s complete acceptance before the blend. The 4.250 s child entry excludes Part 01 L148 at 93.600 s parent and the dissolve at 94.200 s parent.",
+      "matching_packets": {
+        "video": 3179,
+        "audio": 4568
+      },
+      "video_pts_shift_exact": "90",
+      "audio_pts_shift_exact": "3969043/44100",
+      "sealed_clauses": [
+        {
+          "id": "B-Q1",
+          "decision": "SUPPORTED",
+          "bounded_finding": "The chapter opens with a silent, unvoiced printed narration card ('――2年前。', L5) establishing a first-year ('1年生', L9) dance-basics lesson two years earlier.",
+          "review_basis": "Script L5 prints the narration card without a voice cue, and L8 stops the preceding score. The card appears at 95.000 s parent / 5.000 s child (6D1C1218). Three media-first listeners report no voice on the card."
+        },
+        {
+          "id": "B-Q2",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Rinami's admiration of Sena (十王さん) and Tsubame (雨夜さん), her longing to be evaluated, her perception of peer intimidation, and her surprise at Mao volunteering (L32, L65, L74, L84) are strictly non-aloud inward thoughts.",
+          "review_basis": "All four turns carry isInner=true, omit actorId from [voice] (preventing lip-sync), and deploy [paraffin] + black prop vignette (L50, L71, L88); 3/3 blind listeners directly heard reverberant/intimate interior-monologue audio contrasting with dry aloud dialogue. Script L22-L23 and L40/L43 confirm jsna (Sena) and atbm (Tsubame) as the two unison volunteers/dancers."
+        },
+        {
+          "id": "B-Q3",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Mao volunteers aloud (L78 '――はい！'), earns the Dance Trainer's praise for initiative (L92), and boldly predicts showing everyone her performance (L100 'ボクのパフォーマンス、みんなに見せてあげるよ。').",
+          "review_basis": "Verified in L78-L101 and heard as dry, crisp, projecting aloud dialogue by 3/3 listeners (with 01a's preserved nuance distinguishing unforced buoyancy vs possible brave front to break room hesitation)."
+        },
+        {
+          "id": "B-Q4",
+          "decision": "CONTRADICTED",
+          "bounded_finding": "Adverse reading check: Actual singing or an enacted dance/vocal performance by Mao is shown or heard in Window B.",
+          "review_basis": "Zero singing occurs anywhere in [4.250, 103.798); studio music sud_bgm_adv_audition-001 (L19) is purely instrumental and stops at L106 [bgmstop]; Mao has zero dance [actormotion] commands, and her attempt is completely elided by L107-L108 ttn_adv_transition_change_p ('• • •'). Only Sena and Tsubame have brief silent-voiced visual dance-loop poses (L40, L43)."
+        },
+        {
+          "id": "B-Q5",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Outdoors after class, Mao earnestly self-assesses that she failed completely and showed an unsightly side (L115) and wistfully expresses frustration that she could become a cool self if only she grew taller (L132, L138).",
+          "review_basis": "Verified in L115-L141 (sad-c-001_in, no-c-001_in, think-002_in over piano-and-strings sud_bgm_adv_pretty-001) and unanimously heard by 3/3 listeners as straight, vulnerable, dejected earnestness."
+        },
+        {
+          "id": "B-Q6",
+          "decision": "INSUFFICIENT / OPEN",
+          "bounded_finding": "Adverse reading check: Measured or objective physical performance competence failed during Mao's elided studio attempt.",
+          "review_basis": "Because Mao's studio attempt is completely skipped by L107-L108, zero audiovisual record of her physical execution exists. We observe only Mao's harsh self-report (L115) met by Rinami's 'そんなことないよ' (L122); actual measured dance competence remains strictly open."
+        },
+        {
+          "id": "B-Q7",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Rinami directly counters Mao's self-doubt by calling Mao cool in the present (L142 '有村さんは、カッコいいよ。'), invites her to practice together (L159), explains her own goal of catching up to Sena and Tsubame (L165), and Mao warmly accepts (L168 'ああ。喜んで。'), supporting both characters' immediate aims.",
+          "review_basis": "L142–169 establishes the turn owners. Three media-first listeners report Rinami’s emphatic affirmation and determined invitation, Mao’s touched thanks and her warm complete acceptance. The capped audio verifies completion of the L168 turn before the first faint end-card blend at 103.767 s child / 193.767 s parent. L168 remains fully opaque at the preceding checked frame at 103.733 s child / 193.733 s parent."
+        },
+        {
+          "id": "B-Q8",
+          "decision": "INSUFFICIENT / OPEN",
+          "bounded_finding": "Adverse reading check: Window B demonstrates that Mao has permanently accepted herself or establishes a broader multi-year relationship transformation.",
+          "review_basis": "Mao's emotional relief (L150) and warm agreement to train together (L168) establish immediate encouragement and shared practice intent only—not permanent resolution of her height/coolness insecurity nor multi-year trajectory claims beyond the observed scene."
+        },
+        {
+          "id": "B-Q9",
+          "decision": "MIXED / NUANCED",
+          "bounded_finding": "Structural/editorial comedic irony at the L100 boast -> L107-L108 purple '• • •' ellipsis -> L115 heavy sigh cut.",
+          "review_basis": "Script confirms L107-L108 uses the generic character-colored scene-change prefab ttn_adv_transition_change_p (no dedicated comedic [se] tag) and all 3 listeners confirm L115-L138 vocal delivery is straight earnest distress; yet blind listeners legitimately differed on whether the smash-cut juxtaposition itself carries mild anticlimactic irony (03a; candidate in 01b) vs neutral/economical dramatic pacing (01a; alternate in 01b). Disagreement preserved intact."
+        },
+        {
+          "id": "B-Q10",
+          "decision": "OUT_OF_SCOPE",
+          "bounded_finding": "Pre-guard Part 01 L148 ('――さ、練習はじめよっか。' at parent 93.600 s), recognizable prior-chapter dissolve at parent 94.200 s, and the stronger uploader illustration blend checked at parent 193.800 s / child 103.800 s and recognizable later art.",
+          "review_basis": "These samples lie outside [4.250, 103.798) child / [94.250, 193.798) video parent. The faint checked frame at 103.767 s child / 193.767 s parent (BB097C70) is in guard and shows the first uploader overlay over the L168 portrait and caption. It supplies no additional scene, action or speech."
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "30/C",
+      "script": "adv_csprt-1-0003_01.txt",
+      "git_blob": "72b226a8b545f36ca15598dfb0d2021a3bffb113",
+      "script_sha256": "be3d4a8fe0b6ec75625d0dfcd799a65ce7ec215aaa42629921ef4aae811db316",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q600",
+          "priority": "P1",
+          "part": "adv_csprt-1-0003_01"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Visual trainer: direct professional prompt, no numbered answer here"
+      ],
+      "observer_roles": [
+        "two independent media-first observations in the assigned subgroup",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "tRqZ5x6qx4s",
+      "registered_edition": "retained 360p direct Japanese upload",
+      "historical_control_only": false,
+      "parent_half_open_seconds": [
+        2.751,
+        93.032
+      ],
+      "audio_parent_half_open_seconds": [
+        2.751006803,
+        93.032006803
+      ],
+      "child_half_open_seconds": [
+        2.784,
+        93.065
+      ],
+      "parent_sha256": "c4c2e719699b44145950605ea88d375b710165395277cd0ee9eed0ac8922de1c",
+      "child_sha256": "16d9e0ac101d57e9f5b75543b5661e702b8c2dea14e52ce49bd2a6d49f18818e",
+      "source_frame_note": "The exclusive child cap is 93.065 s, superseding 93.232 s. The 93.000 s video-parent / 93.033 s child frame (5ADF2B4D) shows the L125 caption hold. The patterned exit sample at 93.033 s parent (3CD44722) lies outside the cap. Three native listeners and the capped verifier heard Mao’s full L127 question before the cap. The 2.100 s parent voice menu and Part 02 Kotone L6 at 97.000 s parent are excluded.",
+      "matching_packets": {
+        "video": 2917,
+        "audio": 4187
+      },
+      "video_pts_shift_exact": "-33/1000",
+      "audio_pts_shift_exact": "-97/2940",
+      "sealed_clauses": [
+        {
+          "id": "C-ADJ-01",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Trainer approves Mao's first pose (L41) and frames it via athleticism, while actual pose execution is elided across L36-L37.",
+          "review_basis": "Verbal praise (trvi-005) and Mao's poised check-in (L29/L35) are directly supported by script and all three blind hearings. Direct visual verification of the pose mechanics itself remains INSUFFICIENT / OPEN due to the L36-L37 clock-wipe ellipsis."
+        },
+        {
+          "id": "C-ADJ-02",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Trainer makes a new request for maximal cuteness (L47, L120) and insists imperfection belongs in a lesson (L74, L88, L102).",
+          "review_basis": "Directly grounded in script cues (trvi-006, trvi-008..011) and unanimous blind auditory/visual agreement across 01c, 01d, 03c."
+        },
+        {
+          "id": "C-ADJ-03",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Mao shifts abruptly from crisp poise to flustered hesitation, cites ongoing practice plus needing more time before exhibiting it, cites image strategy, and closes asking whether she must do it (L53, L68, L80, L85, L95, L125).",
+          "review_basis": "Three media-first listeners report the delivery against the script voice cues (amao-003 through amao-009). The final question is displayed at L125 and voiced at L127 (amao-009). The capped verifier heard the full question. The blush cues at L56 and L111 and sampled averted gaze or downward posture supply separate visual evidence."
+        },
+        {
+          "id": "C-ADJ-04",
+          "decision": "MIXED / NUANCED",
+          "bounded_finding": "Tonal framing of Window C: lighthearted comedic banter/teasing vs earnest performance/image self-consciousness.",
+          "review_basis": "All three blind accounts independently preserved both layers: comedic gap-contrast between poised dorm head and cheerful coach demanding あざとさマックス！ alongside genuine mild vulnerability (shaky sighs, averted gaze at L85, gentle non-slapstick BGM sud_bgm_adv_pretty-001). Neither single-motive reading dominates exclusively."
+        },
+        {
+          "id": "C-ADJ-05",
+          "decision": "UNSUPPORTED",
+          "bounded_finding": "Adverse reading: Mao completes the requested second ('maximal cuteness') pose.",
+          "review_basis": "At 93.000 s video parent / 93.033 s child the L125 caption is still displayed. Mao’s L127 voice completes や……やらなきゃだめですかぁ～！？ before the separate exclusive cap at 93.065 s child. The guard supplies no second pose. Off-window execution remains OPEN. The neighboring Part 02 script shifts to Kotone on a night street."
+        },
+        {
+          "id": "C-ADJ-06",
+          "decision": "CONTRADICTED",
+          "bounded_finding": "Adverse reading: Mao categorically refuses the request.",
+          "review_basis": "Mao explicitly agrees acting range matters and self-reports practicing it (L80), asks for additional time before exhibiting it (L85), and ends on a cornered question (L125) rather than a categorical refusal."
+        },
+        {
+          "id": "C-ADJ-07",
+          "decision": "INSUFFICIENT / OPEN",
+          "bounded_finding": "Adverse reading: Window C establishes a stable public/private voice divide for Mao.",
+          "review_basis": "A single 90-second lesson shift from confident check-in to embarrassed fluster cannot establish a generalized, stable public-versus-private vocal divide."
+        },
+        {
+          "id": "C-ADJ-08",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Scope & distinctness: Window C is a distinct visual posing lesson from previously reviewed Rinami acting attempts.",
+          "review_basis": "Script adv_csprt-1-0003_01.txt features only ビジュアルトレーナー and 麻央; Rinami is completely absent (OUT_OF_SCOPE for Rinami attribution)."
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "30/D",
+      "script": "adv_dear_amao_022.txt",
+      "git_blob": "8af523a351de34f97bf3da444a2f4feac0452a76",
+      "script_sha256": "a629d90d9a770cde1473d3669fefcc966d960aca527e37c5cd7248613afc0a77",
+      "own_person_scopes_in_this_tranche": [],
+      "comparison_and_exclusion": [
+        "Hatsuboshi Producer: twelve written boxes with zero voice credit"
+      ],
+      "observer_roles": [
+        "two independent media-first observations in the assigned subgroup",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": null,
+      "registered_edition": "SRC-0241, original 854×480 30p",
+      "historical_control_only": true,
+      "parent_half_open_seconds": [
+        607.100289062,
+        716.399289062
+      ],
+      "audio_parent_half_open_seconds": [
+        607.100349206,
+        716.399349206
+      ],
+      "child_half_open_seconds": [
+        7.654,
+        116.953
+      ],
+      "parent_sha256": "b38880bedeabd96ee44f4b635ac645e581cda8fa9b66ad3db8a60737d4861d81",
+      "child_sha256": "2237fad70d02a8d16e02df8d05f63a80a4806703d73efb278a744551f558dab1",
+      "source_frame_note": "The historical SRC-0241 480p guard is [7.654, 116.953) s child. Mao’s L496/L497 shout is complete around 114.2 s child. The capped verifier heard the L514 footsteps over the closing cue and no Producer speech. The sampled state at 116.920 s child / 716.367 s video parent shows the ajar door and L507 unvoiced box. The 116.9537 s child sample (5A8B3046) is a separate edge check outside the exclusive cap. Excludes the 606.000 s parent silhouette and 718.500 s parent Dear 023 street.",
+      "matching_packets": {
+        "video": 3628,
+        "audio": 5210
+      },
+      "video_pts_shift_exact": "613833/1024",
+      "audio_pts_shift_exact": "944128/1575",
+      "sealed_clauses": [
+        {
+          "id": "D-ADJ-01",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Stark contrast between Mao's ordinary polite social register (L307-L344: morning greeting, mother call, お母さ……母 self-correction, Hyogo/Akashiyaki talk) and acute shock/abandoned-promise protest (L355-L377, invoking the promise to make her cute and cool).",
+          "review_basis": "Confirmed unanimously across 01c, 01d, 03c and script cues (amao-011..022), anchored by mid-turn shift at L344 and L350 bgmstop."
+        },
+        {
+          "id": "D-ADJ-02",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Producer states he must step down as 100 Production affiliation condition, could return as her producer after graduation, and names an experienced graduated replacement (L349-L414, L467, L474, L507).",
+          "review_basis": "Supported strictly as WRITTEN UNVOICED DIALOGUE BOXES ({user}, se=sud_se_adv_message-01). Any claim of audible Producer speech is CONTRADICTED, and any inference of Producer vocal affect or private motive remains INSUFFICIENT / OPEN."
+        },
+        {
+          "id": "D-ADJ-03",
+          "decision": "SUPPORTED",
+          "bounded_finding": "Distinct transitions at Mao's punctuated silence (L419/L424/L425), abandonment cry (L439), Kansai-marked insults (L453, L496/L497), and final unvoiced Producer reaction (L507) — with strict three-layer separation.",
+          "review_basis": "In the script, L419 prints ……―― with L424 stopping the score and L425 assigning Mao’s breath cue. L439 prints the cry. L453 prints the first regional insult, L460 assigns its voice, and L459 schedules end-001 at script 316.635 s. L496 prints the later insult, with its L497 voice cue starting 1.068 s earlier than its caption. L507 is an unvoiced Producer box with the L514 running sound cue. Native listeners report the prior backing dropping away before the cry, Mao’s choked breath and a large qualitative increase in intensity. The quiet closing cue becomes perceptible around 103 s child, emerging under or around the first insult’s tail. The rendered onset under the shout remains open because the voice may mask the quiet intro. Exact video-parent and audio-parent mappings are recorded separately above. D-ADJ-04 and D-ADJ-05 retain the dialect and tonal limits."
+        },
+        {
+          "id": "D-ADJ-04",
+          "decision": "MIXED / NUANCED",
+          "bounded_finding": "Regional inflection / dialect accent vs printed Kansai lexical wording in L339-L344 vs L453 and L496.",
+          "review_basis": "Calm references to Hyogo and Akashiyaki (L339-L344) are unanimously heard in standard polite Japanese without marked regional accent. L453 and L496 print unmistakable Kansai/Western-Japanese lexical insults delivered with abrupt register collapse and punchy shouted cadence, yet all three blind listeners independently note that maximum-effort screaming overrides/obscures fine conversational regional pitch-accent contours; lexical shift is SUPPORTED while fine conversational dialect phonology under screaming remains MIXED / NUANCED."
+        },
+        {
+          "id": "D-ADJ-05",
+          "decision": "MIXED / NUANCED",
+          "bounded_finding": "Candidate humor / comic effect vs raw distressed emotional breakdown in L453, L474, L496.",
+          "review_basis": "All three media-first accounts favor acute, earnest distress in Mao’s tremulous delivery, choked breath and shouts. Sampled facial distress and the final ajar door are discrete visual states. The script supplies run cues at L468 and L514 and a door sound at L475. The capped verifier reports quick and receding footsteps and the door sound. Exit speed, path and movement between frames are uninspected. The accounts also allow comic incongruity where the Producer’s written public-language rebuke at L474 sits between Mao’s L453 and L496/L497 insults. One observer also notes the clock-wipe chime around 50 s child. The lexical regionalisms do not establish a comic intention."
+        },
+        {
+          "id": "D-ADJ-06",
+          "decision": "CONTRADICTED",
+          "bounded_finding": "Adverse conflation traps: (a) equating mixed-level contrast with numeric loudness measurement; (b) claiming spoken Producer audio; (c) treating background grand piano as live diegetic performance.",
+          "review_basis": "(a) Mixed-level vocal contrast is strictly qualitative perceptual observation with zero acoustic measurements; (b) all 12 Producer turns have zero [voice] cues and zero heard voice; (c) zero singing or diegetic piano playing occurs — all music is authored non-diegetic BGM (daily-002, serios-001, end-001)."
+        },
+        {
+          "id": "D-ADJ-07",
+          "decision": "OUT_OF_SCOPE",
+          "bounded_finding": "Out-of-guard events (preroll celebration/silhouette < 7.654 s C; postroll street scene and inward thought >= 116.953 s C / Dear Mao 023) and broader relationship outcome / Gate E promotion.",
+          "review_basis": "Strictly excluded by half-open guard [7.654, 116.953) s C and receiver scope ceiling (NO_GATE_E_PROMOTION_GRANTED)."
+        }
+      ],
+      "other_independently_received_roles": []
+    },
+    {
+      "guard": "42/M01",
+      "script": "adv_csprt-2-0033_02.txt",
+      "git_blob": "f6dbe7c269f74b026ab2ee405dc47bda84d9db02",
+      "script_sha256": "55931baae478a513ff5f247c58b902e1257ef2fac7be3ecdb19a701a9cd273d2",
+      "own_person_scopes_in_this_tranche": [
+        {
+          "person": "Arimura Mao",
+          "Q": "Q646",
+          "priority": "P0",
+          "part": "adv_csprt-2-0033_02"
+        }
+      ],
+      "comparison_and_exclusion": [
+        "Neither the current recording nor the waist contact below the crop is confirmed"
+      ],
+      "observer_roles": [
+        "two independent media-first observations",
+        "third independently frozen first-pass challenger",
+        "same challenger receives admitted source after first freeze",
+        "distinct technical/native final verification",
+        "independent documentary intake and principal adoption"
+      ],
+      "modalities": {
+        "audio": "original mixed Japanese voices and scene soundtrack, continuous returned audio at the retained guard",
+        "picture": "sampled central stills and exact technical frame checks where reported",
+        "text": "admitted original Japanese message, authored voice and score cues",
+        "unavailable": [
+          "continuous motion",
+          "vocal isolates",
+          "physiology",
+          "new song credit from these dialogue scenes"
+        ]
+      },
+      "provider_id": "AjN19DYWyT4",
+      "streams": "137+140-1",
+      "parent_half_open_seconds": [
+        98.8,
+        165.4
+      ],
+      "child_half_open_seconds": [
+        8.8,
+        75.398
+      ],
+      "parent_sha256": "ee66823814643ecb15fdfc4d0760f5036a1bd66d44f70ae9b5f7ee6807d5762b",
+      "child_sha256": "79d7cf4e891336137fe4c9cfd8e140bea647a01461a4ce5c735085a4df24ef2f",
+      "sealed_clauses": [
+        {
+          "id": "M01-C1",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Sumika directs the selected poses and asks for placement at her waist. Mao visibly and audibly participates in the bounded Rose Prince exercise.",
+          "named_subjects": [
+            "Shiun Sumika",
+            "Arimura Mao"
+          ]
+        },
+        {
+          "id": "M01-C2",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "The scene cuts to close framing and the added princess address over the L103 score stop. Sumika’s startled sound and surprise protest follow. Visible proximity and hidden contact warrant different credit.",
+          "named_subjects": [
+            "Arimura Mao",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M01-C3",
+          "decision": "MIXED / NUANCED",
+          "receiver_transition": "OPEN",
+          "receiver_limit": "Mao explicitly acknowledges getting carried away. The fine motive for the core-strength comment remains open between earnestness and teasing.",
+          "named_subjects": [
+            "Arimura Mao"
+          ]
+        },
+        {
+          "id": "M01-C4",
+          "decision": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_limit": "Preserve distinct outward L141 catch and private L148 reaction. The omission of actorId on the voice metadata does not displace the nameplate, ssmk assets or reports.",
+          "named_subjects": [
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M01-C5",
+          "decision": "UNSUPPORTED",
+          "receiver_transition": "REJECT",
+          "receiver_limit": "No settled private romantic motive, mutual declaration or physiological measurement follows from the moment.",
+          "named_subjects": [
+            "Arimura Mao",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M01-C6",
+          "decision": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_limit": "The princess address is Mao’s addition. Sumika’s requested pose did not prescribe that address.",
+          "named_subjects": [
+            "Arimura Mao"
+          ]
+        },
+        {
+          "id": "M01-C7",
+          "decision": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_limit": "Waist contact and lower-body geometry, actual phone-screen contents, Mao’s unstated motive, frame-level movement and exact entry visual timing.",
+          "named_subjects": [
+            "Arimura Mao",
+            "Shiun Sumika"
+          ]
+        },
+        {
+          "id": "M01-C8",
+          "decision": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_limit": "Earlier dialogue, later tripod illustration and borders stay excluded. The L37 caption is part-revealed at 98.800 P but the capped verifier heard the intact words.",
+          "named_subjects": [
+            "Arimura Mao",
+            "Shiun Sumika"
+          ]
+        }
+      ],
+      "native_role_freezes": [
+        {
+          "role": "01b_blind_MLS1_observer_2",
+          "mode": "blind",
+          "freeze_utc": "2026-12-03T06:06:01Z"
+        },
+        {
+          "role": "03a_challenger_MLS1_stage1_blind",
+          "mode": "stage1",
+          "freeze_utc": "2026-12-03T06:07:25Z"
+        },
+        {
+          "role": "01a_blind_MLS1_observer_1",
+          "mode": "blind",
+          "freeze_utc": "2026-12-03T06:08:45Z"
+        },
+        {
+          "role": "03b_challenger_MLS1_stage2_adjudication",
+          "mode": "stage2",
+          "freeze_utc": "2026-12-03T06:24:36Z"
+        }
+      ],
+      "stream_clock_proof": {
+        "v:0": {
+          "component": {
+            "sha256": "f07feefc321297b2a291919b7d430fc12ef6d49da55ba342425c8e2208de1962",
+            "bytes": 22922189
+          },
+          "coded_parent_packets": 5011,
+          "coded_child_packets": 2310,
+          "parent_start_packet": 2701,
+          "parent_minus_child_pts": {
+            "t_min": "90",
+            "t_max": "90",
+            "t_median": "90"
+          },
+          "parent_minus_child_dts": {
+            "t_min": "90",
+            "t_max": "90",
+            "t_median": "90"
+          },
+          "pts_dts_residual_seconds_exact": "0",
+          "inward_projected_parent_seconds_exact": [
+            "494/5",
+            "82699/500"
+          ],
+          "ordered_child_size_payload_digest_sha256": "0bfebbed04c80cf41ddc50c98c8a4bffa1b2f71dddaa4f5fb06899710e1b8dcb"
+        },
+        "a:0": {
+          "component": {
+            "sha256": "d3ea926f2264d53405496382d869e196ac0b3136ade7de6d73a0cde456ffec26",
+            "bytes": 2704963
+          },
+          "coded_parent_packets": 7196,
+          "coded_child_packets": 3320,
+          "parent_start_packet": 3876,
+          "parent_minus_child_pts": {
+            "t_min": "189001/2100",
+            "t_max": "793813/8820",
+            "t_median": "3969043/44100"
+          },
+          "parent_minus_child_dts": {
+            "t_min": "189001/2100",
+            "t_max": "793813/8820",
+            "t_median": "3969043/44100"
+          },
+          "pts_dts_residual_seconds_exact": "11/22050",
+          "inward_projected_parent_seconds_exact": [
+            "207481/2100",
+            "9117646/55125"
+          ],
+          "ordered_child_size_payload_digest_sha256": "f2422fd286b09ef3dd05228ea77769175b1f6649e2f1131345832c167c8640b6"
+        }
+      },
+      "other_independently_received_roles": [
+        {
+          "person": "Shiun Sumika",
+          "Q": "Q646",
+          "priority": "P0",
+          "part": "adv_csprt-2-0033_02",
+          "numbered_credit_in_this_character_index": 0
+        }
+      ]
+    }
+  ],
+  "receipt_sha256": {
+    "26-principal": "5cbb66f2a60b1a25c42122271428ebe6aaf725bf0c1d8c98a37ba1732aa4f683",
+    "26-semantic": "d5ff0ab6d4097892256f24c59ad0fd8b4a4f4e20b0142e2d7ad68677e0d5111f",
+    "26-custody": "5e2f45317ab450284959408671f4182260a022ae49a159e5f80834851e610acf",
+    "30-principal": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+    "30-semantic": "9b819488fc03109e47d79cdd703bf661a00f38aae69481ae89a13187a9ecdcba",
+    "30-seal": "7e42de4eebb0769af8822867c5fd7b3a73830fce3d2ef8b2ea405cb385bc539f",
+    "30-technical": "a264f0ce6850ced76d7c472159722313c510968e2ccbc9595c5998292b5508b0",
+    "42-principal": "bbb8b67a21179560e4b24977697d4b5338418b386985a4cb132a7cd5e821d810",
+    "42-semantic": "fdfdbf2ce80cc45521104f9a691f1116b3b560e710d1c1fb6c48596ad6e2e87e",
+    "42-custody": "a51cf006c40781690e4ee65f54722e6b8f24613c072d6894693b1c30d71caec3",
+    "26-sealed-disposition": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6",
+    "30-sealed-disposition": "d74bb4718fd0f36dcbe0a1b2638e3bef094f67706e658de498191da64996476f"
+  },
+  "readiness": "P0 Q651 and Q709 and central P1 Q530 and Q571 remain open.",
+  "gate_E": "OPEN",
+  "new_playback_credit": 0,
+  "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
+  "adjudication": "GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md"
+}

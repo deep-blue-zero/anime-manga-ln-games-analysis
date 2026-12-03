@@ -1,0 +1,28 @@
+---
+series: GKM
+artifact_type: character_core_reading
+scope: Katsuragi Lilja, dated core-to-audiovisual claim addendum
+generation: V2
+status: canonical
+source_boundary: "GAKUMAS V2 Source Lock 1.2, Japanese revision 88. Each recording retains its own edition and guard."
+last_updated: "2026-12-03"
+---
+
+# Katsuragi Lilja — scoped audiovisual addendum
+
+This dated addendum links the [living core](GKM_CORE_05_KATSURAGI_LILJA.md) to the December guarded evidence. The [original addendum](GKM_CORE_05_KATSURAGI_LILJA_AV_REVISION_ADDENDUM.md) and [original evidence matrix](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md) retain their historical boundaries. [Dialogue and sonic scope](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
+
+The selected exchanges show how Lilja chooses a teachable task, responds to an unseen audience, and borrows a friend’s way of offering care.
+
+## Claim and evidence matrix
+
+| Priority | Exact part | Guard | Supported finding | Limits |
+| --- | --- | --- | --- | --- |
+| P0 Q538 | `adv_event_020_main-02.txt` | 26/H10 | Lilja calls the Sweden proposal wonderful, explains why she had assumed Sumika would not want to return and imagines new memories. | The first turn straddles entry. Each woman owns her own account. The concert and itinerary remain prospective. |
+| P0 Q540 | `adv_event_020_main-05.txt` | 26/H11 | Lilja narrates a translation future in which she is left out of a televised reunion, then proposes a shared present aim. | Sumika’s makeup future is a different dream. No video of future events or completed career choice follows. |
+| P1 Q491 | `adv_event_009_main-04.txt` | 31/F01, 31/F02 | Lilja offers to help, loses fluency, speaks the absent Sumika’s name while alone, accepts Kotone’s offer and tries the cream prompt. | Thanks and agreement to return precede teasing and secrecy. One short plainer reply supplies no lasting register change. |
+| P1 Q492 | `adv_event_009_main-05.txt` | 31/F03, 31/F04 | Lilja credits Ume for the cake, welcomes Sumika and appraises expanded friendship with both Kotone and Ume. | She directly addresses Sumika at L480. Saki’s puzzlement and Kotone’s joke are different turns. No duplicate window credit. |
+| P0 Q647 | `adv_csprt-2-0036_02.txt` | 42/M02 | Lilja uses Sumika’s selfie advice, praises her photographs warmly, affirms affection and respect and objects to Kotone’s reading. | Kotone announces filming and reveals the hidden remote caller. A save and a relationship category remain open. |
+| P0 Q761 | `adv_csprt-3-0055_03.txt` | 42/M03 | Lilja checks on Sumika, insists after the school objection, later invites play at the shore and replies in the present tense. | The shore is staged. School attendance, transit and water entry remain open. Lilja’s earlier outings are retrospective. |
+
+P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open at this report’s dated public evidence boundary. The scoped P1 Q501 answer was received locally after this report’s dated public evidence boundary and awaits public write-through. Gate E stays open.

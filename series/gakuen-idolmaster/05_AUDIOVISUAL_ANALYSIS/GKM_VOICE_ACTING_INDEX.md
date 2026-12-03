@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Voice acting and dialogue
@@ -22,12 +22,12 @@ Dialogue delivery, voice/register, scene acting and relation-specific performanc
 | Hanami Saki | [Specialist](01_HANAMI_SAKI/GKM_SAKI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](01_HANAMI_SAKI/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#saki-challenges-the-present-sena) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) |
 | Tsukimura Temari | [Specialist](02_TSUKIMURA_TEMARI/GKM_TEMARI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](02_TSUKIMURA_TEMARI/README.md) |
 | Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) · [Guarded Kotone exchanges](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#permission-assistance-and-the-words-peers-can-hear) |
-| Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) |
-| Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) |
+| Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) · [Guarded voice and listener scope](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#theatre-roles-and-the-audience) |
+| Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) · [Guarded voice and listener scope](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendship-and-an-unseen-listener) |
 | Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) · [Guarded council dialogue](GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) · [Guarded Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Shinosawa Hiro | [Specialist](07_SHINOSAWA_HIRO/GKM_HIRO_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](07_SHINOSAWA_HIRO/README.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Himesaki Rinami | [Specialist](08_HIMESAKI_RINAMI/GKM_RINAMI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](08_HIMESAKI_RINAMI/README.md) · [Guarded Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
-| Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) |
+| Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) · [Event 012 dialogue](GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md) · [Guarded voice and listener scope](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#friendly-jokes-and-limited-earshot) |
 | Hanami Ume | [Specialist](10_HANAMI_UME/GKM_UME_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](10_HANAMI_UME/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md) |
 | Hataya Misuzu | [Specialist](11_HATAYA_MISUZU/GKM_MISUZU_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](11_HATAYA_MISUZU/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#ume-and-misuzu-agree-to-work-together) |
 | Juo Sena | [Specialist](12_JUO_SENA/GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) | [README](12_JUO_SENA/README.md) · [Recorded exchanges](GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md) · [Guarded Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
@@ -100,3 +100,7 @@ China’s Q645/Q708, Rinami’s Q708, Sena’s Q765 and Hiro’s Q765 now have s
 ## Kotone’s voice in requests, reassurance and refusals — 2026-12-03
 
 The guarded delivery distinguishes Kotone’s voiced inward guess from her outward request and thanks. Quiet speech at the festival remains outward. Her joking use of a temporary younger-sister role, direct approval of Temari’s effort and call to watch her dance have different recipients and situations. Motive and subsequent outcomes retain their scene-specific limits. [Kotone guarded adjudication](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Mao, Lilja and Sumika’s spoken roles and addressees — 2026-12-03
+
+Mao’s quieter thanks to Rinami has a different recipient from her routine exchange with Sena. Lilja says Sumika’s name while alone and later receives Kotone’s help. Sumika’s initially unnamed voice on the call precedes the reveal, while her uncertain inward response to Mao’s changed pose follows an outward reaction. Keep each reported delivery and each listener within its own scene. [Arimura Mao](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Katsuragi Lilja](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Shiun Sumika](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).

@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.9"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -570,3 +570,9 @@ Three original media-first accounts and the distinct verifier’s capped audio s
 Native media-first accounts distinguish D’s permission objection from an audibly softened inward guess and a later spoken request and thanks. The latter acts concern the later situation. K02’s brisk practical proposal and K04’s move from depleted greeting to warmer play have different addressees. In K05 the earlier Sena voice is recalled, while Kotone moves from drier dismissal to her own tentative resolve. In B661 her cheerful acceptance and warmer approval carry separate functions. The pressure, concern and teasing readings retain their limits.
 
 In R01 printed crowd lines remain separate from heard effects and quiet outward Kotone speech at L311/L436. Her reported readiness, call and thanks in R02 give three other local placements. F02 distinguishes Lilja’s speech while alone, Kotone’s outward request and her player-heard inward response. R03 supplies Kotone’s spoken costume appraisal, awareness of preparation and excitement before the projected performance. These are qualitative guard-limited comparisons, with authorship, sampled images and reported hearing separately attributed. [Kotone guarded adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and observation index](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Heard reserve, relief and private reactions in Mao, Lilja and Sumika’s scenes — 2026-12-03
+
+Mao’s reserved duty statement in the theatre exchange, quieter thanks to Rinami and faltering response to the visual trainer’s new demand carry different qualities in the original native accounts. Q681’s crisp volunteer and warm acceptance bracket the elided attempt. Dear 022 has a heard catch before the cry and a forceful delivery of regional wording. Twelve Producer boxes in the registered guard are written and unvoiced.
+
+Lilja moves from stalling under technical questions to a single practicable prompt. Sumika’s F04 thanks and acknowledgment come before her possessiveness joke. Sumika has no own Q492 turn in F03. In Q646 listeners distinguish her outward catch from the marked inward reaction, and in Q647 the reveal tells Lilja that Sumika is on the call. Q761’s narrated dream and waking tempo carry separate source and delivery claims. J01’s capped verification hears Sumika’s last turn and excludes Temari L43. These are qualitative, edition- and guard-specific observations. [Mao](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Lilja](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Sumika](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).

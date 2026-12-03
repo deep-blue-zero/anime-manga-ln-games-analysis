@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-03 — guarded scene scores for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 ---
 
 # Music, MVs and visual performance
@@ -22,12 +22,12 @@ Songs, authored MVs, rendered performances, choreography and visual presentation
 | Hanami Saki | [Specialist](01_HANAMI_SAKI/GKM_SAKI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](01_HANAMI_SAKI/README.md) |
 | Tsukimura Temari | [Specialist](02_TSUKIMURA_TEMARI/GKM_TEMARI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](02_TSUKIMURA_TEMARI/README.md) |
 | Fujita Kotone | [Specialist](03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](03_FUJITA_KOTONE/README.md) · [Musical evidence and exact edition limit](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#music-and-the-extent-of-sufficiency) |
-| Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) |
-| Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) |
+| Arimura Mao | [Specialist](04_ARIMURA_MAO/GKM_MAO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](04_ARIMURA_MAO/README.md) · [Scene score and edition limits](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) |
+| Katsuragi Lilja | [Specialist](05_KATSURAGI_LILJA/GKM_LILJA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](05_KATSURAGI_LILJA/README.md) · [Scene score and edition limits](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) |
 | Kuramoto China | [Specialist](06_KURAMOTO_CHINA/GKM_CHINA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](06_KURAMOTO_CHINA/README.md) · [Dialogue score Q645/Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Shinosawa Hiro | [Specialist](07_SHINOSAWA_HIRO/GKM_HIRO_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](07_SHINOSAWA_HIRO/README.md) · [Dialogue score Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
 | Himesaki Rinami | [Specialist](08_HIMESAKI_RINAMI/GKM_RINAMI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](08_HIMESAKI_RINAMI/README.md) · [Dialogue score Q708](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
-| Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) |
+| Shiun Sumika | [Specialist](09_SHIUN_SUMIKA/GKM_SUMIKA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](09_SHIUN_SUMIKA/README.md) · [Scene score and edition limits](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) |
 | Hanami Ume | [Specialist](10_HANAMI_UME/GKM_UME_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](10_HANAMI_UME/README.md) |
 | Hataya Misuzu | [Specialist](11_HATAYA_MISUZU/GKM_MISUZU_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](11_HATAYA_MISUZU/README.md) |
 | Juo Sena | [Specialist](12_JUO_SENA/GKM_SENA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) | [README](12_JUO_SENA/README.md) · [Dialogue score Q765](GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) |
@@ -91,3 +91,7 @@ The new material is spoken dialogue with scored punctuation and testimony about 
 ## Kotone’s repertoire and inherited performance work — 2026-12-03
 
 The edition-bounded comparison ties Kotone’s audience address to the rendered forms of 世界一可愛い私, Yellow Big Bang! and 自己肯定感爆上げ↑↑しゅきしゅきソング. The domestic presentation of ふわふわ and the group-scale Campus mode!! and Re;IRIS comparisons give distinct settings. Event 026 distinguishes her recognition of preparation and prospective singing in Q579 from the short spoken or pitched quotation and comparison anxiety in the already filed Q580 guard. The exact Kotone playable Garakuta Road card encounter remains open. [Recorded musical evidence](03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#music-and-the-extent-of-sufficiency)
+
+## Scene score and established repertoire for Mao, Lilja and Sumika — 2026-12-03
+
+The excerpts compare Mao’s score change near the Dear 022 shout, the stop and separate panic cue in the concealed-call scene, and the soundtrack across Sumika’s narrated dream and the later shore setting. The exact registered song renditions and mixes remain in the existing music studies. These dialogue guards add no new song take or isolated singer track. [Arimura Mao](04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) · [Katsuragi Lilja](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope) · [Shiun Sumika](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#musical-scope).
