@@ -291,6 +291,8 @@ The AV consolidation places each character's baseline, specialists, evidence and
 
 ## Canonical retrieval route
 
+[Document 26](09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) compares how staff, families, rivals and outside institutions shape what other people can choose. Its [sources and scope](09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md) route the Japanese evidence, competing readings and individual portraits. The [Phase 6 side-character synthesis](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) remains the source-facing reference. Phase 7 is in progress. Gates F and G remain open.
+
 For a mature claim, prefer:
 
 `CURRENT_STATE_AND_CORPUS_MAP.md`
