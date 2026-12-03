@@ -3,7 +3,7 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "3.1"
+version: "3.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -21,7 +21,7 @@ recommended_reasoning_class: BOUNDED_STANDARD
 
 ## Current source state
 
-**Preparation status:** `PREPARE_NOVEL_RUN` **COMPLETE (2026-12-03)**. **Run ID:** `MK-NOVEL-RUN-01`. **Locked finite prose manifest:** **16 sequential units** (`V01` through `BW_V09`). **Accepted narrative units:** `12 / 16` (`V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS`, `V07`, `BW_V07` reconciling `MK-BW-SSS`, `V08`, `BW_V08`, `V08_5` accepted — **20 / 26 EPUB packages verified and reconciled**; awaiting `BW_V08_5`).
+**Preparation status:** `PREPARE_NOVEL_RUN` **COMPLETE (2026-12-03)**. **Run ID:** `MK-NOVEL-RUN-01`. **Locked finite prose manifest:** **16 sequential units** (`V01` through `BW_V09`). **Accepted narrative units:** `13 / 16` (`V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS`, `V07`, `BW_V07` reconciling `MK-BW-SSS`, `V08`, `BW_V08`, `V08_5`, `BW_V08_5` accepted — **21 / 26 EPUB packages verified and reconciled**; awaiting `BW_ARTWORKS`).
 
 Direct verification of `MAKEINE_SOURCE_COLLECTION_01` on 2026-12-03 independently confirmed all **26 EPUB packages** against the local collection root, passing 26/26 ZIP CRC integrity checks, OPF/spine parsing, byte-size and SHA-256 verification (zero mismatches against the retained 2026-11-30 holdings audit), image extraction, colophon dating, and cross-package work-level concordance. The private alias-resolution receipt and extracted working derivatives are retained outside Git in the local evidence plane. No raw acquisition details, local paths, source payloads, or private receipts are published here.
 
@@ -100,7 +100,7 @@ Admission order follows verified publication order and arc/disclosure boundaries
 | 10 | `V08` | `MK-LN-V08` | — | 2025-05-19 | Full | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V08_DEEP_READING.md)) |
 | 11 | `BW_V08` | `MK-BW-V08` | — | 2025-05-19 | Reduced permitted (justified: single 3,982-char standalone bonus) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_BW_V08_DEEP_READING.md)) |
 | 12 | `V08_5` | `MK-LN-V08_5` | — | 2026-01-26 | Full (full-length numbered volume; never auto-reduced) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_V08_5_DEEP_READING.md)) |
-| 13 | `BW_V08_5` | `MK-BW-V08_5` | — | 2026-01-26 | Full (11,652-char substantial standalone narrative) | `PENDING` |
+| 13 | `BW_V08_5` | `MK-BW-V08_5` | — | 2026-01-26 | Full (11,652-char substantial standalone narrative) | `ACCEPTED` ([reading](../readings/novel/MAKEINE_BW_V08_5_DEEP_READING.md)) |
 | 14 | `BW_ARTWORKS` | `MK-BW-ARTWORKS` | — | 2026-01-26 | Reduced permitted (justified: single 2,757-char standalone bonus) | `PENDING` |
 | 15 | `V09` | `MK-LN-V09` | — | 2026-07-17 | Full | `PENDING` |
 | 16 | `BW_V09` | `MK-BW-V09` | — | 2026-07-17 | Full (7,201-char substantial sequel to `BW_V08_5`) | `PENDING` |
