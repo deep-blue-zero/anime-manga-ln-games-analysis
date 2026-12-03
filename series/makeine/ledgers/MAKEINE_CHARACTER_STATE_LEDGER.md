@@ -3,14 +3,14 @@ title: "Makeine — Character state and ordinary life"
 artifact_id: MAKEINE_CHARACTER_STATE_LEDGER
 artifact_type: character_state_ledger
 series: makeine
-version: "2.0"
+version: "2.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "MK-NOVEL-RUN-01: V01-V08 + SSS + BW_V07 accepted (18/26 packages reconciled: MK-LN-V01..V08, MK-SS-SSS, MK-BW-V01..V07, MK-BW-V05-ALT, MK-BW-SSS)"
+source_boundary: "MK-NOVEL-RUN-01: V01-V08 + SSS + BW_V07 + BW_V08 accepted (19/26 packages reconciled: MK-LN-V01..V08, MK-SS-SSS, MK-BW-V01..V08, MK-BW-V05-ALT, MK-BW-SSS)"
 canonical_home: series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -21,7 +21,7 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 ## Responsibility and present state
 
-Preserve person-specific evidence for literary portraits and bounded reconstruction, including ordinary conduct that can disappear from plot summaries. **Character records: 45 (`V01` baseline + `V02`–`V08` + `SSS` + `BW_V07` transitions & newcomers; `V08` adds `6` newly differentiated subjects: `Basori Takashi`, `Michishige-san`, `Koharu`, `Takanashi-san`, `Newspaper Club Girl`, `Cooking Club VP`). Qualification assessments: 0 formal locks (full boundary qualification scheduled at novel-boundary specialist readiness; Year-1 advisory readiness tracked in [MAKEINE_NOVEL_SSS_CHECKPOINT.md](../checkpoints/MAKEINE_NOVEL_SSS_CHECKPOINT.md) without premature locking). Errata & Source-Inconsistency Note:** `ERR-V01-01` (1 post-freeze ledger erratum; zero new errata in V04–V08): V01 row for `MK-SUBJ-KOMARI-CHIKA` mistakenly wrote `1-C`; `MK-LN-V01` never named Komari's homeroom, and `MK-LN-V03` (corroborated by V02-era `SSS [s038:p0007]`) establishes **Class `1-A`** (now `2-C` in Year Two). *Author-side prose source inconsistencies (`12` total — not ledger errata):* `#1`–`#7` from `V05`–`V07` (note `V08` settles `#5` Riko homeroom conclusively in favor of **`1-E`** across `5/5` mentions `[s037:p0121, p0206, p0208, p0211, p0244]` and continues `#6` Amanatsu age at **`２８歳`** `[s021:p0008, p0015]`), plus `5` new `V08` slips (`#8` `[s031:p0004]` `間違い。` missing `ない`; `#9` `[s037:p0402]` `としてしている`; `#10` `[s025:p0004]`–`p0005` July 2024 `渋沢栄一`/`北里先生` banknotes inside June 2021; `#11` `[s029:p0115]` `なんだが` & `[s036:p0044]` `まだもたずねようとした`; `#12` `[s023:p0170]` `隠れるようして` missing `に`). All witness readings are preserved verbatim.
+Preserve person-specific evidence for literary portraits and bounded reconstruction, including ordinary conduct that can disappear from plot summaries. **Character records: 45 (`V01` baseline + `V02`–`V08` + `SSS` + `BW_V07` + `BW_V08` transitions & newcomers; `BW_V08` adds pre-V08 ordinary-life & retrospective relational detail for Tiara & Kazuhiko without adding new subjects). Qualification assessments: 0 formal locks (full boundary qualification scheduled at novel-boundary specialist readiness; Year-1 advisory readiness tracked in [MAKEINE_NOVEL_SSS_CHECKPOINT.md](../checkpoints/MAKEINE_NOVEL_SSS_CHECKPOINT.md) without premature locking). Errata & Source-Inconsistency Note:** `ERR-V01-01` (1 post-freeze ledger erratum; zero new errata in V04–BW_V08): V01 row for `MK-SUBJ-KOMARI-CHIKA` mistakenly wrote `1-C`; `MK-LN-V01` never named Komari's homeroom, and `MK-LN-V03` (corroborated by V02-era `SSS [s038:p0007]`) establishes **Class `1-A`** (now `2-C` in Year Two). *Author-side prose source inconsistencies (`15` total — not ledger errata):* `#1`–`#12` from `V05`–`V08` (`V08` settles `#5` Riko homeroom as `1-E` across `5/5` mentions and continues `#6` Amanatsu at `２８歳`), plus `3` new `BW_V08` numbered slips (`#13` `[s002:p0057]` `天星愛さん` kanji transposition; `#14` `[s002:p0123]` dropped-verb `〜ながら` fragment; `#15` `[s002:p0126]`–`p0132` & `[s002:p0149]` `ナ変`/`ラ変` classical-grammar double slip, plus demarcated trailing comma `[s002:p0108]`). All witness readings are preserved verbatim.
 
 ## State-record schema
 
@@ -282,3 +282,14 @@ Append source-attributable state transitions; update the current bounded account
 | `MK-SUBJ-TAKANASHI-SAN` *(NEW)* | 小鳥遊さん (`Takanashi-san`, Class `2-C` Female Student) | **Introduced (`OTHER_REPORT` `[s037:p0162]`–`p0165`):** Petite `2-C` classmate assigned as cheer-lift flyer whose lunchtime ankle twist forces Karen to draft Komari as emergency substitute. | Off-page catalytic role (`OTHER_REPORT` via Karen). | `MK-EV-000242` / `MK-CL-000126` |
 | `MK-SUBJ-NEWSPAPER-CLUB-GIRL` *(NEW)* | 新聞部女子 (`Newspaper Club Girl`, ex-`鳥を見る会` Remnant) | **Introduced (`[s023:p0086]`–`p0091`, `[s029:p0184]`–`p0199`):** Fashionable short-skirt student w/ DSLR operating the paywalled yellow-journalism web tabloid (`ツワブキ新聞`), ambushing Chikapyon Tiara for her official poster photo and monetizing unauthorized Lemon photos (`[s040:p0109]`). | Pushy sales-smile casual (`新聞部でーす`). Unillustrated; seeded in `MK-PRED-0040`. | `MK-EV-000235`–`000236`, `000239`, `000244` / `MK-CL-000128`, `MK-CL-000130`, `MK-CL-000131` |
 | `MK-SUBJ-COOKING-CLUB-VP` *(NEW)* | 料理部の副部長さん (`Cooking Club Vice-President`) | **Introduced (`[s013:p0178]`–`p0194`):** Glamorous peer granting Sakurai home-ec kitchen access, hand-feeding him chilled chawanmushi (`はい、あーん`), and flirting (`今夜ウチくる？　親いないよ`). | Direct peer flirtation contrasting Kazuhiko's invisibility. *(Minor V08 unnamed groups: 1st-yr madeleine trio `[s013:p0214]`–`p0224`, Boys' Basketball manager `[s023:p0028]`, stunned scavenger-hunt committee girl `[s037:p0365]`–`p0372`.)* | `MK-EV-000232` / `MK-CL-000128` |
+
+---
+
+## Cumulative State Transitions (`NOVEL` — `BW_V08` Accepted Delta, Mid-May 2021 Retrospective Vignette)
+
+*All entries below append `BW_V08` evidence (`MK-NOVEL-RUN-01/BW_V08`, ACCEPTED 2026-12-03, `MK-BW-V08` `s002:p0001`–`p0152`, weekday ~May 14–21, 2021 told retrospectively post-June 23). Zero new subjects added (`45` total).*
+
+| Subject ID | Name at BW_V08 | Change Kind & Pre-V08 Ordinary-Life / Retrospective Delta | Speech & Counterexamples | Anchors (`MK-EV` / `MK-CL`) |
+| :--- | :--- | :--- | :--- | :--- |
+| `MK-SUBJ-BASORI-TIARA` | 馬剃 天愛星 (`生徒会副会長` `[s002:p0007]` in mid-May story-time) | **Ordinary-Life & Handedness Details:** Confirmed **right-handed** (`私は右利きなので` `[s002:p0092]`); held recurring locked-door secret study sessions w/ Kazuhiko inside `生徒指導室` (`[s002:p0004]`–`p0017`) before `V08`'s election; struggles w/ Classical Japanese `活用表` (`[s002:p0029, p0061]`); hums in childlike delight writing notes on her left hand (`[s002:p0080]`–`p0082`); mixes `H1` academic-complex secrecy (`V08 [s033:p0224]`) w/ `H2` physical self-consciousness (`手を繋ぎたい` over-denial `[s002:p0103]`, `この身を穢すことも厭いません！` `[s002:p0107]`, breathless pen shivers `[s002:p0119]`–`p0147`). | Maintains polite `です／ます` & dramatic ero-manga-coded formality; serious literal empathy (`……すみません、忘れてください` `[s002:p0044]`). | `MK-EV-000248`–`000250` / `MK-CL-000134`, `MK-CL-000135` |
+| `MK-SUBJ-NUKUMIZU-KAZUHIKO` | 温水 和彦 (`2-C`, Lit Club President; retrospective narrator post-June 23) | **Pre-V08 Sensory Awakening & Post-Confession Hindsight:** Grades slipping (`[s002:p0029]`); breaks his aesthetic blind spot noticing Tiara's small face, slender neck, neck mole (`[s002:p0055]`–`p0058`), and small delicate palm contrasted w/ Shikiya's (`[s002:p0116]`–`p0118`). Reverses agency at climax (`[s002:p0139]`–`p0149`) pushing straight into `ラ変`. Retrospectively reflects post-June 23 (`この１か月後、俺は天愛星さんに告白されることになる` `[s002:p0150]`–`p0152`) without disclosing his answer or `V08 [s040:p0282]` `人影`. | `4/4` spoken `馬剃さん` (`[s002:p0021, p0087, p0100, p0110]`), narrator `天愛星さん`; deadpan comedy (`結構グロいぞ` `[s002:p0090]`, V02 museum callback `[s002:p0050]`–`p0052`). | `MK-EV-000249`–`000251` / `MK-CL-000134`, `MK-CL-000135`, `MK-CL-000136` |

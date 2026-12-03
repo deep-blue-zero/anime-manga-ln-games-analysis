@@ -3,14 +3,14 @@ title: "Makeine — Claims, disclosure and revision"
 artifact_id: MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER
 artifact_type: claim_revision_ledger
 series: makeine
-version: "2.0"
+version: "2.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "MK-NOVEL-RUN-01: V01-V08 + SSS + BW_V07 accepted (MK-LN-V01..V08, MK-SS-SSS, MK-BW-V01..V07, MK-BW-V05-ALT, MK-BW-SSS; 18/26 packages)"
+source_boundary: "MK-NOVEL-RUN-01: V01-V08 + SSS + BW_V07 + BW_V08 accepted (MK-LN-V01..V08, MK-SS-SSS, MK-BW-V01..V08, MK-BW-V05-ALT, MK-BW-SSS; 19/26 packages)"
 canonical_home: series/makeine/ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Responsibility and present state
 
-Keep major interpretations, rival explanations, prospective forecasts and consequential corrections recoverable at their actual evidence boundaries. **Claims: 133 (`MK-CL-000001`–`MK-CL-000016` V01; `MK-CL-000017`–`MK-CL-000030` V02; `MK-CL-000031`–`MK-CL-000045` V03; `MK-CL-000046`–`MK-CL-000060` V04; `MK-CL-000061`–`MK-CL-000075` V05; `MK-CL-000076`–`MK-CL-000090` V06; `MK-CL-000091`–`MK-CL-000100` SSS; `MK-CL-000101`–`MK-CL-000115` V07; `MK-CL-000116`–`MK-CL-000118` BW_V07; `MK-CL-000119`–`MK-CL-000133` V08). Predictions: 40 (`MK-PRED-0001`–`MK-PRED-0040`; 27 resolved/closed across V02–V08 [incl. `MK-PRED-0022`, `0027` (partial/final-window Kurata falsified), `0030` closed at V08], 13 `OPEN`/partially open entering `BW_V08`: `0001`, `0006` [explicit romantic resolution], `0021` [`文理`], `0031`–`0035` [`0034` partially confirmed], and `0036`–`0040` newly frozen at V08 exit). Post-freeze errata: 1 (`ERR-V01-01`, Komari homeroom V01 ledger drafting slip `1-C` → verified `1-A` in V03; zero new post-freeze ledger errata in V04–V08; 12 verified author-side prose inconsistencies logged transparently below).**
+Keep major interpretations, rival explanations, prospective forecasts and consequential corrections recoverable at their actual evidence boundaries. **Claims: 136 (`MK-CL-000001`–`MK-CL-000016` V01; `MK-CL-000017`–`MK-CL-000030` V02; `MK-CL-000031`–`MK-CL-000045` V03; `MK-CL-000046`–`MK-CL-000060` V04; `MK-CL-000061`–`MK-CL-000075` V05; `MK-CL-000076`–`MK-CL-000090` V06; `MK-CL-000091`–`MK-CL-000100` SSS; `MK-CL-000101`–`MK-CL-000115` V07; `MK-CL-000116`–`MK-CL-000118` BW_V07; `MK-CL-000119`–`MK-CL-000133` V08; `MK-CL-000134`–`MK-CL-000136` BW_V08). Predictions: 40 (`MK-PRED-0001`–`MK-PRED-0040`; 27 resolved/closed across V02–V08, 13 `OPEN`/partially open entering `V08_5`: `0001`, `0006` [explicit romantic resolution], `0021` [`文理`], `0031`–`0040`; zero closed & zero redundant forecasts minted at `BW_V08` exit). Post-freeze errata: 1 (`ERR-V01-01`, Komari homeroom V01 ledger drafting slip `1-C` → verified `1-A` in V03; zero new post-freeze ledger errata in V04–BW_V08; 15 verified author-side prose inconsistencies logged transparently below).**
 
 ## Claim schema
 
@@ -282,6 +282,18 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 
 ---
 
+## Active Claim Register (`NOVEL` — `BW_V08` Accepted Additions)
+
+*All claims below carry `source_stream: NOVEL` (except packaging/paratext audit in `MK-CL-000134`), `boundary: BW_V08` (`MK-BW-V08`, `19 / 26` packages reconciled), `current_authority: MAKEINE_BW_V08_DEEP_READING.md`.*
+
+| Claim ID | Epistemic Class | Subject & Statement | Support / Counterevidence | Competing Alternatives & Discriminators | Confidence & Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-CL-000134` | `OBSERVATION` | **`BW_V08` Post-`V08` Prolepsis Placement, Mid-May Weekday Window & 11-Unit `モブ = 0` Streak:** Unique `3,982`-char standalone bonus (`2025年5月19日 発行`, `s001` teal sash occluding `候補` vs. unoccluded `V08 [s001]` `会長候補`) depicts a mid-May 2021 weekday (`~May 14–21`) narrated retrospectively post-June 23 via explicit prolepsis **`──この１か月後、俺は天愛星さんに告白されることになる。`** (`[s002:p0150]`–`p0152`). `0` diegetic hits across all tracked meta-romcom terms (**11-unit `モブ = 0`**, **6-unit strict *gikun* = `0`**; ero-manga `フラグ` `1×` `[s002:p0109]`), `0` `そういうとこ`/`女の敵`/`推し`/`<ruby>`/`𠮟`/`三河弁`. Zero open predictions closed (`MK-PRED-0036` strictly `OPEN`). | Support: `MK-EV-000248`–`000251`. | Independently verified line-by-line & across both JPEGs by Principal and `4ed62f6e`. | Verified / `ACTIVE` |
+| `MK-CL-000135` | `OBSERVATION` / `INFERENCE` | **Pre-`V08` `Kazuhiko ↔ Tiara` Intimacy Baseline — Three-Layer `生徒指導室` Secrecy, Blind-Spot Break & Climax Agency Reversal:** Establishes recurring locked-door pre-`V08` tutoring in `生徒指導室` (`[s002:p0004]`–`p0017`) governed by three distinct layers: Kazuhiko's `陰キャ男子` misread (`[s002:p0014]`), Tiara's `H1` hidden academic complex (`V08 [s033:p0224]`), and Tiara's `H2` pre-confession physical self-consciousness (`[s002:p0103, p0107, p0119]`–`p0147`, retrospectively flagged `[s002:p0150]`–`p0151`). Simultaneously captures Kazuhiko's blind-spot break over Tiara's neck/mole & delicate palm (`[s002:p0055]`–`p0058, p0116]`–`p0118`) and his climax agency reversal overriding her breather to trace `ラ変` (`[s002:p0139]`–`p0149`), bridged verbatim to `V02 [s028:p0001]`–`p0003` and `V08 [s037:p0485]`–`p0488`. | Support: `MK-EV-000249`–`000250`. | Balances `H1` academic complex and deadpan comedic deflation (`[s002:p0045, p0090, p0099]`) rigorously against retrospective `H2` foreshadowing (`REV-BW-V08-03`). | High / `ACTIVE` |
+| `MK-CL-000136` | `OBSERVATION` | **`BW_V08` Three New Author-Side Slips (`#13`–`#15` → `15` Cumulative) + Demarcated Punctuation Slip (`[s002:p0108]`):** Logs `#13` `[s002:p0057]` `天星愛さん` kanji transposition, `#14` `[s002:p0123]` dropped-verb `〜ながら` fragment (`顔を伏せ、唇をかみながら天愛星さん。`, caught by `4ed62f6e`), and `#15` `[s002:p0126]`–`p0132` & `[s002:p0149]` classical-grammar double slip (`ナ変` omitting `な・に` and calling `ぬる` #2; `[s002:p0149]` misnaming `ラ変`'s consecutive `れ・れ` as `ナ変` despite open `参考書` `[s002:p0142]`–`p0143`), plus demarcated editorial trailing comma `[s002:p0108]` (`えらい言われようだ、`). | Support: `MK-EV-000249`–`000251`. | Zero new post-freeze ledger errata (`1` retained: `ERR-V01-01`); high defect density consistent with lighter retailer-bonus copyediting (`REV-BW-V08-01`). | Verified / `ACTIVE` |
+
+---
+
 ## Frozen Prospective Predictions (`V01` Exit Boundary — Prior to Opening `V02`)
 
 *Exposure disclosure: Coordinator, specialists, and reviewer hold general pretrained-model awareness of Makeine's existence beyond V01, with strict procedural sequestration (zero non-V01 source files read). All predictions below are bounded V01-horizon procedural forecasts, not epistemically blind tests.*
@@ -396,6 +408,11 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 
 ## Revision & Errata Log
 
+- **BW_V08 Pre-Acceptance Adjudication (2026-12-03):** Distinct independent specialist & critical reviewer (`4ed62f6e`, permitted justified reduced topology for 3,982-char standalone bonus; 100% prose + `2/2` JPEGs + cross-unit verification against frozen `V08` & `V02`; verdict `ACCEPT_WITH_TARGETED_REVISIONS`, zero post-`BW_V08` leakage) confirmed `100%` of lexical zero-counts (`11`-unit `モブ=0`), prolepsis bounds, and 3 claimed defects, and delivered 4 revision packages (`REV-BW-V08-01`–`04`, `3 MAJOR` / `1 MINOR`) — all directly re-verified against primary witnesses and adopted into canonical `v1.0` (`36/36` quotes verified, `0` mismatches): logging newly caught Author-Side Slip #14 (`[s002:p0123]` dropped-verb `〜ながら` fragment) and standardizing cumulative author slips (`12 → 15` + demarcated `[s002:p0108]` trailing comma), stripping raw archive filenames and separating direct `BW_V08 [s001]` sash-occluded `会長` from `V08 [s001]` `会長候補` + fixing sash vs. colophon spacing (`！8` vs. `！　8`), integrating the three-layer `生徒指導室` secrecy asymmetry and Kazuhiko's blind-spot break / double refusal / climax agency reversal (`[s002:p0139]`–`p0149`), tightening diegetic dating to a mid-May weekday (`~May 14–21, 2021`), citing exact `V02 [s028:p0001]`–`p0003` & `V08 [s017:p0068]`–`p0073`/`[s037:p0485]`–`p0488` callbacks, and noting `[s002:p0109]` `フラグ`.
+- **Author-Side Source Inconsistencies Logged at BW_V08 (2026-12-03 — Slips #13–#15 → `15` Cumulative Prose Witness Slips, Not Analytical Ledger Errata):**
+  - *#13 Given-name kanji transposition (`[s002:p0057]`):* `天星愛さん` (for `天愛星さん`, vs. 42× `天愛星`).
+  - *#14 Dropped-verb `〜ながら` fragment (`[s002:p0123]`):* `顔を伏せ、唇をかみながら天愛星さん。` (caught by `4ed62f6e`).
+  - *#15 Classical Japanese verb-conjugation double slip (`[s002:p0126]`–`p0132` & `[s002:p0149]`):* `ナ行変格活用` omits `未然形 な`/`連用形 に` and labels `ぬる` #2; then `[s002:p0149]` attributes `ラ行変格活用`'s consecutive `れ・れ` ending to `ナ行変格活用`. *(Plus demarcated editorial trailing comma `[s002:p0108]` `えらい言われようだ、`. Zero new post-freeze ledger errata; `1` retained: `ERR-V01-01`.)*
 - **V08 Pre-Acceptance Adjudication (2026-12-03):** Distinct independent critical reviewer (`5227e119`, 100% prose `20/20` parts + `18/18` JPEGs + `8` off-list sampling anchors + leak audit; verdict `ACCEPT_WITH_TARGETED_REVISIONS`, zero post-`V08` leakage) confirmed `100%` of quantitative tallies (`モブ=0`, `そういうとこ` 8/6, `MK-NL-0034` Komari `3/119`, `三河弁=0`, `s042` `UNRESOLVED`, airtight 2021 calendar) and delivered `7` revision packages (`REV-V08-01`–`REV-V08-07`, `5 MAJOR` / `2 MINOR`) — all directly re-verified against primary text and images and adopted into canonical `v1.0` (`340` unique locators, `146/146` quotes verified, `0` mismatches): correcting `s006` left-inset sweatdrop vs. main-figure lower outer/posterior anatomical left-thigh mole (`REV-V08-01`), recognizing Chika's overlapping tie behind Hina in `s024` so Hina wears a single left ponytail in both `s024` & `s005` (`REV-V08-02`), fixing Susumu's `平手打ち` slap (`[s025:p0075]`, `REV-V08-03`), correcting `7` residual +/-1 locators (`REV-V08-04`), refining `s042`'s emotional ping trigger, `人影` verbatim epistemic uncertainty, and §5 directional asymmetry for `Shikiya`, `Sakurai`, and `Kaju` (`REV-V08-05`), logging newly caught Author-Side Slip #12 (`[s023:p0170]` `隠れるようして`), `[s035:p0009]` `指名された`, nameplate visual-prose check, `s001` anatomical right cheek, and `s026:p0054`–`p0055` Karen probe context (`REV-V08-06`), and integrating all 8 off-list sampling nuances + explicit `MK-PRED-0027` verdict display (`REV-V08-07`).
 - **Author-Side Source Inconsistencies Logged at V08 (2026-12-03 — Slips #8–#12 → `12` Cumulative Prose Witness Slips, Not Analytical Ledger Errata):**
   - *#8 Missing negation (`[s031:p0004]`):* `天愛星さんが傷付いているのは間違い。` (omits `ない` for `間違いない。`).

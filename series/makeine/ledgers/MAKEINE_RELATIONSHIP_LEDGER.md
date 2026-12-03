@@ -3,14 +3,14 @@ title: "Makeine — Directed relationships"
 artifact_id: MAKEINE_RELATIONSHIP_LEDGER
 artifact_type: relationship_ledger
 series: makeine
-version: "2.0"
+version: "2.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
-source_boundary: "MK-NOVEL-RUN-01: V01-V08 + SSS + BW_V07 accepted (18/26 packages reconciled: MK-LN-V01..V08, MK-SS-SSS, MK-BW-V01..V07, MK-BW-V05-ALT, MK-BW-SSS)"
+source_boundary: "MK-NOVEL-RUN-01: V01-V08 + SSS + BW_V07 + BW_V08 accepted (19/26 packages reconciled: MK-LN-V01..V08, MK-SS-SSS, MK-BW-V01..V08, MK-BW-V05-ALT, MK-BW-SSS)"
 canonical_home: series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md
 created: 2026-12-01
 last_updated: 2026-12-03
@@ -21,7 +21,7 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 ## Responsibility and present state
 
-Preserve how one named person treats another, what each can know and how their conduct changes. **Relationship records: 111 directed records (`MK-REL-001`–`MK-REL-018` `V01`; `MK-REL-019`–`MK-REL-028` `V02`; `MK-REL-029`–`MK-REL-040` `V03`; `MK-REL-041`–`MK-REL-052` `V04`; `MK-REL-053`–`MK-REL-064` `V05`; `MK-REL-065`–`MK-REL-078` `V06`; `MK-REL-079`–`MK-REL-084` `SSS`; `MK-REL-085`–`MK-REL-096` `V07`; `MK-REL-097`–`MK-REL-098` `BW_V07`; `MK-REL-099`–`MK-REL-111` `V08`).** Every pairing separates `A → B` from `B → A` and retains competing nonromantic and romantic explanations explicitly.
+Preserve how one named person treats another, what each can know and how their conduct changes. **Relationship records: 113 directed records (`MK-REL-001`–`MK-REL-018` `V01`; `MK-REL-019`–`MK-REL-028` `V02`; `MK-REL-029`–`MK-REL-040` `V03`; `MK-REL-041`–`MK-REL-052` `V04`; `MK-REL-053`–`MK-REL-064` `V05`; `MK-REL-065`–`MK-REL-078` `V06`; `MK-REL-079`–`MK-REL-084` `SSS`; `MK-REL-085`–`MK-REL-096` `V07`; `MK-REL-097`–`MK-REL-098` `BW_V07`; `MK-REL-099`–`MK-REL-111` `V08`; `MK-REL-112`–`MK-REL-113` `BW_V08`).** Every pairing separates `A → B` from `B → A` and retains competing nonromantic and romantic explanations explicitly.
 
 ## Relationship-record schema
 
@@ -237,3 +237,12 @@ The integrator closes updates with the [reading transaction](../integration/MAKE
 | `MK-REL-109` | Shikiya ↔ Tiara & Sakurai ↔ Tiara *(V08 Student Council Lineage)* | Fierce awkward mentor-junior protection (`天愛星ちゃん`/`志喜屋先輩`) & mutual civic respect (`馬剃ちゃん`/`桜井君`) | Shikiya treasures Tiara's Year-1 flowerbed care (`[s033:p0135]`), hugs/teases her (`s016`), hijacks auditorium (`[s033:p0117]`–`p0184`); Tiara names their shared flaw (`私も同じですから` `[s033:p0142]`–`p0149`). Sakurai originally recommended Tiara to SC after witnessing her defend an isolated bully leader (`[s033:p0161]`, `[s037:p0283]`–`p0287`), escorts her home post-nosebleed (`[s036:p0009]`), and accepts **VP under President Tiara** (`[s036:p0039]`–`p0041`). | **Deep H1 Institutional Trust & Mutual Care** securing the Year-2 SC handover. | `MK-EV-000233`, `000240`–`000242` / `MK-CL-000122`, `MK-CL-000128` |
 | `MK-REL-110` | Anna ↔ Riko, Anna ↔ Karen, Anna ↔ Sakurai & Kaju ↔ Riko/Tiara *(V08 Tactical Web)* | Food-and-intel alliance (`白玉ちゃん`/`八奈見先輩`); shielding best friends; smooth campaign duo; domestic tutoring vs. intel war | **Anna ↔ Riko:** Shifts from V07 wariness to sweets buffet + dropped-onigiri rescue + `豆ちくわ` feeding (`[s040:p0156]`–`p0163`) + Anna claiming she planted Riko in SC (`[s040:p0274]`). **Anna ↔ Karen:** Warm protection at `UNO-UNO` (`s026`). **Anna ↔ Sakurai:** Pure `H1` `2-C` campaign partners (`[s023:p0045, p0104]`, `[s033:p0006]`). **Kaju ↔ Tiara/Riko:** Kaju coaches Tiara's miso soup (`[s013:p0275]`), stops salting Riko (`[s037:p0234]`), trades contacts, and gets outmaneuvered into leaking Kazuhiko's bookstore meetup (`[s017:p0186]`–`p0196`). | **H1 Alliances & Covert Intel Rivalry** (Anna–Riko SC pact seeded in `MK-PRED-0037`; Kaju–Riko clash advances `MK-PRED-0032`). | `MK-EV-000232`–`000233`, `000235`, `000237`, `000242`, `000244` / `MK-CL-000124`, `MK-CL-000127`, `MK-CL-000128`, `MK-CL-000130` |
 | `MK-REL-111` | Chihaya ↔ Ayano, Koto ↔ Tamaki (+ Riko) & Komari ↔ Susumu/Hina *(V08 External & Family Bonds)* | Loving surveillance couple; stable Nagoya uni couple; tender protective siblings | **Chihaya ↔ Ayano:** Cheer Lemon in Nagoya (`[s029:p0087]`–`p0092`); Chihaya hauls Ayano off leaving him amnesiac of cheering Lemon (`[s037:p0057]`–`p0065, p0327`–`p0330`) & sends blank pings on Ayano's near-confession/fond Lemon memories via a **replaced 2nd gakuran button** (`[s042:p0024]`–`p0052` — covert bug `HYPOTHESIS`). **Koto ↔ Tamaki:** Thriving Nagoya couple; Koto physically lifts Riko away from Tamaki (`s028`, `[s029:p0080]`–`p0083`). **Komari ↔ Susumu/Hina:** Susumu spends game savings on Hina's 3-tier bed (`[s023:p0338]`–`p0356`) and **slaps Kazuhiko's hip (`平手打ち` `[s025:p0075]`, `とーへんぼく！` `[s025:p0082]`)** after waking on the bus (`[s025:p0070]`) and overhearing Kazuhiko's bathtub blunder (`[s025:p0058]`). | Established couples & devoted family solidarity (`Chihaya ↔ Ayano` surveillance horror escalating). | `MK-EV-000236`, `000238`, `000242`, `000245` / `MK-CL-000126`, `MK-CL-000128`, `MK-CL-000130` |
+
+---
+
+## `BW_V08` Directed Relationship Records (`MK-BW-V08` Accepted, Pre-V08 Study Session & Retrospective Hindsight)
+
+| Rel ID | Directed Pair | Role, Asymmetry & Address | Diagnostic `BW_V08` Conduct & Epistemic Boundary | Competing Hypotheses (H1 Nonromantic vs. H2 Romantic) | Anchors (`MK-EV` / `MK-CL`) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-REL-112` | Basori Tiara → Kazuhiko *(Pre-V08 Retrospectively Framed)* | Secret tutoring requester (`温水さん`) in locked `生徒指導室` | Locks door & closes curtain (`[s002:p0007]`–`p0011`), jokes warmly (`[s002:p0022]`–`p0027`, mirrored at `V08 [s037:p0485]`–`p0488`), asks him to write on her right hand (`[s002:p0095]`), over-defensively denies `手を繋ぎたい` (`[s002:p0103]`), declares `この身を穢すことも厭いません！` (`[s002:p0107]`), invites him to sit right beside her (`[s002:p0112]`), and shivers breathlessly as his ballpoint traces her palm/pinky/ring finger (`[s002:p0119]`–`p0147`). | **Three-Layer Secrecy Asymmetry:** Balances `H1` hidden academic-grade complex (`V08 [s033:p0223]`–`p0224`) directly against `H2` pre-confession physical self-consciousness retrospectively highlighted at `[s002:p0150]`–`p0151`. | `MK-EV-000249`–`000250` / `MK-CL-000135` |
+| `MK-REL-113` | Kazuhiko → Basori Tiara *(Pre-V08 Sensory Awakening + Post-V08 Hindsight)* | Oblivious tutor (`4/4` spoken `馬剃さん` / narrator `天愛星さん`) experiencing blind-spot break & retrospective realization | Initially misreads secrecy as embarrassment over an `陰キャ男子` (`[s002:p0014]`), breaks aesthetic blind spot noticing her neck & mole (`[s002:p0055]`–`p0058`), contrasts her small palm against Shikiya's (`[s002:p0116]`–`p0118`), resists twice (`[s002:p0097, p0100]`), then **reverses agency at climax** overriding her pause (`[s002:p0139]`–`p0149`) while feeling flustered himself (`[s002:p0135]`). Retrospectively links the session to her June 23 confession (`[s002:p0150]`–`p0152`). | Confirms pre-V08 sensory draw + post-V08 hindsight **without** resolving his post-confession answer or `V08 [s040:p0282]` `人影` (`MK-PRED-0036` strictly `OPEN`). | `MK-EV-000249`–`000250` / `MK-CL-000134`, `MK-CL-000135` |
