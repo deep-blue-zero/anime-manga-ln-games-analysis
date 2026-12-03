@@ -170,7 +170,7 @@ To avoid flattening Shikiya into a single "sleepy tease" archetype, every recurr
 4. **Childlike Vulnerable Plain Speech (`OBSERVATION`):**
    - When cold, distressed, lonely, or emotionally unguarded, her phrasing strips down to stark simplicity: **`「おうち……帰る……」`** (`V04 [s022:p0152]`), **`「じゃあ……いまだけ……優しくして」`** (`V04 [s022:p0183]`), **`「お魚食べたい……」`** (`V04 [s028:p0194]`), **`「……だっこ」`** (`V06 [s033:p0239]`), **`「私……誘われて……ない……」「不満……」`** (`V09 [s035:p0043, p0046]`).
 5. **Non-Spoken Micro-Registers (`LINE`, Whiteboard, Doodles — `OBSERVATION`):**
-   - Text messages are razor-terse and free of decorative filler (e.g., `向かってる`, `クリスマスのお返し` `V08 [s017:p0021]`). Her visual marks share the same quirky minimalism: a tiny graveyard doodle in `V03 [s014:p0031]` and playful retirement whiteboard scrawls (`オジペン`, `ヌコマクラ`) beside Hibari's `あとは任せた！` (`V08 [s036:p0050, p0065]`–`p0066`).
+   - Text messages are razor-terse and free of decorative filler (e.g., `向かってる`, `クリスマスのお返し` `V08 [s017:p0021]`). Her visual marks share the same quirky minimalism: a tiny graveyard doodle in `V03 [s014:p0031]` and her playful retirement whiteboard cat doodle **`ヌコマクラ`** (`V08 [s036:p0062]`–`p0068`, `ヌコは可愛い……から……？`) beside Hibari's `あとは任せた！` and penguin-man doodle `オジペン` (`[s036:p0048]`–`p0050`, Shikiya: `要……審議……`).
 
 ### 6.2 Addressee Naming-Shift Matrix (`OBSERVATION`)
 

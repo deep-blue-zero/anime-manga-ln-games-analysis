@@ -171,8 +171,8 @@ One of the cleanest linguistic arcs in the entire novel corpus tracks Tiara's fi
 | **Self** | `私` (school & home) | — | Stable feminine 1st-person across keigo and plain forms. |
 | **Nukumizu Kazuhiko** | `温水さん` (consistent `V03`–`BW_V09`) | Narration `天愛星さん` / Spoken mostly `馬剃さん` (granted `天愛星` at `V08 [s040:p0208]`) | Preserves polite dignity even inside bold courtship; exposes Kazuhiko's unresolved `保留` hesitation. |
 | **Shikiya Yumeko** | `志喜屋先輩` | `馬剃さん` / `天愛星ちゃん` (`V04 [s034:p0147]`, `V08 [s031:p0094]`; public first-name rebuke at `V08 [s035:p0005]`) | Respectful junior devotion; Tiara still enforces public first-name boundary (`[s035:p0005]`). |
-| **Houkobaru Hibari** | `放虎原先輩` | `馬剃` | Reverent idolization (`あふれるオーラ`, `BW_ARTWORKS [s002:p0021]`). |
-| **Sakurai Hiroto** | `桜井君` (`BW_V09 [s002:p0212]` bleed corroboration) | `馬剃ちゃん` (`V04 [s016:p0263]`, `MK-REL-109`) | Warm peer-colleague mutual respect evolving into President–VP partnership. |
+| **Houkobaru Hibari** | `放虎原先輩` | `馬剃君` (`V05`–`V08`, `SSS [s085:p0036]`) / `天愛星君` (`V04 [s027:p0101, p0110]`, `BW_ARTWORKS [s002:p0014]`) | Reverent idolization (`あふれるオーラ`, `BW_ARTWORKS [s002:p0021]`). |
+| **Sakurai Hiroto** | `桜井君` (`V05 [s001:p1395, p1404]`, `V08 [s013:p0094]`, `V09 [s015:p0202]`) | `馬剃ちゃん` (`V04 [s016:p0263]`, `MK-REL-109`) | Warm peer-colleague mutual respect evolving into President–VP partnership. |
 | **Yanami Anna** | `八奈見さん` | `馬剃さん` (`V09`) | Polite-venom rivalry (`s034`) switching instantly into practical teamwork (`s035`–`s037`). |
 | **Komari Chika** | `小鞠さん` | `ば、馬剃` / guarded `馬剃さん` (`V08_5 s019`) | Repaired from `V03` institutional chill to candid mutual recognition. |
 | **Yakishio Lemon** | `焼塩さん` | **`馬ちゃん`** (`V04 [s024:p0006]`) | Relaxed peer fondness; Tiara adopts Lemon's catchphrase (`はい、こういうとこですね`, `V04 [s024:p0055]`). |
