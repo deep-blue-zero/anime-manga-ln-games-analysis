@@ -512,6 +512,10 @@ S1E05 adds useful acoustic hinges:
 
 ## S1E06 voice updates
 
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
+
+Evidence combines exact Japanese/stills with attributed existing Japanese AV reports. Chisato's C313, C335 and C342-C343 allocations are accepted at the bounded reported-AV/native-consistency level; this does not claim firsthand GPT hearing. Exact opening/post-C374 sung identities remain OPEN after the bounded Stage3 check; no additional singer-processing requirement is active.
+
 ### Arashi Chisato
 
 #### Self-minimizing withheld-disclosure mode
@@ -520,9 +524,9 @@ S1E05 adds useful acoustic hinges:
 - `ただ 大会が終わったら`
 - `やっぱり何でもない`
 
-The content is demonstrably high-stakes despite minimization. A roughly **3.01 s** lower-energy interval follows `大会が終わったら` before withdrawal (`~−38.89 dBFS RMS`, 100 ms median ~−42.57 dBFS).
+The understated content is high-stakes. Existing AV reports describe a pause/withdrawal in the call, not a demonstrated sonic vacuum. The older mixed-track RMS value is not retained as a current voice, emotion, score or speaker claim.
 
-**Model rule:** with Kanon, `大したことじゃない` can function as burden-avoidant postponement rather than genuine trivialization.
+**Model rule:** with Kanon, `大したことじゃない` can plausibly postpone burdening the interlocutor, but minimization alone does not settle her sole motive.
 
 #### Independence/qualification lexicon
 
@@ -550,7 +554,15 @@ The language converts a state-dependent experience (feeling relieved by Kanon's 
 
 #### Side-by-side/equality language
 
-`かのんちゃんの横に立てる人になりたくて` is central. Preserve `横に立てる` as equality/co-presence imagery rather than reducing it to generic “help.”
+`かのんちゃんの横に立てる人になりたくて` is central. Preserve `横に立てる` as side-by-side/equality imagery rather than generic help.
+
+#### Competitive self-description and affectionate leave-taking
+
+Chisato's `こう見えて 私 負けず嫌いなんだ` (C313) names competitiveness in this encounter; do not turn it into refusal of every loss. Her `待っててね` (C335) addresses Kanon before Kanon's `いってらっしゃい ちぃちゃん` (C336) sends her toward the test.
+
+#### Chisato's long-felt dream articulation
+
+Before the quartet live, Chisato says `私ね ずっと夢見ていた気がする / こういう日が来ることを` (C342-C343). `ずっと` with retrospective `気がする` presents reflective, under-specified fulfillment, not an exact childhood plan.
 
 ### Shibuya Kanon
 
@@ -562,7 +574,7 @@ The language converts a state-dependent experience (feeling relieved by Kanon's 
 
 Kanon can intervene decisively while marking that her reading of the other's state may be wrong. This is a high-value simulation distinction from omniscient/confident reassurance.
 
-#### Symmetry/reframing mode
+#### Reciprocal reframing mode
 
 - `じゃあ 2人一緒だね`
 - `2人とも頑張ってきた`
@@ -572,7 +584,7 @@ When Kanon finds a relational conceptual core, speech can become short and decla
 
 #### Causal gratitude
 
-`あの言葉があったから 私 今こうして歌っていられる` is unusually explicit about Chisato's causal importance. Use as evidence that Kanon can articulate debt/gratitude without converting it into inferiority.
+`あの言葉があったから 私 今こうして歌っていられる` explicitly articulates Kanon's account of Chisato's influence. Use as causal gratitude/testimony, not proof of an isolated sole cause or identical debt/capacity.
 
 #### Emerging service-purpose register
 
@@ -585,15 +597,15 @@ This is attested reflective speech about school-idol purpose, not yet a mandator
 
 `今はそう思うようにしています` must remain distinct from simple `そう思います`. The form presents a view Kanon is consciously trying to maintain.
 
-#### Long-felt dream articulation
+#### Reassurance and response before the live
 
-`ずっと夢見ていた気がする / こういう日が来ることを` combines `ずっと` with epistemic/retrospective `気がする`. Preserve the under-specified, reflective quality; do not rewrite it as a precise childhood plan.
+Kanon's `大丈夫` (C341) reassures Chisato; Kanon then receives Chisato's reflective dream statement. Keep the dream quotation under Chisato rather than using it as a Kanon voice example.
 
 ### Hazuki Ren
 
 #### Personal-concern hesitation
 
-Short forms such as `あの…`, `いえ`, and the attempt to explain accidental discovery appear before serious questions. Formal register remains, but force is lower/more tentative than Ren's institutional prohibitions.
+`あの…`, `いえ`, and the explanation of accidental discovery precede serious questions. Ren's formal `わたくし`/honorific repertoire coexists with hesitation, concern and reciprocal recognition of practiced skill; no global institutional conversion follows.
 
 **Model rule:** Ren's politeness does not uniquely map to cold gatekeeping; it can also carry personal concern and uncertainty.
 
@@ -601,11 +613,11 @@ Short forms such as `あの…`, `いえ`, and the attempt to explain accidental
 
 #### Reciprocal-debt comedy
 
-`これで夕食の借りは返しましたよ / ザ・チャラ デス` uses stylized language to perform actual relationship accounting. Keke can make reciprocity explicit through comic grandiosity.
+`これで夕食の借りは返しましたよ / ザ・チャラ デス` explicitly frames this technical contribution as a bounded repayment. Keke's stylized wording and reported delivery can carry comic grandiosity without establishing a timeless debt ethic or a new accent from orthography.
 
 #### Fandom/effort mode — preserve
 
-Sunny Passion proximity continues to support excited, high-output speech and bodily overextension. Do not infer that verbal enthusiasm means sustainable physical capacity.
+Fandom pleasure accompanies excited wording and reported high-output delivery, while her displayed stamina remains limited. The same person attempts hospitality and objects `可可は作ってないデス` / `それはうそつきデス`; preserve her truth claim and countervoice.
 
 ### Heanna Sumire
 
@@ -613,22 +625,22 @@ Sunny Passion proximity continues to support excited, high-output speech and bod
 
 `笑顔で堂々としているのも ショウビジネスの世界では必要なこと` continues her tendency to formulate show-business behaviors as explicit professional rules.
 
-This register is increasingly backed by practical contribution, not merely self-branding.
+Practical care backs this professional register, but Keke contests the public credit account. Existing AV reports describe a quick aside, pressure toward Keke and her objection; do not turn that dispute into only affection or only hostility. The host's closeness comment is third-party framing.
 
-## Dual-subtitle pressure notes from S1E06
+## Japanese nuance and historical comparison notes from S1E06
 
-- JP `今はそう思うようにしています` is more provisional/self-regulatory than the paired English formulation; Japanese governs Kanon's state.
+- JP `今はそう思うようにしています` is provisional/self-regulatory. The earlier paired-English comparison remains attributed historical diagnostic material; its English witness was not freshly inspected in this reconciliation.
 - JP `かのんちゃんと一緒に何かやるのはやめよう` concerns doing something together until Chisato's threshold is met, not ceasing ordinary contact with Kanon.
 - `横に立てる` carries side-by-side/equality structure that a generic “help” gloss can flatten.
 - Visual JP text distinguishes `退学届` from later `転科届`; subtitle-only reading would miss a crucial institutional contrast.
 
-## Acoustic/performance rule additions
+## Acoustic/performance evidence and limits
 
-- ~**3.01 s** lower-energy gap after Chisato's `ただ 大会が終わったら` before `やっぱり何でもない` (RMS ~−38.89 dBFS; 100 ms median ~−42.57).
-- ~**3.13 s** very low-energy gap after Kanon's incomplete `だから…` before Chisato `やっぱりダメだな` (RMS ~−48.59; median ~−49.39; 77.4% of 100 ms blocks below −45).
-- ~**5.76 s** pronounced pre-performance low-energy interval after `こういう日が来ることを` and before `さあ いきますよ` (RMS ~−38.36; 100 ms median ~−51.63; 96.5% blocks below −45).
+- Chisato pauses after `ただ 大会が終わったら` and withdraws with `やっぱり何でもない`; the existing reports' speech-gap observation is distinct from score-free silence. Do not infer exact acoustic duration from cue endpoints.
+- After Kanon's incomplete `だから…`, Chisato withdraws her hands and begins `やっぱりダメだな`. Preserve the reported turn/body sequence; no exact low-energy duration or music-caused psychological hinge is retained.
+- After Chisato's dream statement, Keke gives the launch call. Preserve that accepted turn allocation and preparation-to-entry progression without retaining the older RMS variant or treating a text gap as controlled soundtrack withdrawal.
 
-These remain mixed-track structural measurements, not claims about subjective timbre/emotion.
+Historical numerical measurements remain in preserved source records rather than current voice rules. Existing delivery is separately attributed; F0 is not an identity/emotion certificate. Opening/post-C374 sung identities remain OPEN after one unsuccessful original-return attempt and one fresh neutral check. Unused contact/beat synchronization and exact millisecond simultaneity remain unasserted; no further stems or calibration are required in the current scope.
 
 ## S1E07 voice updates
 
