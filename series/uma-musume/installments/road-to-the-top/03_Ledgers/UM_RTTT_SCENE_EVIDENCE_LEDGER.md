@@ -5,11 +5,12 @@ artifact_type: scene_evidence_ledger
 series: uma-musume
 installment: road-to-the-top
 generation: V1
+version: "1.1"
 status: canonical
 scope: Scene chronology and recoverable primary-source observations
-source_boundary: "2023 original four-episode anime; no narrative sources admitted at bootstrap"
+source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -18,11 +19,44 @@ do_not_use_as_literary_evidence: true
 
 # Scene and evidence ledger
 
-This is the canonical locator and observation home under the [analytical method](../00_Method/UM_RTTT_ANALYTICAL_METHOD.md). **Accepted scene records: 0. Accepted observation records: 0.** The schemas below are operational instructions, not findings. The four episode templates carry no scene chronology yet.
+This is the canonical locator and observation home under the [analytical method](../00_Method/UM_RTTT_ANALYTICAL_METHOD.md). **Accepted scene records: 0. Accepted observation records: 0.** The schemas below are operational instructions, not findings. The film template carries no scene chronology yet; the four episodic templates are retained historical preparation.
+
+## Film scope and independent-team record envelope
+
+The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
+
+During the independent readings, this canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
+
+Every film record carries this envelope in addition to the responsibility-specific schema below:
+
+```yaml
+source_unit: RTTT_FILM_BD
+team_owner: TEMPLATE_CODEX_GEMINI_OR_LATER_CANONICAL_INTEGRATOR
+team_namespace: TEMPLATE_CX_GM_OR_LATER_CANONICAL
+analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
+sequence_checkpoint_ids: []
+contributor_and_contribution_ref: TEMPLATE
+observation_freeze_ref: TEMPLATE
+source_id: UM-RTTT-2024-FILM-BD-W01
+source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
+selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
+japanese_language_witness_ref: TEMPLATE
+source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
+cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
+source_clock: SOURCE_PRESENTATION_TIME_ZERO
+neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
+inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
+epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
+team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
+canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
+later_reconciliation_mapping_ref: UNASSIGNED
+```
+
+Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
 
 ## Identity and clocks
 
-Allocate scenes as `RTTT-E01-SC001` and observations as `RTTT-E01-OBS0001`; substitute E02–E04 as appropriate. IDs are immutable and episode-local counters only increase. A scene is a coherent dramatic situation; an observation is one recoverable detail or bounded cluster with one locator. Do not equate scenes with shots or make an observation from every sampled frame. Split a record when its channel, source edition or confidence needs a different assessment.
+Allocate team scenes as `RTTT-BD-CX-SC001` / `RTTT-BD-GM-SC001` and observations as `RTTT-BD-CX-OBS0001` / `RTTT-BD-GM-OBS0001`. IDs are immutable and each team's film counters only increase. The former `RTTT-E01-...` through `RTTT-E04-...` patterns remain reserved for historical episodic provenance, not current allocation. A scene is a coherent dramatic situation; an observation is one recoverable detail or bounded cluster with one locator. Do not equate scenes with shots or make an observation from every sampled frame. Split a record when its channel, source edition or confidence needs a different assessment.
 
 Every locator binds `source_id`, edition and SHA-256 from the [source inventory](../01_Sources/UM_RTTT_SOURCE_INVENTORY.md). Use source presentation time `HH:MM:SS.mmm` from the first presentation timestamp under the documented clock mapping. Preserve original stream PTS and any offset when needed. An interval means `[start,end)`; label approximate boundaries. A cropped clip or subtitle time is a derivative clock, never silently the source clock. Cite the clip's source offset and the frame/shot/cue IDs that permit retrieval. Other editions need a distinct source ID and an explicit crosswalk; timestamps do not transfer by assumption.
 
@@ -32,7 +66,8 @@ Copy this **unallocated template** only after source admission. Replace all `TEM
 
 ```yaml
 scene_id: TEMPLATE_UNALLOCATED
-episode: TEMPLATE_E01_TO_E04
+source_unit: RTTT_FILM_BD
+sequence_checkpoint_ids: []
 source_id: TEMPLATE_MANIFEST_ID
 edition: TEMPLATE_EXACT_VERSION
 interval: {start: TEMPLATE, end: TEMPLATE, precision: TEMPLATE}
@@ -53,7 +88,8 @@ Observation text describes recoverable image, sound or wording. Put explanations
 observation_id: TEMPLATE_UNALLOCATED
 scene_id: TEMPLATE
 installment: road-to-the-top
-episode: TEMPLATE
+source_unit: RTTT_FILM_BD
+sequence_checkpoint_ids: []
 source_id: TEMPLATE_MANIFEST_ID
 source_sha256: TEMPLATE
 edition_and_language: TEMPLATE
@@ -103,9 +139,9 @@ Sampled stills support visible endpoints, not the path between them. Shot measur
 
 ## Record and correction procedure
 
-Append new scene and observation records below after a real authorized reading. Each addition names its author role, source frontier and episode transaction record. Do not prefill outcomes from synopses, trailers, historical race results, later episodes or another installment.
+Append new scene and observation records below after a real authorized reading. Each addition names its author role, source frontier and film transaction record. Do not prefill outcomes from synopses, trailers, historical race results, later uninspected film material, the original episodes or another installment.
 
-Keep the original wording and locator recoverable when correcting a record. Add a dated correction with reason, prior/new values and affected claim/state IDs; use a successor observation ID for a materially different observation and link both. Retain withdrawn IDs as tombstones, never recycle them. A source replacement needs a new source binding and a checked crosswalk, not an overwritten hash. Frozen episode records are corrected through attributable errata under the governing method.
+Keep the original wording and locator recoverable when correcting a record. Add a dated correction with reason, prior/new values and affected claim/state IDs; use a successor observation ID for a materially different observation and link both. Retain withdrawn IDs as tombstones, never recycle them. A source replacement needs a new source binding and a checked crosswalk, not an overwritten hash. Frozen film records are corrected through attributable errata under the governing method.
 
 ## Accepted records
 

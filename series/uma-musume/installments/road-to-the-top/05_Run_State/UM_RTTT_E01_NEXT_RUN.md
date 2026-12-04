@@ -6,10 +6,10 @@ series: uma-musume
 installment: road-to-the-top
 generation: V1
 version: "1.0"
-status: canonical
+status: historical_legacy
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: false
+do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 source_boundary: "Bootstrap only; no admitted narrative or accepted episode readings"
 created: 2026-11-22
@@ -17,6 +17,8 @@ last_updated: 2026-11-22
 ---
 
 # Proposed E01 next run
+
+Historical bootstrap plan, retained verbatim below this notice. It is not the current source or execution route. Use the [film run plan](UM_RTTT_FILM_RUN_PLAN.md); the original episodic release is not a completion prerequisite.
 
 **Candidate operation: E01 — 夢のはじまり, original release 2023-04-16, 2023 episodic witness.** This is a ready-to-use plan, not current authorization. The bootstrap does not admit E02–E04, the theatrical re-edit or other franchise works for interpretation.
 
