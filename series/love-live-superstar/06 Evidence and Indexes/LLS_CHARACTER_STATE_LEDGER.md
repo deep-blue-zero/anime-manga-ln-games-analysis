@@ -385,19 +385,23 @@ Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrosp
 
 ## S1E06 boundary
 
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
+
 ### Arashi Chisato @ S1E06
 
 - **Stated/enacted goal:** win the summer dance competition and obtain an independently legible result; she does so, with the retained result visual reading `嵐 千砂都 優勝!!`.
 - **Hidden failure contingency:** had prepared a `退学届`; tells Ren `大会で優勝できなかったら ここをやめるつもり`.
 - **Underlying motive:** if she cannot become capable enough to help Kanon, continuing dance at Yuigaoka feels meaningless to her (`かのんちゃんの力になれないから`).
 - **Relational target:** wants to become someone able to stand beside Kanon (`かのんちゃんの横に立てる人`).
-- **Self-imposed qualification rule:** must independently do something Kanon cannot do, produce results `一人で`, and become confident `自分` before permitting herself to do something together with Kanon.
+- **Self-imposed qualification rule:** must independently do something Kanon cannot, produce results `一人で`, and become confident `自分` before permitting herself joint activity with Kanon. This does not mean ending ordinary contact: Chisato initiates the displayed incoming moon message and reads/evaluates Kanon's lyric draft while apart.
 - **Self-conception under stress:** interprets relief at Kanon's presence as evidence of failure/weakness (`やっぱりダメだな`; `悪いのは弱い私`). This remains character self-judgment, not series fact.
-- **Relationship revision:** Kanon supplies direct evidence that Chisato's effort/vow helped Kanon continue singing; the protector/debtor model becomes incomplete because influence is reciprocal.
-- **Institutional action after victory:** files a `転科届` whose stated reason is `スクールアイドル活動に専念したいため`; destination course is not canonically specified from the retained frame.
+- **Relationship revision:** Kanon gives a concrete account of Chisato's effort/vow helping her continue singing. This is strong narrative testimony of reciprocal influence, not an exclusive measured cause or proof of identical capacities; the one-way protector/debtor model is incomplete.
+- **Institutional choice after victory:** a completed `転科届`, giving `スクールアイドル活動に専念したいため` as its reason, is shown with the win notice; the following chairwoman/papers image supports presentation/receipt for consideration. Approval, effective enrollment/date and destination-course assignment remain unestablished.
 - **Group state:** performs on the island as the fourth school-idol performer; current evidence supports functional quartet participation.
-- **Important non-conclusion:** victory satisfied Chisato's own threshold but does not prove winning was ethically necessary for belonging or usefulness.
-- **High-value evidence:** childhood `守るから` / `助けられるようになりたい`; `退学届` frame ~06:18; `12:56–15:50` Ren disclosure; `17:16–18:57` Kanon confrontation/reciprocity; `19:26` victory + `転科届`; final quartet performance.
+- **Important non-conclusion:** victory satisfies Chisato's announced threshold without proving winning ethically necessary for belonging, that reassurance caused the win, or what she would have done after losing.
+- **Situated self-description:** Chisato says `こう見えて 私 負けず嫌いなんだ` (C313); this supports her competitive desire here, not a universal refusal of loss.
+- **Dream before the live:** Chisato tells Kanon `ずっと夢見ていた気がする / こういう日が来ることを`. Preserve the reflective, under-specified fulfillment; it is not an exact childhood quartet plan.
+- **High-value evidence:** childhood `守るから` / `助けられるようになりたい`; withdrawal form ~06:18; Ren disclosure12:56-15:50; incoming Chisato moon F000530 at 599.891s; lyric F000542 at 617.534s; pre-result reciprocity17:16-18:57; winner/request F000995/F000999/F001000 followed by recipient F001003 at 1169.668s; backstage C342-C343; quartet act.
 - **Confidence:** high.
 
 ### Shibuya Kanon @ S1E06
@@ -406,27 +410,27 @@ Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrosp
 - **Intrinsic-motive status:** accepts that loving singing can itself justify school-idol participation, but her `今はそう思うようにしています` remains consciously provisional/self-regulatory rather than fully settled doctrine.
 - **Relational perception:** notices something wrong in Chisato's phone behavior and travels to the competition while explicitly acknowledging possible misreading (`勘違いかもしれないけど`).
 - **Support mode:** approaches Chisato with specific respect (`いつもちぃちゃんのこと尊敬してる`) rather than immediately recruiting or directing her.
-- **New relational capacity:** identifies mutual causal formation—Chisato's childhood resolve helped Kanon persist in singing—and counters one-way debt through `じゃあ 2人一緒だね` / `お互いがお互いを見て`.
-- **Dream articulation:** before the four-person island live says `ずっと夢見ていた気がする / こういう日が来ることを`; treat as long-felt relational fulfillment, not proof of an exact childhood quartet plan.
+- **Relational response:** admits her own reliance and recounts Chisato's childhood resolve helping sustain her singing; `じゃあ 2人一緒だね` / `お互いがお互いを見て` challenges one-way debt without establishing perfect equality of skills, needs or knowledge.
+- **Creative work and pre-live response:** writes this lyric herself while acknowledging occasional co-writing with Keke (`今回は私が`); shares it for Chisato to read. Before the live Kanon reassures Chisato with `大丈夫` and receives Chisato's dream statement; the dream is not a Kanon state quotation.
 - **Group state:** performs in a four-person formation including Chisato.
-- **Unresolved:** whether `みんなのため` becomes stable/additive or another usefulness condition; whether Kanon recognizes the parallel between Chisato's debt logic and her own S1E03 burden logic.
+- **Unresolved:** whether `みんなのため` remains flexible alongside intrinsic pleasure or becomes another usefulness condition. Earlier burden/entitlement comparisons remain attributed OPEN questions; this episode does not establish recognition of a prior parallel.
 - **Confidence:** high.
 
 ### Tang Keke @ S1E06
 
-- **Embodied limitation:** Sunny Passion proximity/training motivation again exceeds sensible body management; S1E05's fandom-overdrive rule remains active.
-- **Reciprocity style:** after Sumire rescues dinner, creates useful performance-related material/setup overnight and frames it as repaying the debt (`夕食の借り` / `ザ・チャラ デス`).
+- **Embodied limitation and pleasure:** fandom/training enthusiasm exceeds her displayed stamina; the hosts' performance draws an eager response. Preserve both her real enjoyment and bodily limit rather than treating enthusiasm as sustainable capacity. Earlier fandom-rule continuity remains inherited context.
+- **Hospitality, truth and reciprocity:** attempts Shanghai dishes as thanks, identifies a timing error, and refuses credit for food Sumire cooked. Later claims overnight stage-production work and explicitly frames it as repaying `夕食の借り` / `ザ・チャラ デス`; this is a bounded account, not a timeless aversion to owing.
 - **Self-directed capacity:** contributes meaningful work during Chisato's absence; Sunny Passion is surprised by what was produced in one night.
-- **Relationship state with Sumire:** irritation/competition and reciprocal practical dependence coexist without threatening group membership.
+- **Relationship with Sumire:** practical care and collaboration coexist with competitive irritation and an actual disagreement over truthful credit versus face-management. The hosts' closeness comment does not settle either recipient's feelings.
 - **Model limit:** this does not establish independent dance choreography competence.
 - **Confidence:** high locally.
 
 ### Heanna Sumire @ S1E06
 
-- **Internal capability:** continues supplying practical/show-business competence while Chisato is absent; helps sustain training and group logistics.
+- **Practical contribution:** supplies observed cooking/care and participates in preparation while Chisato is absent. This supports continued operational work, not demonstrated successful teaching or independent final choreography.
 - **Care mode:** Keke's repeated overextension continues to activate irritated caretaking rather than rejection.
-- **Domestic/practical competence:** takes over cooking after Keke's failure; remains composed about competence as part of show-business professionalism.
-- **Relationship state:** Keke/Sumire antagonism is increasingly compatible with bounded debts, repayment, and reliable collaboration.
+- **Domestic/professional competence:** takes over the failed dinner and redirects praise toward island ingredients and Keke's home cuisine. Her instruction to keep a confident public face is contested by Keke's objection to unearned credit; care and public-face control can coexist.
+- **Relationship state:** the local debt/repayment exchange supports collaboration without making every clash affectionate or proving a stable pure-care motive.
 - **Group state:** participates in the final four-person performance with Kanon, Keke, and Chisato.
 - **Confidence:** high.
 
@@ -435,7 +439,7 @@ Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrosp
 - **New interpersonal mode:** notices Chisato's separate action, shows concern, accidentally sees the `退学届`, apologizes/hesitates, and asks why rather than immediately governing the situation.
 - **Listening capacity:** receives Chisato's extended autobiography/decision logic without turning it into a prestige lecture or formal prohibition.
 - **Diagnostic question:** asks what Chisato will do if she gets the dance result, allowing Chisato's own future choice to remain central.
-- **Register:** formal/polite style remains, but pragmatic function shifts from gatekeeping to personal concern.
+- **Skill and register:** reports former figure-skating experience, practices dance and exchanges praise with Chisato. `わたくし`, honorifics and formal courtesy coexist with hesitant personal concern; this local function is not a global conversion of her school-idol position.
 - **Not established:** that this concern reverses Ren's school-idol opposition.
 - **Confidence:** high for episode-local behavior.
 
