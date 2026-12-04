@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 305; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 306; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -47,7 +47,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 42 |
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 3 | 3 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
-| [`oreimo`](reconstruction_index/oreimo.md) | 2 | 2 |
+| [`oreimo`](reconstruction_index/oreimo.md) | 3 | 3 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 4 | 4 |
@@ -275,6 +275,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `one-punch-man:garou@manga` | [`one-punch-man-garou-manga-v06-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-garou-manga-v06-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:genos@manga` | [`one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `B` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:saitama@manga` | [`one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01`](reconstruction_index/one-punch-man.md#one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01) | `CANDIDATE` | `B` | `b4f5d3d63d5a3212791be8635579c22bbc5e3569` |
+| `oreimo:akimi-sakura@original-light-novels` | [`oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01`](reconstruction_index/oreimo.md#oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01) | `CANDIDATE` | `E` | `719b42d82fd73d611b2a92ff83f0147a0e39a18f` |
 | `oreimo:kosaka-kirino@original-light-novels` | [`oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kosaka-kyousuke@original-light-novels` | [`oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `peach-girl:adachi-momo@manga` | [`peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01`](reconstruction_index/peach-girl.md#peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
