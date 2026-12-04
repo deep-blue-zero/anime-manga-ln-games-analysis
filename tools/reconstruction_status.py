@@ -7,10 +7,12 @@ evaluator's Git-derived work discovery, including the advisory analysis
 frontier: current analysis that has grown around an assessed subject since the
 assessment's basis without touching its evidence. ``evidence-gaps`` is shared
 by discovery and the evaluator: for each included subject it lists uncited
-analysis under its evidence roots, split into files discovery could enroll and
-files whose authority metadata must first be completed by their project. No
-mode writes files, and none depends on another agent's private checkpoint or
-on advisory referrals.
+analysis that names the subject often, is linked from the row's cited
+evidence, or is named after the subject, split into files discovery could
+enroll and files whose authority metadata must first be completed by their
+project, and the files the row cites only at an anchor. No mode writes files,
+and none depends on another agent's private checkpoint or on advisory
+referrals.
 """
 
 from __future__ import annotations
@@ -18,10 +20,12 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import posixpath
 import re
 import sys
 from pathlib import Path
 from typing import Any, Mapping, Sequence
+from urllib.parse import unquote
 
 from character_index_core import (
     ABSENT_LAYOUT,
@@ -63,9 +67,21 @@ DEFAULT_FRONTIER_MIN_MENTIONS = 10
 # frontier, the threshold finds candidates for curation; it is never evidence.
 DEFAULT_GAP_MIN_MENTIONS = 25
 DEFAULT_GAP_LIMIT = 20
+# A name token in more than this share of a project's Markdown paths belongs to
+# the project's naming scheme (a title, series or volume code), not to files
+# dedicated to the subject, so the path check ignores it there.
+PATH_NAME_MAX_SHARE = 0.1
+PATH_NAME_MIN_CAP = 3
 # Kana and Han names are written without word spacing, so they match anywhere.
 _UNSPACED_SCRIPT = re.compile("[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff66-\uff9f]")
 _NAME_SEPARATORS = re.compile(r"[\s\u30fb\uff65(),]+")
+_PATH_TOKEN_SEPARATORS = re.compile(r"[\W_]+")
+_PARENTHESIZED = re.compile(r"\([^()]*\)")
+# Inline link targets, bare or in angle brackets, and reference definitions.
+_MARKDOWN_LINK = re.compile(
+    r"\]\(\s*(<[^<>\n]+>|[^()\s]+)|^ {0,3}\[[^\]\n]+\]:[ \t]*(<[^<>\n]+>|\S+)",
+    re.MULTILINE,
+)
 
 
 def _snapshot(root: Path, mode: str, commit: str | None) -> GitSnapshot:
@@ -182,15 +198,20 @@ def deferred_evidence_changes(
     return result
 
 
+def _subject_names(record: Mapping[str, Any]) -> list[Any]:
+    """The preferred name and each unambiguous alias of a discovery row."""
+
+    aliases = [*record.get("entity_aliases", []), *record.get("subject_aliases", [])]
+    return [record.get("preferred_name")] + [
+        alias.get("value") for alias in aliases if isinstance(alias, Mapping) and alias.get("ambiguous") is False
+    ]
+
+
 def subject_mention_terms(record: Mapping[str, Any]) -> set[str]:
     """The names, and distinctive name parts, that ``subject_mention_pattern`` matches."""
 
-    aliases = [*record.get("entity_aliases", []), *record.get("subject_aliases", [])]
-    names = [record.get("preferred_name")] + [
-        alias.get("value") for alias in aliases if isinstance(alias, Mapping) and alias.get("ambiguous") is False
-    ]
     terms: set[str] = set()
-    for name in names:
+    for name in _subject_names(record):
         if not isinstance(name, str) or not name.strip():
             continue
         terms.add(name)
@@ -383,6 +404,58 @@ def _authority_fields_present(data: bytes) -> list[str]:
     )
 
 
+def subject_path_terms(record: Mapping[str, Any]) -> tuple[frozenset[str], frozenset[str]]:
+    """The name parts that mark a repository path as named after a subject.
+
+    Each registered name, without parenthesized qualifiers such as a volume
+    ("Dust 3"), contributes the parts ``subject_mention_terms`` would keep,
+    folded to compare with path tokens. Parts in an unspaced script (two
+    characters or more) are returned separately, to be found within a path.
+    """
+
+    tokens: set[str] = set()
+    unspaced: set[str] = set()
+    for name in _subject_names(record):
+        if not isinstance(name, str):
+            continue
+        for part in _PATH_TOKEN_SEPARATORS.split(_PARENTHESIZED.sub(" ", name)):
+            if _UNSPACED_SCRIPT.search(part):
+                if len(part) >= 2:
+                    unspaced.add(part)
+            elif len(part) >= 3 and not part[0].islower() and not part.isdigit():
+                tokens.add(part.casefold())
+    return frozenset(tokens), frozenset(unspaced)
+
+
+def linked_markdown_paths(source: str, text: str) -> set[str]:
+    """The repository paths of the Markdown files that one tracked file links to.
+
+    Inline links and reference definitions count. A relative target resolves
+    against the linking file's folder and one starting with ``/`` against the
+    repository root; fragments, queries and percent-encoding are removed.
+    External links and targets that leave the repository are ignored.
+    """
+
+    found: set[str] = set()
+    folder = posixpath.dirname(source)
+    for match in _MARKDOWN_LINK.finditer(text):
+        target = match.group(1) or match.group(2)
+        if target.startswith("<"):
+            target = target[1:-1]
+        target = unquote(target.split("#", 1)[0].split("?", 1)[0]).strip()
+        if not target or ":" in target.split("/", 1)[0]:
+            continue
+        path = posixpath.normpath(target.lstrip("/") if target.startswith("/") else posixpath.join(folder, target))
+        if path == ".." or path.startswith("../") or not path.endswith(".md"):
+            continue
+        found.add(path)
+    return found
+
+
+def _gap_order(item: Mapping[str, Any]) -> tuple[int, int, bytes]:
+    return (-len(item.get("retrieval", ())), -item["mentions"], item["repository_path"].encode("utf-8"))
+
+
 def evidence_gaps(
     snapshot: GitSnapshot,
     authority: AuthorityGraph,
@@ -394,9 +467,22 @@ def evidence_gaps(
 ) -> dict[str, Any]:
     """List analysis about each included subject that its discovery row does not cite.
 
-    For every ``INCLUDED`` row, the tracked Markdown files under the roots of
-    its reviewed evidence that the row does not cite, and that name the
-    subject at least ``min_mentions`` times, are reported in one of two lists:
+    For every ``INCLUDED`` row, tracked Markdown under ``series/`` or
+    ``studies/`` that the row does not cite is a candidate when ``retrieval``
+    gives at least one of these reasons:
+
+    - ``MENTIONS``: it lies under a root of the row's reviewed evidence, or
+      under any study, and names the subject at least ``min_mentions`` times;
+    - ``LINKED_FROM_CITED``: a file the row cites links to it, wherever it is;
+    - ``PATH_NAMES_SUBJECT``: it lies under a scanned root and a folder or file
+      name in its path carries a part of the subject's name that is
+      distinctive in that root (see ``subject_path_terms`` and
+      ``PATH_NAME_MAX_SHARE``).
+
+    The two structural reasons need no threshold, because a scoped
+    adjudication or a file in the subject's own folder can be short, but the
+    file must still name the subject at least once. Candidates are reported in
+    one of two lists:
 
     - ``eligible_unenrolled``: current authority (canonical or provisional)
       that discovery could enroll after its usual evidence review;
@@ -405,11 +491,16 @@ def evidence_gaps(
       completes it. ``authority_fields_present`` distinguishes a partial
       quartet from none.
 
-    Superseded, historical and draft files are only counted. Mentions find
-    candidates; they never establish that a file is about the subject, that it
-    is reviewed analysis, or that it should be enrolled, which stays
-    discovery's curation judgment. ``limit`` caps each list (0 for no cap),
-    and ``omitted`` counts what the cap left out. The report writes nothing.
+    Superseded, historical and draft candidates are only counted. A third
+    list, ``partially_cited``, names the files the row cites only at anchors,
+    so a reviewer can check whether the rest of the file also bears on the
+    subject. Lists put files with more reasons first, then more mentions.
+
+    Mentions, links and names find candidates; they never establish that a
+    file is about the subject, that it is reviewed analysis, or that it should
+    be enrolled, which stays discovery's curation judgment. ``limit`` caps
+    each list (0 for no cap), and ``omitted`` counts what the cap left out.
+    The report writes nothing.
     """
 
     if min_mentions < 1:
@@ -438,9 +529,37 @@ def evidence_gaps(
             parts = path.split("/")
             if len(parts) >= 3:
                 markdown.setdefault("/".join(parts[:2]), []).append(path)
+    markdown_paths = {path for paths in markdown.values() for path in paths}
+    study_roots = tuple(root for root in markdown if root.startswith("studies/"))
+    path_rest = {path: path.split("/", 2)[2] for path in markdown_paths}
+    path_tokens = {
+        path: {token.casefold() for token in _PATH_TOKEN_SEPARATORS.split(rest) if token}
+        for path, rest in path_rest.items()
+    }
+    token_counts: dict[str, dict[str, int]] = {}
     texts: dict[str, str] = {}
+    links: dict[str, set[str]] = {}
+
+    def text_of(path: str) -> str:
+        if path not in texts:
+            texts[path] = snapshot.entries[path].data.decode("utf-8", "replace")
+        return texts[path]
+
+    def distinctive(root: str, names: tuple[frozenset[str], frozenset[str]]) -> tuple[set[str], set[str]]:
+        paths = markdown.get(root, [])
+        cap = max(PATH_NAME_MIN_CAP, PATH_NAME_MAX_SHARE * len(paths))
+        if root not in token_counts:
+            counts: dict[str, int] = {}
+            for path in paths:
+                for token in path_tokens[path]:
+                    counts[token] = counts.get(token, 0) + 1
+            token_counts[root] = counts
+        tokens = {token for token in names[0] if token_counts[root].get(token, 0) <= cap}
+        unspaced = {term for term in names[1] if sum(term in path_rest[path] for path in paths) <= cap}
+        return tokens, unspaced
+
     report: list[dict[str, Any]] = []
-    totals = {"authority_metadata_debt": 0, "eligible_unenrolled": 0, "noncurrent": 0}
+    totals = {"authority_metadata_debt": 0, "eligible_unenrolled": 0, "noncurrent": 0, "partially_cited": 0}
     for record in sorted(included, key=lambda item: item["analysis_subject_id"].encode("utf-8")):
         subject = record["analysis_subject_id"]
         if selected and subject not in selected:
@@ -450,43 +569,85 @@ def evidence_gaps(
         if pattern is None or not roots:
             continue
         terms = tuple(subject_mention_terms(record))
-        cited = {
-            item["repository_path"]
-            for item in record.get("evidence", [])
-            if isinstance(item, Mapping) and isinstance(item.get("repository_path"), str)
+        names = subject_path_terms(record)
+        anchored: dict[str, set[str]] = {}
+        whole: set[str] = set()
+        for item in record.get("evidence", []):
+            if isinstance(item, Mapping) and isinstance(item.get("repository_path"), str):
+                if isinstance(item.get("anchor"), str):
+                    anchored.setdefault(item["repository_path"], set()).add(item["anchor"])
+                else:
+                    whole.add(item["repository_path"])
+        cited = whole | set(anchored)
+        linked: set[str] = set()
+        for path in sorted(cited, key=lambda value: value.encode("utf-8")):
+            if path in snapshot.entries and path.endswith(".md"):
+                if path not in links:
+                    links[path] = linked_markdown_paths(path, text_of(path))
+                linked |= links[path]
+        linked = (linked & markdown_paths) - cited
+        scan_roots = sorted(set(roots) | set(study_roots), key=lambda value: value.encode("utf-8"))
+        named_in: dict[str, tuple[set[str], set[str]]] = {
+            root: distinctive(root, names) for root in scan_roots
         }
-        lists: dict[str, list[dict[str, Any]]] = {"authority_metadata_debt": [], "eligible_unenrolled": []}
+        candidates = [path for root in scan_roots for path in markdown.get(root, [])]
+        candidates += sorted(set(linked) - set(candidates), key=lambda value: value.encode("utf-8"))
+        lists: dict[str, list[dict[str, Any]]] = {
+            "authority_metadata_debt": [],
+            "eligible_unenrolled": [],
+            "partially_cited": [],
+        }
         noncurrent = 0
-        for root in roots:
-            for path in markdown.get(root, []):
-                if path in cited:
-                    continue
-                data = snapshot.entries[path].data
-                if path not in texts:
-                    texts[path] = data.decode("utf-8", "replace")
-                text = texts[path]
-                # Every match is an occurrence of some term, so the substring
-                # counts bound the match count and skip most files cheaply.
-                if sum(text.count(term) for term in terms) < min_mentions:
-                    continue
-                mentions = sum(1 for _match in pattern.finditer(text))
-                if mentions < min_mentions:
-                    continue
-                classification = authority.classification(path)
-                item: dict[str, Any] = {
-                    "authority": classification,
-                    "bytes": len(data),
-                    "enrolled_on": sorted(cited_by.get(path, ()), key=lambda value: value.encode("utf-8")),
-                    "mentions": mentions,
+        for path in candidates:
+            if path in cited:
+                continue
+            text = text_of(path)
+            retrieval = []
+            if path in linked:
+                retrieval.append("LINKED_FROM_CITED")
+            root = "/".join(path.split("/")[:2])
+            if root in named_in:
+                tokens, unspaced = named_in[root]
+                if path_tokens[path] & tokens or any(term in path_rest[path] for term in unspaced):
+                    retrieval.append("PATH_NAMES_SUBJECT")
+            # Every match is an occurrence of some term, so the substring
+            # counts bound the match count and skip most files cheaply.
+            if not retrieval and sum(text.count(term) for term in terms) < min_mentions:
+                continue
+            mentions = sum(1 for _match in pattern.finditer(text))
+            if mentions >= min_mentions:
+                retrieval.append("MENTIONS")
+            if not retrieval or not mentions:
+                continue
+            data = snapshot.entries[path].data
+            classification = authority.classification(path)
+            candidate: dict[str, Any] = {
+                "authority": classification,
+                "bytes": len(data),
+                "enrolled_on": sorted(cited_by.get(path, ()), key=lambda value: value.encode("utf-8")),
+                "mentions": mentions,
+                "repository_path": path,
+                "retrieval": sorted(retrieval),
+            }
+            if authority.current_eligible(path):
+                lists["eligible_unenrolled"].append(candidate)
+            elif classification in {"UNCLASSIFIED_LEGACY", "INVALID"}:
+                candidate["authority_fields_present"] = _authority_fields_present(data)
+                lists["authority_metadata_debt"].append(candidate)
+            else:
+                noncurrent += 1
+        for path in sorted(set(anchored) - whole, key=lambda value: value.encode("utf-8")):
+            if path not in snapshot.entries:
+                continue
+            lists["partially_cited"].append(
+                {
+                    "authority": authority.classification(path),
+                    "bytes": len(snapshot.entries[path].data),
+                    "cited_anchors": sorted(anchored[path], key=lambda value: value.encode("utf-8")),
+                    "mentions": sum(1 for _match in pattern.finditer(text_of(path))),
                     "repository_path": path,
                 }
-                if authority.current_eligible(path):
-                    lists["eligible_unenrolled"].append(item)
-                elif classification in {"UNCLASSIFIED_LEGACY", "INVALID"}:
-                    item["authority_fields_present"] = _authority_fields_present(data)
-                    lists["authority_metadata_debt"].append(item)
-                else:
-                    noncurrent += 1
+            )
         if not any(lists.values()) and not noncurrent:
             continue
         subject_report: dict[str, Any] = {
@@ -500,7 +661,7 @@ def evidence_gaps(
         }
         totals["noncurrent"] += noncurrent
         for name, items in lists.items():
-            items.sort(key=lambda value: (-value["mentions"], value["repository_path"].encode("utf-8")))
+            items.sort(key=_gap_order)
             totals[name] += len(items)
             kept = items if limit == 0 else items[:limit]
             subject_report[name] = kept
@@ -660,7 +821,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--gap-min-mentions",
         type=int,
         default=DEFAULT_GAP_MIN_MENTIONS,
-        help="evidence-gaps: mentions of a subject an uncited file needs before it is listed",
+        help="evidence-gaps: mentions of a subject an uncited file needs to be listed without a link or path name",
     )
     parser.add_argument(
         "--gap-limit",

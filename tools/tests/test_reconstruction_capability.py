@@ -60,8 +60,10 @@ from reconstruction_status import (  # noqa: E402
     analysis_frontier,
     deferred_evidence_changes,
     evidence_gaps,
+    linked_markdown_paths,
     main as reconstruction_status_main,
     subject_mention_pattern,
+    subject_path_terms,
     work_queue,
 )
 from validate_repository import (  # noqa: E402
@@ -1519,14 +1521,17 @@ class EvidenceGapTests(GitRepositoryFixture):
         report = self._gaps()
         self.assertEqual(report["min_mentions"], 25)
         self.assertEqual(
-            report["totals"], {"authority_metadata_debt": 2, "eligible_unenrolled": 1, "noncurrent": 1}
+            report["totals"],
+            {"authority_metadata_debt": 2, "eligible_unenrolled": 1, "noncurrent": 1, "partially_cited": 0},
         )
         (subject,) = report["subjects"]
         self.assertEqual(subject["analysis_subject_id"], SUBJECT)
         self.assertEqual(subject["evidence_roots"], ["series/example"])
         self.assertEqual(subject["cited_evidence_bytes"], len(authority_artifact()))
         self.assertEqual(subject["noncurrent_omitted"], 1)
-        self.assertEqual(subject["omitted"], {"authority_metadata_debt": 0, "eligible_unenrolled": 0})
+        self.assertEqual(
+            subject["omitted"], {"authority_metadata_debt": 0, "eligible_unenrolled": 0, "partially_cited": 0}
+        )
         self.assertEqual(
             subject["eligible_unenrolled"],
             [
@@ -1536,6 +1541,7 @@ class EvidenceGapTests(GitRepositoryFixture):
                     "enrolled_on": [],
                     "mentions": 30,
                     "repository_path": self.CORE,
+                    "retrieval": ["MENTIONS"],
                 }
             ],
         )
@@ -1553,7 +1559,9 @@ class EvidenceGapTests(GitRepositoryFixture):
         )
         (limited,) = self._gaps(limit=1)["subjects"]
         self.assertEqual(len(limited["authority_metadata_debt"]), 1)
-        self.assertEqual(limited["omitted"], {"authority_metadata_debt": 1, "eligible_unenrolled": 0})
+        self.assertEqual(
+            limited["omitted"], {"authority_metadata_debt": 1, "eligible_unenrolled": 0, "partially_cited": 0}
+        )
         self.assertEqual(len(self._gaps(subjects=[SUBJECT])["subjects"]), 1)
         with self.assertRaisesRegex(DomainError, "not an INCLUDED discovery subject"):
             self._gaps(subjects=["example:nobody@anime"])
@@ -1568,6 +1576,100 @@ class EvidenceGapTests(GitRepositoryFixture):
         self.head = self._commit("enroll Bob on the core", "characters/registry.jsonl")
         (alice,) = [item for item in self._gaps()["subjects"] if item["analysis_subject_id"] == SUBJECT]
         self.assertEqual(alice["eligible_unenrolled"][0]["enrolled_on"], ["example:bob@anime"])
+
+    def test_links_and_path_names_find_short_analysis_below_the_threshold(self) -> None:
+        linked = "series/other/ADJUDICATION.md"
+        spaced = "series/example/Scene Notes.md"
+        named = "series/example/alice/SCENE.md"
+        silent = "series/example/alice/SILENT.md"
+        self._write(
+            EVIDENCE_PATH,
+            authority_artifact(
+                b"# Analysis\nSee [the adjudication](../other/ADJUDICATION.md#ruling), "
+                b"[notes](<Scene Notes.md>), [a site](https://example.com/X.md) and [up](../../../X.md).\n"
+            ),
+        )
+        self._write(linked, authority_artifact(b"# Ruling\nAlice yields. Alice speaks.\n"))
+        self._write(spaced, authority_artifact(b"# Notes\nAlice waits.\n"))
+        self._write(named, authority_artifact(b"# Scene\nAlice decides.\n"))
+        self._write(silent, authority_artifact(b"# Scene\nNobody is named.\n"))
+        self.head = self._commit("short analysis", EVIDENCE_PATH, linked, spaced, named, silent)
+        (subject,) = self._gaps()["subjects"]
+        self.assertEqual(
+            [(item["repository_path"], item["retrieval"], item["mentions"]) for item in subject["eligible_unenrolled"]],
+            [
+                (self.CORE, ["MENTIONS"], 30),
+                (linked, ["LINKED_FROM_CITED"], 2),
+                (spaced, ["LINKED_FROM_CITED"], 1),
+                (named, ["PATH_NAMES_SUBJECT"], 1),
+            ],
+        )
+        self.assertNotIn(self.ELSEWHERE, str(subject))
+
+    def test_path_names_skip_qualifiers_and_project_wide_tokens(self) -> None:
+        self.assertEqual(
+            subject_path_terms(
+                {
+                    "preferred_name": "Small dream-service worker (Main 2 / MASK)",
+                    "entity_aliases": [{"value": "\u82b1\u6d77 \u54b2\u5b63", "ambiguous": False}],
+                    "subject_aliases": [{"value": "Worker", "ambiguous": True}],
+                }
+            ),
+            (frozenset({"small"}), frozenset({"\u82b1\u6d77", "\u54b2\u5b63"})),
+        )
+        volume = "series/example/DUST_03.md"
+        self.record["preferred_name"] = "Alice (Dust 3)"
+        self._write_registry([self.record])
+        self._write(volume, authority_artifact(b"# Volume\nAlice appears.\n"))
+        scenes = [f"series/example/ALICE_SCENE_{index}.md" for index in range(3)]
+        for path in scenes:
+            self._write(path, authority_artifact(b"# Scene\nAlice appears.\n"))
+        self.head = self._commit("project-wide name", "characters/registry.jsonl", volume, *scenes)
+        (subject,) = self._gaps()["subjects"]
+        # ALICE names 4 of 10 files here, above the cap of 3, so it is the
+        # project's naming scheme; the qualifier "Dust" is never a name part.
+        self.assertEqual([item["repository_path"] for item in subject["eligible_unenrolled"]], [self.CORE])
+
+    def test_studies_are_scanned_and_anchor_only_citations_are_listed(self) -> None:
+        study = "studies/compare/SYNTHESIS.md"
+        self._write(study, authority_artifact(b"# Synthesis\n" + b"Alice compares.\n" * 26))
+        self.record["evidence"][0]["anchor"] = "profile"
+        self._write_registry([self.record])
+        self.head = self._commit("study and anchored citation", study, "characters/registry.jsonl")
+        (subject,) = self._gaps()["subjects"]
+        self.assertEqual(
+            [item["repository_path"] for item in subject["eligible_unenrolled"]], [self.CORE, study]
+        )
+        self.assertEqual(
+            subject["partially_cited"],
+            [
+                {
+                    "authority": "CANONICAL_CURRENT",
+                    "bytes": len(authority_artifact()),
+                    "cited_anchors": ["profile"],
+                    "mentions": 0,
+                    "repository_path": EVIDENCE_PATH,
+                }
+            ],
+        )
+
+    def test_link_targets_resolve_within_the_repository(self) -> None:
+        text = (
+            "[a](B.md) [b](../c/D.md#part) [c](/series/e/F.md) [d](<G H.md>) [e](I%20J.md?x=1)\n"
+            "[f]: ../../K.md\n[g](https://example.com/L.md) [h](mailto:x@example.com) "
+            "[i](../../../../M.md) [j](N.png)\n"
+        )
+        self.assertEqual(
+            linked_markdown_paths("series/a/b/X.md", text),
+            {
+                "series/a/b/B.md",
+                "series/a/c/D.md",
+                "series/e/F.md",
+                "series/a/b/G H.md",
+                "series/a/b/I J.md",
+                "series/K.md",
+            },
+        )
 
     def test_cli_needs_no_reconstruction_registry_and_rejects_misplaced_options(self) -> None:
         code, output, _ = run_status(
