@@ -11,7 +11,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "One supplied Blu-ray theatrical film; independent Codex contribution only before separate cross-model acceptance"
+source_boundary: "One supplied Blu-ray film; both independent team readings authorized; this execution owns the Codex contribution"
 created: 2026-12-04
 last_updated: 2026-12-04
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
@@ -19,7 +19,7 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 # Authorized film operation
 
-The owner directive received 2026-12-04 authorizes (A) a bounded V1 architecture revision published through `series/uma-musume`, then (B) an independent Codex-led multi-agent close reading of the complete supplied Blu-ray film, frozen and published only under `07_Pre_Reconciliation/codex/`. Phase A must be integrated into main before B. The owner/designated CI agent retains merge authority. This records the instruction's scope, not a second execution declaration. The [entrypoint](../../../CURRENT_STATE_AND_CORPUS_MAP.md) owns the one `sequential_execution` block.
+The owner's two-team film operation authorizes independent Codex-led and Gemini-led multi-agent readings of the same complete supplied Blu-ray film, with separate contributions under `07_Pre_Reconciliation/codex/` and `07_Pre_Reconciliation/gemini/`. Both crews share the one project film declaration and final integrated Phase A basis. The directive assigned to this Codex execution covers (A) the bounded V1 architecture revision through `series/uma-musume`, then (B) the Codex-led close reading, freeze and publication only under its Codex-owned path. Shared authorization of Gemini does not delegate its analytical work to this Codex crew. Phase A must be integrated into main before B. The owner/designated CI agent retains merge authority. This records the instruction's scope, not a second execution declaration. The [entrypoint](../../../CURRENT_STATE_AND_CORPUS_MAP.md) owns the one `sequential_execution` block.
 
 The same-day follow-up explicitly permits OpenAI audio-model API use through existing infrastructure, without a budget limit, to fill the principal's missing direct audio channel. It does not certify that a transcription endpoint perceives performance or music. No prior task budget, workflow or model output is rewritten as a different historical authorization.
 
@@ -33,7 +33,7 @@ The same-day follow-up explicitly permits OpenAI audio-model API use through exi
 6. Only once prerequisites actually hold, activate the sole declaration in the entrypoint: lock OPEN, `run_state: active`, `mode: single_operation`, `unit_type: film`, and the identical token `RTTT_FILM_BD` for authorized start, terminal boundary and both next-operation fields. Committed high-water remains `NONE`. If capability or source verification is outstanding retain CLOSED/blocked and the exact gap. These are state fields in prose, not another YAML declaration.
 7. Publish the final Phase A candidate through exact-path staging, author preflight, approved author/committer identity, current-main/remote-head reconciliation, non-force push and successful exact-head audit. Reuse the continuing branch/PR. Wait for integration into main and verify its exact commit; record that common architecture basis in each team's checkpoint before reading. Final readiness activation may be included in the same Phase A PR before its first integration. If it follows an earlier architecture merge, it remains Phase A and must itself be integrated first. No new owner instruction is required for B.
 
-## Phase B independent reading
+## Phase B — Codex execution within the shared two-team authorization
 
 The principal inspects the complete film through adequate verified routes, keeping channel-specific actual coverage. Work chronologically with sequence checkpoints within the single film unit; freeze entering questions/exposure and subsequent hypotheses before later source exposure. Finalize the unit-end story synopsis only after those captures. Build a close reading of dramatic construction, differentiated people and directed relations, excellence, athletic performance and cinematic form rather than a plot-only report.
 

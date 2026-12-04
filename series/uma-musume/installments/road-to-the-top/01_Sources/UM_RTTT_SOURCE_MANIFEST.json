@@ -1341,6 +1341,8 @@
         "fine_timing_limit": "millisecond-quantized packet durations do not establish sample-exact sound/image ordering"
       },
       "perceptual_capabilities": {
+        "profile_scope": "CODEX_PHASE_A_PREPARATION_RUNTIME_ONLY",
+        "other_team_capabilities": "VERIFY_IN_OWN_TEAM_CHECKPOINT",
         "continuous_av_inspection": "UNAVAILABLE_NOT_PERFORMED",
         "toolkit_synthetic_audio_probe": "gpt-audio-1.5 transport success; overall qualification failed 19/24 (presence 12/12, pitch 7/12); no Japanese/music/performance qualification; no film calls",
         "audio_content_inspection": "NOT_ESTABLISHED_BY_TECHNICAL_VERIFICATION",

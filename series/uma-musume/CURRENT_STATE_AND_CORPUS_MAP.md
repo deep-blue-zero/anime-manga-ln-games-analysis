@@ -54,6 +54,7 @@ project_initialization:
 sequential_execution:
   mode: single_operation
   unit_type: film
+  authorized_teams: [codex, gemini]
   authorized_start: RTTT_FILM_BD
   terminal_boundary: RTTT_FILM_BD
   committed_high_water_mark: NONE
@@ -62,8 +63,10 @@ sequential_execution:
   run_state: active
   authorization_reference: installments/road-to-the-top/05_Run_State/UM_RTTT_FILM_RUN_PLAN.md
 source_admission: INDEPENDENT_FILM_READING_ONLY
-run_authorization: INDEPENDENT_FILM_READING_AFTER_PHASE_A
+run_authorization: TWO_INDEPENDENT_FILM_READINGS_AFTER_PHASE_A
 execution_profile:
+  profile_scope: CODEX_PHASE_A_PREPARATION_RUNTIME_ONLY
+  other_team_capabilities: VERIFY_IN_OWN_TEAM_CHECKPOINT
   inspection_lanes: [TEXT, STILL_IMAGE, BUNDLE_MEDIATED]
   source_transport: VERIFIED
   filesystem_read: VERIFIED
@@ -82,7 +85,7 @@ accepted_primary_observations: 0
 
 Canonical root: `series/uma-musume/`. The sole intended primary narrative corpus is the **supplied Blu-ray theatrical edition of ROAD TO THE TOP**, treated as one complete film source unit `RTTT_FILM_BD` with a continuous film clock. The original 2023 episodes remain historical source records, without present availability or admission implied; they are not completion prerequisites. No edition comparison, other franchise installment or historical race source is admitted by this operation.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The V1 governing pair and five cumulative responsibilities are retained, with separate initialized team-local schemas. **Zero canonically accepted film readings, scene observations or interpretations.** The one active project-level film operation permits supported independent working observation through verified text/still/bundle routes. The [readiness activation](installments/road-to-the-top/05_Run_State/UM_RTTT_FILM_READINESS_ACTIVATION.md) records source/clock/Japanese checks and required unresolved auditory/temporal channels. Phase B begins only after this final Phase A candidate is integrated into main. No reading has begun through this activation, and cross-model acceptance remains separately authorized. Team checkpoints cannot supersede this declaration.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The V1 governing pair and five cumulative responsibilities are retained, with separate initialized team-local schemas. **Zero canonically accepted film readings, scene observations or interpretations.** The one active project-level film operation authorizes both Codex and Gemini crews to conduct their independent working readings through each crew's verified evidence routes. The [readiness activation](installments/road-to-the-top/05_Run_State/UM_RTTT_FILM_READINESS_ACTIVATION.md) records source/clock/Japanese checks and required unresolved auditory/temporal channels. Phase B begins only after this final Phase A candidate is integrated into main. No reading has begun through this activation, and cross-model acceptance remains separately authorized. Team checkpoints cannot supersede this declaration.
 
 | Responsibility | Canonical route |
 | --- | --- |
@@ -101,4 +104,4 @@ Canonical root: `series/uma-musume/`. The sole intended primary narrative corpus
 
 The next permitted source operation is the already authorized independent complete-film reading after final Phase A integration. Actual participant assignments and independent source-first freezes precede their source work. The single declaration uses identical `RTTT_FILM_BD` start, terminal and both next-operation tokens; its accepted high-water remains `NONE`. Required unavailable or unqualified channels remain completion limitations, with affected claims queued rather than invented. No fresh owner instruction is needed to begin supported reading once the integrated basis is verified. A new source/access/independence blocker is recorded truthfully without erasing supported work.
 
-Each independent crew uses an accountable principal/integrator, independent source-aware specialists and a distinct critical reviewer. The preferred principal lane is verified continuous AV; text, still-image, audio-only and deterministic routes retain their respective claim limits. OpenAI API audio use is owner-authorized without a spending ceiling; actual audio capability still requires verification. Freeze and publish the Codex contribution under its noncurrent team path, with internal reconciliation and unresolved-channel accounting. Do not read Gemini's findings before freeze, populate shared accepted ledgers, advance the canonical high-water, or proceed to cross-model reconciliation, final synthesis or monographs. The common run remains uncompleted until its separately authorized cross-model acceptance gate is satisfied.
+Each independent crew uses an accountable principal/integrator, independent source-aware specialists and a distinct critical reviewer. The preferred principal lane is verified continuous AV; text, still-image, audio-only and deterministic routes retain their respective claim limits. OpenAI API audio use is owner-authorized without a spending ceiling; actual audio capability still requires verification. Each team freezes and publishes its own contribution under its noncurrent team path, with internal reconciliation and unresolved-channel accounting. This Codex execution owns only the Codex analytical contribution. Before its freeze, neither crew reads the other's findings; neither populates shared accepted ledgers, advances canonical high-water, or performs cross-model reconciliation, final synthesis or monographs. The common run remains uncompleted until its separately authorized cross-model acceptance gate is satisfied.
