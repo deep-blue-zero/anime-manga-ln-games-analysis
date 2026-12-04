@@ -5,11 +5,12 @@ artifact_type: race_competition_ledger
 series: uma-musume
 installment: road-to-the-top
 generation: V1
+version: "1.1"
 status: canonical
 scope: Depicted competition, audiovisual staging and separately sourced historical comparison
-source_boundary: "2023 original four-episode anime; no narrative sources admitted at bootstrap"
+source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -20,13 +21,47 @@ do_not_use_as_literary_evidence: true
 
 This ledger asks how a competition is staged and experienced, and how it affects particular characters. **Depicted races allocated: 0. Historical context facts allocated: 0.** Satsuki Sho, Tokyo Yushun / Japanese Derby and Kikuka Sho are investigation targets, not an entered anime chronology or a preloaded result. Read alongside the [AV ledger](UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md) and [method](../00_Method/UM_RTTT_ANALYTICAL_METHOD.md).
 
+## Film scope and independent-team record envelope
+
+The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
+
+During the independent readings, this canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
+
+Every film record carries this envelope in addition to the responsibility-specific schema below:
+
+```yaml
+source_unit: RTTT_FILM_BD
+team_owner: TEMPLATE_CODEX_GEMINI_OR_LATER_CANONICAL_INTEGRATOR
+team_namespace: TEMPLATE_CX_GM_OR_LATER_CANONICAL
+analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
+sequence_checkpoint_ids: []
+contributor_and_contribution_ref: TEMPLATE
+observation_freeze_ref: TEMPLATE
+source_id: UM-RTTT-2024-FILM-BD-W01
+source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
+selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
+japanese_language_witness_ref: TEMPLATE
+source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
+cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
+source_clock: SOURCE_PRESENTATION_TIME_ZERO
+neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
+inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
+epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
+team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
+canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
+later_reconciliation_mapping_ref: UNASSIGNED
+```
+
+Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
+
 ## Depicted-race schema
 
-Allocate `RTTT-E01-RACE01` for an actual inspected depiction; do not allocate an ID from an external race list. A repeated or remembered depiction links the original race ID and retains its own observed source interval. The following is an **unallocated template**.
+Allocate `RTTT-BD-CX-RACE01` or `RTTT-BD-GM-RACE01` for an actual inspected film depiction; do not allocate an ID from an external race list. A repeated or remembered depiction links the original race ID and retains its own observed source interval. The following is an **unallocated template**.
 
 ```yaml
 race_id: TEMPLATE_UNALLOCATED
-episode: TEMPLATE
+source_unit: RTTT_FILM_BD
+sequence_checkpoint_ids: []
 source_id: TEMPLATE_MANIFEST_ID
 edition: TEMPLATE
 source_interval: {start: TEMPLATE, end: TEMPLATE}
@@ -65,7 +100,7 @@ A finishing position alone does not explain the dramatic construction of a race.
 
 ## Historical-context schema
 
-Allocate installment-wide `RTTT-CTX0001` only for an externally verified fact. Prefer JRA records and other authoritative race archives, with original Japanese naming and date. Store history separately from fictional characterization. The template below contains no race result.
+Allocate team-local `RTTT-BD-CX-CTX0001` or `RTTT-BD-GM-CTX0001` only for an externally verified fact. The present film reading does not authorize historical source acquisition; preserve this schema for separately authorized optional context. Prefer JRA records and other authoritative race archives, with original Japanese naming and date. Store history separately from fictional characterization. The template below contains no race result.
 
 ```yaml
 context_id: TEMPLATE_UNALLOCATED
@@ -86,8 +121,8 @@ For a later historical-adaptation claim, compare the external fact with separate
 
 ## Revision and acceptance
 
-Keep depicted-race facts, performance observations and adaptation interpretations distinct. A new source edition receives a new source binding; theatrical additions never overwrite the episodic account. Correct a misidentified runner or mistaken locator with a dated revision preserving the old record and review affected state and claim links. Record `DRAFT`, `ACCEPTED`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`, with independent reviewer and integrator dispositions in the episode transaction record. All accepted race interpretations require the actual inspected channel; no sampled still set certifies motion, performance or musical timing.
+Keep depicted-race facts, performance observations and adaptation interpretations distinct. A new source edition receives a new source binding; the film account never overwrites historical episodic provenance, and no edition comparison is authorized by this ledger. Correct a misidentified runner or mistaken locator with a dated revision preserving the old record and review affected state and claim links. Record `DRAFT`, `ACCEPTED`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`, with independent reviewer and integrator dispositions in the film transaction record. All accepted race interpretations require the actual inspected channel; no sampled still set certifies motion, performance or musical timing.
 
 ## Race and context records
 
-None. Original episode footage and authoritative historical records must be examined independently before either record class is populated.
+None. The admitted film must be inspected before depicted-competition records are populated. Historical context remains optional future work under its own source authorization.

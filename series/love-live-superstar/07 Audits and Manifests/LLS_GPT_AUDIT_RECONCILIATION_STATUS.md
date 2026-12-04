@@ -6,7 +6,7 @@ artifact_type: analytical_execution_audit
 generation: V2.4
 date: '2026-12-02'
 status: active_provisional
-source_boundary: Historical GPT audit S1E01-S3E08; conditional V2 continuation S3E09-S3E12; accepted audit/reconciliation through S1E05; episode checkpoint publication checks pending at authoring
+source_boundary: Historical GPT audit S1E01-S3E08; conditional V2 continuation S3E09-S3E12; accepted audit/reconciliation through S1E06; episode checkpoint publication checks pending at authoring
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -34,7 +34,7 @@ The owner clarified the order for the current and every subsequent episode:
 2. **Review existing Gemini work.** Open the completed matching episode reading and its available observation, coverage and provenance records. Compare it with the original GPT reading where applicable, the new GPT work and the pending queue. Determine what is adequately answered, what needs clarification and what is materially unresolved.
 3. **Reconcile and investigate remaining needs.** Only then commission a bounded additional inspection, naming the question, source interval/context and why existing evidence is insufficient. Keep independent neutral briefs and freezes. Resolve required obligations, retain meaningful uncertainty, write through accepted changes and close the unit before advancing.
 
-The early fresh Neon probe/full-audio pass and fourteen-clip return were commissioned before review of the existing S1E01 reading was complete. This was premature under the corrected order. All returns and GPT freezes are preserved with their actual exposure and commissioning chronology. The already-running return was checkpointed without new input; it is supplementary evidence, **not a Stage-1 prerequisite**. No further Gemini inspection was initiated after the correction. Targeted Neon/Carbon delegation remains available at Stage 3 when an actual remaining need warrants it.
+The early fresh Neon probe/full-audio pass and fourteen-clip return were commissioned before review of the existing S1E01 reading was complete. This was premature under the corrected order. All returns and GPT freezes are preserved with their actual exposure and commissioning chronology. The already-running return was checkpointed without new input; it is supplementary evidence, **not a Stage-1 prerequisite**. No further Gemini inspection was initiated for that unit before the existing-reading review was completed. Targeted Neon/Carbon delegation remains available at Stage 3 when an actual remaining need warrants it.
 
 ## Verified kickoff snapshot
 
@@ -42,12 +42,12 @@ Both remote heads were refreshed: `main` was `fbd2c92646d0e1098208776c6625c8648d
 
 | Coverage | Verified kickoff result | This assignment's accepted completion |
 |---|---|---|
-| Historical GPT episode artifacts | 32 files, S1E01–S3E08, 2,203,951 bytes | 5/32 source audits closed (S1E01-S1E05) |
-| Frozen independent AV artifacts | 36 files, S1E01–S3E12, 5,521,237 bytes; all `draft_noncurrent` | 5/36 cross-run reconciliations closed (S1E01-S1E05) |
+| Historical GPT episode artifacts | 32 files, S1E01–S3E08, 2,203,951 bytes | 6/32 source audits closed (S1E01-S1E06) |
+| Frozen independent AV artifacts | 36 files, S1E01–S3E12, 5,521,237 bytes; all `draft_noncurrent` | 6/36 cross-run reconciliations closed (S1E01-S1E06) |
 | New GPT continuation readings | S3E09–S3E12 absent from historical episode homes | 0/4 |
 | Musical backfill | Through S3E02; six episodes remain | 0/6 remaining backfills closed |
 | Historical V2 continuation hold | ACTIVE at S3E09 | Release not yet earned |
-| Shared claim/reconciliation registers | No prior V2.4 transition or reconciliation rows at kickoff | 348 non-OPEN source-specific decisions through S1E05;26 OPEN/hypothesis records (19 earlier,7 E5); prior21 S1E01-S1E02 new findings and later positive enrichments retain their named proposal/evidence routes |
+| Shared claim/reconciliation registers | No prior V2.4 transition or reconciliation rows at kickoff | 407 non-OPEN source-specific decisions through S1E06;27 OPEN/hypothesis records(26 earlier,1 E6),434 total; original merits, new findings and current-home corrections retain their named routes |
 
 All 68 episode files were hashed. The aggregate SHA-256 over sorted repository-relative POSIX path, TAB, lowercase file digest, LF is `af3e091e36da6a67e88295d37fa80a8bc6b5aa1017cb89b1b4a070e8ddf6c923` for historical readings and `fdc6ceff8855c5c5f6bf818d36cb3c981fabb51d00ca5b0bf23e72ec9fe76f2e` for independent readings. All 36 abbreviated public-artifact hashes in the AV index matched their files. Versions, freeze labels and coverage statements are declarations to audit, not new tests of perception.
 
@@ -135,9 +135,19 @@ All three GPT roles froze required independent work before the whole correspondi
 
 All five current E5 scopes receive actual reviewed bodies. Eighty character/relationship operations preserve stable IDs, nine existing behavior OPEN rows and surrounding bytes; critical Voice source-status and common audit-pointer successors are included. Music01–03 retain current annotations;04 personal work,05 complete OP,06 ordinary/hospitality context and07 whole ending have concrete homes. The entire earlier V2.3 body/status/transitions/OPEN questions is retained verbatim under dated history, with current formulations explicitly governing the reconciled account. Ten queued AV questions are answered or bounded at the retained granularity. Seven OPEN claim records are not seven missing required current observations. The guarded aggregate readback, links/names, old292 rows, all68 frozen readings and unaffected bytes must pass before this checkpoint is published.
 
+## S1E06 accepted audit/reconciliation and applied scopes
+
+The [S1E06 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md) and [60 source-specific records](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e06-accepted-source-specific-records), LLS-CR-0375–0434, retain8 PRESERVE /15 STRENGTHEN /29 REVISE /4 DOWNGRADE /3 REJECT /1 OPEN. All60 earlier O/G formulations, accepted facts, counterevidence, channels and receiving owners are explicit. T012 corrects current-C versus G-CUE navigation; T022 corrects principal native-receipt attribution.
+
+Independent GPT text/still work and clean required specialist/critic contributions were frozen before G. Initial ineligible exposed partial contexts were preserved and replaced; all valid freezes remain. Whole existing G and assigned seven blind supports plus Phase2 critique were reviewed before additional source work. All16 event/context duties were accepted at bounded granularity; OP uses an explicit joint visual/musical basis. Chisato's C313/C335/dream corrections use existing turn-specific reported AV and compatible native staging rather than current GPT hearing.
+
+Only the two material song passages then received a bounded source route: one original context was unavailable before any review/audio; one fresh neutral Neon High report was frozen before comparison. The independent report adds anonymous continuity/lead-and-blend observations but leaves exact opening/post-C374/chorus names OPEN. Recorded source requests and unprompted concordance support bounded report eligibility; payload/full audition/timing/sync are not certified. No further loops, stems or supplemental materials are commissioned. Persistent exact singer uncertainty does not erase the complete M3/event context or permit its dependent owner-specific mechanism.
+
+All5 current scopes receive concrete clause changes:144 original-row replacements disposition430 receiving references across81 targets/22 concerns, with12 subsequent singer-closure lines and common audit pointers. IDs, Behavior OPEN models, the older374 records, prior episode addenda and frozen source/season objects remain preserved. Partial draft identity, paper receipt versus approval, ordinary pleasure/ambition/care and public community purpose are substantive current findings. Omitted numerical overprecision does not remove the useful musical/scene interior. Final root integration/readback and publication checks remain required; no next episode source is released before the checked commit and verified head.
+
 ## Recovery and publication
 
-Current analytical frontier: **S1E05 accepted; 5/32 historical audits and 5/36 reconciliations complete.** Source obligations are satisfied at the bounded accepted account; publication and exact-head verification remain separate.
+Current analytical frontier: **S1E06 accepted; 6/32 historical audits and6/36 reconciliations complete.** Source obligations are satisfied at the bounded account; publication and exact-head verification remain separate.
 
 ### Preserved S1E01 closure
 

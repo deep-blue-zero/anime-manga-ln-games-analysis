@@ -5,15 +5,15 @@ artifact_type: current_state_and_corpus_map
 series: uma-musume
 installment: road-to-the-top
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "Bootstrap; 2023 four-episode anime targeted; no admitted narrative observations"
+source_boundary: "Supplied Blu-ray theatrical film only; independent noncurrent readings before cross-model acceptance"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
   status: canonical
@@ -34,32 +34,58 @@ project_initialization:
     - installments/road-to-the-top/03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md
     - installments/road-to-the-top/04_Research/UM_RTTT_RESEARCH_QUESTIONS.md
     - franchise/UM_FRANCHISE_INTEGRATION_REGISTER.md
+    - installments/road-to-the-top/00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/codex/README.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/gemini/README.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/codex/03_Ledgers/UM_RTTT_SCENE_EVIDENCE_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/codex/03_Ledgers/UM_RTTT_CHARACTER_AND_RELATIONSHIP_STATE_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/codex/03_Ledgers/UM_RTTT_CLAIM_INTERPRETATION_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/codex/03_Ledgers/UM_RTTT_RACE_COMPETITION_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/codex/03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/gemini/03_Ledgers/UM_RTTT_SCENE_EVIDENCE_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/gemini/03_Ledgers/UM_RTTT_CHARACTER_AND_RELATIONSHIP_STATE_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/gemini/03_Ledgers/UM_RTTT_CLAIM_INTERPRETATION_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/gemini/03_Ledgers/UM_RTTT_RACE_COMPETITION_LEDGER.md
+    - installments/road-to-the-top/07_Pre_Reconciliation/gemini/03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md
   sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_E01_RUN_AUTHORIZATION
-source_admission: NONE
-run_authorization: BOOTSTRAP_ONLY
+  next_permitted_operation: NONE_PENDING_FILM_READINESS
+sequential_execution:
+  mode: single_operation
+  unit_type: film
+  authorized_start: RTTT_FILM_BD
+  terminal_boundary: RTTT_FILM_BD
+  committed_high_water_mark: NONE
+  next_candidate_operation: NONE_PENDING_FILM_READINESS
+  confirmation_between_units: false
+  run_state: blocked
+  authorization_reference: installments/road-to-the-top/05_Run_State/UM_RTTT_FILM_RUN_PLAN.md
+source_admission: FILM_SELECTED_PENDING_READINESS
+run_authorization: INDEPENDENT_FILM_READING_AFTER_PHASE_A
+accepted_film_readings: 0
 accepted_episode_readings: 0
 accepted_primary_observations: 0
 ---
 
 # Current state and corpus map
 
-Canonical root: `series/uma-musume/`. Initial narrative target: the **2023 four-episode ROAD TO THE TOP anime**, E01–E04. The 2024 theatrical re-edit is a different audiovisual version. No other franchise installment or historical race result is admitted as narrative evidence.
+Canonical root: `series/uma-musume/`. The sole intended primary narrative corpus is the **supplied Blu-ray theatrical edition of ROAD TO THE TOP**, treated as one complete film source unit `RTTT_FILM_BD` with a continuous film clock. The original 2023 episodes remain historical source records, without present availability or admission implied; they are not completion prerequisites. No edition comparison, other franchise installment or historical race source is admitted by this operation.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** The governing pair and required day-one infrastructure are initialized. This is an operational foundation, with **zero accepted episode readings, scene observations or interpretations**. Local file availability is recorded separately from narrative admission and analytical authorization. No active `sequential_execution` run exists.
+**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** The V1 governing pair and five cumulative responsibilities are retained, with separate initialized team-local schemas. **Zero canonically accepted film readings, scene observations or interpretations.** The single project-level film declaration is blocked on source/clock/capability readiness and Phase A integration. Authorization already covers the independent Codex reading after those prerequisites; it does not authorize cross-model acceptance. Team checkpoints cannot supersede this declaration.
 
 | Responsibility | Canonical route |
 | --- | --- |
 | Franchise identity and version policy | [Franchise README](README.md) |
-| Primary analytical target and episode navigation | [Installment README](installments/road-to-the-top/README.md) |
+| Primary analytical target and source-unit navigation | [Installment README](installments/road-to-the-top/README.md) |
 | How evidence is inspected and interpreted | [Analytical method](installments/road-to-the-top/00_Method/UM_RTTT_ANALYTICAL_METHOD.md) |
 | What readings build and how synthesis converges | [Synthesis architecture](installments/road-to-the-top/00_Method/UM_RTTT_SYNTHESIS_ARCHITECTURE.md) |
 | Available witnesses, tracks, hashes and admission limitations | [Source inventory](installments/road-to-the-top/01_Sources/UM_RTTT_SOURCE_INVENTORY.md) |
 | Current gaps and exact resolving actions | [Readiness audit](installments/road-to-the-top/05_Run_State/UM_RTTT_READINESS_AUDIT.md) |
-| Bounded E01 start transaction | [E01 next-run plan](installments/road-to-the-top/05_Run_State/UM_RTTT_E01_NEXT_RUN.md) |
+| Film operation, activation and authorized stop | [Film run plan](installments/road-to-the-top/05_Run_State/UM_RTTT_FILM_RUN_PLAN.md) |
+| Common evidence schema and independent-team boundaries | [Team contract](installments/road-to-the-top/00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) |
+| Noncurrent independent artifacts | [Codex](installments/road-to-the-top/07_Pre_Reconciliation/codex/README.md) / [Gemini](installments/road-to-the-top/07_Pre_Reconciliation/gemini/README.md) |
 | Historical bootstrap and validation receipt | [Checkpoint](installments/road-to-the-top/05_Run_State/UM_RTTT_BOOTSTRAP_CHECKPOINT.md) |
 | Cross-installment reservation; no imported findings | [Franchise integration register](franchise/UM_FRANCHISE_INTEGRATION_REGISTER.md) |
 
-The next permitted work under the bootstrap instruction is source/edition verification, synchronization QA, architectural correction and validation. Substantive sequential analysis requires a bounded owner-authorized run, a suitable verified evidence route and an explicitly OPEN architecture lock. No four-episode run, theatrical comparison or franchise-wide synthesis is authorized by this foundation. See the next-run plan for the exact fields and stop boundary.
+The next permitted work is source/edition/completeness verification, clock and Japanese evidence QA, capability qualification, and publication/integration of Phase A. The film run plan defines the final readiness activation: substantiate the relevant gates, set the lock OPEN and the one declaration active with identical `RTTT_FILM_BD` start, terminal and both next-operation tokens. This is a final Phase A preparation transaction, followed by main integration before substantive reading; no fresh owner instruction is needed to begin the already authorized reading. If required verification remains unavailable, preserve this truthful blocked state and the precise resolving action.
 
-Future E01 uses an accountable principal/integrator, independently source-aware specialist work and independent critical review. The method names the claim capabilities required for each lane; an installed decoder is not a perceptual witness. Preserve individual contributions and disagreements before reconciliation. The framework is proportional to four episodes and imposes no dependency on Psycho-Pass or any other title.
+Each independent crew uses an accountable principal/integrator, independent source-aware specialists and a distinct critical reviewer. The preferred principal lane is verified continuous AV; text, still-image, audio-only and deterministic routes retain their respective claim limits. OpenAI API audio use is owner-authorized without a spending ceiling; actual audio capability still requires verification. Freeze and publish the Codex contribution under its noncurrent team path, with internal reconciliation and unresolved-channel accounting. Do not read Gemini's findings before freeze, populate shared accepted ledgers, advance the canonical high-water, or proceed to cross-model reconciliation, final synthesis or monographs. The common run remains uncompleted until its separately authorized cross-model acceptance gate is satisfied.

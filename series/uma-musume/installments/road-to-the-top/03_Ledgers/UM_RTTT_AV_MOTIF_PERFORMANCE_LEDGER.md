@@ -5,11 +5,12 @@ artifact_type: audiovisual_motif_performance_ledger
 series: uma-musume
 installment: road-to-the-top
 generation: V1
+version: "1.1"
 status: canonical
 scope: Recurring visual, musical and performed details with explicit inspection capabilities
-source_boundary: "2023 original four-episode anime; no narrative sources admitted at bootstrap"
+source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -20,13 +21,48 @@ do_not_use_as_literary_evidence: true
 
 This is a cumulative view over [observation IDs](UM_RTTT_SCENE_EVIDENCE_LEDGER.md), not a second copy of the primary evidence. It preserves recurrence and change in composition, lighting, imagery, animation, voice, music and silence. **Accepted AV entries: 0. Established motifs: 0.** Opening-sequence and vocal-music placement are research priorities; no placement, performer or thematic function has been inferred at bootstrap.
 
+## Film scope and independent-team record envelope
+
+The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
+
+During the independent readings, this canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
+
+Every film record carries this envelope in addition to the responsibility-specific schema below:
+
+```yaml
+source_unit: RTTT_FILM_BD
+team_owner: TEMPLATE_CODEX_GEMINI_OR_LATER_CANONICAL_INTEGRATOR
+team_namespace: TEMPLATE_CX_GM_OR_LATER_CANONICAL
+analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
+sequence_checkpoint_ids: []
+contributor_and_contribution_ref: TEMPLATE
+observation_freeze_ref: TEMPLATE
+source_id: UM-RTTT-2024-FILM-BD-W01
+source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
+selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
+japanese_language_witness_ref: TEMPLATE
+source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
+cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
+source_clock: SOURCE_PRESENTATION_TIME_ZERO
+neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
+inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
+epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
+team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
+canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
+later_reconciliation_mapping_ref: UNASSIGNED
+```
+
+Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
+
 ## Entry schema
 
 Use an existing observation ID as the entry key. A new recurrence receives a new observation ID and links its predecessors; it does not reuse their source intervals. Allocate no separate competing observation namespace. Copy this **unallocated template** only after admission.
 
 ```yaml
 observation_id: TEMPLATE_UNALLOCATED_IN_SCENE_LEDGER
-episode_and_source_id: TEMPLATE
+source_unit: RTTT_FILM_BD
+source_id: UM-RTTT-2024-FILM-BD-W01
+sequence_checkpoint_ids: []
 source_interval: {start: TEMPLATE, end: TEMPLATE}
 channel_tags: []
 motif_group_label: TEMPLATE_WORKING_DESCRIPTOR_OR_NONE
@@ -70,11 +106,11 @@ Extraction success is not perceptual inspection. Continuous AV capability does n
 
 For a recurrence, name what is actually comparable: subject, scale, angle, palette, direction, sound layer, cue material or position in the dramatic sequence. Record confounds such as different locations, editorial ellipsis or edition changes. Distinguish repeated music from a presumed identical recording, and a heard cue from an authenticated soundtrack title. Do not infer soundtrack credit or singer identity from resemblance.
 
-Track the temporal relation between restraint, anticipation, release and aftermath only when observed. For opening sequences, preserve episode-specific timing, any version differences, image/lyric alignment and the admitted knowledge boundary before interpreting relation to character trajectories. Brief Japanese anchors can resolve a relevant wording issue; full lyrics and subtitle dumps remain outside Git.
+Track the temporal relation between restraint, anticipation, release and aftermath only when observed. For opening, ending and other vocal sequences, preserve film-specific placement and timing, any within-film recurrence, image/lyric alignment and the inspected checkpoint boundary before interpreting relation to character trajectories. Study the complete feature's dramatic and musical organization rather than assuming episodic openings or recaps. Brief Japanese anchors can resolve a relevant wording issue; full lyrics and subtitle dumps remain outside Git.
 
 ## Reconciliation and revision
 
-Bundle-mediated findings and continuous AV findings retain their own inspection route. Preserve independent specialist notes before exposing the principal's interpretations. Record any cross-lane dispute in the episode transaction record, with the exact source interval, the channel each observer could inspect, and the integrator's evidence-based disposition. Queue unsupported claims for the appropriate route; do not settle them by confidence or majority vote.
+Continuous AV is the preferred principal lane only where actual synchronized perception is verified; bundle-mediated, still-image, Japanese text, verified audio-only and deterministic findings retain their own inspection route. Authorized OpenAI audio-model observations carry model/request and source-interval provenance plus capability limitations; audio-only output does not establish synchronized visual perception. Preserve independent specialist notes before exposing the principal's interpretations. Record any cross-lane dispute in the film transaction record, with the exact source interval, the channel each observer could inspect, and the integrator's evidence-based disposition. Queue unsupported claims for the appropriate route; do not settle them by confidence or majority vote.
 
 Append new instances chronologically. Keep observation IDs and original evidence records recoverable; update a motif grouping only through an attributable revision naming affected observations and claims. Use `DRAFT`, `ACCEPTED`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`. A later interpretation can explain an earlier instance without rewriting the earlier analyst's prospective knowledge.
 
