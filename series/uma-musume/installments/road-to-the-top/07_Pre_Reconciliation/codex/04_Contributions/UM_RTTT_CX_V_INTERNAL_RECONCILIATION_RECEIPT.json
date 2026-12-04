@@ -1,0 +1,154 @@
+{
+  "artifact_id": "UM_RTTT_CX_V_INTERNAL_RECONCILIATION_RECEIPT",
+  "artifact_type": "internal_reconciliation_receipt",
+  "status": "draft_noncurrent",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": true,
+  "participant": "CX-V",
+  "created_utc": "2026-12-04 08:16:27 UTC",
+  "common_basis": "d0a35726dd0662b13cb68d8efc002166bec87afd",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "state": "BOUNDED_R05_CORRECTION_COMPLETE; ROOT_PROPAGATION_PENDING",
+  "new_files": [
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_PROPOSED_RACE_COMPETITION_LEDGER.md",
+      "bytes": 78396,
+      "sha256": "327dab44b6be5491ef1ca905dc53402210f73f5a169114b5b81cde574af43873"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_PROPOSED_AV_MOTIF_PERFORMANCE_LEDGER.md",
+      "bytes": 148804,
+      "sha256": "2c91f591ffdc95419bb3adb92578505b5113fdb2b1816fe00bfe920b5363c994"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_INTERNAL_RECONCILIATION_ADDENDUM.md",
+      "bytes": 52375,
+      "sha256": "edc3a66fc82279514daf5b0e453dea2010504b469d383d20814ed6c8fe5ca3ae"
+    }
+  ],
+  "preserved_originals": [
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_CHRONOLOGICAL_NOTES.md",
+      "sha256": "c51b97f348d8cddc66ea050f50eb006eb3031d106fb31a7f5030f15a854328c9",
+      "checked_match": true
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_FORM_RACING_CONTRIBUTION.md",
+      "sha256": "29f4991fca4dadf59fa5ee08215d7c39b891f661e4af1cc5406eb86d4795e666",
+      "checked_match": true
+    }
+  ],
+  "exposure": {
+    "principal_captures_read_in_full": "0001–0017; 112 frozen principal observation IDs",
+    "principal_manifest_sha256": "85235fc1dd4cc20e4b6173589124810a594f4a858ee63d8dd768167580ea45e9",
+    "all_17_capture_byte_and_hash_bindings_match": true,
+    "own_full_contribution_reread": true,
+    "other_specialist_contributions_read": false,
+    "gemini_read": false,
+    "external_or_franchise_history_read": false
+  },
+  "new_source_checks": {
+    "original_PGS_crop_views": 10,
+    "cue_ordinals": [
+      6,
+      7,
+      729,
+      730,
+      1085,
+      1086,
+      1156,
+      1243,
+      1280,
+      1392
+    ],
+    "tail_PNG_views": 4,
+    "tail_original_pts": [
+      5943020,
+      5945022,
+      5947024,
+      5948442
+    ],
+    "tail_receipt_sha256": "50e4131bd52ae4e2cf786c14746bed2ea320381471b19166bb57f90cce618dc2",
+    "all_tail_file_hashes_match": true,
+    "continuous_AV_perception": false,
+    "audio_perception": false,
+    "new_API_audio_calls": 0,
+    "toolkit_changes": false,
+    "R05_original_PGS_checks": [
+      {
+        "cue": 1243,
+        "source_interval_ms": {
+          "start": 4558387,
+          "end": 4562224
+        },
+        "finding": "Last-classic opportunity; corrected D14 locator"
+      },
+      {
+        "cue": 1280,
+        "source_interval_ms": {
+          "start": 4681886,
+          "end": 4685472
+        },
+        "finding": "Future-together line; old D14 pointer was wrong"
+      }
+    ]
+  },
+  "validation": {
+    "race_records": 7,
+    "race_phases": 13,
+    "AV_entries_existing_frozen_OBS_keys": 31,
+    "proposed_claims": 12,
+    "reconciliation_dispositions": 24,
+    "required_unresolved_AV_queues": 12,
+    "source_intervals_valid": true,
+    "OBS_links_resolve": true,
+    "proposed_claim_links_resolve": true,
+    "queue_links_resolve": true,
+    "unique_race_and_AV_keys": true,
+    "chronological_prior_links": true,
+    "frontmatter_required_fields": true,
+    "validation_errors": []
+  },
+  "authority": {
+    "mutable_ledger_adoption": "ROOT_REPORTED_ADOPTED; CX-V_HAS_NOT_EDITED_LEDGER_HOMES",
+    "proposed_race_claim_ID_mapping": "ROOT_REPORTED_EXPLICIT_MAPPING; UNCHANGED_BY_R05",
+    "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+    "accepted_records": 0,
+    "gemini_unsealing": "NOT_PERFORMED",
+    "publication": "NOT_PERFORMED"
+  },
+  "existing_mutable_ledgers_unchanged_at_initial_contributor_close": [
+    {
+      "path": "03_Ledgers/UM_RTTT_RACE_COMPETITION_LEDGER.md",
+      "sha256": "2c7bae1403e53e6daa2e0dd593049a40bff482b68c47420cf20d2974be08d943",
+      "checked_match": true
+    },
+    {
+      "path": "03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md",
+      "sha256": "cc5b92ec9eb1a2ced42b0223d0becb8281e19878df7926211475f3f79632ad7b",
+      "checked_match": true
+    }
+  ],
+  "mutable_ledger_receipt_scope": "Historical hash matches at initial contributor close08:16:44Z, before root-reported adoption. CX-V never edited these ledgers; no current ledger-content audit or unchanged-since-root-adoption claim.",
+  "bounded_critical_corrections": [
+    {
+      "review_id": "R-05",
+      "prior_receipt_sha256": "851dd21e266f99dcf2b02162a02c19f586178bd7d441e155a46815efe39aaa0d",
+      "glyph_check_clock_utc": "2026-12-04T08:29:12Z",
+      "old_locator": "D14: PGS1280 last classic",
+      "new_locator": "D14: PGS1243 last-classic opportunity",
+      "reason": "Direct original PGS glyphs1243 vs1280; critic/sourcecheck confirm wrong cue pointer, horizon argument retained.",
+      "files_changed": [
+        "04_Contributions/UM_RTTT_CX_V_INTERNAL_RECONCILIATION_ADDENDUM.md",
+        "04_Contributions/UM_RTTT_CX_V_INTERNAL_RECONCILIATION_RECEIPT.json"
+      ],
+      "proposal_files_byte_unchanged": true,
+      "independent_originals_byte_unchanged": true,
+      "principal_frozen_OBS0092": "Same abbreviated wrong1280 pointer; owner must append attributable correction, never rewrite frozen original.",
+      "propagation": "Root owns exact adopted-home propagation; no mutable ledger edited by CX-V."
+    }
+  ],
+  "bounded_correction_close_utc": "2026-12-04T08:30:35.932588+00:00"
+}

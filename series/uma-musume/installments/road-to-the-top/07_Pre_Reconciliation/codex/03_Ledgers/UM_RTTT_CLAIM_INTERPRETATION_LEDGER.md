@@ -1,5 +1,5 @@
 ---
-title: ROAD TO THE TOP Claim and Interpretation Ledger
+title: "ROAD TO THE TOP — Codex claims and interpretations"
 artifact_id: UM_RTTT_CLAIM_INTERPRETATION_LEDGER_CX
 artifact_type: claim_interpretation_ledger
 series: uma-musume
@@ -7,127 +7,1083 @@ installment: road-to-the-top
 generation: V1
 team_owner: codex
 team_namespace: CX
-schema_only: true
-version: "1.1"
+schema_only: false
 status: draft_noncurrent
-scope: Traceable analytical arguments, alternatives and attributable revisions
-source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
-created: 2026-12-04
-last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
+created: 2026-12-04
+version: "1.1"
+analytical_basis_commit: d0a35726dd0662b13cb68d8efc002166bec87afd
+source_boundary: "RTTT_FILM_BD only; bounded TEXT/STILL observations and interpretations; no accepted canonical records"
+stage_state: INTERNALLY_RECONCILED_WITH_REQUIRED_GAPS
 ---
 
-# Claim and interpretation ledger
+# Populated local claims
 
-This is the team's noncurrent home for substantive interpretations, distinct from the [scene/evidence ledger](UM_RTTT_SCENE_EVIDENCE_LEDGER.md). **Analytical claims allocated: 0. Accepted interpretations: 0.** Research directions live in the [research register](../../../04_Research/UM_RTTT_RESEARCH_QUESTIONS.md); a plausible question does not become a conclusion by receiving an ID.
+Twenty bounded claim records; zero canonical accepted interpretations. These formulations integrate independently frozen original contributions. Distinct critical review is complete; final internal dispositions are recorded separately and must be read with each record. Agreement is not additional primary evidence. Every record inherits the source/lineage envelope below and the linked evidence ledger’s per-observation clocks/cues/hashes.
 
-
-## Team-local initialization
-
-This is the Codex team's initialized noncurrent working schema, derived from the shared canonical ledger of the same responsibility. **Working observations and analytical records: zero.** No source reading, observation freeze, review result or canonical acceptance is claimed. The shared [canonical schema](../../../03_Ledgers/UM_RTTT_CLAIM_INTERPRETATION_LEDGER.md) retains its own empty accepted state.
-
-Only this team's integrator writes this ledger. Keep the `CX` namespace on every allocated observation, state, claim, race and refined hypothesis. Use `team_review_state` for internal adopted/qualified/rejected/open findings while `record_state` remains `DRAFT`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`; reserve canonical `ACCEPTED` for the later authorized canonical transaction. A team freeze does not change authority status or advance accepted high-water. The common schemas below retain canonical acceptance criteria for that later stage; they are not permission to promote this counterpart.
-
-When real authorized reading begins, change `schema_only` to false, record the actual literary-evidence role and populate only source-grounded entries with capability and exposure limits. Preserve `draft_noncurrent`, empty supersession lists and `do_not_use_as_current_authority: true` through the independent package freeze and publication. Do not read or mutate the other team's analytical counterparts before the observation and interpretation freezes.
-
-## Film scope and independent-team record envelope
-
-The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
-
-During the independent readings, the shared canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../../../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
-
-Every film record carries this envelope in addition to the responsibility-specific schema below:
-
-```yaml
-source_unit: RTTT_FILM_BD
-team_owner: codex
-team_namespace: CX
-analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
-sequence_checkpoint_ids: []
-contributor_and_contribution_ref: TEMPLATE
-observation_freeze_ref: TEMPLATE
-source_id: UM-RTTT-2024-FILM-BD-W01
-source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
-selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
-japanese_language_witness_ref: TEMPLATE
-source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
-cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
-source_clock: SOURCE_PRESENTATION_TIME_ZERO
-neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
-inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
-epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
-team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
-canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
-later_reconciliation_mapping_ref: UNASSIGNED
+```json
+{
+  "source_unit": "RTTT_FILM_BD",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "edition": "SUPPLIED_BLU_RAY_THEATRICAL_FILM",
+  "selected_streams": {
+    "video": 0,
+    "audio": 1,
+    "subtitle": 2
+  },
+  "source_clock": "SOURCE_PRESENTATION_TIME_ZERO",
+  "analytical_basis_commit": "d0a35726dd0662b13cb68d8efc002166bec87afd",
+  "japanese_language_witness_ref": "literal-pgs-ocr-cues.json sha256:48ab87f073caa5164730c14b5db5a86196200d91f3a064c582f41fc45b2c2f1a; original PGS selectively checked",
+  "capability_receipt_ref": "05_Run_State operational source/coverage records; original frozen contributions",
+  "clock_mapping_ref": "original-PTS ordinal map ad8b4be49e9539d48665907b6bb5ecdfe1f3decee6a24b637d19605be863fb12; selected JPEG clock nominal; no pixel equivalence certification",
+  "inspection_coverage_ref": "UM_RTTT_CX_P_OBSERVATION_FREEZE.json and attributed L/V/R originals",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "later_reconciliation_mapping_ref": "UNASSIGNED",
+  "record_state": "DRAFT",
+  "team_review_state": "QUALIFIED",
+  "record_revision": 1,
+  "author_role": "CX-P principal/integrator; post-independent-freeze internal integration",
+  "critical_review_and_reconciliation_ref": "06_Review/UM_RTTT_CX_INTERNAL_RECONCILIATION.md",
+  "observed_audio_details": "NOT_INSPECTED",
+  "external_context_ids": [],
+  "source_limitations": [
+    "No native audio or synchronized continuous AV",
+    "OCR not globally authenticated",
+    "Selected stills do not establish movement or duration",
+    "Character statement is not objective truth of its content"
+  ]
+}
 ```
 
-Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
-
-## Claim schema
-
-Allocate stable team-local IDs `RTTT-BD-CX-CLM0001` or `RTTT-BD-GM-CLM0001`, incrementing without reuse. The original `RTTT-CLM...` pattern is retained as historical schema provenance, not a shared independent-team counter. A claim must name its subject and scope clearly enough to be challenged. Split a compound claim when separate propositions require different evidence. The following is an **unallocated template**, not a first claim.
-
-```yaml
-claim_id: TEMPLATE_UNALLOCATED
-claim_version: 1
-proposition: TEMPLATE_PRECISE_NAMED_SUBJECT
-epistemic_state: TEMPLATE_GROUNDED_INTERPRETATION_OR_TENTATIVE_HYPOTHESIS
-scope: TEMPLATE_FILM_INTERVAL_OR_CHECKPOINT_BOUNDARY
-source_editions: []
-supporting_observation_ids: []
-reasoning_from_observation_to_interpretation: TEMPLATE
-counterevidence_observation_ids: []
-strongest_alternative_readings: []
-disconfirmation_test: TEMPLATE
-missing_evidence_and_channel_obligations: []
-confidence: TEMPLATE_HIGH_MODERATE_LOW_UNASSESSABLE
-confidence_rationale: TEMPLATE
-related_character_state_ids: []
-related_relationship_state_ids: []
-related_race_ids: []
-related_hypothesis_ids: []
-external_context_ids: []
-depends_on_claim_ids: []
-affected_film_reading_or_synthesis_paths: []
-independent_contribution_refs: []
-critical_review_ref: TEMPLATE
-integrator_disposition_and_reason: TEMPLATE
-current_transition: OPEN
-record_state: DRAFT
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0001",
+  "claim_version": 1,
+  "proposition": "The film distinguishes relational support from a felt debt that can make one’s own desire illegitimate.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0113",
+    "RTTT-BD-CX-OBS0115",
+    "RTTT-BD-CX-OBS0127",
+    "RTTT-BD-CX-OBS0129",
+    "RTTT-BD-CX-OBS0130",
+    "RTTT-BD-CX-OBS0136",
+    "RTTT-BD-CX-OBS0138",
+    "RTTT-BD-CX-OBS0140",
+    "RTTT-BD-CX-OBS0148",
+    "RTTT-BD-CX-OBS0150"
+  ],
+  "reasoning_from_observation_to_interpretation": "The film distinguishes relational support from a felt debt that can make one’s own desire illegitimate. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "The final win also fulfills sporting ambition; not all support is benignly received.",
+  "strongest_alternative_readings": [
+    "A conventional perseverance sports plot explains the result but not the opening win, distressed winner and post-recovery loss."
+  ],
+  "disconfirmation_test": "Test each runner separately and retain actual victory hopes; no universal doctrine inferred.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_TEXTUAL_DRAMATIC_ARGUMENT",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0001",
+    "RTTT-HYP0002",
+    "RTTT-HYP0003",
+    "RTTT-HYP0005",
+    "RTTT-HYP0010",
+    "RTTT-HYP0019",
+    "RTTT-HYP0021"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
 ```
 
-`HIGH` requires specific convergent evidence, an adequate inspected channel and a considered alternative; `MODERATE` retains a material plausible competitor; `LOW` has limited support or unresolved ambiguity; `UNASSESSABLE` lacks the needed evidence. State exactly what the confidence evaluates. Agreement between models does not increase confidence without independent source observations.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0002",
+  "claim_version": 1,
+  "proposition": "Top Road’s opening victory prevents describing her as an athlete who has never won.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0114",
+    "RTTT-BD-CX-OBS0120",
+    "RTTT-BD-CX-OBS0126",
+    "RTTT-BD-CX-OBS0128",
+    "RTTT-BD-CX-OBS0140",
+    "RTTT-BD-CX-OBS0149"
+  ],
+  "reasoning_from_observation_to_interpretation": "Top Road’s opening victory prevents describing her as an athlete who has never won. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "The later first classic title remains a real unmet ambition.",
+  "strongest_alternative_readings": [
+    "A first-classic-victory arc is valid if distinguished from first-ever victory."
+  ],
+  "disconfirmation_test": "Disconfirm only with source identification error; history does not bind the film.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0002",
+    "RTTT-HYP0004",
+    "RTTT-HYP0019"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-## Epistemic boundaries
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0003",
+  "claim_version": 1,
+  "proposition": "Top Road’s useful ordinary conduct and adaptive courtesy distinguish her beyond a victory/effort emblem.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0115",
+    "RTTT-BD-CX-OBS0116",
+    "RTTT-BD-CX-OBS0117",
+    "RTTT-BD-CX-OBS0132",
+    "RTTT-BD-CX-OBS0135"
+  ],
+  "reasoning_from_observation_to_interpretation": "Top Road’s useful ordinary conduct and adaptive courtesy distinguish her beyond a victory/effort emblem. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "A helpful act does not establish inability to refuse; role expectations also explain courtesy.",
+  "strongest_alternative_readings": [
+    "Situational school/coaching norms rather than a pervasive helping trait."
+  ],
+  "disconfirmation_test": "Seek contextual variation, refusal and address-specific forms; preserve one-act limits.",
+  "confidence": "MODERATE",
+  "confidence_scope": "MODERATE_FOR_GENERALIZATION_HIGH_FOR_ACTS",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0003",
+    "RTTT-HYP0023"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-Use these six states consistently: `VERIFIED_PRODUCTION_FACT`, `PRIMARY_SOURCE_OBSERVATION`, `GROUNDED_INTERPRETATION`, `TENTATIVE_HYPOTHESIS`, `EXTERNAL_CONTEXTUAL_FACT`, `UNVERIFIED_UNAVAILABLE`. Production facts belong in the production metadata, observations in their ledger, and external facts in identified context records. The claim ledger links those records without merging their authority.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0004",
+  "claim_version": 1,
+  "proposition": "Top Road’s felt requirement to repay support exceeds what particular supporters and Okita explicitly demand.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0115",
+    "RTTT-BD-CX-OBS0121",
+    "RTTT-BD-CX-OBS0131",
+    "RTTT-BD-CX-OBS0132",
+    "RTTT-BD-CX-OBS0136",
+    "RTTT-BD-CX-OBS0138",
+    "RTTT-BD-CX-OBS0153"
+  ],
+  "reasoning_from_observation_to_interpretation": "Top Road’s felt requirement to repay support exceeds what particular supporters and Okita explicitly demand. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Actual absolute win predictions exist and can pressure; she desires titles herself.",
+  "strongest_alternative_readings": [
+    "A wholly external coercion account or an unrelated slump alone."
+  ],
+  "disconfirmation_test": "Compare her self-judgment with rest instructions, voluntary banner and regard after defeat.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_WITH_NAMED_INTERLOCUTOR_SCOPE",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0003",
+    "RTTT-HYP0004"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-An interpretation's support must cite observation IDs and recoverable locators, not a film title alone. Separate what a character says, what she does, another person's attribution and the analyst's explanation. A historical race result can contextualize adaptation but cannot prove that the anime depicts the same outcome, framing or intention. A production interview can support a statement about the interviewee's explanation; it does not replace inspecting the scene. A translation issue stays visible until Japanese wording is checked.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0005",
+  "claim_version": 1,
+  "proposition": "Okita offers support through losing and explains his wish to support through identity and persistence.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0117",
+    "RTTT-BD-CX-OBS0129",
+    "RTTT-BD-CX-OBS0136",
+    "RTTT-BD-CX-OBS0137",
+    "RTTT-BD-CX-OBS0154",
+    "RTTT-BD-CX-OBS0155"
+  ],
+  "reasoning_from_observation_to_interpretation": "Okita offers support through losing and explains his wish to support through identity and persistence. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Neither unrestricted approval of every future choice nor threatened withdrawal if she stops is established; causal explanation is not an explicit eligibility condition.",
+  "strongest_alternative_readings": [
+    "Unconditional acceptance in all possible conduct, or simple authoritarian pressure."
+  ],
+  "disconfirmation_test": "Do not infer hidden withdrawal; keep identity and persistence clauses together.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_QUALIFIED_TEXTUAL_ACCOUNT",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0003",
+    "RTTT-HYP0004",
+    "RTTT-HYP0009"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-## Revision history
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0006",
+  "claim_version": 1,
+  "proposition": "Top Road’s changed response to an intervening loss is evidence of development before the culminating win.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0138",
+    "RTTT-BD-CX-OBS0140",
+    "RTTT-BD-CX-OBS0149"
+  ],
+  "reasoning_from_observation_to_interpretation": "Top Road’s changed response to an intervening loss is evidence of development before the culminating win. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Frustration persists; no permanent cure or single causal intervention proven.",
+  "strongest_alternative_readings": [
+    "Recovery only exists because she later wins."
+  ],
+  "disconfirmation_test": "Test GII aftermath against Derby aftermath; reject immediate moral-cure-to-win causality.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_LOCAL_CHANGE",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0002",
+    "RTTT-HYP0003",
+    "RTTT-HYP0004",
+    "RTTT-HYP0019"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-Preserve every formulation and its source/knowledge boundary. Append a revision event rather than erasing the earlier argument. Each event records date, author role, old/new version, transition, triggering observation or correction, counterevidence, rationale and affected downstream artifacts. No transition discards the original evidence trail.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0007",
+  "claim_version": 1,
+  "proposition": "Top Road appropriates personally recognizable running through consultation and timing, not rejection of all tactics or others.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0141",
+    "RTTT-BD-CX-OBS0142",
+    "RTTT-BD-CX-OBS0145",
+    "RTTT-BD-CX-OBS0147",
+    "RTTT-BD-CX-OBS0149"
+  ],
+  "reasoning_from_observation_to_interpretation": "Top Road appropriates personally recognizable running through consultation and timing, not rejection of all tactics or others. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Okita’s alternative is reasoned; preferred style is not universally optimal.",
+  "strongest_alternative_readings": [
+    "Anti-tactical purity or passive compliance; either erases explicit negotiation."
+  ],
+  "disconfirmation_test": "Continuous race execution remains REQUIRED before biomechanical/tactical-success claims.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_DECLARED_CHOICE_MODERATE_FOR_FUNCTION",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0001",
+    "RTTT-HYP0002",
+    "RTTT-HYP0012",
+    "RTTT-HYP0019"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-| Transition | Meaning |
-|---|---|
-| `OPEN` | An explicit unsettled question, evidence gap or unresolved contest |
-| `PRESERVE` | Reassessed formulation remains supported within the same bounds |
-| `STRENGTHEN` | New evidence increases support without changing the central proposition |
-| `REVISE` | Proposition or material scope changes; retain the previous version |
-| `DOWNGRADE` | Confidence or permitted scope decreases |
-| `REJECT` | Evidence no longer supports the proposition; retain it for audit |
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0008",
+  "claim_version": 1,
+  "proposition": "Vega’s debt/sacrifice account is her represented certainty, not objective culpability or prenatal consent.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0119",
+    "RTTT-BD-CX-OBS0123",
+    "RTTT-BD-CX-OBS0139"
+  ],
+  "reasoning_from_observation_to_interpretation": "Vega’s debt/sacrifice account is her represented certainty, not objective culpability or prenatal consent. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Stylized imagery gives the absent-other relation force; ontology cannot be dismissed.",
+  "strongest_alternative_readings": [
+    "A literal metaphysical world-rule or an externally imposed debt."
+  ],
+  "disconfirmation_test": "Seek explicit independent narrator confirmation; do not import franchise history or diagnosis.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_EPISTEMIC_BOUNDARY",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0005",
+    "RTTT-HYP0006",
+    "RTTT-HYP0019"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-Use `record_state` values `DRAFT`, `ACCEPTED`, `DISPUTED` and `WITHDRAWN` to distinguish review standing from the interpretive transition. Rejection is not deletion. A corrected locator need not change an interpretation, while a stronger argument need not alter the original observation. Mark dependent claims for review whenever a premise changes; update each downstream artifact through targeted edits or a recorded erratum if frozen.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0009",
+  "claim_version": 1,
+  "proposition": "Vega experiences actual pleasure and particular rival-directed desire alongside atonement.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0124",
+    "RTTT-BD-CX-OBS0127",
+    "RTTT-BD-CX-OBS0130",
+    "RTTT-BD-CX-OBS0148"
+  ],
+  "reasoning_from_observation_to_interpretation": "Vega experiences actual pleasure and particular rival-directed desire alongside atonement. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Joy is later recoded as guilt; not an irreversible conversion.",
+  "strongest_alternative_readings": [
+    "She is incapable of enjoying racing, or winning automatically liberates her."
+  ],
+  "disconfirmation_test": "Compare must/want wording with postwin self-report and late wish to run.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0001",
+    "RTTT-HYP0002",
+    "RTTT-HYP0005",
+    "RTTT-HYP0007",
+    "RTTT-HYP0010"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-## Independent review and synthesis
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0010",
+  "claim_version": 1,
+  "proposition": "Sister-labelled approval differs from Vega’s punitive interpretation of an unfinished leg deadline.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0134",
+    "RTTT-BD-CX-OBS0139",
+    "RTTT-BD-CX-OBS0148",
+    "RTTT-BD-CX-OBS0159",
+    "RTTT-BD-CX-OBS0160"
+  ],
+  "reasoning_from_observation_to_interpretation": "Sister-labelled approval differs from Vega’s punitive interpretation of an unfinished leg deadline. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Pain remains real as self-report; negative exam does not diagnose or disprove it.",
+  "strongest_alternative_readings": [
+    "The sister simply demands self-destruction; or the scene proves medical cure."
+  ],
+  "disconfirmation_test": "Qualified AV needed for voice/overlap/ontology claims; preserve actual positive wording.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_WORDING_OPEN_FOR_ONTOLOGY",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0005",
+    "RTTT-HYP0006",
+    "RTTT-HYP0014",
+    "RTTT-HYP0019"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-The film transaction record retains the principal, independent source-aware specialist and critical reviewer contributions, their source frontiers, disagreement and the integrator's acceptance/revision/rejection/defer decisions. Reviewers inspect the actual evidence channels their objections concern. A reviewer receiving only the principal's conclusions cannot supply independent source corroboration.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0011",
+  "claim_version": 1,
+  "proposition": "Vega’s exit permits continuing races and remembered love to coexist without proving permanent healing.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0148",
+    "RTTT-BD-CX-OBS0150",
+    "RTTT-BD-CX-OBS0160",
+    "RTTT-BD-CX-OBS0161"
+  ],
+  "reasoning_from_observation_to_interpretation": "Vega’s exit permits continuing races and remembered love to coexist without proving permanent healing. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Address to sister remains; exact physical fate transaction is unresolved.",
+  "strongest_alternative_readings": [
+    "Recovery requires forgetting or is objectively repaired injury."
+  ],
+  "disconfirmation_test": "Track later gratitude/continuation; no later source or clinical prognosis imported.",
+  "confidence": "MODERATE",
+  "confidence_scope": "MODERATE_TO_HIGH_FOR_LOCAL_EXIT",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0005",
+    "RTTT-HYP0006",
+    "RTTT-HYP0007"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-Only claims accepted through separately authorized cross-model reconciliation, with satisfied channel obligations, may feed final synthesis. Team-internal adoption and a noncurrent freeze leave that gate pending. Open disputes and unresolved tests remain visible in synthesis readiness. Do not represent a frozen prospective hypothesis as something the analyst already knew before its later adjudication.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0012",
+  "claim_version": 1,
+  "proposition": "Opera O’s theatrical ambition includes practical consideration and worthy rivals without requiring a concealed wound.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0118",
+    "RTTT-BD-CX-OBS0122",
+    "RTTT-BD-CX-OBS0142",
+    "RTTT-BD-CX-OBS0146",
+    "RTTT-BD-CX-OBS0150"
+  ],
+  "reasoning_from_observation_to_interpretation": "Opera O’s theatrical ambition includes practical consideration and worthy rivals without requiring a concealed wound. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Self-display/comedy and competitive interest remain; fatigue is not doubt. The private nighttime disturbance is a real counterexample to effortless invulnerability (P:0022; L:0053-L; CS0008-L), with cause and dream content unresolved.",
+  "strongest_alternative_readings": [
+    "Invulnerable self-sufficient narcissism or secret insecurity as necessary explanation."
+  ],
+  "disconfirmation_test": "Retain explicit denial of doubt; compare ordinary acts and addressed future for Doto.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_BEHAVIOR_MODERATE_FOR_FUNCTION",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0001",
+    "RTTT-HYP0008",
+    "RTTT-HYP0009",
+    "RTTT-HYP0023"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-## Working claim records
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0013",
+  "claim_version": 1,
+  "proposition": "The Top Road→Vega and Vega→Top Road relation develops asymmetrically; rivalry and recognition can coexist with refusal.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0116",
+    "RTTT-BD-CX-OBS0124",
+    "RTTT-BD-CX-OBS0125",
+    "RTTT-BD-CX-OBS0127",
+    "RTTT-BD-CX-OBS0143",
+    "RTTT-BD-CX-OBS0144",
+    "RTTT-BD-CX-OBS0150",
+    "RTTT-BD-CX-OBS0156",
+    "RTTT-BD-CX-OBS0157",
+    "RTTT-BD-CX-OBS0162"
+  ],
+  "reasoning_from_observation_to_interpretation": "The Top Road→Vega and Vega→Top Road relation develops asymmetrically; rivalry and recognition can coexist with refusal. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Vega genuinely refuses; pursuit after refusal is not agreement.",
+  "strongest_alternative_readings": [
+    "Automatic mutual friendship, romantic exclusivity or uninterrupted reciprocity."
+  ],
+  "disconfirmation_test": "Require directed evidence and horizon; special rivalry alone cannot identify romantic exclusivity.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_PROCESS_OPEN_FOR_ROMANTIC_CLASSIFICATION",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0007",
+    "RTTT-HYP0010",
+    "RTTT-HYP0011"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
 
-None. No claim is implied by the research prompts, character roster, race categories or template wording.
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0014",
+  "claim_version": 1,
+  "proposition": "Repeated hands/contact form a revisable relational chain rather than proving acceptance whenever bodies touch.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0116",
+    "RTTT-BD-CX-OBS0132",
+    "RTTT-BD-CX-OBS0137",
+    "RTTT-BD-CX-OBS0143",
+    "RTTT-BD-CX-OBS0144",
+    "RTTT-BD-CX-OBS0148",
+    "RTTT-BD-CX-OBS0150",
+    "RTTT-BD-CX-OBS0155",
+    "RTTT-BD-CX-OBS0157",
+    "RTTT-BD-CX-OBS0160",
+    "RTTT-BD-CX-OBS0162"
+  ],
+  "reasoning_from_observation_to_interpretation": "Repeated hands/contact form a revisable relational chain rather than proving acceptance whenever bodies touch. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Ordinary gesture legibility and common animation convention explain some recurrence.",
+  "strongest_alternative_readings": [
+    "Touch always equals cure/consent; fists always equal strain."
+  ],
+  "disconfirmation_test": "Actual gesture force/release/rhythm requires AV; include courtyard refusal as adverse case.",
+  "confidence": "MODERATE",
+  "confidence_scope": "MODERATE_FOR_MOTIF_HIGH_FOR_NEGATIVE_CASE",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0010",
+    "RTTT-HYP0011",
+    "RTTT-HYP0016",
+    "RTTT-HYP0022"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
+
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0015",
+  "claim_version": 1,
+  "proposition": "Food, drink, notes, gifts, photographs and ordinary help give support practical texture, with bounded preference inference.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0116",
+    "RTTT-BD-CX-OBS0122",
+    "RTTT-BD-CX-OBS0132",
+    "RTTT-BD-CX-OBS0133",
+    "RTTT-BD-CX-OBS0135",
+    "RTTT-BD-CX-OBS0138",
+    "RTTT-BD-CX-OBS0150",
+    "RTTT-BD-CX-OBS0153"
+  ],
+  "reasoning_from_observation_to_interpretation": "Food, drink, notes, gifts, photographs and ordinary help give support practical texture, with bounded preference inference. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Food comedy and mundane prop use are real; isolated acts do not make stable traits.",
+  "strongest_alternative_readings": [
+    "Every object is a therapeutic symbol or every solitary act a symptom."
+  ],
+  "disconfirmation_test": "Check the eaten plate/one carrot, star-mug liquid unknown, failed/shared photo contexts.",
+  "confidence": "MODERATE",
+  "confidence_scope": "MODERATE_FOR_PATTERN_HIGH_FOR_LOCAL_ACTS",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0003",
+    "RTTT-HYP0016",
+    "RTTT-HYP0023"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
+
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0016",
+  "claim_version": 1,
+  "proposition": "Feature source order and unequal focal access recontextualize early beliefs without making characters omniscient.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0113",
+    "RTTT-BD-CX-OBS0123",
+    "RTTT-BD-CX-OBS0134",
+    "RTTT-BD-CX-OBS0139",
+    "RTTT-BD-CX-OBS0141",
+    "RTTT-BD-CX-OBS0145",
+    "RTTT-BD-CX-OBS0151",
+    "RTTT-BD-CX-OBS0152",
+    "RTTT-BD-CX-OBS0154",
+    "RTTT-BD-CX-OBS0156"
+  ],
+  "reasoning_from_observation_to_interpretation": "Feature source order and unequal focal access recontextualize early beliefs without making characters omniscient. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Retrospective reading can backfill knowledge; known history is quarantined.",
+  "strongest_alternative_readings": [
+    "Inherited episode divisions or a symmetrical three-trauma scheme."
+  ],
+  "disconfirmation_test": "Preserve frozen frontiers; check viewer versus rival access and withheld office request.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_SEQUENCE_ORDER_PARTIAL_FOR_EDITING",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0019",
+    "RTTT-HYP0021"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
+
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0017",
+  "claim_version": 1,
+  "proposition": "Light, water and stars work through changing relations and counterexamples rather than a fixed death/life code.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0124",
+    "RTTT-BD-CX-OBS0143",
+    "RTTT-BD-CX-OBS0148",
+    "RTTT-BD-CX-OBS0151",
+    "RTTT-BD-CX-OBS0154",
+    "RTTT-BD-CX-OBS0156",
+    "RTTT-BD-CX-OBS0159",
+    "RTTT-BD-CX-OBS0160",
+    "RTTT-BD-CX-OBS0161",
+    "RTTT-BD-CX-OBS0165"
+  ],
+  "reasoning_from_observation_to_interpretation": "Light, water and stars work through changing relations and counterexamples rather than a fixed death/life code. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Bright beach extra practice, practical star stationery and manufactured stage stars oppose fixed coding.",
+  "strongest_alternative_readings": [
+    "Simple dark illness/bright healing dictionary; conventional scenic composition."
+  ],
+  "disconfirmation_test": "Exact color equivalence and transitions need verified rendering/AV; claim only available patterns.",
+  "confidence": "MODERATE",
+  "confidence_scope": "MODERATE",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0006",
+    "RTTT-HYP0016",
+    "RTTT-HYP0022"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
+
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0018",
+  "claim_version": 1,
+  "proposition": "Race dramaturgy combines chosen meanings with contingent positions, other challengers and reported obstruction.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0114",
+    "RTTT-BD-CX-OBS0120",
+    "RTTT-BD-CX-OBS0126",
+    "RTTT-BD-CX-OBS0128",
+    "RTTT-BD-CX-OBS0140",
+    "RTTT-BD-CX-OBS0141",
+    "RTTT-BD-CX-OBS0147",
+    "RTTT-BD-CX-OBS0149",
+    "RTTT-BD-CX-OBS0158"
+  ],
+  "reasoning_from_observation_to_interpretation": "Race dramaturgy combines chosen meanings with contingent positions, other challengers and reported obstruction. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Commentary is not direct kinematic verification; full finishing orders often unresolved.",
+  "strongest_alternative_readings": [
+    "Results transparently rank emotional health or selfhood makes timing irrelevant."
+  ],
+  "disconfirmation_test": "Verify each race separately through continuous AV; preserve race-specific bib bindings.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_CAPTIONED_CONTINGENCY_PARTIAL_FOR_MOTION",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0001",
+    "RTTT-HYP0002",
+    "RTTT-HYP0012",
+    "RTTT-HYP0013",
+    "RTTT-HYP0014",
+    "RTTT-HYP0021"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
+
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0019",
+  "claim_version": 1,
+  "proposition": "The ending extends beyond the win into individual presence within a shared future spectacle, retaining winner-centered asymmetry.",
+  "epistemic_state": "GROUNDED_INTERPRETATION",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0150",
+    "RTTT-BD-CX-OBS0151",
+    "RTTT-BD-CX-OBS0162",
+    "RTTT-BD-CX-OBS0163",
+    "RTTT-BD-CX-OBS0164",
+    "RTTT-BD-CX-OBS0165"
+  ],
+  "reasoning_from_observation_to_interpretation": "The ending extends beyond the win into individual presence within a shared future spectacle, retaining winner-centered asymmetry. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "Conventional performance coda/genre address competes with relational payoff; no equality of emphasis proved.",
+  "strongest_alternative_readings": [
+    "A purely private cure or a homogeneous trio; lyrics prove private thought."
+  ],
+  "disconfirmation_test": "Inspect stage framing and checked lexical resonance; singing/music/choreography stay REQUIRED gaps.",
+  "confidence": "MODERATE",
+  "confidence_scope": "MODERATE_FOR_FORM_HIGH_FOR_EVENT_ORDER",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0010",
+    "RTTT-HYP0016",
+    "RTTT-HYP0017",
+    "RTTT-HYP0021",
+    "RTTT-HYP0022"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "PRESERVE",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "QUALIFIED"
+}
+```
+
+```json
+{
+  "claim_id": "RTTT-BD-CX-CLM0020",
+  "claim_version": 1,
+  "proposition": "This package’s supported text/still argument is materially incomplete for auditory, temporal and synchronized AV responsibilities.",
+  "epistemic_state": "UNVERIFIED_UNAVAILABLE",
+  "scope": "Whole RTTT_FILM_BD with local temporal/knowledge limits in supporting records",
+  "supporting_observation_ids": [
+    "RTTT-BD-CX-OBS0113",
+    "RTTT-BD-CX-OBS0152"
+  ],
+  "reasoning_from_observation_to_interpretation": "This package’s supported text/still argument is materially incomplete for auditory, temporal and synchronized AV responsibilities. Source-specific argument and event order are developed in 01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md.",
+  "counterevidence_and_rival": "All source-spanning thumbnail/text material and selected tail images were actually inspected.",
+  "strongest_alternative_readings": [
+    "Extraction/metadata/model identity or agreement certifies perception."
+  ],
+  "disconfirmation_test": "Require qualified natural Japanese/music/voice listening and continuous video evidence before stronger claims.",
+  "confidence": "HIGH",
+  "confidence_scope": "HIGH_FOR_DOCUMENTED_CAPABILITY_LIMIT",
+  "confidence_rationale": "Bounded convergence of checked source wording and attributed still observations; independence preserved, votes do not certify truth.",
+  "shared_research_question_ids": [
+    "RTTT-HYP0012",
+    "RTTT-HYP0013",
+    "RTTT-HYP0014",
+    "RTTT-HYP0015",
+    "RTTT-HYP0017",
+    "RTTT-HYP0022"
+  ],
+  "independent_contribution_refs": [
+    "P frozen17captures",
+    "L full independent language/character contribution",
+    "V full independent form/racing contribution",
+    "R independent diagnostic observations"
+  ],
+  "critical_review_ref": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md; internal reconciliation item map",
+  "integrator_disposition_and_reason": "ADOPT_QUALIFIED for supported TEXT/STILL scope; distinct critic and integrator dispositions preserve rivals, corrections and required missing-channel obligations. CLM0020 remains OPEN for stronger AV completion.",
+  "current_transition": "OPEN",
+  "missing_evidence_and_channel_obligations": [
+    "Qualified sound/voice/music and continuous AV for stronger performance/temporal assertions; see required queue"
+  ],
+  "affected_film_reading_or_synthesis_paths": [
+    "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md"
+  ],
+  "record_state": "DRAFT",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "team_review_state": "OPEN"
+}
+```
+
+## Rejected generalizations retained for audit
+
+These are retrospective disconfirmation tests, not forecasts invented before source exposure: two consecutive Top Road second places (Satsuki is explicitly third); recovery causes the next victory (GII loss intervenes); all support is coercion; Opera O has no effort or need for others; sister objectively demands punishment; pain must be fabricated after a negative exam; joined hands prove consent; fixed light/dark code; romantic exclusivity established by foremost rivalry; all frame-derived race timing/music claims. Each is rejected or kept OPEN at its actual evidence threshold in the corresponding claim and review record. Original checkpoint hypotheses remain unchanged.
