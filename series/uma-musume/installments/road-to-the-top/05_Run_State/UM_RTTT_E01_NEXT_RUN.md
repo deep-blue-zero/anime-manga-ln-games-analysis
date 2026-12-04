@@ -5,7 +5,7 @@ artifact_type: next_run_plan
 series: uma-musume
 installment: road-to-the-top
 generation: V1
-version: "1.0"
+version: "1.1"
 status: historical_legacy
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 source_boundary: "Bootstrap only; no admitted narrative or accepted episode readings"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 ---
 
 # Proposed E01 next run
