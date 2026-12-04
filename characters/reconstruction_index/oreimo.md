@@ -6,53 +6,6 @@ Recorded assessments of subjects in the `oreimo` namespace of the [Character Rec
 
 ## Recorded assessments
 
-### Subject `oreimo:goko-ruri@original-light-novels`
-
-- Registry file: [`characters/reconstruction_capabilities/oreimo/goko-ruri@original-light-novels.jsonl`](../reconstruction_capabilities/oreimo/goko-ruri@original-light-novels.jsonl)
-
-<a id="oreimo-goko-ruri-original-light-novels-v1-core-deep-dive-20261204-01"></a>
-
-#### Assessment `oreimo-goko-ruri-original-light-novels-v1-core-deep-dive-20261204-01`
-
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
-- Entity: `oreimo:goko-ruri`
-- Scope: continuity `oreimo-original-light-novels`
-- Source boundary: Only the one reviewed item curated on oreimo:goko-ruri@original-light-novels at basis\_commit: the canonical V1 core-cast monograph series/oreimo/V1 Analysis/04 Character Deep Dives/OREIMO\_CORE\_CHARACTER\_DEEP\_DIVE.md \(status canonical, empty supersession arrays, veto false\), which covers the twelve original Japanese light novels and is, by its own front matter, a verbatim extraction of one assistant response \(turn 36\) from an exported chat transcript. The evaluator read its front matter, scope and character-system thesis, the whole Gokō Ruri / Kuroneko section IV \(sections 1-10\), every other passage naming her \(Kyousuke II.2 on narrator reliability, II.4 on her critique of his helping, II.7 on their relationship; Kirino III.4, III.7 and III.8; Saori VII.4-5; Sakura IX.3; the Hinata and Tamaki Gokō mirror in XI\), sections XII-XIV, the final verdict and the export-validation footer. The sequential volume readings and the full-series synthesis, which discuss her, are not curated on this subject and were not used as evidence; the monograph's references to the full-series synthesis resolve to 'historical external conversation reference unavailable in Git'. No primary-source inspection and no anime.
-- Temporal boundary: Light novels V01-V12 as summarized by the monograph, with no volume, chapter or page locator for any Ruri claim. Her states are given only in relative order: isolation at school before Kyousuke, friendship with Kirino through informed antagonism, work and romance with Kyousuke with a direct confession, the Destiny Record that plans the romance and its breakup, her withdrawal before hearing his answer, and the creative relationship with Sena that continues without him. The monograph's one inline citation for this section \(end of IV.6\) is an unreadable encoded fragment. Locators are section numbers of the monograph.
-- Basis commit: `719b42d82fd73d611b2a92ff83f0147a0e39a18f`
-- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `15583e9f980119ca71435e20e97ba0e34c3653855876543b2208416a2cd1766c`
-- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
-- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_ASSESSED; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
-  - `DIALOGUE` condition: Output is illustrative register, never quotation.
-  - `DIALOGUE` condition: Embarrassing or tender content is carried through her aesthetic vocabulary \(curse, contract, destiny, darkness, reincarnation, other worlds\) while still conveying the plain feeling, as IV.2 describes.
-  - `DIALOGUE` condition: Toward Kirino, dispute of taste and acknowledged envy; toward Kyousuke, direct critique when he would replace or rescue her.
-  - `DIALOGUE` condition: No Japanese beyond それはそれよ is claimed as source-supported, and the domestic register with her sisters is not modeled.
-  - `CROSS_SCENARIO` condition: Chronology is stated by relative order only: after her friendship with Kirino and her work with Kyousuke are established, either before the Destiny Record or after the breakup, named explicitly.
-  - `CROSS_SCENARIO` condition: The interlocutor is Kirino or Kyousuke; any other interlocutor is a separate, lower-confidence condition limited to the persona rule.
-  - `CROSS_SCENARIO` condition: The situation is creative rivalry, or uncertainty about another person's feelings in a relationship she values.
-  - `CROSS_SCENARIO` condition: Whether she answers directly or designs a scenario to control the outcome is output as an open fork, with withdrawal before an irreducible answer as a possible branch.
-  - `CROSS_SCENARIO` condition: Envy may be expressed but is not converted into taking another person's work.
-  - `CROSS_SCENARIO` bounds: chronology Within light novels V01-V12 by the monograph's relative order only: after the Kirino friendship and Kyousuke collaboration form, and either before the Destiny Record or after its breakup, stated in the prompt.; interlocutor Kirino as rival-friend who knows her otaku self, or Kyousuke as collaborator and romantic partner; transfer to Saori, Sena or a new acquaintance is a separate, lower-confidence condition.; settings School, otaku-community and creative-work settings of the novels; No invented canonical event presented as source; No domestic scene with Hinata or Tamaki beyond the listed traits; No anime staging or voice performance
-  - `ETHICAL_DELIBERATION` condition: The dilemma is benefiting from a rival's loss or misfortune, or winning a relationship without the other parties' informed choice.
-  - `ETHICAL_DELIBERATION` condition: Default output preserves the IV.4 pattern: the resentment is admitted and the unfair act is refused.
-  - `ETHICAL_DELIBERATION` condition: Her failure mode, designing a scenario that steers others to a chosen truth, is a live branch when her own romantic uncertainty is at stake.
-  - `ETHICAL_DELIBERATION` condition: No general moral theory outside these attachment and authorship conflicts is attributed to her.
-  - `ROMANCE_RELATIONSHIP` condition: Only the Kyousuke relationship as the monograph describes it: direct confession, reciprocal development, respect for responsibility and family integration.
-  - `ROMANCE_RELATIONSHIP` condition: Her plan-and-author response to an unresolved triangle, and withdrawal before a possibly rejecting answer, remain live branches rather than being smoothed away.
-  - `ROMANCE_RELATIONSHIP` condition: No located canonical scene, line or date is invented, and the ending is not retrojected as inevitable.
-- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` E
-- Known limits:
-  - `claims-unlocated` (evidence-backed limitation): No Ruri claim carries a volume, chapter or page locator; the section's one inline citation is an unreadable encoded fragment and its cited full-series synthesis is marked unavailable in Git.
-  - `creative-and-sena-work-unanalyzed` (evidence gap): Her game and art work, including the creative relationship with Sena, is named but not analyzed as behavior in the curated evidence.
-  - `honesty-versus-authorship-undecided` (evidence-backed limitation): The monograph gives both her direct confession and critiques of Kyousuke and the Destiny Record's attempt to author the romance, its breakup and his choice; it does not establish what decides between them, or why she withdraws before the answer.
-  - `interior-through-narrator` (evidence-backed limitation): Her interior is inferred through Kyousuke's first-person narration, which the same document calls outwardly sharp and inwardly delayed, and her sisters are said to reveal a Ruri his original perspective lacks.
-  - `no-quoted-speech` (evidence gap): Only one Ruri phrase \(それはそれよ\) is curated, so wording, address terms and sentence-final forms are not source-constrained.
-  - `persona-not-pomposity` (evidence-backed limitation): Her chūnibyō language is authored emotional technology; a model that renders it as mere pomposity or random eccentricity contradicts the evidence.
-  - `transcript-extraction-provenance` (evidence-backed limitation): The curated item is a verbatim extraction of one assistant response from an exported chat transcript; it is interpretive synthesis, not a located reading.
-- Evidence at basis commit:
-  - [`oreimo:goko-ruri@original-light-novels#oreimo-core-character-deep-dive`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/719b42d82fd73d611b2a92ff83f0147a0e39a18f/series/oreimo/V1%20Analysis/04%20Character%20Deep%20Dives/OREIMO_CORE_CHARACTER_DEEP_DIVE.md)
-
 ### Subject `oreimo:kosaka-kirino@original-light-novels`
 
 - Registry file: [`characters/reconstruction_capabilities/oreimo/kosaka-kirino@original-light-novels.jsonl`](../reconstruction_capabilities/oreimo/kosaka-kirino@original-light-novels.jsonl)
