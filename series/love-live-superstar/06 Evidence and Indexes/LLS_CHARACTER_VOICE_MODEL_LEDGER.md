@@ -769,6 +769,9 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 ## S1E08 voice updates
 
+**Accepted V2.4 audit/reconciliation:** [S1E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E08_GPT_AUDIT_RECONCILIATION_V2_4.md) and [LLS-CR-0563–0668](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e08-accepted-source-specific-records). Current source-bounded formulations below govern this episode; older process labels remain historical. Exact recipient, particle, timing and authority limits remain explicit.
+
+
 ### Shibuya Kanon
 
 #### Conviction plus source-verification language
@@ -777,16 +780,19 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - `私 確かめたい` moves directly from disagreement to verification.
 - **Voice rule:** Kanon's epistemic-care mode can combine strong felt inconsistency with an explicit demand for evidence rather than a categorical claim about another person's inner state.
 
+- **Actor/source version boundary:** The returned unnamed silver/white-haired, side-bun, red-eyed girl is mapped to Chisato through the already-frozen current visual identity (including F000791 far-left Chisato and F001174 pink-accent identity). The observer did not hear her personal name in A–D; no voice-actor recognition is used. New A-04/Q-A supports Chisato for C119425.19–426.94, against historical JP/voice Kanon; G/principal Chisato remains supported. New B-07/Q-B supports Ren for C194643.87–646.08 through answer→call→offscreen warning voice/spatial continuity, against historical SOUND director. New D-Q2 supports Chisato for C3131094.99–1099.03, against historical SOUND Kanon. Preserve those older native-hearing reports as versioned counterevidence. These are local source-attributed acts, not timeless mediation, discipline or authority laws.
+
+
 #### Public-attention acknowledgment without withdrawal
 
 - At the assembly, `すごい注目されてる` directly registers attention.
-- She nevertheless proceeds with the chosen speech after a measurable low-energy interval (~8.47 s; mixed RMS ~−42.32 dBFS).
+- She proceeds with the chosen speech. Preserve the earlier ~8.47s/−42.32dBFS field as an attributed old-window claim; G's separate reported pause and voice53 windows do not silently verify that exact measurement.
 - Do not rewrite this as confident stage ease; speech and singing remain different tasks.
 
 #### Self-correcting motive language
 
-- `この学校のために… / いや / この場所でつくられた たくさんの想いのために` is a directly attested self-repair.
-- **Model rule:** when an institutional/utilitarian formulation feels insufficient, Kanon can interrupt herself and replace it with more relational language.
+- C306 first states the desire to sing with Ren; `この学校のために… / いや / この場所でつくられた たくさんの想いのために` then supplies a directly attested repair of the reason.
+- **Model rule:** Kanon can interrupt and widen her stated reason. Relational desire and school/inherited-purpose concern can operate together; the repair does not certify an exclusive inner motive.
 - Preserve `想い` as a broad field of feelings/wishes/attachments; English “memories” is narrower.
 
 #### Beginning-oriented self-description
@@ -809,7 +815,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 #### Domain-exception prohibition
 
 - `ただ スクールアイドルは… / スクールアイドルだけはやめてほしいのです` marks school idols as the exceptional prohibited case after she concedes broader shared-festival participation.
-- The ~3.17 s low-energy interval after the first fragment is a formal hinge, not proof of a named emotion.
+- The current cue gap is3.17s (C116end411.93→C117start415.10). Historical finalG/SOUND entry413.00, historical principal425.2 and MUSIC423.2 differ from new A hearing of opening score400–about412, quiet about412–414.5 and strings returning about414.5–415±0.5 near the plea. Preserve broad withdrawal/return and exact old versions; no3.17s mathematical silence, exact entry/step synchronization or named emotion follows. The new excerpt begins400 and does not reinspect the earlier lead-in.
 
 #### Guilt/self-disqualification register
 
@@ -820,6 +826,10 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 - Later `かのんさん` replaces earlier `澁谷さん` in a more affiliative state.
 - Maintain `さん` and Ren's formal grammar; reduced distance does not produce a casual speech collapse.
+
+- **Practice ownership/version bound:** existing G/JP/voice/principal reports and the new incidental D-07/Q3 support Ren C324うれしい→Chisato C325–326 appraisal→Ren C327言い過ぎです. Apply the frozen side-bun identity mapping, not a supposedly heard personal name. LC initial N18 Kanon was a current GPT interpretation and is corrected as such, not an equal-weight auditory counter-report. Printed C325入って remains distinct from the new heard入った. No first/only bare-form, uniquely Keke-caused safety or general intimacy law follows.
+- **Contextual forms:** `母` commonly explains family history; `お母様` occurs in invocation/emotional address, including public assembly, so the distinction is not a strict public/private split. Reported `のですか`→`んですか` remains polite `です`; 私→heardわたくし is a reading annotation, not automatically a subtitle error. The reported `つながっていてほしい` describes a desired continuing connected state, not proof of past or future complete harmony.
+
 
 ### Tang Keke
 
@@ -834,35 +844,55 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - This is strong direct evidence for multilingual code-switching under excited affiliative conditions.
 - Do not invent arbitrary Chinese phrases outside attested/contextually warranted modes.
 
+- **Welcome turn/recipient bound:** new D-Q1 corroborates the Chisato/Sumire/Keke speaker sequence and Keke welcome, through voices plus sampled images. Both the first encouragement recipient and omitted 素直 subject/direct-versus-aside addressee remain OPEN. The observer favored Ren from discourse but did not explicitly test the credible Keke-directed alternative supported by frozen Chisato→Keke shoulder contact and Sumire orientation. Preserve that alternative, Ren-directed/aside readings, and the secure overall welcome. No Sumire-reluctance ownership or all-lines-to-Ren finding is adopted.
+
+
 ### Heanna Sumire
 
 #### Future-stage center framing
 
-- `私はセンターをやるのは もっと大きなステージって決めているから` is less wounded/defensive than S1E04 center language.
+- `私はセンターをやるのは もっと大きなステージって決めているから` explicitly preserves a future-stage ambition while assenting here. A less wounded/defensive delivery than S1E04 requires that accepted earlier comparison and the relevant performed evidence.
 - Voice model should permit strategic, future-oriented center claims rather than assuming every center discussion triggers `ったら` escalation.
 
-### Yuigaoka headmistress
+### Yuigaoka 理事長 (director/chair)
 
 #### Public administrative vs private familiar register
 
-- S1E08 explicitly exposes a more casual private/familiar register and includes `もともとはこういう性格なの`.
-- Preserve the contrast with her concise institutional mode from S1E02.
+- S1E08 explicitly presents a more familiar register and `もともとはこういう性格なの`. Attribute the accompanying casual vocal delivery to the existing G/voice observations, retaining the formal earlier windows as a separate comparison.
+- The inherited S1E02 concise-institutional-mode comparison remains an unaccepted earlier-source comparison in this pass; the narrowly accepted E5–E7 packet does not verify it. Retain the current E8 register finding without asserting that earlier vocal contrast.
 - The register switch is evidence of contextual voice variation, not inconsistency.
 
 ## Dual-subtitle pressure notes from S1E08
 
-- `想い` should not be flattened to English “memories”; in the episode it carries wishes, feelings, attachments, inherited aspiration, and relational accumulation.
-- `結` / `結ばれる` forms an explicit lexical architecture across school name, maternal dream, institutional purpose, and final performance language.
-- The paired English insertion of “grudge” around `少なくとも私らには何にも関係ないことだもんね` is stronger/more personalized than the Japanese wording and should not govern character modeling.
-- Some English pairing around comic lines is timing-misaligned; paired-track coverage is high but not evidence of one-to-one cue identity.
-- `自分たちがつくっていく` retains a direct self-agency recurrence with S1E05's `自分たちで` language that English paraphrase can partially obscure.
+- At JP Dialogue 307–309, `この学校のために…` is reformulated with `いや` as `この場所でつくられた　たくさんの想いのために`. The current English cue reads “No, for the sake of all the memories that were made here!” Keep `想い` broader than specifically recollections; the English “memories” is a narrower lexical selection, and “all” is more totalizing than `たくさん`.
+
+- **Separate episode-wide synthesis:** on the existing Japanese/AV review, 想い carries wishes, feelings, attachments, inherited aspiration and relational accumulation. This broader synthesis is not newly verified by the three English comparison windows.
+- `結` / `結ばれる` forms an explicit lexical architecture across school name, maternal dream, institutional purpose, and final performance language. Its related occurrences need not have identical meanings: C177/C187 carry remembered hopes and a practical same-place clue; C255–263 concern the printed name and a school/course community joined through music; C309 broadens to many feelings or wishes formed here; C374–375 use lyric 想い joined on the musical staff. Preserve the semantic network without reducing every token to recollection or silently normalizing C255’s raw text.
+- Current paired text now verifies the English `grudge` comparison: JP Dialogue 151 has `少なくとも私らには何にも関係ないことだもんね`; EN spoken Dialogue 136 reads `At least her grudge doesn't have anything to do with {\i1}us{\i0}.` Japanese has no `grudge` noun and leaves the matter contextual. Treat the English possessive grievance formulation as a translation choice, not Japanese lexical evidence for a character’s motive.
+- The three inspected current English/Japanese contexts establish local translation comparisons and differing segmentation, not whole-episode pairing, semantic coverage, or comic/AV timing. JP Dialogue 148–150 correspond locally to EN spoken Dialogue 135, and JP Dialogue 308–309 to EN spoken Dialogue 281. O’s reported 364 paired Japanese rows out of 404 (`0.90099`) remains a historical statistic with an uninspected alignment method; the same arithmetic also equals the current Japanese `Dial-JP` share and does not establish how O computed it.
+- E8 自分たちがつくっていく marks the producing collective as subject and can be compared with the E5 hosts’ private feedback to Chisato using 自分たちで self-propulsion (C215/C217/C224, accepted witness SHA256be57d1403057127a6613105ec2043f268d33e7050b41fa8b395d9498b65fc7b0). This is a source-language analogy across different owners/scenes, not proof Kanon spoke, heard, learned or consciously resumed the earlier phrase. Current English own-hands preserves self-agency idiomatically while do-it leaves the action generic; no literal hand word occurs in the E8 Japanese.
+
+- **Typed witness:** preserve all 404 nonempty Japanese Dialogue events and five nonempty Comments separately, with exact Text, fields, tags and empty Names. Dialogue styles are 364 `Dial-JP`, 23 `IN8-JP` and 17 `OP-JP`. Separate Japanese-review annotation: Dial-JP includes previewC364, excluded from E8 narrative evidence. Cite current C/E/physical line/clock via the404matched crosswalk; matching text clocks do not calibrate AV. Preserve C084/C109/C207/C255 raw text and place attributed heard alternatives beside it. Do not silently repair C255's unusual `「結」と文字` wording. New E reports two repeated hearings by one observer, favoring a stop-likeと afterむすぶ but preservingと/の uncertainty and no clearly heardいう. 結ぶ is that observer’s phonetic orthography, not a printed witness replacement. Current raw「結」と文字 remains unchanged; this does not establish a subtitle error or authorize naturalizing toの/という. Use a meaning-level paraphrase while lexical certainty remains OPEN.
+
+- **English counts and pairing limit:** the current spoken-English ASS has 353 nonempty Dialogue events and three Comments. It exactly matches the visible `Default` Dialogue plus Comments in the full styled English ASS; the latter has 3,929 Dialogue events, including 354 `Default` records, one with no visible text after override stripping. `353/404 = 0.873762376` and `353/364 = 0.969780220` are source-record count ratios, not verified alignment or semantic-coverage percentages. Keep O’s `0.90099` only as its attributable, method-unverified historical paired-row statistic.
+- **Analytical appendix lineage:** final G’s post-freeze English executive appendix is explicitly derived from the adjudicated Japanese G analysis (original line565). Its English prose is not an independent English-subtitle witness or a new verification of inherited paired-subtitle assertions. The current bounded English-ASS comparisons above retain their separate evidence; the historical0.90099 method is neither explained nor disproved by this appendix.
+
+
 
 ## Acoustic/performance rule additions
 
-- Ren's school-idol exception has a ~3.17 s low-energy hinge after `ただ スクールアイドルは…`; mixed RMS ~−38.24 dBFS, median ~−47.99 dBFS. Call it a marked mixed-track withdrawal, not silence.
-- Kanon's school-assembly attention acknowledgment is followed by ~8.47 s of low-energy mixed track (~−42.32 dBFS RMS) before she continues.
-- Ren's fragmented `最高の… / 思い出…` response after the notebook interpretation is **music-filled**, with gaps roughly −27.5 and −30.0 dBFS; do not describe them as silence.
-- The final chant-to-`Wish Song` boundary is acoustically continuous/active; measured song core is roughly −18.33 dBFS mixed RMS. The performance functions as a continuation of the collective declaration rather than an acoustically isolated reset.
+- **Inherited old-window claim:** the earlier account gives Ren's exception interval as~3.17s, mixed RMS~−38.24dBFS and median~−47.99dBFS. Preserve these as attributed historical measurements whose exact original window/method receipt remains unresolved if numerical precision is retained. Separately, current cue arithmetic is3.17s and existing G reports withdrawal/score entry; RMS alone does not establish music identity or silence.
+- **Inherited old-window claim:** the earlier account gives Kanon's attention field as~8.47s at~−42.32dBFS RMS. Its exact original window/method remains separate from G/voice49/53 measurements. Existing AV reports and text adequately describe her noticing attention and proceeding; this does not reverify the particular old numbers.
+- **Inherited old-window claim:** the earlier account characterizes the fragmented `最高の… / 思い出…` response gaps as music-filled at roughly−27.5/−30.0dBFS. Retain that attribution and unresolved original window/method if used precisely. Existing broad archive-score descriptions are usable, but RMS alone proves neither music presence nor silence, and G's broad envelope does not erase reported internal gaps.
+- **Inherited old-window claim:** the earlier account gives the call/song handoff or core around−18.33dBFS and describes continuity. Keep its exact old-window/method provenance unresolved where that number is load-bearing. Existing reports adequately support the broad active prologue/song transition; energy alone does not establish continuity, singer identity or source layering.
+
+- **Existing voice AM receipt:** voice49's later retained completion reports exit0 and numeric stdout; the earlier RUNNING acknowledgement remains a preserved source version. Its room windows77.80–79.70,80.65–82.55 and86.20–87.45 give−61.31,−61.95 and−71.64dBFS RMS with nonzero peaks; these are not mathematical all-samples-zero tests.
+- **Method/window bound:** voice49/53 decode MP3 to mono48k floating PCM and use gated autocorrelation periodicity on the full mix. Formal/casual selected windows overlap in pitch ranges; the chosen177.8→338.0Hz difference is not proof of every formal/casual utterance's distribution. Cry3 explicitly includes applause, so+12.07dB compares mixed windows rather than isolated Ren loudness.
+- **Subtitle-mask method:** separately, retained principal steps59/61 compute mixed-audio residuals outside subtitle-cue intervals in four-second blocks. Their non_speech label denotes timestamp masking, not VAD, speaker separation or isolated BGM. Uncaptioned speech can remain, and music coincident with cue times can be excluded. Keep this method distinct from the voice49/53 periodicity estimator and from actual hearing.
+- **Pause bounds:** code53's809.70–815.85=6.15s differs from cue809.66–815.91=6.25s;1024.05–1027.60=3.55s differs from cue1024–1027.63=3.63s. Retain each definition. Positive floating mono peak+1.28 and the later local stereo−1.30/arithmetic-mid−1.73 use different streams/windows; neither silently replaces the other.
+- **Scan-grid precision:** principal step57 and critic steps55/89 use half-second scan bins. These support relative level changes but do not alone establish millisecond acoustic boundaries for G’s1.000/2.820/3.150-second labels. A selected window’s decimal duration differs from a detected audible onset/offset. Preserve reported intervals and any separately documented finer method on their own receipts, rather than reject broad heard form or commission a blanket replay.
+- **General AM bound:** label each retained value with derivative/decode/channel/rate/window/statistic/result. Mono RMS, stereo sample peak, ebur128 true peak/LUFS, M/S and thresholded floor are distinct; none alone identifies actor, source layer, affect or exact first contact. Sound's corrected script successfully ran;−200 is a reporting floor, and a retained RMS−200/peak−191.55 counterexample is nonzero. Narrow literal-zero language without demanding new calculation.
+
 
 
 ## S1E09 voice updates

@@ -706,43 +706,49 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 ## S1E08 directional updates
 
+**Accepted V2.4 audit/reconciliation:** [S1E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E08_GPT_AUDIT_RECONCILIATION_V2_4.md) and [LLS-CR-0563–0668](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e08-accepted-source-specific-records). Current source-bounded formulations below govern this episode; older process labels remain historical. Exact recipient, particle, timing and authority limits remain explicit.
+
+
 ### Kanon → Ren @ S1E08
 
 - **State:** policy opponent whose private burden is known → evidence-seeking interlocutor → person-specific prospective collaborator.
 - **What Ren activates:** Kanon's willingness to preserve disagreement while searching for the hidden factual premise behind it.
 - **Behavior:** does not capitulate after learning the financial/legacy burden; challenges exclusion, asks for reasons, tests the maternal-regret hypothesis against evidence, recovers the notebook, and publicly reframes the school's inherited purpose.
 - **Relational transition:** changes address from `葉月さん` to `恋ちゃん` and explicitly says she wants to sing with Ren.
-- **Critical feature:** the invitation is not “you are useful to save the school”; Kanon audibly self-corrects away from that instrumental frame.
+- **Critical feature:** Kanon first expresses wanting to sing with Ren, then repairs the school-purpose phrase into many wishes formed here. The person-specific invitation exceeds a usefulness test while retaining institutional purposes.
 - **Confidence:** high.
 
 ### Ren → Kanon @ S1E08
 
-- **State:** institutional opponent → person whose investigation reveals Ren's mistaken legacy inference → inviter/co-bearer.
+- **State/direction:** Ren's relation to Kanon changes from policy opposition to receiving Kanon's evidence and invitation, then sharing responsibility. Kanon is the investigator/inviter; Ren is the recipient and later co-bearer.
 - **Behavior:** explains her mother's history and her own reasoning; permits Kanon/group to test that reasoning; receives the recovered notebook; accepts Kanon's invitation after initially invoking lack of `資格`.
 - **Speech transition:** `澁谷さん` → later `かのんさん`, retaining polite distance while becoming more personal.
-- **What Kanon activates:** epistemic correction without humiliation, then a route into shared action that does not require Ren to deny the seriousness of school survival.
+- **What Kanon activates:** source-based correction and a present invitation into shared work without demanding prior moral purification. Ren's initial guilt remains explicit; neither the invitation nor her acceptance establishes that she felt no humiliation or that all injury was erased.
 - **Confidence:** high.
 
 ### Ren → mother / Yuigaoka @ S1E08
 
 - **State:** inherited legacy previously interpreted through missing records/regret → legacy reinterpreted through direct maternal/participant writing.
-- **Correction:** mother did not prevent predecessor closure but wrote that the activity was not regretted because it united the school through music.
+- **Correction:** the participants' record says they failed to prevent closure but did not regret the activity because it connected the school through music. This corrects Ren's regret inference; it is not an independent census of every former pupil's feelings.
 - **Relational consequence:** `school survival` and `mother's relational dream` are no longer treated as identical metrics.
 - **Maternal dream:** recreate a school bearing `結`, united through music, in the same place.
 - **Open:** Ren may still carry survival anxiety; corrected maternal meaning does not solve finances.
+
+- **Material archive/design:** Keke presents the recovered folded collared/buttoned white garment and Ren holds it (frozenF789/F791/F793; G reports C270/handover). Its design/history correspondence with archive and stage clothing supports inheritance symbolism. Do not infer that every pictured/current costume is the identical unaltered physical garment. Existing F1003 credit reports the character name `葉月 花` and performer `遠藤 綾`; this is useful exact credit evidence, not a legal-identity inquiry.
+
 - **Confidence:** high.
 
-### Ren → headmistress @ S1E08
+### Ren → 理事長 (director/chair) @ S1E08
 
 - **State:** student/legacy bearer under an adult who knew her mother and withheld information at mother's request.
-- **New information:** headmistress says she was a supporter of the earlier idol activity and honored mother's request to let Ren decide for herself.
-- **Relational implication:** adult non-disclosure is both autonomy-preserving and causally implicated in the vacuum that produced Ren's regret inference.
+- **New information:** the 理事長 reports a supporting role in the earlier activity and a maternal request that Ren decide for herself without disclosure.
+- **Relational implication:** the report makes an autonomy rationale explicit; withholding also permits a critique of information costs. The actual removal/custody history, exclusive motive and ideal educational design are not established.
 - **Conflict status:** no direct rupture established; information asymmetry is now explicit.
 - **Confidence:** high.
 
 ### Group → Ren @ S1E08
 
-- **State:** opponent/gatekeeper → understood burden-bearer → invited member.
+- **State/direction:** the group initially opposes Ren's restriction, comes to understand her burden and invites her. Ren, the former regulator/gatekeeper of their activity, becomes the invited member; the group's welcome is its directed action toward her.
 - **Behavior:** investigates the historical premise, helps recover records, invites Ren into preparation and school-idol activity, then gives her real performance responsibility rather than symbolic forgiveness.
 - **Authority:** Ren is allowed to contribute movement competence immediately; membership is not infantilization.
 - **Ethical function:** repair occurs through evidence, work, and present choice rather than pretending earlier obstruction never happened.
@@ -751,30 +757,33 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### Ren → group @ S1E08
 
 - **State:** regulator of their activity → guilt-marked prospective member → active co-bearer.
-- **Behavior:** initially self-disqualifies, then joins preparation/practice, accepts center/vocal work, worries collectively about applicants, and performs with them.
+- **Behavior:** initially self-disqualifies, then joins preparation/practice, accepts the first-festival center proposal, worries with the group about applicants and performs with them. Exclusive vocal leadership is not inferred from center.
 - **Model implication:** direct shared responsibility is now behaviorally possible.
 - **Open:** durability under a new institutional failure remains untested.
 - **Confidence:** high episode-locally.
 
 ### Keke → Ren @ S1E08
 
-- **State:** former antagonist/gatekeeper → rapidly welcomed school-idol companion.
+- **State:** Keke, formerly opposing Ren's restriction, becomes a rapid welcomer of Ren as a school-idol companion.
 - **Behavior/speech:** `レンレン`; `欢迎欢迎`; enthusiasm compresses social distance quickly after moral/goal reclassification.
 - **Uncertainty:** Ren's comfort with the speed of Keke's intimacy is not fully established.
+
+- **Practice source boundary:** existing actor-specific reports and incidental new D-07/Q3 support Ren’s local pleasure, Chisato’s appraisal and Ren’s modest reply. LC initial Kanon allocation is retained as corrected GPT history. No Keke-only safety, general informal-register or permanent-intimacy rule follows.
+
 - **Confidence:** high for Keke's side.
 
 ### Sumire → Ren @ S1E08
 
 - **State:** peer/member toward newly joined member and temporary center.
 - **Behavior:** does not challenge Ren's center assignment; instead preserves her own ambition for a larger future stage.
-- **Relational implication:** Sumire can allow another member central visibility without construing it as permanent loss of her own path.
+- **Relational implication:** Sumire allows Ren central visibility on this occasion while verbally preserving her own future path. This does not establish an absence of loss or hurt, or a permanent rule for all center disputes.
 - **Confidence:** high locally.
 
 ### Chisato → group @ S1E08
 
 - **State:** internal dance specialist/member after solitary-worthiness correction.
 - **Behavior:** remains embedded in shared archive/festival/performance work; no attempt to separate herself to prove worth independently.
-- **Skill distribution:** Ren adds high embodied/movement competence through figure skating, but Chisato remains the established dance-teaching authority.
+- **Skill distribution:** peers praise Ren's skating transfer; retain Chisato's established teaching/specialist role through the accepted earlier baseline. Exact motion quality, final choreography authorship and any lasting authority redistribution remain separate questions.
 - **Limit:** no direct failure/dependence stress test for Chisato this episode.
 - **Confidence:** medium-high.
 
@@ -782,8 +791,12 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 - **State:** divided electorate/students → co-producers of the festival.
 - **Key language:** `学校を盛り上げたい`; `自分たちがつくっていく`.
-- **Relational function:** institutional agency spreads beyond president and school idols. This is a school-level analogue of S1E05's `自分たちで` self-propelled agency question.
+- **Relational function:** institutional agency extends beyond president and idols. E8’s producing-subject 自分たちがつくっていく can be compared with the E5 hosts’ private-feedback 自分たちで self-propulsion language to Chisato. Preserve the textual analogy and が-subject/で-manner difference; do not attribute the E5 line or receipt, learning or conscious reprise to Kanon.
+- **Local witness context:** sampled stills include mixed-uniform pupils around the invitation/acceptance. Preserve these visible witnesses without inferring every pupil's forgiveness, exact gaze or recipient, or that every encouragement turn addresses Ren.
 - **Outcome limit:** co-production is directly evidenced; increased enrollment is not.
+
+- **Independent grounds:** ordinary pupils' wish to sing, election-promise objections and resistance to being confined to helping are participation claims in their own right. Shared work, practical preparation and current approval need not imply every pupil's motives or course conflict are permanently resolved.
+
 - **Confidence:** high.
 
 
