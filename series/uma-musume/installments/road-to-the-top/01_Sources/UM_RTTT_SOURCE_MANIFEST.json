@@ -26,7 +26,7 @@
     "comparison_authorized": false,
     "scope": "All eight 2023-ONA source records, hashes and executed checks below are preserved historical observations, not current-availability declarations"
   },
-  "narrative_admission": "UNADMITTED",
+  "narrative_admission": "INDEPENDENT_READING_ONLY",
   "historical_expected_episode_ids": [
     "E01",
     "E02",
@@ -37,7 +37,7 @@
     "available_film_witnesses": 1,
     "film_source_units": 1,
     "full_video_audio_decode_pass": 1,
-    "narrative_admitted": 0,
+    "narrative_admitted": 1,
     "substantive_readings": 0
   },
   "historical_bootstrap_counts": {
@@ -1214,7 +1214,7 @@
         "scope": "bounded still-image production identity only; theatrical edition binding remains owner/supplier-designated"
       },
       "editorial_completeness_against_official_master": "NOT_COMPARED",
-      "narrative_admission": "UNADMITTED",
+      "narrative_admission": "INDEPENDENT_READING_ONLY",
       "private_binding_receipt": "rttt-source-verification-20261204.json",
       "streams": [
         {
@@ -1332,10 +1332,17 @@
         "time_base": "1/1000",
         "episode_offsets_permitted": false,
         "packet_clock_verified": true,
-        "semantic_early_middle_late_anchor_verification": "PENDING",
+        "semantic_early_middle_late_anchor_verification": "BOUNDED_PGS_ASR_CORRESPONDENCE; exact spoken onset/AV latency unmeasured",
+        "readiness_activation_ref": "../05_Run_State/UM_RTTT_FILM_READINESS_ACTIVATION.md",
+        "pgs_anchor_intervals_ms": [[50008, 54638], [3000080, 3003667], [5200737, 5203031]],
+        "selected_pgs_recorded_coordinate_residual_ms": 0,
+        "japanese_clock_qa_receipt_sha256": "58547b768a67ac6221d40bf6729150e264ebb56a4544356f487184ae7c121ca0",
+        "formatting_addendum_sha256": "25725abd07f54f4d25508d8dd2ab3f9b1f8bae3d5af0e36845255e74430eaa08",
         "fine_timing_limit": "millisecond-quantized packet durations do not establish sample-exact sound/image ordering"
       },
       "perceptual_capabilities": {
+        "profile_scope": "CODEX_PHASE_A_PREPARATION_RUNTIME_ONLY",
+        "other_team_capabilities": "VERIFY_IN_OWN_TEAM_CHECKPOINT",
         "continuous_av_inspection": "UNAVAILABLE_NOT_PERFORMED",
         "toolkit_synthetic_audio_probe": "gpt-audio-1.5 transport success; overall qualification failed 19/24 (presence 12/12, pitch 7/12); no Japanese/music/performance qualification; no film calls",
         "audio_content_inspection": "NOT_ESTABLISHED_BY_TECHNICAL_VERIFICATION",
@@ -1347,7 +1354,7 @@
   "current_missing_or_pending": [
     "Official-master byte authentication and frame-complete editorial correspondence are unverified; preserve disclosed supplied-edition provenance.",
     "Consequential Japanese wording must be checked against actual film PGS/audio; hybrid text and prior API transcripts remain derivatives.",
-    "Semantic early/middle/late subtitle/audio/video synchronization anchors and residual error are pending.",
+    "Selected PGS/frame anchors and exact clip sample maps verified; exact spoken onset, perceptual AV latency and full-film semantic subtitle correspondence remain unmeasured.",
     "Actual continuous-AV perception has not been verified; qualify any audio-only observer separately and queue unsupported temporal, motion and musical interaction claims.",
     "Phase B awaits integrated architecture, recorded common basis commit and actual execution prerequisites; owner film authorization already exists."
   ],
