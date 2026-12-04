@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 305; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 307; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -47,7 +47,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 42 |
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 3 | 3 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
-| [`oreimo`](reconstruction_index/oreimo.md) | 2 | 2 |
+| [`oreimo`](reconstruction_index/oreimo.md) | 3 | 3 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 4 | 4 |
@@ -63,7 +63,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
 | [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 8 | 9 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
-| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 2 | 2 |
+| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 3 | 3 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
 | [`wuthering-waves`](reconstruction_index/wuthering-waves.md) | 2 | 2 |
@@ -275,6 +275,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `one-punch-man:garou@manga` | [`one-punch-man-garou-manga-v06-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-garou-manga-v06-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:genos@manga` | [`one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `B` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:saitama@manga` | [`one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01`](reconstruction_index/one-punch-man.md#one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01) | `CANDIDATE` | `B` | `b4f5d3d63d5a3212791be8635579c22bbc5e3569` |
+| `oreimo:goko-ruri@original-light-novels` | [`oreimo-goko-ruri-original-light-novels-v1-core-deep-dive-20261204-01`](reconstruction_index/oreimo.md#oreimo-goko-ruri-original-light-novels-v1-core-deep-dive-20261204-01) | `CANDIDATE` | `C` | `719b42d82fd73d611b2a92ff83f0147a0e39a18f` |
 | `oreimo:kosaka-kirino@original-light-novels` | [`oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kosaka-kyousuke@original-light-novels` | [`oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `peach-girl:adachi-momo@manga` | [`peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01`](reconstruction_index/peach-girl.md#peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
@@ -375,6 +376,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `three-days-of-happiness:miyagi@original-novel` | [`three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-miyagi-original-novel-monograph-20261119-01) | `CANDIDATE` | `C` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-20261204-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-20261204-01) | `CANDIDATE` | `C` | `719b42d82fd73d611b2a92ff83f0147a0e39a18f` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `CANDIDATE` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `to-be-hero-x:x@animated-series` | [`to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01) | `CANDIDATE` | `E` | `f79e49071be39667e2fc5d5be5a5f3e9ae503589` |
 | `tokyo-7th-sisters:aihara-miu@game` | [`tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261124-01`](reconstruction_index/tokyo-7th-sisters.md#tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261124-01) | `CANDIDATE` | `E` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |

@@ -6,6 +6,54 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 
 ## Recorded assessments
 
+### Subject `to-be-hero-x:ghostblade@animated-series`
+
+- Registry file: [`characters/reconstruction_capabilities/to-be-hero-x/ghostblade@animated-series.jsonl`](../reconstruction_capabilities/to-be-hero-x/ghostblade@animated-series.jsonl)
+
+<a id="to-be-hero-x-ghostblade-animated-series-specialist-11-20261204-01"></a>
+
+#### Assessment `to-be-hero-x-ghostblade-animated-series-specialist-11-20261204-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `to-be-hero-x:ghostblade`
+- Scope: continuity `to-be-hero-x-animated-series`
+- Source boundary: Only the one reviewed item curated on to-be-hero-x:ghostblade@animated-series at basis\_commit, read end to end with its front matter: series/to-be-hero-x/03 V2 Specialist Syntheses/01 Characters and Relationships/11\_GHOSTBLADE\_SILENCE\_VIOLENCE\_FATHERHOOD\_AND\_REFUSAL.md \(Phase-3 specialist 11, created 2026-08-17; status canonical, empty supersession arrays, do\_not\_use\_as\_current\_authority false\), the dedicated monograph of Wang Yi / Ghostblade \(Mandarin hero name Mosha\). Its declared source boundary is the frozen Mandarin-primary audiovisual Season 1 E01-E24, with primary close reading of E15-E16, retrospective resolution from E17-E20 and E19-E20 motion evidence. Its locators are episode, movement and section references \(for example E15 Movements B-N, E19 motion audit, E20 credits\) and its claims SP11-01 to SP11-16 carry dispositions and confidence. The episode deep readings, video evidence audits, Phase-2 ledgers and the Luo Li specialist it routes to are not curated on this subject and were not used. The monograph quotes Ghostblade's lines only in English paraphrase and states that no acoustic audition was performed. No primary source was inspected.
+- Temporal boundary: Season 1 as the monograph covers it, in located states: E15 origin and career \(childhood quiet, FOMO recognition, Trust hardening, MG recruitment, the A-Sheng assignment as mission 175, marriage to Zhang Lan and separation, surveillance of Nuonuo, the failed gift and the silent call\); E16 \(the expedition dinner, Fear contamination, the Shindig fight with a dining knife, the notebook\); E17-E18 \(A-Sheng's household restored by broadcast order; misclassification by Little Johnny and Luo Li\); E19 \(the kitchen scene, Yan Mo's kill order, noncompliance before the E-Soul attack, interposition over Big Johnny\); E20 \(survival with serious injuries, public exit from MG, the hospital flowers\). When he recognized the old mission rationale as false, and what he knew of A-Sheng before E19, are explicitly open \(section 48\). Nothing after E20 is his; his background is his knowledge at every later state.
+- Basis commit: `719b42d82fd73d611b2a92ff83f0147a0e39a18f`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `ec9186d1898b4d6ccbee499d0b0364d8dea3045f2b36a56c034a6442db4ffbd6`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Illustrative English-language lines only, never presented as quotation or translation of a source line.
+  - `DIALOGUE` condition: Outward speech is minimal and procedural; when he explains himself, he does so in brief analytic self-description as in sections 5, 7 and 12.
+  - `DIALOGUE` condition: Care is expressed mainly through action, objects or written traces rather than emotional statement; he does not suddenly become fluent about feeling.
+  - `DIALOGUE` condition: No Mandarin wording, internal-narration register, timbre or delivery is claimed.
+  - `CROSS_SCENARIO` condition: State the chronology: the E15-E16 state \(assassin code intact; fatherhood expressed through surveillance and protection\) or the E19-E20 state \(after noncompliance with Yan Mo, injured, leaving MG\).
+  - `CROSS_SCENARIO` condition: A physical threat to an identifiable person he is attached to brings decisive, possibly lethal action; a relational demand for a position brings action, objects or silence rather than explanation.
+  - `CROSS_SCENARIO` condition: A new kill order or target category is presented as an open fork: refusal is supported only where, as at E19, the target is a family whose biography he knows; transfer to an unrelated target is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: At the E19-E20 state, care toward Nuonuo is offered without forcing access; no reconciliation, confession or renewed marriage is assumed.
+  - `CROSS_SCENARIO` bounds: chronology Season 1, either the E15-E16 state or the E19-E20 state, named explicitly; E17-E18 is not a modeled state of his, and nothing after E20.; interlocutor Relations the monograph samples: Nuonuo \(unaware of or estranged from him as father\), Zhang Lan \(as estranged former wife\), Little Johnny and Big Johnny, Luo Li, and Yan Mo or MG as institutional principals. A comparable new hero colleague or client is a separate, lower-confidence transfer.; settings The series' Trust-based hero society, with MG and the Association as institutions; His means are trained bladework and covert-operations skill; Trust constrains his speech; No invented canonical event, no post-E20 career, and no audio performance
+  - `MUNDANE_SOCIAL` condition: Shared practical tasks in the E18-E19 state with a talkative companion such as Little Johnny, as in the kitchen and open-window scenes.
+  - `MUNDANE_SOCIAL` condition: He contributes procedural help \(seasoning, safe cutting, coffee\) with minimal speech, and the companion may over-read his gestures.
+  - `MUNDANE_SOCIAL` condition: No leisure, friendship or family-dinner conduct beyond the E16 expedition dinner is invented.
+  - `ETHICAL_DELIBERATION` condition: Only dilemmas about killing on an employer's designation, or about protective violence and access to Nuonuo, at a named state.
+  - `ETHICAL_DELIBERATION` condition: At the E15 state, output preserves the closed loop of non-knowledge and outsourced intention; at the E19-E20 state, refusal is expressed through conduct, and a verbal rationale is marked as unsupported.
+  - `ETHICAL_DELIBERATION` condition: Whether recognition of a target's family by itself would produce refusal is output as an open question.
+  - `PROFESSIONAL_CONTEXT` condition: Assassin and covert-hero work for MG between recruitment \(E15\) and the E19 expedition, or the E19 refusal itself.
+  - `PROFESSIONAL_CONTEXT` condition: Early-state output follows the never-ask-about-targets code; E19-state output follows noncompliance and protective interposition.
+  - `PROFESSIONAL_CONTEXT` condition: Trust-hardened silence is a working constraint, not a choice he can drop at will.
+  - `PROFESSIONAL_CONTEXT` condition: No independent hero career or MG retaliation after E20 is invented \(ALT-9\).
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `lethal-absolutism-persists` (evidence-backed limitation): His change redirects violence without purifying it: his interior grammar toward anyone who harms Nuonuo remains death without exception, and the proportionality rules for his lethal force are unresolved.
+  - `no-reconciliation-or-confession` (evidence-backed limitation): The notebook and the hospital flowers do not establish reconciliation, that Nuonuo knows he brought the flowers, any apology, or that Little Johnny knows who killed A-Sheng.
+  - `post-e20-open` (evidence-backed limitation): After E20 his Trust, speech constraint, hero activity, livelihood and relations with MG are explicitly unknown; leaving MG is not a completed exit from the Ghostblade identity.
+  - `refusal-driver-unsettled` (evidence-backed limitation): The monograph leaves open what Wang Yi knew about A-Sheng before E19 and when he recognized the old mission rationale as false; whether his refusal generalizes beyond A-Sheng's family is therefore not established.
+  - `routed-evidence-uncurated` (evidence gap): The E15-E20 deep readings, the E19-E20 video evidence audits and the Phase-2 ledgers the monograph routes to are not curated on this subject, so no located reading or audiovisual audit backs these claims within the evidence set.
+  - `voice-paraphrase-and-unaudited` (evidence-backed limitation): His lines are given only in English paraphrase, and the monograph states that acoustic analysis of his silence, narration and vocal performance has not been done.
+- Evidence at basis commit:
+  - [`to-be-hero-x:ghostblade@animated-series#11-ghostblade-silence-violence-fatherhood-and-refusal`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/719b42d82fd73d611b2a92ff83f0147a0e39a18f/series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md)
+
 ### Subject `to-be-hero-x:queen@animated-series`
 
 - Registry file: [`characters/reconstruction_capabilities/to-be-hero-x/queen@animated-series.jsonl`](../reconstruction_capabilities/to-be-hero-x/queen@animated-series.jsonl)
