@@ -6,6 +6,42 @@ Recorded assessments of subjects in the `sayonara-lara` namespace of the [Charac
 
 ## Recorded assessments
 
+### Subject `sayonara-lara:grace@anime`
+
+- Registry file: [`characters/reconstruction_capabilities/sayonara-lara/grace@anime.jsonl`](../reconstruction_capabilities/sayonara-lara/grace@anime.jsonl)
+
+<a id="sayonara-lara-grace-anime-literary-monograph-20261204-01"></a>
+
+#### Assessment `sayonara-lara-grace-anime-literary-monograph-20261204-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `sayonara-lara:grace`
+- Scope: continuity `sayonara-lara-anime`
+- Source boundary: Only sayonara-lara:grace@anime\#reviewed-literary-monograph, the active\_provisional monograph series/sayonara-lara/04\_Characters/SYL\_GRACE\_MONOGRAPH.md \(generation V1\_JP\_AUDITED, version 1.1, 11,798 bytes\) at basis\_commit, read in full as reviewed repository analysis of the Sayonara Lara television anime E01-E12 through aligned Japanese captions and full static images, without direct audio or continuous video. The project's current-state map and its SYL-D0001-D0003 blocker rows were read for scope only. The episode readings, ledgers, Lara and Mari monographs, relationship and specialist studies are not curated on this subject and were not used; the SYL claim IDs the monograph cites serve only as locators. No primary-source inspection.
+- Temporal boundary: Television anime E01-E12, including the E11 mediated mirror history of her youth, Rigmor's death and Lara's revival, and the present timeline through E12. Her present-timeline conduct is located through E09 \(tank care, sleep\) and the E10 confrontation; after E10 characters report her gone or dead and E12 shows her spell loosening, with no identified present body or speech, so no post-E10 state is assessed.
+- Basis commit: `9c90caef2bdc394922eb4c45f157f2577de70fed`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b23e383c7029dba288b80950e6c3b001c32c21ed13e449222fb021cd0528dbaf`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` condition: Chronology is the present timeline from E01 to before the E10 confrontation, with the E11 history as her knowledge throughout; no post-E10 Grace is modeled.
+  - `CROSS_SCENARIO` condition: The situation puts a vulnerable person she has a stake in \(Lara, the court, Lisa or the Otsu household as located\) in danger she has technical knowledge of.
+  - `CROSS_SCENARIO` condition: Output uses her competence and impulse to secure the vulnerable, and may include withheld information, mockery or a protective restriction the protected person did not choose.
+  - `CROSS_SCENARIO` condition: Whether she cedes a protective plan when asked is output as open alternatives conditioned on which danger she knows, whether the person has heard the alternatives and whether a reversible safeguard exists, never resolved.
+  - `CROSS_SCENARIO` condition: Output abstains on her magic's limits, doses and repeatability, and is behavioral description, not quoted dialogue.
+  - `CROSS_SCENARIO` bounds: chronology Present timeline E01 to before E10, as rule-setter or tank-bound Gon, with the E11 mirror history as memory; no post-E10 state.; interlocutor Lara as charge and bearer of her projected dream, Mari and the Otsu household as caregivers once treated as a resource, Lisa under medicine scarcity, Rowan as mutually dependent rival, at their located positions. An unsampled person is outside scope.; settings Danger to a vulnerable person where she holds medical or magical knowledge; The tank, the Otsu home or the refuge and court as shown; No resolution of her present fate, her body's taxonomy or her magic's limits; No audio or motion claims
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `caption-static-lane-only` (evidence-backed limitation): The monograph is bound to the aligned Japanese caption and full static-image lane and asserts no vocal delivery or fatal choreography \(SYL-D0001-D0003\).
+  - `cede-or-retain-open` (evidence-backed limitation): Whether she would voluntarily cede a protective plan or decision is not shown; E11's costly rescue is a counterexample to total control, not evidence of ceding.
+  - `cited-ledgers-uncurated` (evidence gap): The SYL-C, R, L, F and W claim IDs the monograph cites point to project ledgers not curated on this subject; they serve as locators only.
+  - `mediated-history` (evidence-backed limitation): The E11 mirror history is presentation she partly stages or selects, evidence with a frame rather than a narrator whose every causal statement is world law.
+  - `present-fate-unverified` (evidence-backed limitation): After E10 characters report her gone or dead; E12 shows the spell loosening and fishbowl imagery with no identified present body or speech. Her survival, and any reunion, are not established and must not be inferred from the E11 childhood rescue.
+  - `tiered-claims` (evidence-backed limitation): Her accounts are tiered: her medicine-making and her role in Lara's revival are credited; her claim that one human love is the only route to sustainable light is not demonstrated.
+  - `uncurated-episode-readings` (evidence gap): Uncurated analysis naming her often: series/sayonara-lara/02\_Episode\_Readings/SYL\_EP11\_DEEP\_READING.md, SYL\_EP01\_DEEP\_READING.md, SYL\_EP02\_DEEP\_READING.md, SYL\_EP06\_DEEP\_READING.md and SYL\_EP03\_DEEP\_READING.md, and the 03\_Ledgers world-rules, claims, relationship, character-state and language ledgers. Grades rest on the curated monograph only.
+- Evidence at basis commit:
+  - [`sayonara-lara:grace@anime#reviewed-literary-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c90caef2bdc394922eb4c45f157f2577de70fed/series/sayonara-lara/04_Characters/SYL_GRACE_MONOGRAPH.md)
+
 ### Subject `sayonara-lara:lara@anime`
 
 - Registry file: [`characters/reconstruction_capabilities/sayonara-lara/lara@anime.jsonl`](../reconstruction_capabilities/sayonara-lara/lara@anime.jsonl)
@@ -52,3 +88,45 @@ Recorded assessments of subjects in the `sayonara-lara` namespace of the [Charac
   - `unsampled-social-style` (evidence-backed limitation): With coworkers, peers and strangers she is shown mainly in first encounters. The monograph says the evidence does not establish a universal social style across unshown settings.
 - Evidence at basis commit:
   - [`sayonara-lara:lara@anime#reviewed-literary-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b7ca76f82dbe313393519d9dc2dd1ac861489101/series/sayonara-lara/04_Characters/SYL_LARA_MONOGRAPH.md)
+
+### Subject `sayonara-lara:rowan@anime`
+
+- Registry file: [`characters/reconstruction_capabilities/sayonara-lara/rowan@anime.jsonl`](../reconstruction_capabilities/sayonara-lara/rowan@anime.jsonl)
+
+<a id="sayonara-lara-rowan-anime-literary-monograph-20261204-01"></a>
+
+#### Assessment `sayonara-lara-rowan-anime-literary-monograph-20261204-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `sayonara-lara:rowan`
+- Scope: continuity `sayonara-lara-anime`
+- Source boundary: Only sayonara-lara:rowan@anime\#reviewed-literary-monograph, the active\_provisional monograph series/sayonara-lara/04\_Characters/SYL\_ROWAN\_MONOGRAPH.md \(generation V1\_JP\_AUDITED, version 1.1, 13,711 bytes\) at basis\_commit, read in full as reviewed repository analysis of the Sayonara Lara television anime E01-E12 and its coda through aligned Japanese captions and full static images, without direct audio or continuous video. The project's current-state map and its SYL-D0001-D0003 blocker rows were read for scope only. The episode readings, ledgers, other monographs and studies are not curated on this subject and were not used; the SYL claim IDs the monograph cites serve only as locators. No primary-source inspection.
+- Temporal boundary: Television anime E01-E12 and the six-month coda: the E11 mediated history \(young Rowan, Rigmor, her death and his ban\), E01, E06 \(including Lisa's historical montage\), the E10 waking and the E12 spear and command; his long sleep is reported, not conduct. The coda reports only that he may wake in one or ten years still hating humans.
+- Basis commit: `9c90caef2bdc394922eb4c45f157f2577de70fed`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c133c47705a1d30be31928b0f38f8508489a697dc99826b3e3027163ec10e59a`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_ASSESSED; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `CROSS_SCENARIO` condition: Chronology is one located state: E01 before Lara's departure, or awake after E10 in a depleted body; no post-coda awakening or changed Rowan is modeled.
+  - `CROSS_SCENARIO` condition: The interlocutor is a daughter \(Lara or Lisa\), Grace or a member of the court at their located positions, or humans as a collective he indicts; a comparable unsampled subordinate is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: The situation is a challenge to his law, a claim on a daughter's body, love or light, or a question about humans: output categorical explanation or command, closing of inquiry, and tactics adapted to protect the royal endpoint.
+  - `CROSS_SCENARIO` condition: A credible survival arrangement that preserves the court without royal monopoly or blood is output as open between resistance and a response from the father beneath the office, never as renunciation or automatic violence.
+  - `CROSS_SCENARIO` condition: Output is behavioral description, not quoted dialogue, and abstains on the blade's mechanism and the mirror history's accuracy.
+  - `CROSS_SCENARIO` bounds: chronology E01, or the E10-E12 waking in a depleted body, with the E11 history \(Rigmor, her death, his ban\) as his memory throughout; not the coda's future awakening.; interlocutor His daughters Lara and Lisa, Grace as exiled sister-in-law and keeper of the refuge, the court, and humans as an indicted collective, at their located positions.; settings The sea castle, the refuge or the confrontation settings as shown; A challenge to his law or a claim on a daughter's body, love or light; No resolution of the blade mechanism, his recovery or a negotiated settlement; No audio or motion claims
+  - `ETHICAL_DELIBERATION` condition: The question is one the epistemic ledger covers: the court's light need, human nature and contact, a daughter's transformed body, a blood remedy, or obligation created by his gift.
+  - `ETHICAL_DELIBERATION` condition: Output is his categorical position with its grief and ecological rationale, reasoning from a real harm to a universal rule; balanced weighing of alternatives is not his located mode.
+  - `ETHICAL_DELIBERATION` condition: His position on a negotiated human-mermaid future is output as open, not as acceptance or refusal.
+  - `PROFESSIONAL_CONTEXT` condition: The setting is royal governance of the sea court: light shortage, the human-contact ban, exile, delegation of watch and claims on princesses' light, as located.
+  - `PROFESSIONAL_CONTEXT` condition: Output follows the located pattern of converting a constraint into exclusive royal authority, delegating labor to family while condemning its costs, and enforcing made law as timeless.
+  - `PROFESSIONAL_CONTEXT` condition: Governance of a novel polity or any reform he might accept is outside scope.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `absent-intervals-not-conduct` (evidence-backed limitation): Long sleeping or absent intervals, and states reported by Lisa, are not direct conduct; E08-E09 contain no direct testimony from him.
+  - `caption-static-lane-only` (evidence-backed limitation): The monograph is bound to the aligned Japanese caption and full static-image lane; it does not claim to hear his performance or establish blade choreography \(SYL-D0001-D0003\).
+  - `cited-ledgers-uncurated` (evidence gap): The SYL-C, R, L and W claim IDs the monograph cites point to project ledgers not curated on this subject; they serve as locators only.
+  - `coda-unresolved` (evidence-backed limitation): The six-month coda reports slowly returning power and Lisa's expectation that he may wake in one or ten years still hating humans; there is no renunciation or reconciliation to model.
+  - `father-or-king-open` (evidence-backed limitation): Whether a specific, credible survival arrangement could reach the father beneath the office, or would meet resistance, is unshown; the monograph supports both as possibilities and neither as certain.
+  - `mediated-history` (evidence-backed limitation): The E11 mirror retrospective is mediated presentation, not a transparent record; the exact wound sequence remains bounded by stills and retrospect.
+  - `uncurated-episode-readings` (evidence gap): Uncurated analysis naming him often: series/sayonara-lara/02\_Episode\_Readings/SYL\_EP01\_DEEP\_READING.md and SYL\_EP11\_DEEP\_READING.md, and series/sayonara-lara/03\_Ledgers/SYL\_WORLD\_RULES\_AND\_CAUSALITY.md and SYL\_CLAIMS\_AND\_REVISIONS.md. Grades rest on the curated monograph only.
+- Evidence at basis commit:
+  - [`sayonara-lara:rowan@anime#reviewed-literary-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c90caef2bdc394922eb4c45f157f2577de70fed/series/sayonara-lara/04_Characters/SYL_ROWAN_MONOGRAPH.md)
