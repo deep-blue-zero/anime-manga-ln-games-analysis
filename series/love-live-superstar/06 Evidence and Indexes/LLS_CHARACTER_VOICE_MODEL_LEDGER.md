@@ -397,51 +397,56 @@ Recurring S1E04 examples:
 
 ## S1E05 voice updates
 
+Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E05_GPT_AUDIT_RECONCILIATION_V2_4.md) (2026-12-03). Direct Japanese/still evidence and attributed existing AV reports retain the channel and uncertainty limits recorded there.
+
 ### Arashi Chisato
 
 #### Formal deliberation
 
 - `少し 考えさせてください` is restrained, formally appropriate language when asked to accept Yuigaoka's summer dance-representative role.
 - It follows an approximately **4.51 s** low-energy mixed-track interval after the question, supporting deliberate staging without licensing a specific subjective-emotion label.
+- **Current provenance annotation:** the preceding ~4.51 s low-energy assertion is retained as historical mixed-track reporting. Current text shows the request for thinking time; existing G additionally reports practice/breath, outdoor ambience and deliberative spacing. Neither gives exhaustive access to her thoughts, and this is not fresh GPT hearing.
 
 #### Self-authored separation
 
 - `夏休みは別行動をとろうと思うんだ` explicitly foregrounds a deliberate separate course of action.
-- `スケジュール重なっちゃってごめんね` keeps the separation relationally considerate rather than defensive.
+- `スケジュール重なっちゃってごめんね` is an apology giving schedule overlap as the shown explanation. It permits relational consideration without proving a protective pretext or excluding other motives.
 
 #### Modest helper label
 
-- `私はお手伝いで` minimizes formal status despite substantial technical influence.
+- `はい 私はお手伝いで` marks an actual nonmember helping status in modest language; it does not establish false modesty or lack of personal dance ambition.
 - For simulation, do not equate this self-description with low actual importance to the trio's dance infrastructure.
+- **Own fairness response:** Chisato says `同じ学校なのに` (C069/E0074, physical ASS107, 04:59.63–05:00.96) after Kanon's refusal. Keep her utterance distinct from Kanon's C065–C068 reasoning and from a wholly silent-Chisato model.
+- **Self-address and featured voice:** the final `よし` accompanies renewed personal preparation/practice. The ED visibly credits Chisato, and existing G reports her featured singing across its sections. This does not certify every backing layer, the phone's actual file/source, or a complete private decision.
 
 ### Shibuya Kanon
 
 #### Fairness register
 
-- `もしそれで許可が出ても 他の普通科の子に悪いよ / 同じ学校なのに` is concise moral reasoning rather than bureaucratic argument.
-- The repeated school-membership frame makes equal standing more important than group convenience.
+- `もしそれで許可が出ても 他の普通科の子に悪いよ` and `よくない気がする` are Kanon's concise peer-fairness reasoning (C066/C068). `同じ学校なのに` is Chisato's C069 response, not part of Kanon's quotation.
+- Kanon's decision puts ordinary-course peers ahead of the group's convenience; Chisato's separate response voices the shared-school inequality from her own position. Do not erase either actor's agency.
 
 #### Stage-seeking school-idol mode
 
-- `出たいです / 出演させてください` is direct polite acceptance.
+- `出たいです / 出演させてください` is Kanon's direct polite acceptance (C134–C135) after checking Chisato (C133). The ASS omits a reply, while existing G/Japanese/voice support reports Chisato's brief surprise, `うん` and nod in the intervening gap. This is reported AV, not an inferred speaker from a blank Name or a new Dialogue entry.
 - `私たち 今歌える場所があったら どんどん歌いたい` expresses expansion rather than hesitation; by S1E05 Kanon can speak as someone actively seeking performance opportunities.
 
 #### Relational-category questioning
 
 - `ちぃちゃんって何なんだろう` is a bare, compact question that precedes a search for adequate relational language.
-- `一緒にやっているわけでもないし / コーチでもないし` resists easy categorical naming.
+- `一緒にやっているわけでもないし / コーチでもないし` resists an adequate relational label for the lyric without cancelling Chisato's established practical coaching. Kanon's own lyric plan and Sumire's memorization deadline remain distinct contributions.
 - A roughly **1.04 s** low-energy interval follows the question before Keke answers.
 
 #### Instrumental desire disclosed without euphemism
 
-- `私 可可ちゃんのためにも スクールアイドルで結果出したい` admits that results matter relationally.
+- `私 可可ちゃんのためにも スクールアイドルで結果出したい` includes results for Keke among Kanon's motives; `も` preserves also/partly. It coexists with her own wish to sing more and write something adequate to the friendship.
 - Kanon does not hide that Chisato joining would be useful; subsequent childhood reflection complicates rather than erases the practical desire.
 
 ### Tang Keke
 
 #### Bare-name Kanon — PRESERVE
 
-- Bare `かのん` remains the stable Keke→Kanon address form in S1E05, strengthening the S1E04 transition.
+- Bare `かのん` is ordinary Keke→Kanon address in E5, continuing the accepted E3 local uptake and E4 use. Preserve that documentary chronology without making a permanent future address rule.
 
 #### Hyperbolic commitment
 
@@ -452,6 +457,9 @@ Recurring S1E04 examples:
 
 - Sunny Passion continues to elicit unusually elevated enthusiasm and deference.
 - Treat this as idol/fandom-conditioned voice, not baseline speech with peers.
+- **Conventional courtesy:** Keke, not Sumire, gives the hosts' gift with `これ ささやかなものですが` (C291). This is positive access to ordinary polite etiquette alongside fan hyperbole.
+- **Reported language switch:** the ASS Text fields C101/C115 are empty. Existing G/Japanese/voice reports a Mandarin cheek-pinching request and interjection at those clocks; C102 supplies the written Japanese self-translation. Preserve separate source layers, not an overwritten ASS. Self-name use in both languages does not prove developmental L1→L2 transfer, and `あなたたち` does not prove a Chinese calque.
+- **Direct listening/questioning:** written `なんでダメ` (C401) is a compact peer question in the beach discussion. Existing G reports a quieter serious delivery; syntax is directly textual, delivery remains attributed. Do not infer an exclusive rule about sincerity or politeness.
 
 #### Self-report under physical overextension
 
@@ -463,23 +471,23 @@ Recurring S1E04 examples:
 
 - `いいから あんたは水飲みなさい` is direct, rough, and practical.
 - `あんた 何かある度に倒れているわね` combines complaint with pattern recognition.
-- This register can be caring without becoming soft or explicitly affectionate.
+- This register can coexist with practical care and actual irritation. Existing G reports a small `ふふっ`/smile at sleeping Keke; it is local warmth, not proof of an unmasked pure essence or secret romantic desire. Kanon separately brings the ship's water.
 
 #### Formal guest etiquette
 
-- `これ ささやかなものですが` shows access to conventional polite gift-giving language with hosts.
-- This is useful counterevidence to a voice model dominated by `ギャラクシー` and combative `ったら` forms.
+- `これ ささやかなものですが` belongs to Keke's gift presentation. Sumire instead comments `あんた 意外とそういうところ細かいわよね`, noticing Keke's thoughtfulness.
+- Sumire's appreciative observation is useful social/voice evidence; the gift formula cannot be used as evidence that she herself delivered the formal gift.
 
 #### Competitive/playful show-business mode
 
-- During thumb wrestling, Sumire can use misdirection and then narrativize it as `これがショウビジネスの世界 / 油断した方が負けなの`.
+- During thumb wrestling, Sumire uses a close distraction, rapid count and victory framing as `これがショウビジネスの世界 / 油断した方が負けなの`. Existing accounts differ on ear/finger breath versus near-lip feint; an exact tactic/contact or romantic intention is not required for this model.
 - Show-business vocabulary therefore also functions as playful self-mythologizing in low-stakes peer conflict.
 
 ### Sunny Passion
 
-- Collective voice currently combines informal hospitality with precise performance criticism.
+- Collective voice combines informal hospitality with consequential, situated performance criticism. Praise, invitation and private winning/reliance assessment have distinct immediate audiences.
 - `どこか自分たちで動いてる感じがしないんだ` and `自分たちで動いていく力強さ` should be preserved as **self-directed/self-propelled agency** language, not flattened into “authenticity.”
-- Individual member voice models remain underdetermined; do not overfit a collective sample into separate personalities yet.
+- Existing Japanese/voice reports differentiate Yuna's brisk calls/intimate `君` and Mao's measured polite forms/`あなた` in these encounters. These are episode-local reported contrasts; broader individualized personalities and exhaustive roles remain underdetermined.
 
 ## Dual-subtitle pressure notes from S1E05
 
@@ -495,6 +503,7 @@ The paired English track remains useful specifically where localization can shif
 V2.2 may attach pause duration, overlap, RMS/dBFS change, onset/offset, or other AM evidence to a voice state. It must not infer unsupported timbre, precise accent quality, or instrument/vocal emotion labels merely from spectral numbers.
 
 S1E05 adds useful acoustic hinges:
+- **Current reconciliation source status:** all inherited pause/RMS/F0 and other acoustic assertions in this S1E05 section, including preceding inline statements and the following list, are retained as historical reported measurements rather than newly heard or remeasured evidence. The retained English-track/localization contrasts are historical comparison findings: this audit did not inspect the English witness and does not newly verify those renderings. Exact Japanese wording, subtitle spacing, mixed-track measurements, speaker/source attribution, qualitative existing AV reports and psychological interpretation retain their separate scopes. Low Side/RMS or estimated F0 alone cannot certify absence of score, literal silence, emotion, source location or intention. The dated S1E05 audit addendum records the adopted ending transition and the limits on exact onset/key and physical playback source.
 
 - ~**4.51 s** low-energy interval before Chisato's `少し 考えさせてください` (~−50.3 dBFS RMS);
 - ~**4.18 s** lower-energy reaction interval after Sunny Passion's agency critique (~−36.3 dBFS RMS; median 100 ms ~−40.5 dBFS);

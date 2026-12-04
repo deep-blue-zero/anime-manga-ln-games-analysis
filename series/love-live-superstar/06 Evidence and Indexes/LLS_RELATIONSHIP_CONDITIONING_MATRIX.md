@@ -403,60 +403,62 @@ The duet remains a chosen relation between two active performers. Reaching/hand 
 
 ## S1E05 directional updates
 
+Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E05_GPT_AUDIT_RECONCILIATION_V2_4.md) (2026-12-03). Direct Japanese/still evidence and attributed existing AV reports retain the channel and uncertainty limits recorded there.
+
 ### Kanon → Chisato @ S1E05
 
 - **State:** close pre-existing friend + non-member specialist whose role Kanon can no longer categorize simply.
 - **What Chisato activates:** fairness concerns, gratitude, creative reflection, and a genuine temptation to recruit her for group results.
-- **Behavior:** consults Chisato before accepting the island-live opportunity; refuses to exploit Chisato's course privilege; later acknowledges that Chisato joining would help, but reconstructs Chisato's independently chosen dance trajectory before acting on that desire.
-- **Relational meaning:** Kanon increasingly understands care as compatible with not absorbing Chisato into Kanon's project.
+- **Behavior:** checks Chisato before accepting the island live, rejects the course-status favor on peer-fairness grounds, and later admits wanting Chisato as a member while recalling her independently chosen dance. Existing G reports a brief `うん`/nod between C133 and Kanon's C134–C135 acceptance; the ASS omits it. Kanon's wanting to share the stars and write gratitude also values Chisato beyond utility.
+- **Relational meaning:** the account supports gratitude and care that need not absorb Chisato's pursuit into Kanon's project. It does not certify perfect non-instrumentality: present consultation, continued dance alongside membership and the possibility that an old vow constrains current asking remain OPEN alternatives.
 - **Confidence:** high.
 
 ### Chisato → Kanon/trio @ S1E05
 
 - **State:** friend/coach/adjacent specialist choosing a separate competitive dance path.
-- **Behavior:** accepts her own school-representative opportunity; supplies training/choreography infrastructure before separating for summer; apologizes for overlap without treating support withdrawal as betrayal.
-- **Relational function:** shifts from direct co-presence to **handoff**, forcing the trio to convert borrowed expertise into owned practice.
+- **Behavior:** pursues her own representative-dance opportunity, supplies authored training/choreography before summer separation and apologizes for schedule overlap. She separately seeks and receives Sunny Passion's private assessment; the trio are not shown receiving it or an explicit relay. Schedule conflict is the explanation she gives, not a proven protective pretext.
+- **Relational function:** shifts support from direct co-presence toward **handoff**, creating an opportunity/demand to practice with portable resources. It does not demonstrate acquired independent execution, guarantee that membership would cure reliance or reduce her own dance to service. The ending continues her personal practice; paper use/conditions and full motives remain unresolved.
 - **Confidence:** high.
 
 ### Trio → Chisato @ S1E05
 
-- **State:** non-member support relation revealed as structural dependence.
+- **State:** nonmember support relation subjected to Sunny Passion's private critique of reliance. Existing coaching, trust, gratitude and the trio's own desires all remain.
 - **External diagnosis:** Sunny Passion says the trio trusts/relies on Chisato enough that their dance lacks `自分たちで動いていく力強さ`.
 - **Implication:** gratitude/support and dependency must be tracked separately; neither proves the other is morally wrong.
-- **Confidence:** high for diagnosis being stated; medium-high for its causal completeness.
+- **Confidence:** high that the diagnosis is stated to Chisato; its causal completeness and any later change in execution remain unproved/OPEN. Outside choreography alone does not establish absent performer agency.
 
 ### Keke → Chisato @ S1E05
 
 - **State:** admired skilled supporter whose membership is newly framed as group optimization.
-- **Behavior:** proposes inviting Chisato because the group would be better/stronger with her.
+- **Behavior:** proposes inviting Chisato because she believes the group would improve, in the discussion of her ambiguous role. No shown receipt or explicit relay makes Sunny Passion's private critique Keke's knowledge. Her wish to work together and her listening to the childhood account remain positive relational acts.
 - **Risk:** instrumental value can crowd out Chisato's previously stated dance priority unless explicitly re-integrated.
 - **Confidence:** high for stated proposal; open for later response.
 
 ### Sumire → group @ S1E05
 
-- **State:** member/rival → internal skill carrier.
-- **Behavior:** offers to take over dance instruction after Chisato's separate action, converting her show-business history into group infrastructure.
-- **Relational implication:** S1E04's specific competence recognition is already producing reciprocal value for the group.
+- **State:** participating member/rival and offered internal instructional resource.
+- **Behavior:** volunteers dance instruction after Chisato's authored handoff; supplies a shrine practice site, practical heat judgment and learning/memorization pressure. These are concrete contributions distinct from a demonstrated replacement of the specialist.
+- **Relational implication:** experience and willingness become available to the group; execution, effective teaching and persistence of the role stay OPEN. Recognition need not wait for proved self-sufficiency, and offered competence is not the same as an acquired outcome.
 - **Confidence:** high.
 
 ### Sumire ↔ Keke @ S1E05
 
 - **State:** high-friction but increasingly low-threat peer relationship.
-- **Sumire → Keke:** irritated practical care during physical overextension; competitive teasing/play; recognizes recurring collapse pattern.
-- **Keke → Sumire:** continues verbal friction but accepts shared lodging/play/group labor; notices Sumire's attentiveness to guest etiquette.
-- **Model implication:** antagonistic surface register no longer implies unstable membership or genuine rejection.
+- **Sumire → Keke:** irritated practical care, game rivalry and recognition of Keke's courteous gift (`あんた 意外とそういうところ細かいわよね`). Existing G reports a quiet smile/laugh at sleeping Keke; warmth need not erase irritation or her own desire to win.
+- **Keke → Sumire:** continues sharp teasing while accepting help, shared play/lodging and group labor. Keke gives the hosts' gift with the modest formula; she is not the one noticing a gift by Sumire. The omikuji-box wall accommodates a locally stated sleep preference.
+- **Model implication:** antagonistic forms can coexist with care, practical accommodation and membership. Do not infer that all antagonism has vanished, that no-name address is a secret exclusive code, that close play proves romance, or that one sleep gag establishes an enduring physiological trait.
 - **Confidence:** high episode-locally.
 
 ### Trio → Sunny Passion @ S1E05
 
 - **State:** admired competitors → hosted trainees/guests and invited performers.
-- **Behavior:** accepts blunt technical feedback and island invitation; admiration does not preclude learning from a rival.
+- **Behavior:** accepts the live invitation, admires the demonstration, shares the practical training/menu exchange and receives hospitality. Chisato separately asks for the candid winning/reliance assessment; no explicit relay to the trio is shown. Admiration still permits learning from rivals.
 - **Confidence:** high.
 
 ### Sunny Passion → trio @ S1E05
 
 - **State:** benchmark/rival + mentor + host.
-- **Behavior:** praises strengths, identifies a specific dependency weakness, demonstrates practice standards, and gives the trio a non-ranked public stage that could strengthen them.
+- **Behavior:** demonstrates practiced skill, praises the group's strengths/menu and offers a nonranking public stage and welcoming visit. The detailed winning/reliance judgment is given privately to Chisato, not established as heard by the trio. Its possible benefit does not prove effective training or guaranteed competitive success.
 - **Competitive implication:** rivalry does not require information-hoarding or exclusion.
 - **Confidence:** high.
 
@@ -464,14 +466,14 @@ The duet remains a chosen relation between two active performers. Reaching/hand 
 
 - **State:** performance opportunity explicitly outside ranking logic.
 - **Purpose:** `順位を決めたりするライブじゃない`; the live exists to help energize the island/community.
-- **Kanon response:** immediate desire to perform wherever there is a place to sing.
-- **Implication:** performance identity and public service/relationship can exist outside Love Live's competitive metric.
+- **Kanon response:** checks her companion and then expresses eagerness to perform wherever there is a place to sing; the pressure joke is balanced by an explicit willingness recheck and her own voluntary desire.
+- **Implication:** performance identity, public relationship and enjoyment exist outside Love Live ranking. The hosts want the guests to relax; sea play, fruit ice, searching for a hat, stars and shared lodging have ordinary positive value, not merely a corrective-training purpose. Kanon's wish to share the stars with Chisato connects friendship to pleasure.
 - **Confidence:** high.
 
 ### Kanon → center role @ S1E05
 
-- **State:** accepted group center who can also use the role playfully/socially.
-- **Evidence:** high-dive sequence turns “center” into teasing responsibility while Kanon's fear of heights remains intact.
+- **State:** accepted group center whose position others use to press her to set a diving example.
+- **Evidence:** the interaction asks who is center and demands an example; Kanon tentatively identifies herself and protests `私 高い所キライ`. Keep the direction of pressure onto Kanon, rather than making her wield center status over others.
 - **Implication:** formal/performative centrality does not erase ordinary vulnerability or create blanket dominance.
 - **Confidence:** medium-high.
 
