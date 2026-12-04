@@ -5,11 +5,12 @@ artifact_type: character_relationship_state_ledger
 series: uma-musume
 installment: road-to-the-top
 generation: V1
+version: "1.1"
 status: canonical
 scope: Evidence-bounded character states and directed interpersonal changes
-source_boundary: "2023 original four-episode anime; no narrative sources admitted at bootstrap"
+source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -19,6 +20,39 @@ do_not_use_as_literary_evidence: true
 # Character and relationship state ledger
 
 This ledger preserves what changes, for whom, under which conditions, and when that change becomes knowable. It implements the [analytical method](../00_Method/UM_RTTT_ANALYTICAL_METHOD.md) and routes interpretations through the [claim ledger](UM_RTTT_CLAIM_INTERPRETATION_LEDGER.md). **Accepted character states: 0. Accepted relationship states: 0.** A name in the roster is an identity reservation, not an observed trait or a monograph qualification.
+
+## Film scope and independent-team record envelope
+
+The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
+
+During the independent readings, this canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
+
+Every film record carries this envelope in addition to the responsibility-specific schema below:
+
+```yaml
+source_unit: RTTT_FILM_BD
+team_owner: TEMPLATE_CODEX_GEMINI_OR_LATER_CANONICAL_INTEGRATOR
+team_namespace: TEMPLATE_CX_GM_OR_LATER_CANONICAL
+analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
+sequence_checkpoint_ids: []
+contributor_and_contribution_ref: TEMPLATE
+observation_freeze_ref: TEMPLATE
+source_id: UM-RTTT-2024-FILM-BD-W01
+source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
+selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
+japanese_language_witness_ref: TEMPLATE
+source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
+cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
+source_clock: SOURCE_PRESENTATION_TIME_ZERO
+neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
+inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
+epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
+team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
+canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
+later_reconciliation_mapping_ref: UNASSIGNED
+```
+
+Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
 
 ## Reserved identities
 
@@ -32,12 +66,13 @@ Add other characters only after identity and source appearance are established; 
 
 ## Character-state schema
 
-Allocate `RTTT-E01-CS0001` only after observing a source interval. The following is an **unallocated template**.
+Allocate `RTTT-BD-CX-CS0001` or `RTTT-BD-GM-CS0001` only after observing a film source interval. The following is an **unallocated template**.
 
 ```yaml
 character_state_id: TEMPLATE_UNALLOCATED
 character_key: TEMPLATE
-episode: TEMPLATE
+source_unit: RTTT_FILM_BD
+sequence_checkpoint_ids: []
 source_id: TEMPLATE_MANIFEST_ID
 source_interval: {start: TEMPLATE, end: TEMPLATE}
 scene_id: TEMPLATE
@@ -45,7 +80,7 @@ observation_ids: []
 entering_state_ref: TEMPLATE_OR_FIRST_OBSERVED
 dramatic_time: TEMPLATE
 disclosure_time: TEMPLATE
-knowledge_boundary: TEMPLATE_EPISODE_AND_INTERVAL
+knowledge_boundary: TEMPLATE_FILM_CHECKPOINT_AND_INTERVAL
 explicit_self_report: TEMPLATE_OR_NOT_EXPRESSED
 other_character_attribution: TEMPLATE_OR_NONE
 observed_actions_and_decisions: TEMPLATE
@@ -68,11 +103,12 @@ Keep observation and interpretation visibly separate. A character saying she is 
 
 ## Directed relationship schema
 
-Allocate `RTTT-E01-RS0001`. A relationship state is directional: A's conduct toward B does not establish B's reciprocal feeling. Link two records when mutuality is actually supported. Use named participants rather than pronouns whose referent is unclear.
+Allocate `RTTT-BD-CX-RS0001` or `RTTT-BD-GM-RS0001`. A relationship state is directional: A's conduct toward B does not establish B's reciprocal feeling. Link two records when mutuality is actually supported. Use named participants rather than pronouns whose referent is unclear.
 
 ```yaml
 relationship_state_id: TEMPLATE_UNALLOCATED
-episode: TEMPLATE
+source_unit: RTTT_FILM_BD
+sequence_checkpoint_ids: []
 source_id: TEMPLATE_MANIFEST_ID
 source_interval: {start: TEMPLATE, end: TEMPLATE}
 from_character: TEMPLATE
@@ -100,7 +136,7 @@ Consider friendship, admiration, rivalry, recognition, intimacy and romantic sub
 
 ## Prospective and longitudinal discipline
 
-At each episode's entering boundary, reference only already admitted earlier-episode states. Record current-unit events before adding an episode-end retrospective interpretation. Preserve a pre-disclosure reading even if later evidence changes it. Historical knowledge, later episodes, theatrical additions, games and other anime are excluded from the character's knowledge state unless this installment itself establishes the information.
+At each sequence checkpoint's entering boundary, reference only earlier inspected film states in that team's own ledger. Record local events before adding a film-end retrospective interpretation. Preserve a pre-disclosure reading even if later film evidence changes it. Historical knowledge, original episodic material, games and other anime are excluded from the character's knowledge state unless this film itself establishes the information.
 
 Track situational variation: conduct under pressure versus ordinary interaction, speech versus action, effort versus self-presentation, response to another's success versus one's own result, and what remains unknown. These are questions, not required traits for the three leads. A single action cannot establish a durable behavioral rule without a bounded rationale and a counterexample search.
 
@@ -110,8 +146,8 @@ This ledger supplies evidence for later character and relationship synthesis; it
 
 ## Append and revision rules
 
-New observations create new state records; they do not silently replace an earlier state. Keep each record's episode, source interval and knowledge boundary immutable. An interpretation correction adds a dated entry referencing prior/new claim states and affected records. Use `DRAFT`, `ACCEPTED`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`; retain withdrawn IDs. Preserve independent specialist contributions and the integrator's critical-review dispositions through the episode transaction record. A claim revision may change the current interpretation of a state without rewriting the historical observation.
+New observations create new state records; they do not silently replace an earlier state. Keep each record's film checkpoint, source interval and knowledge boundary immutable. An interpretation correction adds a dated entry referencing prior/new claim states and affected records. Use `DRAFT`, `ACCEPTED`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`; retain withdrawn IDs. Preserve independent specialist contributions and the integrator's critical-review dispositions through the film transaction record. A claim revision may change the current interpretation of a state without rewriting the historical observation.
 
 ## Accepted states
 
-None. State comparisons across E01–E04 remain unavailable until source-grounded records exist.
+None. Film state comparisons remain unavailable until independently source-grounded records exist and pass the later canonical acceptance gate.

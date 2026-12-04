@@ -5,15 +5,15 @@ artifact_type: franchise_integration_register
 series: uma-musume
 installment: road-to-the-top
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "Bootstrap; 2023 four-episode anime targeted; no admitted narrative observations"
+source_boundary: "Supplied Blu-ray theatrical film only; one source unit; zero canonically accepted narrative readings"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 ---
 
 # Franchise integration register
@@ -39,7 +39,7 @@ Allocate `UM-CMP0001` only when a real comparison is opened. Store both installm
 | Recurring characters | Independently observed appearances and identity/continuity map | Uninvestigated |
 | Excellence, support and competitive recognition | Accepted local claims on each side, including counterexamples | Questions only |
 | Historical references | Separately cited racing records plus anime locators | No contextual findings adopted |
-| Episodic/theatrical presentation | Both authenticated versions, cut/clock crosswalk and new-scene audit | Theatrical corpus unavailable/unadmitted |
+| Episodic/theatrical presentation | Both independently verified versions, separate clocks and a bounded comparison authorization | Optional future work, not authorized; supplied theatrical film is now the sole intended corpus and historical episodic availability is not asserted |
 | Visual or musical recurrence | Version-specific cue and composition observations | No motifs established |
 
 Adding an installment requires its own justified method/source boundary and source admission. It never becomes a prerequisite for finishing RTTT. Until another installment has accepted findings, synthesize RTTT within its own [architecture](../installments/road-to-the-top/00_Method/UM_RTTT_SYNTHESIS_ARCHITECTURE.md).
