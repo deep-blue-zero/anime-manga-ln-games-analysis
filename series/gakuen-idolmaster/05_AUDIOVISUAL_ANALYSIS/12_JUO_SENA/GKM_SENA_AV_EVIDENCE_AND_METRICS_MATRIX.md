@@ -15,6 +15,10 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 # JUO SENA — AV EVIDENCE AND METRICS MATRIX
 
+## Cosmetic current-use — 2026-12-03
+
+For SENA-AV-03 and SENA-AV-24, use SRC-0380 at credited program scope. Downgrade attribution of official visuals and any inference about Sena’s individual technique or motives from that program. SENA-AV-23’s essential counter-register claim remains open as a current characterization premise. The historical full-mix row and rendered-performance gap keep their original scope. [Current source qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
 ## 0. Reading rule
 
 - `AV-A`: direct whole-source audiovisual evidence.

@@ -119,3 +119,9 @@ Future paratext claims should be appended by semantic responsibility, not collec
 - `PARA-S2-016`: https://gakuen-label.idolmaster-official.jp/news/happymf
 
 **Adjudication rule:** S2 establishes titles, credited performers, release dates, track lists, and official MV identity. It does not establish how Sena sounds, moves, emotes, or is framed. Those remain AV claims requiring inspection.
+
+### Cosmetic official work and video credit — 2026-12-03
+
+PARA-S2-017 · S2/B · Official Gakuen Idolmaster label discography and linked NexTone release, checked December 3, 2026. *Cosmetic* is a December 7, 2024 streaming/download release. The label credits Juo Sena (十王星南) as singer. NexTone lists the cast performer as 陽高真白. The lyric credits are Stephanie Topalian and MOMONADY. MOMONADY and YUKI FUNAKOSHI are the composers, and YUKI FUNAKOSHI is the arranger. [Official label](https://gakuen-label.idolmaster-official.jp/discography/hs0e69cjtpa) · [NexTone release](https://nex-tone.link/PYMagYej3) · [Full-length audio](https://www.youtube.com/watch?v=-F2atEfFnF0) · [Official Game Size lyric video](https://www.youtube.com/watch?v=gS63yuCmW50)
+
+The NexTone-delivered HATSUBOSHI GAKUEN full-length upload -F2atEfFnF0 is dated December 6, 2024. Its description gives the December 7 release date. THE IDOLM@STER CHANNEL’s 156-second Game Size lyric video gS63yuCmW50 carries its own official credits and differs in duration from the 257-second full-length presentation. The existing credit envelope leaves any association with rank-3 communication 020 open. [Recovered audio-program scope](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)

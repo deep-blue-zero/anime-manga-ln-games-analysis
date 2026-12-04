@@ -10,7 +10,11 @@ source_lock: "GAKUMAS V2 Source Lock 1.0"
 created: "2026-08-13"
 revised: "2026-11-15"
 revision_note: "v2.2 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim retired): appends dated limiting evidence and sources to SAKI-C02, C03, C04, C05, C13, C15, C16, C18, C26 and C31 (GKM-SAA-036–041, 118, 172) and adds SAKI-C35 for the H-SAKI-05 partial tests (GKM-SAA-037, 114; HSCA-131), parallel to parent core v2.2"
-status: "active provisional apparatus"
+status: active_provisional
+authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: active provisional apparatus"
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 ---
 
 # GKM CORE 01 — HANAMI SAKI EVIDENCE MATRIX

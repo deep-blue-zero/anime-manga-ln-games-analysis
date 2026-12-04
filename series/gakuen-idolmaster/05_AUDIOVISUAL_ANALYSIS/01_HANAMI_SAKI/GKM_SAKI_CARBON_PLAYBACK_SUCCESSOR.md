@@ -5,6 +5,8 @@ artifact_type: audiovisual_reconciliation
 scope: 01_HANAMI_SAKI_CARBON_PLAYBACK
 generation: V2
 status: canonical
+supersedes: []
+superseded_by: []
 source_boundary: "Carbon receiver dispositions, identified recording editions and intervals. Support 3-0086-03 has a separate item-level adjudication."
 do_not_use_as_current_authority: false
 last_updated: "2026-11-25"
