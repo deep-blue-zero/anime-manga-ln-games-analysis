@@ -1,0 +1,129 @@
+{
+  "artifact_id": "UM_RTTT_CX_P_OBSERVATION_FREEZE",
+  "artifact_type": "observation_freeze_manifest",
+  "status": "draft_noncurrent",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": true,
+  "participant": "CX-P",
+  "freeze_state": "PRINCIPAL_WHOLE_UNIT_SUPPORTED_ROUTE_OBSERVATIONS_FROZEN",
+  "created_utc": "2026-12-04T07:56:44.6628675Z",
+  "common_basis": "d0a35726dd0662b13cb68d8efc002166bec87afd",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "source_cutoff_utc": "2026-12-04T07:55:17Z",
+  "coverage": {
+    "gemini_findings_read": false,
+    "contact_sheets": 170,
+    "extra_tail_pngs": 4,
+    "audio_perception": false,
+    "retained_thumbnail_appearances": 3390,
+    "ocr_rows": 1664,
+    "independent_peer_findings_read": false,
+    "continuous_av_perception": false
+  },
+  "files": [
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0001.md",
+      "bytes": 9221,
+      "file_close_utc": "2026-12-04T06:57:01.5587605Z",
+      "sha256": "87e43bea88c56995f8868faca4f837a37c23bc2f6b36e1616bffd20eab509878"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0002.md",
+      "bytes": 8927,
+      "file_close_utc": "2026-12-04T07:00:19.9632173Z",
+      "sha256": "cd1d817c3bf62797d04950d3e3a76f15cad93a99e206290665873b8f55a0b502"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0003.md",
+      "bytes": 10296,
+      "file_close_utc": "2026-12-04T07:04:32.7693840Z",
+      "sha256": "046f6108b3d94738fe8dac6cacda1550739a55fbe2a59fc0e7215fb32f19ad88"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0004.md",
+      "bytes": 7819,
+      "file_close_utc": "2026-12-04T07:08:03.9946441Z",
+      "sha256": "7128ec666cb1d895ddcfd75ef36066897a22c915f2dae66fe637257585fd1409"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0005.md",
+      "bytes": 9439,
+      "file_close_utc": "2026-12-04T07:13:07.0694501Z",
+      "sha256": "3fffe66051730990ffd31aab59b5dfbed01e2657840fc06c74b8c1ca379e8778"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0006.md",
+      "bytes": 7782,
+      "file_close_utc": "2026-12-04T07:17:45.6573877Z",
+      "sha256": "6e151fe0a23f39bb129de650f4736f4bb1e8b678bad11a192ebc6bb67b28b13f"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0007.md",
+      "bytes": 10708,
+      "file_close_utc": "2026-12-04T07:26:02.5718644Z",
+      "sha256": "262cd8407974bbb579039b5187348c0884095ce4a273c60ce23a45b71bca10ec"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0008.md",
+      "bytes": 8375,
+      "file_close_utc": "2026-12-04T07:32:06.5631547Z",
+      "sha256": "40a3618700c94cdfaa5f034604153be2d6fe4d757939a18fbc07005f653e0fa1"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0009.md",
+      "bytes": 7106,
+      "file_close_utc": "2026-12-04T07:41:35.7642992Z",
+      "sha256": "eb2124ad74832fc97fa4bc1118ac93f614e70bf0cfb0e17e5c93af7e374251b4"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0010.md",
+      "bytes": 7205,
+      "file_close_utc": "2026-12-04T07:43:30.3884896Z",
+      "sha256": "bd43f3fdab333bcae50aed305d2af3c58194309fe3b62b3fd722b5e4db6ff3ec"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0011.md",
+      "bytes": 6749,
+      "file_close_utc": "2026-12-04T07:45:15.8051711Z",
+      "sha256": "0ac4865a31d3d68e2cf9ac960a03c8f2a640326123cb1e554e10920966460049"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0012.md",
+      "bytes": 7448,
+      "file_close_utc": "2026-12-04T07:46:58.2687598Z",
+      "sha256": "06b1d1fb718757731c1791d3f01367def9b599d412d386e544d33f8a8edbc234"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0013.md",
+      "bytes": 6949,
+      "file_close_utc": "2026-12-04T07:48:39.8914257Z",
+      "sha256": "2a65d5e4e1b91d312e88cd18985b16cf396d091dee17b37f6e1485b59b635e66"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0014.md",
+      "bytes": 6806,
+      "file_close_utc": "2026-12-04T07:50:28.1275752Z",
+      "sha256": "bd3c3fd5bf94fc022184cb32cfeabaa3e370bb86274af7ca1e48a32b2c75aad0"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0015.md",
+      "bytes": 6707,
+      "file_close_utc": "2026-12-04T07:52:26.6818739Z",
+      "sha256": "ab78ae98e0548d9713f3b7003f89791e261a12ef4f546e52eee3034ce48900e1"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0016.md",
+      "bytes": 7464,
+      "file_close_utc": "2026-12-04T07:54:18.9731631Z",
+      "sha256": "a351f762fa69503671584d22ab3c966bad0c414a0b3e984ff90ad580b9e9e4ce"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0017.md",
+      "bytes": 8846,
+      "file_close_utc": "2026-12-04T07:56:13.7887624Z",
+      "sha256": "c5b5efd079613343dd318396aee8a9fc488973597eb538e2246972c8e7c3626d"
+    }
+  ]
+}
