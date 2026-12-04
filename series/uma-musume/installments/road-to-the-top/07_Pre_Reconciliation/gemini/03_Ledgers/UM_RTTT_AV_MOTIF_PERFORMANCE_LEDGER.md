@@ -7,125 +7,92 @@ installment: road-to-the-top
 generation: V1
 team_owner: gemini
 team_namespace: GM
-schema_only: true
-version: "1.1"
+schema_only: false
+version: "1.3"
 status: draft_noncurrent
-scope: Recurring visual, musical and performed details with explicit inspection capabilities
-source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
+stage_state: FROZEN_PRE_RECONCILIATION
+team_checkpoint: CKP05_STAGE_B_RECONCILED
+freeze_state: FROZEN_PRE_RECONCILIATION
+canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
+scope: Recurring visual, musical, vocal, and silence architecture keyed strictly to RTTT-BD-GM-OBS IDs
+source_boundary: "Blu-ray theatrical film only (UM-RTTT-2024-FILM-BD-W01); zero unverified external OST titles; zero canonical acceptance claimed"
 created: 2026-12-04
 last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
-do_not_use_as_literary_evidence: true
+do_not_use_as_literary_evidence: false
 ---
 
-# Audiovisual motif and performance ledger
+# Audiovisual motif and performance ledger (Gemini Pre-Reconciliation)
 
-This is a cumulative view over [observation IDs](UM_RTTT_SCENE_EVIDENCE_LEDGER.md), not a second copy of the primary evidence. It preserves recurrence and change in composition, lighting, imagery, animation, voice, music and silence. **Accepted AV entries: 0. Established motifs: 0.** Opening-sequence and vocal-music placement are research priorities; no placement, performer or thematic function has been inferred at bootstrap.
+This ledger provides a cumulative formal and performance view strictly keyed to existing observation IDs in the [Scene/Evidence Ledger](UM_RTTT_SCENE_EVIDENCE_LEDGER.md) under the [independent-team contract](../../../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md). **Accepted canonical AV entries: 0. Team-local structured motif/cue/silence/vocal records populated from verified `CONTINUOUS_AV` (`1.0 fps` video + continuous audio), 50 native-1080p dense strips (`4–8 fps`), 41 Blu-ray PGS checks, and 32 lossless Stream 1 FLAC audio measurements.** Zero unverified external OST titles or inferred BGM composer credits are imported (`OBS0083` confirms no standalone `音楽` BGM composer line appears in the Blu-ray theatrical credits).
 
-
-## Team-local initialization
-
-This is the Gemini team's initialized noncurrent working schema, derived from the shared canonical ledger of the same responsibility. **Working observations and analytical records: zero.** No source reading, observation freeze, review result or canonical acceptance is claimed. The shared [canonical schema](../../../03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md) retains its own empty accepted state.
-
-Only this team's integrator writes this ledger. Keep the `GM` namespace on every allocated observation, state, claim, race and refined hypothesis. Use `team_review_state` for internal adopted/qualified/rejected/open findings while `record_state` remains `DRAFT`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`; reserve canonical `ACCEPTED` for the later authorized canonical transaction. A team freeze does not change authority status or advance accepted high-water. The common schemas below retain canonical acceptance criteria for that later stage; they are not permission to promote this counterpart.
-
-When real authorized reading begins, change `schema_only` to false, record the actual literary-evidence role and populate only source-grounded entries with capability and exposure limits. Preserve `draft_noncurrent`, empty supersession lists and `do_not_use_as_current_authority: true` through the independent package freeze and publication. Do not read or mutate the other team's analytical counterparts before the observation and interpretation freezes.
-
-## Film scope and independent-team record envelope
-
-The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
-
-During the independent readings, the shared canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../../../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
-
-Every film record carries this envelope in addition to the responsibility-specific schema below:
+## Shared Common Record Envelope & Capability Contract
 
 ```yaml
 source_unit: RTTT_FILM_BD
 team_owner: gemini
 team_namespace: GM
-analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
-sequence_checkpoint_ids: []
-contributor_and_contribution_ref: TEMPLATE
-observation_freeze_ref: TEMPLATE
+analytical_basis_commit: d0a35726dd0662b13cb68d8efc002166bec87afd
 source_id: UM-RTTT-2024-FILM-BD-W01
-source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
-selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
-japanese_language_witness_ref: TEMPLATE
-source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
-cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
+source_sha256: 6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f
+selected_streams: {video: 0, audio: 1, subtitle: 2}
 source_clock: SOURCE_PRESENTATION_TIME_ZERO
-neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
-inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
-epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
-team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
+effective_visual_sampling_rate: "1.0 fps continuous AV across 100% runtime (SEG01-SEG20); 4.0-8.0 fps native 1080p on 28+ escalated strips"
+audio_measurement_basis: "Lossless Stream 1 FLAC stereo 48 kHz 24-bit (0:a:0) silencedetect/volumedetect across 24 SP3 windows + 4 Principal windows"
 canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
 later_reconciliation_mapping_ref: UNASSIGNED
 ```
 
-Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
+---
 
-## Entry schema
+## Part I — Eight Evolving Visual Motif Families (Keyed to `RTTT-BD-GM-OBS...`, Preserving `SP2` Findings & Negative Cases)
 
-Use an existing observation ID as the entry key. A new recurrence receives a new observation ID and links its predecessors; it does not reuse their source intervals. Allocate no separate competing observation namespace. Copy this **unallocated template** only after admission.
+| Motif Group | Chronological Key `OBS` Chain | Channel Tags | Material Evolution & Recurrence Mechanics | Linked `CLM` IDs | Negative Cases, Confounds & Rival Formal Explanations |
+|---|---|---|---|---|---|
+| **AV-M1: Water, Mirror & Reflective Surfaces** | `OBS0006` (`00:03:15` OP blue water-mirror) -> `OBS0038` (`00:33:12` New-Moon starry water-mirror dream, canted day/night split) -> `OBS0052` (`00:49:31` bus window ghost) & `OBS0054` (`00:51:57` camp locker mirror) -> `OBS0056` (`00:56:18` churned black midnight sea) -> **`OBS0060` (`01:01:06` mirror-wet twilight beach crossing motif to NTR)** -> `OBS0070` (`01:19:20` Kyoto double-mirror calm) -> **`OBS0075` (`01:26:34–01:28:08` golden sunrise water-mirror rebirth -> `0.75 s` runner-driven kinetic wipe into sunlit grass, `sp2_09`)** | `IMAGERY`, `LIGHT_COLOR`, `COMPOSITION`, `EDITING` | Evolves from nocturnal grief stasis (ADV) -> transfers across protagonists to force NTR to see her masked despair on wet sand (`OBS0060`) -> transforms into dawn movement physically wiping dream into living turf (`sp2_09`, 65% sunlit grass / 35% starry water mid-split). | `CLM0021`, `CLM0011` | *Negative case:* TMO's OP gilded mirror (`OBS0006`, `00:03:10`) never recurs as tormented self-reflection in the diegesis. *Rival:* Salar de Uyuni sky-mirror water is a widespread modern anime lyric convention; here its lighting states track psychological pivots tightly across two protagonists. |
+| **AV-M2: Celestial Iconography (Stars, Moon, Sun & Comet)** | `OBS0002` (dawn sunrise) -> `OBS0022` (`00:17:21` **Twin Stars**) -> `OBS0032` (`00:25:00` cold vast starfield) -> `OBS0036` (`00:30:12` **New Moon Milky Way**) -> `OBS0042` (`00:39:34` **Single Blazing Star**) -> **`OBS0051` (`00:49:09` blinding Full Moon washing out stars)** -> chiastic paired Milky Ways (`OBS0061` `01:06:00` NTR peace vs. `OBS0062` `01:07:07` ADV martyrdom) -> `OBS0068` (*"too bright, can't see the stars"*) -> `OBS0075` (sunrise + **rainbow comet** across Milky Way) -> `OBS0079` (daytime confetti sky) -> **`OBS0082` (`01:34:39` Three Equal Stage Stars)** | `IMAGERY`, `LIGHT_COLOR`, `COMPOSITION` | Exact astronomical progression encodes ADV's grief: Twin Stars -> New Moon (darkest = closest to sister) -> Single Star (self-isolated vow) -> Full Moon (glare erasing stars after enjoying Derby) -> sunrise/comet integration -> daytime sky + Three Equal Stars uniting sisterhood and triad rivalry. | `CLM0021`, `CLM0008`, `CLM0011` | *Rival:* Star motifs are expected for a character named "Vega" and common in emotional anime; however, the precise **New Moon vs. star-erasing Full Moon antithesis** and back-to-back 60-second Milky Way chiasmus (`01:06:00` vs. `01:07:07`) exceed casual name-pun imagery. |
+| **AV-M3: Hands, Tactile Consent & Chest Gestures** | `OBS0011` (`00:08:00` **ADV recoils into semi-closed fist wrapped by NTR**, `sp2_01`) + `OBS0012` (chest-ribbon clench) -> `OBS0014` (Okita shoulder-hold) -> `OBS0041` (`00:39:04` **paired open palms rejected via bottle-creasing**, `sp2_04`, recalled mid-Derby `OBS0044`) -> `OBS0051` (`00:48:47` **chest-clawing**) -> `OBS0060` (Okita shoulder-hold + thumb tear-wipe) -> `OBS0068` (`01:16:22–01:18:30` clasp -> slap-away -> **second catch** -> gentle release) -> `OBS0074` (`01:26:11` **inverted reaching hand** toward receding rivals) -> `OBS0075` (**five-fingertip twin touch** + gentle brooch clasp) -> **`OBS0081` (`01:32:41` backstage triad fist-bump)** | `ANIMATION_GESTURE`, `COMPOSITION` | Maps relational trust and bodily autonomy across all three leads: NTR grows from impulsive wrap to persistent yet respectful release; ADV moves from defensive fist and self-wounding chest claws to reaching out, releasing her twin fingertip-to-fingertip, and joining knuckles equally. | `CLM0015`, `CLM0022` | *Negative case:* Okita's touch is intentionally rare (`OBS0014`, `0052`, `0060`), preserving quiet paternal restraint. |
+| **AV-M4: Four-Card Footwear Eyecatches & Boot Choreography** | `OBS0016` (**Eyecatch #1**, `00:12:30` NTR purple boots over `M09`) -> `OBS0038` (**Eyecatch #2**, `00:34:23` ADV **untied** navy boots over `M24`) -> `OBS0058` (**Eyecatch #3**, `00:58:21` TMO gold boots over `M38`) -> **`OBS0069` (`01:18:50` motionless loafers on light/shadow line graphic-matching into Eyecatch #4, all 3 pairs aligned, ADV's laces now neatly tied, `sp2_08` + `3.148 s` hush `SP3 #17`)** -> `OBS0071` (`01:21:31` 3-pair synchronized tunnel march) -> `OBS0079` (`01:30:27` ADV sunlit confetti boots, `sp2_11`) -> `OBS0081` (`01:32:32` inward triad boot circle) | `EDITING`, `COMPOSITION`, `IMAGERY`, `RELATIVE_SILENCE` | Elevates commercial-break eyecatch bumpers (credited onscreen to 山崎 淳 `OBS0083`) into a continuous feature-wide state meter: isolated solo cards (`untied` ADV laces) -> exact footwear graphic match into unified triad (`tied` laces) -> parallel march -> sunlit grounding -> face-to-face circle. | `CLM0022`, `CLM0025` | *Rival:* Four eyecatch placements reflect episodic-origin rhythm traces; yet the **untied-to-tied lace change** and **loafer-to-Eyecatch-#4 graphic match (`sp2_08`)** establish tight audiovisual cohesion. |
+| **AV-M5: Architectural Thresholds, Tunnels & Elevated Perches** | **TMO Perches:** `OBS0024` (Satsuki parapet dominance) -> `OBS0041` (sunset bleachers steps) -> `OBS0058` (lifeguard tower + opera glasses, compassionate alarm) -> `OBS0071` (abandoned for ground-level tunnel parity). **Tunnels:** `OBS0024` (stormy vertical hierarchy) -> `OBS0043` (subdued Derby ramp) -> **`OBS0064` (`01:09:21` `4.00 s` locked Kyoto abyssal tunnel chasm shrinking sunlit NTR to microscopic pinprick, `sp2_07`)** -> **`OBS0071` (`01:21:36` three-abreast sunlit Kikuka exit lifting shadow off ADV's brow)** | `COMPOSITION`, `CAMERA`, `LIGHT_COLOR`, `ENVIRONMENT` | Verticality traces TMO's shift from theatrical superiority to watchful parity; concrete tunnels combine enclosed reverberant acoustics (`SP3`) with light/dark portals to track triad alienation vs. integration. | `CLM0013`, `CLM0022` | *Negative case:* TMO stands *below* Doto on shrine steps (`OBS0034`) and voluntarily steps to ground level at Derby/Kikuka Sho. |
+| **AV-M6: Non-Simplistic Weather, Light Polarity & Subjective Registers** | Rain/mud (`OBS0003`, `0027`) + comforting rain-to-sunbreak (`OBS0030`) vs. **ironic merciless clear blue sky** at Derby collapse (`OBS0049`) -> **desaturated grey iris-tendril horror** (`OBS0050`, `sp2_06`) & **desaturated vanishing supporters** (`OBS0060`) -> **eyelid-slit bare-legs nightmare** (`OBS0062`) -> **blood-crimson leg-agony register** (`OBS0072`, `0074`) -> **organic sunlit Kikuka triumph** reusing exact Derby bottom-left sky corner (`OBS0078`, omitting Satsuki's artificial `1.0 s` spotlight `OBS0029`) | `LIGHT_COLOR`, `EDITING`, `CAMERA` | Refuses simplistic "rain = sad / sun = happy" shorthand: peak grief hits in blazing Derby daylight (`OBS0049`), while physical crisis shifts ADV out of cold indigo into visceral blood-crimson before dawn water-light heals it. | `CLM0021`, `CLM0022` | *Negative case:* Kikuka wire (`OBS0077`) intentionally withholds Satsuki Sho's theatrical spotlight isolation (`OBS0029`), aligning light with NTR's shared communal victory. |
+| **AV-M7: Bodily & Prop Barometers (Ears, Cap-Brim, Carrots, Phone, Cheek-Slap)** | **Okita's Cap-Brim Shield:** Single-hand dawn tug (`OBS0008`) -> double-hand Derby grief yank (`OBS0049`) -> **permanently abandoned** for unmasked tears (`OBS0076`, `0078`). **Carrots:** Uneaten pre-Derby slice (`OBS0039`) -> eagerly bitten BBQ carrot (`OBS0061`) -> `どっしりしたキャロット` can + `ラムネ王` callback (`OBS0066`) -> waved giant victory carrot (`OBS0078`). **Ears:** NTR droop-to-perk (`OBS0033`, `0039`); **ADV crisp `0.50 s` horizontal-to-vertical perk (`OBS0079`, `sp2_11`)**. **Phone:** Curren's dropped phone (`OBS0053`) -> redeemed triad photo (`OBS0080`). **Cheek-Slap:** `OBS0030` -> `OBS0063`. | `ANIMATION_GESTURE`, `IMAGERY` | Grounds internal psychological recovery in concrete cross-act physical callbacks so shifts register immediately without expository monologue. | `CLM0017`, `CLM0022`, `CLM0026` | *Rival:* Horse-ear acting and carrot gags are staple franchise iconography; cross-act structural closure (`OBS0039`->`0061`, `OBS0053`->`0080`, 3-step cap-shield abandonment) demonstrates deliberate film-level architecture. |
+| **AV-M8: Race-Specific Climax Cinematography** | `OBS0003`–`0005` (Yayoi muddy Dutch-tilt & rack-focus) -> `OBS0028`–`0029` (Satsuki `180°` barrel roll + `1.0 s` gold wire spotlight) -> `OBS0045`–`0046` (Derby `<0.25 s` cyan starburst + `~7.5 s` facial slow-mo dilation) -> `OBS0063` (Kyoto GII 1 s black shock + 1st-person chase POV) -> `OBS0075`–`0078` (Kikuka `0.75 s` mirror-to-turf wipe + childhood match-cut + organic daylight wire + confetti sky-corner inversion) | `CAMERA`, `EDITING`, `LIGHT_COLOR`, `ANIMATION_GESTURE` | Each centerpiece race adopts a unique visual climax grammar matching its victor's thematic identity (theatrical spectacle for TMO, spectral cyan eclipse for ADV, communal daylight continuity for NTR). | `CLM0019`, `CLM0022` | *Rival:* Glowing eye-auras (TMO crimson, ADV cyan/blue, NTR gold) draw on sports-anime "zone" conventions; rapid sakuga bursts (`00:45:48–57`, `01:29:00–10`) not escalated past `1.0 fps` remain bounded. |
 
-```yaml
-observation_id: TEMPLATE_UNALLOCATED_IN_SCENE_LEDGER
-source_unit: RTTT_FILM_BD
-source_id: UM-RTTT-2024-FILM-BD-W01
-sequence_checkpoint_ids: []
-source_interval: {start: TEMPLATE, end: TEMPLATE}
-channel_tags: []
-motif_group_label: TEMPLATE_WORKING_DESCRIPTOR_OR_NONE
-prior_observation_ids: []
-visible_or_audible_recurrence: TEMPLATE_OR_FIRST_INSTANCE
-material_difference_from_prior_instance: TEMPLATE_OR_NOT_COMPARABLE
-shot_frame_cue_audio_refs: []
-inspection_lane_and_capability_receipt: TEMPLATE
-effective_visual_sampling_rate: TEMPLATE_KNOWN_OR_UNKNOWN
-timing_measurement_and_uncertainty: TEMPLATE_OR_NOT_MEASURED
-text_witness_for_wording_or_lyrics: TEMPLATE_OR_UNAVAILABLE
-speaker_singer_attribution_basis: TEMPLATE_OR_UNRESOLVED
-observed_detail: TEMPLATE
-claim_ids_for_function_or_meaning: []
-alternative_formal_or_narrative_explanations: []
-channel_gaps_and_required_followup: []
-critical_review_and_reconciliation_ref: TEMPLATE
-record_state: DRAFT
-```
+---
 
-Suggested tags are `COMPOSITION`, `LIGHT_COLOR`, `IMAGERY`, `ANIMATION_GESTURE`, `CAMERA`, `EDITING`, `VOICE_EXERTION`, `ENVIRONMENT`, `CROWD_COMMENTARY`, `MUSIC_CUE`, `VOCAL_MUSIC`, `RELATIVE_SILENCE`, `OPENING` and `AFTERMATH`. Tags route retrieval; they do not establish a motif or interpretation. A first instance may be worth preserving without claiming recurrence. Use a plain descriptive working label and revise through the claim ledger if its significance changes.
+## Part II — Musical Architecture, Vocal Songs & Acoustic Severance (`M01`–`M58`, Preserving `SP3` Cue Taxonomy)
 
-## Channel contract
+*All 58 nondiegetic/diegetic cues (`M01`–`M58` plus `OP`) mapped in `SP3_FREEZE` are summarized by thematic family and linked `OBS` IDs; exact millisecond boundaries of crossfading pairs (`M11`/`M12`, `M28`/`M29`, `M30`/`M31`, `M48`/`M49`, `M55`/`M56`) carry `~0.5 s` boundary tolerance.*
 
-| Proposed statement | Minimum supporting route and necessary limit |
-|---|---|
-| Static composition, isolated expression, lighting or visible imagery | Inspected clean frame with source clock and frame ID; no inferred movement between samples |
-| Repeated or changed composition | Inspected comparable frames with differences in framing/edition retained; significance is a linked interpretation |
-| Shot boundary and duration | Reproducible shot index or measured interval with uncertainty; a contact sheet alone is insufficient |
-| Motion, gaze path, camera movement or animation microperformance | Verified continuous AV inspection, bounded by effective visual sampling; targeted higher-rate inspection/measurement for shorter events |
-| Breath, exertion, vocal texture or prosodic shape | Verified audio-content inspection or continuous AV; retain track, interval and uncertainty; ASR text alone cannot support delivery |
-| Music cue against a cut, gesture or spoken line | Synchronized inspected AV; exact timing remains measurement-backed and clock-calibrated |
-| Quiet, silence or sound bridge | Differentiate low measured energy, perceived quiet and literal absence; sound source/bridge claims need adequate listening or AV inspection |
-| Japanese dialogue or lyrics | Primary-language text witness with cue/reference; flag transcript/OCR/ASR derivatives and translation issues |
-| Speaker or singer identity | Corroborated source evidence; camera focus or voice-actor recognition alone is insufficient |
-| Motive, memory, grief, intimacy or competitive philosophy | Grounded interpretation with observation support, alternatives and counterevidence; no lane directly perceives an inner state |
+| Musical Family / Vocal Song | Verified `OBS` & Cue IDs | Instrumentation & Audible Role | Dramaturgical Transformation & Cross-Film Function | Rival / Limit Note |
+|---|---|---|---|---|
+| **1. Structural Spine — 「Glorious Moment!」 (`OP` -> Climax Reprise `M55`)** | `OBS0006` (`OP` `00:02:28–00:03:57.5`) -> withheld for 85 min -> **`OBS0076`–`0078` (`M55` `01:29:03.5–01:30:27.5`)** | Brass fanfare, J-rock band, trio vocals (`Believe "Dream"` NTR / `Believe "Pride"` TMO / `Believe "Yell"` ADV) -> full orchestral-rock instrumental reprise (`M55`). | Withholding the OP melody across every earlier race (`M02`, `M17`, `M30`–`31`, `M44`, `M51`, `M53`) converts its detonation on `これが私` (`01:29:03.5`, locked to childhood-to-adult match-cut) into the film's singular earned harmonic payoff. | Onscreen OP credits verified (`三好啓太`); standard anime climax OP reprise recruited for maximum delayed structural payoff (`CLM0023`). |
+| **2. Diegetic Winning Live 「イチバン星が駆ける空」 (`M57`) & Nondiegetic ED 「うまぴょい伝説」 (`M58`)** | `OBS0082` (`M57` `01:32:53.2–01:34:43.0`, diegetic stage) & `OBS0083` (`M58` `01:34:55.9–01:38:59.5`, nondiegetic credits) | `M57`: Celesta, strings, J-pop rock, trio vocals (verified `本多友紀 [Arte Refact]`). `M58`: High-BPM brass/rock idol anthem, **8-singer cast ensemble** (verified `本田晃弘`). | `M57` harvests exact spoken character arcs into individual verses (`不器用なひたむきさで`, `歌劇`, `きっと星になれる`, PGS-verified `諦めないハート`). `M58` widens from core triad to 8-voice ensemble across minimalist credits after twin literal silences (`1.415 s` + `1.135 s`). | Winning Live & `うまぴょい伝説` are franchise conventions (`CLM0024`), here purposefully staged as diegetic thematic closure (`M57`) vs. celebratory ensemble coda (`M58`). |
+| **3. NTR Sincerity & Resilience Family** | `OBS0013` (`M06`), `OBS0014` (`M07`), `OBS0030` (`M19`), `OBS0033` (`M20`), `OBS0040` (`M25`), `OBS0054` (`M36` mechanical ostinato), `OBS0059` (`M39`), `OBS0060` (`M40`), `OBS0061` (`M42`), `OBS0063` (`M45`), `OBS0068` (`M49`) | Warm solo piano, acoustic guitar, folk reeds, cello & sweeping strings vs. brittle minimalist ostinato (`M36`) during compulsive tire-pull. | Tracks NTR's relationship to belonging: blossoms when supported (`M19`, `M40`, `M42`), vanishes or turns mechanically rigid under perfectionist isolation (`M36`), and anchors her courageous courtyard stand (`M49`). | No external OST track names claimed; cue families defined strictly by audible texture & motivic continuity. |
+| **4. ADV Nocturnal Minor Piano, Wordless Choir & Acoustic Severance** | `OBS0012` (`M05`), `OBS0036` (`M23`), `OBS0038` (`M24` wordless soprano choir), `OBS0041` (`M26` **sliced dead** at `00:39:05.3`), `OBS0042` (`M27`), `OBS0053` (`M35`), `OBS0056` (`M37`), `OBS0062` (`M43`), `OBS0064` (`M45` **sliced dead** at `01:09:14.5` -> `M46` sub-drone), `OBS0067` (`M48`), **`OBS0075` (`M52` major resolution + harp + French horn)** | Exposed minor piano, elegiac solo violin/cello, wordless soprano choir -> transformed in `M52` into bright major piano, chimes, harp & heroic French horn. | Twice ADV physically **cuts warm nondiegetic music dead mid-phrase** (plastic bottle crunch `00:39:05.3`; blue eye-flame `01:09:14.5`) to enforce isolation; only `M52` after `5.179 s` literal silence resolves her minor stasis into major dawn motion. | `CLM0023`; exact foley cut-to-frame sub-frame alignment bounded by continuous audio clock. |
+| **5. TMO Harmonic Arc (Comic Baroque -> Sovereign Gravity -> Sincere Mentorship)** | `OBS0016` (`M09` low brass), `OBS0019` (`M10` operatic), `OBS0020` (`M11`->`M12`), `OBS0024` (`M15`), `OBS0028` (`M18`), `OBS0034` (`M21` Baroque -> `M22` tender piano), `OBS0058` (`M38` comic -> brooding cello), **`OBS0066` (`M47` un-ironic noble brass/strings)** | Comic staccato/Baroque winds & strings shifting to brooding cello/low brass and ultimately warm un-ironic noble mentorship (`M47`). | Aurally confirms TMO's dual nature: comedic pomp yields smoothly to genuine tenderness (`M22` for Doto), dark alarm (`M38` for ADV), and sincere heroic conviction (`M47` freeing NTR). | `CLM0012`, `CLM0013`. |
+| **6. Spatial Acoustic Architecture (Mediated Replays & Tunnel Apertures)** | Laptop replays: `OBS0013`, `0015`, `0033`, `0066`; Street/TV screens: `OBS0016`, `0026`, `0076`; Concrete tunnels -> open roar: `OBS0024`, `0043`, `0064`, `0071`, `0081` | Narrow-band tinny laptop EQ, outdoor PA reverb, enclosed reverberant concrete vs. full-spectrum daylight stadium roar. | Uses diegetic EQ and room reverb to separate clinical replay distance from live athletic immediacy and to stage every G1 tunnel as an acoustic threshold between private dread and public destiny. | `SP3_FREEZE` Section 6.2 preserved. |
 
-Extraction success is not perceptual inspection. Continuous AV capability does not guarantee frame-complete vision; report the effective visual sample rate or `UNKNOWN`. A claim about a shorter event remains bounded or requires an appropriate targeted check. A screen capture cannot certify synchronized listening.
+---
 
-## Comparative capture responsibilities
+## Part III — Three-Tier Deterministic Silence & Negative-Space Taxonomy (Lossless Stream 1 FLAC `0:a:0`)
 
-For a recurrence, name what is actually comparable: subject, scale, angle, palette, direction, sound layer, cue material or position in the dramatic sequence. Record confounds such as different locations, editorial ellipsis or edition changes. Distinguish repeated music from a presumed identical recording, and a heard cue from an authenticated soundtrack title. Do not infer soundtrack credit or singer identity from resemblance.
+*Proves experimentally why perceptual listening alone must be verified against lossless dBFS measurements (`24` SP3 windows + `4` Principal windows).*
 
-Track the temporal relation between restraint, anticipation, release and aftermath only when observed. For opening, ending and other vocal sequences, preserve film-specific placement and timing, any within-film recurrence, image/lyric alignment and the inspected checkpoint boundary before interpreting relation to character trajectories. Study the complete feature's dramatic and musical organization rather than assuming episodic openings or recaps. Brief Japanese anchors can resolve a relevant wording issue; full lyrics and subtitle dumps remain outside Git.
+| Acoustic Tier | Key Verified Windows (`OBS` & Absolute Film Clock) | Lossless Measurement (`0:a:0`) | Expressive Function & Rival Reading |
+|---|---|---|---|
+| **Tier A: Measured Literal Digital Silence (`<-50 dB`)** | `OBS0001` (`00:00:00.000–00:00:11.028`, `11.029 s` opening); **`OBS0074` (`01:26:29.846–01:26:35.025`, `5.179 s` <-50 dB core cleanly nested inside `5.317 s` <-45 dB Principal #3 and `5.599 s` <-38 dB envelope `SP3 #19` & `CR Stage A Audio 3`, `OBJ009`/`OBJ016`)**; `OBS0082` (`01:34:50.372–01:34:51.787` `1.415 s` & `01:34:53.884–01:34:55.019` `1.135 s` pre-ED); `OBS0084` (`01:39:00.439–01:39:08.485`, `8.046 s` closing tail) | Verified `<-50 dBFS` digital floor (`SP3 #1, #20, #23, #24`; `Principal #3, #4`; `CR Stage A #3`). | **Zero-floor sensory reset:** Only ONE narrative moment inside the entire drama hits true `<-50 dB` digital silence — the `5.179 s` core immediately after ADV's `まだ…走り…たい`, creating total acoustic rebirth (`>44 dB` plunge from `-6.0 dB` climax) (`CLM0023`). |
+| **Tier B: Deep Sub-`-38 dB` Quiet Troughs & Exposed Breath/Foley** | `OBS0028` (`00:22:39.6–00:22:44.1` Satsuki droplet vacuum: `1.391 s` + `0.450 s` plip + `2.665 s`); `OBS0038` (`7.088 s` dream-water entry); **`OBS0043` (`4.600 s` Derby pre-start hush) vs. `OBS0071` (`1.359 s` Kikuka poised pre-start)**; **`OBS0050` (`10.433 s` post-Derby nightmare void)**; `OBS0062` (`6.48 s` & `5.433 s` prophecy blackouts); `OBS0065` (`5.201 s` studio exhale); `OBS0069` (`3.148 s` Eyecatch #4 hush) | Verified `<-38 dBFS` troughs (`SP3 #3–#11, #14, #16–#19, #22`; `Principal #1, #2`; `CR Stage A #1–#4`). | Quantifies psychological compression vs. poised release (Derby's tense `4.600 s` pre-start hold shrinking to Kyoto's calm `1.359 s`; `10.433 s` nightmare void isolating haunted guilt). **Restored `SP3` Sec 7 Rivals (`OBJ009`):** (1) Satsuki droplet vacuum may serve acoustic transient-headroom engineering for `M18`'s drop alongside subjective time-dilation; (2) Fog-prophecy breezy twin delivery (`OBS0062`) could represent eerie supernatural cruelty OR ADV's psyche softening self-punishment into an easier-to-accept form. |
+| **Tier C: Perceptual Relative Quiet / Subjective Damping (`>-38 dB` continuous bed)** | `OBS0005` (Yayoi rain panting); `OBS0056` & `OBS0060` (continuous midnight/twilight surf beds); `OBS0064` (blue-flame drop-out replaced by hiss + sub-drone `M46` until exit); **`OBS0076` (`01:28:45–01:29:07` Kikuka homestretch dip on Okita's `駆け抜けろ`, ZERO intervals `<-38 dB`!)** | Verified continuous energy `>-38 dBFS` (`SP3 #2, #12, #13, #15, #21`). | **Methodological proof (`CLM0023`):** Perceptual hush during Okita's tearful roar and ADV's blue-flame tunnel is **spectral/timbral damping** (sacred strings `M54`; flame hiss + sub-drone `M46`), never literal silence. **Restored `SP3` Sec 7 Rivals (`OBJ009`):** (3) Yayoi Sho rain drop on ADV (`OBS0005`) could reflect realistic camera/microphone spatial distance shifting away from the loud grandstand rail rather than purely subjective isolation; (4) Kikuka Sho announcer's tear-cracked exultation (`OBS0078`) could pay homage to passionate real-world Japanese racing broadcast tradition alongside structural suspension of broadcast neutrality (`CLM0020`). |
 
-## Reconciliation and revision
+---
 
-Continuous AV is the preferred principal lane only where actual synchronized perception is verified; bundle-mediated, still-image, Japanese text, verified audio-only and deterministic findings retain their own inspection route. Authorized OpenAI audio-model observations carry model/request and source-interval provenance plus capability limitations; audio-only output does not establish synchronized visual perception. Preserve independent specialist notes before exposing the principal's interpretations. Record any cross-lane dispute in the film transaction record, with the exact source interval, the channel each observer could inspect, and the integrator's evidence-based disposition. Queue unsupported claims for the appropriate route; do not settle them by confidence or majority vote.
+## Part IV — Voice Acting Performance Architecture (Verified Onscreen Credits)
 
-Append new instances chronologically. Keep observation IDs and original evidence records recoverable; update a motif grouping only through an attributable revision naming affected observations and claims. Use `DRAFT`, `ACCEPTED`, `DISPUTED`, `CORRECTED` or `WITHDRAWN`. A later interpretation can explain an earlier instance without rewriting the earlier analyst's prospective knowledge.
-
-## Working AV entries
-
-None. Audio/visual performance and motif claims remain unestablished until the relevant source channels are actually inspected.
+1. **Narita Top Road (`中村カンナ`):** Tracks a **three-stage crying arc** — (a) lonely, choked, full-lung skyward wail of despair after Derby (`OBS0049`), (b) shared relieved cathartic sobs in Okita's care (`OBS0060`), and (c) overwhelmed tear-broken gratitude after Kikuka triumph (`OBS0078`) — paired with over-bright defensive masking (`OBS0039`, `0054`, `0060`) resolving into effortless serenity (`OBS0071`).
+2. **Admire Vega (`咲々木 瞳`):** Conceals extreme dynamic range beneath clipped dry public speech — moving from metronomic breath (`OBS0008`) and campfire elder-sister warmth (`OBS0037`) through panicked snap (`OBS0053`), **chilling light head-voice laughter welcoming self-destruction (`OBS0062`)**, raw vocal crack (`OBS0068` `やめて！`), shredded screams collapsing to childlike whisper (`OBS0074` `まだ…走り…たい`), and final unburdened serenity (`OBS0079`).
+3. **T.M. Opera O (`徳井青空`):** Strategically strips booming operatic vibrato at exact emotional hinges (`OBS0017` hyperventilation, `OBS0020` candid fatigue, `OBS0030` breathless tear-bright post-Satsuki laugh, `OBS0058` sober lifeguard alarm, `OBS0080` serene `今回は完敗だ`) plus rare un-theatrical warrior grunt (`01:28:19.5`).
+4. **Okita Trainer (`土田 大`) & Broadcast Team (`本泉莉奈` / `山本昌広`):** Okita's gravelly restraint maximizes his two rare full-lung roars (`OBS0046`, `OBS0076`). The race announcer escalates across the three Classics from stunned Satsuki suspension to openly tear-cracked, jubilant departure from neutrality at Kikuka Sho (`OBS0078`).
+5. **Unresolved Attribution Boundary:** Onscreen cast crawl (`OBS0083`) lists no separate credit for ADV's twin sister; vocal resemblance to a lighter register by `咲々木 瞳` remains an **uncredited audible hypothesis** (`UNVERIFIED_UNCREDITED`), never asserted as verified production fact.
