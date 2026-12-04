@@ -80,12 +80,13 @@ Reviewed analysis subjects in the `psycho-pass` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `s01-new-edit-episode-readings`: ANIME EPISODE PP-S01NE-E03, PP-S01NE-E04, PP-S01NE-E05, PP-S01NE-E06, PP-S01NE-E08, PP-S01NE-E09; continuity `psycho-pass-anime`
+  - `s01-new-edit-episode-readings`: ANIME EPISODE PP-S01NE-E03, PP-S01NE-E04, PP-S01NE-E05, PP-S01NE-E06, PP-S01NE-E07, PP-S01NE-E08, PP-S01NE-E09; continuity `psycho-pass-anime`
 - Reviewed current evidence:
   - [`s01ne-e03-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 03 deep reading (§4.2-4.3)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E03_DEEP_READING.md)
   - [`s01ne-e04-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 04 deep reading (§3 and §4.4)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E04_DEEP_READING.md)
   - [`s01ne-e05-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 05 deep reading (§3 Q2 and §4.2)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E05_DEEP_READING.md)
   - [`s01ne-e06-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 06 deep reading (§3 Q3 and §4.2-4.3)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E06_DEEP_READING.md)
+  - [`s01ne-e07-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 07 deep reading (§3 Q3 and §4.2 item 2)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E07_DEEP_READING.md)
   - [`s01ne-e08-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 08 deep reading (§5)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E08_DEEP_READING.md)
   - [`s01ne-e09-deep-reading` — Makishima Shōgo in the Season 1 New Edit Episode 09 deep reading (§5)](../../series/psycho-pass/installments/s01-new-edit/readings/PP_S01NE_E09_DEEP_READING.md)
 
