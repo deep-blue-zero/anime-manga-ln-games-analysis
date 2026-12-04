@@ -17,6 +17,8 @@ last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving"
 
 The [recorded first-year classroom intervention](GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md) answers Rinami's Q515 through her inward concern, hesitant appeal, forceful command and calmer explanation. The score's entrance during the shout and the final acknowledgment have exact scope. Psychological cause and the broader class effect remain open. Individual monograph readiness retains its separate assessment.
 
+**Manifest 49 corridor dialogue.** Rinami gently asks about a possible work or study conflict, proposes looking into aid together, and later gives a separate surprised reply to Sena. The recording establishes the offer and response. Aid and her prior knowledge remain open. [Rinami’s recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json) · [Current scoped findings](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#an-optional-next-step-and-a-distinct-surprised-reply--2026-12-03)
+
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
 Rinami’s stage work and heard inward uncertainty coexist during the interruption. Backstage outward thanks and privately voiced recognition of the juniors’ help occupy different turns. The chronology keeps the omitted audience cheer, the closing announcement and the later backstage encounter distinct. [Event 15 finding 1](../GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#the-crowd-scene-reports-a-cheer-that-playback-elides) · [Event 15 finding 2](../GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#what-rinami-acknowledges-to-the-others-and-to-herself)

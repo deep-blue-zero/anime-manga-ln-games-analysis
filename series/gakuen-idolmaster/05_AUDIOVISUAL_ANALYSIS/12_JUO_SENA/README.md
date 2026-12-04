@@ -19,6 +19,10 @@ last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12
 
 Current claim wording and item-level completion are recorded in the [Carbon playback successor](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md). The baseline and Phase 3 completion report retain their original inspection boundary.
 
+**Cosmetic qualification — December 3, 2026.** Sena’s rank-3 episode 020 provides the swimwear campaign and an earlier unnamed advertisement. An official association with *Cosmetic* remains open. The separately credited audio program strongly corresponds to recovered SRC-0380. Its exact master or encode lineage and official visual identity remain open. [Current-use scope and technical comparison](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
+**Manifest 49 support dialogue.** Sena moves from festival courtesy to eager questioning, recovers from a sauce exchange before Temari’s spoken compliment unsettles her, and gives a theatrically indignant corridor reply with her precise motive open. Kotone’s refusal, Temari’s inward appraisal and Rinami’s separate response retain their own roles. [Sena’s recording index](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json) · [Current scoped findings](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#three-distinct-sena-turns-in-the-guarded-supports--2026-12-03)
+
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
 Q560 and Q561 cover Sena's guarded proposal, reported reception and L414 changed decision. The council scene distinguishes the contest song from the victory-live song. The backstage title has speech and instrumental quotation; the Shibuya sung concert is skipped. The recorded and reported song evidence has separate scopes. `SRC-0387` answers the shared studio vocal and authored-MV portions of `AV-SENA-G03`, with exact individual backing allocation, continuous trio 3DMV blocking and Shibuya's sung performance held open. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#shibuyas-title-call-and-the-reported-circulation)
@@ -27,19 +31,19 @@ The integrated baseline preserves its Phase 3 generation. For current analytical
 
 | Purpose | Files |
 | --- | --- |
-| Integrated analysis | [Baseline](GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md) |
-| Specialist readings | [Dialogue and acting](GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Music and performance](GKM_SENA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) |
-| Evidence and measurements | [Evidence matrix](GKM_SENA_AV_EVIDENCE_AND_METRICS_MATRIX.md) · [Technical appendix](GKM_PHASE3_SENA_AV_TECHNICAL_METRICS_APPENDIX.md) |
-| Source records | [Source manifest](GKM_PHASE3_SENA_AUDIOVISUAL_SOURCE_MANIFEST.json) · [Requests and acquisition history](GKM_SENA_AUDIOVISUAL_BASELINE_AND_REQUESTS.md) |
-| Completion records | [Completion report](GKM_PHASE3_SENA_AUDIOVISUAL_COMPLETION_REPORT.md) · [Delivery audit](GKM_PHASE3_SENA_AV_DELIVERY_AUDIT.md) |
+| Integrated analysis | [Baseline](GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md) · [Cosmetic qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
+| Specialist readings | [Dialogue and acting](GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Music and performance](GKM_SENA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) · [Cosmetic qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
+| Evidence and measurements | [Evidence matrix](GKM_SENA_AV_EVIDENCE_AND_METRICS_MATRIX.md) · [Technical appendix](GKM_PHASE3_SENA_AV_TECHNICAL_METRICS_APPENDIX.md) · [Cosmetic qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
+| Source records | [Source manifest](GKM_PHASE3_SENA_AUDIOVISUAL_SOURCE_MANIFEST.json) · [Requests and acquisition history](GKM_SENA_AUDIOVISUAL_BASELINE_AND_REQUESTS.md) · [Cosmetic qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
+| Completion records | [Completion report](GKM_PHASE3_SENA_AUDIOVISUAL_COMPLETION_REPORT.md) · [Delivery audit](GKM_PHASE3_SENA_AV_DELIVERY_AUDIT.md) · [Cosmetic qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
 | Release records | [Release manifest](GKM_PHASE3_SENA_AV_RELEASE_MANIFEST.json) · [Artifact checksums](GKM_PHASE3_SENA_AUDIOVISUAL_ARTIFACT_CHECKSUMS.sha256) · [Archive checksum](GAKUEN_IDOLMASTER_PHASE3_SENA_COMPLETE_AUDIOVISUAL_BASELINE.zip.sha256) |
-| Textual authority | [Character core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA.md) · [Core evidence](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA_EVIDENCE_MATRIX.md) · [AV revision addendum](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA_AV_REVISION_ADDENDUM.md) |
+| Textual authority | [Character core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA.md) · [Core evidence](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA_EVIDENCE_MATRIX.md) · [AV revision addendum](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA_AV_REVISION_ADDENDUM.md) · [Cosmetic qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
 
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 
 ## Five guarded SyngUp support scenes
 
-The latest guarded support observations cover Q788/B and Q789/C. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+That five-support comparison covers Q788/B and Q789/C. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
 
 ## Juo Sena in the guarded event recordings — 2026-11-30
 

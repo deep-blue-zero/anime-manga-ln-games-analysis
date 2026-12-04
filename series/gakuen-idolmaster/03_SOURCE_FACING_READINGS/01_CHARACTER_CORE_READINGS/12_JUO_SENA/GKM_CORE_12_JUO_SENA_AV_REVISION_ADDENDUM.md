@@ -18,6 +18,10 @@ parent_authority: GKM_CORE_12_JUO_SENA.md
 
 # GKM CORE 12 — JUO SENA AV REVISION ADDENDUM
 
+## Cosmetic current-use — 2026-12-03
+
+Use SRC-0380 in SN-R03 at credited program scope. SN-R04’s stronger individual vocal and glamour-linked performance inferences require separate evidence. Episode 020 supplies written styling and an earlier unnamed cosmetics advertisement. Its link to the song remains open. [Current source qualification](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
 ## Carbon carry-forward — 2026-11-25
 
 A remembered authority figure's delivered voice, Sena's own interruption at the mirror and her actually public claims are separately aligned. The October/November corpus comparison revises the 100プロ readings to the named cue and speaker. The independently accepted 3-0086 experiment puts both deliberate joking and warm direct liking in one exchange; it leaves a durable romantic status open. [Current recorded-evidence scope](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md). Earlier accounting and source locks below describe their own revisions.
@@ -87,3 +91,13 @@ N01/N02 differentiate insistence, embarrassment and the quieter account. N03/N04
 Hiro’s first possible dismissal is Hiro’s own L35 proposal after Sena’s L29 uncertainty; Sena rejects it at L45. The actual L98 phrase and Hiro’s L108 borrowing occur later. **PRESERVE** speaker/viewpoint distinctions; **OPEN** Hiro’s motive, the correctness of Sena’s hedged complacency diagnosis, any official rating or finalized support/recruitment. Native hearing reports a musical pause and new backing, not measured absolute silence. Q788/Q789 already have their bounded separate answers. Q516/Q517 and Q793 retain individual receiving. In a subsequent, separately adopted local transaction, Q798 part 01’s own Sena interview was received and part 02 was retired as a duplicate Sena-delivery requirement while retaining its Tsubame/Yu comparison and zero Sena own voice. That later status correction adds no M41 answer or count.
 
 [Exact three-scene source and recording scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Component-level reconciliation](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+
+## Guarded park, festival and corridor dialogue — 2026-12-03
+
+At the festival Sena’s measured inspection and thanks give way to bright, eager speech after Kotone addresses her about her popularity. Kotone’s earlier voiced aside has no inward flag, and who could hear it remains open. Sena asks whether Kotone was watching, hears her denial and reads the exchange as willingness to team up. Kotone explicitly declines. Sena ends by calling Kotone shy. Warm teasing and earnest misreading can overlap, and the refusal stands.
+
+At the park Sena gives Temari a formal welcome and tells her she need not eat too much. Temari’s voiced thought at L24 describes feeling pressed into coming. Her outward compliment at L165 follows a separate stretch in which Sena reacts to the sauce report, thanks Temari for the mirror offer and regains her measured register. The personal compliment brings the sharper stammer and a request for privacy. Shared professional restraint and teasing can coexist. The request establishes neither Temari’s compliance nor a mutual romantic understanding.
+
+When Kotone thanks Sena for her concern about the retest, Sena says she could do nothing for her and congratulates her. Rinami’s report that the shared dorm brought her and Kotone close prompts Sena to consider a move aloud. Kotone reads Sena’s face as serious. Sena later addresses Rinami by bare given name after Kotone’s praise. Her theatrical accusation and the comic backing support mock indignation, while the quieter dorm remark leaves room for sincere investment. No move, independently verified prior help or betrayal is established.
+
+Three exact guards carry Sena’s own P0 Q622, Q680 and Q715. Contextual Kotone and Temari speech creates no own answer here. [Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

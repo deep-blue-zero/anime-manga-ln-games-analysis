@@ -5,20 +5,20 @@ artifact_type: production_metadata_register
 series: uma-musume
 installment: road-to-the-top
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "Bootstrap; 2023 four-episode anime targeted; no admitted narrative observations"
+source_boundary: "Production identity only; supplied Blu-ray theatrical film is the sole intended narrative corpus"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 ---
 
 # Production metadata and identity
 
-Verification date: **2026-11-22**. This register concerns catalogue/production facts and published title labels. It contains no anime scene observations.
+Historical production-reference verification date: **2026-11-22**. The 2026-12-04 revision changes analytical routing, without pretending those references were freshly fetched. This register concerns catalogue/production facts and published title labels. It contains no anime scene observations.
 
 ## Authoritative work identity
 
@@ -45,12 +45,12 @@ S01 was available as a search-index excerpt; direct retrieval failed. S02's epis
 
 ## Version boundaries
 
-- `2023-ONA`: intended four original episodic units. Container witness IDs identify actual bytes separately; official catalogue metadata is not authentication of a local file.
-- `2024-THEATRICAL`: separate re-edit. P02 identifies the theatrical version and its 2024 exhibition; P03 labels its Blu-ray, released 2025-01-22, with a listed 99-minute feature. Do not map that runtime or its tracks onto an episodic witness. Added-scene status is the task's version premise; exact added/deleted/reordered content remains unverified pending a comparative audit.
+- `2023-ONA`: historical four original episodic units, no longer the intended primary corpus or a completion prerequisite. Container witness IDs identify actual bytes separately; official catalogue metadata is not authentication of a local file.
+- `2024-THEATRICAL`: distinct re-edit, now the sole intended primary corpus through the owner-supplied Blu-ray witness. P02 identifies the theatrical version and its 2024 exhibition; P03 labels its Blu-ray, released 2025-01-22, with a listed 99-minute feature. Do not map that runtime or its tracks onto an episodic witness. Added-scene status is the task's version premise; exact added/deleted/reordered content remains unverified pending a comparative audit.
 - `OTHER-FRANCHISE`: games, manga and other anime/films remain outside current narrative scope.
 - `HISTORICAL-1999`: separately sourced real racing context; no race outcomes or inferred authorial intentions are imported into the episodic analysis.
 
-For a future version audit, retain both source hashes and their edition labels; construct a segment/cut alignment; identify additions, omissions, reorderings, sound/mix and music changes; keep non-equivalent clocks; test each existing claim for version dependence. No theatrical copy was admitted by this bootstrap.
+For a future version audit, retain both source hashes and their edition labels; construct a segment/cut alignment; identify additions, omissions, reorderings, sound/mix and music changes; keep non-equivalent clocks; test each existing claim for version dependence. No theatrical copy was admitted by the original bootstrap. Current witness identity, technical verification and admission limitations are in [the source inventory](UM_RTTT_SOURCE_INVENTORY.md); the film is not authenticated against a distributor master by catalogue resemblance.
 
 ## Reference register
 
@@ -63,4 +63,4 @@ For a future version audit, retain both source hashes and their edition labels; 
 | S02 | [AnimeGraphs episode table](https://animegraphs.com/anime/51761/uma-musume-pretty-derby-road-to-the-top) | Secondary English variants only; ratings and narrative descriptions not used |
 | H01 | [JRA 1999 Satsuki Sho record](https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki1999.html) | Verified authoritative historical reference route, not imported narrative evidence; recheck at contextual use |
 
-Historical work begins only after the episode's prospective capture is fixed. Retrieve the relevant JRA records for Satsuki Sho, Tokyo Yushun/Japanese Derby and Kikuka Sho; record record-era age terminology, dates, entrants and results with exact citations in the race ledger's CTX lane. No history lookup proves intention or fictional inner experience.
+Historical work is optional and outside the currently authorized independent reading. If separately authorized later, it begins only after the film's prospective capture is fixed. Retrieve the relevant JRA records for Satsuki Sho, Tokyo Yushun/Japanese Derby and Kikuka Sho; record record-era age terminology, dates, entrants and results with exact citations in the race ledger's CTX lane. No history lookup proves intention or fictional inner experience.

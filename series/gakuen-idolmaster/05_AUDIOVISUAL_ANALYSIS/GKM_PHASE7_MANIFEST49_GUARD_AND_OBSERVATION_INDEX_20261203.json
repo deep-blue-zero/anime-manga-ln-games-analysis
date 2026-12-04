@@ -1,0 +1,743 @@
+{
+  "series": "GKM",
+  "scope": "Manifest 49 guard and own-observation index",
+  "adjudication": "GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md",
+  "source_lock": "1.2",
+  "revision": 88,
+  "git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "guard_count": 3,
+  "own_answer_count": 4,
+  "method": "Previously received original Japanese mixed listening, finite sampled frames, exact-clock joins and scoped cap retests. No media is bundled.",
+  "status_counts": {
+    "SUPPORTED": 19,
+    "NEGATIVE_FINDING": 5,
+    "QUALIFIED_ALTERNATIVE": 3,
+    "OPEN": 4
+  },
+  "guards": [
+    {
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "source": {
+        "path": "Resource/adv_csprt-2-0025_02.txt",
+        "blob": "73fe6174ae60d768a3014f64c46ccebdebaf6c2f",
+        "sha256": "e7d2ef437ff04393db43f1475623e42e9df0102d9ff1634e77dd26239d8161be"
+      },
+      "provider_id": "lev501YbANY",
+      "provider_url": "https://www.youtube.com/watch?v=lev501YbANY",
+      "formats": "134+140",
+      "parent": {
+        "bytes": 5808909,
+        "sha256": "6c3a36c80995c7658258448612cbc4a00d98ea7e6809dbafef4d6715f9f382a1"
+      },
+      "reviewed_child": {
+        "bytes": 5858867,
+        "sha256": "7af587fcfc936e43b5f33d395f0066089d917ee61090dd7655c82ff6595c702b"
+      },
+      "child_half_open_seconds": [
+        "0.534",
+        "85.382"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "501/1000",
+        "85349/1000"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "7883/15750",
+        "9409783/110250"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q622",
+          "part": "adv_csprt-2-0025_02",
+          "guard": "49/A",
+          "native_row": "Q622-Sena"
+        }
+      ],
+      "edition_note": "134+140 preserves the heard Japanese original despite contradictory track-language metadata. L152 completes inside the cap. Final admitted picture: parent 85.333 s, child 85.366 s. Next excluded picture: parent 85.367 s, child 85.400 s.",
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "85.333",
+          "child": "85.366"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "85.367",
+          "child": "85.400"
+        }
+      }
+    },
+    {
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "source": {
+        "path": "Resource/adv_csprt-2-0071_02.txt",
+        "blob": "524c68ec8ec9ab06ad13ff399d51bb9f6ccc2e44",
+        "sha256": "b23395ce5b20bbd1859d53d64e2cd97747107adc7877fadb5a70e546e6c33290"
+      },
+      "provider_id": "PxhXnEvaAVw",
+      "provider_url": "https://www.youtube.com/watch?v=PxhXnEvaAVw",
+      "formats": "134+140-1",
+      "parent": {
+        "bytes": 8956356,
+        "sha256": "17b0fe122c48cb42db9f267ef5468341dc9b054c8ff26fe7ff74d1e81e746d0d"
+      },
+      "reviewed_child": {
+        "bytes": 4626341,
+        "sha256": "d889324d80d53e5119104ebd38d23e7db5d540aa8d5a166ff0f41dadb36c7d1d"
+      },
+      "child_half_open_seconds": [
+        "6.900",
+        "92.998"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "969/10",
+        "91499/500"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "203491/2100",
+        "10087846/55125"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q680",
+          "part": "adv_csprt-2-0071_02",
+          "guard": "49/B",
+          "native_row": "Q680-Sena"
+        }
+      ],
+      "edition_note": "134+140-1 is Japanese and excludes 140-0 English. This is the SR park edition, distinct from SSR Q768. Earlier 93.248 s is superseded. L180 is complete before 92.998 and unblended in parent frame 182.967. First art-dissolve picture at parent 183.000 is out.",
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "182.967",
+          "child": "92.967"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "183.000",
+          "child": "93.000"
+        }
+      }
+    },
+    {
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0024_03.txt",
+        "blob": "c3efd49441a07b956d5a05c016db53a458cf4a84",
+        "sha256": "abe27f0886a2a3f385c754238bfb0a081df639ec3f4522f48e4819e884fc3c5a"
+      },
+      "provider_id": "CgvRGd7_-N4",
+      "provider_url": "https://www.youtube.com/watch?v=CgvRGd7_-N4",
+      "formats": "134+140",
+      "parent": {
+        "bytes": 15625340,
+        "sha256": "767eb90bfa3c6b9a80f2372ee346db49dd70bda3206a961056dcc9daa1a1c87e"
+      },
+      "reviewed_child": {
+        "bytes": 5279924,
+        "sha256": "3f1caa05a2933d482a5007edaeea71b1f575d7843a5ee98a3ff24009e79c3c89"
+      },
+      "child_half_open_seconds": [
+        "6.300",
+        "92.648"
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "1923/10",
+        "34831/125"
+      ],
+      "audio_parent_half_open_rational_seconds": [
+        "8480453/44100",
+        "61442219/220500"
+      ],
+      "endpoint_convention": "start inclusive, end exclusive",
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q715",
+          "part": "adv_csprt-3-0024_03",
+          "guard": "49/C",
+          "native_row": "Q715-Sena"
+        },
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "question": "Q715",
+          "part": "adv_csprt-3-0024_03",
+          "guard": "49/C",
+          "native_row": "Q715-Rinami"
+        }
+      ],
+      "edition_note": "134+140 Japanese original. Corridor head L4 and tail L140 are heard complete. Final eligible parent picture 278.633; 278.667 is excluded. Two own Q715 scopes share this exact parent and child guard.",
+      "technical_picture_edges": {
+        "final_admitted_picture_seconds": {
+          "parent": "278.633",
+          "child": "92.633"
+        },
+        "first_excluded_picture_seconds": {
+          "parent": "278.667",
+          "child": "92.667"
+        }
+      }
+    }
+  ],
+  "native_clauses": [
+    {
+      "clause_id": "M49-Q622-SENA-01",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L4-L153"
+      ],
+      "scope": "Japanese mixed speech corroborates selected format 140 despite wrapper tags."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-02",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L4",
+        "A:L5",
+        "A:L11",
+        "A:L20",
+        "A:L21",
+        "A:L33",
+        "A:L34"
+      ],
+      "scope": "The inspection and thanks supply a measured public delivery comparison."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-03",
+      "native_status": "NEGATIVE_FINDING",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L26",
+        "A:L27"
+      ],
+      "scope": "No attendant voice or corresponding model was identified for L26–27 in the capped evidence."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-04",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L41",
+        "A:L42",
+        "A:L49",
+        "A:L50",
+        "A:L54",
+        "A:L74",
+        "A:L83",
+        "A:L89",
+        "A:L96",
+        "A:L97"
+      ],
+      "scope": "Kotone’s voiced aside and direct address differ. Sena’s earshot and status of the aside as a scene mutter remain open."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-05",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L61",
+        "A:L103",
+        "A:L104",
+        "A:L108",
+        "A:L109"
+      ],
+      "scope": "Sena's heard intake and eager question mark the change from public courtesy."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-06",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L117",
+        "A:L125",
+        "A:L126",
+        "A:L137",
+        "A:L138",
+        "A:L145",
+        "A:L146",
+        "A:L152",
+        "A:L153"
+      ],
+      "scope": "Kotone denies and refuses. Sena reads this as shyness. The closing line completes in cap, with only a staged exit established."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-07",
+      "native_status": "QUALIFIED_ALTERNATIVE",
+      "source_receiving_transition": "PRESERVE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L125",
+        "A:L126",
+        "A:L152",
+        "A:L153"
+      ],
+      "scope": "The warm delivery admits self-assured misreading, teasing persistence or both."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-08",
+      "native_status": "NEGATIVE_FINDING",
+      "source_receiving_transition": "PRESERVE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L83",
+        "A:L117",
+        "A:L125",
+        "A:L138"
+      ],
+      "scope": "The guard gives no agreement or romantic confession."
+    },
+    {
+      "clause_id": "M49-Q622-SENA-09",
+      "native_status": "OPEN",
+      "source_receiving_transition": "OPEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q622",
+      "guard": "49/A",
+      "part": "adv_csprt-2-0025_02",
+      "authored_line_anchors": [
+        "A:L125",
+        "A:L138"
+      ],
+      "scope": "Kotone’s private reason, terms of teaming and the title/header meaning remain open."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-01",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L9-L187"
+      ],
+      "scope": "Japanese 140-1 and corrected 92.998 s cap exclude the art dissolve. The park SR and arcade SSR are separate."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-02",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L24",
+        "B:L25",
+        "B:L26-L28",
+        "B:L42",
+        "B:L43"
+      ],
+      "scope": "Temari’s voiced L24 thought conveys pressure privately. Her following outward speech has a different audience."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-03",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L9-L14",
+        "B:L51-L74",
+        "B:L80",
+        "B:L81",
+        "B:L82",
+        "B:L97-L98"
+      ],
+      "scope": "Sena’s courteous hosting and practical restraint precede the audible paired meal opening and authored wipe."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-04",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L103-L104",
+        "B:L113-L119",
+        "B:L123-L124",
+        "B:L131-L137",
+        "B:L141-L151",
+        "B:L158-L161"
+      ],
+      "scope": "The sauce report, mirror offer and recovered reply give the first stage. No physical transfer or wiping is established."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-05",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L150",
+        "B:L158",
+        "B:L165",
+        "B:L166",
+        "B:L176",
+        "B:L177",
+        "B:L179",
+        "B:L180",
+        "B:L182",
+        "B:L187"
+      ],
+      "scope": "The direct compliment precedes the sharper stammer and discretion request. Its exact private cause is unresolved."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-06",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L180",
+        "B:L187"
+      ],
+      "scope": "The privacy request completes under the corrected cap. The final eligible picture keeps the turn unblended."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-07",
+      "native_status": "QUALIFIED_ALTERNATIVE",
+      "source_receiving_transition": "PRESERVE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L62",
+        "B:L67",
+        "B:L176",
+        "B:L180",
+        "B:L187"
+      ],
+      "scope": "The restraint line can convey care, solidarity or teasing. The final reaction allows image management and embarrassment together."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-08",
+      "native_status": "NEGATIVE_FINDING",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L24",
+        "B:L51",
+        "B:L131",
+        "B:L165",
+        "B:L180"
+      ],
+      "scope": "The capped evidence gives no rendered meal props, general preference, romantic intent, retroactive consent or Q768 overlap."
+    },
+    {
+      "clause_id": "M49-Q680-SENA-09",
+      "native_status": "OPEN",
+      "source_receiving_transition": "OPEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q680",
+      "guard": "49/B",
+      "part": "adv_csprt-2-0071_02",
+      "authored_line_anchors": [
+        "B:L24",
+        "B:L97-L98",
+        "B:L180"
+      ],
+      "scope": "Later privacy compliance, quantity eaten, and the intervening change and joining logistics remain open. Written part 01 L158, L167, L180 and L190 separately gives the invitation, training rationale and refusals."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-01",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L4-L141"
+      ],
+      "scope": "The exact Japanese corridor cap contains L4 at the opening and excludes the earlier study and later artwork."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-02",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L4",
+        "C:L18",
+        "C:L19",
+        "C:L24",
+        "C:L31",
+        "C:L32",
+        "C:L36",
+        "C:L37"
+      ],
+      "scope": "Sena’s surprise, self-report and congratulation are separately delivered. Her prior actions are not independently investigated."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-03",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L58",
+        "C:L59",
+        "C:L66",
+        "C:L72",
+        "C:L77",
+        "C:L78",
+        "C:L83",
+        "C:L84"
+      ],
+      "scope": "The dorm thought is voiced prospectively. Kotone reads Sena’s face as serious."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-04",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L126",
+        "C:L130",
+        "C:L133",
+        "C:L134",
+        "C:L138"
+      ],
+      "scope": "Sena’s bare-name L133 accusation follows Kotone’s praise. Score commands and heard theatrical delivery have distinct warrants."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-05",
+      "native_status": "QUALIFIED_ALTERNATIVE",
+      "source_receiving_transition": "PRESERVE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L77",
+        "C:L83",
+        "C:L133",
+        "C:L138",
+        "C:L140"
+      ],
+      "scope": "The scene can sound mock-aggrieved while leaving more serious investment possible."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-06",
+      "native_status": "NEGATIVE_FINDING",
+      "source_receiving_transition": "REVISE",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L31",
+        "C:L77",
+        "C:L133",
+        "C:L140"
+      ],
+      "scope": "No prior material tutoring by Sena, relocation or actual betrayal is established in the guard."
+    },
+    {
+      "clause_id": "M49-Q715-SENA-07",
+      "native_status": "OPEN",
+      "source_receiving_transition": "OPEN",
+      "person": "Juo Sena",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L77",
+        "C:L133"
+      ],
+      "scope": "Later residence, underlying expectations and precise private motive remain open."
+    },
+    {
+      "clause_id": "M49-Q715-RINAMI-01",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Himesaki Rinami",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L42",
+        "C:L44",
+        "C:L45",
+        "C:L49",
+        "C:L66",
+        "C:L67"
+      ],
+      "scope": "Rinami praises Kotone and attributes their familiarity to shared residence. The authored walk-in and heard effect do not prove continuous gait."
+    },
+    {
+      "clause_id": "M49-Q715-RINAMI-02",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Himesaki Rinami",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L89",
+        "C:L90",
+        "C:L96",
+        "C:L102",
+        "C:L103",
+        "C:L107"
+      ],
+      "scope": "Rinami asks whether work prevented study. Kotone’s reply and hesitation leave cause unsettled."
+    },
+    {
+      "clause_id": "M49-Q715-RINAMI-03",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "STRENGTHEN",
+      "person": "Himesaki Rinami",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L113",
+        "C:L114",
+        "C:L119",
+        "C:L126"
+      ],
+      "scope": "Rinami conditionally offers to look into possible aid together. The thanks and praise show local uptake of the offer."
+    },
+    {
+      "clause_id": "M49-Q715-RINAMI-04",
+      "native_status": "SUPPORTED",
+      "source_receiving_transition": "REVISE",
+      "person": "Himesaki Rinami",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L133",
+        "C:L138",
+        "C:L140",
+        "C:L141"
+      ],
+      "scope": "Rinami's separate high, drawn-out surprise reply completes in cap. The delivery cannot identify prior knowledge."
+    },
+    {
+      "clause_id": "M49-Q715-RINAMI-05",
+      "native_status": "NEGATIVE_FINDING",
+      "source_receiving_transition": "REVISE",
+      "person": "Himesaki Rinami",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L102",
+        "C:L107",
+        "C:L113",
+        "C:L140"
+      ],
+      "scope": "No proved intentional rivalry, concluded aid receipt or eligibility, or confirmed kind of work. No Kotone own row."
+    },
+    {
+      "clause_id": "M49-Q715-RINAMI-06",
+      "native_status": "OPEN",
+      "source_receiving_transition": "OPEN",
+      "person": "Himesaki Rinami",
+      "priority": "P0",
+      "own_question": "Q715",
+      "guard": "49/C",
+      "part": "adv_csprt-3-0024_03",
+      "authored_line_anchors": [
+        "C:L66",
+        "C:L102",
+        "C:L113",
+        "C:L133",
+        "C:L140"
+      ],
+      "scope": "Future aid outcome, work type, prior knowledge and exact grade relation remain open."
+    }
+  ]
+}

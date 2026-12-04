@@ -5,22 +5,24 @@ artifact_type: readiness_audit
 series: uma-musume
 installment: road-to-the-top
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "Bootstrap only; no admitted narrative or accepted episode readings"
+source_boundary: "Supplied Blu-ray film readiness; zero canonically accepted narrative readings"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 ---
 
 # Readiness audit
 
-This is the live readiness home. The [entrypoint](../../../CURRENT_STATE_AND_CORPUS_MAP.md) owns the project lock and narrative frontier; the [checkpoint](UM_RTTT_BOOTSTRAP_CHECKPOINT.md) owns the dated bootstrap/validation receipt. **Architecture prepared; narrative admission NONE; accepted readings 0/4; sequential lock CLOSED; no analytical run started.**
+This is the live readiness home. The [entrypoint](../../../CURRENT_STATE_AND_CORPUS_MAP.md) owns the project lock and narrative frontier; the [checkpoint](UM_RTTT_BOOTSTRAP_CHECKPOINT.md) owns the dated bootstrap/validation receipt. **Final Phase A film candidate prepared; accepted film readings 0/1; accepted observations 0; sequential lock OPEN; one active project-level film declaration for supported independent working observation.** The owner already authorizes both independent Codex and Gemini readings after final integrated Phase A and each crew's actual source/capability prerequisites; this Codex execution owns the Codex contribution. The [film plan](UM_RTTT_FILM_RUN_PLAN.md) owns that scope.
 
-## Bootstrap requirements
+## Historical bootstrap requirements — 2026-11-22
+
+The following table preserves what the original bootstrap established. It does not assert current episodic source availability, current primary corpus or present execution permission. The supplied Blu-ray film replaces that intended episodic corpus; historical source records and receipts remain intact.
 
 | Requirement | Actual state | Basis |
 | --- | --- | --- |
@@ -35,23 +37,31 @@ This is the live readiness home. The [entrypoint](../../../CURRENT_STATE_AND_COR
 | Link, metadata, scope and repository validation | Actual command results recorded in checkpoint after final-tree checks | Checkpoint validation receipt |
 | Commit/publication | Exact result belongs to Git history, checkpoint and PR/audit surfaces | No merge to main authorized by bootstrap |
 
-## Gates for the proposed E01 run
+## Current film gates
 
-These are finite source/run requirements, not dependencies on another title or the whole franchise. A decoder result is not a completed inspection lane. The same next-run instruction may authorize the E01 scope and its necessary source-admission transaction; no second permission ritual is created here.
+The original episodic release is no longer a prerequisite. This table tracks the supplied feature, not a comparison. Source hashes and technical checks establish only their actual scope; the [source inventory](../01_Sources/UM_RTTT_SOURCE_INVENTORY.md) retains current facts and limitations.
 
-| Gate and actual requirement | Satisfied now? | Missing evidence or authorization | Concrete resolving action |
-| --- | --- | --- | --- |
-| Architectural foundation: canonical pair, initialized justified ledgers and role configuration | Yes, subject to final validation | No narrative authorization follows from this | Reacquire current named files; correct any actual drift before opening lock |
-| Work/episode identity and stable bytes | W01 title cards E01–E04 content-confirmed and full decodes passed | Exact upstream distributor/master authentication is unavailable; do not claim it | Select E01-W01 by its recorded SHA-256, verify private locator/hash, retain bounded episodic-witness description; master byte identity is not an invented prerequisite |
-| E01 source admission/version declaration | Not yet recorded for a narrative run | Selected witness, observed language and coverage/clock receipt at run frontier | Bind W01 source ID/hash and actual episodic version evidence in the admission receipt; preserve residual provenance uncertainty; never substitute the theatrical cut |
-| Japanese wording and translation fidelity | Japanese-tagged W01 audio available; no Japanese text subtitle witness established | Relevant spoken language and brief wording verification, English cue alignment | Listen/verify an early speech cue and dispersed sync anchors; use checked Japanese transcription for quoted lines. Local ASR is a draft aid, not an authority or a requirement for a full transcript |
-| Synchronized evidence and actual inspection capability | ffprobe/ffmpeg and bounded extraction technically work | E01 clock calibration, usable text/frame/audio crosswalk, actual image/audio/motion capability receipts | Prepare and QA E01-only evidence; verify needed channels. Use targeted continuous AV for claims that depend on motion/edit/performance/music synchronization, or leave those claims and overall completion explicitly pending |
-| Genuine independent unit execution | Platform supports separate agents; standing roles defined | Fresh principal, source-aware specialist and separate reviewer actually assigned within E01 frontier | Assign isolated contexts; freeze their source-grounded contributions before integrator adjudication; retain evidence and dispositions in episode transaction |
-| Owner-bounded analytical run and explicit OPEN lock | No: current instruction is bootstrap | Instruction to analyze E01, with start=terminal E01 and stop after accepted E01 transaction | Recover that instruction, record consistent `sequential_execution` fields and source scope, then explicitly open the lock after applicable checks |
+| Gate | Current state | Concrete resolution / acceptance condition |
+| --- | --- | --- |
+| Single canonical root, paired V1 foundations and five cumulative responsibilities | Retained; film revision and isolated schemas prepared | Complete targeted review and author preflight; preserve original bootstrap provenance |
+| Sole source and stable bytes | Supplied film selected as `UM-RTTT-2024-FILM-BD-W01`; fresh hash/stream checks recorded in inventory | Verify witness/edition evidence and completeness without pretending official-master authentication |
+| Japanese evidence | Original Japanese PGS and derived Japanese text route available for verification | Retain original-caption lineage; verify consequential wording against native PGS/audio, with explicit OCR/ASR uncertainty |
+| Continuous film clock | Original PGS/source overlay and sample-exact clip maps verified at three dispersed anchors | [Activation receipt](UM_RTTT_FILM_READINESS_ACTIVATION.md); spoken onset, perceptual latency and full-film semantic sync remain unmeasured |
+| Observed Codex preparation image/text/audio/AV inspection | Text/native PGS/still-image route verified; native audio task plumbing verified EXPERIMENTAL/UNQUALIFIED; continuous AV UNAVAILABLE | Record each participant's actual access; auditory/temporal claims remain queued pending claim-appropriate verification |
+| Missing temporal/performed channels | Required completion limitations retained, including pitch-test failure and an ASR chant omission | Queue required motion/music-image questions with interval, affected claim and resolving route; preserve supported findings and incomplete responsibilities |
+| Genuine independent contexts and role responsibilities | Native agents available; standing principal/specialist/distinct-reviewer configuration specified | Record actual Phase B participants and independent freezes; architecture workers are not automatically source readers |
+| Source operation and one truthful declaration | Owner authorizes one complete film; supported-route readiness permits the OPEN/active Phase A candidate | Identical `RTTT_FILM_BD` start/terminal/both next tokens; accepted high-water remains NONE; no B before final candidate integrates |
+| Integrated common architecture basis | Required before either independent reading | Owner/designated CI integrates final Phase A candidate into main; verify exact commit and record it in each team checkpoint |
+| Internal completion and publication | Not begun | Each team's full local package, genuine internal review/reconciliation, exact frozen manifest and successful final-head publication audit |
+| Cross-model canonical acceptance | Separately authorized future gate | Both independent freezes, source/evidence reconciliation and explicit acceptance authority; no shared accepted ledger or high-water update now |
 
-**No new source acquisition is necessarily required to begin E01.** Existing W01 bytes are a concrete usable candidate. The unresolved items are source admission/linguistic and synchronization QA, actual evidence-channel access and a bounded analytical instruction. Unknown upstream acquisition details limit provenance claims; they are not a new approval gate. An unavailable modality remains a real capability gap for the claims that need it.
+A CLOSED/blocked declaration cannot admit a substantive `deep_reading`, including a noncurrent draft. Necessary neutral preparation may continue while CLOSED. Final activation may land within the same Phase A PR. If it follows an earlier architecture integration, it remains a Phase A transaction and must itself integrate before reading. The current instruction already authorizes transition into B once these actual conditions hold; no additional permission ritual is created.
 
-## Limits and risks
+OpenAI audio-model use is explicitly authorized without an owner spending ceiling. The existing extraction harness is a machine-transcription route; audio-understanding observations require an appropriately verified route. Retain actual request/model/source and accounting records. No tool/model name or successful media decoding certifies perception.
+
+## Historical bootstrap limits and exposure
+
+These retained 2026-11-22 findings apply to the then-inspected episodic witnesses. Current film streams, Japanese PGS/text and capability results are separately recorded in the source inventory and film preparation receipt.
 
 Container language labels are not a listening result. English/Chinese/Korean subtitles are translation witnesses, not original Japanese wording. Alternate W02 audio is tagged `zho`; do not silently treat it as a Japanese witness. Separate encodes may have different clocks or mixes. Identity stills and successful decoding do not establish camera motion, voice delivery or musical narrative effects. Theatrical media was not found in the bounded search; absence in that search is not universal absence.
 
@@ -65,4 +75,4 @@ A `QUALIFIED_PENDING` character creates a production obligation. Synthesis-readi
 
 ## Deviations and excluded work
 
-No repository-wide control, housekeeping-owned catalogue, global character/reconstruction output or unrelated analytical root is authored by this task. Psycho-Pass supplied a structural precedent for franchise/installment separation and truthful CLOSED initialization; its vendor preferences and source-specific constraints are not inherited. No four-episode analysis, historical argument, theatrical comparison or franchise-wide conclusion has been performed.
+No repository-wide control, housekeeping-owned catalogue, global character/reconstruction output or unrelated analytical root is authored by this task. Psycho-Pass supplied a structural precedent for franchise/installment separation and truthful CLOSED initialization; its vendor preferences and source-specific constraints are not inherited. No four-episode analysis, historical argument, edition comparison or franchise-wide conclusion has been performed. This revision authorizes the film operation at its stated gates, without performing a narrative reading during architecture work.

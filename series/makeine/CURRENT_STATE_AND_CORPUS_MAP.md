@@ -3,17 +3,17 @@ title: "Makeine — Current state and corpus map"
 artifact_id: MAKEINE_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: makeine
-version: "1.0"
+version: "2.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-authority_generation: MAKEINE-INITIAL
-source_boundary: "NONE; bootstrap architecture and metadata reconnaissance only"
+authority_generation: MAKEINE-NOVEL-RUN-01
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units): Japanese V01-V09, V08.5, SSS, and unique held BOOKWALKER bonuses (V01..BW_V09 all accepted; 24/26 prose packages reconciled + MK-REF-ARTWORKS non-narrative + MK-REF-ANIME-GUIDE withheld = 26/26 packages accounted for)"
 canonical_home: series/makeine/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-12-01
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
   status: canonical
@@ -33,23 +33,38 @@ project_initialization:
     - ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md
     - ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md
     - integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_SOURCE_LOCK_AND_RUN_AUTHORIZATION
-source_admission: NONE
-run_authorization: NONE
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: NONE
+source_admission: LOCKED_FINITE_PROSE_MANIFEST_16_UNITS
+run_authorization: OWNER_AUTHORIZED_CONTINUOUS_NOVEL_RUN_20261203
+sequential_execution:
+  run_id: MK-NOVEL-RUN-01
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: BW_V09
+  committed_high_water_mark: BW_V09
+  next_candidate_operation: NONE
+  confirmation_between_units: false
+  run_state: completed
 phase_sequence:
-  current_phase: BOOTSTRAP
-  novel_phase: NOT_STARTED
+  current_phase: NOVEL_BOUNDARY_CLOSEOUT_AND_SYNTHESIS
+  novel_phase: SEQUENTIAL_READING_COMPLETED_V01_TO_BW_V09
   anime_phase: DEFERRED_UNTIL_NOVEL_BOUNDARY_ACCEPTED
   adaptation_comparison: DEFERRED_UNTIL_ANIME_NATIVE_FREEZE
   manga: EXCLUDED
 execution_profile:
-  role_configuration_status: DESIGNED_CAPABILITIES_UNVERIFIED
+  role_configuration_status: VERIFIED_FOR_NOVEL_PHASE
   method_family: NOVEL_FIRST_WITH_SUBSEQUENT_ANIME_COMPLEMENT
-  source_metadata_route: VERIFIED_DRIVE_LISTING
-  source_transport: UNVERIFIED
-  text_content_inspection: UNVERIFIED
-  image_inspection: UNVERIFIED
+  product_surface: Antigravity
+  tool_runtime_location: owner_controlled_workstation
+  observation_date: "2026-12-03"
+  coordinator_model_observed: "Gemini 4 Neon"
+  source_metadata_route: VERIFIED_LOCAL_COLLECTION_ALIAS_01
+  source_transport: VERIFIED
+  text_content_inspection: VERIFIED
+  image_inspection: VERIFIED
+  independent_subagent_contexts: VERIFIED
   audio_content_inspection: UNVERIFIED
   continuous_av_inspection: UNVERIFIED
   complete_episode_bundles: UNVERIFIED
@@ -57,25 +72,23 @@ execution_profile:
 
 # Makeine — Current state and corpus map
 
-The sole project root and continuing branch are `series/makeine`. The owner authorized the foundation and branch for **負けヒロインが多すぎる！**, with **manga excluded** and **anime analysis after the novel analysis**. `makeine` is the new project identity adopted by this bootstrap; there was no prior matching registered root to preserve.
+The sole project root and continuing branch are `series/makeine`. The owner authorized the Makeine novel-first literary analysis run (`MK-NOVEL-RUN-01`, 2026-12-03) in `continuous_sequential` mode across the locked 16-unit Japanese prose boundary (`V01` through `BW_V09`), followed by novel-boundary closeout, qualified character monographs, specialist/relationship syntheses, character reconstruction/validation, and integrated literary synthesis. **Manga is excluded** and **anime analysis remains deferred** until the novel-boundary checkpoint is accepted and frozen.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED. Source admission = NONE. Accepted narrative units = 0.** No source-reading run is active and no `sequential_execution` block is present. This foundation contains methods, routing and operational schemas, not character findings, prospective predictions, monographs, reconstruction models or capability grades.
+**Run `MK-NOVEL-RUN-01` (`continuous_sequential`, `V01` → `BW_V09`) sequential pass = COMPLETED (`run_state: completed`, `committed_high_water_mark: BW_V09`, `next_permitted_operation: NONE`, `next_candidate_operation: NONE`; architecture lock remains `OPEN` between runs with no further source admission authorized). Accepted narrative units = `16 / 16` (`V01`–`V06`, `SSS` [1st-year arc frozen], `V07`, `BW_V07` [reconciling `MK-BW-SSS`], `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, `BW_V09` — all `24 / 26` held prose EPUB packages reconciled, plus `MK-REF-ARTWORKS` classified non-narrative and `MK-REF-ANIME-GUIDE` withheld = `26 / 26` packages accounted for).** `PREPARE_NOVEL_RUN` and all `16` sequential prose units closed on 2026-12-03 following direct Principal text/image inspection, independent specialist & adversarial critical review, deterministic locator/quote verification, and synchronized updates to all five cumulative ledgers.
 
 ## Current scope and order
 
 | Phase | Intended responsibility | Present state |
 | --- | --- | --- |
-| Novel | Japanese V01–V09, including the separately identified V08.5, plus SSS and unique narrative content in the held BOOKWALKER bonus packages; exact work-level inventory and disclosure-safe ordering are fixed at run preparation | Holdings identified; source lock, inspection and run authorization pending |
-| Novel boundary closeout | Accept every unit in the finite agreed manifest, reconcile its cumulative state, resolve material omissions and freeze a novel-only checkpoint | Not started |
-| Anime | Subsequent Japanese anime-native reading, with independent visual, vocal, sound and music observation | Deferred until novel boundary closeout and separate anime preparation |
-| Adaptation comparison | Compare the frozen novel evidence with the frozen anime-native evidence | Deferred until the declared anime-native pass is frozen |
+| Novel preparation (`PREPARE_NOVEL_RUN`) | Verify all 26 EPUB packages, build work-level concordance, isolate disclosure-safe unit bundles, verify text/image/subagent capabilities, open lock | **COMPLETE (2026-12-03)** — see [preparation receipt](audits/MAKEINE_NOVEL_RUN_PREPARATION_RECEIPT.md) |
+| Novel sequential pass (`MK-NOVEL-RUN-01`) | 16 disclosure-ordered units: `V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS` (reconciling `BW-V01`–`BW-V06` & `BW-V05-ALT`), `V07`, `BW_V07` (reconciling `BW-SSS`), `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, `BW_V09` | **COMPLETE (`16 / 16` accepted):** [V01 reading](readings/novel/MAKEINE_V01_DEEP_READING.md), [V01 checkpoint](checkpoints/MAKEINE_NOVEL_V01_CHECKPOINT.md), [V02 reading](readings/novel/MAKEINE_V02_DEEP_READING.md), [V03 reading](readings/novel/MAKEINE_V03_DEEP_READING.md), [V04 reading](readings/novel/MAKEINE_V04_DEEP_READING.md), [V05 reading](readings/novel/MAKEINE_V05_DEEP_READING.md), [V06 reading](readings/novel/MAKEINE_V06_DEEP_READING.md), [SSS reading](readings/novel/MAKEINE_SSS_DEEP_READING.md), [SSS checkpoint](checkpoints/MAKEINE_NOVEL_SSS_CHECKPOINT.md), [V07 reading](readings/novel/MAKEINE_V07_DEEP_READING.md), [BW_V07 reading](readings/novel/MAKEINE_BW_V07_DEEP_READING.md), [V08 reading](readings/novel/MAKEINE_V08_DEEP_READING.md), [BW_V08 reading](readings/novel/MAKEINE_BW_V08_DEEP_READING.md), [V08_5 reading](readings/novel/MAKEINE_V08_5_DEEP_READING.md), [BW_V08_5 reading](readings/novel/MAKEINE_BW_V08_5_DEEP_READING.md), [BW_ARTWORKS reading](readings/novel/MAKEINE_BW_ARTWORKS_DEEP_READING.md), [V09 reading](readings/novel/MAKEINE_V09_DEEP_READING.md), [BW_V09 reading](readings/novel/MAKEINE_BW_V09_DEEP_READING.md) |
+| Novel boundary closeout | Generate completed-run publication proof, reconcile cumulative ledgers, audit full 26-package coverage, freeze `checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md` | **COMPLETE — FROZEN (2026-12-03):** [Novel-boundary checkpoint](checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md) (`PREPARE_ANIME_RUN` eligibility recorded, not executed) |
+| Novel-boundary synthesis & reconstruction | Qualification review (`56` subjects), self-contained character monographs (`20` qualified, `0` `QUALIFIED_PENDING`), domain specialist/relationship syntheses (`3`), bounded reconstruction models & independent validations (`10` pairs), integrated novel synthesis (`PREMIUM_QUALITY_FIRST`), and final independent completion audit | **COMPLETE — ACCEPTED FOR PR PUBLICATION (2026-12-03):** `20 / 20` monographs (`COMPLETE_AT_BOUNDARY`), `3 / 3` domain syntheses, `10 / 10` validated reconstruction pairs (`PASS_WITH_BOUND`, `0` `PROMOTED_POLICY`, zero global capability grades), [Integrated novel-boundary literary synthesis](synthesis/MAKEINE_NOVEL_V01_BW_V09_INTEGRATED_SYNTHESIS.md), and [Final completion audit](audits/MAKEINE_NOVEL_BOUNDARY_COMPLETION_AUDIT.md) (`ACCEPT_FOR_PR_PUBLICATION`, `0` residual blocking findings) |
+| Anime | Subsequent Japanese anime-native reading, with independent visual, vocal, sound and music observation | Deferred until separate `PREPARE_ANIME_RUN` owner authorization (`MK-REF-ANIME-GUIDE` remains `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`) |
+| Adaptation comparison | Compare frozen novel evidence with frozen anime-native evidence | Deferred until declared anime-native pass is frozen |
 | Manga | No acquisition, admission, reading, comparison or reconstruction responsibility | Excluded by owner instruction |
 
-The initial novel boundary is finite. It is not a claim of franchise completeness, an instruction to wait for an ongoing series to end, or a dependency on every unacquired promotional story. Future publications and optional additions require a separately recorded scope decision. Completion of all possible monographs is not a prerequisite for beginning the later anime phase.
-
-Live source-folder listings confirm **26 EPUB packages**: ten numbered prose packages (V01–V09 and V08.5), SSS, two companion books, twelve standalone BOOKWALKER bonuses and one archived alternate bonus package. The earlier holdings audit reports duplicate content in two bonus relationships. Neither the package count nor that audit establishes 26 independent narrative works, direct byte verification in this bootstrap, or analytical coverage. The [source register](source-inventory/MAKEINE_SOURCE_REGISTER.md) owns the distinctions.
-
-The Official Anime Guide is held for the later production/paratext stage and is withheld from both the novel reading and the initial anime-native observations. ARTWORKS and its bonus require component-level classification before any prose is admitted. No anime witness is present in the inspected folder; holdings elsewhere and the intended edition remain unverified.
+The locked novel boundary (`V01` through `BW_V09`) is finite and does not imply narrative completion of an ongoing series. All 26 EPUB packages under `MAKEINE_SOURCE_COLLECTION_01` are accounted for in the [source register](source-inventory/MAKEINE_SOURCE_REGISTER.md): 10 numbered prose volumes (9 containing post-afterword short stories: `V02`–`V06` and illustrated `V08_5` verified print-included; `V07`–`V09` classified `print_vs_ebook_exclusivity: UNRESOLVED`), `SSS` (reconciling 7 standalone/alternate V01–V06 BOOKWALKER packages as same-work witness variants), 5 unique post-V06 BOOKWALKER prose bonuses (with `MK-BW-SSS` reconciled as a text-identical duplicate of `MK-BW-V07`), `MK-REF-ARTWORKS` (`PARATEXT_CLASSIFIED_NON_NARRATIVE`, 0 embedded prose fiction), and `MK-REF-ANIME-GUIDE` (`WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`).
 
 ## Canonical routes
 
@@ -84,28 +97,33 @@ The Official Anime Guide is held for the later production/paratext stage and is 
 | Novel reading, source-language evidence and later anime method | [Analytical method](framework/MAKEINE_ANALYTICAL_METHOD.md) |
 | Responsibilities, phase gates and synthesis dependencies | [Synthesis architecture](framework/MAKEINE_SYNTHESIS_ARCHITECTURE.md) |
 | Behavioral models, speech constraints and independent validation | [Character reconstruction specification](framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md) |
-| Holdings, work/package distinctions and source-lock preparation | [Source register](source-inventory/MAKEINE_SOURCE_REGISTER.md) |
+| Locked 26-package inventory, work concordance and 16-unit manifest | [Source register](source-inventory/MAKEINE_SOURCE_REGISTER.md) |
+| Preparation audit, V05 defect audit, and capability-probe receipt | [Novel run preparation receipt](audits/MAKEINE_NOVEL_RUN_PREPARATION_RECEIPT.md) |
+| Frozen novel-boundary checkpoint (`V01`–`BW_V09`, 26-package & role-gap audit) | [Novel-boundary checkpoint](checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md) |
 | Stable evidence IDs, witness components and recoverable locators | [Evidence locator index](ledgers/MAKEINE_EVIDENCE_LOCATOR_INDEX.md) |
-| Character state, ordinary life and monograph qualification | [Character-state ledger](ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md) |
+| Character state, ordinary life and `56`-character monograph qualification (`20` `COMPLETE_AT_BOUNDARY`, `0` `QUALIFIED_PENDING`, `36` `DEFERRED_EVIDENCE`) | [Character-state ledger](ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md) |
 | Directional relationships and contextual interaction | [Relationship ledger](ledgers/MAKEINE_RELATIONSHIP_LEDGER.md) |
 | Narration, chronology, Japanese register and novel illustrations | [Narrative and language ledger](ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md) |
 | Claims, competing explanations, forecasts and corrections | [Claim and disclosure ledger](ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md) |
 | Independent contributions, review and unit closeout | [Reading transaction protocol](integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md) |
+| Domain synthesis — Narration, Japanese language & multimodal form | [Narration, language & multimodal synthesis](synthesis/MAKEINE_NOVEL_NARRATION_LANGUAGE_AND_MULTIMODAL_SYNTHESIS.md) |
+| Domain synthesis — Directed relationships & romantic psychology | [Directed relationships & romantic psychology synthesis](synthesis/MAKEINE_NOVEL_DIRECTED_RELATIONSHIPS_AND_ROMANTIC_PSYCHOLOGY_SYNTHESIS.md) |
+| Domain synthesis — Ordinary life, regional ecology & literary comedy | [Ordinary life, regional ecology & comedy synthesis](synthesis/MAKEINE_NOVEL_ORDINARY_LIFE_REGIONAL_ECOLOGY_AND_COMEDY_SYNTHESIS.md) |
+| Integrated novel-boundary literary synthesis (`PREMIUM_QUALITY_FIRST`, incl. architecture & role-gap audit) | [Integrated novel-boundary synthesis](synthesis/MAKEINE_NOVEL_V01_BW_V09_INTEGRATED_SYNTHESIS.md) |
+| Independent final completion audit (`10 / 10` criteria, `ACCEPT_FOR_PR_PUBLICATION`, `0` residual blocking) | [Novel-boundary completion audit](audits/MAKEINE_NOVEL_BOUNDARY_COMPLETION_AUDIT.md) |
+| Self-contained qualified character monographs (`20 / 20` accepted `COMPLETE_AT_BOUNDARY`) | [Kazuhiko](characters/nukumizu-kazuhiko/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Anna](characters/yanami-anna/MAKEINE_YANAMI_ANNA_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Lemon](characters/yakishio-lemon/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Komari](characters/komari-chika/MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Tiara](characters/basori-tiara/MAKEINE_BASORI_TIARA_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Shikiya](characters/shikiya-yumeko/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Kaju](characters/nukumizu-kaju/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Riko](characters/shiratama-riko/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Hibari](characters/houkobaru-hibari/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Sakurai](characters/sakurai-hiroto/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Koto](characters/tsukinoki-koto/MAKEINE_TSUKINOKI_KOTO_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Chihaya](characters/asagumo-chihaya/MAKEINE_ASAGUMO_CHIHAYA_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Tamaki](characters/tamaki-shintarou/MAKEINE_TAMAKI_SHINTAROU_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Ayano](characters/ayano-mitsuki/MAKEINE_AYANO_MITSUKI_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Koharu](characters/mizushima-koharu/MAKEINE_MIZUSHIMA_KOHARU_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Asami](characters/gondou-asami/MAKEINE_GONDOU_ASAMI_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Koikawa](characters/koikawa-tsukushi/MAKEINE_KOIKAWA_TSUKUSHI_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Amanatsu](characters/amanatsu-konami/MAKEINE_AMANATSU_KONAMI_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Konuki](characters/konuki-sayo/MAKEINE_KONUKI_SAYO_NOVEL_V09_CHARACTER_MONOGRAPH.md) · [Karen](characters/himemiya-karen/MAKEINE_HIMEMIYA_KAREN_NOVEL_V09_CHARACTER_MONOGRAPH.md) |
+| Operational character reconstruction models & independent validation records (`10 / 10` `PASS_WITH_BOUND`, `do_not_use_as_literary_evidence: true`, `0` `PROMOTED_POLICY`, zero global capability grades) | Kazuhiko ([model](reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_VALIDATION_RECORD.md)) · Anna ([model](reconstruction/MAKEINE_YANAMI_ANNA_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_YANAMI_ANNA_NOVEL_V09_VALIDATION_RECORD.md)) · Lemon ([model](reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_VALIDATION_RECORD.md)) · Komari ([model](reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_VALIDATION_RECORD.md)) · Tiara ([model](reconstruction/MAKEINE_BASORI_TIARA_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_BASORI_TIARA_NOVEL_V09_VALIDATION_RECORD.md)) · Shikiya ([model](reconstruction/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_VALIDATION_RECORD.md)) · Kaju ([model](reconstruction/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_VALIDATION_RECORD.md)) · Riko ([model](reconstruction/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_VALIDATION_RECORD.md)) · Hibari ([model](reconstruction/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_VALIDATION_RECORD.md)) · Sakurai ([model](reconstruction/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_RECONSTRUCTION_MODEL.md), [validation](reconstruction/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_VALIDATION_RECORD.md)) |
 | Bootstrap basis, scope and verification limits | [Bootstrap manifest](audits/MAKEINE_BOOTSTRAP_MANIFEST.md) |
 | Housekeeping routing input | [Series descriptor](.repository/series-registry.json) |
 
-The five ledgers contain schemas and explicit zero-record states. The anime performance ledger and adaptation crosswalk have defined responsibilities in the architecture and will be initialized at their phase-preparation boundaries. No empty reading, portrait or synthesis documents exist.
+The five cumulative ledgers contain complete accepted novel-boundary literary evidence through `BW_V09` (`do_not_use_as_literary_evidence: false`; 293 evidence anchors, 56 unique character profiles [`20` `COMPLETE_AT_BOUNDARY`, `0` `QUALIFIED_PENDING`, `36` `DEFERRED_EVIDENCE`], 143 directed relationship records, 149 narrative/language records, 167 claims, 44 predictions [35 resolved/closed across V02–V09; 9 open/partially open at novel-boundary completion: `0001`, `0006` (explicit romantic resolution), `0021` (`文理`), `0036`–`0037`, `0039`–`0041`, and strictly unclosed `0044`], 1 transparently logged post-freeze V01 ledger erratum `ERR-V01-01`, and 44 verified author-side prose witness slips logged across `16 / 16` units without altering frozen witnesses).
 
-## Next preparatory operation
+## Next operation
 
-`PREPARE_NOVEL_RUN`: recover the owner-authorized finite source boundary; verify the actual Japanese witnesses and component coverage; build the work-level short-story/bonus concordance and disclosure order; retain private source receipts and stable public locator aliases; verify required text and illustration inspection and independent analytical roles. Review the governing pair and required infrastructure before explicitly opening the architecture lock and recording the separately authorized run.
-
-The next permitted **sequential** operation remains `NONE_AWAITING_SOURCE_LOCK_AND_RUN_AUTHORIZATION`. A bootstrap, a list of available books, or an OPEN architecture lock alone is not a reading authorization. No source content was read to produce this foundation.
+No further primary narrative source admission is authorized (`next_permitted_operation: NONE`, `next_candidate_operation: NONE`). All novel-boundary analytical deliverables for `MK-NOVEL-RUN-01` — frozen checkpoint, `20 / 20` qualified character monographs, `3 / 3` domain specialist/relationship syntheses, `10 / 10` independently validated character reconstruction models and validation records, the `PREMIUM_QUALITY_FIRST` integrated novel-boundary literary synthesis, and the signed independent final completion audit ([MAKEINE_NOVEL_BOUNDARY_COMPLETION_AUDIT.md](audits/MAKEINE_NOVEL_BOUNDARY_COMPLETION_AUDIT.md), `ACCEPT_FOR_PR_PUBLICATION`) — are complete and cleared for PR integration. Any future anime-native phase (`PREPARE_ANIME_RUN`) or novel boundary expansion (`V10`+) requires separate owner authorization.
 
 ## Exposure and authority
 
-The initiating conversation contains external recommendations and hypotheses about the series. They are not literary evidence and have not populated the ledgers. This is not a certified blind bootstrap. Future prospective novel participants and anime-native observers receive bounded packets and record their actual prior exposure; they do not inherit this conversation or the coordinator's later-media conclusions as evidence.
+Neither the coordinator nor general foundation models are certified epistemically blind to Makeine. Procedural prospective discipline is strictly enforced: each unit's specialists and reviewers receive isolated unit bundles with post-colophon ads excluded and neutral entering-state packets free of later-volume disclosures or unfrozen principal conclusions. Actual exposure is recorded honestly in every transaction and forecast.
 
-The novel checkpoint is retained when the anime phase starts. Fresh anime observers receive neutral methods and their admitted anime frontier, not the completed novel findings or adaptation-comparison questions that reveal later outcomes. Comparison is performed by a separate responsibility after the anime-native pass is frozen. Any later novel work retains its own temporal boundary even when the coordinator knows the anime.
-
-These artifacts are canonical as project governance. Integrated analytical authority follows `main` and the repository's PR/audit process; branch publication and semantic acceptance remain distinct. Return here first, then read the governing pair, source register, transaction protocol and relevant complete cumulative records before changing project state.
+The novel checkpoint will be preserved as an independently retrievable baseline when the deferred anime phase is later authorized. Integrated analytical authority follows `main` and the repository's PR/audit process; branch persistence and semantic acceptance remain distinct.

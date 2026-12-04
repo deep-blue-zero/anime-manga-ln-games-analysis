@@ -21,6 +21,8 @@ legacy_supersession_notes:
 
 > **Current scoped addition — 2026-12-03.** Q708 distinguishes Rinami’s modest deflection, outward acknowledgment and player-only inward resolve. It supplies no later performance or settled cause of her modesty. Read the [three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) and [component-level reconciliation](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md) with the historical specialist below. The dated Manifest 41 section gives this character’s accepted scope; no September inspection is retrospectively attributed to a listener.
 
+**Manifest 49, scoped dialogue — 2026-12-03.** Rinami’s gentle question to Kotone stays provisional and her invitation offers a joint next step. To Sena she later gives a higher, drawn-out surprise reply. The voice cues at L127, L134 and L141 identify the speakers. The exchange gives the addressees. Sena names Rinami at L133, and her L140 reply answers Sena. The capped hearing confirms the reply’s completion without resolving Rinami’s prior knowledge. [Guarded Manifest 49 adjudication](../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor) · [Rinami’s recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json)
+
 ## 0. Scope and caution
 
 This specialist isolates Rinami's acted dialogue system. Exact wording and scene meaning remain controlled by Source Lock 1.0. The analysis uses complete commu timing, directly inspected visual acting, source-level audio energy/F0 proxies, and script-derived register counts. No isolated voice stem is present, so it does not claim a laboratory description of Yuri Usui's intrinsic pitch, timbre, breath, or dynamic range.

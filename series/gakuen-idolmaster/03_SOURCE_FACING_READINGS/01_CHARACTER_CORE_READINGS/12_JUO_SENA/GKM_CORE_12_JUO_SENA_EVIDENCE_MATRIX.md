@@ -124,3 +124,13 @@ The received person scopes are Q788/B and Q789/C. The edition, lines, guard, sup
 **Q765/C, local countercomparison for SENA-C05/C06.** Sena can withhold a settled appraisal, say Hiro’s singing moved her, regard Hiro as an appealing idol and still ask her to develop ability proportionate to popularity. She considers council support and rejects the scouting label. These are reported experience and enacted conversation. The earlier live, calibration of the eye, a formal institutional assessment and completed support remain outside the window. Keep CIDOL 011’s numerical-unit counterexample and OPEN-SENA-07 on stability under pressure. C05/C06’s original claim, status and falsifiers remain intact. No recipient-consent or possessive-scouting test (C21/C22), statistical accuracy or actual new singing edition is closed by this conversation. `adv_csprt-3-0066_03.txt` L29–67 and L82–124.
 
 The new performance predicates are inherited from three frozen media-first accounts and a distinct capped-audio verifier, with pinned source and sampled-picture joins. This matrix author adds no listening or continuous-motion inspection. At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. [Exact source, recording and guard](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution and component-level dispositions](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md).
+
+## Manifest 49 support predicates — 2026-12-03
+
+| Existing claim route | Accepted local comparison | Counterevidence and limit |
+| --- | --- | --- |
+| SENA-C21/C22, Q622 | Courtesy, eager question, denied premise, proposed teaming and refused invitation, followed by Sena’s own shyness appraisal. | Earlier voiced aside has uncertain earshot. Affectionate teasing and persistence can coexist with sincere misreading. |
+| SENA-C11, Q680 | Formal hosting, recoverable sauce response, then stammer and privacy request after L165. | Temari feels privately pressed at L24. No response agreeing to discretion and no rendered transfer or stable taste from this guard. |
+| Relationship §36.12, Q715 | Self-reported lack of help, prospective dorm remark and theatrical accusation after praise of Rinami. | The delivery supports a comic reading and leaves more invested rivalry in play. No move or betrayal. |
+
+[Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)

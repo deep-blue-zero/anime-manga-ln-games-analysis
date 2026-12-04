@@ -239,9 +239,9 @@ S1E02 shows that Ren's opposition is not merely procedural. Her explicit stake i
 
 ### LLS-BHV-KANON-001 — STRENGTHEN / REVISE TO MEANING-SENSITIVE GENERALIZATION
 
-- **New evidence:** a sparsely populated morning attempt that Kanon expects to be safe still fails once she connects singing to the festival's first-place requirement.
+- **New evidence:** a sparse morning attempt still fails in the festival context. G assigns the later morning/fewer-people expectation to Aria. The first-place condition supplies consequential context; the evidence does not expose a single automatic inner trigger.
 - **Revision:** the trigger is not simply physical stage size or current audience count. Anticipated consequential evaluation can spread backward into preparation contexts.
-- **Current rule:** **self-relevant singing + anticipated consequential evaluation / downstream stakes → elevated risk of vocal-performance block**, even before the formal stage itself.
+- **Current rule:** **self-relevant singing with anticipated consequential evaluation / downstream stakes can raise the risk of failed entry**, including preparation before the formal stage. This is a source-bounded working model, not a diagnosis or a sufficient explanation of every attempt.
 - **Evidence:** `00:41–00:59`; `02:31–03:09`.
 - **Confidence:** high.
 
@@ -267,9 +267,9 @@ The obligation-checking tendency can become self-erasing when Kanon concludes th
 
 ### LLS-BHV-KANON-009 — Relational scaffolding can restore action without eliminating uncertainty
 
-- **Trigger:** high-stakes public performance remains unavoidable, but failure has an explicit contingency and trusted people/audience support become salient.
+- **Trigger:** Kanon chooses continued work and stage attendance after considering withdrawal; failure has an explicit contingency and partner/supporter presence becomes salient.
 - **Observed response:** moves from repeated self-reassurance to 「歌える / 一人じゃないから」 and enters the duet.
-- **Key condition:** the successful configuration includes Keke's fallback plan, Keke's physical co-presence, visible supporters, crowd light, and extensive prior practice.
+- **Key condition:** the successful local configuration includes Keke's fallback plan, co-presence and later bare-name call, visible supporters, crowd light and extensive prior practice. The plan does not prove Keke could in fact carry the entire number alone.
 - **Limitation:** do not reduce this to “friendship cures stage fright”; durability and necessary/sufficient conditions remain open.
 - **Evidence:** `16:11–16:21`; `18:06–18:53`.
 - **Confidence:** high episode-locally / medium longitudinally.
@@ -320,7 +320,7 @@ Keke's `気持ち` orientation continues to coexist with disciplined practice. C
 
 ### LLS-BHV-CHISATO-004 — Support can include deliberate withdrawal from the focal relationship
 
-- **Trigger:** Kanon/Keke have enough technical support for the moment and need to function as the actual stage pair.
+- **Trigger:** Chisato explicitly values time for the two performers; her own lateness, dinner, practice and chosen dance priority also remain part of the current context.
 - **Observed response:** Chisato leaves, explicitly saying time for the two of them matters because they will stand onstage.
 - **Model implication:** care does not require permanent proximity/control.
 - **Evidence:** `11:06–11:21`.
@@ -333,6 +333,12 @@ Ren immediately interprets possible public failure as reputational harm to Yuiga
 
 ---
 
+### S1E03 ordinary choices, limits and counterexamples
+
+Kanon can enjoy dressing/posing and still reject circulation of the images; appreciation of help does not imply consent to an upload. The helpers' accessory and photography play, Keke's rough excited「たまんねえ」and Chisato's net/likes suggestion (G attribution) make both pleasure and misattunement visible. Minor accessory-turn speakers remain generic.
+
+Keke's sign/blade craft and naming pleasure, fandom distraction, appetite, reflective disclosure, exertion/fatigue and stage vulnerability coexist. Her explicit star/dream valuation is directed to Kanon; reciprocal trying and chosen stage partnership need not copy those labels. Chisato supports while pursuing her own dance results and managing capacity; Ren monitors and leaves; Sumire's reported mishap/repair has consequences without a proved rescue intention. These local actions constrain broad behavioral rules.
+
 ## S1E04 rules and revisions
 
 ### LLS-BHV-KANON-010 — Competitive loss does not extinguish a practice validated by lived experience
@@ -340,23 +346,23 @@ Ren immediately interprets possible public failure as reputational harm to Yuiga
 - **Trigger:** original first-place condition is not met; Ren offers conceptual support if Kanon chooses a different activity.
 - **Perceived stakes:** continuation versus abandoning the specific form she has now experienced from inside.
 - **Observed response:** `それはできない`; says performing made school idols genuinely valuable to her and she wants better lives/songs.
-- **Model implication:** once Kanon has personally integrated a desire, external ranking failure is weaker evidence for withdrawal than it was when the desire remained shamefully unowned.
+- **Model implication:** a non-first ranking does not automatically extinguish a practice she now values from experience. Her stated pleasure and wish for better lives/songs are positive aims; this local response does not establish immunity to later setbacks (C052–056).
 - **Evidence:** `03:48–04:24`.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
-### LLS-BHV-KANON-006 — STRENGTHEN / SELF-SACRIFICE THEN CORRECTION
+### LLS-BHV-KANON-006 — STRENGTHEN / PROPOSED CONCESSION THEN REVISION
 
-Kanon initially proposes surrendering center simply to keep Sumire from quitting, repeating the tendency to solve another person's pain by reducing her own claim. S1E04 then shows a corrective capacity: she asks why center matters, learns the underlying history, and replaces concession with a contestable challenge.
+Kanon proposes giving center to Sumire to retain her; Keke objects. The handover is never tried on Sumire and shown to fail. After inquiry, history, her own comparison and Chisato's G-attributed prompt, Kanon chooses a specific invitation with center contestable (C205–211, C259–271, C316–322, C326–344; G §2.7E). A self-reducing caring tendency is a plausible model, alongside embarrassment, spotlight avoidance and reluctance about a role she did not initially seek (C175, C185). She does not remove herself from the project. **Revision state:** STRENGTHEN, with motive and recurrence OPEN.
 
 ### LLS-BHV-KANON-011 — Motive discovery can transform support from concession into agency-preserving challenge
 
 - **Trigger:** another person threatens to leave unless given a contested status good.
 - **Initial response:** offer the good (`だったら任せようよ`) to preserve participation.
-- **Diagnostic pivot:** asks why Sumire cares so much; learns repeated main-role rejection and fate logic.
+- **Diagnostic pivot:** asks why center matters; learns repeated main-role rejection and fate logic. Keke's objection and Chisato's G-attributed reminder also contribute; none is established as a necessary counterfactual cause (C208–211, C259–271, C319–320; G §2.7E).
 - **Revised response:** specifically scouts Sumire's skill and says `センターが欲しかったら 奪いに来てよ`; explains rivalry can improve the group.
-- **Model implication:** Kanon can revise a caring impulse when she learns that easy concession would fail to respect the other's actual value structure.
-- **Evidence:** `11:39–11:56`; `15:20–16:11`; `20:04–20:45`.
+- **Model implication:** Kanon revises a proposed concession toward recognition through challenge. It may fit Sumire's ambition better, but the untried concession cannot be described as an observed failure or a proven destruction of her pride. Kanon's own wish to try center is part of the change (C337–340).
+- **Evidence:** C205–211 (`11:39.27–11:56.54`); C259–271 (`15:24.24–16:06.45`); C316–322 (`18:42.44–19:07.26`); C329–340 (`20:04.52–20:44.77`).
 - **Confidence:** high locally.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
@@ -364,7 +370,7 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** Sumire treats center as something worth fighting for and has real skill.
 - **Observed response:** Kanon says seeing Sumire made her decide to try being center.
-- **Model implication:** Kanon may become more willing to occupy authority/centrality when doing so creates a meaningful relational structure for someone else rather than merely elevating herself.
+- **Model implication:** another person's ambition can help make center meaningful to Kanon, alongside her own musical pleasure and decision to try it. Keep the relational hypothesis OPEN; do not make service to someone else her only permissible route to a role claim (C052–056, C337–340).
 - **Evidence:** `20:33–20:45`.
 - **Confidence:** medium-high; needs recurrence outside this dyad.
 - **Revision state:** OPEN.
@@ -373,8 +379,8 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** a peer expresses even tentative interest in school idols.
 - **Observed response:** rapidly reframes Sumire's `ちょっと興味` / request for information as membership and presents the form as immediate entry.
-- **De-escalation condition:** Kanon explicitly tells her to wait.
-- **Model implication:** Keke's inclusiveness is genuine but can compress exploration into commitment unless another person regulates pace.
+- **De-escalation condition:** Kanon clearly addresses Keke at C102; the following C103 is an anonymous pace-check in categorical modeling. G assigns C103 to Chisato, so it cannot securely prove a Kanon-only regulating act (C092–103; G §2.3C).
+- **Model implication:** Keke's eager inclusion compresses exploration into commitment here; a peer pace-check follows. This supports a situated tendency, not a diagnosis or proof that she cannot regulate herself. The unsigned form witness does not prove no offscreen submission.
 - **Evidence:** `06:08–06:35`.
 - **Confidence:** high; strengthens S1E01 recruitment pattern.
 - **Revision state:** STRENGTHEN.
@@ -383,9 +389,9 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** Sumire frames school idols as an easier amateur alternative.
 - **Perceived stakes:** dignity of a practice Keke identifies with and has worked hard to enter.
-- **Observed response:** `侮辱` / `冒涜`, punishment rhetoric, rough `来やがれデス`, direct rooftop confrontation.
-- **Counterevidence to blind defensiveness:** when Sumire demonstrates real skill, Keke acknowledges the dance accomplishment rather than denying it.
-- **Model implication:** anger is value-protective and compatible with evidence recognition.
+- **Observed response:** `侮辱` / `冒涜`, comic punishment rhetoric, rough `来やがれデス`, direct rooftop confrontation. The threatened punishments are not shown carried out (C272–304).
+- **Counterevidence to blind defensiveness:** Keke praises Sumire before the dispute and acknowledges the later repeated task, referring to her own hard practice (C123–132, C299–304). Her skill recognition, fan pleasure and organizing work coexist with the quarrel.
+- **Model implication:** the anger is compatible with value protection and evidence recognition. Sumire requests relay at C272, Kanon reports the apology at C278, and Sumire reiterates it at C294. Kanon's C273 summary omits C266's amateur wording; deliberate protection is one explanation alongside compression/paraphrase. No complete reconciliation is certified.
 - **Evidence:** `16:15–17:55`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
@@ -393,19 +399,19 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 ### LLS-BHV-SUMIRE-001 — Peripheral recognition can intensify rather than satisfy central-recognition hunger
 
 - **Character/state:** Sumire @ S1E04.
-- **Trigger:** entertainment work/scouting attention that recognizes appearance or usability but assigns background status.
+- **Trigger:** an actual scout offers a passerby/extra role, renewing the contrast between being usable and gaining the desired central role. The preceding crane-game disappointment is a separate earlier beat (C019, C024–033).
 - **Perceived stakes:** whether effort/presence will ever convert into being the person attention is organized around.
-- **Observed response:** disappointment generalizes to `私ってばいつもこう`; continues seeking scouts despite repeated minor roles.
-- **Evidence:** opening pre-OP false-scout sequence; `02:51–03:00`.
-- **Confidence:** high.
+- **Observed response:** C019 `私ってばいつもこう` occurs at 52.20–54.00s, before the scout approach at 55.17s; its nearest referent is the game, with career resonance possible. C030–033 supply the post-offer response. Her daily-route account establishes continued seeking, not a fictitious scout or ongoing current paid work.
+- **Evidence:** C019, C024–033 (opening real-scout sequence); C030–033 (`02:51.91–03:02.13`).
+- **Confidence:** high for order, unwanted role and continued seeking; the generalized mechanism remains a model.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-SUMIRE-002 — Center denial can trigger categorical exit when center is treated as the price of belonging
 
-- **Trigger:** public center vote returns 34 Kanon / 2 Keke / 0 Sumire despite Sumire's confidence in her technical performance.
+- **Trigger:** the displayed local center vote returns 34 Kanon / 2 Keke / 0 Sumire despite Sumire's confidence and previously praised skill (C123–132, C181–198). The 36 votes do not measure universal ability or the whole school.
 - **Perceived stakes:** recurrence of lifelong peripheral assignment.
 - **Observed response:** `納得できない`; then `やめる` / `センターになれないんだったら こんなところいる意味ない`.
-- **Limitation:** this rule is state-dependent on the S1E04 recognition wound and may revise as belonging changes.
+- **Limitation:** this rule is local to her recognition problem and may revise as belonging changes. A companion reports an appeal at C190; the student emcee, candidate apparatus and result do not establish three complete equally exposed routines. A post-result congratulations sign does not prove rigging or pre-vote preparation. Keke's aura explanation is explicitly conjectural (C191–192; G §2.3F/8.2).
 - **Evidence:** `10:08–11:04`.
 - **Confidence:** high.
 - **Revision state:** OPEN.
@@ -414,18 +420,18 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** repeated rejection supplies evidence for a global fate explanation.
 - **Observed speech:** `そういう星のもとに生まれている`; `どんなに頑張っても 真ん中で輝くことはできない`.
-- **Counter-behavior:** walks scouting route, keeps performing, reacts strongly to agency attention, joins a new visibility channel, already carries shrine charm.
-- **Model implication:** do not interpret Sumire's “impossible/fate” language as absence of desire; it can be defensive prediction against renewed disappointment.
+- **Counter-behavior:** reports the scouting route, reacts to agency attention and metrics, tries a new visibility channel, attends the summoned roof, offers a bottle before disclosure, and engages privately during the public replay before Kanon's invitation (C030–033, C108–115, C256–271, C285–304, C324; F797–800, F982). Her earlier jobs do not establish continuing present employment.
+- **Model implication:** fate language does not erase desire or action. Defensive prediction is plausible alongside an earnest account of repeated disappointment. The carried charm can suggest hope, habit or local/family connection; it does not independently prove disbelief is insincere, its purchase route, or magical efficacy (C350–358).
 - **Evidence:** `15:20–16:11` plus opening/final charm recurrence.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
 ### LLS-BHV-SUMIRE-004 — Specific competence recognition plus a contestable path can reopen engagement
 
-- **Trigger:** after withdrawal, Kanon scouts Sumire by name for her show-business knowledge/skill and refuses to give center away.
+- **Trigger:** after withdrawal, Kanon scouts Sumire by name for knowledge/skills and invites her to take center through rivalry, while deciding to try the role herself (C326–344).
 - **Perceived stakes:** possibility of being needed without being pitied; center remains achievable through agency/competition.
-- **Observed response:** converts recruitment into contractual banter, returns, and immediately begins contributing expertise/teaching.
-- **Model implication:** challenge may be more motivating than generic reassurance when status dignity is central.
+- **Observed response:** responds with contractual banter, returns and takes an instructive stance. This follows earlier autonomous acts and private replay engagement; she is not inactive until rescued (C256–271, C285–304, C324, C345–365; F982).
+- **Model implication:** a specific request and contestable path can accompany renewed participation without requiring ambition to disappear. Pride protection, humor, practical opportunity, companionship and pleasure can coexist; the invitation is not proved necessary or sufficient by itself. The ending shows a useful contribution, not a tested curriculum or permanent appointment.
 - **Evidence:** `20:04–22:14`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
@@ -434,7 +440,7 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** sees Love Live final-stage scale and Sunny Passion's large following.
 - **Observed response:** `ギャラクシー` followed by immediate school-idol commitment.
-- **Limitation:** later membership motive becomes more relational/competitive; do not freeze entry motive as total identity.
+- **Limitation:** the entry decision follows stage scale and visibility evidence; no exclusive metric cause is isolated. Later participation also includes rivalry, expertise, pleasure and others' company. Retain practical ambition without making it total identity (C108–115, C324, C337–365).
 - **Evidence:** `06:39–07:14`.
 - **Confidence:** high.
 - **Revision state:** OPEN.
@@ -443,21 +449,25 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** Kanon promises school-benefiting results and seeks eventual Ren approval.
 - **Observed response:** Ren explicitly says she could support them freely if they chose something other than school idols.
-- **Model implication:** simulations should not generalize Ren into opposition to all student initiative.
+- **Model implication:** do not generalize Ren into opposition to all student initiative. The conditional statement constrains that reading without revealing all personal/institutional motives; the later maternal question does not demonstrate conversion (C049–058, C309–313).
 - **Evidence:** `03:48–04:04`.
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN.
 
 
+**Actor and source bounds:** C162 remains unassigned. For categorical rules use anonymous pace-check (C103), appeal reported (C190), and student emcee; G's Chisato allocations remain attributed alternatives, not new hearing. Kanon's C102 address, independent objections and C337–340 choice remain identified. No clinical breathing diagnosis, pitch-based psychology, exact-zero timing or intentional copying of an unheard adult is needed. These are prospective models at this episode boundary, not permanent laws.
+
 ---
 
 ## S1E05 rules and revisions
+
+Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E05_GPT_AUDIT_RECONCILIATION_V2_4.md) (2026-12-03). Direct Japanese/still evidence and attributed existing AV reports retain the channel and uncertainty limits recorded there.
 
 ### LLS-BHV-KANON-013 — Personally advantageous status privilege can be rejected on peer-fairness grounds
 
 - **Trigger:** Chisato's music-course status might provide access to an air-conditioned room unavailable to ordinary-course students.
 - **Perceived stakes:** physical comfort/training efficiency versus equal treatment of students in the same school.
-- **Observed response:** Kanon rejects the workaround because it would be unfair to other ordinary-course students: `他の普通科の子に悪いよ / 同じ学校なのに`.
+- **Observed response:** Kanon rejects the workaround with `やめとこう`, `他の普通科の子に悪いよ` and `よくない気がする` (C065–C068). Chisato herself follows with `同じ学校なのに` (C069/E0074, physical ASS107, 04:59.63–05:00.96); do not concatenate it as Kanon's voice.
 - **Model implication:** Kanon's fairness logic can constrain her own group even when no authority is forcing the sacrifice.
 - **Limitation:** do not infer rejection of every unequal resource; this scene is about a salient course-status exception.
 - **Evidence:** `04:34–05:05`.
@@ -468,7 +478,7 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** Kanon tries to turn Chisato's meaning into song but cannot state what Chisato *is* relative to the group.
 - **Perceived stakes:** write something truthful rather than impose a convenient label.
-- **Observed response:** `ちぃちゃんって何なんだろう`; rejects simple member/coach categories and becomes stuck.
+- **Observed response:** asks `ちぃちゃんって何なんだろう` and struggles to write an adequate relational category. `コーチでもないし` does not cancel the earlier practical coaching; the unfinished lyric remains work in progress, with Sumire waiting to learn it.
 - **Model implication:** when relational meaning is unclear, Kanon's creative response may be investigation/reflection rather than inventing emotionally tidy language.
 - **Evidence:** `14:35–15:28`; `20:15–20:31`.
 - **Confidence:** high locally.
@@ -479,17 +489,17 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 - **Trigger:** Keke argues that Chisato would make the group stronger; Kanon wants results partly for Keke.
 - **Observed response:** Kanon recognizes the practical value of Chisato joining rather than denying it.
 - **Counterpressure:** remembering Chisato's childhood choice to find her own absorbing pursuit reframes the issue around Chisato's autonomous dance path.
-- **Model implication:** Kanon can think instrumentally about people she loves, but relational history can interrupt turning usefulness into entitlement.
+- **Model implication:** admitted usefulness can coexist with respect for another person's absorbing pursuit. Entitlement/coercion is a possible risk rather than an observed offense; present consultation and membership alongside continued dance remain possible. The recollection does not establish a compulsory contest victory or solo self-worth test before joining.
 - **Evidence:** `20:39–21:44`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-KEKE-008 — Idol/fandom excitement can degrade self-care
 
-- **Trigger:** proximity to Sunny Passion and opportunity to train/perform around them.
-- **Perceived stakes:** rare contact with deeply admired school idols.
-- **Observed response:** sleep loss, heat collapse, seasickness, and continued effort despite bodily warning signals.
-- **Model implication:** Keke's motivational intensity can temporarily outrun practical body management.
+- **Trigger:** early urgency about entry/practice before Sunny Passion's visit; later excitement about seeing the admired pair again. Different scenes supply different goal/body contexts.
+- **Perceived stakes:** keeping practice and participation moving, and later rare renewed contact with admired school idols.
+- **Observed response:** insists on rooftop practice despite heat; later reports reunion-related sleep loss and tries to resume ship practice while seasick. Do not derive all bodily difficulty from fandom or diagnose an enduring vestibular/medical trait.
+- **Model implication:** strong goal urgency can outrun practical body management in these comic contexts. Enthusiasm also supports pleasure, effort, courtesy and group proposals; it is not itself a deficiency.
 - **Limitation:** several examples occur in comic register; do not extrapolate to every valued domain without recurrence.
 - **Evidence:** `02:49–04:28`; `13:39–14:14`; lodging dialogue.
 - **Confidence:** high locally.
@@ -497,9 +507,9 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 ### LLS-BHV-KEKE-009 — Perceived group improvement through an admired skilled person prompts direct recruitment proposal
 
-- **Trigger:** Sunny Passion identifies reliance on Chisato and Keke recognizes Chisato's value to group performance.
+- **Trigger:** Kanon discusses Chisato's hard-to-name role; Keke states her own belief that the group would be better with Chisato.
 - **Observed response:** proposes inviting Chisato into the school-idol group.
-- **Limitation:** Chisato has already stated an independent dance priority; whether Keke fully integrates that constraint remains open.
+- **Limitation:** Chisato's independent dance priority remains relevant; Keke's later response to a conflict stays OPEN. Keke/trio are not shown receiving Sunny Passion's private assessment or an explicit relay. This bounds the asserted knowledge link without proving what they could hear or learn offscreen.
 - **Evidence:** `20:39–21:03`.
 - **Confidence:** medium-high.
 - **Revision state:** OPEN.
@@ -509,7 +519,7 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 - **Trigger:** Keke collapses/overheats or ignores bodily limits.
 - **Observed response:** direct corrective care such as `いいから あんたは水飲みなさい` and exasperated pattern recognition (`何かある度に倒れているわね`).
 - **Model implication:** Sumire's roughness can coexist with care; irritation should not automatically be modeled as rejection.
-- **Evidence:** `02:49–04:28` and related heat sequence.
+- **Evidence:** fan duty after the heat episode about `04:24–05:25`; post-run water `10:43.89–10:45.89` (C200); ship complaint/care `13:39–14:14`. Kanon separately supplies the ship water at C255. Existing G reports a later small smile/laugh; no sole-caretaker or pure-hidden-affection rule follows.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
@@ -517,17 +527,17 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 
 - **Trigger:** Chisato announces separate summer action after supplying a training/choreography handoff.
 - **Perceived stakes:** group must continue improving without its adjacent dance specialist physically present.
-- **Observed response:** Sumire says `後は任せなさい` and will drill the others using show-business experience.
-- **Model implication:** Sumire's competence is increasingly converted from status claim into group infrastructure.
+- **Observed response:** says `後は任せなさい` and offers to drill the others using show-business experience after the authored menu/choreography handoff.
+- **Model implication:** the change is a supplied resource and volunteered internal responsibility, creating an opportunity to internalize practice. Successful instruction, execution and durable reduced reliance remain unshown/OPEN; the heading's competence is a prospective resource, not an accomplished outcome.
 - **Evidence:** `12:18–13:03`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-CHISATO-005 — Own opportunity conflicting with support role can produce structured handoff rather than self-sacrifice or abandonment
 
-- **Trigger:** Yuigaoka dance-representative opportunity overlaps with the school-idol trio's summer work.
-- **Observed response:** chooses separate action while leaving a training plan/choreography and apologizing for the schedule conflict.
-- **Model implication:** support does not require perpetual availability; Chisato can preserve another group's progress while protecting her own path.
+- **Trigger:** her own representative-dance opportunity and the trio's summer work overlap; a later private critique may also bear on her separate-action decision. Her contest opportunity precedes that critique.
+- **Observed response:** chooses separate summer activity, supplies a training plan/choreography and apologizes for the stated schedule conflict. The source does not establish that this reason is a pretext or that she gives the trio the private critique.
+- **Model implication:** support can continue through authored resources while she pursues dance herself. Educational distance, practical scheduling, personal aspiration and role uncertainty are live interacting readings, not a proved exhaustive motive. Continued practice and withdrawal-related paper do not establish a no-return school-status wager.
 - **Evidence:** `00:44.54–01:09.90`; `12:18–13:03`.
 - **Confidence:** high.
 - **Revision state:** OPEN.
@@ -537,18 +547,18 @@ Kanon initially proposes surrendering center simply to keep Sumire from quitting
 - **Trigger:** asked whether she will represent the school in the summer dance competition.
 - **Observed response:** checks calendar and answers `少し 考えさせてください` after an approximately **4.51 s** low-energy interval.
 - **Model implication:** when two meaningful commitments may conflict, Chisato can pause and weigh logistics/priority before deciding.
-- **Limitation:** acoustic pause measures mixed-track staging, not subjective inner emotion.
+- **Limitation:** the existing ~4.51 s low-energy characterization is historical mixed-track AM, not current GPT hearing or a measurement of inner emotion. The words/calendar support deliberation; use about4.5 s if exact spacing is unnecessary. Reported sound staging cannot identify a sole mental cause.
 - **Evidence:** `00:44.54–01:09.90` [JT/AM].
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-SUMIRE-002 — STRENGTHEN / BELONGING NO LONGER REQUIRES IMMEDIATE CENTER
 
-S1E05 provides direct counterevidence to the earlier categorical-exit condition: Sumire remains active as a member, trainer, host-site provider, and social participant without center status. Center desire remains live, but non-center membership now has demonstrated value.
+S1E05 provides direct counterevidence to an automatic categorical-exit condition: Sumire remains active as a member, offered instructor, shrine-site provider, practical companion and social participant without center status. Her style, comfort and game-winning desires remain visible. Center desire is still live; effective teaching and higher-stakes persistence remain OPEN.
 
 ## Simulation discipline
 
-At the S1E05 boundary, the group should not be modeled as fully self-sufficient. Sunny Passion's critique identifies a real dependency problem in dance, while Sumire's internal teaching role is only beginning to answer it.
+At the S1E05 boundary, the group should not be modeled as fully self-sufficient. Sunny Passion's situated critique raises a consequential reliance problem, while supplied plans and Sumire's instruction offer change resources/responsibility. They do not prove successful teaching, acquired expressive independence, absent performer agency or that immediate membership would necessarily solve reliance.
 
 Chisato should not be simulated as a permanent support satellite. Her defining S1E05 move is to preserve care **and** choose an independently valued dance path.
 
@@ -558,9 +568,11 @@ Keke's enthusiasm remains a strength and a self-management risk; Sumire's irrita
 
 ## S1E06 rules and revisions
 
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
+
 ### LLS-BHV-CHISATO-005 — REVISE / AUTONOMY HANDOFF WAS REAL BUT NOT MOTIVE-COMPLETE
 
-S1E05 correctly established that Chisato can protect her own path through structured handoff rather than perpetual availability. S1E06 reveals that the separate path also carries a hidden relational qualification rule: she believes she must independently achieve enough to help/stand beside Kanon. Preserve the autonomy finding; reject a clean autonomy-versus-relation binary.
+Accepted S1E05 already preserved Chisato's separately chosen dance opportunity, continued support and incomplete motives. S1E06 adds her private qualification rule: she believes she must independently achieve enough to help/stand beside Kanon. Preserve both genuine ambition and relational stakes; this enriches an OPEN predecessor; a clean-autonomy conclusion was not the accepted E5 baseline.
 
 ### LLS-BHV-CHISATO-007 — Perceived protector debt can become a solitary worthiness test
 
@@ -569,7 +581,7 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Perceived stakes:** equality, usefulness to Kanon, and confidence in her own independent capability.
 - **Observed response:** sets rule that she must independently do something Kanon cannot, produce results alone, and withholds doing something together with Kanon until she can believe she has succeeded.
 - **Extreme contingency:** prepares a `退学届` and plans to leave Yuigaoka if she fails to win the dance competition.
-- **Counterevidence:** Kanon demonstrates that Chisato's prior effort already helped sustain Kanon's singing; chronological rescue does not create a permanent one-way debt.
+- **Counterevidence:** Kanon recounts how Chisato's prior effort helped sustain her singing. This articulated reciprocal history challenges one-way debt; it does not experimentally isolate a sole cause or require identical contributions.
 - **Evidence:** opening flashback; `12:56–15:33`; `退学届` visual.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
@@ -579,17 +591,17 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Trigger:** trusted Kanon unexpectedly appears while Chisato is trying to prove herself without relying on Kanon.
 - **Observed response:** feels/admits relief, then interprets that relief as evidence she has failed the rule: `やっぱりダメだな`, `一人で頑張らなきゃ`, `悪いのは弱い私`.
 - **Model implication:** Chisato may need support while simultaneously resisting the implication that support makes her less capable.
-- **Effective countercondition in this episode:** evidence of reciprocity/mutual formation rather than simple assurance that dependence is acceptable.
-- **Evidence:** `17:16–18:57`; ~3.13 s low-energy hinge before self-indictment.
+- **Episode-local countercondition:** Kanon's specific reciprocal history provides a response to the self-weakness account before the result. Neither a permanent cure nor the losing counterfactual is tested.
+- **Evidence:** 17:16-18:57, exact self-assessment/reciprocity language and the reported/visible turn-body sequence. Older mixed-track timing/energy values remain in preserved source records and are omitted as current voice or psychological-mechanism claims.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
-### LLS-BHV-CHISATO-009 — Self-defined threshold satisfied + reciprocity repaired can unlock decisive institutional action
+### LLS-BHV-CHISATO-009 — Reciprocity and a represented result precede a request for institutional change
 
-- **Trigger:** Chisato completes the dance competition successfully after Kanon's reciprocity intervention.
-- **Observed response:** wins; files `転科届` with reason `スクールアイドル活動に専念したいため`; performs in four-person school-idol formation.
-- **Limitation:** episode does not prove victory was ethically necessary, nor that dance ceases to matter.
-- **Evidence:** `000999_auto-visual-interval_00-19-26.000.jpg`; final insert.
+- **Sequence:** Kanon offers reciprocal testimony before the result; the episode subsequently represents Chisato's win. This does not establish reassurance as the cause of victory.
+- **Observed response:** the completed `転科届` states concentration on school-idol activity; recipient-side paper examination supports presentation for consideration. Chisato also performs in the quartet, independently of unshown administrative approval.
+- **Limitation:** approval/effective date/destination and the losing branch are unshown. Victory is not ethical certification, and the represented result neither discards her real dance ambition nor lets us judge the omitted routine's winning mechanics.
+- **Evidence:** winner/request F000995/F000999/F001000, recipient F001003 at 1169.668s, and the final insert.
 - **Confidence:** high.
 - **Revision state:** OPEN.
 
@@ -600,16 +612,16 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Perceived stakes:** Chisato may be facing a meaningful event in distress/alone.
 - **Observed response:** travels to the competition and explicitly qualifies interpretation with `勘違いかもしれないけど`.
 - **Model implication:** Kanon can act on relational intuition while preserving epistemic humility.
-- **Contrast:** earlier Kanon sometimes answered for Chisato based on assumptions; this episode supplies a more autonomy-sensitive pattern.
+- **Inheritance limit:** accepted E5 already included consultation and restraint about Chisato's choice. E6 adds an explicitly fallible perception and a specific reciprocity account, not newly acquired respect for consent or proven prior entitlement.
 - **Evidence:** `16:45–17:07`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
-### LLS-BHV-KANON-017 — Another person's debt/self-weakness model can be challenged with symmetric causal evidence
+### LLS-BHV-KANON-017 — A one-way debt account can be challenged through reciprocal causal testimony
 
 - **Trigger:** Chisato frames reliance on Kanon as weakness and describes a one-way obligation to become independently useful.
-- **Observed response:** Kanon admits her own reliance, says `じゃあ 2人一緒だね`, and supplies the concrete fact that Chisato's childhood vow helped Kanon keep singing.
-- **Model implication:** Kanon's strongest support can involve correcting the other person's model of the relationship rather than merely praising competence.
+- **Observed response:** Kanon admits reliance, says `じゃあ 2人一緒だね`, and recounts Chisato's childhood vow helping her keep singing. Retain the account's evidential force for Chisato while identifying Kanon as its causal owner.
+- **Model implication:** here Kanon challenges a one-way relationship account through specific respect/gratitude. This supports an OPEN conditional pattern, not a universal strongest-support rule or quantitative symmetry.
 - **Evidence:** `17:50–18:57`.
 - **Confidence:** high.
 - **Revision state:** OPEN.
@@ -640,7 +652,7 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Character/state:** Keke @ S1E06.
 - **Trigger:** Sumire takes over dinner after Keke's failed cooking attempt.
 - **Observed response:** creates useful performance-related material/setup overnight and declares `夕食の借り` repaid with `ザ・チャラ デス`.
-- **Model implication:** Keke dislikes owing a peer but can convert debt into contribution without self-exclusion or relationship threat.
+- **Model implication:** in this exchange Keke turns a named practical debt into contribution without self-exclusion. Her cooking hospitality and refusal of false credit remain separate motives; one repayment does not establish a general dislike of owing peers.
 - **Contrast:** useful countermodel to Chisato's globalized protector debt.
 - **Evidence:** dinner sequence; `15:51–16:10`.
 - **Confidence:** high locally.
@@ -648,11 +660,11 @@ S1E05 correctly established that Chisato can protect her own path through struct
 
 ### LLS-BHV-SUMIRE-006 — STRENGTHEN
 
-Keke's island overextension again triggers irritated practical care, while Sumire also takes over cooking when Keke fails. The care mode now spans heat/body management and ordinary domestic/logistical competence.
+Keke's overextension and failed dinner draw Sumire's practical care. Sumire also asks Keke to align with a flattering public account and invokes professional face-management; Keke refuses unearned credit. Preserve domestic competence and care alongside that meaningful disagreement.
 
 ### LLS-BHV-SUMIRE-007 — STRENGTHEN / INTERNAL CAPABILITY PERSISTS DURING SPECIALIST ABSENCE
 
-S1E06 shows the group continuing preparation without Chisato physically present. Sumire's skill remains part of that continuity. This strengthens internal-capability transfer but still does not prove independent final choreography authorship.
+S1E06 shows continued island preparation and technical initiative during Chisato's absence, with Sumire's practical contribution and Keke's claimed overnight work. Accepted E5 supplied resources/offered instruction; successful teaching, causal capability transfer, autonomous choreography and durable reduced reliance remain OPEN.
 
 ## Simulation discipline
 
@@ -662,7 +674,7 @@ Kanon's support should not be simulated as confident mind-reading. The episode's
 
 A competition win is an event, not moral certification. Chisato's dropout threshold remains her belief structure, not the system's endorsed standard.
 
-The group's S1E05 dependence problem is **partly** revised: initiative continues without Chisato, but dance-specific collective judgment is not yet proven autonomous.
+The group is operationally active without Chisato. That revises a claim of complete immobilization, not a previously accepted proof of completed teaching: domain-specific technical initiative is observed, while causal handoff effects and dance-specific autonomous judgment remain OPEN.
 
 ## S1E07 rules and revisions
 

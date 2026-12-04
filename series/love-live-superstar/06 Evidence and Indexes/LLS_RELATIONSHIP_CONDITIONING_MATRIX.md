@@ -224,7 +224,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - **State:** chosen performance partner whose dream Kanon now fears she may damage.
 - **What Keke activates:** effort and hope, but also moralized burden anxiety when Kanon believes Keke's future depends on her competence.
 - **Behavior:** repeatedly tries to solve the block; later attempts self-removal (`足手まとい`) as a protective act toward Keke.
-- **Relational correction:** Keke's disclosure that Kanon herself is part of the dream makes self-removal logically incompatible with protecting Keke's actual values.
+- **Relational correction:** Keke's disclosure that sharing the stage with Kanon is one of her dreams challenges the assumption that removing Kanon protects what Keke values. The first-place condition and other aims still matter; reciprocal appreciation/choice need not mean identical explicit star/dream labels.
 - **Speech effect:** after receiving Keke's elevated `スター` / `夢` valuation, Kanon asks for reduced address distance: `かのんでいい / かのんって呼んでよ`.
 - **Confidence:** high.
 
@@ -234,7 +234,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 - **What Kanon activates:** both aspirational admiration and practical caregiving/adaptation.
 - **Behavior:** stops forcing singing when it fails; offers to carry all vocals; insists Kanon still stand beside her; directly counters self-denigration; discloses personal history to explain why Kanon matters.
 - **Asymmetry:** `スター` / `夢` language elevates Kanon, but Keke simultaneously demonstrates realistic knowledge of her current limitation.
-- **Open point:** bare-name uptake has been requested by Kanon but is not yet audibly evidenced from Keke within S1E03.
+- **Open point:** G's specific onstage report identifies Keke using C316「かのん」and C317「見て」after the request. Local uptake is supported as attributed AV; everyday permanence remains open.
 - **Confidence:** high.
 
 ### Kanon → Chisato @ S1E03
@@ -247,7 +247,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 ### Chisato → Kanon @ S1E03
 
 - **State:** supportive friend/coach who understands Kanon's performance history.
-- **Behavior:** proposes a testable pressure hypothesis and exposure exercise, accepts its failure, continues practical support, and later leaves the pair alone so they can build the actual stage relation.
+- **Behavior:** offers the early trying/time/permission reply (G attribution), proposes the customer-gaze experiment, acknowledges its failure and continues coaching. She joins fashion/photo play, later values pair time and brings material light support while retaining her own dinner/practice and dance priorities.
 - **Relational function:** support includes experimentation, encouragement, and intentional non-intrusion.
 - **Confidence:** high.
 
@@ -267,7 +267,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 ### Kanon → audience @ S1E03
 
 - **State:** audience attention begins as evaluative threat and later becomes experienced as support.
-- **Behavioral effect:** sparse gaze does not solve the block once stakes are high; full public exposure becomes tolerable only after the audience is re-read through visible support/co-presence.
+- **Behavioral effect:** sparse gaze does not solve the block once stakes are high; the successful full-public case follows changed light/support presentation, partner contact/attention and prior preparation. Kanon names not-being-alone; this supports a relational reading without proving that audience reinterpretation was necessary or sufficient.
 - **Speech marker:** `歌える / 一人じゃないから`.
 - **Confidence:** high for episode-local change; causal sufficiency remains open.
 
@@ -288,153 +288,177 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - **State:** first direct performance under an imposed first-place gate.
 - **Outcome:** newcomer special award but not first place; possible continuation failure remains real.
-- **Relational meaning:** the pair nonetheless judge the live as worth doing, separating institutional ranking from their internal performance value.
+- **Relational meaning:** Kanon narrates no regret and fulfillment of the promised best live. Paired visible celebration/shared-stage fulfillment is separate evidence. The newcomer award/not-first result does not establish an exact second rank or identical inward judgments.
 - **Confidence:** high.
 
 ---
+
+### S1E03 differentiated support and spectators
+
+Chisato's chosen coaching and reported bag/light action, Keke's handmade preparation, Sumire's reported accidental disruption/repair and the crowd's later lights are distinct contributions. Proposed distribution plus later payoff does not establish every recipient, manufacturer or exclusive activation chain. Aria/family, ordinary café/customer listeners, Chisato, Sumire, Ren and Sunny Passion are not one inwardly homogeneous audience. G reports Ren's watch/exit before the later outcome narration and Sunny Passion's deferred approach; private conversion, award awareness, a mentorship or future-rival contract do not follow.
+
+The duet remains a chosen relation between two active performers. Reaching/hand attention before entry, G's reported subsequent coordination/contact, the later joint star/finger formation and ordinary held hands are separate acts. POST_G_STAGE3 F1099 at 21:02.355 shows the duo's lowered inner hands joined inside the final lyric-caption block; K first selected that native witness and the principal subsequently rechecked it in the bounded return. F1109 at 21:15.530 is a distinct later held-glove closeup. Neither proves first touch or uninterrupted contact between samples. The disputed firm completed F1002 clasp, unique initiator and proof of the agreed start signal remain unadopted.
 
 ## S1E04 directional updates
 
 ### Kanon → Sumire @ S1E04
 
 - **State:** curious peer → witness to vulnerable history → named recruiter/rival center.
-- **What Sumire activates:** Kanon's memory of her own fatalistic response to inability; initial self-sacrificial urge to give away center; later willingness to claim center and create a contest.
-- **Behavior:** follows/asks why center matters; witnesses embarrassing labor without rejecting Sumire; listens to audition history; identifies shared fate logic; recruits by name for specific expertise; refuses pity by making center contestable.
+- **What Sumire activates:** Kanon's memory of her own fatalistic response to inability; a proposed center concession, then a decision to try the role and invite rivalry. Care for retention, embarrassment and spotlight avoidance are compatible readings of the proposal (C175, C185, C205–207, C316–342).
+- **Behavior:** follows and asks why center matters; finds the recorded isopod part cute and memorable; receives a bottle before disclosure, listens to the history, compares her own fate logic, and recruits Sumire by name for knowledge/skills. The concession is never tried and shown to fail. Contestability offers recognition without guaranteeing a lasting selection system (C220, C242–271, C316–342, C368; F797–800).
 - **Speech effect:** shifts from ordinary peer curiosity to strategic formal `scout` register, then direct `奪いに来てよ`.
-- **Relational function:** recognition through challenge rather than consolation.
+- **Relational function:** specific recognition through a challenge; her own musical pleasure and chosen role remain part of the invitation (C052–056, C337–340). Chisato's G-attributed prompt and Keke's objection influence the route without becoming proven necessary causes (C208–210, C319–320; G §2.7E).
 - **Confidence:** high.
 
 ### Sumire → Kanon @ S1E04
 
-- **State:** peer/competitor whose center status reproduces Sumire's recognition problem, then person who understands/recruits her.
+- **State:** peer/competitor whose center status reproduces Sumire's recognition problem, then listener to her history and specific recruiter/rival.
 - **What Kanon activates:** comparison and frustration, embarrassment when private/showbiz underside is seen, then renewed agency when Kanon treats center as contestable.
-- **Behavior:** challenges Kanon's center entitlement; loses vote; later discloses history to Kanon; resists recruitment but converts acceptance into contractual banter; returns as rival/contributor.
-- **Uncertainty:** trust/intimacy beyond the center/recruitment problem remains early.
+- **Behavior:** proposes skill as a center criterion, rejects the 0-vote outcome, offers Kanon a bottle, discloses her history and later answers recruitment with contractual banter; returns as rival/contributor (C164–166, C181–198, C256–271, C345–365; F797–800). C162's earlier objection remains unassigned; Kanon's center status is real without treating her entitlement as objective or Sumire's claim as automatically correct.
+- **Uncertainty:** the bottle is specific hospitality before disclosure, not proof of general kindness, repentance or deep trust. Ambition, humor, pleasure and companionship may coexist; intimacy beyond this problem remains early. Her pre-invitation replay engagement also prevents an entirely passive-rescue account (C324; F982; G CLM-11).
 - **Confidence:** high locally.
 
 ### Keke → Sumire @ S1E04
 
 - **State:** eager recruiter → offended defender of school-idol seriousness → conflict partner/member.
-- **Behavior:** rushes Sumire toward membership; argues charisma matters; reacts intensely to `amateur/easy` framing; summons her to roof; acknowledges demonstrated dance competence; ultimately accepts her return.
-- **Conditioning:** Keke becomes rougher/more punitive in speech when Sumire devalues a practice Keke treats as deeply serious.
+- **Behavior:** rushes toward membership, praises ability before the dispute, argues charisma matters, defends school idols against `amateur/easy` devaluation, summons Sumire to the roof and acknowledges the repeated task. Final co-presence supports renewed work, not proof the grievance is wholly resolved (C092–117, C123–132, C168–171, C272–304, C361–365).
+- **Conditioning:** Keke becomes rougher and threatens comic punishment when a valued practice is devalued; threats are not executed punishment. Her organizing, fan pleasure and hard practice remain ordinary purposes, not merely service to Kanon (C272–304).
 - **Confidence:** high.
 
 ### Sumire → Keke @ S1E04
 
 - **State:** initially sees Keke as less technically trained school-idol beginner; later confronts Keke as defender of the domain.
-- **Behavior:** implicitly/explicitly positions professional background above Keke's amateur status; demonstrates Keke's learned dance with ease; maintains show-business pride.
-- **Counterpressure:** Keke's refusal to accept `amateur` as `unserious` forces Sumire's professional hierarchy into open conflict with school-idol identity.
+- **Behavior:** invokes professional background and readily repeats a task Keke says she practiced hard; maintains show-business pride. This locally acknowledged skill is not a full flawless routine or universal ranking (C299–304). Sumire requests apology relay at C272, Kanon reports it at C278, and Sumire reiterates it at C294; she also attends the summons rather than simply refusing contact.
+- **Counterpressure:** Keke's refusal to equate amateur status with unseriousness brings the hierarchy into open conflict. Skill recognition and unresolved value disagreement coexist; Kanon's C273 summary omits C266's amateur phrase, which does not prove deliberate protection.
 - **Confidence:** high locally.
 
 ### Keke → Kanon @ S1E04
 
-- **Address transition:** S1E03's requested intimacy is now enacted: Keke uses bare `かのん` repeatedly.
-- **Group role conditioning:** continues to elevate Kanon as center and attribute less measurable charisma/`華`; prior `スター`/`夢` valuation is a likely relational bias and must be retained when interpreting this judgment.
-- **Complementarity:** Keke accelerates recruitment; Kanon regulates pace.
+- **Address continuity:** the accepted S1E03 local uptake continues in repeated everyday bare `かのん`. It is not a newly established first use or an unconditional future address law.
+- **Group role conditioning:** continues to prefer Kanon as center and invokes charisma/`華`. Prior `スター`/`夢` valuation makes relational preference a plausible influence; `恐らく` marks the later aura explanation as conjecture, not a measured deficiency or cause of all votes (C168–171, C191–192).
+- **Complementarity:** Keke accelerates recruitment; Kanon clearly addresses her at C102 and an anonymous pace-check follows at C103. G assigns the check to Chisato, so Kanon-only pace regulation is not secure here. Keke separately objects to the proposed center concession, influencing later discussion (C102–103, C208–210; G §2.3C).
 - **Confidence:** high.
 
 ### Kanon → Keke @ S1E04
 
 - **State:** established close collaborator.
-- **Behavior:** gently checks Keke's recruitment overreach (`ちょっと待とうか`); later shares investigation/decision-making around Sumire.
-- **Relational function:** Kanon increasingly acts as pacing/social-boundary counterweight to Keke's enthusiasm without rejecting the underlying goal.
+- **Behavior:** clearly addresses Keke at C102 during accelerated recruitment; asks and discusses Sumire's place, and later relays the apology/history. The categorical wording does not assign disputed C103 to Kanon (C102–103, C205–211, C273, C278).
+- **Relational function:** they exchange concerns about recruitment, seriousness and center rather than divide permanently into accelerator and regulator. Kanon proposes concession; Keke objects. Shared work allows reciprocal influence without proving either helper indispensable.
 - **Confidence:** high.
 
 ### Kanon → center role @ S1E04
 
-- **State:** role initially imposed/selected by others → consciously accepted because Sumire makes the role meaningful as contest.
+- **State:** nominated/selected by others, with embarrassment and resistance to automatic leadership, then consciously tried as her own role in a contest Sumire helps make meaningful (C175, C185, C337–340).
 - **Behavior:** first willing to surrender it; later says `センターやってみようって` and invites Sumire to take it.
-- **Implication:** authority/centrality becomes relationally constituted rather than pure self-promotion.
+- **Implication:** relational influence accompanies an independent role claim and already stated pleasure in performing; it does not require self-promotion to be illegitimate or her own desire to disappear (C052–056, C337–340).
 - **Confidence:** high episode-locally.
 
 ### Sumire → group @ S1E04
 
 - **Entry state:** instrumental/opportunistic—group is a route to Love Live stage/fame/center.
 - **Break state:** 0-vote result makes non-center membership feel meaningless; exits.
-- **Re-entry state:** specific skill recognition + ongoing center rivalry + group need; returns and begins teaching.
-- **Model implication:** belonging is not yet unconditional, but no longer requires immediate guaranteed centrality.
+- **Re-entry state:** specific skill recognition, contestable center and group need accompany return and an instructive stance (C326–365). Before the invitation she already attends the summoned roof, offers the bottle and privately engages with the public replay (C256–271, C285–304, C324; F797–800, F982).
+- **Model implication:** renewed work does not require an immediate guarantee of center. Practical ambition, skill, pleasure and companionship remain compatible; durable membership, an equal selection policy and teaching effectiveness are OPEN. The final seasonal cheers and Chisato's shoulder lean retain ordinary shared pleasure (F1069; C361–365).
 - **Confidence:** high.
 
 ### Headmistress → Ren @ S1E04
 
 - **State:** superior authority continuing to bound Ren's gatekeeping.
 - **Behavior:** explains rooftop access through need/effort and says taking a place from people trying to work is not good; invokes Ren's mother as presumed supporter of that principle.
-- **Effect:** separates mother's ethical memory from any claim that maternal legacy grants Ren present veto authority.
+- **Effect:** bounds Ren's current gatekeeping through an effort/place norm and presumed maternal agreement. The question is the headmistress's moral argument, not independent evidence of the mother's actual position, private history or Ren's conversion (C309–313).
 - **Confidence:** high for interaction; deeper family meaning open.
 
 ### Ren → Kanon/Keke @ S1E04
 
 - **State:** continued school-idol-specific opponent after institutional partial recognition.
 - **Behavior:** can imagine supporting the girls in another activity but not school idols; predicts they cannot currently win Love Live.
-- **Relationship distinction:** opposition is directed toward the chosen form/practice, not total rejection of the girls' effort or personhood.
+- **Relationship distinction:** her explicit conditional offer constrains a total anti-effort/person-rejection account, without resolving every private motive. Formal polite wording can still be severe and hurtful (C049–058).
 - **Confidence:** high.
 
 ### Institution → Kanon/Keke @ S1E04
 
 - **State:** conditional challengers → recognized association with space/resources despite missing first place.
-- **Evidence:** special award/public response yields `同好会`, room/key, rooftop.
-- **Implication:** institutional legitimacy is responsive to achievement but not reducible to the original single ranking threshold.
+- **Evidence:** student retrospective explanation links the special award/public response with `同好会` recognition; room/key and rooftop access are shown. This does not supply the full unseen ruling or an exhaustive followers-only cause (C034–047).
+- **Implication:** legitimacy and useful resources are not reducible to the original first-place threshold. Kanon's continuing results promise remains; this is neither unrestricted approval nor proof Ren agrees (C046–047, C332–334, C309–313).
 - **Confidence:** high.
 
+
+### Chisato → Kanon @ S1E04
+
+- **State and own purpose:** dance specialist and friend helping by choice while retaining her own dance goal (C011, C201–204).
+- **Behavior and speech:** models steps, joins play/pranks, answers Kanon's concern about her time, and later supplies a G-attributed reminder of Kanon's own earlier experience (C123–132, C201–204, C319–320; G §2.7E). G also attributes the recap and doorway finding at C297 to her, followed by Kanon C298 (G §2.1, §2.7C).
+- **Function and limit:** craft, support and companionship influence action without making her the hidden sole author of Kanon's choice. Continued time cost and future support remain OPEN.
+- **Confidence:** high for chosen help/text and visible craft; voice allocations remain G-attributed.
+
+### Kanon → Chisato @ S1E04
+
+- **State:** accepts useful expertise while recognizing Chisato has her own work and time.
+- **Behavior:** raises the burden of repeated help, receives Chisato's voluntary answer and later prompt, and shares playful/celebratory contact (C201–204, C316–322; F1069).
+- **Function and limit:** reciprocal friendship includes concern, work and pleasure; it neither makes support compulsory nor enrolls Chisato as a member. Kanon's C316–318 comparison and C322 claim to understand remain her own alongside the reported prompt; complete understanding is not independently certified.
+- **Confidence:** high for the exchange; G attribution governs the offscreen prompt.
+
+**Other ordinary relations and source limits:** the dark-haired shrine attendant is distinct from Sumire and serves customers; her relationship to Sumire is unknown. C254 is the counter charm request, C255 a separate bench remark, and C256–257 the bottle-context offer/thanks; no exact transfer instant or contents are required (F797–800; G §2.7B). A passerby asks station directions (C215–217). These people have immediate purposes beyond the core recruitment. OP/ED ordinary pleasure is presentation, not a demonstrated plot-day outing or future membership. C162 is unassigned; categorical election wording is appeal reported/student emcee, with G's Chisato allocations explicitly attributed if mentioned. Text, stills and G hearing remain separate witnesses.
 
 ---
 
 ## S1E05 directional updates
 
+Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E05_GPT_AUDIT_RECONCILIATION_V2_4.md) (2026-12-03). Direct Japanese/still evidence and attributed existing AV reports retain the channel and uncertainty limits recorded there.
+
 ### Kanon → Chisato @ S1E05
 
 - **State:** close pre-existing friend + non-member specialist whose role Kanon can no longer categorize simply.
 - **What Chisato activates:** fairness concerns, gratitude, creative reflection, and a genuine temptation to recruit her for group results.
-- **Behavior:** consults Chisato before accepting the island-live opportunity; refuses to exploit Chisato's course privilege; later acknowledges that Chisato joining would help, but reconstructs Chisato's independently chosen dance trajectory before acting on that desire.
-- **Relational meaning:** Kanon increasingly understands care as compatible with not absorbing Chisato into Kanon's project.
+- **Behavior:** checks Chisato before accepting the island live, rejects the course-status favor on peer-fairness grounds, and later admits wanting Chisato as a member while recalling her independently chosen dance. Existing G reports a brief `うん`/nod between C133 and Kanon's C134–C135 acceptance; the ASS omits it. Kanon's wanting to share the stars and write gratitude also values Chisato beyond utility.
+- **Relational meaning:** the account supports gratitude and care that need not absorb Chisato's pursuit into Kanon's project. It does not certify perfect non-instrumentality: present consultation, continued dance alongside membership and the possibility that an old vow constrains current asking remain OPEN alternatives.
 - **Confidence:** high.
 
 ### Chisato → Kanon/trio @ S1E05
 
 - **State:** friend/coach/adjacent specialist choosing a separate competitive dance path.
-- **Behavior:** accepts her own school-representative opportunity; supplies training/choreography infrastructure before separating for summer; apologizes for overlap without treating support withdrawal as betrayal.
-- **Relational function:** shifts from direct co-presence to **handoff**, forcing the trio to convert borrowed expertise into owned practice.
+- **Behavior:** pursues her own representative-dance opportunity, supplies authored training/choreography before summer separation and apologizes for schedule overlap. She separately seeks and receives Sunny Passion's private assessment; the trio are not shown receiving it or an explicit relay. Schedule conflict is the explanation she gives, not a proven protective pretext.
+- **Relational function:** shifts support from direct co-presence toward **handoff**, creating an opportunity/demand to practice with portable resources. It does not demonstrate acquired independent execution, guarantee that membership would cure reliance or reduce her own dance to service. The ending continues her personal practice; paper use/conditions and full motives remain unresolved.
 - **Confidence:** high.
 
 ### Trio → Chisato @ S1E05
 
-- **State:** non-member support relation revealed as structural dependence.
+- **State:** nonmember support relation subjected to Sunny Passion's private critique of reliance. Existing coaching, trust, gratitude and the trio's own desires all remain.
 - **External diagnosis:** Sunny Passion says the trio trusts/relies on Chisato enough that their dance lacks `自分たちで動いていく力強さ`.
 - **Implication:** gratitude/support and dependency must be tracked separately; neither proves the other is morally wrong.
-- **Confidence:** high for diagnosis being stated; medium-high for its causal completeness.
+- **Confidence:** high that the diagnosis is stated to Chisato; its causal completeness and any later change in execution remain unproved/OPEN. Outside choreography alone does not establish absent performer agency.
 
 ### Keke → Chisato @ S1E05
 
 - **State:** admired skilled supporter whose membership is newly framed as group optimization.
-- **Behavior:** proposes inviting Chisato because the group would be better/stronger with her.
+- **Behavior:** proposes inviting Chisato because she believes the group would improve, in the discussion of her ambiguous role. No shown receipt or explicit relay makes Sunny Passion's private critique Keke's knowledge. Her wish to work together and her listening to the childhood account remain positive relational acts.
 - **Risk:** instrumental value can crowd out Chisato's previously stated dance priority unless explicitly re-integrated.
 - **Confidence:** high for stated proposal; open for later response.
 
 ### Sumire → group @ S1E05
 
-- **State:** member/rival → internal skill carrier.
-- **Behavior:** offers to take over dance instruction after Chisato's separate action, converting her show-business history into group infrastructure.
-- **Relational implication:** S1E04's specific competence recognition is already producing reciprocal value for the group.
+- **State:** participating member/rival and offered internal instructional resource.
+- **Behavior:** volunteers dance instruction after Chisato's authored handoff; supplies a shrine practice site, practical heat judgment and learning/memorization pressure. These are concrete contributions distinct from a demonstrated replacement of the specialist.
+- **Relational implication:** experience and willingness become available to the group; execution, effective teaching and persistence of the role stay OPEN. Recognition need not wait for proved self-sufficiency, and offered competence is not the same as an acquired outcome.
 - **Confidence:** high.
 
 ### Sumire ↔ Keke @ S1E05
 
 - **State:** high-friction but increasingly low-threat peer relationship.
-- **Sumire → Keke:** irritated practical care during physical overextension; competitive teasing/play; recognizes recurring collapse pattern.
-- **Keke → Sumire:** continues verbal friction but accepts shared lodging/play/group labor; notices Sumire's attentiveness to guest etiquette.
-- **Model implication:** antagonistic surface register no longer implies unstable membership or genuine rejection.
+- **Sumire → Keke:** irritated practical care, game rivalry and recognition of Keke's courteous gift (`あんた 意外とそういうところ細かいわよね`). Existing G reports a quiet smile/laugh at sleeping Keke; warmth need not erase irritation or her own desire to win.
+- **Keke → Sumire:** continues sharp teasing while accepting help, shared play/lodging and group labor. Keke gives the hosts' gift with the modest formula; she is not the one noticing a gift by Sumire. The omikuji-box wall accommodates a locally stated sleep preference.
+- **Model implication:** antagonistic forms can coexist with care, practical accommodation and membership. Do not infer that all antagonism has vanished, that no-name address is a secret exclusive code, that close play proves romance, or that one sleep gag establishes an enduring physiological trait.
 - **Confidence:** high episode-locally.
 
 ### Trio → Sunny Passion @ S1E05
 
 - **State:** admired competitors → hosted trainees/guests and invited performers.
-- **Behavior:** accepts blunt technical feedback and island invitation; admiration does not preclude learning from a rival.
+- **Behavior:** accepts the live invitation, admires the demonstration, shares the practical training/menu exchange and receives hospitality. Chisato separately asks for the candid winning/reliance assessment; no explicit relay to the trio is shown. Admiration still permits learning from rivals.
 - **Confidence:** high.
 
 ### Sunny Passion → trio @ S1E05
 
 - **State:** benchmark/rival + mentor + host.
-- **Behavior:** praises strengths, identifies a specific dependency weakness, demonstrates practice standards, and gives the trio a non-ranked public stage that could strengthen them.
+- **Behavior:** demonstrates practiced skill, praises the group's strengths/menu and offers a nonranking public stage and welcoming visit. The detailed winning/reliance judgment is given privately to Chisato, not established as heard by the trio. Its possible benefit does not prove effective training or guaranteed competitive success.
 - **Competitive implication:** rivalry does not require information-hoarding or exclusion.
 - **Confidence:** high.
 
@@ -442,49 +466,51 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - **State:** performance opportunity explicitly outside ranking logic.
 - **Purpose:** `順位を決めたりするライブじゃない`; the live exists to help energize the island/community.
-- **Kanon response:** immediate desire to perform wherever there is a place to sing.
-- **Implication:** performance identity and public service/relationship can exist outside Love Live's competitive metric.
+- **Kanon response:** checks her companion and then expresses eagerness to perform wherever there is a place to sing; the pressure joke is balanced by an explicit willingness recheck and her own voluntary desire.
+- **Implication:** performance identity, public relationship and enjoyment exist outside Love Live ranking. The hosts want the guests to relax; sea play, fruit ice, searching for a hat, stars and shared lodging have ordinary positive value, not merely a corrective-training purpose. Kanon's wish to share the stars with Chisato connects friendship to pleasure.
 - **Confidence:** high.
 
 ### Kanon → center role @ S1E05
 
-- **State:** accepted group center who can also use the role playfully/socially.
-- **Evidence:** high-dive sequence turns “center” into teasing responsibility while Kanon's fear of heights remains intact.
+- **State:** accepted group center whose position others use to press her to set a diving example.
+- **Evidence:** the interaction asks who is center and demands an example; Kanon tentatively identifies herself and protests `私 高い所キライ`. Keep the direction of pressure onto Kanon, rather than making her wield center status over others.
 - **Implication:** formal/performative centrality does not erase ordinary vulnerability or create blanket dominance.
 - **Confidence:** medium-high.
 
 ## S1E06 directional updates
 
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
+
 ### Kanon → Chisato @ S1E06
 
 - **State:** oldest close friend / former protector encountering Chisato's hidden equality-and-debt rule.
 - **What Chisato activates:** Kanon's relational intuition, respect, memory of mutual development, and desire to correct a one-way self-degrading account.
-- **Behavior:** travels to the competition after an incomplete phone call; explicitly allows that her interpretation may be wrong; states respect rather than membership demand; admits her own reliance; supplies causal evidence that Chisato's childhood vow helped her continue singing.
+- **Behavior:** travels after an incomplete phone call while allowing possible misreading; states respect rather than demanding membership; admits reliance and recounts Chisato's vow helping her continue singing. This is Kanon's concrete causal testimony, not an exclusive measured cause.
 - **Speech effect:** `勘違いかもしれないけど` → `尊敬してる` → `じゃあ 2人一緒だね` → explicit gratitude.
-- **Relational function:** changes support from rescue into reciprocity/account correction.
+- **Relational function:** makes already-existing reciprocal contribution available against the one-way debt account. It neither creates perfectly symmetrical capacities nor proves permanent freedom from the self-rule.
 - **Confidence:** high.
 
 ### Chisato → Kanon @ S1E06
 
 - **State:** protected-child history → self-imposed aspirant to side-by-side equality.
 - **What Kanon activates:** safety/relief and, under Chisato's current rule, shame about needing that safety.
-- **Behavior:** organizes dance around becoming independently useful to Kanon; withholds doing something together until she can prove herself; admits relief when Kanon arrives; labels herself weak; accepts Kanon's reciprocity evidence; continues to competition.
-- **Relational target:** `かのんちゃんの横に立てる人`.
+- **Behavior:** pursues real dance achievement and independent usefulness; conditions joint activity on self-proof while continuing ordinary sharing. She initiates the displayed incoming moon message, evaluates Kanon's lyrics, admits relief/self-blame, receives Kanon's reciprocal account and continues toward the competition.
+- **Relational target and response:** `かのんちゃんの横に立てる人`; after the exchange Chisato addresses Kanon with `待っててね` before Kanon's send-off. Her later dream statement anticipates shared activity without prescribing identical roles.
 - **Risk:** reliance can be misread as inferiority/debt.
 - **Confidence:** high.
 
 ### Kanon ↔ Chisato — historical revision @ S1E06
 
 - **Earlier internal story (Chisato):** Kanon rescued me → I owe independent strength/help in return.
-- **New evidence (Kanon):** Chisato's effort/vow itself became a reason Kanon kept singing.
-- **Current relation model:** mutually formative, asymmetrical in particular skills/history but not adequately represented by creditor/debtor hierarchy.
+- **Articulated history (Kanon):** recounts Chisato's earlier effort/vow as helping her keep singing. This revises Chisato's debt account without making one remembered cause exclusive.
+- **Current relation model:** mutually formative and still asymmetrical in skills/history/needs; creditor/debtor hierarchy is incomplete. Neither perfect symmetry nor a permanent cure is established.
 - **Important distinction:** reciprocity does not require identical roles or the elimination of specialized competence.
 - **Confidence:** high.
 
 ### Ren → Chisato @ S1E06
 
 - **State:** peer with prior school-idol adjacency concern → accidental witness to a private institutional exit plan.
-- **Behavior:** hesitates, apologizes for seeing the paper, asks why, listens, and asks what Chisato will do after a successful result.
+- **Behavior:** hesitates/apologizes, repeatedly asks, listens and asks about a successful result. Mutual dance praise and Ren's reported figure-skating background make this also a skilled-peer encounter.
 - **Authority/asymmetry:** no explicit authority is exercised in the decisive disclosure; interaction is peer-to-peer despite Ren's broader institutional posture.
 - **Relational function:** Ren acts as a serious listener/witness rather than gatekeeper.
 - **Uncertainty:** whether this develops into durable closeness or changes Ren's school-idol stance.
@@ -494,36 +520,36 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 - **State:** peer who accidentally knows the secret becomes disclosure recipient.
 - **Behavior:** after confirming accidental discovery, Chisato gives Ren the full protector/debt/dance logic with unusual directness.
-- **Conditioning:** Ren's serious questions are sufficient for Chisato to articulate material she withheld from Kanon by phone.
-- **Implication:** closeness does not straightforwardly predict disclosure ease; the less emotionally entangled listener may receive an explanation first.
+- **Conditioning:** disclosure follows accidental exposure, repeated questioning and Chisato choosing to explain. The sequence does not establish that questions alone are sufficient, or that Ren is her uniquely safe/only possible listener.
+- **Implication:** in this encounter the less entangled peer receives material withheld by phone; no universal law that intimacy prevents disclosure or proof of Ren's school-idol conversion follows.
 - **Confidence:** medium-high.
 
 ### Keke → Sumire @ S1E06
 
 - **State:** high-friction teammate + recipient of practical care.
-- **Behavior:** after Sumire rescues dinner, works to repay the practical debt and explicitly declares the account square (`ザ・チャラ`).
-- **Conditioning:** Sumire's competence can provoke competitive irritation and productive response simultaneously.
+- **Behavior:** refuses credit for food she did not cook, then frames overnight stage work as repaying Sumire's dinner help (`ザ・チャラ`). Practical reciprocity and a dispute over truthful credit coexist.
+- **Conditioning:** Sumire's help/face-management can draw gratitude-through-work and competitive irritation here. One named repayment does not establish a universal debt aversion or make the hosts' closeness judgment the recipients' own account.
 - **Confidence:** high locally.
 
 ### Sumire → Keke @ S1E06
 
-- **State:** irritated caretaker/competitor whose support is now expected enough to be noticed as a pattern.
+- **State:** practically capable teammate/caretaker whose professional public account can be contested by its recipient.
 - **Behavior:** manages Keke's physical overextension and cooking failure without withdrawing from shared work.
-- **Relational implication:** care is increasingly ordinary inside their antagonistic register.
+- **Relational implication:** care is ordinary enough to support shared work, while Keke meaningfully objects to the credit/face strategy. Generosity does not exclude mixed presentation/control motives.
 - **Confidence:** high.
 
 ### Trio → Chisato @ S1E06
 
-- **State at episode start:** working under absent specialist's handoff.
-- **Observed capability:** continues training/preparation; Sumire supplies internal competence; Keke originates useful performance material overnight.
-- **Revision of dependency diagnosis:** group is not immobilized without Chisato, but dance-specific collective autonomy remains incompletely proven.
+- **State at episode start:** working with supplied resources and offered instruction during Chisato's chosen absence; accepted E5 did not establish completed teaching or reduced reliance.
+- **Observed capability:** preparation continues; Sumire contributes practical competence and Keke claims overnight technical initiative. Existing AV reports describe the demonstration/context, not complete engineering ownership or dance learning.
+- **Dependency limit:** the island team is not immobilized without Chisato. This does not isolate handoff as the cause, show the trio received the hosts' private E5 diagnosis, or prove autonomous choreographic judgment.
 - **Confidence:** high for operational agency / medium for dance-autonomy resolution.
 
 ### Chisato → group @ S1E06
 
-- **State transition:** external friend/coach → direct school-idol performer after victory/course-transfer decision.
-- **Evidence:** `転科届` reason `スクールアイドル活動に専念したいため`; four-person `常夏☆サンシャイン` performance.
-- **Relational consequence:** the specialist is now internal to the performing formation; dependency question changes from external outsourcing to internal capability distribution.
+- **State transition:** external friend/coach becomes a direct quartet performer after represented victory and a course-transfer request presented for consideration. Membership/performance does not depend on an unshown approval/effective course change.
+- **Evidence:** request reason `スクールアイドル活動に専念したいため`, subsequent chairwoman/papers F001003 at 1169.668s, and four-person `常夏☆サンシャイン` act. Destination/approval/date remain OPEN.
+- **Relational consequence:** Chisato now participates inside the performing formation; specialized judgment still needs distribution. Neither group self-sufficiency nor administrative completion is established by that inclusion.
 - **Confidence:** high.
 
 ### Quartet → Sunny Passion / island community @ S1E06
@@ -542,7 +568,7 @@ Evidence for this S1E02 update: corrected Japanese text and clean retained still
 
 ### Quartet internal structure @ S1E06
 
-- **Current state:** four-person performing formation; Kanon remains central creative/relational node, Keke initiator/producer, Sumire internal professional-skill carrier, Chisato high-level dance specialist/new direct participant.
+- **Current state:** four performers with differentiated observed contributions: Kanon's lyric work and reciprocal testimony; Keke's claimed technical initiative; Sumire's cooking/care/professional repertoire; Chisato's dance ambition, skill and direct participation. These are episode-local roles, not permanent creative ownership or executive titles.
 - **Open hierarchy:** final performance does not yet prove how center, choreography authority, or dance judgment will be allocated longitudinally.
 - **Modeling implication:** do not equate incorporation of Chisato with disappearance of specialization or hierarchy.
 - **Confidence:** high for membership/performance state; open for governance.

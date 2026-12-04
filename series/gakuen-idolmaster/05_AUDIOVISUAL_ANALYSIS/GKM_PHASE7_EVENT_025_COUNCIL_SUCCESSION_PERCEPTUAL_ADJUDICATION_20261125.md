@@ -13,6 +13,8 @@ last_updated: "2026-11-26"
 
 # What the incoming council still needs to prove
 
+> **Current routing, 2026-12-03.** Manifest 45 filed separate answers for China and Misuzu on Q577 in part 03 (CX1) and China’s answer on Q578 in part 04 (CX2). The November report below retains its original parts 01 and 05 scope and the then-open disposition. [Filed Q577 and Q578 guard map](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest-45-claim-and-guard-map)
+
 Three guarded recordings sustain separate answers about council responsibility. The native manifest is `61f9f34a5c973bc8a2c0f89b41b4bb0f5bf0db05a345abe52985ba21a60aa6f7` and verifier is `d6a7702a8c02e320f6217c0b143b495cef0c0caf759dc4c36cb08f3a7deecd26`. The independent local intake `86cc09226de8e5bba75a8e4b29685692798672a349c67f852d575c08f0bd8ead` verifies the custody and anchors, then distinguishes what listeners report, what the original pictures show and what the scenario assigns. Differences in individual hearing and the exact endpoint stay attached to their own source windows. The packet verifies 43 registered frame witnesses. The two informed reviewers directly opened 24 of them, including four opening controls.
 
 | Reviewed person | Question | Guarded playback scope |
