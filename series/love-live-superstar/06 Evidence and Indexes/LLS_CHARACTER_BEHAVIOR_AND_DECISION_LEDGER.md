@@ -806,6 +806,9 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 ## S1E08 rules and revisions
 
+**Accepted V2.4 audit/reconciliation:** [S1E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E08_GPT_AUDIT_RECONCILIATION_V2_4.md) and [LLS-CR-0563–0668](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e08-accepted-source-specific-records). Current source-bounded formulations below govern this episode; older process labels remain historical. Exact recipient, particle, timing and authority limits remain explicit.
+
+
 ### LLS-BHV-KANON-022 — Ambiguous legacy claims plus contradictory evidence trigger source verification rather than confident mind-reading
 
 - **Character/state:** Kanon @ S1E08.
@@ -815,25 +818,28 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - **Outcome:** notebook directly records `でも 私たちは何一つ後悔していない` while preserving the fact of school closure.
 - **Model implication:** when an opponent's motive depends on an uncertain factual premise, Kanon's preferred intervention can shift from argument to evidence recovery.
 - **Limitation:** the search benefits from clues and group help; do not generalize her as universally investigative.
+
+- **Practical sequence:** Kanon's remembered smile motivates checking; the same-place phrase becomes a tentative room/key/storage hypothesis pursued with group help. Preserve question/uncertainty and ordinary work rather than intuition as proof. Final G CLM-07 reports the owl/コノハズク picture as identifying Kanon’s own room. Retain that positive attributed identification alongside the other meeting-room/host variants (JP Keke, voice Kanon, principal Chisato); physical ownership and habitual hosting remain unestablished.
+
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN S1E07 reason-first leadership.
 
-### LLS-BHV-KANON-023 — Public attention can remain aversive/salient without blocking a chosen non-singing public task
+### LLS-BHV-KANON-023 — Public attention can remain salient without blocking a chosen non-singing public task
 
 - **Character/state:** Kanon @ S1E08.
 - **Trigger:** chooses to address the school assembly and becomes the focus of attention.
-- **Observed response:** explicitly notices `すごい注目されてる`, then continues the speech after a marked low-energy interval.
-- **AM:** roughly 8.47 s low-energy field before the next speech; mixed RMS ~−42.32 dBFS, median ~−47.23 dBFS.
+- **Observed response:** notices `すごい注目されてる` and continues the chosen speech. Existing AV reports describe a pause/quiet field; the text alone does not name anxiety.
+- **AM provenance:** retain the inherited approximately8.47s/−42.32dBFS/median−47.23 claim as an attributed earlier measurement with its original window pending receipt if numerical precision remains material. Do not relabel a different G/voice sample as its verification.
 - **Model implication:** audience salience is not equivalent to incapacity. Performance block remains task/meaning sensitive.
 - **Limitation:** public speech is not public singing; do not call the singing problem cured.
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN/NARROW KANON-001.
 
-### LLS-BHV-KANON-024 — Instrumental recruitment framing can be self-corrected when it fails to express the real relational motive
+### LLS-BHV-KANON-024 — A personal invitation can include a self-repaired institutional reason
 
 - **Trigger:** invites Ren to become a school idol after the legacy conflict is resolved.
-- **Observed response:** begins `この学校のために…`, interrupts herself with `いや`, then reframes around `この場所でつくられた たくさんの想い` and the direct desire to sing **with Ren**.
-- **Model implication:** Kanon may start from collective utility but revise her own wording when it instrumentalizes a person she actually values as a collaborator.
+- **Observed response:** first says she wants to sing with Ren (C306), then `この学校のために…` (C307), `いや` (C308), and `この場所でつくられた たくさんの想いのために` (C309).
+- **Model implication:** Kanon can revise an insufficient formulation while inviting a valued collaborator. The wording repair does not prove a sole hidden motive, an earlier intention to demean Ren, or abandonment of practical recruitment purposes.
 - **Counterexample:** she has previously reasoned instrumentally about Chisato's usefulness; the correction is a capacity, not proof she never instrumentalizes.
 - **Confidence:** high episode-locally.
 - **Revision state:** OPEN/STRENGTHEN candidate.
@@ -850,19 +856,22 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### LLS-BHV-REN-007 — Missing legacy evidence under survival pressure can be converted into restrictive policy through inferred regret
 
 - **Character/state:** Ren @ S1E08, explaining prior behavior.
-- **Trigger:** all ordinary school-life records survive while school-idol records appear absent; predecessor school closed despite mother's idol activity.
+- **Trigger:** Ren reports that other school-life records remain in the material available to her while school-idol records appear absent; the predecessor school closed despite her mother's activity.
 - **Perceived stakes:** avoid repeating a failed strategy while protecting mother's new school from closure.
-- **Observed inference:** `もしかしたら 母は後悔していたのではないか`; school idols may not save the school.
+- **Observed inference:** `もしかしたら 母は後悔していたのではないか`; school idols may not save the school. Keke challenges the certainty at C143508.19–509.98. Ren replies at C144–146510.57–517.45 by appealing to the apparent absence of photographs of an important memory. These are distinct evidential acts: Keke’s challenge does not prove the opposite feeling, and Ren’s reply does not prove regret or exhaustive absence.
 - **Observed policy:** asks that school-idol activity not occur at Yuigaoka.
 - **Critical distinction:** inference was psychologically intelligible but factually underdetermined; absence of records was not proof of regret.
 - **Confidence:** high for stated reasoning.
 - **Revision state:** REVISE prior motive model.
 
+- **Source bound:** do not promote selective absence into an exhaustive all-records census or assert maternal photo removal/director library withdrawal. Retained records and reported nondisclosure permit a conditional information-cost critique without proving a physical custody plan.
+
+
 ### LLS-BHV-REN-008 — Direct primary evidence can override an inherited-policy interpretation without erasing the original material risk
 
 - **Trigger:** notebook provides explicit maternal/participant testimony contradicting inferred regret.
-- **Evidence:** school closure not prevented **and** `何一つ後悔していない`; activity/music made school `一つ` and `結ばれた`.
-- **Observed response:** Ren's opposition collapses enough for festival co-production and later school-idol participation.
+- **Evidence:** the notebook records closure not prevented **and** `何一つ後悔していない`, explaining that the activity/music made the school `一つ` and people `結ばれた`. Attribute the school-unity evaluation to its participants.
+- **Observed response:** after already apologizing and reconsidering festival participation, Ren changes the idol-specific restriction enough for shared preparation and later joins the group. This is a local policy/participation change, not complete disappearance of grief or institutional anxiety.
 - **Model implication:** Ren is capable of revising a deeply invested position when authoritative evidence changes what she believes her mother wanted.
 - **Limitation:** this does not establish that she has abandoned concern about enrollment, prestige, or institutional survival.
 - **Confidence:** high.
@@ -880,7 +889,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### LLS-BHV-REN-010 — Materially available co-bearers can shift Ren from sole regulator to contributing member
 
 - **Trigger:** mother's no-regret record is recovered and the school community visibly co-produces the festival; Kanon/group offer Ren a role inside the work.
-- **Observed response:** helps prepare, joins school idols, practices, accepts center/vocal responsibility, and participates in collective planning while still worrying about applicants.
+- **Observed response:** helps prepare, joins school idols, practices, accepts the occasion-specific center proposal and sings/performs with the group while still worrying about applicants. Exact singer allocation and choreography authority are separate properties.
 - **Model implication:** `わたくしが頑張るしかない` is not an immutable personality law; shared responsibility becomes behaviorally possible when Ren trusts both the legitimacy of the work and the people sharing it.
 - **Limitation:** one episode; relapse under future institutional threat remains open.
 - **Confidence:** high episode-locally / medium longitudinally.
@@ -899,26 +908,26 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### LLS-BHV-KEKE-013 — Accepted former opponent can receive rapid affiliative compression
 
 - **Character/state:** Keke @ S1E08.
-- **Trigger:** Ren's motive is clarified and Kanon invites her into the group.
-- **Observed response:** quickly uses `レンレン` and multilingual `欢迎欢迎` rather than preserving former gatekeeper distance.
-- **Model implication:** once Keke cognitively reclassifies someone as a genuine school-idol companion, affiliation can accelerate faster than formal relationship history would predict.
+- **Trigger:** revised understanding of Ren's burden and the changed restriction/shared festival work accompany Kanon's invitation; knowledge alone is not the sole cause of Keke's welcome.
+- **Observed response:** Keke welcomes Ren with `欢迎欢迎` and later uses `レンレン`; this is Keke's affiliative action toward the former opponent.
+- **Model implication:** Keke can rapidly express affiliation when someone becomes a school-idol companion. Preserve her earlier interest-conditioned switch/`一緒に戦いましょう`, continuing Keke→Sumire comic friction, and local context rather than total conflict erasure. Kanon verbally checks the earlier fight escalation at C079305.45–307.91 by asking Keke not to make matters more complicated. This is a distinct local response by Kanon; the line alone establishes neither physical restraint nor that she settles the disagreement.
 - **Limitation:** rapid nickname behavior may remain Keke-specific and context-sensitive.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
-### LLS-BHV-SUMIRE-009 — Center ambition can be strategically deferred when the current stage is not the identity-defining prize
+### LLS-BHV-SUMIRE-009 — Center ambition can coexist with assent to another member's occasion-specific center
 
 - **Character/state:** Sumire @ S1E08.
 - **Trigger:** Ren is proposed for center at the school-festival performance.
 - **Observed response:** supports the assignment and says she has decided to be center on a `もっと大きなステージ`.
-- **Model implication:** desire for central recognition is stage-sensitive and future-oriented, not a demand to center every performance.
-- **Contrast:** S1E04 center denial hit a lifelong recognition wound; S1E07 presidency loss and S1E08 center deferral do not trigger exit.
+- **Model implication:** her stated larger-stage goal permits this local assent while preserving central-recognition desire. Strategic deferral is interpretation; no exclusive altruistic motive or absence of hurt is established.
+- **Earlier-state dependency:** retain the accepted S1E04/S1E07 comparison only with its prior-state evidence. Current assent and absence of an exit threat are local observations.
 - **Confidence:** high locally / medium longitudinally.
 - **Revision state:** STRENGTHEN/NARROW Sumire recognition model.
 
 ## Simulation discipline
 
-At S1E08, Ren should be modeled as **evidence-responsive and newly capable of co-bearing responsibility**, not as suddenly unconcerned with school survival. Her former restriction came from a real material threat plus a false/underdetermined inference about maternal regret; correcting the inference does not solve the threat.
+At S1E08, Ren should be modeled as **evidence-responsive and newly capable of co-bearing responsibility**, not as suddenly unconcerned with school survival. Her former restriction came from a real material threat plus a false/underdetermined inference about maternal regret; correcting the inference does not solve the threat. Loss-related narrative or psychological readings, including trauma language, are not clinical diagnoses or proof of medical recovery; the episode’s observed choices and participation do not supply such an assessment.
 
 Kanon's leadership now has a robust sequence: recognize hidden constraint → preserve uncertainty → seek reasons/evidence → distinguish factual correction from normative conclusion → invite person-specific participation without promising outcomes. Do not turn this into omniscient empathy.
 

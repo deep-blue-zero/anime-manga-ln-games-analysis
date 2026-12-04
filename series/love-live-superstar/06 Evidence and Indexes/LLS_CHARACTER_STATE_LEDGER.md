@@ -534,6 +534,9 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 ## S1E08 boundary
 
+**Accepted V2.4 audit/reconciliation:** [S1E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E08_GPT_AUDIT_RECONCILIATION_V2_4.md) and [LLS-CR-0563–0668](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e08-accepted-source-specific-records). Current source-bounded formulations below govern this episode; older process labels remain historical. Exact recipient, particle, timing and authority limits remain explicit.
+
+
 ### Shibuya Kanon @ S1E08
 
 - **Institutional objective:** preserve the school's future without accepting Ren's course-exclusive method or treating Ren as a simple antagonist.
@@ -541,7 +544,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - **Normative stance:** distinguishes a music-forward festival from exclusion: she can accept music as central to Yuigaoka while still arguing that ordinary-course students should participate.
 - **Public-action capacity:** voluntarily addresses the school assembly despite noticing `すごい注目されてる`; attention remains salient but does not block the chosen speech task.
 - **Leadership development:** uses recovered source evidence to revise the conflict publicly rather than relying only on intuition or persuasion. She explains that Ren's mother valued `音楽で結ばれること`, while preserving the material fact that the predecessor school still closed.
-- **Recruitment/self-correction:** initially begins `この学校のために…`, stops with `いや`, and replaces institutional utility with a person/relationship claim: `この場所でつくられた たくさんの想いのために` and `恋ちゃんと一緒に...歌いたい`.
+- **Recruitment/self-correction:** first states `私 恋ちゃんと一緒に スクールアイドルとして歌いたい`, then adds `この学校のために…`, interrupts with `いや`, and broadens the reason to `この場所でつくられた たくさんの想いのために`. Preserve both relational desire and institutional concern without assigning one exclusive real motive.
 - **Emerging self-theory:** when Ren calls her strong, Kanon rejects the global trait label and instead says `ただ 私ね 始まりの瞬間が好きなの`. Treat as a current self-description/candidate disposition, not yet a timeless essence.
 - **Epistemic discipline:** answers Ren's question about future applicants with `正直言うと 分からない`; she acts without promising success.
 - **Address relation:** shifts from `葉月さん` to `恋ちゃん` when inviting Ren into school-idol activity.
@@ -551,50 +554,62 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 ### Hazuki Ren @ S1E08
 
-- **Maternal-history correction:** learns that her mother herself participated in the earlier idol activity at Jingu Music School and that the activity failed to prevent closure but was explicitly recorded as something the participants did **not** regret.
+- **Domestic account/privacy:** Ren reports her mother's founding work and overexertion as a contributing circumstance (`無理をしたこともあり`), death two years earlier, and that her father had overseas work arranged, opposed the school project and left. She reports his invitation to live abroad, which she refused, and requests confidentiality. These are her account; they do not establish a sole medical cause, exclusive paternal motive, currently available co-residence or funding.
+
+
+- **Maternal-history correction:** Ren already knows and recounts her mother's earlier idol activity at Jingu Music School. The recovered notebook corrects her inference that it was regretted: its participants explicitly record no regret and value connection through music despite failure to prevent closure.
 - **Earlier inference revised:** Ren's hypothesis that missing school-idol records indicated maternal regret is contradicted by the surviving notebook. This corrects her interpretation of the legacy without proving that school idols are an effective enrollment/survival instrument.
+
+- **Earlier accountability:** before the notebook is recovered, Ren apologizes, acknowledges regret and contemplates honestly explaining herself publicly. The archive changes the idol-regret premise rather than creating every capacity for responsibility.
+
 - **Maternal dream:** mother wanted to create again, in the same place, a school bearing `結` in its name and united through music; Yuigaoka is therefore tied to a relational/institutional dream, not only prestige.
 - **Responsibility state:** the S1E07 solitary rule `わたくしが頑張るしかない` is behaviorally weakened. Ren permits the quartet and wider school community to participate in solving the festival problem and accepts entry into the school-idol group.
 - **Guilt/self-qualification:** initially treats her past obstruction as disqualifying: `今まで...邪魔をし続けてしまったわたくしに / そのような資格は…`.
 - **Countercondition:** Kanon's person-specific desire to sing with Ren and the group's open welcome allow participation without first erasing the past or proving usefulness.
-- **New group role:** joins the five-person functional formation; prior figure-skating experience gives her unusually high movement competence for a newcomer and she is capable enough to pull others forward in practice.
-- **Center state:** accepts a center/vocal role for the festival performance when Kanon explicitly says she wants Ren to sing.
+- **New group role:** joins the five-person formation; peers explicitly praise transfer of her figure-skating experience to practice. This establishes their appraisal and visible participation, not a technical kinematics or superiority verdict.
+- **Center state:** Kanon proposes Ren for this first-festival center; Ren responds and peers assent. Kanon says she wants Ren to sing. Center does not by itself establish exclusive lead-vocal, choreography or permanent rank.
 - **Address relation:** late episode uses `かのんさん`, a controlled shift from surname-formal `澁谷さん`; broader intimacy remains early.
 - **Institutional uncertainty:** still asks whether applicants will increase. No evidence at this boundary establishes that the festival or school idols solve enrollment/finances.
 - **Unresolved:** durability of shared-responsibility acceptance; relation with father; exact financial governance mechanism; whether inherited prestige assumptions persist after the notebook correction.
-- **High-value evidence:** opening family history; notebook reading; headmistress disclosure; `資格`; practice/center assignment; applicant conversation.
+- **High-value evidence:** Ren's opening self-report; notebook reading; 理事長 disclosure; `資格`; practice/center proposal and assents; applicant conversation.
 - **Confidence:** high.
 
 ### Arashi Chisato @ S1E08
 
 - **Shared-agency durability:** participates normally in archive search, festival preparation, and five-person performance without reasserting that she must prove herself alone first.
-- **Specialist role:** remains the strongest established dance specialist; Ren's figure-skating competence pluralizes embodied skill but does not displace Chisato's coaching/choreography authority on current evidence.
+- **Specialist role:** retain Chisato's dance-specialist role from the accepted earlier baseline; Ren's reported skating transfer pluralizes movement resources without proving a transfer of choreography authority.
 - **Revision from S1E06–07:** acceptance of facilitated/shared agency survives another episode and a major institutional crisis.
 - **Critical limitation:** S1E08 does not place Chisato in a fresh personal-failure situation requiring her to receive emotional support. The old `一人で` worthiness rule is weakened, not proven extinct.
 - **Confidence:** medium-high.
 
 ### Tang Keke @ S1E08
 
-- **Ren relation:** transitions rapidly from opponent/gatekeeper to welcomed member once Ren's motive/legacy is clarified and Ren is invited to join.
+- **Ren relation:** Keke moves from opposing Ren's restriction to welcoming Ren as a school-idol companion after revised understanding, changed participation conditions, shared work and invitation. Ren, the earlier regulator, is the newly welcomed member.
 - **Affiliation style:** quickly creates intimacy through `レンレン` and the multilingual welcome `欢迎欢迎`.
 - **Institutional stance:** continues to defend school-idol legitimacy but accepts archival evidence and shared festival construction rather than requiring political victory over Ren.
 - **Group role:** remains high-energy initiator and explicit social welcomer in the expanding ensemble.
+
+- **Ordinary counterexamples:** preserve Keke→Sumire comic friction, the opening Chibi interaction, the separate festival’s rainbow-takoyaki promotion, practical festival work and shared ritual alongside dramatic affiliation. The food announcement supplies no tasted-food or appetite claim. Joining does not erase existing habits or require every action to serve Ren’s repair.
+
 - **Confidence:** high locally.
 
 ### Heanna Sumire @ S1E08
 
-- **Center ambition refinement:** when Ren is invited to center, Sumire does not interpret the assignment as theft or humiliation. She says she has decided to take center on a `もっと大きなステージ`.
-- **Model revision:** central-recognition desire remains real but is increasingly stage/identity conditioned and strategic rather than a requirement to center every performance.
+- **Center ambition refinement:** Sumire does not contest this Ren-center proposal and says she has decided to take center on a `もっと大きなステージ`. This preserves future ambition without establishing her complete private feeling.
+- **Model revision:** stage-sensitive strategic deferral is a useful local reading; sincere ambition, consideration and face-saving may coexist. Permanent recognition-wound cure is unestablished.
 - **Group behavior:** supports Ren's incorporation and performance without threatening exit or status contest.
 - **Confidence:** high locally / medium longitudinally.
 
-### Yuigaoka headmistress @ S1E08
+### Yuigaoka 理事長 (director/chair) @ S1E08
 
-- **Historical position:** confirms that Ren's mother participated in the earlier school-idol activity while she herself was on the supporting side.
-- **Information-withholding rationale:** says Ren's mother asked that nothing be told and that Ren be watched until she decided for herself.
-- **Institutional ethic:** the withholding preserves self-authored inheritance but also created an information vacuum in which Ren inferred maternal regret; both consequences remain analytically relevant.
-- **Private register:** indicates that her more casual demeanor is longstanding (`もともとはこういう性格なの`), distinguishing public administrative authority from private familiarity.
+- **Historical position:** confirms that Ren's mother participated in the earlier school-idol activity while she herself was on the supporting side. The current Japanese 理事長 (director/chair), historically labeled headmistress in the ledgers, is the same existing person. The translation alone establishes no additional principal duties or office, legal or fiscal powers. Separately evidenced deadline, access and platform acts retain their own anchors.
+- **Information-withholding rationale:** the 理事長 reports that Ren's mother asked her to say nothing and to watch Ren decide for herself.
+- **Institutional interpretation:** the stated rationale values Ren's choice; delayed knowledge may also have prolonged her mistaken regret inference. Autonomy, helpful facilitation and information costs are interpretations, not proof of deliberate archival removal or a uniquely wise plan.
+- **Register:** says `もともとはこういう性格なの` during the familiar office exchange. Existing AV reports describe a marked casual delivery; this does not establish that every earlier formal act served only the maternal promise.
 - **Confidence:** high.
+
+- **Platform agency:** Kanon addresses Ren, Ren acknowledges her, and the 理事長 permits Kanon to the platform (C228–231). Preserve authorization, listening and evidence uptake as distinct actions.
+
 
 
 ## S1E09 boundary

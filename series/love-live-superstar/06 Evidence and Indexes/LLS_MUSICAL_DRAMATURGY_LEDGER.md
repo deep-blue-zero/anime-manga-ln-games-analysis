@@ -2644,27 +2644,37 @@ Five pictured figures and collective address can contrast with quartet/Ren confl
 
 ### S1E08 - `結ばれる想い`
 
+**Accepted V2.4 audit/reconciliation:** [S1E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E08_GPT_AUDIT_RECONCILIATION_V2_4.md) and [LLS-CR-0563–0668](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e08-accepted-source-specific-records). Current source-bounded formulations below govern this episode; older process labels remain historical. Exact recipient, particle, timing and authority limits remain explicit.
+
+
 **Backfill status:** COMPLETE under V2.3.  
 **Observation status:** `retrospective_backfill`.  
 **Prospective semantic boundary preserved:** S1E01-S1E08 only.  
 **Primary source:** `LLS_s01e08_screenshots.zip`, Drive ID `1pcSoVSirmPgBVncK9HbTgC6IpPDCOJwx`.  
 **Reverified source identity:** 158,860,172 bytes; SHA-256 `7d7688e520d0199d963d399d297cdef020cdf7650762238a395ac9cce8937f82`; ZIP CRC PASS.  
-**Complete audio:** SHA-256 `12898394cc068f7abf45cea33b4c9a39eae4950001fad9a2ed3133d1e49bce6b`; MP3, 48 kHz stereo; direct-source duration approximately 1422.12 s.
+**Complete audio:** SHA-256 `12898394cc068f7abf45cea33b4c9a39eae4950001fad9a2ed3133d1e49bce6b`; MP3, 48 kHz stereo; current MP3 end approximately1422.08s and raw program end1422.088s. The approximately1422.12s duration is attributed to the historical O/V2.3 report, not asserted as a current direct-source fact.
 
 #### Episode-level significance screen
 
-S1E08 contains a major performance, but its V2.3 value begins before the song. The episode recovers an archival account of an earlier school-idol/music project, corrects Ren's interpretation of what that project meant, distributes movement authority in five-person rehearsal, and then stages the recovered founding principle as a present school-festival performance. The finale is therefore not treated as an isolated insert song detached from the evidence/rehearsal/institutional sequence that makes its form intelligible.
+S1E08 contains a major performance whose meaning develops before the song. The recovered account corrects Ren's interpretation of predecessor idol activity; rehearsal adds a peer-praised movement resource without proving authority redistribution and negotiates this occasion's center; the festival live publicly enacts the recovered principle. Preserve the evidence, practical work, invitation and institutional uncertainty that make the full form intelligible.
 
 | Candidate | Screen | Disposition |
 |---|---:|---|
 | Ren's `スクールアイドルだけは` acoustic exception | M2 | full entry: direct sound form isolates school idols as the unresolved legacy category before archival correction |
 | recovered predecessor idol notebook/photo and public reading | M3 | full entry: archival performance evidence changes Ren's institutional model and separates survival failure from musical/community success |
 | Kanon's long low-energy assembly-attention field | M1 | retained as Kanon public-exposure context; she completes the chosen public act and the event does not independently change the musical model |
-| Ren's figure-skating demonstration + center assignment | M2 | full entry: movement expertise becomes more plural and center is explicitly assigned for this stage's meaning |
+| Ren's peer-praised figure-skating transfer + center proposal/assents | M2 | full entry: movement resources become more plural and this stage's center is negotiated for its occasion-specific meaning |
 | festival construction / `自分たちがつくっていく` | M1 within event/institution indexes | essential audience/institution context for the final live, but not a separate music event |
 | `この学校を歌で結んでいこう` -> group call -> `Wish Song` | M3 | full entry: present five-person/community performance enacts the recovered founding principle without proving enrollment success |
 
+
+**Context and source policy:** retain full old01[400,438.87],02[681.014,976.83],03[1101.225,1158.55],04[1158,1415], all A–G, all16 G MUS events and all S0–S8 interiors. Existing native-delivered, specifically anchored AV reports are usable evidence; current GPT non-hearing does not itself require replay. Distinguish accepted broad observations from the specific unresolved precision listed below.
+**Additional complete screens:** preserve the full OP77.786–181.306 route as REQUIRED even under the current minimal M1 screen; potential diagnostic M2 precision is conditional. Existing native delivery and substantive whole-OP observations can satisfy its coverage obligation. Retain preparation303–345.44, ritual1190–1230.3 and nested choir1253–1261 within their parent contexts. Production Liella!/staff credits are distinct from fictional authorship, naming and membership events.
+
 ---
+
+**Classification/version bound:** old archive02 remains M3 under its analytical function even though G calls its score MUS11 M2. Preserve all four old IDs and complete interiors. G OP is MUS02 (not MUS03); ED-slot M2=0 in an older receipt does not mean no functional diagnosticM2 events.
+
 
 #### `LLS-MD-S1E08-01` - school idols remain the acoustically exceptional prohibition after festival repair
 
@@ -2685,9 +2695,12 @@ The `だけは` narrows the prohibition to one exceptional category rather than 
 
 ##### Acoustic construction
 
-The approximately **3.17 s** interval between the two statements is a marked mixed-track withdrawal. The canonical V2.2 audit measured the window at roughly **-38.2 dBFS RMS**, with a 100 ms median around **-48.0 dBFS**, about **64.5%** of blocks below -45 dBFS and **32.3%** below -50 dBFS. A fresh direct-source level check preserves the same relational ordering: the pre-exception region is materially louder than the gap, and the prohibition release is louder again.
+An earlier V2.2/V2.3 account describes the approximately3.17s interval as a marked mixed-track withdrawal, giving roughly−38.2dBFS RMS,100ms median−48.0dBFS,64.5% blocks below−45 and32.3% below−50. It also reports a direct-source check with pre-gap and release louder than the gap. Preserve these as historical window-specific claims; the exact old computation receipt is not supplied by a different G sample.
 
-This is not absolute silence and does not identify a unique emotion. It establishes a formal fact: **school idols are acoustically isolated as the one category Ren still cannot fold into the shared-festival repair.**
+**Measurement-version bound:** the preceding V2.2/V2.3 figures are retained as historical claims tied to their old windows and receipts; current G's different mono/stereo/threshold windows do not automatically reverify them. Existing G/SOUND broad withdrawal/score descriptions are usable AV evidence. Precision that remains material requires the particular old method/result, or narrower wording.
+
+
+The Japanese `だけは` explicitly isolates school idols as the remaining exception. Existing AV reports describe a marked mixed-track withdrawal and later score entry; this can diagnose the exceptional category without naming a unique emotion or claiming sound created the distinction before speech.
 
 ##### Dramatic function and causal status
 
@@ -2697,7 +2710,7 @@ At this point Ren has not yet recovered her mother's school-idol record. The eve
 
 **Evidence/confidence:**
 - exact Japanese exception structure (`だけは`): high, direct JT;
-- gap duration/relative energy withdrawal: high, direct AM;
+- cue gap3.17s: verified subtitle-clock arithmetic; broad withdrawal/score change: usable existing AV report; exact inherited RMS/median/percentage and relative-field measurements: retain their particular old-window/method receipt dependency if numerical precision is retained;
 - precise affective label: **OPEN / not asserted**;
 - later reason for the exceptional block: established only by subsequent S1E08 archive evidence, not read backward into the sound as if known in advance.
 
@@ -2706,9 +2719,12 @@ At this point Ren has not yet recovered her mother's school-idol record. The eve
 - **REVISE:** S1E07's festival-policy conflict can soften while the school-idol category remains independently unresolved.
 - **OPEN:** exact emotional mixture inside the acoustic withdrawal.
 
+- **Existing source versions and new A:** historical finalG/SOUND/critic report413 entry and a long preceding scoreless span; historical principal80/202–203 reports no score through423/about425 and entry425.2; MUSIC reports407.17–423.20 quiet and423.2 entry. New A actually hears score at400–about412, quiet about412–414.5 and strings returning about414.5–415±0.5, challenging the overlapping long-quiet claims. Preserve every earlier native-hearing version and broad M2 form; exact entry relative to step/plea is unresolved, and before400 was not newly inspected.
+
+
 **Compact synthesis:**
 
-> S1E08 first marks the unresolved school-idol category through form rather than explanation. Ren can reopen the school-festival problem, yet `スクールアイドルだけは` is separated from the stronger prohibition by a conspicuous low-energy interval. The soundtrack therefore isolates the legacy-specific exception without telling us exactly what Ren feels. The archive that follows will change the meaning of the category; this event preserves what the blockage looked and sounded like before that correction.
+> S1E08 explicitly states the remaining school-idol exception after flexibility has returned to festival participation. The reported withdrawal and score entry give that distinction additional formal weight. The recovered archive later changes Ren's interpretation of the category; neither low energy nor a pause independently identifies her exact feeling.
 
 ---
 
@@ -2721,7 +2737,7 @@ At this point Ren has not yet recovered her mother's school-idol record. The eve
 **Evidence carrier:** Kanon reading the recovered notebook publicly  
 **Historical performers/activity:** predecessor Jingu school-idol group as represented by notebook/photo  
 **Present audience:** Ren and Yuigaoka students  
-**Evidence status:** direct Japanese notebook/dialogue content + retained archive/photo frames; **no historical live audio is replayed**
+**Evidence status:** Japanese notebook/dialogue and retained photos are supplemented by existing AV reports of public reading, score, maternal spoken recollection, garment and applause. Those reports do not identify a replayed predecessor song; spoken memory and historical song are different categories.
 
 The recovered notebook first preserves the targeted instrumental failure:
 
@@ -2737,7 +2753,7 @@ and gives the reason:
 > `この活動を通じて 音楽を通じて`  
 > `みんなが結ばれたから`
 
-The archive therefore documents a past musical/performance practice whose **formal survival objective failed**, while its participants recorded a different success: school-level integration through activity and music.
+The recovered archive records an earlier musical/performance practice whose closure-prevention objective failed, while its participants testify that the experience connected the school and was not regretted.
 
 ##### Founding-purpose transition
 
@@ -2750,13 +2766,13 @@ This changes the present institution's performance standard. The question is no 
 
 ##### What kind of performance event is this?
 
-No old insert song is audibly replayed, so V2.3 must not manufacture a historical number, singer allocation, arrangement, or choreography. The event is instead an **archival recurrence of prior performance action**: notebook language and a predecessor-idol photograph make the missing activity evidentially present inside the current episode.
+The event returns earlier performance through notebook/photo and present reading. Existing AV reports include a maternal spoken recollection; do not equate that with an old insert-song replay or invent a predecessor number, singer allocation, arrangement or choreography. The reported microphone putdown and Ren-directed explanation about her mother support an interpretation of intimate address; they do not establish complete PA shutdown, acoustically isolated one-to-one speech or exact gesture/voice synchronization. The old music02 categorical no-historical-live/song-replay formulation remains attributed source history rather than a certified exhaustive current negative. A precise replay/recording-identity assertion remains OPEN if made material, while the existing archive/readout event remains usable.
 
 That is enough to change the current performance model because Ren's prohibition was built from **absence of records**. Recovered evidence alters the institution's understanding of what the earlier music/idol activity accomplished.
 
 ##### Causal status and consequences
 
-**Causal status:** the historical activity **demonstrated/produced social integration** despite failing at closure prevention; its recovered record then **legitimizes and produces a present reinterpretation** of Yuigaoka's founding purpose.
+**Causal status:** the participants attribute school integration to their historical activity/music; the recovered record **legitimizes and produces a present reinterpretation** of Yuigaoka's founding purpose. Historical causal testimony is distinguished from an independently verified all-school outcome.
 
 **Formal/instrumental historical result:** school closure was not prevented.  
 **Relational/institutional-integration result:** participants record that the school became one and people were connected through music.  
@@ -2769,22 +2785,29 @@ That is enough to change the current performance model because Ren's prohibition
 - **REJECT:** Ren inherited an anti-school-idol doctrine from her mother; the prohibition was Ren's inference under missing evidence.
 - **OPEN:** whether historical school-idol activity materially affected finances/applicant numbers before closure; the notebook does not establish that.
 
+- **Internal score versions:** final G's broad740.5–937.85 envelope is not evidence of uninterrupted score; SOUND reports internal gaps756–766.5 and815.5–823.865, separate from859–860. Retain the full archive event and attribute narrower score observations; trigger-specific continuity needs reconciliation only if consequential.
+
+
 **Compact synthesis:**
 
-> S1E08 turns an archive into musical dramaturgy. The predecessor idols explicitly failed to stop school closure, but their own record refuses to let that instrumental result totalize the experience: the school became one, people were joined through activity/music, and the work was not regretted. The founding promise then converts that performance value into Yuigaoka's institutional ontology - a school bearing `結` and joined through music. No historical song is replayed; what returns is the documented function of musical action, and that evidence changes what the present school is supposed to be.
+> S1E08 uses an archive as performance history: its participants record closure failure and no regret, valuing connection through music. Present reading and reported spoken recollection make this legacy available for reconsideration. The founding promise supplies an institutional purpose while leaving material survival open. Historical song, present score, spoken memory and prior-episode sound comparison remain distinct.
 
 ---
 
-#### `LLS-MD-S1E08-03` - rehearsal pluralizes movement expertise and assigns center by stage meaning
+#### `LLS-MD-S1E08-03` — rehearsal adds differentiated movement resources and negotiates an occasion-specific center
 
 **Event class:** `rehearsal` + `choreography_or_performance_preparation`  
 **Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:18:33.80-00:19:17.17`  
+**Narrower rehearsal/center interior (historical navigation):** approximately `00:18:33.80-00:19:17.17`
+
+**Retained parent context:**1101.225–1158.55, including preparation, rehearsal/count, appraisal and center discussion. Historical G's no-score window1113.80–1158.45 is a different source-version interval; neither replaces this parent nor silently changes the narrower endpoint.
 **Performers/participants:** Kanon, Keke, Sumire, Chisato, Ren  
-**Movement expertise directly named:** Ren's figure-skating background; Chisato remains established dance specialist  
+**Movement resource named:** Ren's figure-skating background is praised by peers; Chisato's established specialist role is prior-baseline dependent.
 **Evidence status:** direct corrected-Japanese dialogue + retained rehearsal frames
 
-The practice sequence begins with explicit count-in structure and then reveals that Ren can transfer figure-skating competence into the group's movement work. The direct source supports **movement-trained competence**, not the stronger claim that Ren has become a choreographer.
+Practice reports and Japanese dialogue show count work and peer praise of Ren's skating transfer. These support the group's appraisal and differentiated resources; sampled visuals do not establish an exact spin trajectory, axis or technical superiority.
+
+Historical G reports44.65s unaccompanied practice1113.80–1158.45; fresh D instead reports orchestral continuation through about1118.2–1119.2 before score-free post-practice praise and center discussion. Keep those source versions distinct: the uninterrupted44.65s absence is not a categorical current duration, and the fresh end is approximate reported hearing. Whole1101.225–1158.55 practice/actor/social/center context remains retained.
 
 This matters after S1E07. Chisato's expertise had been internalized into membership without being flattened. S1E08 now adds another body with a different movement history. Five-person formation therefore does not mean five interchangeable performers; the group's embodied resource map becomes more plural.
 
@@ -2806,7 +2829,7 @@ She does not renounce centrality. She defers **this** center while preserving am
 
 ##### Causal status and consequences
 
-**Causal status:** **demonstrates** differentiated five-person capability and **legitimizes** a stage-meaning-specific center assignment before the live.
+**Causal status:** **documents** peer appraisal of a differentiated movement resource and **legitimizes** an occasion-specific center through proposal, response and assents before the live. It does not establish technical kinematics or a permanent authority redistribution.
 
 **Claim transitions:**
 - **STRENGTHEN / REJECT:** center is not a sovereign or permanent rank; its dramaturgical meaning can be authored by the stage/context.
@@ -2816,7 +2839,7 @@ She does not renounce centrality. She defers **this** center while preserving am
 
 **Compact synthesis:**
 
-> S1E08 prepares the five-person live by separating movement resource from fixed hierarchy. Ren brings figure-skating competence into rehearsal while Chisato remains the established dance specialist. Kanon then assigns Ren the first-festival center because the stage itself carries Yuigaoka's institutional meaning. Sumire's voluntary deferral preserves her desire for a larger future center. Center is therefore treated as a context-authored performance role, not a permanent ranking of human or artistic value.
+> S1E08 prepares the five-person live while retaining differentiated movement histories. Peers praise Ren's figure-skating transfer; Chisato's established specialist role is not shown to be displaced. Kanon proposes Ren for this first-festival center, Ren responds, Chisato/Keke assent, and Sumire preserves a larger-stage ambition. The occasion-specific decision is negotiated rather than a permanent ranking; exact vocal allocation and choreography authorship remain separate.
 
 ---
 
@@ -2825,13 +2848,18 @@ She does not renounce centrality. She defers **this** center while preserving am
 **Event class:** `formal_live_performance` + `hybrid`  
 **Significance:** M3 - state-changing/enacting  
 **Performance prologue:** approximately `00:20:10.35-00:20:30.20`  
-**Sung performance:** approximately `00:20:30.20-00:23:17.16`  
+**Reported sung/wordless body and tail:** approximately1230.20–1388.95, including the reported wordless/piano coda; assigned lyric text1230.20–1370.26. The full musical event also includes intro/countS0 from1216.09. Retain broader performance aftermath through thanks1397.16 and identification/title within the full1158–1415 context.
 **Post-performance public group identification:** approximately `00:23:17-00:23:27.26`  
 **Performers:** Kanon, Keke, Sumire, Chisato, Ren  
 **Visual center at opening:** Ren; **camera focality is not singer-allocation evidence**  
 **Institution/audience:** Yuigaoka's first school festival; students/community as co-producing institutional field  
 **Primary credit identification:** Japanese end credits directly identify `挿入歌「Wish Song」`, credit `歌：Liella!`, and list all five members.  
 **Evidence status:** direct corrected-Japanese dialogue/performance text + retained frames + mixed-audio measurements + direct Japanese end-credit title/performer credit
+
+**Costume/credit specificity:** preserve Keke's recovered-garment contribution, reported maternal design inheritance and exact character-name credit F1003. Present costume accents are Keke aqua/light-blue and Chisato pink; F1161 is uniform Keke. No identical-unaltered physical-object history is asserted by design correspondence.
+
+**Fictional creative-agency limit:** current casting, production song/performer credits and Ren's center do not establish in-world composition, song selection or veto authority. Any comparison invoking an earlier Kanon-composer role remains conditional on its specifically cited accepted prior receipt; the E8 account neither verifies nor negates that earlier role.
+
 
 The prologue names the episode's performance proposition explicitly:
 
@@ -2841,42 +2869,45 @@ The five identify themselves as Yuigaoka's school-idol club and move through:
 
 > `Song for me!`  
 > `Song for you!`  
-> `Song for you all!`
+> Current typed witness: `Song for you all!`; existing G/JP/voice report the performed final response as `Song for all!`. Keep witness and heard alternative separately.
 
 The final call does **not** stop before the insert begins. The call/song boundary remains energetic, matching the canonical V2.2 finding that the roughly 0.5 s handoff is around **-18.3 dBFS RMS**. The collective identity declaration therefore flows directly into musical action.
 
+**Source separation:** the preceding old handoff level is an inherited numerical claim; G's local stereo call peak−1.30 and mono full-window values are different statistics/windows. Retain broad reported energetic continuity without claiming every inherited number has been standardized or every source layer identified.
+
+
 ##### Spatial prologue: enclosed five -> open school field
 
-Retained frames around `00:20:25` place all five in a tight huddle in dark backstage/wings space with a bright opening beyond them. Immediately after `Song for you all!`, the presentation opens into the bright school-ground/stage environment. The self->other->everyone call is therefore accompanied by an actual **spatial expansion of the performance field**.
+Retained frames show a tight enclosed huddle followed by bright outdoor school/stage space across the call/song prologue. NominalF1060 is already outdoors at1227.518 before C360 begins1227.99; therefore an exact transition immediately after the final all is unestablished. Preserve spatial expansion without that synchronization claim.
 
 This is one of S1E08's strongest V2.3 additions: collective scope is not only a lyric idea. It is built into the transition from enclosed five-person preparation to public institutional space.
 
 ##### Internal sectional architecture
 
 **A. Prologue/call - `20:10.35-20:30.20`**  
-Founding proposition (`歌で結んでいこう`) -> school-idol identity -> me/you/all call -> direct song onset. Mixed-track mean-level checks place the identity/call region around -20.1 dB.
+Founding proposition (`歌で結んでいこう`) → school-idol identity → numbered calls and me/you/all responses → song. Existing reports support the broad ritual. Voice assigns the middle `Song for you` lead to Ren whereas final G/principal assign Kanon; do not promote Kanon-only three-call ownership without resolving that version difference. Preserve the old~−20.1dB region as a separate historical measurement.
 
 **B. Opening song block - `20:30.20-20:57.15`**  
-`Starting day` / vulnerable-held-object / protect-together material. Retained frames place Ren in strong opening visual focality and establish the five-person formation. This supports **center dramaturgy**, not a claim that every visible close-up indicates who sings each line. Segment mean level is approximately -20.2 dB.
+`Starting day` / vulnerable-held-object / protect-together material. Retained frames give Ren opening visual focality and establish the five-person formation; this supports center dramaturgy without equating close-up with singer. The approximately−20.2dB segment mean is an inherited old-window claim whose exact original method/window remains unresolved if retained precisely; G S1's different envelope/metric is not its verification.
 
 **C. Ordinary/shared-life block - approximately `20:58.52-21:14.62`**  
-The performance image cuts away from only the idols to students working on and around the festival/stage. The subject of connection therefore expands from the five performers to the people co-producing the institution.
+Across the early B–C song montage, retain differentiated roles at their actual locations: flyer/invitationF1068=1234.525 and auditorium choir/listenersF1097=1256.464 occur before the old C navigation span, while mixed-course approvalF1101=1258.52 begins it. Uniform portraits and these separate locations broaden institutional agency beyond the five; do not relocate every insert into C, construction work or a single simultaneous stage.
 
 **D. Connection / staff / collective-future block - approximately `21:15.00-21:50.91`**  
 Performance text includes `五線譜のうえ 結んで`, `みんなで行こう`, and `Wish Song`, while visual focality rotates among individuals and ensemble. The movement from single-person emphasis to group geometry preserves differentiated persons inside collective form.
 
-**E. Instrumental bridge - `21:50.91-21:58.00`**  
-No lyric is assigned here. Fresh mixed-track level measurement remains close to adjacent sung segments (about -20.4 dB mean), supporting continuity rather than a reset. Instrument identity/orchestration is not asserted.
+**E. Reported instrumental bridge — `21:50.91–21:58.00`**
+No lyric is assigned here; existing G/MUSIC/SOUND descriptions support an instrumental bridge at broad level. Retain the earlier approximately−20.4dB measurement with its original window/method provenance. Lyric absence and RMS are not the proof of instrumental-only status.
 
 **F. Past-melody -> present/future block - `21:58.00-22:50.26`**  
 Performance text includes a remembered `希望のメロディ` making the present and later `五線譜のうえ 結び合わせた未来`. Within the episode's archive structure, this gives the strongest direct past->present musical genealogy: recovered earlier musical action does not dictate the exact new role, but it becomes available as material for a self-chosen present.
 
-**G. Coda / widening public image - `22:50.26-23:17.16`**  
-The mixed track drops to a lower mean level (approximately -27.0 dB versus about -21.0 dB over the full sung interval) while choreography continues and frames widen toward full ensemble/stage/audience views. The song closes into public acknowledgment rather than a competitive result screen.
+**G. Reported wordless/piano coda and public aftermath — `22:50.26–23:17.16`**
+G reports Ooh vocalise with piano/string tail to about1388.95, followed by cheers/breaths and thanks at1397.16. MUSIC/SOUND's piano/string-outro descriptions need not deny the soft wordless voice. Preserve continuing performance images, ensemble/audience widening and the old approximately−27 versus−21dB measurements as separate historical windows.
 
 ##### Audience and institution
 
-The festival is not merely scenery around the idols. Earlier student dialogue names `自分たちがつくっていく`; during the song, retained frames include students working in the festival/stage field; after the number the five publicly identify themselves as Yuigaoka school idols.
+Earlier student dialogue names `自分たちがつくっていく`. The song image includes practical invitation/work, uniform portraits, separate choir/listener views and cross-course approval; present-stage performance and these cutaways form a shared school field. Existing MUSIC/SOUND report no distinct choir track under continuous Wish Song.
 
 S1E07's festival had been a non-ranked but politically hierarchical performance institution. S1E08 changes its form: ordinary students participate in building the event, and the school-idol performance occupies a shared school/community field rather than a music-course-only representational monopoly.
 
@@ -2892,17 +2923,20 @@ The episode now forms a direct chain:
 4. performance text: `五線譜のうえ 結んで` and later `結び合わせた未来`;
 5. visual form: enclosed five-person huddle -> open school stage -> individual/ensemble/student/audience alternation.
 
+6. retain sampled W/double-front configurations, alternating individual/ensemble views, stylized bubbles containing current-costumed performers, tear-wipe mime and linked ring. These support formal connection without proving literal real-time optics, physical cheek contact/laterality, a continuous180° camera orbit or permanent hierarchy.
+
+
 The supported claim is not that one word mechanically causes the staging. The V2.3 value is that multiple independent formal channels converge on the same institutional action: **connection becomes something the performance is doing, not merely something characters discuss.**
 
 ##### Formal result vs dramaturgical result
 
 **Formal competitive result:** none; the school festival is non-ranked.  
 **Instrumental enrollment result:** **OPEN**; Kanon explicitly says she does not know whether applicants will increase.  
-**Dramaturgical result:** the recovered founding purpose is enacted as present five-person/community performance; Ren moves from regulator/solitary guardian to a center/co-bearer inside the formation; the festival moves from contested course hierarchy toward co-produced school action.
+**Dramaturgical result:** the live publicly enacts and legitimizes choices already made through source recovery, apology, restriction change, collective work and joining. Ren participates as an occasion-specific center/co-bearer; the current festival displays broader shared action without proving every feeling, hierarchy or future conflict resolved.
 
 ##### Causal status and consequences
 
-**Causal status:** **enacts and legitimizes** the current institutional repair. It does not prove future school survival.
+**Causal status:** **enacts and legitimizes** the current repair through public co-performance; it is not the first admission of Ren, sole cause of all earlier reconciliation, clinical cure, or proof of school survival.
 
 **Claim transitions:**
 - **REVISE:** S1E07's non-ranked school festival remains politically hierarchical -> S1E08 converts the current festival into co-produced shared representation, without proving all future allocation conflicts solved.
@@ -2910,7 +2944,7 @@ The supported claim is not that one word mechanically causes the staging. The V2
 - **STRENGTHEN / REJECT:** center is stage-specific rather than sovereign hierarchy; Ren's opening centrality is meaningful because of this school's first festival, while Sumire's ambition persists.
 - **REJECT:** successful school-idol performance proves applicant growth or financial rescue.
 - **STRENGTHEN:** `result != total performance meaning`; the final live can have relational/institutional value under unresolved instrumental outcomes.
-- **OPEN:** singer-by-singer line allocation, exact unison/harmony/layering, exact instrumentation/orchestration, literal musical quotation from the predecessor era, and final choreography authorship.
+- **OPEN/conditioned precision:** retain the specific reported singer/duet/relay/tutti allocations, bridge and coda form with their sources. Exact disputed split/overlap, coda vocal endpoint, voice gain/layer shares, literal predecessor quotation and choreography authorship remain separate unresolved properties when consequential.
 
 **Compact synthesis:**
 
@@ -2927,14 +2961,52 @@ The supported claim is not that one word mechanically causes the staging. The V2
 | Yuigaoka preserving music means privileging the music course | **REVISE** | the recovered founding dream is a school `音楽で結ばれる`; S1E08 repairs the current festival through shared labor/performance rather than music-course representational monopoly |
 | Ren's anti-school-idol position is inherited doctrine | **REJECT** | Ren originally considered school idols and later inferred maternal regret from selectively missing records; direct archival evidence contradicts that inference |
 | center is permanent leader/popularity/highest-value rank | **STRENGTHEN REJECT** | Ren receives first-festival center for stage/institutional meaning; Sumire voluntarily defers while preserving larger-stage ambition |
-| Ren joining the performance flattens differentiated roles | **REJECT** | Ren adds skating/governance/movement capital while Chisato remains dance specialist and other roles remain differentiated |
+| Ren joining the performance flattens differentiated roles | **REJECT** | Ren contributes current preparation/planning and accepts shared responsibility alongside peer-praised skating; any earlier administrative-role comparison requires its own accepted prior baseline. Chisato's specialist role and differentiated resources persist. These acts do not certify broad governance competence, superior political judgment or permanent rank. |
 | school-idol festival/live proves applicants will increase | **REJECT / OPEN** | Kanon explicitly says she does not know; performance has current relational/institutional value without a proven enrollment mechanism |
 | S1E07 non-ranked festival hierarchy is fixed | **REVISE** | S1E08 converts the current festival into student co-production and shared performance representation; future allocation conflict remains OPEN |
 | Ren's solitary-burden rule is fully cured | **REVISE / OPEN** | behaviorally she becomes a co-bearer and center inside shared work/performance, but the episode does not verbally prove permanent internal resolution |
 
+
+#### Existing G sixteen-event screen and complete song interior uptake
+
+All observations below are attributed historical AV evidence, not current GPT audition. Preserve the exact original16 rows and full34-group claim accounting in `stage2_G_whole_claim_group_accounting.v1.json` for source history; the operative bounded screen is:
+
+| G event | Resulting receiving formulation |
+|---|---|
+| MUS01 | Reported piano/strings under Ren's domestic history; self-report and contributing causes remain bounded. |
+| MUS02 | Whole OP `START!! True dreams`, minimalM1/potentialM2; REQUIRED fullOP coverage retained. Credits are production evidence. |
+| MUS03 | Minor refusal/petition underscore report; onset200.9/211/220.4 varies, so exact trigger is unasserted. |
+| MUS04 | Reported comic classroom music and withdrawal; support/participation sincerity is interpretation, not pure motive. |
+| MUS05 | Reported comic return accompanying Keke's immediate fight/support switch; preserve ordinary self-interest/humor. |
+| MUS06 | Reported diegetic female choir/piano fragment plus stretch/ballet montage; no principal-only music model. |
+| MUS07 | Broad complete exception form retained. New A opening score400–about412→quiet about412–414.5→strings about414.5–415±0.5 differs from historical principal425.2/MUSIC423.2/finalG-SOUND413; exact entry and overlapping long-quiet assertions are not categorical. No new inspection before400. |
+| MUS08 | Current bounded B report: score-free548.1–about585.1; sparse piano nearC171 about585–586±0.5; fade/bell transition about607–613; music-free departure before building cue about626.1. Retain actual older native-hearing versions: principal207546.5–622 envelope explicitly permits internal gaps and its preclip onset is not refuted; finalG549.4–622.2, MUSIC570.5–628.5 and SOUND’s reported window595.5–628.878 differ in-scope. No unanimous exact first entry is claimed. |
+| MUS09 | Current bounded B sequence: building piano/strings about626.1, ensemble surge about642.1, abrupt cutoff about666.1–667.1, then delicate piano/warm-strings/chime discovery interior about667.1–668.1±0.5 through the observed clip boundary678. Older finalG625/MUSIC635.8 and SOUND640.3–640.5 are heard entry reports; SOUND641.8 is its AM/RMS analysis start. SOUND M09b666.2–676.5/chime671 and MUSIC bright piano about666.5 already distinguish discovery music. This is refinement/rebounding of an existing subevent, not first discovery or a17th screened event; exact handoff around676.5–678 and full cue termination remain OPEN. |
+| MUS10 | Eyecatch/boundary cue report; floor-coded quiet afterward is not literal original-master digital zero. |
+| MUS11 | Whole archive reading/score/memory/garment/applause envelope retained, with internal gaps and exact entry variants separately attributed. |
+| MUS12 | Current bounded account: no distinct audible musical accompaniment across937.854–1006.422 office/exit/hallway/outdoor preparation; dialogue, box/paper/door/footsteps and work voices remain. New complete C and historical SOUND65/132 support the full envelope; MUSIC85 independently supports the office portion15:38–16:17. Preserve finalG guitar/woodwind956.2–1005.6 and principal about956–1005 as contrary versions. Perceptual absence is not mathematical zero; secure register variation needs no score-caused explanation. |
+| MUS13 | Invitation/piano-to-band report and wind/quiet interval retained; motive plurality and exact actor/recipient distinctions survive. |
+| MUS14 | Reported handclasp/celebratory score/work soundbridge retained broadly; exact laterality, first-touch sync and mixed-level comparisons are separate precision. |
+| MUS15 | Reported familiar credits/address/hand-configuration passage; this substitutes for a usual ED slot without proving no ending music. |
+| MUS16 | Full Wish Song count/song/coda/aftermath with all S0–S8 and A–G retained; public enactment under unresolved practical outcome. |
+
+**Retained search/discovery parent and source/agency context (548.089–678):** before this bounded return, existing C153–156 supplies Kanon’s wish to verify; the new B begins548.089 and does not reinspect any earlier546.5 entry. It covers the office request/permission, four pupils’ practical archive labor, Ren’s record account and quoted maternal phrase, diegetic school bell, planned honest disclosure, tentative same-place/key inference, corridor response, rapid room/storage search and possible-evidence recognition. New B reports quiet opening→sparse piano near585–586→fade/bell around607–613→departure without heard score→building piano/strings around626.1→ensemble surge around642.1→cut around666.1–667.1→delicate discovery texture. The school bell/foley/voices remain distinct from reported accompaniment; a quoted maternal phrase is not automatically another heard source layer. Older native observations, including gap-permitting principal546.5–622 and the other score maps, stay versioned. Kanon’s tentative hypothesis and others’ clues/work matter; an accompaniment change does not prove the key/box interpretation or notebook contents. The next archive/assembly681.014–976.83 remains the separate preserved old music02 parent.
+
+Final G CLM-08 separately reports a Hana voice-over layer at599.03–602.79 overlapping Ren’s maternal-phrase quotation. Preserve it as attributed older AV evidence; the new music-focused B map does not explicitly settle that layer, its omission does not refute it, and the separate Side+13.68dB value is not speaker/layer-identity proof.
+
+**Nested search/discovery interior (MUS09, not a new seventeenth event):** B-07/B-08/Q-B reports a driving-cue cutoff around666.1–667.1, then delicate piano/warm strings/high chimes entering around667.1–668.1 (observer timing estimate±0.5s) with the box, key close-up and tentative これ…もしかして. This refines already present SOUND M09b666.2–676.5/chime671.0, MUSIC's bright piano around666.5 and G's high-piano/arpeggio account. A diagnostic M2 reading is proposed for the move from kinetic search to focused recognition of possible evidence; historical G's M1/MUSIC's M2 labels remain versioned. It does not establish the notebook's contents or a new irreversible M3 transition. Preserve MUS10: old eyecatch begins677.01, while B ends678 and includes a starry transition. Exact discovery/eyecatch handoff around676.5–678 and the full cue termination remain OPEN; no single cue ending678 is asserted. A lower-strength illustrative M1 reading remains credible; distinct texture alone does not determine taxonomy. The diagnostic consequence proposed here is focused recognition of possible evidence, not completed historical truth, membership or a new irreversible M3 change.
+
+
+**All song interiors:** S0 count/intro1216.09–1230.20; old B navigation1230.20–1257.15 and old C navigation1258.52–1274.62 are retained separately from G S1 opening1230.20–1258.52 and G S2 relay1258.52–1275.00. Preserve the old adjoining1.37s (1257.15→1258.52) and0.38s (1274.62→1275.00) navigation gaps without reattaching AM values; S3 first-refrain1275–1310.91; S4 bridge1310.91–1318; S5 history/hope1318–1337.31; S6 reduced-refrain version starts1337.31 in G versus measured1338.27 in principal57, ending1348.57; S7 finaltutti1348.57–1370.26; S8 reported wordless/piano tail1370.26–1388.95, then cheers/breaths/thanks/identity/title. Preserve exact source-version windows rather than silently remapping a measurement. Principal57's1338.27–1348.57 is10.30s/RMS−20.47; G's1337.31–1348.57 is11.26s and separates an introductory gap from reported singing RMS−22.05. The precise corrected-G aggregate needs its own existing result if that number is retained. G's detailed reported Ren→Kanon future-line split/ensemble allocations remain attributed evidence; a critic future-overlap variant is retained if exact allocation becomes consequential.
+
+**Music interpretation bounds:** retain attributed key/tempo estimates and their methods. DiaryA→WishD is a macro tonal analogy/interpretation with intervening cues, not proof of a contiguous V–I cadence, common melody or composer intent. Existing MUSIC estimate135.6BPM and principal ranked139.7/136.0/143.6/132.5/112.3 are estimator outputs, not an exact unanimous tempo. Exact Wish Song instrumentation/orchestration beyond the specifically attributed descriptions remains an unasserted fine-construction question. Energy, key or lack of assigned lyrics does not identify every layer; keep the usable reported arrangement while leaving finer construction unresolved.
+
 #### Cross-ledger write decision
 
 No rewrite of the four established character/model ledgers is required. The canonical S1E08 V2.2 pass already records the maternal/archive correction, founding-purpose distinction, Ren's shared festival construction and incorporation, figure-skating competence, first-festival center, Sumire's strategic center deferral, student co-production, uncertainty about applicant growth, and the five-person `Wish Song` live. V2.3 adds the **musical/performance-form mechanism**: the category-specific prohibition is acoustically isolated; the archive becomes a recoverable performance-history event; center is shown as context-authored inside plural movement expertise; and `Wish Song` turns `結` from recovered institutional language into five-person/spatial/community musical action. The frozen Season-1 checkpoint remains untouched.
+
+**Current audit status:** the preceding COMPLETE/no-rewrite decision is preserved historical V2.3 process, not current canonical acceptance. All original guards/horizons/prohibitions/transition IDs and all eight music questions remain. Existing G/support can answer specific present AV components without closing future questions or recreating accepted earlier proof.
+
 
 #### Open musical/performance questions after S1E08
 
@@ -2947,9 +3019,12 @@ No rewrite of the four established character/model ledgers is required. The cano
 7. Does `結` / music-as-connection recur as actual later performance architecture rather than only lexical identity?
 8. Does applicant/enrollment evidence ever establish an instrumental causal effect of the festival or school-idol activity?
 
+9. Keep public ending self-identification distinct from production Liella! credit, fictional authorship and formal club-administration paperwork. No current public proper-name event is established; this does not prove no private/diegetic name exists or uniquely explain a pause.
+
+
 #### Episode backfill synthesis
 
-> **S1E08 is the first Season-1 episode where musical dramaturgy becomes explicit institutional historiography. Ren's remaining school-idol prohibition is acoustically isolated before the archive is found. The recovered notebook then rejects the equation of closure failure with total performance failure: predecessor idol/music activity did not save Jingu, but it joined the school community and became the basis for Yuigaoka's founding dream of a school connected through music. Rehearsal keeps expertise differentiated while making center stage-specific, and `Wish Song` converts the recovered principle into present form: me->you->all, backstage enclosure->open school stage, Ren-centered opening->five-person geometry, performer image->student/community image, and `結` language carried onto the musical staff and future. The performance enacts institutional repair without pretending to prove applicants, finances, or survival.**
+> S1E08 makes musical performance into a form of institutional history and present shared action. The notebook's participant testimony separates closure failure from total experiential failure; practice negotiates a stage-specific center among differentiated resources; the full live carries `結` through lyric, spatial and community form. These are local, source-bounded gains under unresolved applicants/finances and future relations. A first-ever Season1 superlative requires accepted earlier evidence; it is not established by this episode alone.
 
 
 
