@@ -16,18 +16,22 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 source_boundary: "MAKEINE_SOURCE_COLLECTION_01 — admitted Japanese novel prose V01–V09, V08.5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 (16 sequential units; 26 held packages reconciled); Manga EXCLUDED; Official Anime Guide WITHHELD; Anime/PF lane EXCLUDED"
 canonical_home: series/makeine/reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_VALIDATION_RECORD.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
 # Makeine — Komari Chika (`小鞠 知花`) Novel V09 Character Reconstruction Validation Record
 
 > **Bounded Audit Summary (`MK-NOVEL-RUN-01` · `Komari Chika@BW_V09`):**
-> - **Audited Target Model:** [MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL.md](MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL.md) (`version: 1.0`, `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`)
+> - **Audited Target Model:** [MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL.md](MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL.md) (`version: 1.0`, `basis_commit: da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`, `frozen_reading_boundary_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, provenance-reconciled `REV-PROV-01`)
 > - **Validator:** `Independent Character Reconstruction Validator (Batch A, read-only)`
 > - **Rules Audited:** `10 / 10` (`8` `CANDIDATE_POLICY`, `2` `OBSERVED`, **`0` `PROMOTED_POLICY`**)
 > - **Test Battery (`T1`–`T7`):** `7 / 7` executed — Initial: `6 SUPPORTED`, `1 PARTLY_SUPPORTED` (`T7`), `0 CONTRADICTED`, `0 NO_DIAGNOSTIC_OPPORTUNITY`, `0 CONFOUNDED`, `0 UNRESOLVED`; Post-Revision: **`7 SUPPORTED`**, **`0 PARTLY_SUPPORTED`**, **`0 CONTRADICTED`**, **`0 NO_DIAGNOSTIC_OPPORTUNITY`**, **`0 CONFOUNDED`**, **`0 UNRESOLVED`**
@@ -48,7 +52,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Companion Literary Monograph Cross-Checked** | [MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md](../characters/komari-chika/MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md) |
 | **Governing Specifications** | [MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md](../framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md) · [GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) |
 | **Independent Validator Role** | `Independent Character Reconstruction Validator (Batch A, read-only)` — strictly read-only inspection with zero direct file modification |
-| **Immutable Evidence Basis** | Repository commit `5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, frozen at `BW_V09` across `16 / 16` admitted sequential Japanese novel units (`26 / 26` held source packages reconciled) |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. |
 | **Admitted Inspection Lanes** | `JAPANESE_PROSE_PRIMARY` (primary behavioral, psychological, and tri-channel written-voice authority); `IN_VOLUME_STILL_IMAGE_PARATEXT` (strictly segregated visual plates and `SSS s053` paratext card) |
 | **Excluded Sources & Lanes** | Anime episodes and audiovisual voice/movement performance (`PF` lane wholly excluded); withheld Official Anime Guide; manga adaptation; audio dramas; post-`V09`/`BW_V09` releases |
 
@@ -78,10 +82,10 @@ During the read-only audit, the `Independent Character Reconstruction Validator 
 
 | Audit Check | Status | Verified Detail |
 | :--- | :--- | :--- |
-| **YAML Front Matter Completeness** | `PASS` | `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []`, `inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]`. |
+| **YAML Front Matter & Basis-Commit Provenance** | **`PASS`** *(Pass 3 `REV-PROV-01`; initial Pass 1/2 revised from syntax-only `PASS`)* | `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []`, `inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]`. Initial Pass 1/2 verified syntax against `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` without catching that `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` omitted downstream monographs/syntheses and post-`5da7b99d` ledger/monograph remediations (flagged in PR #777). Pass 3 **`REV-PROV-01`** separated `frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"`, `initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"`, `validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"`, and reproducible `basis_commit` / `downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"` (`41 / 41` upstream cited paths verified present and byte-identical via `git ls-tree`). |
 | **Rule Maturity Hygiene (`0` Pre-Promoted)** | `PASS` | `0` `PROMOTED_POLICY`; `8` `CANDIDATE_POLICY` (`MK-KOM-R01`–`R08`) and `2` `OBSERVED` (`MK-KOM-R09`, `MK-KOM-R10`). |
 | **Canonical Orthography (`放虎原ひばり`)** | `PASS` | Strictly canonical kana `放虎原ひばり` throughout the model (`0` forbidden kanji variants). |
-| **Zero Percent Signs & Zero Capability Grades** | `PASS` | `0` percent signs across the entire `107,835`-byte model; `0` global capability tiers, dimension grades, or scenario-readiness grades assigned (§11 explicit zero-grades boundary notice). |
+| **Zero Percent Signs & Zero Capability Grades** | `PASS` | `0` percent signs across the entire model (verified across Pass 1/2 and Pass 3 `REV-PROV-01`); `0` global capability tiers, dimension grades, or scenario-readiness grades assigned (§11 explicit zero-grades boundary notice). |
 | **Zero Markdown Line-Number Citations** | `PASS` | `0` raw markdown line-number citations; all evidence routes through stable `[sNNN:pPPPP]` locators and `MK-EV-*` / `MK-CL-*` / `MK-NL-*` / `MK-REL-*` IDs. |
 | **Publication-Safety, Errata & Fluency Ratio Audit** | `PASS` | `0` local filesystem paths, raw archive/image filenames, tool names, script names, or post-`BW_V09` / anime / manga / withheld Official Anime Guide leaks; transparent `ERR-V01-01` (`1-A` → `2-C`) correction preserved; `SSS s053` paratext-only details (`うずらの玉子（茹でたやつ）`, `148cm / 41kg`, picture books with Hina) segregated cleanly; `MK-NL-0034` longitudinal fluency ratios verified exact across all `14` active speaking units (`V01` `2`, `V03` `11` incl. brittle `[s034:p0128]`, `V06` `2`, `SSS` `1`, `V07` `0 / 68`, `BW_V07` `0 / 16`, `V08` `1 / 119` strictly clean / `3 / 119` incl. `うぇ……`, `V08_5` `1 / 99` zero-mora-stutter / `0 / 99` strictly clean, `BW_V08_5` `0 / 5`, `V09` `1 / 22` `[s040:p0109]`, `BW_V09` `0 / 5`). |
 | **Evaluator Crosswalk & Scenario Coverage** | `PASS` | All `12 / 12` evaluator dimensions (§11.1) and all `6 / 6` scenario types (§11.2, including explicit `D3` Scenario Contract) mapped descriptively without grading. |
@@ -195,6 +199,12 @@ During the read-only audit, the `Independent Character Reconstruction Validator 
 
 **Post-Revision Sign-Off Summary:** Direct read-only re-verification of §5 `MK-KOM-R07` and §8.3 `Outside Peers / Boundary Defense` confirmed **`0` Blocking Findings**, **`2 / 2` Minor Findings RESOLVED**, **`0` residual blocking issues**, and **`7 / 7` tests `SUPPORTED`**.
 
+### Pass-3 Provenance Reconciliation Addendum (`REV-PROV-01`, `2026-12-04`, PR #777 External Review)
+
+- **Provenance Catch:** External PR #777 review identified that declaring solely `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` did not reproduce the downstream character monographs (`1de4b15a`), domain syntheses (`1de4b15a`), or validation-driven ledger and monograph remediations (`6390201e`, `2074c782`) cited by the reconstruction suite (`13 / 41` upstream cited paths absent and `2 / 41` different at `5da7b99d`), while initial Pass-1/Pass-2 validation had reported `PASS` on YAML front-matter syntax without checking `git ls-tree` artifact existence at `5da7b99d`.
+- **Applied Provenance Remediation (`REV-PROV-01`):** Preserved `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` strictly as `frozen_reading_boundary_commit` (`16 / 16` immutable deep readings sealed by `completed-run-publication.json`), pinned `initial_authoring_basis_commit: 1de4b15ad71ffdde2674a695a10cfcb80bbcdad3` and `validation_remediation_commit: 6390201e40fa2dc71fe993e927291a5133c78690`, and pinned `basis_commit` and `downstream_evidence_basis_commit` to **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** across the companion reconstruction model and this validation record.
+- **Deterministic Reproducibility Verification:** Verified via `git ls-tree` that **`41 / 41` cited upstream paths** across the reconstruction suite (`16` deep readings byte-identical to `5da7b99d`, all `5` finalized ledgers including post-`6390201e` `MAKEINE_CHARACTER_STATE_LEDGER.md`, all `10` cited finalized monographs, all `3` finalized domain syntheses, `CURRENT_STATE_AND_CORPUS_MAP.md`, `3` Makeine framework documents, and `3` repository governance documents) exist verbatim at **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** with **`0` missing files and `0` byte drift** relative to the final branch tree (upstream tree byte-identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`). Zero behavioral rules, primary locators, active bounds, or `T1`–`T7` test outcomes were modified; final bounded audit verdict remains **`PASS_WITH_BOUND`** (`0` `PROMOTED_POLICY`).
+
 ---
 
 ## 6. Final Bounded Fidelity Verdict, Active Bounds & Prospective `V10`+ Promotion Prerequisites
@@ -241,7 +251,7 @@ To promote eligible `CANDIDATE_POLICY` rules (`MK-KOM-R01`–`R08`) or test `OBS
 - **Governing Reconstruction Specifications:**
   - [MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md](../framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md)
   - [GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md)
-- **Frozen Cumulative Ledgers (`MK-NOVEL-RUN-01` · `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`):**
+- **Finalized Cumulative Ledgers (`MK-NOVEL-RUN-01`; reproducible at `basis_commit: da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` — `4 / 5` byte-identical to `frozen_reading_boundary_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, with `MAKEINE_CHARACTER_STATE_LEDGER.md` finalized at `v2.8` + `6390201e` sync):**
   - [MAKEINE_CHARACTER_STATE_LEDGER.md](../ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [MAKEINE_RELATIONSHIP_LEDGER.md](../ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
   - [MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md](../ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md)

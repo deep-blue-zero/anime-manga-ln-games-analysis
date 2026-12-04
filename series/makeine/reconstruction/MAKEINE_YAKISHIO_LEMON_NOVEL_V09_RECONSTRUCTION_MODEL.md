@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V01 through BW_V09 (July 2020 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -46,7 +50,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Modeled State** | **`Yakishio Lemon@BW_V09`** — Year-2 late July 2021, immediately prior to summer Inter-High Nationals (`V09 [s040:p0089]`). Because `BW_V09` contains zero Lemon appearances or mentions, her latest live state is frozen at the `V09` Epilogue (`[s040:p0030, p0089]`) and held invariant through `BW_V09`. |
 | **Continuity & Witness** | `NOVEL` — original Japanese light novels (`MK-NOVEL-RUN-01`: `16 / 16` accepted sequential units — `V01`–`V09`, `V08_5`, `SSS`, `BW_V07`, `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`; `26 / 26` held source packages accounted for). |
 | **Temporal Boundary** | Live diegetic arc from July 2020 (`V01`) through late July 2021 (`V09`/`BW_V09`), plus verified pre-`V01` retrospective disclosures (`REVEALED_NOT_NEW`: elementary 2nd grade, 7th-grade 1500m record/senior departure, Momozono JHS Class `3-2` captaincy, April 2020 Lake Hamana bike ban). |
-| **Immutable Evidence Basis** | Repository commit `5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, routing exclusively to the frozen `MK-NOVEL-RUN-01` cumulative ledgers, unit deep readings, and [Yakishio Lemon Monograph](../characters/yakishio-lemon/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_CHARACTER_MONOGRAPH.md). |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. Routes exclusively to the finalized `MK-NOVEL-RUN-01` cumulative ledgers, unit deep readings, domain syntheses, and [Yakishio Lemon Monograph](../characters/yakishio-lemon/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_CHARACTER_MONOGRAPH.md). |
 | **Inspection Lanes Used** | `JAPANESE_PROSE_PRIMARY` (primary behavioral, psychological, and written-voice authority); `IN_VOLUME_STILL_IMAGE_PARATEXT` (strictly segregated visual framing and `SSS s041` paratextual card). |
 | **Excluded Evidence** | Anime episodes and audiovisual voice/movement performances (`PF` lane absent); withheld Official Anime Guide; manga adaptation; audio dramas; any post-`V09`/`BW_V09` releases. |
 | **Declared Uses** | (1) Explaining source-attested decisions at or before `BW_V09` (`D0`); (2) predicting conditional behavior in close variations (`D1`) and novel in-world late-July-2021 Year-2 situations (`D2`); (3) generating bounded Japanese written-register dialogue downstream of appraisal and speech-act selection; (4) informing bounded cross-scenario counterfactuals (`D3`) only under an explicit Scenario Contract (Section 11.2). |

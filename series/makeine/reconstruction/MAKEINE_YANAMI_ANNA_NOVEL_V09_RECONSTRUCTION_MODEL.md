@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V01 through BW_V09 (July 2020 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_YANAMI_ANNA_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -45,7 +49,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Modeled State** | **`Yanami Anna@BW_V09`** — terminal Year-2 Term-1 / late-July 2021 state across all `16 / 16` accepted sequential novel units (`V01`–`V09`, `V08_5`, `SSS`, `BW_V07`, `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`). |
 | **Diegetic Chronology Guardrail** | **`V09`** supplies the chronologically latest emotional and relational frontier (**late July 2021**, through the Hida-Takayama trip, West Station love-hotel outburst, and Toyohashi Gion Fireworks). **`BW_V09`**, though released alongside `V09`, sits diegetically in the **post-`V08` / pre-summer-break** skit window (`BW_V08_5` sequel). Retrospective Year-1 stories in **`SSS`** (July 2020–March 2021) and **`V08_5` `s029`–`s031`** (May 2020 pre-`V01` analepsis) enter strictly as dated history or **`REVEALED_NOT_NEW`**, never overwriting Year-2 maturation. |
 | **Continuity & Witnesses** | `NOVEL` — Japanese original Gagaga Bunko light novels (`V01`–`V09`, `V08_5`, `SSS`) plus Japanese BOOKWALKER exclusive short stories (`BW_V07`, `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`), inspected directly in Japanese prose plus in-volume still illustrations and paratext (`26 / 26` held packages accounted for). |
-| **Immutable Evidence Basis** | `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`MK-NOVEL-RUN-01` frozen canonical readings, five cumulative ledgers, three cross-volume syntheses, and `MAKEINE_YANAMI_ANNA_NOVEL_V09_CHARACTER_MONOGRAPH`). |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. Routes to all `16` frozen canonical readings, five finalized cumulative ledgers, three domain syntheses, and `MAKEINE_YANAMI_ANNA_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
 | **Excluded Evidence** | Anime television adaptation and all audiovisual/voice-acting performances (`PF` excluded); withheld Official Anime Guide; manga adaptation; audio dramas; all post-`V09`/`BW_V09` releases. |
 | **Declared Operational Uses** | (1) Explaining source-attested decisions, tensions, and counterexamples at `D0`/`D1`; (2) Generating bounded conditional behavioral forecasts in comparable high-school / Toyohashi interpersonal contexts (`D1`/`D2`, or `D3` strictly under an explicit scenario contract); (3) Generating bounded **Japanese written-register** dialogue downstream of pragmatic appraisal; (4) Exposing auditable evidence coverage and limits for downstream independent validation and evaluation. |
 
@@ -479,5 +483,5 @@ Absence is never read as negative evidence unless the narrative provided a genui
 ---
 
 ## Revision & Validation Readiness Record
-- **Version `1.0` (`2026-12-03`):** Initial canonical novel-boundary operational reconstruction model authored at `Yanami Anna@BW_V09` (`basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`). Contains `10` falsifiable conditional rules (`8 CANDIDATE_POLICY`, `2 OBSERVED`, **`0 PROMOTED_POLICY`**), `12` full directed dyads + `4` secondary anchors, `8` `"Would Sound Wrong If"` Japanese voice traps, `7` mandatory abstention zones, `14` typed limits (`6 EVIDENCE-BACKED LIMITATION`, `8 EVIDENCE GAP`), and complete ungraded 12-dimension / 6-scenario crosswalks.
+- **Version `1.0` (`2026-12-03`; provenance reconciled `REV-PROV-01`, `2026-12-04`):** Canonical novel-boundary operational reconstruction model authored at `Yanami Anna@BW_V09` (frozen reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45`; initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; primary-text remediation `6390201e40fa2dc71fe993e927291a5133c78690`; reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`). Contains `10` falsifiable conditional rules (`8 CANDIDATE_POLICY`, `2 OBSERVED`, **`0 PROMOTED_POLICY`**), `12` full directed dyads + `4` secondary anchors, `8` `"Would Sound Wrong If"` Japanese voice traps, `7` mandatory abstention zones, `14` typed limits (`6 EVIDENCE-BACKED LIMITATION`, `8 EVIDENCE GAP`), and complete ungraded 12-dimension / 6-scenario crosswalks.
 - **Validation Status:** **Awaiting independent prospective freeze / adversarial fidelity audit** (no rules promoted; no evaluator capability grades claimed).

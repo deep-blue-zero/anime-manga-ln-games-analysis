@@ -16,11 +16,15 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 source_boundary: "MAKEINE_SOURCE_COLLECTION_01 — admitted Japanese novel prose V01–V09, V08.5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 (16 sequential units; 26 held packages reconciled); Manga EXCLUDED; Official Anime Guide WITHHELD; Anime/PF lane EXCLUDED"
 canonical_home: series/makeine/reconstruction/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_VALIDATION_RECORD.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -34,7 +38,8 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 | Validation Contract Field | Verified Specification |
 | :--- | :--- |
-| **Target Reconstruction Model** | [`MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL.md`](MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL.md) (`Shikiya Yumeko@BW_V09`, `version: "1.0"`, `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`) |
+| **Target Reconstruction Model** | [`MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL.md`](MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL.md) (`Shikiya Yumeko@BW_V09`, `version: "1.0"`, `basis_commit: da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`, `frozen_reading_boundary_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, provenance-reconciled `REV-PROV-01`) |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. |
 | **Companion Character Monograph** | [`MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`](../characters/shikiya-yumeko/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md) (cross-checked for upstream drift inheritance) |
 | **Governing Method & Spec** | [`MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md`](../framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md) · [`GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md`](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) |
 | **Independent Validator Role** | **Independent Character Reconstruction Validator (Batch B, strictly read-only)** — zero repository files modified during initial audit or post-revision re-verification |
@@ -53,7 +58,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 | Audit Dimension | Initial Audit Result | Post-Revision Result | Verified Detail |
 | :--- | :--- | :--- | :--- |
-| **YAML Front Matter & Provenance** | `PASS` | `PASS` | Verified `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []`, `inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]`. |
+| **YAML Front Matter & Provenance** | `NEEDS_PROVENANCE_REVISION` *(Pass 1/2 checked YAML syntax only; missed downstream basis gap flagged in PR #777)* | **`PASS`** *(Pass 3 `REV-PROV-01`)* | Verified `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []`, `inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]`. Pass 3 **`REV-PROV-01`** resolved the PR #777 provenance catch by separating `frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"` (`16 / 16` immutable readings) from `initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"`, `validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"`, and reproducible `basis_commit` / `downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"` (`41 / 41` upstream cited paths verified present and byte-identical via `git ls-tree`). |
 | **Zero Pre-Promoted Rules** | `PASS` | `PASS` | **`0` `PROMOTED_POLICY`** across all `10` rules (`9` `CANDIDATE_POLICY`: `SY-R01`–`SY-R09`; `1` `OBSERVED`: `SY-R10`). |
 | **Zero Markdown Line-Number Citations** | `PASS` | `PASS` | `0` raw markdown line-number citations anywhere in the model. |
 | **Zero Percent Signs & Zero Capability Grades** | `PASS` | `PASS` | `0` percent symbols or invented numeric statistics across the full model; `0` global capability tiers or dimension/scenario letter grades assigned. |
@@ -151,6 +156,12 @@ All `2 / 2` blocking findings (`B1`, `B2`) and `1 / 1` minor finding surfaced du
 | **`B2` — `BLOCKING`** | §3.2 `S4`, §6 (`放虎原ひばり` row), §7.4, §8.3 Mode 6, §11.1 `HUMOR_PLAY` | Attributed both `V08 s036` whiteboard doodles (`オジペン` and `ヌコマクラ`) exclusively to Shikiya, directly contradicting the `放虎原ひばり` model (§7.1, §7.4), which attributed both exclusively to Hibari while frozen ledgers logged them jointly. | Directly verified primary witness **`V08 [s036:p0048]`–`p0068`** and reconciled both models identically: **`放虎原ひばり` drew `オジペン`** (`[s036:p0048]`–`p0050`, eliciting Shikiya's deadpan `要……審議……`), whereas **Shikiya drew `ヌコマクラ`** (`[s036:p0062]`–`p0068`, explaining `ヌコは可愛い……から……？`). Updated consistently across §3.2 `S4`, §6 (`放虎原ひばり` row), §7.4, §8.3 Mode 6, and §11.1 `HUMOR_PLAY`. | **`RESOLVED`** — Verified verbatim across all five updated sections and matched identically against the remediated `放虎原ひばり` model; `T1` upgraded from `PARTLY_SUPPORTED` to **`SUPPORTED`**. |
 | **`Minor 1` — `MINOR`** | §5 (`SY-R04`, `SY-R10`), §6 (`Koto` row) | Compressed the two-step causal chain behind Shikiya's `V06 [s022:p0062]` `……いけず` pout, omitting Koto summoning `放虎原ひばり` after setting the Nagoya hotel boundary. | Updated `SY-R04`, `SY-R10`, and §6 (`Koto` row) to capture the complete two-step Koto+Hibari causal chain at **`V06 [s022:p0055]`–`p0062`**: Koto sets the Nagoya hotel limit (`ホテルとってあげる` `[s022:p0055]`) → summons `放虎原ひばり` (`放虎原から返事きた`) → prompting Shikiya's pout (`……いけず` `[s022:p0062]`), matching the `放虎原ひばり` model verbatim. | **`RESOLVED`** — Verified accurate across `SY-R04`, `SY-R10`, and §6 (`Koto` row); both rules upgraded cleanly to `PASS` (`10 / 10` rules `PASS`). |
 
+### Pass-3 Provenance Reconciliation Addendum (`REV-PROV-01`, `2026-12-04`, PR #777 External Review)
+
+- **Provenance Catch:** External PR #777 review identified that declaring solely `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` did not reproduce the downstream character monographs (`1de4b15a`), domain syntheses (`1de4b15a`), or validation-driven ledger and monograph remediations (`6390201e`, `2074c782`) cited by the reconstruction suite (`13 / 41` upstream cited paths absent and `2 / 41` different at `5da7b99d`), while initial Pass-1/Pass-2 validation had reported `PASS` on YAML front-matter syntax without checking `git ls-tree` artifact existence at `5da7b99d`.
+- **Applied Provenance Remediation (`REV-PROV-01`):** Preserved `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` strictly as `frozen_reading_boundary_commit` (`16 / 16` immutable deep readings sealed by `completed-run-publication.json`), pinned `initial_authoring_basis_commit: 1de4b15ad71ffdde2674a695a10cfcb80bbcdad3` and `validation_remediation_commit: 6390201e40fa2dc71fe993e927291a5133c78690`, and pinned `basis_commit` and `downstream_evidence_basis_commit` to **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** across the companion reconstruction model and this validation record.
+- **Deterministic Reproducibility Verification:** Verified via `git ls-tree` that **`41 / 41` cited upstream paths** across the reconstruction suite (`16` deep readings byte-identical to `5da7b99d`, all `5` finalized ledgers including post-`6390201e` `MAKEINE_CHARACTER_STATE_LEDGER.md`, all `10` cited finalized monographs, all `3` finalized domain syntheses, `CURRENT_STATE_AND_CORPUS_MAP.md`, `3` Makeine framework documents, and `3` repository governance documents) exist verbatim at **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** with **`0` missing files and `0` byte drift** relative to the final branch tree (upstream tree byte-identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`). Zero behavioral rules, primary locators, active bounds, or `T1`–`T7` test outcomes were modified; final bounded audit verdict remains **`PASS_WITH_BOUND`** (`0` `PROMOTED_POLICY`).
+
 ---
 
 ## 6. Final Bounded Fidelity Verdict, Active Bounds & Prospective `V10`+ Promotion Prerequisites
@@ -185,7 +196,7 @@ No `CANDIDATE_POLICY` rule (`SY-R01`–`SY-R09`) may be upgraded to `PROMOTED_PO
 - **Governing Specifications:**
   - [`MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md`](../framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md)
   - [`GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md`](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md)
-- **Frozen Cumulative Ledgers (`basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`):**
+- **Finalized Cumulative Ledgers (reproducible at `basis_commit: da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` — `4 / 5` byte-identical to `frozen_reading_boundary_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, with `MAKEINE_CHARACTER_STATE_LEDGER.md` finalized at `v2.8` + `6390201e` sync):**
   - [`MAKEINE_CHARACTER_STATE_LEDGER.md`](../ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`MAKEINE_RELATIONSHIP_LEDGER.md`](../ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
   - [`MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md`](../ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md)

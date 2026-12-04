@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V01 through BW_V09 (July 2020 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -36,6 +40,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 - **Modeled State:** **`Komari Chika@BW_V09`** — Tsuwabuki High School Class **`2-C`** student (`V07 [s013:p0025]`–`p0027`; Year-1 homeroom verified as **`1-A`** under transparent erratum **`ERR-V01-01`**), Literature Club Vice President (**`副部長`**), eldest sister of **Komari Susumu** (Grade 4) and **Komari Hina** (age 4), quietly outranking Nukumizu Kazuhiko academically (`V08_5 [s011:p0050]`, `V09 [s027:p0056]`), experiencing an unresolved Year-2 writer's block (`V08 [s029:p0396]`, `[s040:p0033]`, `V08_5 [s033:p0046]`), and secretly researching scholarships and dormitories to attend university in Tokyo after graduation — a goal confided solely to Tamaki Shintarou (`V08_5 [s034:p0173]`–`p0185`, `MK-PRED-0041` `OPEN`).
 - **Continuity & Temporal Boundary:** Strictly the frozen Japanese original light-novel continuity **`MK-NOVEL-RUN-01`** across all `16 / 16` accepted sequential units (`V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS`, `V07`, `BW_V07`, `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, and `BW_V09`; `26 / 26` held source packages accounted for), spanning July 2020 through late July 2021 plus verified retrospective disclosures (`REVEALED_NOT_NEW` domestic/academic baseline and `V02`-era `SSS s038`). Note that terminal bonus **`BW_V09`** sits diegetically in the post-`V08` / post-`BW_V08_5` pre-summer-break evening clubroom window while **`V09`** closes the late-July 2021 Term-1 exam and summer-break threshold; together they seal Komari's Year-2 Term-1 state without post-`V09` leakage.
 - **Sequential Seal:** Prior developmental states (`V01`–`V08_5`) enter this model strictly as time-indexed history (`valid_from` / `valid_until`). Later disclosures of pre-existing conditions are tagged `REVEALED_NOT_NEW` and are never modeled as late personality change.
+- **Immutable Evidence Basis (`REV-PROV-01` Dual-Pinned):** Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. Routes to all `16` accepted sequential deep readings, five finalized cumulative ledgers, three domain syntheses, and accepted monograph [`MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md`](../characters/komari-chika/MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md).
 
 ### 1.2 Declared Uses
 This operational model is scoped strictly to three bounded analytical and generative uses at state `Komari Chika@BW_V09`:

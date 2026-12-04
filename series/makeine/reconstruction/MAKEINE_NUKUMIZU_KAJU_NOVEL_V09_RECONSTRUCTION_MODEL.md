@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V01 through BW_V09 (July 2020 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -44,7 +48,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Continuity & Witness Scope** | `NOVEL` — Original Japanese light novel eBook witnesses strictly bounded to frozen **`MK-NOVEL-RUN-01`** (`V01`–`V09`, `V08_5`, `SSS`, `BW_V07`, `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`; `16 / 16` accepted sequential units; `26 / 26` held packages accounted for). Active character footprint spans **`13 / 16` units** (`V01`–`V09`, `SSS`, `BW_V07` [absent-room `OTHER_REPORT` via Yanami Anna only], `V08_5`, and `BW_V08_5`; `0` appearances/mentions in `BW_V08`, `BW_ARTWORKS`, and `BW_V09`). |
 | **Story-Time & Disclosure Split** | *Story time:* Infancy (`~Age 0.5`) and elementary/7th-grade retrospective disclosures (`REVEALED_NOT_NEW` via `V03`, `V04`, `V05`, `SSS`) through late July 2021 (`V09` Epilogue). *Non-linear companion placement strictly preserved:* **`SSS`** spans MS Year-3 (`s081`, 7th-grade Kaju) through April 1 (`s089`) across Year 1; **`V08_5 s021`** sits intra-`V08` on Sun June 6, 2021 (containing cross-volume Slip `#17` `[s021:p0056]`); **`V08_5 s037`–`s039`** sits strictly post-June 6 (`温水佳樹１５歳`, containing duplicate contact-exchange Slip `#18` `[s039:p0007]`–`p0013` and honorific-leak Slip `#21` `[s037:p0043]`); **`BW_V08_5`** sits in post-`V08` / post-`V08_5 s041` promotional-poll continuity (preserving Koikawa–Kaju recognition asymmetry `[s002:p0325, p0327, p0346]` and Slip `#25`). |
 | **Paratext Quarantine** | `SSS s056` official character profile card (`6月6日`, `花嫁修業`, `カレーうどん`, `お嫁さん`, and graphic typo **`147kg / 40kg`** for intended **`147cm / 40kg`**, `MK-NL-0094`, `MK-NL-0095`) is strictly tagged `PARATEXT / STILL_IMAGE`. Non-prose entries remain segregated unless independently verified in narrative prose (as `６月６日` is in `V08_5 [s021:p0127]` and Toyohashi curry udon is in `V01 [s024:p0033]`). |
-| **Immutable Evidence Basis** | Repository commit `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`MAKEINE-NOVEL-RUN-01`), five frozen cumulative ledgers, `13` accepted Kaju-bearing deep readings, and accepted monograph `MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. Routes to five finalized cumulative ledgers, `13` accepted Kaju-bearing deep readings, and accepted monograph `MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
 | **Inspection Lanes Used** | `JAPANESE_PROSE_PRIMARY`, `IN_VOLUME_STILL_IMAGE_PARATEXT` (spine-referenced in-volume plates only; zero audiovisual/auditory lanes). |
 | **Excluded Evidence** | Anime episodes and performed voice/body acting (`PF` lane); withheld Official Anime Guide; manga adaptation; audio dramas; fan translations as voice authority; any post-`V09`/`BW_V09` releases. |
 | **Declared Uses** | (1) Explaining source-attested decisions, code-switches, and emotional pivots (`D0`); (2) predicting conditional behavioral and interpersonal responses within the same story world (`D1`–`D2`); (3) generating bounded **written Japanese dialogue** evaluated separately on decision fidelity and surface/register fidelity; (4) bounded counterfactual modeling (`D3`) solely under an explicit scenario contract with declared assumptions. |

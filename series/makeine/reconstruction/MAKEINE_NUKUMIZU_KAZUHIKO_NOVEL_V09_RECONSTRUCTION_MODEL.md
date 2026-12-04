@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V01 through BW_V09 (July 2020 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -46,7 +50,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Canonical Subject** | **Nukumizu Kazuhiko** (`温水 和彦`), curated ID **`MK-SUBJ-NUKUMIZU-KAZUHIKO`** |
 | **Modeled State** | **`Nukumizu Kazuhiko@BW_V09`** (terminal frozen state of `MK-NOVEL-RUN-01`: late July 2021, immediately post-`MK-LN-V09` Epilogue and pre-Inter-High track Nationals) |
 | **Continuity & Witness Route** | **`NOVEL`** — original Japanese light novels (`MK-LN-V01`–`MK-LN-V09`, `MK-SS-SSS` reconciling `MK-BW-V01`–`V06` & `MK-BW-V05-ALT`, `MK-LN-V08_5`, `MK-BW-V07` reconciling text-identical duplicate `MK-BW-SSS`, `MK-BW-V08`, `MK-BW-V08_5`, `MK-BW-ARTWORKS`, and `MK-BW-V09`; `16 / 16` accepted sequential units, `26 / 26` held packages accounted for) |
-| **Immutable Evidence Basis** | `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. |
 | **Actual Inspection Lanes** | `JAPANESE_PROSE_PRIMARY`, `IN_VOLUME_STILL_IMAGE_PARATEXT` (prose governs diegetic canon whenever illustrations diverge) |
 | **Temporal Horizon & Chronological Windowing** | Main diegetic span: **July 2020 (`V01`) through late July 2021 (`V09` Epilogue)**, plus verified retrospective disclosures dating back to Kazuhiko's 2nd birthday and Momozono JHS Class `3-2`. **Critical windowing seal:** terminal release unit **`MK-BW-V09`** occurs diegetically *before* `V09` (in the post-`V08` / post-`BW_V08_5` pre-summer-break comedic skit window, `MK-CL-000165`), and anthology analepses (`SSS`, `BW_V08`, `V08_5` `#3`/`#5`/`#11`) remain sealed to their internal story times so earlier comedy never overwrites `V09` Epilogue's late-July ethical reckoning (`MK-LN-V09 [s040:p0124]`–`p0125`). |
 | **Attested Aliases, Nicknames & Performed Roles** | `ぬっくん` (Yakishio Lemon), `ぬるま湯くん` (Yanami Anna off-screen to Niina Sanae), `ごま塩くん` (Anna's election speech), `お兄様` (Nukumizu Kaju domestic register), `部長` / `部長さん` (Komari Chika; Shiratama Riko), campus tabloid epithet `女の敵`, temporary cross-dressing persona `泉和子` (`MK-LN-V07`), temporary fake-boyfriend persona `和彦さん` (`MK-LN-V08_5 s024`). |

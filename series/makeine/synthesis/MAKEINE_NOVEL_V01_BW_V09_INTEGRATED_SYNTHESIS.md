@@ -13,10 +13,12 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 canonical_home: series/makeine/synthesis/MAKEINE_NOVEL_V01_BW_V09_INTEGRATED_SYNTHESIS.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 reasoning_escalation_rationale: "Propagation-sensitive novel-boundary integrated literary synthesis converging all 16 sequential Japanese prose readings, 5 cumulative ledgers, 20 self-contained character monographs, 3 domain specialist/relationship syntheses, 10 independently validated character reconstruction models and validation records, and the novel-boundary architecture and role-gap audit."
 ---
@@ -165,7 +167,7 @@ Under [initiation §5.5.1](../../../governance/source-policies/MANGA_ANIME_PROJE
 
 ### 5.1 Master Rollup of All `10` Independently Validated Reconstruction Pairs (`BW_V09` Boundary)
 
-Two distinct read-only independent validators (`Batch A`: Kazuhiko, Anna, Lemon, Komari, Tiara; `Batch B`: Shikiya, Kaju, Riko, Hibari, Sakurai) audited every rule (`101 / 101`), executed a `7`-test validation battery per subject (`70 / 70` total tests covering retrospective diagnostic fit `T1`, ordinary-life control `T2`, interlocutor substitution `T3`, one-condition perturbation `T4`, stereotype/decoy rejection `T5`, abstention negative control `T6`, and dual-axis Japanese written voice falsification `T7`), returned `9` blocking and `19` minor findings verified directly against original Japanese EPUB witnesses, and signed off every model after targeted re-verification with **`0` residual blocking defects**:
+Two distinct read-only independent validators (`Batch A`: Kazuhiko, Anna, Lemon, Komari, Tiara; `Batch B`: Shikiya, Kaju, Riko, Hibari, Sakurai) audited every rule (`101 / 101`), executed a `7`-test validation battery per subject (`70 / 70` total tests covering retrospective diagnostic fit `T1`, ordinary-life control `T2`, interlocutor substitution `T3`, one-condition perturbation `T4`, stereotype/decoy rejection `T5`, abstention negative control `T6`, and dual-axis Japanese written voice falsification `T7`), returned `9` blocking and `19` minor findings verified directly against original Japanese EPUB witnesses, and signed off every model after targeted re-verification with **`0` residual blocking defects** *(subsequently provenance-reconciled in Pass-3 `REV-PROV-01` following PR #777 external review to separate frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` from reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` with zero behavioral-rule or test-outcome changes)*:
 
 | # | Subject (`Modeled State`) | Rules (`CANDIDATE` / `OBSERVED` / `PROMOTED`) | Initial Audit Findings (`Resolved`) | Post-Revision `7`-Test Qualitative Distribution (`T1`=`RETROSPECTIVE`, `T2`–`T7`=`ADVERSARIAL`) | Final Bounded Audit Verdict & Primary Active Bounds | Canonical Artifacts |
 | :-: | :--- | :---: | :---: | :--- | :--- | :--- |

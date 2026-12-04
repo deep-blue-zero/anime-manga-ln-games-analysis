@@ -16,11 +16,15 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 source_boundary: "MAKEINE_SOURCE_COLLECTION_01 — admitted Japanese novel prose V01–V09, V08.5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 (16 sequential units; 26 held packages reconciled); Manga EXCLUDED; Official Anime Guide WITHHELD; Anime/PF lane EXCLUDED"
 canonical_home: series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_VALIDATION_RECORD.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -43,7 +47,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Companion Literary Monograph (Cross-Checked)** | [`MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`](../characters/nukumizu-kazuhiko/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md) (`MK-SUBJ-NUKUMIZU-KAZUHIKO`, cross-checked for upstream drift inheritance) |
 | **Independent Validator Role** | **Independent Character Reconstruction Validator (Batch A, read-only)** — strictly read-only across initial audit and post-revision re-verification; zero repository files modified by the validator |
 | **Run / Continuity / Boundary** | `MK-NOVEL-RUN-01` · `NOVEL` continuity · Frozen boundary **`BW_V09`** (`16 / 16` accepted sequential Japanese novel units; `26 / 26` held packages reconciled) |
-| **Immutable Evidence Basis** | `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. |
 | **Admitted Inspection Lanes** | `JAPANESE_PROSE_PRIMARY`, `IN_VOLUME_STILL_IMAGE_PARATEXT` (prose governs diegetic canon whenever still illustrations diverge) |
 | **Excluded Lanes & Material (`Written ≠ Performed`)** | Audiovisual / performed voice (`PF` strictly excluded — written Japanese prose cannot establish vocal pitch, timbre, speech tempo, breathiness, pause duration, or Mikawa pitch-accent contours); anime adaptation; manga adaptation; withheld Official Anime Guide (`MK-REF-ANIME-GUIDE`); audio dramas; all post-`V09`/`BW_V09` releases |
 | **Audited Corpus Cross-Check Scope** | Full byte-complete inspection of the target model and companion monograph; direct verification against governing reconstruction specifications, all five frozen cumulative ledgers (`MK-NL-0001`–`0149`, `MK-CL-000001`–`000167`, `MK-EV-000021`–`000293`, character-state and relationship ledgers), and off-list primary deep readings (`V01`–`BW_V09`), including targeted off-list verification across `V06` (`[s021:p0661]`, `[s033:p0088]`, `[s024:p0543]`–`p0640`), `V07` (`[s039:p0110]`–`p0117`), `V08` (`[s015:p0077]`, `[s040:p0208]`, `[s040:p0282]`–`p0283`), `BW_V08` (`[s002:p0029, p0057]`, `42+1` count), `V08_5` (`[s011:p0050]`, `[s034:p0169, p0173, p0410, p0559]`), `V09` (`[s021:p0996]`–`p1005`, `[s037:p0162]`–`[s039:p0032]`, `[s040:p0063]`–`p0125`), and `BW_V09` (`[s002:p0076, p0212, p0239]`) |
@@ -66,7 +70,7 @@ All `16 / 16` admitted Japanese novel units (`V01` through `BW_V09`) had already
 
 | Audit Check | Initial Audit | Post-Revision | Verified Audit Detail |
 | :--- | :--- | :--- | :--- |
-| **YAML Front Matter Authority** | `PASS` | `PASS` | Verified `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []`, and `inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]`. |
+| **YAML Front Matter Authority & Basis-Commit Provenance** | `NEEDS_PROVENANCE_REVISION` *(Pass 1/2 checked YAML syntax only; missed downstream basis gap flagged in PR #777)* | **`PASS`** *(Pass 3 `REV-PROV-01`)* | Verified `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []`, and `inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]`. Pass 3 **`REV-PROV-01`** remediated the PR #777 provenance catch by separating `frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"` (`16 / 16` immutable readings) from `initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"`, `validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"`, and reproducible `basis_commit` / `downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"` (`41 / 41` upstream cited paths verified present and byte-identical via `git ls-tree`). |
 | **Rule Maturity Hygiene (`0` Pre-Promoted)** | `PASS` | `PASS` | Exactly `0` `PROMOTED_POLICY` rules (`9` `CANDIDATE_POLICY`: `MK-POL-KAZ-01`–`04`, `06`–`10`; `1` `OBSERVED`: `MK-POL-KAZ-05`). |
 | **Zero Line-Number Citations** | `PASS` | `PASS` | Zero raw markdown line-number citations across the full model; every primary witness uses `[sNNN:pPPPP]`, stable `MK-EV-*` / `MK-CL-*` / `MK-NL-*` / `MK-REL-*` / `MK-PRED-*` IDs, or section anchors. |
 | **Zero Percentage Symbols & Zero Global Capability Grades** | `PASS` | `PASS` | Zero percentage symbols across the full document; zero global capability tiers or scenario grades assigned; explicit non-grading notices verified in preamble and §11. |
@@ -171,6 +175,12 @@ All `7` tests below were designed and executed independently by the `Independent
 - **Updated Test Battery:** **`7 / 7` executed — `7 SUPPORTED`** (`T1` and `T7` upgraded from `PARTLY_SUPPORTED`), `0 PARTLY_SUPPORTED`, `0 CONTRADICTED`, `0 NO_DIAGNOSTIC_OPPORTUNITY`, `0 CONFOUNDED`, `0 UNRESOLVED`.
 - **Verdict Transition:** Initial **`NEEDS_TARGETED_SOURCE_REVIEW`** → Post-Revision **`PASS_WITH_BOUND`** (`0` `PROMOTED_POLICY`).
 
+### Pass-3 Provenance Reconciliation Addendum (`REV-PROV-01`, `2026-12-04`, PR #777 External Review)
+
+- **Provenance Catch:** External PR #777 review identified that declaring solely `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` did not reproduce the downstream character monographs (`1de4b15a`), domain syntheses (`1de4b15a`), or validation-driven ledger and monograph remediations (`6390201e`, `2074c782`) cited by the reconstruction suite (`13 / 41` upstream cited paths absent and `2 / 41` different at `5da7b99d`), while initial Pass-1/Pass-2 validation had reported `PASS` on YAML front-matter syntax without checking `git ls-tree` artifact existence at `5da7b99d`.
+- **Applied Provenance Remediation (`REV-PROV-01`):** Preserved `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` strictly as `frozen_reading_boundary_commit` (`16 / 16` immutable deep readings sealed by `completed-run-publication.json`), pinned `initial_authoring_basis_commit: 1de4b15ad71ffdde2674a695a10cfcb80bbcdad3` and `validation_remediation_commit: 6390201e40fa2dc71fe993e927291a5133c78690`, and pinned `basis_commit` and `downstream_evidence_basis_commit` to **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** across the companion reconstruction model and this validation record.
+- **Deterministic Reproducibility Verification:** Verified via `git ls-tree` that **`41 / 41` cited upstream paths** across the reconstruction suite (`16` deep readings byte-identical to `5da7b99d`, all `5` finalized ledgers including post-`6390201e` `MAKEINE_CHARACTER_STATE_LEDGER.md`, all `10` cited finalized monographs, all `3` finalized domain syntheses, `CURRENT_STATE_AND_CORPUS_MAP.md`, `3` Makeine framework documents, and `3` repository governance documents) exist verbatim at **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** with **`0` missing files and `0` byte drift** relative to the final branch tree (upstream tree byte-identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`). Zero behavioral rules, primary locators, active bounds, or `T1`–`T7` test outcomes were modified; final bounded audit verdict remains **`PASS_WITH_BOUND`** (`0` `PROMOTED_POLICY`).
+
 ---
 
 ## 6. Final Bounded Fidelity Verdict, Active Bounds & Prospective `V10`+ Promotion Prerequisites
@@ -207,7 +217,7 @@ Per `GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md` §14 and `MAKEINE_CHARACTER_REC
 
 - **Audited Reconstruction Model:** [MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL.md](./MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL.md)
 - **Companion Self-Contained Literary Monograph:** [MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md](../characters/nukumizu-kazuhiko/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
-- **Five Frozen Cumulative Ledgers (`MK-NOVEL-RUN-01`, `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`):**
+- **Five Finalized Cumulative Ledgers (`MK-NOVEL-RUN-01`; reproducible at `basis_commit: da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` — `4 / 5` byte-identical to `frozen_reading_boundary_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, with `MAKEINE_CHARACTER_STATE_LEDGER.md` finalized at `v2.8` + `6390201e` sync):**
   - [MAKEINE_CHARACTER_STATE_LEDGER.md](../ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [MAKEINE_RELATIONSHIP_LEDGER.md](../ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
   - [MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md](../ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md)

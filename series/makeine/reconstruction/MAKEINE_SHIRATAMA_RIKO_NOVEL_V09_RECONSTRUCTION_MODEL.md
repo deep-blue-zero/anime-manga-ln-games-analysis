@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V07 through BW_V09 (April 2021 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -43,7 +47,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Modeled State** | **`Shiratama Riko@BW_V09`** (Tsuwabuki High School Year-1 student — homeroom locked as unresolved three-volume oscillation `1-F` ↔ `1-E` under **Slip `#39`**; derived age **`15`**; 5th official Literature Club member; sitting Student Council Secretary **`書記`** under President Basori Tiara and Vice President Sakurai Hiroto; unclosed 5–10-year hidden vigil for brother-in-law Tanaka Yuuji; active polite cold war with Nukumizu Kaju) |
 | **Continuity & Witness Scope** | `NOVEL` — Original Japanese light novel eBook witnesses strictly bounded to frozen **`MK-NOVEL-RUN-01`** (`V01`–`V09`, `V08_5`, `SSS`, `BW_V07` [reconciling text-identical duplicate `MK-BW-SSS`], `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`; `16 / 16` accepted sequential units; `26 / 26` held packages accounted for). Active character footprint spans **`6` on-page units** (`V07`, `BW_V07`, `V08`, `V08_5`, `BW_V08_5`, `V09`) plus **`1` off-page institutional confirmation** (`BW_ARTWORKS [s002:p0006]`), totaling `7` Riko-bearing units (`0` appearances or mentions in `V01`–`V06`, `SSS`, `BW_V08`, and `BW_V09`). |
 | **Story-Time & Disclosure Split** | *Story time:* Childhood through early April 2021 retrospective backstory (`REVEALED_NOT_NEW` via `V07` disclosures) through late July 2021 (`V09` Epilogue; absent from pre-summer `BW_V09`). *Non-linear & companion hygiene strictly preserved:* **`BW_V07`** sits diegetically inside `V07` Epilogue's two-week `仮廃部` window (mid-to-late May 2021); **`V08_5`** collects non-linear short stories (`s021` Sun June 6 analepsis carrying **Slip `#17`** pre-election SC anachronism; `s037`–`s039` post-June-6 carrying **Slip `#18`** duplicate Kaju contact exchange; `s024` early July fake-boyfriend home visit; `s045` mid-July pajama party); **`BW_V08_5`** sits in the post-`V08` pre-summer weekday window; **`BW_ARTWORKS`** sits on a rainy post-`V08` month-end. |
-| **Immutable Evidence Basis** | Repository commit `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`MAKEINE-NOVEL-RUN-01`), five frozen cumulative ledgers, `7` accepted Riko-bearing unit deep readings, and accepted canonical monograph `MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. Routes to five finalized cumulative ledgers, `7` accepted Riko-bearing unit deep readings, and accepted canonical monograph `MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
 | **Inspection Lanes Used** | `JAPANESE_PROSE_PRIMARY`, `IN_VOLUME_STILL_IMAGE_PARATEXT` (segregated still-image plates only; zero audiovisual/auditory lanes). |
 | **Excluded Evidence** | Anime episodes and performed voice/body acting (`PF` lane); withheld Official Anime Guide; manga adaptation; audio dramas; translated summaries as voice authority; any post-`V09`/`BW_V09` releases. |
 | **Declared Uses** | (1) Explaining source-attested decisions, tactical reversals, and register breaks (`D0`); (2) predicting conditional behavioral and interpersonal responses within the same Tsuwabuki/Toyohashi world (`D1`–`D2`); (3) generating bounded **written Japanese dialogue** evaluated separately on decision fidelity and surface/register fidelity; (4) bounded counterfactual modeling (`D3`) solely under an explicit scenario contract with declared assumptions. |

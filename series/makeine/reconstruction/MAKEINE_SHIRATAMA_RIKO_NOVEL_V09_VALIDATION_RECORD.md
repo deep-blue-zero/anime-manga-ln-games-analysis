@@ -16,11 +16,15 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 source_boundary: "MAKEINE_SOURCE_COLLECTION_01 — admitted Japanese novel prose V01–V09, V08.5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 (16 sequential units; 26 held packages reconciled); Manga EXCLUDED; Official Anime Guide WITHHELD; Anime/PF lane EXCLUDED"
 canonical_home: series/makeine/reconstruction/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_VALIDATION_RECORD.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -38,7 +42,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Companion 14-Responsibility Monograph** | [`MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`](../characters/shiratama-riko/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md) |
 | **Governing Specifications** | [`MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md`](../framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md) & [`GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md`](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) |
 | **Validator Role & Posture** | **Independent Character Reconstruction Validator (Batch B, strictly read-only)** — zero repository files modified during initial audit or post-revision re-verification |
-| **Basis Commit & Run** | `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`MK-NOVEL-RUN-01`, `MAKEINE-NOVEL-RUN-01`, frozen `BW_V09` boundary) |
+| **Basis Commits & Run** | `MK-NOVEL-RUN-01` (`MAKEINE-NOVEL-RUN-01`, frozen `BW_V09` boundary) · Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. |
 | **Active Character Footprint Audited** | `7 / 16` admitted units (`6` on-page units: `V07`, `BW_V07`, `V08`, `V08_5`, `BW_V08_5`, `V09` + `1` off-page institutional confirmation: `BW_ARTWORKS [s002:p0006]`; `0` appearances/mentions in `V01`–`V06`, `SSS`, `BW_V08`, `BW_V09`) |
 | **Final Bounded Fidelity Verdict** | **`PASS_WITH_BOUND`** *(upgraded from initial `NEEDS_TARGETED_SOURCE_REVIEW`; `0` residual blocking issues; `11 / 11` rules `PASS`; `7 / 7` tests `SUPPORTED`; `0 / 11` rules promoted to `PROMOTED_POLICY`)* |
 
@@ -57,7 +61,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 | Audit Dimension | Verification Result | Specific Audit Observations |
 | :--- | :--- | :--- |
-| **YAML Front Matter & Provenance** | **`PASS`** | `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []` all verified cleanly. |
+| **YAML Front Matter & Provenance** | **`PASS`** *(Pass 3 `REV-PROV-01`; initial Pass 1/2 revised from syntax-only `PASS`)* | `status: canonical`, `do_not_use_as_literary_evidence: true`, `do_not_use_as_current_authority: false`, `run_id: MK-NOVEL-RUN-01`, `supersedes: []`, `superseded_by: []` verified intact. Initial Pass 1/2 reported `PASS` on YAML syntax without catching that `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` omitted downstream monographs/syntheses and post-`5da7b99d` ledger/monograph remediations (flagged in PR #777). Pass 3 **`REV-PROV-01`** separated `frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"`, `initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"`, `validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"`, and reproducible `basis_commit` / `downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"` (`41 / 41` upstream cited paths verified present and byte-identical via `git ls-tree`). |
 | **Rule Status Ceiling (`0` `PROMOTED_POLICY`)** | **`PASS`** | Post-revision split verified at exactly `11` rules: `9` `CANDIDATE_POLICY` (`SR-R01`–`SR-R03`, `SR-R05`–`SR-R10`), `2` `OBSERVED` (`SR-R04` calibrated to `OBSERVED` `D0`–`D1` matching `SR-R11`), and **`0` `PROMOTED_POLICY`**, with §5 preamble synchronized verbatim. |
 | **Citation, Statistics & Zero-Grading Hygiene** | **`PASS`** | `0` markdown line-number citations; `0` percentage symbols or invented numeric statistics; `0` global capability tiers or dimension/scenario letter grades; `0` publication-safety leaks. |
 | **Canonical Orthography & Evaluator Crosswalk** | **`PASS`** | Canonical kana **`放虎原ひばり`** verified throughout (`0` kanji substitutions); `12 / 12` evaluator dimensions and `6 / 6` scenario types covered cleanly in §11 without self-grading. |
@@ -151,6 +155,12 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 **Independent Post-Revision Sign-Off Summary:** `1 / 1` blocking finding **`RESOLVED`**; `2 / 2` minor findings **`RESOLVED`**; **`0` residual blocking issues**; `11 / 11` rules **`PASS`** (`9` `CANDIDATE_POLICY`, `2` `OBSERVED` [`SR-R04`, `SR-R11`], `0` `PROMOTED_POLICY`); `7 / 7` tests **`SUPPORTED`**; verdict upgraded from `NEEDS_TARGETED_SOURCE_REVIEW` to **`PASS_WITH_BOUND`**.
 
+### Pass-3 Provenance Reconciliation Addendum (`REV-PROV-01`, `2026-12-04`, PR #777 External Review)
+
+- **Provenance Catch:** External PR #777 review identified that declaring solely `basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45` did not reproduce the downstream character monographs (`1de4b15a`), domain syntheses (`1de4b15a`), or validation-driven ledger and monograph remediations (`6390201e`, `2074c782`) cited by the reconstruction suite (`13 / 41` upstream cited paths absent and `2 / 41` different at `5da7b99d`), while initial Pass-1/Pass-2 validation had reported `PASS` on YAML front-matter syntax without checking `git ls-tree` artifact existence at `5da7b99d`.
+- **Applied Provenance Remediation (`REV-PROV-01`):** Preserved `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` strictly as `frozen_reading_boundary_commit` (`16 / 16` immutable deep readings sealed by `completed-run-publication.json`), pinned `initial_authoring_basis_commit: 1de4b15ad71ffdde2674a695a10cfcb80bbcdad3` and `validation_remediation_commit: 6390201e40fa2dc71fe993e927291a5133c78690`, and pinned `basis_commit` and `downstream_evidence_basis_commit` to **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** across the companion reconstruction model and this validation record.
+- **Deterministic Reproducibility Verification:** Verified via `git ls-tree` that **`41 / 41` cited upstream paths** across the reconstruction suite (`16` deep readings byte-identical to `5da7b99d`, all `5` finalized ledgers including post-`6390201e` `MAKEINE_CHARACTER_STATE_LEDGER.md`, all `10` cited finalized monographs, all `3` finalized domain syntheses, `CURRENT_STATE_AND_CORPUS_MAP.md`, `3` Makeine framework documents, and `3` repository governance documents) exist verbatim at **`da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046`** with **`0` missing files and `0` byte drift** relative to the final branch tree (upstream tree byte-identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`). Zero behavioral rules, primary locators, active bounds, or `T1`–`T7` test outcomes were modified; final bounded audit verdict remains **`PASS_WITH_BOUND`** (`0` `PROMOTED_POLICY`).
+
 ---
 
 ## 6. Final Bounded Fidelity Verdict, Active Bounds & Prospective `V10`+ Promotion Prerequisites
@@ -184,7 +194,7 @@ No rule (`SR-R01`–`SR-R11`) may be promoted to `PROMOTED_POLICY` until **all**
 - **Governing Reconstruction Specifications:**
   - [`MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md`](../framework/MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md)
   - [`GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md`](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md)
-- **Frozen `MK-NOVEL-RUN-01` Cumulative Ledgers (`basis_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`):**
+- **Finalized `MK-NOVEL-RUN-01` Cumulative Ledgers (reproducible at `basis_commit: da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` — `4 / 5` byte-identical to `frozen_reading_boundary_commit: 5da7b99d73862ca2bdaf82f9c06e22737b75cc45`, with `MAKEINE_CHARACTER_STATE_LEDGER.md` finalized at `v2.8` + `6390201e` sync):**
   - [`MAKEINE_CHARACTER_STATE_LEDGER.md`](../ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`MAKEINE_RELATIONSHIP_LEDGER.md`](../ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
   - [`MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md`](../ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md)

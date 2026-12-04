@@ -9,7 +9,11 @@ continuity: "NOVEL (Japanese original light novels; MK-NOVEL-RUN-01)"
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; 26/26 held packages accounted for)"
 temporal_boundary: "V01 through BW_V09 (July 2020 - late July 2021 plus verified retrospective disclosures)"
-basis_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
+frozen_reading_boundary_commit: "5da7b99d73862ca2bdaf82f9c06e22737b75cc45"
+initial_authoring_basis_commit: "1de4b15ad71ffdde2674a695a10cfcb80bbcdad3"
+validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
+downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
 status: canonical
@@ -23,7 +27,7 @@ inspection_lanes: ["JAPANESE_PROSE_PRIMARY", "IN_VOLUME_STILL_IMAGE_PARATEXT"]
 excluded_evidence: "Anime episodes and audiovisual performances; withheld Official Anime Guide; manga adaptation; audio dramas; post-V09/BW_V09 releases"
 canonical_home: series/makeine/reconstruction/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -43,7 +47,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 | **Modeled State** | **`Shikiya Yumeko@BW_V09`** (Tsuwabuki High School 3rd-year student, Class **`3-E`** `V08 [s033:p0117]`, retired former Student Council Secretary `元生徒会書記` / `前生徒会役員`, top-10 cohort scholar `学年１０位内`, post-`V04` Koto reconciliation, post-`V08` independent-transit training & SC handover, active at family's multi-thousand-tsubo garden center, maintaining recurring off-screen outings with Kazuhiko) |
 | **Continuity & Witness Scope** | `NOVEL` — Original Japanese light novel eBook witnesses strictly bounded to frozen **`MK-NOVEL-RUN-01`** (`V01`–`V09`, `V08_5`, `SSS`, `BW_V07`, `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`; `16 / 16` accepted sequential units; `26 / 26` held packages accounted for). Active footprint spans **`15` units** (`14` direct speaking/on-page units + `BW_V08` indirect physical palm comparison `[s002:p0116]`–`p0118`; **`0` appearances or mentions in `BW_V07`**). |
 | **Story-Time & Companion Placement** | *Story time:* Year-1 retrospective backstory (`REVEALED_NOT_NEW` via `V04`, `V08`, `V08_5`) through late July 2021 (`V09` Gion Fireworks `[s035]` & `[s039]`). *Non-linear companion windows strictly demarcated:* **`SSS`** vignettes anchor chronologically across `V03`–`V06` (`s045` Oct 30, 2020; `s058` Jan 2021; `s076` Oct/winter; `s078` winter; `s085` Mar 26, 2021); **`BW_V08_5`** sits post-`V08` / post-`V08_5 s041` in late June–mid-July 2021 in heightened comedic-farce register; **`BW_ARTWORKS`** sits on an unspecified rainy post-`V08` month-end; **`BW_V09`** sits diegetically in the post-`V08` / post-`BW_V08_5` pre-summer-break school window (`先日の会長選挙` `[s002:p0012]`, `0` `V09` plot references) in promotional-farce register without contradicting `V09` Epilogue. |
-| **Immutable Evidence Basis** | Repository commit `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`MAKEINE-NOVEL-RUN-01`), five frozen cumulative ledgers, `15` Shikiya-bearing deep readings (plus explicit zero-appearance record in `BW_V07`), and accepted monograph `MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
+| **Immutable Evidence Basis** | Reproducible downstream evidence basis `da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046` (reproducing all finalized cumulative ledgers, monographs, domain syntheses, and deep readings verbatim; upstream tree identical to `2074c782433c0ba4bf46fa85143fb4468d095e3a`); frozen sequential reading boundary `5da7b99d73862ca2bdaf82f9c06e22737b75cc45` (`16 / 16` immutable readings sealed by `completed-run-publication.json`, byte-identical at `da7a1ca4`); initial authoring baseline `1de4b15ad71ffdde2674a695a10cfcb80bbcdad3`; validation-remediation baseline `6390201e40fa2dc71fe993e927291a5133c78690`. Routes to five finalized cumulative ledgers, `15` Shikiya-bearing deep readings (plus explicit zero-appearance record in `BW_V07`), and accepted monograph `MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md`. |
 | **Inspection Lanes Used** | `JAPANESE_PROSE_PRIMARY`, `IN_VOLUME_STILL_IMAGE_PARATEXT` (spine-referenced in-volume plates only; segregated visual-prose nuances retained cleanly: prose `白い瞳` vs. pale yellow-gold color plates `V04`/`V06`/`V07`/`BW_ARTWORKS`/`V09`; `V08_5 [s026:p0035]` `ロゴ入りエプロン` vs. plain apron `s027`). Zero audiovisual/auditory lanes. |
 | **Excluded Evidence** | Anime episodes and audiovisual performances (`PF` lane); withheld Official Anime Guide; manga adaptation; audio dramas; fan translations as voice authority; any post-`V09`/`BW_V09` releases. |
 | **Declared Uses** | (1) Explaining source-attested decisions and reversals (`D0`); (2) predicting conditional behavioral and interpersonal responses within Tsuwabuki/Toyohashi (`D1`–`D2`); (3) generating bounded **written Japanese dialogue** evaluated separately on decision fidelity and surface/register fidelity; (4) bounded counterfactual modeling (`D3`) solely under an explicit scenario contract with declared assumptions. |
