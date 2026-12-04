@@ -2358,8 +2358,10 @@ The prior V2.3 no-ledger-write decision is retained as historical context. The p
 
 ### S1E07 - `決戦！生徒会長選`
 
-**Backfill status:** COMPLETE under V2.3.  
-**Observation status:** `retrospective_backfill`.  
+Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E07_GPT_AUDIT_RECONCILIATION_V2_4.md); exact claims, report attribution and residual limits apply.
+
+**Historical backfill status:** COMPLETE under V2.3; retained as history, not a claim that later precision questions are closed.<br>
+**Current observation status:** `retrospective_reaudit`, combining direct current Japanese/admitted-still evidence, attributed existing whole-AV and fresh bounded Neon High auditory reports, plus one S3-AM numeric witness. This is not new GPT hearing. Historical V2.3 backfill status/metadata remain separately preserved.<br>
 **Prospective semantic boundary preserved:** S1E01-S1E07 only.  
 **Later-hindsight use:** false for event interpretation.  
 **Canonical source bundle:** `LLS_s01e07_screenshots.zip`, Drive ID `1Neds99bFZpYY4a9pTu8Nk_q5PUiICzf1`.  
@@ -2367,11 +2369,13 @@ The prior V2.3 no-ledger-write decision is retained as historical context. The p
 **Bundle SHA-256:** `b8a243547635b800308d3c106624906f05b0f19c10a4509b4b221fe5ca71afd8` - reverified.  
 **ZIP CRC:** PASS - reverified.  
 **Audio:** `audio/s01e07.complete-audio.mp3`, SHA-256 `e0a23519d8d942439ab94c539b6842f44cc02be2c7d773132578cdb1478c2d0a`, 48 kHz stereo MP3, 1423.128 s by `ffprobe` - reverified.  
-**Visual/text source:** 728 post-dedup retained frames, 45 contact sheets, corrected Japanese ASS, 446 indexed Japanese cues; paired English remains comparison/diagnostic evidence.
+**Historical visual/text source:** 728 retained frames,45 contact sheets,corrected Japanese ASS and446 indexed cues. Current reconciliation separately admits728 JPEGs + 161 current raw PNGs and38 neutral overviews; these retrieval layers are distinct. Paired English remains historical comparison material unless a specific aligned witness is supplied.
+
+The metadata above records V2.3 history. Existing G and the current check use matching raw/ASS/MP3 identities. The new decoded/probed MP3 duration is1423.089667 s; historical1423.128 and G's1423.090 program clock remain distinct records. Existing native whole-program delivery had reported effective model visual sampling about1 fps, not an established encoded1 fps file. Four selected arithmetic-mid measurements are newly reproduced below; the old implementation and unmeasured estimates are not thereby recovered.
 
 #### Episode musical-dramaturgy thesis
 
-S1E07 is deliberately sparse in episode-local song material. There is no new insert performance comparable to `Tiny Stars` or `常夏☆サンシャイン`, and V2.3 should not manufacture a song event merely to keep every episode symmetrical. Its musical/performance significance lies instead in **performance infrastructure and sound dramaturgy**.
+Existing whole-episode AV reports describe no new school-idol insert comparable to `Tiny Stars` or `常夏☆サンシャイン`; do not manufacture a song for symmetry. That bounded report does not prove intention, a series-first claim or absence of every vocal performance: Sumire's wordless street disguise is performed sound. Musical significance includes infrastructure, the opener/return, full OP/ED and institutional sound form.
 
 The first lane concerns Chisato. S1E06 made her a functional fourth performer; S1E07 shows what that means after the exceptional island stage is over. She appears in the ordinary-course uniform and, before explaining the transfer, tells Kanon and Keke:
 
@@ -2379,7 +2383,7 @@ The first lane concerns Chisato. S1E06 made her a functional fourth performer; S
 
 Her course status moves away from the institution's formally prestigious music track at exactly the same time her dance authority becomes more internal to the quartet. The episode therefore weakens any shortcut from institutional course hierarchy to artistic expertise: **membership does not erase specialization, and ordinary-course status does not erase dance authority.**
 
-The second lane belongs to Ren's inaugural address. Her public rhetoric is a performance of institutional legitimacy: she presents herself as Yuigaoka's inaugural president, promises to make the school `地域に根ざし`, and frames continuity as the governing objective. Exactly when `そのために` must become concrete policy, the soundtrack withdraws twice for multi-second intervals. Only after those acoustic fractures does she announce that the first school festival will be conducted with the music course as `メイン`.
+Ren's inaugural address moves from formal community/continuity rhetoric through purpose-phrase pauses, an audience intervention and repetition to music-course-main policy. Existing AV reports a scoreless hall with paper/audience sounds and changed delivery; historical mixed-energy statistics remain attributed. This is neither a whole-track vacuum nor a measured moral cause.
 
 That event extends the ledger's performance-institution ontology. S1E05-S1E06 established a **non-ranked community live** whose purpose is to energize an island. S1E07 adds a **non-ranked school festival** whose representational allocation is politically contested. The resulting correction is important:
 
@@ -2389,15 +2393,34 @@ A performance institution can be non-competitive yet still distribute visibility
 
 #### Event screen
 
+The current significance scheme includes spoken/embodied performance and institutional consequence. G's local song-only `M3=0` does not cancel the named policy M3 or internal-specialist M2. Ordinary cues can sit inside a larger diagnostic envelope without becoming separate events.
+
 | Event | Significance | Decision |
 |---|---:|---|
 | Chisato ordinary-course transfer + immediate declaration of intensified dance training | M2 | full entry: membership/course transfer internalize specialist authority without flattening expertise |
 | Sumire's `ギャラクシー` campaign persona, free-takoyaki promotion, penalty, and electoral defeat | M1 | retain in performance-ideology matrix as domain-boundary evidence; no standalone musical event |
-| Ren inaugural address: `地域に根ざし` / continuity rhetoric -> double `そのために…` withdrawal -> music-course-main festival policy | M3 | full entry: sound form carries the rupture while the policy changes the institutional performance field |
+| Ren inaugural address: continuity rhetoric -> interruption/audience prompt/repetition -> music-course-main policy | M3 | full entry retained: public delivery and policy consequence remain distinct; exact AM/micro-motion limits below |
 | Yuigaoka school festival as non-ranked performance institution | M1 | integrate into performance-institution recurrence; the festival itself has not yet occurred |
 | `今日は歌のレッスンを…` setup before Keke's authoritarian fantasy | M0/M1 | intended rehearsal context only; no completed musical action to promote |
 | S1E06 recap of dance victory/island live | M0 | prior-event recap; do not double-count as new S1E07 performance evidence |
-| ordinary score/OP/ED outside diagnostic envelopes | M0/M1 | no standalone event |
+| Ordinary incidental score outside diagnostic envelopes | M0/M1 | retain local texture; opener/full OP/full ED receive separate diagnostic accounts below |
+| Domestic opener and present-house return | M2 | full sound/image/ordinary-life account; exact recurrence/history qualified |
+| Full `START!! True dreams` OP | M2 | musical entry, formation/practice/ordinary-image phases; no diegetic joining inferred |
+| Full `未来は風のように` ED and lead-in | M2 | credited/reported Ren feature across distributed pictures; no literal biography or completed reconciliation |
+
+#### Bounded fresh auditory supplement — six contextual cue sequences
+
+The fresh isolated Neon High observer supplies a content-concordant auditory report for six allowlisted passages. These are attributed observations, not this GPT's hearing. Approximate report clocks cannot be converted into exact source onsets: matching phrases sometimes differ from the current Japanese caption clock by more than the claimed ±1–2 s. Use phrase order and broad contexts; current Japanese governs quotations. These excerpts supplement rather than replace whole-unit, named M2/M3, opener/return and complete OP/ED coverage.
+
+- **A,29.29–95.22:** domestic nonverbal sounds lead into reported solo acoustic-piano figuration, then dry object/paper/footstep texture and an abrupt OP entry. No audible maternal words or bowed-string layer is identified by this report; that is not a production-mute or all-other-sources-absent proof. The audience receives ordinary domestic attention before institutional return.
+- **B,175–292:** brisk accompaniment develops into fuller reveal texture, stops, then softer piano/sustained strings under transfer explanation/apology; dry physical response, brief notice figure, dense classroom bustle and a dry final school-idol answer follow. Preserve motivation, choice, expertise and welcome across the full event. Do not place an exact cutoff at the report's late-located love exclamation.
+- **C,367–429:** theatrical brass/percussion foreground accompanies Sumire while others call for Kanon; a stop at the name question, sparse plucked hesitation, renewed light comic exchange and brief warmer support cue lead to dry exclamations. Retire a single verified salon-waltz/flamenco/tango genre. Cue competition can frame self-presentation and hurt without reducing useful work to vanity.
+- **D,759–823:** initial outdoor/dry questioning gives way to reported subdued piano/sustained strings under reason-seeking and refusal, then reverberant dry PA. Broad score-to-PA contrast is supported; exact older entry/crosscut alternatives remain OPEN. This clip includes setup/announcer, not the whole subsequent speech.
+- **E,1027–1096:** the fresh report gives an unscored street/gate/intercom, then delicate keyboard/string hospitality music around the attendant's welcome and offer to call Ren, stopping at the door before anxious speech. This revises a verified exterior-gate waltz and a blanket scoreless-through-hospitality claim. Welcome/thanks retain ordinary social purposes; sound alone assigns no button actor or intent.
+- **F,1179–1340:** quiet exploration develops into piano joined by sustained strings under archive discovery and reciprocal care; score withdrawal around exposure/commotion is followed by dry commands and initial disclosure before a quiet musical lead-in thickens into rhythm and singing. A/F differ in figuration/layering rather than being established identical playback. Exact key, transformed motif, layer count and entry times remain OPEN; the clip reaches only the ED beginning, not its full ending.
+
+These observations can support located tenderness, comic punctuation and exposed speech while leaving listener psychology and production engineering unproved. Bark/breath dissent, scent inference and individual actor disputes retain their limits. No second auditory pass is implied by a remaining optional exact label.
+
 
 ---
 
@@ -2408,7 +2431,7 @@ A performance institution can be non-competitive yet still distribute visibility
 **Envelope:** approximately `00:02:55-00:04:52`  
 **Primary subject:** Chisato  
 **Member witnesses:** Kanon, Keke, then ordinary-course classmates  
-**Evidence status:** direct corrected-Japanese dialogue + retained frames
+**Evidence status:** current Japanese/admitted stills; full delivery/body/score description is attributed to existing independent AV reports.<br>
 
 S1E06 ended with Chisato inside a four-person performance image. S1E07 asks whether that incorporation dissolves the distinction between her dance expertise and the others' roles. It does not.
 
@@ -2423,7 +2446,7 @@ She then makes the institutional change visible and explains it:
 > `本当は退学して　普通科を受け直そうと思ったんだけど`  
 > `理事長先生が転科を許可してくれるって`
 
-Her motive is shared future rather than retreat from dance:
+Her stated motive is a shared future alongside retained dance investment:
 
 > `これからは　かのんちゃんたちと同じ目標に向かって頑張りたいと思って`
 
@@ -2431,15 +2454,17 @@ and when classmates ask whether this means school-idol participation, Chisato an
 
 > `やろうかなって`
 
+Across the full approximately175–292-second event, the existing AV and fresh B report preserve fatigue/thanks, directive/reveal, listener reactions, explanation/apology and classroom membership question. The fresh account adds brisk→fuller reveal→soft piano/string explanation→dry physical comedy→notice/bustle→dry answer. These attributed changes frame agency and welcome; exact family/key/cutoff claims remain limited. Uncaptioned Mandarin does not replace ASS. This announces future training, not a completed rehearsal or cure.
+
 ##### Performance-role consequence
 
 The ordering matters. The episode gives Chisato the **coaching directive before the course-transfer explanation**. Her performance authority is therefore not presented as a credential bestowed by the music course. She can leave that institutional track and still be the person who sets a stricter dance-training expectation.
 
-This is the clearest post-island evidence that the quartet is not four interchangeable performers. Shared goals internalize Chisato's expertise rather than erasing it.
+This local test preserves noninterchangeable roles: future training authority and shared goals coexist without proving equally distributed judgment or completed practice.
 
 ##### Relation to S1E05-S1E06 capability ownership
 
-S1E05 identified a problem in relying on Chisato from outside: polished choreography could remain something the trio executed rather than something they could move with `自分たちで`. S1E06 showed partial internal production agency and then brought Chisato into the quartet. S1E07 changes the topology again:
+The retained S1E05/S1E06 capability model described the `自分たちで` problem, portable choreography and quartet entry. Those earlier ledger claims retain prior provenance; E7's local test is approved course/member change with a surviving future training directive:
 
 `external specialist -> absent specialist with portable handoff -> quartet performer -> member-internal specialist`
 
@@ -2451,7 +2476,7 @@ That solves the organizational problem of externality without proving that chore
 
 **Claim transitions:**
 
-- **STRENGTHEN:** Chisato's dance identity remains genuinely self-authored after joining the school-idol project.
+- **STRENGTHEN:** stated dance investment and specialist directive survive joining; durable recovery and every future role remain open.
 - **STRENGTHEN:** group membership can preserve differentiated domain authority rather than flattening everyone into one role.
 - **REJECT:** music-course membership is necessary evidence of superior artistic/performance authority.
 - **REVISE:** Chisato is no longer best modeled as an adjacent/external coach; her coaching authority now operates from inside the member topology.
@@ -2459,7 +2484,7 @@ That solves the organizational problem of externality without proving that chore
 
 **Compact synthesis:**
 
-> S1E07 makes Chisato's quartet membership structurally ordinary. She moves into the ordinary course and immediately increases rather than relinquishes her dance-training authority. The important performance transition is therefore not homogenization but internalization: Chisato is now a member who remains a specialist. This breaks the shortcut from music-course prestige to actual artistic expertise while keeping the harder `自分たちで` distribution question open.
+> S1E07 makes Chisato's membership ordinary at school. Course transfer and the future intensified-training directive coexist: a specialist becomes internal without proof of interchangeable expertise. The harder `自分たちで` distribution question remains OPEN; no completed rehearsal or permanent cure is inferred.
 
 ---
 
@@ -2468,11 +2493,12 @@ That solves the organizational problem of externality without proving that chore
 **Event class:** `silence_or_music_withdrawal` + `hybrid`  
 **Significance:** M3 - state-changing  
 **Envelope:** approximately `00:13:38-00:14:34`  
+**Required full context:** prior cooperation pledge `550.48–561.07`; announcement/full address approximately `815.314–880`; immediate grievance/consequence `878.18–954`; separate household-duty context approximately `1229–1330` (preserve the final statement's actual cue ending). The short speech-focus envelope is not the whole obligation; fresh D `759–823` does not replace it.   Formal mission is current C240–242; first purpose C243, audience C244, repeat C245 and policy C246–247 are separate anchors.
 **Public performer/speaker:** Ren  
 **Audience:** Yuigaoka student body; Kanon/Keke/Sumire/Chisato embedded among the students  
-**Evidence status:** direct corrected-Japanese dialogue + retained frames + canonical mixed-track acoustic measurements
+**Evidence status:** current Japanese/admitted stills, attributed existing AV observations and separately retained historical mixed-track acoustic reports.<br>
 
-Ren's inaugural address begins as a highly controlled public-role performance. She names the office, its honor, and the institutional mission:
+Ren opens in an extended formal ceremonial register, naming office, honor and institutional mission:
 
 > `改めまして　この学校の初代生徒会長に任命された　葉月恋です`  
 > `わたくしは　この結ヶ丘女子を地域に根ざし`  
@@ -2483,16 +2509,16 @@ The visual grammar reinforces authority: Ren is elevated behind the podium again
 
 ##### Internal sound-dramaturgy segmentation
 
-The speech then changes form at the exact point where general continuity rhetoric must become policy.
+Delivery changes as continuity rhetoric approaches policy. Keep the full speech, audience response and grievance aftermath, not only selected quiet samples.
 
 **A. Institutional-legitimacy register — through ~14:09.31**  
-Ren speaks continuously in polished formal language. The canonical V2.2 acoustic audit measured the preceding `誠心誠意努力する所存です` window at roughly **-29.4 dBFS RMS**.
+Ren sustains formal language. The retained V2.2 audit reports roughly **-29.4 dBFS RMS** for the preceding `誠心誠意努力する所存です` window; an attributed legacy mixed-track statistic, not a newly isolated vocal measure.
 
-**B. First hinge — `そのために…` -> ~4.26 s withdrawal**  
-After the first `そのために…` ends around `14:10.86`, approximately **4.26 s** pass before the audience asks `どうしたのでしょう`. The canonical audit measured roughly **-44.5 dBFS RMS**, with a 100 ms median near **-54.6 dBFS** and about **90.5%** of blocks below -45 dBFS.
+**B. First hinge — first `そのために…` to audience prompt (~4.26 s)**<br>
+Current caption interval `850.86–855.12` ends at the audience question. S3-AM newly reproduces arithmetic-mid RMS **−44.5448 dBFS**,100 ms block median **−54.6497**,38/42 below−45 and30/42 below−50. The60 ms tail is included in integrated RMS but excluded from complete-block summaries. This supports the old approximate values under an explicit new profile, not exact acoustic speech onsets or recovery of the old implementation.
 
-**C. Audience prompt -> second ~4.42 s withdrawal**  
-After the prompt ends around `14:16.45`, another approximately **4.42 s** pass before Ren repeats `そのために…`. Canonical measurement was roughly **-50.4 dBFS RMS**, with about **97.7%** of 100 ms blocks below -45 dBFS.
+**C. Audience prompt to repeated `そのために…` (~4.42 s)**<br>
+After the prompt ends at `856.45`, the caption interval to repetition at `860.87` is4.42 s. New arithmetic-mid RMS is **−50.3760 dBFS**, median **−52.3544**,43/44 below−45 and29/44 below−50, with20 ms tail handled separately for block summaries. This long interval is BEFORE the repeat. The encompassing10.01 s Ren-speech interruption contains another person's speech and reported hall/paper sound.
 
 **D. Policy release — ~14:23.33-14:28.28**  
 Ren finally states:
@@ -2500,9 +2526,9 @@ Ren finally states:
 > `最初の学園祭は`  
 > `音楽科をメインに行うことと決定しました`
 
-The corresponding decision window is much more energetic, roughly **-25.3 dBFS RMS** in the canonical audit.
+The retained audit reports **-25.3 dBFS RMS** for its policy-release window. This is distinct from differently windowed/processed newer formal/release estimates; agreement in contrast does not identify the methods.
 
-Fresh source reacquisition reverified the same audio object and reproduced the strong low-energy-gap versus policy-release contrast. The exact affective state remains unlicensed: the evidence establishes **interruption and acoustic withdrawal**, not guilt, fear, shame, or any other specific emotion.
+The V2.3 reacquisition/reproduction claim remains historical. One newly fixed S3-AM check now reproduces all four selected values using m=(L+R)/2 from 48 kHz float32 decode with float64 calculations; integrated RMS includes tails, while complete 4800-sample blocks begin at each supplied interval start for medians/strict thresholds. Original voice step56/61 outputs have also been recovered:49 result objects and four traces are retained, not absent. Their 24 kHz default-mono/50 ms statistics remain different. In the new comparison FFmpeg default mono matches equal-power sum and is+3.0102998 dB over arithmetic mid in these windows; stereo power mean has no universal correction. None of this proves emotion, voice identity, physiology, music identity or micro-motion. The preceding−29.38/−29.4 and release−25.3 estimates were outside the four new windows and stay separately attributed.
 
 ##### Performance-institution consequence
 
@@ -2515,23 +2541,25 @@ This gives the ledger a second non-ranked institution to compare with Sunny Pass
 
 The result is a correction to any easy equation of community purpose with inclusion. Ren's `地域に根ざし` language can coexist with a policy ordinary-course students experience as exclusionary/broken-promise governance.
 
+Ordinary pupils have festival plans and substantive representation grievances. Protest signatures are underway; Sumire's recall/re-election idea is separate and unexecuted. Kanon's reason-seeking does not erase these purposes or establish a necessary survival rationale.
+
 ##### Relation to public-role performance
 
-S1E07's other public-role material provides useful contrast without becoming separate musical events. Sumire transfers `ギャラクシー`, promotion, and attention-generation into campaigning but loses decisively. Ren can perform the formal presidential register convincingly, yet that performance becomes acoustically discontinuous at the divisive policy hinge.
+Other public-role material offers contrast. Sumire carries branding/promotion into campaigning and loses after a penalty; uneven support does not isolate vote-margin cause or an unpenalized counterfactual. Ren's formal address is interrupted at the hinge. These outcomes do not rank every stage/governance capacity.
 
 Neither character supports a universal "performer charisma = leadership" model. Political legitimacy is its own domain.
 
 ##### Causal status and consequences
 
-**Causal status:** the **policy declaration enacts** an institutional state transition; the paired acoustic withdrawals **enact/represent the fracture in smooth public performance** at the point where general legitimacy becomes contested allocation. The sound does not cause the policy and does not identify Ren's emotion.
+**Causal status:** the **policy declaration enacts** future performance allocation. Pauses and reported mixed-energy/source-sound contrast can **represent** a delivery fracture; sound does not cause the policy or reveal a unique emotion. Recruitment/finance necessity remains unspoken.
 
 **Formal result:** no ranking; the speech establishes policy for a future school festival.  
 **Dramaturgical result:** inclusive continuity rhetoric is publicly separated from a course-prioritizing implementation, creating a legitimacy breach and a politically contested performance institution.
 
 **Claim transitions:**
 
-- **STRENGTHEN:** Ren possesses genuine formal public-speaking/institutional-performance competence.
-- **REVISE:** that competence is not frictionless; the decisive policy hinge produces a measurable break in public delivery/acoustic support.
+- **STRENGTHEN:** Ren sustains formal ceremonial speech; favorable administrative appraisals remain attributed to their speakers.
+- **REVISE:** formal language need not imply uninterrupted delivery. Broad performance and four new arithmetic-mid values are supported; the original implementation, unmeasured estimates and stronger temporal/physiological claims remain separately scoped.
 - **REJECT:** non-ranked performance institutions are automatically egalitarian or free of visibility hierarchy.
 - **REVISE:** `地域に根ざす` cannot be equated with Sunny Passion's inclusive community-performance practice; similar community vocabulary can support different institutional methods.
 - **PRESERVE:** `音楽科をメイン` means primary focus, not source-authorized total exclusion of the ordinary course.
@@ -2539,25 +2567,65 @@ Neither character supports a universal "performer charisma = leadership" model. 
 
 **Compact synthesis:**
 
-> Ren's inaugural address is S1E07's strongest sound-dramaturgy event. A polished speech about regional rootedness and uninterrupted school continuity almost loses its acoustic floor twice at `そのために…`, then regains energy when Ren finally announces a music-course-main school festival. The policy itself changes Yuigaoka's future performance field; the double withdrawal makes the transition from inclusive legitimacy language to contested hierarchy formally audible. S1E07 therefore adds a crucial institutional distinction to the ledger: a stage can be non-ranked and community-facing while still being politically unequal in who gets to represent the institution.
+> Ren's address makes a future non-ranked festival a contested performance institution. Continuity rhetoric reaches pauses/audience intervention/repetition before music-course-main policy. Existing AV supports delivery contrast and a new fixed arithmetic-mid check reproduces the four selected values; this does not measure a mental cause. The declaration changes allocation. Community-facing purpose can coexist with unequal representation, and the survival mechanism remains OPEN.
 
 ---
 
+#### Domestic memory and the house revisited — diagnostic presentation
+
+**Envelope/source:** opener29.29–95.22 with notice/OP entry, later memory near732, and the present-house encounter are separate contexts. Fresh A/F describe only their bounded excerpts; the later memory and full OP/ED keep earlier whole-event bases. **Source/listener:** nonverbal/object sounds belong to the depicted world where observed; the reported piano/string underscore has no identified on-screen instrumental performer or character listener. **Causal status:** presentation represents/diagnoses memory, ordinary attachment and changed domestic conditions; no score is shown to cause a character decision.
+
+The opener gives the audience child/dog play, red ball and shared album attention before the quartet knows the household. Fresh A reports piano figuration followed by dry foley/notice texture and abrupt pop-song entry, with no audible maternal words or identified bowed-string layer. Earlier visual evidence supplies moving lips. No maternal song, recoverable sentence, literal production mute or exact composition/onset is established.
+
+The covered room later changes the domestic context: empty-looking spaces, album pictures and a separate framed school-like group photo attract the visitors. Preserve tentative 「卒業写真かな」「結ヶ丘っぽい」「古くない」 rather than establishing a genealogy. Resemblance of rooms, albums, faces, clothing or buildings does not identify exact objects, named young people or a predecessor-school history.
+
+The full household context retains the attendant's offer, Ren's gratitude/refusal of unpaid labor, family/dog memory, discovery and duty statement. Fresh F reports piano joined by sustained strings across archive/care, score withdrawal around exposure/commotion and dry commands/initial disclosure before staged song entry. This supports pathos alongside restraint and ordinary reciprocal care; neither an anti-melodrama label nor a string swell establishes a hidden psychological mechanism.
+
+**Remaining precision/rivals:** the fresh A/F comparison argues against identical cue playback/verbatim phrase, not every transformed motivic or harmonic relationship. Exact key, meter, inner layers and boundaries remain OPEN. S3-AM separately measures mixed energy, not cue identity. The older reviewed flash result is a reporting floor plus99.5% exact zeros; fixed crash bin−15.09 differs from sliding maximum−14.79. Bursts do not settle bark/breath or scent motive. **Resulting function:** changed domestic space and score/dry contrasts join tenderness, comic exposure and information withholding without resolving genealogy or policy.
+
+#### Full OP — ensemble possibility as presentation
+
+**Envelope:** approximately80–175.76, notice through return to the present school day. **Significance:** diagnostic M2 presentation. **Performer/source/listener:** existing reports identify the ensemble song in OP presentation space; pictured formations/practice are not a plot-day source recording or an established in-world audience. Fresh A reaches only the opening fragment and does not newly inspect the whole OP. **Causal status:** represents/diagnoses collective possibility; enacts no joining or policy decision.
+
+Existing full-event reports describe ensemble/acappella-style entry expanding into the band song, five-person circular formation, practice/phone/classroom inserts and return to the present. Those internal phases keep performance, recording/rehearsal imagery and ordinary social possibility visible across the complete OP. Fine choreography, every beat/cut or layered singer is not inferred from camera focus or effective-sampling descriptions.
+Fresh A describes full-band accompaniment from its first reported sung word, while older whole-event accounts describe an acappella/voices-to-band opening. Its first-lyric clock drifts by about 3 s against current C430/C431. Retain the earlier transition as attributed reporting; the exact first-word instrumentation and preceding piano/foley boundary are not newly settled. This excerpt does not reopen or replace full OP coverage.
+
+Five pictured figures and collective address can contrast with quartet/Ren conflict. They do not make Ren a current member, settle the in-story group name, certify plot-day rehearsals or guarantee an accepted future. Preserve pleasure and rehearsal imagination alongside the knowledge boundary.
+**Resulting function:** the reported musical development, formations/practice images and ordinary inserts widen the audience's performance imagination while the episode's actual quartet/Ren disagreement remains unresolved. No guarantee of future membership follows.
+
+#### Full ED and lead-in — a featured Ren voice within distributed life
+
+**Envelope:** final admission/lead-in approximately1307.32–1415.998 through the complete ED before preview. **Significance:** diagnostic M2. **Performer/source/listener:** current credit names Ren and existing whole-event G/voice/music reports identify her featured singing across 14cues. The presentation is non-diegetic; no on-screen plot-day singer or character audience for the ED is established. Credit/listening do not certify isolated unlayered stems. Fresh F covers only its beginning. **Causal status:** formal representation/diagnosis, not enacted reconciliation or recruitment.
+
+**A. Scene-to-song lead-in:** fresh F separates a very quiet instrumental texture under financial/school speech, thickening across the mother's-school continuation, fuller rhythm around resolve/soft address, and vocal entry. This supplies useful staged construction. Its relative clocks drift against current phrases, so neither old first-source/rhythm alternatives nor new exact absolute onsets are certified. The current first sung Text remains C416's caption anchor, not a measured acoustic onset.
+
+**B. Voice with others' daily pictures:** reported Ren voice carries the opening/middle while individual daily/city images distribute attention. Ordinary movement, enjoyment and encounters are purposes, not only symptoms. Exact activity-to-character allocation is not certified from a secondary description or a camera-to-voice shortcut.
+
+**C. Ren picture and continued song:** stair/window/plant imagery brings featured voice and picture together around the determined refrain. Shared lyrics may resonate with stated resolve without becoming a newly written confession, hidden-longing proof or factual biography.
+
+**D. Collective scale and ending:** existing reports follow faces, shared dusk movement/configurations, seasons and joined-hands star closure through the complete song. Collective possibility and 「さあ一緒に飛ぼうよ」 can counterpoint solitary duty while policy conflict remains unresolved. No help acceptance, joining, reconciliation or changed governance follows merely from ED.
+
+**Accepted earlier comparison:** E2 is Kanon-credited; E3 Kanon/Keke-credited; E4 Sumire-credited with attributed lead/solo report. Accepted E6 distinguishes four credits and reported relay/collective entry from five pictured people and every possible vocal layer. These accepted excerpts are not fresh earlier AV. They contradict a generic E2–E3 duet / E4–E5 trio / E6 quartet ladder; E5 is not newly supplied. E7's Ren feature changes featured assignment, not a monotonic member-count law or diegetic center.
+
+**Causal/rival readings:** a solo feature may focus isolation, follow character-version convention and support formal counterpoint together. A hypothetical chorus need not automatically fake reconciliation. Shared words/images can matter emotionally without proving intention or outcome.
+**Resulting function:** a documented/reported Ren feature is held against distributed daily life and collective closure. Isolation, character-version convention and shared possibility can coexist without making shared lyrics autobiography or resolving the institutional breach.
+
+
 #### S1E07 claim transitions
 
-| Claim | Transition | Current V2.3 formulation |
+| Claim | Transition | Retained V2.3 model with current source limits |
 |---|---|---|
 | Chisato joining the quartet risks flattening her separate dance identity | **REJECT / STRENGTHEN** | S1E07 places her in the ordinary course while immediately preserving intensified dance-training authority; membership internalizes rather than erases specialization |
-| moving from the music course implies loss of artistic authority | **REJECT** | Chisato's demonstrated dance authority survives the course transfer and is exercised from inside the quartet |
+| Leaving the music course removes artistic authority | **REJECT** | future training directive and approved transfer coexist; completed rehearsal/equalized judgment is not inferred |
 | the S1E05 `自分たちで` problem is solved because Chisato is now a member | **OPEN / REVISE** | externality is solved organizationally, but distribution of choreographic judgment remains unproven; dependence can become internal rather than disappear |
 | performer/show-business charisma generalizes into governance legitimacy | **REJECT** | Sumire can transfer showmanship into campaigning but not automatically into political trust; this does not invalidate stage competence |
-| Ren's formal public register implies uninterrupted composure | **REVISE** | her inaugural delivery has two source-measured low-energy stalls exactly where continuity rhetoric becomes course-prioritizing policy |
+| Formal register implies uninterrupted composure | **REVISE** | source words/existing AV support interruption; four selected values now reproduced by explicit arithmetic-mid S3-AM, without mental-cause or whole-legacy-audit proof |
 | non-ranked/community performance is inherently inclusive | **REJECT** | the island live is community-integrative, while the school festival is non-ranked yet representation is politically allocated through course hierarchy |
 | `地域に根ざす` proves Ren shares Sunny Passion's exact community-performance ideology | **REJECT / OPEN** | community-rooted vocabulary is shared at a broad level, but institutional methods diverge and Ren's causal survival model remains unresolved |
 
 #### Cross-ledger write decision
 
-No rewrite of the four character/model ledgers is required. The canonical S1E07 V2.2 pass already records Chisato's ordinary-course transfer/internal dance-specialist role, Sumire's non-catastrophic electoral defeat, Ren's public-speech rupture, the music-course-main festival policy, and the broader school-survival/inheritance state. V2.3 adds the **performance-form mechanism**: Chisato's expertise is shown to survive both membership and course-status change, while Ren's institutional contradiction becomes a directly measurable sound event and the school festival enters the longitudinal performance-institution model as non-ranked but politically contested. The frozen Season-1 checkpoint remains untouched.
+**Historical V2.3 decision retained:** that backfill made a music-only addition and left the frozen Season-1 checkpoint untouched. Current reconciliation separately refines the four character/model homes and adds source-labeled opener/OP/ED accounts, retaining both named events, complete interiors and institutional model. Historical completion does not close new exact AM/arrangement questions.
 
 #### Open musical/performance questions after S1E07
 
@@ -2570,7 +2638,7 @@ No rewrite of the four character/model ledgers is required. The canonical S1E07 
 
 #### Episode backfill synthesis
 
-> **S1E07 deliberately contains no new insert song; its V2.3 value lies in showing what performance becomes when it enters ordinary group structure and institutional politics. Chisato's move into the ordinary course does not reduce her artistic authority: she immediately intensifies dance training and becomes a member-internal specialist, separating demonstrated expertise from music-course prestige while leaving choreographic distribution open. Ren's inaugural address then turns governance into sound dramaturgy. Her polished promise to root Yuigaoka in the region and keep it alive fractures twice at `そのために…` before the music-course-main festival policy is released. That policy establishes a second non-ranked performance institution whose representational hierarchy is politically contested. The episode therefore adds two durable distinctions to the longitudinal model: shared membership need not flatten specialist authority, and non-competitive/community-facing performance need not be institutionally egalitarian.**
+> **Existing whole-program AV reports no new school-idol insert comparable to earlier songs, not deliberate absence of all vocal performance. Current retrospective re-audit retains differentiated expertise, contested representation and the complete named musical interiors. Four selected mixed-mid values are newly reproduced; fresh bounded auditory reporting adds six contextual cue sequences without exact onset/key inflation. Opener/return and full OP/featured-Ren ED preserve ordinary life, memory and collective possibility without genealogy, literal lyrical biography or completed reconciliation.**
 
 
 
