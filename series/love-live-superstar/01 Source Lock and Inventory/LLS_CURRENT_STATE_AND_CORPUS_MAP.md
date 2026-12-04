@@ -18,16 +18,16 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
-  next_permitted_operation: AUDIT_S1E05
+  next_permitted_operation: AUDIT_S1E07
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: S1E01
   terminal_boundary: S3E12
-  committed_high_water_mark: S1E04
-  next_candidate_operation: AUDIT_S1E05
+  committed_high_water_mark: S1E06
+  next_candidate_operation: AUDIT_S1E07
   checkpoint_publication: pending_at_authoring
-  next_reading_gate: verified_S1E04_checkpoint_required
+  next_reading_gate: verified_S1E06_checkpoint_required
   confirmation_between_units: false
   run_state: active
 independent_av_run:
@@ -45,7 +45,7 @@ independent_av_run:
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-Current phase: **Owner-authorized GPT audit/reconciliation `LLS-GPT-AUDIT-REC-01` has accepted through S1E04: 4/32 historical audits and 4/36 reconciliations.** The current episode preserves independent GPT freezes, whole existing-G review, bounded targeted investigation and actual five-home readback. Its principal received all824 current images in ordered overviews and40 distinct native details before comparison; completed G remains the attributed hearing/continuous-event witness. A separately frozen source-only Neon OP return supplies a specific remaining musical-form gap after G review, with timing/allocation limits. S1E01-S1E03 are merged through PRs #761, #763 and #773 with successful final-head/main audits. S1E04 is the next checked episode publication; verify that final head before opening fresh S1E05 contexts while PR review/merge remain pending. See the [execution receipt](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md).
+Current phase: **Owner-authorized GPT audit/reconciliation `LLS-GPT-AUDIT-REC-01` has accepted through S1E06:6/32 historical audits and6/36 reconciliations.** S1E06 covers all401 Dialogue/5 Comments and854 images in36 overviews, with75 principal native details; independent specialist/critic and final GPT freezes preceded whole G/support review. All16 bounded contexts and three attributed dialogue corrections are accepted. A subsequent bounded neutral audio route leaves exact song names OPEN while retaining whole-performance analysis. All60 records and5 current scopes preserve actual owners and source limits. S1E01-S1E05 are merged through PRs #761,#763,#773,#779,#782 with successful final-head/main audits. S1E06 publication/exact-head checks are separate; begin fresh S1E07 only from its checked commit and verified head while review/merge remain pending. See the [execution receipt](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md).
 
 Preserved independent-lane closure: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN (`S1E01–S3E12`, 36/36 independent episode units, Season 1–3 independent checkpoints, and full S1–S3 independent retrospective synthesis all frozen in the `draft_noncurrent` lane prior to any cross-run V2 comparison). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
 
@@ -181,7 +181,7 @@ The recoverable first-pass transcript-derived corpus is preserved under:
 
 ## Next operations and limits
 
-0. **Current checkpoint: S1E04; next operation: AUDIT_S1E05 after the checked episode commit and verified branch head.** The [accepted S1E04 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E04_GPT_AUDIT_RECONCILIATION_V2_4.md) supplies a coherent whole-episode account,51 source-specific transitions and all15 bounded verification outcomes. All five E4 receiving scopes are applied and read back; music01–04 and historical rows remain, with05–11 now current. Exact prior-target checking keeps overinference, ambiguous wording and audit self-corrections separate from literal source errors. Commit/push this checked episode to the relevant open series PR, verify its actual final head, and begin fresh S1E05 contexts while review/merge remain pending. Continue episode checkpoints through S3E12 and required season checkpoints/syntheses; the six S3E03-S3E08 backfills and S3E09 hold audit remain ahead. No supplemental materials or new full-series package are opened.
+0. **Current checkpoint:S1E06; next operation:AUDIT_S1E07 after the checked episode commit and verified branch head.** The [accepted S1E06 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md) supplies the whole-unit account,60 source-specific records and16 bounded context outcomes. All5 receiving scopes carry the accepted corrections and exact singer OPEN; stable IDs, prior claims/obligations and frozen history remain. Commit/push this checked episode, verify its actual final head, then begin fresh S1E07 contexts while review/merge remain pending. Continue through S3E12 with required season checkpoints/deltas/synthesis; six S3E03-S3E08 backfills and the S3E09 hold audit remain ahead. Supplemental materials and a new full-series package remain unopened.
 
 1. **Current active independent-lane operation: `NONE` (`LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN across `S1E01–S3E12`, high-water mark `S3E12`).** Substantive pilot [LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md) and all subsequent episode units through `S3E12` (36/36), together with the Season 1–3 independent checkpoints and the full S1–S3 independent retrospective synthesis [LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md](../04%20Retrospective%20Music%20and%20Performance/Independent%20AV%20V2.4/LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md), passed full blind freeze, specialist integration, adversarial critical source verification, and readback under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) and [AV evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md), establishing the complete frozen independent baseline ready for future governed cross-run V2 comparison.
 2. **Next existing-lane analytical candidate: S3E03 musical-dramaturgy backfill.** The remaining backfill is S3E03–S3E08, in order, using already admitted evidence and each historical episode's original prospective horizon. Continue only within the recovered execution scope; record later significance separately. The new prospective gate does not invalidate historical readings or bar scoped correction/backfill within the admitted corpus.

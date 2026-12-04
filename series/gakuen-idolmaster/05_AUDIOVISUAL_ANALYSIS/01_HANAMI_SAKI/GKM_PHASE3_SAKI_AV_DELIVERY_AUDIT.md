@@ -4,7 +4,11 @@ project: "Gakuen Idolmaster / 学園アイドルマスター"
 document_type: "delivery validation report"
 version: "1.0"
 created: "2026-08-14"
-status: "passed"
+status: canonical
+authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: passed"
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 ---
 
 # DELIVERY AUDIT

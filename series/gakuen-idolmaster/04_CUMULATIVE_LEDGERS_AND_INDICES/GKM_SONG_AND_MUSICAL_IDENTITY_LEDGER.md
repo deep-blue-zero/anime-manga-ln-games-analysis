@@ -310,6 +310,7 @@ Governing specialist: `GKM_UME_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md` — Dr
 | common-song solos | tests whether crown identity survives less bespoke repertoire | official S2 metadata | P1 selective |
 | `ハッピーミルフィーユ` | seasonal/ordinary/romantic register breadth | CIDOL 003 + official S2 metadata | P1 |
 | `ガラクタロード [十王星南 Solo Ver.]` | confirmed future audio artifact; H.I.F memorial identity | official S2 metadata | deferred 2026-08-26; commu/3DMV existence separate |
+| *Cosmetic* | Juo Sena’s birthday commemorative solo, digital release December 7, 2024 | [Verified song and singer credits](GKM_OFFICIAL_PARATEXT_AND_CREATOR_COMMENTARY_REGISTER.md#cosmetic-official-work-and-video-credit--2026-12-03). An official link to episode 020 remains open. | [257 s credited full-length audio](https://www.youtube.com/watch?v=-F2atEfFnF0) · [156 s official Game Size lyric video](https://www.youtube.com/watch?v=gS63yuCmW50) · [SRC-0380 program and edition limits](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03) |
 
 **Provisional sonic thesis:** not yet authorized. Text supports a dramatic progression from private ambition to institutional chant to exposed/reborn self, but arrangement, vocal timbre, choreography, and camera must determine whether this is musically realized or merely narratively stated.
 

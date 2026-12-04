@@ -321,37 +321,43 @@ Later principal POST_G_STAGE3 native details directly show Chisato and Keke smil
 
 ## S1E05 boundary
 
+Current formulations follow the [S1E05 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E05_GPT_AUDIT_RECONCILIATION_V2_4.md) (2026-12-03). Direct Japanese/still evidence and attributed existing AV reports retain the channel and uncertainty limits recorded there.
+
 ### Arashi Chisato @ S1E05
 
-- **Stated/enacted priority:** receives an invitation to represent Yuigaoka in a metropolitan summer dance competition, takes time to consider it, and chooses a summer path separate from Kanon/Keke/Sumire.
-- **Autonomy:** `夏休みは別行動をとろうと思うんだ` is a deliberate separation of activity, not rejection of the relationship or of school idols.
-- **Support structure:** leaves the trio a training menu/choreography rather than making her continued physical presence a condition of their progress.
-- **External diagnosis of role:** Sunny Passion identifies the trio's dance as dependent on Chisato: they trust and rely on her enough that `自分たちで動いていく力強さ` has not yet fully emerged.
-- **Self-description pressure:** Chisato's modest `私はお手伝いで` understates how structurally important her expertise currently is to the group.
+- **Stated/enacted priority:** is already pursuing solo dance practice when invited to represent Yuigaoka in a metropolitan summer competition, takes time to consider it, and later chooses summer activity separate from Kanon/Keke/Sumire. Her dance desire and opportunity precede Sunny Passion's critique.
+- **Autonomy:** `夏休みは別行動をとろうと思うんだ` states her intended separate activity. Continued choreography support and renewed dance practice do not support treating it as a rejection of her friends; her complete reasons remain open.
+- **Support structure:** leaves an authored training menu/choreography for the trio. These are supplied resources; successful teaching, execution and reduced reliance are not yet shown.
+- **External diagnosis of role:** she actively follows Sunny Passion to ask whether the group can win. The pair praise singing/cohesion and describe insufficient self-propelled dance associated with reliance on her. This is their consequential, situated assessment; the trio are not shown receiving this private assessment or an explicit relay.
+- **Self-description pressure:** `はい 私はお手伝いで` accurately describes her current nonmember helping role in modest language. That formal label coexists with authorship and substantial technical contribution; it does not establish false modesty, low importance or absence of her own ambition.
 - **Childhood self-authorship:** after being moved by Kanon's singing, Chisato says she wants to become able to do what Kanon cannot and to find something she herself can love and become absorbed in; dance becomes that pursuit.
 - **Reciprocal formation:** Kanon says Chisato's presence helped her continue trying rather than abandon singing. The relationship is mutually formative without collapsing their goals into one path.
-- **Unresolved:** dance-competition outcome; whether support-by-handoff succeeds; whether she joins the school-idol group; whether dependence on her actually decreases.
-- **High-value evidence:** `00:44.54–01:09.90`; `10:56–12:05`; `12:18–13:03`; `21:06–22:02`.
+- **Own response to unequal access:** after Kanon's refusal of a course-status favor, Chisato herself says `同じ学校なのに` (C069/E0074, physical ASS107, 04:59.63–05:00.96). She is a speaking participant in this discussion, not simply a silent bearer of music-course privilege.
+- **Closing pursuit and private stake:** fixes her hair, says `よし`, handles a generic `Track 1 / no name` player and resumes solo dance. A partly hidden school-related paper shows full `退` and a partly exposed next glyph compatible with `学`, strongly suggesting withdrawal-related paperwork. Its full title/body, condition, signature, filing, motive and outcome remain unshown. Matching two-color ornaments connect memory and present without proving physical object identity.
+- **Featured voice:** the ED visibly credits Chisato; existing G reports her featured singing and the practice-to-ED formal transition. These are attributed AV findings, not current GPT hearing or proof of a literal phone file, membership decision or private wager.
+- **Unresolved:** dance-competition outcome; whether support-by-handoff succeeds; whether she joins the school-idol group; whether reliance on her actually decreases; the paper's use/conditions and her complete reasons. No compulsory solo victory or proof-before-membership rule is established.
+- **High-value evidence:** `00:31–01:09.90`; C069 `04:59.63–05:00.96`; `10:56–12:05`; `12:18–13:03`; `21:06–22:14`; ED `22:15–23:35` (credit/attributed AV distinct).
 - **Confidence:** high.
 
 ### Shibuya Kanon @ S1E05
 
-- **Fairness constraint:** refuses to exploit Chisato's music-course access to secure an air-conditioned practice room because it would be unfair to other ordinary-course students: `他の普通科の子に悪いよ / 同じ学校なのに`.
-- **School-idol identity:** immediately accepts Sunny Passion's island live and says `私たち 今歌える場所があったら どんどん歌いたい`; Sunny Passion responds that she feels like a `根っからのスクールアイドル`.
-- **Creative state:** becomes blocked when trying to write about Chisato because she cannot easily classify Chisato's role (`一緒にやっているわけでもないし / コーチでもないし`).
-- **Instrumental temptation plus autonomy brake:** acknowledges that recruiting Chisato would help the group get results, including results Kanon wants partly for Keke, but childhood memory re-centers Chisato's independently chosen dance trajectory.
+- **Fairness constraint:** rejects using Chisato's course status as a favor because it would disadvantage other ordinary-course students: `他の普通科の子に悪いよ`; `よくない気がする` (C065–C068). The following `同じ学校なのに` is Chisato's own response, C069, not an additional Kanon quotation.
+- **School-idol identity:** checks Chisato before politely accepting Sunny Passion's island live and explains `私たち 今歌える場所があったら どんどん歌いたい`. Existing G reports Chisato's brief surprise, `うん` and nod between C133's check and Kanon's C134–C135 acceptance; the ASS omits that reply. The visitors call Kanon a `根っからのスクールアイドル`; this is their characterization alongside her clear desire to sing.
+- **Creative state:** persists with her bodily inspiration habit while trying to write about everyone and Chisato. Music/choreography are available, but the words and Chisato's role remain difficult to name (`一緒にやっているわけでもないし / コーチでもないし`). This does not erase Chisato's earlier coaching or show a finished lyric. Kanon supplies the first-person lyric plan; Sumire presses the memorization deadline.
+- **Instrumental temptation plus autonomy brake:** admits that recruiting Chisato would help results, including results wanted `可可ちゃんのためにも`—also/partly for Keke. Childhood memory makes Chisato's independently chosen dance important to that discussion. Respect and gratitude are supported; entitlement is a possible risk, not an observed offense. Asking present Chisato, or membership alongside continued dance, remains an open alternative.
 - **Relational understanding:** recognizes Chisato not merely as helper but as someone whose own pursuit both grew from and sustained Kanon's musical life.
-- **Stable vulnerability:** fear of heights remains available in an otherwise increasingly confident school-idol state; role growth has not flattened ordinary fears.
+- **Episode-local vulnerability and pleasure:** dislikes heights when others press her center role into setting a diving example. Café work, lyric-making, food, the sea and wanting Chisato to see the stars remain ordinary purposes and attachments alongside leadership; broader fear stability is not newly established here.
 - **Unresolved:** whether she asks Chisato to join; how the lyric resolves; whether she can help the trio internalize dance agency without depending on Chisato.
 - **High-value evidence:** `04:34–05:05`; `07:10–08:13`; `14:35–15:28`; `20:15–21:44`.
 - **Confidence:** high.
 
 ### Tang Keke @ S1E05
 
-- **School-idol/fandom desire:** Sunny Passion proximity produces extreme excitement and repeated self-neglect: she loses sleep, collapses in heat, becomes seasick, and still tries to prioritize training/participation.
-- **Relational address:** bare `かのん` remains stable, strengthening the S1E04 uptake finding.
-- **Recruitment logic:** proposes inviting Chisato because the group would become stronger with her; this is sincere group optimization but risks treating Chisato primarily as a missing capability.
+- **School-idol/fandom desire:** early entry/practice urgency leads her to insist on rooftop practice before Sunny Passion arrive, with immediate bodily difficulty. Later she explicitly attributes lost sleep to excitement about seeing the pair again and still tries to practice while seasick. Her delight and commitment remain positive; these distinct contexts do not prove a single fandom cause for every collapse or a physiological diagnosis. At the duo demonstration she holds a framed image and penlights, cries with joy and says `幸せすぎマス`; fandom is also an enjoyed relationship to performance.
+- **Relational address:** ordinary bare `かのん` continues in E5. Accepted prior context places local uptake in E3 and ordinary continuation in E4; this is not a first-E4 or permanent future rule.
+- **Recruitment logic:** after Kanon struggles to name Chisato's role, proposes inviting her because she believes the group would become better with her. The private Sunny Passion critique is not shown reaching Keke or the trio by direct receipt or explicit relay. Her proposal expresses a positive wish to work together; whether usefulness crowds out Chisato's independent goal remains an open risk.
 - **Hyperbolic commitment register:** repeatedly frames obligations through `この命に代えましても…`, prompting companions to tell her not to stake her life on everything.
+- **Courtesy alongside fandom:** Keke presents the hosts' gift with `これ ささやかなものですが`; Sumire notices her thoughtfulness. This ordinary etiquette and her listening/direct question on the beach complement her fan excitement rather than disappearing behind it.
 - **Low-stakes personal detail:** says she cannot sleep without a wall on her left; useful simulation texture but currently low-confidence as a stable broader rule.
 - **Family/cultural detail:** says her mother taught her thumb wrestling; insufficient evidence for larger family inference.
 - **Unresolved:** whether she can moderate excitement-driven self-neglect; how she reacts if Chisato's independent goal conflicts with group optimization.
@@ -359,25 +365,27 @@ Later principal POST_G_STAGE3 native details directly show Chisato and Keke smil
 
 ### Heanna Sumire @ S1E05
 
-- **Group-role consolidation:** now functions as an internal member whose show-business experience can partly replace the external dance support previously supplied by Chisato.
-- **Practical competence:** takes responsibility for drilling the trio in dance after Chisato's handoff (`後は任せなさい`).
-- **Care mode:** responds to Keke's repeated physical overextension with irritated but concrete caretaking (`いいから あんたは水飲みなさい`).
-- **Social competence:** brings a formal gift to Sunny Passion (`これ ささやかなものですが`), prompting Keke to notice her attentiveness to detail.
-- **Low-threat rivalry/play:** bed placement and thumb-wrestling conflict with Keke show that antagonistic energy can now exist without threatening group membership; Sumire uses a trick and reframes it as show-business vigilance.
-- **Persistence without center:** remains fully engaged despite not becoming center, strengthening the S1E04 conclusion that belonging no longer requires immediate guaranteed centrality.
+- **Group-role consolidation:** participates as an internal member and potential source of dance instruction after Chisato's handoff. Her experience is a possible resource; effective replacement of Chisato's support or acquired group independence is not yet demonstrated.
+- **Practical competence:** volunteers to drill the others using show-business experience (`後は任せなさい`). Her earlier heat judgment, shrine resource and willingness to learn from the admired pair are enacted contributions distinct from the unshown teaching outcome. Her `すごい / スクールアイドルってこんなにレベル高いの` voices local admiration of the duo without proving every professional distinction permanently abandoned.
+- **Care mode:** combines irritated language with concrete help: fan duty, post-run water (`いいから あんたは水飲みなさい`) and attention to seasick Keke. Kanon separately brings the ship's water. Existing G reports Sumire's small smile/`ふふっ` at sleeping Keke; it supports local warmth without proving that every irritation hides only affection.
+- **Social competence:** recognizes Keke's gift etiquette (`あんた 意外とそういうところ細かいわよね`); the gift and modest formula belong to Keke, not Sumire.
+- **Low-threat rivalry/play:** enjoys style, holiday presentation and winning. During the bed/thumb contest she uses a close distraction, counts and claims victory through show-business language; shared lodging and an improvised omikuji-box wall follow. Fine ear/breath/kiss-feint accounts differ, so no exact contact or romantic intention is assumed. Care, actual irritation and self-interest may coexist.
+- **Persistence without center:** remains engaged in the group's work and social life without being center. This episode-specific counterevidence to an automatic exit preserves center desire and the OPEN question of behavior under greater stakes.
 - **Unresolved:** whether her instructional role persists; whether Keke/Sumire friction remains affiliative under higher stakes.
 - **Confidence:** high.
 
 ### Sunny Passion @ S1E05
 
 - **Role:** simultaneously admired rival, technical benchmark, mentor, host, and community performer.
-- **Diagnostic stance:** praises the trio's singing/cohesion while identifying dance as insufficiently self-propelled because of dependence on Chisato.
+- **Diagnostic stance:** praises singing/cohesion and Chisato's menu, then gives Chisato a private, situated assessment of insufficient self-propelled dance associated with reliance on her. Their demonstration lends weight to their expertise without proving the diagnosis causally complete or external choreography incompatible with agency.
 - **Competitive ethics:** willingly gives useful advice to potential rivals rather than hoarding expertise.
-- **Performance theory:** distinguishes the island live from Love Live ranking; purpose is to energize/support the island community rather than determine a winner.
+- **Performance theory and hospitality:** distinguishes the island live from Love Live ranking; the stated purpose is to enliven the home community. They also want the visitors to relax and enjoy the island before practice. Their skill, hosting, play and local attachment have positive value beyond repairing the trio.
 - **Model limit:** individual member voice/personality differentiation remains too thin for high-confidence simulation.
 - **Confidence:** high for collective role/function; low for individualized models.
 
 ## S1E06 boundary
+
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
 
 ### Arashi Chisato @ S1E06
 
@@ -385,13 +393,15 @@ Later principal POST_G_STAGE3 native details directly show Chisato and Keke smil
 - **Hidden failure contingency:** had prepared a `退学届`; tells Ren `大会で優勝できなかったら ここをやめるつもり`.
 - **Underlying motive:** if she cannot become capable enough to help Kanon, continuing dance at Yuigaoka feels meaningless to her (`かのんちゃんの力になれないから`).
 - **Relational target:** wants to become someone able to stand beside Kanon (`かのんちゃんの横に立てる人`).
-- **Self-imposed qualification rule:** must independently do something Kanon cannot do, produce results `一人で`, and become confident `自分` before permitting herself to do something together with Kanon.
+- **Self-imposed qualification rule:** must independently do something Kanon cannot, produce results `一人で`, and become confident `自分` before permitting herself joint activity with Kanon. This does not mean ending ordinary contact: Chisato initiates the displayed incoming moon message and reads/evaluates Kanon's lyric draft while apart.
 - **Self-conception under stress:** interprets relief at Kanon's presence as evidence of failure/weakness (`やっぱりダメだな`; `悪いのは弱い私`). This remains character self-judgment, not series fact.
-- **Relationship revision:** Kanon supplies direct evidence that Chisato's effort/vow helped Kanon continue singing; the protector/debtor model becomes incomplete because influence is reciprocal.
-- **Institutional action after victory:** files a `転科届` whose stated reason is `スクールアイドル活動に専念したいため`; destination course is not canonically specified from the retained frame.
+- **Relationship revision:** Kanon gives a concrete account of Chisato's effort/vow helping her continue singing. This is strong narrative testimony of reciprocal influence, not an exclusive measured cause or proof of identical capacities; the one-way protector/debtor model is incomplete.
+- **Institutional choice after victory:** a completed `転科届`, giving `スクールアイドル活動に専念したいため` as its reason, is shown with the win notice; the following chairwoman/papers image supports presentation/receipt for consideration. Approval, effective enrollment/date and destination-course assignment remain unestablished.
 - **Group state:** performs on the island as the fourth school-idol performer; current evidence supports functional quartet participation.
-- **Important non-conclusion:** victory satisfied Chisato's own threshold but does not prove winning was ethically necessary for belonging or usefulness.
-- **High-value evidence:** childhood `守るから` / `助けられるようになりたい`; `退学届` frame ~06:18; `12:56–15:50` Ren disclosure; `17:16–18:57` Kanon confrontation/reciprocity; `19:26` victory + `転科届`; final quartet performance.
+- **Important non-conclusion:** victory satisfies Chisato's announced threshold without proving winning ethically necessary for belonging, that reassurance caused the win, or what she would have done after losing.
+- **Situated self-description:** Chisato says `こう見えて 私 負けず嫌いなんだ` (C313); this supports her competitive desire here, not a universal refusal of loss.
+- **Dream before the live:** Chisato tells Kanon `ずっと夢見ていた気がする / こういう日が来ることを`. Preserve the reflective, under-specified fulfillment; it is not an exact childhood quartet plan.
+- **High-value evidence:** childhood `守るから` / `助けられるようになりたい`; withdrawal form ~06:18; Ren disclosure12:56-15:50; incoming Chisato moon F000530 at 599.891s; lyric F000542 at 617.534s; pre-result reciprocity17:16-18:57; winner/request F000995/F000999/F001000 followed by recipient F001003 at 1169.668s; backstage C342-C343; quartet act.
 - **Confidence:** high.
 
 ### Shibuya Kanon @ S1E06
@@ -400,27 +410,27 @@ Later principal POST_G_STAGE3 native details directly show Chisato and Keke smil
 - **Intrinsic-motive status:** accepts that loving singing can itself justify school-idol participation, but her `今はそう思うようにしています` remains consciously provisional/self-regulatory rather than fully settled doctrine.
 - **Relational perception:** notices something wrong in Chisato's phone behavior and travels to the competition while explicitly acknowledging possible misreading (`勘違いかもしれないけど`).
 - **Support mode:** approaches Chisato with specific respect (`いつもちぃちゃんのこと尊敬してる`) rather than immediately recruiting or directing her.
-- **New relational capacity:** identifies mutual causal formation—Chisato's childhood resolve helped Kanon persist in singing—and counters one-way debt through `じゃあ 2人一緒だね` / `お互いがお互いを見て`.
-- **Dream articulation:** before the four-person island live says `ずっと夢見ていた気がする / こういう日が来ることを`; treat as long-felt relational fulfillment, not proof of an exact childhood quartet plan.
+- **Relational response:** admits her own reliance and recounts Chisato's childhood resolve helping sustain her singing; `じゃあ 2人一緒だね` / `お互いがお互いを見て` challenges one-way debt without establishing perfect equality of skills, needs or knowledge.
+- **Creative work and pre-live response:** writes this lyric herself while acknowledging occasional co-writing with Keke (`今回は私が`); shares it for Chisato to read. Before the live Kanon reassures Chisato with `大丈夫` and receives Chisato's dream statement; the dream is not a Kanon state quotation.
 - **Group state:** performs in a four-person formation including Chisato.
-- **Unresolved:** whether `みんなのため` becomes stable/additive or another usefulness condition; whether Kanon recognizes the parallel between Chisato's debt logic and her own S1E03 burden logic.
+- **Unresolved:** whether `みんなのため` remains flexible alongside intrinsic pleasure or becomes another usefulness condition. Earlier burden/entitlement comparisons remain attributed OPEN questions; this episode does not establish recognition of a prior parallel.
 - **Confidence:** high.
 
 ### Tang Keke @ S1E06
 
-- **Embodied limitation:** Sunny Passion proximity/training motivation again exceeds sensible body management; S1E05's fandom-overdrive rule remains active.
-- **Reciprocity style:** after Sumire rescues dinner, creates useful performance-related material/setup overnight and frames it as repaying the debt (`夕食の借り` / `ザ・チャラ デス`).
+- **Embodied limitation and pleasure:** fandom/training enthusiasm exceeds her displayed stamina; the hosts' performance draws an eager response. Preserve both her real enjoyment and bodily limit rather than treating enthusiasm as sustainable capacity. Earlier fandom-rule continuity remains inherited context.
+- **Hospitality, truth and reciprocity:** attempts Shanghai dishes as thanks, identifies a timing error, and refuses credit for food Sumire cooked. Later claims overnight stage-production work and explicitly frames it as repaying `夕食の借り` / `ザ・チャラ デス`; this is a bounded account, not a timeless aversion to owing.
 - **Self-directed capacity:** contributes meaningful work during Chisato's absence; Sunny Passion is surprised by what was produced in one night.
-- **Relationship state with Sumire:** irritation/competition and reciprocal practical dependence coexist without threatening group membership.
+- **Relationship with Sumire:** practical care and collaboration coexist with competitive irritation and an actual disagreement over truthful credit versus face-management. The hosts' closeness comment does not settle either recipient's feelings.
 - **Model limit:** this does not establish independent dance choreography competence.
 - **Confidence:** high locally.
 
 ### Heanna Sumire @ S1E06
 
-- **Internal capability:** continues supplying practical/show-business competence while Chisato is absent; helps sustain training and group logistics.
+- **Practical contribution:** supplies observed cooking/care and participates in preparation while Chisato is absent. This supports continued operational work, not demonstrated successful teaching or independent final choreography.
 - **Care mode:** Keke's repeated overextension continues to activate irritated caretaking rather than rejection.
-- **Domestic/practical competence:** takes over cooking after Keke's failure; remains composed about competence as part of show-business professionalism.
-- **Relationship state:** Keke/Sumire antagonism is increasingly compatible with bounded debts, repayment, and reliable collaboration.
+- **Domestic/professional competence:** takes over the failed dinner and redirects praise toward island ingredients and Keke's home cuisine. Her instruction to keep a confident public face is contested by Keke's objection to unearned credit; care and public-face control can coexist.
+- **Relationship state:** the local debt/repayment exchange supports collaboration without making every clash affectionate or proving a stable pure-care motive.
 - **Group state:** participates in the final four-person performance with Kanon, Keke, and Chisato.
 - **Confidence:** high.
 
@@ -429,7 +439,7 @@ Later principal POST_G_STAGE3 native details directly show Chisato and Keke smil
 - **New interpersonal mode:** notices Chisato's separate action, shows concern, accidentally sees the `退学届`, apologizes/hesitates, and asks why rather than immediately governing the situation.
 - **Listening capacity:** receives Chisato's extended autobiography/decision logic without turning it into a prestige lecture or formal prohibition.
 - **Diagnostic question:** asks what Chisato will do if she gets the dance result, allowing Chisato's own future choice to remain central.
-- **Register:** formal/polite style remains, but pragmatic function shifts from gatekeeping to personal concern.
+- **Skill and register:** reports former figure-skating experience, practices dance and exchanges praise with Chisato. `わたくし`, honorifics and formal courtesy coexist with hesitant personal concern; this local function is not a global conversion of her school-idol position.
 - **Not established:** that this concern reverses Ren's school-idol opposition.
 - **Confidence:** high for episode-local behavior.
 

@@ -7,7 +7,11 @@ phase: "3 — Character-Core Readings / Audiovisual Baseline"
 character: "Hanami Saki / 花海咲季"
 source_lock: "GAKUMAS V2 Source Lock 1.0 + Saki AV registry 2026-08-14"
 created: "2026-08-14"
-status: "canonical completed Saki AV tranche report; Phase 3 remains open for other idols"
+status: canonical
+authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: canonical completed Saki AV tranche report; Phase 3 remains open for other idols"
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 ---
 
 # PHASE 3 — SAKI AUDIOVISUAL BASELINE COMPLETION REPORT

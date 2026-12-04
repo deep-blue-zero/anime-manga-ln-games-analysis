@@ -1598,6 +1598,140 @@ These six questions are prospective models, not missing current-source proof or 
 
 ### S1E05 - `パッションアイランド`
 
+#### Current GPT audit and reconciliation (V2.4)
+
+This annotation supplements the dated V2.3 entry and [episode reconciliation addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E05_GPT_AUDIT_RECONCILIATION_V2_4.md). Earlier status and decisions remain history. Current picture/text findings and attributed existing AV findings have different scopes: the GPT audit did not hear the episode or receive continuous AV. Existing source-bearing reports and their recovered deliveries/review returns supply the sonic detail below; neither successful delivery nor a published COMPLETE label guarantees its truth. Disputed details are qualified at the point of use.
+
+The episode distinguishes personal practice, demonstrated expertise, portable help, active but unfinished writing, public hospitality and a featured ending voice. These can matter without a new outlook, irreversible plot change or a completed autonomous skill. Musical significance, sonic evidence, causal effect and diegetic status remain separate fields.
+
+##### Current event screen
+
+| Unit | Retained significance | Concrete work |
+|---|---|---|
+| LLS-MD-S1E05-04: opening/final Chisato solo work | Bounded M3 personal performance demonstration; institutional offer itself M1 context | Chisato practices before the visitors' diagnosis and continues after separation; the final private paper complicates the ongoing work without explaining it. |
+| LLS-MD-S1E05-05: complete opening theme | M2 presentation of collective aspiration and making | Whole voice/section and picture development relates finished spectacle to separate people, labor and companionship; no achieved body membership inferred. |
+| LLS-MD-S1E05-01: Sunny Passion demonstration/reception | Bounded M3 expertise enacted and legitimized | Whole brief duo phrase and paired form return from costume/light presentation to casual shrine practice; observers respond differently. |
+| LLS-MD-S1E05-02: private assessment, separation, resources and volunteering | M3 organizational redistribution; isolated assessment M2 | A situated judgment becomes consequential alongside a preexisting contest; authored resources and volunteered responsibility actually change availability, not proven learned independence. |
+| LLS-MD-S1E05-06: ship/island ordinary contexts | M1–M2 local/public life and perspective | Welcome/play sound, physical water/wind, environmental night scenes and shared pleasure carry their own purposes; not every cue is a training mechanism. |
+| LLS-MD-S1E05-03: both lyric-writing encounters | M2 active relational/creative work | Available music/choreography and unfinished language coexist; body habit, dialogue, memory and renewed attempt do work without a finished song. |
+| LLS-MD-S1E05-07: complete final preparation-to-ending unit | Bounded M3 featured production voice; thematic interpretation remains bounded | Preparation, tap-associated band lead-in, dance/paper, acoustic vocal entry, later instrumental expansion and final refrain foreground Chisato without resolving the paper or membership. |
+
+Incidental recap, transition and comic cues may remain M0/M1 context. The screen does not require an event per frame or a fixed number of M3 entries.
+
+##### LLS-MD-S1E05-04 — Personal dance before and after the group problem
+
+**Envelope:** approximately00:31–01:10.5 and21:56–22:15, with the last passage connected to the ending unit below. The contest-offer row's no-performance-yet description remains reasonable for the verbal offer alone; it did not literally deny the earlier dance. The fuller event is added here.
+
+**Evidence and internal development:** current pictures show solitary practice, mirror/equipment, the representative opportunity and calendar; later they show hair preparation, よし, a generic player, dance and the bag. Existing AV reports describe the opening instrumental beat, steps/turns, a room-to-door perspective change, the track stopping, breathing and the outdoor environmental pause. Exact attenuation, pitch and pause figures are not needed. The calendar's practice labels and colored icons do not identify every activity or prove that all entries belong to club support.
+
+**Function:** the source materially demonstrates Chisato's own work before criticism makes dependence explicit. Her skills and desire are not created by the expert judgment. The final continued dance can coexist with useful help and friendship rather than establish abandonment or a closed identity choice. Bounded M3 names this enacted personal pursuit, not a confirmed contest result or a private self-worth law.
+
+**Boundary:** a partly hidden school paper may give the preparation serious private stakes. Its full purpose, condition, signature, filing and outcome are not exposed. Same-color hair ornaments make a strong motif; they do not prove one object's provenance. The final generic UI does not identify a new composition or physical audio file.
+
+##### LLS-MD-S1E05-05 — Whole OP as presentation, making and shared aspiration
+
+**Envelope:** complete OP, approximately01:11–02:40. Current C429–C445 preserve the complete Japanese lyric witness, including ASS formatting. The whole sampled picture population and native interiors include divided character images, five-person formation, sewing materials, phone/self-recording and school life. Giant instrument imagery belongs to the presentation and does not prove story-world instrumental performance.
+
+**Internal development:**
+
+1. The existing music account describes a collective opening statement followed by the instrumental/title interval. The episode places that common statement after Chisato's unresolved offer; it can sharpen the question of personal desire without supplying her answer.
+2. A first verse grouping is identified in that account as Keke and Chisato single lines and a pair, beside making/clothing images. Finished group spectacle is connected to distinct contributions and work.
+3. A second grouping is identified as Sumire and Ren single lines and a pair, beside recording/filming activity. This develops another partnership rather than merely repeating the opening formation.
+4. A Kanon-focused bridge opens the address outward; the refrain returns to the collective voice and presentation.
+
+**Function:** the full unit presents a shared ideal through both performers and the labor of making images/clothes/recordings. M2 is warranted without assigning its five-person image to the current body cohort. Audible individual allocation is explicitly the existing music report's identification, not deduced from camera focus or credit alone. The exact key, tempo and closing root disagree across reports and are withheld.
+
+**Limits:** no literal stadium event, completed current membership, current story use of the credited group name, or later outcome follows from this paratext. Routine reuse does not make its whole internal development dispensable, but present placement is distinct from an asserted episode-audio identity with an earlier version.
+
+##### LLS-MD-S1E05-01 — Current annotation: demonstrated pair expertise and listeners
+
+**Envelope:** approximately08:45–09:09, including the short performance and immediate reception. **Significance:** bounded M3 demonstration/legitimation; historical M2 rating retained as history.
+
+**Present source:** after the café invitation, the picture enters a lighted/costumed presentation of Sunny Passion. Existing AV reports describe a short two-voice dance-pop phrase. The pair moves through changing configurations and individual framing, with a climactic welcome phrase and ending pose carried into the shrine's casual practice space. The shared pose binds the displayed musical competence to the people now present with the visitors. It does not establish another literal concert or on-site clothing change.
+
+The brief performance has a whole form: a paired entry, changing foreground/height/framing relations, a climactic phrase/pose and a return into immediate listener response. Keke's equipment and delighted tears differ from Sumire's explicit recognition of the level achieved. Neither reception cancels the other, and neither should be reduced to a symptom or a permanent personality change.
+
+**Causal function:** expertise is enacted and made credible as a local benchmark. Sumire's stated reassessment gives one clear response, while bounded M3 does not require every observer to acquire a new outlook. This legitimacy helps the later inquiry matter; it does not independently prove the duo's diagnosis exhaustive or their standard the only valid theory of performance agency.
+
+**Source limits:** early masked words remain uncertain across original reports. Do not supply an official title or treat historical comparison-track metadata as newly verified. The physical backing source is not identified by absence of visible PA. Received sampled pictures and source-bearing reports do not certify every beat lock or technical superiority in continuous motion.
+
+##### LLS-MD-S1E05-02 — Current annotation: judgment, choice and portable resources
+
+**Envelope:** approximately09:08–13:31, including shared practical inquiry, the later private assessment, poster, separate-action declaration, handoff and volunteered instruction. **Significance:** M3 for the actual change of resource/responsibility arrangement; the diagnostic dialogue alone may be M2.
+
+**Actors and resources:** the trio reports coaching by Chisato in C168. C175 asks the menu's author; C176 is her answer, C177 its praise, and C179 her helper self-description. The current nonmember/helper label can be accurate while the practical contribution is substantial. It does not prove self-devaluation or lack of personal desire.
+
+After noticing the pair's exchange, Chisato seeks candid feedback privately. Their praise of singing/cohesion accompanies a reservation about self-propelled dancing. Keep the judgment situated and consequential. External choreography supplies design and judgment without logically removing all performer interpretation, execution, desire or agency. Keke/the trio are not shown receiving the private assessment or an explicit relay; this is not proof of exhaustive offscreen absence.
+
+**Internal sequence:**
+
+- Shared menu inquiry and praise establish authored work and already recognized capability.
+- Private question, praise and reservation make the dependence issue explicit to Chisato. Existing reports place piano/strings across this scene, but differ over whether piano starts with the inquiry or the later reply. Do not assign an exact entry or use the reply's supposed onset as a causal fact.
+- The agreed score bridge connects the assessment with the contest poster for the viewer. The following quiet declaration and different activity arrangement make a rupture in ordinary co-presence palpable; neither sound nor editing proves a complete private causal instant.
+- Chisato hands over the prepared menu/choreography and apologizes for schedule overlap; Sumire volunteers to teach. Authored resources become portable and responsibility is offered within the trio.
+
+**Mechanism and alternatives:** this changes availability, not proven learned independence. The contest opportunity and schedule predate the critique and remain contributing reasons. Educational distance and renewed personal pursuit are serious interacting interpretations; neither requires treating the schedule as a mere protective pretext. Immediate formal membership would not necessarily remove an asymmetric allocation or teach independent execution. The conditional description of a threatening group is not guaranteed victory or a strongest-lineup theorem.
+
+**Retained OPEN models:** execution/adaptation of the material; persistence/effectiveness of Sumire's instruction; multiple routes to internal knowledge; whether membership is useful or necessary; and the later relation between personal dance and group work. Continued help supports the older non-rejection reading. A future result is not supplied by the current handoff.
+
+##### LLS-MD-S1E05-06 — Public purpose, travel, play and ordinary care
+
+**Envelope:** travel/cabin approximately13:30–15:30; island welcome/play/bath/night walk approximately15:30–18:08; local game/accommodation through19:45. These contexts support the main musical units without making every incidental cue a standalone event.
+
+The existing sound account differentiates the departing ship, room sound bed and sleep, morning wind/waves and horn-to-score transition, welcome/play music and physical water/wind events. The current text gives the hosts' unranked live purpose and desire for guests' enjoyment. Keke's courtesy gift, Sumire's comment, food, ordinary fear, a lost hat, stars and an improvised sleeping arrangement have value before any later rehearsal result is known.
+
+Care is distributed across people and contexts: Sumire's earlier water and Kanon's ship water are distinct. The reported smile/laugh beside sleeping Keke can support local warmth without making irritation unreal, revealing a pure hidden essence or proving an exclusive relational code. The monitor darkens with a reported click; its operator and program audibility are not established. A room sound bed is not literal silence.
+
+At the bath/night walk the wish to share the stars with Chisato belongs to pleasure and attachment as well as later creative reflection. Some original reports describe no score, another quiet piano. Retain environmental focus and scene duration without making categorical absence or an intention to refuse sentiment load-bearing. The close game distraction/response/count and omikuji wall are supported; exact breath target/contact, kiss intention and romantic motive are not settled. The later outward fall supersedes an earlier mistaken sleeping-embrace account.
+
+##### LLS-MD-S1E05-03 — Current annotation: writing words for a reciprocal relation
+
+**Envelopes:** boat approximately14:30–15:30.6 and night search/conversation approximately19:45–21:56. **Significance:** M2 active relational/creative work. A finished song is not required for this diagnostic function.
+
+**Division of work:** C275 establishes available music/choreography; C276 is Kanon's first-person plan to write about the group and Chisato. Sumire supplies the hurry/memorization deadline in C277–C278. Replace the old Sumire-answers introduction where it makes that plan hers. Chisato's authored choreography/menu, Kanon's lyric work and performers' learning needs remain distinct.
+
+**Whole internal work:** the first pose, peer guesses, interruption and explanation expose an ordinary working habit and unfinished words. The later encounter repeats a body/guess/interruption pattern, then brings the inadequacy of relationship labels into speech. Neither current co-member nor coach fully names what Kanon wants to express; this does not deny the practical coaching established earlier. Keke's proposal of membership and Kanon's included motive of results for Keke raise instrumental usefulness without proving coercion.
+
+Reported environmental-to-score changes support the move from difficulty naming the relation into invitation, memory and gratitude. The childhood pursuit and Kanon's account of being sustained by it give words to reciprocal formation. They do not impose compulsory solo victory before joining. Respect for an old aspiration and a possible failure to ask the present friend can coexist as serious alternatives.
+
+The original music account explicitly reports no new melodic humming at the close; this is existing reported AV, not an inference from ASS silence. The wish, recollection, music and renewed pose perform present creative/relational work while the lyric remains unfinished. Do not convert that incompletion into an absence of significance, or the renewed pose into a completed song, cure or exhaustive private-motive revelation.
+
+##### LLS-MD-S1E05-07 — Complete preparation, paper and featured ending voice
+
+**Envelope:** approximately21:54–23:35, including the high lead-in over the island image, studio preparation, practice/paper and full ED. **Significance:** bounded M3 materially featured production voice and continuing personal performance; thematic resonance is interpretation.
+
+**Source-report reconciliation:** the earliest AV principal account, even after its first replay, identified separate practice music before the ED vocal. A later successfully delivered re-view explicitly included this disagreement among its source checks and adopted the prelap-to-ED-intro account; the candidate's cue/arrangement analysis and subsequent direct critical source check give that change an actual source-return trace. The qualified later identification is usable. It is not accepted merely because it is newer or because more writers repeat it. Preserve the earlier disagreement as history. No physical phone file, speaker location, identical commercial recording or connection to Kanon's unfinished composition is thereby established.
+
+**Whole internal development:**
+
+1. A delicate high-register figure begins before the picture leaves the night scene and continues into studio preparation. It makes a formal connection across spaces; it does not synchronize the characters' thoughts.
+2. Hair preparation, よし and a phone tap accompany a much fuller band sound under dance and the approach to the bag. The generic Track1/no-name display supplies a visible operation without identifying a titled file. The qualified existing finding calls this an ED lead-in.
+3. The picture enters the ED and the arrangement reduces toward an acoustic opening beneath the featured Chisato lead. The camera may focus elsewhere; singer, focal person and lyric pronoun must stay distinct.
+4. Later instrumental/band expansion broadens the address before the closing refrain. This means arrangement expansion, not the entry of additional vocal performers. Exact chord/pitch/level figures are unnecessary to the retained account.
+5. The final refrain and collective picture close a featured Chisato version. The visible E5 credit independently documents that assignment, distinct from current heard recognition and from every processed/backing layer. The preceding accepted Sumire featured assignment is documentary context, not a new audition of earlier media.
+
+**Paper and interpretation:** the camera continues beyond the final spoken word into the generic player, dance and partly hidden school paper. Keep the literal school-name beginning, full退 and partial next glyph compatible with学; withdrawal-related paperwork is strongly suggested. Full heading/body, preparer, signature, condition, filing and outcome remain unknown. Matching hair-ornament design has formal force without proving physical-object continuity.
+
+The reported bright continuation can complicate the viewer's response to potentially serious private stakes. It does not turn the paper into a certain no-return wager or the ED into proof of a resolved inner decision. Shared lyrics include uncertainty, freedom, resolve and togetherness; their placement may resonate without making them a literal private confession or a guarantee of current membership/future joining. Chisato receives a featured musical presence beyond Kanon's attempted description while remaining a person whose unresolved choice is not exhausted by it.
+
+##### Current claim transitions and remaining limits
+
+- Preserve the benchmark, menu praise, authorship, personal opportunity, continued help, Sumire's volunteering, incomplete words, ordinary purposes and public hospitality.
+- Correct café/gift and narrow speaker/locator errors where they actually occur; do not charge this musical home with O's every source fault or a submitted-form assertion it did not make.
+- Narrow total externally supplied agency, structural necessity, successful capacity transfer, sole mental cause and sure self-worth wager. Their useful concerns remain testable interpretations/models.
+- Retain old ratings/status/write decisions and every future OPEN model as dated history, with the current annotation governing the specified operative claims.
+- Treat exact OP parameters, TV operator/program audio, fine thumb tactic, categorical bath score-absence and exact assessment onset as unresolved if an argument needs them. They are unused in the bounded current account, not secretly certified.
+
+All ten pending AV contexts have a bounded disposition in the linked addendum. Existing source-bearing reports supply the consequential interiors; current GPT hearing is not claimed. No fresh inspection is needed for the retained account. An unspoken motive, occluded form condition, future learned capacity or permanent relation law is not a sound-inspection debt.
+
+#### Historical V2.3 episode record — preserved dated state
+
+The following text retains the earlier episode record, status, claims, ratings, write decision and prospective questions. The current V2.4 annotation above governs the reconciled formulations; this historical block is not a fresh certification of its sound, causal or attribution claims.
+
+<details>
+<summary>Preserved V2.3 S1E05 record</summary>
+
+
 **Backfill status:** COMPLETE under V2.3.  
 **Observation status:** `retrospective_backfill`.  
 **Prospective semantic boundary preserved:** S1E01-S1E05 only.  
@@ -1888,52 +2022,62 @@ No rewrite of the four character/model ledgers is required. The canonical S1E05 
 > **S1E05 moves the ledger from performance roles to performance ownership. Sunny Passion's short sung performance makes excellence directly visible, but their consequential lesson is not to copy its surface: after praising the trio's singing and cohesion, they isolate dance as externally driven because the members rely on Chisato. Chisato responds by changing the medium of care - training and choreography become portable artifacts while she follows her own dance path - and Sumire volunteers to carry technical dance responsibility from inside the trio. In parallel, the island-live song exists in an unusual asymmetrical state: music and choreography are ready, but Kanon's lyrics stall because she cannot truthfully reduce Chisato to member, coach, or useful missing piece. S1E05 therefore treats performance agency and lyrical authorship as related ownership problems: capability must become something the group can move with themselves, while relationship must become language without consuming the autonomy of the person being represented.**
 
 
+
+</details>
+
 ### S1E06 - `夢見ていた`
 
-**Backfill status:** COMPLETE under V2.3.  
-**Observation status:** `retrospective_backfill`.  
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
+
+**Historical backfill record:** COMPLETE under V2.3; preserved as history, not this reconciliation's AV-completion certificate.<br>
+**Current evidence:** exact Japanese/received stills plus attributed existing V2.4 Japanese AV reports; no firsthand GPT hearing or new measurement.<br>
 **Prospective semantic boundary preserved:** S1E01-S1E06 only.  
 **Later-hindsight use:** false for event interpretation.  
 **Canonical source bundle:** `LLS_s01e06_screenshots.zip`, Drive ID `1SgSAWMsrjEEktPYvqDVSUaP_r6QUpuN9`.  
 **Bundle bytes:** 155,091,870.  
-**Bundle SHA-256:** `e6e1d53f5f6cdd7a1a522572cce709b7651d0f24c221d23ed32c9b6a55bd076a` - reverified.  
-**ZIP CRC:** PASS - reverified.  
-**Audio:** `audio/s01e06.complete-audio.mp3`, SHA-256 `f150cf8b01c1d7330acfb4dec0121950f09ca7e64987f1ac04b8453d44297057`, 48 kHz stereo MP3, 1422.168 s by `ffprobe` - reverified.  
-**Visual/text source:** 718 post-dedup retained frames, 43 contact sheets, corrected Japanese ASS, 401-row Japanese dialogue index; paired English remains comparison/diagnostic evidence.
+**Historical bundle SHA-256:** `e6e1d53f5f6cdd7a1a522572cce709b7651d0f24c221d23ed32c9b6a55bd076a` - recorded as reverified in the V2.3 backfill.<br>
+**Historical ZIP CRC:** recorded PASS in that backfill; not newly tested here.<br>
+**Historical audio record:** `audio/s01e06.complete-audio.mp3`, SHA-256 `f150cf8b01c1d7330acfb4dec0121950f09ca7e64987f1ac04b8453d44297057`, 48kHz stereo MP3, 1422.168s by the earlier `ffprobe` report; not a new acoustic verification.<br>
+**Historical visual/text record:**718 post-dedup frames, 43 contact sheets, corrected Japanese ASS and401-row index. Current received still/text coverage and existing AV reports have separate receipts; paired English remains historical comparison evidence, not a freshly inspected witness.
+**Actor/ownership boundary:** Chisato's C313 competitive self-description, C335 farewell and C342-C343 dream remain accepted from bounded existing reported AV plus native consistency, not firsthand GPT hearing. Exact opening/post-C374 sung identities remain OPEN after the bounded Stage3 check. Real credits, fictional authorship, depicted bodies and heard lines remain separate.
 
 #### Episode musical-dramaturgy thesis
 
-S1E06 converts several S1E05 abstractions into performed or material form. Chisato's autonomy is no longer merely a question of whether the group has the right to use her expertise; her dance competition has become a self-imposed qualification test for relational equality. Kanon's unfinished Chisato-centered lyric problem has become a written draft that can cross physical distance and be evaluated by Chisato herself. The island group can originate technical performance infrastructure while Chisato is absent. And the non-ranked community-live institution proposed in S1E05 is finally enacted as a four-person stage.
+S1E06 gives material/performed form to several already OPEN S1E05 questions. Chisato's genuine separate dance pursuit also carries a self-imposed qualification for standing beside Kanon. Kanon writes this lyric and shares a titled draft that Chisato can read/evaluate across distance; visible wording matches part of the later insert. Island preparation continues through technical initiative while Chisato is absent, without proving completed teaching or autonomous choreography. The quartet then performs publicly on the non-ranked community stage.
 
 The central V2.3 distinction is therefore:
 
 > **competitive proof, relational worth, performance agency, and ensemble belonging can affect one another without becoming the same measure.**
 
-Kanon establishes reciprocity before Chisato's competition result is known. Chisato then wins and chooses a course-transfer path toward school-idol activity; the victory proves real dance competence and closes the threshold Chisato imposed on herself, but it cannot retroactively become the ethical reason she deserved support or a place beside Kanon.
+Kanon articulates reciprocal influence before the result. A represented win then satisfies Chisato's announced threshold, followed by a transfer request presented for consideration; approval/date/destination remain OPEN. Her training, ambition and externally reported result are real, but the omitted routine's winning mechanics and a reassurance-to-perfect-axis causal win are unestablished. Victory cannot become the ethical reason she deserves support.
 
-The final `常夏☆サンシャイン` live carries that correction into stage form. Its opening lyric grammar strongly resonates with the Kanon-Chisato history just articulated, while the performance later rotates focality and contact across all four. The most important result is not simply "Chisato joins." A dyadic reciprocity problem becomes **ensemble-composable**: the quartet can share one performance image without erasing the different histories, motives, and expertise that brought them there.
+The final `常夏☆サンシャイン` live makes newly permitted four-person activity public. Opening lyrics allow a nonliteral reciprocal reading alongside broader public/pleasure motives, without identifying a unique `キミ` or establishing a Chisato-first response mechanism. Pair/group focality accommodates different histories and expertise. Exact singers remain OPEN after the bounded check; unused fine contact timing is unasserted.
 
 #### Event screen
 
 | Event | Significance | Decision |
 |---|---:|---|
-| Kanon sends/reads emerging lyrics with Chisato across distance; Chisato calls them Kanon-like | M2 | full entry: S1E05 semantic blockage has become a communicable written artifact, though exact final-song identity remains OPEN |
-| island group builds/activates overnight performance-stage technical effects while Chisato is absent | M2 | full entry: demonstrates partial internalization of production agency without proving autonomous choreography |
-| Chisato's solo-result threshold, pre-result reciprocity correction, competition victory, and `転科届` consequence | M3 | full entry: formal result changes institutional action, while ethical/relational transition is explicitly separated from winning |
-| final non-ranked island `常夏☆サンシャイン` quartet live | M3 | full entry: enacts four-person formation and broadens dyadic reciprocity into distributed ensemble grammar |
+| Kanon's lyric creation and remote draft reading/evaluation | M2 | title/visible excerpt match part of the later insert; unshown draft/final version, recording/playback and exact line ownership remain OPEN |
+| island technical/staging demonstration during Chisato's absence | M2 | claimed Keke initiative and reported/visible group handling support production agency, not successful teaching, complete engineering ownership or autonomous choreography |
+| Chisato's qualification rule, pre-result reciprocity, represented victory and request consideration | M3 | bounded consequential evaluation/result sequence; no ethical-worth certificate, judged routine mechanism or completed administration |
+| whole non-ranked island `常夏☆サンシャイン` act | M3 | publicly enacts/recognizes four-person activity with ordered pair/group emphasis; event/context adequacy is accepted, exact opening/post-C374 identities remain OPEN after the bounded check, and unused contact timing is unasserted |
 | Sunny Passion's general community-performance explanation and Kanon's `今はそう思うようにしています` | M1 | retained in performance-ideology synthesis and as context for the final stage rather than duplicated as separate event |
-| ordinary score/transition cues outside diagnostic envelopes | M0/M1 | no standalone event |
+| ordinary score/transition cues outside diagnostic envelopes | M0/M1 | proportionate context, with material source/sound properties attributed rather than inferred from subtitle gaps |
+| pre-OP ornament-tying/mirror resolve, and separately Chisato/Ren/coached practice | M2 | diagnostic preparation/work and peer recognition; pre-OP is not a whole observed adult dance phrase |
+| hosts' demonstration/listening ~04:27-04:33 with surrounding care/work context | M2 | performing-peer credibility and reception; existing AV reports give event/context, exact unused song/mix properties remain conditional |
+| complete OP ~01:27-02:57 | M2 | named diagnostic five-person credited/depicted presentation and making-images/costume relation, distinct from current in-world quartet; joint direct-GPT-visual plus existing-G whole-music/context basis is accepted; no generic OP event/context gap remains; exact unused properties stay unasserted |
+| shoreline and complete ED ~22:00-23:34 | M1 | closing context/four singing credits with five pictured people; no maker or heard-line ownership from picture/credit alone |
 
 ---
 
-#### `LLS-MD-S1E06-01` - S1E05's lyric blockage becomes a communicable draft
+#### `LLS-MD-S1E06-01` - lyric work becomes a communicable titled draft
 
 **Event class:** `composition_songwriting`  
 **Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:10:15-00:11:06`  
-**Writer:** Kanon  
+**Envelope:** lyric work/consultation ~07:19-08:55; remote reading/call ~10:15-11:21.<br>
+**In-world lyric writer this time:** Kanon; she acknowledges occasional co-writing with Keke. This is not composition/arrangement credit.<br>
 **Reader/evaluator:** Chisato, physically remote  
-**Evidence status:** direct corrected-Japanese dialogue + retained frames; exact written draft text not shown
+**Evidence status:** exact Japanese dialogue and legible F000542 at 617.534s title/partial text, plus attributed existing AV reading/call context. Partial textual identity is established; whole-version/recording identity and playback are not.
 
 Kanon and Chisato speak by phone across physical separation. The exchange establishes that Kanon has sent material for Chisato to read:
 
@@ -1946,7 +2090,7 @@ Kanon then explains the motive she is trying to articulate:
 > `私 いろんな人の力になりたいって`  
 > `みんなのために歌いたいって思ってて`
 
-This is the first direct resolution of S1E05's compositional state in which `曲と振り付け` already existed while lyrics stalled on `ちぃちゃんって何なんだろう`. The new evidence does **not** show the draft itself or prove that every line is about Chisato. It does show that Kanon has moved from being unable to name the relationship to producing language that can be sent to the previously hard-to-name person and recognized by that person as characteristically Kanon-like.
+The phone displays `常夏☆サンシャイン` and visible words including `いつもそばにいた`, `キミのまなざしが` and `諦めない勇気をくれた`, matching the later insert witness; further visible excerpt also overlaps. The object precedes the later repair and cannot simply transcribe it after the fact. Preserve the earlier lyric-difficulty history as attributed context, without claiming first-ever export, every line about Chisato or a uniquely intended addressee.
 
 ##### Performance ideology
 
@@ -1956,29 +2100,29 @@ That motive is immediately bounded elsewhere in S1E06 by Sunny Passion's reminde
 
 ##### Causal status and consequences
 
-**Causal status:** **represents/demonstrates** a development in creative articulation rather than enacting a completed performance transition. A relationship that previously blocked lyrics has become writable enough to circulate as a draft.
+**Causal status:** **represents/demonstrates** material creative articulation and remote reception. A written object can circulate and be evaluated; this does not itself enact the later public performance or certify the entire final lyric/recording.
 
 **Claim transitions:**
 
 - **STRENGTHEN:** songwriting remains a form of relational cognition, not merely technical composition.
 - **STRENGTHEN:** Chisato can be the reader/evaluator of Kanon's representation rather than a passive object inside it.
-- **REVISE:** S1E05's semantic blockage is no longer current by the end of this event; the problem has become how the written motive maps into later performance.
-- **OPEN:** exact draft wording, authorship of every later lyric, and whether this draft is literally the final `常夏☆サンシャイン` text.
+- **REVISE:** a titled, partly legible lyric object is now available to Chisato; the current question is how its shown overlap and unshown portions relate to the later act, not whether any draft is shown.
+- **OPEN:** full draft/final-text equivalence, unshown revisions, every-line authorship, recording/playback identity and exact performed line allocation. Title and visible excerpt matching are already established.
 
 **Compact synthesis:**
 
-> S1E06 shows the first successful export of the S1E05 Chisato problem into language. Kanon has written something Chisato can read and recognize as `かのんちゃんらしくて`, while Kanon articulates a widened motive of singing for others. The important transition is not that Chisato has been reduced to a lyric category; it is that the relationship is now communicable enough to survive being sent back to the person it concerns.
+> Kanon's current lyric work becomes an object Chisato can read and call `かのんちゃんらしくて`. Its title and visible excerpt link it directly but partially to `常夏☆サンシャイン`; the full version remains OPEN. Singing for various people, enjoyment and reciprocal address can coexist without reducing creation to a single private addressee.
 
 ---
 
 #### `LLS-MD-S1E06-02` - the island group originates technical performance capacity without its absent specialist
 
-**Event class:** `choreography_or_performance_preparation` + `musical_demonstration`  
+**Event class:** `choreography_or_performance_preparation` - technical/staging component, not independent choreography proof.<br>
 **Significance:** M2 - diagnostic  
 **Envelope:** approximately `00:15:51-00:16:10.510`  
 **Primary initiator claimed in dialogue:** Keke  
 **Visible execution/handling:** multiple island-group members  
-**Evidence status:** direct corrected-Japanese dialogue + retained frames
+**Evidence status:** exact Japanese/received stills plus existing AV-reported demonstration/context; precise controller latency and complete engineering identity remain unused OPEN properties.
 
 During Chisato's absence, Keke announces:
 
@@ -1994,13 +2138,13 @@ Keke promises further improvement before the live and converts the work into a b
 > `これで夕食の借りは返しましたよ`  
 > `ザ・チャラ デス`
 
-The retained visual evidence sharpens the canonical V2.2 description of a generic "performance-related object/setup." Around `00:16:02`, a smartphone-like controller interface is foregrounded; immediately afterward, large pale stage objects/light elements activate in bright colors. The safest source-grounded description is therefore a **controllable live-stage technical/staging effect system**. The exact hardware architecture should not be invented.
+At ~16:02 a controller interface and stage-effect objects are visible; existing Japanese AV reports describe handling, a rainbow-light change and the group's response across the demonstration. This supports technical/staging production initiative. It does not isolate every device/software creator, an exact controller-to-effect synchronization chain or ownership of all costumes, water/pyro and later effects.
 
-##### Relation to S1E05's `自分たちで` critique
+##### Accepted E5 resources and domain-specific agency
 
-This event demonstrates genuine initiative without overclaiming the domain in which Sunny Passion originally diagnosed weakness. The trio is not frozen when Chisato leaves. They can originate, build, test, and improve performance infrastructure internally.
+The island team continues productive preparation during Chisato's chosen absence; Keke claims overnight work and promises improvement. Accepted E5 supplied resources/offered instruction, not completed teaching. This event does not show the trio receiving the hosts' private diagnosis or isolate the handoff as the cause of technical initiative.
 
-But Sunny Passion's S1E05 critique was specifically strongest in dance. A self-built stage-effect system is evidence of **production agency**, not proof that choreographic judgment or movement vocabulary have become fully independent of Chisato's authored material.
+Technical/staging agency is distinct from learned dance technique or autonomous choreography. Preserve the positive contribution and the supplied resources while leaving successful instruction, exact contribution division and durable reduced reliance OPEN.
 
 ##### Reciprocal-debt contrast
 
@@ -2008,18 +2152,18 @@ Keke explicitly calls the work repayment for dinner. Unlike Chisato's hidden deb
 
 ##### Causal status and consequences
 
-**Causal status:** **demonstrates** partial capability internalization. The group now possesses observable self-initiated performance-production capacity, while the narrower dance-agency problem remains unresolved.
+**Causal status:** **demonstrates** episode-local internal production initiative and bounded reciprocity. It does not demonstrate a completed instructional transfer or settle the dance-agency question.
 
 **Claim transitions:**
 
-- **STRENGTHEN:** S1E05's handoff produces real internal initiative rather than mere abandonment.
-- **REVISE:** `自分たちで` capability must be tracked by domain; technical/stage production can internalize before choreography does.
+- **STRENGTHEN:** operational/technical initiative continues during specialist absence; accepted E5's offered support is not abandonment, though its causal effectiveness remains OPEN.
+- **REVISE:** track capability by observed domain. Technical/staging initiative is shown; successful teaching or autonomous choreography is not.
 - **PRESERVE:** Sumire/Keke can convert differentiated expertise and reciprocal obligation into useful internal labor.
 - **OPEN:** exact technical authorship division, later reuse of the system, and degree of independent choreography.
 
 **Compact synthesis:**
 
-> S1E06 gives the first direct material proof that Chisato's absence does not stop the group from generating performance capacity. Overnight live-stage technical work becomes visible, controllable, and improvable from inside the island team. That is real `自分たちで` progress, but only in the domain actually evidenced: production/staging initiative. The episode keeps the harder dance-agency question open.
+> The island team generates useful stage-production work while Chisato is absent. Keke claims initiative and repayment; group handling and reported demonstration make the work consequential. This is positive internal agency without proof of complete engineering ownership, handoff-caused learning or choreographic self-sufficiency.
 
 ---
 
@@ -2029,9 +2173,9 @@ Keke explicitly calls the work repayment for dinner. Unlike Chisato's hidden deb
 **Significance:** M3 - state-changing  
 **Qualification-rule envelope:** approximately `00:12:56.900-00:15:24`  
 **Pre-result relational correction:** approximately `00:16:12-00:19:21`  
-**Result/institutional consequence:** approximately `00:19:21-00:19:40`; key retained frame `000999_auto-visual-interval_00-19-26.000.jpg`  
+**Result/request envelope:** ~19:21-19:33; winner/request F000995/F000999/F001000 followed by recipient-side F001003 at 1169.668s.<br>
 **Performer/evaluatee:** Chisato  
-**Evidence status:** direct JT + AF + AM; actual competition dance content not retained in analyzable form
+**Evidence status:** exact Japanese/received stills plus attributed existing AV sequence; the actual competition routine is omitted, so its musical/choreographic winning mechanism is not inspected. Historical AM does not supply that missing performance.
 
 Chisato's dance path becomes a performance-evaluation threshold with explicit consequences:
 
@@ -2047,38 +2191,38 @@ The performance competition therefore matters not simply because a dancer wants 
 
 ##### Ordering prevents victory from becoming moral proof
 
-Kanon reaches Chisato before the result is known. Chisato admits that Kanon's presence reassures her and treats that relief as evidence of weakness. Kanon counters with a causal reciprocity claim:
+Kanon arrives before the result. Chisato admits relief and treats it as weakness; Kanon answers with her own account of reliance and influence:
 
 > `じゃあ 2人一緒だね`  
 > `2人とも頑張ってきた`  
 > `お互いがお互いを見て お互いを大切に思って`  
 > `あの言葉があったから 私 今こうして歌っていられる`
 
-Kanon then sends Chisato **toward** her own test rather than away from it:
+Chisato tells Kanon `待っててね` (C335), then Kanon sends Chisato **toward** the test with:
 
 > `いってらっしゃい ちぃちゃん`
 
-This ordering is the event's crucial dramaturgical fact. The relational/ethical conclusion - that reliance does not make Chisato a lesser partner and that influence has always been reciprocal - is established **before competitive success**.
+The episode articulates reciprocal contribution before represented success. This counters one-way debt without proving identical skills, complete/permanent symmetry or a cure that causes the later win.
 
 ##### Formal result and institutional consequence
 
-The episode does not retain enough of the actual dance to support a technical choreography comparison. It does, however, give an unambiguous result:
+The competition routine is omitted; neither its choreography, music, judging nor technical winning mechanism can be reconstructed from the result notice. The episode does represent a clear external result:
 
 > `嵐 千砂都 優勝!!`
 
-and a `転科届` whose stated reason is:
+A completed `転科届` states:
 
 > `スクールアイドル活動に専念したいため`
 
-Victory therefore has a real causal function: it satisfies the threshold Chisato imposed on herself and is followed by a self-authored institutional reorganization toward school-idol activity. What it **cannot** do is prove that the threshold was morally necessary.
+The win closes Chisato's announced failure contingency. The request and the chairwoman examining the papers support presentation/receipt for consideration toward school-idol activity. This is a consequential choice, not verified approval/effective enrollment or destination. The untested losing branch cannot establish that victory was ethically necessary.
 
 ##### Causal status and consequences
 
-**Causal status:** mixed. The **relational transition is enacted before the competition result**; the victory then **legitimizes real dance competence and closes Chisato's self-imposed formal threshold**, enabling her next institutional decision.
+**Causal status:** mixed. Reciprocal history is articulated before the result; the represented win satisfies Chisato's own threshold and is followed by a request for institutional change. No perfect-axis/reassurance-caused victory or completed administration is established.
 
 **Claim transitions:**
 
-- **REVISE:** S1E05's clean autonomy reading - the dance path is genuinely self-authored but also organized around a punitive worthiness rule.
+- **REVISE:** E6 adds the solitary qualification rule to accepted E5's already OPEN motive account; genuine dance ambition and relational stakes coexist. Do not retroactively charge accepted E5 with a clean-autonomy conclusion it did not adopt.
 - **REJECT:** winning is the ethical proof that Chisato deserves to rely on Kanon or stand beside her.
 - **STRENGTHEN:** competition outcomes can matter materially without exhausting the meaning of performance or relation.
 - **PRESERVE:** Chisato's dance competence and independent ambition are real; school-idol incorporation does not reveal them as false or disposable.
@@ -2086,7 +2230,7 @@ Victory therefore has a real causal function: it satisfies the threshold Chisato
 
 **Compact synthesis:**
 
-> Chisato's dance competition is a genuine performance threshold, but S1E06 carefully orders its meanings. Kanon dismantles the one-way debt model while the result is still uncertain, and support sends Chisato back toward the test. Victory later proves competence and closes Chisato's own contingency; it does not retroactively become the reason she was worthy of support. Competitive proof and relational worth are therefore allowed to coexist without becoming identical.
+> Chisato's competition is a real ambition and a self-imposed threshold. Kanon's reciprocal account precedes the represented win; support sends Chisato toward her test. The win then closes her announced contingency and a transfer request is presented for consideration. Neither comparative winning mechanics, ethical necessity, administrative approval nor the losing branch is established.
 
 ---
 
@@ -2095,20 +2239,21 @@ Victory therefore has a real causal function: it satisfies the threshold Chisato
 **Event class:** `formal_live_performance` + `hybrid`  
 **Significance:** M3 - state-changing/enacting  
 **Community-stage introduction/pre-performance:** approximately `00:19:37-00:20:15`  
-**Sung performance:** approximately `00:20:15.170-00:21:49.100`, with instrumental coda to approximately `00:21:55`  
+**Whole act/context:** approximately19:44-22:14 including backstage, entry, number, response and coda. Insert lyric witness spans ~20:15.17-21:49.10; exact heard section/voice boundaries are not supplied by those text timestamps.<br>
 **Post-performance recognition:** `00:21:56.610-00:21:58.440`  
 **Performers:** Kanon, Keke, Sumire, Chisato  
 **Institution:** non-ranked Sunny Passion-hosted island/community live  
-**Primary credit identification:** Japanese end credits directly identify `挿入歌「常夏☆サンシャイン」` and credit Kanon, Keke, Chisato and Sumire as singers.  
-**Evidence status:** direct corrected-Japanese lyric track + retained frames + mixed-audio measurement + direct Japanese end-credit title/performer credit
+**Credit planes:** end credits identify `挿入歌「常夏☆サンシャイン」` and the four character/CV performers: Kanon/伊達さゆり, Keke/Liyuu, Chisato/岬なこ, Sumire/ペイトン尚未; real lyrics 宮嶋淳子 and composition/arrangement EFFY. In-world Kanon 作詞 is separate. OP credits five performers including Ren/青山なぎさ; this ED credits four despite five pictured people. Credits do not allocate heard lines.<br>
+**Evidence status:** exact Japanese lyrics/credits and received stills, plus attributed existing AV act/context and a bounded fresh independent audio report. Opening/post-C374 named participation remains OPEN; the newer report does not automatically disprove the older mouth/voice recheck. It is reported evidence, not firsthand GPT hearing or measured timing.
 
-Sunny Passion introduce the Yuigaoka school idols as guests. Immediately before the performance, Kanon says:
+Sunny Passion introduce the guest quartet. Kanon reassures Chisato with `大丈夫` (C341); Chisato replies with the reflective title phrase:
 
-> `大丈夫`  
 > `私ね ずっと夢見ていた気がする`  
 > `こういう日が来ることを`
 
-After the final line ends at approximately `00:19:57.11`, the soundtrack enters a pronounced low-energy suspension before the launch. The measured `19:57.11-20:02.87` region is approximately **-38.25 dBFS RMS**. The opening lyric block `20:15.17-20:31.82` rises to approximately **-25.32 dBFS RMS**, and later blocks become more continuously energetic (`20:43.49-21:07.64` approximately **-21.44 dBFS**; `21:14.86-21:49.10` approximately **-20.17 dBFS**). The supported formal claim is **withdrawal -> collective launch -> sustained performance mode**, not an unsupported statement about instrumentation.
+Chisato is the accepted speaker of C342-C343 at the bounded existing reported-AV/native-consistency level. Keke subsequently gives `さあ いきますよ`; the dream does not establish an exact childhood quartet plan.
+
+Existing AV reports describe a held preparation interval followed by collective entry and sustained performance. Older RMS windows/variants are not retained here as current sonic, emotion or singer evidence. Preserve preparation-to-public-act progression without an exact controlled-filter/withdrawal claim; cue timestamps do not certify heard boundaries.
 
 ##### Lyric-dramaturgy architecture
 
@@ -2126,29 +2271,41 @@ and later moves through:
 
 The opening has unusually strong formal resonance with the Kanon-Chisato reciprocity argument immediately preceding the live: another person's gaze supplies courage not to give up. Retained performance frames also repeatedly place Kanon and Chisato in close visual relation during the opening phase.
 
-The evidence boundary is important. Camera position does **not** prove who is singing each line, and the lyrics are not literal biography. The supported claim is that the performance image makes the dyadic material available as a formal reading.
+Camera, lyrics and credits do not by themselves identify each audible singer or make lyrics literal biography. Opening address permits reciprocal and broader public/pleasure readings without a unique `キミ`. The new audio observer reports anonymous solo continuity across the first two phrases, followed by a wider blend; the older named relay and other Kanon-opening reports remain competing accounts. Exact named ownership stays OPEN, and no Chisato-first response mechanism is installed as fact.
+
+##### Ordered interior retained without exact singer assignments
+
+| Passage (approximate navigation) | Text/picture/report-based function | Boundary |
+|---|---|---|
+|20:15-20:32 opening|gaze/courage lyric and close Kanon-Chisato framing permit a reciprocal reading; the new report hears one anonymous solo across the first two phrases then a wider blend|named owner/headcount remain OPEN; tentative Chisato affinity is not identification, and the older named relay is not automatically disproved; draft predates repair|
+|20:31-20:33 call/transition|reported call and stylized splash/bright staging introduce the expanded number|no full engineering ownership or exact beat claim|
+|20:33-20:55 first verse|smile/possibility/sun lyric; received frames and AV reports give prominent Chisato passage and Kanon-Chisato emphasis|not perfect-axis proof, permanent center or exact voice assignment|
+|20:55-21:08 second verse|distance/connection and hiding/barefoot wording; Keke-Sumire picture/gesture interplay widens the relational field|audible owners and every motion not inferred from focal body|
+|21:08-21:22 B passage|Party Time/Shake it up, excitement and painful-memory/foam words circulate into group imagery|retain the specific old Phase2 C372 Kanon/C373 Keke/C374 Sumire assignment as attributed recheck evidence; the fresh report hears dense/variable blends without reliable names, so post-C374/C375-C376 membership and a complete exact singer map remain OPEN|
+|21:22-21:51 chorus/ending|gratitude/high-five/meeting/love language with quartet/pair configurations and a collective finish|cross-pair contact is AV-reported; exact partner trajectory/beat synchronization not certified here|
+|immediate response/coda|hosts/audience recognize four performers; embrace and shore imagery close the episode|in-world reception, not rank or objective multiplicative improvement|
 
 ##### From dyad to quartet
 
-The performance does not stay locked to Kanon and Chisato. Focality rotates across all four, the costumes share one design grammar with individualized accents, and relation lyrics increasingly operate as **ensemble language**. At `ありがと込めてハイタッチ！`, retained frames show reciprocal high-five/contact choreography distributed across members rather than reserved for the Kanon-Chisato pair.
+The picture does not stay confined to Kanon and Chisato: focality moves among four, shared costume design retains individual accents, and later text can operate as ensemble address. Existing AV reports describe cross-pair high-five contact beyond the childhood pair; received endpoints show corresponding facing/raised-palm configurations. Preserve that attributed relational staging without asserting every trajectory, exact lyric/beat synchronization or equal audible roles.
 
-This is the main S1E06 V2.3 addition. The episode first resolves a private relational accounting problem and then stages a form in which gratitude/connection can circulate beyond that pair. Chisato does not enter by dissolving her independent dance identity; the group does not become four copies of one performance role. Shared form holds differentiated histories.
+The live follows reciprocal testimony and the represented result; it does not cause that earlier repair. It publicly stages shared activity while preserving Chisato's real dance identity and different member histories. The prior musical account already recognized quartet grammar; this reconciliation refines its evidence and limits rather than inventing it from nothing.
 
 ##### Stage/institutional dramaturgy
 
-The live also completes S1E05's performance-institution thread. Sunny Passion had explicitly distinguished the island event from Love Live ranking and described its purpose as energizing the island. S1E06 now actually uses that stage. The group is therefore introduced as a four-person formation **without a ranking outcome attached to the performance**.
+The island act realizes the non-ranked community-stage opportunity. It entertains a public audience and participates in broader community work, while performers may also sing for pleasure and one another. Absence of the word school from the lyric does not confine all purpose to private dyadic therapy. No ranking outcome attaches to this act.
 
-The stage effects developed internally during `LLS-MD-S1E06-02` recur as part of the live environment, linking backstage production agency to public performance rather than treating technical labor as analytically invisible.
+Visible effects/design elements and existing AV reports connect staging work in `LLS-MD-S1E06-02` to the public act. Keep that material labor visible without assigning every later device, costume or fanciful water/pyro image to Keke or certifying identical hardware/control synchronization.
 
 After the number, Sunny Passion state:
 
 > `これが4人の力…`
 
-This is direct episode-local recognition of a four-person performing force. It does not require later-series knowledge and does not by itself prove permanent future membership.
+This is episode-local, in-world recognition of four performers. It is not an objective test of multiplicative improvement, equal voices/permanent roles or a competition victory.
 
 ##### Causal status and consequences
 
-**Causal status:** **enacts and legitimizes** the current quartet formation. The live makes the new relational configuration perceptible to performers, hosts, and audience on a non-ranked community stage.
+**Causal status:** **enacts and publicly recognizes** four-person performance after the earlier repair. It makes shared activity perceptible to participants, hosts and audience on a non-ranked community stage; it does not certify lifelong equality or administrative enrollment.
 
 **Formal result:** no ranking is assigned.  
 **Dramaturgical result:** four-person formation publicly realized and explicitly recognized.
@@ -2158,45 +2315,45 @@ This is direct episode-local recognition of a four-person performing force. It d
 - **STRENGTHEN:** the non-ranked community-performance ontology from S1E05 is enacted, not merely proposed.
 - **STRENGTHEN:** Kanon-Chisato reciprocity can become musical/performance form without lyrics functioning as literal autobiography.
 - **REVISE:** Chisato's relation to school-idol performance is no longer adjacent-specialist support; at the S1E06 boundary she is a functional performer inside the four-person formation.
-- **REVISE:** the episode's reciprocity thesis is not exhausted by the Kanon-Chisato dyad; choreography and focality distribute connection/gratitude across the quartet.
+- **REVISE:** gratitude/connection is available beyond the childhood dyad through quartet focality, pair/group configurations and attributed cross-pair contact; exact contact-on-beat remains a separate conditional property.
 - **PRESERVE:** differentiated expertise remains meaningful inside shared performance form.
-- **OPEN:** exact singer-by-singer lyric allocation, harmony/layering, instrumentation, final choreography authorship, and long-term autonomous distribution of dance expertise.
+- **OPEN after bounded Stage3:** exact opening/post-C374/C375-C376 sung identities and constituent headcounts remain unsettled. The specific older Phase2 C372 Kanon/C373 Keke/C374 Sumire assignment is retained as attributed evidence, not expanded into exclusive solo ownership or a whole chorus map. One original-return attempt produced no audition; one fresh neutral audio check adds solo-continuity/dense-blend observations with uncertain names. No further loop, stems or calibration is required in this scope. Unused harmony/instrument/contact precision and prospective choreography/governance remain OPEN without new processing.
 
 **Compact synthesis:**
 
-> `常夏☆サンシャイン` does more than celebrate Chisato's arrival. After a low-energy suspension following Kanon's `ずっと夢見ていた`, four performers enter one shared visual grammar. The opening strongly resonates with the Kanon-Chisato history through lyrics about another's gaze giving courage, but the number then rotates focality and physical reciprocity across the whole quartet; even the `ハイタッチ` gratitude gesture is distributed among members. On a stage explicitly freed from ranking, the episode turns a private debt/reciprocity correction into public ensemble form. `これが4人の力…` names the result directly.
+> After Chisato's reflective dream statement, four performers enter a shared public act. Opening gaze/courage lyrics permit a nonliteral reciprocity reading; later pair/group emphasis widens connection beyond Kanon-Chisato. Cross-pair contact is reported in existing AV, while exact sung owners and contact timing remain separately unsettled. The act entertains the island audience and draws `これが4人の力…` as in-world recognition. It neither causes the earlier repair nor erases independent ambition, ordinary pleasure or different expertise.
 
 ---
 
 #### S1E06 claim transitions
 
-| Claim | Transition | Current V2.3 formulation |
+| Claim | Transition | Current bounded formulation |
 |---|---|---|
-| S1E05 lyric blockage remains unresolved | **REVISE / STRENGTHEN** | Kanon now has a draft Chisato can read and recognize as Kanon-like; exact draft-to-final-song identity remains OPEN |
-| the island group remains dependent on Chisato for all performance production | **REVISE** | it can originate and activate live-stage technical infrastructure internally while she is absent; this does not prove autonomous choreography |
-| Chisato's independent dance path is simply separate from her attachment to Kanon | **REVISE** | the path is genuinely self-authored but also bears a punitive solo-worthiness rule tied to standing beside Kanon |
-| Chisato must win before she deserves Kanon's support/equality | **REJECT** | Kanon establishes reciprocity before the result; victory proves competence and closes Chisato's self-imposed threshold, not human/relational worth |
+| S1E05 lyric difficulty remains unresolved | **REVISE / STRENGTHEN** | a titled draft is visible and its shown excerpt matches part of the insert; unshown/full-version and recording/playback identity remain OPEN |
+| the island group is immobilized without Chisato | **REVISE** | preparation and claimed/reported technical initiative continue; teaching success, causal handoff effects, full engineering ownership and autonomous choreography remain OPEN |
+| the dance path's motives were already complete at E5 | **REVISE** | accepted E5 kept motives OPEN; E6 adds the self-imposed solo condition while preserving genuine ambition and support |
+| winning supplies ethical worth | **REJECT** | reciprocal testimony precedes the represented result; the win closes Chisato's announced contingency, not her human worth; losing branch/winning mechanics untested |
 | non-ranked community performance is merely a stated alternative to Love Live | **STRENGTHEN** | S1E06 actually stages the canonical four-person live inside that institution |
-| Kanon-Chisato reciprocity is only private/dyadic content | **REVISE** | the final performance begins with strong dyadic resonance and then distributes connection/gratitude through quartet focality and contact |
+| reciprocity is exhausted by the private dyad | **REVISE** | the public act offers quartet/pair configurations and reported cross-member contact while entertaining a community audience; no unique lyric addressee or exact voice allocation follows |
 | quartet formation implies identical roles or resolved expertise distribution | **REJECT** | shared performance grammar can contain persistent asymmetry; long-term dance authorship/judgment distribution remains OPEN |
 
 #### Cross-ledger write decision
 
-No rewrite of the four character/model ledgers is required. The canonical S1E06 V2.2 pass already records Chisato's solitary-worthiness rule, Kanon's pre-result reciprocity correction, the victory and `転科届`, partial operational agency during Chisato's absence, Kanon's broadened performance motive, and the four-person `常夏☆サンシャイン` live. V2.3 adds the **musical/performance-form mechanism**: S1E05's lyric blockage becomes a communicable draft; production agency internalizes in a domain-specific way; the competition result is formally separated from the relational truth established before it; and the final live converts dyadic reciprocity into distributed quartet grammar. The frozen Season-1 checkpoint remains untouched.
+The prior V2.3 no-ledger-write decision is retained as historical context. The present reconciliation proposes narrow updates to affected State, Behavior, Voice, Relation and Music clauses: accepted Chisato actor allocations, visible partial draft identity, request presentation versus approval, ordinary agency/care and bounded performed evidence. Preserve stable IDs, OPEN models, unaffected structure and the frozen season checkpoint. Root alone integrates after adjudication; this scope is not a rewrite of historical O/G or earlier episodes.
 
 #### Open musical/performance questions after S1E06
 
-1. Is Kanon's S1E06 lyric draft textually identical with any part of `常夏☆サンシャイン`, or are they separate writing/performance objects?
+1. Do unshown portions/revisions of the titled draft equal the complete final lyric or recording? Title and visible excerpt overlap with `常夏☆サンシャイン` are already established; playback/full-version identity remain OPEN.
 2. Who authored the final choreography, and how much of Chisato's handed-off material remains structurally necessary after she joins the performance?
 3. Does the island group's demonstrated technical/stage-production agency generalize into autonomous dance judgment?
-4. How are singer-by-singer lines, unison/layering, harmony, and vocal focality distributed in `常夏☆サンシャイン`?
-5. Does the quartet's cross-member gratitude/contact grammar recur in later songs or staging?
+4. Exact opening/post-C374 sung identities remain OPEN after the bounded check. Preserve the older specific Phase2 C372-C374 recheck as attributed evidence and the fresh anonymous texture/continuity report alongside it; neither supplies a complete named map for C375-C376 or the chorus. The current verification loop is closed without commissioning stems, further reference clips or expanded passages.
+5. Does the reported cross-member gratitude/contact grammar recur later, and with what actual choreography/voice distribution? No future evidence is used at this boundary.
 6. Does Kanon's `みんなのために歌いたい` remain a flexible motive alongside intrinsic love, or harden into another external-justification rule?
 7. How does the next ranked/competitive performance differ from this non-ranked community stage once the four-person formation is established?
 
 #### Episode backfill synthesis
 
-> **S1E06 converts reciprocity from a private debt structure into public ensemble form. Kanon's S1E05 lyric block has become a written draft that Chisato can read and recognize as Kanon-like; the island team also demonstrates self-initiated technical stage production without Chisato physically present, showing capability internalization without proving choreographic self-sufficiency. Chisato's dance contest then separates competitive proof from ethical truth: Kanon establishes mutuality before the result, while victory later closes Chisato's self-imposed contingency and enables her course-transfer decision. `常夏☆サンシャイン` carries the result into performance: its opening strongly resonates with Kanon-Chisato reciprocity, but later focality and choreography distribute connection and gratitude across all four. On a non-ranked community stage, the episode therefore makes independence, support, stage-making, competitive proof, and ensemble belonging compatible without collapsing them into one measure.**
+> **S1E06 makes reciprocal contribution available as public ensemble form while preserving different purposes and expertise. Kanon's current lyric labor yields a titled, partly legible draft that Chisato reads; its shown text matches part of the later insert, without whole-version identity or a unique addressee. Technical initiative continues during Chisato's chosen absence, without proving teaching transfer or exclusive engineering. Her genuine dance ambition and announced contingency culminate in a represented win and request consideration, after Kanon's reciprocal testimony; neither winning mechanics, ethical necessity nor administrative approval follows. Chisato's reflective dream precedes the quartet act, which offers differentiated pair/group images and in-world recognition on a public non-ranked community stage. Exact opening/post-C374 named participation remains OPEN after the bounded check; no Chisato-first response mechanism is asserted and no further singer-processing loop is required. Ordinary pleasure, care, community work and independent ambition remain compatible without collapsing into one measure.**
 
 
 ### S1E07 - `決戦！生徒会長選`

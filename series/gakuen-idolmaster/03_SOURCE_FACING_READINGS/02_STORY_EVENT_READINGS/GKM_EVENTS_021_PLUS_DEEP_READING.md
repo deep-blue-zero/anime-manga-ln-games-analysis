@@ -717,7 +717,7 @@ Ume proposes using an idol-oriented schedule-management application to coordinat
 
 At the party, Tsubame recognizes the developer as Ume's parents' company. The event is therefore another example of family resource becoming institutional infrastructure, analogous—but not identical—to China's use of family property in Event 006.
 
-The important point is that the junior council does not answer a process problem with promises to “work harder.” It changes the process.
+The important point is that the junior council does not answer a process problem with promises to “work harder.” The juniors present a redesigned workflow for council work.
 
 This directly echoes the Phase-4 correction theme:
 

@@ -17,6 +17,10 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 > **Current recording scopes — 2026-12-03.** Read the [character-local current reconciliation](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md) for accepted edition and performance qualifications. The [three-scene support adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) adds only dialogue-score and reported-performance distinctions, with its own source/guard limits. Historical song metrics and release accounting below are unchanged.
 
+## Cosmetic current-use — 2026-12-03
+
+The current evidence supports using SRC-0380 as the credited full-length audio program. In historical §5 and the repertoire matrix, the static visual description and mix observations concern the recovered object. Treat official visual attribution, individual pitch and register, and the claimed confirmation of glamour as separate questions. [Current source qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
 ## 0. Evidence architecture
 
 Three layers are kept distinct:

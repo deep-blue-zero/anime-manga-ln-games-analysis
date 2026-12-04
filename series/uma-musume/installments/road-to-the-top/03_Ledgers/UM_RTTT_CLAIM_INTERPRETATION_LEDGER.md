@@ -5,11 +5,12 @@ artifact_type: claim_interpretation_ledger
 series: uma-musume
 installment: road-to-the-top
 generation: V1
+version: "1.1"
 status: canonical
 scope: Traceable analytical arguments, alternatives and attributable revisions
-source_boundary: "2023 original four-episode anime; no narrative sources admitted at bootstrap"
+source_boundary: "Blu-ray theatrical film only; independent team readings remain noncurrent; zero canonical narrative records"
 created: 2026-11-22
-last_updated: 2026-11-22
+last_updated: 2026-12-04
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -20,16 +21,49 @@ do_not_use_as_literary_evidence: true
 
 This is the canonical home for substantive interpretations, distinct from the [scene/evidence ledger](UM_RTTT_SCENE_EVIDENCE_LEDGER.md). **Analytical claims allocated: 0. Accepted interpretations: 0.** Research directions live in the [research register](../04_Research/UM_RTTT_RESEARCH_QUESTIONS.md); a plausible question does not become a conclusion by receiving an ID.
 
+## Film scope and independent-team record envelope
+
+The sole intended primary narrative corpus is the supplied Blu-ray theatrical film, source unit `RTTT_FILM_BD`, witness `UM-RTTT-2024-FILM-BD-W01`. The complete film is one substantive unit. Sequence checkpoints preserve chronological knowledge and resumability; they do not create independently admitted episodes. The original episodic schemas are historical; no episodic witness is presumed available or admitted.
+
+During the independent readings, this canonical ledger retains **zero accepted records**. Each team writes only its own counterpart under `07_Pre_Reconciliation/codex/03_Ledgers/` or `07_Pre_Reconciliation/gemini/03_Ledgers/`, relative to the installment root. The [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) owns the common schema, namespace rules and later reconciliation mappings. Team-internal adoption is not canonical acceptance; no team observation or claim enters this accepted ledger before a separately authorized cross-model reconciliation and acceptance transaction.
+
+Every film record carries this envelope in addition to the responsibility-specific schema below:
+
+```yaml
+source_unit: RTTT_FILM_BD
+team_owner: TEMPLATE_CODEX_GEMINI_OR_LATER_CANONICAL_INTEGRATOR
+team_namespace: TEMPLATE_CX_GM_OR_LATER_CANONICAL
+analytical_basis_commit: TEMPLATE_VERIFIED_INTEGRATED_ARCHITECTURE_COMMIT
+sequence_checkpoint_ids: []
+contributor_and_contribution_ref: TEMPLATE
+observation_freeze_ref: TEMPLATE
+source_id: UM-RTTT-2024-FILM-BD-W01
+source_sha256: TEMPLATE_VERIFIED_MANIFEST_HASH
+selected_streams: {video: TEMPLATE_ABSOLUTE_INDEX, audio: TEMPLATE_ABSOLUTE_INDEX, subtitle: TEMPLATE_ABSOLUTE_INDEX}
+japanese_language_witness_ref: TEMPLATE
+source_interval_ms: {start: TEMPLATE_INTEGER, end: TEMPLATE_INTEGER}
+cue_or_frame_ref: TEMPLATE_OR_NOT_APPLICABLE
+source_clock: SOURCE_PRESENTATION_TIME_ZERO
+neutral_source_anchor: TEMPLATE_HASH_STREAMS_HALF_OPEN_MS_AND_CUE_OR_FRAME
+inspection_coverage_ref: TEMPLATE_ACTUAL_CHANNELS_AND_INTERVALS
+epistemic_basis: TEMPLATE_OBSERVATION_EXPLICIT_STATEMENT_INFERRED_STATE_INTERPRETATION_HYPOTHESIS
+team_review_state: TEMPLATE_PENDING_ADOPTED_QUALIFIED_REJECTED_OPEN
+canonical_acceptance: PENDING_CROSS_MODEL_RECONCILIATION
+later_reconciliation_mapping_ref: UNASSIGNED
+```
+
+Use continuous `HH:MM:SS.mmm` source presentation time and half-open integer-millisecond intervals throughout; retain original PTS/time-base or sample positions for finer measurements. A neutral interval anchor identifies source material, not an agreed scene, observation or interpretation. Team IDs carry `RTTT-BD-CX-` or `RTTT-BD-GM-` before the object kind and monotonic counter. Never erase the team namespace or equate different observations merely because their intervals overlap. The common contract supplies stable later mappings without changing frozen IDs.
+
 ## Claim schema
 
-Allocate stable installment-wide IDs `RTTT-CLM0001`, incrementing without reuse. A claim must name its subject and scope clearly enough to be challenged. Split a compound claim when separate propositions require different evidence. The following is an **unallocated template**, not a first claim.
+Allocate stable team-local IDs `RTTT-BD-CX-CLM0001` or `RTTT-BD-GM-CLM0001`, incrementing without reuse. The original `RTTT-CLM...` pattern is retained as historical schema provenance, not a shared independent-team counter. A claim must name its subject and scope clearly enough to be challenged. Split a compound claim when separate propositions require different evidence. The following is an **unallocated template**, not a first claim.
 
 ```yaml
 claim_id: TEMPLATE_UNALLOCATED
 claim_version: 1
 proposition: TEMPLATE_PRECISE_NAMED_SUBJECT
 epistemic_state: TEMPLATE_GROUNDED_INTERPRETATION_OR_TENTATIVE_HYPOTHESIS
-scope: TEMPLATE_EPISODE_INTERVAL_OR_ADMITTED_BOUNDARY
+scope: TEMPLATE_FILM_INTERVAL_OR_CHECKPOINT_BOUNDARY
 source_editions: []
 supporting_observation_ids: []
 reasoning_from_observation_to_interpretation: TEMPLATE
@@ -45,7 +79,7 @@ related_race_ids: []
 related_hypothesis_ids: []
 external_context_ids: []
 depends_on_claim_ids: []
-affected_episode_or_synthesis_paths: []
+affected_film_reading_or_synthesis_paths: []
 independent_contribution_refs: []
 critical_review_ref: TEMPLATE
 integrator_disposition_and_reason: TEMPLATE
@@ -59,7 +93,7 @@ record_state: DRAFT
 
 Use these six states consistently: `VERIFIED_PRODUCTION_FACT`, `PRIMARY_SOURCE_OBSERVATION`, `GROUNDED_INTERPRETATION`, `TENTATIVE_HYPOTHESIS`, `EXTERNAL_CONTEXTUAL_FACT`, `UNVERIFIED_UNAVAILABLE`. Production facts belong in the production metadata, observations in their ledger, and external facts in identified context records. The claim ledger links those records without merging their authority.
 
-An interpretation's support must cite observation IDs and recoverable locators, not an episode title alone. Separate what a character says, what she does, another person's attribution and the analyst's explanation. A historical race result can contextualize adaptation but cannot prove that the anime depicts the same outcome, framing or intention. A production interview can support a statement about the interviewee's explanation; it does not replace inspecting the scene. A translation issue stays visible until Japanese wording is checked.
+An interpretation's support must cite observation IDs and recoverable locators, not a film title alone. Separate what a character says, what she does, another person's attribution and the analyst's explanation. A historical race result can contextualize adaptation but cannot prove that the anime depicts the same outcome, framing or intention. A production interview can support a statement about the interviewee's explanation; it does not replace inspecting the scene. A translation issue stays visible until Japanese wording is checked.
 
 ## Revision history
 
@@ -78,9 +112,9 @@ Use `record_state` values `DRAFT`, `ACCEPTED`, `DISPUTED` and `WITHDRAWN` to dis
 
 ## Independent review and synthesis
 
-The episode transaction record retains the principal, independent source-aware specialist and critical reviewer contributions, their source frontiers, disagreement and the integrator's acceptance/revision/rejection/defer decisions. Reviewers inspect the actual evidence channels their objections concern. A reviewer receiving only the principal's conclusions cannot supply independent source corroboration.
+The film transaction record retains the principal, independent source-aware specialist and critical reviewer contributions, their source frontiers, disagreement and the integrator's acceptance/revision/rejection/defer decisions. Reviewers inspect the actual evidence channels their objections concern. A reviewer receiving only the principal's conclusions cannot supply independent source corroboration.
 
-Only accepted claims with satisfied channel obligations may feed final synthesis. Open disputes and unresolved tests remain visible in synthesis readiness. Do not represent a frozen prospective hypothesis as something the analyst already knew before its later adjudication.
+Only claims accepted through separately authorized cross-model reconciliation, with satisfied channel obligations, may feed final synthesis. Team-internal adoption and a noncurrent freeze leave that gate pending. Open disputes and unresolved tests remain visible in synthesis readiness. Do not represent a frozen prospective hypothesis as something the analyst already knew before its later adjudication.
 
 ## Claim records
 

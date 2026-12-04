@@ -20,6 +20,10 @@ source_manifest: GKM_PHASE3_SENA_AUDIOVISUAL_SOURCE_MANIFEST.json
 
 **Later scoped dialogue — 2026-12-03.** Manifest 49 provides a separate festival, SR park and corridor comparison. Courtesy can give way to eagerness even with refusal, and composure can return after a practical problem before a personal appraisal. Sena’s corridor turn leaves comic performance and stronger investment available. The Phase 3 packet below retains its inspection boundary. [Guarded Manifest 49 adjudication](../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md) · [Sena’s recording index](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json)
 
+## Cosmetic current-use — 2026-12-03
+
+The historical integrated reading treats the candidate as a source for an essential counter-register and cites proxy pitches and an editorial presentation. Apply the program credit to the full mix. Exact visual lineage, individual vocal register or phrasing, and the larger interpretation need their own evidence. The other identified repertoire comparisons retain their scope. [Current source qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
+
 ## 0. Authority, purpose, and evidence discipline
 
 This is the canonical integrated Phase-3 audiovisual baseline for **Juo Sena / 十王星南**. It does not replace the source-facing textual core. It tests, revises, and expands that core through directly inspected Dear/親愛度 compilations, song communications, in-game 3DMVs, authored music videos, promotional video, full-mix song presentations, and controlled Begrazia comparisons.
