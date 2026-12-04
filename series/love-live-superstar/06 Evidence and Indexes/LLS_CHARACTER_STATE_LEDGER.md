@@ -454,29 +454,35 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 ## S1E07 boundary
 
+Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E07_GPT_AUDIT_RECONCILIATION_V2_4.md); exact claims, report attribution and residual limits apply.
+
+**Current observation status:** `retrospective_reaudit`. Written words/positions use current S1E07 Japanese/admitted stills; performed detail is attributed to existing whole-AV accounts and the fresh bounded Neon High auditory report. S3-AM is a separate deterministic mixed-signal witness, not hearing. Bounded English is secondary where used; accepted earlier context retains its prior provenance.
+
 ### Shibuya Kanon @ S1E07
 
 - **Stated/enacted role:** continuing four-person school-idol member; explicitly rejects being made a student-council-president candidate without consent (`嫌だ 絶対に出ない`).
-- **Institutional judgment:** after Ren's overwhelming electoral victory, says Ren being president may actually be better; can distinguish governance competence from alignment with school-idol interests.
+- **Institutional judgment:** Kanon says Ren being president may actually be better despite their activity conflict. This is her appraisal, not an objective ranking of candidates.
 - **Conflict style:** when Ren's school-idol opposition conflicts with prior evidence that she is not simply malicious, Kanon asks for the reason and states that understanding it might allow another method to be found.
 - **Normative stability:** does not surrender her own position while seeking context: `スクールアイドルはやっぱり悪いものじゃないって思うから`.
-- **Epistemic style:** continues to mark inference as inference (`何か理由がある気がする`, later `きっと…気がする`) rather than claiming certain access to Ren's motives.
+- **Epistemic style:** earlier C214/E0219/P254 (11:58.77–12:01.69) is `でも　きっと何か理由がある気がするんだ`; later C278/E0283/P318 (15:46.71–15:50.34) is `それにしても　何か理由がある気がするんだよねえ`. The later clause adds no `きっと`; G's later `やっぱり` is not the exact current text.
 - **Self-conception/open issue:** `私なんて全然目立たないし` is strongly challenged by Sumire and may indicate lag between Kanon's self-model and her growing public visibility; do not generalize this to global low self-esteem without recurrence.
-- **Leadership development:** motive-sensitive interpersonal leadership from S1E04–06 now generalizes to institutional disagreement: understand constraints first, then search for a workable solution without treating the opponent as reducible to the policy.
-- **Ethical limitation:** participates in following Ren into private space; motive for understanding does not erase the privacy violation.
+- **Leadership development:** the retained motive-sensitive model receives an institutional test: seek constraints and another method while keeping her own judgment. This does not establish a nonpolitical or sole-rescuer identity.
+- **Ethical limitation:** useful inquiry coexists with campaign/club interests, tailing, album handling and overhearing. Gaining context does not retroactively authorize the intrusion.
 - **High-value evidence:** `05:31–05:58`; `11:30–11:36`; `12:45–13:25`; `15:44–15:54`; mansion tail sequence.
+- **Ordinary participation:** thanks Keke's stage-building labor, offers Ren a choice of drinks and helps the group escape the dog. These acts coexist with office avoidance and mistaken assumptions about private space.
 - **Confidence:** high for episode-local decision style; medium for the visibility self-model inference.
 
 ### Arashi Chisato @ S1E07
 
-- **Course state:** S1E06's destination is resolved: Chisato has transferred into the **ordinary course**. She says she had planned to withdraw and retake ordinary-course admission, but the headmistress allowed a direct course transfer.
-- **Agency change:** accepts that facilitated institutional route instead of insisting on a harder solitary restart. This is the first post-S1E06 behavioral evidence that support/accommodation can be compatible with self-respect.
+- **Course state:** Chisato has transferred into the **ordinary course**. She reports planning withdrawal/re-entry before the chair/director (`理事長先生`) permitted direct transfer.
+- **Agency change:** accepts accommodation toward her chosen shared goal. This adds an approved practical case to accepted E6's result-alone/self-condemnation problem; permanent cure is not established.
 - **School-idol state:** four-person membership is now continuing rather than a one-performance exception; she says she wants to work toward the same goal as Kanon and the others.
 - **Specialist authority:** immediately tells the others that dance practice will become more intensive; joining and changing course do not flatten her expertise into undifferentiated peer status.
 - **Commitment style:** very large decisions are verbally understated (`やろうかなって`, `そんな大したことじゃないけど`).
 - **Dependence/self-worth revision:** conceptually and behaviorally loosened, but not proven durable under a new personal failure. Accepting administrative help is meaningful evidence; accepting emotional dependence without shame still requires recurrence.
-- **Institutional judgment:** agrees with Kanon that Ren may in fact be the better president despite Ren's opposition to their activity.
+- **Institutional judgment:** agrees with Kanon's favorable appraisal of Ren; agreement is not independent proof of administrative ranking.
 - **High-value evidence:** `03:15–04:03`; election aftermath `11:30–11:36`.
+- **Everyday range:** existing AV reports playful coach-like delivery, bright uniform reveal and softer explanation/apology. The newcomer joke, tea enjoyment, visible phone use and assistance to Keke preserve ordinary participation and differentiated competence.
 - **Confidence:** high for course/member/specialist state; medium-high for longitudinal weakening of the solitary-worthiness rule.
 
 ### Tang Keke @ S1E07
@@ -484,40 +490,42 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 - **Project priority:** continues to treat school-idol continuation/advancement as sufficiently important to justify institutional intervention.
 - **Consent blind spot:** prepares Kanon's candidacy form/account/campaign materials before Kanon consents, assuming Kanon's suitability and the group's interest justify the role assignment.
 - **Threat response:** uncertainty about Ren's future authority over school idols produces an elaborate authoritarian worst-case fantasy rather than evidence-based prediction.
-- **Procedural style:** action-first mobilization remains stronger than rule caution; the campaign/takoyaki episode demonstrates that electoral procedure can impose real penalties on the group's improvisational tactics.
+- **Procedural style:** rapid mobilization can outrun consent, but Keke also asks `でも　これはよろしくないのでは` (C191,10:56.96–10:59.21) during the food tactic. Chisato replies tentatively before the director rules it out. Participation and caution coexist; the penalty does not isolate every rule or the vote-margin cause.
 - **Relationship with Kanon:** closeness and admiration do not make Kanon compliant; Keke encounters a categorical refusal and the group must negotiate rather than simply escalate.
+- **Useful range:** performs campaign labor while favoring Kanon and teasing Sumire; at the gate she restates the purpose of learning about Ren. Dog warmth belongs to Keke/Sumire and the phone to Chisato in inspected stills. Reported Mandarin stays separate from unchanged subtitle Text.
 - **Confidence:** high.
 
 ### Heanna Sumire @ S1E07
 
-- **Electoral role:** becomes the reluctant challenger rather than pursuing the presidency as a deeply held aspiration.
-- **Public outcome:** loses overwhelmingly; the formal result includes a negative/penalized count after the takoyaki inducement violation.
-- **Recognition response:** reacts with theatrical frustration but does **not** quit the school-idol group, globalize the result into fate, or withdraw from the relationship system.
-- **Revision from S1E04:** recognition injury is strongly role/state dependent. Denial of identity-central center status triggered fatalism/exit; much larger humiliation in a weakly attached governance role does not.
+- **Electoral role:** arrives prepared, voices reluctance, later invokes reaching the school's top and campaigns. These mixed signals do not settle depth of attachment to the office.
+- **Public outcome:** is declared defeated with a negative/penalized count after the food inducement. The result does not isolate an unpenalized vote margin or its causes.
+- **Recognition response:** protests the penalized result and continues useful activity. Later unwanted disguise work and `褒めないで　傷つくから` (C300,17:03.83–17:05.70) retain hurt alongside participation.
+- **Accepted E4 comparison:** center-related withdrawal/negotiated return there differs from continued conduct here. Role, relations and comic framing are possible conditions; secure belonging as cause, deepest aspiration and permanent healing remain unproved.
 - **Competence boundary:** show-business experience and visibility tactics do not automatically convert into political legitimacy or procedural competence.
 - **Voice/persona continuity:** `ギャラクシー` branding and `ったら` emphasis remain available even in political failure.
-- **Confidence:** high.
+- **Confidence:** high for local acts/words; comparative causal explanation remains qualified.
 
 ### Hazuki Ren @ S1E07
 
-- **Public role:** becomes Yuigaoka's first student-council president after a decisive election victory.
+- **Public role:** is declared the winner and becomes Yuigaoka's first student-council president; no exact vote total is newly certified here.
 - **Campaign commitment:** promises ordinary/music-course cooperation and a shared first school festival.
 - **Policy rupture:** inaugural address later announces that the first festival will make the music course the `メイン`, producing an explicit promise-legitimacy crisis. The evidence does not establish total ordinary-course exclusion.
-- **Institutional survival state:** asks the headmistress for next-year applicant information in her capacity as `創立者の娘`; exact numbers are not spoken.
-- **Private facts newly established:** mother is deceased; father was present in an earlier happy household but his current status remains open; Ren is now the sole human resident after dismissing staff she can no longer afford; she states that there is no money and that school operation itself is endangered.
+- **Institutional survival state:** asks the chair/director for applicant information as `創立者の娘`; neither number nor answer is spoken to the audience. Reaction and later disclosure motivate a pressure reading, not a proven recruitment strategy.
+- **Household disclosure:** mother is deceased; father is recalled as formerly present, with current circumstances unspecified. Ren tells one attendant `来月からは　あなたを雇っておけるお金もないのです` (C377/E0382/P417,20:37.33–20:40.96), rejects unpaid service and later reports being alone/no money/school danger. The attendant remains present; completed plural dismissals, accepted severance and departure are not established.
 - **Legacy relation:** identifies Yuigaoka as what her mother left her and frames maintaining the school as a personal obligation.
-- **Core solitary rule:** `母が残した学校を続けるためには / わたくしが頑張るしかない` — perceived inherited survival burden plus lack of co-bearers produces a no-alternative responsibility state.
-- **Revision of earlier model:** prestige/quality gatekeeping is preserved but now nested inside a broader school-survival/inheritance model. The exact causal link from music-course priority to enrollment/funding/survival remains OPEN.
-- **Public performance state:** highly formal inaugural speech measurably stalls twice immediately before the controversial policy, showing that formal composure is not frictionless.
+- **Core solitary rule:** `母が残した学校を続けるためには / わたくしが頑張るしかない` expresses perceived personal necessity, not an audited absence of possible co-bearers. Peers offer help and the attendant offers continued care.
+- **Revision:** survival/inheritance pressure broadens the retained prestige model, while its link to music-course priority and idol opposition stays OPEN. Distress does not exclude bias, misjudgment or mixed motives.
+- **Public performance:** formal language coexists with interrupted speech and repetition. Existing AV reports paper/audience sound and changed delivery. Exact legacy mixed-track statistics remain attributed; neither energy nor stills proves conscience, physiological compensation or subsecond lip motion.
 - **Moral-status caution:** financial/bereavement pressure explains stakes but does not prove that the broken campaign promise or music-course prioritization is necessary or justified.
 - **High-value evidence:** `07:20–09:28`; `12:03–14:28`; `20:29–22:08`.
+- **Private range/audience knowledge:** the opener gives child/dog play and shared album attention before the quartet's covered-house discovery. Ren thanks the attendant, recalls family warmth and handles Chibi. Photo resemblance does not identify named young people, exact objects or genealogy; the pupils' photo remarks remain tentative.
 - **Confidence:** high for facts/stated responsibility; medium for strategic causal interpretation.
 
-### Yuigaoka headmistress @ S1E07
+### Yuigaoka chair/director (`理事長`) @ S1E07
 
 - **Course authority:** permits Chisato to transfer directly into ordinary course instead of requiring withdrawal/re-entry.
 - **Institutional function:** therefore acts as an enabling authority capable of making existing structure more permeable.
-- **Information asymmetry:** Ren asks her for next-year applicant information, implying the headmistress possesses institution-level survival data not yet available to the students/audience.
+- **Information asymmetry:** Ren seeks applicant information from her; the request does not expose the count or verify what answer was given.
 - **Open:** her knowledge of or responsibility for Yuigaoka's financial condition is not yet established.
 - **Confidence:** high for transfer authorization; open for funding role.
 

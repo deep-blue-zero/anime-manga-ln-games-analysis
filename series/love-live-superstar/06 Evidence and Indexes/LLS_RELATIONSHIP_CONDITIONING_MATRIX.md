@@ -575,11 +575,15 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 ## S1E07 directional updates
 
+Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E07_GPT_AUDIT_RECONCILIATION_V2_4.md); exact claims, report attribution and residual limits apply.
+
+**Current observation status:** `retrospective_reaudit`. Written words/positions use current S1E07 Japanese/admitted stills; performed detail is attributed to existing whole-AV accounts and the fresh bounded Neon High auditory report. S3-AM is a separate deterministic mixed-signal witness, not hearing. Bounded English is secondary where used; accepted earlier context retains its prior provenance.
+
 ### Kanon → Chisato @ S1E07
 
 - **State:** long-term friend → reciprocal peer now sharing ordinary-course institutional position and school-idol project.
 - **Behavior:** accepts Chisato's transfer/membership as Chisato's own decision rather than demanding it as repayment for prior help.
-- **Relational consequence:** S1E06's reciprocity correction now has a structural form: they can pursue the same goal without Chisato needing to remain outside until independently “worthy.”
+- **Relational consequence:** approved accommodation gives the accepted E6 reciprocity problem a new institutional form; shared participation does not prove permanent release from solitary proof/debt.
 - **Open:** whether Kanon can avoid over-reading/over-protecting Chisato under later failure remains unresolved.
 - **Confidence:** high for current state.
 
@@ -587,8 +591,8 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 - **State:** reciprocal friend + same-project peer.
 - **Behavior:** chooses ordinary-course transfer and same-goal participation while retaining her own dance-specialist identity.
-- **Dependence revision:** accepts a headmistress-facilitated institutional route rather than proving the transition through withdrawal/re-entry.
-- **Modeling implication:** first evidence that side-by-side relation need not be preceded by solitary proof in every domain.
+- **Dependence revision:** accepts a chair/director-permitted route instead of planned withdrawal/re-entry; practical accommodation remains distinct from emotionally charged failure/help.
+- **Modeling implication:** an institutional counterexample to a universal solitary-proof requirement, not a certified first-ever case across every domain. Practical accommodation remains distinct from emotionally charged help after personal failure.
 - **Open:** emotionally charged reliance on Kanon still requires recurrence.
 - **Confidence:** medium-high for longitudinal revision.
 
@@ -603,14 +607,14 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Quartet → Chisato @ S1E07
 
 - **State:** continuing four-person formation; Chisato is no longer treated as an optional outside coach.
-- **Behavioral expectation:** members accept her presence and specialist instruction as part of normal group operation.
+- **Behavioral expectation:** future specialist instruction is received within ordinary group activity; no completed practice or negotiated distribution of judgment is established here.
 - **Open:** how much authority is negotiated versus deferred remains unproven.
 - **Confidence:** high for membership / medium for governance.
 
 ### Keke → Kanon @ S1E07
 
 - **State:** close admired collaborator whom Keke treats as institutionally suitable to protect school idols.
-- **Behavior:** pre-registers Kanon for presidency and begins campaign setup without consent.
+- **Behavior:** prepares form/account/materials before consent; formal filing or registration of Kanon is not shown.
 - **What Kanon activates:** confidence in Kanon's charisma/leadership can become paternalistic role assignment when Keke perceives existential project threat.
 - **Repair/boundary:** Kanon's hard refusal is accepted as a real constraint; relationship does not rupture.
 - **Confidence:** high.
@@ -624,15 +628,15 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 ### Sumire → quartet @ S1E07
 
-- **State:** embedded member temporarily serving as reluctant electoral challenger.
-- **Behavior after humiliation:** remains in the group and converts defeat into theatrical anger rather than exit.
-- **Relational implication:** group belonging is now robust enough that a public loss in a peripheral role does not threaten membership.
-- **Confidence:** high.
+- **State:** continuing member who arrives prepared, voices reluctance and pursues the opportunity; depth of office attachment remains unknown.
+- **Behavior after humiliation:** remains useful after defeat and takes the unwanted disguise role; her painful response to praise for nonrecognition retains hurt.
+- **Relational implication:** no exit is shown here. Role, relations and comic framing may condition conduct; secure belonging as cause, erased hurt and durable cure are not established.
+- **Confidence:** high for continued conduct/stated hurt; belonging causation OPEN.
 
 ### Quartet → Sumire @ S1E07
 
-- **State:** colleague whose show-business confidence makes her a plausible public candidate but not necessarily a good governor.
-- **Behavior:** supports/uses her candidacy in the anti-Ren electoral problem, then remains with her after procedural failure/defeat.
+- **State:** showmanship makes a public candidacy imaginable; suitability remains contested character appraisal, not analyst-certified ranking.
+- **Behavior:** campaign support is useful but uneven; Keke favors Kanon, Kanon/Chisato favorably appraise Ren, and Sumire later voices hurt. Cooperation, teasing and unequal interests coexist.
 - **Modeling implication:** utility in a temporary institutional role does not define Sumire's place in the group.
 - **Confidence:** high.
 
@@ -641,7 +645,7 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 - **State:** political/institutional opponent whom Kanon increasingly refuses to essentialize.
 - **What Ren activates:** direct normative disagreement plus curiosity about hidden constraints.
 - **Behavior:** asks why school idols are unacceptable; explicitly says knowing the reason might permit another method; after the promise breach continues to suspect omitted context.
-- **Competence appraisal:** can still judge Ren likely better suited to the presidency.
+- **Competence appraisal:** Kanon says Ren may be better suited; preserve her judgment rather than certifying a full ranking.
 - **Boundary failure:** participates in following Ren home/private investigation rather than waiting for consensual disclosure.
 - **Confidence:** high.
 
@@ -655,26 +659,39 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Quartet → Ren @ S1E07
 
 - **State:** political opposition → investigators after perceiving a contradiction in Ren's behavior.
-- **Behavior:** protests/considers institutional remedies, then tails Ren and enters/discovers private family/financial context.
+- **Behavior:** ordinary pupils seek representation/protest signatures; Sumire's recall remains proposed and unexecuted. Quartet tailing and household discovery follow, without proving a unanimous political strategy.
 - **Ethical note:** obtaining explanatory truth does not retroactively authorize the privacy intrusion.
 - **Relational consequence:** the conflict is poised to shift from adversarial policy reading toward knowledge of Ren's burden, but no repair is completed in S1E07.
 - **Confidence:** high.
 
 ### Ren → mother / Yuigaoka @ S1E07
 
-- **State:** deceased mother and school legacy become psychologically/institutionally fused.
+- **State:** school-continuity duty is connected to her deceased mother; precise ownership, history and every policy motive are not established thereby.
 - **What the relation activates:** preservation obligation, unwillingness to exploit unpaid labor, school-survival anxiety, and solitary responsibility.
 - **Speech/behavior:** `亡くなったお母様`; `お母様が残してくれた結ヶ丘`; `わたくしが頑張るしかない`.
 - **Modeling implication:** Yuigaoka is not merely an abstract institution to Ren; threats to its continuity are relationally linked to maternal inheritance.
 - **Critical limit:** this does not prove every policy choice is an accurate expression of the mother's wishes.
 - **Confidence:** high for attachment structure; open for inherited policy content.
 
-### Ren → household staff @ S1E07
+### Ren → household attendant @ S1E07
 
 - **State:** employer/legacy-household relation under financial collapse.
-- **Behavior:** dismisses remaining staff because she cannot pay; rejects the offer of unpaid continued service because exploiting them would violate what she believes her mother would accept.
-- **Relational implication:** scarcity does not erase Ren's anti-exploitation norm; she would rather become more alone than retain unpaid care.
+- **Behavior:** thanks one attendant, says next-month employment cannot be afforded (C377) and refuses unpaid service. Completed plural dismissals, accepted settlement and departure are not established.
+- **Relational implication:** scarcity coexists with care for labor/livelihood. The attendant's live counteroffer complicates any objective no-possible-helper model.
 - **Confidence:** high.
+
+### Household attendant → Ren @ S1E07
+
+- Resists separation, offers continued service and fears Ren's isolation: active concern capable of disagreement, not only employment dependence. Ren's gratitude/refusal meets care she does not simply accept; no departure or solitary-duty resolution is completed.
+
+### Ren ↔ music-course peers @ S1E07
+
+- **Peers → Ren:** concern and practical help offer (C123).
+- **Ren → peers:** thanks (C124), with reported social smile/departure/alone contrast. Recipients are music-course peers, not the quartet; precise unnamed peer and globally untroubled inner state are not inferred.
+
+### Cooperation during the household escape
+
+- Existing voice reporting gives Sumire's refuge instruction, overlapping Keke's thanks and Chisato's reply (C361–363). Inspected stills preserve Keke/Sumire dog contact and Chisato phone. House-remark/intercom actor limits stay explicit; shared discovery does not need a silently chosen individual.
 
 ### Ren → school community @ S1E07
 

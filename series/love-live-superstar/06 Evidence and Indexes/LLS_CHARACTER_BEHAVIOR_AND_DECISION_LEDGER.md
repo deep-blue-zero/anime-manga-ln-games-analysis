@@ -678,13 +678,17 @@ The group is operationally active without Chisato. That revises a claim of compl
 
 ## S1E07 rules and revisions
 
+Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E07_GPT_AUDIT_RECONCILIATION_V2_4.md); exact claims, report attribution and residual limits apply.
+
+**Current observation status:** `retrospective_reaudit`. Written words/positions use current S1E07 Japanese/admitted stills; performed detail is attributed to existing whole-AV accounts and the fresh bounded Neon High auditory report. S3-AM is a separate deterministic mixed-signal witness, not hearing. Bounded English is secondary where used; accepted earlier context retains its prior provenance.
+
 ### LLS-BHV-CHISATO-010 — Assisted institutional routes can be accepted when they preserve a self-chosen goal
 
 - **Character/state:** Chisato @ S1E07.
-- **Trigger:** after deciding to change course for school-idol activity, the headmistress offers direct transfer rather than Chisato's planned withdrawal and ordinary-course re-entry.
+- **Trigger:** after choosing course change, receives direct-transfer permission from the chair/director (`理事長`) rather than carrying out withdrawal/re-entry.
 - **Perceived stakes:** preserve the decision to join the same project as Kanon while changing institutional position.
 - **Observed response:** accepts the facilitated transfer and appears in ordinary-course uniform; does not insist on proving worth through the harder solitary route.
-- **Revision pressure:** this is the first behavioral evidence after S1E06 that receiving practical assistance need not be interpreted as weakness or debt.
+- **Revision pressure:** this approved accommodation counters a universal solitary-proof requirement; accepted E6's request receipt remains distinct from E7's approved destination.
 - **Limitation:** administrative accommodation is lower-emotional-stakes than failure/comfort from Kanon; the deeper support-shame rule is not declared permanently resolved.
 - **Evidence:** `03:25–04:03`.
 - **Confidence:** high locally / medium-high longitudinally.
@@ -693,7 +697,7 @@ The group is operationally active without Chisato. That revises a claim of compl
 ### LLS-BHV-CHISATO-011 — Membership internalizes specialist authority rather than eliminating it
 
 - **Character/state:** Chisato @ S1E07.
-- **Trigger:** first ordinary school-idol practice after membership/course transfer.
+- **Trigger:** first school day after transfer; approaches tired Kanon/Keke and gives a future practice directive before explaining course status. No completed practice session is observed here.
 - **Goal:** improve the quartet's dance execution as a participant rather than outside coach.
 - **Observed response:** immediately states that dance practice will become more intensive (`これからは前よりもみっちりダンスの練習するんだから`).
 - **Model implication:** equality of membership is compatible with domain-specific authority and asymmetric expertise.
@@ -705,12 +709,12 @@ The group is operationally active without Chisato. That revises a claim of compl
 ### LLS-BHV-KANON-019 — Value inconsistency in an opponent prompts reason-seeking before essentialization
 
 - **Character/state:** Kanon @ S1E07.
-- **Trigger:** Ren opposes school idols despite prior evidence that she is not generally hostile and later violates a campaign promise in a way Kanon finds difficult to reconcile.
+- **Trigger:** Ren's opposition and promise breach seem inconsistent to Kanon with favorable prior signs; this is her interpretation, not proof of a benign hidden motive.
 - **Perceived stakes:** school-idol freedom, school-festival legitimacy, and understanding whether a workable alternative exists.
 - **Observed response:** asks why school idols are unacceptable, states that knowing the reason might reveal another method, and later infers that there may be an unstated reason.
 - **Normative boundary:** simultaneously says school idols are not bad; inquiry does not mean surrendering her own judgment.
 - **Model implication:** Kanon's motive-sensitive leadership can generalize from close relationships to institutional opponents.
-- **Limitation:** reason-seeking can become overconfident or intrusive; the later tailing of Ren violates privacy even though hidden context exists.
+- **Limitation:** useful questioning coexists with campaign interests, tailing, album handling and overhearing. Keke and ordinary pupils retain their own questions/stakes; no nonpolitical sole-rescuer rule follows.
 - **Evidence:** `12:45–13:25`; `15:44–15:54`; tail sequence.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
@@ -718,7 +722,7 @@ The group is operationally active without Chisato. That revises a claim of compl
 ### LLS-BHV-KANON-020 — Intimacy does not override categorical consent boundaries around formal authority
 
 - **Character/state:** Kanon @ S1E07.
-- **Trigger:** Keke pre-registers her as a student-council candidate and begins campaign setup without consent.
+- **Trigger:** Keke prepares form/account/materials before consent. Kanon's formal registration is not shown; the announced final contest is Ren versus Sumire.
 - **Perceived stakes:** being forced into a public governance role she does not want.
 - **Observed response:** withdraws behind a barrier and gives an unambiguous `嫌だ 絶対に出ない`.
 - **Relational note:** the refusal is directed at a close collaborator without threatening the underlying friendship/group membership.
@@ -732,7 +736,7 @@ The group is operationally active without Chisato. That revises a claim of compl
 - **Character/state:** Kanon @ S1E07.
 - **Trigger:** Ren defeats the group's candidate while remaining opposed to school idols.
 - **Observed response:** Kanon nevertheless says Ren being president may actually be better; Chisato agrees.
-- **Model implication:** Kanon can separate `good for my project` from `best suited to this institutional role`.
+- **Model implication:** can voice favorable role suitability about an opponent while maintaining her project. The utterance is not an objective competence ranking.
 - **Evidence:** `11:30–11:36`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
@@ -742,10 +746,10 @@ The group is operationally active without Chisato. That revises a claim of compl
 - **Character/state:** Keke @ S1E07.
 - **Trigger:** creation of student council plus the possibility that Ren will control policy affecting school idols.
 - **Perceived stakes:** future freedom/status of the school-idol project.
-- **Observed response:** fills out Kanon's candidacy, creates campaign infrastructure, and begins mobilization before Kanon consents.
+- **Observed response:** fills in the form and mobilizes before consent; preparation is not proof of submission or candidacy.
 - **Goal:** install someone Keke trusts and sees as suitable.
-- **Countercondition:** Kanon's categorical refusal forces negotiation and redirection.
-- **Model implication:** Keke's person-specific admiration can become role-imposing under institutional threat.
+- **Counterconditions:** Kanon's refusal redirects the plan; Keke voices food-tactic procedural doubt (C191) while still performing useful campaign work.
+- **Model implication:** admiration and perceived threat can produce role-imposing preparation alongside labor and specific caution; not universal rule-blindness.
 - **Evidence:** `04:09–05:58`.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
@@ -754,33 +758,33 @@ The group is operationally active without Chisato. That revises a claim of compl
 
 - **Character/state:** Keke @ S1E07.
 - **Trigger:** uncertainty about what President Ren might do to school idols.
-- **Observed response:** imagines pseudo-legal school rules, prohibition, and authoritarian enforcement/arrest.
+- **Observed response:** her imagined scene gives depicted Ren pseudo-legal prohibition/enforcement language. Focalizer, depicted speaker and audible performed figure remain distinct from actual Ren policy/baseline.
 - **Function:** threat amplification/mobilization rather than evidence-based forecasting.
-- **Limitation:** comic fantasy; do not interpret as literal paranoia or actual Ren policy.
+- **Limitation:** comic fantasy is not literal paranoia, an actual arrest or a permanent Ren type. Keke's later direct question and procedural caution remain counterexamples to a total fear model.
 - **Evidence:** `09:42–10:16`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
-### LLS-BHV-SUMIRE-008 — Public defeat in a weakly attached role produces theatrical rebound rather than self-removal
+### LLS-BHV-SUMIRE-008 — Electoral defeat coexists with continued work and recognition hurt
 
 - **Character/state:** Sumire @ S1E07.
-- **Trigger:** overwhelming student-council election loss, worsened by an electoral penalty.
-- **Perceived stakes:** public embarrassment/visibility, but presidency was not an identity-central aspiration.
-- **Observed response:** angry/comic protest (`なんでマイナス`, `なんでったらなんで`) while remaining embedded in the group.
-- **Contrast:** S1E04 center denial led to fatalistic withdrawal because center was tied to lifelong identity/recognition injury.
-- **Model implication:** Sumire's sensitivity is not a general inability to lose; response severity depends on whether the denied role validates a core self-story.
-- **Evidence:** `11:08–11:24` and result chart.
-- **Confidence:** high.
+- **Trigger:** declared electoral defeat with a penalized/negative count; the unpenalized margin and its causes are not isolated.
+- **Perceived stakes:** visibility and a possible leading role; preparation, stated reluctance and ambition are all retained. Deepest desire or securely measured low attachment is not established.
+- **Observed response:** protests with `なんでったらなんで`, continues group work and later performs an unwanted disguise. `褒めないで　傷つくから` preserves hurt. The minus-vote question is not entered as her quotation.
+- **Accepted prior comparison:** E4 center-related withdrawal and negotiated return without a center guarantee differ from E7 continued conduct; this is accepted reconciliation, not fresh earlier audition.
+- **Model implication/limit:** losses and hurt need not have one outcome. Role/relations may condition conduct; secure-belonging causation, frequency laws and permanent cure are not isolated.
+- **Evidence:** candidacy preparation/reluctance/ambition; penalized result `11:08–11:24`; disguise/praise/hurt `16:39–17:06`.
+- **Confidence:** high for local conduct; comparative cause remains qualified.
 - **Revision state:** STRENGTHEN/NARROW recognition-injury model.
 
-### LLS-BHV-REN-005 — Inherited survival threat plus perceived lack of co-bearers produces solitary control
+### LLS-BHV-REN-005 — Inherited survival duty narrows her stated options toward solitary responsibility
 
 - **Character/state:** Ren @ S1E07.
-- **Trigger:** believes Yuigaoka, her deceased mother's legacy, may not continue; household resources are exhausted; she sees no adequate co-bearer.
+- **Trigger/current state:** reports household/school danger and frames continuing her mother's school as personal duty; all possible alternatives are not externally assessed.
 - **Perceived stakes:** survival of the school and preservation of maternal legacy.
-- **Observed response:** seeks applicant data, assumes founder-daughter responsibility, accepts presidency, imposes a music-course-centered festival priority despite campaign expectations, dismisses staff she cannot pay, and states `わたくしが頑張るしかない`.
-- **Current inferred mechanism:** school-survival fear intensifies prestige/quality control and compresses perceived options toward unilateral responsibility.
-- **Critical limitation:** exact link between music-course prominence, enrollment, finance, and survival is not yet established; hardship does not prove the policy is necessary or justified.
+- **Observed response:** seeks applicant data, takes office, announces music-course-main policy despite cooperation promises; tells one attendant employment cannot be afforded from next month, refuses unpaid work and states `わたくしが頑張るしかない`. Completed staff departure is not observed.
+- **Inferred mechanism:** duty pressure may narrow perceived options; recruitment/finance strategy and necessity are not established by distress or sequence alone.
+- **Counterevidence/limit:** hardship does not justify the breach or prove policy necessity. Peers offer help; the attendant offers continued care; gratitude and refusal to exploit coexist with formality and solitary-duty wording.
 - **Evidence:** `12:03–14:28`; `20:29–22:08`.
 - **Confidence:** high for stated burden/behavior; medium for causal strategy.
 - **Revision state:** MAJOR REVISE/STRENGTHEN earlier prestige model.
@@ -789,12 +793,12 @@ The group is operationally active without Chisato. That revises a claim of compl
 
 - **Character/state:** Ren @ S1E07.
 - **Trigger:** inaugural speech reaches the transition from continuity/community rhetoric to the music-course-centered festival decision.
-- **Observed response:** repeats `そのために…` after two unusually low-energy intervals before announcing the policy.
-- **AM:** first gap ~4.26 s, RMS ~−44.54 dBFS; second ~4.42 s, RMS ~−50.38 dBFS.
-- **Model implication:** formal composure does not imply frictionless certainty; difficult policy transitions can produce measurable hesitation even when Ren ultimately states the decision formally.
+- **Observed response:** the first purpose phrase is followed by an audience question and another interval before repetition/policy. Existing AV reports interrupted delivery; this is not whole-hall silence.
+- **Numeric successor:** the one fixed S3-AM check reproduces `850.86–855.12` at −44.5448 dBFS and `856.45–860.87` at −50.3760 using arithmetic mid m=(L+R)/2 from 48 kHz stereo decode. Interval-start-aligned complete 100 ms blocks give below−45 counts 38/42 and 43/44; tails remain in integrated RMS. This new explicit witness is not recovery of the old implementation or an isolated vocal/mental measure.
+- **Model implication:** formal role performance can include a contested transition and interruption; mixed energy is not a detector of mental cause.
 - **Limitation:** acoustic structure does not by itself specify guilt, fear, or regret.
 - **Evidence:** `14:10.860–14:20.870`.
-- **Confidence:** high for observable/acoustic behavior; interpretation of emotion open.
+- **Confidence:** high for source words/order, attributed broad delivery and the new four-window arithmetic-mid reproduction; emotion, physiological cause and subsecond body claims remain unestablished.
 - **Revision state:** OPEN.
 
 

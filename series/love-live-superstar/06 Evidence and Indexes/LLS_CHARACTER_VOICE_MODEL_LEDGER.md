@@ -644,17 +644,22 @@ Historical numerical measurements remain in preserved source records rather than
 
 ## S1E07 voice updates
 
+Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E07_GPT_AUDIT_RECONCILIATION_V2_4.md); exact claims, report attribution and residual limits apply.
+
+**Current observation status:** `retrospective_reaudit`. Written words/positions use current S1E07 Japanese/admitted stills; performed detail is attributed to existing whole-AV accounts and the fresh bounded Neon High auditory report. S3-AM is a separate deterministic mixed-signal witness, not hearing. Bounded English is secondary where used; accepted earlier context retains its prior provenance.
+
 ### Arashi Chisato
 
 #### Low-drama commitment mode
 
 - `やろうかなって` and `そんな大したことじゃないけど` accompany decisions that are objectively large: school-idol membership and course transfer.
-- **Model rule:** Chisato can linguistically understate major commitments once she has internally resolved them; lack of grand rhetoric does not imply weak investment.
+- **Model rule:** these written forms understate commitments locally; they do not imply weak investment or prove unheard low-drama delivery. Existing voice reporting separately describes reveal/explanation contrasts.
 
 #### Internal-specialist coaching mode
 
 - `これからは前よりもみっちりダンスの練習するんだから` preserves direct instructional authority after she becomes a member.
 - Membership changes role location, not the existence of domain expertise.
+- The full fatigue/directive/reveal/explanation/apology/classroom sequence has reported delivery/listener changes. This announces future training, not a completed rehearsal or permanent recovery.
 
 ### Shibuya Kanon
 
@@ -667,7 +672,7 @@ Historical numerical measurements remain in preserved source records rather than
 
 - `理由が知りたいんだ` is paired with a practical purpose: if she understands why, they may find another method.
 - Later `確かにそんな気もするけど / それにしても 何か理由がある気がするんだよねえ` preserves uncertainty.
-- The paired English tends to make the latter more categorical (“I'm sure”); **Japanese governs**. The construction is inference-with-reservation, consistent with S1E06 `勘違いかもしれないけど`.
+- **Bounded English comparison:** earlier C213–214 uses “I’m sure” within an “I don’t know” caveat; later C278 instead has “I also feel like she must have a reason”. Japanese strong expectation/impression and the exact earlier/later wording govern. Other historical English comparisons are not verified by these three local checks.
 
 #### Normative conviction without personal essentialization
 
@@ -683,26 +688,31 @@ Historical numerical measurements remain in preserved source records rather than
 
 #### Pseudo-legal threat theater
 
-- Under anxiety about Ren's potential authority, Keke invents exaggerated rule numbers and enforcement language (`校則第10条325項`, `ひっ捕らえなさい`).
-- This extends her theatrical mobilization register into bureaucratic dystopia/comedy.
+- Keke focalizes a fantasy giving depicted Ren exaggerated rules/enforcement (`校則第10条325項`, `ひっ捕らえなさい`). These quoted fantasy lines are neither Keke's ordinary command nor enacted Ren policy.
+- The audible/depicted performed Ren caricature is distinct from actual Ren's baseline; Keke's threat simulation supplies the framing.
 - **Model rule:** use only when a valued activity feels institutionally threatened; it is not literal knowledge of school rules.
 
 #### Role-imposition language
 
 - Campaign preparation precedes Kanon's consent. Keke's speech treats Kanon's candidacy as a solution already in motion rather than a proposal needing permission.
 - This is a pragmatic pattern more than a lexical tic.
+- **Counterexample/range:** C191 procedural doubt coexists with campaign labor. Existing reports add fatigue, enthusiasm, colder Sumire-directed delivery and Mandarin reactions; tentative heard divergences never silently replace exact ASS Text.
 
 ### Heanna Sumire
 
 #### Electoral `ギャラクシー`
 
 - `ギャラクシーな一票を` adapts self-branding to campaign rhetoric.
-- Her persona is portable across public-performance domains even when the domain is a poor fit for her actual goals.
+- Branding travels into campaigning alongside preparation, ambition and expressed reluctance; it does not establish office centrality or governance competence.
 
 #### Humiliation emphasis
 
 - `なんでったらなんで` confirms `～ったら` remains available under frustrated public defeat.
-- Unlike S1E04, the emphatic register is followed by comic rebound rather than existential/fatalistic language.
+- Continued work does not erase the dry `褒めないで　傷つくから` response. Accepted E4 comparison remains bounded, not proof of permanent cure or belonging causation.
+
+#### Anticipated Ren as Sumire's performance
+
+- C328–330 (`話すことはありません` / `帰りなさいったら帰りなさい` / `的な`) forecasts an absent Ren. Reported imitation and Sumire's own `ったら` repertoire must not become actual Ren's direct-speech baseline.
 
 ### Hazuki Ren
 
@@ -716,19 +726,19 @@ Historical numerical measurements remain in preserved source records rather than
 #### Community-continuity vocabulary
 
 - `この結ヶ丘女子を地域に根ざし / 途切れることなく続いていく学校にするために` explicitly uses **`地域` = local community/region**.
-- Paired English pressure may redirect this toward “tradition”; do not import that semantic substitution into the Japanese voice model.
+- **Aligned secondary-English witness:** the C240–242 mission sentence is reorganized across English rows236–237 and uses “firmly rooted in its traditions forevermore”. The Japanese object is `地域`, local community/region; this local contrast does not erase separately stated maternal legacy or prove translator intention.
 
 #### Policy-transition hesitation
 
-- Repeated `そのために…` is separated by two pronounced low-energy intervals before the music-course-centered festival announcement.
-- First gap: ~4.26 s, mixed RMS ~−44.54 dBFS, ~90.5% of 100-ms blocks below −45.
-- Second gap: ~4.42 s, RMS ~−50.38 dBFS, ~97.7% below −45.
-- **Voice rule:** formal register can contain extended hesitation at a high-stakes commitment conflict. Acoustic evidence does not identify the emotion causing it.
+- The caption clock gives ~4.26 s before the audience question and ~4.42 s after it before repetition. The encompassing10.01 s is a Ren-speech gap containing other sounds.
+- **First window, newly reproduced:** `850.86–855.12`, arithmetic-mid RMS −44.5448 dBFS, median complete100 ms block −54.6497;38/42 blocks below−45 and30/42 below−50. The60 ms tail contributes to integrated RMS, not block summaries. This is a new explicit S3-AM witness, not the recovered original old calculation.
+- **Second window, newly reproduced:** `856.45–860.87`, arithmetic-mid RMS −50.3760 dBFS, median −52.3544;43/44 blocks below−45 and29/44 below−50, with20 ms tail excluded only from block summaries. Actual FFmpeg default mono is a different profile; do not call this stereo power-mean or voice-only RMS.
+- **Voice rule:** formal register can coexist with interruption/changed declaration. Existing observers report it; mixed RMS/F0 cannot prove conscience, compensation, voice-only level or named emotion.
 
 #### Private formal self-containment
 
 - Even in the household disclosure, Ren remains formal: `平気ですよ`, `悲観しているのではありませんよ`.
-- There is no evidence yet of a radically casual private baseline.
+- Formal private language coexists with `ありがとう`, `お願い`, familiar dog handling and reciprocal care. Existing AV reports softer family/attendant delivery and changed disclosure, without proving uniform coldness or a masking mechanism.
 
 #### Solitary-obligation grammar
 
@@ -739,18 +749,20 @@ Historical numerical measurements remain in preserved source records rather than
 
 - `Come` / `Sit` / `Stay` are directly attested with Chibi.
 - Preserve as narrow domestic texture; do not generalize English-command use to unrelated contexts without recurrence.
+- `お母様` with the attendant and `母` with classmates, and Kanon's household `恋さん`, are recipient-sensitive choices, not social algorithms or class essence.
+- Voice169 maps by words/clocks to Sumire C361's refuge instruction overlapping Keke C362's thanks, then Chisato C363's reply. The later house remark has JP/voice speaker dissent; final G leaves it unnamed. Keep coarse attribution unless exact agency is necessary.
 
 ## Dual-subtitle pressure notes from S1E07
 
-- `地域に根ざし` must remain local-community/region rootedness; paired English can overemphasize “tradition.”
-- `きっと…何か理由がある気がする` is more epistemically qualified than a categorical “I'm sure.”
+- `地域に根ざし` means local-community/region rootedness. The aligned English mission's “traditions” wording is now directly checked as a secondary text contrast; Japanese governs, and neither community vocabulary nor translation alone proves inclusive governance.
+- Keep two moments separate: C214 has `でも　きっと何か理由がある気がするんだ`, aligned earlier English sure wording plus a caveat; C278 has `それにしても　何か理由がある気がするんだよねえ`, aligned later feel-like/must wording. The composite Japanese and a later “I’m sure” quotation are unsupported.
 - `音楽科をメイン` establishes the music course as the **main focus** of the festival; it does not by itself say ordinary-course students are totally excluded.
 
 ## Acoustic/performance rule additions
 
-- Ren's polished preceding inaugural phrase is around −29.38 dBFS mixed RMS; the two subsequent `そのために…` gaps drop sharply to approximately −44.54 and −50.38 dBFS before the controversial policy announcement.
-- A short ~0.50 s hinge after `そのままの意味です` before `この家に残っているのはわたくし一人` measures ~−64.65 dBFS with all 100-ms blocks below −50. Treat as a brief structural hinge, not evidence of a named emotional state.
-- The ~5.08 s delay after `別に何もありません` before Ren's school-centered explanation retains active soundtrack energy (~−37.3 dBFS), so it should **not** be described as silence.
+- The old preceding-phrase ~−29.38 dBFS remains attributed and was not one of the four measured S3-AM windows; the same applies to the music ledger's old policy-release ~−25.3. The selected quiet-window values now have new arithmetic-mid reproduction, not a claim that the whole old audit or its original implementation was recovered.
+- Caption interval `1313.74–1314.24` is a brief0.50 s hinge. The new arithmetic-mid check gives −64.6484 dBFS RMS and −65.7033 median, with all5 complete100 ms blocks below−50. Clock zero is the first decoded PCM frame; caption boundaries are not measured speech onsets. Energy does not establish perceived silence or emotion.
+- Interval `793.52–798.60` now gives arithmetic-mid RMS −37.3193 dBFS, median −37.7100;0/50 complete100 ms blocks below−45, with80 ms tail included in integrated RMS. Existing/fresh reports identify piano/strings here; energy alone does not. Recovered original voice results contain all 49 objects, including different24 kHz default-mono RMS−34.31 and50 ms p10−37.33. That percentile coincidence is not the legacy integrated measure.
 
 
 ---
