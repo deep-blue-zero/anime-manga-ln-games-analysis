@@ -568,9 +568,11 @@ Keke's enthusiasm remains a strength and a self-management risk; Sumire's irrita
 
 ## S1E06 rules and revisions
 
+Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E06_GPT_AUDIT_RECONCILIATION_V2_4.md). The bounded formulations below retain the source/channel limits and OPEN properties recorded there.
+
 ### LLS-BHV-CHISATO-005 — REVISE / AUTONOMY HANDOFF WAS REAL BUT NOT MOTIVE-COMPLETE
 
-S1E05 correctly established that Chisato can protect her own path through structured handoff rather than perpetual availability. S1E06 reveals that the separate path also carries a hidden relational qualification rule: she believes she must independently achieve enough to help/stand beside Kanon. Preserve the autonomy finding; reject a clean autonomy-versus-relation binary.
+Accepted S1E05 already preserved Chisato's separately chosen dance opportunity, continued support and incomplete motives. S1E06 adds her private qualification rule: she believes she must independently achieve enough to help/stand beside Kanon. Preserve both genuine ambition and relational stakes; this enriches an OPEN predecessor; a clean-autonomy conclusion was not the accepted E5 baseline.
 
 ### LLS-BHV-CHISATO-007 — Perceived protector debt can become a solitary worthiness test
 
@@ -579,7 +581,7 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Perceived stakes:** equality, usefulness to Kanon, and confidence in her own independent capability.
 - **Observed response:** sets rule that she must independently do something Kanon cannot, produce results alone, and withholds doing something together with Kanon until she can believe she has succeeded.
 - **Extreme contingency:** prepares a `退学届` and plans to leave Yuigaoka if she fails to win the dance competition.
-- **Counterevidence:** Kanon demonstrates that Chisato's prior effort already helped sustain Kanon's singing; chronological rescue does not create a permanent one-way debt.
+- **Counterevidence:** Kanon recounts how Chisato's prior effort helped sustain her singing. This articulated reciprocal history challenges one-way debt; it does not experimentally isolate a sole cause or require identical contributions.
 - **Evidence:** opening flashback; `12:56–15:33`; `退学届` visual.
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
@@ -589,17 +591,17 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Trigger:** trusted Kanon unexpectedly appears while Chisato is trying to prove herself without relying on Kanon.
 - **Observed response:** feels/admits relief, then interprets that relief as evidence she has failed the rule: `やっぱりダメだな`, `一人で頑張らなきゃ`, `悪いのは弱い私`.
 - **Model implication:** Chisato may need support while simultaneously resisting the implication that support makes her less capable.
-- **Effective countercondition in this episode:** evidence of reciprocity/mutual formation rather than simple assurance that dependence is acceptable.
-- **Evidence:** `17:16–18:57`; ~3.13 s low-energy hinge before self-indictment.
+- **Episode-local countercondition:** Kanon's specific reciprocal history provides a response to the self-weakness account before the result. Neither a permanent cure nor the losing counterfactual is tested.
+- **Evidence:** 17:16-18:57, exact self-assessment/reciprocity language and the reported/visible turn-body sequence. Older mixed-track timing/energy values remain in preserved source records and are omitted as current voice or psychological-mechanism claims.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
 
-### LLS-BHV-CHISATO-009 — Self-defined threshold satisfied + reciprocity repaired can unlock decisive institutional action
+### LLS-BHV-CHISATO-009 — Reciprocity and a represented result precede a request for institutional change
 
-- **Trigger:** Chisato completes the dance competition successfully after Kanon's reciprocity intervention.
-- **Observed response:** wins; files `転科届` with reason `スクールアイドル活動に専念したいため`; performs in four-person school-idol formation.
-- **Limitation:** episode does not prove victory was ethically necessary, nor that dance ceases to matter.
-- **Evidence:** `000999_auto-visual-interval_00-19-26.000.jpg`; final insert.
+- **Sequence:** Kanon offers reciprocal testimony before the result; the episode subsequently represents Chisato's win. This does not establish reassurance as the cause of victory.
+- **Observed response:** the completed `転科届` states concentration on school-idol activity; recipient-side paper examination supports presentation for consideration. Chisato also performs in the quartet, independently of unshown administrative approval.
+- **Limitation:** approval/effective date/destination and the losing branch are unshown. Victory is not ethical certification, and the represented result neither discards her real dance ambition nor lets us judge the omitted routine's winning mechanics.
+- **Evidence:** winner/request F000995/F000999/F001000, recipient F001003 at 1169.668s, and the final insert.
 - **Confidence:** high.
 - **Revision state:** OPEN.
 
@@ -610,16 +612,16 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Perceived stakes:** Chisato may be facing a meaningful event in distress/alone.
 - **Observed response:** travels to the competition and explicitly qualifies interpretation with `勘違いかもしれないけど`.
 - **Model implication:** Kanon can act on relational intuition while preserving epistemic humility.
-- **Contrast:** earlier Kanon sometimes answered for Chisato based on assumptions; this episode supplies a more autonomy-sensitive pattern.
+- **Inheritance limit:** accepted E5 already included consultation and restraint about Chisato's choice. E6 adds an explicitly fallible perception and a specific reciprocity account, not newly acquired respect for consent or proven prior entitlement.
 - **Evidence:** `16:45–17:07`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
-### LLS-BHV-KANON-017 — Another person's debt/self-weakness model can be challenged with symmetric causal evidence
+### LLS-BHV-KANON-017 — A one-way debt account can be challenged through reciprocal causal testimony
 
 - **Trigger:** Chisato frames reliance on Kanon as weakness and describes a one-way obligation to become independently useful.
-- **Observed response:** Kanon admits her own reliance, says `じゃあ 2人一緒だね`, and supplies the concrete fact that Chisato's childhood vow helped Kanon keep singing.
-- **Model implication:** Kanon's strongest support can involve correcting the other person's model of the relationship rather than merely praising competence.
+- **Observed response:** Kanon admits reliance, says `じゃあ 2人一緒だね`, and recounts Chisato's childhood vow helping her keep singing. Retain the account's evidential force for Chisato while identifying Kanon as its causal owner.
+- **Model implication:** here Kanon challenges a one-way relationship account through specific respect/gratitude. This supports an OPEN conditional pattern, not a universal strongest-support rule or quantitative symmetry.
 - **Evidence:** `17:50–18:57`.
 - **Confidence:** high.
 - **Revision state:** OPEN.
@@ -650,7 +652,7 @@ S1E05 correctly established that Chisato can protect her own path through struct
 - **Character/state:** Keke @ S1E06.
 - **Trigger:** Sumire takes over dinner after Keke's failed cooking attempt.
 - **Observed response:** creates useful performance-related material/setup overnight and declares `夕食の借り` repaid with `ザ・チャラ デス`.
-- **Model implication:** Keke dislikes owing a peer but can convert debt into contribution without self-exclusion or relationship threat.
+- **Model implication:** in this exchange Keke turns a named practical debt into contribution without self-exclusion. Her cooking hospitality and refusal of false credit remain separate motives; one repayment does not establish a general dislike of owing peers.
 - **Contrast:** useful countermodel to Chisato's globalized protector debt.
 - **Evidence:** dinner sequence; `15:51–16:10`.
 - **Confidence:** high locally.
@@ -658,11 +660,11 @@ S1E05 correctly established that Chisato can protect her own path through struct
 
 ### LLS-BHV-SUMIRE-006 — STRENGTHEN
 
-Keke's island overextension again triggers irritated practical care, while Sumire also takes over cooking when Keke fails. The care mode now spans heat/body management and ordinary domestic/logistical competence.
+Keke's overextension and failed dinner draw Sumire's practical care. Sumire also asks Keke to align with a flattering public account and invokes professional face-management; Keke refuses unearned credit. Preserve domestic competence and care alongside that meaningful disagreement.
 
 ### LLS-BHV-SUMIRE-007 — STRENGTHEN / INTERNAL CAPABILITY PERSISTS DURING SPECIALIST ABSENCE
 
-S1E06 shows the group continuing preparation without Chisato physically present. Sumire's skill remains part of that continuity. This strengthens internal-capability transfer but still does not prove independent final choreography authorship.
+S1E06 shows continued island preparation and technical initiative during Chisato's absence, with Sumire's practical contribution and Keke's claimed overnight work. Accepted E5 supplied resources/offered instruction; successful teaching, causal capability transfer, autonomous choreography and durable reduced reliance remain OPEN.
 
 ## Simulation discipline
 
@@ -672,7 +674,7 @@ Kanon's support should not be simulated as confident mind-reading. The episode's
 
 A competition win is an event, not moral certification. Chisato's dropout threshold remains her belief structure, not the system's endorsed standard.
 
-The group's S1E05 dependence problem is **partly** revised: initiative continues without Chisato, but dance-specific collective judgment is not yet proven autonomous.
+The group is operationally active without Chisato. That revises a claim of complete immobilization, not a previously accepted proof of completed teaching: domain-specific technical initiative is observed, while causal handoff effects and dance-specific autonomous judgment remain OPEN.
 
 ## S1E07 rules and revisions
 
