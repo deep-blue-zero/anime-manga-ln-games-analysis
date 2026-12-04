@@ -1,0 +1,101 @@
+{
+  "schema": "uma-musume/independent-observation-freeze/v1",
+  "artifact_id": "UM_RTTT_CX_R_INDEPENDENT_FREEZE",
+  "artifact_type": "analytical_freeze_manifest",
+  "status": "draft_noncurrent",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": true,
+  "participant": "CX-R",
+  "analytical_role": "independent critical reviewer",
+  "recommended_reasoning_class": "SUBSTANTIVE_ANALYSIS",
+  "stage_state": "READY_FOR_HANDOFF",
+  "freeze_state": "INDEPENDENT_DIAGNOSTIC_OBSERVATIONS_FROZEN",
+  "frozen_at_utc": "2026-12-04T07:07:39Z",
+  "common_integrated_basis": "d0a35726dd0662b13cb68d8efc002166bec87afd",
+  "source_unit": "RTTT_FILM_BD",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "source_streams": {
+    "video": 0,
+    "audio": 1,
+    "Japanese_PGS": 2
+  },
+  "source_extent_ms": [
+    0,
+    5948485
+  ],
+  "files": [
+    {
+      "name": "UM_RTTT_CX_R_EXPOSURE_AND_COVERAGE.md",
+      "bytes": 6123,
+      "sha256": "23bae6a256a2a9ce9692f1200c8dfb22502c94e0106a4db2f659ad765bb44d62"
+    },
+    {
+      "name": "UM_RTTT_CX_R_INDEPENDENT_OBSERVATIONS.md",
+      "bytes": 33182,
+      "sha256": "0cae1e622d0a4d24b9489898acb4912c0e6f14fd9eef7df7cd631a39ad56853e"
+    },
+    {
+      "name": "UM_RTTT_CX_R_SOURCE_COVERAGE.json",
+      "bytes": 37948,
+      "sha256": "f9e39b2369a272343123ed09fcfeb431c2fc400f79b082cc8c6704dc6ea3fe8c"
+    }
+  ],
+  "observation_ids": [
+    "RTTT-BD-CX-OBS0001-R",
+    "RTTT-BD-CX-OBS0002-R",
+    "RTTT-BD-CX-OBS0003-R",
+    "RTTT-BD-CX-OBS0004-R",
+    "RTTT-BD-CX-OBS0005-R",
+    "RTTT-BD-CX-OBS0006-R",
+    "RTTT-BD-CX-OBS0007-R",
+    "RTTT-BD-CX-OBS0008-R",
+    "RTTT-BD-CX-OBS0009-R",
+    "RTTT-BD-CX-OBS0010-R",
+    "RTTT-BD-CX-OBS0011-R",
+    "RTTT-BD-CX-OBS0012-R",
+    "RTTT-BD-CX-OBS0013-R",
+    "RTTT-BD-CX-OBS0014-R",
+    "RTTT-BD-CX-OBS0015-R",
+    "RTTT-BD-CX-OBS0016-R",
+    "RTTT-BD-CX-OBS0017-R",
+    "RTTT-BD-CX-OBS0018-R",
+    "RTTT-BD-CX-OBS0019-R",
+    "RTTT-BD-CX-OBS0020-R",
+    "RTTT-BD-CX-OBS0021-R",
+    "RTTT-BD-CX-OBS0022-R",
+    "RTTT-BD-CX-OBS0023-R",
+    "RTTT-BD-CX-OBS0024-R",
+    "RTTT-BD-CX-OBS0025-R",
+    "RTTT-BD-CX-OBS0026-R",
+    "RTTT-BD-CX-OBS0027-R",
+    "RTTT-BD-CX-OBS0028-R",
+    "RTTT-BD-CX-OBS0029-R",
+    "RTTT-BD-CX-OBS0030-R"
+  ],
+  "prospective_question_count": 23,
+  "principal_claim_exposure_before_freeze": "NONE",
+  "other_contribution_exposure_before_freeze": "NONE",
+  "cross_model_exposure": "NONE",
+  "external_or_historical_sources": "NONE_ACCESSED",
+  "audio_inspection": "UNAVAILABLE_NOT_PERFORMED",
+  "continuous_av": "UNAVAILABLE_NOT_PERFORMED",
+  "coverage": {
+    "lexical_navigation_cues": 1664,
+    "lexical_status": "MACHINE_OCR_UNVERIFIED",
+    "overview_sheets": 35,
+    "overview_source_frames": 690,
+    "full_size_jpeg_stills": 14,
+    "original_pgs_images": 62
+  },
+  "required_channels": "OPEN; see frozen observation record final queue",
+  "configuration": {
+    "surface": "Codex native independent agent context",
+    "model_label_observed": null,
+    "reasoning_control_observed": null,
+    "basis": "not independently exposed in this context"
+  },
+  "repository_validation": "NOT_RUN_BY_REVIEWER; root owns publication",
+  "permitted_next_action": "Wait for root release after principal observation freeze; then read explicitly released frozen candidates and create a separate attributed critical-review addendum. Frozen file bytes remain unchanged."
+}
