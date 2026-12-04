@@ -5,23 +5,42 @@
   "series": "uma-musume",
   "installment": "road-to-the-top",
   "generation": "V1",
+  "version": "1.1",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
   "do_not_use_as_current_authority": false,
   "do_not_use_as_literary_evidence": true,
-  "source_boundary": "pre-analysis/technical; title-card production identity only; no narrative observations",
+  "source_boundary": "Sole intended Blu-ray theatrical film; technical provenance only; no admitted narrative observations",
   "recorded_date": "2026-11-22",
-  "last_updated": "2026-11-22",
-  "target_edition": "2023-ONA",
+  "last_updated": "2026-12-04",
+  "target_edition": "2024-THEATRICAL-BD",
+  "source_unit_ids": ["RTTT_FILM_BD"],
+  "current_source_ids": ["UM-RTTT-2024-FILM-BD-W01"],
+  "historical_episodic_source_policy": {
+    "edition": "2023-ONA",
+    "recorded_on": "2026-11-22",
+    "current_availability": "NOT_REVERIFIED_UNCONFIRMED",
+    "narrative_admission": "UNADMITTED",
+    "required_for_film_completion": false,
+    "comparison_authorized": false,
+    "scope": "All eight 2023-ONA source records, hashes and executed checks below are preserved historical observations, not current-availability declarations"
+  },
   "narrative_admission": "UNADMITTED",
-  "expected_episode_ids": [
+  "historical_expected_episode_ids": [
     "E01",
     "E02",
     "E03",
     "E04"
   ],
-  "counts": {
+  "current_counts": {
+    "available_film_witnesses": 1,
+    "film_source_units": 1,
+    "full_video_audio_decode_pass": 1,
+    "narrative_admitted": 0,
+    "substantive_readings": 0
+  },
+  "historical_bootstrap_counts": {
     "located_witnesses": 8,
     "content_confirmed_episodic_witnesses": 4,
     "preferred_full_decode_pass": 4,
@@ -37,19 +56,23 @@
     {
       "name": "PRIVATE_SOURCE_SUPPLEMENT.json",
       "sha256": "8a95a529a24817c9ed39101f7efe960c03d9287c982dd7b73204d89d58b9a725"
+    },
+    {
+      "name": "rttt-source-verification-20261204.json",
+      "sha256": "e4076cf710b91b956da95a3f05462be93e80db904fff71ed754dcd022262ee00"
     }
   ],
   "source_sets": [
     {
       "witness": "W01",
       "supplier_label": "AMZN WEB-DL 1080p AVC E-AC3",
-      "role": "preferred technical candidate; content-confirmed episodic witness",
+      "role": "historical preferred candidate; current availability unconfirmed; not admitted",
       "authentication": "supplier label and container creation tags; exact distributor master and acquisition history unverified"
     },
     {
       "witness": "W02",
       "supplier_label": "1080p H264-AAC release",
-      "role": "alternate candidate; content match unreviewed",
+      "role": "historical alternate candidate; current availability unconfirmed; not admitted",
       "authentication": "supplier filename only; audio language tag is zho, actual speech unverified"
     }
   ],
@@ -1165,16 +1188,177 @@
       "narrative_admission": "UNADMITTED",
       "external_subtitle_sidecars_located": false,
       "japanese_dialogue_reliability": "UNVERIFIED_LISTENING_NOT_PERFORMED"
+    },
+    {
+      "source_id": "UM-RTTT-2024-FILM-BD-W01",
+      "source_unit": "RTTT_FILM_BD",
+      "edition_target": "2024-THEATRICAL-BD",
+      "source_role": "SOLE_INTENDED_PRIMARY_NARRATIVE_CORPUS",
+      "verified_date": "2026-12-04",
+      "current_availability": "PRESENT_HASH_VERIFIED",
+      "bytes": 4834160408,
+      "sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+      "container": "matroska",
+      "container_duration_seconds": 5948.485,
+      "container_start_seconds": 0,
+      "container_creation_time_tag": "2025-05-10T23:46:52.000000Z",
+      "supplier_label": "VCB-Studio Main10 1080p x265 FLAC Blu-ray theatrical encode",
+      "edition_identity_basis": "owner-designated Blu-ray theatrical witness and supplier label; feature-length file and technical extent verified; no official-master byte authentication",
+      "exact_master_authentication": "UNVERIFIED",
+      "production_identity": {
+        "work_logo_observed": "ウマ娘 プリティーダービー ROAD TO THE TOP",
+        "opening_logo_navigation_interval_seconds": [170, 175],
+        "ending_credit_work_reference_observed": "ウマ娘 プリティーダービー",
+        "ending_frame_requested_seconds": 5900,
+        "exact_selected_frame_pts": "NOT_MEASURED",
+        "scope": "bounded still-image production identity only; theatrical edition binding remains owner/supplier-designated"
+      },
+      "editorial_completeness_against_official_master": "NOT_COMPARED",
+      "narrative_admission": "UNADMITTED",
+      "private_binding_receipt": "rttt-source-verification-20261204.json",
+      "streams": [
+        {
+          "index": 0,
+          "type": "video",
+          "codec": "hevc",
+          "profile": "Main 10",
+          "width": 1920,
+          "height": 1080,
+          "pixel_format": "yuv420p10le",
+          "frame_rate": "24000/1001",
+          "time_base": "1/1000",
+          "start_pts": 0,
+          "packet_count": 142621,
+          "first_pts": 0,
+          "last_pts": 5948442,
+          "last_packet_end_pts": 5948483,
+          "largest_positive_sorted_pts_gap": 42
+        },
+        {
+          "index": 1,
+          "type": "audio",
+          "codec": "flac",
+          "language_tag": "jpn",
+          "title_tag": "Main Audio",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_raw_sample": 24,
+          "time_base": "1/1000",
+          "start_pts": 0,
+          "packet_count": 69709,
+          "first_pts": 0,
+          "last_pts": 5948416,
+          "last_packet_end_pts": 5948485,
+          "largest_positive_sorted_pts_gap": 87
+        },
+        {
+          "index": 2,
+          "type": "subtitle",
+          "codec": "hdmv_pgs_subtitle",
+          "language_tag": "jpn",
+          "time_base": "1/1000",
+          "start_pts_tag": 0,
+          "packet_count": 10042,
+          "first_packet_pts": 28570,
+          "last_packet_pts": 5939183,
+          "packet_duration_status": "NOT_PRESENT_FOR_PGS; display/clear event timing requires PGS parsing"
+        }
+      ],
+      "checks": [
+        {
+          "kind": "sha256_and_fresh_ffprobe",
+          "status": "PASS"
+        },
+        {
+          "kind": "full_packet_scan",
+          "status": "PASS",
+          "exit_code": 0,
+          "error_output_empty": true,
+          "missing_pts_count": 0
+        },
+        {
+          "kind": "full_video_audio_decode",
+          "status": "PASS",
+          "exit_code": 0,
+          "error_output_empty": true
+        },
+        {
+          "kind": "original_pgs_derivative_stream_copy_hash",
+          "status": "PASS",
+          "sha256": "d609105bff6530a7c580911f240e52f3e5445a5cc44234f4f2748bb947a04630"
+        },
+        {
+          "kind": "source_and_complete_flac_decoded_pcm_comparison",
+          "status": "PASS",
+          "format": "pcm_s24le native stereo48kHz",
+          "sha256": "7febfb989f9016b5541785140ae1a56ce4e857a3c33e4c275b45bc8639ccc699"
+        }
+      ],
+      "japanese_evidence": {
+        "primary_authorities": [
+          "original film PGS bitmaps",
+          "original film Japanese main audio"
+        ],
+        "original_pgs": {
+          "name": "movie.ja.original.sup",
+          "bytes": 187009920,
+          "sha256": "d609105bff6530a7c580911f240e52f3e5445a5cc44234f4f2748bb947a04630",
+          "freshly_source_stream_matched": true
+        },
+        "hybrid_ass": {
+          "name": "movie.ja.hybrid.ass",
+          "sha256": "5cb961851bae15e6b95b81f958e19fa8e7cc5300247e630663dfb3e2d2e798ef",
+          "freshly_hashed": true
+        },
+        "hybrid_srt": {
+          "name": "movie.ja.hybrid.srt",
+          "sha256": "d31faf40f738bd00cb7bc1b5e1d0e2f7cd878c1947bc475003210d123f7bec88",
+          "freshly_hashed": true
+        },
+        "existing_technical_audit_caption_count": 1664,
+        "hybrid_text_status": "MACHINE_DERIVED; episodic text among reconstruction aids; consequential wording requires film PGS/audio verification",
+        "existing_complete_flac": {
+          "name": "movie.complete-audio.flac",
+          "recorded_file_sha256": "1b7f2c48426b24e5ce352202b9179b07ff9604ab0e970b556ea99640b8c73b57",
+          "freshly_decoded_pcm_matched_to_source": true
+        },
+        "present_revision_japanese_listening": "NOT_PERFORMED"
+      },
+      "clock": {
+        "basis": "original film presentation timestamps",
+        "notation": "HH:MM:SS.mmm",
+        "source_interval_half_open": "[00:00:00.000,01:39:08.485)",
+        "time_base": "1/1000",
+        "episode_offsets_permitted": false,
+        "packet_clock_verified": true,
+        "semantic_early_middle_late_anchor_verification": "PENDING",
+        "fine_timing_limit": "millisecond-quantized packet durations do not establish sample-exact sound/image ordering"
+      },
+      "perceptual_capabilities": {
+        "continuous_av_inspection": "UNAVAILABLE_NOT_PERFORMED",
+        "toolkit_synthetic_audio_probe": "gpt-audio-1.5 transport success; overall qualification failed 19/24 (presence 12/12, pitch 7/12); no Japanese/music/performance qualification; no film calls",
+        "audio_content_inspection": "NOT_ESTABLISHED_BY_TECHNICAL_VERIFICATION",
+        "direct_narrative_reading_performed": false,
+        "openai_audio_models": "OWNER_AUTHORIZED; actual auditory task qualification and receipts required; transcription alone is not listening or synchronized AV"
+      }
     }
   ],
-  "missing_or_pending": [
+  "current_missing_or_pending": [
+    "Official-master byte authentication and frame-complete editorial correspondence are unverified; preserve disclosed supplied-edition provenance.",
+    "Consequential Japanese wording must be checked against actual film PGS/audio; hybrid text and prior API transcripts remain derivatives.",
+    "Semantic early/middle/late subtitle/audio/video synchronization anchors and residual error are pending.",
+    "Actual continuous-AV perception has not been verified; qualify any audio-only observer separately and queue unsupported temporal, motion and musical interaction claims.",
+    "Phase B awaits integrated architecture, recorded common basis commit and actual execution prerequisites; owner film authorization already exists."
+  ],
+  "historical_missing_or_pending": [
     "No Japanese subtitle track or external Japanese sidecar located in the inspected source sets.",
     "Reliable Japanese wording must be verified through a capable exact-interval source-language route; complete ASR is optional and not an admission prerequisite.",
     "Subtitle/audio synchronization and actual AV inspection route not yet verified for an analytical run.",
     "No theatrical re-edit video located by the bounded filename search; comparison remains deferred.",
     "Exact distributor/master authentication unknown; not an automatic blocker to analysis of the disclosed episodic witness."
   ],
-  "technical_capabilities": {
+  "historical_bootstrap_technical_capabilities": {
     "ffmpeg": "8.1.1",
     "ffprobe": "8.1.1",
     "av_evidence_toolkit": "1.6.0a3 doctor prerequisites pass",
