@@ -9,10 +9,11 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Misuzu character-owned textual c
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
+last_updated: "2026-12-05 — guarded event/support write-through"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 (version key added; parent core v2.1): source-to-analysis audit 2026-11-15 corrections — STRENGTHEN (new MISUZU-C46 and MISUZU-C47; revision-86 support notes MISUZU-R86-C01 and MISUZU-R86-C02; live-level evidence in C10 and C20; cross-track evidence in C22) and REVISE (C09 scope and corroboration, C10 sequence, C17 attribution, C23 and C24 evidence context, C33 endpoint moon); earlier formulations recorded in the 2026-11-15 section"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # GKM CORE 11 — HATAYA MISUZU EVIDENCE / FALSIFICATION MATRIX
@@ -133,3 +134,17 @@ The received person scopes are Q766/A, Q788/B, Q713/D and Q714/E. The edition, l
 ## Misuzu’s council meal proposal response — 2026-12-03
 
 **STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Guarded event/support evidence — 2026-12-05
+
+The received source/performance increments below supplement the earlier matrix; they do not replace its historical claims, confidence or evidence counts. Each own answer is bounded by its exact guard and the unchanged clause dispositions.
+
+| Own P0 | Current body and evidence disposition |
+| --- | --- |
+| Q762/U01 | §9: polite spoken workaround, reciprocal nostalgia and prospective shop search. U01-C6 motive/reconciliation open. |
+| Q706/U03 | §9: own chosen route, two spoken carriers and competitive nap tease. Opening/closing edges and future venue/reunion reserved. |
+| Q710/U04 | §2: private effort choice; represented advice is not spoken in the present room. Actual training and follow-through open. |
+
+Q764/U02 retains zero Misuzu own credit and reported attribution through Kotone. Q573 is a separate existing retirement, and Q577/CX1 is already public.
+
+[Full source/guard index](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). Individual Gate E remains open; new listening and local answer credit are zero.

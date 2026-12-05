@@ -1110,3 +1110,16 @@ Temari dismisses Saki’s guess about why more people are there, then takes up t
 | Himesaki Rinami → Fujita Kotone, then Sena, Q715 | Rinami offers an optional joint search after asking about work. Kotone thanks her. Rinami then reacts to Sena. | No diagnosis, paid benefit or readout of prior knowledge. |
 
 [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+| Relation / source | Current formulation | Limit retained |
+| --- | --- | --- |
+| Temari ↔ Misuzu Q762 | Actual spoken workaround and reciprocal nostalgia permit ordinary shared pleasure and a conditional future meal. | Teasing and earnest anticipation coexist as readings; no completed search, settled repair, bottle transfer or continuous walk. |
+| Temari ↔ Misuzu via Kotone Q764 | Kotone brokers food and reported care; Temari asks her to pass on thanks. | No Misuzu voice, viewport, direct response or in-person thanks; part02 written initiative remains separate. |
+| Temari ↔ Misuzu Q706/Q710 | Separate methods and shared future aspiration; separately private effort adjustments under anticipated care. | Future reunion and actual training remain unknown; represented advice is not present mutual hearing. |
+| Temari ↔ Hiro Q621 | Label refusal coexists with reported/acknowledged practical aid and a softer reply to direct thanks. | The reply concedes neither friendship nor affection. |
+| Temari ↔ Kotone Q619/Q617/Q707 | Acknowledges arithmetic before social objection, defends a criticized absent friend, and reacts with embarrassment to reported workplace care while denying worry. | No final meal agreement, identified friend, witnessed visit or settled protective motive. |
+| Temari ↔ Sumika Q648; ↔ Saki Q593; ↔ China E007/Q496 | Concrete split, turn-taking, practical help, asked-for song and later reflection on audience address give others agency in the interaction. | Inner turns are player-only; prior acts and later outcomes retain their separate evidence. |
+
+[Temari guarded cases](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu guarded cases](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md). Do not infer a relationship label from delivery alone or turn the independent cases into an automatic progression.

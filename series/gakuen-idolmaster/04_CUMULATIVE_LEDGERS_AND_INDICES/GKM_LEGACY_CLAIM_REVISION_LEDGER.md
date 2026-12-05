@@ -918,3 +918,17 @@ The older formulations and V1 source remain in place. **STRENGTHEN** China’s a
 - **REVISE / OPEN — Q715.** Earlier living records described Rinami as identifying the material cause and finding aid. Part 02 supports Kotone’s lack of study time. In part 03 Rinami asks about work and offers a conditional joint search. Her exact later knowledge remains open, and SRC-0049’s withdrawn aid attribution retains its status. Sena’s statement about prior help remains her account, with the dorm proposal and comic accusation separately bounded.
 
 [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+| Bounded claim key | Earlier formulation or risk | Transition / current formulation | Evidence |
+| --- | --- | --- | --- |
+| TM-DEC05-Q619 | Absolute zero acknowledgment when Kotone proposes sharing. | REVISE: brief `なるほど` acknowledges the division arithmetic before Temari objects to dining together; final social assent is open. | Q619/K02 independent source-aware qualification RX28-03. |
+| TM-DEC05-Q621 | Softer courteous reply treated as agreeing to Hiro’s friendship label. | REJECT that inference; STRENGTHEN the distinct reply to actual thanks while preserving label refusal. | M37 C-C2/C3/C4, L60/L66/L127/L136. |
+| TM-DEC05-Q764 | Reported Misuzu care treated as directly heard/seen participation in part03. | REVISE attribution and REJECT direct participation. Kotone reports, Temari requests conveyed thanks. Misuzu expectation is retired source-inapplicable at zero answer credit. | M36 U02-C4/C5/C6; part02 written context separate. |
+| TM-DEC05-Q710 | Inserted advice treated as speech exchanged in the present lesson. | PRESERVE unspoken anticipation; REJECT present spoken advice or mutual contract; STRENGTHEN exact voice/layer attribution and separate private resolve. | M36 U04-C2–C10, L36–160. |
+| TM-DEC05-Q762 | Quiet creekside mix treated as lacking score throughout. | REVISE: faint outside-001 continues with footsteps before the later L130 stop and pretty-001 entrance. | M36 U01-C5, independently capped verifier qualification. |
+| TM-DEC05-Q706-EDITION | Older 399+251 format display. | REVISE current edition identity to retained137+251; preserve historical sealed display. No new recording or answer. | M36 independent/principal exact receiving. |
+| TM-DEC05-TT3-PANEL | Duplicated defective normalized panel-hash displays. | Administrative provenance correction only: correct `4490ab19e4cd028bea2c9381830345a39b7a7d5db7c87608136832f7f8b0a783`; preserve original displays and all24 native clause states. | Signed erratum hash in current Temari index. |
+
+[Current substantive owner](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu attribution owner](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md). Earlier historical arguments, native freezes and source-specific counts remain recoverable; these rows confer no individual Gate E or other gate.

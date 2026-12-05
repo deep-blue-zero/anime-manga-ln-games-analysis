@@ -818,3 +818,18 @@ Temari’s plain `絶対違うから` at L352 answers Saki’s conjecture. At L5
 ## Address and speech roles in Manifest 49 — 2026-12-03
 
 Sena’s festival L108 is a question. Kotone’s voiced L41 aside has no inward flag, and L96 is the explicit public address to Sena. L117 and L138 separately deny and refuse. In the SR park, Temari’s L24 is marked inward even though L25 omits an actor ID, while the same character addresses Sena at L42 and L165. Sena’s L180 makes a request. In the corridor, Sena addresses Rinami by bare given name at L133 after praising Kotone at L36 and musing about a dorm at L77. Rinami asks about work and conditionally offers a search together at L113 to Kotone. Her different L140 turn answers Sena. Typography, voice assignment and received prosody give separate warrants. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+| Exact speech function | Local evidence | Consequence |
+| --- | --- | --- |
+| Q762 polite spoken self-talk | Misuzu’s pretext is audible; Temari adopts it, then nostalgia and a conditional meal follow. | A convention changes what can be said without resolving the quarrel. |
+| Q764 thanks through Kotone | Temari L142 trails; Kotone L156 names the cook, Temari L165 recognizes the connection. | Kotone’s report and Temari’s addressed request supply no Misuzu delivery. |
+| Q706 shared spoken phrase | Two assigned and heard voices closely join on `夢の場所で`. | Spoken shared aspiration, no sung phrase or measured onset lag. |
+| Q710 inner/represented/current address | L36/L42 private; L70/L77 and L137/L144 present; L101/L111 framed insert; L151/L160 private resolve. | Remembered phrasing and anticipation may coexist without present mutual hearing. |
+| Q621 label versus reply | Denial at L66, challenge at L91, common-sense account at L110, thanks at L127 and reply at L136. | Politeness answers gratitude, not the rejected label. |
+| Q619 `なるほど` | Brief practical acknowledgment before objection to eating together. | Avoid an absolute no-assent formulation that erases the arithmetic acknowledgment. |
+| TT1/TT2/TT3 role and order | L44 precedes L38; TT2 L72 has ten ellipsis glyphs and L76 a nonlexical cue; TT3 L59/L66 belong to Temari herself. | File order, represented dialogue and punctuation require exact role/cue checks; TT2 L166 `はむ` is voice, not verified bite effect. |
+| Event registers | Q486 addressed praise has interrupted uptake; Q487 fear is private and H05 collective speech spoken; Q496 later self-account is outward. | Preserve audience and attribution at each turn. |
+
+[Complete source/guard dispositions](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu’s received registers](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md). Written command time, heard onset and decoded sample time remain different properties.
