@@ -836,66 +836,60 @@ S1E12 should test the durability and competitive consequence of S1E11's Kanon/Ch
 
 ### Shibuya Kanon @ S1E12
 
-- **Post-S1E11 baseline:** training itself is now positively valenced. Kanon asks for another running set and says that becoming able to do something in proportion to effort feels `楽しい`. This strengthens the S1E11 integration model: effort is not only a test of whether she is worthy or capable.
-- **Pre-result competition stance:** she genuinely distinguishes wanting a better performance from wanting to defeat others. With Sunny Passion she says that being able to sing and express herself freely already feels like happiness, and admits `まだそこまで気持ちが…` when asked why people feel they must win.
-- **Burden-sensitivity residue:** when choosing the Tokyo stage, she leans toward the gym because she worries about imposing on others. Sumire's `気を遣いすぎ` identifies a current over-restraint risk rather than a return to S1E03 self-removal.
-- **Institutional belonging:** after Yuigaoka students and local people build the stage, Kanon says `私　この学校でよかった` and publicly states that becoming a Yuigaoka student was good and that `この学校が一番` for her. This is affective belonging, not a revival of early exclusionary prestige logic.
-- **Competitive defeat:** Liella! places second and Sunny Passion advances. Kanon apologizes for failing to make the supporters win, but does **not** collapse into `才能がない`, `足手まとい`, inability-to-sing identity, or withdrawal.
-- **New affective state:** can name `私　悔しい` after losing while preserving the value of the performance and the group.
-- **Reciprocity mechanism:** the load-bearing explanation is `せっかくみんなが協力してくれたのに / 何もお返しできなかった`. Competitive desire emerges from received communal investment plus meaningful loss, not from a new belief that ranking determines artistic/human worth.
-- **New explicit goal:** `勝ちたい` -> `私　勝ちたい` -> `結ヶ丘の歌で優勝したい` -> self-correction `いや / 優勝しよう`. Individual desire is converted into collective volitional commitment.
-- **Season-1 endpoint:** fear remains context-sensitive; support can be internally portable; failure can hurt without becoming identity proof; winning is now a genuine goal whose stated purpose is shared joy/reciprocity.
-- **Confidence:** high at S1 boundary; durability under future losses/wins remains OPEN beyond the seal.
+- **Effort can be enjoyable:** Kanon asks for additional practice sets and calls improvement through effort `楽しい`. Her enthusiasm also costs the others effort: their fatigue and Sumire's check on over-tension remain part of the scene. Progress is a pleasure here, not only a test of worth.
+- **Competition before the result:** she wants a better performance and a best live with her friends, yet distinguishes that from defeating others. Being able to sing and express herself freely already feels like happiness; `まだそこまで気持ちが…` leaves the demand to win genuinely unresolved.
+- **Consideration and initiative:** her practical gym proposal reflects concern about imposing on others. Sumire's `気を遣いすぎ` identifies possible over-restraint, but Kanon also supplies the expressive star idea. Accepting offered help enlarges her agency rather than replacing it.
+- **Belonging before rank:** `私　この学校でよかった` follows the students' volunteered help, before the public stage is realized. Her later public declaration that she is glad to be a Yuigaoka student and that `この学校が一番` answers the realized support. These are separate moments of belonging, neither dependent on victory.
+- **A meaningful loss:** Liella! place second and Sunny Passion advance. Kanon's short `ダメだった / ごめん` precedes supporters' thanks, praise and pride. She later names `私　悔しい` without making the result proof of no talent, inability to sing or a need to withdraw. The longer apology follows the supporters’ praise, but its exact speaker remains unassigned; available reports favor different performers or a supporter. Practical cleanup then becomes shared work, without establishing a uniquely causal reciprocal-apology mechanism.
+- **Reciprocity has a tension:** `何もお返しできなかった` expresses her felt insufficiency, not an objective absence of return. Supporters have already received a valued performance and say so. Gratitude and shared joy help explain the new ambition; repayment pressure remains a possible cost, and enjoyment of singing has not ceased to matter.
+- **A shared prospective goal:** `勝ちたい` becomes `私　勝ちたい`, then `結ヶ丘の歌で優勝したい`, and finally `いや / 優勝しよう`. Kanon reformulates desire as a collective undertaking. The text secures that shift without certifying an exact silent interval or what she privately realizes within it.
+- **Ordinary initiative and support:** she gets up despite the cold, asks her mother whether she may take breakfast to school, and answers Aria’s subsequent headphone offer with `もう大丈夫`. This is a situational departure, not permanent fearlessness or renunciation of an object. The empty-gym misunderstanding and her comic reaction also keep confidence fallible.
+- **At this boundary:** failure hurts without becoming identity proof; support can be carried into action; victory becomes a real goal within an ethic that still values expression, labor, belonging and already-received benefit. Durability under another loss remains OPEN.
 
 ### Tang Keke @ S1E12
 
-- **Competition orientation:** remains the member most immediately fluent in Love Live! stakes and high-impact stage logic.
-- **Sunny Passion relation:** admiration becomes temporally bounded direct rivalry without devaluation: `しかし今日だけはライバルです / 今日だけはファンをやめます`.
-- **Sumire relation:** bare `すみれ` is re-attested in a private request. Keke entrusts a treasured Sunny Passion fan item to Sumire for the day, indicating confidential trust in addition to ordinary antagonistic intimacy.
-- **Hidden-results-pressure state:** the S1E10 burden still does **not** become whole-group knowledge. After defeat Keke recommits through `また全力で挑みましょう` and `Liella! はこんなところで終わりません` rather than disclosing the private stake.
-- **Private support asymmetry:** Sumire remains the known carrier of Keke's concealed continuity threat and answers it through an omamori/future-continuity gesture.
-- **Season-1 endpoint:** school-idol desire, high competition urgency, evidence-based revision, strong pair intimacy, and private burden coexist; concealment remains OPEN.
-- **Confidence:** high.
+- **Competitive urgency and work:** Keke presses for an effective, distinctive stage and makes venue inquiries herself. Refusals and exhaustion make her a worker and care recipient as well as an advocate for ambition; Kanon supports her when she is worn out.
+- **Admiration with a time limit on role:** `しかし今日だけはライバルです / 今日だけはファンをやめます` suspends fandom for direct competition without devaluing Sunny Passion. Her treasured fan picture remains worth entrusting to someone else for that day.
+- **Sumire in private:** bare `すみれ` introduces the custody request. Sumire recognizes the object's significance and offers a charm for continued activity together. Concrete trust, teasing and mutual tears coexist; they do not prove unlimited confidence or permanently harmless banter.
+- **The concealed condition:** accepted earlier context establishes a private results-related stake and Sumire's knowledge. E12 shows no new whole-group disclosure. The precise results threshold, enforcement and later family process remain unestablished; second place is not proof that the condition was triggered.
+- **Recommitment:** Keke's `そうです` and `Liella! はこんなところで終わりません` belong to distinct late turns. Do not add C329 `また全力で挑みましょう` to her voice template while its exact ownership remains OPEN.
+- **At this boundary:** intense desire, practical fallibility, received care, private asymmetry and continued school-idol activity coexist. Her presence in the spring coda establishes depicted continuation, not a certified waiver or absence of any offscreen travel.
 
 ### Heanna Sumire @ S1E12
 
-- **Recognition stability:** receives direct praise for the S1E10 rap and its public effect without turning that validation into exclusivity or reacting to Kanon's later prominence as replacement.
-- **Ambition contribution:** challenges Kanon's excessive restraint with `気を遣いすぎなのよ` and argues that Liella! can ask more of the school because it now represents the school. Her visibility/ambition orientation functions as a corrective resource rather than a zero-sum claim to center.
-- **Keke care:** accepts Keke's private fan item and gives an omamori with `これからも一緒に続けられるように`. Because Sumire already knows Keke's hidden S1E10 pressure, this is a future-continuity support act without publicizing the secret.
-- **Defeat response:** theatrical frustration returns, but not `どうせ最後は` fatalism. She immediately treats Kanon's `優勝しよう` as obvious (`当たり前でしょ`) and resumes training.
-- **Voice/relationship continuity:** rough `グソクムシ` conflict survives alongside private trust and care.
-- **Season-1 endpoint:** public recognition no longer defaults to an expected-revocation model; the wound remains historically real but substantially revised.
-- **Confidence:** high at Season-1 boundary.
+- **Received recognition:** praise for her earlier rap and its public effect is allowed to remain a positive experience. This episode does not show her treating Kanon's prominence as replacement, but one local loss does not establish immunity to every later recognition threat.
+- **Useful ambition:** `気を遣いすぎなのよ` challenges Kanon's tendency to underask. `わがまま言うくらいでいいんじゃないの` licenses a bounded amount of asking as school representatives, not disregard for cost or other people's consent.
+- **Private care for Keke:** Sumire accepts the fan picture and gives an omamori with `これからも一緒に続けられるように`. Her knowledge of the earlier condition supplies context for this wish without making the gift proof of a solution or exposing the secret.
+- **Care remains ordinary:** shrine work, a sibling's admonition, tears and blunt teasing keep her from becoming only an infallible manager or purely selfless protector. `一応` partly deflects the gift while leaving its caring content clear.
+- **After defeat:** theatrical frustration does not turn into `どうせ最後は` self-erasure. `当たり前でしょ` receives Kanon's proposal within her own competitive register; rough `グソクムシ` banter later persists beside continued work.
+- **At this boundary:** visibility and ambition can serve collective scope. Recognition is a plausible enabling context, not a demonstrated sole cause or permanent repair of the earlier wound.
 
 ### Arashi Chisato @ S1E12
 
-- **Specialist authority:** remains Liella!'s dance/training authority and issues precise corrections to Keke and Sumire.
-- **Physical-limit governance:** even under Tokyo-stage urgency, training remains bounded by bodies/health rather than becoming punishment or proof-of-worth. This preserves the post-S1E06 rejection of solitary worthiness as a governing training ethic.
-- **Kanon relation:** receives Kanon's first explicit `私　悔しい` after defeat. Chisato does not tell Kanon what the loss must mean or demand a solitary lesson; Kanon develops the competitive interpretation herself in dialogue with the group.
-- **S1E11 carry-forward:** the anti-isolation correction survives. No fresh paternalistic autonomy test occurs in S1E12, so S1E11's paternalism risk remains part of the model but is not generalized into baseline behavior.
-- **Season-1 endpoint:** self-authored dance identity, specialist leadership, shared agency and close Kanon history coexist without requiring either girl to prove worth through isolation.
-- **Confidence:** high.
+- **Specialist role:** Chisato remains a dance/training resource, while the precise offscreen owner of the opening coaching lines is not settled here. Technical authority does not make every preparation instruction hers.
+- **Bodies remain part of preparation:** the group chooses health, an early finish and helping the students rather than unlimited practice. This supports a health-first group rule; it does not uniquely establish Chisato as its initiator or prove that enthusiasm never overloads companions.
+- **Ordinary form:** rehearsal beside five linked circles allows a local association between her taste, familiar routine and the ensemble. It need not encode a completed philosophy or erase individual differences.
+- **Kanon after the loss:** Chisato is the addressed recipient of `私　悔しい`. She does not impose another solitary test or provide the doctrine Kanon must repeat; the exchange develops into group participation. No exact silence duration or exclusive access to Kanon's feelings follows.
+- **At this boundary:** expertise, longstanding closeness and shared agency coexist. The S1E11 intervention and its paternalistic risk remain specific history rather than a default response to distress.
 
 ### Hazuki Ren @ S1E12
 
-- **School-survival state:** the headmistress states that current applicant numbers are sufficient for Yuigaoka to continue next year; Ren's father also offers the needed financial contribution.
-- **Domestic state:** Saya explicitly says she is happy to live with Ren again and proud to help Ren protect the school her mother created.
-- **Solitary-duty revision:** the material structure that supported S1E07's `わたくしが頑張るしかない` is substantially dismantled at this boundary: family, household, Liella!, students and local community are all active co-bearers.
-- **Competition response:** actual second-place defeat does not reactivate exclusionary institutional control. Ren remains inside collective recommitment and answers Kanon's future goal through shared school pride.
-- **School pride:** `結ヶ丘は一番の学校です` now occurs after reciprocal support and shared loss; it functions as belonging/valuation rather than a claim that lower-ranked music devalues the institution.
-- **Season-1 endpoint:** first-year president + Liella! member + daughter of founder, with responsibility increasingly distributed rather than monopolized.
-- **Confidence:** high for present structure; future recurrence of sole-duty behavior remains OPEN.
+- **School relief is reported:** Ren relays the director's assurance that current applicant numbers permit continuation next year; her father offers a contribution to the school's needs. This is an assurance and an offer, not evidence of completed financing or removal of every institutional stake.
+- **Both household voices matter:** Ren tells Saya she is happy to live with her again (C233). Saya reciprocates (C234) and expresses pride in again helping Ren protect the school Ren’s mother created (C235–236). Saya's purpose must not be reassigned to Ren or reduced to an effect of a paid donation.
+- **Responsibility has co-bearers:** family, household, Liella!, pupils and local collaborators now contribute materially. This revises the circumstances of `わたくしが頑張るしかない`; it does not erase grief, obligation or the possibility of renewed over-responsibility.
+- **Belonging and formal speech:** `わたくしもですよ` joins Kanon's earlier gratitude. After defeat, `結ヶ丘は一番の学校です` expresses shared valuation within collective loss, not a reason to exclude a lower-status activity.
+- **Recommitment without control:** she remains part of the group undertaking rather than reasserting unilateral institutional authority. C329's exact actor remains OPEN; its diction alone cannot certify Ren.
+- **At this boundary:** president, member and founder's daughter remain compatible roles within increasingly distributed care. Present support is strong evidence; its permanence is not established.
 
 ### Liella! collective @ S1E12
 
-- **Institutional effect before result:** Yuigaoka's continuation is secured before Tokyo ranking is announced. Winning is therefore not required for the group's institutional legitimacy or for the school-survival effect already achieved.
-- **Reciprocal representation:** students call Liella! the school's `希望`, take responsibility for stage preparation and recruit neighborhood cooperation. Liella! represents the school because the school/community actively chooses to support and be represented by them.
-- **Visual identity:** the public stage/approach uses differentiated member colors and repeated regrouping, materially enacting S1E09's connected-difference model.
-- **Performance/result separation:** the final live receives immediate pride/gratitude even though Sunny Passion wins and Liella! places second.
-- **Competition transition:** after the loss, Kanon's `優勝しよう` receives unanimous collective uptake. Winning becomes a shared future goal without retroactively invalidating non-ranked artistic, relational or institutional success.
-- **Private asymmetry:** Keke's results pressure remains known to Sumire but not established as group knowledge.
-- **Season-1 endpoint:** five-person Liella! is differentiated, mutually connected, school/community embedded, task-distributed, defeated in ranking, and newly committed to future victory.
-- **Confidence:** high.
+- **Value precedes ranking:** the continuation assurance comes before the result, and supporters' pride is not created by a win. Sunny Passion's advancement and Liella!'s second place remain real without becoming a total verdict on the song or group.
+- **Support has authors and limits:** students call Liella! the school's `希望`, offer construction and recruit neighborhood help. Negotiated, time-limited venue use, a route of addressed encouragement, filming and later cleanup give support concrete labor rather than generic warmth.
+- **Performers retain agency:** accepting production help frees practice; it does not remove Kanon's concept, the group's choices or their specialist labor. The gym misunderstanding preserves humor and fallibility inside this cooperation.
+- **Connected difference is presented:** distinct colors, changing focal bodies and broad regrouping support a five-member public act. They do not prove equal power, equal camera time or exact audible headcounts at every lyric.
+- **A new aim within existing goods:** the group receives `優勝しよう` through distinct responses. Shared victory is now desired alongside expression, ordinary companionship and already-received public value, not as their sole source.
+- **Asymmetry continues:** Keke's private condition is not newly established as group knowledge. Continued spring practice, banter and the goal poster show ongoing work toward an aspiration, not a guaranteed future outcome.
+- **Confidence:** high for these local actions and distinctions; disputed exact turns and masked musical residuals remain explicitly uncertain.
 ---
 
 ## S2E01 boundary — first seniority / succession-access state
