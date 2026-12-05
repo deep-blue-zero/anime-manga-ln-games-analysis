@@ -938,14 +938,14 @@ Chisato's shared-agency model is strengthened but still needs a personal-failure
 
 ### LLS-BHV-KANON-014 — STRENGTHEN / GENERALIZE
 
-The S1E05 Chisato-specific creative block generalizes. When Kanon is asked to write a song representing `このグループと学校` but cannot truthfully state what the five-person formation is, production stalls. Once an adequate relational formulation emerges—different, not-yet-fixed colors becoming connected—lyrics and naming unlock. **Representational creativity is vulnerable when the social object cannot yet be honestly categorized.**
+The earlier Chisato-specific comparison gains a group-scale case. Kanon struggles to write something representing `このグループと学校` while a shared image remains difficult to articulate, then returns with lyrics after a new formulation, practical research and a self-directed interval. This supports a meaning-sensitive songwriting hypothesis; dependency-order confusion, pressure, rest/play and reciprocal care remain concurrent explanations. It does not establish a unique sincere-resistance cause, zero offscreen notes or music literally creating the insight.
 
 ### LLS-BHV-KANON-026 — Excess delegation can trigger explicit workload boundaries rather than self-removal
 
 - **Character/state:** Kanon @ S1E09.
 - **Trigger:** naming, lyrics, and public-facing representation are repeatedly handed to her because others expect her to solve the identity problem.
 - **Perceived stakes:** collective progress plus an unfair concentration of responsibility.
-- **Observed response:** `ずるいよ 私にばっかり押しつけて` and later `みんな私に頼りすぎなんだよ`.
+- **Observed response:** `ずるいよ 私にばっかり押しつけて` during the isolated-work attempt and `みんな私に頼りすぎなんだよ` to three classroom friends; she also seeks comfort, uses a pretext to leave, and later openly requests work time. Complaint is not yet a completed redistribution agreement. Door closure does not identify its operator or prove a locked/no-exit room. Her later pen/eraser play, comfort and distraction-based departure are concrete counterexamples to a purely selfless burden model.
 - **Contrast:** S1E03 burden logic drove `足手まとい` and self-removal. Here being over-relied upon produces complaint/boundary assertion while she remains engaged.
 - **Limitation:** high-stakes moral burden may still activate older self-erasure patterns; this episode concerns task delegation.
 - **Confidence:** high locally.
@@ -954,22 +954,22 @@ The S1E05 Chisato-specific creative block generalizes. When Kanon is asked to wr
 ### LLS-BHV-KANON-027 — Productive external critique can trigger low-verbal exploratory synthesis
 
 - **Trigger:** outsiders characterize the group as lacking a fixed image / still `真っ白`.
-- **Observed response:** Kanon gives only `そうかな`, enters a marked low-energy processing interval, later skips practice because something is forming, explores alone, and returns with an identity formulation rather than a defensive rebuttal.
+- **Observed response:** after the classmates' account she later asks `そうかな`, says an idea may be forming, openly skips practice for work, researches and returns. The intervening low mixed-track values are reported measurements, not observation of cognition; her initiative precedes montage completion.
 - **Model implication:** when critique plausibly identifies a real unresolved structure, Kanon may process privately before answering and convert the criticism into constructive form.
-- **Counterexample:** not every criticism receives this treatment; fairness violations can trigger immediate confrontation.
+- **Counterexample:** the same episode contains complaint, miscoordination, comfort-seeking, avoidance and an admitted pretext. These limit a stable criticism-response rule and a uniquely principled explanation for delay. The classroom exchange also includes Sumire-associated C330/C333 testing her previous assurance and Kanon's admitted pretext; this local accountability is not proof that every complaint is manipulative or that venting redistributes the work.
 - **Confidence:** medium-high.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-REN-010 — STRENGTHEN
 
-Ordinary S1E09 work confirms S1E08 was not merely a climactic exception. Ren enters Love Live procedures, accepts composition responsibility, participates in naming/publicity/practice, and contributes specialist competence while remaining concerned with winning. The current rule should model her as a **co-bearer with persistent standards**, not as either solitary regulator or suddenly relaxed convert.
+Ordinary S1E09 work supports the earlier co-bearing revision: Ren accepts composition, participates in naming/publicity/practice, evaluates the returned lyric and challenges Kanon's avoidance of shared exposure. Keke is the depicted phone operator and context-supported songwriting-prompt actor; those actions cannot remain Ren-rule evidence. Retain persistent standards without treating the bounded attributed closing-line evidence as the sole proof of them. The accepted post-stream allocation adds Ren's C236 cause challenge and keeps Keke's C238 practice complaint distinct; neither every ensuing comment nor all practical standards become Ren's. Ren's C310 supervision judgment is better supported than the short offscreen C309 lead; neither formal grammar nor adjacency certifies the latter. Her winning aspiration C406 now has bounded attributed support.
 
 ### LLS-BHV-REN-011 — Unfamiliar informal/digital media trigger literal inquiry plus formal procedural self-presentation
 
 - **Character/state:** Ren @ S1E09.
-- **Trigger:** first meaningful exposure to livestreaming/video distribution.
+- **Trigger:** the episode's depicted unfamiliar streaming situation, begun without adequate notice or preparation; no claim of first-ever exposure beyond the source. The calm C218 self-introduction prompt is still Chisato/Ren ambiguous and does not establish a leader designation.
 - **Observed response:** asks literally what video streaming is; when placed on stream, introduces herself through full school/student-council formality; after learning it began without adequate notice, demands it be stopped.
-- **Model implication:** in unfamiliar social-technical environments, Ren can stabilize herself through explicit definitions, formal role language, and consent/procedure restoration.
+- **Model implication:** in this unfamiliar situation Ren asks for definitions, uses formal role language and demands notice/preparation. Her later `最初からこうして準備させてくれればいいのです` and participation limit any general refusal or incapacity rule. A stop demand is not proof that the interface actually stopped.
 - **Limitation:** do not import the English subtitle's river/stream joke into Japanese voice modeling.
 - **Confidence:** high.
 - **Revision state:** OPEN.
@@ -986,10 +986,11 @@ Ordinary S1E09 work confirms S1E08 was not merely a climactic exception. Ren ent
 
 - **Character/state:** Chisato @ S1E09.
 - **Trigger:** group asks whether it can realistically survive Love Live preliminaries.
-- **Observed response:** names concrete strengths member by member—Kanon singing, her own dance, Ren skating/piano, Sumire stage experience, Keke's school-idol passion—while refusing certainty about winning.
-- **Model implication:** Chisato's optimism often takes diagnostic/evidentiary form rather than generic confidence language.
+- **Observed response:** Chisato opens the praise and Kanon praises her dance; the capacity inventory/optimism is distributed and Keke challenges its practical threshold. C075 Chisato/Kanon, C076 preference and C083 overlapping short turn remain qualified. Separately, Chisato gives and participates in basic training while music/choreography are unsettled; later she puts naming aside for practice.
+- **Model implication:** concrete appraisal is an ensemble practice here; Chisato's coaching authority is supported independently, without making this exchange a secure personal optimism monologue. Kanon strain begins before Keke overlaps her and the comic heap; differing upright/bent/energetic responses do not isolate a permanent endurance order. Chisato's task-specific instruction does not prove unlimited instructor capacity.
 - **Confidence:** high locally.
 - **Revision state:** OPEN/STRENGTHEN coaching model.
+- **Related care/pleasure condition:** when work is unsettled Chisato can teach basics; when a peer expresses guilt or overload she can reassure or apologize. This coexists with circle pleasure and her participation in monitoring. Visible café presence and later food presentation support a care-associated sequence, not a proven maker/decorator chain or emotional omniscience. These are additions within this existing rule's local scope, not a new global rule ID. Accepted Chisato-associated C239–240 puts naming aside and prioritizes renewed practice. This is a specific coaching decision alongside pleasure and care, not total authority over the project.
 
 ### LLS-BHV-KEKE-013 — PRESERVE / DO NOT OVERGENERALIZE ADDRESS FORM
 
@@ -1002,6 +1003,7 @@ Rapid affiliation with Ren remains compatible with ordinary teamwork, but `レ�
 - **Perceived stakes:** survival in a highly competitive school-idol field.
 - **Observed response:** supplies precedent and promotional strategy, pushes streaming/naming, treats delays as dangerous, and joins the effort to keep Kanon focused on producing representational material.
 - **Positive function:** she recognizes ecosystem demands the others underestimate.
+- **Counterexamples and practical work:** Keke's inclusive initials, depicted entry-phone labor and context-supported plain writing prompt matter alongside urgency. Her own publicity oversight, naming trap, failed `最強 / 最高 / エクセレント` description and fatigue prevent an all-knowing enforcer rule. Kanon directly tests the advice with `可可ちゃん`; do not attribute the prompt to Ren. The accepted stream component adds Keke's hat placement and her own C238 practice complaint: a promoter can also recognize that publicity/naming have consumed practice time. Sumire's subsequent cooperation does not prove prior consent, and the short C227 directive's owner remains qualified.
 - **Risk:** urgency can turn a valid collective need into disproportionate pressure on the person assigned to solve it.
 - **Confidence:** high locally.
 - **Revision state:** OPEN.
@@ -1016,7 +1018,8 @@ Jingu Stadium immediately produces a fantasy of being watched by `何万人`. Th
 - **Trigger:** outsiders identify the five as lacking a distinctive image; group struggles with naming/public presentation.
 - **Observed response:** describes image weakness as `ショウビジネス的には致命的`, repeatedly offers `ギャラクシー`, and evaluates identity through audience/market visibility.
 - **Model implication:** Sumire translates ambiguous artistic/social problems into professional presentation/branding language.
-- **Limitation:** she accepts `Liella!` (`悪くないんじゃない`) rather than demanding her own brand prevail.
+- **Limitation:** she accepts `Liella!` (`悪くないんじゃない`) rather than demanding her own brand prevail. Sumire's separate C330/C333 classroom challenge is a bounded practical follow-up, not proof every teasing exchange is welcomed or that Kanon is habitually dishonest.
+- **Quotation withdrawal:** do not ground a Sumire recognition rule in C234's `って　こんなのでいいねもらってもうれしくなーい`. Source-specific audiovisual association strongly supports Kanon, retaining historical F009's Sumire dissent. Keke places the insect hat; Sumire's ensuing performed cooperation and separate insect-label retort retain their own contexts. Neither a camera smile nor audience likes proves consent or satisfaction, and Kanon's protest does not inherit Sumire's insect motive.
 - **Confidence:** high.
 - **Revision state:** OPEN.
 
