@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-10-17'
-updated: '2026-10-24'
+updated: '2026-12-04'
 continuation_operation: V16_V17_V18_V19_SEQUENTIAL_ANALYSIS
 ---
 
@@ -132,6 +132,404 @@ These rows preserve old story epochs and use the locator ledger's separately att
 | CS96 | YC-NADESHIKO | V07; retrospective complement admitted 2026-10-24 UTC | Welcomes the children after the boy approaches, learns the girl's pan-warming method, shares successful food and admits the burned carrot. Later gives Aoi a mixed account of pleasurable sightseeing/food and idle signal-free time before proposing future solo/group alternation. | DE/CA with attributed later report; high for specified knowledge/results/recipient. Her invitation is not every initiative, the potato did not burn, Rin's silent praise is not her self-knowledge, and the father's separate talk is not her lesson. CS14's broad P state remains its own prior witness; future alternation is unperformed. | E07-03, E07-04 | PRIMARY_VERIFIED |
 | CS97 | YC-ENA | V13; retrospective complement admitted 2026-10-24 UTC | Coordinates work/rest and Chikuwa's walk with Chiaki, accepts reciprocal schedule limits and wishes safe travel. After resting she praises Ema's art, requests and actually tries the tablet, asks price and responds to her work alarm. | DE with attributed scheduling reports; high for bounded reciprocity/curiosity. No observed purchase, complete equipment competence, preauthorization of the portrait, complete work biography or knowledge of Ema's later name/school conversation is supplied by0089–0099. | E13-05, E13-06 | PRIMARY_VERIFIED |
 | CS98 | YC-EMA | V13; retrospective complement admitted 2026-10-24 UTC | Actually draws landscape and the sleeping Ena/Chikuwa, privately observes them, apologizes when the portrait is noticed, answers technical/price questions and grants Ena the requested trial while petting Chikuwa. | DE/CA; high for specific artistic and relational agency. Portrait lacks prior permission; the device trial has it. Private breed/posture thoughts are not Ena's knowledge; retrospectively known identity is not a name introduction in these pages. CS28 remains extracted; camping, membership and a later career account are not admitted here. | E13-06 | PRIMARY_VERIFIED |
+
+## Individual portrait qualification — V01–V19 (recorded 2026-12-04)
+
+This section records, for each assessed person, whether the V01–V19 evidence supports an individual character portrait. It is a qualification record under initiation policy §5.5.1 and the architecture's requirement that the character state ledger record each assessed person's source horizon, outcome and reasons, coverage gaps, next review trigger and portrait destination before the queued retrospective specialist work proceeds. It changes no earlier row, creates no portrait, grades no reconstruction readiness and does not say that any portrait is complete. `PROPOSED` IDs are not ledger IDs until adopted.
+
+### Scope and method
+
+**Source range.** Japanese main series 『ゆるキャン△』 V01–V19 only. No later volume, adaptation or supplementary book was used. V01–V15 locators are archive image names (`V05/0083`); V16–V19 locators are reading-spine positions (`V17/s083`). Neither is a printed page number. The range says where evidence could come from; it does not mean every page was read for every person.
+
+**Criteria.** The three tests of §5.5.1, applied separately: (1) convergent evidence, across several units or one concentrated sequence; (2) meaningful variation across contexts or interlocutors; (3) constraints or counterexamples that rule out a generic personality sketch. No minimum number of appearances, importance, life-changing choice, serious conflict or full biography was required; missing biography is a coverage gap, not a failed test. One scene used for several tests still counts as one occasion. Prominence and existing documents did not decide any outcome. Outcomes use the policy vocabulary: `QUALIFIED_PENDING` (portrait required and outstanding), `DEFERRED_EVIDENCE` (evidence does not yet support a differentiated portrait), `COMPLETE_AT_BOUNDARY` and `REASSESS_AFTER_REVISION` (neither used). `OPEN` is not a policy outcome: it records that reasonable readings of the checked pages still support more than one outcome.
+
+**Evidence.** Decisions rest on readings of the original page images at full size (1350×1920; V01 1125×1600). Earlier analysis files were used only to find pages; a claim taken only from them is marked `INPUT` and decides nothing. Contact sheets were used only to find scenes. A reduced-size check (below) was used only where a full-size reading supports the same point. Attribution grades are VERIFIED, PROBABLE or UNCERTAIN. Thoughts, memories, reports, messages, dreams and bonus strips are labelled where they matter. Written text does not show how a voice sounds.
+
+**Who read each page.** Locators carry the readers who opened that page at full size and recorded it: `I` = final integrator; `F` = full-size source check; `A` = adjudicator; `P` = principal assessor; `R` = independent reviewer. `C` marks the reduced-size check and is supporting only.
+
+**Method.** A principal assessor chose and assessed 28 people from fixed inputs and pages; an independent reviewer first assessed 15 without seeing that record, then reviewed all 28; an adjudicator read both, rechecked disputed pages, applied later corrections and added a 29th person; two source checkers, given no earlier outcomes, examined the five most contested people and five identity questions, one at reduced size and one at full size; the final integrator reopened the full-size pages for every disagreement and identity upgrade and spot-checked deciding pages for agreed outcomes, then settled each person. An outcome proposed only by the adjudicator was adopted only where the full-size check supported it on the pages and the integrator agreed; otherwise it was recorded `OPEN`.
+
+### Participants
+
+Each participant worked in its own fresh context, read only the frozen briefs for its role, and edited no other participant's output. The analysis policy's compute allocation guidance (reasoning policy v2.4, §13.1) was followed. Anthropic's documentation, checked on 2026-11-30, does not identify a single most capable model; Claude Opus 5.5 was used as an adequate choice. This is provisional: no model comparison was run for this task.
+
+| Role | Dates (UTC) | Requested | Logged | Page access |
+|---|---|---|---|---|
+| Principal assessor (QA-P) | 2026-11-30 | model `opus`, effort `high` | every reply naming a model: `claude-opus-5-5`; effort `high` where recorded (14 entries had no value) | 261 original pages opened, 257 with notes; only noted pages count as evidence. Not given the current-state map or the reconciliation's proposed outcomes. |
+| Independent reviewer (QA-R) | 2026-11-30 | `opus`, `high` | `claude-opus-5-5`; `high` where recorded (10 entries had no value) | 255 original pages. Phase 1 written before the principal record was opened; log confirms this and the text is unchanged. |
+| Adjudicator (QA-A) | 2026-11-30 | `opus`, `high` | `claude-opus-5-5`; `high` where recorded (3 entries had no value) | 184 original pages. Read both earlier records first, so not blind. Reviewed 100 matches with later corrections and added 20. |
+| Reduced-size source check (QA-C) | 2026-11-30 | `opus`, `high` | `claude-opus-5-5`; `high` where recorded (1 entry had no value) | Given no earlier outcomes or analysis. Opened no original page directly: viewed pages about **940 pixels wide** in two-page images instead of the 1350×1920 originals, with few crops; 394 pages self-reported. Searched every V01–V19 contact sheet at reduced size. |
+| Full-size source check (QA-F) | 2026-12-04 | `opus`, `high` | `claude-opus-5-5`; `high` where recorded (68 entries had no value) | Given no earlier outcomes or analysis. 200 distinct original pages opened directly, 10 crops. Did not open V17 or search every contact sheet. |
+| Final integrator (QA-I) | 2026-12-04 | `opus`, `high` | every reply naming a model: `claude-opus-5-5`; effort `high` where recorded (17 entries had no value) | Read all records above. 65 distinct original pages opened directly at full size, no crops. |
+| Coordinator | 2026-11-30 to 2026-12-04 | existing main session | model `claude-opus-5-5`; effort not exposed | Wrote the briefs and checked the runs. Had seen earlier proposed outcomes; not independent. |
+
+### Limits
+
+- **No one read V01–V19 in order for this assessment.** The people considered came mainly from earlier analysis and contact-sheet searches. A person or scene could be missing from every list. Only QA-C searched all contact sheets, and at reduced size.
+- **Shared inputs.** QA-P, QA-R and QA-A used the same fixed set of earlier analysis files and may share blind spots. The adjudicator's and integrator's page checks were cued by the records. Agreement between participants is not proof.
+- **Prior knowledge.** Every participant had general prior knowledge of the manga or anime and declared it; most expected the five lead students to qualify. Knowledge of V13–V19 figures was thin. No outcome uses prior knowledge as evidence.
+- **Isolation** was enforced by instructions, not a technical sandbox. Each session automatically showed workspace instructions, a memory index (which mentioned this work's earlier pause but no outcome) and an unrelated Git status. Briefs, inputs and prompts were frozen and hashed before each launch and named no outcomes.
+- **Coverage.** Not every deciding page was reopened by the integrator: for ten agreed qualified people the decision rests partly on earlier full-size readings by QA-P, QA-R and QA-A. Coverage ratings ("thin", "untested", "unknown") report only what the checked pages established; they do not prove absence from V01–V19. Later corrections were checked against ER-001 to ER-006 in full and selected ER-007 to ER-062 and CR01–CR131 rows (some shortened); a missed correction is possible.
+- **Attribution.** Similar designs, off-panel lines, missing balloon tails and combinations of pages can be read differently. Identity claims carry the narrowest grade a full-size reading supports.
+
+### Summary
+
+| Stable ID | Name | Outcome | Portrait destination |
+|---|---|---|---|
+| YC-RIN | 志摩リン | `QUALIFIED_PENDING` | `05 Full-Series Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md` (exists; no acceptance review found) |
+| YC-NADESHIKO | 各務原なでしこ | `QUALIFIED_PENDING` | `05 Full-Series Synthesis/03_KAGAMIHARA_NADESHIKO_CHARACTER_VOICE_CURIOSITY_AND_HOSPITALITY.md` (exists; no acceptance review found) |
+| YC-CHIAKI | 大垣千明 | `QUALIFIED_PENDING` | `05 Full-Series Synthesis/Individual Portraits/YURUCAMP_YC-CHIAKI_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-AOI | 犬山あおい | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-AOI_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-ENA | 斉藤恵那 | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-ENA_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-TOBA | 鳥羽先生 (given name `INPUT`) | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-TOBA_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-SAKURA | 各務原桜 | `QUALIFIED_PENDING` (narrow) | `…/YURUCAMP_YC-SAKURA_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-AYANO | 土岐綾乃 | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-AYANO_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-EMA | 絵真 (surname `INPUT`) | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-EMA_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-MEI | 中津川メイ | `QUALIFIED_PENDING` (narrow) | `…/YURUCAMP_YC-MEI_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| YC-AKARI | あかり | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-AKARI_V01_V19_CHARACTER_MONOGRAPH.md` (does not exist) |
+| `PROPOSED` YC-RIN-GRANDFATHER | Rin's grandfather, 新城 | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-RIN-GRANDFATHER_V01_V19_CHARACTER_MONOGRAPH.md` after ID adoption (does not exist) |
+| `PROPOSED` YC-SAKI | 咲, Rin's mother | `QUALIFIED_PENDING` | `…/YURUCAMP_YC-SAKI_V01_V19_CHARACTER_MONOGRAPH.md` after ID adoption (does not exist) |
+| `PROPOSED` YC-OGAWA | 小川 | `OPEN` | none due; possible path uses `YC-OGAWA` if adopted and qualified |
+| `PROPOSED` YC-ODANI | 小谷 | `DEFERRED_EVIDENCE` (close) | none due |
+| `PROPOSED` YC-RIN-FATHER | Rin's father | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-NADESHIKO-FATHER | Nadeshiko's father | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-NADESHIKO-MOTHER | Nadeshiko's mother | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-NADESHIKO-GRANDMOTHER | Nadeshiko's grandmother | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-RYOKO | Toba's younger sister (涼子, PROBABLE) | `DEFERRED_EVIDENCE` (close) | none due |
+| `PROPOSED` YC-MEI-MOTHER | Mei's mother | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-ENA-FATHER | Ena's father | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-AOI-AUNT | Aoi's 高山 relative | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-HARUKA | 遥, Ayano's classmate | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-OMACHI | 大町先生 | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-IIDA-YOUNGER | younger 飯田 helper | `DEFERRED_EVIDENCE` | none due |
+| `PROPOSED` YC-IIDA-OLDER | older 飯田 helper | `DEFERRED_EVIDENCE` (close) | none due |
+| `PROPOSED` YC-V07-OLDER-GIRL | ひろと's older sister | `DEFERRED_EVIDENCE` (close) | none due |
+| `PROPOSED` YC-TEA-CLERK | 夜叉神峠 hiker and 掛川 tea clerk | `DEFERRED_EVIDENCE` | none due |
+
+**Totals:** 29 assessed: 13 `QUALIFIED_PENDING`, 15 `DEFERRED_EVIDENCE`, 1 `OPEN`; none `COMPLETE_AT_BOUNDARY` or `REASSESS_AFTER_REVISION`. `…/` abbreviates `05 Full-Series Synthesis/Individual Portraits/`. Each qualified outcome creates an outstanding production obligation. For a deferred or `OPEN` person no portrait is due; if that person later qualifies, the path uses the adopted ID and the boundary then assessed. Do not create placeholders.
+
+### Decision records
+
+All records use source range V01–V19 with the limits above. "Identity" gives the narrowest grade a full-size reading supports; separate claims are graded separately.
+
+#### YC-RIN — 志摩リン · `QUALIFIED_PENDING`
+
+- **Identity:** リンちゃん VERIFIED (V01/0085 `I`; V09/0136 `I`). The surname is as in the existing ledger; no full-name page was reread.
+- **Reason:** solitude that she values and protects coexists with chosen company, polite restraint and fallibility as a traveller; these limit both "loner" and "converted joiner".
+- **Convergence — for:** privately dislikes a threat to her solo time and regrets showing it (V01/0085 `I`, thought); names loneliness as part of solo camping (V05/0140 `P R`); lonely but relieved on the way home (V09/0147 `P R`, thought). **Against:** much material is thought or narration.
+- **Variation — for:** polite with adults and the tea clerk (V08/0012 `P R`; V05/0040 `I`); with family over her mother's past (V08/0045–0046 `I`); asks to join Ayano (V16/s026 `P R`); hides or voices feelings (V06/0021 `P R`). **Against:** her central role makes variation easy to assume; the cited pages decide it.
+- **Constraints — for:** still camps alone after shared trips (V15/0093 `P R`); calls herself bad at travelling (V03/0144 `P`); refuses a further ride (V19/s047 `P R`); wants only to camp on the grass while Ayano fears she will insist on a climb (V19/s006 `I`). **Against:** none that restores a generic sketch.
+- **Largest gaps:** parents' influence and school life beyond scenes read; long-term aims; full speech range; V06, V07 and V19 not fully rechecked.
+- **Next review trigger:** portrait work or its reviews; a major new choice; a correction to her evidence.
+- **Destination:** existing path above, a `character_synthesis` marked `active_provisional`. No self-containment or fidelity review was found in the permitted inputs, so it is not `COMPLETE_AT_BOUNDARY`. Policy §10 does not make an older document's nonconformance a correction duty by itself. Do not create a second current portrait at this boundary.
+
+#### YC-NADESHIKO — 各務原なでしこ · `QUALIFIED_PENDING`
+
+- **Identity:** なでしこちゃん VERIFIED (V08/0091 `I`; V09/0085 `I`); 各務原先輩 in a junior's thought (V17/s060 `I`). Full-name pages are `INPUT`.
+- **Reason:** food-led hospitality and curiosity are repeatedly limited by fear, boredom, holding back and failed plans.
+- **Convergence — for:** low-pressure hot-pot suggestion (V01/0102 `P R`); wants to try solo camping (V06/0028 `P`); invites Rin (V01/0085 `I`); her advice that simple grilling counts is remembered by a child she met (V07/0120 `I`); explains the club's flexible rule (V14/0137 `A`). **Against:** much is enthusiasm about food or trips.
+- **Variation — for:** with Rin, Ena, Mei, family and alone (V02/0074, V09/0025, V11/0020 `P R`; V14/0137 `A`); unsparing in a race with a child — 「ライオンはウサギを捕まえる時も本気を出すんです」 (V08/0139 `I`).
+- **Constraints — for:** holds back instead of interrupting (V02/0074 `P R`); frightened alone (V11/0020 `P R`); somewhat bored on her solo trip (V07/0136 `P R`); a plan fails after only the route was worked out (V16/s038 `P R`). A deliberate false food story occurs in an undated bonus strip (V19/s160 `P R`), not the main story. **Against:** several caring acts were reassigned to others by corrections; only corrected evidence is used. At V14/0137 the sleeping bag's owner is not shown.
+- **Largest gaps:** aims, family conflict, V05/V07/V19 checks; the existing document may not cover later solo plans.
+- **Next review trigger:** portrait work or its reviews; a solo trip or important choice; a correction.
+- **Destination:** existing path above, a `character_analysis`, `active_provisional`, with `analysis_status: substantive_provisional_accepted`. That label does not replace the separate self-containment and fidelity reviews; none was found. Not `COMPLETE_AT_BOUNDARY`. Do not create a second current portrait.
+
+#### YC-CHIAKI — 大垣千明 · `QUALIFIED_PENDING`
+
+- **Identity:** 大垣 VERIFIED (V04/0027 `I`; V07/0024 `I`); 千明 (V15/0137 `P`); あきちゃん (V08/0139 `I`). V12/0031 full name `INPUT`.
+- **Reason:** an inventive organiser whose careful preparation sits beside reasoned mistakes, solitary interests and an end-of-project lull.
+- **Convergence — for:** invents and performs plans (V06/0090 `P R`); prepares food carefully (V15/0085 `P R`); privately wishes to camp with Rin (V03/0151 `P R`, PROBABLE thought). **Against:** much is comic or shared.
+- **Variation — for:** brisk with a teacher (「ういっす!!」, V04/0027 `I`); with Aoi (V13/0157 `P R`), Rin (V14/0038 `P`), Mei — explains why work shifts mean they cannot wait for everyone (V14/0137 `A`); loses a bet to the children (V08/0139 `I`).
+- **Constraints — for:** leaves out the ice because the day is cold, then learns why the meat failed — a reasoned mistake, not forgetting (V10/0068 `I`); enjoys both solitude and company on her first solo camp (V13/0123 `P R`); cannot think what to make next after a craft project (V19/s147 `P R`). A colleague's view that she acts on sudden ideas (V07/0024 `I`) is another's attribution and decides nothing.
+- **Largest gaps:** family and the club's founding; serious conflict; what leadership means to her; the club application's result.
+- **Next review trigger:** the club result, family evidence, a serious setback, portrait work or a correction.
+- **Destination:** planned path above; the portrait does not exist. Document 04 is an ensemble synthesis and does not discharge her individual obligation.
+
+#### YC-AOI — 犬山あおい · `QUALIFIED_PENDING`
+
+- **Identity:** name in her introduction (V14/0128 `P`); 犬山 on a work badge (V15/0127 `I`); あおいちゃん from her sister (V08/0008 `I`).
+- **Reason:** a deadpan storyteller who deceives in play but will not guess when a mistake could cost someone else, and who chooses an easy pace while still training.
+- **Convergence — for:** checks elevation and readiness (V06/0132 `P R`); rides toward Chiaki (V13/0149 `P R`); tells her sister that とんぼろ is a food (V08/0097 `A`), later exposed (V09/0065 `I`).
+- **Variation — for:** with Akari (V09/0065 `I`), Chiaki (V13/0157 `P R`), Mei (V19/s151 `I`), her aunt (V13/0138 `I`), politely with a teacher (V14/0077 `I`).
+- **Constraints — for:** weighs whether a road-bike tube fits, decides that a careless fix could cause trouble, and phones the teacher (V14/0077 `I`, thoughts then call); tells false histories (V09/0065 `I`; V15/0023 `A`, deliberate intent PROBABLE); trains on sore legs while preferring an easy pace (V19/s151 `I`; V19/s156 `P R`). **Against:** jokes, food and cycling could be read as separate comic traits; the repair decision connects them. The V04 sukiyaki saying is her grandmother's, in memory (ER-006). The V14/0054 cry is UNCERTAIN.
+- **Largest gaps:** home life; serious disagreement; why she jokes; V13/0139–0148 and V16–V18 not fully checked.
+- **Next review trigger:** family, conflict or cycling-choice evidence; portrait work; a correction.
+- **Destination:** planned path; does not exist. Document 04 does not count.
+
+#### YC-ENA — 斉藤恵那 · `QUALIFIED_PENDING`
+
+- **Identity:** 斉藤 (V02/0070 `I`); 恵那ちゃん (V16/s042 `I`). The V04 given-name page is `INPUT`.
+- **Reason:** a light, independent helper who refuses to act on others' behalf, refuses membership but joins trips, and admits her own motives.
+- **Convergence — for:** a light lie to persuade Rin, admitted at once (V03/0149 `P R`); declines the club (V05/0016 `P R`); outings for herself as well as her dog (V09/0025 `P R`); checks park rules alone (V13/0086 `P R`).
+- **Variation — for:** with Rin (V02/0070 `I`), Nadeshiko (V16/s042 `I`), Akari — briefs her with a wink to be discreet (V09/0085 `I`), Chiaki and Ema (V13/0090, V17/s045 `P R`), a teacher (V08/0012 `P R`).
+- **Constraints — for:** refuses to deliver Rin's gift and tells Rin to do it herself (「リンが渡してあげなよ」, V02/0070 `I`); not a club member, yet asks to join Nadeshiko's trip (V16/s042 `I`). **Against:** she often supports others' plans and her private thought is limited. ER-001 removes a camping-advice scene from her; no withdrawn claim is used.
+- **Largest gaps:** family, childhood, serious conflict, longer aims; V01, V04, V07, V11, V15 checks.
+- **Next review trigger:** a licence, club or family decision; conflict; portrait work; a correction.
+- **Destination:** planned path; does not exist. Document 04 does not count.
+
+#### YC-TOBA — 鳥羽先生 · `QUALIFIED_PENDING`
+
+- **Identity:** 鳥羽 VERIFIED by colleague's address (V04/0027 `I`; V07/0024 `I`). The given name 美波 rests on a chapter title (V15/0034) and is `INPUT`. V04 reveals that she was the drunk camper of V02; do not give the girls that knowledge earlier.
+- **Reason:** a safety-minded adviser whose care, concealed lapses and admitted reluctance rule out both "responsible teacher" and "comic drinker".
+- **Convergence — for:** warns about fire and cold (V04/0027 `I`; V06/0150–0151 `P R A`); demonstrates a nearly invisible flame (V10/0025 `A`); two pickup trips with reassurance (V15/0078 `A`); comes to be glad she took the adviser role (V09/0096 `I`).
+- **Variation — for:** formal with students; plain with her sister (V09/0094–0096 `I`); pressed into the role by a colleague (V04/0027 `I`); remembers family trips alone (V07/0026 `A`, thought).
+- **Constraints — for:** thanks the girls for food while privately admitting she was too drunk to remember (V04/0129 `I`, aside); admits she first did not want to advise, then concedes her sister's point that real trouble may still come (V09/0095–0096 `I`); drinks while students stop her and asks Rin for alcohol (V09/0080, V04/0119 `P R`). **Against:** teacher and drinking scenes dominate. The Izu trip was the colleague's idea (V07/0025 `I`); her own thanks line is PROBABLE.
+- **Largest gaps:** teaching; later private life; V12, V14 and V18 not fully checked; given name not page-checked.
+- **Next review trigger:** a new role, teaching or private-life scene; a correction.
+- **Destination:** planned path; does not exist.
+
+#### YC-SAKURA — 各務原桜 · `QUALIFIED_PENDING` (narrow)
+
+- **Identity:** Nadeshiko's older sister VERIFIED from family scenes; Rin addresses her 桜さん (V07/0122 `I`). The first naming at V07/0012 is `INPUT`; earlier scenes keep the later disclosure date.
+- **Reason:** her own travel habit, choice to step back and selective secrecy limit "protective older sister".
+- **Convergence — for:** stops Nadeshiko leaving after an illness (V03/0045 `P R`); drives about monthly, often to places from travel programmes (V07/0065 `A`); annual blossom drive (V13/0065 `A`).
+- **Variation — for:** eager questions to Rin (V07/0064 `A`); teases Nadeshiko (V10/0086 `P R`); asks her mother to keep Rin's visit from Nadeshiko (V07/0157 `I`); scolds Ayano then drives everyone (V19/s120 `P R`).
+- **Constraints — for:** hides why she installed a location app (V07/0032 `P R`); apologises to and thanks Rin, then leaves because Nadeshiko seems able to manage (V07/0121 `A`; V07/0122 `I`); later advises camping with others when possible (V13/0078 `P R`). **Against:** most scenes serve Nadeshiko. The V07/0066 worry thoughts are PROBABLE Rin's, so her motive for coming is not shown.
+- **Largest gaps:** studies, friends, plans; reasons for monitoring; V08, V09, V16 and the V17 bonus not checked.
+- **Next review trigger:** evidence of her independent life, motives or family decisions; a correction.
+- **Destination:** planned path; does not exist.
+
+#### YC-AYANO — 土岐綾乃 · `QUALIFIED_PENDING`
+
+- **Identity:** her own introduction (V18/s057 `P R`); first introduction V05/0127 `INPUT`.
+- **Reason:** an enthusiastic rider and planner whose reluctance, unhelpfulness at camp, credulity and wrong predictions limit "carefree biker".
+- **Convergence — for:** first thought winter camping strange (V05/0142 `P R`); food-led plans (V18/s025 `P R`); later shouts that more planning would have helped (V19/s018 `P R`).
+- **Variation — for:** reassures Nadeshiko before her move (V11/0145 `P R`); teases Rin and asks her to ride farther (V19/s047 `P R`); polite with Rin's grandfather (V18/s057 `P R`); believes 小川's doubtful pager claim (V19/s058 `I`) and later regrets not exchanging contacts (V19/s098 `A`).
+- **Constraints — for:** resists a bridge walk (V11/0043 `P R`); says the tent is easy and leaves others to pitch it (V11/0079 `P R`, ER-041); declines another walk (V18/s125 `P R`); fears Rin will insist on a climb when Rin only wants to camp on the grass (V19/s006 `I`). **Against:** evidence is mostly from trips with Rin; withdrawn claims (ER-040, ER-041, ER-056) are not used.
+- **Largest gaps:** school, work, family, conflict; V16 not checked.
+- **Next review trigger:** independent-life evidence; a future ride or purchase; a correction.
+- **Destination:** planned path; does not exist.
+
+#### YC-EMA — 絵真 · `QUALIFIED_PENDING`
+
+- **Identity:** 絵真 (V13/0101 `P`); the surname 瑞浪 from a badge (V14/0132) is `INPUT`. The V13 friend and the V17/s008 message sender stay PROBABLE Mei.
+- **Reason:** an observant artist whose private politeness turns into real enjoyment, and who weighs cost and refuses help before accepting it.
+- **Convergence — for:** draws a sleeping stranger and holds back laughter (V13/0095 `P R`); films and arranges transport (V16/s060 `P R`); wonders whether camping suits her drawing (V17/s123 `P R`).
+- **Variation — for:** formal with seniors (V17/s045 `P R`); jokes in messages (V17/s008 `P`); private thought versus speech at the same meal (V17/s060–s062 `I A`).
+- **Constraints — for:** recognises a dish as a "微妙なB級グルメ" and resolves to look as if she enjoys it because her senior worked hard, then genuinely asks for more (V17/s060, s062 `I`; s061 `A`; one occasion); first refuses Ena's chair (V17/s045 `P R`); says frequent distant trips cost too much (V17/s159 `P R`). **Against:** one trip dominates, though V13–V14 add other settings; dreams are excluded; no page shows her joining the club.
+- **Largest gaps:** family, conflict, other friendships, artistic aims, camping after this trip.
+- **Next review trigger:** another camp, club, home or art decision; a correction.
+- **Destination:** planned path; does not exist.
+
+#### YC-MEI — 中津川メイ · `QUALIFIED_PENDING` (narrow)
+
+- **Identity:** her introduction (V14/0128 `P`); 「中津川さんの娘さん」 (V15/0127 `I`).
+- **Reason:** a new cyclist whose solo practice and bargain with her mother sit beside rejecting strict practice and pushing on when sore.
+- **Convergence — for:** returns alone to ride, works on technique, chooses to continue (V14/0110–0113 `P R`); reports a bargain with her mother over the bike (V14/0114 `P R`); hopes finishing will give her real confidence (V15/0074–0075 `P R`).
+- **Variation — for:** casual 〜ス register to a senior (V14/0120 `I`); with Ema (V14/0110 `P R`); protests her mother's worry (「もー 心配しなくていいのにー」, V15/0127 `I`).
+- **Constraints — for:** strict club practice "broke her spirit" (V14/0120 `I`; the trial itself is reported and drawn); later glad she did not join (V19/s145 `P R`); yet wants to ride farther than the day before despite sore legs (V19/s151 `I`); fully intended to climb, but the climb was abandoned (V15/0077 `A`). **Against:** nearly all evidence concerns cycling, often with Aoi.
+- **Largest gaps:** earlier life, interests beyond cycling and her dog, serious conflict, home decisions.
+- **Next review trigger:** a climb, another interest, home life or conflict; a correction.
+- **Destination:** planned path; does not exist.
+
+#### YC-AKARI — あかり · `QUALIFIED_PENDING`
+
+- **Identity:** Aoi's younger sister VERIFIED (teacher's 「あかりちゃんですか？」 after Aoi mentions her sister, V08/0007 `F A`; Aoi's 「あかり」, V09/0065 `I`; aunt's 「あかりちゃん」, V13/0138 `I`). The surname 犬山 is an inference; a cover-strip caption (V04/0182 `F`) is paratext. V05 appearances are unnamed on those pages.
+- **Reason:** one concentrated trip and later family scenes show a child who both deceives and is deceived, keeps a specific wish while rejecting the activity around it, and cannot hold a secret she tries hard to keep.
+- **Convergence — for:** wants Izu for bathing capybaras (V08/0008 `I`), sulks when the visit is delayed (V08/0118 `F`), announces it politely to an adult (V09/0114 `A F`), and films them calmly — 「むっちゃ癒やされるわぁ〜」 (V09/0128 `I`); repeatedly asks Chiaki for New Year money (V05/0062 `F`; V09/0130 `A F`). **Against:** much is one running gag with Aoi; several items are extras and are not used.
+- **Variation — for:** pleads with, joins and then accuses Aoi (V08/0008, V08/0091, V09/0065 `I`); rival then ally of Nadeshiko (V08/0139 `I`); asks Rin if she will be lonely and offers her own capybara toy (V09/0136 `I`); briefed by Ena about the surprise (V09/0085 `I`); retorts to her aunt, then sulks behind Aoi (V13/0138 `I`); polite forms with an adult (V09/0114 `A`).
+- **Constraints — for:** wants Izu, not camping (「キャンプやのうて伊豆行きたいんや」, V08/0008 `I`); helps fool Nadeshiko (V08/0091 `I`) yet believes Aoi's food story and rejects her "growing up" excuse — 「大人になんなくていいからとんぼろたべたい!!」 (V09/0065 `I`); complains that Nadeshiko did not go easy on her, then at once joins the winner in claiming juice (V08/0139 `I`); resolves privately not to give away the surprise and gives it away by probing (V09/0085 `I`, thought); explains the grill confidently, then learns the family's meat is pork (V14/0052–0054 `A F`). **Against:** the counterexamples are comic; there is little interiority beyond V09/0085 and no development. The V14/0054 cry is UNCERTAIN (her panel, but the reply addresses Aoi).
+- **Largest gaps:** age and school, friends (a visit is only considered, V14/0046 `A`), lasting conflict, growth; V01–V03, V06–V07, V10–V12 and V15–V19 not searched at full size (the reduced-size sweep found no live scenes there).
+- **Next review trigger:** a new setting or important choice; a correction to V08–V09 or V14 attributions.
+- **Destination:** planned path; does not exist.
+
+#### `PROPOSED` YC-RIN-GRANDFATHER — Rin's grandfather, 新城 · `QUALIFIED_PENDING`
+
+- **Identity:** 新城 VERIFIED (a courier's 「新城さん」, V09/0157 `I`); given name not established. He is **咲's father (Rin's maternal grandfather): VERIFIED by combining pages** — 咲's call with her 「父さん」 and 「娘としては」 (V02/0107 `I`); 「今お父さん来なかった？」 while Rin's father is present (V08/0039 `I`); he names 咲 at the family table (V08/0045 `I`); her bike kept at his house (V18/s071 `I`); her remembered 「お父さん」 (V18/s073 `I`, memory). No single page states it all. The ledger currently labels him only "Rin's grandfather" (CS70).
+- **Reason:** generous, dry and practical, but he breaks a promise he remembers, privately justifies a lapse and later apologises.
+- **Convergence — for:** buys Rin a new windscreen while acting casual (V08/0040 `I`, 咲's reading); rides off for parts before dinner (V08/0039 `I`); enjoys a parcel alone (V09/0158 `A`; it is 味噌漬); looks after a neighbour's dog (V18/s064 `P R`).
+- **Variation — for:** with Rin's father (V08/0037–0038 `P R`; V08/0045 `I`), 咲 (V08/0045–0046 `I`), Ayano (V18/s057 `P R`), alone (V18/s142 `I`), in writing (V18/s149 `A`).
+- **Constraints — for:** remembers 咲's request, pauses — 「……あるぞ」 — shows the photographs and asks the girls to keep it from her (V18/s073–s074 `I`); alone, regrets not phoning about a closure, then decides the trouble may become a travel memory (V18/s142 `I`); Rin later reads his written apology (V18/s149 `A`). **Against:** much evidence is from V18 and his care for Rin; V10/0092 and V13/0020 are Rin's memories of his sayings, not live speech.
+- **Largest gaps:** given name, history, independent life, why he showed the photographs, wider speech.
+- **Next review trigger:** 咲 learns of the photographs; new riding, past or independent-life evidence; a correction.
+- **Destination:** planned path after ID adoption; does not exist.
+
+#### `PROPOSED` YC-SAKI — 咲, Rin's mother · `QUALIFIED_PENDING`
+
+- **Identity:** 咲 VERIFIED (V08/0045 `I`; V18/s071 `I`); Rin's mother VERIFIED (V02/0061 `F A`; V08/0045 `I`). The woman at V01/0143 is PROBABLE (design, household; not named). Her surname is not printed on any page checked.
+- **Reason:** a worried but supportive mother who attributes Rin's wanderlust to her own father while concealing that she was a skilled rider herself; her own statements and actions, not only others' reports, show the contradiction.
+- **Convergence — for:** worries without forbidding — 「あんまり危ない道は通っちゃダメよ？」 (V01/0143 `I`), accidents her one worry (V05/0029 `F A`); practical help and small treats — her old pressure cooker from living alone, admitted hard to wash (V10/0090 `I`; V10/0091 `A F`), a hidden extra ¥1,000 revealed by message with a café hint (V05/0041 `I`), tea errands (V05/0038 `A F`).
+- **Variation — for:** with Rin: messages, sending her to bed, deferring the photo request — 「それはまた今度ね」 (V08/0046 `I`), a surprise kept with her husband (V18/s014 `I`); with her father: exasperated when he leaves before dinner (V08/0039 `I`), reads his show of cool — 「カッコつけてても孫に色々してあげたいのよ」 (V08/0040 `I`), as a daughter wishes he would settle down (V02/0107 `I`, said after the call); with her husband: stops his offer of old photos (V08/0046 `I`); a silent family joke (V16/s019 `A`). **Against:** nearly every exchange is within the family.
+- **Constraints — for:** tells her father Rin 「絶対父さんに似たのよ」 (V02/0107 `I`), yet her father and husband rate her a skilled former rider, better than her husband (V08/0045 `I`, their reports); answers Rin's "why didn't you say" with 「別に聞かれなかったじゃない」, then actively stops the photos and sends Rin to bed (V08/0045–0046 `I`); in her father's memory she had forbidden him to show the photos, calling them her 黒歴史 (V18/s073 `I`, memory, PROBABLE attribution); her bike remains at his house, "to ride again" in his inference (V18/s071 `I`). **Against:** much of her past is reported by others; her motive for stopping riding or hiding the photos is never stated; Rin's explanation (showy poses, V18/s074 `I`) is Rin's inference; the V08 and V18 pages count once each when reused.
+- **Best case for deferral, and why it was not adopted:** "affectionate, teasing mother who is shy about her past" fits each scene alone. But that summary already has to absorb the specific contradiction; the deciding items are her own live words and actions (V02/0107, V08/0045–0046), and the policy does not require a stated motive. Two independent source checks (one at full size) reached the same reading.
+- **Largest gaps:** why and when she stopped riding; whether she wants to ride again; her interior view; work, friends; the marriage; maiden surname; contact sheets of most volumes not searched at full size.
+- **Next review trigger:** her reaction to learning the photos were shown; any scene explaining her past; a correction to V02/0107, V08/0045–0046 or V18/s073.
+- **Destination:** planned path after ID adoption; does not exist.
+
+#### `PROPOSED` YC-OGAWA — 小川 · `OPEN`
+
+- **Identity:** the long-haired woman camper is 小川: VERIFIED (「小川さんブラック派じゃなかったっけ!?」 addressed to the person adding sugar, V13/0020 `I F`; consistent with 「小谷君の作ったゴハン」 said while she eats the man's cooking, V13/0013 `I F`). Given name, gender as stated fact and relationship to 小谷 are not established. The V19 pair is the same (mutual recognition, V19/s049–s050 `F`).
+- **Evidence for `QUALIFIED_PENDING`:** in V13 she argues that litter will close an unmanaged free site and keeps her judgement — 「いやでもあれは酷い」 — against 小谷's charitable explanation (V13/0018 `I`); in V19 she raises her hand to own the wheel accident (「はい 私が脱輪犯です!」, V19/s051 `I`), makes a deadpan doubtful claim about pagers that 小谷 corrects (V19/s058 `I`; intent UNCERTAIN), blames TV for scarcity of a kimchi they themselves bought in bulk (V19/s066 `I`), decides on the spot that both will join the croissant trip (V19/s089 `I`), shares her croissants (V19/s094 `A`), and hopes to meet again but refuses to exchange contacts because a chance meeting would be 「ドラマチック」 (V19/s097 `I`). After 小谷 links liking bitterness with age she sugars her coffee (V13/0020 `I`); her motive is not stated.
+- **Evidence for `DEFERRED_EVIDENCE`:** two encounters of one kind (a camping meeting with Rin), always with 小谷, mostly comic, with no interiority; "bold, playful, impulsive camper with opinions" may cover the exceptions; reused pages count once.
+- **Records:** principal deferred; reviewer deferred, then `OPEN`; adjudicator qualified (new judgment); reduced-size check qualified; full-size check `OPEN`. The adjudicator's outcome is not adopted because the full-size check did not support it. The integrator's own reading also finds both cases reasonable: the contact refusal and the maintained litter judgement are specific, but each can be read as one comic beat.
+- **What would settle it:** a full-size reader ruling on test 3 after reading V13/0012–0020 and V19/s048–s066 and s088–s098 in order (excluding the dream at s067–s072), or a further V01–V19 scene. The reduced-size whole-series sheet search found live scenes only in V13 and V19; the full-size search covered only V13/0007–0024 and V19/s043–s102.
+- **Largest gaps:** given name, history, home and work, relationship to 小谷, motives for the sugar and pager claim.
+- **Destination:** none due while `OPEN`.
+
+#### `PROPOSED` YC-ODANI — 小谷 · `DEFERRED_EVIDENCE` (close)
+
+- **Identity:** the round-glasses cook is 小谷 (addressed 小谷君 while serving fried rice, V13/0013 `I F`): VERIFIED. "Odani" labels the ID only; no reading of 小谷 is printed. Given name, gender as stated fact and relationship to 小川 are not established.
+- **Reason:** consistent, modest and accommodating; every exception checked is itself a form of that accommodation, so nothing rules out "considerate, modest companion who explains things".
+- **Convergence — met:** cooks and serves in both meetings (V13/0013 `I`; V19/s063 `A`); says they are only first-year campers (V13/0018 `I`); invites the girls to dinner (V19/s054 `A F`); theorises about pre-internet information (V19/s058 `I`).
+- **Variation — partly met:** candidly corrects 小川's facts (「違うと思うよ」, V19/s058 `I`; 「僕らはそのTVで知って後乗りした方だから」, V19/s066 `I`) and reveals that the girls ate their croissants (V19/s093 `I`); privately wishes to relax but goes along with a smile (V19/s089 `I`, thought); suggests sharing contacts, doubts 小川's refusal, then cheerfully announces it for both (V19/s097 `I`).
+- **Constraints — not met:** his corrections all deflate claims toward modesty; his private wish and his reversal over contacts are accommodation. His remark that liking bitterness comes with age precedes 小川's sugar (V13/0020 `I`), but the page does not show how she took it.
+- **Best case for qualifying:** candid about facts but yielding on plans, plus one private thought, may be too specific for the generic sketch. The adjudicator and the reduced-size check judged both outcomes reasonable; the principal, reviewer and full-size check deferred.
+- **Largest gaps:** history, given name, interests beyond camping, relationship to 小川.
+- **Next review trigger:** a scene where he makes his own choice against 小川, a different relationship, or a correction; or a full-size ruling on 小川 that identifies a pair-level constraint involving his conduct.
+- **Destination:** none due.
+
+#### `PROPOSED` YC-RIN-FATHER — Rin's father · `DEFERRED_EVIDENCE`
+
+- **Identity:** Rin's father VERIFIED (お父さん, V08/0034 `P R`). That he is 咲's husband and the grandfather's son-in-law is PROBABLE (shared household, 「3人でツーリング」 and polite 「そうでしたね」 to the grandfather, V08/0045 `I`; no page states the marriage). Name unknown; the V13/0070 memory figure is PROBABLE.
+- **Reason:** detailed and pleasant, but nothing limits "gentle, practical, modest father".
+- **Tests:** convergence met — route and bike advice (V05/0029 `A`; V08/0034, V08/0036 `P R`), explains where the grandfather went (V08/0039 `I`). Variation partly met — with Rin, 咲 and the grandfather; praises 咲 as the better rider (V08/0045 `I`); offers old photos (V08/0046 `I`); shares a hint with 咲 (V18/s014 `I`); a silent joke (V16/s019 `A`). Constraints not met.
+- **Largest gaps:** name, own aims, other relationships, difficult choices. **Trigger:** a choice or relationship that does not fit the summary; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-NADESHIKO-FATHER — Nadeshiko's father · `DEFERRED_EVIDENCE`
+
+- **Identity:** お父さん VERIFIED (V19/s126 `P R`). Name unknown.
+- **Tests:** convergence met — in a remembered scene he reports a Gunma acquaintance's view of 焼きまんじゅう, explains it, then qualifies it (「一概には言えないと思うんだが…」, V17/s012 `I`); cooks and feeds guests (V19/s126–s127 `P R`). Variation partly met. Constraints not met: careful food reasoning and generosity fit "thoughtful, generous family cook". The V05 eel money is reported.
+- **Largest gaps:** name, past, interests, conflict. **Trigger:** a limiting relationship, preference or choice; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-NADESHIKO-MOTHER — Nadeshiko's mother · `DEFERRED_EVIDENCE`
+
+- **Identity:** お母さん (Sakura's address, V07/0157 `I`); design repeated. Name unknown.
+- **Tests:** convergence partly met (V07/0157 `I`; V09/0148, V19/s116 `P R`). Variation not met. Constraints partly met by one comic inconsistency: she agrees to keep Rin's visit from Nadeshiko, tells Ena the same story, then asks Ena to keep it secret (V07/0157 `I`). One memorable scene does not qualify by itself.
+- **Largest gaps:** name, reasons, interests, other relationships. **Trigger:** a contrasting context or choice; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-NADESHIKO-GRANDMOTHER — Nadeshiko's grandmother · `DEFERRED_EVIDENCE`
+
+- **Identity:** おばあちゃん VERIFIED (V05/0126 `P R`, ER-005; V19/s115 `I`). Name and family side unknown.
+- **Tests:** convergence partly met — welcomes both girls (V05/0126 `P R`); sad that a local gyōza shop is closing, bought many boxes after a neighbour told her, asks Nadeshiko to eat them with care (V19/s115 `I`). Variation and constraints not met.
+- **Largest gaps:** history, other relationships, preferences beyond the shop. **Trigger:** a new setting or limiting choice; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-RYOKO — Toba's younger sister · `DEFERRED_EVIDENCE` (close)
+
+- **Identity:** the V02 short-haired helper is Toba's younger sister: VERIFIED (「あれ 私の妹です」, V04/0128 `I`). The V09 caller is the same person: VERIFIED by combination (same design; calls Toba お姉ちゃん; checks her drinking, V09/0094–0096 `I`; V15/0048 `A F`). Her given name 涼子 is PROBABLE (only the phone's contact label, V09/0094 `I`). The surname 鳥羽 is an inference. Earlier records' "VERIFIED by combination, check required" has now been checked at full size for the match only.
+- **Reason:** practical, generous and frank, but her evidence fits "kind, sensible younger sister with dry humour".
+- **Tests:** convergence met — awkward with a stranger, explains and fetches better charcoal, shares food (V02/0123–0125, V02/0136–0137 `A`); frank worry that her sister may not cope as a teacher and would drink at lunch, and 「倫理的にNG」 to non-alcoholic beer (V02/0135 `I`). Variation met — strangers versus her sister; face to face and by phone. Constraints partly met — praises Toba's advising, then says real trouble may not have come yet (V09/0096 `I`); alternates alcohol with non-alcoholic drinks by Toba's report (V15/0048 `A F`). These extend rather than contradict the summary. Toba reports that family camping led to her hobby (V04/0129 `I`); solo or car camping stays PROBABLE.
+- **Largest gaps:** own aims, mistakes, wider relationships. **Trigger:** a scene that limits the summary; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-MEI-MOTHER — Mei's mother · `DEFERRED_EVIDENCE`
+
+- **Identity:** VERIFIED (her own 母さん and Mei's name, V14/0070 `P R`; Aoi's 中津川さん and Mei's お母さん, V15/0127 `I`; work badge 中津川 in the drawn panel). Given name unknown.
+- **Tests:** convergence met — wakes Mei before work (V14/0070 `P R`); comes to check on Mei's first long ride because she was worried, combining it with the dog's walk, and thanks the teacher (V15/0127 `I`). Variation partly met. Constraints not met: agreeing to buy the bike (Mei's report, V14/0114 `P R`) and worry fit "caring, busy parent". Filming is reported with らしい (V19/s149 `A`).
+- **Largest gaps:** reasons for the bike, interests, conflict. **Trigger:** direct reasons or a limiting choice; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-ENA-FATHER — Ena's father · `DEFERRED_EVIDENCE`
+
+- **Identity:** VERIFIED by 恵那父 and お父さん with Ena's reply (V10/0054, V10/0057 `P R`; V10/0057 `I`). The V06/0077–0078 dog-voice messages are PROBABLY his and not checked at full size.
+- **Tests:** convergence met — deadpan care for the dog (V06/0079 `P R`); stares as guests play zombies (V10/0054 `P R`); stiff 「イラッシャイ」, then plays a teddy-bear puppet round the door; Nadeshiko 「おもしろいお父さんだね」 (V10/0057 `I`). Variation not met. Constraints partly met: play limits "stern father", but all evidence follows one deadpan joke.
+- **Largest gaps:** thoughts, relationship with Ena, other conduct. **Trigger:** direct conversation, confirmed messages, a contrasting context; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-AOI-AUNT — Aoi's 高山 relative · `DEFERRED_EVIDENCE`
+
+- **Identity:** 高山のおばちゃん (V13/0136 `A`) VERIFIED as an address; she calls Aoi's father 達雄兄さん (V13/0138 `I`). "Aunt" does not establish whether she is a sibling of a parent; the family-tree cover (V13/0182) is paratext. Name unknown.
+- **Tests:** convergence met in one visit — proudly shows the bike (V13/0136 `A`); teases Akari's height, fits the bike to Aoi, gives safety rules (helmet, lights), says further cautions are written in a note, refers questions to Aoi's father, and tells a story of his racing past (V13/0138 `I`); the father later denies it in a boundary vignette (V13/0159 `P R`). Variation partly met; constraints partly met — care plus a fib still fit "generous, playful relative". A single visit is not itself the reason.
+- **Correction:** an earlier draft said she gives "contact details" on V13/0138; the page shows a written note and a referral, not contact details.
+- **Largest gaps:** name, reason for the fib, other conduct. **Trigger:** a limiting scene; a correction to V13. **Destination:** none due.
+
+#### `PROPOSED` YC-HARUKA — 遥, Ayano's classmate · `DEFERRED_EVIDENCE`
+
+- **Identity:** はるか with Ayano's 「遥が言ってた」 and a repeated design (V19/s015 `P R`): name and classmate link VERIFIED. Unnamed in V18; do not use the name for V18 events as if known then. Gender not established; no pronoun used.
+- **Tests:** convergence met — moved from a game to history and unusual roads (V18/s047 `P R`, Ayano's report); in a remembered video call explains with a hand-drawn map why plans for a better road kept failing (V19/s016 `I`; s017 `P R`); waves back (V18/s099 `P R`). Variation not met. Constraints partly met (a road enthusiast who does not ride, per Ayano's report).
+- **Largest gaps:** direct conduct, other interests and relationships. **Trigger:** direct or limiting evidence; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-OMACHI — 大町先生 · `DEFERRED_EVIDENCE`
+
+- **Identity:** 大町 VERIFIED (addressed 大町先生, V04/0027 `I`; V12/0017 `A`); linked to the mountaineering club (V04/0026 `P F`). The V07/0024–0026 colleague is **PROBABLE (strong)** 大町: identical design, an Izu trip "with the 登山部 last year", and knowledge of 大垣 (V07/0024–0025 `I F`), but no name on those pages. Self-reference あたし (V04/0027 `I`); gender and given name are not established. The outcome is the same with or without V07.
+- **Tests:** convergence met — taught fire safety, admits some worry, then proposes Toba as adviser before she agrees (V04/0027–0028 `I A`); offers the school truck with a laugh (V12/0017 `A`). If V07 holds: says 大垣 acts on sudden ideas and should be scolded firmly, and suggests Izu from club travel (V07/0024–0025 `I`). Variation partly met; constraints partly met — delegating while giving real help fits "easy-going, practical teacher who delegates".
+- **Largest gaps:** history, wider life, motives, response to resistance. **Trigger:** a name-bearing V07-type scene or limiting evidence; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-IIDA-YOUNGER — the younger 飯田 helper · `DEFERRED_EVIDENCE`
+
+- **Identity:** parent–child link VERIFIED (Ena's 「飯田さん親子」 with a photo, V07/0006 `I`; she addresses him 「お父さん」, V06/0143 `I`); 飯田 as the pair's name VERIFIED (V07/0006 `I`; V09/0103, V09/0131 `A F`). That 飯田 is her own legal surname, and a birth (not in-law) relation, are PROBABLE. Given name unknown.
+- **Tests:** convergence met — apologises for losing sight of her dog (V06/0117 `A`); tells her father that he is putting the girls off (「お父さん 引いてるわよ」, V06/0143 `I`); thanks Toba for a gift (V09/0111 `A`); chooses to join a dog walk, explains the dog, tells an alarming legend then calls it only a legend (V09/0114, 0119, 0123 `A`; teasing PROBABLE). Variation partly met. Constraints not met: "friendly, lively host and dog owner".
+- **Largest gaps:** given name, wider relationships, reasons. **Trigger:** limiting evidence; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-IIDA-OLDER — the older 飯田 helper · `DEFERRED_EVIDENCE` (close)
+
+- **Identity:** as above for the pair. The same man offers Toba 池池 sake at V06/0151: VERIFIED (`A F`). Given name unknown.
+- **Tests:** convergence met — says he is in a seaplane hobby group and used to fly at 河口湖 (V06/0142 `I`); complains about flying bans and drones, apologises when his daughter says the girls are put off, then offers モツ鍋 (V06/0143 `I`; one conversation); hosts again at the shop and suggests reordering 池池 by post (V09/0111–0113, V09/0131 `A F`). Variation met. Constraints partly met: complaint and quick correction limit "wise rescuer" but fit "enthusiastic, awkward host with strong hobbies". Group membership does not show he leads it.
+- **Largest gaps:** given name, deeper motives, difficult choices. **Trigger:** a limiting choice; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-V07-OLDER-GIRL — ひろと's older sister · `DEFERRED_EVIDENCE` (close)
+
+- **Identity:** ひろと calls her お姉ちゃん (V07/0111 `A`); her father at V07/0120 (`I`). Name and age unknown.
+- **Tests:** convergence met in one evening — worries about the shared stove area (V07/0111 `A`, thought); warms packed food and privately compares Nadeshiko with a witch (V07/0113 `A`); chose packed meals because outdoor cooking looked hard (V07/0115 `A`); finds the method easy (V07/0116 `A`). Variation met (brother, Nadeshiko, father, private thought). Constraints not met: her meat is still a little cold, she remembers Nadeshiko's advice and resolves to cook something simple next time (V07/0120 `I`) — this fits "careful beginner becoming interested in cooking". The plan and a family return are not shown. One evening is not the reason.
+- **Largest gaps:** name, result of the plan, wider life. **Trigger:** evidence she makes the meal, or a limiting scene; a correction. **Destination:** none due.
+
+#### `PROPOSED` YC-TEA-CLERK — the 夜叉神峠 hiker and 掛川 tea clerk · `DEFERRED_EVIDENCE`
+
+- **Identity:** the same woman: VERIFIED (the clerk asks if Rin is the girl from 夜叉神峠, removes her glasses, and Rin thanks her for the hōjicha, V05/0040 `I F A`). Name, age and role at the shop unknown. The V03 tin's brand (十国堂茶舗) is not linked to her shop (たかくら). The V05/0042 café server is not shown to be her.
+- **Tests:** convergence met — greets Rin and corrects a road-rule assumption (V03/0054–0055 `A F`); did not know winter solo camping was popular; likes climbing just before the snow and the quieter season (V03/0056 `I`); forgives a late friend (the friend jokes that her talk must have bored Rin) and gives Rin tea with a warning about the cold (V03/0057–0058 `I A`); explains a tea, recommends 福田海岸, and is amused when Rin quickly returns for the café (V05/0040–0041 `I`). Variation partly met (leisure versus work; same courteous register). Constraints not met: nothing limits "courteous, nature-loving helper". Two meetings are not the reason.
+- **Largest gaps:** name, history, close relationships, difficult choices. **Trigger:** a further scene with different conduct; a correction to V03 or V05. **Destination:** none due.
+
+### Disagreements and how they were settled
+
+| Question | Positions | Settlement |
+|---|---|---|
+| Extra requirements in close deferrals | The principal's close deferrals relied on missing major choices, conflict or wider life; the reviewer called these gaps, not tests. | Accepted for all 29 people. Every deferral names a policy test that is not met. |
+| あかり | Principal and reviewer (Phase 1) deferred; reviewer later `OPEN`; adjudicator qualified as a new judgment; both source checks qualified. | `QUALIFIED_PENDING`. Full-size check supports it, and the integrator's reading of V08/0008, V08/0091, V08/0139, V09/0065, V09/0085 and V09/0136 agrees. |
+| 咲 | Principal deferred; reviewer `OPEN`; adjudicator `OPEN`; both source checks qualified. | `QUALIFIED_PENDING`. The integrator's full-size reading finds the contradiction in her own words and actions (V02/0107, V08/0045–0046) with her remembered prohibition (V18/s073). The remaining deferral case depends on a stated motive, which the policy does not require. |
+| 小川 | Principal deferred; reviewer `OPEN`; adjudicator qualified (new judgment); reduced-size check qualified; full-size check `OPEN`. | `OPEN`. The adjudicator-only outcome lacks full-size support; the reduced-size reading cannot decide it. |
+| 小谷 | Principal, reviewer and full-size check deferred; adjudicator and reduced-size check `OPEN`. | `DEFERRED_EVIDENCE` (close). The exceptions the qualifying case relies on are forms of the same accommodation; recorded as a reasoned disagreement. |
+| Hiker and tea clerk | Not assessed by the principal; reviewer asked for a record; adjudicator deferred (new judgment); both source checks deferred. | `DEFERRED_EVIDENCE`, adopted. |
+| 大町 in V07 | Adjudicator and reduced-size check: VERIFIED; full-size check: PROBABLE (strong). | PROBABLE (strong): no name on V07 pages. Outcome unchanged. |
+| 涼子 | Earlier records PROBABLE; adjudicator VERIFIED by combination; both checks VERIFIED match. | Match VERIFIED; the name 涼子 PROBABLE (contact label only). Outcome unchanged. |
+| Grandfather's kinship | Adjudicator VERIFIED by combination pending a check; both checks VERIFIED. | Maternal grandfather VERIFIED; Rin's father as son-in-law PROBABLE. |
+| 飯田 pair | Adjudicator VERIFIED; reduced-size check: parent–child VERIFIED, birth relation and own surnames PROBABLE. | Separate claims graded separately (see records). Outcomes unchanged. |
+| Reduced-size check versus full size | Reduced size: 小川 qualified, 小谷 `OPEN`, 大町 and 涼子 VERIFIED. | Not adopted where the full-size reading differs; recorded here. Agreements (あかり, 咲, tea clerk, grandfather, 小川's name) are supported at full size. |
+| Rin and Nadeshiko documents | All records: qualified, not complete. | `QUALIFIED_PENDING`; existing paths retained; no acceptance review found. |
+
+### People considered but not assessed
+
+These 50 entries are **neither qualified nor rejected**. An entry may stand for a group. A locator marked `I` was checked on the full page by the integrator; other locators were checked at full size by an earlier reader; reasons without locators rest on earlier analysis and were not reopened. Any entry can be reopened by new differentiated evidence. The list may be incomplete.
+
+1. **Family and family reports (13):** Aoi's grandmother — a remembered saying (V04/0107–0108 `F`, ER-006) and a live phone reply revealing the family's "jingisukan" is pork (V14/0054 `I`); Aoi's father 達雄 — named by the aunt (V13/0138 `I`), a boundary-vignette denial (V13/0159), otherwise reports; Aoi's other household members (no separate scene found); Mei's father (reported equipment and editing work); Ema's parents (reports only); Ena's mother (no individual evidence found); Chiaki's family (memories and reports); Ayano's grandfather (reported rider); Toba's parents — Toba reports that her father loved the outdoors and took the family camping almost weekly (V04/0129 `I`); the grandfather's sick neighbour (reported, V18/s064); ひろと (one meal, V07/0111, V07/0113–0114); the V07 children's father (short family scenes, V07/0117, V07/0119–0121; V07/0120 `I`); the children's mother (absent; reported at V07/0113).
+2. **School, work and named staff (9):** the vice principal (hears of and solves one firewood problem with a chainsaw, V12/0017, V12/0019–0020; assessing him would also be reasonable, and this status makes no claim about the result); 田原先生 (reported absent); 武田, bookshop owner (one call, V16/s019); 関, Caribou staff (a brief sales scene); 揖斐川, Caribou staff (mostly passed-on help; manager role PROBABLE); the V14 road-bike shop worker (one service scene, V14/0110); the V15 campsite manager (one reaction, V15/0052); the second-year cycling-club rider who recognises Mei (one encounter, V19/s154–s156); other club riders (no separate conduct).
+3. **Students and travellers with one functional scene (5):** two pizza fans recruited together; other background students or club members; ヤッちゃん on a train; her companion from 三重; the woman who suggests a route in the V13 bath.
+4. **Service, helper and travel encounters (15):** the visitor asking for a bus stop (V06/0100); the V06 model-plane group apart from the older 飯田 helper; V01 campsite staff; the V06 campsite manager; the V08 beach attendant; the V08 treehouse-site staff; a V17 town-hall worker; V17 campsite staff; taxi drivers and operators; an adult at the V05 delivery workplace; an older V05 resident; a V05 shrine worker (V05/0046); a V09 courier who addresses the grandfather and delivers Rin's parcel (V09/0157 `I`); a V14 meat clerk; the V19 truck driver seen through Ayano's greeting (V19/s015). Each gives information or a service, or appears in the background.
+5. **Other reported people (2):** the acquaintance who taught 小谷 and 小川 about camping (reported, V13/0018 `I`, V13/0019); the Gunma acquaintance whose food opinion Nadeshiko's father relays (V17/s012 `I`).
+6. **Groups and non-person material (5):** other unnamed staff; other unnamed campers, travellers, neighbours and background people; dream, imagined, fictional, future and alternate-world figures; animals; narrators and the author. Dream and alternate-world figures do not become main-world people; evidence about a dreamer or storyteller stays with that person.
+7. **The hiker's friend (1):** arrives late after taking the wrong interchange, apologises and jokes that the clerk's talk must have bored Rin (V03/0057 `I`). One functional scene.
+
+**Count:** 13 + 9 + 5 + 15 + 2 + 5 + 1 = 50. The V07 teacher colleague is merged with 大町 on a PROBABLE (strong) identity; if that identity is rejected, restore the colleague as a separate entry (51). The assessed count stays 29 and 大町's outcome is unchanged.
+
+### Required next steps
+
+Before any portrait is written or marked complete:
+
+1. **Adopt IDs.** Add each `PROPOSED` ID used by a qualified person (YC-RIN-GRANDFATHER, YC-SAKI) to this ledger before using its path. IDs of deferred or `OPEN` people need adoption only if they later qualify.
+2. **Resolve 小川.** A full-size reader decides test 3 on the pages named in her record. If she qualifies, reconsider 小谷 only if that ruling identifies a constraint involving his conduct.
+3. **Produce the 13 portraits** at the paths in the summary, using the boundary key `V01_V19`. For Rin and Nadeshiko, decide whether the existing documents are revised, deepened or superseded; keep one current portrait per person and boundary. No portrait exists yet for the other eleven.
+4. **Review each portrait separately** for self-containment and for source fidelity under §5.5.1, record both results, and reference them here before any person is recorded `COMPLETE_AT_BOUNDARY`. Document 04 does not discharge any individual obligation.
+5. **Check corrections before reuse.** Check the full claim-revision rows and errata before using any earlier ledger or synthesis claim in a portrait. Use the identity grades above; do not turn gaps into traits.
+6. **Close page gaps named in records** as portrait work proceeds (for example V06, V07 and V19 for Rin; V05, V07 and V19 for Nadeshiko; V12, V14 and V18 for Toba). These are outstanding work, not review triggers.
+7. **Do not describe the character layer as complete** while any qualified person lacks an accepted portrait or while 小川 is `OPEN`.
+
+### Name check
+
+A bounded name-and-reference check under §15.6 of the analytical handoff contract, done in two parts. The final integrator did not have the text of §15.6, so it checked IDs, destinations and name forms against the pages, applying the architecture's naming rule for individual portraits (exact stable ID and a filesystem-safe boundary key in `05 Full-Series Synthesis/Individual Portraits/YURUCAMP_<CHARACTER_ID>_<BOUNDARY>_CHARACTER_MONOGRAPH.md`; Documents 02 and 03 retained) and the requirement to use names as the pages establish them. The coordinator then applied §15.6's questions and categories to the scope and method, participants, limits and summary, every qualified and `OPEN` record, the disagreements, the not-assessed list and the next steps. It checked the deferred records only by their opening lines.
+
+**Scope.** All 29 IDs and destinations; 25 name or address forms checked by the integrator on full-size pages; a sample of locators cited for names in earlier records.
+
+| Question | Result |
+|---|---|
+| Do existing IDs match this ledger exactly? | Yes: YC-RIN, YC-NADESHIKO, YC-CHIAKI, YC-AOI, YC-ENA, YC-AYANO, YC-SAKURA, YC-TOBA, YC-AKARI, YC-EMA and YC-MEI all occur in earlier rows. Rin's grandfather has no ID (CS70 calls him "Rin's grandfather"). |
+| Are new IDs marked and unused as paths? | Yes: 18 IDs are `PROPOSED`; only two belong to qualified people and both require adoption first. |
+| Do destinations follow the naming rule? | Yes: eleven planned paths use `YURUCAMP_<ID>_V01_V19_CHARACTER_MONOGRAPH.md` under `Individual Portraits/`; Rin and Nadeshiko keep Documents 02 and 03. |
+| Do the names used match the pages, with disclosure points? | Checked at full size: 大町先生 and 鳥羽先生 (V04/0027); 大垣 (V04/0027, V07/0024); あきちゃん (V08/0139); 斉藤 (V02/0070); 恵那ちゃん (V16/s042); リンちゃん (V01/0085, V09/0136); なでしこちゃん (V08/0091, V09/0085); 各務原先輩 (V17/s060, thought); あおいちゃん (V08/0008); 犬山 badge (V15/0127); あかり (V09/0065) and あかりちゃん (V13/0138); 桜さん (V07/0122); 咲 (V08/0045, V18/s071); 新城さん (V09/0157); 小谷君 (V13/0013); 小川さん (V13/0020); 飯田さん親子 (V07/0006); 涼子 as a phone contact only (V09/0094); 中津川さん (V15/0127); 達雄兄さん (V13/0138); お父さん/お母さん for the family IDs (V06/0143, V07/0157, V08/0039). Disclosure points to keep: 咲 is unnamed before V08/0045; Toba's sister is unnamed in V02 and identified as the sister at V04/0128; 遥 is unnamed in V18; the tea clerk and the V07 girl are never named. |
+| Which names are not page-checked? | 美波 (Toba), 瑞浪 (Ema), the full names in Rin's and Nadeshiko's ledger rows, and 犬山 for あかり (inference; paratext only). They remain `INPUT` or inference and are labelled so above. |
+| Were cited references accurate? | Mostly. One error found: an earlier draft said Aoi's aunt gives "contact details" on V13/0138; the page shows a written note and a referral to Aoi's father. Corrected above. The V07/0024–0026 colleague is not named on those pages, so 大町 there is PROBABLE, not VERIFIED. |
+
+**§15.6 classification (coordinator, sampled scope above).**
+
+- `JUSTIFIED_ROLE_REFERENCE`: family and staff labels such as "Rin's father", "Nadeshiko's mother" and "Aoi's 高山 relative" are used where the checked pages give no name, and each record says so.
+- `SOURCE_REQUIRED_ANONYMITY`: the tea clerk, her friend and ひろと's older sister stay unnamed. The given names and relationship of 小川 and 小谷 are not supplied.
+- `KNOWLEDGE_BOUNDARY_REQUIRED`: disclosure points are stated for 咲 (V08/0045), for Toba's sister (V04/0128), for Toba as the V02 camper (revealed in V04) and for Sakura (V07/0012, `INPUT`).
+- `INCORRECT_IDENTITY_OR_ATTRIBUTION`: the integrator corrected two earlier claims: "contact details" at V13/0138, and the `VERIFIED` grade for 大町 in V07. No others were found in the sampled text.
+- No `UNNECESSARY_GENERICIZATION` or `AMBIGUOUS_REFERENT` needing repair was found in the sampled text.
 
 ## Model-use limits
 
