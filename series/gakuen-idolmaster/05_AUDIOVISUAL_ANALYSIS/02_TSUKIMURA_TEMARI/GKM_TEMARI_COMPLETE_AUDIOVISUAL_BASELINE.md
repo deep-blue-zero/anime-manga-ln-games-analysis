@@ -14,6 +14,7 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 correction: REVISE of the Dear 035 address attribution in §5.9 and §7.1 from the A1 text; no audiovisual material was re-inspected."
 status: "canonical completed Phase-3 Temari audiovisual baseline"
 evidence_boundary: "direct inspection of supplied audio/video, exact Japanese dialogue sources, rendered staging, keyframe/contact-sheet evidence, and conservative full-mix/scene signal metrics; no isolated vocal stems"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # TSUKIMURA TEMARI — COMPLETE AUDIOVISUAL BASELINE
@@ -613,3 +614,11 @@ It culminates in becoming more answerable for the construction:
 - affirm the present self without pretending the work is finished.
 
 > **Temari’s artificial wings are real because they carry weight. Her coolness is real because it organizes heat. Her songs are truthful not because they bypass performance, but because performance is the form through which she can finally make contradiction answerable to other people.**
+
+## Guarded event/support receiving — 2026-12-05
+
+The received support cases give ordinary appetite and company analytical weight. Temari can initiate a conditional meal, acknowledge Kotone’s division arithmetic while opposing the social arrangement, and privately enjoy Sumika’s food after negotiating a split. Her gratitude through Kotone and her softer reply to Hiro’s thanks are specifically addressed acts, with neither an inferred acceptance of a friendship label nor an observed restoration of the old unit. The private effort choice in Q710 and the request to be watched in Q706 show two different ways of remaining answerable to Misuzu. Q617 and Q707 preserve defense and plausible concern alongside complaint and denial.
+
+The event excerpts further distinguish greeting failure, shared idol origins, fear, useful musical skill, professional envy and pleasure in recognition. The short H04 English solo is heard over lowered backing; H05’s later collective cue is spoken and the team performance falls outside the cap. Temari’s Q496 self-assessment is spoken to China. These findings add local consequences to the baseline without treating separate Event 008/011 cases as a settled developmental sequence.
+
+[Full character-local adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact guard and clause index](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E and corpus Gates F/G remain open. Historical source manifests, acoustic measurements and completion records retain their original dates and evidence boundaries.

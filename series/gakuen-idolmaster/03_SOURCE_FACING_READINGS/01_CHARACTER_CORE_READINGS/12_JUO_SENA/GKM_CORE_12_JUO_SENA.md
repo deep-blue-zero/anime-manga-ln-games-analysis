@@ -5,7 +5,10 @@ scope: CHARACTER_JUO_SENA_PHASE3_CORE
 character: Juo Sena / 十王星南
 generation: V2
 status: canonical
-source_boundary: GAKUMAS V2 Source Lock 1.0 — Sena complete character bundle (184 unique source objects / 4,515 dialogue messages), with eight high-load Dear scenes verified against A1 raw ADV scripts; legacy Gakumas analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including eleven further own-person answers Q798 part01, Q596, Q652, Q516, Q517, Q793, Q750, Q474, Q723, Q746 and Q775 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Sena complete character bundle (184 unique source objects / 4,515 dialogue messages), with eight high-load Dear scenes verified against A1 raw ADV scripts; legacy Gakumas analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
+individual_gate_e: OPEN
+source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,14 +17,15 @@ version: "2.2"
 revised: "2026-11-25"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN / OPEN): corrects referents, locators, branch scope and the grandfather-eye evidence route, integrates cross-route defeat states, family, Rinami, Mao, numbered-event and support evidence as dated attributed additions, adds OPEN-SENA-13 and the Phase-4/5 integration pointer section, and withdraws the unverified performer name pending an official credit; v2.2 records the dated written source correction, with the v2.1 wording recoverable from Git history."
 phase: 3 — Character-Core Readings
-source_lock: GAKUMAS V2 Source Lock 1.0
+source_lock: GAKUMAS V2 Source Lock 1.2 — Japanese revision 88
+historical_source_lock: GAKUMAS V2 Source Lock 1.0
 continuity_tracks:
 - P1[SENA]
 - P2[SENA]
 - D-SENA
 - M-SENA
 reasoning_route: GPT-5.6 Sol — Extra High
-last_updated: "2026-11-15 — source-to-analysis audit corrections"
+last_updated: "2026-11-15 — source-to-analysis audit corrections; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # GKM CORE 12 — JUO SENA / 十王星南
@@ -1443,3 +1447,19 @@ Sena starts by inviting the two younger idols to take back a repertoire she desc
 ## Juo Sena in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN — recorded register and agency (2026-11-30).** Sena wants the shop’s wink and later says that idols must preserve access to ordinary feelings. The guard captures the request and its differently heard tone, then the quieter spoken theory. Sena separately discusses chosen ideals with Mao and responds to the smile advice. The guards establish no fulfilled wink, demonstrative song or later stage adoption. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-counter-and-the-table)
+
+## Received counterpart dialogue and changes of address — 2026-12-05
+
+**STRENGTHEN — public responsibility and interpersonal limits.** In the Q798 interview Sena welcomes full-effort challengers and acknowledges the burden of representing the academy before reassuring fans. Public warmth, competitive refusal to yield and institutional responsibility coexist within this particular address. Q596 gives another way to respond to being surpassed: she accepts Tsubame’s academic result and proposes learning from her, while resisting a familiar childhood nickname. Q652 makes the reception of her expertise a separate question. Rinami hears praise, Mao hears provocation and Tsubame takes offense; Sena’s technical and growth-oriented explanation does not decide her private intention.
+
+**REVISE the scope of an unanswered invitation; PRESERVE the speaker and knowledge boundaries.** In Q516 Mao answers the childhood-idol question, leaves Sena’s final corridor invitation unanswered then and later responds at the shrine. Mao’s impression of loneliness belongs to her present account; Sena does not confess it. Q517 first assures Tsubame of full competitive effort. After Tsubame leaves, Sena privately fears a growth limit. At the shrine she separately challenges the group aloud and considers growth conditionally inwardly. This is an opening possibility, rather than accomplished improvement or selection of one uniquely equal rival. The guards leave the prayer actions reported and do not allocate the collective L586 voice to Sena.
+
+**STRENGTHEN — what she can accept without controlling the answer.** Q723 lets Misuzu deny Sena’s proposed scouting reason and withhold another. Sena suspends the inquiry and offers self-improvement, while patient respect and graceful face-saving remain compatible. Q746 lets her admit frustration to Rinami and still call Misuzu worth producing; the example Misuzu voice is recalled, not a present response. Q775’s spoken gratitude and surprised, teasing reply keep Sena’s interpretation separate from Tsubame’s unspoken feeling. Q793’s thanks and reminder to Saki do not establish Saki’s approval of Sena as Ume’s Producer. In Q750 shared commitment and pleasure coexist with refusing to yield. Q474’s claimed permission includes practical limits; the throat-clear and pivot leave Tsubame’s kinship/privilege objection unrebutted. Independent authorization and actual enforcement remain unverified, and the cap excludes the later scouting line.
+
+These are dated additions at Source Lock 1.2 revision 88, not revisions to the original Phase 3 hearing or source boundary. No additional Gate E, song-performance, exact master or continuous-motion finding follows. The current Cosmetic program attribution and its separate official-work, edition, vocal-allocation and visual limits remain as already recorded.
+
+### Phase-4/5 integration pointers for this receiving
+
+- Events 005/013: Q474 claimed permission and unrebutted privilege challenge; Q516 remembered invitation; Q517 outward resolve and conditional inward growth.
+- Supports: Q596/Q652 academic and technical comparisons; Q793 recognition and non-interference; Q750 agreement and rivalry; Q798 part01 public interview; Q723/Q746/Q775 producing, gratitude and response.
+- [Source-aware adjudication and exact recording routes](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05).

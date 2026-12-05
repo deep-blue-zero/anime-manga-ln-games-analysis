@@ -10,7 +10,7 @@ source_boundary: Four complete Dear compilations covering 001-037 at 720p or bet
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving'
+last_updated: "2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 parent_authority: GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md
 title: Himesaki Rinami — Dialogue, Register, and Voice-Acting Close Reading
 legacy_supersession_notes:
@@ -212,3 +212,9 @@ Do not reconstruct Rinami as:
 Rinami does not adopt China’s Sena comparison as her own equal rating. Fan agreement remains China’s prediction, and no later success or singing follows. The second montage fade is authored but missed between sampled stills; post-cap fade/artwork are excluded. **OPEN** deep single-cause motives, fan testimony and future outcomes. The already-received Q515 classroom-command scope remains correct and separate; this Q708 addition supplies no second Q515 answer or Gate E closure.
 
 [Exact source/recording guards and native component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). These qualitative native returns add no voice-isolated measurements, continuous motion or whole-character Gate E closure.
+
+## Care, reciprocity and an earlier ambition — 2026-12-05
+
+In Q676 Rinami’s cool-pause offer responds to Kotone’s stated heat and family work. Her manner supports a temporary invitation to receive care; it does not establish head contact or a clinical effect. In Q644 the native accounts report Rinami’s gentle, coaxing delivery of her swap request; Mao’s thanks to Rinami are quieter and gentler than her ordinary exchange with Sena. Actual listening supports the vocal contrast; Sena’s statement about Mao’s expression is a different evidence channel. Invented craving, hidden dislike and privately planned rescue remain open.
+
+Q681 places Rinami’s admiration and wish for evaluation in heard inner turns during the explicitly earlier lesson. Her outward invitation to practice lets Mao’s warm answer become reciprocal help. Mao’s attempt is omitted, and neither objective failure nor durable recovery follows. The end-card blend in the retained cap carries no scene-action credit. These local voices coexist with Q515’s forceful command and Q715’s optional inquiry; there is no universal soft or maternal register. [Current received scenes](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json).

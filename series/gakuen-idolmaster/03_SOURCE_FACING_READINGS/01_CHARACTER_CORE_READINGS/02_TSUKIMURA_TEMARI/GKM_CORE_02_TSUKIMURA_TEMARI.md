@@ -14,7 +14,9 @@ created: "2026-08-14"
 revised: "2026-11-25"
 revision_note: "Source-to-analysis audit 2026-11-15 corrections: REVISE, STRENGTHEN, DOWNGRADE and OPEN transitions with A1 locators, dated integration of numbered-event, support-story and host-track evidence into the body, and a Phase-4/5 integration pointer section. v2.2 records the 2026-11-25 written Event 023 revision."
 status: "canonical Phase-3 source-facing artifact; provisional, not a definitive monograph"
-audiovisual_status: "textual and scripted-dramaturgy analysis complete; music/MV and selected dialogue-performance evidence requested but not yet inspected"
+audiovisual_status: "Existing music/MV baseline and specifically received dialogue/performance scopes are integrated at their recorded evidence levels; remaining own-person requests and individual Gate E remain open."
+historical_phase3_audiovisual_status: "textual and scripted-dramaturgy analysis complete; music/MV and selected dialogue-performance evidence requested but not yet inspected"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # GKM CORE 02 — TSUKIMURA TEMARI / 月村手毬
@@ -840,6 +842,12 @@ Misuzu often knows Temari’s body more accurately and sees dangers the Producer
 
 The final synthesis must compare not only intention but consent, adaptability, refusal, and whose desired future governs the care.
 
+### Guarded ordinary care and appetite — 2026-12-05 (STRENGTHEN; Q619 acknowledgment REVISE)
+
+Q762 gives Temari enjoyment of company on terms she voices herself. After ramen she accepts Misuzu’s tea, adopts the audible self-talk convention, recalls the meal quietly and proposes another one if they make up. Misuzu’s rapid next-morning offer can be teasing and earnest. In Q764 Temari’s tense questioning shifts toward a request that Kotone convey thanks; Kotone names the cook. There is no in-person Misuzu response in that guard. Food can let care circulate through a friend rather than restore the former arrangement. In Q619 Temari briefly acknowledges Kotone’s division arithmetic before objecting to eating together, leaving final social assent open. In Q648 she negotiates Sumika’s split, voices the calorie objection and enjoys the bun privately. These different outcomes preserve appetite and agency together.
+
+Q710 supplies a private resolve to hold back a little in response to anticipated concern. The L101/L111 advice belongs to a privately framed insert; the present-room replies do not enact a spoken agreement. Misuzu privately resolves to do more. Neither actual training nor durable reconciliation follows. [Guarded ordinary-life dispositions](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#ordinary-company-appetite-and-choices).
+
 ## 7.5 Rest remains underdeveloped as a human good
 
 Temari can accept rest as training and reward. The sources do not yet establish that she can accept rest that produces nothing.
@@ -919,6 +927,10 @@ Rinha is not a third wheel in a two-person romance. Temari’s idol origin, cool
 The old unit was a triangle of emotional gravity; any synthesis that treats Rinha only as external plot pressure will remain incomplete.
 
 **Audit integration (2026-11-15, GKM-SAA-108; revision-86 routing for support 2-0078) — STRENGTHEN.** A dorm test of courage led by Arimura Mao supplies a further fear-call and a reversal of care. Mao attributes the tradition, tentatively, to a former Prima Stella (`adv_csprt-2-0078_01` L41–L63). When something licks her cheek, Temari cries out for Rinha, "りんはぁ……" (L155); Rinha is invoked only and supplies no speech. Holding Mao's hand, Temari notices in inner speech that it is shaking and asks whether Mao is also afraid of ghosts; Mao admits it as a secret (`adv_csprt-2-0078_02` L79–L116). Temari answers that Mao, walking ahead while afraid, is cool, and proposes singing a cheerful song from a commercial she watched as a child, which they sing together (L123–L182). Scope: C1 within the support story, C4 externally; Mao's own fear is shown in her inner speech (`adv_csprt-2-0078_01` L112–L126). The scene supports this section's fear-call observation, §4.2's fear of ghosts, and a case of Temari giving a senior the standard of courage under which Mao's imperfect prince persona can work.
+
+### A rival’s witness and an unnamed friend’s good qualities — 2026-12-05 (STRENGTHEN)
+
+In Q706 Temari names estrangement, chooses her own way up and asks Misuzu to watch. Their closely joined spoken hope of meeting at the dream place and Misuzu’s nap tease let Temari want both a witness and an opponent. The destination and reunion stay prospective; the exact final acoustic release is reserved. Q617 separately shows why dissatisfaction cannot stand in for a complete account of attachment. Temari criticizes an unnamed former friend’s interference with practice, then rebukes Kotone and defends that person’s consideration, enjoyable company and cooking. Loyalty, nostalgia and correcting Kotone remain compatible explanations. The friend is not identified within this encounter and gives no answer. [Guarded relationship dispositions](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#separate-routes-and-differently-named-relationships).
 
 ## 9.5 Yuri coding and category discipline
 
@@ -1049,6 +1061,10 @@ Temari’s inability to maintain mystique produces a more viable public image: d
 
 This does not mean audiences reward pure authenticity. The abrasiveness is still edited, narrated, and strategically framed.
 
+### Spoken account of receiving attention — 2026-12-05 (STRENGTHEN)
+
+Q496 distinguishes Temari’s inward pleasure at being called cool from restrained public address and her later words to China: she was pleased and asks whether she seemed cold. Her thanks and self-assessment are outward, not unspoken confession. A photograph is proposed or reported without establishing unseen action. China’s first L407 line and partial second-line text occur inside the guard; the later completion/audio and L418 are excluded. Event 008’s viral-footage embarrassment and this pleasure in recognition are occasion-specific comparisons, with no settled chronology between them. [Guarded Q496](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#public-address-fear-and-a-useful-skill).
+
 ## 11.4 Stage sincerity is specialized
 
 Temari says she can speak honestly onstage. The stage is therefore not opposite to sincerity. It is the institution that gives sincerity form, audience, timing, and musical structure.
@@ -1082,6 +1098,14 @@ Temari can behave like an irritated senior, fan, friend, and quasi-older-sister 
 Their inclusion in late Dear Idol material broadens her emotional world beyond the old trio and the Producer.
 
 **Audit integration (2026-11-15, GKM-SAA-104) — STRENGTHEN; Event 007.** Event 007 shows the relation outside D-TEMARI and reverses the support direction. Working a Halloween job with Kuramoto China and Shinosawa Hiro, Temari at first refuses to say why she became an idol, then gives almost China's own answer: she saw a wonderful idol's live and wanted to become one; she tells China there is much in which China is the stronger one (`adv_event_007_main-04` L399–L468). When the power fails, her inner speech is terrified, she grabs China's hand and calls it the safe thing to do (`adv_event_007_main-05` L5–L188, inner speech at L5, L19, L188). She objects to giving away the collected sweets because they are on the job, is persuaded by China's principle, and sings to the crowd in the dark after Hiro says that Temari singing is the best option (L247–L483). Before the final live, when China fears she will drag Temari down, Temari answers "……引っぱっていい" and "私が引っぱってあげるから、ついてきなさい！" (L555–L604). Scope: C4 relative to D-TEMARI. It bears on verification target 12 (helping a junior without taking over: she pulls China through the live but follows China's lead on the sweets) and on §4.2's fear of the dark. Event reading: `GKM_EVENTS_006_012_DEEP_READING.md` §3.4–§3.6. In other idols' Dear tracks she also coaches China and the juniors and declares herself China's fan (C1 @ D-CHINA; §10.5).
+
+### More than one way to help a peer — 2026-12-05 (STRENGTHEN; inferred assent REJECT)
+
+Q621 preserves the asymmetry between Hiro’s label and Temari’s answer. Temari refuses the label and treats the aid Hiro reports as common sense. Her paused, breath-caught, softer L136 reply answers actual thanks at L127; it does not concede friendship or affection. The earlier help is reported and acknowledged, with the next-part swimming lesson separate. Q593 gives an earlier workable form of rivalry: Temari volunteers, concedes a turn when the Trainer asks and insists on the next one. Her appraisals remain private, and no exercise, song or established affection occurs in the guard.
+
+In Q707 the earlier rebuke is Temari’s assigned voice. Kotone reports an injury, a missed shift and a call about Temari’s visit; Temari interrupts, denies worry and gives a stumbling passing-by account. Embarrassment and qualified concern fit the contrast without overruling Temari’s explanation or turning the report into witnessed conduct. The score gap contains speech. In TA/Q535 Temari’s asserted packing ability coexists with one missing toothbrush and confidence in the companions who will travel with her. That omission establishes neither broad incapacity nor the trip’s outcome. In TB/Q564 she envies a singing opportunity, hears Kotone refuse substitution, concedes the work and supports the representatives while hoping for her own turn. Exact acoustic edges and tactical intent remain open.
+
+Event 007 gives China an important form of agency. In H01/Q485 she redirects Temari after the failed zombie greeting, while her tactful reply and private alarm remain distinct. H02/Q486 supplies their separately told idol origins and Temari’s praise; China’s request for repetition begins before the blackout interrupts and leaves uptake open. H03–H05/Q487 distinguish private fear, practical help, a brief sung response and the later offer to pull China along. Three initial listeners hear the H04 English Halloween solo over lowered backing; A1 assigns L475/L483 through L481/L484 with the L482 score duck. China’s report about the children is not an independent measured effect. H05’s L649 group cue is spoken, and the later team performance remains outside. The omitted gaps, clipped H03 opening and unobserved continuous hand contact retain their limits. [Full peer, event and source dispositions](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#peer-limits-defense-and-opportunity).
 
 ## 12.4 Misuzu and Rinha must be analyzed outside Temari
 
@@ -1479,6 +1503,18 @@ Saki, Kotone, China, Hiro, Sena, and the Producer reduce the pressure on Misuzu/
 ---
 
 ## Phase-4/5 integration pointers — 2026-11-15 (source-to-analysis audit)
+
+### Additional guarded event/support integration — 2026-12-05
+
+| Sources / own-person requests | Body destination and bounded result |
+| --- | --- |
+| 3-0058/03 Q762, 3-0065/03 Q764, 2-0015/02 Q619, 2-0037/01 Q648, 3-0012/03 Q710 | §7: company, mediated care, practical acknowledgment, private appetite and privately chosen restraint. |
+| 3-0001/03 Q706; 2-0001/01 Q617 | §9: separate competitive routes and a defense that retains the complaint. |
+| E011/03 Q496 | §11: inward delight versus spoken thanks and self-assessment. |
+| 2-0021/01 Q621; 1-0001/02 Q593; 3-0002/03 Q707; E019/02 Q535; E026/01 Q564; E007/03–05 Q485/Q486/Q487 | §12: label asymmetry, turn-taking, reported concern, peer confidence, envy and the Halloween sequence. |
+
+The [guarded adjudication](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [exact recording index](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) retain the source objects, physical line routes, caps and clause qualifications. Existing source-unit readings remain their canonical homes. Individual Gate E remains open.
+
 
 Owner decision 1 of the 2026-11-15 source-to-analysis audit routes numbered-event and support-story evidence into the character cores (GKM-SAA-104, GKM-SAA-108). The evidence now sits in the body as dated additions; this section is the index. Each row keeps its source label. Event and support states are C4 relative to D-TEMARI unless internally anchored, host-track Dear states are `C1 @ D-[host]`, and none is added to Temari's own biography. Reading-section and CSL-row entries point to existing homes; the CSL rows for the four revision-86 support stories are pending in the ledgers.
 

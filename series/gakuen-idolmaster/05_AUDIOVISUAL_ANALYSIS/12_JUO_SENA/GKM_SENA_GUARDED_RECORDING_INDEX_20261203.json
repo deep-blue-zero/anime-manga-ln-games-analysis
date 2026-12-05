@@ -1,12 +1,12 @@
 {
   "series": "GKM",
   "character": "Juo Sena",
-  "scope": "Manifest 49 bounded own dialogue",
+  "scope": "Japanese bounded own dialogue; retained Manifest49 scope plus 11 further received person-parts",
   "source_lock": "1.2 rev88",
   "adjudication": "../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md",
   "exact_clause_index": "../GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json",
-  "guard_count": 3,
-  "own_answer_count": 3,
+  "guard_count": 15,
+  "own_answer_count": 14,
   "guard_records": [
     {
       "guard": "49/A",
@@ -170,6 +170,1021 @@
         }
       }
     }
+  ,
+    {
+      "guard": "25/A",
+      "part": "adv_csprt-3-0104_01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0104_01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "path": "Resource/adv_csprt-3-0104_01.txt",
+          "lines": [
+            7,
+            123
+          ],
+          "git_blob": "c2bd1963649b73650930a4647f3e02ee2efde0bb",
+          "lf_sha256": "0b84c0e02f39820bfd9c172bf73c8a61d2691244988499c12979472a366fb9e6",
+          "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0104_01.txt#L7-L123"
+        },
+        "parent": {
+          "public_recording_id": "tsGceptpT3c",
+          "sha256": "968d4cb809594c5e875dbd28643d37431a3c369f331704c1cc50817042ea502e",
+          "nominal_half_open_s": [
+            0.15,
+            109.2
+          ]
+        },
+        "child": {
+          "sha256": "92fdf776dae6c9689d703be74a637f582ac2c8fcf32c3fcc0547e1a4ef025e7c",
+          "half_open_s": [
+            0.15,
+            109.2
+          ]
+        },
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q798",
+          "part": "adv_csprt-3-0104_01",
+          "accepted_scope": "Her public interview acknowledges pressure, welcomes full-effort challengers while refusing to yield, speaks as an academy representative, and ends with assurance to fans. Three independent first accounts distinguish warmer challenger relish from more solemn institutional accountability and a renewed projected closing address.",
+          "limits": "These are spoken public propositions and performed differences within this interview, not private motives, an inward confession, a sung performance or an exhaustive public persona. B contains Tsubame and Yu, no Sena own speech. It is comparison material for Sena and cannot furnish a second Sena delivery answer. The checkpoint double part-registration needs explicit applicability treatment before any state/count reconciliation.",
+            "historical_receiving_limit_verbatim": "These are spoken public propositions and performed differences within this interview, not private motives, an inward confession, a sung performance or an exhaustive public persona. B contains Tsubame and Yu, no Sena own speech. It is comparison material for Sena and cannot furnish a second Sena delivery answer. The checkpoint double part-registration needs explicit applicability treatment before any state/count reconciliation.",
+            "limits_authority": "The limits field preserves the historical incoming checkpoint. Current applicability status is the operative retirement below.",
+            "operative_source_applicability": {
+              "part01": "Accepted own-person P0Q798 answer for Juo Sena in adv_csprt-3-0104_01, guard25/A.",
+              "part02": "Source-applicability retirement already completed: adv_csprt-3-0104_02 retains Tsubame/Mashiro Yu comparison only, with zero Sena own voice and no second Sena answer.",
+              "historical_limit_precedence": "The copied checkpoint limit about duplicate part-registration awaiting treatment is preserved as historical. The separately signed principal adoption completed that treatment and governs current status.",
+              "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+              "retirement_credit": "Existing source-applicability disposition retained; no new retirement, guard or answer credit."
+            },
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "91f7d0d3da918510f38775e3292c5f49ea5ffdad3b75dc4c1ea85eb33bbfbdf1",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "28/K01",
+      "part": "adv_csprt-1-0012_02",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0012_02.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "path": "Resource/adv_csprt-1-0012_02.txt",
+          "lines": [
+            9,
+            166
+          ],
+          "git_blob": "69c2594d1e0607d55067b2945c41f8515c7cc7f3",
+          "lf_sha256": "5583e702528397713713c150cfff354e03e5bab3a868ec56c4db21f19eb6ca4c",
+          "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0012_02.txt#L9-L166"
+        },
+        "parent": {
+          "public_recording_id": "PgW0qMAkQuE",
+          "sha256": "ab9d9aebfc681fe45ff88fa83c1d19b4b0d94e90c10e10af9e819fbe04e35266",
+          "nominal_half_open_s": [
+            109.0,
+            204.22
+          ]
+        },
+        "child": {
+          "sha256": "fe6776ba120bb7c4819589eb2be65258af1002cf73dafa6bddf008fbee1b4c0e",
+          "half_open_s": [
+            7.0,
+            102.22
+          ]
+        },
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q596",
+          "part": "adv_csprt-1-0012_02",
+          "accepted_scope": "Tsubame announces academic first place and an everyday study routine, asks a literal question about Mao’s difficulty, turns stern toward Mao and invokes Sena’s childhood nickname. Sena concedes the result, proposes group study and objects to the old name. Native delivery differentiates controlled authority, literal puzzlement or insensitive flexing, and familiar teasing.",
+          "limits": "No numeric grades, complete class ranking, unconscious motive, historical cruelty or Part 01 council-recommendation credit.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "a9d155bc5aa1e501bcefbfc0ee71f2aac3720a97570d8d6c724b7b77c9153272",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "28/K03",
+      "part": "adv_csprt-2-0049_01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0049_01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "path": "Resource/adv_csprt-2-0049_01.txt",
+          "lines": [
+            9,
+            150
+          ],
+          "git_blob": "b8e7c824446e457db6e4d6063767b0081a75eede",
+          "lf_sha256": "c1131a23fa18f4914fb585fd1296297b9570a13ea7bc73ce5fb94fa5170ffb04",
+          "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0049_01.txt#L9-L150"
+        },
+        "parent": {
+          "public_recording_id": "qy0nAVk5Uis",
+          "sha256": "1deb331f3f26e715f8a3b8289977d39628764fcbbb7531ad58473dfb11120392",
+          "nominal_half_open_s": [
+            0.18,
+            102.16
+          ]
+        },
+        "child": {
+          "sha256": "65e83a50c528dc1940d2a3163856e38173a99d053561edba996a80f4e4aca944",
+          "half_open_s": [
+            0.213,
+            102.193
+          ]
+        },
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q652",
+          "part": "adv_csprt-2-0049_01",
+          "accepted_scope": "The trainer ranks Sena first and Tsubame second; a rematch occurs across an elision and Mao announces Sena’s win. Tsubame demands an explanation. Sena’s technical and growth-oriented remarks produce a contested reception: Rinami explains her as praising talent and Mao hears provocation. Performed escalation supports Tsubame’s immediate grievance without deciding Sena’s inner motive.",
+          "limits": "Actual performances are not visible. Full final wording is pinned source; L149/L150 are partial heard coverage. No Ume/China Part 02, exact rendered fade measurement or Mao own-person credit.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "a9d155bc5aa1e501bcefbfc0ee71f2aac3720a97570d8d6c724b7b77c9153272",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "39/A",
+      "part": "adv_event_013_main-04",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_013_main-04.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": true,
+      "previous_public_guard_route": null,
+      "recording_source_and_retained_clause_details": {
+        "parent": {
+          "sha256": "833254e8229b4b0b5f2d14bd1b38ed9f969f292d9fb206e2afdcf0538c7ec032",
+          "bytes": 83726387
+        },
+        "audio_parent_half_open": [
+          1217.0339614512473,
+          1358.4989614512472
+        ],
+        "video_parent_half_open": [
+          1217.034,
+          1358.499
+        ],
+        "exact_source_aware_acoustic_questions": {
+          "A-C5": "Mao lexical edges directly heard; exact onset and decay unresolved.",
+          "B-C6": "Attended opening and opening sound, with full onset unestablished.",
+          "C-C6": "Terminal ね and reverb/piano-only tail directly heard; exact acoustic clearance unresolved."
+        },
+        "script": "Resource/adv_event_013_main-04.txt",
+        "blob": "b0a0851c0ec0468eada587b6af33916201d1cd49",
+        "formats": "134+140",
+        "source_sha256": "f3595001ea880fe6eea933c968e11c388cc3f52aa19bfe8b7569bec8621519e6",
+        "provider_id": "SpTFR02Ew64",
+        "native_seal_sha256": "061836d76debd46e695b7fe801962420b753bb435c538f2d2eb87023a55f7a9f",
+        "child": {
+          "sha256": "0840a9d8b146e396f0daec57671035d5c89853971c46fb7d4d727907e7cba59e",
+          "bytes": 7377706
+        },
+        "approved_child_half_open": [
+          7.467,
+          148.932
+        ],
+        "native_clause_dispositions": [
+          {
+            "clause_id": "A-C1",
+            "window": "A",
+            "disposition": "SUPPORTED",
+            "claim": "Within the remembered post-championship corridor exchange (L312-L476), Mao congratulates Sena on attaining Prima Stella and observes she does not look very happy (L319-L340); Sena affirms happiness at fulfilling her childhood aspiration (L354-L359) while candidly owning the heavy pressure and greater difficulty of remaining an object of admiration (L365-L378), asks about Mao's childhood star (whom Mao reports stopped being a star, L388-L422), states that dazzling light can obscure the star itself (L440-L448), and asks Mao ('王子様') whether she will pursue her (L460-L466), leaving Mao audibly breathless and speechless (L476)."
+          },
+          {
+            "clause_id": "A-C2",
+            "window": "A",
+            "disposition": "SUPPORTED",
+            "claim": "Following the 02:02 white-flash transition into the ryokan (L482-L488), Mao's closing segment (L481-L514) is a separate present-time spoken-aloud retrospective evaluation in which Mao recounts having been unable to answer, states that '会長' looked slightly lonely to her back then (L498), quotes the counterfactual reply she wishes she had spoken (L504), and confesses continuing regret (L514)."
+          },
+          {
+            "clause_id": "A-C3",
+            "window": "A",
+            "disposition": "MIXED / NUANCED",
+            "claim": "Sena's corridor delivery across L434-L466 (especially '王子様。あなたは――追いかけてきてくれる？') blends quiet vulnerability and longing with composed, half-playful/challenging Prima Stella poise rather than resolving cleanly into either unguarded breakdown or detached teasing."
+          },
+          {
+            "clause_id": "A-C4",
+            "window": "A",
+            "disposition": "CONTRADICTED",
+            "claim": "Mao's ryokan passage (L481-L514) is silent internal monologue and directly proves contemporaneous loneliness as an enacted admission spoken by Sena in the corridor rather than Mao's later retrospective impression."
+          },
+          {
+            "clause_id": "A-C5",
+            "window": "A",
+            "disposition": "INSUFFICIENT / OPEN",
+            "claim": "Exact millisecond acoustic verification that the trailing vocal decay of Mao's terminal syllable 'る' in L514 ('今でも、後悔してる。') finishes strictly < 148.932 s C (< 1358.499 s P) without clipping the exclusive upper cap, and exact sub-second onset alignment of Mao's initial 'あ' in L312 against 7.467 s C."
+          },
+          {
+            "clause_id": "A-C6",
+            "window": "A",
+            "disposition": "OUT_OF_SCOPE",
+            "claim": "Pre-window L301 Sena corridor sigh (< 7.467 s C, including 1217.000 s P excluded by receiver guard override 7.434 -> 7.467), post-window L520 Tsubame reaction and room entrance (>= 148.932 s C) identifying the ryokan listener, lateral 2x2 decorative portrait/title panels, and chronological ordering of separate numbered events outside Event 013's remembered post-championship state."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q516",
+          "part": "adv_event_013_main-04",
+          "accepted_scope": "Sena speaks in Mao’s remembered corridor about attaining Prima Stella and the pressure to remain a guiding star. Mao answers the earlier question about her childhood idol (part 04 L397–422) and leaves Sena’s final invitation to chase her (L460/L466) unanswered then. Mao’s impression that Sena looked lonely (L498) and the reply she wishes she had made (L504) belong to her present spoken account. Mao answers the invitation at the shrine (part 05 L462–469).",
+          "limits": "A-C5 exact acoustic edge OPEN. The unanswered corridor question is Sena’s final invitation at L460/L466. Mao’s earlier answer and later shrine reply are comparative context for the Sena answer and add no own-person credit. Sena does not say that she is lonely.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "156950701c5c04fe641a3e3735cc78fdcbf09497489547e904a9411797f3607c",
+      "principal_adoption_sha256": "c7e4fda0f54d34bbd44f1cef5d8289a6b7eed2c0ff763894c0f3ef13fdf232b1",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "39/B",
+      "part": "adv_event_013_main-05",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_013_main-05.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": true,
+      "previous_public_guard_route": null,
+      "recording_source_and_retained_clause_details": {
+        "parent": {
+          "sha256": "833254e8229b4b0b5f2d14bd1b38ed9f969f292d9fb206e2afdcf0538c7ec032",
+          "bytes": 83726387
+        },
+        "audio_parent_half_open": [
+          1485.701029478458,
+          1611.499029478458
+        ],
+        "video_parent_half_open": [
+          1485.701,
+          1611.499
+        ],
+        "exact_source_aware_acoustic_questions": {
+          "A-C5": "Mao lexical edges directly heard; exact onset and decay unresolved.",
+          "B-C6": "Attended opening and opening sound, with full onset unestablished.",
+          "C-C6": "Terminal ね and reverb/piano-only tail directly heard; exact acoustic clearance unresolved."
+        },
+        "script": "Resource/adv_event_013_main-05.txt",
+        "blob": "53c66272a1b92817286747387064b9cd0ea0ed77",
+        "formats": "134+140",
+        "source_sha256": "2685871a7477b8367de41a580998b43046d296a5ea1eb3c0be68a933629f9081",
+        "provider_id": "SpTFR02Ew64",
+        "native_seal_sha256": "061836d76debd46e695b7fe801962420b753bb435c538f2d2eb87023a55f7a9f",
+        "child": {
+          "sha256": "79592a3e9680d37030d1be809d8eaa6e6f2a2885769113d9b3dc3b028ff6edc4",
+          "bytes": 6895566
+        },
+        "approved_child_half_open": [
+          7.334,
+          133.132
+        ],
+        "native_clause_dispositions": [
+          {
+            "clause_id": "B-C1",
+            "window": "B",
+            "disposition": "SUPPORTED",
+            "claim": "In the daytime shopping-street spoken dialogue (L148-L298), Tsubame notices Sena's distraction (L167), Sena concedes Tsubame can tell (L183) and offers producing first-year student council trainees as her difficulty (L195-L253), Tsubame rebukes her for overextending (L215-L225) and challenges whether she can fight a perfect Sena at the next H.I.F. (L260-L265), Sena answers aloud in terms of wholehearted Prima Stella duty (L272-L277), and Tsubame reminds Sena that she is not Sena's only rival (L290-L298) before exiting off-screen with audible receding footsteps (L294/L297)."
+          },
+          {
+            "clause_id": "B-C2",
+            "window": "B",
+            "disposition": "SUPPORTED",
+            "claim": "Only after Tsubame departs off-screen (L294/L297) and Sena exhales a solitary dry sigh (L305/L309) does Sena express her player-heard-only internal monologue (L312-L322: isInner=true, L314 paraffin, unmistakable spatial reverb, parenthesized captions, closed lips, omitted actorId), privately apologizing to Tsubame (L312), confessing her belief that she can no longer grow as an idol (L319), and voicing unfinished dread over how much longer she can remain Tsubame's rival (L322)."
+          },
+          {
+            "clause_id": "B-C3",
+            "window": "B",
+            "disposition": "MIXED / NUANCED",
+            "claim": "Sena's assured spoken pledge at L272-L277 ('全身全霊で迎え討つわ') and Tsubame's stern rebuke at L215-L225/L298 carry genuine dual-layer nuance: Sena's spoken assurance may represent deliberate Prima Stella masking hiding private despair, earnest duty-bound resolve to fight with everything she currently possesses despite believing she cannot grow, or both; Tsubame's harshness blends fierce competitive rigor with longtime protective familiarity (L188)."
+          },
+          {
+            "clause_id": "B-C4",
+            "window": "B",
+            "disposition": "CONTRADICTED",
+            "claim": "Tsubame's perceptive recognition of Sena's distraction (L167) establishes that Tsubame is told or knows Sena's withheld growth-limit confession and private rivalry apology (L312-L322)."
+          },
+          {
+            "clause_id": "B-C5",
+            "window": "B",
+            "disposition": "UNSUPPORTED",
+            "claim": "In Window B, Sena announces a decision to quit/retire from idol work or establishes as an objective external fact (rather than a private subjective belief) that her idol growth is permanently impossible."
+          },
+          {
+            "clause_id": "B-C6",
+            "window": "B",
+            "disposition": "INSUFFICIENT / OPEN",
+            "claim": "Complete vocal onset verification of Tsubame's initial syllable 'ど' in L148 ('どうした。土産はいいのか？') strictly inside [7.334, 133.132) s C."
+          },
+          {
+            "clause_id": "B-C7",
+            "window": "B",
+            "disposition": "OUT_OF_SCOPE",
+            "claim": "Pre-window souvenir banter and Sena's prior L136 punctuation box (< 7.334 s C, including 1485.600 s P), post-window peach transition wipe (L333, seen in read_file's 02:13 still solely due to ~+0.4-0.5 s bin-midpoint lag while absent even at native-PTS 1611.800 s P = 133.433 s C), transition chime, shrine entry (L331, >= 133.132 s C), and lateral 2x3 decorative portrait/title panels."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q517",
+          "part": "adv_event_013_main-05",
+          "accepted_scope": "In B, Sena assures Tsubame directly that she will give their next H.I.F. contest her full effort (part 05 L265–277). Her inward apology and fear that she can no longer grow follow Tsubame’s departure (L312–322). In C, Sena separately thanks and challenges the shrine group (L559–566) and considers the conditional possibility of growth in inner speech (L597–625). This establishes no achieved improvement or unique equal.",
+          "limits": "B-C6/C-C6 precise acoustic clearance OPEN. Final lexical release is verified separately by cappedaudio. Collective586 belongs to Rinami/Mao cues, notSena/Tsubame; prayer actionsreported; Tsubameearshotunproved.",
+          "person_answer_counting": "one per person, priority and part; Q517 B/C jointly count once"
+        }
+      ],
+      "receiving_receipt_sha256": "156950701c5c04fe641a3e3735cc78fdcbf09497489547e904a9411797f3607c",
+      "principal_adoption_sha256": "c7e4fda0f54d34bbd44f1cef5d8289a6b7eed2c0ff763894c0f3ef13fdf232b1",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "39/C",
+      "part": "adv_event_013_main-05",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_013_main-05.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": true,
+      "previous_public_guard_route": null,
+      "recording_source_and_retained_clause_details": {
+        "parent": {
+          "sha256": "833254e8229b4b0b5f2d14bd1b38ed9f969f292d9fb206e2afdcf0538c7ec032",
+          "bytes": 83726387
+        },
+        "audio_parent_half_open": [
+          1650.334029478458,
+          1793.349029478458
+        ],
+        "video_parent_half_open": [
+          1650.334,
+          1793.349
+        ],
+        "exact_source_aware_acoustic_questions": {
+          "A-C5": "Mao lexical edges directly heard; exact onset and decay unresolved.",
+          "B-C6": "Attended opening and opening sound, with full onset unestablished.",
+          "C-C6": "Terminal ね and reverb/piano-only tail directly heard; exact acoustic clearance unresolved."
+        },
+        "script": "Resource/adv_event_013_main-05.txt",
+        "blob": "53c66272a1b92817286747387064b9cd0ea0ed77",
+        "formats": "134+140",
+        "source_sha256": "2685871a7477b8367de41a580998b43046d296a5ea1eb3c0be68a933629f9081",
+        "provider_id": "SpTFR02Ew64",
+        "native_seal_sha256": "061836d76debd46e695b7fe801962420b753bb435c538f2d2eb87023a55f7a9f",
+        "child": {
+          "sha256": "ef3e8b786073ef85a6d38452a57f4f6332ba335749771fbb19b38b38fb6ce731",
+          "bytes": 7430334
+        },
+        "approved_child_half_open": [
+          9.567,
+          152.582
+        ],
+        "native_clause_dispositions": [
+          {
+            "clause_id": "C-C1",
+            "window": "C",
+            "disposition": "SUPPORTED",
+            "claim": "At the shrine, three peers deliver distinct spoken rival challenges in separate voices and addressees: Mao verbally reports her declarative 'なります' H.I.F./Prima Stella shrine vow (L423-L436), pivots to '星南' as upbeat BGM drops out (L445-L446), and gives her delayed personal callback '今度こそ、ボクはキミに追い付いてみせるよ' (L462-L469); Rinami speaks respectfully ('会長', briefly 'あなた'), admits lacking Mao's confidence while vowing a head-on match because Sena called her <r\\=ライバル>敵</r>, and declares '今の私の全力、会長にぶつけます！' (L485-L507); Tsubame acknowledges '姫崎' (L514) and verbally reports wishing for '十王星南' to grow overwhelmingly before H.I.F. so she can defeat Sena at her strongest (L519-L537), eliciting Sena's unguarded shock ('……え？', L530) and teary-eyed stunned exhale (L543 uruuru1, L545)."
+          },
+          {
+            "clause_id": "C-C2",
+            "window": "C",
+            "disposition": "SUPPORTED",
+            "claim": "After thanking all three peers aloud (L559 'そう――みんな、ありがとう。') and issuing a spirited spoken competitive challenge (L566 '次の『H.I.F』、私の全力を尽くして、叩き潰してあげるわ！'), Sena enters a player-heard-only internal monologue (L597-L625: isInner=true, L598 paraffin, unmistakable spatial reverb, parenthesized captions, closed lips, omitted actorId) acknowledging everyone pursuing her (L597), explicitly retaining her baseline belief that she can no longer grow (L604), and entertaining a strictly conditional possibility that equal rivals (<r\\=ライバル>敵</r>) might enable her to grow (L611-L625)."
+          },
+          {
+            "clause_id": "C-C3",
+            "window": "C",
+            "disposition": "MIXED / NUANCED",
+            "claim": "Three fine-grained features of Window C remain genuinely nuanced: (1) Sena's L566 threat ('叩き潰してあげるわ！') blends genuine exhilarated joy (wakuwaku2 + cheek blush decals) with theatrical queenly bravado (jsna_doya-001); (2) L586 一同 authors two simultaneous non-lexical channels at 360.072 s (L593 hrnm-016 ch 1 0.877 s + L594 amao-012 ch 2 0.499 s) that split blind listeners between hearing one clear Rinami chuckle (01a, 03a cautious) vs two blended affirmative voices (01b); and (3) number-neutral '私と対等の敵（ライバル）' (L625) follows collective 'みんなが' (L597) while being sparked most sharply by Tsubame's growth-targeted wish (L523-L545)."
+          },
+          {
+            "clause_id": "C-C4",
+            "window": "C",
+            "disposition": "CONTRADICTED",
+            "claim": "Sena's L566 spoken threat ('叩き潰してあげるわ！') reflects stable private anger/hostility toward her peers, OR Sena's private growth-limit conditional reflection (L597-L625) is spoken aloud to the group, OR live shrine praying is enacted inside [9.567, 152.582) s C."
+          },
+          {
+            "clause_id": "C-C5",
+            "window": "C",
+            "disposition": "UNSUPPORTED",
+            "claim": "Window C demonstrates achieved idol improvement by Sena, guaranteed future breakthrough past her growth limit, a changed Hatsuboshi succession outcome, or off-camera shrine actions beyond what peers verbally report."
+          },
+          {
+            "clause_id": "C-C6",
+            "window": "C",
+            "disposition": "INSUFFICIENT / OPEN",
+            "claim": "Exact millisecond acoustic verification that the final syllable 'ね' of L625/L626 ('なんでしょうね') completes strictly < 152.582 s C (< 1793.349 s P), separated strictly from visual caption completeness at 1792.900 s P."
+          },
+          {
+            "clause_id": "C-C7",
+            "window": "C",
+            "disposition": "OUT_OF_SCOPE",
+            "claim": "Pre-window Sena prayer tail, clock transition, and Mao's L396 '……これでよし、と。' (< 9.567 s C, including 1650.300 s P excluded by receiver guard override 9.484 -> 9.567), post-cap dark/black fade (1793.400-1793.567 s P >= 152.582 s C), decorative lateral 2x3 montage/title panels, surrounding excluded chapters of Event 013, dating of separate numbered stories, and Gate E promotion."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q517",
+          "part": "adv_event_013_main-05",
+          "accepted_scope": "In B, Sena assures Tsubame directly that she will give their next H.I.F. contest her full effort (part 05 L265–277). Her inward apology and fear that she can no longer grow follow Tsubame’s departure (L312–322). In C, Sena separately thanks and challenges the shrine group (L559–566) and considers the conditional possibility of growth in inner speech (L597–625). This establishes no achieved improvement or unique equal.",
+          "limits": "B-C6/C-C6 precise acoustic clearance OPEN. Final lexical release is verified separately by cappedaudio. Collective586 belongs to Rinami/Mao cues, notSena/Tsubame; prayer actionsreported; Tsubameearshotunproved.",
+          "person_answer_counting": "one per person, priority and part; Q517 B/C jointly count once"
+        }
+      ],
+      "receiving_receipt_sha256": "156950701c5c04fe641a3e3735cc78fdcbf09497489547e904a9411797f3607c",
+      "principal_adoption_sha256": "c7e4fda0f54d34bbd44f1cef5d8289a6b7eed2c0ff763894c0f3ef13fdf232b1",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "29/D",
+      "part": "adv_csprt-3-0089_03",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0089_03.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md",
+      "recording_source_and_retained_clause_details": {
+        "parent": {
+          "sha256": "e73e5ab128fc4478c46a80abf67e327ebbbaf731f95129c762b1e4a233f8275a",
+          "bytes": 13835721
+        },
+        "edge_receipt_note": "Tightened cap 91.031 s (supersedes 91.698 s) cuts cleanly between L147 visible at 91.000 s (55B07251) & grey exit at 91.033 s (D153D380); L147 completely heard 3/3 (script voice end ~90.916 s, flagged for verifier audio check); pre-guard Part 02 L175 excluded.",
+        "provider": {
+          "sha256": "548eb9b8b5e9a2ef86040b463a1289f31be29e573b3bdad4f3862ac087a6b05e",
+          "bytes": 607430,
+          "id": "ryp2tIz0iow",
+          "language": "ja",
+          "format": "134+140-1"
+        },
+        "script": "Resource/adv_csprt-3-0089_03.txt",
+        "blob": "39098600734c8900b6a4b074f64ab438ec008f8f",
+        "parent_audio_guard": [
+          185.40202,
+          271.03202
+        ],
+        "parent_video_guard": [
+          185.401,
+          271.031
+        ],
+        "child_guard": [
+          5.401,
+          91.031
+        ],
+        "sha256": "137335ef148030023edd6177b3db03ae6d8bd5287328f4c5191d06e89cb609c4",
+        "child": {
+          "sha256": "29bddc0bda36c0b9540822d8c4ae0c075f2c7e017a1c2dfacd16aeb330ee047e",
+          "bytes": 4884367
+        },
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P0",
+          "question": "Q793",
+          "part": "adv_csprt-3-0089_03",
+          "accepted_scope": "Sena asks for judgment, narrows to immediate non-interference, acknowledges past disappointment without apology, thanks Saki, recalls Saki's example promise",
+          "limits": "No producer approval granted, no completed example or Ume perspective; D-D8 window-local exact domain and private motive open; separate authored E005 callback established",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "fb96dbf31aecbf6d28c31044482bcb32a3365e8e483e3a38769222aacb9d92c3",
+      "principal_adoption_sha256": "c7e4fda0f54d34bbd44f1cef5d8289a6b7eed2c0ff763894c0f3ef13fdf232b1",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "34/B",
+      "part": "adv_csprt-3-0046_02",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0046_02.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "path": "Resource/adv_csprt-3-0046_02.txt",
+          "lines": [
+            20,
+            133
+          ],
+          "git_blob": "d8b8897c632e397e93066602f0fb4981c6dae446",
+          "lf_sha256": "eef806c1050d16d7b985a23b50d1b9aa579f77c0c91dec1e7f6ad9725663d2c1",
+          "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0046_02.txt#L20-L133"
+        },
+        "parent": {
+          "public_recording_id": "8TnMPKsZ5xs",
+          "sha256": "404bdbf55f61b349f386af64467530e88a6b47548f0611be0d1886e5f62ff42c",
+          "nominal_half_open_s": [
+            85.1,
+            177.2
+          ]
+        },
+        "child": {
+          "sha256": "6adb65534fc9b33e93c31025ba92767d7c80aaeb8926e35d41055adc4ccecdfd",
+          "half_open_s": [
+            6.734,
+            98.832
+          ]
+        },
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P1",
+          "question": "Q750",
+          "part": "adv_csprt-3-0046_02",
+          "accepted_scope": "Sena asks for Tsubame’s view, openly agrees and expresses pleasure in their common commitment, then declines to yield and accepts the challenge with composed assurance. This supports her own recognition of a rival and competitive resolve, rather than merely serving as the cause of Tsubame’s embarrassment.",
+          "limits": "Warm peer affinity, teasing and confident seniority remain compatible interpretations of Sena’s delivery; no privately intended psychological dominance is established. Future declarations do not certify an award result. The window supplies speech about musical/institutional identity, with no sung duet, dance execution, mix allocation, CD edition comparison or performed song credit.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "1451b3193868ddbcddb7f1a6cd93ff7da914dc598ae50b6d43e67b2aece81f23",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "31/R05",
+      "part": "adv_event_005_main-01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_005_main-01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "revision": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "path": "Resource/adv_event_005_main-01.txt",
+          "lines": [
+            111,
+            258
+          ],
+          "git_blob": "b05dd8eb9a8708e86977341f995718a6fea250ed",
+          "lf_sha256": "beb95f85b8b8f04e82d7f062bc115bcf63d30fcf9a4061b9625ccd5cfa9e0ecd",
+          "locator": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_005_main-01.txt#L111-L258"
+        },
+        "parent": {
+          "public_recording_id": "NqK-qO4WvSo",
+          "sha256": "fc6d6e217eb2412d052a9b0f7a06cca2349827d86cf85f30b1cbdfb124e84090",
+          "nominal_half_open_s": [
+            82.0,
+            204.5
+          ]
+        },
+        "child": {
+          "sha256": "8d769ec6aeb352c5b457196549d6ca4d49fcce1ef10f77558d6359d071f0a5a0",
+          "half_open_s": [
+            9.234,
+            131.731
+          ]
+        },
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P1",
+          "question": "Q474",
+          "part": "adv_event_005_main-01",
+          "accepted_scope": "**Accept.** Sena speaks the successor aspiration and pseudo-agency plan at L111/115/120, calmly answers Tsubame’s rivalry challenge at L140, acknowledges Rinami’s procedural question, and claims headmaster permission with specific limits (L170/174/189/201/207/209/215). The spoken rules cover Producer Course priority, contracts, institutional benefits, and facilities. Sena’s L234/239 rejoinder and heard L258 throat-clear/pivot meet but do not rebut Tsubame’s kinship and privilege challenge. The exact cap excludes L267 scouting. Grant no actual enforcement, verified independent authorization, or concealed motive.",
+          "limits": "",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "b8312c2b4f9c0cc8dc3dc006b5f34bd433bd1584bd4e738a57a570feee967779",
+      "principal_adoption_sha256": "3a99a71faab884df424f9d0c8bc1ff6b33f91c4ed80997d2d96340a9068ac76d",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "44/A",
+      "part": "adv_csprt-3-0011_02",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0011_02.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": true,
+      "previous_public_guard_route": null,
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "path": "Resource/adv_csprt-3-0011_02.txt",
+          "blob": "da5c56785d07ae4721e4c4ec1a4b494fe9c90aaa",
+          "sha256": "b83b5c5c2e14e666c3b3b8cdb0111fe8d3db95b9af848d66b8cc4b1cfc1171ee",
+          "bytes": 75918,
+          "all_script_lines": 137
+        },
+        "media": {
+          "parent": {
+            "bytes": 13303039,
+            "sha256": "f578643d4a365e53f8a7ac1ddd09928cbdea1ecca04c61baaec8fc18877e1c9b"
+          },
+          "child": {
+            "bytes": 3053175,
+            "sha256": "4ba357bbcd1e051b527aad89f17f55e0012932c01a696c8befbc766a152c1665"
+          }
+        },
+        "guards": [
+          {
+            "clock": "effective_receiver_child_seconds",
+            "start": 7.5,
+            "end": 58.931
+          },
+          {
+            "clock": "mapped_parent_video_PTS_seconds",
+            "start": 127.5,
+            "end": 178.931,
+            "offset": 120
+          }
+        ],
+        "limits_errata": [
+          "Misuzu's L70 ellipsis carries a reported nonlexical sigh (hmsz-004, L71); disabled mouth talk L73 does not make it silent. The next question follows it; causal embarrassment is unproved.",
+          "Misuzu's original reason remains undisclosed. L125 thanks Sena for finding value in her as she is; this does not resolve L44/L48. Patient respect and saving face remain compatible; no exclusive private motive or future disclosure.",
+          "L40 box is held visually at entry but the verifier reports no audible carry. L132 and instrumental tail are in range. Last current in-guard picture 58.900 child/178.900 parent. First menu picture 58.933/178.933 and historical wider-cap picture 58.967/178.967 are excluded; the latter's 04B descriptive label is stale.",
+          "Misuzu earns no own-person credit in this receipt. No music performance credit."
+        ],
+        "received_clauses": {
+          "A-C1": "SUPPORTED",
+          "A-C2": "SUPPORTED",
+          "A-C3": "SUPPORTED",
+          "A-C4": "MIXED / NUANCED",
+          "A-C5": "UNSUPPORTED",
+          "A-C6": "CONTRADICTED",
+          "A-C7": "INSUFFICIENT / OPEN",
+          "A-C8": "OUT_OF_SCOPE"
+        },
+        "native_formal_dispositions": [
+          {
+            "clause_id": "A-C1",
+            "window": "A",
+            "verdict": "SUPPORTED",
+            "claim": "Inside [7.5, 58.931) s C (clean entry with 0 audible L40 bleed), Sena asks why Misuzu accepted her scout and proposes confidence in her producer skill (L44/L48), which Misuzu plainly denies (L57) before stating without hostility that explaining is bothersome (L88).",
+            "alternative_or_limit": "Leaves open whether L88 is literal low-energy candor or polite deflection."
+          },
+          {
+            "clause_id": "A-C2",
+            "window": "A",
+            "verdict": "SUPPORTED",
+            "claim": "Misuzu's punctuation-only box at L70 (exact 16 ellipsis characters …………………………………………) carries a distinct heard languid weary sigh (L71 hmsz-004) while Layer 2 disables lip-sync (L73 actordisabletalk), directly triggering Sena's mildly flustered inquiry at L79 (ど、どうしたのかしら？).",
+            "alternative_or_limit": "Written punctuation alone does not determine vocalization; heard Layer 3 confirms sigh rather than silence. Zero P1 credit assigned to Misuzu here."
+          },
+          {
+            "clause_id": "A-C3",
+            "window": "A",
+            "verdict": "SUPPORTED",
+            "claim": "Rather than press Misuzu, Sena drops the question for now (L102), frames further producer study as her own obligation so Misuzu may voluntarily speak later (L109/L112), receives Misuzu's bowed gratitude for valuing her present self (L125), and closes warmly (L132) cleanly inside 58.931 s C.",
+            "alternative_or_limit": "Behavioral accommodation and self-obligation are directly evidenced; private inward emotion remains open."
+          },
+          {
+            "clause_id": "A-C4",
+            "window": "A",
+            "verdict": "MIXED / NUANCED",
+            "claim": "Sena's L48 producer-skill assumption and L95 response (……あなたへの理解が深まっていくのを、日々実感しているわ。) combine dignified poise, dry wry amusement, mild stunned adjustment, and face-saving restraint rather than a single unmixed emotion.",
+            "alternative_or_limit": "Preserves both sincere patient adaptability and dignified face-saving pride as co-plausible readings."
+          },
+          {
+            "clause_id": "A-C5",
+            "window": "A",
+            "verdict": "UNSUPPORTED",
+            "claim": "Over-reading Misuzu's L88 (面倒です) as hostile antagonism toward Sena OR treating Misuzu's L125 (いまのわたしを評価してくださったこと……) as conclusive proof of what originally moved her to accept scouting.",
+            "alternative_or_limit": "Both literal laziness and polite evasion remain viable readings of L88."
+          },
+          {
+            "clause_id": "A-C6",
+            "window": "A",
+            "verdict": "CONTRADICTED",
+            "claim": "Any claim that L70 (…………………………………………) is dead vocal silence, that pre-guard L40 bleeds audibly past 7.500 s C, or that post-cap menu visuals/music intrude into [7.5, 58.931) s C.",
+            "alternative_or_limit": "L40 IS visually held at 7.500 s C (127.500 P) before L44 prints at 7.800 s C, with 0 audible bleed and 0 in-scene credit."
+          },
+          {
+            "clause_id": "A-C7",
+            "window": "A",
+            "verdict": "INSUFFICIENT / OPEN",
+            "claim": "What initially moved Misuzu to accept Sena's scout, whether Misuzu ever later chooses to tell Sena, and the private inward feeling behind Sena's composed L95/L102/L132 poise remain strictly OPEN.",
+            "alternative_or_limit": "Must remain OPEN without speculation."
+          },
+          {
+            "clause_id": "A-C8",
+            "window": "A",
+            "verdict": "OUT_OF_SCOPE",
+            "claim": "Pre-guard [0, 7.5) s C (L05–L40 including L40's visual hold at 7.500 s C), post-cap [58.931, 63.033] s C (episode-selection menu from 58.933 s C onward), both static external character sidebars, any co-presence P1 credit for Hataya Misuzu (美鈴), and any Gate E promotion (NO_GATE_E_PROMOTION_GRANTED).",
+            "alternative_or_limit": "Misuzu requires her own applicable question and independent review."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P1",
+          "question": "Q723",
+          "part": "adv_csprt-3-0011_02",
+          "accepted_scope": "Sena asks whether her producing expertise was Misuzu's scouting motive (L44/L48). After Misuzu denies it (L57), Sena persists (L63/L79), responds with composure (L95), drops this inquiry for the moment (L102), and commits to improving so Misuzu may tell her voluntarily (L109/L112). This supports a situated transition from direct inquiry to explicit patience and self-improvement.",
+          "limits": "Misuzu's L70 ellipsis carries a reported nonlexical sigh (hmsz-004, L71); disabled mouth talk L73 does not make it silent. The next question follows it; causal embarrassment is unproved. Misuzu's original reason remains undisclosed. L125 thanks Sena for finding value in her as she is; this does not resolve L44/L48. Patient respect and saving face remain compatible; no exclusive private motive or future disclosure. L40 box is held visually at entry but the verifier reports no audible carry. L132 and instrumental tail are in range. Last current in-guard picture 58.900 child/178.900 parent. First menu picture 58.933/178.933 and historical wider-cap picture 58.967/178.967 are excluded; the latter's 04B descriptive label is stale. Misuzu earns no own-person credit in this receipt. No music performance credit.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "0eb64e452897a2a1555a7158b09beb180c178248d3b5cf85aba88628ec48ef66",
+      "principal_adoption_sha256": "f7cd177499a371f5f2f72c63a161e2a9aa0ba5e1b1385f89b8fbd6572b03c407",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "44/B",
+      "part": "adv_csprt-3-0032_01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0032_01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": true,
+      "previous_public_guard_route": null,
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "path": "Resource/adv_csprt-3-0032_01.txt",
+          "blob": "8bb13b509f559f3100c1f7c90e7f1008de87d106",
+          "sha256": "575ab62eb79b7efdb76fd8edd099a7e82ba25c0475af862c654d6eeca4e05d51",
+          "bytes": 86524,
+          "all_script_lines": 150
+        },
+        "media": {
+          "parent": {
+            "bytes": 5667506,
+            "sha256": "e0dbfac64c3352423651f34f13a798e24391b1c4f431a5632956757357e2ff24"
+          },
+          "child": {
+            "bytes": 5278906,
+            "sha256": "ed88531ce2408fde8608e7b5c6249cc5b3c929eac405009e93210f494e4b3798"
+          }
+        },
+        "guards": [
+          {
+            "clock": "effective_receiver_child_seconds",
+            "start": 6.78,
+            "end": 109.013
+          },
+          {
+            "clock": "mapped_parent_video_PTS_seconds",
+            "start": 16.88,
+            "end": 119.113,
+            "offset": 10.1
+          }
+        ],
+        "limits_errata": [
+          "Rinami is the live listener. Tsubame's illness/absence is discussed. Misuzu's L119/L120 voice is inside the recalled insert marked by L104–108 visual commands, absent from the council room. The recollection's dry delivery and ongoing backing are historically heard, without an audible flash effect in the examined clip.",
+          "Reported backing fade L66, audible gap with Sena voicing, and L74 comical-001 re-entry corroborate the script. This is a score gap; no total acoustic silence or isolated channels claimed. Stage-1 challenger's contrary first pass is retained.",
+          "L67 uses 眼. L148 finishes and then leaves only reported instrumental tail before 109.013. EOF L150 does not certify producing success.",
+          "Do not infer jealousy, private venom, long-run relationship, reason for all concern, absent recruits' undisclosed histories, recalled Misuzu's private motive, or new Rinami/Misuzu credit."
+        ],
+        "received_clauses": {
+          "B-C1": "SUPPORTED",
+          "B-C2": "SUPPORTED",
+          "B-C3": "SUPPORTED",
+          "B-C4": "MIXED / NUANCED",
+          "B-C5": "UNSUPPORTED",
+          "B-C6": "CONTRADICTED",
+          "B-C7": "INSUFFICIENT / OPEN",
+          "B-C8": "OUT_OF_SCOPE"
+        },
+        "native_formal_dispositions": [
+          {
+            "clause_id": "B-C1",
+            "window": "B",
+            "verdict": "SUPPORTED",
+            "claim": "Following Rinami's inquiry about Tsubame (L34), Sena admits slight concern over Tsubame's cold (L40), flusteredly denies with authored cheek blush decals that Tsubame's absence caused her gloom (L44/L45), confesses feeling crushed by producing (L51), and across a stark ~6 s bare-voice BGM silence (L66 bgmstop) into abrupt comedic BGM (L74 comical-001) vents about her problem-child recruits (L75) and critiques her own one-sided focus on skill and talent (L81).",
+            "alternative_or_limit": "Bare-voice silence before L74 intensifies vulnerability before comedic pivot; L45 motive stays multi-layered (see B-C5)."
+          },
+          {
+            "clause_id": "B-C2",
+            "window": "B",
+            "verdict": "SUPPORTED",
+            "claim": "Sena — not Misuzu or Rinami — delivers L99 (美鈴は……悪い子ね。) under nameplate 星南 (79.500 P, jsna-009), followed by L111, a strictly separate visually recalled flashback turn by Misuzu (L119/hmsz-001 at 91.600 P; white flashes L104–108, sepia coloreffect L106, dry vocal mix over uninterrupted comical-001, 0 room presence), after which Sena returns (L125–L148) wishing only for serious lesson attendance (L130) and calling Misuzu worth producing (L148).",
+            "alternative_or_limit": "Misuzu's L119 is recalled speech only — zero physical co-presence in the room with Rinami."
+          },
+          {
+            "clause_id": "B-C3",
+            "window": "B",
+            "verdict": "SUPPORTED",
+            "claim": "Sena's terminal utterance L148 (プロデュースしがいのある子よ。……本当にね。) completes audibly in full inside [6.78, 109.013) s C (~108.5–108.6 s C) with ~0.3–0.4 s of pure funky BGM tail inside cap, matching complete printed text at last picture 119.100 P (109.000 C) and script EOF (L150 [timeline]).",
+            "alternative_or_limit": "Only ~0.074 s of instrumental BGM tail lies in excluded [109.013, 109.087) s C; zero speech is clipped."
+          },
+          {
+            "clause_id": "B-C4",
+            "window": "B",
+            "verdict": "MIXED / NUANCED",
+            "claim": "Sena's L99 (美鈴は……悪い子ね。) and L148 (プロデュースしがいのある子よ。……本当にね。) deliver an unmistakable mixed affective blend of exasperation, rueful bewilderment, mild tired censure, comic hyperbole, and reluctant stubborn producer commitment — not pure harsh malice and not simple affectionate praise.",
+            "alternative_or_limit": "Preserves exasperation, ruefulness, mild censure, and ironic endurance simultaneously without collapsing into one label."
+          },
+          {
+            "clause_id": "B-C5",
+            "window": "B",
+            "verdict": "UNSUPPORTED",
+            "claim": "Treating Sena's flustered L45 denial (べ、別に……) as conclusive proof of either zero emotional impact from Tsubame's absence OR proof that Tsubame's absence was her sole real gloom, OR reducing L99 (悪い子ね) to pure venomous moral condemnation.",
+            "alternative_or_limit": "Both prideful secondary reliance on Tsubame and literal redirection to producer stress remain co-plausible."
+          },
+          {
+            "clause_id": "B-C6",
+            "window": "B",
+            "verdict": "CONTRADICTED",
+            "claim": "Claims that gentle strings ran continuously through B-06 to ~00:42 (03a Stage-1 miss), that Misuzu is physically present in the room at L119 or accompanied by heavy reverb/flash chime SFX, that L148 truncates mid-word at 109.013 s C, or that L67 prints 目 instead of 眼 (01b slip).",
+            "alternative_or_limit": "All four errors are conclusively refuted by direct capped audio and rev-88."
+          },
+          {
+            "clause_id": "B-C7",
+            "window": "B",
+            "verdict": "INSUFFICIENT / OPEN",
+            "claim": "Sena's deeper private inward motive behind calling Misuzu a 'bad child' (L99), Misuzu's private motive behind her recalled 『SyngUp!』 self-indictment (L119), the specifics of Ume/China's earlier troubles beyond L95, and the long-run Sena–Misuzu relationship remain strictly OPEN.",
+            "alternative_or_limit": "Must remain OPEN without lore extrapolation."
+          },
+          {
+            "clause_id": "B-C8",
+            "window": "B",
+            "verdict": "OUT_OF_SCOPE",
+            "claim": "Pre-guard [0, 6.78) s C (L12–L26), excluded instrumental tail [109.013, 109.087) s C (~0.074 s), any co-presence P1 credit for Himesaki Rinami (莉波) or recalled Hataya Misuzu (美鈴), separate existing jobs Q474/R05 and Q750/B, and Gate E promotion (NO_GATE_E_PROMOTION_GRANTED).",
+            "alternative_or_limit": "Rinami and Misuzu require their own applicable questions and independent reviews."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P1",
+          "question": "Q746",
+          "part": "adv_csprt-3-0032_01",
+          "accepted_scope": "Sena acknowledges that producing is difficult (L51), defends her own scouting judgment (L67), complains about the recruits (L75), and recognizes the limits of talent-only selection (L81). She calls Misuzu a bad child with reported weary, mildly censuring delivery (L99), asks of her at least serious attention to lessons (L130), and still calls Misuzu worth producing (L148, heard completely inside the guard). This preserves concurrent frustration and professional commitment.",
+          "limits": "Rinami is the live listener. Tsubame's illness/absence is discussed. Misuzu's L119/L120 voice is inside the recalled insert marked by L104–108 visual commands, absent from the council room. The recollection's dry delivery and ongoing backing are historically heard, without an audible flash effect in the examined clip. Reported backing fade L66, audible gap with Sena voicing, and L74 comical-001 re-entry corroborate the script. This is a score gap; no total acoustic silence or isolated channels claimed. Stage-1 challenger's contrary first pass is retained. L67 uses 眼. L148 finishes and then leaves only reported instrumental tail before 109.013. EOF L150 does not certify producing success. Do not infer jealousy, private venom, long-run relationship, reason for all concern, absent recruits' undisclosed histories, recalled Misuzu's private motive, or new Rinami/Misuzu credit.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "0eb64e452897a2a1555a7158b09beb180c178248d3b5cf85aba88628ec48ef66",
+      "principal_adoption_sha256": "f7cd177499a371f5f2f72c63a161e2a9aa0ba5e1b1385f89b8fbd6572b03c407",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "44/C",
+      "part": "adv_csprt-3-0056_01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0056_01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": true,
+      "previous_public_guard_route": null,
+      "recording_source_and_retained_clause_details": {
+        "source": {
+          "path": "Resource/adv_csprt-3-0056_01.txt",
+          "blob": "a26d0e3d3c045f420ddbc8676f15a5f7d3185e93",
+          "sha256": "e042a86172243ace4c689efe8381b110fa349f520612ef64938692fdbde1e143",
+          "bytes": 90724,
+          "all_script_lines": 156
+        },
+        "media": {
+          "parent": {
+            "bytes": 3595745,
+            "sha256": "156760b2f5c41f3bac22f6b89d6866cb70305cae35ae121d7ee8cd997ff4ae51"
+          },
+          "child": {
+            "bytes": 2131593,
+            "sha256": "732b63414bb0cf6cd9cf5c89b450b74ec2691c1afc9c2d2edd419873c78b8d26"
+          }
+        },
+        "guards": [
+          {
+            "clock": "effective_receiver_child_seconds",
+            "start": 8.684,
+            "end": 49.222
+          },
+          {
+            "clock": "mapped_parent_video_PTS_seconds",
+            "start": 43.651,
+            "end": 84.189,
+            "offset": 34.967
+          }
+        ],
+        "limits_errata": [
+          "Sena's hallway dialogue is spoken; no isInner flag and the reply corroborates audibility. Exact extent overheard remains open. L78 imagined speech is outside entry; no audible carry reported.",
+          "Sena's blush decal L116 is in guard. Warm cheek shading on Tsubame at an eligible picture remains a first-return observation; an authored Tsubame blush decal first appears at excluded L151. The absence of that decal does not establish absence of color or any hidden emotional state. L134 admonition is forceful in the historical listening record.",
+          "Last native in-guard L146 picture 49.200 child/84.167 parent. At 49.233/84.200 the first already-excluded picture has an empty Tsubame box; actual L154 voice onset is unmeasured here. All three first returns' integer-49 image impression is retained and rebutted by PTS and clipped audio. L146 completes with music tail. No L154 credit.",
+          "Nominal 210×360 crop removes sidebars; aligned 234×360 has left margin and unreadable tip, with right editorial removed. In-game nameplate and title remain visible. Current C child is 2,131,593 bytes; coordinator prose count 20,977,507 is erroneous.",
+          "No claim about Tsubame's hidden feelings or long-run relationship label. No new Tsubame own-person or song performance credit."
+        ],
+        "received_clauses": {
+          "C-C1": "SUPPORTED",
+          "C-C2": "SUPPORTED",
+          "C-C3": "SUPPORTED",
+          "C-C4": "MIXED / NUANCED",
+          "C-C5": "UNSUPPORTED",
+          "C-C6": "CONTRADICTED",
+          "C-C7": "INSUFFICIENT / OPEN",
+          "C-C8": "OUT_OF_SCOPE"
+        },
+        "native_formal_dispositions": [
+          {
+            "clause_id": "C-C1",
+            "window": "C",
+            "verdict": "SUPPORTED",
+            "claim": "Inside [8.684, 49.222) s C (clean entry with 0 audible pre-guard L78 bleed), Sena fondly rejects the idea she would mock Tsubame (L88), remarks on her familiar awkwardness (L93), and voices quiet heartfelt gratitude aloud in two explicitly distinct capacities: student council colleague (L99) and supportive childhood friend (L105).",
+            "alternative_or_limit": "Audible hallway soliloquy (not silent thought), proved by Tsubame overhearing at L111."
+          },
+          {
+            "clause_id": "C-C2",
+            "window": "C",
+            "verdict": "SUPPORTED",
+            "claim": "Sena's vocal and visual delivery pivots sharply upon Tsubame announcing she can hear (L111): her hushed tender soliloquy (L88–L105) shatters into a high-pitched comical startled shriek and flustered stammer with cheek blush decals and screen shake (L116–L124, ひゃぁっ！？ / どどど、どうして……), before recovering rapidly into smooth, warm, affectionately teasing composure on L146.",
+            "alternative_or_limit": "Contrasts unguarded private sincerity, startled embarrassment, and poised playful recovery cleanly across three moments."
+          },
+          {
+            "clause_id": "C-C3",
+            "window": "C",
+            "verdict": "SUPPORTED",
+            "claim": "Tsubame explains deadpan that she ignored Sena's gaze for lack of killing intent (L129) and delivers L134 (早く仕事に行け。) as a sharp barked imperative despite period punctuation; Sena's L146 completes audibly cleanly inside 49.222 s C with ZERO Tsubame L154 audio/visual intrusion and pure unaltered game audio.",
+            "alternative_or_limit": "Zero P1 credit assigned to Tsubame here."
+          },
+          {
+            "clause_id": "C-C4",
+            "window": "C",
+            "verdict": "MIXED / NUANCED",
+            "claim": "Sena's L146 (そうね。私のために頑張ってくれている燕の気持ちを無駄にしちゃうものね。) is Sena's own warm-yet-teasing interpretation of Tsubame's effort — not Tsubame's concession — while Tsubame's L134 scold (loud barked command, echoing Sena's words, zero authored blush decals) preserves both flustered deflection and strict duty-first discipline.",
+            "alternative_or_limit": "Keeps Sena's genuine gratitude and playful provocation balanced without collapsing Tsubame's L134 into a single label."
+          },
+          {
+            "clause_id": "C-C5",
+            "window": "C",
+            "verdict": "UNSUPPORTED",
+            "claim": "Treating Sena's L146 as Tsubame's own admitted concession, citing authored cheek blush decals on Tsubame during in-scope L111/L129/L134 to prove tsundere shyness, or importing excluded outside-pane uploader editorial framing into the scene.",
+            "alternative_or_limit": "Sena's L146 remains Sena's framing only."
+          },
+          {
+            "clause_id": "C-C6",
+            "window": "C",
+            "verdict": "CONTRADICTED",
+            "claim": "Claims by all three blind receipts (01a, 01b, 03a) that Tsubame's L154 (だ、誰が + stammer onset) intrudes inside [8.684, 49.222) s C via still 00:49, OR that L88–L105 are silent inner monologue, OR that L123 prints full-size ひゃあっ！？ instead of small ぁ ひゃぁっ！？.",
+            "alternative_or_limit": "Proves read_file still 00:49 was a ~49.5 s midpoint sample strictly past 49.222 s C."
+          },
+          {
+            "clause_id": "C-C7",
+            "window": "C",
+            "verdict": "INSUFFICIENT / OPEN",
+            "claim": "Long-run relationship labels between Sena and Tsubame and Tsubame's unstated private feelings beneath L129/L134 inside the approved guard (without citing quarantined L151/L154) remain strictly OPEN.",
+            "alternative_or_limit": "Unacquired alternate b9t6GPBl2N8 remains unnecessary since WINDOW_C.mp4 audio is verified clean and unaltered."
+          },
+          {
+            "clause_id": "C-C8",
+            "window": "C",
+            "verdict": "OUT_OF_SCOPE",
+            "claim": "Pre-guard [0, 8.684) s C (L11–L78 including Tsubame's imagined Sena mockery at L78), post-cap [49.222, 51.711] s C (L150–L155 including Tsubame blush decals L151 and だ、誰が貴様のためか！ starting at 49.233 s C), H.264-cropped uploader columns (学マスコミュ / 典型的なツンデレ反応の燕と幼馴染の星南 and the ~5 px ュ tip in the 24 px SIMD-rounded margin), any co-presence P1 credit for Amaya Tsubame (燕), and Gate E promotion (NO_GATE_E_PROMOTION_GRANTED).",
+            "alternative_or_limit": "Tsubame requires her own applicable question and independent review."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Juo Sena",
+          "priority": "P1",
+          "question": "Q775",
+          "part": "adv_csprt-3-0056_01",
+          "accepted_scope": "Sena voices appreciation of Tsubame's support as a council colleague and childhood friend (L88/L93/L99/L105), is overheard at least in part (L111), reacts with a reported startled yelp and stammer (L123), then answers the scold with a warm teasing interpretation of Tsubame's effort on her behalf (L146). This supports gratitude, local surprise, and teasing rapport in Sena's own conduct.",
+          "limits": "Sena's hallway dialogue is spoken; no isInner flag and the reply corroborates audibility. Exact extent overheard remains open. L78 imagined speech is outside entry; no audible carry reported. Sena's blush decal L116 is in guard. Warm cheek shading on Tsubame at an eligible picture remains a first-return observation; an authored Tsubame blush decal first appears at excluded L151. The absence of that decal does not establish absence of color or any hidden emotional state. L134 admonition is forceful in the historical listening record. Last native in-guard L146 picture 49.200 child/84.167 parent. At 49.233/84.200 the first already-excluded picture has an empty Tsubame box; actual L154 voice onset is unmeasured here. All three first returns' integer-49 image impression is retained and rebutted by PTS and clipped audio. L146 completes with music tail. No L154 credit. Nominal 210×360 crop removes sidebars; aligned 234×360 has left margin and unreadable tip, with right editorial removed. In-game nameplate and title remain visible. Current C child is 2,131,593 bytes; coordinator prose count 20,977,507 is erroneous. No claim about Tsubame's hidden feelings or long-run relationship label. No new Tsubame own-person or song performance credit.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "0eb64e452897a2a1555a7158b09beb180c178248d3b5cf85aba88628ec48ef66",
+      "principal_adoption_sha256": "f7cd177499a371f5f2f72c63a161e2a9aa0ba5e1b1385f89b8fbd6572b03c407",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    }
   ],
   "clause_ids": [
     "M49-Q622-SENA-01",
@@ -198,5 +1213,47 @@
     "M49-Q715-SENA-06",
     "M49-Q715-SENA-07"
   ],
-  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open."
+  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open.",
+  "additional_adjudication": "GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05",
+  "index_coverage_note": "Counts describe only the own-person guards indexed here, not every historical character answer. Physical guards reused from a counterpart remain zero additions to the project guard total. Q517 B/C jointly supply one answer.",
+  "public_write_through_increment": {
+    "own_answers": 11,
+    "new_physical_guards": 6
+  },
+  "source_aware_receiving_precision": {
+    "Q516_Q517": "The separately signed precision erratum governs the corridor answered-question distinction, direct Tsubame address and later group/inner conditional growth. Historical native clause states remain preserved.",
+    "M39_third_guard": "C is Q517 part05, not a third own-person answer. No outside-guard motion or exact unmeasured acoustic edge credit.",
+    "operative_precision_erratum_sha256": "bda98215027f676ac31bb971cffd8de14fedd518473587c25cef073cbc4de6eb",
+    "native_literal_precedence": "All retained native labels and literal claims are historical. Current analytical use follows the normalized source-aware receiving and separately signed principal qualifications. This preserves the native record without endorsing contradicted causal or acoustic-onset shorthand.",
+    "operative_M44_clause_qualifications": {
+      "44/A-C2": {
+        "guard": "44/A",
+        "clause_id": "A-C2",
+        "historical_native_verdict": "SUPPORTED",
+        "historical_native_claim_verbatim": "Misuzu's punctuation-only box at L70 (exact 16 ellipsis characters …………………………………………) carries a distinct heard languid weary sigh (L71 hmsz-004) while Layer 2 disables lip-sync (L73 actordisabletalk), directly triggering Sena's mildly flustered inquiry at L79 (ど、どうしたのかしら？).",
+        "operative_qualification": "The accepted normalized receiving supports a heard Misuzu sigh followed by Sena's question. It does not establish that the sigh directly caused embarrassment or the inquiry. Preserve sequence, actual hearing versus authored lip-sync and zero Misuzu own credit; causal embarrassment remains unproved.",
+        "normalized_receiving_sha256": "0eb64e452897a2a1555a7158b09beb180c178248d3b5cf85aba88628ec48ef66",
+        "principal_adoption_sha256": "f7cd177499a371f5f2f72c63a161e2a9aa0ba5e1b1385f89b8fbd6572b03c407",
+        "precedence": "Operative normalized accepted scope and limits govern current use; the unchanged historical native SUPPORTED label does not extend support to its causal shorthand."
+      },
+      "44/C-C8": {
+        "guard": "44/C",
+        "clause_id": "C-C8",
+        "historical_native_verdict": "OUT_OF_SCOPE",
+        "historical_native_claim_verbatim": "Pre-guard [0, 8.684) s C (L11–L78 including Tsubame's imagined Sena mockery at L78), post-cap [49.222, 51.711] s C (L150–L155 including Tsubame blush decals L151 and だ、誰が貴様のためか！ starting at 49.233 s C), H.264-cropped uploader columns (学マスコミュ / 典型的なツンデレ反応の燕と幼馴染の星南 and the ~5 px ュ tip in the 24 px SIMD-rounded margin), any co-presence P1 credit for Amaya Tsubame (燕), and Gate E promotion (NO_GATE_E_PROMOTION_GRANTED).",
+        "operative_qualification": "49.233 child/84.200 parent identifies the first excluded empty-box picture. The actual L154 voice onset is unmeasured. Retain the [8.684,49.222) child cap, eligible L146 picture at49.200/84.167, completed L146 plus instrumental tail and zero L154 voice credit. Do not convert the excluded picture timestamp into an acoustic onset.",
+        "normalized_receiving_sha256": "0eb64e452897a2a1555a7158b09beb180c178248d3b5cf85aba88628ec48ef66",
+        "principal_adoption_sha256": "f7cd177499a371f5f2f72c63a161e2a9aa0ba5e1b1385f89b8fbd6572b03c407",
+        "precedence": "Operative normalized accepted PTS and capped-hearing qualifications govern current use. The native OUT_OF_SCOPE state and original wording remain historical; the embedded49.233 onset assertion is not a current finding."
+      }
+    },
+    "normalized_M44_receiving_sha256": "0eb64e452897a2a1555a7158b09beb180c178248d3b5cf85aba88628ec48ef66",
+    "Q798_operative_source_applicability": {
+      "part01": "Accepted own-person P0Q798 answer for Juo Sena in adv_csprt-3-0104_01, guard25/A.",
+      "part02": "Source-applicability retirement already completed: adv_csprt-3-0104_02 retains Tsubame/Mashiro Yu comparison only, with zero Sena own voice and no second Sena answer.",
+      "historical_limit_precedence": "The copied checkpoint limit about duplicate part-registration awaiting treatment is preserved as historical. The separately signed principal adoption completed that treatment and governs current status.",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "retirement_credit": "Existing source-applicability disposition retained; no new retirement, guard or answer credit."
+    }
+  }
 }

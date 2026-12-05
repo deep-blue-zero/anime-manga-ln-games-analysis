@@ -90,9 +90,23 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `ghostblade-episode-readings`: ANIME EPISODE TBHX-S01E15, TBHX-S01E16, TBHX-S01E18, TBHX-S01E19, TBHX-S01E20; continuity `to-be-hero-x-animated-series`
   - `ghostblade-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`11-ghostblade-silence-violence-fatherhood-and-refusal` — 11 GHOSTBLADE SILENCE VIOLENCE FATHERHOOD AND REFUSAL](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md)
+  - [`tbhx-e15-deep-reading` — TBHX V2 E15 deep reading: Ghostblade origin episode](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E15_DEEP_READING.md)
+  - [`tbhx-e16-ghostblade-versus-shindig` — TBHX V2 E16 §9: Ghostblade versus Shindig](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#9-ghostblade-versus-shindig-paternal-love-expressed-in-an-assassins-grammar)
+  - [`tbhx-e16-notebook-self-authored-evidence` — TBHX V2 E16 §11: Wang Yi’s notebook](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#11-the-notebook-as-self-authored-evidence)
+  - [`tbhx-e16-trace-mediated-re-legibility` — TBHX V2 E16 §4: Wang Yi’s trace-mediated re-legibility](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E16_DEEP_READING.md#4-wang-yi--ghostblade-from-negative-space-capture-to-trace-mediated-re-legibility)
+  - [`tbhx-e18-opposite-communication-failures` — TBHX V2 E18 §24: Ghostblade and Little Johnny as communication foils](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#24-ghostblade-and-little-johnny-opposite-communication-failures)
+  - [`tbhx-e18-two-fathers` — TBHX V2 E18 §27: Little Johnny and Ghostblade as two fathers](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E18_DEEP_READING.md#27-little-johnny-and-ghostblade-are-also-two-fathers)
+  - [`tbhx-e19-combat-evacuates-and-protects` — TBHX V2 E19 §23: Ghostblade evacuates and protects](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#23-frame-by-frame-combat-finding-ghostblade-evacuates-and-protects)
+  - [`tbhx-e19-kitchen-assassins-hand` — TBHX V2 E19 §6: Ghostblade in the kitchen](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#6-ghostblade-in-the-kitchen-the-assassins-hand-is-not-morally-fixed)
+  - [`tbhx-e19-unfinished-mission` — TBHX V2 E19 §26: Ghostblade’s unfinished mission](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E19_DEEP_READING.md#26-ghostblades-unfinished-mission-changes-meaning)
+  - [`tbhx-e19-video-claim-transitions` — TBHX V2 E19 video audit §12: Clip 01 claim transitions](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md#12-claim-transition-summary) — **active provisional authority**
+  - [`tbhx-e19-video-declined-opportunity` — TBHX V2 E19 video audit §15.5: declined assassination opportunity](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md#155-ghostblade-receives-an-ideal-assassination-opportunity-and-does-nothing) — **active provisional authority**
+  - [`tbhx-e19-video-governing-finding` — TBHX V2 E19 video audit §2: governing finding](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md#2-governing-finding) — **active provisional authority**
+  - [`tbhx-e20-withdraws-from-mg` — TBHX V2 E20 §25: Ghostblade withdraws from MG](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E20_DEEP_READING.md#25-ghostblade-withdraws-from-mg--and-learns-a-less-possessive-form-of-paternal-presence)
 
 <a id="lin-ling"></a>
 

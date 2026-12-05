@@ -5,11 +5,14 @@ scope: CHARACTER_JUO_SENA_PHASE3_CORE
 character: Juo Sena / 十王星南
 generation: V2
 status: canonical
-source_boundary: GAKUMAS V2 Source Lock 1.0 — Sena character-owned textual corpus; AV pending
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including eleven further own-person answers Q798 part01, Q596, Q652, Q516, Q517, Q793, Q750, Q474, Q723, Q746 and Q775 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Sena character-owned textual corpus; AV pending
+individual_gate_e: OPEN
+source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-15 — source-to-analysis audit corrections; 2026-12-03 — Manifest 41 guarded support evidence"
+last_updated: "2026-11-15 — source-to-analysis audit corrections; 2026-12-03 — Manifest 41 guarded support evidence; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 version: "2.2"
 revised: "2026-11-25"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN): narrows SENA-C40 to reciprocal inspiration with corrected locators, revises SENA-C51 to a reportedly shared family perception, corrects the SENA-C47 locator and adds Event 024 counterpressure, strengthens SENA-C05's counterpressure with the limits of the eye, and records the revision-86 support routing for SENA-C29–C31 and C33–C34; v2.2 records the dated written source correction, with the v2.1 wording recoverable from Git history."
@@ -134,3 +137,21 @@ The new performance predicates are inherited from three frozen media-first accou
 | Relationship §36.12, Q715 | Self-reported lack of help, prospective dorm remark and theatrical accusation after praise of Rinami. | The delivery supports a comic reading and leaves more invested rivalry in play. No move or betrayal. |
 
 [Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Further scoped receiving — 2026-12-05
+
+| Scoped row | Transition | Supported consequence | Strongest limit |
+| --- | --- | --- | --- |
+| DEC05-SENA-P0-Q798 | STRENGTHEN | Public interview differentiates challenge, accountability and fan reassurance. | Spoken public propositions only; part02 is Tsubame/Yu comparison. |
+| DEC05-SENA-P0-Q596 | STRENGTHEN | Sena concedes academic defeat, proposes study and objects to a familiar nickname. | No complete ranking or private motive; K01 exit chime OPEN. |
+| DEC05-SENA-P0-Q652 | STRENGTHEN / OPEN | Technical remarks meet Rinami praise, Mao provocation and Tsubame grievance. | Omitted performances, motive and exact fade OPEN; final heard edge partial. |
+| DEC05-SENA-P0-Q516 | REVISE attribution / STRENGTHEN | Earlier childhood question answered; final invitation unanswered then; present loneliness appraisal is Mao’s. | No Sena confession; exact acoustic edges OPEN. |
+| DEC05-SENA-P0-Q517 | STRENGTHEN / OPEN | Assurance to Tsubame, then private fear; later group challenge and conditional inner growth. | B/C one answer; no achieved growth, unique equal or collective Sena voice. |
+| DEC05-SENA-P0-Q793 | STRENGTHEN / OPEN | Immediate non-interference, thanks and remembered example promise. | No producing approval or fulfilled promise; exact D-D8 domain OPEN. |
+| DEC05-SENA-P1-Q750 | STRENGTHEN / OPEN | Agreement and pleasure coexist with refusing to yield. | No award, domination motive, duet or performed song. |
+| DEC05-SENA-P1-Q474 | STRENGTHEN / OPEN | Claimed permission and limits; throat-clear/pivot leaves privilege challenge standing. | Authorization/enforcement unverified; L267 excluded. |
+| DEC05-SENA-P1-Q723 | STRENGTHEN / OPEN | Inquiry turns into patience and self-improvement. | Original motive undisclosed; reported Misuzu sigh; menu pictures excluded. |
+| DEC05-SENA-P1-Q746 | REVISE score / STRENGTHEN | Sena admits difficulty while valuing Misuzu as worth producing. | Present Rinami versus recalled Misuzu; score gap is not mix silence. |
+| DEC05-SENA-P1-Q775 | REVISE edge / STRENGTHEN | Audible gratitude, surprise and teasing retain Sena’s viewpoint. | Late picture impressions rebutted; L154 excluded; private feelings OPEN. |
+
+[Source-aware character findings](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.

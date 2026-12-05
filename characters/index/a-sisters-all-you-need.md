@@ -25,8 +25,25 @@ Reviewed analysis subjects in the `a-sisters-all-you-need` namespace of the [Cha
   - _None._
 - Analytical coverage:
   - `itsuki-mainline-v01-v14`: LIGHT_NOVEL VOLUME: Substantial dedicated longitudinal analysis across the fourteen original Japanese numbered light novels, V01-V14, within the frozen IMOSAE-JP-LN-RAW-1.0 boundary. This describes the monograph's analytical horizon, not continuous scene coverage. Era-specific knowledge, backstory, authored works and actual end-state remain distinct. V11 functional recovery is real; V14's embedded adolescent future remains Itsuki's draft rather than authenticated biography. E023 does not establish an explicit household-care agreement. External supplements, adaptations, acoustic performance and unshown futures are outside this enrolled scope.; continuity `a-sisters-all-you-need-original-light-novels`
+  - `itsuki-volume-readings-v02-v14`: LIGHT_NOVEL VOLUME 2–14 (inclusive); continuity `a-sisters-all-you-need-original-light-novels`
 - Reviewed current evidence:
   - [`imosae-itsuki-hashima-monograph-v01-v14` — Itsuki Hashima: becoming a protagonist among other authors](../../series/a-sisters-all-you-need/04%20Specialist%20Synthesis/character_monographs/IMOSAE_CHAR_ITSUKI_HASHIMA_MONOGRAPH_V01-V14.md)
+  - [`imosae-itsuki-hashima-reconstruction-model` — Itsuki Hashima: operational reconstruction model](../../series/a-sisters-all-you-need/04%20Specialist%20Synthesis/character_reconstruction/IMOSAE_CHAR_ITSUKI_HASHIMA_RECONSTRUCTION_MODEL.md)
+  - [`imosae-itsuki-hashima-v02-reading` — Itsuki in V02: autonomy under material pressure](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V02_DEEP_READING.md#51-%E4%BC%8A%E6%9C%88-autonomy-under-material-pressure)
+  - [`imosae-itsuki-hashima-v03-reading` — Itsuki in V03: explicit love, conditional legitimacy](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V03_DEEP_READING.md#51-%E7%BE%BD%E5%B3%B6%E4%BC%8A%E6%9C%88-love-is-explicit-legitimacy-remains-conditional)
+  - [`imosae-itsuki-hashima-v04-reading` — Itsuki in V04: irreplaceability and being changed](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V04_DEEP_READING.md#51-%E7%BE%BD%E5%B3%B6%E4%BC%8A%E6%9C%88-from-protagonist-hunger-to-irreplaceabilityand-from-sovereignty-to-being-changed)
+  - [`imosae-itsuki-hashima-v05-reading` — Itsuki in V05: recognizing uncontrollability](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V05_DEEP_READING.md#51-%E7%BE%BD%E5%B3%B6%E4%BC%8A%E6%9C%88--from-protagonist-hunger-toward-recognition-of-uncontrollability)
+  - [`imosae-itsuki-hashima-v06-reading` — Itsuki in V06: from worthiness deferral to finite-time choice](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V06_DEEP_READING.md#51-hashima-itsuki--from-worthiness-deferral-to-finite-time-choice)
+  - [`imosae-itsuki-hashima-v07-reading` — Itsuki in V07: a revised rule, not a revised vocation](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V07_DEEP_READING.md#41-%E7%BE%BD%E5%B3%B6%E4%BC%8A%E6%9C%88--a-revised-rule-not-a-revised-vocation)
+  - [`imosae-itsuki-hashima-v08-reading` — Itsuki in V08: revised romantic jurisdiction](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V08_DEEP_READING.md#41-%E7%BE%BD%E5%B3%B6%E4%BC%8A%E6%9C%88--revised-romantic-jurisdiction-unresolved-comparative-ambition)
+  - [`imosae-itsuki-hashima-v09-reading` — Itsuki in V09: toward desire-preserving authorship](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V09_DEEP_READING.md#41-hashima-itsuki----from-worth-proving-protagonist-toward-desire-preserving-authorship)
+  - [`imosae-itsuki-hashima-v10-reading` — Itsuki in V10: disclosure, success and creator-identity failure](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V10_DEEP_READING.md#5-character-state-itsuki)
+  - [`imosae-itsuki-hashima-v11-reading` — Itsuki in V11: from blocked vocation to alienated craftsmanship](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V11_DEEP_READING.md#3-itsuki-from-blocked-vocation-to-alienated-craftsmanship)
+  - [`imosae-itsuki-hashima-v12-reading` — Itsuki in V12: task-specific integration](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V12_DEEP_READING.md#4-itsuki-from-exceptionalist-collapse-to-task-specific-integration)
+  - [`imosae-itsuki-hashima-v13-reading-craft` — Itsuki in V13: legitimate craft, reproducible integration](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V13_DEEP_READING.md#10-itsuki-after-v12-craft-remains-legitimate-integration-becomes-reproducible)
+  - [`imosae-itsuki-hashima-v13-reading-masterpiece-burden` — Itsuki in V13: the masterpiece as future burden](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V13_DEEP_READING.md#15-the-masterpiece-becomes-a-future-burdenand-itsuki-keeps-walking)
+  - [`imosae-itsuki-hashima-v14-reading-draft-critique` — Itsuki in V14: the draft critique and his evasion](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V14_DEEP_READING.md#132-permission-care-and-research-become-failures-of-the-successful-author)
+  - [`imosae-itsuki-hashima-v14-reading-sirius` — Itsuki in V14: loving a contented wife and wanting a rival](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V14_DEEP_READING.md#10-%E3%82%B7%E3%83%AA%E3%82%A6%E3%82%B9-loving-a-contented-wife-and-wanting-a-rival)
 
 <a id="kani-nayuta"></a>
 
@@ -47,8 +64,14 @@ Reviewed analysis subjects in the `a-sisters-all-you-need` namespace of the [Cha
   - _None._
 - Analytical coverage:
   - `kani-nayuta-reviewed-corpus`: LIGHT_NOVEL VOLUME: Active-provisional character monograph bounded to the Japanese light novels Volumes 1-6; later volumes are outside the semantic evidence boundary.; continuity `a-sisters-all-you-need-original-light-novels`
+  - `kani-nayuta-volume-readings-v02-v06`: LIGHT_NOVEL VOLUME 2–6 (inclusive); continuity `a-sisters-all-you-need-original-light-novels`
 - Reviewed current evidence:
   - [`imosae-char-kani-nayuta-provisional-monograph-v01-v06` — IMOSAE CHAR KANI NAYUTA PROVISIONAL MONOGRAPH V01-V06](../../series/a-sisters-all-you-need/04%20Specialist%20Synthesis/IMOSAE_CHAR_KANI_NAYUTA_PROVISIONAL_MONOGRAPH_V01-V06.md) — **active provisional authority**
+  - [`imosae-kani-nayuta-v02-reading` — Nayuta in V02: radical candor with real thresholds](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V02_DEEP_READING.md#52-%E9%82%A3%E7%94%B1%E5%A4%9A-radical-candor-with-real-thresholds)
+  - [`imosae-kani-nayuta-v03-reading` — Nayuta in V03: worshipper toward colleague, sister and gift-giver](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V03_DEEP_READING.md#52-%E5%8F%AF%E5%85%90%E9%82%A3%E7%94%B1%E5%A4%9A-from-worshipper-toward-colleague-sister-and-gift-giver)
+  - [`imosae-kani-nayuta-v04-reading` — Nayuta in V04: mutuality as professional co-motivation](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V04_DEEP_READING.md#52-%E5%8F%AF%E5%85%90%E9%82%A3%E7%94%B1%E5%A4%9A-mutuality-becomes-professional-co-motivation-not-permission-to-shrink)
+  - [`imosae-kani-nayuta-v05-reading` — Nayuta in V05: genuine autonomy inside dependence](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V05_DEEP_READING.md#52-%E5%8F%AF%E5%85%90%E9%82%A3%E7%94%B1%E5%A4%9A--genuine-autonomy-inside-dependence)
+  - [`imosae-kani-nayuta-v06-reading` — Nayuta in V06: from effortless genius to compulsive striving](../../series/a-sisters-all-you-need/02%20Sequential%20Readings/IMOSAE_V06_DEEP_READING.md#52-kani-nayuta--from-effortless-genius-to-compulsive-striving)
 
 <a id="kenjiro-toki"></a>
 

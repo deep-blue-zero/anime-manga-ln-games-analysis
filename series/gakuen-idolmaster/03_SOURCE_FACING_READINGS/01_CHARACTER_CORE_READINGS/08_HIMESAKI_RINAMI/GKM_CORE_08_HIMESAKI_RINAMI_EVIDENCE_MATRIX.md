@@ -5,11 +5,14 @@ scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
 status: canonical
-source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+historical_source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
+individual_gate_e: OPEN
+source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence'
+last_updated: "2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): supplements RINAMI-C10, scopes C04, C19 and C20, narrows C15 (HSCA-040), strengthens the evidence of C01, C07, C12, C14, C16, C18, C21 and C25, and adds the OPEN row RINAMI-C31 on the Producer's side"
@@ -137,3 +140,13 @@ The new performance predicates are inherited from three frozen media-first accou
 ## Rinami’s corridor inquiry, Q715 — 2026-12-03
 
 **RINAMI-C04 · STRENGTHEN.** Rinami asks about work as a possible explanation and gives Kotone the option to look into a potential hardship program together. The gentle delivered inquiry and the separate surprise response to Sena have different addressees. Kotone’s thanks corroborate uptake of the offer. The cause, work type, private knowledge and practical outcome remain open. [Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
+
+## Further scoped receiving — 2026-12-05
+
+| Scoped row | Transition | Supported consequence | Strongest limit |
+| --- | --- | --- | --- |
+| DEC05-RINAMI-P0-Q676 | STRENGTHEN / DOWNGRADE | Recipient-specific cool-pause offer and temporary younger-sister play. | No head contact, rendered prop, diagnosis or lasting recovery. |
+| DEC05-RINAMI-P0-Q644 | STRENGTHEN / OPEN | Gentle drink-swap proposal and Mao’s quieter thanks. | Voice hearing distinct from expression report; taste, tactical motive and handoff OPEN. |
+| DEC05-RINAMI-P0-Q681 | STRENGTHEN / REVISE edge | Earlier-lesson inward admiration, joint-practice proposal and warm acceptance. | Attempt omitted; no objective failure/gain; first in-cap end-card blend non-diegetic. |
+
+[Source-aware character findings](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.

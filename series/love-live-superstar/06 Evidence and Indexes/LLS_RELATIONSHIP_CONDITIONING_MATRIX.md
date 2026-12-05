@@ -575,11 +575,15 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 ## S1E07 directional updates
 
+Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E07_GPT_AUDIT_RECONCILIATION_V2_4.md); exact claims, report attribution and residual limits apply.
+
+**Current observation status:** `retrospective_reaudit`. Written words/positions use current S1E07 Japanese/admitted stills; performed detail is attributed to existing whole-AV accounts and the fresh bounded Neon High auditory report. S3-AM is a separate deterministic mixed-signal witness, not hearing. Bounded English is secondary where used; accepted earlier context retains its prior provenance.
+
 ### Kanon → Chisato @ S1E07
 
 - **State:** long-term friend → reciprocal peer now sharing ordinary-course institutional position and school-idol project.
 - **Behavior:** accepts Chisato's transfer/membership as Chisato's own decision rather than demanding it as repayment for prior help.
-- **Relational consequence:** S1E06's reciprocity correction now has a structural form: they can pursue the same goal without Chisato needing to remain outside until independently “worthy.”
+- **Relational consequence:** approved accommodation gives the accepted E6 reciprocity problem a new institutional form; shared participation does not prove permanent release from solitary proof/debt.
 - **Open:** whether Kanon can avoid over-reading/over-protecting Chisato under later failure remains unresolved.
 - **Confidence:** high for current state.
 
@@ -587,8 +591,8 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 - **State:** reciprocal friend + same-project peer.
 - **Behavior:** chooses ordinary-course transfer and same-goal participation while retaining her own dance-specialist identity.
-- **Dependence revision:** accepts a headmistress-facilitated institutional route rather than proving the transition through withdrawal/re-entry.
-- **Modeling implication:** first evidence that side-by-side relation need not be preceded by solitary proof in every domain.
+- **Dependence revision:** accepts a chair/director-permitted route instead of planned withdrawal/re-entry; practical accommodation remains distinct from emotionally charged failure/help.
+- **Modeling implication:** an institutional counterexample to a universal solitary-proof requirement, not a certified first-ever case across every domain. Practical accommodation remains distinct from emotionally charged help after personal failure.
 - **Open:** emotionally charged reliance on Kanon still requires recurrence.
 - **Confidence:** medium-high for longitudinal revision.
 
@@ -603,14 +607,14 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Quartet → Chisato @ S1E07
 
 - **State:** continuing four-person formation; Chisato is no longer treated as an optional outside coach.
-- **Behavioral expectation:** members accept her presence and specialist instruction as part of normal group operation.
+- **Behavioral expectation:** future specialist instruction is received within ordinary group activity; no completed practice or negotiated distribution of judgment is established here.
 - **Open:** how much authority is negotiated versus deferred remains unproven.
 - **Confidence:** high for membership / medium for governance.
 
 ### Keke → Kanon @ S1E07
 
 - **State:** close admired collaborator whom Keke treats as institutionally suitable to protect school idols.
-- **Behavior:** pre-registers Kanon for presidency and begins campaign setup without consent.
+- **Behavior:** prepares form/account/materials before consent; formal filing or registration of Kanon is not shown.
 - **What Kanon activates:** confidence in Kanon's charisma/leadership can become paternalistic role assignment when Keke perceives existential project threat.
 - **Repair/boundary:** Kanon's hard refusal is accepted as a real constraint; relationship does not rupture.
 - **Confidence:** high.
@@ -624,15 +628,15 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 ### Sumire → quartet @ S1E07
 
-- **State:** embedded member temporarily serving as reluctant electoral challenger.
-- **Behavior after humiliation:** remains in the group and converts defeat into theatrical anger rather than exit.
-- **Relational implication:** group belonging is now robust enough that a public loss in a peripheral role does not threaten membership.
-- **Confidence:** high.
+- **State:** continuing member who arrives prepared, voices reluctance and pursues the opportunity; depth of office attachment remains unknown.
+- **Behavior after humiliation:** remains useful after defeat and takes the unwanted disguise role; her painful response to praise for nonrecognition retains hurt.
+- **Relational implication:** no exit is shown here. Role, relations and comic framing may condition conduct; secure belonging as cause, erased hurt and durable cure are not established.
+- **Confidence:** high for continued conduct/stated hurt; belonging causation OPEN.
 
 ### Quartet → Sumire @ S1E07
 
-- **State:** colleague whose show-business confidence makes her a plausible public candidate but not necessarily a good governor.
-- **Behavior:** supports/uses her candidacy in the anti-Ren electoral problem, then remains with her after procedural failure/defeat.
+- **State:** showmanship makes a public candidacy imaginable; suitability remains contested character appraisal, not analyst-certified ranking.
+- **Behavior:** campaign support is useful but uneven; Keke favors Kanon, Kanon/Chisato favorably appraise Ren, and Sumire later voices hurt. Cooperation, teasing and unequal interests coexist.
 - **Modeling implication:** utility in a temporary institutional role does not define Sumire's place in the group.
 - **Confidence:** high.
 
@@ -641,7 +645,7 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 - **State:** political/institutional opponent whom Kanon increasingly refuses to essentialize.
 - **What Ren activates:** direct normative disagreement plus curiosity about hidden constraints.
 - **Behavior:** asks why school idols are unacceptable; explicitly says knowing the reason might permit another method; after the promise breach continues to suspect omitted context.
-- **Competence appraisal:** can still judge Ren likely better suited to the presidency.
+- **Competence appraisal:** Kanon says Ren may be better suited; preserve her judgment rather than certifying a full ranking.
 - **Boundary failure:** participates in following Ren home/private investigation rather than waiting for consensual disclosure.
 - **Confidence:** high.
 
@@ -655,26 +659,39 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Quartet → Ren @ S1E07
 
 - **State:** political opposition → investigators after perceiving a contradiction in Ren's behavior.
-- **Behavior:** protests/considers institutional remedies, then tails Ren and enters/discovers private family/financial context.
+- **Behavior:** ordinary pupils seek representation/protest signatures; Sumire's recall remains proposed and unexecuted. Quartet tailing and household discovery follow, without proving a unanimous political strategy.
 - **Ethical note:** obtaining explanatory truth does not retroactively authorize the privacy intrusion.
 - **Relational consequence:** the conflict is poised to shift from adversarial policy reading toward knowledge of Ren's burden, but no repair is completed in S1E07.
 - **Confidence:** high.
 
 ### Ren → mother / Yuigaoka @ S1E07
 
-- **State:** deceased mother and school legacy become psychologically/institutionally fused.
+- **State:** school-continuity duty is connected to her deceased mother; precise ownership, history and every policy motive are not established thereby.
 - **What the relation activates:** preservation obligation, unwillingness to exploit unpaid labor, school-survival anxiety, and solitary responsibility.
 - **Speech/behavior:** `亡くなったお母様`; `お母様が残してくれた結ヶ丘`; `わたくしが頑張るしかない`.
 - **Modeling implication:** Yuigaoka is not merely an abstract institution to Ren; threats to its continuity are relationally linked to maternal inheritance.
 - **Critical limit:** this does not prove every policy choice is an accurate expression of the mother's wishes.
 - **Confidence:** high for attachment structure; open for inherited policy content.
 
-### Ren → household staff @ S1E07
+### Ren → household attendant @ S1E07
 
 - **State:** employer/legacy-household relation under financial collapse.
-- **Behavior:** dismisses remaining staff because she cannot pay; rejects the offer of unpaid continued service because exploiting them would violate what she believes her mother would accept.
-- **Relational implication:** scarcity does not erase Ren's anti-exploitation norm; she would rather become more alone than retain unpaid care.
+- **Behavior:** thanks one attendant, says next-month employment cannot be afforded (C377) and refuses unpaid service. Completed plural dismissals, accepted settlement and departure are not established.
+- **Relational implication:** scarcity coexists with care for labor/livelihood. The attendant's live counteroffer complicates any objective no-possible-helper model.
 - **Confidence:** high.
+
+### Household attendant → Ren @ S1E07
+
+- Resists separation, offers continued service and fears Ren's isolation: active concern capable of disagreement, not only employment dependence. Ren's gratitude/refusal meets care she does not simply accept; no departure or solitary-duty resolution is completed.
+
+### Ren ↔ music-course peers @ S1E07
+
+- **Peers → Ren:** concern and practical help offer (C123).
+- **Ren → peers:** thanks (C124), with reported social smile/departure/alone contrast. Recipients are music-course peers, not the quartet; precise unnamed peer and globally untroubled inner state are not inferred.
+
+### Cooperation during the household escape
+
+- Existing voice reporting gives Sumire's refuge instruction, overlapping Keke's thanks and Chisato's reply (C361–363). Inspected stills preserve Keke/Sumire dog contact and Chisato phone. House-remark/intercom actor limits stay explicit; shared discovery does not need a silently chosen individual.
 
 ### Ren → school community @ S1E07
 
@@ -689,43 +706,49 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 ## S1E08 directional updates
 
+**Accepted V2.4 audit/reconciliation:** [S1E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E08_GPT_AUDIT_RECONCILIATION_V2_4.md) and [LLS-CR-0563–0668](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#s1e08-accepted-source-specific-records). Current source-bounded formulations below govern this episode; older process labels remain historical. Exact recipient, particle, timing and authority limits remain explicit.
+
+
 ### Kanon → Ren @ S1E08
 
 - **State:** policy opponent whose private burden is known → evidence-seeking interlocutor → person-specific prospective collaborator.
 - **What Ren activates:** Kanon's willingness to preserve disagreement while searching for the hidden factual premise behind it.
 - **Behavior:** does not capitulate after learning the financial/legacy burden; challenges exclusion, asks for reasons, tests the maternal-regret hypothesis against evidence, recovers the notebook, and publicly reframes the school's inherited purpose.
 - **Relational transition:** changes address from `葉月さん` to `恋ちゃん` and explicitly says she wants to sing with Ren.
-- **Critical feature:** the invitation is not “you are useful to save the school”; Kanon audibly self-corrects away from that instrumental frame.
+- **Critical feature:** Kanon first expresses wanting to sing with Ren, then repairs the school-purpose phrase into many wishes formed here. The person-specific invitation exceeds a usefulness test while retaining institutional purposes.
 - **Confidence:** high.
 
 ### Ren → Kanon @ S1E08
 
-- **State:** institutional opponent → person whose investigation reveals Ren's mistaken legacy inference → inviter/co-bearer.
+- **State/direction:** Ren's relation to Kanon changes from policy opposition to receiving Kanon's evidence and invitation, then sharing responsibility. Kanon is the investigator/inviter; Ren is the recipient and later co-bearer.
 - **Behavior:** explains her mother's history and her own reasoning; permits Kanon/group to test that reasoning; receives the recovered notebook; accepts Kanon's invitation after initially invoking lack of `資格`.
 - **Speech transition:** `澁谷さん` → later `かのんさん`, retaining polite distance while becoming more personal.
-- **What Kanon activates:** epistemic correction without humiliation, then a route into shared action that does not require Ren to deny the seriousness of school survival.
+- **What Kanon activates:** source-based correction and a present invitation into shared work without demanding prior moral purification. Ren's initial guilt remains explicit; neither the invitation nor her acceptance establishes that she felt no humiliation or that all injury was erased.
 - **Confidence:** high.
 
 ### Ren → mother / Yuigaoka @ S1E08
 
 - **State:** inherited legacy previously interpreted through missing records/regret → legacy reinterpreted through direct maternal/participant writing.
-- **Correction:** mother did not prevent predecessor closure but wrote that the activity was not regretted because it united the school through music.
+- **Correction:** the participants' record says they failed to prevent closure but did not regret the activity because it connected the school through music. This corrects Ren's regret inference; it is not an independent census of every former pupil's feelings.
 - **Relational consequence:** `school survival` and `mother's relational dream` are no longer treated as identical metrics.
 - **Maternal dream:** recreate a school bearing `結`, united through music, in the same place.
 - **Open:** Ren may still carry survival anxiety; corrected maternal meaning does not solve finances.
+
+- **Material archive/design:** Keke presents the recovered folded collared/buttoned white garment and Ren holds it (frozenF789/F791/F793; G reports C270/handover). Its design/history correspondence with archive and stage clothing supports inheritance symbolism. Do not infer that every pictured/current costume is the identical unaltered physical garment. Existing F1003 credit reports the character name `葉月 花` and performer `遠藤 綾`; this is useful exact credit evidence, not a legal-identity inquiry.
+
 - **Confidence:** high.
 
-### Ren → headmistress @ S1E08
+### Ren → 理事長 (director/chair) @ S1E08
 
 - **State:** student/legacy bearer under an adult who knew her mother and withheld information at mother's request.
-- **New information:** headmistress says she was a supporter of the earlier idol activity and honored mother's request to let Ren decide for herself.
-- **Relational implication:** adult non-disclosure is both autonomy-preserving and causally implicated in the vacuum that produced Ren's regret inference.
+- **New information:** the 理事長 reports a supporting role in the earlier activity and a maternal request that Ren decide for herself without disclosure.
+- **Relational implication:** the report makes an autonomy rationale explicit; withholding also permits a critique of information costs. The actual removal/custody history, exclusive motive and ideal educational design are not established.
 - **Conflict status:** no direct rupture established; information asymmetry is now explicit.
 - **Confidence:** high.
 
 ### Group → Ren @ S1E08
 
-- **State:** opponent/gatekeeper → understood burden-bearer → invited member.
+- **State/direction:** the group initially opposes Ren's restriction, comes to understand her burden and invites her. Ren, the former regulator/gatekeeper of their activity, becomes the invited member; the group's welcome is its directed action toward her.
 - **Behavior:** investigates the historical premise, helps recover records, invites Ren into preparation and school-idol activity, then gives her real performance responsibility rather than symbolic forgiveness.
 - **Authority:** Ren is allowed to contribute movement competence immediately; membership is not infantilization.
 - **Ethical function:** repair occurs through evidence, work, and present choice rather than pretending earlier obstruction never happened.
@@ -734,30 +757,33 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Ren → group @ S1E08
 
 - **State:** regulator of their activity → guilt-marked prospective member → active co-bearer.
-- **Behavior:** initially self-disqualifies, then joins preparation/practice, accepts center/vocal work, worries collectively about applicants, and performs with them.
+- **Behavior:** initially self-disqualifies, then joins preparation/practice, accepts the first-festival center proposal, worries with the group about applicants and performs with them. Exclusive vocal leadership is not inferred from center.
 - **Model implication:** direct shared responsibility is now behaviorally possible.
 - **Open:** durability under a new institutional failure remains untested.
 - **Confidence:** high episode-locally.
 
 ### Keke → Ren @ S1E08
 
-- **State:** former antagonist/gatekeeper → rapidly welcomed school-idol companion.
+- **State:** Keke, formerly opposing Ren's restriction, becomes a rapid welcomer of Ren as a school-idol companion.
 - **Behavior/speech:** `レンレン`; `欢迎欢迎`; enthusiasm compresses social distance quickly after moral/goal reclassification.
 - **Uncertainty:** Ren's comfort with the speed of Keke's intimacy is not fully established.
+
+- **Practice source boundary:** existing actor-specific reports and incidental new D-07/Q3 support Ren’s local pleasure, Chisato’s appraisal and Ren’s modest reply. LC initial Kanon allocation is retained as corrected GPT history. No Keke-only safety, general informal-register or permanent-intimacy rule follows.
+
 - **Confidence:** high for Keke's side.
 
 ### Sumire → Ren @ S1E08
 
 - **State:** peer/member toward newly joined member and temporary center.
 - **Behavior:** does not challenge Ren's center assignment; instead preserves her own ambition for a larger future stage.
-- **Relational implication:** Sumire can allow another member central visibility without construing it as permanent loss of her own path.
+- **Relational implication:** Sumire allows Ren central visibility on this occasion while verbally preserving her own future path. This does not establish an absence of loss or hurt, or a permanent rule for all center disputes.
 - **Confidence:** high locally.
 
 ### Chisato → group @ S1E08
 
 - **State:** internal dance specialist/member after solitary-worthiness correction.
 - **Behavior:** remains embedded in shared archive/festival/performance work; no attempt to separate herself to prove worth independently.
-- **Skill distribution:** Ren adds high embodied/movement competence through figure skating, but Chisato remains the established dance-teaching authority.
+- **Skill distribution:** peers praise Ren's skating transfer; retain Chisato's established teaching/specialist role through the accepted earlier baseline. Exact motion quality, final choreography authorship and any lasting authority redistribution remain separate questions.
 - **Limit:** no direct failure/dependence stress test for Chisato this episode.
 - **Confidence:** medium-high.
 
@@ -765,8 +791,12 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 
 - **State:** divided electorate/students → co-producers of the festival.
 - **Key language:** `学校を盛り上げたい`; `自分たちがつくっていく`.
-- **Relational function:** institutional agency spreads beyond president and school idols. This is a school-level analogue of S1E05's `自分たちで` self-propelled agency question.
+- **Relational function:** institutional agency extends beyond president and idols. E8’s producing-subject 自分たちがつくっていく can be compared with the E5 hosts’ private-feedback 自分たちで self-propulsion language to Chisato. Preserve the textual analogy and が-subject/で-manner difference; do not attribute the E5 line or receipt, learning or conscious reprise to Kanon.
+- **Local witness context:** sampled stills include mixed-uniform pupils around the invitation/acceptance. Preserve these visible witnesses without inferring every pupil's forgiveness, exact gaze or recipient, or that every encouragement turn addresses Ren.
 - **Outcome limit:** co-production is directly evidenced; increased enrollment is not.
+
+- **Independent grounds:** ordinary pupils' wish to sing, election-promise objections and resistance to being confined to helping are participation claims in their own right. Shared work, practical preparation and current approval need not imply every pupil's motives or course conflict are permanently resolved.
+
 - **Confidence:** high.
 
 
@@ -783,14 +813,14 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Group → Kanon @ S1E09
 
 - **State:** trusted singer/lyricist increasingly treated as the person expected to articulate collective meaning.
-- **Behavior toward her:** naming and song-representation problems repeatedly migrate toward Kanon; members even intensify pressure when she cannot produce an answer immediately.
+- **Behavior toward her:** naming and song-representation problems repeatedly migrate toward Kanon; members even intensify pressure when she cannot produce an answer immediately. The classroom follow-up includes a Sumire-associated two-part challenge to her previous assurance, with older split-owner dissent, and her admission that the assurance was a pretext. Accountability and pressure coexist; neither successful renegotiation nor habitual dishonesty follows.
 - **Counterpressure:** Kanon explicitly names the imbalance. The group therefore generates a new risk: reliance on integrative competence can become over-delegation.
 - **Confidence:** high.
 
 ### Ren → Kanon @ S1E09
 
 - **State:** incorporated collaborator; first-name-plus-honorific address stabilizing.
-- **Behavior:** offers a songwriting prompt (`この5人を見て感じたことを…`), but also challenges Kanon directly when she tries to avoid livestream exposure (`ずるいですよ`).
+- **Behavior:** challenges Kanon when she tries to avoid shared livestream exposure (`ずるいですよ`). The simple `この5人を見て感じたことを…` writing prompt is context-supported Keke, not secure Ren mentorship; remove it from this directional rule. The later C236 cause challenge is now strongly supported as Ren's; keep it separate from Keke's C238 complaint about lost practice time.
 - **Relational function:** Ren can now treat Kanon as a peer who may need accountability rather than only as former opponent or benevolent rescuer.
 - **Workflow friction:** lyric/composition sequencing expectations are mismatched; intimacy/shared purpose does not automatically produce efficient coordination.
 - **Confidence:** high.
@@ -798,7 +828,7 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Kanon → Ren @ S1E09
 
 - **State:** trusted new member and composition collaborator.
-- **Behavior:** assumes reciprocal creative workflow but discovers process mismatch; accepts Ren's contribution rather than treating her as symbolic recruit only.
+- **Behavior:** assumes a reciprocal creative workflow but discovers a dependency-order mismatch; accepts Ren's composition/evaluation contribution and explicitly adapts her mother's school-naming purpose to the group's name. She also begins the first test without adequate notice, so the direction is not frictionless support.
 - **Relational implication:** S1E08's person-specific invitation becomes ordinary task interdependence.
 - **Confidence:** high.
 
@@ -812,31 +842,48 @@ Current source-specific authority: [S1E06 audit and reconciliation](../04%20Retr
 ### Chisato → group @ S1E09
 
 - **State:** internal dance specialist + evidence-based evaluator of collective capability.
-- **Behavior:** maps concrete strengths across all five and continues training logic without claiming total authority over song, registration, branding, or identity.
+- **Behavior:** contributes to distributed appraisal and supplies basic-training instruction without claiming total authority over song, registration, branding or identity. C075/C076/C083 retain their explicit owner/overlap qualifications; do not make the full inventory a personal Chisato evaluative rule. Her accepted C239–240 decision to set naming aside and resume proper practice supplies a second specific case of local task reprioritization. Chisato opens praise while Kanon praises her dance; Keke's practical threshold is a separate contribution.
 - **Relational implication:** specialist authority coexists with domain-distributed competence.
 - **Confidence:** high.
 
 ### Sumire → group @ S1E09
 
 - **State:** stage/show-business specialist inside the emerging collective.
-- **Behavior:** flags weak public image as professionally dangerous and keeps large-stage ambition alive, but accepts `Liella!` rather than forcing `ギャラクシー` as collective identity.
+- **Behavior:** flags weak public image as professionally dangerous and keeps large-stage ambition alive, but accepts `Liella!` rather than forcing `ギャラクシー` as collective identity. Her local C330/C333 assurance challenge, resistant retort and upright training response add ordinary practical agency; they do not make her every challenge's owner or prove an unlimited endurance model.
 - **Relational implication:** personal spotlight aspiration can pressure group branding without requiring domination of the group's name/current center.
 - **Confidence:** high.
 
 ### Ren → group / Yuigaoka @ S1E09
 
 - **State:** co-bearer rather than sole guardian.
-- **Behavior:** handles registration, accepts composition, practices, contributes standards, and frames victory as shared obligation.
+- **Behavior:** accepts composition, participates in naming/practice, evaluates lyrics and challenges fairness. Keke is the depicted phone operator. The winning aspiration C406 now has bounded attributed Ren support, alongside other evidence of shared standards. Accepted C236 strengthens Ren's local cause/fairness challenge; C238 remains Keke's own practice complaint rather than Ren's. C310 supervision is better supported than the short offscreen C309; adjacency does not close its owner.
 - **Institutional implication:** concern for Yuigaoka now travels through group participation rather than a return to unilateral restriction.
 - **Confidence:** high locally; future stress durability remains open.
+- **Counterguard:** exact title `君たちの名は？` and present required-name blank establish this episode's question independently of inherited earlier-pause causality. C353's final `か` and accepted ambiguity remain; no certified neither-stars-nor-ordinary-underdogs claim or exhaustive absence of earlier private names.
 
 ### Five-person formation → `Liella!` @ S1E09
 
 - **Transition:** unnamed functional formation → explicitly named collective.
-- **Basis of relation:** not sameness or one pre-existing goal, but connection among differentiated people/colors and openness to becoming something not yet predictable.
-- **Authority structure:** current evidence supports distributed domain authority: Chisato/dance, Ren/composition-registration-quality, Sumire/stage-branding, Keke/ecosystem-mobilization, Kanon/singing-lyrics-integrative meaning.
+- **Basis of relation:** the name does not require identical prior traits, skills or motives. It connects differentiated members within the school-idol/Love Live project they now pursue, while leaving future forms open.
+- **Authority structure:** current contributions are differentiated and overlapping: Chisato/basic training, Ren/composition and evaluation, Sumire/stage-image perspective, Keke/ecosystem publicity and depicted phone work, Kanon/singing-lyrics/current formulation. This supports local distributed contributions with unequal burdens; no exhaustive permanent role map or equal labor is demonstrated.
 - **Hierarchy caveat:** Kanon's representational centrality is real, but center/leadership are not collapsed into one permanent command role.
 - **Confidence:** high.
+
+### Keke → Kanon / Kanon → Keke @ S1E09
+
+Keke trusts Kanon's group understanding yet rejects the safe name with `つまらん`, provides the context-supported plain writing prompt and presses for output. Kanon tests the advice with `可可ちゃん`, complains and admits a pretext for leaving. Their differing practical and creative work coexist; neither absolute worship nor one-way control explains the sequence. After streaming, Keke herself voices C238's complaint that videos and naming have left no practice; this preserves both the promoter's initiative and her recognition of its cost. Kanon's C234 protest is strongly supported at the attributed AV level, with F009's Sumire dissent retained, and is local discomfort with this exposure/likes rather than Sumire's insect grievance.
+
+### Chisato → Ren / Chisato ↔ Kanon @ S1E09
+
+Chisato's reassurance responds to Ren's self-blame with qualified `と思う / だろうし`, not omniscience about all pupils. She monitors Kanon as well as later apologizing `頼ってばかりでごめん`; Kanon reciprocates before research and lyric return. Circle pleasure and the shared `ういっす` gesture/food lettering preserve familiarity. Visible café Chisato and later adult food presentation support a care-associated sequence; maker, decorator, sender and exact handoff remain open. No all-four apology or achieved equal workload is asserted.
+
+### Keke ↔ Sumire / audience → participants @ S1E09
+
+Specific prediction of Sumire's stage response, venue demonstration, interrupted branding and costume/label context coexist with Sumire's empty-box mockery, `さらっと言うな` and fatigue teasing. Accepted source-specific AV supports Keke placing the insect hat on Sumire; Sumire's ensuing performed cooperation is distinct from voluntary self-donning or prior consent. Exact C224/C225 short-word ownership remains OPEN and C227's directive owner qualified, so this does not establish a fully certain Keke/Chisato command chain. C234 is strongly supported as Kanon's exposure/likes protest at the attributed AV level, with historical F009's Sumire dissent preserved; withdraw it as a Sumire trait. Rising likes and comments are audience responses, not proof of anyone's consent, happiness or school enrollment.
+
+### Classroom friends → five-person group @ S1E09
+
+Three classroom friends reassure Kanon, say others discussed names and describe the group as newly begun and difficult to picture. Their softened criticism supplies ordinary social mediation rather than a school-wide verdict. Names-to-faces and every short turn remain qualified. This is a larger support ecology than a perfectly closed five-person family. The report of discussion and attempted naming help is a concrete counterexample to universal indifference. C340's seated/standing ownership and offscreen C347–349 turns remain open; hedged feedback is not a unanimous school verdict or a uniquely observed private breakthrough.
 
 ## Next step
 
@@ -846,86 +893,93 @@ S1E10 should test how the newly named Liella! relation behaves under formal comp
 
 ## S1E10 directional updates
 
+**S1E10 audit/reconciliation:** Japanese written/visible evidence and attributed audiovisual observations retain separate scopes. GPT personal hearing remains unestablished. Slashes or editorial ellipses in grouped examples can select separate source components; they do not imply one uninterrupted turn. See the [accepted source-specific account and remaining limits](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E10_GPT_AUDIT_RECONCILIATION_V2_4.md).
+
 ### Kanon → Sumire @ S1E10
 
-- **State:** member whose show-business competence becomes the best fit for the mandatory rap task; recognition-sensitive peer.
-- **What Sumire activates in Kanon:** task-fit allocation, autobiographical counterargument against deterministic history, and motive-sensitive diagnosis when Sumire tries to withdraw.
-- **Behavior:** places/supports Sumire in center because the rap task fits; says Kanon's own former inability to sing disproves the inference that prior non-center status fixes future suitability; later argues Sumire's integrated ability is enough for center.
-- **Relational function:** recognition through credible role assignment rather than consolation.
-- **Limit:** Kanon does not personally resolve the final trust problem; the decisive evidence-grounded recognition comes from Keke.
-- **Confidence:** high.
+- **State/trigger:** a peer's task competence becomes useful, while actual appointment exposes recognition sensitivity. Kanon confirms `センターだよ`; Chisato gives the task/prominence rationale. Keep the support without a sole-Kanon appointment origin. (C119–139.)
+- **Conditioned response:** counters historical disqualification with her own former inability to sing and `今までは今まで / 大切なのはこれからだよ`. Ren's novice comparison and Chisato's explicit Liella! continuation are distinct contributions. (C140–146.)
+- **Attention/work:** diagnoses confidence with `多分 / 思う`, plans parts, considers another Sumire part and keeps defending the integrated capability despite relayed criticism. Familiarity is an offered explanation, not proof that respondents heard nothing wrong. Her belief that Sumire will be formidable is not narrator-certified ranking. (C164–174,C207,C216,C250–258.)
+- **Limit/counter:** supportive intention and credible task fit do not immediately make Sumire experience appointment as trust. Her reassurance is meaningful but insufficient by itself; the eventual specific recognition comes also from Keke and Sumire's own uptake. Kanon remains influential without exclusive sovereignty.
+- **Confidence:** high for the bounded turns and work; medium for inferred recipient needs.
 
 ### Sumire → Kanon @ S1E10
 
-- **State:** peer whose prior center/singing history becomes counterevidence to Sumire's fatalism.
-- **Behavior:** initially accepts Kanon's task allocation with disbelief; later suspects Kanon's preference may be one reason Keke is forcing center.
-- **Conditioning:** Kanon's support is meaningful but not sufficient to defeat the pity/obligation interpretation because Kanon has already been supportive of Sumire.
-- **Confidence:** medium-high.
+- **State/trigger:** a previously supportive peer confirms the desired role, then continues advocating under external comparison.
+- **Response:** meets actual center with disbelief, conspicuous polite checking and repeated confirmation. Later proposes Kanon's recommendation as one possible reason Keke is forcing the assignment; this is Sumire's motive hypothesis, not settled knowledge. (C119–139,C304–314.)
+- **Conditioning:** Kanon's own earlier difficulty gives useful counterevidence to treating history as destiny. Yet already-supportive Kanon's reassurance can still be interpreted as consolation, especially when Sumire expects replacement. Skill demonstration before appointment and eventual performance counter an account of simple incapacity.
+- **Limit:** distinguish Kanon's confirmation from Chisato's staging rationale and group entrustment; no need to pretend Kanon alone solves or causes the recipient's change.
+- **Confidence:** high for words/contrast; medium for the comparative explanatory function.
 
 ### Keke → Sumire @ S1E10
 
-- **State:** antagonistic collaborator / prior skeptic → evidence-based champion of Sumire's center fit.
-- **What Sumire activates:** sacred-domain scrutiny, harsh comparison, private observation, costume-making labor, and eventually direct person-recognition.
-- **Behavioral sequence:** initially rejects Sumire as lower-potential; updates after rap/practice/singing; defends her against external replacement pressure; customizes center costume; makes tiara; pursues/retrieves it when rejected; explicitly states Sumire is suited to Liella!'s center.
-- **Speech transition:** bare `すみれ` appears for the first time and is explicitly noticed by Sumire; it recurs after the performance.
-- **Conflict/repair pattern:** repair is not apology/softness. It comes through serious evaluation, high standards, costly practical labor and a reduction in address distance.
-- **Hidden-stake relation:** after Sumire hears the phone call, Keke confirms the others do not know her results pressure and explains why she withheld it.
-- **Confidence:** high.
+- **State:** demanding antagonistic collaborator/prior skeptic becomes an explicit, observation-based defender of this center fit.
+- **Trigger/response:** first doubts potential and prior nonselection, then reacts with surprise to improvisation, concedes to peer argument, observes practice, alters the costume and resists external replacement pressure. Harsh critical utterances using `あなた / この人`, contest standards and useful labor coexist; the predicates and situation supply the disparagement, not an inherent hostility in the reference forms. Later revision does not retroactively erase that wording’s cost. (C108–155,C191–204,C233–238.)
+- **Owned grounds:** `練習を見て その歌声を聴いて / …ふさわしいと思ったからデス` rejects Sumire's pity explanation with a specific belief and reason. This is stronger than generic reassurance but does not prove exclusively merit-based inner motivation or unique optimality. (C315–319.)
+- **Gift/agency:** presents the crown for `センターのあなた` and follows when it is airborne/lost. Sumire pursues/reaches and is the final holder. C328 `待て` is Keke-associated; the whole fragment sequence is not one Sumire turn. Exact object release/contact/catch, intent and gust-only cause remain unverified at1fps. (C320–339.)
+- **Speech/repair:** bare `すみれ` is locally meaningful to Sumire and recurs after the performance. Softened address is followed by brisk standards and renewed sparring. Earlier `すみれちゃん` calls remain partly uncertain; later `初めて` is not independent proof of all earlier owners or lifetime novelty.
+- **Function/limit:** care can operate through attention, skilled work, imperatives and credible evaluation, with friction continuing. It is not necessarily apology, uniform softness, total equality or a cure.
+- **Confidence:** high for labor/stated revision/local name exchange; scoped uncertainty for earlier calls and rapid object mechanics.
 
 ### Sumire → Keke @ S1E10
 
-- **State:** conflict partner whose judgment matters precisely because Keke has historically been skeptical/abrasive.
-- **What Keke activates:** defensiveness about school-idol seriousness, suspicion of pity, then unusually credible recognition when Keke gives evidence for changing her mind.
-- **Behavior:** challenges Keke's motives, exposes the hidden win/results pressure, rejects pity-center, tries to return/reject Keke's center labor, then accepts the role after Keke states the performance basis of her judgment.
-- **Speech:** post-performance `ありがとう 可可` is direct bare-name gratitude.
-- **Relational implication:** antagonism becomes compatible with trusted evaluation and reciprocal direct naming; rivalry is not erased.
-- **Confidence:** high.
+- **State/trigger:** a skeptical colleague's opinion matters differently from already-supportive reassurance. Dismissal prompts a competent demonstration; reluctant acceptance later raises suspicion of pity.
+- **Response:** answers the potential challenge with show-business/ad-lib resources; discovers a hidden result condition through the app/call context; presses why others are not told and challenges Keke's proposed motives. Her prior retreat predates this discovery, so concern for Keke is consequential without becoming the sole origin of every hesitation. (C106–117,C224–242,C288–319.)
+- **Conditioned conflict:** private `あんた` and insistence on `勝たなきゃ` coexist with self-protection and refusal of pity. `それでも 私にセンターやれって言うなら` conditions quitting on continued centering; it is not literally a pity-only condition. Keke's nondisclosure preference does not settle all motives on either side.
+- **Uptake/thanks:** Sumire notices bare naming, answers standards confidently, keeps the recovered crown and performs the role. Afterward `ありがとう 可可` and holding the crown toward its maker acknowledge specific enabling work. An appreciative offer/possible return reading can coexist; the crown remains in Sumire's hands during the embrace, so completed transfer and a decisive anti-return ritual are unestablished. A kiss and exact hug entry are also unverified. (C334–339,C347–349.)
+- **Relational result/counter:** trust in evaluation becomes compatible with rivalry and comic defensiveness. Specific reciprocal direct naming is attested; first-ever address, ordinary future default, exclusive pair status and complete end of antagonism do not follow.
+- **Confidence:** high for local exchange and gratitude; medium for higher-order relationship explanation.
 
 ### Keke → group @ S1E10
 
-- **State:** competition expert carrying a personally consequential undisclosed result condition.
-- **Behavior:** withholds the condition because she does not want the others doing school idols out of concern for her.
-- **Relational effect:** protects the group's self-authored motive in one sense while creating information asymmetry in another.
-- **Open question:** whether/when she will trust the group with the full burden and how that changes collective choice.
-- **Confidence:** high for the stated motive and nondisclosure; exact external consequence remains source-bounded.
+- **State:** competition participant with an undisclosed personally consequential results/return condition.
+- **Behavior/reason:** confirms the others do not know and says she does not want them doing school idols out of concern for her (`可可のことを気にして…`, C297–303). The stated non-obligation preference is useful positive evidence under pressure.
+- **Cost/counter:** secrecy also prevents peers from interpreting and calibrating urgency with full information. It neither guarantees successful protection of their agency nor proves pure motives, refusal of all help or lack of trust in every respect. Peer persuasion and independent revision of Sumire's evaluation counter total rigidity.
+- **Keke ↔ 姐姐 contact:** ordinary chat inquiry, encouragement and practice/effort response coexist with the later result clause. The contact label and audible address support the relation as addressed; no remote voice/name/location or enforcing adult is thereby heard. The Japanese app's return-if-no-results display, newly heard broad Mandarin condition and Sumire's `勝たなきゃ` remain different witnesses/formulations. (Native570.278/928.000s;848–939s audio.)
+- **Confidence:** high for stated preference and asymmetry; exact external contract and remote identity remain bounded.
 
 ### Group → Sumire @ S1E10
 
-- **State:** member receives first formal-competition center under contested public preference.
-- **Behavior:** task fit initially assigns her center; after external feedback, the four-member discussion evaluates her rather than automatically replacing her. Ren identifies broad high-level competence; Kanon argues that this is precisely why Sumire should remain center.
-- **Relational function:** the group offers role legitimacy grounded in internal observation rather than pity or simple poll compliance.
-- **Performance follow-through:** Sumire actually remains center in `ノンフィクション!!`.
-- **Confidence:** high.
+- **State/trigger:** a task-fit center is entrusted before external feedback favors familiar alternatives. A particular school-idol task, not an enduring right to center, is being negotiated.
+- **Distributed response:** Kanon confirms/advocates; Chisato explains conspicuous placement and adds the new-beginning continuation; Ren supplies novice experience and nuanced assessment; Keke dissents then defends with her own reasons. The later singing/Kanon, dance/Chisato, elegance/Ren and brilliance/Keke comparisons occur across three voices, not one omniscient analyst. (C127–146,C245–258.)
+- **Ordinary mediation:** Chisato brings the video response and says she already offered the familiarity defense. A fresh Chisato-associated continuous C218–221 reading competes with older Kanon-reader reports and sparse mouth samples; exact ownership remains OPEN. Comments may relay friends' judgment or partly include tentative consideration. Do not call every relayed clause an endorsement, measured school-wide poll or cruel rejection.
+- **Function/counter:** internal observation, integrated skill and willingness to trust a peer justify retaining her without proving all criticism wrong. Costume praise and appointment do not instantly produce confidence; pressure to continue can itself feel difficult to the recipient.
+- **Follow-through:** Sumire actually occupies the contested role in the represented final performance. Applause and embrace supply participation/recognition, not a qualifying result, permanent center or complete resolution.
+- **Confidence:** high for sequence; qualifications remain on reader identity and exact vocal allocation.
 
 ### Sumire → group @ S1E10
 
-- **State:** newly entrusted center whose old replacement history is reactivated by outside opinion.
-- **Behavior:** initially proposes following school opinion and yields toward replacement; devalues the preliminary; reveals expectation that `最後はいつも私じゃなくなる`.
-- **Relational implication:** group acceptance can be difficult to trust when external comparison resembles prior professional rejection.
-- **Repair:** accepts continued group entrustment only after Keke's evidence-based recognition makes the rationale harder to reinterpret as pity.
-- **Confidence:** high.
+- **State/trigger:** desired entrustment becomes vulnerable to familiar replacement expectations.
+- **Response:** formal checking and quiet attempted withdrawal precede public yielding, show-business superiority and final-round postponement. `どうせ最後はいつも私じゃなくなるんだから` turns history into forecast; it is not itself an exhaustive record of previously granted centers being revoked. (C119–156,C224–242.)
+- **Competing goals:** wants recognition and protects dignity, while later concern for Keke's future adds another stake. The literal quit condition concerns continued center insistence. Neither noble self-erasure nor wholly selfish manipulation exhausts the evidence. (C272–303.)
+- **Repair/agency:** takes up Keke's specific endorsement, pursues and holds the crown, answers `当然でしょ / 誰だと思ってるの`, and performs rather than being replaced. Afterward the others' affection elicits a comic protest followed by a smile; ensemble care does not remove her sharp familiar mode. (C327–349.)
+- **Sumire → younger sister:** the sister's `お姉ちゃん…ご飯だよ` elicits plain `先食べてて` during sustained practice. This ordinary family contrast is distinct from theatrical status talk and formal checking; no name, eldest rank or permanent self-neglect is established. Ending counts, container endpoints and articulation work retain practical labor without exact unseen contacts or100 observed repetitions. (C175–188;576–653s.)
+- **Confidence:** high for wording and local uptake; future durability and exact rapid trajectories remain open.
 
 ### Ren → Chisato @ S1E10
 
-- **State:** co-member evaluating task allocation across specialist domains.
-- **Behavior:** after Chisato's rap attempt becomes dance-dominant, Ren explicitly argues that Chisato should use dance to differentiate Liella! rather than forcing her into the rap role.
-- **Relational function:** recognizes and protects another member's specialist authority instead of flattening all members into interchangeable performers.
-- **Confidence:** high.
+- **State/trigger:** a dance specialist's rap attempt becomes dance-absorbed.
+- **Response:** Ren argues that Chisato's dance should remain Liella!'s differentiating resource rather than forcing her into the less suitable combined task (C085–086). This is practical recognition of specialist value, not merely a failure verdict.
+- **Counter/limit:** Chisato has some rap teaching exposure and willingly tries. The episode does not prove universal inability or license Ren as sovereign over every domain. Later Chisato makes separate staging, future-oriented and courier contributions.
+- **Confidence:** high for the bounded evaluation and its positive resource logic.
 
 ### Ren → Sumire @ S1E10
 
-- **State:** quality analyst toward a member under center dispute.
-- **Behavior:** says Sumire's singing/dance levels are high while identifying other members as stronger on isolated axes; does not convert this into unilateral replacement command.
-- **Relational implication:** formal evaluation can coexist with collaborative authority and can supply input rather than final sovereignty.
-- **Confidence:** high.
+- **State/trigger:** a member's appointment is challenged through past nonselection and comparative skill.
+- **Response:** prompts singing, supplies her own novice-stage history, asks reasons of Keke, then calls the later question difficult and distinguishes high all-round level from isolated best-in-group axes. Her conjecture about frustrated hopes remains a conjecture; other voices supply parts of the comparison. (C121,C137,C141,C245–258.)
+- **Listener/care:** praises the costume and attempts to clarify Kanon's reasoning when Sumire suspects pity (C200–205,C274–275). Ren-associated `そんな` is a response to threatened departure; another short reaction remains uncertain rather than swallowed into her turn.
+- **Ren → Keke variation:** polite questioning/counterexample permits disagreement without returning to solitary control. Ren is an active reasoning participant, not passive elegance. Her interrupted explanation is not endorsement of pity or permission to override Sumire.
+- **Confidence:** high for principal contributions; fine reaction/filming details remain scoped.
 
 ### Liella! internal center relation @ S1E10
 
-- **Transition:** newly named plural formation → first formal-competition role stress test.
-- **Center logic:** visible center is treated as **task-contingent, revisable and competence-grounded**, not as permanent possession of Kanon, Sumire, or any other member.
-- **Distributed authority:** Kanon integrates/decentralizes; Keke brings competition expertise and evidence-based challenge; Chisato remains dance specialist; Ren supplies quality/task-fit analysis; Sumire carries rap/ad-lib/show-business center.
-- **Identity continuity:** Kanon explicitly invokes `Liella!` to justify new beginnings, and immediately before performance frames the group as connecting with many school idols.
-- **Confidence:** high.
+- **Transition:** first formal-competition task stress-tests the newly named group. Required rap makes Sumire's practiced ad-lib/show-business resources useful while exposing different members' local limits. The center is task-contingent, revisable and competence-grounded rather than permanent property.
+- **Kanon → Keke:** asks the specific skeptical peer to support Sumire and explains why that regard matters (C164–174). This is a request for changed conduct, not an order establishing harmonious feelings. Keke first yields to peers and later supplies her own observed grounds.
+- **Chisato → Sumire:** gives placement/new-beginning rationale, supports filming and mediates difficult feedback. These courier/listener functions survive alongside dance; reporting criticism need not mean endorsing it. (C128–129,C145–146,C211–221.)
+- **Authority:** confirmation, task allocation, comparative analysis, competition standards, material support and performed center are distributed. Neither Kanon nor Chisato is sole appointment author; Ren's analysis is not a decree, Keke's belief is not objective optimum, and Sumire's uptake is an action rather than mere passive validation.
+- **Performance function:** final lead foreground with backing accents, relay and ensemble realizes the retained assignment. It demonstrates a possible center relation that dialogue alone cannot show in action, while prior dialogue/object uptake already begins repair. Formal result remains unknown; no global cure, total equality or obligatory causal music thesis follows.
+- **Pair/ensemble range:** the ED's heard pair alternation/blending and credits support a pair-within-group editorial reading, while routine rotating-ED convention remains an alternative. Exact disputed lyric allocation cannot support personal-confession claims. Food/selfie comedy, reading, movement/rest, pair/three-person shots and five-hand star are presentation-space companionship, not a literal future diary or fixed tastes.
+- **Confidence:** high for episode-local distributed work and role enactment; medium for the editorial/formal interpretation, with exact musical/rapid-motion properties retained separately.
 
 ## Next step
 
@@ -936,80 +990,119 @@ S1E11 should test whether this task-contingent center relation survives the next
 
 ## S1E11 directional updates
 
+**Evidence boundary:** directions below distinguish the character acting, the recipient, exact Japanese words, attributed AV action and explanatory inference. GPT personal hearing remains unestablished. See the [S1E11 source-specific audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E11_GPT_AUDIT_RECONCILIATION_V2_4.md) for provenance, accepted bounded observations and superseded alternatives. Shared harmony, the developing chorus groove and early-ED combined texture now have material source-specific support; exact independent parts, qualified singer names, the meter join, fictional sound source and fine action timing retain their limits rather than becoming relationship proofs.
+
 ### Kanon -> Chisato @ S1E11
 
-- **State:** lifelong friend whose memory of pre-failure Kanon becomes a developmental challenge rather than only comfort.
-- **What Chisato activates:** autobiographical curiosity, comparison with an earlier self, and an initial inference that supporting others requires accomplishing the feared task alone.
-- **Behavior:** Kanon asks Aria for external memory evidence, accepts the engineered solo, later thanks Chisato rather than treating the intervention as abandonment.
-- **Critical correction:** Kanon's `一人でやり遂げなきゃいけない` is not allowed to stand unmodified; Chisato answers `それに一人じゃない`.
-- **Relational implication:** Chisato can now challenge Kanon at a level other members cannot easily access because she possesses pre-failure autobiographical evidence, but that asymmetry also creates paternalistic risk.
-- **Confidence:** high.
+- **State:** 澁谷かのん relates to 嵐千砂都 as a longstanding friend/coach with shared school history and a familiar `ちぃちゃん` address.
+- **What Chisato activates:** familiar relational orientation at the visit; later the phone appeal to an earlier Kanon and the example of Chisato having worked hard. These are available resources, not proof that Kanon has heard Chisato's earlier private C267–288 story to peers.
+- **Behavior:** calls toward Chisato at the difficult rehearsal; objects when all four appear unavailable; prepares at home and independently asks Aria about her childhood. Later thanks Chisato by phone, states a wish to support others and undertakes the solo.
+- **Critical correction:** `一人でやり遂げなきゃいけない` has the positive purpose of helping others. Chisato's `それに一人じゃない` adds support rather than refuting a literal assertion that nobody needs help.
+- **Relational implication:** Chisato's memory and ongoing support can help Kanon act without visible co-performance. Kanon's gratitude and the joyful reunion show uptake/connection, not knowledge of every hidden term, total informed consent or proof that she knew the four were behind the door.
+- **Countercondition / limit:** the familial inquiry is not causally credited to a private story she is not shown hearing. Long friendship gives distinctive access without excluding Aria or other perspectives. Neither a uniquely necessary intervention nor complete permanent symmetry follows.
+- **Confidence:** high for local words and accepted phone/reunion actions; medium for the explanatory resource model.
 
 ### Chisato -> Kanon @ S1E11
 
-- **State:** friend/coach -> covert developmental challenger grounded in childhood memory.
-- **What Kanon activates:** Chisato's remembered debt/admiration toward the girl who once enabled her to try rather than give up.
-- **Behavior:** worries about recurrence before Kanon does; convenes others secretly; engineers a solo challenge; states identity-level belief `私は　嵐千砂都は信じてる / 澁谷かのんを`; returns/rejoins after the performance.
-- **Conflict risk:** decides the test without full Kanon consent. Keke and Sumire supply explicit internal critique.
-- **Repair/limit:** Chisato does not demand relational severance and explicitly says Kanon is not alone.
-- **Confidence:** high.
+- **State:** Chisato is an invested friend, practical choreographer and later covert challenger, not an omniscient assessor of Kanon's inner state.
+- **What Kanon activates:** concern about the invitation/history, later a dependency hypothesis, and remembered appreciation of the girl who once helped Chisato try together rather than give up.
+- **Behavior:** early confidential consultation leads to Ren's visit proposal and initial support; renewed nomination hand contact is also reported before the later concern. After the visit's shared recovery and the new solo-part task, Chisato argues about residual anxiety, asks the principal a favor and strongly appears to coordinate absence excuses. She later states `私は　嵐千砂都は信じてる / 澁谷かのんを`, offers consultation, attends at the rear and approaches/embraces Kanon after the song.
+- **Conflict risk:** the setup exerts pressure without shown transparent prior informed assent. Keke's objection, Ren's childhood-friend appeal and Sumire's “ideal” reservation are different internal critiques. Exact adult terms and the truth of every excuse remain unknown.
+- **Repair/limit:** `私もそう思ってた` acknowledges a prior positive view of singing with companions. Her questions remain inferences; `それに一人じゃない` and actual availability preserve care. Gratitude/success complicate abandonment without proving that deception was ethically necessary.
+- **Memory qualification:** Chisato values an enabling smile and combines the earlier feeling with present accumulated experience. The child's later fear can deepen that image; it does not prove she explicitly taught a fearless-child doctrine or possessed the only authentic memory.
+- **Ordinary counterweight:** supportive coaching, choreography labor, work/apology and familiar humor coexist with the demanding arrangement. Symbolic food readings remain optional, not a diagnosis of unconscious self-criticism.
+- **Confidence:** high for sequence/stated belief and accepted general action; medium for causal and future leadership generalization.
 
 ### Kanon -> group @ S1E11
 
-- **State:** member whose singing has been scaffolded by collective co-presence and who is now entrusted with a solo task.
-- **Behavior:** at the feared stage, looks/calls toward group members; when told all are unavailable says `それじゃ もうLiella!じゃないよ / 一人しかいないなんて`; eventually performs without visible co-performance support.
-- **Relational revision:** dependence on the group is not erased; some of its regulatory function becomes internally portable.
-- **Aftermath:** returns to collective identity immediately after solo success.
-- **Confidence:** high.
+- **State:** Kanon receives distributed trust for a vocal task after earlier shared successes.
+- **Behavior:** at the feared site responds to friends' contact and calls `みんな…`; later protests `それじゃ　もうLiella!じゃないよ / 一人しかいないなんて`. After preparation, phone support and represented self-care, she performs as the sole visible singer and returns to collective `Liella!です / 私たちの歌`.
+- **Motivation:** explicitly wants to support someone else or become useful, rather than escape the group. The school pupils receive a contribution; they are not only instruments for testing her.
+- **Relational revision:** more than one form of relational support can accompany action. Internal portability is a useful interpretation, not proof that all fear or need for others has ended.
+- **Aftermath:** accepts the general bodily reunion and rejoins the hand-connected line on the same elementary-school stage. Exact final hand initiative is uncertain and is not an agency proof.
+- **Countercondition / limit:** all four are already present before the initial hesitation, and all four later watch from the rear. Total isolation, complete awareness of the observers and a separately completed second school song are not established.
+- **Confidence:** high for local words/configurations and accepted general event; medium for broader durability.
 
 ### Group -> Kanon @ S1E11
 
-- **State:** supportive collective intentionally withholding its usual visible scaffold for a targeted capability test.
-- **Behavior:** first uses physical proximity/handholding to enable singing; later coordinates false unavailability; nonetheless all four fail to remain fully absent and come to observe.
-- **Ethical structure:** care and manipulation coexist. The group does not unanimously experience the method as benign.
-- **Confidence:** high.
+- **State:** a supportive but internally differentiated collective faced with an invitation, a familiar friend's difficulty and later a new solo-part task.
+- **Behavior:** shares the first visit, offers practical rehearsal/physical support and sings together. Keke says there is no dissenter (C197), Ren states Kanon is chosen (C198), Sumire distinguishes a different possible task and Chisato supplies origin-based reasons. Later the four report unavailability, offer help and all attend covertly.
+- **Ethical structure:** care and manipulation coexist; Keke, Ren and Sumire supply distinct reservations. Participation is not unanimous belief that every aspect is benign. The exact planning contract and literal excuse truths remain undisclosed.
+- **Positive purpose:** classmates and teachers recognize the group's effect on others, while the pupils are an actual audience. The reported invitation originally concerns the group; the later only-Kanon preference is conveyed by Chisato in the engineered arrangement.
+- **Countercondition / limit:** a solo passage in a group song is the institutional requirement; emptying the performer configuration is Chisato's chosen school arrangement. The attributed shared event develops from unison into simultaneous harmonic parts; exact independent part count and character allocation remain unestablished. No harmony analysis proves psychological necessity or defect, and continuing instrumental sound after dance counts/claps stop does not establish its fictional source.
+- **Confidence:** high for distributed contributions/general care and local disagreement; qualified for unseen coordination details.
 
 ### Keke -> Sumire @ S1E11
 
-- **State:** close antagonistic collaborator after evidence-based S1E10 recognition.
-- **Speech:** bare `すみれ` is used while disagreeably conceding that Sumire is right; later `グソクムシ` returns.
-- **Relational implication:** direct person-recognition has stabilized enough to coexist with old roughness rather than replacing it.
-- **Confidence:** high.
+- **State:** 唐可可 can recognize 平安名すみれ's relevant judgment while preserving argumentative and teasing habits.
+- **Speech:** `同意するのは気に入りませんが　すみれの言うとおりデス` is a bare third-person reference within agreement. It is not a vocative or an independent proof of future-default direct address.
+- **Behavior / motivation:** accepts the practical point about continuing to sing in Love Live!, yet keeps the disliking-to-agree preface and later `グソクムシ` banter/view-sharing friction.
+- **Relational implication:** person-recognition and roughness can coexist locally. The accepted E10 marked name exchange supplies context without making this cue a first-ever naming event or proof of complete trust.
+- **Countercondition / limit:** the barbs are not automatically harmless, and this assent does not mean endorsing every hard intervention. Keke's subsequent moral dissent remains substantive.
+- **Confidence:** high for local reference/behavior; medium for relation-wide stabilization.
 
 ### Sumire -> Keke @ S1E11
 
-- **State:** rivalry/intimacy remains reciprocal and low-threat in ordinary interaction.
-- **Behavior:** continues rough banter; no evidence that bare-name closeness has made her deferential or eliminated competitive tone.
-- **Confidence:** high locally.
+- **State:** Sumire responds to Keke through practical acceptance, comic friction and situational restraint.
+- **Behavior:** accepts `すみれの言うとおり` with `だよね`; answers teasing, jostles over the doorway view and restrains Keke with `コラ　見つかるって`. She can be agitated with Keke during result uncertainty as well as relatively composed later.
+- **Relational implication:** actual cooperation coexists with rough reciprocity; bare reference does not make Sumire deferential. A caring/protective reading of attention or restraint is plausible without claiming a unique motive.
+- **Countercondition / limit:** neither universal guardian calm nor all-purpose low threat follows. The exact particle in the masked rear-door reply remains uncertain; preserve source `グソクムシを言うな` separately from reported alternatives.
+- **Confidence:** high for accepted local exchange; medium for inferred motive and longitudinal balance.
 
 ### Sumire -> group / Kanon @ S1E11
 
-- **State:** member with recently enacted center recognition confronted with Kanon receiving a new high-visibility solo role.
-- **Behavior:** accepts the task fit; no `どうせ最後は` recurrence; retains own competence claim by saying a different assignment could have been hers.
-- **Relational implication:** credible prior recognition plus explicit specialization can prevent visible role redistribution from being read as personal replacement.
-- **Confidence:** medium-high.
+- **State:** Sumire has recently occupied an entrusted role and receives specific current praise when Kanon is nominated for a different visible task.
+- **Behavior:** gives a practical competition concern, accepts Kanon's fit and preserves her own possible competence with `違う課題なら　やってあげてもよかったんだけど`. No new `どうせ最後は` withdrawal is supplied here.
+- **Relational implication:** credible recognition plus explicit task difference can buffer a replacement reading. This is a situated explanatory model, not proof that every future role change will be safe.
+- **Care boundary:** to Chisato, `千砂都の言うことは確かに理想だけど` qualifies the demanding standard. Task assent and ethical reservation remain compatible.
+- **Countercondition / limit:** the two episodes do not establish permanent center ownership, objective ranking or Kanon's sole appointment authority. Accepted E10 context gives Kanon confirmation and Chisato placement rationale within a distributed process.
+- **Confidence:** high for observed response; medium-high for the bounded buffering interpretation.
 
 ### Keke -> group @ S1E11
 
-- **State:** competition expert still carrying an undisclosed S1E10 results burden.
-- **Behavior:** no disclosure of that burden in S1E11; instead participates in Kanon-support planning and openly objects when the method feels cruel.
-- **Relational implication:** Keke is willing to contest group strategy on care grounds while still withholding her own externally imposed stakes.
-- **Confidence:** high for nondisclosure within the episode boundary.
+- **State:** Keke combines competition attention, positive solidarity and unresolved accepted-E10 private results pressure.
+- **Behavior:** cites prior shared singing success, says no one dissents from Kanon's nomination, remembers `歌える　一人じゃないから` (C223) and defends companion-enabled singing as wonderful (C230). She offers `24時間態勢` help, joins the awkward excuse sequence, objects `ひどい / かわいそう` and attends from worry.
+- **Keke -> Chisato:** answers the recollection prompt, challenges the implied negative valuation of support and gives concrete food tact. Acceptance of some performance concern does not erase her moral objection.
+- **Privacy boundary:** accepted E10 context records Keke saying Kanon and the others did not know the return-if-no-results condition and stating a wish against concern-driven participation. E11 supplies no explicit new disclosure. The exact destination/enforcement/threshold remain unestablished; Sumire's `勝たなきゃ` is stronger practical language.
+- **Relational implication:** Keke can contest strategy while still withholding her own externally imposed stakes. This is not proof of pure motives, refusal of all help or complete offscreen knowledge.
+- **Countercondition / limit:** C265's `おさななじみなのでしょう` belongs to Ren, not Keke's complaint. Participation/success do not imply that Keke retracts every objection.
+- **Confidence:** high for source words/accepted owners and no explicit E11 disclosure; motives and future disclosure remain OPEN.
 
 ### Ren -> group @ S1E11
 
-- **State:** established co-bearer under actual advancement.
-- **Behavior:** proposes diagnostic pre-visit, contributes quality/task analysis, participates in planned absence and covert observation.
-- **Relational implication:** excellence orientation continues inside shared agency rather than reasserting institutional sovereignty.
-- **Confidence:** high.
+- **State:** 葉月恋 remains a co-bearer under actual advancement, with practical, comic and ethical range.
+- **Behavior:** hypothesizes congestion, proposes visiting to observe Kanon's reaction, supplies a rehearsal rationale, appraises `純粋な歌唱力` and says `かのんさんで決まりですね` (C198). She participates in apparent absences and covert attendance; Keke's preceding C197 is a different contribution.
+- **Ren -> Chisato:** `厳しいのですね` and C265 `おさななじみなのでしょう` show a separate response to the method and friendship's demands. Formal language can query care as well as support a task decision.
+- **Other-direction context:** peers include her in greetings and ordinary planning; Kanon provides a practical answer to the advertisement panic, while Chisato gives specific timing coaching. Her formality need not imply outsider status.
+- **Relational implication:** excellence orientation can operate within shared agency instead of institutional sovereignty. Ethical questioning should not be reassigned to Keke or flattened into agreement.
+- **Countercondition / limit:** her own comic panic counters a globally calm mediator model. Advertisement content/discipline and future behavior under a new crisis remain unknown.
+- **Confidence:** high for local contributions and accepted owners; long-term co-bearing OPEN.
 
 ### Liella! internal role relation @ S1E11
 
-- **Transition:** S1E10 task-contingent Sumire center -> S1E11 task-contingent Kanon solo.
-- **Authority principle:** role movement is bidirectional and problem-specific; assigning Kanon does not revoke Sumire's prior recognition.
-- **Support principle:** the collective can create conditions for individual execution without defining maturity as separation from the collective.
-- **Open asymmetry:** Keke's external result pressure remains known to Sumire from S1E10 but not shown as shared with the rest of the group in S1E11.
-- **Confidence:** high.
+- **Transition:** E10 rap/Sumire to E11 solo-part/Kanon, within collaborative appointment/evaluation rather than a sole allocator's decree.
+- **Authority principle:** role movement is bidirectional and problem-specific; assigning Kanon does not revoke Sumire's previous contribution or permanently award every center.
+- **Support principle:** the group can create room for individual execution without defining maturity as separation from relational resources. Initial shared singing is useful; later independent visible performance does not make the earlier support fake.
+- **Ethical counterweight:** cooperation includes disagreement about the cost and method. Chisato's invested faith, Keke's positive solidarity/moral resistance, Ren's ethical appeal and Sumire's practical reservation remain distinct.
+- **Open asymmetry:** retain accepted E10 Keke/Sumire privacy context and E11's absence of an explicit new disclosure, without inventing exact family terms or omniscient offscreen knowledge.
+- **Collective consequence / limit:** solo, reunion and `私たちの歌` renew collective identity for the pupils. The current ED has five distinguishable early solo timbres, provisionally identified through disclosed prior voice familiarity as Kanon, Keke, Chisato, Sumire and Ren, followed by combined/unison singing across rapid changing portraits around1370.2–1377.4s and through the bounded end. Exact combined headcount and a subgroup-to-all-five boundary remain uncertain; the portraits do not dictate heard owners. No “first-ever,” all-five acquired autonomy or completed second school song is inferred.
+- **Confidence:** high for local distributed participation; medium for general authority/support principles and future durability.
+
+### Aria -> Kanon @ S1E11
+
+- **State:** 澁谷ありあ answers her sister from a familiar, independent perspective while occupied with ordinary written work.
+- **Behavior:** recalls `熱かった　うるさかった　うざかった`, parodies repeated pep talks and adds `でも　嫌じゃなかったよ`; accepted performance observations retain the mixed teasing/affection.
+- **Relational implication:** appreciation need not idealize or share Chisato's emphasis. Aria's memory can help Kanon reconsider the earlier self without proving an intended therapeutic role.
+- **Countercondition / limit:** the account is one person's remembered experience, not universal disapproval, proof of amnesia or a correction that makes Chisato's enabling memory false.
+- **Confidence:** high for words and local family interaction; medium for explanatory influence on the later self encounter.
+
+### Kanon -> Aria @ S1E11
+
+- **State:** Kanon seeks another person's view of herself rather than relying exclusively on the group.
+- **Behavior:** voluntarily asks what she was like when small, responds `って　そこまで言う` to the harshness and receives the qualified affection.
+- **Relational implication:** familiar disagreement and humor coexist with openness to the sister's perspective; ordinary inquiry/preparation are part of her agency.
+- **Countercondition / limit:** the question does not establish memory loss, nor does the intercut order prove that Chisato's private earlier testimony prompted it. No unique causal mechanism is certified.
+- **Confidence:** high for local action/words; later psychological effect remains a bounded interpretation.
 
 ## Next step
 
@@ -1021,82 +1114,80 @@ S1E12 should test whether these revised relations survive final Season-1 competi
 
 ### Kanon -> Chisato @ S1E12
 
-- **State:** closest autobiographical friend after S1E11 integration test.
-- **Behavior after defeat:** Kanon first names `私　悔しい` to `ちぃちゃん`.
-- **Relational function:** Chisato is a recipient of unprocessed affect, not only a trainer or person who tells Kanon what growth should mean.
-- **Outcome:** Kanon herself develops the reciprocity/competition interpretation rather than merely adopting Chisato's explanation.
-- **Confidence:** high.
+- **Local relation:** longstanding autobiographical closeness makes `ちぃちゃん` the immediate address for `私　悔しい` after defeat.
+- **What is entrusted:** Kanon brings disappointment before she has finished explaining it. Chisato is a recipient of affect as well as an available training specialist.
+- **Development:** Kanon articulates the new competitive desire herself within an exchange that includes the others. This does not make the change only a dyadic achievement or give Chisato exclusive access to her feelings.
+- **Confidence:** high for the addressed exchange; no permanent hierarchy of confidantes is inferred.
 
 ### Chisato -> Kanon @ S1E12
 
-- **State:** friend/coach after a paternalistically risky S1E11 intervention.
-- **Behavior:** coaches concretely during preparation; after loss does not engineer another autonomy test or insist Kanon confront the result alone.
-- **Relational implication:** S1E11's anti-isolation correction survives; demanding challenge remains available but not baseline.
-- **Confidence:** medium-high.
+- **Local relation:** friend and specialist after the demanding S1E11 intervention.
+- **Response:** she is present for Kanon's disappointment without engineering another solitude test or prescribing what the result must mean.
+- **Limit:** do not assign every opening correction or the group's health-first choice uniquely to Chisato. Her expertise is compatible with shared judgment and fallibility.
+- **Continuity:** challenge remains a possible mode; it is not her default response to distress. Listening here is not a measured silence or proof of fully repaired equality.
 
 ### Kanon -> Sumire @ S1E12
 
-- **State:** recognized specialist/rival/member who can correct Kanon's social over-restraint.
-- **What Sumire activates:** willingness to consider a more ambitious stage and accept that others may genuinely want to help.
-- **Behavior:** Kanon receives `気を遣いすぎ` as usable correction rather than treating Sumire's ambition as vanity.
-- **Confidence:** high locally.
+- **What Sumire offers:** `気を遣いすぎ` makes Kanon's cost sensitivity available for correction rather than simply praising her consideration.
+- **Kanon's agency:** she can receive that challenge, retain a practical gym proposal, develop an expressive star idea and accept students' volunteered enlargement of the plan.
+- **Relational function:** Sumire's ambition can be usable counsel rather than vanity or a rival claim to exclusive center.
+- **Limit:** the sequence does not prove that every later decision specifically adopts Sumire's diagnosis or that prudent restraint has become unnecessary.
 
 ### Sumire -> Kanon @ S1E12
 
-- **State:** post-center member secure enough to challenge protagonist over-restraint.
-- **Behavior:** argues that Liella! can ask more as school representative; after defeat accepts Kanon's `優勝しよう` immediately.
-- **Relational revision:** visibility ambition becomes complementary to Kanon's cost sensitivity.
-- **Confidence:** high.
+- **Response:** she argues for a bounded amount of asking as school representatives and later receives `優勝しよう` with `当たり前でしょ`.
+- **Complementarity:** her willingness to claim space can balance Kanon's tendency to estimate other people's burdens for them.
+- **Recognition context:** earlier praise and this local readiness can coexist without proving a single causal cure for replacement anxiety.
+- **Limit:** constructive advocacy is not infallible management, permanent selflessness or a reason to discount logistics and consent.
 
 ### Keke -> Sumire @ S1E12
 
-- **State:** antagonistically intimate collaborator + confidential holder relation.
-- **Behavior:** bare-name `すみれ` introduces a private request; Keke entrusts a treasured Sunny Passion fan item while suspending fandom for the day.
-- **What Sumire provides:** a person who can hold both literal valued property and knowledge of Keke's concealed results pressure without publicizing it.
-- **Confidence:** high.
+- **Action:** direct bare-name `すみれ` at C219 begins a private request to keep a treasured Sunny Passion picture for the day. C222/C223 are different locators and must not replace the vocative.
+- **What is entrusted:** a valued object and its significance, beside the previously established private condition. Custody does not by itself certify unlimited disclosure or complete trust.
+- **Relation:** temporary rivalry, mutual tears and blunt teasing can coexist with reliance. The spring banter preserves difference rather than converting intimacy into uniform softness.
+- **Confidence:** high for the local act and address, bounded for unspoken motives.
 
 ### Sumire -> Keke @ S1E12
 
-- **State:** sole established peer who knows Keke's concealed S1E10 results stake.
-- **Behavior:** gives an omamori with `これからも一緒に続けられるように`; does not force disclosure.
-- **Relational meaning:** care is future-oriented and concrete while preserving Keke's control over her secret.
-- **Confidence:** high for action; medium for exact unspoken inference.
+- **Knowledge:** Sumire is the last established peer who knows the earlier private results-related stake; E12 shows no new group disclosure.
+- **Action:** the omamori and `これからも一緒に続けられるように` wish for continued activity together without forcing a public explanation.
+- **Direction:** Sumire gives care while Keke retains control over the secret. `一応` and teasing do not cancel the wish, nor do they prove that the gift resolves the condition.
+- **Limits:** accepted earlier Japanese supports a return-if-no-results condition, with threshold, enforcement and destination insufficiently specified. Current participation does not certify a family waiver.
 
 ### Keke -> Sunny Passion @ S1E12
 
-- **State:** admired model + direct rival.
-- **Behavior:** explicitly suspends fan role only `今日だけ`, competes seriously, and does not devalue Sunny Passion when they win.
-- **Relational principle:** admiration and rivalry coexist as roles rather than mutually exclusive valuations.
-- **Confidence:** high.
+- **Relation:** admired models are also direct opponents.
+- **Action:** `今日だけ` explicitly limits the suspension of fandom; Keke entrusts the fan picture rather than devaluing it.
+- **After the result:** no contemptuous reversal is established. Admiration and serious rivalry can coexist without making the winners morally superior or supplying the cause of Liella!'s loss.
+- **Confidence:** high locally; no permanent fan renunciation follows.
 
 ### Ren -> family / school @ S1E12
 
-- **State:** founder's daughter/student president/member whose former sole-burden context now has multiple co-bearers.
-- **Family:** father offers school funding; Saya returns to live with/help Ren.
-- **School/community:** students and local people actively construct support for Liella! and Yuigaoka.
-- **Behavioral effect:** actual competitive defeat does not send Ren back into unilateral gatekeeping.
-- **Confidence:** high at current boundary.
+- **Resources:** Ren relays the director's continuation assurance and her father's offer of funds. An offer is not a completed transfer or proof of total institutional repair.
+- **Household reciprocity:** Ren explicitly says she is happy to live with Saya again (C233). Saya reciprocates (C234) and expresses pride in again helping protect Ren’s mother’s school (C235–236). The renewed household has both participants’ purposes; completed funding is not established as its cause.
+- **School/community:** students and neighbors take on further production work, strengthening already established co-bearing of the school’s future.
+- **Continuity and limit:** shared loss does not produce renewed unilateral gatekeeping. Bereavement, duty and the possibility of over-responsibility remain; gratitude does not mean every burden has ended.
 
 ### School/community -> Liella! @ S1E12
 
-- **State:** students/local community become active co-authors of the competition stage.
-- **Behavior:** schoolmates claim logistical labor so Liella! can practice; students call them `この学校の希望`; neighborhood cooperation makes the public stage possible.
-- **Relational meaning:** support is self-authored, not merely demanded by Liella!. This corrects Kanon's tendency to decide in advance that asking would be burdensome.
-- **Confidence:** high.
+- **Self-authored support:** pupils call Liella! the school's `希望`, ask to help, take on staging and recruit local cooperation. They anticipate regretting extra burden if it prevents the five from performing properly.
+- **Material work:** negotiated time-limited access, construction, individual encouragement along the lit route, filming and practical responsibilities give the offer identifiable effort and constraints.
+- **Received value:** supporters thank the performers, praise the stage and express pride despite second place. Their appreciation is already a return, not a blank debt waiting for victory.
+- **Limit:** C314’s speaker remains unresolved. The practical cleanup and Ren’s continuing proposal are supported, while named pupil identity and final-phrase lip verification remain limited; no named pupil or necessary reciprocal-apology trigger is certified here. Infrastructure makes the performance possible without proving lyric/composition/arrangement authorship or unanimous city intent.
 
 ### Liella! -> school/community @ S1E12
 
-- **State:** representative group embedded in a reciprocal institution/ecology.
-- **Behavior:** performance is explicitly offered as `私たちの歌`; Kanon frames future winning as a way to make the people present smile and celebrate together.
-- **Relational meaning:** representation is reciprocal rather than extractive or prestige-only.
-- **Confidence:** high.
+- **Agency:** the group accepts help while retaining concept, practice and performance work. The health/help decision and gym misunderstanding make this reciprocal, fallible cooperation rather than passive delivery to a stage.
+- **Public offer:** the belonging declaration and `私たちの歌` present a song to the people who helped make the event possible. Exact microphone capture versus playback is not needed to establish that presented relation.
+- **After loss:** Kanon wants the people present to smile and celebrate together, but her `何もお返しできなかった` does not override their stated pride.
+- **Tension:** representation and gratitude can strengthen belonging while creating repayment pressure. Winning is one prospective answer, not the only valid gift.
 
 ### Liella! -> competition @ S1E12
 
-- **Transition:** pre-result Kanon is genuinely ambivalent about ranking; post-result group accepts `優勝しよう` as a collective future aim.
-- **Constraint:** the episode establishes school survival, community pride and performance value before/independently of the loss.
-- **Relationship to competition:** winning becomes an important shared goal but does not become sovereign measure of artistic, relational or human worth.
-- **Confidence:** high.
+- **Change:** pre-result Kanon values free expression and improvement without yet owning the necessity of winning. After the actual loss, `優勝しよう` becomes a group undertaking with distinct responses.
+- **Constraint:** institutional relief, artistic/relational appreciation and practical cooperation already have value independently of the ranking.
+- **Unknown:** second place and nonadvancement are established; judging reasons, relative ability gap and unfairness are not. There is no guaranteed next victory.
+- **Continuing life:** spring practice, jokes and the written goal place ambition inside ongoing work and companionship rather than replacing them.
 ---
 
 ## S2E01 directional updates — founding five meet the next cohort

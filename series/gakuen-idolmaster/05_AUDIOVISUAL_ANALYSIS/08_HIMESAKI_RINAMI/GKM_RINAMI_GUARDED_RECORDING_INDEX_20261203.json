@@ -1,12 +1,12 @@
 {
   "series": "GKM",
   "character": "Himesaki Rinami",
-  "scope": "Manifest 49 bounded own dialogue",
+  "scope": "Japanese bounded own dialogue; retained Manifest49 scope plus 3 further received person-parts",
   "source_lock": "1.2 rev88",
   "adjudication": "../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md",
   "exact_clause_index": "../GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json",
-  "guard_count": 1,
-  "own_answer_count": 1,
+  "guard_count": 4,
+  "own_answer_count": 4,
   "guard_records": [
     {
       "guard": "49/C",
@@ -62,6 +62,351 @@
         }
       }
     }
+  ,
+    {
+      "guard": "28/K04",
+      "part": "adv_csprt-2-0058_01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0058_01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "child_sha256": "01604318e441642c502a3c7c2fba013d03736e9de3125aae21757676c9842a7c",
+        "rev88_source": {
+          "path": "Resource/adv_csprt-2-0058_01.txt",
+          "blob": "341813732e031f90758c79a13924721d67194f2e",
+          "lf_sha256": "993de4f19428eeb7010d6a3d1b10244b9c1502ddb3e6b7390a3c6855a60ad427",
+          "bytes_in_git": 116174,
+          "physical_lines": 202
+        },
+        "provider_format": "137+251-1",
+        "parent_sha256": "1ec8aa13361c0d418c536efe595691f792159255da73acd5989e2cd13920da0a",
+        "public_video": "https://www.youtube.com/watch?v=PAgKJJ9XMjk",
+        "parent_half_open_s": [
+          0.2,
+          121.06
+        ],
+        "child_half_open_s": [
+          0.233,
+          121.093
+        ],
+        "provider_id": "PAgKJJ9XMjk",
+        "native_clause_registry": [
+          {
+            "native_clause_id": "KY-05",
+            "native_disposition": "STRENGTHEN",
+            "script_anchor": "adv_csprt-2-0058_01 L5, L24-L99 (voice hrnm-001..006, fktn-001..003; BGM daily-002 -> stop L99)",
+            "source_lines_mentioned": [
+              5,
+              24,
+              99
+            ],
+            "native_predicate": "Walkway encounter (L5 voiced inward, L24-L55), park transition (L59-L60) and ice offer (L68), and Kotone's sharp voiced vitality shift before vs after the ice (gravelly slurred L31 -> exuberant gratitude L80 and rapturous relief L90).",
+            "attempted_transfer": "child-window claims with person and modality limits",
+            "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+            "stage2_locator": [
+              {
+                "native_adjudication_id": "KY-05",
+                "pointer": "/six_label_adjudication/4"
+              }
+            ]
+          },
+          {
+            "native_clause_id": "KY-06",
+            "native_disposition": "STRENGTHEN",
+            "script_anchor": "adv_csprt-2-0058_01 L107-L197 (voice fktn-004..010, hrnm-007..010; BGM pretty-001 L119; motions L178 naderu-002_lp, L196 kobiru-001_in)",
+            "source_lines_mentioned": [
+              107,
+              119,
+              178,
+              196,
+              197
+            ],
+            "native_predicate": "Kotone's attributed summer heat and concurrent school/lesson/sibling load (L107-L133), senior-junior register calibration (desu/masu + audible ちびたち->いもーとたち self-correction at L118), mutual older-sister empathy (L140-L168), and explicitly temporary, chuckled-hedged role switch (L186 -> L197).",
+            "attempted_transfer": "child-window claims with person and modality limits",
+            "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+            "stage2_locator": [
+              {
+                "native_adjudication_id": "KY-06",
+                "pointer": "/six_label_adjudication/5"
+              }
+            ]
+          },
+          {
+            "native_clause_id": "KY-07",
+            "native_disposition": "DOWNGRADE",
+            "script_anchor": "adv_csprt-2-0058_01 L3, L68-L90, L178-L197",
+            "source_lines_mentioned": [
+              3,
+              68,
+              90,
+              178,
+              197
+            ],
+            "native_predicate": "Distinguishing offered care and immediate heard relief from rendered diegetic props (ZERO ice cream/popsicle, shared bench seating, or physical head-pat contact in central viewport) and from longer-term recovery.",
+            "attempted_transfer": "child-window claims with person and modality limits",
+            "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+            "stage2_locator": [
+              {
+                "native_adjudication_id": "KY-07",
+                "pointer": "/six_label_adjudication/6"
+              }
+            ]
+          },
+          {
+            "native_clause_id": "KY-08",
+            "native_disposition": "REVISE",
+            "script_anchor": "adv_csprt-2-0058_01 L197 vs excluded post-cap adv_csprt-2-0058_02 L5, L25, L31, L44",
+            "source_lines_mentioned": [
+              5,
+              25,
+              31,
+              44,
+              197
+            ],
+            "native_predicate": "Precision seam boundary keeping L197 cleanly inside (< 121.093 s child) while excluding the 121.067 s parent / 121.100 s child cover and Part 02 hallway greeting/cookie reciprocity, and correcting blind ~1 fps quantization of the 02:01 cover still.",
+            "attempted_transfer": "child-window claims with person and modality limits",
+            "modalities_and_limits_route": "See the matching Q/guard in GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md and the historic aligned first returns and stage-two receipt IDs recorded on this object.",
+            "stage2_locator": [
+              {
+                "native_adjudication_id": "KY-08",
+                "pointer": "/six_label_adjudication/7"
+              }
+            ]
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "question": "Q676",
+          "part": "adv_csprt-2-0058_01",
+          "accepted_scope": "Rinami privately notices Kotone, approaches and offers a cool pause. Kotone reports heat and family work, then brightens into a joking temporary younger-sister role. Rinami’s manner makes this a specific response to Kotone’s circumstances; it is neither a clinical diagnosis nor proof of durable recovery.",
+          "limits": "No central rendered popsicle, headpat contact, shared-bench contact, later cookies or post-cap greeting. Static border decoration is not diegetic evidence.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "a9d155bc5aa1e501bcefbfc0ee71f2aac3720a97570d8d6c724b7b77c9153272",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "30/A",
+      "part": "adv_csprt-2-0027_01",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0027_01.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../04_ARIMURA_MAO/GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "git_blob": "3b1b01648923bbb089a71d7e2521a2765af35914",
+        "child_sha256": "e0490f95ee47d5acaf35f44c159e1e8cc923f9dadfbc0a05a786fb247d711bd3",
+        "registered_edition": "retained 360p direct Japanese upload",
+        "parent_half_open_seconds": [
+          0.161,
+          82.866
+        ],
+        "script": "adv_csprt-2-0027_01.txt",
+        "parent_sha256": "69a82fe2c06326e91ff70685841fb3c64e09d8e20d0dd3b411d15e5651911259",
+        "audio_parent_half_open_seconds": [
+          0.161006803,
+          82.866006803
+        ],
+        "child_half_open_seconds": [
+          0.194,
+          82.899
+        ],
+        "provider_id": "3yGZx4MEMxg",
+        "script_sha256": "112497392833ea7038006d98f8c352395d401a64ea1f4050377872d6eee668da",
+        "sealed_clauses": [
+          {
+            "id": "A-Q1",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Mao conducts an ordinary, poised collegial break-time conversation with Sena (L4-L51) about dorm and student-council operations before Rinami arrives, using her cool casual-princely register (会長も休憩？, どうだい？).",
+            "review_basis": "Verified verbatim in adv_csprt-2-0027_01.txt L4-L52 and heard directly by 3/3 blind listeners (01a, 01b, 03a)."
+          },
+          {
+            "id": "A-Q2a",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Rinami's coffee-swap offer (L95-L107) is delivered and staged with a gentle, non-confrontational face-saving conversational framing (noticing repeated black coffee L95 -> coaxing swap request L103 -> breezy 'put sugar and milk in mine, suddenly wanted black' L107 + authored wink L106).",
+            "review_basis": "All 3 blind listeners independently heard the warm coaxing cadence (L103-L104) and breezy playful explanation (L107-L108) paired with the authored wink (L106, index 31 at 54.653 s), forming an observable face-saving conversational framing."
+          },
+          {
+            "id": "A-Q2b",
+            "decision": "INSUFFICIENT / OPEN",
+            "bounded_finding": "Rinami's privately intended strategy or internal motive (i.e., that she deliberately invented a fake craving as a tactical rescue because Mao secretly dislikes bitter black coffee).",
+            "review_basis": "Strictly separated from observed framing: neither adv_csprt-2-0027_01.txt nor any audible cue explicitly states Mao dislikes black coffee or confirms Rinami's craving claim is untrue. A literal lighthearted craving plus affectionate banter remains unfalsified inside [0.194, 82.899)."
+          },
+          {
+            "id": "A-Q3",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Mao's vocal delivery softens markedly (quieter, gentler, slightly bashful) when accepting and thanking Rinami (L115 '！　うん……', L120 'ありがと……') relative to her ordinary cool register with Sena (L17, L35, L42).",
+            "review_basis": "Supported exclusively by 3/3 direct blind hearings of amao-005 and amao-006 (unanimously noting softer, quieter, gentler vocal drop and surprised breathy intake matching '！'), alongside authored visual shift odoroku-001_in -> jiai1-egao1_in (L112-L114). Explicitly NOT inferred from Sena's L134 remark."
+          },
+          {
+            "id": "A-Q4a",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Sena explicitly remarks that Mao can show such a softened facial expression (L134: あなたって、そんな柔らかな表情になることもあるのね。).",
+            "review_basis": "L134 is Sena’s caption and L135 her voice cue. The caption is visible at 70.500 s parent (3E416B9C). All three native listeners heard Sena’s turn."
+          },
+          {
+            "id": "A-Q4b",
+            "decision": "UNSUPPORTED",
+            "bounded_finding": "Adverse reading check: Sena's L134 remark by itself proves Mao's voice became warmer.",
+            "review_basis": "L134 explicitly names 表情 (facial expression), never voice or vocal warmth. Vocal softening at L115-L120 rests solely on direct native hearing (A-Q3), not on Sena's L134 wording."
+          },
+          {
+            "id": "A-Q5",
+            "decision": "SUPPORTED",
+            "bounded_finding": "After Mao's brief flustered reaction (L141), Sena asks why Mao thanked the person for whom she made the swap (L147), and Mao recovers warm coy composure to keep her reason secret (L153: それは―――内緒にしておくよ。), fully heard and displayed before the exclusive cap.",
+            "review_basis": "L141–154 assigns Mao’s final caption to L153 and voice to L154. Three media-first listeners and the capped verifier heard its final ‘yo’ complete, around 82.2–82.6 s child by the first-pass estimates. The 82.833 s video-parent sample (B0175B27) shows L153 in guard. The separate opaque 82.867 s parent sample (33FD3A72) is one millisecond beyond the nominal 82.866 s video cap."
+          },
+          {
+            "id": "A-Q6",
+            "decision": "CONTRADICTED",
+            "bounded_finding": "Adverse reading check: Coffee cups or physical cup handoff are visibly depicted inside the active cafeteria scene.",
+            "review_basis": "The script contains no cup prop group or cup-handling sound cue. The original sampled central viewport shows no cup or transfer in the L95–120 exchange. The cup image is part of the static uploader art beside the active picture."
+          },
+          {
+            "id": "A-Q7",
+            "decision": "CONTRADICTED",
+            "bounded_finding": "Adverse reading check: Singing, live musical performance, or performance talk occurs in Window A.",
+            "review_basis": "Single continuous instrumental BGM (L14 sud_bgm_adv_royal-001); 3/3 listeners confirmed zero vocals/singing and zero stage-performance dialogue."
+          },
+          {
+            "id": "A-Q8",
+            "decision": "OUT_OF_SCOPE",
+            "bounded_finding": "Post-cap Part 02 L5 ('今年の新入生はどう？' at parent 85.000 s), upbeat BGM sud_bgm_adv_daily-002, and the central Sena+Mao illustration crossfade starting at parent 82.900 s.",
+            "review_basis": "The first checked illustration blend is at 82.900 s video parent / 82.933 s child (6DE9DD2F). The checked Part 02 L5 frame is at 85.000 s parent (42EF9C27). Both are outside the child guard [0.194, 82.899) and video-parent guard [0.161, 82.866)."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "question": "Q644",
+          "part": "adv_csprt-2-0027_01",
+          "accepted_scope": "Mao’s ordinary exchange with Sena contrasts with the gentler, quieter thanks to Rinami independently reported by all three native ears. Rinami notices repeated black coffee and requests a swap, offering sugar-and-milk coffee while saying she now wants black. Her gentle framing can function as a face-saving exchange without naming any difficulty on Mao’s side. Sena remarks on a softened expression, then questions Mao’s thanks; Mao keeps her reason private.",
+          "limits": "Sena explicitly says 表情: that line alone cannot prove voice warmth. Native hearing supplies the vocal claim. Neither Mao’s dislike of black coffee nor Rinami’s invented craving or tactical rescue intent is established; a literal craving and fond banter remain viable. No stable beverage preference or rendered central cup/handoff is established.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "9b819488fc03109e47d79cdd703bf661a00f38aae69481ae89a13187a9ecdcba",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    },
+    {
+      "guard": "30/B",
+      "part": "adv_csprt-2-0075_02",
+      "source_lock": "1.2 Japanese revision 88",
+      "primary_source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0075_02.txt",
+      "endpoint_convention": "start inclusive, end exclusive",
+      "new_public_physical_guard": false,
+      "previous_public_guard_route": "../04_ARIMURA_MAO/GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json",
+      "recording_source_and_retained_clause_details": {
+        "git_blob": "2f2e7c0a4f7e46775f83747c019711f380f71b6f",
+        "child_sha256": "46b1244e90060fd203f0b6b78c175deef9d8f5f34debbc63d550fd5aecb13c98",
+        "registered_edition": "retained 360p direct Japanese upload",
+        "parent_half_open_seconds": [
+          94.25,
+          193.798
+        ],
+        "script": "adv_csprt-2-0075_02.txt",
+        "parent_sha256": "679650a73d345c9af185b1b58b0ef81ffcd1d170f62db7abe37c2e1283e77581",
+        "audio_parent_half_open_seconds": [
+          94.250975057,
+          193.798975057
+        ],
+        "child_half_open_seconds": [
+          4.25,
+          103.798
+        ],
+        "provider_id": "xyuvoN9GATM",
+        "script_sha256": "f8dd89433df8fed23876ac1acc60f4a8f95be246311ee27d99a86870ba9c27b6",
+        "sealed_clauses": [
+          {
+            "id": "B-Q1",
+            "decision": "SUPPORTED",
+            "bounded_finding": "The chapter opens with a silent, unvoiced printed narration card ('――2年前。', L5) establishing a first-year ('1年生', L9) dance-basics lesson two years earlier.",
+            "review_basis": "Script L5 prints the narration card without a voice cue, and L8 stops the preceding score. The card appears at 95.000 s parent / 5.000 s child (6D1C1218). Three media-first listeners report no voice on the card."
+          },
+          {
+            "id": "B-Q2",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Rinami's admiration of Sena (十王さん) and Tsubame (雨夜さん), her longing to be evaluated, her perception of peer intimidation, and her surprise at Mao volunteering (L32, L65, L74, L84) are strictly non-aloud inward thoughts.",
+            "review_basis": "All four turns carry isInner=true, omit actorId from [voice] (preventing lip-sync), and deploy [paraffin] + black prop vignette (L50, L71, L88); 3/3 blind listeners directly heard reverberant/intimate interior-monologue audio contrasting with dry aloud dialogue. Script L22-L23 and L40/L43 confirm jsna (Sena) and atbm (Tsubame) as the two unison volunteers/dancers."
+          },
+          {
+            "id": "B-Q3",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Mao volunteers aloud (L78 '――はい！'), earns the Dance Trainer's praise for initiative (L92), and boldly predicts showing everyone her performance (L100 'ボクのパフォーマンス、みんなに見せてあげるよ。').",
+            "review_basis": "Verified in L78-L101 and heard as dry, crisp, projecting aloud dialogue by 3/3 listeners (with 01a's preserved nuance distinguishing unforced buoyancy vs possible brave front to break room hesitation)."
+          },
+          {
+            "id": "B-Q4",
+            "decision": "CONTRADICTED",
+            "bounded_finding": "Adverse reading check: Actual singing or an enacted dance/vocal performance by Mao is shown or heard in Window B.",
+            "review_basis": "Zero singing occurs anywhere in [4.250, 103.798); studio music sud_bgm_adv_audition-001 (L19) is purely instrumental and stops at L106 [bgmstop]; Mao has zero dance [actormotion] commands, and her attempt is completely elided by L107-L108 ttn_adv_transition_change_p ('• • •'). Only Sena and Tsubame have brief silent-voiced visual dance-loop poses (L40, L43)."
+          },
+          {
+            "id": "B-Q5",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Outdoors after class, Mao earnestly self-assesses that she failed completely and showed an unsightly side (L115) and wistfully expresses frustration that she could become a cool self if only she grew taller (L132, L138).",
+            "review_basis": "Verified in L115-L141 (sad-c-001_in, no-c-001_in, think-002_in over piano-and-strings sud_bgm_adv_pretty-001) and unanimously heard by 3/3 listeners as straight, vulnerable, dejected earnestness."
+          },
+          {
+            "id": "B-Q6",
+            "decision": "INSUFFICIENT / OPEN",
+            "bounded_finding": "Adverse reading check: Measured or objective physical performance competence failed during Mao's elided studio attempt.",
+            "review_basis": "Because Mao's studio attempt is completely skipped by L107-L108, zero audiovisual record of her physical execution exists. We observe only Mao's harsh self-report (L115) met by Rinami's 'そんなことないよ' (L122); actual measured dance competence remains strictly open."
+          },
+          {
+            "id": "B-Q7",
+            "decision": "SUPPORTED",
+            "bounded_finding": "Rinami directly counters Mao's self-doubt by calling Mao cool in the present (L142 '有村さんは、カッコいいよ。'), invites her to practice together (L159), explains her own goal of catching up to Sena and Tsubame (L165), and Mao warmly accepts (L168 'ああ。喜んで。'), supporting both characters' immediate aims.",
+            "review_basis": "L142–169 establishes the turn owners. Three media-first listeners report Rinami’s emphatic affirmation and determined invitation, Mao’s touched thanks and her warm complete acceptance. The capped audio verifies completion of the L168 turn before the first faint end-card blend at 103.767 s child / 193.767 s parent. L168 remains fully opaque at the preceding checked frame at 103.733 s child / 193.733 s parent."
+          },
+          {
+            "id": "B-Q8",
+            "decision": "INSUFFICIENT / OPEN",
+            "bounded_finding": "Adverse reading check: Window B demonstrates that Mao has permanently accepted herself or establishes a broader multi-year relationship transformation.",
+            "review_basis": "Mao's emotional relief (L150) and warm agreement to train together (L168) establish immediate encouragement and shared practice intent only—not permanent resolution of her height/coolness insecurity nor multi-year trajectory claims beyond the observed scene."
+          },
+          {
+            "id": "B-Q9",
+            "decision": "MIXED / NUANCED",
+            "bounded_finding": "Structural/editorial comedic irony at the L100 boast -> L107-L108 purple '• • •' ellipsis -> L115 heavy sigh cut.",
+            "review_basis": "Script confirms L107-L108 uses the generic character-colored scene-change prefab ttn_adv_transition_change_p (no dedicated comedic [se] tag) and all 3 listeners confirm L115-L138 vocal delivery is straight earnest distress; yet blind listeners legitimately differed on whether the smash-cut juxtaposition itself carries mild anticlimactic irony (03a; candidate in 01b) vs neutral/economical dramatic pacing (01a; alternate in 01b). Disagreement preserved intact."
+          },
+          {
+            "id": "B-Q10",
+            "decision": "OUT_OF_SCOPE",
+            "bounded_finding": "Pre-guard Part 01 L148 ('――さ、練習はじめよっか。' at parent 93.600 s), recognizable prior-chapter dissolve at parent 94.200 s, and the stronger uploader illustration blend checked at parent 193.800 s / child 103.800 s and recognizable later art.",
+            "review_basis": "These samples lie outside [4.250, 103.798) child / [94.250, 193.798) video parent. The faint checked frame at 103.767 s child / 193.767 s parent (BB097C70) is in guard and shows the first uploader overlay over the L168 portrait and caption. It supplies no additional scene, action or speech."
+          }
+        ],
+        "recovery_note": "Exact existing public counterpart route or receiving/principal hashes bind the retained scope. Detailed private transport, raw worker and acquisition records are excluded from this public integration record."
+      },
+      "own_rows": [
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "question": "Q681",
+          "part": "adv_csprt-2-0075_02",
+          "accepted_scope": "The silent two-years-earlier card locates a first-year lesson. Rinami’s heard inward turns express admiration, a wish to be evaluated and her perception of hesitation; Mao volunteers aloud. After an elided attempt Mao calls it a failure and connects her imagined coolness to greater height. Rinami calls Mao cool now, acknowledges her own inability to volunteer, proposes joint practice and names her aim of catching Sena and Tsubame. Mao accepts warmly.",
+          "limits": "The studio attempt is not shown: objective failure, measured competence and concrete mistakes are unknown. Relief and acceptance of a practice invitation do not prove permanent self-acceptance. Rinami’s perception of others’ intimidation is an inner viewpoint, not independent access to every peer’s mind. Address contrast with A does not reconstruct all intervening development. Mild editorial anticlimax remains a candidate alongside economical earnest pacing; a generic transition asset proves no comic intent.",
+          "person_answer_counting": "one per person, priority and part"
+        }
+      ],
+      "receiving_receipt_sha256": "9b819488fc03109e47d79cdd703bf661a00f38aae69481ae89a13187a9ecdcba",
+      "principal_adoption_sha256": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "inspection": "Existing accepted mixed continuous sound with sampled still/discrete-frame evidence; no new playback by this author."
+    }
   ],
   "clause_ids": [
     "M49-Q715-RINAMI-01",
@@ -71,5 +416,15 @@
     "M49-Q715-RINAMI-05",
     "M49-Q715-RINAMI-06"
   ],
-  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open."
+  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open.",
+  "additional_adjudication": "GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05",
+  "index_coverage_note": "Counts describe only the four own-person guards indexed here, not every historical Rinami answer. The three further guards were already filed publicly for a counterpart and add zero new project physical guards.",
+  "public_write_through_increment": {
+    "own_answers": 3,
+    "new_physical_guards": 0
+  },
+  "source_aware_receiving_precision": {
+    "Q644": "Gentle address is supported by native hearing, distinct from Sena’s expression report; taste and private rescue intention remain open.",
+    "Q681": "First faint uploader end-card blend at child103.767 is inside the103.798cap; last fully opaque checked picture103.733. The blend has no diegetic or motion credit."
+  }
 }

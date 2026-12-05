@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `legend-of-the-galactic-heroes` namespac
 
 #### Assessment `legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `legend-of-the-galactic-heroes:yang-wen-li`
 - Scope: continuity `legend-of-the-galactic-heroes-original-novels`
 - Source boundary: Only legend-of-the-galactic-heroes:yang-wen-li@original-novels\#dedicated-character-and-philosophy-monograph, the canonical 03\_YANG\_WENLI\_CHARACTER\_AND\_PHILOSOPHY.md \(v1.0, 2026-08-10\) at basis\_commit, read in full. Its front matter names primary sources M01-M10, G02, G03 and G04 of Tanaka Yoshiki's Japanese prose. Its locators are volume-chapter \(for example M03-C09, G04-C08\), with a few quoted Japanese passages. It defers Yang's full relational treatment to Documents 04 and 06, case-by-case deception ethics to Document 10 and the verified Japanese term index to Document 15. Those documents, the Document 14 evidence ledger and the other LOGH syntheses are not curated on this subject and are not used. Anime, manga and other adaptations are outside the subject. The evaluator performed no primary-source inspection.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `legend-of-the-galactic-heroes` namespac
 - Basis commit: `589435c3ebada7c66aac6b44ed014876d9050423`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b66a81a9c697dd88c3b251905c493848eb1f682566fa0850d6bb36e02ccba37b`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `CROSS_SCENARIO` bounds: chronology The living Yang at one named developmental phase between M01 and M08-C05; posthumous memory excluded.; interlocutor Julian, Frederica, Reinhard, civilian superiors, Schönkopf or the Yang Fleet staff as the monograph summarizes them; the refusal applies equally to any other counterpart.; settings Counterfactual careers, the denied Reinhard meeting, crossovers or materially novel settings; Behavioral or dialogue simulation rather than bounded canon description
   - `ETHICAL_DELIBERATION` condition: Only questions of civil-military legitimacy, seizure or refusal of sovereignty, obedience to civilian authority, and bounded war aims structurally analogous to the coup, inquiry, Vermilion, retirement or republican-remnant decisions.
@@ -46,3 +46,4 @@ Recorded assessments of subjects in the `legend-of-the-galactic-heroes` namespac
   - `vermilion-contested` (evidence-backed limitation): Obedience at Vermilion is morally contested. Calling it simply correct erases casualties and collapse; calling it betrayal erases the civil-supremacy principle.
 - Evidence at basis commit:
   - [`legend-of-the-galactic-heroes:yang-wen-li@original-novels#dedicated-character-and-philosophy-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/589435c3ebada7c66aac6b44ed014876d9050423/series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md)
+- Stale reason: reconstruction\_status.py currentness at main dc7af9d70563cee14c257405cd51de4b65ad7a88 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#769 \(character discovery evidence-gaps enrollments, merged at 0f1d071df50ae7cfb98104ec4d72354efd7a4d20\) added the reviewed evidence items logh-doc04-reinhard-yang-recognition, logh-doc04-yang-household and logh-doc10-vermilion-obedience-adjudication to the discovery row of legend-of-the-galactic-heroes:yang-wen-li@original-novels and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.

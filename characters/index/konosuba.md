@@ -1511,6 +1511,8 @@ Reviewed analysis subjects in the `konosuba` namespace of the [Character Analysi
   - `bounded-source-study`: LIGHT_NOVEL OTHER: MAIN10 and explicitly linked DUST04 engagement/aftermath: downside-sensitive wagers, refusal, concern, gratitude and coercion. This describes bounded monograph analysis, without renewed whole-source or independent-validation credit.; continuity `original-light-novel`
 - Reviewed current evidence:
   - [`bounded-monograph` — Levi: bounded character monograph](../../series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LEVI_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`evidence-index` — Levi: event joins, rule returns and adversarial qualifications](../../series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_LEVI_EVIDENCE_INDEX.md) — **active provisional authority**
+  - [`reconstruction-model` — Levi: LEVI_EXPANDED_V1 provisional reconstruction model](../../series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LEVI_RECONSTRUCTION_MODEL.md) — **active provisional authority**
 
 <a id="lia"></a>
 
@@ -1599,6 +1601,8 @@ Reviewed analysis subjects in the `konosuba` namespace of the [Character Analysi
   - `bounded-source-study`: LIGHT_NOVEL OTHER: Positive DUST02 and later recurring party route, with work, patron incentives, finite help, refusal, errors and harmful cooperation. This describes bounded monograph analysis, without renewed whole-source or independent-validation credit.; continuity `original-light-novel`
 - Reviewed current evidence:
   - [`bounded-monograph` — Lolisa: bounded character monograph](../../series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LOLISA_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`evidence-index` — Lolisa: locator index of owned actions, access limits and rule relevance](../../series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md) — **active provisional authority**
+  - [`reconstruction-model` — Lolisa: LOLISA_EXPANDED_V1 provisional reconstruction model](../../series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LOLISA_RECONSTRUCTION_MODEL.md) — **active provisional authority**
 
 <a id="lucy"></a>
 

@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-16; 2026-12-03 — Manifest 41 scoped support receiving'
+last_updated: "2026-08-16; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 artifact_type: evidence_matrix
 scope: CHARACTER_JUO_SENA_PHASE3_AV
 character: Juo Sena / 十王星南
@@ -130,3 +130,21 @@ SENA-AV-08 names a risk of premature evaluative closure, not an inevitable act. 
 The accepted Q788/Q789 person scopes remain bounded by their separate parts/guards; no discernible sung unison or proven earshot follows. Q516/Q517 and Q793 remain individual receiving questions. A subsequent signed adoption separately received Q798 part 01’s own Sena interview and resolved part 02 as comparative-only Tsubame/Yu, with zero Sena own voice. Retiring the duplicate own-delivery obligation neither rejects whole Q798 nor creates a new M41 answer. At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately.
 
 [Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.
+
+## Further scoped receiving — 2026-12-05
+
+| Scoped row | Transition | Supported consequence | Strongest limit |
+| --- | --- | --- | --- |
+| DEC05-SENA-P0-Q798 | STRENGTHEN | Public interview differentiates challenge, accountability and fan reassurance. | Spoken public propositions only; part02 is Tsubame/Yu comparison. |
+| DEC05-SENA-P0-Q596 | STRENGTHEN | Sena concedes academic defeat, proposes study and objects to a familiar nickname. | No complete ranking or private motive; K01 exit chime OPEN. |
+| DEC05-SENA-P0-Q652 | STRENGTHEN / OPEN | Technical remarks meet Rinami praise, Mao provocation and Tsubame grievance. | Omitted performances, motive and exact fade OPEN; final heard edge partial. |
+| DEC05-SENA-P0-Q516 | REVISE attribution / STRENGTHEN | Earlier childhood question answered; final invitation unanswered then; present loneliness appraisal is Mao’s. | No Sena confession; exact acoustic edges OPEN. |
+| DEC05-SENA-P0-Q517 | STRENGTHEN / OPEN | Assurance to Tsubame, then private fear; later group challenge and conditional inner growth. | B/C one answer; no achieved growth, unique equal or collective Sena voice. |
+| DEC05-SENA-P0-Q793 | STRENGTHEN / OPEN | Immediate non-interference, thanks and remembered example promise. | No producing approval or fulfilled promise; exact D-D8 domain OPEN. |
+| DEC05-SENA-P1-Q750 | STRENGTHEN / OPEN | Agreement and pleasure coexist with refusing to yield. | No award, domination motive, duet or performed song. |
+| DEC05-SENA-P1-Q474 | STRENGTHEN / OPEN | Claimed permission and limits; throat-clear/pivot leaves privilege challenge standing. | Authorization/enforcement unverified; L267 excluded. |
+| DEC05-SENA-P1-Q723 | STRENGTHEN / OPEN | Inquiry turns into patience and self-improvement. | Original motive undisclosed; reported Misuzu sigh; menu pictures excluded. |
+| DEC05-SENA-P1-Q746 | REVISE score / STRENGTHEN | Sena admits difficulty while valuing Misuzu as worth producing. | Present Rinami versus recalled Misuzu; score gap is not mix silence. |
+| DEC05-SENA-P1-Q775 | REVISE edge / STRENGTHEN | Audible gratitude, surprise and teasing retain Sena’s viewpoint. | Late picture impressions rebutted; L154 excluded; private feelings OPEN. |
+
+[Source-aware character findings](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.

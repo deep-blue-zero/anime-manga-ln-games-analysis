@@ -74,8 +74,10 @@ Reviewed analysis subjects in the `attack-on-titan` namespace of the [Character 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `erwin-smith-command-specialist-synthesis`: MANGA VOLUME: Dedicated full-series command specialist synthesis covering Erwin across the Japanese manga in state bands ER0–ER5: living command through the V20–V21 Shiganshina dream-duty crisis, then a posthumous institutional and memorial object through V34, with primary-page reinspection of V20 Chapter 80 and V21 Chapter 84; ordinary-life evidence remains sparse.; continuity `attack-on-titan-manga`
   - `erwin-smith-reviewed-corpus`: MANGA VOLUME: Distributed substantial analysis across the canonical V2 readiness, behavior/decision, Japanese-voice, and relationship ledgers. Inclusion is limited to the nine subjects explicitly classified for broad but boundary-limited prediction; each ledger retains its own temporal constraints.; continuity `attack-on-titan-manga`
 - Reviewed current evidence:
+  - [`aot-08-levi-erwin-hange-command-sacrifice-and-succession` — AOT 08: Levi, Erwin and Hange, command, sacrifice and succession](../../series/attack-on-titan/04%20Specialist%20Synthesis/AOT_08_LEVI_ERWIN_HANGE_COMMAND_SACRIFICE_AND_SUCCESSION.md)
   - [`aot-character-behavior-and-decision-ledger` — AOT CHARACTER BEHAVIOR AND DECISION LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`aot-character-model-readiness-and-coverage-ledger` — AOT CHARACTER MODEL READINESS AND COVERAGE LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_MODEL_READINESS_AND_COVERAGE_LEDGER.md) — **active provisional authority**
   - [`aot-japanese-voice-and-vocabulary-ledger` — AOT JAPANESE VOICE AND VOCABULARY LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_JAPANESE_VOICE_AND_VOCABULARY_LEDGER.md) — **active provisional authority**
@@ -99,8 +101,10 @@ Reviewed analysis subjects in the `attack-on-titan` namespace of the [Character 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `hange-zoe-command-specialist-synthesis`: MANGA VOLUME: Dedicated full-series command specialist synthesis covering Hange's active arc across the Japanese manga V01–V33 in state bands HG0–HG6, with primary-page reinspection of the V33 succession and terminal-sacrifice sequence; the V34 reunion image is treated only as legacy and relational evidence, not a new living state.; continuity `attack-on-titan-manga`
   - `hange-zoe-reviewed-corpus`: MANGA VOLUME: Distributed substantial analysis across the canonical V2 readiness, behavior/decision, Japanese-voice, and relationship ledgers. Inclusion is limited to the nine subjects explicitly classified for broad but boundary-limited prediction; each ledger retains its own temporal constraints.; continuity `attack-on-titan-manga`
 - Reviewed current evidence:
+  - [`aot-08-levi-erwin-hange-command-sacrifice-and-succession` — AOT 08: Levi, Erwin and Hange, command, sacrifice and succession](../../series/attack-on-titan/04%20Specialist%20Synthesis/AOT_08_LEVI_ERWIN_HANGE_COMMAND_SACRIFICE_AND_SUCCESSION.md)
   - [`aot-character-behavior-and-decision-ledger` — AOT CHARACTER BEHAVIOR AND DECISION LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`aot-character-model-readiness-and-coverage-ledger` — AOT CHARACTER MODEL READINESS AND COVERAGE LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_MODEL_READINESS_AND_COVERAGE_LEDGER.md) — **active provisional authority**
   - [`aot-japanese-voice-and-vocabulary-ledger` — AOT JAPANESE VOICE AND VOCABULARY LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_JAPANESE_VOICE_AND_VOCABULARY_LEDGER.md) — **active provisional authority**
@@ -174,9 +178,13 @@ Reviewed analysis subjects in the `attack-on-titan` namespace of the [Character 
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `levi-ackerman-command-specialist-synthesis`: MANGA VOLUME: Dedicated full-series command specialist synthesis covering Levi across the complete Japanese manga V01–V34 in longitudinal state bands LV0–LV7, with primary-page reinspection of the V20, V21, V28, V33 and V34 load-bearing scenes; low-stakes and peaceful later-life behaviour remain explicitly low-confidence.; continuity `attack-on-titan-manga`
+  - `levi-ackerman-prospective-holdout-adjudication`: MANGA VOLUME: Prospective holdout adjudication of the frozen V01–V19 Levi predictions against V20–V34 events: scored entries at V20, V21, V22, V26, V27, V28 and V33; the V34 Zeke kill is explicitly left unscored. Active-provisional ledger.; continuity `attack-on-titan-manga`
   - `levi-ackerman-reviewed-corpus`: MANGA VOLUME: Distributed substantial analysis across the canonical V2 readiness, behavior/decision, Japanese-voice, and relationship ledgers. Inclusion is limited to the nine subjects explicitly classified for broad but boundary-limited prediction; each ledger retains its own temporal constraints.; continuity `attack-on-titan-manga`
 - Reviewed current evidence:
+  - [`aot-08-levi-erwin-hange-command-sacrifice-and-succession` — AOT 08: Levi, Erwin and Hange, command, sacrifice and succession](../../series/attack-on-titan/04%20Specialist%20Synthesis/AOT_08_LEVI_ERWIN_HANGE_COMMAND_SACRIFICE_AND_SUCCESSION.md)
   - [`aot-character-behavior-and-decision-ledger` — AOT CHARACTER BEHAVIOR AND DECISION LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
+  - [`aot-character-model-prospective-adjudication-ledger` — AOT character-model prospective adjudication ledger (V20–V34)](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_MODEL_PROSPECTIVE_ADJUDICATION_LEDGER.md) — **active provisional authority**
   - [`aot-character-model-readiness-and-coverage-ledger` — AOT CHARACTER MODEL READINESS AND COVERAGE LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_CHARACTER_MODEL_READINESS_AND_COVERAGE_LEDGER.md) — **active provisional authority**
   - [`aot-japanese-voice-and-vocabulary-ledger` — AOT JAPANESE VOICE AND VOCABULARY LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_JAPANESE_VOICE_AND_VOCABULARY_LEDGER.md) — **active provisional authority**
   - [`aot-relationship-conditioned-behavior-ledger` — AOT RELATIONSHIP CONDITIONED BEHAVIOR LEDGER](../../series/attack-on-titan/03%20Checkpoints%20and%20Longitudinal%20Ledgers/AOT_RELATIONSHIP_CONDITIONED_BEHAVIOR_LEDGER.md) — **active provisional authority**

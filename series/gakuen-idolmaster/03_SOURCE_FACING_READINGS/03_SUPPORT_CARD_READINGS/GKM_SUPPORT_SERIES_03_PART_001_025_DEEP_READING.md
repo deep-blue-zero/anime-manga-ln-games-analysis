@@ -968,3 +968,11 @@ The most useful downstream rule is therefore:
 A character's probable behavior depends not only on what she values, but on **who is present, what role that person occupies, what kinds of help have become legitimate between them, what debts she believes exist, what institutional route is available, and which other relationship can absorb the burden if this one cannot.**
 
 That is the level at which Phase 5 begins turning literary analysis into a reliable reconstruction model.
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+3-0001 part03 Q706/U03 gives two spoken carriers and separately chosen routes. Temari asks Misuzu to watch and Misuzu makes her own claim to getting to the unnamed destination first. The nap tease permits warmth and a trace of stung pride in Temari’s closing challenge; the opening and final exact release retain edge limits. A future meeting is not a completed reunion. The retained edition is137+251, correcting an older display without altering its frozen bytes.
+
+3-0002 part03 Q707/TT3 assigns the embedded earlier rebuke to Temari herself. Kotone reports injury, a missed shift and a workplace call about a visit. Temari’s embarrassed interruption and passing-by denial admit qualified concern alongside her stated reason. The act remains reported, with no witnessed injury, caller or visit. L74 restoration precedes L73 and L82 stop follows L83 onset; the backing gap contains speech.
+
+3-0012 part03 Q710/U04 preserves the privately framed advice. L101/L111 can use familiar remembered phrasing in immediate anticipation, distinct from current L70/L77/L137/L144 replies. L151/L160 are private decisions to do more and less. No present spoken agreement, actual training or later follow-through is established. [Temari’s exact account](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu’s exact account](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md).

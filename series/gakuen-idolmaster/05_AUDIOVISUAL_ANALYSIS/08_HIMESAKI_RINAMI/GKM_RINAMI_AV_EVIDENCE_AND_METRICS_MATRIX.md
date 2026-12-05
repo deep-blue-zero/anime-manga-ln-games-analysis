@@ -10,7 +10,7 @@ source_boundary: 27 logical audiovisual objects plus Source Lock 1.0 textual con
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving'
+last_updated: "2026-08-22; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 parent_authority: GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md
 title: Himesaki Rinami AV Evidence and Metrics Matrix
 legacy_supersession_notes:
@@ -93,3 +93,13 @@ The new scene adds an instance of receiving admiration relevant to AV-RINAMI-05�
 The separate Q515 command question is already answered within its own guard. Its present-day exclusion, affect alternatives and class-wide limits remain unchanged; it is not counted again here.
 
 [Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.
+
+## Further scoped receiving — 2026-12-05
+
+| Scoped row | Transition | Supported consequence | Strongest limit |
+| --- | --- | --- | --- |
+| DEC05-RINAMI-P0-Q676 | STRENGTHEN / DOWNGRADE | Recipient-specific cool-pause offer and temporary younger-sister play. | No head contact, rendered prop, diagnosis or lasting recovery. |
+| DEC05-RINAMI-P0-Q644 | STRENGTHEN / OPEN | Gentle drink-swap proposal and Mao’s quieter thanks. | Voice hearing distinct from expression report; taste, tactical motive and handoff OPEN. |
+| DEC05-RINAMI-P0-Q681 | STRENGTHEN / REVISE edge | Earlier-lesson inward admiration, joint-practice proposal and warm acceptance. | Attempt omitted; no objective failure/gain; first in-cap end-card blend non-diegetic. |
+
+[Source-aware character findings](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
