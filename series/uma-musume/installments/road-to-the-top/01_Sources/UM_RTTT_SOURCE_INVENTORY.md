@@ -5,20 +5,20 @@ artifact_type: source_inventory
 series: uma-musume
 installment: road-to-the-top
 generation: V1
-version: "1.1"
+version: "2.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "Blu-ray theatrical film is sole intended narrative corpus; technical provenance only; no admitted narrative observations"
+source_boundary: "Blu-ray theatrical film UM-RTTT-2024-FILM-BD-W01 admitted as sole primary narrative corpus ([0, 5948485) ms); cross-model reconciled and blind-verified"
 created: 2026-11-22
 last_updated: 2026-12-04
 ---
 
 # Source inventory and provenance
 
-The owner-designated Blu-ray theatrical witness `UM-RTTT-2024-FILM-BD-W01` is the **sole intended primary narrative corpus**, represented by one source unit, `RTTT_FILM_BD`. Its present file, SHA-256, streams and complete packet-clock extent were independently verified on 2026-12-04. Narrative admission and perceptual verification remain separate from these technical facts. See the [machine manifest](UM_RTTT_SOURCE_MANIFEST.json), [production references](UM_RTTT_PRODUCTION_METADATA.md), [AV workflow](UM_RTTT_AV_WORKFLOW.md), [film run plan](../05_Run_State/UM_RTTT_FILM_RUN_PLAN.md), [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md), and [current state](../../../CURRENT_STATE_AND_CORPUS_MAP.md).
+The owner-designated Blu-ray theatrical witness `UM-RTTT-2024-FILM-BD-W01` is the **sole admitted primary narrative corpus**, represented by one source unit, `RTTT_FILM_BD`. Its file bytes (`4,834,160,408` bytes), SHA-256 (`6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f`), streams (`video=0`, `audio=1`, `subtitle=2`), lossless FLAC derivative (`movie.complete-audio.flac`, `1,033,997,166` bytes, SHA-256 `1b7f2c48426b24e5ce352202b9179b07ff9604ab0e970b556ea99640b8c73b57`, decoded native stereo 48 kHz 24-bit PCM SHA-256 `7febfb989f9016b5541785140ae1a56ce4e857a3c33e4c275b45bc8639ccc699`), original PGS bitmap derivative (`movie.ja.original.sup`, `187,009,920` bytes, SHA-256 `d609105bff6530a7c580911f240e52f3e5445a5cc44234f4f2748bb947a04630`), and complete packet-clock extent `[0, 5948485)` ms were re-verified on 2026-12-04 and admitted through cross-model reconciliation ([Cross-Model Reconciliation Record](../05_Run_State/UM_RTTT_CROSS_MODEL_RECONCILIATION_RECORD.md)). Official distributor master byte equivalence remains unverified. See the [machine manifest](UM_RTTT_SOURCE_MANIFEST.json), [production references](UM_RTTT_PRODUCTION_METADATA.md), [AV workflow](UM_RTTT_AV_WORKFLOW.md), [film run plan](../05_Run_State/UM_RTTT_FILM_RUN_PLAN.md), [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md), and [current state](../../../CURRENT_STATE_AND_CORPUS_MAP.md).
 
 The eight 2023 episodic witness records below preserve the 2026-11-22 bootstrap: two candidate sets covering E01–E04, four content-confirmed W01 identities and their full-decode results, and eight bounded-decode results. **Their current availability is unconfirmed; none is admitted or required for film completion.** Historical successful checks do not assert that those files remain locally available. Comparative edition analysis is outside the authorized operation.
 
@@ -43,7 +43,7 @@ Operational evidence veto: this inventory is production/technical metadata, not 
 | Searchable Japanese text | `movie.ja.hybrid.ass`, SHA-256 `5cb961851bae15e6b95b81f958e19fa8e7cc5300247e630663dfb3e2d2e798ef`; `movie.ja.hybrid.srt`, SHA-256 `d31faf40f738bd00cb7bc1b5e1d0e2f7cd878c1947bc475003210d123f7bec88`; both hashes independently checked |
 | Text authority and reliability | 1,664 coalesced film-PGS captions are reported by existing technical audit. Hybrid text is machine-derived, with earlier episodic text among its reconstruction aids; it is not an independently authenticated film transcript. Verify consequential wording against the film PGS bitmap and/or adequate Japanese listening; do not admit episodic narrative evidence through a reconstruction aid |
 | Synchronization | Three dispersed original PGS/source-overlay anchors and sample-exact native audio clip maps verified in the [activation receipt](../05_Run_State/UM_RTTT_FILM_READINESS_ACTIVATION.md). PGS recorded-coordinate residual is 0 ms at those anchors; Japanese ASR corroborates wording within enclosing windows. Spoken onset, perceptual AV latency and universal subtitle accuracy remain unmeasured |
-| Actual perception | No film audio listening, continuous-AV perception or substantive narrative reading was performed by this technical verification. Bounded production-identity stills were viewed. Source tags and audio decoding do not establish intelligibility, spoken wording or performance |
+| Actual perception & admission | **ADMITTED_RECONCILED (2026-12-04):** Full-film `[0, 5948485)` ms cross-model reconciliation completed over both frozen pre-reconciliation packages (`07_Pre_Reconciliation/codex/` and `gemini/`), adjudicated via verified `CONTINUOUS_AV` (`1.0 fps` + stereo audio), zero-shift `4–24 fps` native 1080p strips, native Stream 2 PGS bitmap checks, full-film 24-bit lossless FLAC DSP, and 5 audited 10-bit BT.709->16-bit sRGB colorimetry frames (see [Cross-Model Reconciliation Record](../05_Run_State/UM_RTTT_CROSS_MODEL_RECONCILIATION_RECORD.md)) |
 
 The PGS packet tail is 5,939,183 ms; subtitle silence before the media tail is not missing film footage. Video packet durations are millisecond-quantized, so the 5,948,483 ms packet extent and the video tag `01:39:08.484` do not justify sample-exact AV ordering. Use original PTS and suitable measurements for fine timing. A source-aware reading must inspect the opening, ending and complete intervening content before claiming substantive film coverage or editorial completeness.
 
@@ -113,17 +113,19 @@ FFmpeg and FFprobe 8.1.1 were executed. The existing AV Evidence Toolkit 1.6.0a3
 
 The default Python lacks faster-whisper. A pre-existing dedicated local runtime successfully resolved/imported faster-whisper 1.2.1, ctranslate2 4.9.0 and av 16.1.0; its cached large-v3 model file exists. No RTTT ASR inference, quality validation, model installation, upload or hosted expenditure occurred. Existing title-specific ASR scripts contain hardcoded neighboring-title paths and are references, not safe RTTT launch commands.
 
-## Current film admission actions
+## Historical Phase A admission actions (resolved by 2026-12-04 canonical reconciliation)
 
-| Requirement | Actual state | Concrete resolution |
+*(The table below preserves the Phase A readiness baseline recorded before cross-model reconciliation; the accompanying [machine manifest](UM_RTTT_SOURCE_MANIFEST.json) likewise retains its v1.1 Phase A baseline snapshot. All AV perception, Japanese listening, and canonical film-admission gates below were subsequently resolved on 2026-12-04 via verified `CONTINUOUS_AV`, blind high-fps native 1080p/PGS inspection, 24-bit FLAC DSP, and 16-bit colorimetry as recorded above and in [UM_RTTT_CROSS_MODEL_RECONCILIATION_RECORD.md](../05_Run_State/UM_RTTT_CROSS_MODEL_RECONCILIATION_RECORD.md).)*
+
+| Requirement | Historical Phase A baseline | Concrete resolution / reconciled state |
 |---|---|---|
-| Film identity and edition | Owner/supplier-designated Blu-ray theatrical witness; exact official master unverified | Preserve the disclosed film binding and production-identity receipt; flag discovered content deficiencies |
-| Technical availability | Current film file, hash, streams and packet extents verified | Rehash if file identity may have changed; preserve video 0/audio 1/PGS 2 mapping |
-| Exact distributor master and editorial completeness | No official-master comparison | Disclose the limitation; do not claim byte authentication or frame-complete edition correspondence |
-| Japanese dialogue reliability | Original PGS glyph/source route verified at selected anchors with bounded Japanese ASR corroboration; no direct analyst listening | Verify consequential wording against actual PGS/audio intervals; retain uncertainty and derivative provenance |
-| Subtitle/AV clock alignment | Dispersed native PGS/source-frame anchors and exact audio sample maps verified; speech latency unmeasured | Use the activation receipt's actual precision; do not infer ±0.5 s perceptual sync or full-film semantic coverage |
-| Codex Phase A AV route | Continuous AV UNAVAILABLE; native audio music/delivery transport EXPERIMENTAL/UNQUALIFIED | Prefer verified synchronized AV; qualify any audio-only route independently and queue unsupported motion or image–music claims |
-| Run authorization and sequential lock | Film operation authorized; architecture integration and actual execution prerequisites still govern | Follow the [readiness audit](../05_Run_State/UM_RTTT_READINESS_AUDIT.md), [film plan](../05_Run_State/UM_RTTT_FILM_RUN_PLAN.md) and [independent-team contract](../00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) |
+| Film identity and edition | Owner/supplier-designated Blu-ray theatrical witness; exact official master unverified | Preserved disclosed film binding and production-identity receipt; official-master byte equivalence remains unverified |
+| Technical availability | Current film file, hash, streams and packet extents verified | Re-verified 2026-12-04; preserved video 0/audio 1/PGS 2 mapping (`[0, 5948485)` ms) |
+| Exact distributor master and editorial completeness | No official-master comparison | Limitation preserved permanently; no official-master byte claim made |
+| Japanese dialogue reliability | Phase A baseline: original PGS glyph/source route verified at selected anchors with bounded ASR corroboration; no Phase A analyst listening | **Resolved 2026-12-04:** Direct Japanese audio listening + native Stream 2 PGS verification executed across all contested cues (`OBS0014`, `032`, `056`, `068`, `076`, `083`) |
+| Subtitle/AV clock alignment | Phase A baseline: dispersed native PGS/source-frame anchors and exact audio sample maps verified; speech latency unmeasured | **Resolved 2026-12-04:** Zero-shift `-copyts` `4–24 fps` native 1080p strips and `20 ms` FLAC RMS checks adjudicated all load-bearing sync windows |
+| Codex Phase A AV route | Historical Codex Phase A baseline: continuous AV UNAVAILABLE; native audio music/delivery transport EXPERIMENTAL/UNQUALIFIED | **Resolved 2026-12-04:** Reconciled across Gemini's synchronized continuous AV and fresh blind Phase II `CONTINUOUS_AV` + FLAC DSP verification |
+| Run authorization and sequential lock | Phase A baseline: film operation authorized; architecture integration and actual execution prerequisites governed | **Resolved 2026-12-04:** Both independent packages integrated on `main` (`95fd31ad`, `e308fc75`) and canonically reconciled (`committed_high_water_mark: RTTT_FILM_BD`) |
 
 The original episodic release is not a film-completion prerequisite. No comparative edition analysis or replacement acquisition is authorized by this source revision. A complete transcript or full-film upload is not an automatic gate; route each claim through evidence the analyst can actually inspect.
 
