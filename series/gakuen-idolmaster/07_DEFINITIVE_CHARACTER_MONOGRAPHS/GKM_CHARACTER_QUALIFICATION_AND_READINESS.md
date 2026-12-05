@@ -299,3 +299,24 @@ All ten P0 and six P1 China questions have accepted bounded answers. The episode
 ## Juo Sena and Himesaki Rinami, bounded support receiving — 2026-12-03
 
 Manifest 49 files three distinct physical guards and four own-person P0 answers. Sena receives Q622, Q680 and Q715. Rinami receives a separate Q715 on the shared corridor guard. The public subtotal moves from 139 guards and 166 answers to 142 guards and 170 answers. Local receiving already includes all four answers at 158 guards and 203 answers. Sena’s and Rinami’s individual Gate E decisions remain open. Six numbered monographs and thirty-one person-level portraits retain their dated public status. Source Lock remains 1.2 revision 88. Sena’s local receiving has nineteen P0 and five P1 answers, with Q711 and Q738 still matched pending. Rinami’s local receiving has nine P0 and two P1 answers. P0 Q763, Q769, Q736 and Q797 and P1 Q629, Q631, Q633 and Q745 remain matched pending. The formal local strict pending snapshot is twenty-one P0 and thirteen P1 person-parts. Gates F and G keep their existing open status. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded receiving and remaining readiness — 2026-12-05
+
+This tranche publicly files sixteen already locally accepted Temari person-part answers and three Misuzu answers, with ten first-filed physical guards and eight guard reuses. The public checkpoint becomes152guards/189answers after142/170. Local receiving remains158/203. Six Temari answers use the eight already public guards; Q487 has three of those guards and one answer. Misuzu’s U01/U03/U04 answers share physical identities with Temari. No local answer, source-applicability retirement, individual gate or numbered portrait is newly granted by this write-through.
+
+| Individual | Newly filed own-person answers | Own-person requests remaining | Decision retained |
+| --- | --- | --- | --- |
+| Tsukimura Temari | P0 Q762/Q764/Q706/Q710/Q621/Q485/Q487/Q619/Q535/Q564/Q593/Q617/Q648/Q707; P1 Q486/Q496. | P0 Q677/Q739/Q740/Q794; P1 Q747. | Individual GateE OPEN. |
+| Hataya Misuzu | P0 Q762/Q706/Q710. | P0 Q595/Q650/Q795; P1 Q575/Q803. | Individual GateE OPEN. |
+
+The [Temari guarded owner](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [Misuzu guarded owner](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) preserve every accepted native clause, OPEN/challenged limit, source role and half-open cap through their exact recording indexes. Misuzu Q764 and the separate Q573 remain source-inapplicable, zero-answer retirements; Q577/CX1 is already public. No aggregate answered P0 row settles all clauses inside it. Technically prepared unreceived windows do not decide an own-person request.
+
+The already accepted full private models remain private and have no second rewrite here. Neither character receives a final numbered monograph through this tranche. The seven pending individual GateE obligations, GatesF/G and six numbered/31person-level portrait checkpoint retain their separate scope. Japanese Source Lock1.2 revision88 remains the source boundary; this receiving adds no new media inspection or narrative admission.
+
+## Further Sena/Rinami receiving — 2026-12-05
+
+The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
+
+Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474, Q723, Q746 and Q775. Rinami receives P0 Q676, Q644 and Q681. Six new physical guards are 39/A,B,C and 44/A,B,C. Nine other own-person answers use previously filed physical guards. Q517 uses B/C jointly for one person-part answer. Local receiving remains 158 guards/203 answers. Individual Gate E for Sena/Rinami and Gates F/G stay open. These are public routes for already accepted answers, with no new qualification or portrait publication. Earlier pending labels retain their historical checkpoints. Current unmatched/unreceived requests keep their separate dispositions. [Sena index](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json) · [Rinami index](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json).
+
+Remaining numbered-dispatch requests are Sena P0 Q711/Q738 and Rinami P0 Q763/Q769/Q736/Q797 plus P1 Q629/Q631/Q633/Q745. These are own-person review obligations; matched source files alone do not answer them. Other optional or edition-specific questions retain their separate status.

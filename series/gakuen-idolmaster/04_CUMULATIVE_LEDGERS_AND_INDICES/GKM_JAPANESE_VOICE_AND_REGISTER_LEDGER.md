@@ -818,3 +818,28 @@ Temari’s plain `絶対違うから` at L352 answers Saki’s conjecture. At L5
 ## Address and speech roles in Manifest 49 — 2026-12-03
 
 Sena’s festival L108 is a question. Kotone’s voiced L41 aside has no inward flag, and L96 is the explicit public address to Sena. L117 and L138 separately deny and refuse. In the SR park, Temari’s L24 is marked inward even though L25 omits an actor ID, while the same character addresses Sena at L42 and L165. Sena’s L180 makes a request. In the corridor, Sena addresses Rinami by bare given name at L133 after praising Kotone at L36 and musing about a dorm at L77. Rinami asks about work and conditionally offers a search together at L113 to Kotone. Her different L140 turn answers Sena. Typography, voice assignment and received prosody give separate warrants. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+| Exact speech function | Local evidence | Consequence |
+| --- | --- | --- |
+| Q762 polite spoken self-talk | Misuzu’s pretext is audible; Temari adopts it, then nostalgia and a conditional meal follow. | A convention changes what can be said without resolving the quarrel. |
+| Q764 thanks through Kotone | Temari L142 trails; Kotone L156 names the cook, Temari L165 recognizes the connection. | Kotone’s report and Temari’s addressed request supply no Misuzu delivery. |
+| Q706 shared spoken phrase | Two assigned and heard voices closely join on `夢の場所で`. | Spoken shared aspiration, no sung phrase or measured onset lag. |
+| Q710 inner/represented/current address | L36/L42 private; L70/L77 and L137/L144 present; L101/L111 framed insert; L151/L160 private resolve. | Remembered phrasing and anticipation may coexist without present mutual hearing. |
+| Q621 label versus reply | Denial at L66, challenge at L91, common-sense account at L110, thanks at L127 and reply at L136. | Politeness answers gratitude, not the rejected label. |
+| Q619 `なるほど` | Brief practical acknowledgment before objection to eating together. | Avoid an absolute no-assent formulation that erases the arithmetic acknowledgment. |
+| TT1/TT2/TT3 role and order | L44 precedes L38; TT2 L72 has ten ellipsis glyphs and L76 a nonlexical cue; TT3 L59/L66 belong to Temari herself. | File order, represented dialogue and punctuation require exact role/cue checks; TT2 L166 `はむ` is voice, not verified bite effect. |
+| Event registers | Q486 addressed praise has interrupted uptake; Q487 fear is private and H05 collective speech spoken; Q496 later self-account is outward. | Preserve audience and attribution at each turn. |
+
+[Complete source/guard dispositions](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu’s received registers](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md). Written command time, heard onset and decoded sample time remain different properties.
+
+## Sena and Rinami received scopes — 2026-12-05
+
+The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
+
+Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474, Q723, Q746 and Q775. Rinami receives P0 Q676, Q644 and Q681. Six new physical guards are 39/A,B,C and 44/A,B,C. Nine other own-person answers use previously filed physical guards. Q517 uses B/C jointly for one person-part answer. Local receiving remains 158 guards/203 answers. Individual Gate E for Sena/Rinami and Gates F/G stay open.
+
+Sena’s interview remains public speech; Q516 distinguishes the answered childhood question from the unanswered final corridor invitation, and Mao’s later appraisal from Sena’s voice. Q517 distinguishes direct assurance to Tsubame, private fear after departure, later group challenge and conditional inner growth. Q652 preserves the separate praise/provocation/grievance receptions. Q474 claims permission without independent verification, and its pivot leaves the privilege challenge standing. Q723 leaves Misuzu’s original motive undisclosed; Q746 preserves frustration and commitment, with Misuzu recalled and Rinami present; Q775 preserves spoken gratitude and viewpoint-limited teasing. Rinami’s Q644 drink offer leaves taste and tactical rescue open; Q676’s temporary care leaves physical contact and recovery unproved; Q681’s practice invitation follows an omitted attempt in an explicitly earlier lesson. No inferred private motive, completed producing result, master comparison or continuous motion is added.
+
+[Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.

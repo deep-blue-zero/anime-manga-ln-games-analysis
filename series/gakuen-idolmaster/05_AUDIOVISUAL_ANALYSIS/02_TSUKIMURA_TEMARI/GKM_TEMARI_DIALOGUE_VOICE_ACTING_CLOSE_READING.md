@@ -10,6 +10,7 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 correction: REVISE of the Dear 035–037 address attribution in §0, §6.1 and §8 from the A1 text (the Producer initiates the given name); no audiovisual observation or metric changes."
 status: "canonical Phase-3 specialist AV reading"
 evidence_boundary: "four complete affection-story compilations, fourteen isolated Dear Idol episodes, seven complete song commus, exact Japanese dialogue sources, rendered expression/staging, and conservative scene-level audio proxies"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # TSUKIMURA TEMARI — DIALOGUE AND VOICE-ACTING CLOSE READING
@@ -368,3 +369,11 @@ Her development consists in gaining control over the transitions:
 The final specialist formulation is:
 
 > **Temari’s voice acting makes authored combustion audible as state-switching. The mature achievement is not permanent composure. It is the ability to move among professional compression, anger, need, trust, play, and public declaration while increasingly choosing what each transition means.**
+
+## Received scene-specific registers — 2026-12-05
+
+The accepted delivery comparisons distinguish quiet nostalgia and conditional invitation (Q762), mediated thanks after recognition (Q764), projected rivalry with a qualified acoustic close (Q706), and present-room replies versus private or represented address (Q710). The careful distinction between an actual courteous reply and a rejected relationship label in Q621 prevents warmth becoming general assent. Q619’s brief practical acknowledgment remains audible even though Temari objects to dining together.
+
+The three TT guards preserve Temari’s competing stances. Complaint becomes defense of an absent unnamed friend; pleasure in a bun remains private beside a public calorie objection; and an embedded earlier rebuke gives way to an embarrassed present denial around Kotone’s report. No private motive is settled by the performance. Q593 adds initiative and mediated turn-taking without affection or exercise credit. TA/TB add peer confidence and admitted envy with the original precision and intent clauses open. H01–H06 retain the distinction between player-only fear or delight and speech a peer receives; only H04 supplies the brief sung example. Authored stop/start commands are not measured acoustic edges, and pictures sampled about once per second establish points rather than continuous action.
+
+[Full guarded adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and clause identities](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E remains open.

@@ -10,7 +10,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-05 — guarded event/support write-through"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # Hataya Misuzu — audiovisual analysis
@@ -62,3 +63,7 @@ The accepted [Shuka portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_MURAS
 ## Misuzu’s council meal proposal response — 2026-12-03
 
 **STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Accepted support and event scope — 2026-12-05
+
+Read the [current guarded adjudication](GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) with the [exact recording and retained clause index](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). Three Misuzu own-person answers distinguish tea and the self-talk pretext, chosen competitive pace and privately anticipated concern. Q764 remains reported-only and source-inapplicable for a Misuzu own answer; the separate Q573 retirement and already public Q577 are preserved. P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open. Individual Gate E and Gates F/G remain open. The superseded request packet and historical rebuild/completion/checksum records retain their exact boundaries.

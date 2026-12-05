@@ -11,6 +11,7 @@ revised: '2026-11-25 — Carbon write-through'
 revision_note: "Source-to-analysis audit 2026-11-15 corrections: REVISE of the Dear 035–037 address attribution in §6 and REVISE (qualification) of the self-love evidence in §10; no new AV observation."
 status: "canonical revision layer; original textual core remains preserved"
 revises: "GKM_CORE_02_TSUKIMURA_TEMARI.md"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # TSUKIMURA TEMARI — AV REVISION ADDENDUM
@@ -328,3 +329,9 @@ Temari thanks Misuzu for the blanket and tea offer, admits embarrassment and lat
 ## Five guarded SyngUp support scenes
 
 The recordings preserve Temari’s outward invitation and competitive answer, the inward statements explicit in the source, her changed delivery over thunder, and her voice as represented inside Misuzu’s dream. Person scopes are Q766/A, Q788/B, Q789/C, Q713/D and Q714/E. [Guarded SyngUp adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Accepted event/support write-through — 2026-12-05
+
+Sixteen Temari own-person answers enter dated body additions in §§7, 9, 11 and 12 and the Phase-4/5 pointer index. STRENGTHEN the local delivery findings; REVISE the Q619 zero-acknowledgment implication, Q764 participant attribution and Q762 score-absence account; REJECT inferred friendship-label assent in Q621 and present-room mutual advice in Q710. Preserve the earlier Q489 answer and all clause-specific OPEN states.
+
+The [substantive guarded adjudication](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [exact source, recording, receipt and clause index](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) own the evidence. The parent cores now place the consequences in their existing analytical sections. Superseded request registers, Phase 3 completion/accounting records, original matrices and seals retain their bytes. This receiving adds no fresh author hearing, continuous-motion review, local answer credit or gate decision. Individual Gate E and corpus Gates F/G remain open.

@@ -704,3 +704,55 @@ The shared parent already carries the part 02 fan encounter and the two separate
 | 49/C | [adv_csprt-3-0024_03](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0024_03.txt) · Juo Sena Q715, Himesaki Rinami Q715 | [CgvRGd7_-N4](https://www.youtube.com/watch?v=CgvRGd7_-N4), Japanese 134+140 | child [6.300, 92.648) s. Parent video [1923/10, 34831/125) s, audio [8480453/44100, 61442219/220500) s |
 
 All intervals are half-open. C is one physical guard with two own rows. B’s selected SR Japanese edition ends before the art dissolve and stays separate from the SSR Q768 arcade. [Exact object hashes and clause dispositions](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json) · [Received support interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+The eighteen guard identities below support nineteen separately received own-person answers, with ten new public physical filings and eight public reuses. U01/U03/U04 each support Temari and Misuzu; H03–H05 jointly support one Temari Q487 person-part. Every interval is half-open. The character indexes give provider/format, pinned script object and bytes, audio-specific parent bounds where distinct, the full unchanged native/receiver clause register. The nominal H02 [984,1097) bound is superseded by [984,1096.700), M29 B’s child 82.579 upper by 82.566, and TT2’s nominal parent chapter division90.000 by the adopted90.180. Q706’s retained format is137+251. Provider language and a wrapper tag are separate metadata.
+
+| Guard / source | Parent video [s) | Child [s) | Original / child SHA-256 | Physical filing |
+| --- | --- | --- | --- | --- |
+| 36/U01 / Resource/adv_csprt-3-0058_03.txt | [189.5, 272.25] | [5.767, 88.517] | `fdb2529e73ea25f29ba6541abd16d18a6b94f0dc6ad42ce4c5a2a62d7128d7db` / `f18ddeb1ea5ba9802d69f6e02dce9261f586850c18344ee628e2bff87f42b247` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 36/U02 / Resource/adv_csprt-3-0065_03.txt | [237.25, 317.5] | [9.217, 89.467] | `87a3f9e33be8054112ca400c8530bc21322c38e8785ed7e2fe1a0914aeb85468` / `80a17ce07063ab40cc8987734f07f364fa6537aa35a5d63d21ddea1f6554af41` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 36/U03 / Resource/adv_csprt-3-0001_03.txt | [187, 269.4] | [7.0, 89.4] | `a8532479bbb12210b2c219924d49d7bd9143b9885880ceb982d96edfe2c851fc` / `c11c673c5e70397e849a500be569aa3573a5899821c0824f45e51981f4a0f73d` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 36/U04 / Resource/adv_csprt-3-0012_03.txt | [202.25, 277.9] | [8.383, 84.033] | `df46243957e63519089c1c0bdcbba57dd6b7981ffa707ba77c1bec1b07f3d115` / `dd5222d572a373b0641c0300159058d317ef618d3b769daf5ea85cbce54114dd` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 37/C / Resource/adv_csprt-2-0021_01.txt | [0.15, 54.6] | [0.184, 54.632] | `830b03b0ac91ac9b11c4cfaeace0fe9fc5ce35c8b5e7c30c8b8ded93c14d6dce` / `adc0a76e79f46c138d3cfb8a08ae0ede0239c6cad58c45a62312cc0b90948609` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 26/H01 / Resource/adv_event_007_main-03.txt | [686.0, 826.94] | [4.9500000000000455, 145.8900000000001] | `9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9` / `ea0f2c1698a73bbe4fba25d759f0f9f754188edf19bda7410e95a36712f8abdb` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 26/H02 / Resource/adv_event_007_main-04.txt | [984.0, 1096.7] | [6.41700000000003, 119.117] | `9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9` / `51259df13c7ead48c9be42e9c064c5f8feef1df7a2df5092f0390494d43aa81b` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 26/H03 / Resource/adv_event_007_main-05.txt | [1097.5, 1143.0] | [4.416999999999916, 49.916999999999916] | `9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9` / `0cf2f1ec83a95bad9215d0bf8ebbe4579f606092faf355232a307289b3cc10ab` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 26/H04 / Resource/adv_event_007_main-05.txt | [1178.0, 1347.0] | [7.25, 176.25] | `9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9` / `abfd4ada1d564f4f1230ed9fb4b74819c0999ce0eb2ae13089f3b92aa191f4f2` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 26/H05 / Resource/adv_event_007_main-05.txt | [1352.0, 1422.6] | [5.916999999999916, 76.51699999999983] | `9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9` / `1250d26db8289ca235acaa4c18c9f9bd521d3b8a3fcc265db1236549b0af4460` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 26/H06 / Resource/adv_event_011_main-03.txt | [604.0, 723.0] | [5.085000000000036, 124.08500000000004] | `cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0` / `63323792d0e0517607ae13cea23b9aeb830653a1525a6480e1177238b36b1fa5` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 28/K02 / Resource/adv_csprt-2-0015_02.txt | [66.2, 141.4] | [4.633, 79.833] | `9519edc0170e293dcdf2751f067e1f4dcf8907e6fb75a960e2f78a8300a8392c` / `5a2d731c3c618596eda2260c4ca38a873e7195451fbebef30f523bcabd84a51e` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 38/TA / Resource/adv_event_019_main-02.txt | [165.121, 253.429] | [5.654, 93.962] | `11ea7d7afa8eb9f27e86f03830bdc6c29915edfeb23a1c889ca5377af085d36c` / `8ff67613a21ad77259fbe4721f87badaed8d1f31f7a08da29eab9d78448fa416` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 38/TB / Resource/adv_event_026_main-01.txt | [131.834, 216.501] | [4.318, 88.985] | `575defd7ca22162d4eb030fed50dede56290142ac40b9418d5bd40eb48fb2f7d` / `5e5e5e02a8f5a1756c26c71ee14b1f6b9e89eddfef367e391f31e269e9f1e03a` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 29/SAKI_FOUR/B / Resource/adv_csprt-1-0001_02.txt | [83.401, 160.566] | [5.401, 82.566] | `95a2170e0aa033fc15486bb00f8345acc641fa5ced526041ed4a17f3e9b6cdf9` / `be22b597453f25edad01ff5d478a539649af5b21dd5b28058aabd8fb1c344a0f` | ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD |
+| 47/TT1 / Resource/adv_csprt-2-0001_01.txt | [9.5, 74.15] | [9.5, 74.15] | `0fddcfe20b05f32fabf1e2ec498f28c6d361251dffcc53cac4fc55e6f29d15b0` / `a6a7ba1eb47f140a0323a4a37bf3269a15aad0ee8e152bb7aff3d89e20052ace` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 47/TT2 / Resource/adv_csprt-2-0037_01.txt | [23.0, 90.18] | [6.5, 73.68] | `3a3d85c752a2634b3ee070c911e1e5701d7b4e5b68de6d91262c960f43312f15` / `331b1d775679b77cc887e128a2bebd39d2f6de750b6b56301028aadd2e58564d` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+| 47/TT3 / Resource/adv_csprt-3-0002_03.txt | [206.0, 291.04] | [7.967, 93.007] | `f76af86682933d63df716202c0f050430164a5a387258b8c58fa1eb93e909865` / `676214a81f059aa2f9d26fa2a09a31479613013e3b9e64dcfa69e1352ce2ee32` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
+
+[Temari complete recording index](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) · [Misuzu own and comparative roles](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). Exact cap checks do not establish continuous movement or isolated acoustic measures. The TT3 signed panel-hash correction preserves the original defective displays and all native clause states.
+
+## Sena and Rinami received scopes — 2026-12-05
+
+The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
+
+Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474, Q723, Q746 and Q775. Rinami receives P0 Q676, Q644 and Q681. Six new physical guards are 39/A,B,C and 44/A,B,C. Nine other own-person answers use previously filed physical guards. Q517 uses B/C jointly for one person-part answer. Local receiving remains 158 guards/203 answers. Individual Gate E for Sena/Rinami and Gates F/G stay open.
+
+| Person / request | Source part | Guard(s) | Public physical increment |
+| --- | --- | --- | --- |
+| Himesaki Rinami P0 Q676 | `adv_csprt-2-0058_01` | 28/K04 | 0 |
+| Himesaki Rinami P0 Q644 | `adv_csprt-2-0027_01` | 30/A | 0 |
+| Himesaki Rinami P0 Q681 | `adv_csprt-2-0075_02` | 30/B | 0 |
+| Juo Sena P0 Q798 | `adv_csprt-3-0104_01` | 25/A | 0 |
+| Juo Sena P0 Q596 | `adv_csprt-1-0012_02` | 28/K01 | 0 |
+| Juo Sena P0 Q652 | `adv_csprt-2-0049_01` | 28/K03 | 0 |
+| Juo Sena P0 Q516 | `adv_event_013_main-04` | 39/A | 1 |
+| Juo Sena P0 Q517 | `adv_event_013_main-05` | 39/B, 39/C | 2 |
+| Juo Sena P0 Q793 | `adv_csprt-3-0089_03` | 29/D | 0 |
+| Juo Sena P1 Q750 | `adv_csprt-3-0046_02` | 34/B | 0 |
+| Juo Sena P1 Q474 | `adv_event_005_main-01` | 31/R05 | 0 |
+| Juo Sena P1 Q723 | `adv_csprt-3-0011_02` | 44/A | 1 |
+| Juo Sena P1 Q746 | `adv_csprt-3-0032_01` | 44/B | 1 |
+| Juo Sena P1 Q775 | `adv_csprt-3-0056_01` | 44/C | 1 |
+
+[Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.

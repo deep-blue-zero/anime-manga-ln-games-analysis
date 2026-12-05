@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving'
+last_updated: "2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 correction (REVISE): SN-R18 now cites the cross-route and SL1.1 defeat evidence instead of reading as evidence-absent, keeping integration and AV delivery open"
@@ -101,3 +101,11 @@ At the park Sena gives Temari a formal welcome and tells her she need not eat to
 When Kotone thanks Sena for her concern about the retest, Sena says she could do nothing for her and congratulates her. Rinami’s report that the shared dorm brought her and Kotone close prompts Sena to consider a move aloud. Kotone reads Sena’s face as serious. Sena later addresses Rinami by bare given name after Kotone’s praise. Her theatrical accusation and the comic backing support mock indignation, while the quieter dorm remark leaves room for sincere investment. No move, independently verified prior help or betrayal is established.
 
 Three exact guards carry Sena’s own P0 Q622, Q680 and Q715. Contextual Kotone and Temari speech creates no own answer here. [Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Public, peer and producer voices in further received scenes — 2026-12-05
+
+The interview Q798 part 01 differentiates Sena’s relish for challengers, representative responsibility and renewed assurance to fans within one public address. Q596 makes her concession to Tsubame’s academic authority audible alongside her resistance to a childhood nickname. In Q652 the technical explanation has three distinct receptions: Rinami’s praise reading, Mao’s provocation reading and Tsubame’s immediate grievance. Keep Sena’s motive open across them. [Received scenes](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05).
+
+Q516’s poised but vulnerable corridor speech is recalled, followed by Mao’s present appraisal. The earlier childhood-idol question was answered; the final invitation was not answered then. Q517 first addresses Tsubame, then shifts after her departure to player-heard fear. The later shrine challenge and inward conditional hope are separate turns. Q793’s thanks and reminder of Saki’s promise and Q750’s agreement-without-yielding compare competitive intimacy with local restraint. Q474’s throat-clear is a pivot that leaves the privilege challenge unrebutted.
+
+Q723 combines direct inquiry with a choice to stop pressing for now; patience and saving face remain alternatives. Q746 keeps frustration and professional commitment in the same address to Rinami, with recalled Misuzu distinct from the room. The disputed score gap was resolved through capped hearing, rather than inferred from the cue alone. Q775 supplies gratitude, startled yelp/stammer and teasing, with exact PTS rebuttals of the historical late-picture reads. None supplies speaker-isolated acoustics, a uniquely intended private feeling or a sung-performance result. [Exact guards and retained dispositions](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json).

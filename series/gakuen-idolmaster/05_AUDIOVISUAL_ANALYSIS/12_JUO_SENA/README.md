@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # Juo Sena — audiovisual analysis
@@ -56,3 +56,7 @@ The supplementary [Shuka portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_
 ## Manifest 41 recorded support scope — 2026-12-03
 
 Q765 distinguishes Sena’s unsettled appraisal, being moved by Hiro’s singing, her judgment of Hiro as appealing, tentative support and a developmental standard. The reported earlier live is not inspected here. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.
+
+## Further own-person receiving — 2026-12-05
+
+The [current character reconciliation](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) now carries eleven Sena own-person answers previously received locally. Q798 part01, Q596, Q652, Q516, Q517, Q793, Q750, Q474, Q723, Q746 and Q775 retain distinct addresses and knowledge states. Q517 uses two guards for one answer; Q798 part02 is comparison-only. [Exact source and recording index](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). The earlier dated request states and release manifests retain their original scope. Individual Gate E remains open.
