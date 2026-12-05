@@ -5,7 +5,7 @@ artifact_type: source_manifest
 scope: Intended TV episode inventory and future verified source identity
 generation: V2
 status: canonical
-source_boundary: "Verified technical inventory of Japanese TV WebRip E01–E12; MAEBASHI-E01 inspected and accepted within MAEBASHI-V2-IND-AV-01 (draft_noncurrent)"
+source_boundary: "Verified technical inventory of Japanese TV WebRip E01–E12; MAEBASHI-E01–E06 inspected and accepted within MAEBASHI-V2-IND-AV-01 (draft_noncurrent)"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -15,7 +15,7 @@ do_not_use_as_current_authority: false
 
 ## Present source state
 
-**Source lock: VERIFIED_TECHNICAL_INVENTORY (E01–E12 WebRip 1080p HEVC-10bit + Japanese AAC + JP-only ASS derivative + partial screenshot derivatives verified on 2026-12-05). Verified continuous-video source objects: 12 (`MAEBASHI-E01-RAW-WEBRIP` through `MAEBASHI-E12-RAW-WEBRIP`). V2 inspected episodes: 1/12 (`MAEBASHI-E01` accepted within `MAEBASHI-V2-IND-AV-01`, `draft_noncurrent`).**
+**Source lock: VERIFIED_TECHNICAL_INVENTORY (E01–E12 WebRip 1080p HEVC-10bit + Japanese AAC + JP-only ASS derivative + partial screenshot derivatives verified on 2026-12-05). Verified continuous-video source objects: 12 (`MAEBASHI-E01-RAW-WEBRIP` through `MAEBASHI-E12-RAW-WEBRIP`). V2 inspected episodes: 6/12 (`MAEBASHI-E01`–`MAEBASHI-E06` accepted within `MAEBASHI-V2-IND-AV-01`, `draft_noncurrent`).**
 
 The twelve source MKVs sit inside the local primary-source pipeline under the directory labeled `BD Raws/`, but filenames and stream metadata identify them as **WebRip 1080p HEVC-10bit AAC ASSx2** (`Nekomoe kissaten&LoliHouse`), not Blu-ray rips (recorded as `MAEBASHI-SRC-ANOM-0001`). Every episode carries uniform stream topology: HEVC 10-bit 1920x1080 video at `24000/1001` fps (`start_time = 0.000s`), Japanese AAC 44.1 kHz 2-channel stereo audio (`0:a:0`, `language=jpn`), and two embedded bilingual ASS subtitle tracks (`JPSC` stream #2 and `JPTC` stream #3). The pre-existing `analysis_artifacts/` directories extract frames from JP-hardsubbed MKVs and contain no embedded audio (`has_audio = false`), so they are classified as `partial_episode_derivative` rather than complete `episode_bundle` objects (`MAEBASHI-SRC-ANOM-0002`). For V2 continuous-AV inspection, clean un-hardsubbed 1280x720 H.264/AAC MP4 segments (4m10s windows with 10s overlap, preview intervals quarantined prior to prospective freeze) and complete 44.1 kHz stereo PCM WAV audio are derived deterministically per episode directly from each verified raw WebRip MKV, with exact clock formula `source_time_sec = source_start_sec + clip_time_sec` and `0.000s` clock offset against the raw MKV and JP-only ASS layer (E06 hardsub duration differs by `0.001s`, `MAEBASHI-SRC-ANOM-0004`).
 
@@ -28,11 +28,11 @@ Each unit has a verified primary WebRip continuous-AV source object, JP-only ASS
 | Unit ID | Intended unit | Continuous AV | Japanese text/alignment | V2 inspection |
 |---|---|---|---|---|
 | MAEBASHI-E01 | TV Episode 1 | VERIFIED (`MAEBASHI-E01-RAW-WEBRIP`, 1421.010s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E01-JP-ASS`, 520 lines, 0.000s offset; preview starts 1414.950s) | ACCEPTED_WITHIN_IND_RUN (2026-12-05; `00:00:00`–`00:23:34.950`, preview quarantined) |
-| MAEBASHI-E02 | TV Episode 2 | VERIFIED (`MAEBASHI-E02-RAW-WEBRIP`, 1420.963s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E02-JP-ASS`, 539 lines, 0.000s offset) | NOT_STARTED |
-| MAEBASHI-E03 | TV Episode 3 | VERIFIED (`MAEBASHI-E03-RAW-WEBRIP`, 1421.010s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E03-JP-ASS`, 441 lines, 0.000s offset) | NOT_STARTED |
-| MAEBASHI-E04 | TV Episode 4 | VERIFIED (`MAEBASHI-E04-RAW-WEBRIP`, 1421.010s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E04-JP-ASS`, 543 lines, 0.000s offset) | NOT_STARTED |
-| MAEBASHI-E05 | TV Episode 5 | VERIFIED (`MAEBASHI-E05-RAW-WEBRIP`, 1421.056s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E05-JP-ASS`, 669 lines, 0.000s offset) | NOT_STARTED |
-| MAEBASHI-E06 | TV Episode 6 | VERIFIED (`MAEBASHI-E06-RAW-WEBRIP`, 1421.103s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E06-JP-ASS`, 796 lines, 0.001s hardsub delta) | NOT_STARTED |
+| MAEBASHI-E02 | TV Episode 2 | VERIFIED (`MAEBASHI-E02-RAW-WEBRIP`, 1420.963s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E02-JP-ASS`, 539 lines, 0.000s offset; preview starts 1414.910s) | ACCEPTED_WITHIN_IND_RUN (2026-12-05; `00:00:00`–`00:23:34.910`, preview quarantined) |
+| MAEBASHI-E03 | TV Episode 3 | VERIFIED (`MAEBASHI-E03-RAW-WEBRIP`, 1421.010s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E03-JP-ASS`, 441 lines, 0.000s offset; preview starts 1414.950s) | ACCEPTED_WITHIN_IND_RUN (2026-12-05; `00:00:00`–`00:23:34.950`, preview quarantined) |
+| MAEBASHI-E04 | TV Episode 4 | VERIFIED (`MAEBASHI-E04-RAW-WEBRIP`, 1421.010s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E04-JP-ASS`, 543 lines, 0.000s offset; preview starts 1414.950s) | ACCEPTED_WITHIN_IND_RUN (2026-12-05; `00:00:00`–`00:23:34.950`, preview quarantined) |
+| MAEBASHI-E05 | TV Episode 5 | VERIFIED (`MAEBASHI-E05-RAW-WEBRIP`, 1421.056s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E05-JP-ASS`, 669 lines, 0.000s offset; preview starts 1414.990s) | ACCEPTED_WITHIN_IND_RUN (2026-12-05; `00:00:00`–`00:23:34.990`, preview quarantined) |
+| MAEBASHI-E06 | TV Episode 6 | VERIFIED (`MAEBASHI-E06-RAW-WEBRIP`, 1421.103s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E06-JP-ASS`, 796 lines, 0.001s hardsub delta; preview starts 1415.030s) | ACCEPTED_WITHIN_IND_RUN (2026-12-05; `00:00:00`–`00:23:35.030`, preview quarantined) |
 | MAEBASHI-E07 | TV Episode 7 | VERIFIED (`MAEBASHI-E07-RAW-WEBRIP`, 1421.056s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E07-JP-ASS`, 451 lines, 0.000s offset) | NOT_STARTED |
 | MAEBASHI-E08 | TV Episode 8 | VERIFIED (`MAEBASHI-E08-RAW-WEBRIP`, 1421.056s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E08-JP-ASS`, 467 lines, 0.000s offset) | NOT_STARTED |
 | MAEBASHI-E09 | TV Episode 9 | VERIFIED (`MAEBASHI-E09-RAW-WEBRIP`, 1421.103s) | VERIFIED_FANSUB_DERIVATIVE (`MAEBASHI-E09-JP-ASS`, 502 lines, 0.000s offset) | NOT_STARTED |
