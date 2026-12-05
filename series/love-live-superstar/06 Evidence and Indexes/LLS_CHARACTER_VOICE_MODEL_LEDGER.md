@@ -1104,29 +1104,40 @@ S1E11 should test whether Keke's bare `すみれ` becomes ordinary, whether Sumi
 
 ## S1E11 voice updates
 
+**Witness boundary:** exact Japanese written variants, visible actors and attributed listening retain distinct authority. Current GPT hearing is unestablished; no numeric pitch, physiological or imitation-ready template is certified. Grouped quotations can select separate events, not one uninterrupted turn. See the [S1E11 source-specific audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E11_GPT_AUDIT_RECONCILIATION_V2_4.md) for route, source variants, accepted bounded observations and retained dissent.
+
+**Singing and ED configuration:** the shared four-phrase nonlexical event around657.5–671.5s develops from an initially unison line into simultaneous, rhythmically aligned harmonic parts with a held, major-sounding final chord. This supports homophonic multipart harmony, not an exact four-part count, chord spelling or character-to-part assignment. In the early ED, five distinguishable solo timbres around1335.6–1369.8s are provisionally identified through disclosed prior voice familiarity as Kanon, Keke, Chisato, Sumire and Ren; these names are qualified auditory identifications, not voiceprints or deductions from the portraits. Around1370.2–1377.4s combined/unison singing continues across rapid individual pictures and through the bounded1384s end, superseding the clean-solo-handoff account for this passage. Exact combined headcount and subgroup-to-all-five boundary remain uncertain. The clipped excerpt does not newly establish the preceding call's owner, first instrumental entry, whole ED or series-first occurrence.
+
 ### Shibuya Kanon
 
 #### Context-triggered sparse block mode
 
-- At the elementary-school auditorium, speech becomes sparse after the singing request: long response latency -> `ごめん　ちょっと待って` -> relational names/`みんな…`.
-- This is not generalized stammering; it appears around the action she cannot initiate.
-- **Model rule:** in a loaded recurrence context, Kanon may become verbally economical and relationally orienting rather than produce a long anxiety explanation.
+- **Context / motivation:** 澁谷かのん receives a welcome invitation to her old school and later hesitates at its meaningful auditorium. She wants to respond and perform; a protective social presentation is a plausible reading, not a proved private thought.
+- **Realization:** polite `いえ　とてもすてきなお話だと思います` at the principal's office contrasts with the later economical `ここは… / ごめん　ちょっと待って` and relational calls. The accepted AV account describes an attempted beginning and exposed breathing, not generalized stammering.
+- **Model rule:** in this loaded action context she can become verbally sparse and orient toward trusted people rather than deliver a fluent anxiety explanation.
+- **Boundary:** the10.01s source request/reply difference is subtitle arithmetic, not audible silence/response latency. All peers are already present before the attempt; later success does not prove an exclusive handholding mechanism.
+- **Ordinary contrast / confidence:** familiar sibling exchange, practical response to Ren and later audience invitation supply other registers. High for words/local contrast; medium for generalization.
 
 #### Direct fear-admission mode
 
-- `怖い / 何でだろう　怖いよ` is unusually unmitigated compared with earlier hedging/minimization modes.
-- The line does not immediately become `大丈夫`; the episode leaves extended no-dialogue space before the conceptual revision.
+- **Speaker/layer correction:** `怖い / 何でだろう　怖いよ` (C329–330) belongs to the represented child Kanon on the accepted attributed voice route, not an unqualified adult-private mode. The retained heading must not be used to teach these lines as current Kanon's delivery template.
+- **Current response:** current Kanon voices C331–334: `そう　怖かったんだ　あの時も / それでも私は… / 大丈夫 / 大好きなんでしょ　歌`. The current lower/offscreen voice is specifically distinguished from the child close-up at C332; a visible face alone does not identify a heard owner.
+- **Realization / limit:** the accepted report contrasts a vulnerable child voice with the present gentle response. External speech versus inner resonance remains open. No fixed F0, exact pause length, diagnostic throat description or total score absence follows. Strong thinning/exposure can coexist with a reported residual sustained tone.
+- **Confidence:** high for root-accepted attributed allocation; performance mode remains bounded, with the historical competing C332 child association preserved in the audit rather than erased.
 
 #### `大丈夫` — REVISE BY STATE
 
-- Earlier evidence established that Kanon's `大丈夫` may be defensive self-management/social closure while she remains unresolved.
-- S1E11 supplies a different mode: after explicitly recognizing `怖かったんだ　あの時も`, `大丈夫` functions as fear-inclusive self-authorization.
-- **Do not infer meaning from the word alone.** Check whether fear has been denied, merely suppressed, or already acknowledged.
+- Earlier evidence records defensive self-management/social-closure possibilities without making the word inherently evasive.
+- Here current Kanon first recognizes `怖かったんだ　あの時も`, then reassures the younger figure with `大丈夫`. A fear-inclusive permission-to-proceed reading is well supported; the child has voiced the immediately preceding `怖い`.
+- **Model rule:** interpret the utterance from speaker, addressee, phase and acknowledged fear. Do not infer honesty, denial, fearlessness or complete recovery from the token alone.
+- **Limit:** neither conscious repression nor a therapeutic cure is established. High confidence in the contextual distinction; future durability OPEN.
 
 #### Autobiographical integration language
 
-- `そう　怖かったんだ　あの時も` uses temporal `も` to connect past and present fear rather than oppose them.
-- `大好きなんでしょ　歌` returns the decision to preference/desire rather than competence certainty.
+- `そう` and `んだ` mark recognition, while `あの時も` brings the earlier fear into continuity rather than opposing a fearless past to a failed present.
+- Current `それでも私は…` is incomplete and must not be silently expanded into a new source-exact line. `大好きなんでしょ　歌` asks toward a valued preference, not a guarantee of technical perfection.
+- These are addressed to a represented younger self with affectionate contact. The scene can be read as self-encouragement; exact outer/inner realization remains open.
+- Kanon's earlier `誰かを支えたり　力になるためには` gives a positive relational purpose to doing this task herself. No general assertion that she needs nobody is present.
 
 #### Recovered childhood encouragement mode
 
@@ -1136,69 +1147,90 @@ Attested remembered forms include:
 - `私も一緒にやるから頑張ろう`
 - `歌は怖くない　楽しいものだよ`
 
-These are evidence for younger Kanon's energetic supportive register, but S1E11 itself shows that the confident language did **not** mean absence of private fear.
+These show energetic encouragement toward child Chisato and the choir peers. The later child fear complicates, rather than invalidates, the encouraging social action. `歌は怖くない` need not be a conscious lie to herself. Current Chisato's separate C111/112 `かのんちゃん / 歌始まってる` calls Kanon back to present rooftop practice; it is not a child choir peer's failure cue.
 
 ### Arashi Chisato
 
 #### Diagnostic challenge mode
 
-- `それって本当に歌えることになるのかな / ずっと 今みたいな不安は消えないんじゃないかな` is an unusually explicit capability-standard challenge.
-- Chisato first validates the positive alternative (`私もそう思ってた`) before naming the problem she sees.
+- **Context / motivation:** 嵐千砂都 initially worries about the invitation/history, then later interprets the shared recovery alongside the new solo-part task. Her inference belongs to this sequence and this personally important friend.
+- `それって本当に歌えることになるのかな / ずっと　今みたいな不安は消えないんじゃないかな` makes an explicit capability/anxiety challenge while retaining question/conjecture force.
+- `私もそう思ってた` acknowledges having shared Keke's positive view of companion-enabled singing. It is not a new unqualified present assertion that dependence is beautiful followed by a narrator-certified diagnosis.
+- **Contrast:** ordinary coaching counts and `すみれちゃん　速すぎ / 恋ちゃんはためすぎ` are differentiated practical instruction. They establish craft and conversational direction. In the attributed bounded account around676–687s, counts/corrections/claps stop at はい around683s while bright instrumental music continues under the collapse/sighs through the supplied end. No separate vocal playback or definite in-world music source is established, and one-fps sampling does not certify subsecond beat/gesture synchronization.
+- **Boundary / confidence:** retain the reported quieter deliberation and awkward request as local delivery contrasts; no universal “remove support when afraid” voice rule or physiology. High for text/sequence; medium for transfer.
 
 #### High-seriousness full-name declaration
 
-- `私は　嵐千砂都は信じてる / 澁谷かのんを` fully names self and object.
-- Treat as an exceptional commitment/seriousness form, not default address syntax.
+- `私は　嵐千砂都は信じてる / 澁谷かのんを` names self and deferred object exceptionally, in the peer conversation.
+- Treat as an invested commitment, with escalating world/galaxy rhetoric and explicit borrowing of Sumire's idiom, not default address, a public institutional oath or objective superiority.
+- The later phone recipient must not be presumed to know this earlier private story/declaration. High confidence in words and local seriousness; inferred motives remain qualified.
 
 #### Anti-isolation correction
 
-- When Kanon says she must accomplish the task alone, Chisato answers `それに一人じゃない` before describing the younger Kanon as still present.
-- Model implication: Chisato's independence rhetoric is bounded; she can demand autonomous execution without endorsing total relational severance.
+- After Kanon's thanks and purpose-linked `一人でやり遂げなきゃいけない`, Chisato adds `それに一人じゃない` and invokes the earlier Kanon who wanted to reach the world.
+- **Pragmatic limit:** `それに` is additive. The inherited heading denotes the boundary on an isolation reading, not a literal refutation of an assertion that all help is wrong.
+- Independent execution can coexist with mediated support and continued care. This familiar appeal is not a generic treatment script or proof that Chisato's remembered child was explicitly fearless.
 
 ### Tang Keke
 
 #### Bare `すみれ` — STRENGTHEN / NORMALIZE
 
-- `同意するのは気に入りませんが　すみれの言うとおりデス` re-attests bare `すみれ` outside a climax.
-- This supports default availability of bare-name address in the current Keke->Sumire relation unless a context calls for another form.
+- 唐可可 says `同意するのは気に入りませんが　すみれの言うとおりデス` in ordinary practical disagreement.
+- This is **third-person reference**, not vocative address. It supports local availability of Sumire's bare name after the accepted E10 marked exchange, without establishing first-ever use, a future default direct-address pattern or complete trust.
+- The retained heading authorizes normalization only of that bounded reference evidence; it does not license inventing vocatives in every simulated context.
 
 #### Rough intimacy remains available
 
-- `グソクムシ` returns later in the same episode.
-- **Model rule:** bare-name closeness does not delete Keke's insulting/comic conflict vocabulary with Sumire.
+- `グソクムシ` returns in classroom teasing and rear-door friction alongside agreement and group care.
+- **Model rule:** recognition and affectionate interpretations do not delete combative/comic vocabulary or establish that every barb is harmless.
+- The source-exact `グソクムシを言うな` remains the written witness for Sumire's reply. The reported `って`/zero-particle alternatives are masked by overlapping speech; grammar alone cannot decide the heard particle or silently correct the source.
 
 #### Ethical objection mode
 
-- `やっぱりひどいデス / かわいそうデス　こんなの` is direct moral/empathic objection to Chisato's test.
-- Keke's speech can oppose a strategy even when she accepts the underlying concern about Kanon's future performance capacity.
+- **Positive premise:** Keke recalls `確か「歌える　一人じゃないから」と` (C223) and says `仲間がいるから歌えるって　すてきなことだと思いますけど` (C230). These owners are accepted from specific local AV observations; politeness or pictured proximity was not the proof.
+- `やっぱりひどいデス / かわいそうデス　こんなの` directly contests the arranged solo. Ren separately voices C265 `おさななじみなのでしょう`; it is not Keke's next line.
+- `24時間態勢で待っておりますので`, ornate `やんごとなき事情`, the leaked `ですよね` agreement and food reassurance give distinct availability, awkward acting and tactful modes. Participation in the plan does not mean retraction of every objection.
+- **Written/phonetic boundary:** preserve `頑張ったですし`, later standard polite `し` forms and food-shaped `味はおいしいですじょ`. The accepted local mouth-full comic realization is not a stable accent defect; the small contrast does not establish a stress/L2-control law. Katakana endings are written evidence, not measurements of pitch accent.
+- **Confidence:** high for exact variants/accepted owners and local functions; medium for broader transfer.
 
 ### Heanna Sumire
 
 #### Recognition-secure public bravado
 
-- After direct praise, `誰だと思ってるの` is theatrical self-authorization in a context where positive recognition is real rather than merely fantasized.
-- Do not classify every such line as compensation for failure.
+- 平安名すみれ responds to actual praise with `と…　当然でしょ / 誰だと思ってるの`. A small hesitation, theatrical confidence and credible recognition coexist.
+- Do not classify every bravado line as compensation for failure or infer permanent security from this one response.
+- Results-wait agitation and later Keke friction are counterexamples to a universally composed protector register. High confidence locally.
 
 #### Task-differentiating concession
 
-- `違う課題なら　やってあげてもよかったんだけど` preserves competitive self-positioning while conceding that `独唱` belongs to Kanon's domain.
-- This is a useful form for simulation: Sumire can yield without linguistically presenting herself as lesser in general.
+- `違う課題なら　やってあげてもよかったんだけど` preserves self-positioning while yielding the current singing task.
+- Sumire can concede useful specialization without declaring herself generally inferior. The wording does not prove she lacks desire for visible work.
+- Her practical `ラブライブ！で歌っていくことなんてできないんじゃない` concern and `千砂都の言うことは確かに理想だけど` reservation retain different functions. Local assent to Kanon's task fit is not automatic approval of Chisato's method.
+- **Confidence:** high for local wording; longitudinal status sensitivity OPEN.
 
 ### Hazuki Ren
 
 #### Comic catastrophic role-shame mode
 
-- `失格です　停学です　退学です / わたくしの人生終わりました` uses formal lexical self-condemnation in escalating sequence.
-- Strongly state-conditioned/comic; do not blend into her serious school-survival register.
+- 葉月恋's `失格です　停学です　退学です / わたくしの人生終わりました` escalates formal self-condemnation, followed by `わたくし葉月恋　生徒会長ともあろう者が` and apology.
+- The visible advertisement and her curiosity report establish the context; they do not establish the destination, actual offence or discipline. The summons is unrelated.
+- Keep the reported comic panic distinct from the older serious school-survival duty register and from her practical peer analysis. No clinical breathing/laryngeal diagnosis or numeric template is justified.
 
 #### Formal collaborative analysis persists
 
-- `異論を唱える人はいませんよ / かのんさんで決まりですね` gives decisive task judgment without reverting to gatekeeping or surname-distance.
-- `かのんさん` remains stable.
+- Ren appraises `純粋な歌唱力が試されますね`, proposes the visit, supplies a rehearsal rationale and says C198 `かのんさんで決まりですね`. C197 `異論を唱える人はいませんよ` belongs to Keke and must not be joined into one Ren quotation.
+- `厳しいのですね` and `おさななじみなのでしょう` (C265) give Ren a distinct ethical-questioning use of her polite register.
+- `わたくし` and `かのんさん` coexist with group greetings and participation; formality need not mark psychological distance, gatekeeping or a heard owner's identity.
+- **Confidence:** high for accepted local contributions; no global “most calm” trait or unqualified future register prediction.
+
+### 澁谷ありあ
+
+- In the familiar family exchange, `熱かった　うるさかった　うざかった` and the sports-caster parody are followed by `でも　嫌じゃなかったよ`. Kanon's `って　そこまで言う` and the attributed shared laughter preserve reciprocal informality.
+- Keep teasing and affection together. This is Aria's remembered experience of encouragement, not a universal verdict on Kanon or proof of memory loss. No assumed habitual pitch or intent to deliver a therapeutic intervention follows.
 
 ## English-comparison caution after S1E11
 
-The bundled paired English derivative is not reliable for this episode because the generator filtered `Style=Default` while principal spoken dialogue is `Style=newDefault`. English comparison for S1E11 must come from the full embedded ASS/reconstructed speech lane and must never create Japanese voice evidence.
+The historical audit reports that the bundled paired English derivative filtered `Style=Default` while principal spoken dialogue used `Style=newDefault`, making that derivative unreliable for complete episode comparison. This is retained as attributed reconstruction/cleanup history, not a newly repeated English-media inspection. Any English comparison must use the full embedded ASS/reconstructed speech witness with its own provenance and must never create Japanese voice evidence; grouped examples must not turn separate speakers into one turn.
 
 ## Next step
 
