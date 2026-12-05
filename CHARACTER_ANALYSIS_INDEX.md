@@ -35,6 +35,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`love-live-superstar`](characters/index/love-live-superstar.md) | 11 |
 | [`lycoris-recoil`](characters/index/lycoris-recoil.md) | 21 |
 | [`maebashi-witches`](characters/index/maebashi-witches.md) | 7 |
+| [`makeine`](characters/index/makeine.md) | 20 |
 | [`mass-effect`](characters/index/mass-effect.md) | 2 |
 | [`medalist`](characters/index/medalist.md) | 2 |
 | [`monogatari-series`](characters/index/monogatari-series.md) | 5 |
@@ -61,6 +62,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
+| [`uma-musume`](characters/index/uma-musume.md) | 4 |
 | [`watayuri`](characters/index/watayuri.md) | 7 |
 | [`wuthering-waves`](characters/index/wuthering-waves.md) | 18 |
 | [`yuru-camp`](characters/index/yuru-camp.md) | 5 |
@@ -71,6 +73,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | --- | --- | --- | --- |
 | [A-Hu](characters/index/to-be-hero-x.md#a-hu) | To Be Hero X animated series | `to-be-hero-x:a-hu@animated-series` | — |
 | [Abe](characters/index/lycoris-recoil.md#abe) | Lycoris Recoil television anime | `lycoris-recoil:abe@television-anime` | — |
+| [Admire Vega](characters/index/uma-musume.md#admire-vega) | Road to the Top Blu-ray theatrical film | `uma-musume:admire-vega@road-to-the-top-film` | アドマイヤベガ; アヤベ |
 | [Aemeath](characters/index/wuthering-waves.md#aemeath) | Wuthering Waves game | `wuthering-waves:aemeath@game` | — |
 | [Aigis](characters/index/konosuba.md#aigis) | Original light-novel continuity, scoped current monograph | `konosuba:aigis@original-light-novel` | アイギス |
 | [Airi](characters/index/shiboyugi.md#airi) | Japanese light-novel continuity | `shiboyugi:airi@light-novel` | 一瀬藍里; 藍里; Hitose Airi |
@@ -90,6 +93,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [All Might](characters/index/my-hero-academia.md#all-might) | My Hero Academia manga | `my-hero-academia:all-might@manga` | — |
 | [Aloerina](characters/index/konosuba.md#aloerina) | Original light-novel continuity, scoped current monograph | `konosuba:aloerina@original-light-novel` | アロエリーナ |
 | [Amajiki Tamaki](characters/index/my-hero-academia.md#amajiki-tamaki) | My Hero Academia manga | `my-hero-academia:amajiki-tamaki@manga` | — |
+| [Amanatsu Konami](characters/index/makeine.md#amanatsu-konami) | Makeine light novel | `makeine:amanatsu-konami@light-novel` | 甘夏 古奈美 |
 | [Amaryllis](characters/index/konosuba.md#amaryllis) | Original light-novel continuity, scoped cohort monograph | `konosuba:amaryllis@original-light-novel` | — |
 | [Amaya Tsubame](characters/index/the-idolmaster.md#amaya-tsubame) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core` | 雨夜燕 |
 | [Ami Shirakawa](characters/index/shuukura.md#ami-shirakawa) | Original Japanese light-novel continuity and author supplements | `shuukura:ami-shirakawa@original-light-novel` | 白川亜美; Shirakawa Ami |
@@ -112,6 +116,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Arona](characters/index/blue-archive.md#arona) | Blue Archive game | `blue-archive:arona@game` | — |
 | [Aru](characters/index/blue-archive.md#aru) | Blue Archive game | `blue-archive:aru@game` | — |
 | [Arue](characters/index/konosuba.md#arue) | Original light-novel continuity, scoped current monograph | `konosuba:arue@original-light-novel` | あるえ |
+| [Asagumo Chihaya](characters/index/makeine.md#asagumo-chihaya) | Makeine light novel | `makeine:asagumo-chihaya@light-novel` | 朝雲 千早 |
 | [Ashigaru](characters/index/tomozaki.md#ashigaru) | Bottom-Tier Character Tomozaki light novel | `tomozaki:ashigaru@light-novel` | 足軽 |
 | [Assassin (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-assassin) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-assassin@original-light-novel` | — |
 | [Asui Tsuyu](characters/index/my-hero-academia.md#asui-tsuyu) | My Hero Academia manga | `my-hero-academia:asui-tsuyu@manga` | — |
@@ -123,6 +128,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Awa Subaru](characters/index/girls-band-cry.md#awa-subaru) | Girls Band Cry television anime | `girls-band-cry:awa-subaru@television-anime` | — |
 | [Ayame](characters/index/blue-archive.md#ayame) | Blue Archive game | `blue-archive:ayame@game` | — |
 | [Ayane](characters/index/blue-archive.md#ayane) | Blue Archive game | `blue-archive:ayane@game` | — |
+| [Ayano Mitsuki](characters/index/makeine.md#ayano-mitsuki) | Makeine light novel | `makeine:ayano-mitsuki@light-novel` | 綾野 光希 |
 | [Ayanokōji Kiyotaka](characters/index/classroom-of-the-elite.md#ayanokoji-kiyotaka) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2` | — |
 | [Azu](characters/index/maebashi-witches.md#azu) | Maebashi Witches anime | `maebashi-witches:azu@anime` | — |
 | [Azusa](characters/index/blue-archive.md#azusa) | Blue Archive game | `blue-archive:azusa@game` | — |
@@ -131,6 +137,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Baltimore](characters/index/azur-lane.md#baltimore) | Azur Lane mobile game | `azur-lane:baltimore@mobile-game` | — |
 | [Bang](characters/index/one-punch-man.md#bang) | One Punch Man manga | `one-punch-man:bang@manga` | — |
 | [Barton](characters/index/konosuba.md#barton) | Original light-novel continuity, scoped current monograph | `konosuba:barton@original-light-novel` | バートン |
+| [Basori Tiara](characters/index/makeine.md#basori-tiara) | Makeine light novel | `makeine:basori-tiara@light-novel` | 馬剃 天愛星 |
 | [Beatrice](characters/index/blue-archive.md#beatrice) | Blue Archive game | `blue-archive:beatrice@game` | — |
 | [Beatrice](characters/index/re-zero.md#beatrice) | Re:Zero main light novel | `re-zero:beatrice@light-novel` | — |
 | [Beldia](characters/index/konosuba.md#beldia) | Original light-novel continuity, scoped current monograph | `konosuba:beldia@original-light-novel` | ベルディア |
@@ -217,7 +224,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Frederica Rosenfort](characters/index/86-eighty-six.md#frederica-rosenfort) | 86 - Eighty-Six original light novels | `86-eighty-six:frederica-rosenfort@original-light-novels` | フレデリカ・ローゼンフォルト |
 | [Frieda](characters/index/ascendance-of-a-bookworm.md#frieda) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:frieda@light-novel` | — |
 | [Froger](characters/index/konosuba.md#froger) | Edited TRPG replay continuity, bounded character study | `konosuba:froger@trpg-edited-replay` | フロガー |
-| [Fujita Kotone](characters/index/the-idolmaster.md#fujita-kotone) | Gakuen Idolmaster mobile-game audiovisual baseline | `the-idolmaster:fujita-kotone@mobile-game-audiovisual-baseline` | — |
+| [Fujita Kotone](characters/index/the-idolmaster.md#fujita-kotone) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph and audiovisual analysis | `the-idolmaster:fujita-kotone@mobile-game-audiovisual-baseline` | 藤田ことね |
 | [Fujiwara](characters/index/ntr-netsuzou-trap.md#fujiwara) | Japanese manga mainline | `ntr-netsuzou-trap:fujiwara@manga` | — |
 | [Fukuga Ikuo](characters/index/fx-fighter-kurumi-chan.md#fukuga-ikuo) | Japanese manga | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | 福賀郁夫; Fukuga Ikuo |
 | [Fukuga Kozue](characters/index/fx-fighter-kurumi-chan.md#fukuga-kozue) | Japanese manga | `fx-fighter-kurumi-chan:fukuga-kozue@manga` | 福賀梢; Fukuga Kozue |
@@ -239,6 +246,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Go Gunhee](characters/index/solo-leveling.md#go-gunhee) | Solo Leveling original Korean novel | `solo-leveling:go-gunhee@original-korean-novel` | — |
 | [Goeidō](characters/index/watayuri.md#goeido) | Japanese manga continuity | `watayuri:goeido@manga` | 五影堂; 葉子 |
 | [Gokō Ruri](characters/index/oreimo.md#goko-ruri) | Oreimo original light novels | `oreimo:goko-ruri@original-light-novels` | Kuroneko |
+| [Gondou Asami](characters/index/makeine.md#gondou-asami) | Makeine light novel | `makeine:gondou-asami@light-novel` | 権藤 アサミ |
 | [Goran](characters/index/konosuba.md#goran) | Edited TRPG replay continuity, bounded character study | `konosuba:goran@trpg-edited-replay` | ウォーリー; ゴラン |
 | [Grace](characters/index/sayonara-lara.md#grace) | Television anime continuity | `sayonara-lara:grace@anime` | Gon |
 | [Grethe Wenzel](characters/index/86-eighty-six.md#grethe-wenzel) | 86 - Eighty-Six original light novels | `86-eighty-six:grethe-wenzel@original-light-novels` | グレーテ・ヴェンツェル |
@@ -271,6 +279,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Helmeted noble](characters/index/konosuba.md#helmeted-noble) | Original light-novel continuity, bounded character study | `konosuba:helmeted-noble@original-light-novel` | — |
 | [Hifumi](characters/index/blue-archive.md#hifumi) | Blue Archive game | `blue-archive:hifumi@game` | — |
 | [Himari](characters/index/blue-archive.md#himari) | Blue Archive game | `blue-archive:himari@game` | 明星ヒマリ |
+| [Himemiya Karen](characters/index/makeine.md#himemiya-karen) | Makeine light novel | `makeine:himemiya-karen@light-novel` | 姫宮 華恋 |
 | [Himeno](characters/index/three-days-of-happiness.md#himeno) | Three Days of Happiness original novel | `three-days-of-happiness:himeno@original-novel` | ヒメノ |
 | [Himesaki Rinami](characters/index/the-idolmaster.md#himesaki-rinami) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:himesaki-rinami@mobile-game-phase-3-core` | 姫崎莉波 |
 | [Himiko Toga](characters/index/my-hero-academia.md#himiko-toga) | My Hero Academia manga | `my-hero-academia:himiko-toga@manga` | — |
@@ -293,6 +302,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hoshino](characters/index/blue-archive.md#hoshino) | Blue Archive game | `blue-archive:hoshino@game` | — |
 | [Hotaru](characters/index/shine-post.md#hotaru) | SHINE POST television anime | `shine-post:hotaru@television-anime` | ケイ; 松口螢; Kei |
 | [Hotaru Mizushina](characters/index/ntr-netsuzou-trap.md#hotaru-mizushina) | Japanese manga continuity | `ntr-netsuzou-trap:hotaru-mizushina@manga` | — |
+| [Houkobaru Hibari](characters/index/makeine.md#houkobaru-hibari) | Makeine light novel | `makeine:houkobaru-hibari@light-novel` | 放虎原 ひばり |
 | [Hyodo Shizuku](characters/index/idoly-pride.md#hyodo-shizuku) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hyodo-shizuku@v2-cross-media` | — |
 | [Hyoizaburoo](characters/index/konosuba.md#hyoizaburoo) | Original light-novel continuity, scoped current monograph | `konosuba:hyoizaburoo@original-light-novel` | ひょいざぶろー |
 | [Ibuki Nagisa](characters/index/idoly-pride.md#ibuki-nagisa) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:ibuki-nagisa@v2-cross-media` | — |
@@ -367,14 +377,17 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kogane Mochiko](characters/index/fx-fighter-kurumi-chan.md#kogane-mochiko) | Japanese manga | `fx-fighter-kurumi-chan:kogane-mochiko@manga` | 小金萌智子; Kogane Mochiko; ともこ |
 | [Kohane](characters/index/project-sekai.md#kohane) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:kohane@game` | — |
 | [Koharu](characters/index/blue-archive.md#koharu) | Blue Archive game | `blue-archive:koharu@game` | — |
+| [Koikawa Tsukushi](characters/index/makeine.md#koikawa-tsukushi) | Makeine light novel | `makeine:koikawa-tsukushi@light-novel` | 新聞部女子; 恋川 ツクシ |
 | [Kokuriko](characters/index/blue-archive.md#kokuriko) | Blue Archive game | `blue-archive:kokuriko@game` | — |
 | [Kokutō](characters/index/shiboyugi.md#kokutou) | Japanese light-novel continuity | `shiboyugi:kokutou@light-novel` | 黒糖 |
+| [Komari Chika](characters/index/makeine.md#komari-chika) | Makeine light novel | `makeine:komari-chika@light-novel` | 小鞠 知花 |
 | [Komekko](characters/index/konosuba.md#komekko) | Original light-novel continuity, bounded character study | `konosuba:komekko@original-light-novel` | こめっこ |
 | [Komiyama Ai](characters/index/idoly-pride.md#komiyama-ai) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:komiyama-ai@v2-cross-media` | — |
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
+| [Konuki Sayo](characters/index/makeine.md#konuki-sayo) | Makeine light novel | `makeine:konuki-sayo@light-novel` | 小抜 小夜 |
 | [Kujo Ume](characters/index/tokyo-7th-sisters.md#kujo-ume) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kujo-ume@game` | — |
 | [Kuonji Shizuka](characters/index/tokyo-7th-sisters.md#kuonji-shizuka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kuonji-shizuka@game` | — |
-| [Kuramoto China](characters/index/the-idolmaster.md#kuramoto-china) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:kuramoto-china@mobile-game-phase-3-core` | 倉本千奈 |
+| [Kuramoto China](characters/index/the-idolmaster.md#kuramoto-china) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:kuramoto-china@mobile-game-phase-3-core` | 倉本千奈 |
 | [Kuranosuke Iwanami](characters/index/chiramune.md#kuranosuke-iwanami) | Chiramune light novel | `chiramune:kuranosuke-iwanami@light-novel` | — |
 | [Kurena Kukumila](characters/index/86-eighty-six.md#kurena-kukumila) | 86 - Eighty-Six original light novels | `86-eighty-six:kurena-kukumila@original-light-novels` | クレナ・ククミラ |
 | [Kuribayashi](characters/index/rent-a-girlfriend.md#kuribayashi) | Main manga continuity | `rent-a-girlfriend:kuribayashi@manga` | — |
@@ -465,6 +478,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mizukawa Kōsuke](characters/index/lycoris-recoil.md#mizukawa-kosuke) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:mizukawa-kosuke@novels` | Kōsuke Mizukawa; 水川コウスケ |
 | [Mizuki](characters/index/project-sekai.md#mizuki) | Project SEKAI game — Nightcord at 25:00 | `project-sekai:mizuki@game` | — |
 | [Mizusawa Takahiro](characters/index/tomozaki.md#mizusawa-takahiro) | Bottom-Tier Character Tomozaki light novel | `tomozaki:mizusawa-takahiro@light-novel` | — |
+| [Mizushima Koharu](characters/index/makeine.md#mizushima-koharu) | Makeine light novel | `makeine:mizushima-koharu@light-novel` | 水島 小春 |
 | [Moe](characters/index/blue-archive.md#moe) | Blue Archive game | `blue-archive:moe@game` | — |
 | [Moegi](characters/index/shiboyugi.md#moegi) | Japanese light-novel continuity | `shiboyugi:moegi@light-novel` | 萌黄 |
 | [Momiji Nozomi](characters/index/chiramune.md#momiji-nozomi) | Chiramune light novel | `chiramune:momiji-nozomi@light-novel` | — |
@@ -491,6 +505,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nakiri Senzaemon](characters/index/shokugeki-no-soma.md#nakiri-senzaemon) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-senzaemon@manga` | — |
 | [Nanahoshi Shizuka](characters/index/mushoku-tensei.md#nanahoshi) | Japanese light-novel continuity | `mushoku-tensei:nanahoshi@light-novel` | — |
 | [Nanami](characters/index/shine-post.md#nanami) | SHINE POST television anime | `shine-post:nanami@television-anime` | 兎塚七海 |
+| [Narita Top Road](characters/index/uma-musume.md#narita-top-road) | Road to the Top Blu-ray theatrical film | `uma-musume:narita-top-road@road-to-the-top-film` | ナリタトップロード; トップロード |
 | [Narita Tsugumi](characters/index/tomozaki.md#narita-tsugumi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:narita-tsugumi@light-novel` | 成田つぐみ; Gumi |
 | [Narumiya Suzu](characters/index/idoly-pride.md#narumiya-suzu) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:narumiya-suzu@v2-cross-media` | — |
 | [Natsubayashi Hanabi](characters/index/tomozaki.md#natsubayashi-hanabi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:natsubayashi-hanabi@light-novel` | — |
@@ -508,9 +523,12 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Norn Greyrat](characters/index/mushoku-tensei.md#norn) | Japanese light-novel continuity | `mushoku-tensei:norn@light-novel` | — |
 | [Nos](characters/index/konosuba.md#nos) | Original light-novel continuity, bounded character study | `konosuba:nos@original-light-novel` | ノス |
 | [Nuaza](characters/index/harmony.md#nuaza) | Original novel, bounded comparative ethics | `harmony:nuaza@original-novel` | — |
+| [Nukumizu Kaju](characters/index/makeine.md#nukumizu-kaju) | Makeine light novel | `makeine:nukumizu-kaju@light-novel` | 温水 佳樹 |
+| [Nukumizu Kazuhiko](characters/index/makeine.md#nukumizu-kazuhiko) | Makeine light novel | `makeine:nukumizu-kazuhiko@light-novel` | 温水 和彦 |
 | [Number 21](characters/index/konosuba.md#number21) | Edited TRPG replay continuity, bounded character study | `konosuba:number21@trpg-edited-replay` | 21番 |
 | [Okamura Tamaki](characters/index/cornered-mouse.md#okamura-tamaki) | Japanese manga continuity | `cornered-mouse:okamura-tamaki@manga` | 岡村たまき |
 | [Okina](characters/index/konosuba.md#okina) | Authored TRPG component, unplayed source-specific scope | `konosuba:okina@trpg-core-supplied-scenario` | オキナ |
+| [Okita Trainer](characters/index/uma-musume.md#okita-trainer) | Road to the Top Blu-ray theatrical film | `uma-musume:okita-trainer@road-to-the-top-film` | 沖田トレーナー |
 | [Okuyama Sumire](characters/index/idoly-pride.md#okuyama-sumire) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:okuyama-sumire@v2-cross-media` | — |
 | [Onitsuka Natsumi](characters/index/love-live-superstar.md#onitsuka-natsumi) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-natsumi@television-anime` | 鬼塚夏美 |
 | [Onitsuka Tomari](characters/index/love-live-superstar.md#onitsuka-tomari) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-tomari@television-anime` | 鬼塚冬毬 |
@@ -581,6 +599,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Saki](characters/index/project-sekai.md#saki) | Project SEKAI game — Leo/need | `project-sekai:saki@game` | — |
 | [Saku Chitose](characters/index/chiramune.md#saku-chitose) | Chiramune light novel | `chiramune:saku-chitose@light-novel` | — |
 | [Sakura](characters/index/tokyo-7th-sisters.md#sakura-child) | Tokyo 7th Sisters game | `tokyo-7th-sisters:sakura-child@game` | — |
+| [Sakurai Hiroto](characters/index/makeine.md#sakurai-hiroto) | Makeine light novel | `makeine:sakurai-hiroto@light-novel` | 桜井 弘人 |
 | [Sakurakoji Kinako](characters/index/love-live-superstar.md#sakurakoji-kinako) | Love Live! Superstar!! television anime | `love-live-superstar:sakurakoji-kinako@television-anime` | 桜小路きな子 |
 | [Saori](characters/index/blue-archive.md#saori) | Blue Archive game | `blue-archive:saori@game` | — |
 | [Sara](characters/index/mushoku-tensei.md#sara) | Japanese light-novel continuity | `mushoku-tensei:sara@light-novel` | — |
@@ -604,18 +623,20 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Shiden Iida](characters/index/86-eighty-six.md#shiden-iida) | 86 - Eighty-Six original light novels | `86-eighty-six:shiden-iida@original-light-novels` | シデン・イーダ |
 | [Shigaraki Tomura](characters/index/my-hero-academia.md#shigaraki-tomura) | My Hero Academia manga | `my-hero-academia:shigaraki-tomura@manga` | — |
 | [Shiho](characters/index/project-sekai.md#shiho) | Project SEKAI game — Leo/need | `project-sekai:shiho@game` | — |
+| [Shikiya Yumeko](characters/index/makeine.md#shikiya-yumeko) | Makeine light novel | `makeine:shikiya-yumeko@light-novel` | 志喜屋 夢子 |
 | [Shima Rin](characters/index/yuru-camp.md#shima-rin) | Japanese manga | `yuru-camp:shima-rin@manga` | 志摩リン |
 | [Shinbashi](characters/index/three-days-of-happiness.md#shinbashi) | Three Days of Happiness original novel | `three-days-of-happiness:shinbashi@original-novel` | シンバシ |
 | [Shinei Nouzen](characters/index/86-eighty-six.md#shinei-nouzen) | 86 - Eighty-Six original light novels | `86-eighty-six:shinei-nouzen@original-light-novels` | シンエイ・ノウゼン |
 | [Shinobu Oshino](characters/index/monogatari-series.md#shinobu-oshino) | Monogatari Series original light novels | `monogatari-series:shinobu-oshino@original-light-novels` | Kiss-Shot Acerola-Orion Heart-Under-Blade |
 | [Shinomiya Kōjirō](characters/index/shokugeki-no-soma.md#shinomiya-kojiro) | Shokugeki no Soma manga | `shokugeki-no-soma:shinomiya-kojiro@manga` | — |
-| [Shinosawa Hiro](characters/index/the-idolmaster.md#shinosawa-hiro) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core` | 篠澤広 |
+| [Shinosawa Hiro](characters/index/the-idolmaster.md#shinosawa-hiro) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:shinosawa-hiro@mobile-game-phase-3-core` | 篠澤広 |
 | [Shinso Hitoshi](characters/index/my-hero-academia.md#shinso-hitoshi) | My Hero Academia manga | `my-hero-academia:shinso-hitoshi@manga` | — |
 | [Shiraishi Chisa](characters/index/idoly-pride.md#shiraishi-chisa) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-chisa@v2-cross-media` | — |
 | [Shiraishi Saki](characters/index/idoly-pride.md#shiraishi-saki) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:shiraishi-saki@v2-cross-media` | — |
 | [Shiraki Hime](characters/index/watayuri.md#shiraki-hime) | Japanese manga | `watayuri:shiraki-hime@manga` | — |
 | [Shirakusa Gekka](characters/index/the-idolmaster.md#shirakusa-gekka) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:shirakusa-gekka@mobile-game` | 白草月花 |
 | [Shirakusa Shion](characters/index/the-idolmaster.md#shirakusa-shion) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:shirakusa-shion@mobile-game` | 白草四音 |
+| [Shiratama Riko](characters/index/makeine.md#shiratama-riko) | Makeine light novel | `makeine:shiratama-riko@light-novel` | 白玉 リコ |
 | [Shiratori Tomoe](characters/index/tokyo-7th-sisters.md#shiratori-tomoe) | Tokyo 7th Sisters game | `tokyo-7th-sisters:shiratori-tomoe@game` | — |
 | [Shiro](characters/index/shiboyugi.md#shiro) | Japanese light-novel continuity | `shiboyugi:shiro@light-novel` | 蔵里士郎; 尸狼; Kurari Shirō |
 | [Shiroko](characters/index/blue-archive.md#shiroko) | Blue Archive game | `blue-archive:shiroko@game` | — |
@@ -645,6 +666,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Sylphiette](characters/index/mushoku-tensei.md#sylphiette) | Japanese light-novel continuity | `mushoku-tensei:sylphiette@light-novel` | — |
 | [Sylphina](characters/index/konosuba.md#sylphina) | Original light-novel continuity, scoped current monograph | `konosuba:sylphina@original-light-novel` | ダスティネス・フォード・シルフィーナ |
 | [Sylvia](characters/index/konosuba.md#sylvia) | Original light-novel continuity, scoped current monograph | `konosuba:sylvia@original-light-novel` | シルビア |
+| [T.M. Opera O](characters/index/uma-musume.md#tm-opera-o) | Road to the Top Blu-ray theatrical film | `uma-musume:tm-opera-o@road-to-the-top-film` | テイエムオペラオー; オペラオー |
 | [Tachibana Sumika](characters/index/watayuri.md#tachibana-sumika) | Japanese manga | `watayuri:tachibana-sumika@manga` | Chibana Sumika; 知花純加 |
 | [Tadokoro Megumi](characters/index/shokugeki-no-soma.md#tadokoro-megumi) | Shokugeki no Soma manga | `shokugeki-no-soma:tadokoro-megumi@manga` | — |
 | [Taihou](characters/index/azur-lane.md#taihou) | Azur Lane mobile game | `azur-lane:taihou@mobile-game` | — |
@@ -655,6 +677,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Takeda Miho](characters/index/idoly-pride.md#takeda-miho) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:takeda-miho@v2-cross-media` | — |
 | [Takei](characters/index/tomozaki.md#takei) | Bottom-Tier Character Tomozaki light novel | `tomozaki:takei@light-novel` | 竹井 |
 | [Tamaki Kyoka](characters/index/shine-post.md#tamaki-kyoka) | SHINE POST television anime | `shine-post:tamaki-kyoka@television-anime` | — |
+| [Tamaki Shintarou](characters/index/makeine.md#tamaki-shintarou) | Makeine light novel | `makeine:tamaki-shintarou@light-novel` | 玉木 慎太郎 |
 | [Tamasaka Makoto](characters/index/tokyo-7th-sisters.md#tamasaka-makoto) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tamasaka-makoto@game` | — |
 | [Tamura Manami](characters/index/oreimo.md#tamura-manami) | Oreimo original light novels | `oreimo:tamura-manami@original-light-novels` | — |
 | [Tang Keke](characters/index/love-live-superstar.md#tang-keke) | Love Live! Superstar!! television anime | `love-live-superstar:tang-keke@television-anime` | 唐可可 |
@@ -678,6 +701,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tsukasa Akeuraji](characters/index/medalist.md#tsukasa-akeuraji) | Japanese manga | `medalist:tsukasa-akeuraji@manga` | 明浦路司; Akeuraji Tsukasa |
 | [Tsukasa Eishi](characters/index/shokugeki-no-soma.md#tsukasa-eishi) | Shokugeki no Soma manga | `shokugeki-no-soma:tsukasa-eishi@manga` | — |
 | [Tsukimori Kizuna](characters/index/fx-fighter-kurumi-chan.md#tsukimori-kizuna) | Japanese manga | `fx-fighter-kurumi-chan:tsukimori-kizuna@manga` | 月森きずな; Tsukimori Kizuna |
+| [Tsukinoki Koto](characters/index/makeine.md#tsukinoki-koto) | Makeine light novel | `makeine:tsukinoki-koto@light-novel` | 月之木 古都 |
 | [Tsunemori Akane](characters/index/psycho-pass.md#tsunemori-akane) | Psycho-Pass anime | `psycho-pass:tsunemori-akane@anime` | 常守朱 |
 | [Tsunomori Rona](characters/index/tokyo-7th-sisters.md#tsunomori-rona) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tsunomori-rona@game` | — |
 | [Tuan Kirie](characters/index/harmony.md#tuan-kirie) | Original novel, bounded comparative ethics | `harmony:tuan-kirie@original-novel` | — |
@@ -706,8 +730,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Woo Jinchul](characters/index/solo-leveling.md#woo-jinchul) | Solo Leveling original Korean novel | `solo-leveling:woo-jinchul@original-korean-novel` | — |
 | [X](characters/index/to-be-hero-x.md#x) | To Be Hero X first season | `to-be-hero-x:x@animated-series` | — |
 | [Xiao Yueqing](characters/index/to-be-hero-x.md#xiao-yueqing-moon) | To Be Hero X animated series | `to-be-hero-x:xiao-yueqing-moon@animated-series` | Moon |
+| [Yakishio Lemon](characters/index/makeine.md#yakishio-lemon) | Makeine light novel | `makeine:yakishio-lemon@light-novel` | 焼塩 檸檬 |
 | [Yamai Saori](characters/index/tokyo-7th-sisters.md#yamai-saori) | Tokyo 7th Sisters game | `tokyo-7th-sisters:yamai-saori@game` | — |
 | [Yamashi Mebuki](characters/index/fx-fighter-kurumi-chan.md#yamashi-mebuki) | Japanese manga | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | 山師芽吹; Yamashi Mebuki; 若葉 |
+| [Yanami Anna](characters/index/makeine.md#yanami-anna) | Makeine light novel | `makeine:yanami-anna@light-novel` | 八奈見 杏菜 |
 | [Yang Cheng](characters/index/to-be-hero-x.md#yang-cheng-e-soul) | To Be Hero X animated series | `to-be-hero-x:yang-cheng-e-soul@animated-series` | E-Soul |
 | [Yang Wen-li](characters/index/legend-of-the-galactic-heroes.md#yang-wen-li) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | ヤン・ウェンリー |
 | [Yano Mitsuki](characters/index/watayuri.md#yano-mitsuki) | Japanese manga | `watayuri:yano-mitsuki@manga` | — |

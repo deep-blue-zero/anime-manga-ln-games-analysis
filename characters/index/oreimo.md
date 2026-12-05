@@ -69,8 +69,45 @@ Reviewed analysis subjects in the `oreimo` namespace of the [Character Analysis 
   - _None._
 - Analytical coverage:
   - `goko-ruri-reviewed-corpus`: LIGHT_NOVEL VOLUME: Dedicated character section within the canonical core-cast monograph covering the twelve original Japanese light novels.; continuity `oreimo-original-light-novels`
+  - `goko-ruri-volume-readings`: LIGHT_NOVEL VOLUME V03, V04, V05, V07, V08, V09, V12; continuity `oreimo-original-light-novels`
 - Reviewed current evidence:
   - [`oreimo-core-character-deep-dive` — OREIMO CORE CHARACTER DEEP DIVE](../../series/oreimo/V1%20Analysis/04%20Character%20Deep%20Dives/OREIMO_CORE_CHARACTER_DEEP_DIVE.md)
+  - [`oreimo-v03-kuroneko-creative-theory` — Oreimo V3: Kuroneko's theory of creation](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V03_DEEP_READING.md#6-the-volumes-theory-of-creativity-begins-with-kuroneko)
+  - [`oreimo-v03-kuroneko-sore-wa-sore-yo` — Oreimo V3: Kuroneko's "sore wa sore yo"](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V03_DEEP_READING.md#13-kuronekos-%E3%81%9D%E3%82%8C%E3%81%AF%E3%81%9D%E3%82%8C%E3%82%88)
+  - [`oreimo-v03-kuroneko-submission-arc` — Oreimo V3: Kuroneko's manuscript rejection](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V03_DEEP_READING.md#17-kuronekos-submission-and-autonomous-character-arc)
+  - [`oreimo-v03-kyousuke-kuroneko-intimacy` — Oreimo V3: First Kyousuke–Kuroneko intimacy](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V03_DEEP_READING.md#18-kyousuke-and-kuroneko-the-first-substantial-alternative-intimacy)
+  - [`oreimo-v04-kuroneko-independent-relationship` — Oreimo V4: Kuroneko's independent bond with Kyousuke](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V04_DEEP_READING.md#9-kuroneko-and-kyousuke-are-forming-an-independent-relationship)
+  - [`oreimo-v05-kuroneko-asks-sena` — Oreimo V5: Kuroneko asks Sena for help](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#19-asking-sena-for-help)
+  - [`oreimo-v05-kuroneko-kiss-curse` — Oreimo V5: The kiss as a curse](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#27-the-kiss-as-a-curse)
+  - [`oreimo-v05-kuroneko-not-a-substitute` — Oreimo V5: "Not a substitute for your sister"](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#9-i-am-not-a-substitute-for-your-sister)
+  - [`oreimo-v05-kuroneko-real-name` — Oreimo V5: The name Gokō Ruri](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#6-the-real-name-from-kuroneko-to-gok%C5%8D-ruri)
+  - [`oreimo-v05-kuroneko-responsibility` — Oreimo V5: Kuroneko keeps her responsibility](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#16-kuronekos-responsibility-resisting-kyousukes-rescue-reflex)
+  - [`oreimo-v05-kuroneko-room-intimacy` — Oreimo V5: Intimacy in Kyousuke's room](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#17-intimacy-in-kyousukes-room)
+  - [`oreimo-v05-kuroneko-school-senpai` — Oreimo V5: Kuroneko at school, 兄さん to 先輩](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#5-kuroneko-becomes-part-of-kyousukes-real-world-identity)
+  - [`oreimo-v05-kuroneko-social-difficulty` — Oreimo V5: Kuroneko's social difficulty](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#8-kuronekos-social-difficulty-is-genuine)
+  - [`oreimo-v05-kuroneko-teaches-directness` — Oreimo V5: Kuroneko teaches directness](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V05_DEEP_READING.md#26-kuroneko-teaches-kyousuke-directness)
+  - [`oreimo-v07-kirino-kuroneko-rival-friend` — Oreimo V7: Kuroneko and Kirino, rival and friend](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V07_DEEP_READING.md#35-kirino-and-kuroneko-as-rival-and-friend)
+  - [`oreimo-v07-kuroneko-direct-confession` — Oreimo V7: Kuroneko's direct confession](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V07_DEEP_READING.md#32-kuroneko-chooses-direct-speech)
+  - [`oreimo-v07-kuroneko-healthier-intimacy` — Oreimo V7: Why Kuroneko's intimacy is healthier](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V07_DEEP_READING.md#34-why-kuronekos-intimacy-is-healthier-at-this-point)
+  - [`oreimo-v07-kuroneko-refuses-performance` — Oreimo V7: Kuroneko walks out of the performance](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V07_DEEP_READING.md#22-kuroneko-refuses-to-remain-inside-the-performance)
+  - [`oreimo-v08-break-up-with-senpai` — Oreimo V8: The planned breakup](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#18-break-up-with-senpai)
+  - [`oreimo-v08-cannot-hear-answer` — Oreimo V8: Kuroneko cannot hear the answer](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#26-kuroneko-cannot-hear-the-answer)
+  - [`oreimo-v08-decisive-question` — Oreimo V8: Kuroneko's decisive question](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#25-kuronekos-decisive-question)
+  - [`oreimo-v08-destiny-record` — Oreimo V8: The Destiny Record](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#8-the-destiny-record-route-plan-anxiety-defense-and-act-of-authorship)
+  - [`oreimo-v08-first-date-being-known` — Oreimo V8: The first date and being known](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#11-the-first-date-is-about-being-known)
+  - [`oreimo-v08-god-cat` — Oreimo V8: "God Cat" self-creation](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#10-god-cat-romantic-identity-as-self-creation)
+  - [`oreimo-v08-goko-home` — Oreimo V8: Ruri at home as older sister](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#13-entering-the-gok%C5%8D-home)
+  - [`oreimo-v08-kuroneko-confession` — Oreimo V8: Kuroneko's total confession](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#3-kuronekos-confession-is-total-rather-than-strategic)
+  - [`oreimo-v08-plan-ethically-severe` — Oreimo V8: The plan is ethically severe](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#kuronekos-plan-is-psychologically-rich-but-ethically-severe)
+  - [`oreimo-v08-plan-not-pure-sacrifice` — Oreimo V8: The plan is not pure sacrifice](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#21-kuronekos-plan-is-not-pure-sacrifice)
+  - [`oreimo-v08-refuses-losing-heroine` — Oreimo V8: Kuroneko refuses the losing-heroine role](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#29-kuroneko-refuses-the-position-of-losing-heroine)
+  - [`oreimo-v08-revised-ideal-world` — Oreimo V8: The revised ideal world](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V08_DEEP_READING.md#28-the-revised-ideal-world)
+  - [`oreimo-v09-breakup-household` — Oreimo V9: The breakup seen from Ruri's home](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V09_DEEP_READING.md#5-the-breakup-seen-from-kuronekos-household)
+  - [`oreimo-v09-hinatas-kuroneko` — Oreimo V9: Hinata's view of Ruri](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V09_DEEP_READING.md#3-hinatas-kuroneko-the-person-behind-the-heroine-route)
+  - [`oreimo-v09-loneliness-before-kirino` — Oreimo V9: Ruri's loneliness before Kirino](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V09_DEEP_READING.md#4-kuronekos-loneliness-before-kirino)
+  - [`oreimo-v12-kuroneko-curse` — Oreimo V12: The curse as revenge and generosity](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V12_DEEP_READING.md#11-kuronekos-curse-is-revenge-and-generosity)
+  - [`oreimo-v12-kuroneko-present-without-forgiving` — Oreimo V12: Kuroneko stays without forgiving](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V12_DEEP_READING.md#28-kuroneko-remains-present-without-forgiving)
+  - [`oreimo-v12-kuroneko-route-closure` — Oreimo V12: Closure of Kuroneko's route](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V12_DEEP_READING.md#10-kuronekos-route-receives-the-deepest-closure)
 
 <a id="kurusu-kanako"></a>
 
@@ -91,8 +128,13 @@ Reviewed analysis subjects in the `oreimo` namespace of the [Character Analysis 
   - _None._
 - Analytical coverage:
   - `kurusu-kanako-reviewed-corpus`: LIGHT_NOVEL VOLUME: Dedicated character section within the canonical core-cast monograph covering the twelve original Japanese light novels.; continuity `oreimo-original-light-novels`
+  - `kurusu-kanako-volume-readings`: LIGHT_NOVEL VOLUME V04, V06, V10, V12; continuity `oreimo-original-light-novels`
 - Reviewed current evidence:
   - [`oreimo-core-character-deep-dive` — OREIMO CORE CHARACTER DEEP DIVE](../../series/oreimo/V1%20Analysis/04%20Character%20Deep%20Dives/OREIMO_CORE_CHARACTER_DEEP_DIVE.md)
+  - [`oreimo-v04-kanako-authenticity` — Oreimo V4: Kanako and the theory of authenticity](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V04_DEEP_READING.md#7-kanako-complicates-the-series-theory-of-authenticity)
+  - [`oreimo-v06-kanako-professionalism` — Oreimo V6: Kanako’s professionalism](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V06_DEEP_READING.md#6-kanako-professionalism-beneath-contempt)
+  - [`oreimo-v10-kanako-developing-attachment` — Oreimo V10: Kanako’s developing attachment](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V10_DEEP_READING.md#29-kanakos-developing-attachment)
+  - [`oreimo-v12-kanako-public-confession` — Oreimo V12: Kanako’s public confession](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V12_DEEP_READING.md#29-kanakos-public-confession)
 
 <a id="kosaka-kirino"></a>
 
