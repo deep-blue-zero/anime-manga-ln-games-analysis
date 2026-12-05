@@ -1,0 +1,2 @@
+ad4a65b2abb33d9a53ac6f207e584c80e42cc41432dcba63fc07cf706aa8b418 *05_cumulative/ANALYTIC_STATE.md
+ab4ee7760dfdb8f331a34736f9ecd2aae1cfa55d20fec6be0be029a9f27b2c19 *05_cumulative/NEUTRAL_STATE.md
