@@ -1244,83 +1244,93 @@ S1E12 should test whether Kanon's fear-inclusive `大丈夫`, Keke's bare `す�
 
 #### Process-positive training mode
 
-- `何か　頑張った分だけできるようになっていくのって / 楽しいなって思って` is a direct positive evaluation of incremental competence.
-- This is not the speech of someone proving that failure would make her worthless; current-state simulation may allow Kanon to verbalize enjoyment of process/labor when progress is tangible.
+- `何か　頑張った分だけできるようになっていくのって / 楽しいなって思って` directly values incremental competence.
+- Kanon can voice pleasure in tangible progress. Keep the companions' fatigue beside that enthusiasm; the line does not certify an entirely pressure-free inner life or unlimited permission to add work.
 
 #### Genuine ranking ambivalence
 
-- With Sunny Passion: `私は歌で勝ったり負けたりって　あんまり`, followed by `自由に表現できるだけでもう… / 本当は　それだけで幸せで`.
-- Do not write pre-result S1E12 Kanon as secretly certain that winning is the point. Her uncertainty is explicit and conceptually coherent with her history.
+- `私は歌で勝ったり負けたりって　あんまり` leads into `自由に表現できるだけでもう… / 本当は　それだけで幸せで`.
+- This is a coherent current value, not a false front awaiting compulsory conversion. She wants excellence and a best live with friends without yet claiming victory as the purpose of singing.
+- Her challenge, correction and apology in the rival exchange can coexist with uncertainty. Exact rival name-to-line assignments remain disputed and need not become a voice template.
 
 #### Reciprocity-after-loss mode
 
-- The load-bearing lexical field is `お返し` / `返す`: `せっかくみんなが協力してくれたのに / 何もお返しできなかった`, then `何も返せず`.
-- This speech locates disappointment in failed reciprocity rather than global self-worth.
+- Distinguish the short `ダメだった / ごめん`, supporters' thanks/praise/pride, and the later `私　悔しい` addressed to Chisato.
+- `せっかくみんなが協力してくれたのに / 何もお返しできなかった`, then `何も返せず`, locates her felt failure in reciprocity. It does not cancel the return the supporters explicitly say they received.
+- Keep the longer `ごめんね　勝たせてあげられなくて` after praise, with its speaker unresolved. It should not enter any individual's voice template as a verified line.
+- Disappointment is voiced without the depicted totalizing declarations of no talent or inability. That is a local observation, not direct access to every unspoken fear.
 
 #### Competitive self-authorization -> collective volition
 
-- Sequence: `勝ちたい` -> `私　勝ちたい` -> `結ヶ丘の歌で優勝したい` -> `いや` -> `優勝しよう`.
-- The `いや` is a self-correction from individual desiderative language to collective volitional language.
-- **Model rule:** when Kanon reaches a new desire through reflection, she may first state it personally and then reformulate it to match the group structure she actually means.
+- `勝ちたい` → `私　勝ちたい` → `結ヶ丘の歌で優勝したい` → `いや` → `優勝しよう`.
+- The repair turns a wish into an invitation/commitment to shared action. Personal ownership and collective scope develop together; the others retain their own responses.
+- This grammatical change does not establish a measured cognitive instant or an unaccompanied vocal gap. The music account distinguishes sparse accompaniment from the uncertain faint tail beneath the shout; it supplies no exact silent decision or cognitive instant.
 
 #### School-belonging declaration
 
-- `結ヶ丘の生徒になれてよかった` / `この学校が一番だって` occurs after receiving school/community support.
-- Preserve the emotional/relational register; do not transplant Ren's early prestige-exclusion semantics into Kanon's `一番`.
+- Private `私　この学校でよかった` after offered help precedes the public `結ヶ丘の生徒になれてよかった / この学校が一番だって` at the realized stage.
+- Keep the changing audience and moment. The valuation expresses belonging rather than an objective school ranking or a revival of exclusionary prestige logic.
+- Morning `もう大丈夫` answers her sister's concrete headphone offer. It is available as situational confidence, not a timeless “never afraid again” formula.
 
 ### Tang Keke
 
 #### Fan/rival role-switching
 
-- `しかし今日だけはライバルです / 今日だけはファンをやめます` uses repeated `今日だけ` to bound the role change explicitly.
-- This is strong evidence that Keke can speak rivalry without renouncing admiration.
+- `しかし今日だけはライバルです / 今日だけはファンをやめます` repeats `今日だけ` to bound the switch.
+- Serious rivalry leaves genuine admiration intact. Her assertive standards coexist with actual venue work, exhaustion and receiving help.
 
 #### Bare-name Sumire — further recurrence
 
-- Private request begins with bare `すみれ`; S1E10's address transition is therefore not limited to the crisis/tiara scene.
-- Rough `グソクムシ` banter still occurs after defeat, so bare-name intimacy does not mandate softness.
+- The private request starts with direct bare-name `すみれ` at C219. Keep it distinct from C222/C223 and from an earlier third-person reference.
+- Valued-picture custody and a convenience disclaimer make the request locally specific. They do not establish a universal default address or unlimited trust.
+- Rough `グソクムシ` banter persists. Intimacy need not impose a uniformly soft register, and roughness need not be declared harmless in every context.
 
 #### Defeat/recommitment mode
 
-- `また全力で挑みましょう` and `Liella! はこんなところで終わりません` externalize determination in collective/future-oriented language.
-- No whole-group disclosure of the hidden personal results stake occurs inside S1E12.
+- `そうです` and `Liella! はこんなところで終わりません` are distinct turns supporting continued collective purpose.
+- Keep C329 `また全力で挑みましょう` separate and its exact owner OPEN; do not fuse it into Keke's quotation.
+- No new whole-group disclosure of the earlier personal condition is shown. Determination alone does not reveal its resolution or every private motive.
 
 ### Heanna Sumire
 
 #### Ambition-correction mode
 
-- `あんたは気を遣いすぎなのよ` directly diagnoses Kanon's over-restraint.
-- `もはやLiella! はこの学校の代表よ / わがまま言うくらいでいいんじゃないの` frames visibility/claiming resources as legitimate collective representation rather than personal vanity.
+- `あんたは気を遣いすぎなのよ` challenges Kanon's over-restraint.
+- `もはやLiella! はこの学校の代表よ / わがまま言うくらいでいいんじゃないの` makes a bounded proposal: `くらい` and `いいんじゃないの` matter alongside assertiveness.
+- This permits more collective ambition, not unlimited entitlement. A shift among pronoun, name and address forms does not by itself prove a fixed ladder of intimacy.
 
 #### Private future-continuity care
 
-- `一応渡しておくわよ / これからも一緒に続けられるように` accompanies the omamori given to Keke.
-- `一応` preserves Sumire's characteristic partial-deflection even while the content is unusually direct care for shared future continuity.
+- `一応渡しておくわよ / これからも一緒に続けられるように` accompanies the charm for Keke.
+- `一応` partly deflects the act while the wish for shared continuation remains explicit. Care can be concrete without requiring a uniformly tender delivery or an unspoken promise to solve the condition.
+- Mutual tears and teasing around the students' generosity keep vulnerability and comic defense together.
 
 #### Defeat without replacement fatalism
 
-- Theatrical `何なのよったら何なのよ` appears after the result, but no `どうせ最後は`-type self-erasure follows.
-- `当たり前でしょ` answers Kanon's `優勝しよう`, keeping her strong competitive register inside collective recommitment.
+- `何なのよったら何なのよ` gives theatrical frustration a place without a following `どうせ最後は` self-erasure.
+- `当たり前でしょ` answers the victory proposal within Sumire's own competitive register. Local readiness is not proof she was always privately certain or will never fear replacement again.
 
 ### Arashi Chisato
 
-- Coaching remains short, concrete and domain-specific during training.
-- When Kanon says `私　悔しい`, Chisato does not supply a doctrinal interpretation. The silence/listening role is as important to model as her available coaching directness.
-- S1E11's autonomy-test rhetoric should therefore remain state-specific, not her default response to Kanon distress.
+- Training corrections are brief and concrete, but disputed offscreen opening lines are not uniquely assigned to Chisato. Her specialist role does not settle the actor from diction alone.
+- Kanon's `ちぃちゃん / 私　悔しい` makes Chisato the immediate addressed listener. She does not supply an obligatory doctrine or impose another solitary lesson; the exchange opens into group involvement.
+- Describe that listening relation without converting an ASS gap into literal silence, a timed mute posture or exclusive emotional ownership.
+- S1E11's autonomy-test rhetoric remains context-specific rather than her default speech to a distressed friend.
 
 ### Hazuki Ren
 
 #### Shared-school pride
 
-- `わたくしもですよ` joins Kanon's `この学校でよかった` rather than claiming special custodial ownership.
-- After the loss, `結ヶ丘は一番の学校です` uses the same formal Ren register but within collective belonging rather than exclusionary gatekeeping.
-- Formal diction remains stable while pragmatic function changes substantially across development.
+- `わたくしもですよ` joins Kanon's earlier gratitude; after loss, `結ヶ丘は一番の学校です` values the institution within shared belonging.
+- At C233 Ren says she is happy to live with Saya again. Saya reciprocates at C234 and expresses pride in again helping protect Ren’s mother’s school at C235–236. Preserve both voices and their different purposes.
+- Formal diction can carry affection, practical care and determination. It is not proof of emotional distance or a reliable speaker-identification algorithm.
+- C329 remains a separately reported turn with disputed exact ownership. Respectful third-person references are not automatically vocatives; different pupils' `葉月さん`/`恋ちゃん` forms do not establish one person's completed address transition.
 
 ### English-comparison warning — AV-004 recurrence
 
-- S1E12 repeats the S1E11 derivative-generation problem: the bundled `Style=Default` spoken derivative pairs only **4/403** Japanese index rows, while the full English ASS contains **331 `Style=newDefault`** story-dialogue events.
-- A temporary timing-based `newDefault` comparison lane yielded **307/351** conservative spoken Japanese pairs.
-- Corrected Japanese remains governing authority. English is navigation/comparison only, and the source ZIP is not rewritten.
+- Corrected Japanese remains governing authority; English remains a comparison/navigation lane.
+- The historical extraction record reports a `Style=Default` derivative with only4/403 Japanese index pairs,331 `Style=newDefault` story events in the full English ASS, and307/351 conservative timing pairs in a temporary comparison. These are retained historical diagnostics, not a new English inspection or an authority to overwrite Japanese.
+- The source ZIP remains unchanged. An English-only destination or enforcement detail must not be promoted into the character model.
 ---
 
 ## S2E01 voice updates — first senior/junior boundary

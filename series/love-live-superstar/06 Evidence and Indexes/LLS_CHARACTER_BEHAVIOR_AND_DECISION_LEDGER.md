@@ -1281,82 +1281,77 @@ S1E12 should test whether S1E11's fear-integration and internally portable suppo
 
 ### LLS-BHV-KANON-001 / 008 / 029 — REVISE / STRENGTHEN: meaningful defeat no longer automatically becomes identity proof
 
-- **Trigger:** Liella! loses the Tokyo stage after receiving substantial school/community investment.
-- **Observed response:** Kanon is hurt and apologetic (`ダメだった`, `ごめん`, `私　悔しい`) but does not globalize the result into lack of talent, inability to sing, being a burden, or a need to withdraw.
-- **Revision:** early failure-generalization/self-removal rules remain valid historical states but are no longer the dominant current response to major performance consequence.
-- **Confidence:** high at S1E12 boundary.
+- **Trigger:** second place after substantial preparation and school/community help.
+- **Response:** `ダメだった`, the short `ごめん` and later `私　悔しい` acknowledge pain. Kanon does not turn this result into a declaration of no talent, inability to sing, being a burden or withdrawal.
+- **Revision:** this is a consequential counterexample to automatic failure-generalization, not proof that the earlier pattern can never recur. Supporters' appreciation and the others' participation remain part of the circumstances.
+- **Limit:** the longer C314 apology must not be added to Kanon's evidence until its disputed owner is resolved. Failure's cause and every private fear are also unestablished.
+- **Confidence:** high locally; recurrence under different conditions remains OPEN.
 
 ### LLS-BHV-KANON-031 — Received communal investment plus meaningful loss can generate reciprocity-driven competitive commitment
 
-- **Trigger/context:** supporters voluntarily build a major stage; Liella! performs successfully but loses the ranking.
-- **Perceived stakes:** Kanon feels the group received something meaningful that she could not `お返し` through the desired result.
-- **Goal/conflict:** preserve non-ranked value while wanting to return support through shared victory/joy.
-- **Observed response:** `私　勝ちたい` -> `勝って　ここにいるみんなを笑顔にしたい` -> `結ヶ丘の歌で優勝したい` -> `いや / 優勝しよう`.
-- **Model rule:** **received collective investment + meaningful competitive loss + intact relational/artistic value -> increased likelihood that Kanon converts disappointment into a collective future goal rather than self-erasure.**
-- **Counterexample/limit:** before direct experience she explicitly says singing freely can already be enough happiness and cannot yet identify why people feel they must win. Competition is acquired motivation, not timeless disposition.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Context:** freely offered labor makes a larger stage possible; the performance receives appreciation, yet the group loses the ranking.
+- **Perceived stake:** Kanon says she could not `お返し`. The supporters have already received something meaningful, so this measures her felt insufficiency rather than an objectively unpaid debt.
+- **Response:** `私　勝ちたい` moves through wanting everyone present to smile and celebrate together toward `結ヶ丘の歌で優勝したい`, then `いや / 優勝しよう`.
+- **Rule:** received investment, meaningful loss and intact relational/artistic value can help Kanon turn disappointment into a shared future goal. They are enabling conditions, not a necessary-and-sufficient psychological law or a unique apology-trigger mechanism.
+- **Counterpressure:** the desire to repay can become another burden. Before the result, free singing and improvement are already genuine pleasures; afterward those goods and the supporters' pride remain valid.
+- **Confidence:** high for the local change; durability and costs remain OPEN. The music account describes thinning accompaniment and a fuller swell, with a faint tail beneath the shout remaining uncertain; no exact silent decision is inferred.
 
 ### LLS-BHV-KANON-032 — Third-party cost sensitivity can underclaim legitimate collective ambition
 
-- **Trigger:** choosing a competition venue would require effort/resources from others.
-- **Perceived stakes:** avoid burdening schoolmates or appearing demanding.
-- **Observed response:** gravitates toward the modest gym solution even though others are willing to support a larger plan.
-- **Corrective condition:** Sumire names `気を遣いすぎ`; schoolmates themselves claim the support role and ask Liella! to focus on practice.
-- **Model rule:** Kanon's ethical cost-checking can become excessive restraint when she estimates others' willingness for them instead of letting them author support.
-- **Confidence:** medium-high.
-- **Revision state:** OPEN.
+- **Trigger:** a distinctive venue requires other people's time, access and work.
+- **Response:** Kanon initially favors the practical gym, yet also develops a star concept within that setting. Failed venue inquiries show that constraints are real.
+- **Corrective conditions:** Sumire names `気を遣いすぎ`; students independently ask to contribute and protect the performers' practice time.
+- **Rule:** estimating others' willingness on their behalf can become over-restraint. Allowing them to author a bounded offer expands the group's options without requiring disregard for costs.
+- **Limit:** this is not a command to choose the largest venue or demand unpaid help. Permission, health, time limits and cleanup remain responsibilities.
+- **Confidence:** medium-high as a portable tendency, high for the local sequence.
 
-### LLS-BHV-CHISATO-016 — High competitive stakes do not suspend physical-limit governance
+### LLS-BHV-CHISATO-016 — NARROW: health-first preparation is established at group level
 
-- **Trigger:** intensified Tokyo preparation.
-- **Perceived stakes:** improve performance without turning bodies into proof-of-worth instruments.
-- **Observed response:** Chisato gives precise technical corrections and governs training load rather than demanding unlimited effort.
-- **Relation to S1E06/S1E11:** strengthens a post-worthiness training ethic even after she demonstrated a paternalistic autonomy-test risk in S1E11.
-- **Confidence:** medium-high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Context:** intensified preparation includes technical correction, Kanon’s request for additional sets and visible fatigue among companions.
+- **Response:** health-first practice, an early finish and helping the student workers remain available choices even close to the Tokyo performance.
+- **Attribution:** this is secure as a group decision. The precise opening coach and disputed C250–255 owners remain OPEN; do not use these lines to make Chisato the sole governor of everybody's limits.
+- **Rule's scope:** Chisato's specialist role can coexist with care and shared agency. This episode neither repeats an imposed solitary test nor demonstrates an infallible, always-gentle coaching ethic.
+- **Confidence:** high for the group's local limit; narrower for an individual causal rule.
 
 ### LLS-BHV-KEKE-018 — Admired superior becoming direct opponent can temporarily suspend fandom without devaluation
 
-- **Trigger:** Sunny Passion is both Keke's admired school-idol model and the direct Tokyo rival.
-- **Perceived stakes:** compete seriously without denying genuine admiration.
-- **Observed response:** entrusts her fan treasure to Sumire and says `今日だけはライバルです / 今日だけはファンをやめます`.
-- **Model rule:** Keke can role-switch from fan to rival when direct competition requires it, using explicit temporal boundaries rather than converting admiration into contempt.
-- **Confidence:** high locally.
-- **Revision state:** OPEN.
+- **Trigger:** Sunny Passion are both an admired model and direct opponents.
+- **Response:** Keke entrusts her fan picture to Sumire and explicitly repeats `今日だけ` in the rival/fan switch.
+- **Rule:** serious competition can require a temporary role change without converting admiration into contempt or permanently renouncing fandom.
+- **Context:** Keke also pursues venue options herself and needs care when exhausted. Her standards have labor and bodily costs, rather than functioning only as demands on others.
+- **Confidence:** high locally; the statement's own temporal limit must remain.
 
-### LLS-BHV-KEKE-016 — PRESERVE / STRENGTHEN: protective nondisclosure survives Season-1 defeat
+### LLS-BHV-KEKE-016 — PRESERVE / NARROW: private-information asymmetry continues after defeat
 
-Keke's hidden results pressure still does not become whole-group knowledge even after the Tokyo loss. She responds publicly through collective recommitment (`また全力で挑みましょう`; `Liella! はこんなところで終わりません`). Sumire remains the one established private carrier of the stake.
+E12 shows no new whole-group disclosure of Keke's earlier private results-related condition. Sumire remains the last established peer confidante; this does not certify every offscreen person's knowledge. Keke assents and states `Liella! はこんなところで終わりません`; C329 `また全力で挑みましょう` is a separate disputed turn and is not her voice-model evidence. Continued spring activity does not establish a parental waiver, an exact results threshold or whether an offscreen conversation occurred. Preserve the privacy asymmetry without treating every action as a concealment strategy.
 
 ### LLS-BHV-SUMIRE-014 — Stabilized recognition can support another member's ambition rather than defend one's own status
 
-- **Trigger:** Kanon's caution leads Liella! toward an underambitious stage choice; later Kanon articulates a future victory goal after defeat.
-- **Observed response:** Sumire says Kanon is `気を遣いすぎ`, argues Liella! can claim more as the school's representative, and answers `優勝しよう` with `当たり前でしょ`.
-- **Model implication:** after credible S1E10 recognition, Sumire's ambition/visibility sensitivity can be deployed for collective scope rather than only center competition.
-- **Confidence:** high locally / medium longitudinally.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Trigger:** Kanon's concern about imposing limits the proposed stage; later, loss prompts a shared victory proposal.
+- **Response:** Sumire calls out over-restraint, licenses a bounded amount of asking as school representatives and receives `優勝しよう` with `当たり前でしょ`.
+- **Rule:** visibility sensitivity and competitive ambition can contribute to collective scope. Received recognition is a plausible enabling context, not a proven sole cause of this response.
+- **Limit:** praise, theatrical frustration and rough banter coexist. This does not make Sumire always correct, purely selfless or immune to future replacement anxiety.
+- **Confidence:** high locally; medium for a broader recognition-buffer model.
 
 ### LLS-BHV-SUMIRE-015 — A privately known continuity threat can prompt indirect future-protective care
 
-- **Trigger:** Keke asks Sumire to hold a treasured Sunny Passion fan item on the day of direct competition; Sumire already knows Keke's concealed results pressure.
-- **Observed response:** gives Keke an omamori with `これからも一緒に続けられるように` without exposing the secret to the group.
-- **Model implication:** Sumire can protect another person's future through concrete private action while respecting confidentiality.
-- **Limit:** do not import the auxiliary-English S1E10 “return home” wording as governing Japanese fact.
-- **Confidence:** high for behavior; medium for exact internal interpretation.
-- **Revision state:** OPEN.
+- **Trigger:** Keke asks Sumire to hold the valued fan picture; Sumire already knows the accepted earlier results-related stake.
+- **Response:** the omamori comes with `一応渡しておくわよ / これからも一緒に続けられるように`, without a new public disclosure.
+- **Rule:** concrete, indirect care can wish for another person's continued participation while preserving that person's control over private information.
+- **Limits:** the earlier Japanese condition has accepted return-if-no-results meaning; a Shanghai destination, coercive enforcement and an exact winning threshold are not thereby established. The charm expresses a wish, not a contractual remedy.
+- **Confidence:** high for the action and privacy; bounded for an exact unspoken motive.
 
-### LLS-BHV-REN-010 — STRENGTHEN / STRUCTURALIZE: co-bearing is now materially supported
+### LLS-BHV-REN-010 — STRENGTHEN: co-bearing receives further material support
 
-S1E12 adds structural support to the behavioral shift first established in S1E08. Applicant numbers secure school continuation, Ren's father offers financial support, Saya returns to live with/help her, and the school/community self-organizes around Liella!. Actual competitive defeat still does not reactivate sole-authority control. The earlier `わたくしが頑張るしかない` state should therefore be modeled as highly context-dependent rather than a timeless leadership rule.
+Ren reports continuation assurance and her father’s offer of funds. She tells Saya she is happy to live with her again (C233); Saya reciprocates and expresses pride in helping protect Ren’s mother’s school (C234–236). Students and local collaborators also take on work. These are concrete changes to the context of `わたくしが頑張るしかない`, not proof that all financing is complete or grief and responsibility have vanished. After defeat, Ren remains inside collective activity rather than restoring unilateral control. Model sole-duty behavior as responsive to circumstances, while preserving Ren's own active gratitude and care.
 
 ### LLS-BHV-REN-015 — Shared institutional support permits pride without exclusionary gatekeeping
 
-- **Trigger:** Yuigaoka survives through distributed support and Liella! loses Tokyo after a school/community-built performance.
-- **Observed response:** Ren participates in collective recommitment and says `結ヶ丘は一番の学校です`.
-- **Revision pressure:** compare S1E02 prestige logic. At S1E12, “best” is embedded in belonging and shared support rather than used to exclude lower-status activity.
-- **Confidence:** high for contextual contrast.
-- **Revision state:** OPEN.
+- **Trigger:** school continuation has been assured and a community-supported performance has still lost the ranking.
+- **Response:** `結ヶ丘は一番の学校です` values a shared institution after support and loss. It is not used here to deny the legitimacy of another activity.
+- **Contrast:** the accepted earlier prestige logic remains history; the same formal register can now serve belonging and shared effort.
+- **Limit:** C329's precise owner stays OPEN. Neither formal diction nor C340's later Keke turn identifies it backward.
+- **Confidence:** high for the contextual function, not a permanent end to every gatekeeping risk.
 ---
 
 ## S2E01 rules and frozen-claim transitions

@@ -1114,82 +1114,80 @@ S1E12 should test whether these revised relations survive final Season-1 competi
 
 ### Kanon -> Chisato @ S1E12
 
-- **State:** closest autobiographical friend after S1E11 integration test.
-- **Behavior after defeat:** Kanon first names `私　悔しい` to `ちぃちゃん`.
-- **Relational function:** Chisato is a recipient of unprocessed affect, not only a trainer or person who tells Kanon what growth should mean.
-- **Outcome:** Kanon herself develops the reciprocity/competition interpretation rather than merely adopting Chisato's explanation.
-- **Confidence:** high.
+- **Local relation:** longstanding autobiographical closeness makes `ちぃちゃん` the immediate address for `私　悔しい` after defeat.
+- **What is entrusted:** Kanon brings disappointment before she has finished explaining it. Chisato is a recipient of affect as well as an available training specialist.
+- **Development:** Kanon articulates the new competitive desire herself within an exchange that includes the others. This does not make the change only a dyadic achievement or give Chisato exclusive access to her feelings.
+- **Confidence:** high for the addressed exchange; no permanent hierarchy of confidantes is inferred.
 
 ### Chisato -> Kanon @ S1E12
 
-- **State:** friend/coach after a paternalistically risky S1E11 intervention.
-- **Behavior:** coaches concretely during preparation; after loss does not engineer another autonomy test or insist Kanon confront the result alone.
-- **Relational implication:** S1E11's anti-isolation correction survives; demanding challenge remains available but not baseline.
-- **Confidence:** medium-high.
+- **Local relation:** friend and specialist after the demanding S1E11 intervention.
+- **Response:** she is present for Kanon's disappointment without engineering another solitude test or prescribing what the result must mean.
+- **Limit:** do not assign every opening correction or the group's health-first choice uniquely to Chisato. Her expertise is compatible with shared judgment and fallibility.
+- **Continuity:** challenge remains a possible mode; it is not her default response to distress. Listening here is not a measured silence or proof of fully repaired equality.
 
 ### Kanon -> Sumire @ S1E12
 
-- **State:** recognized specialist/rival/member who can correct Kanon's social over-restraint.
-- **What Sumire activates:** willingness to consider a more ambitious stage and accept that others may genuinely want to help.
-- **Behavior:** Kanon receives `気を遣いすぎ` as usable correction rather than treating Sumire's ambition as vanity.
-- **Confidence:** high locally.
+- **What Sumire offers:** `気を遣いすぎ` makes Kanon's cost sensitivity available for correction rather than simply praising her consideration.
+- **Kanon's agency:** she can receive that challenge, retain a practical gym proposal, develop an expressive star idea and accept students' volunteered enlargement of the plan.
+- **Relational function:** Sumire's ambition can be usable counsel rather than vanity or a rival claim to exclusive center.
+- **Limit:** the sequence does not prove that every later decision specifically adopts Sumire's diagnosis or that prudent restraint has become unnecessary.
 
 ### Sumire -> Kanon @ S1E12
 
-- **State:** post-center member secure enough to challenge protagonist over-restraint.
-- **Behavior:** argues that Liella! can ask more as school representative; after defeat accepts Kanon's `優勝しよう` immediately.
-- **Relational revision:** visibility ambition becomes complementary to Kanon's cost sensitivity.
-- **Confidence:** high.
+- **Response:** she argues for a bounded amount of asking as school representatives and later receives `優勝しよう` with `当たり前でしょ`.
+- **Complementarity:** her willingness to claim space can balance Kanon's tendency to estimate other people's burdens for them.
+- **Recognition context:** earlier praise and this local readiness can coexist without proving a single causal cure for replacement anxiety.
+- **Limit:** constructive advocacy is not infallible management, permanent selflessness or a reason to discount logistics and consent.
 
 ### Keke -> Sumire @ S1E12
 
-- **State:** antagonistically intimate collaborator + confidential holder relation.
-- **Behavior:** bare-name `すみれ` introduces a private request; Keke entrusts a treasured Sunny Passion fan item while suspending fandom for the day.
-- **What Sumire provides:** a person who can hold both literal valued property and knowledge of Keke's concealed results pressure without publicizing it.
-- **Confidence:** high.
+- **Action:** direct bare-name `すみれ` at C219 begins a private request to keep a treasured Sunny Passion picture for the day. C222/C223 are different locators and must not replace the vocative.
+- **What is entrusted:** a valued object and its significance, beside the previously established private condition. Custody does not by itself certify unlimited disclosure or complete trust.
+- **Relation:** temporary rivalry, mutual tears and blunt teasing can coexist with reliance. The spring banter preserves difference rather than converting intimacy into uniform softness.
+- **Confidence:** high for the local act and address, bounded for unspoken motives.
 
 ### Sumire -> Keke @ S1E12
 
-- **State:** sole established peer who knows Keke's concealed S1E10 results stake.
-- **Behavior:** gives an omamori with `これからも一緒に続けられるように`; does not force disclosure.
-- **Relational meaning:** care is future-oriented and concrete while preserving Keke's control over her secret.
-- **Confidence:** high for action; medium for exact unspoken inference.
+- **Knowledge:** Sumire is the last established peer who knows the earlier private results-related stake; E12 shows no new group disclosure.
+- **Action:** the omamori and `これからも一緒に続けられるように` wish for continued activity together without forcing a public explanation.
+- **Direction:** Sumire gives care while Keke retains control over the secret. `一応` and teasing do not cancel the wish, nor do they prove that the gift resolves the condition.
+- **Limits:** accepted earlier Japanese supports a return-if-no-results condition, with threshold, enforcement and destination insufficiently specified. Current participation does not certify a family waiver.
 
 ### Keke -> Sunny Passion @ S1E12
 
-- **State:** admired model + direct rival.
-- **Behavior:** explicitly suspends fan role only `今日だけ`, competes seriously, and does not devalue Sunny Passion when they win.
-- **Relational principle:** admiration and rivalry coexist as roles rather than mutually exclusive valuations.
-- **Confidence:** high.
+- **Relation:** admired models are also direct opponents.
+- **Action:** `今日だけ` explicitly limits the suspension of fandom; Keke entrusts the fan picture rather than devaluing it.
+- **After the result:** no contemptuous reversal is established. Admiration and serious rivalry can coexist without making the winners morally superior or supplying the cause of Liella!'s loss.
+- **Confidence:** high locally; no permanent fan renunciation follows.
 
 ### Ren -> family / school @ S1E12
 
-- **State:** founder's daughter/student president/member whose former sole-burden context now has multiple co-bearers.
-- **Family:** father offers school funding; Saya returns to live with/help Ren.
-- **School/community:** students and local people actively construct support for Liella! and Yuigaoka.
-- **Behavioral effect:** actual competitive defeat does not send Ren back into unilateral gatekeeping.
-- **Confidence:** high at current boundary.
+- **Resources:** Ren relays the director's continuation assurance and her father's offer of funds. An offer is not a completed transfer or proof of total institutional repair.
+- **Household reciprocity:** Ren explicitly says she is happy to live with Saya again (C233). Saya reciprocates (C234) and expresses pride in again helping protect Ren’s mother’s school (C235–236). The renewed household has both participants’ purposes; completed funding is not established as its cause.
+- **School/community:** students and neighbors take on further production work, strengthening already established co-bearing of the school’s future.
+- **Continuity and limit:** shared loss does not produce renewed unilateral gatekeeping. Bereavement, duty and the possibility of over-responsibility remain; gratitude does not mean every burden has ended.
 
 ### School/community -> Liella! @ S1E12
 
-- **State:** students/local community become active co-authors of the competition stage.
-- **Behavior:** schoolmates claim logistical labor so Liella! can practice; students call them `この学校の希望`; neighborhood cooperation makes the public stage possible.
-- **Relational meaning:** support is self-authored, not merely demanded by Liella!. This corrects Kanon's tendency to decide in advance that asking would be burdensome.
-- **Confidence:** high.
+- **Self-authored support:** pupils call Liella! the school's `希望`, ask to help, take on staging and recruit local cooperation. They anticipate regretting extra burden if it prevents the five from performing properly.
+- **Material work:** negotiated time-limited access, construction, individual encouragement along the lit route, filming and practical responsibilities give the offer identifiable effort and constraints.
+- **Received value:** supporters thank the performers, praise the stage and express pride despite second place. Their appreciation is already a return, not a blank debt waiting for victory.
+- **Limit:** C314’s speaker remains unresolved. The practical cleanup and Ren’s continuing proposal are supported, while named pupil identity and final-phrase lip verification remain limited; no named pupil or necessary reciprocal-apology trigger is certified here. Infrastructure makes the performance possible without proving lyric/composition/arrangement authorship or unanimous city intent.
 
 ### Liella! -> school/community @ S1E12
 
-- **State:** representative group embedded in a reciprocal institution/ecology.
-- **Behavior:** performance is explicitly offered as `私たちの歌`; Kanon frames future winning as a way to make the people present smile and celebrate together.
-- **Relational meaning:** representation is reciprocal rather than extractive or prestige-only.
-- **Confidence:** high.
+- **Agency:** the group accepts help while retaining concept, practice and performance work. The health/help decision and gym misunderstanding make this reciprocal, fallible cooperation rather than passive delivery to a stage.
+- **Public offer:** the belonging declaration and `私たちの歌` present a song to the people who helped make the event possible. Exact microphone capture versus playback is not needed to establish that presented relation.
+- **After loss:** Kanon wants the people present to smile and celebrate together, but her `何もお返しできなかった` does not override their stated pride.
+- **Tension:** representation and gratitude can strengthen belonging while creating repayment pressure. Winning is one prospective answer, not the only valid gift.
 
 ### Liella! -> competition @ S1E12
 
-- **Transition:** pre-result Kanon is genuinely ambivalent about ranking; post-result group accepts `優勝しよう` as a collective future aim.
-- **Constraint:** the episode establishes school survival, community pride and performance value before/independently of the loss.
-- **Relationship to competition:** winning becomes an important shared goal but does not become sovereign measure of artistic, relational or human worth.
-- **Confidence:** high.
+- **Change:** pre-result Kanon values free expression and improvement without yet owning the necessity of winning. After the actual loss, `優勝しよう` becomes a group undertaking with distinct responses.
+- **Constraint:** institutional relief, artistic/relational appreciation and practical cooperation already have value independently of the ranking.
+- **Unknown:** second place and nonadvancement are established; judging reasons, relative ability gap and unfairness are not. There is no guaranteed next victory.
+- **Continuing life:** spring practice, jokes and the written goal place ambition inside ongoing work and companionship rather than replacing them.
 ---
 
 ## S2E01 directional updates — founding five meet the next cohort

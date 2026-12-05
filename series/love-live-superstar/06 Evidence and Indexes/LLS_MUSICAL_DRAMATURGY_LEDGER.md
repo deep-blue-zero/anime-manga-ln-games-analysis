@@ -190,9 +190,10 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | `LLS-MD-S1E11-03` | S1E11 | manufactured visible absence -> hidden observers -> fear-integration hinge -> `私のSymphony ～澁谷かのんVer.～` solo -> Chisato/collective physical return | Kanon as solo performer and directly credited singer; Chisato/Keke/Sumire/Ren as concealed relational field/aftermath | `choreography_or_performance_preparation` + `silence_or_music_withdrawal` + `formal_live_performance` + `hybrid` | M3 | enacts support becoming portable enough for solo execution: fear remains acknowledged, friends cease to be visible onstage scaffolding, and individual capability is nested back inside Liella! rather than replacing it | direct JT + AF + AM + Japanese end-credit exact-version/singer credit |
 
 
-| `LLS-MD-S1E12-01` | S1E12 | Sunny Passion competition-ideology challenge -> unresolved processing withdrawal after the question of why performers want/need to win | Kanon; Sunny Passion | `silence_or_music_withdrawal` + `hybrid` | M2 | isolates the still-unresolved meaning of competitive victory before the Tokyo performance supplies experiential evidence, without making ranking sovereign in advance | direct JT + AF + AM |
-| `LLS-MD-S1E12-02` | S1E12 | Yuigaoka students/neighborhood take over stage production -> illuminated supporter route -> community-built Tokyo performance space | Liella!; Yuigaoka students; neighborhood supporters | `choreography_or_performance_preparation` + `hybrid` | M3 | turns audience/support from reception into performance co-authorship, freeing Liella! to practice while the community literally constructs the threshold and place through which the group can perform | direct JT + AF + AM |
-| `LLS-MD-S1E12-03` | S1E12 | Liella! public self-introduction -> `Starlight Prologue` Tokyo-stage performance -> second-place result -> supporter praise -> Kanon `want to win` -> collective `let us win` commitment | Kanon; Keke; Sumire; Chisato; Ren; credited track performer Liella! (five members); school/community supporters; Sunny Passion as formal winner | `competition_performance` + `formal_live_performance` + `silence_or_music_withdrawal` + `hybrid` | M3 | enacts five-color connected difference on a community-authored competitive stage, separates formal defeat from artistic/relational/institutional value, and converts loss into reciprocal future ambition rather than worth-collapse | direct JT + AF + AM + Japanese end-credit title/performer credit; exact singer-by-line allocation/harmony/instrumentation OPEN |
+| `LLS-MD-S1E12-01` | S1E12 | rival competition question -> continuing quiet underscore -> road/mutter and foreground public sounds | Kanon; Sunny Passion; later crowd | competitive-value conversation + audiovisual hinge | M2 diagnostic | preserves the unresolved relation between intrinsic performance value and competitive commitment without a certified music-free cognitive interval | Japanese text + retained images + matching existing AV; bounded fresh A, with later masking limits |
+| `LLS-MD-S1E12-02` | S1E12 | volunteered staging work -> bounded access and shared labor -> lit approach and realized stage | Liella!; student workers; local collaborators and listeners | performance preparation + distributed production | bounded M3 | changes presentation capacity while performers retain concept, practice and agency; cooperation is not fictional composition or unlimited debt | Japanese text + retained images + matching whole-event AV; authorship/consent/precision limits in full entry |
+| `LLS-MD-S1E12-03` | S1E12 | public introduction -> Starlight Prologue -> second place -> received appreciation and cleanup -> further shared victory aim | five-member Liella!; students/crew/listeners; Sunny Passion as advancing representative | competition performance + consequential aftermath | bounded M3 | differentiates public participation and separates ranking from already-received value; the whole sequence supports renewed ambition without a unique apology-trigger or soundtrack-only cause | Japanese text/credits + retained images + matching whole-event AV; fresh B/C/D at bounded scope; C314/C329, fine parts and masked tails remain limited |
+| `LLS-MD-S1E12-04` | S1E12 | goal/call prelap -> differentiated foreground voices -> combined ending-song presentation | credited ensemble; fictional member presentation; external program listener | ending-song prelap + credits | bounded M2; serious M1 rival | frames continued work toward an unknown shared future without enacting an in-world settlement, family waiver or result | Japanese lyric witness + retained presentation images + matching current-E12 AV; no fresh ED inspection, exact voice census, firstness or version certainty |
 
 | `LLS-MD-S2E01-01` | S2E01 | founding-five rooftop formation rehearsal observed from the newcomer threshold | Kanon; Keke; Sumire; Chisato; Ren; Kinako as outsider observer | `rehearsal` + `choreography_or_performance_preparation` | M2 | demonstrates that healthy accumulated senior coordination can become an external eligibility signal: the very precision that proves internal capability helps create the junior access problem | direct JT + AF + mixed audio |
 | `LLS-MD-S2E01-02` | S2E01 | Kinako-specific invitation -> `Welcome to 僕らのセカイ` five-person live -> direct second-person address -> final welcome | founding five / credited track performer Liella!; Kinako as specifically addressed prospective participant | `formal_live_performance` + `hybrid` | M3 | repurposes senior polish from proof/qualification into recruitment medium by pairing intact five-person competence with first-step/becoming-able lyric grammar and a concrete newcomer audience | direct JT + AF + AM + Japanese end-credit title/performer credit; exact singer-by-line allocation/harmony/instrumentation OPEN |
@@ -3926,136 +3927,161 @@ The old “No rewrite is required” clause is historical and does not govern th
 
 ### S1E12 - Season 1 finale / `Song for All`
 
-**Observation status:** `retrospective_backfill`  
-**Hindsight used:** no later semantic evidence; interpretation sealed to S1E01-S1E12  
+**Observation status:** historical `retrospective_backfill`; current `retrospective_reaudit`<br>
+**Hindsight used:** no later semantic evidence; interpretation bounded to admitted S1E01–S1E12 context<br>
 **Canonical source bundle:** `LLS_s01e12_screenshots.zip`, Drive ID `1Ll222TgyH2q7pzJaRpxjzeThuUfXgiZ2`  
-**Source verification:** 182,483,968 bytes; SHA-256 `8923e49be232cc6f82dfc754736cc54a8e6532a857291d11ae225576b3aa1832`; full ZIP CRC PASS  
-**Complete audio:** SHA-256 `745db3b17b0c654cb0c341f204c6a821ec46f3234b677b60b8cab7d4f6d8f2de`; 28,443,165 bytes; MP3 48 kHz stereo; ffprobe 1422.12 s  
-**Primary text:** corrected Japanese ASS; recurring AV-004 English spoken-derivative style anomaly remains comparison-only  
-**Event screen:** `1 x M2`, `2 x M3`; ordinary extra-practice/process enjoyment retained as M1 context rather than promoted into a separate event.
+**Historical extraction identity:**182,483,968 bytes; SHA-256 `8923e49be232cc6f82dfc754736cc54a8e6532a857291d11ae225576b3aa1832`; recorded full ZIP CRC PASS<br>
+**Historical complete-audio identity:** SHA-256 `745db3b17b0c654cb0c341f204c6a821ec46f3234b677b60b8cab7d4f6d8f2de`;28,443,165 bytes; MP348kHz stereo; recorded ffprobe1422.12s<br>
+**Primary text:** corrected Japanese ASS; English derivative remains comparison-only<br>
+**Current AV basis:** matching completed episode/support reports plus the four bounded Japanese-audio/video rechecks. The bounded observer reports receiving continuous Japanese audio and1fps images; GPT personal hearing remains unestablished. Masked tails and disputed owners retain explicit limits.<br>
+**Event screen:** MD01 M2; MD02 bounded M3; MD03 bounded M3. Current OP M1 and ED bounded M2 are proportionate additional screens. Ordinary extra practice and process enjoyment remain context, not a newly allocated event.
 
-S1E12 completes Season 1 by making competitive result maximally consequential while refusing to let result become the total meaning of performance. The episode first gives Kanon an unresolved ideological question about why performers want to win; then makes the school/community co-authors of the actual stage; then lets Liella! perform a connected-difference five-person number, lose to Sunny Passion, receive immediate artistic/relational validation, and convert disappointment into a future collective desire for victory.
+S1E12 makes the result matter without letting it become the total meaning of performance. Kanon's pleasure in improvement and free singing is genuine before the loss. Offered support then changes the production conditions, a differentiated five-member performance gives that support a public response, and in the aftermath of second place, received appreciation and continuing practical relations, Kanon articulates a new desire for shared victory. Supporters have already received a valued stage; Kanon's feeling of inadequate repayment introduces both a further aim and a possible pressure.
+
+The current **OP** supplies aspirational public spectacle and forward momentum at M1; its stadium imagery does not establish a literal future venue or guaranteed arrival. The current **ED** is described in matching existing AV reports as differentiated voices developing into a combined presentation. In relation to the preceding collective renewal, that supports bounded M2 significance. Its seasonal/leisure images are presentation rather than that morning's biography. Exact singer counts, firstness, unchanged cross-episode identity and exact key/BPM are unnecessary here.
 
 ---
 
-#### `LLS-MD-S1E12-01` - the question of winning is left acoustically unresolved before experience answers it
+#### `LLS-MD-S1E12-01` - the question of winning remains unresolved through the rival exchange
 
-**Event class:** `silence_or_music_withdrawal` + `hybrid`  
-**Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:07:43-00:08:56`; strongest measured withdrawal approximately `00:08:53.76-00:08:55.37`.
+**Event class:** competitive-value conversation and audiovisual hinge; continuing underscore and later foreground masking, with complete withdrawal unestablished.<br>
+**Significance:** M2 — diagnostic.<br>
+**Envelope:** the rival exchange develops approximately07:20–09:10; the bounded sound reaudit covers527–552s.
 
-**Pre-state.** Kanon can already name several reasons to perform that are independent of rank: she wants to sing well, practice with the others, pursue the best live they can make, and values free expression because the possibility of singing at all was once insecure.
+**Pre-state.** Kanon values singing well, practicing with the others, making their best live and expressing herself freely. Her regained ability to sing does not make her indifferent to excellence; it makes free expression an intelligible good before ranking.
 
-**Sunny Passion's intervention.** Their claim is narrower than "song exists to be ranked." They allow that song may not fundamentally be something one competes over, then argue that competition can make performers raise each other and that actually singing at Love Live! will reveal why people want - even feel they have to - win.
+**The rivals' intervention.** They allow that song need not fundamentally be something one competes over, then offer mutual improvement through competition and the possibility that singing at Love Live! will make the desire or felt need to win intelligible. Kanon's challenge, apology and incomplete assent preserve uncertainty. Exact rival name-to-line assignments remain disputed and do not need to carry this argument.
 
-**Sound form.** After the question is posed, a fresh mixed-track audit identifies an approximately **1.61 s** low-energy interval below the chosen -35 dB threshold, beginning almost immediately after the end of the question. The measurement does not identify an emotion; it establishes that the episode formally suspends easy verbal closure.
+**Sound form.** Quiet piano and sustained strings carry the question across the road and storefront shots into Kanon's mutter. Traffic, footsteps, the crowd's countdown and the illumination's shimmer and cheers then come forward; the soft musical layer becomes difficult to distinguish beneath them. The sequence carries the unresolved question into shared public activity without depending on a certified interval of musical silence.
 
-**Dramatic function.** The scene does not persuade Kanon by doctrine. It leaves the value conflict unresolved so that the subsequent co-produced stage, performance and defeat can supply the missing experience.
+**Dramatic function.** The exchange leaves Kanon's question open rather than winning her over by doctrine. Subsequent work, performance, loss and response can give competition further personal meaning without invalidating her earlier pleasures.
 
-**Causal field:** **REPRESENTS / DIAGNOSES** an unresolved performance ideology; it does not yet enact Kanon's later competitive commitment.
 
-**Claim pressure:**
-- "Kanon is indifferent to excellence or effort" -> **REJECT**; her existing value structure already includes improvement and best-live aspiration.
-- "competition must become the sovereign meaning of song" -> **REJECT**; even Sunny Passion do not make that claim.
-- "winning is irrelevant because performance already has value" -> **OPEN / REVISE**; the episode has not yet supplied the experiential reason victory might matter.
+**Participants, sound and rival.** Kanon and the rivals are the conversation's participants and listeners. Later urban and crowd voices place the private question beside a shared public event; viewer-directed underscore is a separate layer that the characters need not hear. Its supported continuity or reduction belongs in the sound account above. A credible alternative is ordinary transition and contrast rather than a deliberately manufactured interval of interior processing. Under either reading, the incomplete assent remains. The layered move from private conversation to public illumination adds a temporal relation that the words alone do not supply; it does not independently establish a new competitive belief.
+
+**Causal field:** REPRESENTS / DIAGNOSES a performance-value conflict; it does not yet enact the later collective commitment or prove that one acoustic pause causes it.
+
+**What the event changes.** Indifference to effort is ruled out by her existing aspirations. Ranking need not become sovereign, but intrinsic performance value need not make victory irrelevant. Both claims remain available for the later event to complicate.
 
 **Compact synthesis:**
-> S1E12 makes the competition question audible as a genuine unresolved threshold. Kanon already has a coherent non-ranking performance ethic; the episode does not replace it with a slogan. The low-energy pause leaves a space that only the later stage and loss can fill.
+> Kanon enters the competition question with a coherent non-ranking performance ethic. The conversation gives that ethic a serious alternative without erasing it. Low underscore and the later public sound field carry the question without requiring a music-free pause; the unresolved value question is secure in the Japanese exchange.
 
 ---
 
 #### `LLS-MD-S1E12-02` - the audience becomes a co-author of the competition stage
 
-**Event class:** `choreography_or_performance_preparation` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Distributed envelope:** student production takeover begins around `00:09:49.50`; supporter route around `00:14:18`; public-stage reveal develops through roughly `00:15:30+`.
+**Event class:** choreography/performance preparation, distributed production and public passage.<br>
+**Significance:** bounded M3 — changed production conditions and capacity.<br>
+**Distributed envelope:** student entrance/offer context from approximately09:47.42, with the explicit offer from09:49.50, a later health/help and gym sequence, addressed route from approximately14:18, and venue reveal/introduction through approximately16:38.
 
-**A. Production authority leaves the performers.** When the group must prepare its own Tokyo stage, Yuigaoka students explicitly tell Liella! to leave stage construction to them and concentrate on practice. The rationale is performance-facing: supporters would regret creating extra burden if it prevented the five from singing properly.
+**A. Production is redistributed.** Students ask Liella! to leave construction to them so the five can practice. The offer is voluntary and performance-facing: they would regret adding a burden that prevents a good performance. Kanon retains the star concept and the performers retain choices, rehearsal and specialist work. Accepting help is agency, not the disappearance of production authority from the group.
 
-**B. Support becomes infrastructural rather than merely emotional.** Students identify Liella! as a hope of the school and ask to be allowed to support them. The resulting help is not applause added after a finished artifact. Students and neighborhood participants secure the public space, construct an illuminated route, and build the larger star-stage environment in which the performance will occur.
+**B. Support has work and limits.** Keke's failed venue inquiries, the practical gym proposal, Sumire's bounded invitation to ask, negotiated temporary access and later cleanup prevent a limitless benevolence story. A health-first decision and early finish let performers offer help in return; the precise C250–255 owners need not be certified to describe the secure group action. The empty-gym misunderstanding adds fallibility and comedy before the surprise is understood.
 
-**C. The route is part of the dramaturgy.** The five do not simply cut from rehearsal to a neutral venue. They are called by name and physically guided through a corridor of supporter-held lights into the revealed public space. The community therefore authors the threshold by which Liella! passes from preparation into public competitive performance.
+**C. The route presents collaboration.** Supporters address the members individually and make the lit approach and star stage possible. Existing reports and static endpoints support the broad passage, changing scale and camera/laptop mediation. This is concrete public encouragement and coordinated labor, not proof of a literal choral ritual, exact beat synchronization, equal power or every citizen's intention. The uniform/current insert shows Keke with Kanon; exact earlier-scene identity, memory owner and contested voice timing are unnecessary to this local presentation.
 
-**D. Longitudinal transformation.** S1E03 changed an evaluative crowd into a support field. S1E08 made students co-producers of a non-ranked institutional festival. S1E12 now places material co-production inside a ranking-bearing Love Live! stage. Community function and formal competition are therefore not mutually exclusive.
+**D. Continuity and consequence.** Accepted earlier context supports the movement from evaluative crowd to support and from school-festival cooperation to ranked competition infrastructure. Here, `私　この学校でよかった` already follows the offered help before the later public declaration. Belonging begins before the stage is fully realized and before anyone wins.
 
-**Causal field:** **ENACTS / LEGITIMIZES** distributed performance authorship. The community materially changes what performance is possible and who can concentrate on which labor.
 
-**Claim pressure:**
-- "audience/support is only reception after the performers create the work" -> **REJECT**.
-- S1E08 community co-production -> **STRENGTHEN / EXPAND** into ranked competition.
-- "self-propelled group agency means doing every production task internally" -> **REVISE**; mature agency can include accepting externally offered, bounded infrastructure that frees the group for its own specialist work.
+**Performed form, listeners and counterpressure.** Existing AV accounts describe practical speech and comic misunderstanding moving into individual calls, a propulsive lit passage and the enlarged stage reveal. The addressed performers hear supporters' encouragement; underscore remains a distinct presentation layer. Callers, crew and venue collaborators supply different labor and capacities rather than a unanimous city voice. Music displays and intensifies this passage; it does not literally construct the stage. Offered labor can enlarge agency while creating expectations or felt repayment pressure, and logistical permission remains bounded. This counterpressure coexists with the gift's positive purpose and the performers' own work.
+
+**Causal field:** ENACTS / LEGITIMIZES distributed performance production. The help changes what can be staged and which labor the performers can concentrate on. It does not establish fictional lyric, composition or arrangement authorship.
+
+**What the event changes.** Support is not confined to reception after a finished work. A group can remain self-propelled while accepting bounded infrastructure that others actively wish to provide; practice and authored support remain distinct contributions. Their costs, consent and material constraints stay visible.
 
 **Compact synthesis:**
-> S1E12 turns support into stage authorship. Yuigaoka and the neighborhood do not merely cheer Liella! on; they take over production labor, create the route, secure the place, and deliver the five into a competition space that exists because the community built it. The final performance is therefore socially co-authored before its first lyric begins.
+> Students and neighbors help make a larger competition environment possible while Liella! retain concept, practice and performance agency. The route and stage give cooperation a public form. Their value includes ordinary work, received care, comic misunderstanding and belonging before the ranking, not only a symbolic debt awaiting victory.
 
 ---
 
 #### `LLS-MD-S1E12-03` - five-color collective performance, formal defeat and reciprocal competitive commitment
 
-**Event class:** `competition_performance` + `formal_live_performance` + `silence_or_music_withdrawal` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Envelope:** public introduction approximately `00:16:04.96`; `Starlight Prologue` / IN3-JP lyric lane `00:16:38.45-00:18:54.17`; Tokyo result announced around `00:19:30.71-00:19:35.88`; reciprocal-ambition sequence culminates around `00:21:17.52`.
+**Event class:** competition performance, formal public presentation and consequential aftermath; specific onset and masking limits are retained below.<br>
+**Significance:** bounded M3 — the public act within the performance/loss/response sequence.<br>
+**Envelope:** introduction approximately16:04.96; `Starlight Prologue` / `IN3-JP` lyrics16:38.45–18:54.17; representative announcement C304–30619:30.71–19:37.47; `優勝しよう`21:17.52–21:18.82.
 
-**Primary credit identification.** The Japanese end credits directly identify `挿入歌「Starlight Prologue」`, credit `歌：Liella!`, and list all five members. This is direct primary audiovisual evidence inside the sealed S1E12 source, not external franchise metadata. The `IN3-JP` tag remains only a subtitle-lane locator. Exact singer-by-line allocation, harmony, instrumentation and detailed vocal production remain OPEN; camera focality is not singer-allocation evidence.
+**Primary credit identification.** Japanese end credits identify `挿入歌「Starlight Prologue」`, `歌：Liella!` and all five members. `IN3-JP` is a subtitle locator, not a title. Accepted E11 explicitly requires a solo part within the Tokyo song; it does not require a solitary whole-song performance. The more isolating school exercise was Chisato's separate choice. Existing reports of differentiated foreground voices, including Kanon’s solo opening within the group song, support a bounded accomplishment account without certifying perfect execution or every later named part.
 
-**A. Public identity begins from belonging, not rank.** Before singing, Liella! publicly introduce themselves as Yuigaoka's school idols. Kanon says she can now state with pride that she is glad to be a student there and calls the school "number one" in a context created by belonging and community investment, not by an objective ranking of schools.
+**A. Public identity begins from belonging.** The group introduce themselves as Yuigaoka's school idols; Kanon values becoming a student there and calls it number one. This responds to a realized shared setting, not an objective ranking of schools. The announced relay, filmed performers, laptop view and star transition make mediation part of the presentation. They do not prove physical live microphone capture rather than playback or literal inner memory.
 
-**B. Five-color connected difference becomes stage form.** Retained frames show differentiated member-color costumes and five colored stage lanes/fields. The camera can isolate individuals or pairs, but the choreography repeatedly reaggregates the five into lines, arcs and whole-group geometry. S1E09's differently colored light model therefore receives a direct Season-1 performance realization without requiring equal focality at every instant.
+**B. Differentiation becomes audiovisual form.** The existing complete-event accounts describe an MC prelap and band introduction, exposed foreground voices and relay, ensemble thickening, a crew/screen interval, reflection and thinning, return and ending. Distinct costumes and colored fields accompany changing individual/pair focus and broad regrouping. The early cyan focal body is Keke and the later pink focal body Chisato; visible bodies do not settle audible owners. Exact C369/C373/C380/C381 allocations and coda headcounts stay OPEN, including C381's solo/four/five disagreement. Neither frame sampling nor geometry proves equal focality, equal power or exact synchronization.
 
-**C. The lyric's initiative grammar is reciprocal.** Direct Japanese text moves through encounter giving courage, a beginning that comes from "you," a next move that comes from "me/us," an unfolding shared story, and the act of turning feeling into song so it can be transmitted. This is a performance form of reciprocity, not a claim that the group deserves first place.
+**C. Lyrics transmit, rather than settle, reciprocity.** Encounter and `君` give courage and a beginning; singular `僕` takes a next initiative, with plural `僕ら` appearing later. Feeling becomes song so it can be conveyed. The rivals’ earlier spoken suggestion `歌えばすぐ` need not restrict realization exclusively to the song; it is not a lyric here. No pronoun uniquely identifies a person. Wavering belief and postponed tears keep vulnerability inside the aspiration; post-loss tears do not falsify a literal biographical promise. Global tonal/tempo estimates are not needed to establish this construction.
 
-**D. Formal result is separated from performance value.** Sunny Passion are announced as Tokyo's representative and the retained result display places Liella! second. The announcement is followed by a marked lower-energy field before reaction. Supporters then immediately thank Liella!, call the stage excellent, and describe pride/emotional impact. The episode therefore gives the competitive result full reality while refusing to make it an artistic or relational verdict.
+**D. Ranking and reception separate.** Sunny Passion advance as Tokyo representative and Liella! place second. Supporters thank Liella!, call the stage excellent and express pride/emotional impact. They have already received value. No comparable opponent performance, judging reason or margin establishes a pure ability-gap loss, injustice or Kanon's mental state as its cause.
 
-**E. Defeat does not reactivate Kanon's identity-negative block.** Kanon says she is frustrated and frames the pain as failure to give something back to people who invested in them. She does not conclude that she cannot sing, is untalented, is a burden, or should withdraw. S1E11's fear-inclusive capability survives its first major public consequence test.
+The suspense cue breaks around the reveal of second place. Gasps, low murmurs, a brief display chime and the PA announcement carry the moment against outdoor night ambience. The reduction of accompaniment makes the result and its reception prominent while sound continues around them.
 
-**F. Winning becomes reciprocal rather than sovereign.** The decisive change is from private desire to collective commitment. Kanon first reaches "I want to win" and a wish to make everyone here smile and celebrate together through Liella!/Yuigaoka's song. She then self-corrects the grammar from wanting victory to **"let us win" / collective future action**. Winning has acquired meaning as reciprocal shared joy because the group has already received value that defeat cannot erase.
+**E. Loss does not become identity proof.** Kanon's short apology precedes the supporters' praise; the longer C314 apology follows it. She later names frustration and inadequate repayment without declaring no talent, inability to sing or withdrawal. Practical work continues around the disappointment rather than vanishing when the result arrives.
 
-**Causal field:** **ENACTS** connected-difference collective identity and **REVISES** the meaning of competition. The performance, loss, supporter response and future commitment together convert ranking from a possible external verdict into one additional goal through which relationship can be answered.
+The short apology is followed by thanks and pride, then by a longer tearful apology whose speaker remains unresolved. Students turn to cleanup and the need to thank the townspeople. Ren addresses Kanon and continues into a cleanup proposal: the new bounded listening account reports one continuing voice, supported by her earlier turn/open-mouth and listener staging, while the final phrase is not directly lip-verified. Soft accompaniment is clearly present by cleanup, while its first instrument and exact entry remain uncertain. This succession supplies no established interruption or uniquely causal reverse-apology trigger.
+
+**F. A wish becomes shared action.** Kanon wants the people present to smile and celebrate, reaches `結ヶ丘の歌で優勝したい`, then repairs it with `いや / 優勝しよう`. Others answer in distinct turns. C329, C330 and C340 remain separate; the exact disputed C329 owner is unnecessary to the group's renewed undertaking. Shared victory gains meaning without cancelling singing's pleasures or the supporters' existing appreciation.
+
+Piano remains audible beneath `いや` and the intervening vocal pause. The texture recedes around `優勝しよう`, then a fuller swell carries into the distinct reply. A faint musical tail beneath the shout cannot be separated with confidence, so the change is in prominence and density rather than a certified music-free decision.
+
+
+**Source, recipients and alternative.** This is the presented in-world vocal/dance competition act, filmed for the announced relay, with students and crew physically present. Existing accounts support the solo opening, broader relay/combined sound, later thinning and return at their stated precision. The apparatus and soundtrack do not establish a physical live band or microphone capture chain. Later household result reactions are not evidence that those people are shown listening during the song; supporters' subsequent praise is a distinct reception witness. Spectacle, color and lyric collectivity can also present an ideal or performance convention without proving equal authority or complete private agreement. The public act and received value remain real under that alternative.
+
+**Causal field:** ENACTS a differentiated public group and REVISES the place of competition within the whole sequence. The song alone does not cause every change. Gratitude, loss, received affirmation, continuing work and the others' own intentions remain part of the field.
 
 **Formal result vs dramatic result:**
-- **Competitive result:** Sunny Passion advance as Tokyo representative; Liella! place second.
-- **Artistic/relational result:** supporters explicitly affirm the stage as excellent and meaningful.
-- **Institutional/community result:** Yuigaoka's continuation and broad co-bearing are already materially established before the ranking.
-- **Character/group result:** Kanon and Liella! acquire a shared future victory goal without converting defeat into worth-collapse.
+- **Competitive:** second place and no advancement as Tokyo representative.
+- **Artistic/relational:** explicitly appreciated performance and already-received public benefit.
+- **Institutional:** continuation assurance before the ranking, alongside an offered contribution and active co-bearers; not proof that every burden is paid or finished.
+- **Character/group:** frustration becomes an owned prospective victory aim without the depicted self-erasure. Its future durability remains OPEN.
 
-**Claim pressure:**
-- S1E03 `result != total performance meaning` -> **STRENGTHEN** at the Season-1 maximum consequence point.
-- S1E09 connected-difference identity -> **STRENGTHEN** through differentiated color fields plus repeated five-person reaggregation.
-- S1E11 fear integration -> **STRENGTHEN** because defeat produces frustration but not identity collapse/self-removal.
-- "winning is irrelevant" -> **REVISE**: victory is not constitutive of worth, but can become a meaningful reciprocal goal.
-- "competition is the sovereign measure of song" -> **REJECT**.
-- S1E08 community performance co-production -> **STRENGTHEN / EXPAND** into a ranking-bearing stage.
+**What the event changes.** Earlier result-versus-meaning and connected-difference models gain a consequential local case. The earlier recovered capability is carried into the public performance; after loss she continues participation and articulates a renewed aim without the depicted totalizing self-erasure. Community production enters ranked competition; victory becomes meaningful without becoming the measure of human, artistic or institutional worth.
 
 **Compact synthesis:**
-> The Season-1 final stage is built by a community, performed as five connected but differentiated members, formally lost, artistically affirmed, and then converted into future collective desire. The episode can therefore let Kanon learn why winning matters without teaching her that ranking decides whether the song, group or self was worthwhile. Competitive ambition enters Liella!'s model as reciprocity, not sovereignty.
+> A community-supported stage is performed, formally lost and already appreciated. Kanon can therefore discover a further reason to win without discovering that everything else was worthless. Her feeling of insufficient return is consequential but not the only accounting: the audience's pride, the group's pleasure and ordinary shared work continue beside the new aim.
+
+#### `LLS-MD-S1E12-04` - a shared future remains open after the renewed aim
+
+**Event class and source status:** ending-song prelap into the credits presentation, `未来は風のように`; not another depicted competition performance.<br>
+**Significance:** bounded M2 — the vocal and lyrical presentation diagnoses the character of the renewed aim.<br>
+**Envelope:** the spring goal-board/call sequence into the ending, around22:02–22:05 into the credits, through approximately23:42. Exact transition boundaries remain reported observations, not new measurements. The Japanese lyric witness is C352–365,1339.17–1418.75; these are subtitle-clock navigation anchors, not newly measured audible boundaries.
+
+**Question and immediate context.** The group has lost the ranking, received appreciation and undertaken a new aim. Spring practice, banter and the written goal establish continuation; neither the next result nor every private condition has been resolved. The ending follows that ongoing work rather than supplying another in-world victory.
+
+**Performer, authority and listener positions.** The credited ensemble and the fictional members' roles remain distinct. Existing current-episode AV accounts describe successive foreground voices developing into a combined vocal presentation. The present entry uses that broad construction without certifying every named singer, exact simultaneous voice count or unchanged cross-episode recording. The credits address the program's listener; no fictional judging audience, new assignment/veto negotiation or member composition authority is demonstrated here. Seasonal and leisure images belong to this presentation space rather than a literal record of the morning's events.
+
+**Internal form and audible construction.** Existing reports locate a guitar/synth introduction overlapping the story's goal/call sequence, followed by differentiated foreground singing and a more combined closing portion. This prelap carries ordinary continued practice into a sustained musical presentation. Individual and combined textures matter here; an exact tempo, key, harmony count, frame-locked gesture or complete absence of sound at the terminal black screen is unnecessary and unestablished by this account. The broad visual and vocal presentation can be described without importing disputed named allocations from the main insert song.
+
+**Lyric perspective.** The opening frames a plural “us” being called by a future whose contents nobody knows. Later crying, laughing, effort and shared flight can carry aspiration after the actual loss. The words provide neither a guarantee of victory nor an account of each member's private biography. Their placement across successive foreground voices and combined singing lets plurality be heard without requiring identical motives or equal institutional power.
+
+**Dramatic function and rival.** A conventional ending can simply reinforce an already established mood; that is the serious M1 reading. Bounded M2 is warranted here by the local bridge from an in-world goal and group response into differentiated/combined singing, together with lyrics that preserve uncertainty and tears inside forward motion. The form qualifies the renewed aim as shared perseverance toward an unknown future. It does not newly enact an in-world psychological settlement, family waiver or competitive result, so M3 is not claimed.
+
+**What music adds beyond speech.** The spoken proposal has a particular initiator and distinct replies. The ending gives the external listener a sustained change from distinguishable foreground voices toward shared singing. That makes an ongoing collective aspiration audible while leaving individual difference available; a single declaration alone would not supply this vocal organization. It remains a presentation of possibility, not proof that every participant has the same inner conviction.
+
+**Recurrence, consequence and evidence limits.** The accepted earlier horizon makes differentiated/combined participation a relevant problem, but no new earlier-version comparison or series-first claim is made. This credits event has no separate formal competitive outcome. Its diagnostic consequence belongs in the current music and season account, rather than creating a new personal behavior law. The evidence is the already reviewed current-E12 AV accounts, current Japanese lyric witness and retained presentation images; GPT personal hearing remains unestablished. Exact singers/counts, version identity, geometric equality and fine synchronization remain OPEN or omitted.
+
 
 #### S1E12 claim transitions
 
-- "competition must become the sovereign measure of performance" -> **REJECT**.
-- "winning is irrelevant once performance has intrinsic value" -> **REVISE** to: victory can become an additional reciprocal/shared goal without becoming a worth metric.
-- S1E03 result-versus-meaning distinction -> **STRENGTHEN** under a higher-stakes second-place outcome.
-- S1E11 fear-inclusive continuity -> **STRENGTHEN**; major defeat does not reactivate self-erasure or inability identity.
-- S1E09 connected-difference identity -> **STRENGTHEN** through five-color staging and repeated ensemble reaggregation.
-- S1E08 community co-production -> **STRENGTHEN / EXPAND** from non-ranked school festival to ranked Tokyo competition infrastructure.
-- "audience/support is downstream reception only" -> **REJECT**; supporters materially author the stage and transition into it.
+- Ranking does not become the sovereign measure of performance; the actual loss remains consequential.
+- Intrinsic/relational value does not make victory irrelevant. Shared victory can become another aim while appreciation has already occurred.
+- The accepted earlier result-versus-meaning distinction and fear-inclusive capability receive a local test; neither becomes an irreversible law.
+- Connected difference appears through color, focal variation and ensemble presentation without requiring exact equal power or chorus headcounts.
+- School/community cooperation extends into ranked performance conditions. Its labor is more than downstream reception and less than proof of fictional composition authority.
+- The bounded investigation supplies continuity, cutoff, thinning and practical-turn evidence. C314 ownership and faint masked tails remain uncertain; fine actor or vocal details are omitted where unnecessary to the whole-event argument.
 
 #### Cross-ledger write decision
 
-**No rewrite is required** for `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md`, or `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md`. The canonical V2.2 S1E12 pass already writes the Season-1 endpoint: school continuation and co-bearing, Kanon's loss processing and reciprocal competitive ambition, Keke/Sumire continuity, Chisato's bounded support role, Ren's materially reduced solitary burden, and Liella!'s five-person identity. V2.3 adds the **competition-ideology acoustic hinge, audience-to-co-author production topology, five-color stage realization, result/performance acoustic separation and performance-to-reciprocal-ambition mechanism** beneath those states. `LLS_SEASON1_FROZEN_CHECKPOINT.md` remains immutable.
+The local consequences belong together across `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md` and `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md`: distinguish Kanon's short apology from disputed C314, group health from a sole coach's rule, C329 from Keke's later turns, and Ren’s renewed-living happiness from Saya’s reciprocity and pride. Preserve early belonging, work/care, received public value and the pressure risk inside reciprocity. The music account supplies whole-event form and bounded significance rather than replacing those character relations with a soundtrack-only cause. `LLS_SEASON1_FROZEN_CHECKPOINT.md` remains a historical immutable destination; no revision of that body is proposed here.
 
 #### Open musical/performance questions after S1E12
 
-1. Does Kanon's new reciprocal desire to win remain distinct from worth-based pressure once later competition becomes more difficult?
-2. Does community co-authorship of performance infrastructure recur, or is the Tokyo route/stage a Season-1-specific institution?
-3. Does the five-color connected-difference grammar recur under later membership, center and succession changes?
-4. Does S1E11's portable-support solo capability remain stable after the S1E12 defeat and in later autobiographically loaded contexts?
-5. Does the result-versus-total-meaning distinction survive later wins and losses without collapsing into either anti-competition or ranking absolutism?
-6. The primary title and overall credited performer are resolved directly by the Japanese end credits (`Starlight Prologue`; `歌：Liella!`, all five members listed). Exact singer-by-line allocation, harmony, instrumentation and detailed vocal production remain OPEN.
+1. Can the new shared victory aim remain distinct from worth-based or repayment pressure? E12 establishes an aim, not its indefinite durability.
+2. Does offered production cooperation recur under different constraints, and can the performers continue to accept help while retaining their own labor and choice?
+3. How durable is connected difference under changed tasks or focal arrangements? No future membership or outcome is assumed.
+4. Does fear-inclusive capability remain available in another consequential or autobiographically loaded setting? The headphone reply does not answer every future case.
+5. Can ranking continue to matter without becoming either irrelevant or total? The present loss supplies one bounded response.
+6. Exact disputed voice allocations, fine synchronization and earlier-version identities remain OPEN or omitted as specified. Complete current-event and OP/ED accounts are supplied by matching existing reports; the four bounded intervals have now been assessed. Retained actor and masking uncertainties limit the current claims rather than creating an automatic whole-performance replay duty.
 
 #### Episode backfill synthesis
 
-> **S1E12 closes the Season-1 musical arc by joining three systems that the earlier episodes had kept analytically separable: why competition might matter, who authors the conditions of performance, and what a result can legitimately mean. Sunny Passion's question remains acoustically unresolved until experience supplies an answer. Yuigaoka and the neighborhood then become literal co-authors of Liella!'s competition environment, building the illuminated route and public star stage while the five practice. The final `Starlight Prologue` performance turns connected difference into five-color ensemble geometry and reciprocal lyric action; Sunny Passion still win, but supporter praise and already-secured institutional/community value prevent ranking from totalizing the stage. Kanon's frustration therefore becomes "give back" logic rather than self-negation, and private desire becomes a collective future commitment to win. Season 1 ends not by subordinating song to competition, but by adding competitive victory to a performance ethic already grounded in relation, labor, belonging, expression and co-authorship.**
-
+> S1E12 joins a question about competition, shared production conditions and a result that matters without exhausting the event. Kanon already enjoys effort and free singing. Students and neighbors help create the stage while performers retain concept, practice and action. Differentiated audiovisual presentation and reciprocal lyrics make that cooperation public; second place still hurts. Supporters' pride shows that something has already been returned, while Kanon's frustration becomes a further shared aim to win. Pleasure, labor, care, fallibility, belonging and possible repayment pressure remain together. The unassigned longer-apology speaker and masked musical tails limit causal interpretation. The supported continuity, cutoff and texture changes do not establish hidden motives, permanent recovery or rank’s sovereignty.
 
 ### S2E01 - Season-2 succession opening / `Welcome to Liella!`
 
