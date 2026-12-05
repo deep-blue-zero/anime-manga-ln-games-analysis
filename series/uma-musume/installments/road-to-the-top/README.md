@@ -57,7 +57,7 @@ The supplied film witness `UM-RTTT-2024-FILM-BD-W01` (`[0, 5948485)` ms) is cano
 | [Independent-team contract](00_Method/UM_RTTT_INDEPENDENT_TEAM_CONTRACT.md) | Shared schema, isolated ownership, freezes and reconciliation gate |
 | [Codex working package](07_Pre_Reconciliation/codex/README.md) / [Gemini working package](07_Pre_Reconciliation/gemini/README.md) | Preserved noncurrent pre-reconciliation packages |
 | [Scene/evidence ledger](03_Ledgers/UM_RTTT_SCENE_EVIDENCE_LEDGER.md) | 37 accepted scenes & 90 primary-source observations |
-| [Character/relationship ledger](03_Ledgers/UM_RTTT_CHARACTER_AND_RELATIONSHIP_STATE_LEDGER.md) | 52 accepted character states & 50 directed relationships |
+| [Character/relationship ledger](03_Ledgers/UM_RTTT_CHARACTER_AND_RELATIONSHIP_STATE_LEDGER.md) | 52 accepted character states & 53 directed relationships |
 | [Claim/interpretation ledger](03_Ledgers/UM_RTTT_CLAIM_INTERPRETATION_LEDGER.md) | 28 accepted claims with rivals, counterevidence & revisions |
 | [Race/competition ledger](03_Ledgers/UM_RTTT_RACE_COMPETITION_LEDGER.md) | 11 depicted races, `T1–T16`/`S1–S5` taxonomies, `0` external `CTX` |
 | [AV motif/performance ledger](03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md) | 8 visual motifs, full-film FLAC silence audit, 11 voices, 3 vocal tracks & 10-bit colorimetry |
