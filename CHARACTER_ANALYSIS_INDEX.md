@@ -62,6 +62,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
+| [`uma-musume`](characters/index/uma-musume.md) | 4 |
 | [`watayuri`](characters/index/watayuri.md) | 7 |
 | [`wuthering-waves`](characters/index/wuthering-waves.md) | 18 |
 | [`yuru-camp`](characters/index/yuru-camp.md) | 5 |
@@ -72,6 +73,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | --- | --- | --- | --- |
 | [A-Hu](characters/index/to-be-hero-x.md#a-hu) | To Be Hero X animated series | `to-be-hero-x:a-hu@animated-series` | — |
 | [Abe](characters/index/lycoris-recoil.md#abe) | Lycoris Recoil television anime | `lycoris-recoil:abe@television-anime` | — |
+| [Admire Vega](characters/index/uma-musume.md#admire-vega) | Road to the Top Blu-ray theatrical film | `uma-musume:admire-vega@road-to-the-top-film` | アドマイヤベガ; アヤベ |
 | [Aemeath](characters/index/wuthering-waves.md#aemeath) | Wuthering Waves game | `wuthering-waves:aemeath@game` | — |
 | [Aigis](characters/index/konosuba.md#aigis) | Original light-novel continuity, scoped current monograph | `konosuba:aigis@original-light-novel` | アイギス |
 | [Airi](characters/index/shiboyugi.md#airi) | Japanese light-novel continuity | `shiboyugi:airi@light-novel` | 一瀬藍里; 藍里; Hitose Airi |
@@ -504,6 +506,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nakiri Senzaemon](characters/index/shokugeki-no-soma.md#nakiri-senzaemon) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-senzaemon@manga` | — |
 | [Nanahoshi Shizuka](characters/index/mushoku-tensei.md#nanahoshi) | Japanese light-novel continuity | `mushoku-tensei:nanahoshi@light-novel` | — |
 | [Nanami](characters/index/shine-post.md#nanami) | SHINE POST television anime | `shine-post:nanami@television-anime` | 兎塚七海 |
+| [Narita Top Road](characters/index/uma-musume.md#narita-top-road) | Road to the Top Blu-ray theatrical film | `uma-musume:narita-top-road@road-to-the-top-film` | ナリタトップロード; トップロード |
 | [Narita Tsugumi](characters/index/tomozaki.md#narita-tsugumi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:narita-tsugumi@light-novel` | 成田つぐみ; Gumi |
 | [Narumiya Suzu](characters/index/idoly-pride.md#narumiya-suzu) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:narumiya-suzu@v2-cross-media` | — |
 | [Natsubayashi Hanabi](characters/index/tomozaki.md#natsubayashi-hanabi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:natsubayashi-hanabi@light-novel` | — |
@@ -526,6 +529,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Number 21](characters/index/konosuba.md#number21) | Edited TRPG replay continuity, bounded character study | `konosuba:number21@trpg-edited-replay` | 21番 |
 | [Okamura Tamaki](characters/index/cornered-mouse.md#okamura-tamaki) | Japanese manga continuity | `cornered-mouse:okamura-tamaki@manga` | 岡村たまき |
 | [Okina](characters/index/konosuba.md#okina) | Authored TRPG component, unplayed source-specific scope | `konosuba:okina@trpg-core-supplied-scenario` | オキナ |
+| [Okita Trainer](characters/index/uma-musume.md#okita-trainer) | Road to the Top Blu-ray theatrical film | `uma-musume:okita-trainer@road-to-the-top-film` | 沖田トレーナー |
 | [Okuyama Sumire](characters/index/idoly-pride.md#okuyama-sumire) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:okuyama-sumire@v2-cross-media` | — |
 | [Onitsuka Natsumi](characters/index/love-live-superstar.md#onitsuka-natsumi) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-natsumi@television-anime` | 鬼塚夏美 |
 | [Onitsuka Tomari](characters/index/love-live-superstar.md#onitsuka-tomari) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-tomari@television-anime` | 鬼塚冬毬 |
@@ -663,6 +667,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Sylphiette](characters/index/mushoku-tensei.md#sylphiette) | Japanese light-novel continuity | `mushoku-tensei:sylphiette@light-novel` | — |
 | [Sylphina](characters/index/konosuba.md#sylphina) | Original light-novel continuity, scoped current monograph | `konosuba:sylphina@original-light-novel` | ダスティネス・フォード・シルフィーナ |
 | [Sylvia](characters/index/konosuba.md#sylvia) | Original light-novel continuity, scoped current monograph | `konosuba:sylvia@original-light-novel` | シルビア |
+| [T.M. Opera O](characters/index/uma-musume.md#tm-opera-o) | Road to the Top Blu-ray theatrical film | `uma-musume:tm-opera-o@road-to-the-top-film` | テイエムオペラオー; オペラオー |
 | [Tachibana Sumika](characters/index/watayuri.md#tachibana-sumika) | Japanese manga | `watayuri:tachibana-sumika@manga` | Chibana Sumika; 知花純加 |
 | [Tadokoro Megumi](characters/index/shokugeki-no-soma.md#tadokoro-megumi) | Shokugeki no Soma manga | `shokugeki-no-soma:tadokoro-megumi@manga` | — |
 | [Taihou](characters/index/azur-lane.md#taihou) | Azur Lane mobile game | `azur-lane:taihou@mobile-game` | — |
