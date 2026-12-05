@@ -15,13 +15,14 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 290; `STALE` 2; `SUPERSEDED` 44
+- Recorded totals: `CANDIDATE` 306; `STALE` 5; `SUPERSEDED` 45
 
 ## Namespaces
 
 | Namespace | Subjects | Assessments |
 | --- | ---: | ---: |
 | [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 16 |
+| [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 1 | 1 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 1 | 1 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
@@ -37,7 +38,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 40 | 40 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 45 | 45 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 1 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -47,25 +48,26 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 42 |
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 3 | 3 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
-| [`oreimo`](reconstruction_index/oreimo.md) | 2 | 2 |
+| [`oreimo`](reconstruction_index/oreimo.md) | 3 | 3 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
-| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 1 | 1 |
+| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 3 | 3 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 1 | 1 |
-| [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 1 | 1 |
-| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 3 | 3 |
+| [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
+| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 6 | 6 |
 | [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 17 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
 | [`solo-leveling`](reconstruction_index/solo-leveling.md) | 3 | 4 |
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
-| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 6 | 6 |
+| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 8 | 9 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
-| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 2 | 2 |
+| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 3 | 3 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
+| [`uma-musume`](reconstruction_index/uma-musume.md) | 1 | 1 |
 | [`wuthering-waves`](reconstruction_index/wuthering-waves.md) | 2 | 2 |
 | [`yuru-camp`](reconstruction_index/yuru-camp.md) | 3 | 3 |
 
@@ -89,8 +91,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `86-eighty-six:theoto-rikka@original-light-novels` | [`86-eighty-six-theoto-rikka-ln-cmr-profile-20261116-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-theoto-rikka-ln-cmr-profile-20261116-01) | `CANDIDATE` | `B` | `d68f3465126a2a95fd36138af773ccaea10d8e9a` |
 | `86-eighty-six:viktor-idinarohk@original-light-novels` | [`86-eighty-six-viktor-idinarohk-ln-cmr-profile-20261118-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-viktor-idinarohk-ln-cmr-profile-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `86-eighty-six:vladilena-milize@original-light-novels` | [`86-eighty-six-vladilena-milize-ln-cmr-profile-20261116-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-vladilena-milize-ln-cmr-profile-20261116-01) | `CANDIDATE` | `B` | `d68f3465126a2a95fd36138af773ccaea10d8e9a` |
+| `a-sisters-all-you-need:itsuki-hashima@original-light-novels` | [`a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01`](reconstruction_index/a-sisters-all-you-need.md#a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01) | `CANDIDATE` | `B` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `ascendance-of-a-bookworm:benno@light-novel` | [`ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
-| `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `CANDIDATE` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
+| `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `STALE` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
 | `azur-lane:baltimore@mobile-game` | [`azur-lane-baltimore-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-baltimore-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `B` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
 | `azur-lane:bremerton@mobile-game` | [`azur-lane-bremerton-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-bremerton-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `C` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
 | `azur-lane:st-louis@mobile-game` | [`azur-lane-st-louis-mobile-game-character-monograph-20261118-01`](reconstruction_index/azur-lane.md#azur-lane-st-louis-mobile-game-character-monograph-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
@@ -133,6 +136,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `kimishinu:gagari-mimi@manga-v09-side-stories` | [`kimishinu-gagari-mimi-manga-v09-side-stories-monograph-20261122-01`](reconstruction_index/kimishinu.md#kimishinu-gagari-mimi-manga-v09-side-stories-monograph-20261122-01) | `CANDIDATE` | `B` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `kimishinu:haru@manga-v09-side-stories` | [`kimishinu-haru-manga-v09-side-stories-monograph-20261116-01`](reconstruction_index/kimishinu.md#kimishinu-haru-manga-v09-side-stories-monograph-20261116-01) | `CANDIDATE` | `B` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `kimishinu:totsuki-sheena@manga-v09-side-stories` | [`kimishinu-totsuki-sheena-manga-v09-side-stories-monograph-20261122-01`](reconstruction_index/kimishinu.md#kimishinu-totsuki-sheena-manga-v09-side-stories-monograph-20261122-01) | `CANDIDATE` | `B` | `e3571eb717f06a2fbe17b02c4a3f508a79573ede` |
+| `konosuba:aigis@original-light-novel` | [`konosuba-aigis-original-light-novel-current-monograph-20261203-01`](reconstruction_index/konosuba.md#konosuba-aigis-original-light-novel-current-monograph-20261203-01) | `CANDIDATE` | `C` | `00c4aa0ac283557ee56948ff2a71363562a2c345` |
 | `konosuba:amaryllis@original-light-novel` | [`konosuba-amaryllis-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-amaryllis-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:angie@original-light-novel` | [`konosuba-angie-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-angie-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:aqua@original-light-novel` | [`konosuba-aqua-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-aqua-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
@@ -145,6 +149,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:doreck@original-light-novel` | [`konosuba-doreck-original-light-novel-expanded-model-20261201-02`](reconstruction_index/konosuba.md#konosuba-doreck-original-light-novel-expanded-model-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:duke@original-light-novel` | [`konosuba-duke-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-duke-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `konosuba:dust@original-light-novel` | [`konosuba-dust-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-dust-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
+| `konosuba:feit@original-light-novel` | [`konosuba-feit-original-light-novel-monograph-20261204-01`](reconstruction_index/konosuba.md#konosuba-feit-original-light-novel-monograph-20261204-01) | `CANDIDATE` | `C` | `d52f5e3266774751c9d00df5f19c4115c9e3f8c8` |
 | `konosuba:gaibil@original-light-novel` | [`konosuba-gaibil-original-light-novel-expanded-model-20261202-02`](reconstruction_index/konosuba.md#konosuba-gaibil-original-light-novel-expanded-model-20261202-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:heidel@original-light-novel` | [`konosuba-heidel-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-heidel-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:hoost@original-light-novel` | [`konosuba-hoost-original-light-novel-monograph-20261129-02`](reconstruction_index/konosuba.md#konosuba-hoost-original-light-novel-monograph-20261129-02) | `CANDIDATE` | `B` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
@@ -153,6 +158,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:keith@original-light-novel` | [`konosuba-keith-original-light-novel-monograph-20261130-02`](reconstruction_index/konosuba.md#konosuba-keith-original-light-novel-monograph-20261130-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:komekko@original-light-novel` | [`konosuba-komekko-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-komekko-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `B` | `5cc707046a5081324c506b9f687da4aaabd96806` |
 | `konosuba:leen@original-light-novel` | [`konosuba-leen-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-leen-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `C` | `5cc707046a5081324c506b9f687da4aaabd96806` |
+| `konosuba:levi@original-light-novel` | [`konosuba-levi-original-light-novel-monograph-model-index-20261205-01`](reconstruction_index/konosuba.md#konosuba-levi-original-light-novel-monograph-model-index-20261205-01) | `CANDIDATE` | `B` | `dc7af9d70563cee14c257405cd51de4b65ad7a88` |
 | `konosuba:lucy@original-light-novel` | [`konosuba-lucy-original-light-novel-expanded-model-20261201-02`](reconstruction_index/konosuba.md#konosuba-lucy-original-light-novel-expanded-model-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:luna@original-light-novel` | [`konosuba-luna-original-light-novel-monograph-20261201-02`](reconstruction_index/konosuba.md#konosuba-luna-original-light-novel-monograph-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:mammon@original-light-novel` | [`konosuba-mammon-ln-main17-u012-monograph-20261026-01`](reconstruction_index/konosuba.md#konosuba-mammon-ln-main17-u012-monograph-20261026-01) | `CANDIDATE` | `E` | `c1ce63553e42527cebd7e6e4a665429c69619c88` |
@@ -160,8 +166,10 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:metal-mora@trpg-advanced-supplied-scenario` | [`konosuba-metal-mora-trpg-advanced-supplied-scenario-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-metal-mora-trpg-advanced-supplied-scenario-calibration-20261027-01) | `CANDIDATE` | `E` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:mitsurugi-kyouya@original-light-novel` | [`konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-03`](reconstruction_index/konosuba.md#konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-03) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:ozuma@original-light-novel` | [`konosuba-ozuma-ln-yori01-u024-monograph-20261025-01`](reconstruction_index/konosuba.md#konosuba-ozuma-ln-yori01-u024-monograph-20261025-01) | `CANDIDATE` | `E` | `2f77b3877760403413fd45de6564ce018cedaf66` |
+| `konosuba:perie@original-light-novel` | [`konosuba-perie-original-light-novel-expanded-monograph-20261203-01`](reconstruction_index/konosuba.md#konosuba-perie-original-light-novel-expanded-monograph-20261203-01) | `CANDIDATE` | `C` | `15cfe45a1905336d6092325dec87738002dca227` |
 | `konosuba:pickles@original-light-novel` | [`konosuba-pickles-ln-yori01-u012-monograph-20261025-01`](reconstruction_index/konosuba.md#konosuba-pickles-ln-yori01-u012-monograph-20261025-01) | `CANDIDATE` | `E` | `2f77b3877760403413fd45de6564ce018cedaf66` |
 | `konosuba:rain@original-light-novel` | [`konosuba-rain-original-light-novel-monograph-20261130-02`](reconstruction_index/konosuba.md#konosuba-rain-original-light-novel-monograph-20261130-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `konosuba:rex@original-light-novel` | [`konosuba-rex-original-light-novel-current-monograph-20261204-01`](reconstruction_index/konosuba.md#konosuba-rex-original-light-novel-current-monograph-20261204-01) | `CANDIDATE` | `C` | `23816420634bddbe1bf7fd6bee266faa4ac58ab0` |
 | `konosuba:rouzeri@original-light-novel` | [`konosuba-rouzeri-original-light-novel-expanded-model-20261202-02`](reconstruction_index/konosuba.md#konosuba-rouzeri-original-light-novel-expanded-model-20261202-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:satou-kazuma@original-light-novel` | [`konosuba-satou-kazuma-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-satou-kazuma-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:sena@original-light-novel` | [`konosuba-sena-original-light-novel-monograph-20261201-02`](reconstruction_index/konosuba.md#konosuba-sena-original-light-novel-monograph-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
@@ -173,7 +181,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:yorimichi04-retired-dark-stalker@original-light-novel` | [`konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:yunyun@original-light-novel` | [`konosuba-yunyun-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-yunyun-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `B` | `0b5993ec76a6019104a109cf09ea8b0d385e57ef` |
 | `konosuba:zesta@original-light-novel` | [`konosuba-zesta-original-light-novel-monograph-20261129-01`](reconstruction_index/konosuba.md#konosuba-zesta-original-light-novel-monograph-20261129-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
-| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `CANDIDATE` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
+| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `STALE` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
 | `lycoris-recoil:abe@television-anime` | [`lycoris-recoil-abe-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-abe-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:akutsu-hikaru@novels` | [`lycoris-recoil-akutsu-hikaru-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-akutsu-hikaru-novels-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:clarisse-akutsu@novels` | [`lycoris-recoil-clarisse-akutsu-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-clarisse-akutsu-novels-monograph-20261127-01) | `CANDIDATE` | `B` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
@@ -267,6 +275,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `one-punch-man:garou@manga` | [`one-punch-man-garou-manga-v06-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-garou-manga-v06-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:genos@manga` | [`one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `B` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:saitama@manga` | [`one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01`](reconstruction_index/one-punch-man.md#one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01) | `CANDIDATE` | `B` | `b4f5d3d63d5a3212791be8635579c22bbc5e3569` |
+| `oreimo:akimi-sakura@original-light-novels` | [`oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01`](reconstruction_index/oreimo.md#oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01) | `CANDIDATE` | `E` | `719b42d82fd73d611b2a92ff83f0147a0e39a18f` |
 | `oreimo:kosaka-kirino@original-light-novels` | [`oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kosaka-kyousuke@original-light-novels` | [`oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `peach-girl:adachi-momo@manga` | [`peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01`](reconstruction_index/peach-girl.md#peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
@@ -286,6 +295,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `project-sekai:shizuku@game` | [`project-sekai-shizuku-game-generation-2-package-20261122-01`](reconstruction_index/project-sekai.md#project-sekai-shizuku-game-generation-2-package-20261122-01) | `CANDIDATE` | `B` | `2c737335c530e592df242ed5a376a57c59efd45d` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-02`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-01`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
+| `psycho-pass:ginoza-nobuchika@anime` | [`psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `dd3fad3614a39e1346b92d56b8fd8eb6e3586732` |
+| `psycho-pass:masaoka-tomomi@anime` | [`psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `d52f5e3266774751c9d00df5f19c4115c9e3f8c8` |
 | `psycho-pass:tsunemori-akane@anime` | [`psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01`](reconstruction_index/psycho-pass.md#psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01) | `CANDIDATE` | `B` | `fbd2c92646d0e1098208776c6625c8648d10d0c5` |
 | `re-zero:anastasia-hoshin@light-novel` | [`re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01`](reconstruction_index/re-zero.md#re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `re-zero:beatrice@light-novel` | [`re-zero-beatrice-ln-v01-v15-model-20261029-01`](reconstruction_index/re-zero.md#re-zero-beatrice-ln-v01-v15-model-20261029-01) | `CANDIDATE` | `C` | `057a9b65f94da293f9eda5a5cefd11568839a094` |
@@ -314,8 +325,14 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `re-zero:theresia-van-astrea@light-novel` | [`re-zero-theresia-van-astrea-ln-v01-v20-model-20261028-01`](reconstruction_index/re-zero.md#re-zero-theresia-van-astrea-ln-v01-v20-model-20261028-01) | `CANDIDATE` | `C` | `6e50c633339b9e2b2d569d0f0eea53a7290cdc16` |
 | `re-zero:wilhelm-van-astrea@light-novel` | [`re-zero-wilhelm-van-astrea-ln-v01-v16-model-20261024-01`](reconstruction_index/re-zero.md#re-zero-wilhelm-van-astrea-ln-v01-v16-model-20261024-01) | `CANDIDATE` | `C` | `38cb5cbdb32ef77596f93b4d2c5c7ee1609ca357` |
 | `rent-a-girlfriend:kazuya-kinoshita@manga` | [`rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01`](reconstruction_index/rent-a-girlfriend.md#rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01) | `CANDIDATE` | `B` | `1de2076a382ed3e41e8c1965ec2a2172e449c57a` |
+| `sayonara-lara:grace@anime` | [`sayonara-lara-grace-anime-literary-monograph-20261204-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-grace-anime-literary-monograph-20261204-01) | `CANDIDATE` | `C` | `9c90caef2bdc394922eb4c45f157f2577de70fed` |
 | `sayonara-lara:lara@anime` | [`sayonara-lara-lara-anime-literary-monograph-20261123-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lara-anime-literary-monograph-20261123-01) | `CANDIDATE` | `B` | `b7ca76f82dbe313393519d9dc2dd1ac861489101` |
+| `sayonara-lara:lisa@anime` | [`sayonara-lara-lisa-anime-literary-monograph-20261205-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lisa-anime-literary-monograph-20261205-01) | `CANDIDATE` | `C` | `f6d2b1bed210cac61e1730aa2ca589d3ac1da880` |
+| `sayonara-lara:rowan@anime` | [`sayonara-lara-rowan-anime-literary-monograph-20261204-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-rowan-anime-literary-monograph-20261204-01) | `CANDIDATE` | `C` | `9c90caef2bdc394922eb4c45f157f2577de70fed` |
+| `shiboyugi:beniya@light-novel` | [`shiboyugi-beniya-light-novel-sby-p005-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-beniya-light-novel-sby-p005-monograph-20261205-01) | `CANDIDATE` | `C` | `f6d2b1bed210cac61e1730aa2ca589d3ac1da880` |
 | `shiboyugi:hakushi@light-novel` | [`shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
+| `shiboyugi:kinko@light-novel` | [`shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
+| `shiboyugi:momono@light-novel` | [`shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
 | `shiboyugi:shiro@light-novel` | [`shiboyugi-shiro-light-novel-sby-p054-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-shiro-light-novel-sby-p054-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `shiboyugi:yuuki@light-novel` | [`shiboyugi-yuuki-light-novel-sby-p001-monograph-20261115-01`](reconstruction_index/shiboyugi.md#shiboyugi-yuuki-light-novel-sby-p001-monograph-20261115-01) | `CANDIDATE` | `C` | `57a2a2026b88f3c9d09fbe0b4f90b62c4d768690` |
 | `shine-post:homare@television-anime` | [`shine-post-homare-television-anime-v2-monograph-20261124-01`](reconstruction_index/shine-post.md#shine-post-homare-television-anime-v2-monograph-20261124-01) | `CANDIDATE` | `C` | `7d20d2aaa6412717da53d6470d87ad3edcb98741` |
@@ -350,10 +367,13 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01) | `SUPERSEDED` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
 | `solo-leveling:yoo-jinho@original-korean-novel` | [`solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01) | `CANDIDATE` | `C` | `923ee527a9f594b30e751e697c62a0b549eb77dc` |
 | `sound-euphonium:kaori-nakaseko@original-novels` | [`sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01`](reconstruction_index/sound-euphonium.md#sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
-| `the-idolmaster:hiwatari-kanae@mobile-game` | [`the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02`](reconstruction_index/the-idolmaster.md#the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02) | `CANDIDATE` | `B` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
+| `the-idolmaster:hanami-saki@mobile-game` | [`the-idolmaster-hanami-saki-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-hanami-saki-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `B` | `00c4aa0ac283557ee56948ff2a71363562a2c345` |
+| `the-idolmaster:hiwatari-kanae@mobile-game` | [`the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `B` | `af574ed67082fac0f1a5c3e2e7b88b067b8365a1` |
+| `the-idolmaster:hiwatari-kanae@mobile-game` | [`the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02`](reconstruction_index/the-idolmaster.md#the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02) | `SUPERSEDED` | `B` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
 | `the-idolmaster:juo-kunio@mobile-game` | [`the-idolmaster-juo-kunio-mobile-game-v2-monograph-20261126-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-juo-kunio-mobile-game-v2-monograph-20261126-01) | `CANDIDATE` | `C` | `2c80597a054882dc1e6b0e9453c8a3eb24374ad8` |
 | `the-idolmaster:juo-ryuusei@mobile-game` | [`the-idolmaster-juo-ryuusei-mobile-game-v2-monograph-20261126-02`](reconstruction_index/the-idolmaster.md#the-idolmaster-juo-ryuusei-mobile-game-v2-monograph-20261126-02) | `CANDIDATE` | `B` | `538800b43315af6a5a62219346dbbfb8194d784e` |
 | `the-idolmaster:kanzaki-ranko@cinderella-girls-mobile-games` | [`the-idolmaster-kanzaki-ranko-cinderella-girls-mobile-games-monograph-audit-20261123-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-kanzaki-ranko-cinderella-girls-mobile-games-monograph-audit-20261123-01) | `CANDIDATE` | `B` | `85301d53c984037162f87145ae571879a0ce8794` |
+| `the-idolmaster:murasame-shuka@mobile-game` | [`the-idolmaster-murasame-shuka-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-murasame-shuka-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `C` | `15cfe45a1905336d6092325dec87738002dca227` |
 | `the-idolmaster:neo-asari@mobile-game` | [`the-idolmaster-neo-asari-mobile-game-v2-monograph-20261126-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-neo-asari-mobile-game-v2-monograph-20261126-01) | `CANDIDATE` | `C` | `411012e3bd227ffc2d6771a5391e7193a0a16bab` |
 | `the-idolmaster:yonai-p@u149-anime` | [`the-idolmaster-yonai-p-u149-anime-20261023-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-yonai-p-u149-anime-20261023-01) | `CANDIDATE` | `D` | `dd7112797976a61f5e85517b86a233f597ecbb1d` |
 | `three-days-of-happiness:himeno@original-novel` | [`three-days-of-happiness-himeno-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-himeno-original-novel-monograph-20261119-01) | `CANDIDATE` | `D` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
@@ -361,6 +381,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `three-days-of-happiness:miyagi@original-novel` | [`three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-miyagi-original-novel-monograph-20261119-01) | `CANDIDATE` | `C` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `CANDIDATE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `CANDIDATE` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `to-be-hero-x:x@animated-series` | [`to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01) | `CANDIDATE` | `E` | `f79e49071be39667e2fc5d5be5a5f3e9ae503589` |
 | `tokyo-7th-sisters:aihara-miu@game` | [`tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261124-01`](reconstruction_index/tokyo-7th-sisters.md#tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261124-01) | `CANDIDATE` | `E` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |
@@ -404,8 +425,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `tomozaki:tomozaki@light-novel` | [`tomozaki-tomozaki-ln-v12-model-v2-20261112-01`](reconstruction_index/tomozaki.md#tomozaki-tomozaki-ln-v12-model-v2-20261112-01) | `CANDIDATE` | `B` | `4d83b32a8ef03b3e109e261b32151b737f58fdf3` |
 | `tomozaki:tomozaki@light-novel` | [`tomozaki-tomozaki-ln-v12-model-20261112-01`](reconstruction_index/tomozaki.md#tomozaki-tomozaki-ln-v12-model-20261112-01) | `SUPERSEDED` | `C` | `870de40b0e25fbead978613f8389e8678ff63ee3` |
 | `tomozaki:umayahara-mitsu@light-novel` | [`tomozaki-umayahara-mitsu-ln-v12-model-20261109-01`](reconstruction_index/tomozaki.md#tomozaki-umayahara-mitsu-ln-v12-model-20261109-01) | `CANDIDATE` | `D` | `f582dbbb2a5c31c60868c7e39898268f54e8a6bb` |
+| `uma-musume:okita-trainer@road-to-the-top-film` | [`uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01`](reconstruction_index/uma-musume.md#uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01) | `CANDIDATE` | `C` | `dc7af9d70563cee14c257405cd51de4b65ad7a88` |
 | `wuthering-waves:augusta@game` | [`wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `wuthering-waves:iuno@game` | [`wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `75f290763feaa7bfef41770ed3991e4245358905` |
 | `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `STALE` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
-| `yuru-camp:kagamihara-nadeshiko@manga` | [`yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`](reconstruction_index/yuru-camp.md#yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01) | `CANDIDATE` | `C` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
+| `yuru-camp:kagamihara-nadeshiko@manga` | [`yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`](reconstruction_index/yuru-camp.md#yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01) | `STALE` | `C` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `yuru-camp:shima-rin@manga` | [`yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`](reconstruction_index/yuru-camp.md#yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01) | `STALE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |

@@ -6,6 +6,36 @@ Recorded assessments of subjects in the `oreimo` namespace of the [Character Rec
 
 ## Recorded assessments
 
+### Subject `oreimo:akimi-sakura@original-light-novels`
+
+- Registry file: [`characters/reconstruction_capabilities/oreimo/akimi-sakura@original-light-novels.jsonl`](../reconstruction_capabilities/oreimo/akimi-sakura@original-light-novels.jsonl)
+
+<a id="oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01"></a>
+
+#### Assessment `oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `oreimo:akimi-sakura`
+- Scope: continuity `oreimo-original-light-novels`
+- Source boundary: Only the one reviewed item curated on oreimo:akimi-sakura@original-light-novels at basis\_commit: the canonical V1 core-cast monograph series/oreimo/V1 Analysis/04 Character Deep Dives/OREIMO\_CORE\_CHARACTER\_DEEP\_DIVE.md \(status canonical, empty supersession arrays, veto false\), a verbatim extraction of one assistant response \(turn 36\) from an exported chat transcript covering the twelve original Japanese light novels. The evaluator read its front matter, scope and character-system thesis, the whole Akimi Sakura section IX \(sections 1-5\), every other passage naming her \(II.3, II.4, III.5, VI.3, and the XIV formulation and final verdict\) and the export-validation footer. The sequential volume readings mention her at most six times each and carry no section on her. The conversation archive from which the monograph was extracted \(series/oreimo/V1 Analysis/90 Conversation Archives/Manga and anime discussions - Oreimo Deep Dive - Full Transcript.md, blob 7af9674b65058d8c6989154a0a35ef305be7a9dc\) lacks authority metadata and was not used. No primary-source inspection and no anime.
+- Temporal boundary: Light novels V01-V12 as summarized by the monograph, which says she arrives late in the published sequence. Two states are given in relative order only: the earlier school-refusal period of Kyousuke's first 'consultation', which ends in an accident and collapse, and the later reunion with mutual apology, her confession and his rejection. No volume, chapter or page locator is given for either.
+- Basis commit: `719b42d82fd73d611b2a92ff83f0147a0e39a18f`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `63f6241d755f1ab82223319925addc2cae142ed77a8aa8c14f6532a55e93c285`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology Within light novels V01-V12, either the school-refusal period of Kyousuke's first consultation or the later reunion, by relative order only.; interlocutor Kyousuke, first as an uninvited helper and later as the person she confesses to; no other relationship of hers is described.; settings Her school-refusal and reunion circumstances as the monograph outlines them; No invented canonical event, line or location; No anime staging
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` E; `TEMPORAL_SPECIFICITY` E
+- Known limits:
+  - `claims-unlocated` (evidence-backed limitation): No Sakura claim carries a volume, chapter or page locator, and the two states are given only in relative order.
+  - `no-speech-or-interior` (evidence gap): No line, register feature or interior passage of hers is curated.
+  - `section-centers-kyousuke` (evidence-backed limitation): The curated section's thesis and mechanism are about what Kyousuke's coercive rescue taught him; Sakura's own motives and choices are not analyzed.
+  - `shared-guilt-at-reunion` (evidence-backed limitation): At the reunion both apologize and neither is assigned total guilt; a model must not cast her as wholly blaming or wholly absolving Kyousuke.
+  - `source-transcript-unclassified` (evidence gap): The conversation archive the monograph was extracted from \(series/oreimo/V1 Analysis/90 Conversation Archives/Manga and anime discussions - Oreimo Deep Dive - Full Transcript.md\) discusses her but has no authority metadata, so any further analysis there cannot be used.
+  - `transcript-extraction-provenance` (evidence-backed limitation): The curated item is a verbatim extraction of one assistant response from an exported chat transcript; it is interpretive synthesis, not a located reading.
+- Evidence at basis commit:
+  - [`oreimo:akimi-sakura@original-light-novels#oreimo-core-character-deep-dive`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/719b42d82fd73d611b2a92ff83f0147a0e39a18f/series/oreimo/V1%20Analysis/04%20Character%20Deep%20Dives/OREIMO_CORE_CHARACTER_DEEP_DIVE.md)
+
 ### Subject `oreimo:kosaka-kirino@original-light-novels`
 
 - Registry file: [`characters/reconstruction_capabilities/oreimo/kosaka-kirino@original-light-novels.jsonl`](../reconstruction_capabilities/oreimo/kosaka-kirino@original-light-novels.jsonl)

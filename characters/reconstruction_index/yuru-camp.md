@@ -61,7 +61,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 
 #### Assessment `yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `yuru-camp:kagamihara-nadeshiko`
 - Scope: continuity `yuru-camp-manga`
 - Source boundary: Only yuru-camp:kagamihara-nadeshiko@manga\#reviewed-synthesis-document03, the active\_provisional Document03 synthesis of Kagamihara Nadeshiko \(Japanese main manga V01-V19\) at basis\_commit, read in full as reviewed repository analysis. The project's corpus map, analytical method and character reconstruction specification were read for method, authority and scope only; the specification's statement that no subject has a readiness determination is an input, not a conclusion. The volume readings, the five longitudinal ledgers, Documents02 and 04-06, 10 and 12, the checkpoints and the Japanese source images are not curated evidence on this subject, and nothing is borrowed from them. No anime, anthology or post-V19 material is included, and the evaluator inspected no primary source.
@@ -69,7 +69,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 - Basis commit: `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `bc7e55c884c1ac94dee0f6427dddc53372d3ca6bfad74c83b9af5d43021c6d19`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
   - `DIALOGUE` condition: Illustrative Japanese only, never quotation, in short turns whose purpose and recipient are fixed before wording \(an optional invitation, thanks, a hedge, an admission of error, a request for counsel, a playful host offer, an acknowledgment\).
   - `DIALOGUE` condition: Register follows the attested relation: familiar with Rin \(Shima Rin\), Ena \(Saitō Ena\), Aoi \(Inuyama Aoi\) and Ema \(Mizunami Ema\); energetic polite forms to workplace adults and residents; playful elderly-host diction with children; plain warmth and apology within the family.
@@ -99,6 +99,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
   - `voice-not-census` (evidence-backed limitation): The Japanese samples are tied to recipients but are not a census. Self-reference, sustained conflict, unfamiliar formal settings, lengthy workplace exchanges and negative affect are undercovered.
 - Evidence at basis commit:
   - [`yuru-camp:kagamihara-nadeshiko@manga#reviewed-synthesis-document03`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/yuru-camp/05%20Full-Series%20Synthesis/03_KAGAMIHARA_NADESHIKO_CHARACTER_VOICE_CURIOSITY_AND_HOSPITALITY.md)
+- Stale reason: reconstruction\_status.py currentness at main dc7af9d70563cee14c257405cd51de4b65ad7a88 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#769 \(character discovery evidence-gaps enrollments, merged at 0f1d071df50ae7cfb98104ec4d72354efd7a4d20\) added the reviewed evidence items relationship-synthesis-document05-ema-ena-nadeshiko and relationship-synthesis-document05-rin-nadeshiko to the discovery row of yuru-camp:kagamihara-nadeshiko@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `yuru-camp:shima-rin@manga`
 
