@@ -24,8 +24,10 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Arashi Chisato from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Arashi Chisato's first dated state record at S1E01 through the S3E08 boundary, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode. S3E09-S3E12 are not covered.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
+  - [`s1-checkpoint-audit-delta-portrait` — Arashi Chisato Season 1 portrait (section “Chisato: personal work, technical authority and risky care”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#chisato-personal-work-technical-authority-and-risky-care)
   - [`v2-behavior-decision-ledger` — Arashi Chisato LLS-BHV-CHISATO-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Arashi Chisato dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Arashi Chisato directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -49,8 +51,10 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Hazuki Ren from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Hazuki Ren's first dated state record at S1E01 through the S3E08 boundary, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode. S3E09-S3E12 are not covered.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
+  - [`s1-checkpoint-audit-delta-portrait` — Hazuki Ren Season 1 portrait (section “Ren: inheritance, accountability and co-bearing”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#ren-inheritance-accountability-and-co-bearing)
   - [`v2-behavior-decision-ledger` — Hazuki Ren LLS-BHV-REN-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Hazuki Ren dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Hazuki Ren directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -74,8 +78,10 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Heanna Sumire from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Heanna Sumire's first dated state record at S1E02 through the S3E08 boundary, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode. S3E09-S3E12 are not covered.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
+  - [`s1-checkpoint-audit-delta-portrait` — Heanna Sumire Season 1 portrait (section “Sumire: wanting the role and choosing the act”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#sumire-wanting-the-role-and-choosing-the-act)
   - [`v2-behavior-decision-ledger` — Heanna Sumire LLS-BHV-SUMIRE-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Heanna Sumire dated state records (S1E02 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Heanna Sumire directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -174,8 +180,10 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Shibuya Kanon from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Shibuya Kanon's first dated state record at S1E01 through the S3E08 boundary, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode. S3E09-S3E12 are not covered.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
+  - [`s1-checkpoint-audit-delta-portrait` — Shibuya Kanon Season 1 portrait (section “Kanon: beginning, responsibility and the right to receive”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#kanon-beginning-responsibility-and-the-right-to-receive)
   - [`v2-behavior-decision-ledger` — Shibuya Kanon LLS-BHV-KANON-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Shibuya Kanon dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Shibuya Kanon directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -199,8 +207,10 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Tang Keke from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Tang Keke's first dated state record at S1E01 through the S3E08 boundary, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode. S3E09-S3E12 are not covered.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
+  - [`s1-checkpoint-audit-delta-portrait` — Tang Keke Season 1 portrait (section “Keke: desire, accommodation and consequential privacy”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#keke-desire-accommodation-and-consequential-privacy)
   - [`v2-behavior-decision-ledger` — Tang Keke LLS-BHV-KEKE-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Tang Keke dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Tang Keke directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
