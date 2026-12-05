@@ -4,6 +4,7 @@ import hashlib
 import json
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -860,20 +861,32 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                 "authority_status": "GIT_PRIMARY",
             },
         )
+        # Identity and migration provenance remain fixed; current routing and
+        # optional descriptor metadata may evolve through reviewed series work.
+        maebashi = series_by_id["maebashi-witches"]
+        expected_identity = {
+            "series_id": "maebashi-witches",
+            "stable_slug": "maebashi-witches",
+            "canonical_title": "Maebashi Witches",
+            "media": ["ANIME"],
+            "repository_path": "series/maebashi-witches/",
+            "canonical_entrypoint_status": "PRESENT_VERIFIED",
+            "materialization_status": "PRESENT_REVIEWED",
+            "migration_scope": "G5_T01_V1_ANALYSIS",
+            "authority_status": "GIT_PRIMARY",
+        }
         self.assertEqual(
-            series_by_id["maebashi-witches"],
-            {
-                "series_id": "maebashi-witches",
-                "stable_slug": "maebashi-witches",
-                "canonical_title": "Maebashi Witches",
-                "media": ["ANIME"],
-                "repository_path": "series/maebashi-witches/",
-                "canonical_entrypoint": "series/maebashi-witches/V1 Analysis/00_README_AND_CORPUS_MAP.md",
-                "canonical_entrypoint_status": "PRESENT_VERIFIED",
-                "materialization_status": "PRESENT_REVIEWED",
-                "migration_scope": "G5_T01_V1_ANALYSIS",
-                "authority_status": "GIT_PRIMARY",
-            },
+            {key: maebashi.get(key) for key in expected_identity}, expected_identity
+        )
+        entrypoint = maebashi["canonical_entrypoint"]
+        self.assertIsInstance(entrypoint, str)
+        self.assertFalse(Path(entrypoint).is_absolute())
+        self.assertNotIn("..", Path(entrypoint).parts)
+        self.assertEqual(Path(entrypoint).suffix.casefold(), ".md")
+        self.assertTrue(
+            (REPOSITORY_ROOT / entrypoint).resolve().is_relative_to(
+                (REPOSITORY_ROOT / maebashi["repository_path"]).resolve()
+            )
         )
         self.assertEqual(
             series_by_id["mass-effect"],
@@ -978,6 +991,65 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                     )
                 else:
                     self.assertIsNone(row["canonical_entrypoint"])
+
+    def test_series_registry_reroute_keeps_fail_closed_checks(self) -> None:
+        registry = load_json(REPOSITORY_ROOT / "series/registry.json")
+        maebashi = next(
+            row for row in registry["series"] if row["series_id"] == "maebashi-witches"
+        )
+        maebashi.update({
+            "canonical_entrypoint": "series/maebashi-witches/CURRENT_STATE_AND_CORPUS_MAP.md",
+            "project_initiation_gate": "REQUIRED",
+            "catalog_note": "Edition-aware analysis with retained prior generations.",
+        })
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            registry_path = root / "series/registry.json"
+            registry_path.parent.mkdir(parents=True)
+            for row in registry["series"]:
+                if row["canonical_entrypoint_status"] == "PRESENT_VERIFIED":
+                    target = root / row["canonical_entrypoint"]
+                    self.assertTrue(target.resolve().is_relative_to(root.resolve()))
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_bytes(authority_document("canonical"))
+            registry_path.write_text(json.dumps(registry), encoding="utf-8")
+
+            def routing_check_passes() -> bool:
+                # Capture subTest failures too, without recording expected
+                # negative cases as failures of this regression test.
+                result = unittest.TestResult()
+                type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
+                self.assertEqual(result.errors, [])
+                return result.wasSuccessful()
+
+            with mock.patch(__name__ + ".REPOSITORY_ROOT", root):
+                self.assertTrue(routing_check_passes())
+
+                target = root / maebashi["canonical_entrypoint"]
+                target.unlink()
+                self.assertFalse(routing_check_passes())
+                target.write_bytes(authority_document("canonical"))
+
+                original_entrypoint = maebashi["canonical_entrypoint"]
+                for invalid in (
+                    str(target.resolve()),
+                    "series/maebashi-witches/../maebashi-witches/CURRENT_STATE_AND_CORPUS_MAP.md",
+                ):
+                    maebashi["canonical_entrypoint"] = invalid
+                    registry_path.write_text(json.dumps(registry), encoding="utf-8")
+                    self.assertFalse(routing_check_passes())
+
+                maebashi["canonical_entrypoint"] = "series/other/CURRENT.md"
+                outside = root / maebashi["canonical_entrypoint"]
+                outside.parent.mkdir(parents=True)
+                outside.write_bytes(authority_document("canonical"))
+                registry_path.write_text(json.dumps(registry), encoding="utf-8")
+                self.assertFalse(routing_check_passes())
+                maebashi["canonical_entrypoint"] = original_entrypoint
+
+                registry["series"].append(dict(maebashi))
+                registry_path.write_text(json.dumps(registry), encoding="utf-8")
+                self.assertFalse(routing_check_passes())
 
     def test_historical_character_fixture_rejects_changed_or_missing_git_blob(self) -> None:
         with mock.patch.object(subprocess, "check_output", return_value=b"{}\n"):

@@ -8,7 +8,7 @@ source_boundary: "Source Lock 1.2 revision 88, scene- and edition-bounded paired
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # Himesaki Rinami — current audiovisual findings
@@ -88,3 +88,21 @@ Rinami does not adopt China’s Sena comparison as her own equal rating. Fan agr
 **Q715 · 49/C.** Rinami praises Kotone’s effort and explains their familiarity through the shared dorm. She asks whether work kept Kotone from studying. Kotone nominates insufficient study and hesitates at the follow-up. Rinami recalls that hardship assistance should exist and asks whether Kotone would like to look into it together. Her offer is a shared next step. Kotone’s thanks and praise stop short of confirming the cause, work type, application, eligibility or receipt. Rinami’s later surprised-sounding response addresses Sena. It leaves her private knowledge open. The heard gentle inquiry and invitation are public turns to Kotone. The independently reported higher, drawn-out surprise follows Sena’s L133 turn and is complete at the cap. The final eligible parent picture is 278.633 s. The next picture at 278.667 s is outside. A surprise-sounding reply does not identify prior knowledge. Keep the inquiry distinct from the withdrawn SRC-0049 attribution.
 
 [Rinami’s recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json) · [Guarded Manifest 49 adjudication](../GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor) · [Exact guard and clause index](../GKM_PHASE7_MANIFEST49_GUARD_AND_OBSERVATION_INDEX_20261203.json)
+
+## Further received own dialogue — 2026-12-05
+
+These independently received Japanese scopes use Source Lock 1.2 revision 88. Earlier pending labels retain their dated checkpoint meaning; the named answers below are now written through at their own scope. The [recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json) preserves exact editions, half-open caps, source pins and clause dispositions. This is reuse of accepted mixed-sound and sampled-picture observations, with no new playback or acoustic measurement.
+
+### Q676 — A pause offered to Kotone
+
+Rinami privately notices Kotone, approaches and offers a cool pause. Kotone reports the heat and work for her family, then brightens into a joking, temporary younger-sister role. The contrast makes Rinami’s manner a response to this person’s circumstances, rather than a universal maternal script. It does not diagnose Kotone or establish lasting recovery. The recording supplies no central rendered popsicle, headpat contact, shared-bench contact, later cookies or post-cap greeting. Decorative border images are not evidence of a prop in the scene. [Pinned Japanese source](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0058_01.txt).
+
+### Q644 — A drink exchange and an uncertain reason
+
+Rinami notices Mao repeatedly drinking black coffee and proposes a swap: she offers sugar-and-milk coffee while saying that she now wants black. The three original listening accounts distinguish Mao’s gentler, quieter thanks to Rinami from her ordinary exchange with Sena. Sena’s remark names Mao’s expression, and cannot by itself establish vocal warmth. The exchange can save face without establishing that Rinami invented a craving or knew Mao disliked the drink. A literal craving and fond banter remain viable. Mao keeps her reason for thanking Rinami private. Neither a stable beverage preference nor a rendered central cup or completed handoff is established. [Pinned Japanese source](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0027_01.txt).
+
+### Q681 — Admiration before shared practice
+
+The silent two-years-earlier card locates a first-year lesson. Rinami’s performed inward turns express admiration, a wish to be evaluated and her impression that peers hesitate. Mao volunteers aloud; the attempt is elided. Mao calls it a failure and links her imagined coolness to height, but Rinami says Mao is cool now, acknowledges her own failure to volunteer and proposes practicing together to catch Sena and Tsubame. Mao’s warm acceptance answers that proposal, rather than proving lasting self-acceptance or a measured gain. The peers’ hesitation is Rinami’s viewpoint. The school-studio attempt and its concrete mistakes are unseen. The first faint end-card blend at 103.767 child/193.767 parent is inside the 103.798 cap; the last checked fully opaque picture is 103.733 child. Treat that blend solely as an uploader overlay, without diegetic or motion inference. Mild editorial anticlimax and economical earnest pacing remain alternatives; a generic transition asset proves no comic intention. [Pinned Japanese source](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0075_02.txt).
+
+The assigned person scopes give no additional answer to a comparative speaker. Source commands, heard delivery and sampled pictures retain separate warrant. Individual Gate E remains open; the dated Phase 3 releases, accepted music scope and other unresolved requests keep their own authority.

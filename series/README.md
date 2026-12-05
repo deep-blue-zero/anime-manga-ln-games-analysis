@@ -23,7 +23,7 @@ The final G7 materialization and sealed epoch-1 migration scope contain these se
 - [`legend-of-the-galactic-heroes/`](legend-of-the-galactic-heroes/) — Legend of the Galactic Heroes
 - [`love-live-superstar/`](love-live-superstar/) — Love Live! Superstar!!
 - [`lycoris-recoil/`](lycoris-recoil/) — Lycoris Recoil
-- [`maebashi-witches/`](maebashi-witches/) — Maebashi Witches
+- [`maebashi-witches/`](maebashi-witches/) — Maebashi Witches — Japanese TV anime analysis with audiovisual, character, musical, and ethical inquiry, preserving prior readings and traceable claim reconciliation.
 - [`monogatari-series/`](monogatari-series/) — Monogatari Series
 - [`my-hero-academia/`](my-hero-academia/) — My Hero Academia
 - [`nana/`](nana/) — NANA

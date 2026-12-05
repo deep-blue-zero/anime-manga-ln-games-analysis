@@ -6,6 +6,46 @@ Recorded assessments of subjects in the `shiboyugi` namespace of the [Character 
 
 ## Recorded assessments
 
+### Subject `shiboyugi:beniya@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/beniya@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/beniya@light-novel.jsonl)
+
+<a id="shiboyugi-beniya-light-novel-sby-p005-monograph-20261205-01"></a>
+
+#### Assessment `shiboyugi-beniya-light-novel-sby-p005-monograph-20261205-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:beniya`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph series/shiboyugi/characters/SHIBOYUGI\_BENIYA\_MONOGRAPH.md \(SBY-P005, 11,027 bytes\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. All her conduct is in V01 S12 \(Ghost House\). The project's reconstruction readiness report \(its P002-P005 row\) and the state and evidence ledger's P005 row were read only as method context and calibration. The shared V01 deep reading the monograph links is not curated on this subject \(the evidence-gaps report lists it as eligible\_unenrolled\), and no claim rests on it. No primary source was inspected.
+- Temporal boundary: Beniya's first game, Ghost House \(V01 S12\), in story order: her first remark on how the production makes money, the introductions and her statement about her own debt, the first meal, the hexagon and the keys, Aoi's body and the bodily-modification realization, the lift notice, the demand for proof of repair, the exit conversation about repayment and study, and her last observed position at the open exit beside Momono. The boundary limits evidence, not her knowledge: her debt, business and prior knowledge of the games predate the game and belong to her throughout, though the source withholds their details. Her passage out and any later life are not established, and nothing after the open exit is assessed.
+- Basis commit: `f6d2b1bed210cac61e1730aa2ca589d3ac1da880`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `d3119c24d33784e1ca3c3edf5f59023c3a2ecdc965dedd4e8e7a15a96cf05e9b`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\), step 2's evidence-gaps check, and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation.
+  - `DIALOGUE` condition: Only Ghost House-type exchanges with Yūki as the veteran or with the other novices: polite です and ます questions about mechanisms and incentives, business vocabulary that withholds private details, and specific evidentiary demands before a costly action.
+  - `DIALOGUE` condition: Silence rather than speech at the moment of bodily shock; no casual conversation outside the game, no family or intimate register.
+  - `CROSS_SCENARIO` condition: Source-near counterfactuals inside Ghost House, or a first lethal game of the same kind, that change one located element \(a rule, a posted notice, the key order, the information available\) and state the change.
+  - `CROSS_SCENARIO` condition: Predict at moderate confidence: inference about what the designers must accommodate; a request for verifiable proof before accepting a costly or irreversible account; interest in how the game makes money; selective help to an adjacent participant she has already cared for.
+  - `CROSS_SCENARIO` condition: Include her predicted errors: shorthand framings that make another participant's loss look like a solution, and preferential allocation of a shared resource.
+  - `CROSS_SCENARIO` condition: When the cost lands on her own body, predict a pause and reliance on a companion's care rather than continued reasoning.
+  - `CROSS_SCENARIO` condition: Give what she would advocate when a sacrifice of another participant is proposed only as alternatives, never as a single prediction.
+  - `CROSS_SCENARIO` bounds: chronology Beniya during her first game, from the introductions to the open exit; she knows what V01 shows her learning, including the bodily modification, and nothing of what Yūki privately concludes at the last door or of any later game.; interlocutor Yūki as the experienced player she questions and challenges, Momono as the novice she cares for and is steadied by, or another first-time participant \(Kinko, Kokutō, Aoi\) met that day. Any other veteran or an established companion is a separate, lower-confidence transfer.; settings Ghost House or a source-near variant of the same kind of first lethal game, with its rules stated; No passage out, later game or outside life; No resolution of her business, debt details or relationship category with Momono
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The shared reading series/shiboyugi/readings/SHIBOYUGI\_V01\_DEEP\_READING.md, which the portrait links and the evidence-gaps report lists as eligible\_unenrolled, is not curated on this subject and was not used; the state and evidence ledger's P005, R003/R004 and S004 entries are also uncurated.
+  - `exit-passage-unverified` (evidence-backed limitation): She is last seen standing at the open exit with Momono; her passage out, later status and any further participation are unverified, and her plan to study does not establish that she plays again.
+  - `fear-not-incapacity` (evidence-backed limitation): Yūki's choice not to entrust her first after her shock is a circumstantial limit; the narrator confirms she gives practical aid, so it is not a finding that she cannot help when frightened.
+  - `key-priority-not-blame` (evidence-backed limitation): The key delivery to Momono supports relative priority under physical adjacency; it does not reveal the duration of the bond or license blaming her alone for Aoi's death, which depends also on reach, timing, trap visibility and Kinko's action.
+  - `lift-alternative-unknown` (evidence-backed limitation): At the lift her own framing helps make Kinko's disappearance seem a solution, and she changes visibly after Yūki's explanation; what she would eventually have advocated without that intervention is not shown.
+  - `ordinary-life-gap` (evidence gap): Ordinary leisure, food, work, family, long-term attachment and romance are not evidenced.
+  - `private-affairs-withheld` (evidence-backed limitation): Her business, creditor, the size of her debt and her fault for contracting it are not established; she withholds them, and the source does not supply them.
+  - `single-ordeal` (evidence-backed limitation): All of Beniya's conduct is one continuous first game \(V01 S12\), so every pattern is sampled within hours and under lethal pressure.
+- Evidence at basis commit:
+  - [`shiboyugi:beniya@light-novel#shiboyugi-beniya-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/f6d2b1bed210cac61e1730aa2ca589d3ac1da880/series/shiboyugi/characters/SHIBOYUGI_BENIYA_MONOGRAPH.md)
+
 ### Subject `shiboyugi:hakushi@light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/shiboyugi/hakushi@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/hakushi@light-novel.jsonl)
@@ -51,6 +91,83 @@ Recorded assessments of subjects in the `shiboyugi` namespace of the [Character 
   - `v10-precedent-not-judgment` (evidence-backed limitation): At V10 she appears only as a precedent in other people's decisions and comparisons; how she continued after serious injury is not her judgment about Yūki's hospital treatment.
 - Evidence at basis commit:
   - [`shiboyugi:hakushi@light-novel#shiboyugi-hakushi-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/shiboyugi/characters/SHIBOYUGI_HAKUSHI_MONOGRAPH.md)
+
+### Subject `shiboyugi:kinko@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/kinko@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/kinko@light-novel.jsonl)
+
+<a id="shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01"></a>
+
+#### Assessment `shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:kinko`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph SHIBOYUGI\_KINKO\_MONOGRAPH.md \(SBY-P002\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. Her direct conduct is all in V01 S12 \(Ghost House\); V02 S16 adds her father's account after her death. The project entrypoint, analytical method and reconstruction readiness report were read only as method context and calibration, and the state and evidence ledger's P002 row only to confirm that it adds no separate model. The shared V01 and V02 deep readings the monograph links are not curated on this subject \(the evidence-gaps report lists both as eligible\_unenrolled\), and no claim rests on them. No primary source was inspected.
+- Temporal boundary: Kinko's single first game, Ghost House \(V01 S12\), in story order: the introductions and her stated reason for entry, the food test and search, the hexagon and the loss of her right hand, Aoi's death and her apologies, the offer to be left at the lift and her return, the exit conversation, and her death at the last door. V02 S16 contributes only her father Kaneko Tsutomu's later account of the family debt, which she never hears. The boundary limits evidence, not her knowledge: her family circumstances and her own decision to enter predate the game and belong to her throughout, though the source withholds most of them. There is no state after her death and no predicted survival.
+- Basis commit: `e308fc756f0ac153945fccd5b1e96f5dd414f275`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `009441e66b858f28adaa1c529412fbfa51cf378b9bb0eac27196250296a7c56c`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation.
+  - `DIALOGUE` condition: Only Ghost House-type exchanges with Yūki as the veteran or with the other novices: controlled polite questions, requests for a view before acting, apologies and refusals under strain.
+  - `DIALOGUE` condition: No family speech, casual conversation outside the game or intimate register.
+  - `CROSS_SCENARIO` condition: Source-near counterfactuals inside Ghost House that change one located element \(a rule, the key-sharing order, the lift's limit, information available\) and state the change.
+  - `CROSS_SCENARIO` condition: Predict at moderate confidence: selective trust based on available evidence; alternatives offered when a search stalls; consent to a risk separated from certainty about its outcome; decisive self-help while she sees a workable task.
+  - `CROSS_SCENARIO` condition: Include her predicted error: after another person is harmed by a choice she helped make, apologizing and offering to absorb the cost herself even when the group needs her; a specific correction about what the group needs is the supported route back.
+  - `CROSS_SCENARIO` condition: Give whether she withdraws when uninjured or rested only as alternatives, never as a single prediction.
+  - `CROSS_SCENARIO` bounds: chronology Kinko during her first game, from the introductions to the exit conversation and before the last door; she knows what V01 shows her learning, not Yūki's understanding of the last door, which Yūki reaches ahead of the group, and nothing of her father's later account.; interlocutor Yūki as the experienced player she trusts and is carried by, or a fellow first-time participant \(Kokutō, Momono, Beniya, Aoi\) met that day. Any other veteran is a separate, lower-confidence transfer.; settings Ghost House or a source-near variant of the same kind of first lethal game, with its rules stated.; No survival past the last door, no outside life, no later game and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The shared readings series/shiboyugi/readings/SHIBOYUGI\_V01\_DEEP\_READING.md and SHIBOYUGI\_V02\_DEEP\_READING.md, which the portrait links and the evidence-gaps report lists as eligible\_unenrolled, are not curated on this subject and were not used.
+  - `entry-circumstances-unknown` (evidence-backed limitation): The recruiter, her civil given name and the exact circumstances of her decision to enter are unknown. Her father's account corroborates the debt and denies sending her, but he knew little from inside, and Yūki's reflections on her stature and family belong to Yūki.
+  - `exit-change-untested` (evidence-backed limitation): Her willingness at the exit to allow herself more imperfection is a real change in what she will say, but she dies before acting on it; it does not support predicting a survived future.
+  - `final-door-not-consent` (evidence-backed limitation): Yūki kills her at the last door under Yūki's own proximity rule. Her earlier plea to be left is not consent to that act, and her final confusion is a limit of information and physical options.
+  - `hexagon-order-not-counterfactual` (evidence-backed limitation): Her survival and Aoi's death in the hexagon depend on the order of the key struggle, the wall and unmeasured time, which Yūki saw only in part; they do not establish what a different sharing order would have produced.
+  - `ordinary-life-gap` (evidence gap): Ordinary habits, food, work, family speech, long-term attachment and romance are not evidenced.
+  - `single-ordeal` (evidence-backed limitation): All of Kinko's direct conduct is one continuous first game \(V01 S12\). V02 adds only her father's partial account after her death, so every pattern is sampled within hours and under lethal pressure.
+  - `withdrawal-cause-unsettled` (evidence-backed limitation): After Aoi's death her apologies support an inference that she takes more responsibility than the evidence bears, but her injury, exhaustion and isolation are also immediate, and no first-person account settles how those pressures combine in her offer to be left.
+- Evidence at basis commit:
+  - [`shiboyugi:kinko@light-novel#shiboyugi-kinko-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e308fc756f0ac153945fccd5b1e96f5dd414f275/series/shiboyugi/characters/SHIBOYUGI_KINKO_MONOGRAPH.md)
+
+### Subject `shiboyugi:momono@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/momono@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/momono@light-novel.jsonl)
+
+<a id="shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01"></a>
+
+#### Assessment `shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:momono`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph SHIBOYUGI\_MOMONO\_MONOGRAPH.md \(SBY-P004\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. All of her conduct is in V01 S12 \(Ghost House\). The project entrypoint, analytical method and reconstruction readiness report were read only as method context and calibration, and the state and evidence ledger's P004 row only to confirm that it adds no separate model. The shared V01 deep reading the monograph links is not curated on this subject \(the evidence-gaps report lists it as eligible\_unenrolled\), and no claim rests on it. No primary source was inspected.
+- Temporal boundary: Momono's single first game, Ghost House \(V01 S12\), in story order: her tearful introduction and report of deception, the search and her proposal to retrace the known route, testing the door after Kokutō's death, receiving the keys in the partitioned room, her question about Aoi's body and her comfort of Beniya, the lift \(her two-trip proposal, holding Yūki's hand, assent, and help\), the walk-out conversation, and her last observed position alive inside the open exit with Beniya. The source through V10 gives nothing later. The boundary limits evidence, not her knowledge: her recruitment and life before the game belong to her throughout, though the source withholds them.
+- Basis commit: `e308fc756f0ac153945fccd5b1e96f5dd414f275`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `03c4fe0218fd6fce2baf2997ddb5a47ec8cbbf515d244521c16572051246c860`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation.
+  - `DIALOGUE` condition: Only Ghost House-type exchanges with Yūki, Beniya or the other novices: hesitant openings and unfinished clauses, tentative proposals seeking confirmation, and the occasional precise question about a frightening fact.
+  - `DIALOGUE` condition: No casual conversation beyond the walk-out exchange, no family or work speech, and no intimate register.
+  - `CROSS_SCENARIO` condition: Source-near counterfactuals inside Ghost House that change one located element \(a rule, a route, who is injured, what has been explained\) and state the change.
+  - `CROSS_SCENARIO` condition: Predict at moderate confidence: she first seeks a familiar route, a less dangerous method or a word of reassurance; she gathers information and asks concrete questions; she contributes practically once she sees who needs it and why; she lets another act after a material explanation.
+  - `CROSS_SCENARIO` condition: Do not predict uniform self-sacrifice or passivity; whether she would accept leaving someone behind, or volunteer a cost herself, is given only as alternatives.
+  - `CROSS_SCENARIO` condition: Comforting a more shaken companion is supported for Beniya only; transfer to another companion is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` bounds: chronology Momono during her first game, from the introductions to the open exit; she knows what V01 shows her learning, including Yūki's explanation that their bodies were modified before play.; interlocutor Yūki as the experienced player she holds on to and assents to, Beniya as the companion who soothed her and whom she later comforts, or another first-time participant met that day.; settings Ghost House or a source-near variant of the same kind of first lethal game, with its rules stated.; No life after the exit, no later game, no ordinary occupation and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The shared reading series/shiboyugi/readings/SHIBOYUGI\_V01\_DEEP\_READING.md, which the portrait links and the evidence-gaps report lists as eligible\_unenrolled, is not curated on this subject and was not used.
+  - `key-transfer-intent` (evidence-backed limitation): The view of the partitioned room does not establish each person's private intention in the second key transfer.
+  - `last-seen-alive` (evidence-backed limitation): Her confirmed status is living as last seen inside the open exit with Beniya; her passage out and later life are not established.
+  - `lift-thought-unestablished` (evidence-backed limitation): Her hand-holding at the lift and her later 'what else could one do' support Yūki's reading that she leaned toward leaving as three, but do not establish her exact thought; her wish that no one be left coexists with it.
+  - `ordinary-life-gap` (evidence gap): Ordinary habits, work, family, intimacy and any choice about later participation are not evidenced.
+  - `recruitment-unresolved` (evidence-backed limitation): She says she was deceived, but Kinko gives the account of the paid job and blackout, and Yūki's two explanations \(the operators sought her out for her appeal, or needed to fill places\) remain unresolved. Her consent, civil name and the job's contact are unknown.
+  - `single-ordeal` (evidence-backed limitation): All of Momono's conduct is one continuous first game \(V01 S12\), sampled within hours and under lethal pressure; the source through V10 gives nothing later.
+- Evidence at basis commit:
+  - [`shiboyugi:momono@light-novel#shiboyugi-momono-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e308fc756f0ac153945fccd5b1e96f5dd414f275/series/shiboyugi/characters/SHIBOYUGI_MOMONO_MONOGRAPH.md)
 
 ### Subject `shiboyugi:shiro@light-novel`
 

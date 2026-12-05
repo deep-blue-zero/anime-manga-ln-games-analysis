@@ -26,6 +26,7 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Analytical coverage:
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`relationship-synthesis-document05-aoi-mei` — Document05 §7 Aoi and Mei (V13–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#7-aoi-and-mei-co-learning-with-a-changing-distribution-of-initiative) — **active provisional authority**
   - [`reviewed-synthesis-document04-aoi` — Document04 shared character synthesis, §3 Inuyama Aoi (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/04_OGAKI_CHIAKI_INUYAMA_AOI_AND_SAITOU_ENA.md) — **active provisional authority**
 
 <a id="kagamihara-nadeshiko"></a>
@@ -48,6 +49,8 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Analytical coverage:
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`relationship-synthesis-document05-ema-ena-nadeshiko` — Document05 §8 Ema, Ena and Nadeshiko (V13–V17)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#8-ema-ena-and-nadeshiko-participation-alters-the-arrangement-before-it-fixes-an-identity) — **active provisional authority**
+  - [`relationship-synthesis-document05-rin-nadeshiko` — Document05 §3 Rin and Nadeshiko (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#3-rin-and-nadeshiko-from-practical-encounter-to-differentiated-reciprocity) — **active provisional authority**
   - [`reviewed-synthesis-document03` — Document03 provisional character synthesis (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/03_KAGAMIHARA_NADESHIKO_CHARACTER_VOICE_CURIOSITY_AND_HOSPITALITY.md) — **active provisional authority**
 
 <a id="saito-ena"></a>
@@ -70,6 +73,8 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Analytical coverage:
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`relationship-synthesis-document05-ema-ena-nadeshiko` — Document05 §8 Ema, Ena and Nadeshiko (V13–V17)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#8-ema-ena-and-nadeshiko-participation-alters-the-arrangement-before-it-fixes-an-identity) — **active provisional authority**
+  - [`relationship-synthesis-document05-rin-ena` — Document05 §4 Rin and Ena (V02–V18)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#4-rin-and-ena-mediation-that-leaves-room-for-authorship) — **active provisional authority**
   - [`reviewed-synthesis-document04-ena` — Document04 shared character synthesis, §4 Saitō Ena (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/04_OGAKI_CHIAKI_INUYAMA_AOI_AND_SAITOU_ENA.md) — **active provisional authority**
 
 <a id="shima-rin"></a>
@@ -92,6 +97,9 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Analytical coverage:
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`relationship-synthesis-document05-rin-ayano` — Document05 §5 Rin and Ayano (V05–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#5-rin-and-ayano-a-connection-that-becomes-directly-usable) — **active provisional authority**
+  - [`relationship-synthesis-document05-rin-ena` — Document05 §4 Rin and Ena (V02–V18)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#4-rin-and-ena-mediation-that-leaves-room-for-authorship) — **active provisional authority**
+  - [`relationship-synthesis-document05-rin-nadeshiko` — Document05 §3 Rin and Nadeshiko (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#3-rin-and-nadeshiko-from-practical-encounter-to-differentiated-reciprocity) — **active provisional authority**
   - [`reviewed-synthesis-document02` — Document02 provisional character synthesis (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md) — **active provisional authority**
 
 <a id="ogaki-chiaki"></a>

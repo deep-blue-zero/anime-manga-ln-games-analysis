@@ -1140,3 +1140,7 @@ The paired support `adv_csprt-1-0004_01` recording supports a difference between
 ## Support 1-0005 part 01 recorded follow-up — 2026-11-26
 
 In support 1-0005 part 01 Hiro asks Temari for advice more severe than the feedback Temari gives China. Temari’s hesitant outward answer and her inward alarm have separate audience roles. Hiro says she would welcome criticism. This guard supplies no actual harsh criticism or outcome. The delivery of L55 and L98 differs from the player-audible inner lines L70, L78, L117 and L124. Part 02 and its separate participants retain their source scope. [Support 1-0005 part 01 recording](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#hiro-asks-temari-for-sharper-advice).
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+For 1-0001 part02, Temari’s separate Q593/B answer preserves her initiative, the interrupted concession to Saki, her claim to the next turn and her protests when Saki wants to go first again. L66/L137 are Temari’s player-only appraisals; neither is spoken to Saki. The Trainer’s mediation makes the competing desires practicable, with no exercise, song or independently established affection in the guard. L137 completes before the tightened82.566s child cap; the older82.579s edge remains superseded. Saki’s earlier accepted answer retains its own scope. [Guarded Temari disposition](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#peer-limits-defense-and-opportunity).

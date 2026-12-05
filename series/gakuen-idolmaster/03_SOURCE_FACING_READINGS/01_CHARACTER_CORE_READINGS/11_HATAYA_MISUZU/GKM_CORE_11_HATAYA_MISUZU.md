@@ -20,9 +20,10 @@ continuity_tracks:
 - D-MISUZU
 - M-MISUZU
 reasoning_route: GPT-5.6 Sol — Extra High
-last_updated: '2026-11-25'
+last_updated: "2026-12-05 — guarded event/support write-through"
 revised: "2026-11-25"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE; open questions kept OPEN; no v2.0 thesis rejected): adds the reciprocal founding triangle, the Kayo-ranking asymmetry and the concealment-to-disclosure arc (GKM-SAA-004, P1 in narrowed form, severity dissent recorded), corrects attribution, branch scope and locators, integrates event, support and family evidence into the body as dated additions, and adds a Phase-4/5 integration pointer section; replaced v2.0 wording is kept in the 2026-11-15 revision table; v2.2 records the dated written source correction, with the v2.1 wording recoverable from Git history. v2.3 records the 2026-11-25 written Event 023 revision."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # GKM CORE 11 — HATAYA MISUZU / 秦谷美鈴
@@ -130,6 +131,10 @@ This is not a claim that hard work is meaningless. Misuzu can and does work extr
 **Support evidence — a different method of rest (2026-11-15, GKM-SAA-108, STRENGTHEN).** Support story `adv_csprt-2-0055` (Source Lock 1.1, revision 86; C4 relative to Misuzu's own tracks) shows that this self-authorship can recognize another person's method. Hanami Saki explains that she is taking a `完全休養日` to heal body and mind `全力で`, so that she can return to full idol work the next day (`_01` L71–L89). Misuzu calls Saki a strange person and says she is surprised to find herself accepting a method different from her own so readily (L93–L102), then accepts Saki's invitation to `ぼーっとする` together `全力で` and praises the phrase (L113–L121). In `_02` she tells Hanami Ume that a resting Saki suits her well and leads Saki off to a nap spot she has prepared (L71–L151). The scene records a difference without merging the two methods: Saki rests in order to sustain the next day's work (L89), while for Misuzu rest belongs to the chosen pace described above.
 
 ---
+
+### Guarded private adjustment — 2026-12-05 (PRESERVE; attribution STRENGTHEN)
+
+Q710 makes Misuzu’s private choice of effort precise. L77/L137 belong to the present room, L36/L151 to her performed private thoughts, and L111 to an anticipated or recalled concern inside L87/L124’s private frame. Familiar remembered phrasing can inform the anticipation. Misuzu resolves to work a little harder while Temari privately resolves to hold back. Their separate choices are neither a spoken agreement nor an observed result of training. Actual exertion, follow-through and later resolution remain open. [Guarded Q710](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md#q710--anticipated-care-and-a-private-decision).
 
 # 3. The V2 correction: her calm beginning contains real depression
 
@@ -365,6 +370,14 @@ Misuzu's own retrospective accounts give the unit a side that the Temari-centred
 Counterevidence: the fun "to the end" tempers the memories of conflict, and the P1 mediator account appears only in selected branches.
 
 ---
+
+### Ordinary pleasure and an independent route — 2026-12-05 (STRENGTHEN)
+
+In Q762 Misuzu offers tea and uses polite self-talk to get around a no-speaking rule Temari still invokes. Temari borrows it. Misuzu answers nostalgia with a prospective search for a shop open the next morning after Temari’s conditional invitation. Teasing and earnest anticipation remain compatible. The scene supplies pleasure in shared ordinary time, without proving an exclusive motive to protect or a completed outing. U01-C5 preserves faint outside-001 beside footsteps before the later actual score stop; the opening caption gives no listening credit or observed bottle transfer.
+
+Q706 makes Misuzu’s ambition independent as well as relational. She chooses her own method toward the still-unnamed shared dream place and jokes that she will nap there until Temari wakes her. Their closely joined spoken phrase and return to rivalry retain two separate routes. Misuzu’s opening L7 is already underway; Temari’s final exact release is reserved. The adopted original is 137+251. This is neither singing nor settled reunion. The ordinary companionship and the wish to get there first both belong in her model. [Three guarded own-person answers](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md).
+
+Q764 is a separate attribution limit. Kotone reports the cook and peeking in part 03, and Temari asks Kotone to pass on thanks. Part 02 supplies written Misuzu initiative and the jointly cooked alternative. The part-03 guard gives no Misuzu actor, voice, response or central presence, so its own-delivery expectation is retired as source-inapplicable with zero own-answer credit. Her response and definitive motive remain open.
 
 # 10. Temari's `マイペース`: one of Misuzu's most important ethical revisions
 
@@ -1045,6 +1058,17 @@ Example (2026-11-15, GKM-SAA-247): the Ume–Rinha resemblance is stated in CIDO
 ---
 
 ## Phase-4/5 integration pointers — 2026-11-15 (source-to-analysis audit)
+
+### Guarded support integration — 2026-12-05
+
+| Sources | Body destination |
+| --- | --- |
+| 3-0012/03 Q710/U04 | §2: privately chosen effort; no mutual spoken agreement or observed training result. |
+| 3-0058/03 Q762/U01; 3-0001/03 Q706/U03 | §9: reciprocal ordinary pleasure and Misuzu’s own route and competitive nap tease. |
+| 3-0065/03 Q764/U02, separate part-02 context | §9: Kotone’s reported care and written initiative, zero Misuzu own-delivery credit. |
+
+[Guarded adjudication](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) · [exact scope and clause index](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). The earlier source-unit readings retain authority; individual Gate E remains open.
+
 
 Owner policy, 2026-11-15: the character cores are living documents, and event and support evidence enters the body of the core in the section it bears on (GKM-SAA-104, GKM-SAA-108). This table indexes those additions and the Batch 2 cross-track items (GKM-SAA-140, GKM-SAA-245). Events are C1 within the event and C2 globally; support stories are C4 relative to Misuzu's own tracks. CSL rows are named by their section in `GKM_CHARACTER_STATE_LEDGER.md`.
 

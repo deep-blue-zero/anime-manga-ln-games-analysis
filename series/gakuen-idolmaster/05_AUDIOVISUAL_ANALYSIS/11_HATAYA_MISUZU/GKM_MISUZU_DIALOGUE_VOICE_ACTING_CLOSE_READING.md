@@ -5,12 +5,13 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: "2026-12-05 — guarded event/support write-through"
 artifact_type: specialist_synthesis
 scope: CHARACTER_HATAYA_MISUZU_DIALOGUE_VOICE_ACTING
 character: Hataya Misuzu / 秦谷美鈴
 source_boundary: "AVE-FULL-20260910: 27 source recordings computationally processed; 565 sampled still points reviewed; no fresh direct listening or continuous-motion review. Earlier evidence generations retain their stated provenance."
 parent_authority: GKM_MISUZU_COMPLETE_AUDIOVISUAL_BASELINE.md
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 > **Repository adoption — 2026-09-10.** This is the owner-requested branch revision of the exported rebuild. Pre-import candidate labels and repository-state statements in preserved records describe their original execution. Current analytical use remains bounded by the stated evidence modalities. The [import record](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_AVE_FULL_REBUILD_IMPORT_20260910.md) identifies export hashes and repository transformations.
@@ -177,3 +178,11 @@ Historical measurement-generation note: rows001–010/028–037 were the previou
 ## Misuzu’s council meal proposal response — 2026-12-03
 
 **STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Received scene-specific registers — 2026-12-05
+
+Misuzu’s polite style supports several specific actions: a self-talk pretext around the no-speaking rule and a warmly prospective shop search in Q762; an independent method and nap tease in Q706; and private, spatially colored anticipation around the present-room replies in Q710. A compatible interpretation of remembered phrasing never turns the Q710 insert into current spoken advice. Her L7 in Q706 enters already underway, and U01’s opening L25 is a caption overhang with no in-guard listening. The corrected Q706 edition is 137+251. The score revision in Q762 preserves faint outside-001 before the later stop, and all original motive, acoustic-edge and movement uncertainties remain.
+
+The part-03 bento scene offers Kotone’s actual voice and report, not Misuzu’s voice. Q764 therefore has a source-applicability retirement and no automatic replacement answer. A softer Temari line addressed to Kotone supplies no Misuzu response or mutual hearing. These received reports add no new author audition and do not change the September rebuild’s measurement or sampled-picture accounting.
+
+[Full guarded adjudication](GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) · [Exact recording and clause identities](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open. Individual Gate E remains open.

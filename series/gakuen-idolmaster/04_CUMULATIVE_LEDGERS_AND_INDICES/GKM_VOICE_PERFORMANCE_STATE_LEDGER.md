@@ -616,3 +616,23 @@ The RB witnesses distinguish Temari’s clipped dismissal (L352), recognition (L
 **Sena.** Heard measured festival courtesy contrasts with the marked intake and bright question at L103–109. In the SR park scene a short practical fluster resolves by L158. Temari’s addressed L165 compliment precedes the stronger stammer at L176 and completed L180 request. The corridor contrasts a serious-sounding prospective L77 remark with the theatrical L133 address over comic score.
 
 **Rinami.** L89–114 sounds like a quiet inquiry and collaborative offer to Kotone. L140 is a higher, drawn-out surprise response to Sena, complete within the cap. Keep character knowledge, recorded mix and authored voice assignment distinct. [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+The newly filed comparisons are local V1/V2 evidence, with no universal V0 or developmental V3 promotion. Temari’s quiet nostalgia, recognition and thanks, strongly projected rivalry, calorie objection, private food pleasure, defense and embarrassed denial belong to their specific interlocutors and situations. Misuzu’s polite self-talk, warm prospective offer and competitive nap tease support several uses of the same formal register; an exclusive protective intention is not established. Q710’s spatial coloring belongs to private or represented speech and does not prove direct advice in the room.
+
+The event excerpt distinguishes Temari’s failed greeting, private fear, outward assurance, short English solo over lowered score, spoken group cue and later public self-assessment. Q496’s outward thanks/account is distinct from the earlier inward delight. Q486’s listener uptake, M38 exact acoustic edges, U03 terminal release, all three M47 C7 motive/precision clauses and other original OPEN states remain open. Sampled facial changes are point observations; the inherited native route supplied continuous mixed sound and roughly one image per second, not continuous visual trajectories.
+
+[Temari’s performance and clause register](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) · [Misuzu’s performance and clause register](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). This author adds no playback or new perceptual coverage.
+
+## Sena and Rinami received scopes — 2026-12-05
+
+The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
+
+Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474, Q723, Q746 and Q775. Rinami receives P0 Q676, Q644 and Q681. Six new physical guards are 39/A,B,C and 44/A,B,C. Nine other own-person answers use previously filed physical guards. Q517 uses B/C jointly for one person-part answer. Local receiving remains 158 guards/203 answers. Individual Gate E for Sena/Rinami and Gates F/G stay open.
+
+Sena’s interview remains public speech; Q516 distinguishes the answered childhood question from the unanswered final corridor invitation, and Mao’s later appraisal from Sena’s voice. Q517 distinguishes direct assurance to Tsubame, private fear after departure, later group challenge and conditional inner growth. Q652 preserves the separate praise/provocation/grievance receptions. Q474 claims permission without independent verification, and its pivot leaves the privilege challenge standing. Q723 leaves Misuzu’s original motive undisclosed; Q746 preserves frustration and commitment, with Misuzu recalled and Rinami present; Q775 preserves spoken gratitude and viewpoint-limited teasing. Rinami’s Q644 drink offer leaves taste and tactical rescue open; Q676’s temporary care leaves physical contact and recovery unproved; Q681’s practice invitation follows an omitted attempt in an explicitly earlier lesson. No inferred private motive, completed producing result, master comparison or continuous motion is added.
+
+[Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
+
+M44 operative precision retains A-C2’s heard sigh followed by the question without proving causal embarrassment. C-C8’s 49.233 child timestamp locates an excluded empty-box picture; actual L154 voice onset is unmeasured. Historical native labels/literals remain recoverable, with normalized accepted receiving governing current use.

@@ -1,0 +1,472 @@
+{
+  "series": "GKM",
+  "artifact_type": "reference_index",
+  "character": "Hataya Misuzu",
+  "source_lock": "Japanese Source Lock 1.2 revision 88",
+  "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "guard_semantics": "All intervals are half-open; video and audio parent clocks remain distinct when registered. Packet offsets are distinct from authored cue time and heard onset.",
+  "own_person_answers": [
+    {
+      "priority": "P0",
+      "Q": 762,
+      "part": "adv_csprt-3-0058_03",
+      "accepted_scope": "**Accept P0 own-person.** Misuzu offers tea, turns the rule into a polite self-talk pretext, reciprocates the nostalgia and gives the warmly performed tomorrow-morning shop search offer. L45/96/110/116/147/160/168. L25 is a visual overhang at the lower edge. The capped opening sample gives it no in-guard listening credit.",
+      "person": "Hataya Misuzu",
+      "guards": [
+        "36/U01"
+      ],
+      "separate_individual_gate": "OPEN",
+      "scope_qualifications": "Same guard-wide retained clause qualifications; no Temari answer or private speech is attributed to Misuzu.",
+      "incremental_local_person_parts": 0,
+      "first_public_person_part_filing": true
+    },
+    {
+      "priority": "P0",
+      "Q": 706,
+      "part": "adv_csprt-3-0001_03",
+      "accepted_scope": "**Accept P0 own-person.** The in-guard remainder of Misuzu's opening, measured explicit pledge to her own approach, shared destination, and playful nap tease are distinguishable contributions. L7/28/41/69/75/79/93/104/106. Credit only the in-guard opening fragment.",
+      "person": "Hataya Misuzu",
+      "guards": [
+        "36/U03"
+      ],
+      "separate_individual_gate": "OPEN",
+      "scope_qualifications": "Same guard-wide retained clause qualifications; no Temari answer or private speech is attributed to Misuzu.",
+      "incremental_local_person_parts": 0,
+      "first_public_person_part_filing": true
+    },
+    {
+      "priority": "P0",
+      "Q": 710,
+      "part": "adv_csprt-3-0012_03",
+      "accepted_scope": "**Accept P0 own-person.** Misuzu's L77 and L137 belong to the present-room layer. L36 and L151 are performed private thoughts. L111 voices projected or recalled concern within the L87/L124 framing. L151 resolves to make more effort.",
+      "person": "Hataya Misuzu",
+      "guards": [
+        "36/U04"
+      ],
+      "separate_individual_gate": "OPEN",
+      "scope_qualifications": "Same guard-wide retained clause qualifications; no Temari answer or private speech is attributed to Misuzu.",
+      "incremental_local_person_parts": 0,
+      "first_public_person_part_filing": true
+    }
+  ],
+  "recordings": [
+    {
+      "guard": "36/U01",
+      "script": "Resource/adv_csprt-3-0058_03.txt",
+      "git_blob": "b30370fe60f62a6d61b31acef9418b1a9efccea0",
+      "script_sha256": "53e6a0fb8c0192bdd5a443fad66727fe08fd4f7e53520b70d6bdcbba3b6ae263",
+      "script_bytes": 103294,
+      "provider_id": "STDh_16xGS4",
+      "provider_formats": "399+251",
+      "selected_language": "ja",
+      "parent_interval_seconds": [
+        189.5,
+        272.25
+      ],
+      "child_interval_seconds": [
+        5.767,
+        88.517
+      ],
+      "parent_sha256": "fdb2529e73ea25f29ba6541abd16d18a6b94f0dc6ad42ce4c5a2a62d7128d7db",
+      "parent_bytes": 36220975,
+      "child_sha256": "f18ddeb1ea5ba9802d69f6e02dce9261f586850c18344ee628e2bff87f42b247",
+      "child_bytes": 14727809,
+      "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+    },
+    {
+      "guard": "36/U03",
+      "script": "Resource/adv_csprt-3-0001_03.txt",
+      "git_blob": "50707a5409d8ab437d83c245e70b9de23ef9233e",
+      "script_sha256": "97d5842447ecac3cf1ba174f683f0db3e0d29fab16592217eb1943100f09a035",
+      "script_bytes": 66515,
+      "provider_id": "9X8V92wUjIY",
+      "provider_formats": "137+251",
+      "selected_language": "ja",
+      "parent_interval_seconds": [
+        187,
+        269.4
+      ],
+      "child_interval_seconds": [
+        7.0,
+        89.4
+      ],
+      "parent_sha256": "a8532479bbb12210b2c219924d49d7bd9143b9885880ceb982d96edfe2c851fc",
+      "parent_bytes": 41974874,
+      "child_sha256": "c11c673c5e70397e849a500be569aa3573a5899821c0824f45e51981f4a0f73d",
+      "child_bytes": 14222739,
+      "edition_correction": "137+251 is the retained H.264/Opus original; the older 399+251 display remains historical.",
+      "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+    },
+    {
+      "guard": "36/U04",
+      "script": "Resource/adv_csprt-3-0012_03.txt",
+      "git_blob": "19531112044cd7212bf7026b9a3f02c339534500",
+      "script_sha256": "481c0d8026e503b38cb22543dc0edcd9375210d95b2537437a92cc390a0a30b1",
+      "script_bytes": 93011,
+      "provider_id": "VSuXqE8QHyE",
+      "provider_formats": "605+251",
+      "selected_language": "ja",
+      "parent_interval_seconds": [
+        202.25,
+        277.9
+      ],
+      "child_interval_seconds": [
+        8.383,
+        84.033
+      ],
+      "parent_sha256": "df46243957e63519089c1c0bdcbba57dd6b7981ffa707ba77c1bec1b07f3d115",
+      "parent_bytes": 12862990,
+      "child_sha256": "dd5222d572a373b0641c0300159058d317ef618d3b769daf5ea85cbce54114dd",
+      "child_bytes": 3948545,
+      "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+    }
+  ],
+  "comparative_only_recordings": [
+    {
+      "guard": "36/U02",
+      "script": "Resource/adv_csprt-3-0065_03.txt",
+      "git_blob": "f3175525d7bdd72ce545ff99e843d08e95d3ab41",
+      "script_sha256": "e974cdcefefb5d376c69ae3286517d7bd80bab300a649153410fe9f593df85cd",
+      "script_bytes": 102464,
+      "provider_id": "OKXe3CgTin8",
+      "provider_formats": "399+251",
+      "selected_language": "ja",
+      "parent_interval_seconds": [
+        237.25,
+        317.5
+      ],
+      "child_interval_seconds": [
+        9.217,
+        89.467
+      ],
+      "parent_sha256": "87a3f9e33be8054112ca400c8530bc21322c38e8785ed7e2fe1a0914aeb85468",
+      "parent_bytes": 38907530,
+      "child_sha256": "80a17ce07063ab40cc8987734f07f364fa6537aa35a5d63d21ddea1f6554af41",
+      "child_bytes": 13801588,
+      "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+    }
+  ],
+  "retained_manifest36_clause_dispositions": [
+    {
+      "clause_id": "U01-C1",
+      "window": "U01",
+      "person_scope": "Temari & Misuzu (pair / technical)",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "One guarded object and two alternating Japanese speaking roles. Reserve opening Misuzu sound and any precision beyond the cap checks."
+    },
+    {
+      "clause_id": "U01-C2",
+      "window": "U01",
+      "person_scope": "Misuzu",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Polite tea offer and self-talk pretext show a locally performed way around the rule. No rendered bottle transfer."
+    },
+    {
+      "clause_id": "U01-C3",
+      "window": "U01",
+      "person_scope": "Temari",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Temari's prickliness softens toward gratitude, nostalgia and a conditional invitation. The L130 stop isolates the L129 pivot."
+    },
+    {
+      "clause_id": "U01-C4",
+      "window": "U01",
+      "person_scope": "Misuzu",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Misuzu answers the nostalgia and accelerates the proposed shop search in her L168 turn. A search or trip is prospective."
+    },
+    {
+      "clause_id": "U01-C5",
+      "window": "U01",
+      "person_scope": "Temari & Misuzu (pair / staging & score)",
+      "sealed_disposition": "MIXED / NUANCED",
+      "receiver_transition": "REVISE",
+      "receiver_qualification": "The riverbed has audible footsteps and space between turns. Authored outside-001 continues and the capped verifier hears it faintly. L130 is a later actual stop, followed by pretty-001. Parallel walking and tea exchange are staged by words, effects and single-character pictures."
+    },
+    {
+      "clause_id": "U01-C6",
+      "window": "U01",
+      "person_scope": "Temari & Misuzu (pair)",
+      "sealed_disposition": "INSUFFICIENT / OPEN",
+      "receiver_transition": "OPEN",
+      "receiver_qualification": "Settled reconciliation and playful teasing versus earnest anticipation in Misuzu's private motive."
+    },
+    {
+      "clause_id": "U01-C7",
+      "window": "U01",
+      "person_scope": "Temari & Misuzu (pair)",
+      "sealed_disposition": "OUT_OF_SCOPE",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "Prior chapter, side art, uncapped edges stay excluded."
+    },
+    {
+      "clause_id": "U02-C1",
+      "window": "U02",
+      "person_scope": "Temari & Kotone (pair / technical)",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "Actual roles Temari and Kotone and two alternating speaking voices. Played L175 prosody is spoken despite the note."
+    },
+    {
+      "clause_id": "U02-C2",
+      "window": "U02",
+      "person_scope": "Temari",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Temari's guarded question, lunch concession and mediated gratitude. Her L142 line implies recognition rather than naming the cook aloud."
+    },
+    {
+      "clause_id": "U02-C3",
+      "window": "U02",
+      "person_scope": "Kotone",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Kotone's inner alarm, outward diversion, emphasized cooking attribution and spoken tease are separable. Bouten is verified from the written and visual layers."
+    },
+    {
+      "clause_id": "U02-C4",
+      "window": "U02",
+      "person_scope": "Misuzu (reported / indirect scope only)",
+      "sealed_disposition": "MIXED / NUANCED",
+      "receiver_transition": "REVISE",
+      "receiver_qualification": "Attribute cooking and peeking correctly to Kotone's report. Preserve indirect behavioral evidence and corroborative reaction."
+    },
+    {
+      "clause_id": "U02-C5",
+      "window": "U02",
+      "person_scope": "Misuzu",
+      "sealed_disposition": "CONTRADICTED",
+      "receiver_transition": "REJECT",
+      "receiver_qualification": "Central Misuzu appearance, voice and direct response are contradicted for this part and guard."
+    },
+    {
+      "clause_id": "U02-C6",
+      "window": "U02",
+      "person_scope": "Temari & Misuzu (pair)",
+      "sealed_disposition": "INSUFFICIENT / OPEN",
+      "receiver_transition": "OPEN",
+      "receiver_qualification": "In-person thanks, Misuzu's later response, precise reverse-pattern backstory within _03 and definitive motive."
+    },
+    {
+      "clause_id": "U02-C7",
+      "window": "U02",
+      "person_scope": "Temari, Misuzu & Kotone",
+      "sealed_disposition": "OUT_OF_SCOPE",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "The side art and the adjacent bento negotiation are excluded from U02 performance."
+    },
+    {
+      "clause_id": "U03-C1",
+      "window": "U03",
+      "person_scope": "Misuzu",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Misuzu's calm exchange, separate approach and shared aspiration. The opening is already in progress."
+    },
+    {
+      "clause_id": "U03-C2",
+      "window": "U03",
+      "person_scope": "Temari",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Temari explicitly owns her own approach and requests a witness to future action."
+    },
+    {
+      "clause_id": "U03-C3",
+      "window": "U03",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "L93 sounds like tight two-voice spoken unison. Authored voice triggers do not measure heard onset, simultaneity or acoustic lag."
+    },
+    {
+      "clause_id": "U03-C4",
+      "window": "U03",
+      "person_scope": "Misuzu",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Misuzu warm, polite nap tease prepares the competitive reversal."
+    },
+    {
+      "clause_id": "U03-C5",
+      "window": "U03",
+      "person_scope": "Temari",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Temari's strongly projected closing challenge over emotional-001 supports renewed rivalry. Exact physical motion between sampled stills stays unestablished."
+    },
+    {
+      "clause_id": "U03-C6",
+      "window": "U03",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "MIXED / NUANCED",
+      "receiver_transition": "DOWNGRADE",
+      "receiver_qualification": "Opening onset and very end of final release remain bounded. Warm camaraderie is compatible with a trace of stung pride."
+    },
+    {
+      "clause_id": "U03-C7",
+      "window": "U03",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "UNSUPPORTED",
+      "receiver_transition": "REJECT",
+      "receiver_qualification": "A settled reconciliation, unchanged everyday unit membership or governing grief exceeds two explicitly separate routes and a prospective reunion."
+    },
+    {
+      "clause_id": "U03-C8",
+      "window": "U03",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "INSUFFICIENT / OPEN",
+      "receiver_transition": "OPEN",
+      "receiver_qualification": "Cause of estrangement, identity of the dream venue and later reunion."
+    },
+    {
+      "clause_id": "U03-C9",
+      "window": "U03",
+      "person_scope": "Technical / Cross-Cutting",
+      "sealed_disposition": "CONTRADICTED",
+      "receiver_transition": "REJECT",
+      "receiver_qualification": "A layout stub does not add Kotone as a third voice. No singing, English hearing credit or diegetic side illustrations."
+    },
+    {
+      "clause_id": "U03-C10",
+      "window": "U03",
+      "person_scope": "Technical / Cross-Cutting",
+      "sealed_disposition": "OUT_OF_SCOPE",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "Separate _02 and outside-guard evidence excluded."
+    },
+    {
+      "clause_id": "U04-C1",
+      "window": "U04",
+      "person_scope": "Vocal Trainer",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "Vocal Trainer introduction is a source-bounded comparative observation."
+    },
+    {
+      "clause_id": "U04-C2",
+      "window": "U04",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Two-voice inner boxes with heard spatial coloring, distinguished from L60's overlapping dry nonlexical sighs. Technical trigger parity gives no fine timing or interpersonal synchrony."
+    },
+    {
+      "clause_id": "U04-C3",
+      "window": "U04",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Brief dry outward responses and sighs frame guarded co-presence."
+    },
+    {
+      "clause_id": "U04-C4",
+      "window": "U04",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "MIXED / NUANCED",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "Support-page reading of unspoken anticipation stands. Distinct performance, familiar remembered phrasing and private framing can coexist. Audible reverb does not independently identify the production mechanism or isolated asset."
+    },
+    {
+      "clause_id": "U04-C5",
+      "window": "U04",
+      "person_scope": "Misuzu",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Misuzu privately resolves to work harder. Her decision answers an anticipated concern at the narrative level."
+    },
+    {
+      "clause_id": "U04-C6",
+      "window": "U04",
+      "person_scope": "Temari",
+      "sealed_disposition": "SUPPORTED",
+      "receiver_transition": "STRENGTHEN",
+      "receiver_qualification": "Temari privately resolves to do less and echoes Misuzu's wording as staged parallelism. Her line finishes before the visual fade completes."
+    },
+    {
+      "clause_id": "U04-C7",
+      "window": "U04",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "CONTRADICTED",
+      "receiver_transition": "REJECT",
+      "receiver_qualification": "Advice spoken aloud in the present lesson is contradicted by the framed insert."
+    },
+    {
+      "clause_id": "U04-C8",
+      "window": "U04",
+      "person_scope": "Technical / Cross-Cutting",
+      "sealed_disposition": "CONTRADICTED",
+      "receiver_transition": "REJECT",
+      "receiver_qualification": "Reject a sung or three-voice reading, monochrome sprites and English speech. Final panels are gray-toned while the sprites retain color."
+    },
+    {
+      "clause_id": "U04-C9",
+      "window": "U04",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "UNSUPPORTED",
+      "receiver_transition": "REJECT",
+      "receiver_qualification": "No outward contract or completed reconciliation is enacted."
+    },
+    {
+      "clause_id": "U04-C10",
+      "window": "U04",
+      "person_scope": "Temari + Misuzu (Shared / Relational)",
+      "sealed_disposition": "INSUFFICIENT / OPEN",
+      "receiver_transition": "OPEN",
+      "receiver_qualification": "Actual training, later follow-through, origin of quarrel, and any later spoken resolution."
+    },
+    {
+      "clause_id": "U04-C11",
+      "window": "U04",
+      "person_scope": "Technical / Cross-Cutting",
+      "sealed_disposition": "OUT_OF_SCOPE",
+      "receiver_transition": "PRESERVE",
+      "receiver_qualification": "Pre-guard trainer syllables, adjacent chapter, UI and post-cap fade are excluded."
+    }
+  ],
+  "receipt_sha256": {
+    "M49-02_FORMAL_M49_158_GUARDS_203_ANSWERS_ACCEPTED": "3eb8aef8df3ee90b2f870e389d7986ddab356e9a223ba647a7f4f72d8d85127a",
+    "current_dispatch_readiness-PRIVATE_CHARACTER_EXACT_CURSOR_DEC03_PR780_CURRENT_HEAD_AUDITED_SENA_R5": "84d6bcf374bcf1ee7968f6d8c085f2050ba74e0edc0707abbf3409b5bf92beb4",
+    "dec05_public_receiving_gap_assessment-EXACT_GAP_INVENTORY": "2b0963ddea763b07cc6e1069bf35880ddb696b0e69e33180f318b97c2ad92725",
+    "temari_dec03_full_boundary_successor-09_PRINCIPAL_EXACT_FULL_TEMARI_R2_PRIVATE_ADOPTION": "4313f98fc4b5d9b5bdfbd2af162c1dd10c2d217263f426c9ea629abe2882b2f8",
+    "misuzu_dec03_full_boundary_successor-09_PRINCIPAL_EXACT_FULL_MISUZU_R3_PRIVATE_ADOPTION": "e8d582d24890dad3815b8425595c344582eba54e583b9fd9d48ea3f7209e900d",
+    "M36-01_SIGNED_EXACT_MANIFEST36_INDEPENDENT_INTAKE": "97e0bbecc6a714f147ea1c30585cc1ff7e841a065aaf378e2a4eb2ade5ebc49f",
+    "M36-02_EXACT_MANIFEST36_INTAKE_BINDINGS": "6dd1878b915d598a8b1469a965ffbefa0e49833b9c888c67e17dd7da0371d4a8",
+    "M37-01_SIGNED_EXACT_MANIFEST37_INDEPENDENT_INTAKE": "b2c6da99cf7ba46d890a7ffc852db992dd493ceb001452e5b8912b7f78308f91",
+    "M37-02_EXACT_MANIFEST37_INTAKE_BINDINGS": "d62d83f67799486167bd476cb330ee3a66afa1ab07b51a0fb547d194a58590b0",
+    "M26-02_SIGNED_WAVE17_FOURTEEN_BOUNDED_PERSON_SCOPE_ACCEPTANCE": "d5ff0ab6d4097892256f24c59ad0fd8b4a4f4e20b0142e2d7ad68677e0d5111f",
+    "M26-04_PRINCIPAL_EXACT_ELEVEN_WINDOWS_FOURTEEN_SCOPE_ADOPTION": "5cbb66f2a60b1a25c42122271428ebe6aaf725bf0c1d8c98a37ba1732aa4f683",
+    "M26-RECEIVER_READY_ELEVEN_GUARDED_WINDOWS": "e02a602f0433b4d56a9b7b8e39a918ceb50ee56f93de0a2c79354bd21ed0273b",
+    "M26-03_ELEVEN_RECEIVER_PACKET_IDENTITY": "4c2d8979553b134050ddc8ccd015b283a9d917658c95ca2cc6bf77cbf0529972",
+    "M26-THREE_ORIGINALS_INTAKE": "54910f31818eaeb40667600f3d3cee3ab28868d1c0a74dac67621589c40f6250",
+    "M28-01_SIGNED_EXACT_MANIFEST28_FIVE_WINDOWS_NINE_PERSON_INTAKE": "a9d155bc5aa1e501bcefbfc0ee71f2aac3720a97570d8d6c724b7b77c9153272",
+    "dec03_remaining25_28_30_34_principal_receiving-01_PRINCIPAL_FIFTEEN_SCOPE_EXACT_ADOPTION": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+    "M28-INDEPENDENT_PACKET_CLOCK_AND_A1": "54e45c582214ed288e424bb0a76825afdf23eaaddfe0c2d18373678922672f46",
+    "M38-02_EXACT_SOURCE_ROLE_AND_PERSON_SCOPE_BINDING": "d8d2f0ae333acbe244ea48acf66da9efbd22430f361f679bd47c4ee3b51fcc7d",
+    "dec03_additional35_38_39_29_principal_receiving-01_PRINCIPAL_EXACT_SIX_GUARDS_SEVEN_PERSON_SCOPES_ADOPTION": "c7e4fda0f54d34bbd44f1cef5d8289a6b7eed2c0ff763894c0f3ef13fdf232b1",
+    "M29-02_EXACT_SOURCE_ROLE_AND_PERSON_SCOPE_BINDING": "fb96dbf31aecbf6d28c31044482bcb32a3365e8e483e3a38769222aacb9d92c3",
+    "M47-01_PRINCIPAL_EXACT_THREE_GUARD_THREE_TEMARI_P0_ADOPTION": "e22cf7aba320ec131668990f02a996ce4783ee596e3d2b79812dae93bcb011ac",
+    "M47-01_SIGNED_INDEPENDENT_MANIFEST47_TEMARI_INTAKE": "07a57ad335dffe69739e3535eaf70e4459feeff0de242ca40d44656eaa6e5058",
+    "M47-00_PRINCIPAL_SIGNED_PANEL_HASH_ERRATUM": "8440cd37fddd9f671f5352eee45cbd4b34a8bcd17ceb2ee90c3f2526bfde3ff7",
+    "M36-03_PRINCIPAL_EXACT_MANIFEST36_SEVEN_SCOPE_AND_APPLICABILITY_ADOPTION": "49e30d3fc0c4094a1d1c2e742c3d36aa4d05eccfc49e00a7c3c3f9ed18f3eb6f",
+    "M37-03_PRINCIPAL_EXACT_MANIFEST37_SIX_PERSON_SCOPED_ADOPTION": "3451d243fc084ca70991399db2f567c641d46cc5f0a136bc56991bb7aec43812",
+    "M26-04_SCOPED_DISPOSITION_E007_E011_E020_H01_H11": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6",
+    "M28-04_SCOPED_DISPOSITION_K01_K05": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+    "M29-04_SCOPED_DISPOSITION_SAKI_A_D": "44b3fb395eaa148e324f88c4cba9871d7f285da59d544da8464f04e50cca9e68",
+    "M38-04_SCOPED_DISPOSITION_TEMARI_EVENTS_TA_TB": "69e6dfd9e7a7aa96cdc78d6e8c71ad5b3c5a3bf8baa8a6d244121821b6499566"
+  },
+  "source_applicability_retirements": {
+    "P0_Q764": "Reported-only in U02; no Misuzu actor, voice or central viewport. Zero own answer.",
+    "P1_Q573": "Separate duplicate discriminator belongs to Temari. Retained recalled Misuzu reconciliation earns no substitute answer."
+  },
+  "readiness": "P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open.",
+  "gate_E": "OPEN",
+  "new_playback_credit": 0,
+  "incremental_local_person_parts": 0,
+  "public_count_note": "Three own-person answers are filed in this tranche. Shared U01/U03/U04 physical filing is counted once with the Temari tranche; this index adds no duplicate guard.",
+  "adjudication": "GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md"
+}

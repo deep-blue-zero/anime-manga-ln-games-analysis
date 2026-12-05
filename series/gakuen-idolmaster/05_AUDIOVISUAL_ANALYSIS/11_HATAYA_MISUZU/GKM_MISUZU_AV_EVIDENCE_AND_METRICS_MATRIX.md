@@ -5,12 +5,13 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-09-10'
+last_updated: "2026-12-05 — guarded event/support write-through"
 artifact_type: evidence_matrix
 scope: CHARACTER_HATAYA_MISUZU_PHASE3_AV
 character: Hataya Misuzu / 秦谷美鈴
 source_boundary: "AVE-FULL-20260910: 27 source recordings computationally processed; 565 sampled still points reviewed; no fresh direct listening or continuous-motion review. Earlier evidence generations retain their stated provenance."
 parent_authority: GKM_MISUZU_COMPLETE_AUDIOVISUAL_BASELINE.md
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 > **Repository adoption — 2026-09-10.** This is the owner-requested branch revision of the exported rebuild. Pre-import candidate labels and repository-state statements in preserved records describe their original execution. Current analytical use remains bounded by the stated evidence modalities. The [import record](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_AVE_FULL_REBUILD_IMPORT_20260910.md) identifies export hashes and repository transformations.
@@ -276,3 +277,17 @@ Historical measurement-generation note: rows001–010/028–037 were the previou
 ## Misuzu’s council meal proposal response — 2026-12-03
 
 **STRENGTHEN — Misuzu Q577, Event 025 part 03 CX1.** Misuzu asks China why she proposes the meal, describes sparing the seniors extra work while expressing gratitude, volunteers to handle the menu and says acting for people important to her and for herself is no bother. Her L234, L278/282, L304/324 and L339/343 carry that answer. The accepted range includes her completed L343. Ume’s next proposal at L345 is excluded. China independently proposes shared funding and gives her own reasons. A warm reported chuckle belongs to the menu discussion, with no exclusive motive or settled dish. In CX2 Misuzu's observed offers have contextual standing only. Her other requests and individual Gate E are separate. [Exact guarded evidence](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Guarded character-local evidence received — 2026-12-05
+
+These rows preserve accepted narrative/performance scopes; they add no fresh measurements or listening. Earlier historical propositions and their transitions remain intact.
+
+| Own P0 / guard | Misuzu’s received statement and limit | Source |
+| --- | --- | --- |
+| Q762 / 36/U01 | **Accept P0 own-person.** Misuzu offers tea, turns the rule into a polite self-talk pretext, reciprocates the nostalgia and gives the warmly performed tomorrow-morning shop search offer. L45/96/110/116/147/160/168. L25 is a visual overhang at the lower edge. The capped opening sample gives it no in-guard listening credit. The full guard-wide clause limits remain in the [index](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). | [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0058_03.txt#L33-L168) |
+| Q706 / 36/U03 | **Accept P0 own-person.** The in-guard remainder of Misuzu's opening, measured explicit pledge to her own approach, shared destination, and playful nap tease are distinguishable contributions. L7/28/41/69/75/79/93/104/106. Credit only the in-guard opening fragment. The full guard-wide clause limits remain in the [index](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). | [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0001_03.txt#L7-L117) |
+| Q710 / 36/U04 | **Accept P0 own-person.** Misuzu's L77 and L137 belong to the present-room layer. L36 and L151 are performed private thoughts. L111 voices projected or recalled concern within the L87/L124 framing. L151 resolves to make more effort. The full guard-wide clause limits remain in the [index](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). | [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0012_03.txt#L10-L160) |
+
+Q764 is retired as source-inapplicable with zero own answer; part-03 care is reported by Kotone. Q573 is a separate existing retirement. Q577/CX1 remains already public.
+
+[Complete adjudication](GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md). P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open. Individual Gate E remains open.

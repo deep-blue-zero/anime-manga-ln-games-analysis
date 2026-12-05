@@ -5,7 +5,10 @@ scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
 status: canonical
-source_boundary: GAKUMAS V2 Source Lock 1.0 — Rinami complete character bundle (210 source objects / 6,057 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Rinami complete character bundle (210 source objects / 6,057 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
+individual_gate_e: OPEN
+source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -16,7 +19,7 @@ continuity_tracks:
 - D-RINAMI
 - M-RINAMI
 reasoning_route: GPT-5.6 Sol — Extra High
-last_updated: '2026-08-15'
+last_updated: "2026-08-15; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): adds the Producer-side mechanics of the romance with the conclusion kept OPEN, relocates the Dear 020 memory line, corrects inner-speech, branch and sequence labels, integrates dated event, support and cross-track evidence into the body, and adds a Phase-4/5 integration pointer section"
@@ -24,6 +27,8 @@ revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN
 
 # GKM CORE 08 — HIMESAKI RINAMI / 姫崎莉波
 ## Phase 3 source-facing character deep reading
+
+> **Current source-boundary clarification — 2026-12-05.** Earlier dated exceptions that refer to `source_boundary` and its carried-forward statement that audiovisual evidence had not yet been inspected describe the original value now preserved as `historical_source_boundary`. The current `source_boundary` governs the separately dated admitted textual and recorded additions. Each linked recording retains its own inspection limits; this clarification does not certify universal audiovisual completion.
 
 > **Source-boundary exception — 2026-11-25 (guarded Events 014 and 015 integration).** The original source boundary governs the Phase 3 textual baseline. The separately dated recorded addition in this document draws on Japanese mixed audio and sampled stills in the linked [case 1](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#the-crowd-scene-reports-a-cheer-that-playback-elides) · [case 2](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#what-rinami-acknowledges-to-the-others-and-to-herself). Source-scheduled actions, seen stills and heard delivery retain their individual scopes.
 
@@ -1318,3 +1323,18 @@ Rinami leaves help available while Hiro tries to make the chocolate on her own. 
 ## Himesaki Rinami in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN — recorded register and agency (2026-11-30).** Rinami’s recalled self-doubt and closing account are her own turns. She first offers to film her friends, then reacts with surprise and protest when they frame her as the subject. The question label is narration and the assigned voice cue is Mao. The cut establishes separate moments in the documentary account and leaves the intervening handoff and final film unverified. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-camera-turns-toward-rinami)
+
+## Recipient-specific care and earlier reciprocal ambition — 2026-12-05
+
+**STRENGTHEN — an offered pause, a negotiable exchange and shared practice.** Q676 makes Rinami’s approach a response to Kotone’s stated heat and family work. Kotone’s joking temporary younger-sister role can receive that offer without proving recovery, rendered head contact or a permanent division into carer and cared-for. In Q644 Rinami notices Mao repeatedly drinking black coffee and offers a swap while saying she now wants black. The native accounts report Rinami’s gentle, coaxing request and distinguish Mao’s gentler, quieter thanks to Rinami from her ordinary exchange with Sena. Sena explicitly reports Mao’s expression, so her line supplies a different observation from the vocal comparison. A literal craving and fond banter remain possible alongside a face-saving function; invented preference and hidden rescue intent are not facts established by the encounter.
+
+**STRENGTHEN — Rinami as a learner who can propose cooperation.** The silent two-years-earlier card in Q681 places her admiration and wish for evaluation in the earlier lesson. Rinami’s inner assessment of hesitation is her viewpoint. Mao’s volunteered attempt is elided and Mao then calls it a failure. Rinami names Mao as cool already, admits she could not volunteer and proposes practicing together to catch Sena and Tsubame. Mao’s warm agreement is a response to that proposal, with no objective competence measure, observed attempt or permanent self-acceptance. The in-cap end-card blend remains an uploader overlay, not a final scene action.
+
+These three received answers retain their own parts and guards. They extend the existing Q494 availability of help, Q515 classroom intervention and Q715 optional assistance without giving Rinami every other speaker’s reported history or a universal nurturing manner. Individual Gate E stays open at Source Lock 1.2 revision 88.
+
+### Phase-4/5 integration pointers for this receiving
+
+- Support 2-0058 part01 / Q676: recipient-specific approach and temporary younger-sister play; later cookies are separate.
+- Support 2-0027 part01 / Q644: drink exchange and heard address, with taste and tactical intent open.
+- Support 2-0075 part02 / Q681: explicitly earlier admiration, omitted attempt and reciprocal practice proposal.
+- [Source-aware findings and exact recording routes](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05).

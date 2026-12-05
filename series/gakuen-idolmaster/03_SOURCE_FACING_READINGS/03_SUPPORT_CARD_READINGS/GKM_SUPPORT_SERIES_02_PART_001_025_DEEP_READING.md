@@ -1169,3 +1169,11 @@ Do not mark Support Series 2 or Phase 5 complete until the remaining Series-2 an
 ## Later Source Lock 1.2 readings of two priority support scenes — 2026-11-25
 
 For `adv_csprt-2-0011_02`, the exact recording supports Kotone giving a marked, syllabic refusal, then specifying debt and income uncertainty while preserving polite delivery. Sena’s offer does not state repayment terms. For `adv_csprt-2-0018_02`, Saki gives practical instruction and promises taping. The physical act remains unshown. Temari’s audience-audible private protest and the ensuing outward challenge keep their distinct roles. [Five support-card adjudications](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+2-0001 part01 Q617/TT1 keeps Temari’s complaint about training and defense of the absent friend together. Consideration, enjoyable company and cooking are Temari’s reasons, while loyalty, nostalgia and correcting Kotone remain compatible motives. L44 precedes L38 in authored/heard order; Kotone’s L69/L78 are private and L82/L124 outward. Friend identity, reply and final-mutter uptake remain open.
+
+2-0015 part02 Q619/K02 revises an absolute no-acknowledgment account: Temari says `なるほど` to the division arithmetic before objecting to the social arrangement. Kotone says she will secure a seat. Final agreement and completed dining are unknown, and part01’s earphone exchange remains outside this audio.
+
+2-0021 part01 Q621/C preserves the rejected label alongside practical advice and reported/acknowledged aid. Temari’s softer L136 answers L127’s thanks, not the earlier friendship or kindness proposition. The pool lesson in part02 is separate. [Character-local full qualification](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#separate-routes-and-differently-named-relationships).
