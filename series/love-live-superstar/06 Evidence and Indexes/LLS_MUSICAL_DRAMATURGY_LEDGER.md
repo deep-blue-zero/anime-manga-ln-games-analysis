@@ -3555,215 +3555,225 @@ The51 exact typed lyric events are preserved in a separate source witness, inclu
 Lane locators: ED14events C410–423/E0413–0426/ASS452–465; insert20 C424–443/E0427–0446/ASS466–485; OP17 C444–460/E0447–0463/ASS486–502. Exact printed words do not by themselves establish singers, heard form, fictional source/listeners or synchronization.
 ### S1E10 - `チェケラッ!!`
 
-**Observation status:** `retrospective_backfill`  
-**Hindsight discipline:** interpreted only through the canonical S1E01-S1E10 semantic boundary; S1E11+ evidence is not used to decide event meaning.  
-**Source bundle:** `LLS_s01e10_screenshots.zip`, Drive ID `1V5V51v2nDPuV4ZUsovk1s5QZpskFjKSG`  
-**Reverified source:** 177,180,055 bytes; SHA-256 `e9aecc9a0dca7f1c53c6cd530275ffbbe3025ebfd3c5b8febf82ccdd628a0d2b`; ZIP CRC PASS.  
-**Complete audio:** SHA-256 `5e6666ef8cacd368e279e14404d3cfce35b102428a6c352c1922138a38a373d7`; MP3, 48 kHz, stereo, ffprobe duration 1422.120 s.  
-**Canonical V2.2 baseline:** `LLS_S1E10_DEEP_READING_V2.md` remains canonical; this backfill adds performance-form mechanisms rather than rewriting the historical episode reading.
+**S1E10 audit/reconciliation:** Japanese written/visible evidence and attributed audiovisual observations retain separate scopes. GPT personal hearing remains unestablished. Slashes or editorial ellipses in grouped examples can select separate source components; they do not imply one uninterrupted turn. See the [accepted source-specific account and remaining limits](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E10_GPT_AUDIT_RECONCILIATION_V2_4.md).
+
+**Observation status:** `retrospective_backfill` with source-audited reconciliation.<br>
+**Hindsight discipline:** interpretation stops at the S1E10 boundary; later competition results and later character development supply no evidence here.<br>
+**Source bundle:** `LLS_s01e10_screenshots.zip`, Drive ID `1V5V51v2nDPuV4ZUsovk1s5QZpskFjKSG`; SHA-256 `e9aecc9a0dca7f1c53c6cd530275ffbbe3025ebfd3c5b8febf82ccdd628a0d2b`.<br>
+**Evidence route:** complete Japanese written witness and retained image coverage, supplemented by independently frozen primary-only Japanese audiovisual observations for material excerpts. Written words, depicted performers, heard voices and production credits remain separate evidence layers. Attributed audition does not become GPT firsthand hearing.<br>
+**Historical baseline:** `LLS_S1E10_DEEP_READING_V2.md` remains preserved. This entry corrects source ownership and unsupported precision while retaining the performance-allocation argument. Times below navigate scenes or the written lyric witness; they are not newly measured musical boundaries.
 
 #### Episode musical-dramaturgy thesis
 
-S1E10 is the first direct stress test of whether S1E09's **connected heterogeneity** can function as more than a name. Love Live! supplies a mandatory rap requirement, a form for which the prior competence hierarchy is poorly predictive. Kanon can sing but runs out of rap words; Chisato has adjacent exposure but movement captures her; Ren produces an artful tanka that solves a different formal problem; Keke slides into Chinese. Sumire's accumulated show-business `場数` and ad-lib confidence, by contrast, produce an immediately legible task-fit demonstration.
+S1E10 tests whether Liella!'s connected difference can solve a concrete performance problem. The district requires rap within the song and separately makes an unfinished song grounds for disqualification. Singing ability, dance experience, literary craft, multilingual fluency and improvisation do not answer that task in the same way. The five attempts make those differences available for judgment. Sumire's show-business experience becomes useful performance capital, while the others retain skills that the group still needs.
 
-The episode then separates **finding the best fit** from **believing that fit is allowed to remain visible**. Sumire can be assigned center for a defensible performance reason and still interpret later public preference for Kanon/Ren as proof that the role will inevitably be taken away. The repair is deliberately not reassurance alone. The group performs another capability audit; Keke grounds her revised judgment in observed practice and heard singing; costume alteration and a handmade tiara materially author the role; and the final stage actually keeps Sumire at the visual axis while the other four remain active around her.
+Task fit does not immediately make the desired role usable. Sumire hesitates when she discovers that she is center, works privately, hears mediated school criticism, and anticipates being replaced. Keke's costume-making precedes the feedback crisis; her later insistence cites witnessed practice and heard singing. Kanon confirms the role and argues for possibility, Ren contributes practical assessment and her own novice-stage comparison, and Chisato explains the staging rationale and extends the exchange through Liella!'s new beginning. Their contributions establish shared entrustment without identifying one sole appointment author.
 
-> **S1E10 therefore operationalizes Liella!'s plurality as adaptive role allocation: connected difference means the visible center can move when the task changes, while center remains emotionally and dramaturgically consequential rather than becoming meaningless.**
+The dramatic sequence retains several different changes: a diagnostic trial, sustained preparation, an editorially elided recording with consequential reception, negotiation over pity and standards, Sumire's active attachment to the offered tiara, and a final performance that gives the role public form. The song's lead-to-ensemble construction and the heard dyad of the ED add musical consequences to an interpersonal repair already underway. Neither applause nor a completed performance supplies an official qualifying result, permanent center ownership or a complete cure for anticipated rejection.
+
+> **The episode makes plurality operational through task-fit allocation and shared performance labor. Center remains a consequential visible role, supported by differentiated voices and resources, whose present enactment does not settle future hierarchy.**
 
 #### Episode-level significance screen
 
-- Love Live! final-venue / mass-spotlight fantasy: **M1 contextual recurrence** for Sumire's scale-sensitive recognition model; no standalone entry.
-- Mandatory rap rule + member attempts + Sumire ad-lib demonstration: **M2**, full entry as `LLS-MD-S1E10-01`.
-- Sumire center assignment, private practice, Keke costume labor, public replacement pressure, internal capability audit, Keke's evidence-based re-endorsement, tiara pursuit and accepted center standard: **M3**, full distributed event as `LLS-MD-S1E10-02`.
-- Keke's concealed-results phone interval: **M1 contextual pressure**, not promoted as a music event. Its low-energy mix and later Japanese confirmation condition Event 02, but the phone dialogue itself is not a performance.
-- First bare `すみれ` after the measured low-energy gap: **M1 cross-ledger/relationship evidence inside Event 02**, not a standalone musical event; V2.2 already wrote the voice/relationship consequence.
-- `たくさんのスクールアイドルとつながって / 歌を響かせる` -> `ノンフィクション!!`: **M3**, full entry as `LLS-MD-S1E10-03`.
-- Standard OP/ED: **M0/M1** for this episode-specific pass; no standalone entry.
+- The earlier final-venue/large-spotlight aspiration is admitted prior or recap context, not a newly verified standalone S1E10 fantasy event. Retain it proportionately as M1 context.
+- The mandatory rap demonstration, five attempts and Sumire's improvisation are **M2**, recorded as `LLS-MD-S1E10-01`.
+- Center rehearsal, private work and witnessing, costume/recording, mediated setback, comparative appraisal, recognition and material-role uptake form the distributed **M3** record `LLS-MD-S1E10-02`. The preparation and recorded-trial subevents retain their own full M2 fields below.
+- The conditional-return phone passage is contextual pressure within that negotiation. The Japanese app display and separately reported Chinese hearing support a broad results/return promise; the call is not promoted into a song or a proof of musical merit.
+- The bare `すみれ`, Sumire's response and Keke's continuing stage demand are relational/voice evidence within the distributed event. Background sound remains present in the reported naming context; no measured gap or wholly unscored envelope is required for the argument.
+- The pre-stage connection proposition, full `ノンフィクション!!` performance and immediate recognition are **M3**, recorded as `LLS-MD-S1E10-03`.
+- The recap returns to the naming context without establishing a newly heard music cue. The OP retains a proportional **M1** screen: the written dreams/meeting/beginning language and bright five-person stadium/presentation imagery support a group-facing frame, without a newly established arrangement change, uniquely new logo or literal competition result. The ED receives a full **M2 editorial-coda** analysis within the final event's wider context because its heard pair form, independent of pictured character order, materially frames the ending. A routine rotating-ED convention remains a credible alternative to a uniquely episode-specific intention. The preview supplies no future-event evidence for this entry.
 
 #### `LLS-MD-S1E10-01` - a mandatory form reveals task-fit authority that the prior hierarchy could not predict
 
-**Event class:** `musical_demonstration` + `audition_or_evaluation`  
-**Significance:** M2 - diagnostic  
-**Envelope:** formal task `~00:03:43-00:04:23`; member trials `00:04:24-00:06:13`; Sumire demonstration `00:06:24-00:06:48`  
-**Source locators:** corrected Japanese ASS; retained frames around `00:06:24-00:06:50`; canonical V2.2 Movement I-III.
+**Event class:** `musical_demonstration` + `audition_or_evaluation`<br>
+**Significance:** M2 - diagnostic<br>
+**Envelope:** task briefing and demonstration approximately 00:03:43–00:04:23; five attempts 00:04:24–00:06:51, with the center rehearsal as immediate consequence.<br>
+**Source locators:** Japanese C053–118; complete retained scene coverage; the independently observed Chisato/dance-assessment passage around 00:04:51–00:05:24; subsequent rehearsal C119–156. These sources have different lexical, auditory and sampling scopes.
 
-**Pre-state.** S1E09 has just made differentiated competence explicit and named the group around connected difference. That does not tell the five how to solve every future form.
+**Pre-state and question.** The group has named connected difference but has not solved this particular form. Who can supply the required component, and how should the others' abilities contribute? The institution sets the task; the group supplies the practical test and evaluates its members.
 
-**Institutional constraint.** Southwest Tokyo's preliminary requires rap inside the submitted song; failure to incorporate the assigned form means disqualification. The institution therefore inserts a new performance problem rather than asking for generic improvement.
+**Institutional constraint.** Rap must be included in the song. The announcement separately states that a song which does not finish is disqualified. The briefly floated rock-paper-scissors premise is retracted. There is no established official Japanese-only rap rule. The response to Keke's Chinese attempt is a local suitability judgment, not a newly invented regulation.
 
-**Comparative demonstrations.** The episode carefully shows why adjacency is not identity:
+**Host's performed rule — full M2 subevent.**
 
-- Kanon remains musically willing and vocal but says `言葉が… / 出てこない`; the problem is rap-specific lexical generation, not a return of the old evaluative singing block.
-- Chisato has encountered rap through dance school, but once she starts moving she says she becomes absorbed in dance instead.
-- Ren's tanka demonstrates verbal/formal sophistication but solves the wrong genre problem.
-- Keke's attempt moves into Chinese; multilingual capacity does not by itself satisfy the Japanese rap task.
-- Sumire responds to Keke's low-potential judgment with an improvised self-introduction and grounds the ability in show-business `場数`: `アドリブだったら負けないわ`.
+- **Entering question and status:** the large entrant field raises how the preliminary can accommodate everyone. The unnamed microphone-bearing host delivers an official task announcement as an in-world demonstration, after retracting the rock-paper-scissors joke. A demonstrated rule is consequential without a shown enforcement case.
+- **Authority, performers and listeners:** the host speaks/performs from the briefing space before the seated entrants, including the five members; the illuminated `RAP` display names the idiom. Institutional authority belongs to the announcement, while fictional authorship of its short verse and any backing remains unidentified. The joking delivery does not make compliance optional.
+- **Internal phases and verbal form:** entrant-scale explanation and the abandoned elimination joke lead to a district-specific task, rap-styled rule delivery and disqualification wording. The district's trend-leading identity, including Shibuya, supplies the announced rationale. The members immediately reuse the `Hey Yo` self-introduction frame in their trials; this is an episode-local textual recurrence, not a certified musical quotation across episodes.
+- **Visual and audible construction:** microphone, display, gestural positions and entrant reactions turn information into a spectacle. Existing attributed AV reports describe the host's amplified rap-styled rule delivery over rhythmic backing, including drum/scratch-like elements. This performed form models the demand while transmitting the rule. The written/visual witness separately establishes its content and named idiom; exact cadence, backing-source/instrument detail, onset/stop and image-sound timing remain qualified. The reported beat and voice do not certify accomplished flow, exact tempo, full-range PA characteristics or stereo measurements.
+- **Function, result and alternative:** the event imposes new work and models the expressive problem which the five then attempt. Ordinary exposition could state the rule, but would not itself perform the demand or supply the same comic contrast with the trials. A comic genre pretext remains a credible narrower reading, and no local cultural stereotype or uniquely impressive musical model is required. No contestant is shown eliminated here.
 
-**Visual/performance form.** Retained frames at `00:06:30.661` show Sumire physically performing the self-introduction to the group rather than merely asserting competence. The others' reaction and subsequent planning convert the demonstration into actionable evidence.
+**Member-trial status, authority and configuration.** These are in-world self-introduction attempts before the members, not an external competition adjudication. Props and prompts circulate. Sumire operates the phone in the observed Chisato passage; each member supplies an attempt while the others listen, redirect or assess. The backing track's fictional composer and the final song's fictional lyricist/arranger are not identified by this activity.
 
-**Interpretation.** This does not prove Sumire is globally the best singer, dancer or rapper. It establishes a narrower and more useful rule: **formal competition can generate a task whose best current fit sits outside the group's prior prestige order.**
+**Consequential internal phases.**
 
-**Causal field:** **DEMONSTRATES** a task-specific comparative advantage and supplies the evidentiary basis for the later center allocation.
+1. **Kanon attempts and stalls.** She identifies herself and says the words will not come. Her willingness and explicit lexical difficulty support a form-specific problem; they do not certify an absence of nerves or a recurrence of the earlier singing block.
+2. **Chisato's adjacent skill redirects the attempt.** Her named rhythmic introduction runs over a phone-triggered loop, then gives way to a dance/acrobatic passage. Bounded hearing distinguishes the continuing beat, its later cutoff, Kanon's `あのー、ラップは？`, and Chisato's sheepish acknowledgment that dance absorbs her. Ren values dance as a resource for differentiating the group and questions this particular assignment. The judgment preserves a strength rather than declaring a permanently incapable rapper.
+3. **Ren works through another verbal form.** She declares unfamiliarity, is prompted with the cap/glasses, calls her piece a tanka, corrects the haiku label and explains the `いざよう／十六夜` wordplay. Her protest about being asked to rhyme belongs to her own correction/explanation. This is active literary craft; perfect meter or suitability as rap is not externally certified.
+4. **Keke's attempt becomes Chinese.** The Japanese response identifies the language, and attributed hearing supports a real rhythmic vocal attempt. Exact Mandarin wording remains qualified where reports disagree; neither grammar repair nor a Japanese-only competition rule should be used to dispose of it.
+5. **Sumire demonstrates and explains.** Provoked by Keke's low-potential judgment, she gives an improvised self-introduction, receives surprised praise, and invokes her show-business `場数` and ad-lib experience. The personal introduction has a stronger self-report function than a generic later song lyric. It remains self-report plus peer appraisal, not an independent career registry or scored technical ranking.
+
+**Language, body and musical form.** The cap and glasses supply a stylized rap appearance, while voice, dance, literary explanation and improvisation expose different resources. Sumire's window-side/focal presentation and the others' reactions help make her attempt legible as useful. Bounded audition adds rhythmic speech, backing, pauses and response contrasts; sampled images add positions and posture changes. They do not verify every spin/landing, exact beat-to-gesture alignment, perfect double rhyme or a numerical flow advantage. The written `低いのこの人` remains intact: fresh heard evidence supports retaining the particle, so the older certainty that `の` must be an unspoken typo is withdrawn. Exact written orthography and uncertain heard phonetics remain distinguishable.
+
+**Ideology and causal field:** **DEMONSTRATES** a defensible local task fit and makes differentiated resources available for allocation. The group can value Kanon's singing, Chisato's dance, Ren's verbal craft and Keke's language/performance enthusiasm while choosing Sumire for the featured rap role. The demonstration changes the practical problem; it does not prove she uniquely maximizes every competition outcome.
+
+**Result and counterevidence.** The next rehearsal presents Sumire as center, but competence does not immediately produce confidence or Keke's complete acceptance. Keke's surprise at the improvisation and her later objection belong to different phases. The trial is therefore necessary evidence for the group's reasoning without being a complete psychological solution or a permanent hierarchy.
 
 **Claim pressure:**
-- S1E09 distributed-competence model -> **STRENGTHEN**: differentiated competence becomes operational only when matched to concrete form.
-- “Kanon's failure to rap means the singing block has returned” -> **REJECT**: she attempts the task and identifies a form-specific lexical limitation.
-- “Chisato's dance-school exposure makes her automatically best at rap” -> **REJECT**.
-- “Sumire's show-business history is merely status rhetoric” -> **STRENGTHEN counterevidence** from S1E04: a second domain now turns that history into direct useful performance capital.
+- Connected heterogeneity -> **STRENGTHEN** through concrete form and usable differences.
+- Kanon's lexical stall proves a returned singing block -> **REJECT** as a sufficient reading; retain the actual attempt and stated difficulty.
+- Dance-school exposure automatically makes Chisato best at rap -> **REJECT**.
+- Sumire's professional capital is only rhetoric -> **STRENGTHEN counterevidence** through the useful improvisational demonstration, without certifying her entire résumé.
+- The task proves a universal ranking or an official Japanese-only rule -> **REJECT**.
 
-**Evidence/confidence:** high for task rule, member attempts, Sumire's self-explanation and group reaction; exact technical rap-quality ranking remains character-level evaluation rather than external musicological scoring.
+**Evidence/confidence.** The task wording, named attempts, Ren's genre correction, Sumire's explanation and peer reactions are grounded in the written/visual record. Independently attributed hearing strengthens selected ownership and performed-form distinctions, including Kanon's reminder and Ren's dance-resource assessment. Brief interjections, some Chinese/rapid syllables and fine movement remain qualified. No exact BPM, key, bar grid, F0/RMS or stereo-width argument is retained.
 
 **Compact synthesis:**
-> The first Love Live! task turns plurality into a diagnostic instrument. Everyone brings a real competence, but competence must fit form. Sumire's show-business improvisation is the first attempt that changes the group's allocation problem rather than merely displaying an adjacent skill.
+> The compulsory form makes the members' differences diagnostic. Sumire supplies a useful improvisational fit; the group's response turns that demonstration into a role whose emotional and practical costs still have to be negotiated.
 
 ---
 
 #### `LLS-MD-S1E10-02` - center legitimacy is rebuilt through evidence and material performance authorship
 
-**Event class:** `audition_or_evaluation` + `rehearsal` + `choreography_or_performance_preparation`  
-**Significance:** M3 - state-changing  
-**Distributed envelope:** initial center assignment `00:06:55-00:08:29`; private labor/costume/rehearsal `~00:09:30-00:12:09`; public replacement pressure `~00:12:23-00:13:53`; internal audit and Keke confrontation `00:14:08-00:18:42`; tiara/materialization and accepted standard `00:18:44-00:20:01`.
+**Event class:** `audition_or_evaluation` + `rehearsal` + `choreography_or_performance_preparation`<br>
+**Significance:** M3 - distributed state-changing negotiation, containing diagnostic M2 preparation and recorded-evaluation subevents.<br>
+**Distributed envelope:** center rehearsal approximately 00:06:55–00:08:32; private work/recollection approximately 00:09:36–00:10:50; costume/recording and continued planning approximately 00:10:50–00:12:19; mediated criticism and first withdrawal approximately 00:12:20–00:13:53; group appraisal, call discovery and confrontation approximately 00:14:08–00:18:48; gift, pursuit, bare address and stage standard through approximately 00:20:01.<br>
+**Source locators:** C119–339; native costume, app and tiara endpoints; separately frozen rehearsal, preparation/recording, audio-only appraisal/call, confrontation and gift/pursuit observations. The wider text/still record supplies context omitted between bounded audiovisual excerpts.
 
-**Initial allocation.** Kanon proposes putting the rap passage in the most eye-catching position and having Sumire sing it there; the group names the position `センター`. Sumire's first response is not triumph but `私がセンターでいいったらいいの`.
+**Initial allocation and distributed authority.** Kanon says `センターだよ`. Chisato gives the following explanation linking the assigned task to singing in the most conspicuous place. Keke notes that she opposed the decision; Ren prompts Sumire to sing. This separates actual confirmation, staging rationale, dissent and practical prompting without appointing a sole decision-maker. Sumire's hesitant formal question and delayed realization contrast with her earlier public assurance.
 
-Keke initially invokes historical precedent against the assignment. Kanon answers:
+**Past/future exchange.** Keke invokes past nonselection. Kanon answers with her own former inability to sing and `今までは今まで／大切なのはこれからだよ`; Ren contributes that stage singing is almost new to her; Chisato adds `Liella!と同じで` and the possibility of things beginning now. The argument is collective, with distinct owners. It does not require attributing every line to Kanon or moving Kanon's actual reasoning wholesale to Chisato. Keke's concession coexists with Sumire's partly masked background retreat and her own subsequent demanding warning.
 
-- `それ言ったら私だって歌えなかったよ`
-- `今までは今まで`
-- `大切なのはこれからだよ`
-- `そうそう Liella!と同じで`
+**Pre-state and entering question.** Sumire wants prominence yet doubts that she can remain in the place offered. Kanon suggests low confidence and asks Keke for support; this is a qualified diagnosis, not direct access to Sumire's whole interior. A group judgment has to become credible enough for its recipient to use, while competitive stakes and public preference remain real.
 
-This is the first direct operational use of S1E09's unfinished-identity doctrine. `Liella!` is not only a symbol of difference; it authorizes **future role distributions that do not have to reproduce past incapacity or prestige**.
+**Private preparation and remembered selection — full M2 subevent.**
 
-**Labor before crisis.** Sumire practices privately. Keke alters the center costume before the public feedback crisis; retained source at `00:11:10.850` visibly presents a differentiated purple center costume while Keke explains she changed its form so Sumire can compete as center. Kanon later proposes another Sumire singing part. The group therefore invests performance labor in the assignment before reassurance becomes necessary.
+- **Status and authority:** Sumire controls her current private work; remembered school/studio/contest scenes are represented past, not an exhaustive career history. The younger sister introduces an ordinary dinner constraint. Neither the practice nor the recollection identifies a finished-song composer.
+- **Performers and listeners:** Sumire exerts herself and practices articulation; Keke watches partly concealed; the sister addresses her as `お姉ちゃん`. Remembered adults, staff and contestants have different roles and need no invented names or hostility.
+- **Phases and language:** the heard ending counts 95–100 and breaths lead to the meal call and `先食べてて`, a run, three memories punctuated by `私が…`, and fountain articulation. Six ending counts do not show all one hundred repetitions. The represented village/friend assignments and another contestant's crown show secondary placement/nonselection, not repeated formally granted centers being revoked. The teacher's `村人だって大切な役よ` positively values the villager's supporting part: Sumire's disappointment does not make the role itself worthless. The studio friend assignment and pageant outcome remain distinct remembered situations.
+- **Body, objects and sound:** a wooden cylindrical container appears airborne, held or balanced across sampled positions. Exact launch, kick, grasp and head/hand transfer remain unverified; its ritual function is not named in these clips. Bounded hearing reports early exertion/insects, piano/strings through recollection and fountain sound, and a more distant vocal perspective when Keke is shown. It supports a listening route without reproducing a measured attenuation or a wholly unaccompanied fountain scene.
+- **Written versus heard drill:** the Japanese witness retains the vowel articulation and the written `た`-row followed by `さ`-row. A fresh report hears the reverse order and possible carryover across the indoor cut. Keep that disagreement explicit when the order matters; do not repair the witness or call the drill an independently evaluated sung take.
+- **Function, result and alternatives:** private work supplies a later stated basis for Keke's changed judgment and counters a passive-wound/attention-only account. It does not guarantee center, perfect execution or a uniquely necessary cause. Dinner and the sister's presence preserve an ordinary social life alongside ambition; they do not prove lifelong habits, eldest-child status or self-neglect. Keke later says she watched practice and heard the singing; that testimony is not a second audition of the earlier scene.
 
-**External counterpressure.** School feedback likes the song but often prefers Kanon or Ren at center. Sumire converts that into `どうせ最後はいつも私じゃなくなるんだから`. This is not a neutral democratic conclusion. Her historical recognition pattern becomes a forecast of inevitable replacement.
+**Costume, recorded trial and mediated setback — full M2 subevent.**
 
-**Internal evaluation.** Ren's later comparison is deliberately granular: Sumire's singing and dancing are high-level, while isolated strongest axes belong to different members. Kanon uses the same evidence to support rather than disqualify Sumire: `だからこそ すみれちゃんがセンターやるべきだと思う`.
+- **Entering state and creative authority:** Keke has altered a distinctive center costume before negative feedback arrives. She calls costume-making her work and explains the changed form. Kanon attends to further singing allocation; Chisato contributes practical filming/feedback work. These are represented creative resources, not proof that one member composed the whole finished song.
+- **Configuration and circulation:** Sumire wears/prepares in the dark-purple/gold costume; peers praise her and hold differently oriented devices. Fresh observation associates Chisato with the landscape red phone and Ren with the portrait blue phone, while exact app operation/recording state is not fully exposed. School viewers are a reported later audience, distinct from the present members and formal judges.
+- **Internal phases:** costume entry and praise -> confidence question and hesitant response -> device/cue/click/preparation breath -> series eyecatch -> Kanon's paper/part planning and Sumire's headset/paper/finger practice -> mediated song praise and center doubts -> Sumire's overhearing and withdrawal. No secure lexical yes or complete restored confidence is supplied by the hesitant response.
+- **Audible form and editing:** bounded hearing distinguishes `ミュージック` and plural `スタート`, a click/preparation sound and the eyecatch jingle; no completed trial song is clearly delivered before the edit. Prefer viewer-facing elision of the completed take over digital-zero certainty. Whether a first beat/note starts before the eyecatch remains disputed across reports; that is different from the missing complete take. The fictional recording can contain a performance the episode does not play for us. Classroom snaps and room sound are heard; neither the old isolated-hi-hat headphone-leakage certainty nor zero physical leakage is retained.
+- **Feedback and listeners:** Chisato brings mixed school reactions and says she already offered a familiarity explanation; Kanon challenges familiarity-based preference. Further quoted assessments and a request for advice follow. Fresh auditory continuity supports a Chisato-associated reader candidate for the three comment fragments, while older reports identify Kanon; exact C218–220 ownership remains OPEN. Quoting or tentatively discussing a view is distinct from endorsing it, and prior advocacy does not remove every live dilemma. The chain retains song praise and center doubts without a schoolwide census, objective consensus, respondent malice or a final public reversal.
+- **Function, result and alternatives:** the group makes an evaluative object and exposes it to outside response. That response threatens an internally justified appointment. Apparent strain and familiar-center preference may coexist; the elided completed take cannot be independently graded or equated with the final song version from these excerpts. Costume and encouragement make support material without automatically removing tension.
 
-**Keke's evidentiary reversal.** Keke begins S1E10 as the strongest internal skeptic, which gives her later endorsement unusual diagnostic value. After Sumire tries to reduce the assignment to pity, Kanon's influence, sunk-cost practice or Keke's hidden need for results, Keke says:
+**Chronology of refusal and care.** The first withdrawal and `どうせ最後はいつも私じゃなくなるんだから` precede the phone discovery. The later refusal combines pity-aversion, concern for Keke's need for results and self-protection. The literal quit condition is continued insistence that she perform center; it is not grammatically an if-and-only-if pity condition. Keep mixed motives and the particular pressure of recognition rather than reducing every retreat to either altruism or vanity.
 
-- `練習を見て その歌声を聴いて`
-- `Liella!のセンターにふさわしいと思ったからデス`
-- `それだけの力があなたにはあると思ったからデス`
+**Comparative capability and the call.** Ren supplies a measured high-level singing/dance assessment. Chisato- and Kanon-associated shorter turns distribute the strongest axes, and Kanon argues that Sumire should be center because her ability is not inferior. These are member judgments, not an external total-rank calculation. The Japanese app's `結果が出なかったら帰る` is a primary displayed condition; independent audio-only Chinese hearing broadly supports a results/return promise. Exact Chinese syllables/app fidelity, a qualifying round, deadline, destination, enforcement and who imposed the agreement remain qualified. An audible `姐姐` address and a reference to Dad's message do not supply an unheard remote voice or that message's contents.
 
-Her concealed results pressure makes this stricter, not softer: if she believes they must produce results, assigning Sumire is represented as a performance judgment, not charitable compensation.
+**Keke's explicit appraisal and performance labor.** Keke says she does not want concern about her to motivate the others' school-idol work. She rejects Sumire's proposed pity explanation and states that watching practice/hearing the singing made her judge Sumire suitable and capable. This is consequential evidence of her stated belief and changed standards-based support. It does not certify pure inner motive, no influence from Kanon, unique optimality or the absence of costume cost, time pressure and pride. Her harsh earlier language remains part of the relationship even after care becomes explicit.
 
-**Material authorship.** Keke then presents a handmade tiara: `私が想いの全てを込めて / あなたのために作った`. Sumire rejects/throws it; Keke physically pursues and retrieves the object. The tiara therefore becomes a piece of performance-role infrastructure that can literally be refused, lost, recovered and finally worn.
+**Material role and active recipient.** Keke makes/presents the tiara for center Sumire. In the wind-associated airborne sequence, Sumire pursues, reaches and ends in the bushes holding the intact object; Keke also runs. The fragment split matters: `この…` and `届いて…` are Sumire-associated, while `待てーっ` has fresh Keke-associated support. Earlier `すみれちゃん` arrival/approach owners remain uncertain and must not be absorbed into Keke's contiguous speech. Sampled endpoints do not settle release contact, gust-only causation or exact catch/fall mechanics. The useful interpretation is active attachment to offered recognition, with giver and recipient retaining different agency.
 
-The measured low-energy interval immediately before Keke's first bare `すみれ` is about 1.62 s at the V2.2 threshold. That address change is important relationship/voice evidence, but V2.3 keeps it subordinate to the performance mechanism: after the object and role survive rejection, Keke asks Sumire to make a stage `Liella!のセンターとして 恥ずかしくない`, and Sumire answers `当然でしょ`.
+**Name, standards and soundtrack.** Keke's salient bare `すみれ`, Sumire's `初めて名前呼んだわね`, Keke's return to a demanding center-worthy-stage instruction and Sumire's `当然でしょ／誰だと思ってるの` form a local delivered contrast. The personal address does not permanently soften Keke or erase Sumire's pride. It does not establish exhaustive lifetime firstness or decide an earlier uncertain `すみれちゃん` voice. Fresh hearing reports a faint sustained layer through the naming context and warmer accompaniment afterward; complete silence or a wholly unscored name envelope is not retained.
 
-**Audience configuration / authority.** Public preference is evidence but not sovereign command. Unlike S1E04's explicit schoolwide center vote, S1E10's group retains internal authority to decide its competition role after weighing feedback, demonstrated competence and preparation.
+**Score and causal distinction.** Bounded hearing reports changing rehearsal backing, accompanied recollection/fountain practice and quiet appraisal/call space. The fresh G report describes a sparse-piano component during the tearful rooftop dispute, earlier than entries claimed in older reports; this remains an attributed candidate component report, not a selected first global score onset. Later stronger orchestral expansion with explicit appraisal/recollection is a separate reported phase. Faint prior layers and the exact earliest component boundary remain unsettled. These observations support phase-sensitive sound framing; they do not verify the old uninterrupted score-free spans, exact onset/duration figures, F0/RMS changes or the claim that score proves sincerity. Recalled practice images under present testimony are not a second heard replay of the original nighttime sound.
 
-**Causal field:** **ENACTS** the transition from provisional task-fit assignment to challenge-surviving, evidence-grounded center legitimacy; the costume and tiara materially author the role before the stage confirms it.
+**Causal field:** **ENACTS** negotiation from a provisional assignment to locally usable, challenge-surviving entrustment; **PROVIDES** costume, tiara, planning, witnessed work and shared standards as resources for the eventual performance. The private-work and recorded-evaluation subevents explain different parts of that change and remain separately inspectable. The song later demonstrates what this preparation makes performable; it does not retrospectively create all the repair by itself.
 
-**Consequences:**
-- Sumire: receives credible, non-pity recognition but remains vulnerable to replacement expectations.
-- Keke: revises an earlier talent judgment through observed evidence and expresses care through standards/performance labor rather than lowered expectations.
-- Kanon: leadership works through justified decentralization rather than defending her own prior center position.
-- Liella!: internal performance authority can override public preference when the group has a defensible task-fit model.
+**Consequences and counterreadings:**
+- Sumire receives a colleague's expressed non-pity judgment and actively holds onto its material sign, while anticipated replacement and defensive pride remain recognizable.
+- Keke revises an initial judgment through reported observation and material labor, with demanding standards and personal address coexisting.
+- Kanon supplies confirmation, help-seeking, past/future advocacy and part planning; Chisato and Ren retain their practical and interpretive contributions. No sole appointment author or personal renunciation is invented.
+- The group weighs outside preference without automatically making it sovereign. That decision does not prove the completed trial was flawless or that school respondents were all wrong.
+- A simple task-fit account remains valid; the relationship account explains why a technically defensible opportunity was initially difficult to inhabit.
 
-**Claim pressure:**
-- S1E08 “center is stage-specific rather than sovereign” -> **STRENGTHEN / REVISE** to stage- **and task-specific**, internally evidenced role allocation.
-- “Audience preference should directly determine center” -> **REJECT** as a general rule.
-- “Sumire only wants attention” -> **REJECT** as sufficient explanation; actual entrustment activates disbelief and pity-aversion.
-- “Keke's support is pity” -> **REJECT** by explicit observed-practice/voice reasoning and her own high-stakes need for results.
-- “Generalist means never best for any concrete task” -> **REVISE**: Sumire can lack universal single-axis supremacy yet possess a decisive form-specific comparative advantage.
-
-**Evidence/confidence:** high for dialogue, costume/tiara visual material, public-feedback pressure and acoustic separation before name use. The exact objective ranking of member technique remains OPEN because the source supplies character judgments, not an external adjudicated scoring model.
+**Evidence/confidence.** High for exact Japanese propositions, displayed condition, costume/maker distinction and Sumire's bush/tiara endpoint. Attributed fresh hearing supports selected turn ownership, delivery, overlap and qualitative sound phases. Exact Mandarin/drill order, quoted-feedback reader, short name-call owners, physical contacts, tiny device text, precise score entries and fine synchronization remain qualified. No absence metric or universal motive is needed for the retained mechanism.
 
 **Compact synthesis:**
-> S1E10 makes recognition expensive enough to count. Sumire is not merely told she belongs at center: people allocate labor around the role, public preference threatens it, the group re-audits its reasoning, Keke revises from skepticism using practice/voice evidence, and the role is written onto costume and tiara. Center becomes credible precisely because it survives counterpressure without becoming permanent ownership.
+> Center becomes locally credible through several kinds of work: attempting, practicing, making, recording, listening, reassessing and accepting a demanding colleague's recognition. The role survives counterpressure through distributed agency and active recipient uptake, without becoming permanent property or a guaranteed competition result.
 
 ---
 
 #### `LLS-MD-S1E10-03` - `ノンフィクション!!` converts contested recognition into public stage fact
 
-**Event class:** `competition_performance` + `formal_live_performance` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Pre-performance proposition:** `00:20:09.85-00:20:15.85`  
-**Presentation transition:** approximately `00:20:20-00:20:36.79`  
-**Japanese insert-lyric lane:** `00:20:36.79-00:21:44.56`; performance visual envelope continues to approximately `00:21:46`  
-**Primary credit identification:** Japanese end credits directly identify `挿入歌「ノンフィクション!!」`, `歌：Liella!`, with all five members listed  
-**Evidence:** corrected Japanese `IN10-JP/JP2/JP3`, retained frames/contact sheets, complete mixed audio, direct Japanese end-credit title/performer credit.
+**Event class:** `competition_performance` + `formal_live_performance` + `hybrid`, followed by relational aftermath and an editorial ED coda.<br>
+**Significance:** M3 - public role enactment, with a proportionate M2 ending-form record.<br>
+**Envelope and navigation:** pre-stage speech from approximately 00:20:02; visual stage reveal around 00:20:13–00:20:18; opening before the written insert lyrics; lyric witness approximately 00:20:36.79–00:21:44.56; applause and group aftermath through approximately 00:22:14; ED/bridge context through approximately 00:23:34. The overlapping final observations cover the same short applause/whiteout/breath passage once.<br>
+**Primary credit identification:** `挿入歌「ノンフィクション!!」`; 作詞：宮嶋淳子; ラップ詞：モン吉; 作曲：モン吉・田中隼人; 編曲：田中隼人; 歌：Liella!.<br>
+**Evidence:** exact written `IN10-JP/JP2/JP3` lyric lanes, native/overview images and credits, and an independently frozen primary-only combined-audio/1-fps-visual report covering performance, aftermath and ED. Production authorship, fictional authorship, depicted focus and heard vocal allocation are separate fields.
 
-**Pre-state.** Sumire has accepted the standards-based center demand, but the episode has not yet demonstrated that the role will survive the actual performance. Dialogue can promise center and still revoke it visually.
+**Pre-state and question.** Sumire has responded to the center demand and attached herself to the made-for-her object; private recognition is already underway. What does the actual performance add? It can demonstrate inhabiting the role, exercise a performed invitation, distribute musical agency among the five and give the material costume/crown a use before others. Those consequences differ from another verbal assurance.
 
-**Competition ideology before music.** Kanon says:
+**Status, creative authority and listeners.** The dialogue names a Love Live! stage, while the spectacle uses enlarged wheel/star/balloon/carnival presentation space. Treat this as a represented competition performance with stylized enhancement, not a certificate of literal venue geography, real-world live recording or fictional playback technology. The group has assigned roles; Kanon has worked on further allocation, Chisato on functional staging/recording and Keke on costume/tiara. The production-credit names do not establish every fictional composer, lyricist, arranger or choreographer. The reviewed sequence supplies offscreen applause, rather than an identified judging panel or a visible evaluative verdict.
 
-- `私たちLiella!が`
-- `たくさんのスクールアイドルとつながって`
-- `歌を響かせるんだ`
+**Competition and connection before the song.** Kanon's `私たちLiella!が／たくさんのスクールアイドルとつながって／歌を響かせるんだ` frames the field as a place to connect and sound outward while competitive pressure remains. Ren's anticipation and Chisato's enjoyment are distinct supporting turns. The brief affirmation and clipped opening of the bounded report are not needed as precisely identified speaker facts. Sumire's theatrical `ギャラクシー！` bridges into the performance as a performed opening gesture.
 
-This extends S1E08-S1E09's connection architecture outward. Formal Love Live! competition remains ranking-bearing, yet Liella! imagines the competitive field as a place of connection and resonant song as well as elimination.
+**Consequential internal phases.** The following are scene/lyric regions with reported musical contrasts, not an exact bar grid.
 
-**Visual/stage architecture.** The performance moves into saturated purple/pink theatrical presentation space with carnival/ferris-wheel/ornamental geometry. Sumire's earlier show-business identity is therefore not erased to make her a “real” school idol; the stage makes theatrical spectacle compatible with Liella! membership.
+1. **Entry and opening groove, approximately 00:20:18–00:20:36.** Sumire is presented high/central before the lower four frame her and the group shares the stage level. Attributed hearing reports rhythmic scat/vocable layers, a funk/pop-like groove, a brass-like hook and a thinner scratch/percussive preparation for the verse. The uncaptioned opening is therefore not treated as necessarily instrumental. Native costume evidence retains the dark-purple/gold center design and elaborate tiara; proxy lighting does not redefine the garment as a different fixed color.
+2. **Lead rap/talk-singing, approximately 00:20:36–00:20:53.** Sumire's green-lit foreground lead carries the written wish to be more honest/shine and then the offer to illuminate and hold a hand. Hearing supports a crisp foreground rap-melodic flow with backing `Hey!`-like accents and an uncertain high vocal/synth punctuation. Preserve **lead** rather than an absolutely pure solo with no other voices; exact accent contributors and layer counts are not established.
+3. **Four lead onsets and expansion, approximately 00:20:53–00:21:09.** Kanon, Keke, Chisato and Ren have reported lead onsets corresponding to the orange, cyan, pink and indigo focal succession: `証明してあげるわ／不可能なんてないってことを／崩してみせるポーカーフェイス／虜にしちゃうよ？`. The end of the Ren-associated phrase expands into a blend. Distinguish the onset lead from every audible layer; a dense ensemble is not five separately isolated voices simply because five bodies are depicted.
+4. **Instrumental pose/break, around 00:21:09–00:21:11.** A short instrumental contrast and Sumire's cheek-rest pose interrupt the vocal succession before renewed group movement. No invented spoken cue is needed to make this phase consequential. Its precise duration, cut pattern and beat-contact synchronization are not measured.
+5. **Ensemble invitation/title region, approximately 00:21:11–00:21:29.** Arrangement and vocal density expand. The written `Let's sing`, wonderland invitation, `Fantastic! Amazing! But this is ノンフィクション!!` and `新しいドア開こう` provide an outward performance stance. Attributed hearing reports blended multi-voice unison/harmony even during individual or pair close-ups. Camera focus does not turn those passages into named solos.
+6. **Repeated calls and soft ending, approximately 00:21:29–00:21:45.** The written `Follow me／Real Live Yeah!／Love me do!` lane supplies the text; rapid heard English/vocables and the final phrase retain phonetic uncertainty. A more exposed, breathy Sumire-associated vocal button follows the band reduction/stop, then a short quiet and applause. Keep that qualitative sequence without substituting a new half-second figure for the old exact vacuum or claiming digital silence, audience breath control, stereo expansion, exact key/BPM or a verified bar grid.
+7. **Public response and immediate relational aftermath, approximately 00:21:46–00:22:14.** Offscreen applause accompanies the smile/wink and a whiteout transition; subsequent breaths, murmurs, music entry, `ありがとう 可可`, Keke's `すみれ` and the group's embrace have distinct functions. Sumire gives thanks while accepting recognition, then retains a comic defensive protest and a warmer endpoint. Her ordinary pride has not been purged. The tiara is removed and **offered/presented** toward Keke; Sumire still holds it during the embrace. No completed material handoff, verified kiss or exact hug-entry order is established by this route. A grateful display and an appreciative return/offer reading can coexist; the object does not prove one exclusive ownership ritual.
 
-The opening staging keeps Sumire visibly central and places the differentiated tiara/costume on her body. Retained frames repeatedly show:
+**Lyric perspective.** The exact written fragments support a movement from frustrated desire toward invitation, proof, captivation and shared possibility. They resonate with Sumire's opportunity and the pair's exchange, while `君` remains an unassigned lyrical addressee. This is a performed stance available to listeners, not a sworn autobiographical monologue, proof that the lyrics were composed after the repair, or a personal promise whose singer can be fixed from a camera close-up. Uncertain romanized hearing is retained in its observation layer and does not replace the Japanese written witness.
 
-1. Sumire at the axis with other members arranged around/behind her;
-2. group geometry that preserves all five rather than collapsing to a solo act;
-3. rotating close-ups and pair/group configurations for the others;
-4. renewed Sumire emphasis during later lyric blocks;
-5. final five-person geometry rather than an isolated winner tableau.
+**Body, space and sound-image construction.** Elaborated center costume/tiara, vertical staging, green lead emphasis, differentiated member-color focal moments, five-light/group configurations and renewed ensemble breadth support center within plurality. Sampled changing positions support broad succession; rapid footwork, crane/track paths, spins, tiny lip motions and beat-exact gestures remain bounded by 1-fps delivery. Reported drums, bass, rhythmic chords, brass/string-like colors, density contrasts, exposed voice and applause supply meaningful musical form without relying on isolated stems, stereo panning or quantitative harmony.
 
-The safe claim is **persistent visual center + distributed ensemble visibility**. Camera focus alone does not establish singer-by-singer vocal allocation.
+**Bridge and ED — full M2 editorial-coda record.**
 
-**Lyric/drama relation.** The Japanese insert lane includes `もっと笑いたい`, `今輝きたい`, `証明してあげるわ`, `不可能なんてないってことを`, `崩してみせるポーカーフェイス`, `新しいドア開こう`, and `But this is ノンフィクション!!`. These lines strongly resonate with Sumire's recognition/self-presentation problem and the episode's conversion of anticipated replacement into enacted visibility. They remain a group performance text, not a transcript of Sumire's literal private monologue.
+- **Entering state and status:** the performance has ended with local gratitude and ensemble affection, while the formal outcome remains unknown. High, delicate keyboard/bell-like notes reportedly enter under tiara removal/presentation, followed by a fuller band under the exchange before the ED image sequence. Exact instrument identity and onset decimals remain qualified. This is an editorial bridge across speech, not an ED that starts only at the later visual cut.
+- **Authority, performers and listeners:** production credits identify `未来は風のように`, sung here by 唐 可可 and 平安名すみれ. Independently reported hearing identifies a two-voice configuration matching their established vocal profiles, alternating lead phrases and blending, separately from the pictured order of all five characters. The coda is nondiegetic presentation; the everyday pictures are not a newly witnessed in-world concert or literal future diary.
+- **Internal phases and text:** the opening and verse lead toward a fuller chorus and final sustained resolution, with alternation and blending reported across the coda. The exact written belief, freedom, persistence and flight language supplies the lyrical witness. Specific opening and `心おさえつけるの無理さ` allocations differ across auditory reports; retain the broad heard dyad/alternation without assigning every confession or promise to one named singer. Detailed lead-to-blend transitions remain qualified where disputed.
+- **Visual and audible organization:** ordinary running/resting, reading, food/selfie comedy, the Keke/Sumire pair and the other-three grouping lead to seasonal accumulation and the five-hand star. These images sustain both ordinary range and ensemble membership. They do not dictate the singers: a picture of Chisato or Ren can accompany one of the two heard voices. Fast drops/gestures remain sampled endpoints, not exact continuous trajectories or stable taste biographies.
+- **Function and consequence:** the bridge and dyadic voice form give the pair's recognition an audible editorial emphasis while the images retain all five. This supplies a diagnostic pair-within-ensemble coda, rather than a new fictional competition result. It adds a different musical organization after the lead/ensemble performance and the spoken thanks.
+- **Counterreading and debt:** routine ED rotation and presentation convention can account for part of the choice; no earlier counterpart was newly inspected to prove uniqueness or exclusive intention. Exact phrase allocation, voice layers, stereo placement and fine image/lyric synchronization remain qualified. The coda has a complete proportional M2 account without a new event ID, literal seasonal prophecy or claim of permanent relationship repair.
 
-The title line is especially productive formally: the stage is highly stylized and spectacular, yet the episode's point is that Sumire's center is **not fantasy at the moment of enactment**. What had repeatedly existed as desired/near-missed centrality becomes a public performance fact.
+**Causal field:** **ENACTS** a present-tense center judgment through lead, relay, ensemble and invitation; **DEMONSTRATES** the group's complementary resources in a task-adapted performance. The aftermath and ED frame gratitude and a pair within the wider group. The music adds public form and differentiated participation to the prior negotiation; it is not the unique cause of a repair already beginning before the song.
 
-**Acoustic construction within evidence limits.** Fresh reacquisition measurement over the `00:20:20-00:21:46` performance envelope gives mean mixed-track level about **-20.5 dB** and maximum about **-6.9 dB**, consistent with the prior V2.2 sustained-high-activity finding. A preceding `00:20:02-00:20:20` spoken/presentation window averages about **-24.0 dB**. These measurements establish a sustained active performance zone; they do not identify exact instrumentation, harmony or singer allocation.
+**Dramatic versus formal result.** Sumire occupies the role through the represented performance, the others remain active, and the group shares a local affectionate/comic aftermath. No official rank, qualification announcement, victory, unanimous reversal of school opinion or resolution of the results/return condition is supplied. Applause is represented response, not adjudication. A completed song does not by itself establish every eligibility detail or the permanent optimality of its center.
 
-**Causal field:** **ENACTS** the center judgment. The performance does what dialogue cannot: it lets Sumire remain visually central while the event is actually happening and makes the group move around that centrality without surrendering five-person plurality.
-
-**Formal result vs dramatic result.** At the S1E10 boundary, the later preliminary outcome is not used. The dramatic result available now is enacted center legitimacy and a task-adapted five-person performance. Competitive qualification remains OPEN.
-
-**Backward recurrence:**
-- S1E04: center as scarce public-recognition prize / 34-2-0 wound.
-- S1E08: center assigned to Ren by first-festival stage meaning while Sumire defers for a larger stage.
-- S1E09: Liella! defined as connected, unfinished heterogeneity.
-- S1E10: center moves again, this time by mandatory-form/task fit, survives public preference pressure, and is enacted without making Sumire the permanent essence of Liella!.
+**Recurrence and alternatives.** Within the episode, the performance reuses the task-fit role, made-for-center costume/crown and desire to be visible. The admitted earlier stage-specific/connected-difference model is strengthened locally. A practical “suitable rapper takes the featured role” reading remains compatible with the recognition account; spectacle and ED convention need not encode a fixed symbolic law. The full performance is meaningful without claiming all choreography was authored by the fictional center or every other voice exists solely to validate her.
 
 **Claim pressure:**
-- S1E09 connected-difference identity -> **STRENGTHEN** through actual competitive role redistribution.
-- “Sumire is now permanent center” -> **REJECT**; S1E10 supports successful present-tense center, not sovereign future ownership.
-- “Center erases group plurality” -> **REJECT** for this performance; the other four remain structurally visible.
-- “`ノンフィクション!!` lyric is literal Sumire autobiography” -> **REJECT** as default inference.
-- “Competition necessarily erases relational performance ideology” -> **REJECT**; connection with other school idols is explicitly articulated immediately before the stage while the competitive stakes remain real.
+- Connected difference -> **STRENGTHEN** through a lead/relay/ensemble event and a pair-within-group coda.
+- Sumire is permanent center, universally best, or fully cured -> **REJECT**.
+- Camera focus establishes each sung line or the ED's singer order -> **REJECT**; hearing and pictured focus have different allocations.
+- Insert lyrics are literal autobiography or uniquely directed at Keke -> **REJECT** as a default inference; retain the contextual resonance and open lyrical audience.
+- Competition erases connection -> **REJECT** as a general account of this event; ranking stakes coexist with explicitly voiced connection and invitation.
+- Exact vacuum, pitch, tempo/key/grid, stereo-width and beat-sync claims are necessary for the event's meaning -> **REJECT**; those optional precise assertions are unretained, while the mandatory qualitative musical/performed account remains.
 
-**Evidence/confidence:** high for Sumire visual center, tiara/costume differentiation, lyric timings, group visibility, sustained mixed-track activity, and direct end-credit identification of the track as `ノンフィクション!!` sung by Liella!. Exact singer-by-line allocation, harmony, instrumentation and formal rap subsection boundaries remain OPEN.
+**Evidence/confidence.** Written lyric/title/credit facts and native visible details retain their direct source basis. Frozen attributed hearing supports broad musical phases, lead onsets and ensemble expansion, qualitative ending/bridge, spoken gratitude and the heard ED dyad. Exact rapid syllables, some phrase/layer allocation, contacts/kiss/order, faint cue boundaries, stereo handling and subsecond synchronization remain qualified. No report's success label or detailed prose turns those residuals into verified facts.
 
 **Compact synthesis:**
-> `ノンフィクション!!` is necessary because S1E10's recognition problem cannot be solved by praise. The stage has to keep its promise. Sumire enters the abstract show-business-inflected space wearing the material signs of center, remains the visual axis, and is surrounded rather than displaced by the other four. The performance turns “you are suited” into something that actually happened.
+> The final stage makes the accepted arrangement performable: Sumire leads without erasing the other four, the relay broadens into an ensemble invitation, and the closing gratitude/ED gives the pair an audible place within the group. The role has happened in public representation; its future durability and the contest result remain open.
 
 #### S1E10 claim transitions
 
-- S1E09 “Liella! = connected heterogeneity / unfinished possibility” -> **STRENGTHEN**: the idea now authorizes task-fit redistribution under formal competition.
-- S1E08 “center = stage-specific dramaturgical role rather than permanent sovereignty” -> **STRENGTHEN / REVISE**: S1E10 adds mandatory-form/task fit and internal evidence as allocation variables.
-- S1E04/S1E09 “Sumire's professional capital is real but recognition-sensitive” -> **STRENGTHEN**: rap/ad-lib becomes a decisive useful domain; external replacement preference still reactivates the wound.
-- “Public preference is the authoritative performance hierarchy” -> **REJECT** as a universal rule: Liella! hears the feedback but retains Sumire after its own capability audit.
-- “Keke's first judgment of Sumire reflects a fixed objective ranking” -> **REJECT**: Keke explicitly revises after observation.
-- “Hard standards and relational care are opposites” -> **REJECT** for Keke in this episode: costume/tiara labor and name recognition coexist with demand for a center-worthy stage.
-- “Formal competition converts Liella! into purely eliminative ideology” -> **REJECT**: Kanon explicitly frames the stage through connection with many school idols and sounding song outward while ranking stakes remain intact.
-- “The S1E10 performance proves permanent Sumire center or resolves the recognition wound” -> **REJECT**.
+- S1E09 connected, unfinished heterogeneity -> **STRENGTHEN** through concrete task-fit reasoning and differentiated performance labor.
+- S1E08 stage-specific center -> **STRENGTHEN / REVISE** locally to include task, member appraisal, preparation and recipient uptake; no permanent sovereignty follows.
+- Sumire's professional resources and recognition sensitivity -> **STRENGTHEN** through useful improvisation, private work and the continuing difficulty of accepting the desired role.
+- Public preference is automatically sovereign -> **REJECT** as a universal rule; keep mediated criticism and possible real strain as evidence the group must weigh.
+- Keke's initial ranking is fixed objective truth, or later support proves pure pity/pure motive -> **REVISE** to her stated, phased judgment and consequential material care under continuing standards.
+- Kanon alone assigns and repairs the role -> **REVISE** to her actual advocacy alongside Chisato's staging explanation, Ren's practical comparisons, Keke's labor/judgment and Sumire's action.
+- Competition is purely eliminative -> **REJECT** as sufficient for this episode's performance ideology; connection, ambition and ranking pressure coexist.
+- Completed performance proves qualification, permanent center, ended rivalry or cured recognition anxiety -> **REJECT**.
 
 #### Cross-ledger write decision
 
-**No rewrite is required** for `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md`, or `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md`. The canonical V2.2 S1E10 pass already wrote Sumire's task-fit center/recognition wound, Keke's evidence-based reversal and concealed results pressure, bare `すみれ`, Kanon's decentralizing leadership, Ren's collaborative quality analysis and the Keke-Sumire relationship shift. V2.3 adds the **performance-allocation, material-role-authorship, stage-geometry and competition/connection mechanisms** beneath those states. The frozen Season-1 checkpoint is not mutated.
+The state, behavior, voice and relationship clauses need to share the corrected ownership and conditions used here: Kanon's confirmation/past-future advocacy, Chisato's task/Liella explanation, Ren's practical prompts/comparisons, distributed skill appraisal, Keke's material labor and `待て`, Sumire's bush/tiara endpoint and thanks, and uncertain earlier name-calls. The historical “no rewrite required” conclusion does not protect erroneous current clauses. Preserve useful positive arguments, existing heading/ID history and future questions while aligning those current homes. Historical episode readings and frozen season checkpoints remain unchanged; this music mechanism is not permission to import later outcomes.
 
 #### Open musical/performance questions after S1E10
 
-1. Does task-contingent center continue to move by future performance requirements, or does competition pressure re-freeze hierarchy?
-2. Does enacted center provide durable counterevidence against Sumire's anticipated-replacement rule, or is the effect highly context-dependent?
-3. How often does Keke continue to express performance care through material production/costume labor and evidence-based standards rather than verbal reassurance?
-4. Does Liella!'s `つながって / 歌を響かせる` competition ideology remain compatible with increasingly consequential ranking pressure?
-5. Exact singer-by-line allocation, harmony/layering, instrumentation and formal rap-section boundaries inside `ノンフィクション!!` remain OPEN under current source limits.
-6. The formal preliminary result is OPEN at the S1E10 boundary.
+1. Does task-contingent center continue to move with future requirements, or does competition pressure re-freeze hierarchy?
+2. Does this enacted center supply durable counterevidence to Sumire's anticipated-replacement rule, or does its effect remain context-dependent?
+3. How does Keke continue to combine demanding standards, material production, witnessed evidence and personal recognition?
+4. Does `つながって／歌を響かせる` remain compatible with increasingly consequential ranking pressure?
+5. Broad musical phases, lead-to-ensemble expansion and the heard ED dyad now have attributed support. Exact rapid syllables, disputed phrase/layer maps, faint score boundaries, contact/kiss/order, stereo and subsecond synchronization remain qualified where material; no precision claim is silently established from credits, captions or sampled motion.
+6. The formal preliminary result and the exact achievement needed to satisfy the return condition remain OPEN at the S1E10 boundary.
 
 #### Episode backfill synthesis
 
-> **S1E10 takes S1E09's connected, unfinished identity and makes it survive a concrete allocation conflict. Love Live!'s rap requirement reveals that prior prestige is not enough: Kanon, Chisato, Ren and Keke each encounter a form-specific mismatch, while Sumire's show-business `場数` produces a useful improvisational fit. Center is then assigned, threatened by public preference and by Sumire's expectation of inevitable replacement, and rebuilt through private labor, comparative diagnosis, Keke's observed-practice/voice judgment, differentiated costume and the handmade tiara. `ノンフィクション!!` finally makes that judgment non-fictional in the episode's own formal sense: Sumire remains the visible center while the other four continue to circulate around her as Liella!, and the immediately preceding `たくさんのスクールアイドルとつながって / 歌を響かせる` extends the group's connection ontology into formal competition. The durable V2.3 distinction is therefore **task fit -> justified center -> challenge -> evidence/material authorship -> enacted center**, not “the spotlight proves Sumire is universally best” and not “plurality means no one may ever be central.”**
+> **S1E10 makes connected difference work through a concrete performance problem. Rap reveals a useful fit in Sumire without making the others' resources disappear. A desired center role then meets hesitation, private effort, mediated criticism and mixed personal stakes; it becomes locally usable through differentiated advocacy, witnessed judgment, costume/tiara labor and Sumire's active attachment. The final lead/relay/ensemble performance gives that arrangement public form, while thanks, continuing comic pride and a heard Keke/Sumire ED dyad frame a pair within the five. The durable sequence is task fit -> shared entrustment -> preparation/evaluation -> recognition and recipient uptake -> performed center with ensemble -> local affectionate coda. It leaves qualification, permanent hierarchy and the durability of this change unresolved.**
 
 
 ### S1E11 - `もう一度、あの場所で`
