@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 306; `STALE` 5; `SUPERSEDED` 45
+- Recorded totals: `CANDIDATE` 308; `STALE` 5; `SUPERSEDED` 45
 
 ## Namespaces
 
@@ -48,7 +48,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 42 |
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 3 | 3 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
-| [`oreimo`](reconstruction_index/oreimo.md) | 3 | 3 |
+| [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 3 | 3 |
@@ -276,8 +276,10 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `one-punch-man:genos@manga` | [`one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01`](reconstruction_index/one-punch-man.md#one-punch-man-genos-manga-v01-v37-distributed-ledgers-20261122-01) | `CANDIDATE` | `B` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `one-punch-man:saitama@manga` | [`one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01`](reconstruction_index/one-punch-man.md#one-punch-man-saitama-manga-v01-v37-dedicated-ledger-20261116-01) | `CANDIDATE` | `B` | `b4f5d3d63d5a3212791be8635579c22bbc5e3569` |
 | `oreimo:akimi-sakura@original-light-novels` | [`oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01`](reconstruction_index/oreimo.md#oreimo-akimi-sakura-original-light-novels-v1-core-deep-dive-20261204-01) | `CANDIDATE` | `E` | `719b42d82fd73d611b2a92ff83f0147a0e39a18f` |
+| `oreimo:goko-ruri@original-light-novels` | [`oreimo-goko-ruri-original-light-novels-core-volume-readings-20261205-01`](reconstruction_index/oreimo.md#oreimo-goko-ruri-original-light-novels-core-volume-readings-20261205-01) | `CANDIDATE` | `B` | `2902d4bc808ed96681ee3aed9c2702e35b26cd5c` |
 | `oreimo:kosaka-kirino@original-light-novels` | [`oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kirino-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `oreimo:kosaka-kyousuke@original-light-novels` | [`oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01`](reconstruction_index/oreimo.md#oreimo-kosaka-kyousuke-original-light-novels-v1-core-deep-dive-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
+| `oreimo:kurusu-kanako@original-light-novels` | [`oreimo-kurusu-kanako-original-light-novels-core-volume-readings-20261205-01`](reconstruction_index/oreimo.md#oreimo-kurusu-kanako-original-light-novels-core-volume-readings-20261205-01) | `CANDIDATE` | `C` | `2902d4bc808ed96681ee3aed9c2702e35b26cd5c` |
 | `peach-girl:adachi-momo@manga` | [`peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01`](reconstruction_index/peach-girl.md#peach-girl-adachi-momo-manga-v01-v18-dossier-20261025-01) | `CANDIDATE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
 | `peach-girl:aki-misao@manga` | [`peach-girl-aki-misao-manga-v01-v18-dossier-20261113-01`](reconstruction_index/peach-girl.md#peach-girl-aki-misao-manga-v01-v18-dossier-20261113-01) | `CANDIDATE` | `D` | `0bae19f328c3fdef82047e5753568fbb8478daed` |
 | `peach-girl:aki-misao@manga` | [`peach-girl-aki-misao-manga-v01-v18-dossier-20261110-01`](reconstruction_index/peach-girl.md#peach-girl-aki-misao-manga-v01-v18-dossier-20261110-01) | `SUPERSEDED` | `D` | `f9ec5a7e4d62af6d5abf122eb759b65bd8adcdef` |
