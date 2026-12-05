@@ -992,84 +992,108 @@ S1E10 should test speech under formal Love Live pressure: whether Ren's `かの�
 
 ## S1E10 voice updates
 
+**S1E10 audit/reconciliation:** Japanese written/visible evidence and attributed audiovisual observations retain separate scopes. GPT personal hearing remains unestablished. Slashes or editorial ellipses in grouped examples can select separate source components; they do not imply one uninterrupted turn. See the [accepted source-specific account and remaining limits](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E10_GPT_AUDIT_RECONCILIATION_V2_4.md).
+
 ### Shibuya Kanon
 
 #### Future-oriented anti-determinist mode
 
-- `それ言ったら私だって歌えなかったよ / 今までは今まで / 大切なのはこれからだよ` is concise, autobiographically grounded counterargument rather than generic cheerleading.
-- The follow-up `そうそう Liella!と同じで / これからいろいろ始まっていいんじゃないかな` turns the new group identity into permissive future grammar.
-- **Model rule:** when Kanon reaches a relationally workable formulation, she can reject deterministic precedent with simple past/future contrast rather than ornate motivational speech.
+- `それ言ったら私だって歌えなかったよ / 今までは今まで / 大切なのはこれからだよ` uses her own experience and a plain past/future contrast (C140,C143–144). This is an autobiographically grounded counterargument, not a guarantee that every earlier limit is irrelevant.
+- The follow-up `そうそう Liella!と同じで / これからいろいろ始まっていいんじゃないかな` belongs to Chisato (C145–146), following Ren's separate novice-stage comparison. Keep Kanon's useful future argument without giving her the whole passage.
+- **Model rule:** in this supportive peer setting Kanon can counter fatalistic precedent through concise familiar language. `多分` and `思う` qualify her confidence reading and prediction (C164–174); do not write mind-reading certainty. `全員がセンターだってくらいの気持ち` expresses an as-if performance mindset, not identical formal roles.
+- **Practical variants:** `行ってみるしかないよ` proposes information gathering (C036–037); `あの　ラップは？` reminds the group of the actual form (C082); `センターだよ` confirms the role (C127). These questions/confirmations matter alongside motivational speech. `どう 自信出てきた` remains a question, not a demonstrated confidence cure (C204). Her familiarity explanation of criticism remains an offered alternative, not settled fact (C216). At C214, the written witness is `センターは違う人がいいっていうの`. Bounded hearing favors a Kanon question, rather than a settled Chisato assertion; that heard contour/ownership remains a different evidence layer from written spelling and punctuation.
 
 #### Task-limitation without self-denigration
 
-- Rap attempt produces `こ… 言葉が… / 出てこない`, followed by continued collaboration rather than identity-negative explanation.
-- Do not map every Kanon hesitation onto the S1E03 burden/stage-fright register; task form and enacted response must be checked.
+- Rap self-introduction includes `澁谷といっても渋谷は苦手`, then `こ… 言葉が… / 出てこない` (C068–071). Preserve the written name/place contrast and a form-specific stall. Kanon distinguishes this from singing and requests `ちぃちゃん`'s attempt rather than leaving the task.
+- Do not assign every hesitation to an earlier stage-fright/burden register. Task form, whom she addresses and subsequent action condition its function. Local self-reported Shibuya discomfort is not universal city aversion.
+- **Chisato's contrasting peer/task voice:** a playful self-introduction uses `呼ぶっす`; ordinary explanation uses `ダンス始まっちゃうと ついそっちに夢中になっちゃうんだよね` (C077–084). The stylized introduction is a trial register, not her default. Her placement explanation is casual practical reasoning; her `Liella!` continuation is permissive new-beginning language. Courier speech (`私もそう言ったんだけど`, C217) preserves that she already defended Sumire. Exact C218–221 continuous-reader ownership remains OPEN between the fresh Chisato-associated candidate and older Kanon-reader reports; reporting a criticism is not automatic endorsement.
 
 ### Tang Keke
 
 #### Sacred Love Live! / standards mode
 
-- Load-bearing examples: `大切なラブライブ！の最初の課題`, `スクールアイドルを甘く見たら承知しません`, `本気で頂点を目指すつもりでいてクダサイ`, `神聖なラブライブ！`.
-- The stylized `デス/クダサイ` register coexists with genuinely consequential evaluation; do not classify the mode as joke-only.
+- Load-bearing examples include `大切なラブライブ！の最初の課題`, `スクールアイドルを甘く見たら承知しません`, `本気で頂点を目指すつもりでいてクダサイ`, and `神聖なラブライブ！`. The source-spelled `デス / マシタ / クダサイ` coexists with consequential evaluation and task comedy; spelling alone does not establish accent, vowel quality or pitch.
+- `ポテンシャルが低いのこの人に` (C108) now has positive bounded hearing of `の`; retain the awkward witness without declaring an added subtitle particle, intentional error or Chinese-interference mechanism. The Chinese trial's exact first phrase remains uncertain and is not repaired from the Japanese caption or English localization.
+- `マジデスカ`, initial dissent and later concession are distinct responses. Neither timeless hostility nor harmless-joke-only reading captures them. In the initial critical utterances, disparaging predicates and nameless reference create evaluative distance in context. `あなた / この人` are not inherently hostile or distancing; `あなた` also occurs in later center-specific care.
 
 #### Evidence-based recognition while remaining forceful
 
-- `可可があなたに任せたのは / あなたがふさわしいと思ったからデス` and `練習を見て その歌声を聴いて` are precise evaluative explanations.
-- Recognition does not soften her syntax into generic reassurance: `だから受け取りなさい`, later `恥ずかしくないステージにしてクダサイ`.
-- **Model implication:** Keke can express care through standards, evidence and imperatives rather than a gentler register.
+- `可可があなたに任せたのは / あなたがふさわしいと思ったからデス`, `練習を見て その歌声を聴いて / Liella!のセンターにふさわしいと思ったからデス`, and `それだけの力があなたにはあると思ったからデス` explicitly own a revised judgment (C315–319). Preserve `と思った`: it is her reported reason/belief, not objective optimality or exclusive inner motive.
+- Care can be practical and demanding: `衣装作りは可可の仕事ですので`, `だから受け取りなさい`, and later `恥ずかしくないステージにしてクダサイ`. Altered costume and crown labor coexist with `オーラのないあなた` and the embarrassed fragment `ク… 可可は別に` (C191–204). The latter is deflection, not a denial that labor occurred.
+- `可可` self-reference locally shifts to `私が想いの全てを込めて / あなたのために作った`; the recipient is specified as `センターのあなた` (C321–326). Keep the consequential local switch without a claim that this is her only `私` in the episode or series.
+- Bounded performed contrasts include forceful/reproachful appraisal, softened direct address and immediate return to standards. These are local attributed auditory observations, not a fixed four-layer personality, vocal physiology or proof of pure sincerity.
 
 #### Bare-name Sumire — confirmed transition
 
-- At `19:44.44`, Keke says bare `すみれ`; Sumire explicitly responds `初めて名前呼んだわね`.
-- At `22:05.29`, Keke repeats `すみれ` after Sumire's `ありがとう 可可`.
-- **Model rule from S1E10:** bare `すみれ` is now an attested Keke→Sumire affiliative form. Preserve rough rivalry/argument modes; do not force the bare name into every future utterance until ordinary recurrence is observed.
+- C334 (`19:44.44–19:45.20`) is bare `すみれ`; Sumire answers `初めて名前呼んだわね` (C335). Keke's `そんなことはどうでもいいデス` and center-stage standard follow. H reports a softened name and Sumire's breath/gasp before the reply, followed by brisk/louder standards. Their sparring remains present.
+- C348 (`22:05.29–22:06.21`) repeats bare `すみれ` after Sumire's `ありがとう 可可`. This establishes attested recurrence and local meaningful recognition. It does not establish first-ever use in an exhaustive earlier history or a future default address.
+- The earlier departure `すみれちゃん` (C291) is reported as a different voice from Keke-associated `待って` (C292); exact name-caller remains uncertain. Arrival calls C324 and C331 are not both settled Keke turns. In H, C331 has competing acoustic/onscreen association, and using the later `初めて` remark to exclude an earlier owner would be circular. A distinction between earlier `-ちゃん` and later bare-name salience is possible, not demonstrated explanation.
+- **Fragment ownership:** C327 `この` and C329–330 `届いて` are Sumire-associated; C328 prolonged `待て` is Keke-associated in the bounded new report. Do not assign the entire block to one speaker or infer the exact addressee of the fragment solely from its imperative form.
+- **Model rule:** bare naming is available in this affiliative/high-stakes exchange. Preserve rough rivalry and correction modes; do not force the form into future ordinary utterances.
 
 #### Concealed-stake explanation
 
-- `可可のことを気にして スクールアイドルをやってほしくありません` states the motive for nondisclosure directly: she does not want concern for her to become the others' school-idol motive.
-- This is serious explanatory speech, not theatrical campaign rhetoric.
+- `可可のことを気にして スクールアイドルをやってほしくありません` states a preference against concern becoming the others' reason for school-idol activity (C300). It does not reject all help or certify pure altruism. Serious explanation can coexist with indignation and demanding syntax.
+- F's audio-only phone return supports a Mandarin address to `姐姐`, broad return-if-no-results meaning and ordinary variation from warmer greeting/practice talk to a subdued result clause and brisk sign-off. It does not establish a remote speaker's actual audible voice/name/location or exact enforcement. Do not impose a uniformly oppressed mother-language voice or infer psychology from unmeasured pitch.
+- The earlier chat's inquiry/encouragement and the app's Japanese results remain separate written witnesses. Mandarin audio, onscreen Japanese translation, English derivative and later Japanese paraphrase are not interchangeable transcripts.
 
 ### Heanna Sumire
 
 #### Actual-center hesitation
 
-- `だ… だって私よ / 私がセンターでいいったらいいの` shows that theatrical self-promotion does not predict ease when center is genuinely entrusted.
-- Preserve hesitation/stammer as state-conditioned around vulnerable recognition, not a global baseline.
+- `つかぬことをお聞きしますが / この位置`, ellipses and repeated confirmation, including `だ… だって私よ / 私がセンターでいいったらいいの`, mark vulnerability when the desired role becomes concrete (C119–139). The conspicuous polite preface differs from confident `アドリブだったら負けないわ` and private `あんた`.
+- Preserve both desire and hesitation. The repeated `ったら`, `私`, final `わ / よ / でしょ` and emphatic questions are contextual resources, not a perpetual boast. Confidence during improvisation does not predict ease under appointed responsibility.
+- **Ordinary contrast:** to her younger sister's `お姉ちゃん…ご飯だよ`, answers `先食べてて` while practicing (C175–177). This plain familiar family mode differs from professional-status performance and formal avoidance. Neither a name for the sister nor eldest-daughter status is supplied.
+- Kanon's costume-confidence question receives a hesitant nonlexical sound in B, not a verified affirmative lexical answer. Do not turn a question, still pose or ambiguous breath into successful reassurance (C200–205).
 
 #### Fatalistic replacement grammar
 
-- `どうせ最後はいつも私じゃなくなるんだから` is the strongest current linguistic marker of anticipated recognition withdrawal.
-- `どうせ` + `最後は` + `いつも` converts repeated history into forecast; use only under comparable high-value recognition threat.
+- `どうせ最後はいつも私じゃなくなるんだから` (C242) turns past frustration into forecast. `どうせ + 最後は + いつも` is the strongest local linguistic marker of anticipated replacement, not an independent exhaustive record of revoked centers.
+- Public yielding, postponed professional triumph and privately voiced doubt can coexist. The first retreat predates the return-condition discovery; Keke's stakes do not originate every instance of self-doubt.
+- Literal withdrawal: `あの衣装は返すわ / それでも 私にセンターやれって言うなら / スクールアイドルやめる` (C282–284). Continued centering is the grammatical condition; pity is the surrounding interpretation. Preserve that distinction even when explaining the emotional stakes.
+- In the tearful/forceful rooftop line, the bounded new report leaves the broken onset uncertain; do not regularize it into either a verified `あんた` or `だって` from expectation. The established `絶対勝たなきゃいけないんでしょ` and its concern/accusation remain useful without a precise pronoun claim.
 
 #### Defensive prestige reversal
 
-- When public feedback threatens center, Sumire temporarily reframes Love Live!/preliminaries as an amateur domain beneath her show-business identity.
-- Because this conflicts with her established investment in school idols, model the register as defensive/contextual rather than stable contempt.
+- Under center criticism Sumire invokes school representation, then devalues the preliminary/amateur field beneath show-business ambition and defers her own spotlight to the final (C224–242). Private practice and eventual pursuit/performance counter literal indifference. Treat status reversal as contextual defense, not stable contempt for school idols.
+- `全部分かってんのよ` versus Keke's `何も分かってませんよ` dramatizes competing motive accounts (C304–314). Sumire proposes Kanon's recommendation, difficulty refusing after practice and pity; none becomes omniscient narration. Concern for Keke, fear of replacement and anger can overlap.
+- G reports quieter deliberate withdrawal, a loud counter-shout and a cracking/tearful line. Such local performed differences are valuable, while clinical diagnosis, precise F0/RMS differences, permanent vocal strata and a pure-self-sacrifice account remain unsupported.
 
 #### Reciprocal name compression
 
-- Post-performance `ありがとう 可可` is direct, bare-name gratitude after an episode dominated by antagonistic debate.
-- The relationship becomes more personal without becoming polite or low-conflict.
+- `ありがとう 可可` (C347) is direct bare-name gratitude in the aftermath, answered by `すみれ`. Sumire can acknowledge this particular colleague's work without becoming polite or low-conflict. No bounded accepted-through-E9 excerpt already supplies a Sumire→Keke direct-name witness; that absence in the filtered excerpts does not prove a lifetime first.
+- Before the performance, `当然でしょ / 誰だと思ってるの` follows material uptake and renewed standards rather than simply fending off appointment. Afterward, startled/comic `あんたたち` protest and smile coexist with the ensemble embrace. Local confidence and ordinary defensive humor survive together.
+- The offered crown and gratitude permit appreciation and a possible return/offer interpretation. Still holding it during the embrace does not prove a completed transfer, kiss or precise ownership ritual.
 
 ### Hazuki Ren
 
 #### Formal creativity in an informal task
 
-- Rap prompt elicits `秋あかね 歌にいざよう 葉月恋 / 想いはいまだ十六夜なり`, correction from `俳句` to `短歌`, and an explanation of `いざよう` / `十六夜` wordplay.
-- The mismatch is pragmatic rather than linguistic incompetence: formal/structured cleverness remains available even when the genre demands something else.
-- The paired English track reconstructs the wordplay as English rhyme; do not import that localized mechanism into Japanese voice modeling.
+- Exact text preserves `秋あかね 歌にいざよう 葉月恋 / 想いはいまだ十六夜なり`, `短歌です`, `いざよう / 十六夜` explanation and `16歳であるわたくし` (C088–102). Her age is self-reported here, not an ensemble-wide inference. The mismatch is pragmatic; craft, explanation and persistence remain available.
+- The new bounded observation supports Ren-associated `韻を踏めと言ったではないですか` (C099), followed by explanation. Ownership rests on the observed association, not formal grammar, adjacency or voting between old logs.
+- Do not certify standard31 mora from a label: plain lexical reading is5/7/5/7/6. Sustained vowels, alternative readings and the observer's standard-form gloss do not silently change the heard `いざよいなり` or exact written witness. `短歌です` securely establishes her genre claim without metrical perfection.
+- `わたくし`, polite correction/questions and analytic `難しい問題` coexist with participation. `あなたが歌わなければ始まりませんよ` (C121) belongs to Ren, not Keke; novice-stage comparison is also hers. These are practical/formal peer modes, not passive elegance or sole authority.
+- The paired English rhyme construction is localization pressure, not the Japanese pun's mechanism. The source's polished spelling supplies no exact performed accent/timbre. Familiarity with formal language does not prove familiarity with rap.
 
 ## Dual-subtitle pressure notes from S1E10
 
-- The corrected Japanese track does **not** transcribe Keke's `~15:00–15:27` phone call. The paired English derivative contains a family conversation and specific return-if-no-results wording. Later corrected Japanese independently establishes concealed win/results pressure; preserve the exact return-home wording as auxiliary English-supported only.
-- Keke's Chinese rap is not transcribed in the corrected Japanese track; the Japanese only comments that it has become Chinese. English translation can assist navigation but is not Japanese lexical evidence.
-- Ren's `いざよう` / `十六夜` explanation is Japanese wordplay; the English “rhyme” reconstruction is localization pressure.
+- The corrected Japanese ASS omits the Mandarin phone call and Chinese trial. The call's exact local written witness is the in-world Japanese app at928.000s, with `日本語 / 中国語` and three results: `うん。わかってるよ。`; `結果が出なかったら帰るって約束でしょ。ちゃんと覚えているよ。`; `うん、じゃあ、今練習で忙しいから切るね。` These do not become ASS dialogue or a direct independent translation.
+- F's audio-only Mandarin return supports the broad conditional result/return meaning, `姐姐` address and practice/sign-off context. Exact heard endings remain qualified. The earlier visible chat contains inquiry and encouragement. Do not supply a named remote caller, destination or enforcement clause from English localization, the contact label or presumed family structure.
+- The Chinese trial's first phrase has conflicting reported variants (`我最闪耀 / 我最想要`) and uncertain English introduction/tail. Keep exact variant OPEN; no fresh listening merely to seek agreement. The Japanese comment `は中国語になってしまうし` does not transcribe its lexical content or establish incompetence.
+- Ren's `いざよう / 十六夜` explanation is Japanese wordplay. The English “rhyme” reconstruction and poem label do not certify a standard31-mora heard performance.
+- Supporting-register contrast matters: the presenter mixes Japanese/English task vocabulary and `だYO` while announcing the district requirement; Sumire's rock-paper-scissors suggestion recurs in the official's proposal, followed by emphatic `見なさい` and `勝ちます 勝ちますよ`; the presenter withdraws it because the losing groups would be `かわいそう`. This is a withdrawn joke, not an actual selection rule. The Tokyo southwest district is described as including Shibuya and leading trends; `ソングにイントゥ / チャレンジだYO / フィニッシュ / 失格だYO` belongs to that playful announcement, not a rule that every member must rap. The sister's `お姉ちゃん / ご飯だよ` and Sumire's `先食べてて` preserve an ordinary family exchange. Unnamed teachers/staff value supporting roles in recalled scenes rather than supplying narrator-certified judgments of total worth.
 
 ## Acoustic/performance rule additions
 
-- The phone-call region (`~895–935 s`) is measurably lower-energy than the later confrontation/performance (mean mixed-track level about −32.4 dB vs roughly −24.8 dB and −20.7 dB respectively). Treat as formal isolation, not subjective timbre evidence.
-- A sub-−35 dB interval of about **1.62 s** ends almost exactly as Keke's first bare `すみれ` begins at `19:44.44`; the address shift is acoustically separated without requiring emotion-label inference.
-- `ノンフィクション!!` occupies a sustained active mix across the measured performance window; do not infer exact emotional/prosodic qualities from level measurement alone.
+- **Evidence separation:** textual register, source-spelled names and kanji are JT; performed descriptions below are attributed bounded auditory observations. Blank ASS Name fields identify no speaker. Audio-only A/B/C voice separation or mentioned character names do not alone name a speaker; static context, local mouth/voice association and comparison provide different levels of support. The three appraisal voices are real distinctions in F, while its own surface does not independently establish every proper identity (C245–258).
+- **Practice:** B hears strained ending counts95–100, then past-role dialogue with a growing piano/string-like underscore and forceful repeated `私が`. This supports local effort/contrast, not100 observed repetitions, +dB/+Hz numbers or a clinical vocal diagnosis. Fountain practice is spoken articulation, with a near/distant/reverberant perspective contrast; it is not a completed sung evaluation.
+- **Phonation-order uncertainty:** preserved C187–188 reads `たてちつてとたと` then `させしすせそさそ`; B newly hears the reverse order. Keep source text and contrary hearing distinct. Standard syllabary order, older agreement or grammar cannot repair one into the other. Exact order remains unsettled if material.
+- **Recorded trial/headphones:** a reported offscreen click/intake precedes the eyecatch; no full sung take/backing is clearly supplied before the cut. The completed take is elided; whether even a first beat/note precedes the edit remains disputed with an older report. This does not prove the fictional recording never occurred. Later classroom headphone practice has no clearly heard music/vocal bleed in B; the prior hi-hat/leak precision is not verified, and lack of clear hearing is not physical-source absence.
+- **Rehearsal and phone:** D describes phased backing followed by a bounded late no-backing stretch, not a continuously underscored reassurance. F reports no clearly discernible BGM in848–939s while breaths, birds/ambient/steps remain. Neither supplies digital silence, a newly computed episode-wide scoreless duration or emotional timbre from mean mixed-track energy.
+- **Confrontation:** G reports sparse piano near nominal1028–1029s, softer strings later and a larger expansion near1110–1111s. Component entries differ from one universal music onset. Retain qualitative progression and local voice contrast; exact onsets, zero-soundtrack claims, new global duration arithmetic and precise F0/RMS remain unestablished.
+- **Name/response:** H reports a high sustained/string-like layer under groans, chuckle, bare `すみれ` and breath, then warmer piano/strings under the reply. This counters a categorical unscored naming void. It does not establish exact instrumentation, a certified1.62s acoustic separator, a measured interpersonal latency or music as the unique cause of recognition.
+- **Final/ED voices:** I2 supports Sumire-associated lead rap with backing accents, then a differentiated lead relay and ensemble blend; camera close-ups do not certify solo voices. A soft solo ending, brief perceived quiet and applause are useful order, not a new0.5s/1.48s measurement. ED pair alternation/blending is heard separately from pictured focus; opening and `心おさえつける` allocation differ across reports, so exact lyric-to-person interpretations remain qualified. The Japanese textual movement from `もっと…たいのに` to `照らしてあげる / 離しはしない / 証明してあげるわ` and `Follow me / Love me do` offers an active guiding/giving relation to an audience. That performed stance is not a literal biographical promise or proof that `君` names Keke; uncertain rapid hearing does not silently replace the text. Stereo, exact layers, beat synchronization and precise numerical mix claims are not certified by the1-fps/combined-audio surface.
 
 ## Next step
 
