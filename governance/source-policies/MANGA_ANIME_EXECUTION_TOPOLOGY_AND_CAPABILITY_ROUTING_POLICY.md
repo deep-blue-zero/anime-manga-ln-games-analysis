@@ -2,11 +2,11 @@
 title: Manga / Anime Execution Topology and Capability Routing Policy
 artifact_id: MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY
 artifact_type: execution_topology_capability_policy
-version: "1.3"
+version: "1.4"
 status: canonical
 scope: corpus-wide execution-stage allocation, capability verification, operator responsibilities, and multi-agent analytical participation in source readings
 created: 2026-09-13
-last_updated: 2026-11-28
+last_updated: 2026-12-05
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -202,6 +202,15 @@ execution_profile:
 
 This is documentation vocabulary, not a new executable repository schema. Put a shared profile in the existing current-state or execution record; do not copy a full capability inventory into every reading.
 
+### 5.1 GPU acceleration for local media analysis
+
+**Prefer GPU acceleration for local media analysis whenever an available, authorized GPU backend suits the operation and preserves the required evidence fidelity.** This applies to image, audio and video processing and local model inference wherever the tool, model, codec and required operation support acceleration. Check GPU suitability before starting substantial local processing; do not accept a tool's CPU default without checking.
+
+- **Select and verify.** Check usable devices and backend support, select the GPU explicitly where supported, and verify actual execution through the reported device/backend or processing logs. If suitability, fidelity or resource fit is unverified, use a short representative probe. Reuse verified results while the relevant hardware, software, configuration and input characteristics remain unchanged.
+- **Preserve evidence.** Retain required streams, timestamps, sampling, color and audio characteristics, and the method's accuracy and reproducibility requirements. Acceleration does not justify reducing evidence coverage or silently changing precision or processing semantics.
+- **Allow justified CPU use.** CPU execution is appropriate when acceleration is unavailable or unsupported, resources are insufficient or contended, the GPU path fails or cannot meet fidelity/reproducibility requirements, or a small or I/O-bound operation would gain no practical benefit after setup and transfer overhead. A documented CPU fallback may proceed within the task's existing authorization.
+- **Record the choice.** Put the actual device/backend and any CPU fallback, including automatic fallback, with its reason in the existing execution profile or processing record. Keep the record proportional to the run; this creates no separate per-clip report or requirement to benchmark every operation.
+
 ## 6. Audio and audiovisual evidence discipline
 
 Small audio objects can be good cloud inputs when the session has a verified audio-inspection route. Their small size alone proves neither perceptual capability nor interpretive adequacy. An ASR transcript does not establish timbre, breath, prosody, or performed emotional delivery. Signal measurements can support bounded acoustic observations; they do not independently establish a character's emotion or intention.
@@ -279,6 +288,10 @@ Changes to source fidelity, stage ownership, or promotion responsibility require
 - [O5] OpenAI Help Center, *File Uploads FAQ*, checked 2026-09-13: `https://help.openai.com/en/articles/8555545-file-uploads-faq`
 
 ## Changelog
+
+### v1.4 - 2026-12-05 - GPU preference for local media processing
+
+Adds Section 5.1: prefer suitable GPU acceleration for local media analysis, verify the actual device/backend, preserve evidence fidelity, and record justified CPU use or fallback in existing execution records. Suitability probes are proportional and reusable; source, access, spending and publication boundaries remain governed by their existing policies.
 
 ### v1.3 - 2026-11-28 - Proportional inspection and coordination
 
