@@ -731,3 +731,28 @@ The eighteen guard identities below support nineteen separately received own-per
 | 47/TT3 / Resource/adv_csprt-3-0002_03.txt | [206.0, 291.04] | [7.967, 93.007] | `f76af86682933d63df716202c0f050430164a5a387258b8c58fa1eb93e909865` / `676214a81f059aa2f9d26fa2a09a31479613013e3b9e64dcfa69e1352ce2ee32` | FIRST_PUBLIC_FILING_IN_THIS_TRANCHE |
 
 [Temari complete recording index](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) · [Misuzu own and comparative roles](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json). Exact cap checks do not establish continuous movement or isolated acoustic measures. The TT3 signed panel-hash correction preserves the original defective displays and all native clause states.
+
+## Sena and Rinami received scopes — 2026-12-05
+
+The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
+
+Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474, Q723, Q746 and Q775. Rinami receives P0 Q676, Q644 and Q681. Six new physical guards are 39/A,B,C and 44/A,B,C. Nine other own-person answers use previously filed physical guards. Q517 uses B/C jointly for one person-part answer. Local receiving remains 158 guards/203 answers. Individual Gate E for Sena/Rinami and Gates F/G stay open.
+
+| Person / request | Source part | Guard(s) | Public physical increment |
+| --- | --- | --- | --- |
+| Himesaki Rinami P0 Q676 | `adv_csprt-2-0058_01` | 28/K04 | 0 |
+| Himesaki Rinami P0 Q644 | `adv_csprt-2-0027_01` | 30/A | 0 |
+| Himesaki Rinami P0 Q681 | `adv_csprt-2-0075_02` | 30/B | 0 |
+| Juo Sena P0 Q798 | `adv_csprt-3-0104_01` | 25/A | 0 |
+| Juo Sena P0 Q596 | `adv_csprt-1-0012_02` | 28/K01 | 0 |
+| Juo Sena P0 Q652 | `adv_csprt-2-0049_01` | 28/K03 | 0 |
+| Juo Sena P0 Q516 | `adv_event_013_main-04` | 39/A | 1 |
+| Juo Sena P0 Q517 | `adv_event_013_main-05` | 39/B, 39/C | 2 |
+| Juo Sena P0 Q793 | `adv_csprt-3-0089_03` | 29/D | 0 |
+| Juo Sena P1 Q750 | `adv_csprt-3-0046_02` | 34/B | 0 |
+| Juo Sena P1 Q474 | `adv_event_005_main-01` | 31/R05 | 0 |
+| Juo Sena P1 Q723 | `adv_csprt-3-0011_02` | 44/A | 1 |
+| Juo Sena P1 Q746 | `adv_csprt-3-0032_01` | 44/B | 1 |
+| Juo Sena P1 Q775 | `adv_csprt-3-0056_01` | 44/C | 1 |
+
+[Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.

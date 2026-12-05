@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # Himesaki Rinami — audiovisual analysis
@@ -56,3 +56,7 @@ Two guards trace Rinami’s recalled doubts, project proposal and spoken definit
 ## Manifest 41 recorded support scope — 2026-12-03
 
 Q708 distinguishes Rinami’s modest deflection, outward acknowledgment and player-only inward resolve. It supplies no later performance or settled cause of her modesty. [Three-scene adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) · [Execution, custody and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately. The three-scene transaction adds exactly 3 windows / 5 own-person answers, with Source Lock 1.2 and the historical thirteen-character Phase 3 accounting unchanged.
+
+## Further own-person receiving — 2026-12-05
+
+The [current character reconciliation](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) now carries three Rinami own-person answers previously received locally. Q676’s cool-pause offer, Q644’s drink exchange and Q681’s earlier joint-practice proposal retain their prop, motive, omitted-action and end-card limits. [Exact source and recording index](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json). The earlier dated request states and release manifests retain their original scope. Individual Gate E remains open.
