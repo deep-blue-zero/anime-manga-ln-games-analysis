@@ -5,7 +5,7 @@ artifact_type: audiovisual_coverage_reconciliation_index
 scope: Inspection coverage, participant exposure, visual and sound evidence retrieval, and reconciliation status
 generation: V2
 status: canonical
-source_boundary: "Planned TV E01–E12 independent AV run and later V1 audit; no inspections or findings recorded"
+source_boundary: "TV E01–E12 WebRip technical inventory verified; MAEBASHI-E01 pilot accepted within MAEBASHI-V2-IND-AV-01 (1/12, draft_noncurrent); next MAEBASHI-E02"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -15,7 +15,7 @@ do_not_use_as_current_authority: false
 
 ## State and responsibility
 
-**Independent episodes accepted within the run: 0/12. Episode reconciliations accepted: 0/12. Actual inspection receipts, formal-evidence records, and accepted V2 claims: 0.**
+**Independent episodes accepted within the run: 1/12 (`MAEBASHI-E01`). Episode reconciliations accepted: 0/12. Indexed participant probe/stage receipts: 5 (E01). Accepted current-corpus V2 claims: 0 (run-local E01 candidate findings remain `draft_noncurrent`).**
 
 This is initialized infrastructure for recording what each participant actually inspected, what prior analysis they saw, where visual and non-song sound evidence accumulates, and which evidence/acceptance obligations remain. It is not a second current entrypoint or a replacement claim ledger. See the [current map](../../MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md), [architecture](../00%20Frameworks/MAEBASHI_SYNTHESIS_ARCHITECTURE_V2.md), [AV companion](../00%20Frameworks/MAEBASHI_CONTINUOUS_AV_COMPANION_METHOD_V2.md), and [reconciliation profile](../00%20Frameworks/MAEBASHI_AV_RECONCILIATION_PROFILE_V2.md).
 
@@ -38,7 +38,17 @@ Create an actual receipt in the relevant unit transaction or stage record, then 
 
 Do not certify freshness from a model switch, independence from provider diversity, or perception from file-opening/ffmpeg success. Known prior exposure cannot be erased by a fresh prompt; record it and replace the participant for genuinely blind responsibilities when needed. Unknown latent familiarity is disclosed as a limitation rather than claimed absent.
 
-**Indexed participant receipts:** none.
+**Indexed participant receipts (E01 pre-lock entering-interval capability probes, 2026-12-05):**
+
+All five E01 workers ran in genuinely separate Antigravity subagent execution contexts (`Model: inherit` requested; runtime transcript telemetry observed `model_id_observed: gemini-4-neon-xhigh` for all 5 workers; internal effort knob beyond model ID suffix `UNKNOWN`) and independently verified Neutral Worker Packet v2.0 (`SHA-256: d6dc11084291f25c0a9a3cd6184d8c6111f6271f5300ee14ab64a028cd88b380`) and the clean E01 entering-interval probe (`00:00:00.000`–`00:00:30.000`, `1280x720` H.264/AAC derived from `MAEBASHI-E01-RAW-WEBRIP`, `SHA-256: a87e3f1689976954918372f0d5ced138fbb4efbbc57e34a5c7281cd6b354dac7`). Mechanical transcript audit at the Stage 1 freeze (`2026-12-05T05:45:50Z`) confirmed `all_isolated: true` (`violations = 0` across all 5 transcripts, 113 independent source file reads). Every participant verified `continuous_av_inspection = PASS`, `audio_content_inspection = PASS`, `image_inspection = PASS`, `filesystem_read = PASS`, `filesystem_write = PASS`, observed effective visual sampling rate `1.0 fps` (plus targeted 1080p stills, subsecond ffmpeg bursts, and deterministic WAV measurements), and `blind_order_achieved = true`.
+
+| Participant ID | Role | Probe Receipt SHA-256 | Observed Effective Visual Sampling | Required Channels | Exposure / Blind Order |
+|---|---|---|---|---|---|
+| `mw-principal-e01` | Principal AV Analyst & Run Integrator | `887c26416bab3b14cc89111bfd1c4be54f8a021edb625c05a67c61e1e8c34257` | `1.0 fps` + continuous Japanese audio | All 5 PASS | `blind_order_achieved: true` |
+| `mw-jp-voice-char-e01` | JP Language, Voice & Character Specialist | `c2fe1911634f8539b29ca1429fa06a7500a2e5f8c0b7d31d76aceee7a435d48c` | `1.0 fps` + continuous Japanese audio | All 5 PASS | `blind_order_achieved: true` |
+| `mw-music-sound-e01` | Music & Sound Specialist | `037dea97c1bfe273311c437d1355c9d99c76e8c3ae3703f15c86b2a6bf4799e7` | `1.0 fps` + continuous Japanese audio | All 5 PASS | `blind_order_achieved: true` |
+| `mw-visual-acting-e01` | Visual Direction & Embodied Acting Specialist | `b748334b19d0098e53f74d53ef1d19995bbb076420b3014feb2d4fefa28f021d` | `1.0 fps` + continuous Japanese audio | All 5 PASS | `blind_order_achieved: true` |
+| `mw-critic-e01` | Independent Critical Reviewer | `6ba7f356e1d8dd1ec60d0e66e1aad603fb046af98a039bf484dd237427c1317c` | `1.0 fps` + continuous Japanese audio | All 5 PASS | `blind_order_achieved: true` |
 
 ## 2. Unit coverage and transaction index
 
@@ -56,7 +66,18 @@ Record:
 
 For a whole-episode coverage claim, inspection of diagnostic or subset clips is `PARTIAL`. Faithful segmented delivery can satisfy whole-unit coverage when its inspected union covers every required interval in source order, with overlap, source mappings and no concealed gaps. Sampled stills are not continuous visual coverage. A provider's processing success is not evidence of the model's effective temporal resolution. Sparse or unknown sampling limits motion/microtiming claims even when the whole source was submitted.
 
-**Indexed unit transactions:** none. Expected units are in the [source manifest](../01%20Source%20Lock%20and%20Inventory/MAEBASHI_V2_SOURCE_MANIFEST.md); no duplicate planned episode rows are needed here.
+**Indexed unit transactions:**
+
+| Unit ID | Scope & Preview Quarantine | Stage 1 Freeze (`all_isolated`) | Critic Review & Dispositions | Independent Artifacts & SHA-256 (`draft_noncurrent`) | Pilot / Closeout Status |
+|---|---|---|---|---|---|
+| `MAEBASHI-E01` | `00:00:00.000`–`00:23:34.950` (`seg01`–`seg06`, `COMPLETE_FOR_DECLARED_SCOPE`); preview `00:23:34.950`–`00:23:41.010` `OUT_OF_SCOPE` / `QUARANTINED_PARATEXT` (uninspected) | `2026-12-05T05:45:50Z`, `true` (5/5 workers `gemini-4-neon-xhigh`, 0 violations) | 11 findings (`1 BLOCKING`, `6 MATERIAL`, `4 MINOR`); all 11 verified (`post-review`) & `ACCEPT_IN_FULL` (incl. `CRIT-FIND-E01-001` refuting 3-worker false consensus on custard manju at `21:56–21:58`) | [Reading](../02%20Sequential%20Episode%20Readings/Independent%20AV/MAEBASHI_V2_E01_INDEPENDENT_AV_READING.md) (`61c0f6d0...`); [Transaction](Independent%20AV/MAEBASHI_V2_E01_UNIT_TRANSACTION.md) (`64611864...`); [Run State](../03%20Longitudinal%20Ledgers/Independent%20AV/MAEBASHI_V2_INDEPENDENT_STATE.md) (`60af861e...`) | `ACCEPTED_WITHIN_INDEPENDENT_RUN`; pilot `CONDITIONALLY ADEQUATE` -> 5 procedural upgrades adopted for E02–E12 |
+
+**E01 Pilot Procedural Upgrades Adopted for E02–E12:**
+1. Mandatory multi-frame subsecond bursts (not single pre-movement frames) for any `post-release` physical-action reconciliation.
+2. Explicit visual-vs-acoustic attribution tags (`ONSCREEN_LIP`, `TIMBRE_ONLY_REAR_OR_OVERHEAD`, `OFFSCREEN_TIMBRE`, `OPEN`) on non-frontal/rear/overhead dialogue shots.
+3. Targeted isolated-WAV lyric spot-checks on vocal songs before recording zero subtitle divergence.
+4. Explicit offscreen-gap duration disclosure whenever linking separated visual shots of a posture or emotional hold.
+5. Full-resolution 1080p still verification of load-bearing onscreen credits/signage/text prior to Stage 1 freeze.
 
 ## 3. Visual and sound evidence retrieval
 
@@ -72,13 +93,14 @@ This section is the cumulative retrieval home for recurring formal observations 
 
 A real index entry contains its stable evidence/claim IDs, unit and calibrated interval, source object/track, observation channel and fidelity, formal category, local-only or recurring status, recurrence/counterexample locators, current analytical owner, candidate/current authority, and source-facing argument link. Broad production-intent or real-location claims require their own admitted evidence; recurring style alone does not establish intent or external fact.
 
-**Formal-evidence index entries:** none.
+**Formal-evidence index entries (candidate run-local routing, `draft_noncurrent`):**
+- `MAEBASHI-E01`: Run-local visual direction (`VA-FORM-E01-001`–`012`, `VA-ACT-E01-001`–`008`, `VA-SPACE-E01-001`–`005`, `diag01`–`diag07` subsecond motion bursts) and non-song soundscape/WAV evidence (`MS-SND-E01-001`–`016`, deterministic RMS/onset measurements) are indexed in [MAEBASHI_V2_INDEPENDENT_STATE.md](../03%20Longitudinal%20Ledgers/Independent%20AV/MAEBASHI_V2_INDEPENDENT_STATE.md) §8 and [MAEBASHI_V2_E01_UNIT_TRANSACTION.md](Independent%20AV/MAEBASHI_V2_E01_UNIT_TRANSACTION.md). Canonical current-corpus promotion awaits post-freeze V1 reconciliation.
 
 ## 4. Required evidence queue
 
 Each unresolved obligation records an ID, affected source/claim, required observation, exact interval or why it is unknown, appropriate lane/fidelity, effect on completion, next owner and acceptance condition. Reuse anomaly IDs for technical defects. Do not reclassify required work as optional to make a gate pass.
 
-**Actual evidence obligations:** no claim-specific entries yet. The unverified source-delivery, participant capability, and run-authorization prerequisites remain live in the current map and source manifest; the absence of entries is not a completed evidence audit.
+**Actual evidence obligations:** E01 closed cleanly within `MAEBASHI-V2-IND-AV-01` with zero blocking evidence gaps; optional open prospective hypotheses (`MAEBASHI-V2-HYP-0001` onward) and standing fansub-subtitle check flags (`DIV-E01-001`–`007`) are preserved in [MAEBASHI_V2_INDEPENDENT_STATE.md](../03%20Longitudinal%20Ledgers/Independent%20AV/MAEBASHI_V2_INDEPENDENT_STATE.md). Next required unit: `MAEBASHI-E02`.
 
 ## 5. Independent-run freeze and V1 release
 
