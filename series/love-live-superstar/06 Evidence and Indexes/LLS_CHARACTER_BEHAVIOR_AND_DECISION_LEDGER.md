@@ -1118,106 +1118,157 @@ Update after S1E11. Test whether Sumire's new counterexample survives comparativ
 
 ## S1E11 rules and revisions
 
+**Evidence boundary:** these rules distinguish exact Japanese text, visible configurations, attributed audiovisual observations and explanatory inference. GPT personal hearing remains unestablished. See the [source-specific S1E11 audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E11_GPT_AUDIT_RECONCILIATION_V2_4.md) for provenance, accepted bounded observations and retained dissent. Material score, shared-harmony, chorus-groove and early-ED questions are answered at their received scope; exact part counts, voice identifications, meter join, fictional source and fine timing retain their limits and are not promoted into causal premises.
+
 ### LLS-BHV-KANON-009 — REVISE / STRENGTHEN: relational scaffolding can become internally portable
 
-S1E11 first re-demonstrates the old rule: at the original elementary-school failure location, Kanon cannot start until the others close distance/hold hands, and later dialogue confirms she then sang. But the final solo shows that visible co-presence is no longer the only viable form. Chisato's `それに一人じゃない` and Kanon's recovered continuity with her younger self support a revised rule: **relational scaffolding can be internalized enough to support action without the other members being visibly onstage**. This does not prove social support is unnecessary.
-
-- **Evidence:** `10:16–10:55` plus group handholding; `13:19–14:07`; `18:02–19:19`; `私の Symphony`.
-- **Confidence:** high for episode-local revision; durability OPEN.
+- **Character/state:** 澁谷かのん, after repeated successful school-idol participation, encounters the particular elementary-school site again.
+- **Trigger:** difficulty initiating the requested rehearsal there; later an arranged solitary public appearance at the same site.
+- **Perceived stakes / goal:** fulfill the invitation and be able to contribute to others; later she explicitly connects completing the task herself with supporting someone else.
+- **Observed response:** first hesitates; hand contact with companions and shared singing follow. Later accepts phone support, encourages her represented younger self and completes the public solo as the sole visible performer.
+- **Current rule:** relational resources can support action without companions visibly co-performing. `それに一人じゃない` adds the earlier self as a resource; the successful solo need not be described as absence of all help.
+- **Relationship variation:** direct handholding, phone conversation, remembered encouragement, private family inquiry and audience-directed work are different resources, not interchangeable prescribed treatments.
+- **Countercondition / limit:** everyone was already present before the first hesitation; hand contact is not uniquely proved necessary. The later event also differs in preparation, expectation, audience and Kanon's own work. Support remains valuable; no universal internalization threshold or permanent cure follows.
+- **Evidence:** first visit/contact/shared performance; C311–334 phone/self encounter; whole `私のSymphony ～澁谷かのんVer.～` and collective return. The shared nonlexical event develops from unison into homophonic multipart harmony; exact independent part count and each character's part remain unestablished. This audible social event is not an experiment proving psychological necessity.
+- **Confidence:** high for the local sequence and available forms of support; medium for the internally portable-scaffold explanation. Durability OPEN.
 
 ### LLS-BHV-KANON-028 — STRENGTHEN / GENERALIZE TO BIDIRECTIONAL TASK FIT
 
-S1E10 showed Kanon redistributing visible centrality **away from herself** when Sumire fit the rap task better. S1E11 shows the same principle returning visible responsibility **to Kanon** when Love Live! requires `独唱` and the group identifies singing as her strongest relevant domain.
-
-**Current rule:** better task fit can redistribute visible centrality in either direction; decentralization is not a rule that Kanon must step back.
+- **Character/state:** 澁谷かのん as an influential collaborator, not sole owner of group appointments.
+- **Trigger/context:** successive external tasks emphasize different capacities: accepted E10 rap and E11 `独唱` solo passage.
+- **Perceived stakes / goal:** choose an apt performer for the current group work without making every change a permanent hierarchy.
+- **Observed response:** accepted E10 context has Kanon confirm `センターだよ`, while Chisato explains conspicuous placement and other members evaluate/support. In E11 Keke C197, Ren C198, Sumire C199 and Chisato C201–204 distribute the nomination/rationale for Kanon. Kanon initially reacts with surprise/hesitation rather than issuing a personal claim to the role.
+- **Current rule:** task fit can redistribute visible responsibility in either direction; decentralization does not require Kanon always to step back.
+- **Relationship variation:** Kanon can advocate another member's contribution and receive peers' nomination herself. This does not erase the other members' agency or their different reasons.
+- **Countercondition / limit:** peer judgments of relevant strength are not objective universal rankings; a solo passage does not require isolation or make Kanon permanent center. Exact unseen selection procedure remains unconstructed.
+- **Evidence / confidence:** accepted bounded E10 appointment context; E11 C190–204. High for distributed actions, medium for transfer to a new ambiguous task.
 
 ### LLS-BHV-KANON-029 — Autobiographically loaded performance context can reactivate a previously bypassed initiation block
 
-- **Character/state:** Kanon @ S1E11 after repeated successful school-idol singing.
-- **Trigger:** return to the elementary-school auditorium associated with her first inability to sing, followed by a request to perform there.
-- **Perceived stakes:** recurrence of the original failure in the exact place; ability to sing for present students and later carry Love Live! solo responsibility.
-- **Observed response:** `ここは…`; ~10.01 s response latency after rehearsal request; `ごめん　ちょっと待って`; looks/calls toward trusted group members rather than beginning.
-- **Countercondition 1:** direct relational co-presence/handholding restores successful singing at the visit.
-- **Countercondition 2:** later autobiographical integration permits full solo execution.
-- **Model implication:** successful later performances do not erase context-specific learned activation; do not model Kanon as globally “cured” or globally unable to sing alone.
-- **Evidence:** `09:40–10:55`; audio/local frame audit.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Character/state:** Kanon @ S1E11 after repeated successful singing.
+- **Trigger:** invitation to and return to the elementary-school auditorium associated with the first difficulty; a request to try singing there.
+- **Perceived stakes:** honor the current invitation, sing for the pupils and confront this meaningful place. The Tokyo solo-part requirement has not yet been announced at this visit; its relevance belongs to a later phase, not her contemporaneous knowledge.
+- **Goal / conflict:** wants to respond positively while the setting prompts difficulty. Polite assent to the invitation and later hesitation can coexist; a motive to protect others' mood is a qualified reading.
+- **Observed response:** `ここは…`, an unsuccessful beginning, `ごめん　ちょっと待って`, then calls toward trusted members. The10.01s request/reply gap is exact subtitle arithmetic, not a measured silence or response latency.
+- **Countercondition 1:** closeness/handholding and subsequent shared singing provide a successful local counterevent; peers were already present and exact contact-to-voice causation is not isolated.
+- **Countercondition 2:** at the later public event, preparation, phone support and represented self-care accompany completed solo execution.
+- **Model implication:** successful intervening performances can coexist with context-sensitive difficulty. Do not model global incapacity, a diagnosis, clinical learned activation or permanent cure from this pair of events.
+- **Relationship variation:** reassurance from peers and the earlier site's meaning matter here; the rule does not predict the same reaction with every listener or location.
+- **Evidence:** invitation; current Chisato C111/112 returning Kanon to rooftop practice; `09:40–10:55`; later public solo. The attributed childhood account distinguishes exposed encouragement from later heartbeat/strings bridging to the rooftop; the exact string-tail endpoint and opening singing source remain uncertain. The shared event has harmonic parts, and instrumental music continues after the dance counts/claps stop at はい; exact voice-part ownership and the fictional source of the continuing music remain unestablished.
+- **Confidence:** high for the local actions; medium for explanatory context-conditioning.
+- **Revision state:** OPEN/STRENGTHEN candidate; future recurrence/durability unresolved.
 
 ### LLS-BHV-KANON-030 — Recognizing fear as continuous with a valued earlier self can permit action without fear-removal
 
-- **Trigger:** current fear conflicts with Chisato's image of an earlier courageous Kanon and with Kanon's own remembered claim that song is not scary.
-- **Internal conflict:** “fear means I am no longer that person” versus continuing love of singing.
-- **Observed reasoning:** `怖い` -> `何でだろう　怖いよ` -> `そう　怖かったんだ　あの時も` -> `それでも私は…` -> `大好きなんでしょ　歌`.
-- **Observed action:** completes `私の Symphony` solo in the loaded performance context.
-- **Model implication:** self-continuity can be reconstructed by integrating negative affect rather than denying it.
-- **Evidence:** `18:27–21:23`.
-- **Confidence:** high episode-locally.
+- **Character/state:** current Kanon encounters a represented younger self after the supportive phone call.
+- **Trigger:** the remembered encouraging Kanon and the younger figure's disclosed fear are brought together.
+- **Internal conflict:** a contrast between valued past encouragement and current difficulty is a plausible explanatory model; Kanon does not literally state that fear means she is no longer herself.
+- **Goal / motivation:** continue singing something she loves and become able to contribute, without making absence of fear the condition of worth.
+- **Observed reasoning:** child C329–330 voices `怖い / 何でだろう　怖いよ`; current C331–334 responds `そう　怖かったんだ　あの時も / それでも私は… / 大丈夫 / 大好きなんでしょ　歌`. Current C332 is accepted from a discriminating offscreen-voice report despite the child close-up. Outer speech versus inner resonance remains open.
+- **Observed action:** current Kanon lowers herself to the younger figure and touches her face with the right palm, then completes the public solo. The subsequent general embrace/turning/laughter reconnects her with Chisato and the group.
+- **Model implication:** self-continuity can be understood through affection and acknowledged vulnerability rather than restored pristine fearlessness. “歌は怖くない” can be encouragement; it does not establish repression as the original cause of failure.
+- **Countercondition / limit:** the episode does not measure fear's remaining intensity, demonstrate every future solo or certify a therapeutic mechanism. Musical thinning is supported without total soundtrack absence. The later chorus has an audible drum-kit groove in the supplied passage and an approximate regular quadruple pulse; the specific 夢を→幕があがる meter/extension join remains uncertain and is not used as a causal premise.
+- **Relationship variation:** she addresses the represented younger self gently and relates her wish to help others to Chisato's effort; this is not a default adult fear-admission voice template.
+- **Evidence:** C311–334 and whole final solo, `18:27–21:23`.
+- **Confidence:** high for accepted layer/action observations; medium for the integration explanation.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
 ### LLS-BHV-CHISATO-014 — Perceived support dependency can prompt a demanding autonomy test
 
-- **Character/state:** Chisato @ S1E11 after her own S1E06–07 shared-agency revision.
-- **Trigger:** observes that Kanon can sing at the feared location only once companions physically support her; links this to S1E03 `歌える　一人じゃないから`.
-- **Perceived stakes:** a permanent single point of failure may remain if Kanon cannot sing without visible co-presence; Love Live! now explicitly requires a solo vocal passage.
-- **Goal:** expand Kanon's capability, not expel her from the group.
-- **Observed response:** secret planning, pre-visit diagnosis, request to headmistress, coordinated false unavailability, assignment of a solo elementary-school performance.
-- **Ethical limitation:** Keke calls the method cruel; Sumire calls the standard an ideal; Kanon did not give informed consent to the setup.
-- **Counterevidence against old worthiness model:** Chisato says companionship-based singing is beautiful and does not treat Kanon as unworthy of Liella!.
-- **Evidence:** `07:15–08:59`; `13:11–16:47`.
-- **Confidence:** high locally; medium longitudinally.
+- **Character/state:** 嵐千砂都, invested childhood friend and choreographer after earlier shared-agency development.
+- **Trigger — early phase:** the school invitation, known first-incident history and concern about Kanon's response prompt confidential peer consultation. Ren's proposed visit comes before the later task announcement.
+- **Trigger — later phase:** after the visit's hesitation/shared success and the new `独唱` task, Chisato links the pattern to Keke's C223 recollection of `歌える　一人じゃないから`.
+- **Perceived stakes:** Chisato fears continuing anxiety if Kanon needs the usual co-presence arrangement. This is an attributed concern/question, not proof of a permanent vulnerability or defective group support.
+- **Goal:** enlarge Kanon's available action and recover an encouraging quality Chisato values, not expel her from Liella!.
+- **Observed response:** early consultation/visit/support and renewed nomination hand contact are followed by later debate, a principal request, apparent coordinated unavailability and a school solo. The exact unseen adult agreement and each excuse's literal truth remain undisclosed.
+- **Motivation / relationship variation:** personally recalls Kanon helping her try together instead of giving up; speaks gently/indirectly to Kanon, argues with peers and marks her principal request as selfish. Her full-name pledge expresses invested faith rather than a universal leadership mandate.
+- **Ethical limitation:** Keke explicitly objects; Ren's separate C265 childhood-friend appeal and Sumire's “ideal” reservation add different countervoices. Transparent prior informed consent to the setup is not shown. Kanon's later gratitude/undertaking does not certify complete knowledge, erase pressure or prove the method uniquely necessary.
+- **Counterevidence against old worthiness model:** `私もそう思ってた` acknowledges a previous positive view of companionship. `だと思う / なるのかな / 消えないんじゃないかな` preserve uncertainty, while later availability and `それに一人じゃない` preserve support.
+- **Countercondition:** she remains available, comes to the rear doorway and approaches joyfully afterward. Nothing establishes that she would use this method for another member, a stranger or a failed outcome.
+- **Ordinary range:** choreography labor, timing-specific coaching, work at the food stall and the apologetic food mistake support care beyond the demanding test. The five linked pieces can invite symbolism without proving an unconscious diagnosis.
+- **Evidence:** early `07:15–08:59`; later nomination/stall/shrine/absence arrangement; `13:11–16:47`; phone/reunion.
+- **Confidence:** high for sequence and stated motives; medium for causal explanation/longitudinal transfer.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-CHISATO-015 — Independence pressure is bounded by explicit anti-isolation correction
 
-- **Trigger:** Kanon interprets the solo challenge as `一人でやり遂げなきゃいけない`.
-- **Observed response:** Chisato immediately says `それに一人じゃない` and redirects Kanon toward her earlier self as an internal source of continuity.
-- **Model implication:** do not simulate Chisato's autonomy norm as “strong people need nobody.” She may demand independent execution while preserving relational/internal support.
-- **Evidence:** `17:46–18:19`.
-- **Confidence:** high.
+- **Character/state:** Chisato supporting Kanon by phone immediately before the self-double encounter.
+- **Trigger:** Kanon thanks her and says that to support someone else she must complete the task herself as Chisato worked hard.
+- **Perceived stakes / goal:** sustain the possibility of independent execution while making an enabling resource available.
+- **Observed response:** `それに一人じゃない`, then points toward the earlier Kanon who wanted to make her song reach the world.
+- **Pragmatic qualification:** `それに` adds a resource; it need not refute a claim that nobody needs anyone. The inherited heading is retained, but no literal universal-solitude assertion is attributed to Kanon.
+- **Model implication:** Chisato's autonomy rhetoric can coexist with phone contact, memory and continued care. It is not “strong people need nobody.”
+- **Relationship variation / limit:** this is a familiar, Kanon-specific appeal. Her private earlier childhood story to peers is not automatically Kanon's prior knowledge; the represented child later bearing fear need not refute Chisato's appreciative memory.
+- **Evidence:** C311–320, `17:46–18:19`, and continued physical attendance.
+- **Confidence:** high for wording and accepted mediated support; medium for a general explanatory rule.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
 ### LLS-BHV-KEKE-016 — PRESERVE: protective nondisclosure remains unresolved
 
-S1E11 contains no corrected-Japanese disclosure of Keke's S1E10 private win/results pressure to Kanon, Chisato or Ren. Competition urgency persists, but urgency is not evidence that the information asymmetry has been repaired.
+- **Character/state:** 唐可可 carries an accepted-E10 privacy state while continuing demanding group work.
+- **Accepted prior condition:** the bounded E10 account supports return-if-no-results meaning and Keke's confirmation that Kanon and the others did not know. Her stated preference is that peers not do school-idol activity out of concern for her; exact remote identity, destination, enforcement and competition threshold remain unestablished. Sumire's `勝たなきゃ` is a stronger practical formulation.
+- **Trigger / perceived stakes:** competitive progression keeps those unresolved external stakes pertinent without proving that they cause every emotional or evaluative response.
+- **Observed response:** E11 has no explicit new disclosure. Keke nevertheless contributes, offers help, defends companionship and objects to Kanon's treatment.
+- **Model implication:** retain the last accepted information asymmetry and disclosure question rather than treating urgency as information-sharing or treating nondisclosure as pure protection.
+- **Countercondition / relationship variation:** Sumire is the accepted confidante; absence of a displayed E11 disclosure is not omniscient proof about every offscreen exchange or refusal of all assistance.
+- **Confidence:** high for the bounded accepted prior statement and no shown E11 disclosure; motives, future communication and precise family terms OPEN.
 
 ### LLS-BHV-KEKE-017 — Closer person-recognition can coexist with abrasive disagreement
 
-- **Character/state:** Keke -> Sumire @ S1E11.
-- **Trigger/context:** Keke dislikes agreeing with Sumire but accepts her diagnosis of Kanon's risk.
-- **Observed response:** `すみれの言うとおりデス` uses bare name; later `グソクムシ` banter reappears while the group hides at the school.
-- **Model implication:** reduced address distance does not require reduced argumentative roughness.
-- **Evidence:** `08:45–08:49`; `17:34–17:41`.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN.
+- **Character/state:** Keke -> 平安名すみれ, after the accepted E10 marked naming/recognition exchange.
+- **Trigger/context:** dislikes agreeing with Sumire but finds this practical argument persuasive.
+- **Perceived stakes / goal:** recognize the useful judgment without abandoning her argumentative stance or concern for Kanon.
+- **Observed response:** `同意するのは気に入りませんが　すみれの言うとおりデス`; later `グソクムシ` and view-sharing friction recur.
+- **Model implication:** bare third-person name reference is available alongside rough disagreement. This cue is not a vocative and does not alone authorize default direct address, permanent intimacy or all-purpose trust.
+- **Relationship variation:** toward Chisato she recalls the shared stage (C223) and positively defends singing with companions (C230); toward Kanon she offers round-the-clock help; ordinary food tact adds another care mode. None requires her barbs toward Sumire to disappear.
+- **Countercondition / limit:** her assent here is situated, and her later moral objection survives participation in the plan. C265 belongs to Ren, not Keke's complaint sequence.
+- **Evidence:** `08:45–08:49`; C223/C230/C259/C263–264; `17:34–17:41`.
+- **Confidence:** high for text/accepted owners; medium for transfer beyond these contexts.
+- **Revision state:** STRENGTHEN, with reference/address distinction preserved.
 
 ### LLS-BHV-SUMIRE-011 — PRESERVE / NARROW: replacement fatalism requires a perceived replacement threat
 
-Kanon receiving the `独唱` assignment does not trigger S1E10's fatalistic withdrawal. The task is transparently domain-fitted and Sumire has already received credible center recognition. This is counterevidence to a global “anyone else becoming visible = replacement threat” rule.
+- **Character/state:** Sumire after occupying the earlier center and receiving specific current praise.
+- **Trigger/context:** a different member is nominated for a clearly different vocal task.
+- **Perceived stakes / response:** the episode supplies no renewed `どうせ最後は` withdrawal. Sumire preserves her own competence through a different-task concession while accepting Kanon's fit.
+- **Model implication:** another member's visibility is not automatically a replacement threat. Credible recognition and explicit task difference are plausible buffers, not proved necessary/sufficient causes.
+- **Countercondition / relationship variation:** public bravado and practical judgment coexist with agitation during uncertain results and friction with Keke; no universally secure or always-composed protector model follows.
+- **Evidence / confidence:** public praise and C199 nomination response. High locally; future ambiguous replacement and generalization OPEN.
 
 ### LLS-BHV-SUMIRE-013 — Credible prior recognition plus clear task differentiation can buffer zero-sum status response
 
-- **Trigger:** a different member is assigned a highly visible role immediately after Sumire's own successful center episode.
-- **Condition:** the new task (`独唱`) clearly maps to Kanon's singing specialty rather than implying Sumire's previous center was a mistake.
-- **Observed response:** Sumire accepts Kanon's fit and does not threaten exit/devalue the group.
-- **Limitation:** does not prove stability under ambiguous future center replacement.
+- **Character/state:** Sumire shortly after a successful entrusted performance, with classmates' recognition.
+- **Trigger:** Kanon receives a new highly visible role.
+- **Condition / perceived stakes:** `独唱` emphasizes a different relevant capacity rather than explicitly repudiating Sumire's previous center work.
+- **Goal / conflict:** retain standing and competitive self-positioning while supporting the suitable current contribution.
+- **Observed response:** `違う課題なら　やってあげてもよかったんだけど`; accepts the nomination without a new exit threat or group devaluation.
+- **Relationship variation:** to peers she can provide a practical competition criterion; to Chisato she acknowledges some reasoning but calls the method an ideal. Receiving acclaim and challenging an intervention are compatible.
+- **Limitation / countercondition:** no proof of stability under ambiguous future replacement, no objective talent ranking and no erasure of earlier injury. Her particular response does not establish a general rule for every recognized performer.
 - **Evidence:** public praise `03:21+`; task assignment `11:47–12:33`.
-- **Confidence:** medium-high.
+- **Confidence:** medium-high for the bounded buffering interpretation; high for response.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-REN-010 — STRENGTHEN: co-bearing survives actual advancement
 
-S1E11 gives the shared-responsibility revision a competitive consequence. Ren proposes a group diagnostic visit, interprets the `独唱` task, and contributes to Kanon assignment without returning to unilateral control.
+- **Character/state:** 葉月恋 as student-council president and participating Liella! member.
+- **Trigger:** results/technical uncertainty, a peer's school-site concern and a new performance task.
+- **Perceived stakes / goal:** help the group reason and proceed rather than assume sole responsibility.
+- **Observed response:** hypothesizes simultaneous server access, proposes a visit to observe Kanon's response, supplies a practice rationale, calls `独唱` a singing test and separately confirms Kanon's choice (C198). Keke's preceding C197 is not Ren's line.
+- **Relationship variation:** `厳しいのですね` and C265 `おさななじみなのでしょう` address Chisato's care standard; polite language can question as well as assent. Informal shared greetings and attendance coexist with her formal register.
+- **Countercondition / limit:** the comic advertisement panic shows her own possible loss of composure. No current unilateral exclusion follows, but one collaborative episode does not close every future authority/burden stress test.
+- **Evidence / confidence:** C034, visit proposal/practice, task and care debate. High for local contributions; broader co-bearing durability OPEN.
 
 ### LLS-BHV-REN-014 — Perceived private role incongruence can trigger catastrophic self-disqualification language
 
-- **Character/state:** Ren @ S1E11, student-council president and Liella! member.
-- **Trigger:** believes a private visit to a lurid/“forbidden” computer page may have been discovered by authority.
-- **Perceived stakes:** personal fitness to occupy the student-council-president role.
-- **Observed response:** `失格です　停学です　退学です / わたくしの人生終わりました` before learning the summons concerns something unrelated.
-- **Limitation:** strongly comic framing; no actual discipline; do not generalize to every moral/institutional crisis.
-- **Evidence:** `04:12–05:16`.
-- **Confidence:** medium.
+- **Character/state:** Ren @ S1E11, identifying strongly with student-council-president propriety.
+- **Trigger:** interprets the summons as possible discovery of her curiosity-driven advertisement click.
+- **Perceived stakes:** personal fitness for the role; her imagined disciplinary sequence, not an actual prosecution.
+- **Observed response:** `失格です　停学です　退学です / わたくしの人生終わりました`, followed by formal self-introduction/apology before learning the summons concerns the school invitation.
+- **Goal / conflict:** curiosity and perceived propriety conflict; pre-emptive confession seeks to answer the imagined exposure. Actual site content, sexuality, wrongdoing and punishment remain unestablished from `禁断のセカイ`.
+- **Relationship variation:** to the principal she over-formalizes self-blame; with peers she also reasons constructively, receives Kanon's practical response and participates in care. Formal speech is not a universal emotional-distance indicator.
+- **Limitation / countercondition:** strongly comic framing; do not generalize to every moral/institutional crisis, diagnose physiology or merge with the older school-survival solitary-duty rule.
+- **Evidence:** `04:12–05:16` and its practical/collaborative contrasts.
+- **Confidence:** medium for the transferable rule; high for local words and accepted performance description.
 - **Revision state:** OPEN.
 
 ## Next step
