@@ -26,7 +26,10 @@ Reviewed analysis subjects in the `ntr-netsuzou-trap` namespace of the [Characte
 - Analytical coverage:
   - `mainline-v01-v06`: MANGA VOLUME 1–6 (inclusive); continuity `ntr-netsuzou-trap-manga`
 - Reviewed current evidence:
+  - [`reviewed-hotaru-fujiwara-relationship-synthesis` — Hotaru–Fujiwara relationship synthesis (V01–V06)](../../series/ntr-netsuzou-trap/05%20Relationship%20Synthesis/NTR_HOTARU_FUJIWARA_RELATIONSHIP_SYNTHESIS.md) — **active provisional authority**
+  - [`reviewed-mainline-evidence-ledger` — Mainline selective evidence ledger (V01–V06)](../../series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_EVIDENCE_LEDGER.md) — **active provisional authority**
   - [`reviewed-mainline-monograph` — Mainline character monograph (V01–V06)](../../series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_MONOGRAPH.md) — **active provisional authority**
+  - [`reviewed-mainline-reconstruction-model` — Mainline reconstruction model (V01–V06)](../../series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_RECONSTRUCTION_MODEL.md) — **active provisional authority**
 
 <a id="hotaru-mizushina"></a>
 
@@ -72,7 +75,10 @@ Reviewed analysis subjects in the `ntr-netsuzou-trap` namespace of the [Characte
 - Analytical coverage:
   - `mainline-v01-v06`: MANGA VOLUME 1–6 (inclusive); continuity `ntr-netsuzou-trap-manga`
 - Reviewed current evidence:
+  - [`reviewed-mainline-evidence-ledger` — Mainline selective evidence ledger (V01–V06)](../../series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_TAKEDA_EVIDENCE_LEDGER.md) — **active provisional authority**
   - [`reviewed-mainline-monograph` — Mainline character monograph (V01–V06)](../../series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_TAKEDA_MONOGRAPH.md) — **active provisional authority**
+  - [`reviewed-mainline-reconstruction-model` — Mainline reconstruction model (V01–V06)](../../series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_TAKEDA_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`reviewed-yuma-takeda-relationship-synthesis` — Yuma–Takeda relationship synthesis (V01–V06)](../../series/ntr-netsuzou-trap/05%20Relationship%20Synthesis/NTR_YUMA_TAKEDA_RELATIONSHIP_SYNTHESIS.md) — **active provisional authority**
 
 <a id="yuma-okazaki"></a>
 
