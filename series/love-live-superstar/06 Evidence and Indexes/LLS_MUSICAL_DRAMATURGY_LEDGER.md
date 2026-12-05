@@ -3030,25 +3030,27 @@ No rewrite of the four established character/model ledgers is required. The cano
 
 ### S1E09 - `What's a name?`
 
-**Backfill status:** COMPLETE under V2.3.  
+**Backfill status:** historical V2.3 records a completed retrospective pass. The account below distinguishes supported local observations from unresolved properties.
 **Observation status:** `retrospective_backfill`.  
 **Prospective semantic boundary preserved:** S1E01-S1E09 only.  
 **Primary source:** `LLS_s01e09_screenshots.zip`, Drive ID `1sGmgP4eBfc7PLZ6SQHurdoGGwpYCOxmr`.  
 **Reverified source identity:** 161,494,635 bytes; SHA-256 `942bc737e0cdb608aaea07440117782a39fa1a89fcaa7bc77560462ebac3c7c7`; ZIP CRC PASS.  
-**Complete audio:** SHA-256 `38a72d33f244eb9d229d74d622ff3e07dbdd42238c98374065a53d3ea8e7e402`; MP3, 48 kHz stereo; `ffprobe` duration 1423.128 s.  
+**Complete audio:** historical SHA-256 `38a72d33f244eb9d229d74d622ff3e07dbdd42238c98374065a53d3ea8e7e402`, MP3/48kHz stereo, ffprobe duration1423.128s. The current mp3float decode yields68,308,304frames/1423.0896667s; legacy duration basis remains unknown. Decoded sample timing is separate from video/ASS alignment.
 **Visual/text source:** 772 retained clean frames, 45 contact sheets, corrected Japanese ASS (460 cues), paired English comparison track, 459-row Japanese dialogue index.
+
+**Evidence scope:** historical packet metadata above is provenance rather than a certificate of every audiovisual property. The current text has460 Dialogue events plus3 Comments with blank Names, and the expanded still set has994 valid cells with separately recorded native details. Auditory form/action descriptions below are attributed to source-specific reports; text or sparse stills alone do not establish heard voices or fine continuous motion. Exact title text is `君たちの名は？`; C353 retains final `か` and semantic ambiguity. The local name-question sound account and contrary jingle account are distinguished below; longer score spans and the remaining unseen paths, force and synchronization of the circle display remain unresolved. The51 lyric records are separately bound rather than reproduced in full.
 
 #### Episode-level significance screen
 
-S1E09 contains no completed five-person competition live. Its musical-dramaturgy value is instead **pre-performance identity production**. Love Live! forces the five to make a new song and public identity; differentiated expertise proves insufficient because the group does not yet possess a coordinated creative workflow or a truthful shared self-description. The breakthrough arrives through a subjective insert-song/color/research sequence before it becomes ordinary explanation, after which `Liella!` is materialized and registered publicly.
+S1E09 depicts no completed five-person competition live. Its musical-dramaturgy value includes **pre-performance identity production**: new-song planning exposes a dependency-order mismatch and a difficult group description, followed by a nonstage insert montage, returned lyric, naming, public sign and accepted entry. Differentiated expertise, coordination, meaning, practical research, play/rest, care and outward publicity remain distinct contributors. The insert can represent or organize reorientation without being certified as its sole cause, the same future fictional song or a completed equality of labor.
 
 | Candidate | Screen | Disposition |
 |---|---:|---|
 | Love Live! entry / arena scale / five-person competence inventory | M1 | competition and resource-map context; no standalone event because entry pressure alone does not change the musical state |
-| trial livestream / Kanon behind camera / Ren pulls her into frame | M1 | publicity-performance infrastructure and visibility context; retained in episode synthesis, not inflated into a musical event |
+| trial livestream / Kanon behind camera / Ren's fairness challenge | diagnostic mediated performance; no invented song | accepted stream actor/action and middle-later backing components; preserve uncertain C218/C224/C225/C227, early backing, interfaces and fine body/sync properties |
 | distributed songmaking assignment -> lyric/melody deadlock -> group-representative writing block | M2 | full entry: separates expertise from workflow coordination and generalizes truth-sensitive songwriting from relationship to collective identity |
-| `そうかな` / `分からないけど -> でも -> ぜーんぶ` -> IN9 insert-song/color/research sequence -> lyrics accepted | M3 | full entry: musical form enters before verbal definition is complete and enacts creative synthesis into connected unfinished possibility |
-| `Liella!` explanation -> multicolored banner/public announcement -> Love Live! entry | M3 | full entry: private synthesis becomes canonical public/institutional performance identity without flattening member difference |
+| `そうかな` / forming idea -> insert/color/research -> returned lyric | M2 diagnostic; bounded representational M3 | masked opening dialogue/verse, differentiated form and collective expansion can demonstrate/legitimize an imaginable collective alongside accompaniment/pleasure; exact onset, singers and unique inspiration cause remain open |
+| `Liella!` explanation -> window uptake/banner -> accepted entry | dramatic/institutional change; full musical fields retained | broad relay, differentiated gathering/public roles and administrative acceptance supported; weak token, final lead, voice count and exact musical/sync boundaries remain open |
 
 ---
 
@@ -3057,90 +3059,90 @@ S1E09 contains no completed five-person competition live. Its musical-dramaturgy
 **Event class:** `composition_songwriting` + `choreography_or_performance_preparation`  
 **Significance:** M2 - diagnostic  
 **Key locators:** Ren accepts composition `00:05:57.63-00:06:08`; workflow mismatch `00:12:44.50-00:13:01.68`; representative-song block `00:13:49-00:15:16`  
-**Primary creative actors:** Kanon (lyrics/semantic integration), Ren (composition), Chisato (dance/training), with Keke/Sumire contributing competition/publicity/show-business pressure rather than being assigned the same compositional function  
+**Primary creative actors:** Kanon (lyrics/current formulation), Ren (composition acceptance/evaluation), Chisato (basic training), with Keke contributing practical ecosystem/publicity work, the context-supported writing prompt and depicted phone operation, and Sumire contributing stage/image perspective. Contributions overlap and do not prove equal burdens or permanent roles.
 **Evidence status:** direct corrected-Japanese dialogue + retained frames
 
-Love Live! imposes an external requirement for a new song, but the five-person formation does not acquire a working pipeline merely because it now contains more expertise. Ren accepts `作曲` as something she can probably do. Later the group discovers that the two principal songmaking layers are waiting on each other:
+Under Love Live pressure, the members treat a new song as necessary and assign lyrics and composition, but added expertise does not itself create a coordinated workflow. Ren accepts `作曲` as something she can probably do. Later the group discovers that the two principal songmaking layers are waiting on each other:
 
 > Ren: `わたくしは詞が出来たらと思ってましたけど`  
 > Kanon: `私は曲が出来たらそれに合わせて書こうと`
 
 This is the first explicit **workflow deadlock** in the musical ledger. S1E02 had Keke's words precede Kanon's composition; S1E05 had music/choreography precede truthful words. S1E09 shows neither ordering is universal, and distributed expertise requires assumptions about dependency order to be negotiated.
 
-The deeper block is semantic. Kanon says a song meant to represent `このグループと学校` is difficult. Ren's instruction - `この5人を見て感じたことを そのまま歌にすればよい` - does not immediately solve the problem because the five cannot agree on a fixed description. Kanon finally says they are `バラバラ` and did not originally assemble around one shared purpose.
+A concurrent representational difficulty is Kanon's concern that the song must express `このグループと学校`. Keke's context-supported suggestion to write what she feels about the five does not immediately solve their difficulty describing the group. Kanon calls them `バラバラ` and says they did not originally gather around one common purpose; this does not negate the school-idol/Love Live project they now pursue.
 
 ##### Dramatic function and causal status
 
-**Causal status:** **demonstrates and diagnoses** the precondition problem. The event does not itself complete the song or name; it establishes that competence and shared membership are insufficient without both workflow coordination and a representation the lyricist can honestly endorse.
+**Causal status:** **demonstrates and diagnoses** mismatched working assumptions and difficulty articulating a useful group/school representation. The event does not itself complete the song or name. Deadline, distraction, play/rest, pressure, care and later research coexist; a unique moral or private mechanism is not established.
 
 **Formal result:** no completed Love Live! song is shown in this event.  
-**Group result:** the five recognize that the creative burden is concentrated and that their collective identity is not yet articulate.  
+**Group result:** the dialogue exposes dependence on Kanon's formulation and a still-unclear shared image; it does not establish that every member has acknowledged an unfair burden or agreed a new distribution.
 **Institutional result:** the Love Live! deadline converts an abstract identity question into production pressure.
 
 **Claim transitions:**
-- **STRENGTHEN:** Kanon's songwriting is truth-sensitive; unresolved meaning blocks form rather than merely slowing technique.
-- **REVISE:** differentiated expertise is necessary but does not imply coordinated authorship/workflow.
+- **STRENGTHEN / QUALIFY:** a meaning-sensitive block is supported here alongside workflow confusion, time pressure, distraction, respite and care; no unique private cause is proved.
+- **REVISE:** the group's available differentiated skills do not by themselves produce coordinated authorship/workflow.
 - **REJECT:** five-person membership means all members are interchangeable creative producers.
 - **OPEN:** whether the group later stabilizes a lyric-first, melody-first, or iterative composition process.
 
 **Compact synthesis:**
 
-> S1E09 makes the new five-person creative system fail before it succeeds. Ren can compose, Kanon can write, Chisato can train bodies, and the others can mobilize publicity and competition, but the song still does not begin because dependency assumptions conflict and the represented collective has no truthful description yet. The episode therefore separates **resource distribution** from **creative coordination** and makes group identity a material input to songwriting.
+> S1E09 separates **resource distribution** from **creative coordination**. Ren accepts composition, Kanon carries lyrics, Chisato teaches basics, and Keke/Sumire contribute practical publicity and image perspectives. Opposite dependency assumptions and a difficult group description obstruct progress; later research, self-directed work and reciprocal repair matter alongside a more useful formulation. No complete song or equal creative division follows merely from the five being together.
 
 ---
 
 #### `LLS-MD-S1E09-02` - subjective musical synthesis arrives before the group can be fully defined in speech
 
 **Event class:** `composition_songwriting` + `nondiegetic_score` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Preparatory hinge:** `そうかな` at `00:18:19.62-00:18:20.54`; low-energy processing field follows to `00:18:23.88`  
+**Significance:** M2 diagnostic supported; M3 can demonstrate and legitimize an imaginable collective through the presentation. Montage accompaniment and pleasure remain concurrent functions; unique song-caused inspiration is not established.
+**Preparatory hinge:** `そうかな` at18:19.62–18:20.54, followed by3.34s caption gap. Accepted MP3 components support scoped energy contrasts, with view/grid/aggregation specified; neither caption gap nor low energy identifies a mental state or no music.
 **Verbal pivot:** `分からないけど` `00:18:35.31-00:18:36.52` -> `でも` `00:18:37.98-00:18:38.60` -> `ぜーんぶ` `00:18:40.06-00:18:41.06`  
 **Insert-song lane:** `Dreaming Energy` / IN9-JP begins `00:18:43.31`, ends `00:20:15.07`; the Japanese end credits directly identify `挿入歌「Dreaming Energy」` and credit `歌：Liella!`, listing all five members; corrected Japanese supplies the lyric text  
 **Return/evaluation:** `00:20:18.66-00:20:27.42`  
 **Focal subject:** Kanon  
 **Credited track performer:** **Liella! (all five members listed in the Japanese end credits)**; exact singer-by-line allocation and the mapping between credited recording voices and the Kanon-focal presentation-space imagery remain OPEN  
-**Evidence status:** direct Japanese end-credit title/performer credit + corrected-Japanese dialogue/lyric lane + retained frames + complete mixed audio; paired English song-title metadata is concordant but no longer needed for title authority
+**Evidence status:** production credit, typed Dialogue/IN9 and still observations are combined with attributed qualitative audio form and narrowly defined MP3 measurements. Exact singer mapping, fictional source/listener status and fine synchronization remain unestablished by those combined sources.
 
-Outside observers call the five `まだ真っ白` and say they lack a clear image. The others hear that as a deficit. Kanon's small `そうかな` is followed by a pronounced local energy withdrawal; the canonical V2.2 audit measured the post-line field at a 100-ms median near -60.6 dBFS, and the reacquired identical audio again preserves a much lower-energy interval than the insert lane that follows. Kanon then leaves practice because the criticism has produced an idea.
+Classmates describe an unclear image and a newly begun `まだ真っ白` group. The members then discuss their image separately; C353 retains its negative-question form and accepted semantic ambiguity. Kanon's `そうかな`, request for a work interval and forming-idea statement precede montage completion. Historical low mixed-track values are not proof of a mental processing field or a uniquely caused breakthrough.
 
-The next transition is staged before language becomes stable. After `分からないけど`, the soundtrack withdraws again; `でも` returns with greater activity, followed by the expansive `ぜーんぶ`. Kanon begins:
+The text sequence moves through `分からないけど`, `でも` and `ぜーんぶ`. Accepted source-specific accounts support dialogue over a masked opening verse, later foreground release, bouncy verse, suspended build, group-like entry, expanding chorus/backing and cadence/return. Precise audible onset and boundaries remain open; mixed Side change is not a measured music fader. Keep the exact caption sequence separate from heard score and from an inference about private thought.
 
 > `何かこの5人が何なのか分かった気がした`
 
-at about `00:18:42.94`. The IN9-JP song lane begins around `00:18:43.31` - roughly **0.37 s after the sentence begins and before it finishes**.
+C367's caption begins `00:18:42.940`; first IN9 caption begins `00:18:43.310` and C367 ends `00:18:46.070`. The0.370s difference establishes overlapping **caption intervals**, not an independently verified audible onset or exact gesture/lyric alignment.
 
-The episode therefore refuses the simple order **definition -> illustrative music**. Music starts **inside the act of defining**.
+The caption ordering and existing reported overlap resist a simple reading of all verbal definition finishing before musical presentation. They do not by themselves establish music as the causal origin of a definition already forming.
 
 ##### Internal dramaturgical segmentation
 
-1. **Reassessment before song (`18:19.62-18:43.31`).** `真っ白` is not accepted as a final negative verdict. Low-energy fields isolate `そうかな` and `分からないけど`, then activity returns with `でも / ぜーんぶ`.
-2. **Speech/song overlap (`18:43.31-19:05.38`).** The insert lane begins while Kanon's identity sentence is unfinished and continues under the group's apology/practice dialogue. Musical synthesis is already active before the social scene has fully released her into solitary exploration.
-3. **Exploratory movement (`19:05.38-19:53.47`).** Lyrics move through walking alone, things one wants to try, `できるかな？ 大丈夫だよ！`, inability to stay still, and the sense that something may happen. Retained visuals move through saturated pink/amber/purple city space rather than the earlier `真っ白` diagnosis.
-4. **Language still inadequate, action still desired (`19:36.33-20:02.69`).** `聞いて 聞いてよ！`, `今日から始めたいけど`, and `ああまだ うまく言えない` make incomplete articulation itself part of the song's logic rather than a reason not to begin.
-5. **Connection as the emergent answer (`20:02.69-20:15.07`).** The lane reaches `みんなで繋がったら / 本気で面白いことができるよ`. This directly precedes Kanon's later `結ぶ` / differently colored light explanation without being treated as a literal transcript of the group's public creed.
-6. **Research and return.** The visual sequence includes a clearly labeled `FRENCH DICTIONARY`; when Kanon returns, Ren says the lyrics represent `今のわたくしたち` very well.
+1. **Reassessment and entrance context (`18:19.62-18:55.24`).** Kanon questions the deficit reading, chooses work time and speaks a forming idea. Attributed source accounts support a band-like entrance and opening hook/verse masked beneath dialogue. First printed IN9 lyric starts18:43.31; these different boundary definitions must stay separate.
+2. **Early song/dialogue and apology (`18:43.31-19:08.21`).** The reported hook, walking-alone/desire lines and question/reply coexist with Chisato's `頼ってばかりでごめん`, Kanon's reciprocal apology and the others' practice departure. This repair precedes home research and returned lyrics, not a group chorus after success. C374's Keke-associated practice departure stays separate from C375's running-plan turn: a newer one-speaker account and older Chisato preference remain unresolved. Adjacent short encouragement/practice turns retain their candidates; the Chisato/Kanon apology actors remain as stated.
+3. **Parallel activity and release (reported19:07 or19:08.55 onward).** Four members practice while Kanon moves through the street, returns home and uses dictionaries. Walking-alone/desire/question lyrics already begin18:55.24/18:59.71, so do not assign them wholly to a post19:05 phase. The later foreground expansion has attributed qualitative support; exact release clock and continuous moving paths remain unresolved; school scenes already contain saturated color.
+4. **Not-yet-sayable chorus and practical work (first `聞いて 聞いてよ！` caption19:36.33).** Research, food, writing and the song's desire to begin support productive unfinishedness. G's reported19:31 phase transition and this lyric boundary may describe different musical definitions; they are not interchangeable certified chorus onsets.
+5. **Connection and return (`20:02.69-20:15.07` lyric lane).** CurrentC442/E0445/ASS484, G CUE0412, is `みんなで繋がったら` at20:02.690–20:07.190, followed byC443's possibility statement. An open-ended cord loop, book and used wrapper/plate are visible earlier in the shot; exact lyric/action synchronization and conscious naming trigger remain unverified.
+6. **Research and evaluation context.** Exact book text includes `FRENCH / dictionnaire`, with other visible multilingual dictionaries; no fluency or unshown entry-reading is inferred. Chisato is visible at the café and an adult later presents food. Ren evaluates the returned lyric as `今のわたくしたち`; this proves a lyric result, not completed melody or the paper's identity with the production insert.
 
-A direct-source level check of the full `18:43.31-20:15.07` insert lane gives mean volume about **-21.3 dB**, with no detected >=0.25 s gaps below -45 dB. The safe acoustic claim is sustained musical activity after the low-energy cognitive hinges, not an instrumentation/harmony claim.
+Historical V2.3 insert levels are preserved as historical method claims. Current declared Side windows change−41.8174→−31.6383dBFS (about+10.1791dB), a bounded mixed-energy/width contrast rather than exact reproduction of+9.8dB or an isolated music fader. A fixed post-exposure sqrt2Mid calculation reproduces several old rounded figures without gain fitting, but does not recover the old implementation; unlike fullmix/Side/grid definitions stay separate.
 
 ##### Dramatic function and causal status
 
-**Causal status:** primarily **enacts and represents** creative synthesis. The end credits establish the heard track as `Dreaming Energy`, credited to Liella!, but the presentation itself still does not document a completed five-person public performance by Liella!, nor does the source safely establish that this exact heard song is the diegetic representative song Kanon/Ren were assigned to make. Track-credit identity and diegetic staging are therefore kept separate: the music gives form to the conceptual move that makes lyrics/name possible.
+**Causal status:** the insert represents and organizes productive reorientation and can demonstrate/legitimize an imaginable collective, while supplying montage accompaniment and pleasure. Kanon's forming understanding, reciprocal repair, autonomy, research and practical care remain concurrent. The all-five production credit and nonstage montage do not prove exact audible allocation, a finished fictional song or music as the unique source of the idea.
 
 **Character consequence:** Kanon converts criticism into exploratory work rather than rebuttal or self-erasure.  
 **Group consequence:** an identity formulation becomes available that can represent difference without demanding sameness.  
 **Creative consequence:** the representative lyric block resolves enough for the returned draft to be judged current-group-accurate.
 
 **Claim transitions:**
-- **STRENGTHEN:** creative blockage resolves through truthful reconceptualization, not motivational pressure alone.
+- **STRENGTHEN / QUALIFY:** the returned lyric follows a new formulation, self-directed research/work and reciprocal repair; pressure alone is not a sufficient explanation, while no unique private cause is certified.
 - **REVISE:** insert song here is subjective/creative dramaturgy, not evidence of a completed five-person stage performance.
 - **REJECT:** the lyric lane can be read automatically as literal public autobiography of all five members.
-- **STRENGTHEN:** `真っ白` / `何色でもない` is a transformation from perceived deficiency to open generative capacity, supported by the saturated-color visual route.
+- **STRENGTHEN / QUALIFY:** `真っ白` / `何色でもない` can be reread as open capacity. The speech and retained individual board traces support this; saturated color is not exclusive to the city, and no physical color-mixing theory follows.
 - **REVISE / RESOLVE:** title and overall credited track performer are direct primary evidence: `Dreaming Energy`, `歌：Liella!` with all five members listed.
-- **OPEN:** exact singer-by-line allocation, diegetic status/on-screen performer mapping, instrumentation/orchestration, and whether the heard insert is identical to the later Love Live! competition song.
+- **OPEN:** exact singer-by-line allocation, fictional source/listener status, fine instrumental patches/synchronization and later competition-song identity. Ordered internal form, density changes and broad layer families now have attributed qualitative support.
 
 **Compact synthesis:**
 
-> S1E09's musical breakthrough occurs before its verbal definition. `真っ白` criticism is followed by acoustic withdrawal and Kanon's `そうかな`; another withdrawal separates `分からないけど` from the active `でも / ぜーんぶ`. The insert-song lane then begins inside the unfinished sentence by which Kanon says she feels she has understood the five. Its solitary-motion, not-yet-sayable and `みんなで繋がったら` language is paired with saturated city color and concrete French-dictionary research. Music is therefore not an illustration appended to an already solved identity problem: it is one of the forms in which the solution is generated.
+> The insert presents forming words, reciprocal repair, separate practice, research, food/writing and return through a differentiated musical arc. Its collective expansion makes connection imaginable alongside desire and incomplete articulation. This supports bounded representational M3 without uniquely generating the name, proving a finished fictional song or establishing equal work.
 
 ---
 
@@ -3148,11 +3150,11 @@ A direct-source level check of the full `18:43.31-20:15.07` insert lane gives me
 
 **Event class:** `hybrid`  
 **Tags:** `group_identity_publicization`, `competition_entry`  
-**Significance:** M3 - state-changing  
-**Envelope:** approximately `00:20:18.66-00:22:08.60`  
+**Significance:** dramatic/institutional state change; full diagnostic musical method retained, stronger music-specific causation OPEN.
+**Envelope:** `00:20:18.66-00:22:14.98`, including the1334s accepted-state screen<br>
 **Primary actors:** Kanon; Ren; Keke; Sumire; Chisato  
 **Audience/institution:** Yuigaoka/public promotional field + Love Live! entry system  
-**Evidence status:** direct corrected-Japanese dialogue + retained frames + complete mixed audio
+**Evidence status:** typed text/still observations, attributed name/window/public-role accounts and scoped measurements support broad uptake and accepted application. Weak-token segmentation, final lead/count, exact score/ED boundaries and fine synchronization remain open.
 
 The returned lyrics are first evaluated as representation:
 
@@ -3168,17 +3170,17 @@ The identity therefore has two simultaneous properties: **connection is real; fi
 
 ##### Material/public transition
 
-Sumire's `悪くないんじゃない` accepts the name without replacing it with her own `ギャラクシー` brand. The episode then moves through active mixed sound into the construction/display of a large **multicolored `Liella!` banner**. A fresh source check of the post-acceptance materialization window remains audibly active (mean volume about -27.4 dB), so the name is not isolated as a static silent emblem; acceptance flows into making it public.
+Sumire's `悪くないんじゃない` accepts the proposal without imposing her brand. Peers progressively gather through Kanon's explanation, in changing front/back planes rather than a certified instantaneous line. A reported individual naming relay occupies the13.18s caption gap; broad uptake is supported, while five/six segmentation and the soft release's owner/word status remain open. The banner publicizes the name; exact animation reuse, paths and beat/cut boundaries require their own evidence.
 
 The group then announces:
 
 > `結ヶ丘女子スクールアイドル Liella!でーす`
 
-Ren preserves competitive pressure from inside the collective with `勝たないといけませんね`, and finally executes:
+The closing winning aspiration is supported as Ren's at the attributed local body/voice level. Keke deploys the banner and operates the entry phone; Sumire objects to its scale and Chisato defends publicity. C407's entry announcement remains distinct from C408's final lead, for which Kanon/Keke/ensemble alternatives stay open; device operation, presenting fingers and F0 do not assign every word.
 
 > `それでは皆さん エントリーしますよ`
 
-The five gather around the same device. `私たちの名は` does not lead into silence; the following transition remains highly active before the ending lyric lane begins later. The formal direction is **private synthesis -> shared acceptance -> material sign -> public self-naming -> institutional entry**.
+The five gather around the device and a collective `リエラ` shout is supported beyond the final narrative caption. Exact isolated voice count, lead, tap/shout simultaneity, payload and confirmation-sound identity remain open. The accepted-state screen establishes administrative entry, not qualification/victory or completed creative work. Score decay, speech gap, ambient pause and the later ED boundary stay distinct.
 
 ##### Dramatic function and causal status
 
@@ -3198,7 +3200,7 @@ The five gather around the same device. `私たちの名は` does not lead into 
 
 **Compact synthesis:**
 
-> The S1E09 endpoint makes identity operational. Lyrics are first judged as representing the current five; `Liella!` then links Yuigaoka's inherited `結` to differently colored light whose connection can create colors not yet imaginable. The multicolored banner turns that theory into a material public sign, the group announces the name, and Ren enters them into Love Live! while preserving high standards from inside the collective. S1E09 therefore gives the performers a public identity without pretending that identity is a fixed color, a permanent center hierarchy or a solved creative workflow.
+> The endpoint makes the name operational: returned lyrics are evaluated; Kanon explains connection and unfinished colors; differentiated pupils gather and voice broad uptake; a public banner and Keke-operated device lead to accepted entry. Ren's composition/evaluation and winning aspiration, Chisato's publicity defense and Sumire's scale objection remain distinct. Weak-token/lead/music-boundary unknowns do not erase the transition or certify equal labor, a fixed color or solved workflow.
 
 ---
 
@@ -3207,17 +3209,17 @@ The five gather around the same device. `私たちの名は` does not lead into 
 | Claim | Transition | Current V2.3 formulation |
 |---|---|---|
 | five capable members automatically form a coordinated creative system | **REJECT / REVISE** | Ren/Kanon explicitly wait on opposite dependency orders; distributed expertise requires workflow coordination |
-| Kanon's songwriting block is specific to Chisato | **STRENGTHEN / EXPAND** | the same truth-sensitive mechanism recurs at group scale when she cannot define the five or the school/group representation honestly |
-| external competition pressure is sufficient to generate the new song | **REJECT** | Love Live! supplies deadline/requirements; creative release occurs only after the identity problem is reconceptualized |
+| Kanon's songwriting block is specific to Chisato | **STRENGTHEN / QUALIFY** | a meaning-sensitive hypothesis gains a group-scale case alongside workflow confusion, pressure, time, distraction and care; no unique honest-resistance mechanism is established |
+| external competition pressure is sufficient to generate the new song | **REJECT / QUALIFY** | deadlines and requirements matter, but reorientation also includes coordination, time, research, practical care and a new formulation; no single private cause is established |
 | the IN9 insert is a completed five-person public performance | **REJECT** | it functions as subjective/creative dramaturgy over Kanon's thinking/movement/research; exact diegetic performer and later-song identity remain OPEN |
 | `真っ白` means the group lacks value because it lacks a fixed image | **REVISE** | Kanon converts absence of fixed color into `まだ何色でもない`, an open possibility that can connect heterogeneous members |
 | `結` is only Yuigaoka institutional language | **STRENGTHEN / EXPAND** | S1E09 routes `繋がる/結ぶ` through the insert-song lane and into `Liella!`, extending connection architecture to group self-description |
 | one group name should imply one shared essence/color | **REJECT** | Liella! is explicitly explained through differently colored light becoming connected while remaining capable of unforeseen color |
-| Ren's co-bearing was limited to S1E08 crisis repair | **STRENGTHEN** | S1E09 shows routine registration, composition, lyric evaluation and entry labor shared from inside the group |
+| Ren's co-bearing was limited to S1E08 crisis repair | **STRENGTHEN / CORRECT_ACTOR** | composition acceptance, lyric evaluation, practice and reciprocal accountability persist; pictured registration is Keke, exact adjacent voices remain unresolved |
 
 #### Cross-ledger write decision
 
-No rewrite of the four established character/model ledgers is required. The canonical S1E09 V2.2 lifecycle already records Liella!'s diegetic naming, Kanon's representational centrality and workload boundary, Ren's composer/registrar/co-bearer role, Chisato's specialist authority, Sumire's arena-scale visibility activation, Keke's competition/publicity pressure, and the distributed competence map. V2.3 adds the **musical/performance-form mechanism**: composition dependencies conflict; group identity becomes a prerequisite for truthful lyrics; low-energy cognition turns into sustained subjective song before verbal definition is complete; and connected-difference identity is then materialized into the public name under which the group enters competition. The frozen Season-1 checkpoint remains untouched.
+The character and relationship account retains Kanon's formulation/workload context, Ren's composition/evaluation and accountability, Chisato's training/pleasure/care, Keke's publicity/phone/prompt work and fallibility, and Sumire's stage/image perspective. Registration is depicted with Keke rather than securely assigned to Ren; appraisal is distributed rather than an all-Chisato monologue. C234's protest is strongly associated with Kanon, with the older Sumire attribution retained as dissent. These distinctions also constrain the musical interpretation: camera focus, production credit and audience likes do not settle voiced ownership, creative labor or consent.
 
 #### Open musical/performance questions after S1E09
 
@@ -3231,9 +3233,326 @@ No rewrite of the four established character/model ledgers is required. The cano
 
 #### Episode backfill synthesis
 
-> **S1E09 moves musical dramaturgy upstream from performance into the production of a performable identity. Love Live! supplies the deadline and new-song requirement, but the five-person competence map cannot solve a lyric/melody dependency mismatch or Kanon's deeper inability to write a representative song before she knows what the five are. `真っ白` criticism then becomes a creative hinge rather than a verdict: low-energy reassessment leads into `分からないけど -> でも -> ぜーんぶ`, and the insert-song lane begins inside Kanon's unfinished identity sentence. Its exploratory motion, not-yet-sayable language, saturated color and `みんなで繋がったら` conclusion help generate a representational answer before ordinary speech completes it. `Liella!` then turns that answer into public/institutional reality: differently colored light becomes connected without being fixed to one color, the multicolored banner materializes the theory, and the five enter Love Live! under the new name. The episode therefore distinguishes **distributed competence, coordinated authorship, subjective musical synthesis and public collective identity** as four related but non-identical layers of performance-making.**
+> **S1E09 moves musical dramaturgy upstream into coordination, creative work and a usable public name.** Its practical mismatch and difficult group description coexist with pleasure, distraction, care and research. A reported nonstage insert organizes forming words and parallel work, while the returned lyric and `Liella!` explanation make connection without fixed sameness available. The banner and accepted application give that name a real institutional consequence. Composition dependencies, diagnostic musical presentation and dramatic naming results remain distinct; stronger musical causation, exact fictional song identity and the remaining uncertain auditory details are not certified.
 
 
+
+
+#### Accepted numerical components and unresolved precision
+
+Accepted measurement components bind the admitted MP3's first emitted decoded sample to n=0 at48kHz stereo (mp3float→f32, f64 arithmetic):68,308,304frames/1423.0896667s. Whole stereo-energy RMS−24.4165410dBFS and native decoded sample peak−0.2689289dBFS support the rounded−24.42/−0.27 pair. This is decoded sample peak, not oversampled True Peak. The independent code/artifact review and meaningful synthetic checks qualify this numerical component, not hearing or original-AAC/AV identity.
+
+The exact-zero ledger has15all-channel runs/471,550frames; seven long durations match earlier rounding.14,230complete100ms blocks plus4,304tailframes account for the full decode; tail is included in whole energy/zero totals and excluded from complete-block statistics without padding. No selected23window has exact all-channel-zero frames. Numerical zero, faint decay and perceived quiet are different properties.
+
+Before/after the declaredでも scopes, interval100ms Mid medians−66.7601 versus−39.7321 and below−45dB fractions12/14 versus1/14 retain a bounded energy contrast. Fixed post-exposure y=sqrt2Mid adds3.0102999566dB and reproduces several legacy rounded figures/thresholds without fitted gain; it does not recover the old executable, decoder, matrix, block origin or exact duration. O11.4a and the500ms shout comparison remain unreproduced.
+
+Relay quoted clear levels are maximum100ms Mid values rather than whole-token RMS; the weak quoted range is selected rather than full extrema and cannot establish a word, Keke owner or six tokens. In1295.60–1299.53, whole MidRMS−49.3306dBFS/100ms median−49.7637 differs from ending minimum−71.5728 at1299.4–1299.5; retain the useful tail decay without attaching−71.6 to the whole3.93s.
+
+In1300.2–1300.9, all33,600decoded frames have L==R and Sidepower0, while all-channel-zero count is0. Whole MidRMS−19.4779dBFS and maximum100ms Mid−14.4658 are distinct aggregators; dual-mono equality proves neither no centered ambience/reverb nor a speaker. Shout100ms nativeMid maximum−12.2123 differs from the old−9.20, which a fixed sqrt2Mid alternative reproduces;500ms values remain method/anchor-sensitive and unresolved. No gain/window search is authorized to backfit them.
+
+Declared Side windows−41.8174→−31.6383dBFS support mixed energy/width change, not an isolated music-fader amount or exact+9.8 replication. The fixed100ms Side audit contradicts literal all-block Side<−75 through247.4–370.5 (308/1231counterexamples);378–390 has120/120below that threshold while Mid is−27.990dBFS. Neither statistic identifies no BGM. A bounded audio account of373.4–398.4 describes brief opening music followed by comparatively dry wail/club-name questions and later room-tone/chatter change. A contrary video account reports a title jingle; that jingle is not established by the combined evidence. Perfect absence, digital zero, exact cue times and longer spans outside the excerpt are not proved.
+
+Four fixed raw-AAC/MP3 windows have pooled centered correlation0.998429–0.999800 at+24samples/0.5ms in operational decoded coordinates, with native L/R gain coefficients near0.95 and no applied gain/lag. This is local signal similarity, not unaligned sample equality, whole-track equality, original transform recovery, actual hearing, music classification or subtitle/video synchronization. Side diagnostics are view-specific: W02 is unavailable at the quiet gate, while W04 has weaker correlation and larger relative residual; quiet Side is not proved zero. The unavailable/weaker fits, edge exclusions and counterexamples remain in the detailed numerical record.
+
+These are accepted component scopes with explicit view/grid/aggregation/clock limits. Historical MP3 duration1423.128 and older formulas remain provenance; no automatic0.023021start-time subtraction is applied. Metrics supply neither actor/word/timbre/F0, arrangement, exact AV timing, private cognition nor event-wide closure. Reproducing a legacy value does not settle the remaining perceptual, attribution or causal questions.
+
+#### Full method annex — seven performance events and separate composition/preparation M2
+
+The seven performance events below are OP, imagined arena, circle presentation, streaming, insert, naming/public entry and ED; composition/preparation is a distinct eighth record. Each retains the fifteen dimensions of context, source, agency, form, language, sound, body, purpose, results and limits. Supported text/stills, attributed sound/body observations and interpretation are distinguished. Local name-question sound does not resolve longer score conflicts, and the bounded circle approach/contact and late pose sequence does not resolve unseen foot paths, force, full duration or synchronization.
+
+##### Performance event 1 — OP presentation: START!! True dreams
+
+**Envelope:** Context01:16–02:51.740; OP lyric captions01:17.020–02:45.270. **Source locators:** C444–C460 / E0447–E0463 / ASS486–502; F200 production credit; current overview OP cells.
+
+**Acceptance/dependency:** attributed audio supports the qualitative internal form alongside production/still observations. Named singers, exact counts, key/tempo, fine body/edit synchronization and any in-world listener remain unestablished.
+
+- **Entering question and context:** The pre-OP school-day/banner sequence establishes competition excitement; the OP presents five performers and everyday cooperation before the room's entry discussion.
+
+- **Segment status and source:** Presentation/paratextual performance, not evidence that the current group has actually performed on a competition stage or already uses its eventual name. No in-world playback source or listener is established.
+
+- **Creative authority / assignment / veto:** Production credit supplies the song/performer layer. It is not fictional character authorship or proof of who composed the task discussed after the OP.
+
+- **Performers, listeners and audiences:** Five members are depicted and the production Liella! credit is reported. Their images do not establish every audible solo/layer. The show's audience is distinct from any depicted stadium spectators.
+
+- **Exact lyric / language perspective:** the lyric persona recognizes growing desire and decides to convey it; direct君 address asks whether another shares that feeling, then僕ら makes encounter a shared start. The present rush and future invitation are aspirational, not proof that a named daily speaker or all fictional members have already achieved one identity. The17 exact OP-JP events remain separately bound; printed words do not assign a heard singer or in-world listener.
+
+- **Internal phases and boundary definitions:** accepted auditory form begins with an ensemble hook, differentiates through break/lead and a lighter verse, builds, and returns to fuller chorus/tag/cadence. This collective-to-differentiation-to-return arc accompanies the still-supported group/daily-life presentation; phrase anchors govern over compressed report clocks.
+
+- **Audible allocation and confidence:** lead-like, ensemble, doubling/backing and density contrasts have attributed qualitative support. Named singer mapping and exact unique-person/layer count remain open; production credit, depicted bodies and a changing vocal register are different evidence.
+
+- **Staging, body, costume, camera and edit:** Existing G visual report describes Kanon-centered V/line/front-three/back-two formations, costumes/stadium and winter-uniform daily inserts. Retained still endpoints support images, not continuous choreography, exact held time or proof each insert is newly introduced.
+
+- **Audible construction:** an audio report describes a brass-and-string-accented pop-band texture with guitar, piano/keys, bass and drums: fanfare/break figures give way to a lighter rhythm-section-led verse, then answering layers and a denser chorus/tag return. These are instrument-family and relative-layer descriptions; exact patches, key/BPM and named vocal layers remain unverified. Historical F-major/≈178BPM estimates are not thereby certified.
+
+- **Performance ideology / practical purpose:** Dreams and cooperative practice supply an aspirational frame. Credit naming is a production convention; it does not mean characters already privately agree on Liella!.
+
+- **Formal versus narrative / character / relation / institutional results:** No in-world contest result or name adoption occurs during the OP. The formal frame can resonate with later collective work without guaranteeing equality, victory or future performance.
+
+- **Recurrence within admitted horizon:** Shared-image/index labels are provenance, not proof of unchanged/new animation throughout. Any earlier-season novelty/venue comparison needs an admitted prior witness; no new earlier/future traversal is performed.
+
+- **Counters, alternatives and uncertainty:** Ordinary theme-song convention is a live alternative to an episode-specific causal message. Frame appearance, artist credit, audible voice and fictional author remain separate.
+
+- **Required verification and longitudinal routes:** qualitative form is supported by the attributed audio account. Exact allocation, continuous body/camera/edit relations and fictional source/listener status remain separate unresolved properties; production credit alone does not resolve them.
+
+- **Contribution beyond dialogue / causal limit:** a collective opening that differentiates and returns can frame coexistence and aspiration beyond exposition. Ordinary theme convention remains a live alternative; it does not generate the episode's name or prove equal labor, future victory or completed stage work.
+
+##### Performance event 2 — Sumire's imagined arena display
+
+**Envelope:** Context03:32–04:19; reported fantasy core≈03:48.5–04:07.35. **Source locators:** C039–C053; F274/F287/F302/F304.
+
+**Acceptance/dependency:** the differentiated calls, crowd/band expansion, softer tail and dry correction are supported as an attributed qualitative account. Hybrid genre, physical sound source, fine body/edit relations and exact numeric boundaries retain their stated limits.
+
+- **Entering question and context:** Keke projects the final venue after Sumire's amateur skepticism; the large stage activates Sumire's wish for attention.
+
+- **Segment status and source:** The projected room image transitions into an imagined GALAXY FEST display and returns to peers. Fantasy audience and stage success are not actual competition outcomes.
+
+- **Creative authority / assignment / veto:** Keke controls venue demonstration and calls the fantasy back to requirements. Sumire imagines herself central; no real production contract or achieved center assignment follows.
+
+- **Performers, listeners and audiences:** Sumire is the imagined performer; the crowd belongs to that imagined setting. Keke and peers occupy the returned room, not demonstrated listeners to a completed musical number.
+
+- **Exact lyric / language perspective:** Exact spoken-caption calls include アリーナ / ギャラクシー and attention of何万人. No complete sung song or invented lyric is supplied.
+
+- **Internal phases and boundary definitions:** projected expansive venue→crowd/driving band and PA-like calls→softer sustained dreamlike tail→abrupt comparatively dry correction. Current still/text context supports imagined status independently of the observer's FANTASY label; exact cut/crossfade clocks are not certified.
+
+- **Audible allocation and confidence:** attributed hearing supports projected spoken/shouted arena calls rather than a certified sung solo. Sumire/Keke associations use admitted body/text context; quasi-pitched shouts or a faint masked pad do not establish a performed song or exact crowd headcount.
+
+- **Staging, body, costume, camera and edit:** Native GALAXY FEST still confirms stage scale. Existing1fps report gives solo costume/pose and room return; it cannot establish every wink, trajectory, cut or synchronized switch beat.
+
+- **Audible construction:** crowd, driving band/rock-pop/electronic-compatible excitement, PA-like space, softer sustained tail and dry correction are accepted qualitative refinements. Rock/electronic labels can hybridize, and softer backing may coexist with residual guitar/crowd; old A/D-key, tempo and−35dB claims are not thereby verified.
+
+- **Performance ideology / practical purpose:** Ambition, spectacle, recognition and practical competition realism coexist. A comic failed fantasy does not demonstrate that individual aspiration is intrinsically incompatible with collective identity.
+
+- **Formal versus narrative / character / relation / institutional results:** Formal imagined centrality is displayed and interrupted; dramatic consequence is renewed awareness of venue/stakes and peer correction, not a real audience result.
+
+- **Recurrence within admitted horizon:** The venue may resemble OP imagery as a bounded visual comparison, not proof a current live occurred. Earlier recognition history remains within its already admitted boundary.
+
+- **Counters, alternatives and uncertainty:** ordinary childhood spotlight desire and sincere pleasure coexist with practical difficulty. An interrupted solo fantasy does not prove individual aspiration inherently incompatible with the group; auditory impact is not a verified switch operator, grab or touch mechanism.
+
+- **Required verification and longitudinal routes:** the full entry/return account combines supported qualitative sound with still context. Fine action/edit synchronization, physical source and fictional listener questions remain unresolved; numerical precision is meaningful only within its defined measurement scope.
+
+- **Contribution beyond dialogue / causal limit:** Subjective display gives scale and felt attraction to the venue beyond a verbal statement, while its interruption distinguishes dream from present work.
+
+##### Performance event 3 — circle presentation
+
+**Envelope:** Context07:03–07:54; C114–133 and peer pivot. **Source locators:** F431/F442/F446/F448; C120幸せ, C129まるなんだYO, C130–133.
+
+**Acceptance/dependency:** the attributed sound account supports continuing playful backing, rhythmic/chant-adjacent proposal and comic gap, with the earlier hiphop/scratch account retained as dissent. Ordered original-cadence frames also support a bounded approach/contact and late body sequence. Unseen foot paths, force/consent, exact turn count, technique/skill, full hold duration and sound/image alignment remain unresolved.
+
+- **Entering question and context:** Asked for a group name, Chisato proposesまるまるサークル and expands her own enjoyment of circles.
+
+- **Segment status and source:** A performed peer presentation in the classroom, not a completed idol song or proof its accompaniment is audible to fictional listeners.
+
+- **Creative authority / assignment / veto:** Chisato proposes and performs; peers pivot toward Ren rather than adopt the proposal. Her aesthetic contribution survives rejection and later appears in the stream/board.
+
+- **Performers, listeners and audiences:** Chisato is the displayed presenter; Ren is involved in the hand-circle interaction and the other three are peer observers. Exact acoustic listener/source status is not established by room location alone.
+
+- **Exact lyric / language perspective:** Captioned examples and 幸せ / まるなんだYO retain their Japanese spelling. YO is playful writing, not proof of English code-switch or a heard rap.
+
+- **Internal phases and boundary definitions:** proposal/examples and pleasure→intensified rhythmic list→comic cadence→conversational redirection/スルー→Ren hesitation. C129end462.57→C130start464.82 is a2.25s caption envelope; the alleged5.20s score gap includes speech. No total-silence or universal physical-turn claim follows.
+
+- **Audible allocation and confidence:** Chisato's propulsive spoken/chant-adjacent explanation has attributed support, with no certified sung tune required. LiteralYO is typography; fresh phoneticくる/ぐる variants do not repair the current witness. Short recipient turns and exact beat alignment remain qualified.
+
+- **Staging, body, costume, camera and edit:** in the close ordered frames, Chisato shifts from beside Ren to behind/right and brings curved fingers and thumbs to Ren's eye margins; native eye-region views support hand/skin contact and both arms belonging to Chisato. No shoulder grip, pressure, force, consent or intention follows, and the lower-body route is unseen. In the second excerpt she spreads/raises her arms through front/side/back orientations, raises a bent knee, extends the leg high and bends it behind, reaching the raised shoe/ankle above/back of her head. B54 shows one hand in contact and the other open; B56–71 supports a partly occluded two-hand hold. The other shoe's forefoot meets the floor with heel raised. Exact turn count, full foot path, technique/proficiency, entire hold duration and sound/lyric synchronization remain unestablished.
+
+- **Audible construction:** accepted fresh evidence describes continuing playful plucked/chamber-like backing becoming more propulsive, with comic cadence and quiet topic pivot. It challenges an established wholesale hiphop/scratch takeover; preserve old dissent without voting to certify either genre, triple meter, key or stem inventory.
+
+- **Performance ideology / practical purpose:** Individual taste, bodily display and comedy have positive purposes. Circle shape does not prove an egalitarian philosophy or universal group essence.
+
+- **Formal versus narrative / character / relation / institutional results:** The name is not adopted, but Chisato's pleasure and peer mismatch become particular. No completed musical/performance output or permanent loss of objectivity follows.
+
+- **Recurrence within admitted horizon:** Later stream circles and surviving boardまる provide within-episode recurrence without erasing the taste. No preview-based rap comparison is used.
+
+- **Counters, alternatives and uncertainty:** Presentation can be sincere enthusiasm and deliberate comic display; peers' pivot is not proof rejection of Chisato as a person. Caretaking and taste can coexist.
+
+- **Required verification and longitudinal routes:** the short original-cadence frame excerpts requested at446.25–449.25 and458.75–461.75, with inspected source-frame PTS446.279–449.240 and458.750–461.711 respectively at time base1/1000, support the bounded approach/contact and late body sequence described above. B56–71 corresponds to461.086–461.711 within the second excerpt: its ending samples are not the entire performance or the YO endpoint. C129ends later at462.57 and the peer pivot is a separate event. These excerpts do not establish the unseen lower route, exact pressure/grip load, purpose/consent, full turn count, technique/skill hierarchy, entire hold duration or audible beat/lyric coordination. Speech gap, musical decay, ambient quiet and contrary backing accounts remain separate sound questions.
+
+- **Contribution beyond dialogue / causal limit:** body/board endpoints, personal pleasure, rhythmic momentum and comic withdrawal make taste and nonalignment legible beyond a name suggestion. No genre takeover, egalitarian essence, failure of all collective identity or rejection of Chisato as a person is required.
+
+##### Performance event 4 — streaming and mediated display
+
+**Envelope:** Setup09:26–11:38; group stream11:39–12:25.350; consequence through13:01.680. **Source locators:** C168–247; nativeF572/F626/F635/F652/F655/F658; C234 / G CUE0250.
+
+**Acceptance/dependency:** bounded agency, body/voice association and middle/later backing are supported. First interface chronology, the C218 prompt, short warning/directive owners, early backing and fine motion/source/synchronization remain qualified.
+
+- **Entering question and context:** Remote video/fan-name advice leads to practical promotion; Ren's unfamiliarity, launch without preparation and group naming/practice needs supply the setup.
+
+- **Segment status and source:** an in-world app-mediated public display has trial and prepared phases. Ren's stop demand does not prove an actual off state; the first launch, stop and restart chronology remains unestablished.
+
+- **Creative authority / assignment / veto:** Kanon explains/starts the initial test, Ren demands preparation/shared exposure, and Keke contributes practical publicity/device work. Accepted attributed AV supports Keke placing Sumire's hat; subsequent Sumire cooperation is distinct from voluntary self-donning or prior consent.
+
+- **Performers, listeners and audiences:** Five members and online viewers are involved. Comments, camera operation, foreground performers and concealed contact are different roles. Audience labels are beliefs, not appointed leadership or participant consent.
+
+- **Exact lyric / language perspective:** retain the typed introductions, warning/circle/insect calls and C234 independently of voice ownership. C224映ってるよ/C225千砂都 stay exact despite stop-like hearing variants; C227いくデス, C229もっと隠すですぅ and C233一気にいいね爆上げですぅ are not repaired intoだぞ. No song is invented from repeated comic calls.
+
+- **Internal phases and boundary definitions:** Advice/first launch → formal introduction/comments/stop demand → prepared participation/camera fairness → five-person introduction → contact and layered concealment/displays → likes/protest → practice/workflow consequence.
+
+- **Audible allocation and confidence:** C234 is strongly supported as Kanon's at the attributed AV level, retaining F009's older Sumire dissent and withdrawing the Sumire trait quotation. Ren C236, Keke C238 and Chisato C239–240 stay separate. C218 Chisato/Ren, C224/C225 words/owners and C227's owner remain qualified; polite grammar, operator/finger or CV recognition do not settle them.
+
+- **Staging, body, costume, camera and edit:** cheek-hold, circle-card foreground and Keke's hat placement have bounded attributed support alongside admitted stills. Fine pulls, placement trajectory, force, consent, injury and exact camera/contact synchronization remain unestablished by sparse samples.
+
+- **Audible construction:** accepted source-specific reports support recurring reed/plucked/pitched-percussion-like instrumental backing through the middle/later circle/hat and likes/protest passage, defeating an established blanket47s no-BGM claim. Early pinching/warning bed versus dry presentation, exact cue/patch/entrance/cutoff and device/source mix remain open.
+
+- **Performance ideology / practical purpose:** Practical recognizability, playful taste, performance skill, embarrassment, fairness and discomfort coexist. Likes may reward a display that a participant dislikes; they do not settle fulfillment or consent.
+
+- **Formal versus narrative / character / relation / institutional results:** Attention and comments occur, including before enlarged comic bits, while naming/practice remain unresolved. This is meaningful publicity experience, not a completed musical number or proof healthy equal collaboration.
+
+- **Recurrence within admitted horizon:** Earlier publicity comparisons remain reported within admitted scope. The two opposite押しつけ directions recur later in confinement, linking exposure and creative-work fairness without equating the situations.
+
+- **Counters, alternatives and uncertainty:** Sumire's performed cooperation may involve skill, pride, adaptation or other motives; hat placement does not establish prior consent or altruism. Kanon's likes/exposure protest does not inherit an insect-persona motive. Audience reactions and smiles do not prove fulfillment or equal collaboration.
+
+- **Required verification and longitudinal routes:** retain first launch/stop/restart, short owner/word alternatives, early score and fine body/source/sync obligations. The accepted actor and middle/later cue components are not blanket route completion; no literal witness is silently repaired.
+
+- **Contribution beyond dialogue / causal limit:** Mediation and layered concealment let viewers see how public image can emerge from uncoordinated interaction beyond the intention to advertise; the sequence does not create an agreed name.
+
+##### Performance event 5 — Dreaming Energy insert and work montage
+
+**Envelope:** Full context18:19.620–20:30.420; reported audio≈18:38.8–20:15.4; IN9 captions18:43.310–20:15.070. **Source locators:** Existing LLS-MD-S1E09-02; C357–381; C424–443; C442/E0445/ASS484; F1306.
+
+**Acceptance/dependency:** attributed internal form supports bounded representational M3, while short-owner and literal-text alternatives remain. Measurements support scoped mixed-energy contrasts, not isolated music or unique inspiration. Named allocation, fictional source/listeners and fine body/synchronization remain unresolved.
+
+- **Entering question and context:** An unclear image, forming idea and deliberate work interval precede the insert; Chisato/Kanon reciprocal apology and the others' practice departure occur before home research and returned lyric.
+
+- **Segment status and source:** Nonstage montage presentation is supported. No demonstrated playback source/in-world listener or completed stage performance. Nondiegetic work commentary, focalized presentation and proleptic ensemble remain alternatives; future fictional track identity is not uniquely proved.
+
+- **Creative authority / assignment / veto:** Kanon is assigned lyrics; Ren accepts composition. Production credit separately names writers/composer/arranger and Liella! performers. The returned page demonstrates a lyric result, not its identity with the insert, completed melody or zero offscreen notes.
+
+- **Performers, listeners and audiences:** Five production-credited singers; Kanon focal imagery and separate training/home scenes. Camera focus, credited performer, audible line singer, fictional author and listener are separately recorded.
+
+- **Exact lyric / language perspective:** the walking-alone persona receives reassurance and then asks who the answering voice is; incomplete articulation and conditional connection leave room for imagined reply and future possibility. Short anchors such as `誰だろう` and `みんなで繋がったら` do not settle audible singer, fictional source or already-achieved equality. The20 IN9-JP events remain separately bound; fresh Dreaming/Energy phonetics do not repair typed text.
+
+- **Internal phases and boundary definitions:** dialogue continues over a masked opening hook/verse; later foreground release leads through bouncy verse, suspended build, group-like entry, expanding chorus/backing and cadence/lyric return. Apology and separate practice precede home research, food, writing and evaluation. Phrase anchors govern; reported19:07/19:08.55 and19:31/19:36.33 define different candidate boundaries, not interchangeable exact clocks.
+
+- **Audible allocation and confidence:** preserve useful old candidates—Kanon walking-alone, Keke desires, Ren?/Sumire?/possible Chisato question/reply, Chisato答えてる—and newer uncertain solo/small-group interpretations rather than flattening them into a secure named relay. Accepted evidence supports changing lead/group-like layers, not all-five-per-line. C374 Keke-associated departure is separate from C375 running-plan ownership, where older Chisato and newer merged-speaker accounts differ.
+
+- **Staging, body, costume, camera and edit:** Stills support streets, books, glasses/bun/writing, café Chisato, adult food presentation, open cord loop and return. Continuous paths, handoff identity, conscious inspiration and exact beat/cut alignment are not supplied by isolated frames.
+
+- **Audible construction:** the report describes a guitar/band pickup under dry dialogue, a leaner bass/drum/piano/guitar bounce, more sustained piano/strings-or-pad support in the build, then a punctuated entry aroundいい天気 and fuller band/backing expansion. The high sheen behind speech remains human-vocal-versus-synth/guitar-ambiguous; this is not stem isolation, exact clock alignment or a measured music fader. Declared MP3 Side windows differ−41.8174→−31.6383dBFS, but arrangement, width and speech can contribute; exact patches, key/tempo and onset remain unverified.
+
+- **Performance ideology / practical purpose:** desire, incomplete articulation and expanding collective sound can demonstrate/legitimize an imaginable collective. Montage accompaniment, pleasure, separate work, care and openness remain concurrent; the form need not prove one social essence or equal work.
+
+- **Formal versus narrative / character / relation / institutional results:** Formal song presentation accompanies reorientation; character/relation repair and practical effort precede returned lyric evaluation; naming/application happens later. No actual contest performance or verified complete composition is the result of this event.
+
+- **Recurrence within admitted horizon:** Within-episode links to source French結ぶ and retained individual board traces are supported. Any later competition-song identity or prior melody recurrence remains OPEN, not supplied by future knowledge.
+
+- **Counters, alternatives and uncertainty:** Music may represent, organize or dramatize the solution rather than generate it. Kanon already announces a forming understanding. Care, respite, workflow and research remain alternatives; source may never reveal private cognition.
+
+- **Required verification and longitudinal routes:** preserve all full M2/M3 fields. Qualitative internal form now has accepted attributed support; named allocation, fictional source/listener status, required continuous body/edit relationships and exact synchronization remain property-specific. Stronger unique material inspiration stays unproved; no numerical route closes these channels.
+
+- **Contribution beyond dialogue / causal limit:** differentiated song form and parallel montage let imagined reply, desire, pleasure and expanding collective possibility coexist with practical work, beyond spoken definition alone. This supports bounded representational M3 while leaving music-as-unique-generator and finished fictional composition unestablished.
+
+##### Performance event 6 — naming, window assent, banner and accepted entry
+
+**Envelope:** 20:18.660–22:14.980; includes1334s accepted-state screen. **Source locators:** Existing LLS-MD-S1E09-03; C378–408; F1111/F1215/F1221/F1224.
+
+**Acceptance/dependency:** explanation, progressive gathering, broad uptake, distinct public roles and accepted application are supported. Weak-token segmentation, C408 final lead, acoustic headcount, score/ED boundary and fine body/tap synchronization remain open.
+
+- **Entering question and context:** Returned lyric is evaluated; Kanon proposes a name that can be used in the required entry field. The image problem becomes a practical application result.
+
+- **Segment status and source:** Spoken/in-world naming, public banner and administrative entry, with reported nondiegetic underscore/ED bridge. Fictional characters are not automatically listeners to that underscore.
+
+- **Creative authority / assignment / veto:** Kanon proposes and explains; others accept within the shown exchange. Keke is the depicted phone operator. Exact final lead voice is not derived from device operation or matchedF0.
+
+- **Performers, listeners and audiences:** five depicted members, peer uptake, public promotional audience and entry-system receiver remain distinct. Broad relay/shout participation is supported; soft-token owner, exact isolated vocal count and whether fictional participants hear underscore remain unestablished.
+
+- **Exact lyric / language perspective:** Exact name explanation links French-derived結ぶ to mother's school name,いろんな色の光 andまだ何色でもない. Reportedリエラ repetitions inside the subtitle gap and later shout are additions; no primaryASS alteration is made.
+
+- **Internal phases and boundary definitions:** evaluated lyric→board explanation→progressive window gathering→individual uptake/relay and decaying score/ambient hold→banner/public banter→C407 announcement→C408 lead and collective shout→loading/accepted state. Caption gaps, speech gaps, musical decay and unscored intervals are different boundaries; exact low-token segmentation, sound/tap simultaneity and ED onset remain open.
+
+- **Audible allocation and confidence:** source reports support broad individual name uptake and collective answer. First/last reaction-associated turns are stronger than the soft Keke-associated contribution; five versus six token parsing remains open. Keke's C407 entry announcement is distinct from C408 (ASS450) final lead, with Kanon/Keke/ensemble alternatives. Ren's winning aspiration, Chisato's publicity defense and Sumire's size objection have bounded attributed support.
+
+- **Staging, body, costume, camera and edit:** centralLiella with guarded peripheral writings and progressive front/back window gathering, banner/device and loading/accepted states are supported. Sparse closed-mouth samples do not certify voiceover; exact approach/hand/knife paths, bank reuse and syllable/beat/tap synchronization remain unresolved.
+
+- **Audible construction:** attributed piano/string development, decay around the relay and upbeat public accompaniment enrich the form. Exact fanfare/ED cue identity/onset/crossfade and confirmation-bell versus score-percussion remain open. In the declared1295.60–1299.53 MP3 window, whole MidRMS is−49.3306dBFS;−71.6 describes an ending100ms minimum, not the whole3.93s. LowSide or L==R does not prove no music/reverb.
+
+- **Performance ideology / practical purpose:** Connection preserves distinct tastes and unfinished potential. Publicity ambition and winning aspiration remain, rather than being morally erased by a new name.
+
+- **Formal versus narrative / character / relation / institutional results:** Real dramatic/institutional result: application accepted underLiella!, not qualification/victory or complete competitive live. Musical form may frame assent; a stronger music-causes-institutional-change claim is not required.
+
+- **Recurrence within admitted horizon:** openingLoveLive/closingLiella banner and required blank/accepted form are within-episode recurrences. An earlier reported pause can be a comparison, but it does not prove absence of every earlier private name or a unique cause of this episode's naming problem.
+
+- **Counters, alternatives and uncertainty:** Shared name is not equal labor, fixed color, permanent leadership or interchangeability. Administrative branding/readiness and relational meaning can coexist; imperfect exact relay knowledge does not erase the broad voiced-assent report.
+
+- **Required verification and longitudinal routes:** the event is followed through accepted entry. Broad uptake/public roles do not settle the weak word/owner, final lead, exact audible headcount, fictional source/listeners, fine body motion or musical/tap synchronization. Numerical similarity and levels do not supply those missing properties.
+
+- **Contribution beyond dialogue / causal limit:** Board coexistence, gathering, repeated name, public sign and accepted interface make naming materially consequential beyond its explanation; score-specific causality remains separate.
+
+##### Performance event 7 — ED presentation: 未来は風のように
+
+**Envelope:** main auditory input21:56.300–23:34.560 and overlapping terminal tail23:24.000–23:37.390; ED caption lane22:14.980–23:34.560. Initial main input stopped at the last caption before full musical decay; the distinct tail supplies the ending observation. Preview remains separate paratext. **Source locators:** C410–423; nativeF1292; separateF1306 insert credit.
+
+**Acceptance/dependency:** attributed accounts support the main form and the distinct terminal release/decay/quiet. Four production credits omit Kanon but do not identify every audible track; lead/solo allocation, last-sound/zero clocks, bridge and fine body/source/synchronization retain their limits.
+
+- **Entering question and context:** Public naming/application and the reported group shout lead into ending presentation; complete song and exit remain within scope, preview isolated.
+
+- **Segment status and source:** Production ending/presentation, not an in-world completed group performance or later seasonal plot event. An alleged pre-roll is a sound bridge, not proof characters hear the song.
+
+- **Creative authority / assignment / veto:** NativeF1292 credits Keke, Chisato, Sumire and Ren, omittingKanon. Separate all-five DreamingEnergy credit does not change this ED production credit; fictional authorship is not supplied.
+
+- **Performers, listeners and audiences:** Four credited performers, five depicted members, and external viewers are different layers. No unseen in-world listener or exact audible count follows from credit alone.
+
+- **Exact lyric / language perspective:** the future, figured as wind, calls僕ら despite nobody knowing what awaits. Resolve to move without regret becomes an invitation forみんな to be free and fly together: shared aspiration under uncertainty, not a promised win or a named character's autobiography. The14 exact ED-JP events remain separately bound; wording and production credit do not assign every audible singer.
+
+- **Internal phases and boundary definitions:** accepted main form includes lead/call context, lean verse, build, fuller chorus/tag; separate tail supplies terminal ensemble held phrase, vocal release, sustained instrumental/reverb decay and brief audible quiet. The earlier clip's last-caption cutoff remains a historical limitation, not retroactively complete. Exact ED onset/bridge and section clocks remain unverified.
+
+- **Audible allocation and confidence:** preserve older Keke→Chisato→Sumire→Ren solo candidates and newer uncertain neutral voice/solo-duo/split interpretations as alternatives. Four production credits are direct text evidence, not a complete audible stem count; the tail reports blended ensemble/backing without distinct solo and cannot assign every track or resolve earlier verse owners.
+
+- **Staging, body, costume, camera and edit:** Current stills support varied daily images, costumes, seasonal presentation and group gathering. Joining-order/novelty comparison requires admitted prior witness; no future narrative date follows from snow.
+
+- **Audible construction:** reported backing moves from lean guitar/keys over bass/drums toward sustained chord/pad support aroundあきらめない, renewed drum/band momentum and a fuller ensemble chorus/tag. The separate tail reports terminal held voice, release and instrumental/reverb decay; no exact patch, harmony/key, track count or sample-zero boundary follows. Terminal audible quiet remains distinct from the MP3 zero-ledger facts.
+
+- **Performance ideology / practical purpose:** the four-person production credit and group imagery may resonate with support/shared effort, while ordinary recording rotation and ending convention remain credible alternatives. No bespoke intention, equal labor or gratitude is proved by a credit or ensemble texture.
+
+- **Formal versus narrative / character / relation / institutional results:** Formal close can extend the new-name atmosphere; no additional in-world competitive result, resolved workflow or future seasonal event is created.
+
+- **Recurrence within admitted horizon:** Five-point sign and seasonal gathering are current presentation facts; earlier unchanged/new bank claims remain qualified and horizon-bound.
+
+- **Counters, alternatives and uncertainty:** Credit is not a full audible stem inventory. Functional resonance is interpretation compatible with routine ending convention. Preview voice/design cannot feed current character rules.
+
+- **Required verification and longitudinal routes:** full diagnostic method remains required. Main form and actual extended ending now have accepted attributed support; exact lead/track allocation, bridge, required body/camera/edit/source/listener and fine timing remain tracked. Credit need not be repeated, and no new result is backfilled into old freezes.
+
+- **Contribution beyond dialogue / causal limit:** Voice/image separation and a larger presentation arc can offer a perspective of mutual accompaniment beyond the last dialogue, without certifying gratitude, equality or future plot.
+
+##### Separate composition/preparation M2 annex — LLS-MD-S1E09-01
+
+**Envelope:** entering appraisal/threshold/new-song context05:10.340–06:09.980, including assignment05:54.880–06:09.980; mismatch12:44.500–13:01.680; training/block13:13.070–15:16.820; comfort/monitoring/escape context through16:39.150 and classroom follow-up through17:52.760. **Source locators:** C072–093,C241–318,C319–349; Keke promptC268/C270response. This context does not become a completed musical performance.
+
+**Acceptance/dependency:** distributed agency and bounded ordinary/action accounts are supported with explicit owner/body limits. Consequence roles remain separate. The comparatively dry local name-question account does not settle longer score conflicts; fine motion, fictional source/listeners and sound/image alignment remain unresolved.
+
+- **Entering question and context:** under competition pressure the members treat a new song as necessary. Their available skills, planning and deadline expose both opposite working assumptions and difficulty describing the represented group/school; this is their stated project requirement rather than independently verified contest regulation.
+
+- **Segment status and source:** In-world preparation/composition discussion, distinct from the seven displayed/performed events. It is not a completed song, rehearsal, music playback or evidence of no notes ever written.
+
+- **Creative authority / assignment / veto:** Kanon lyrics/Ren composition are accepted through distinct proposal, query, advocacy, qualified willingness and request roles, not instantaneous equal authorship. Chisato's instruction/participation, Keke's quality threshold/publicity/prompt and Sumire's image/progress follow-up remain differentiated. Keke states the isolation condition; physical door closer is unshown.
+
+- **Performers, listeners and audiences:** The five are collaborators and interlocutors; no completed musical performer/listener/audience relation is yet demonstrated. A classroom directive and a production credit are separate.
+
+- **Exact lyric / language perspective:** the two statements about waiting for lyrics or melody preserve opposite lyric-first/melody-first assumptions. C246–247 supply the waiting statements; the sequence labels are analytical descriptions rather than spoken terms. C268's plain write-what-you-feel prompt is Keke-associated, supported by the direct可可ちゃん response; no finished lyric/melody or secure Ren mentorship is invented.
+
+- **Internal phases and boundary definitions:** competition warning→distributed appraisal/quality threshold→song assignment→opposite dependency assumptions→basics and differentiated strain/contact heap→failed descriptions/representative block→Keke tactic and Kanon-associatedなったら echo→door/complaint→object play/bed comfort→progress check/supervision→distraction and curtain/terrace sequence→offscreen mishap/dog→classroom assurance challenge/pretext admission/hedged peer feedback. No exact between-sample mechanics or unique inspiration cause is supplied.
+
+- **Audible allocation and confidence:** Chisato opens praise and Kanon praises her; C075 Chisato/Kanon, C076 preference and C083 overlap stay qualified. Roof C262じぃ pictured four-around-one is separate from heard owner/count. RenC310 is stronger than offscreenC309; Chisato at mattress edge and Keke onbed are distinct. SumireC330/C333 has bounded attributed support with older split dissent; C340 and C347–349 short/offscreen owners remain open.
+
+- **Staging, body, costume, camera and edit:** Kanon's strain precedes Keke's contact/heap; Sumire upright, Ren bent/recovering, Keke energetic complaint and Chisato instruction/participation are local responses. Pen/eraser/tower, soft bed, mattress-edge/onbed distinction, changing positions, curtain/alcove exit and dog greeting/distress enrich ordinary life. Tower assembly, reentry, shoe changes, fall/contact and fine paths remain partly unseen; no pure endurance rank, zero sway, diagnosis, force or actual sleep.
+
+- **Audible construction:** score accounts remain local and conflicting. Preparation reports distinguish a dry desk passage, warmer bed, monitoring and chase layers, while an older account describes a blanket71s absence. Classroom stop/reentry reports challenge the older65.5s continuous cue rather than confirm it. The373.4–398.4 audio account favors comparatively dry wail/club/name questions and a later ambient change, with the contrary title-jingle report retained but unestablished; no perfect absence, exact timing or longer-window result follows. Signal spread alone cannot classify music.
+
+- **Performance ideology / practical purpose:** the scene contrasts available capabilities with unnegotiated working assumptions and a concurrent representational difficulty. Promotion, taste, creativity, rest and deadline pressure coexist; no universal necessity of differentiated expertise, single-member omniscience or interchangeable creators follows.
+
+- **Formal versus narrative / character / relation / institutional results:** Diagnostic result: dependency assumptions fail and Kanon's task remains difficult; later lyric/name results occur elsewhere. Composition acceptance is a capacity claim, not completed musical output or total offscreen absence.
+
+- **Recurrence within admitted horizon:** earlier word/music-order comparisons remain bounded reported history; this scene exposes these two assumed opposite orders, not a universal composition law.
+
+- **Counters, alternatives and uncertainty:** meaning sensitivity remains credible alongside dependency confusion, time, distraction, comfort, pressure and care. An isolated-work condition is not literal locked/no-exit imprisonment; play is not proof sole laziness. Classroom sympathy/attempted naming help counter universal indifference without school-wide unanimity or certified completed private insight.
+
+- **Required verification and longitudinal routes:** keep composition/preparation distinct from the seven performance events. Supported local actors/body states do not settle short owner/voice-count questions, fine motion/contact, fictional source/listeners or exact score/synchronization. Longer score conflicts and the circle display's remaining unseen paths, force, full duration and synchronization remain unresolved even though the local name-question account is better bounded.
+
+- **Contribution beyond dialogue / causal limit:** Preparation itself makes the difference between a resource map and a functioning creative process visible. This diagnoses the later task without claiming to generate a song or name on its own.
+
+##### Exact aggregate lyric witness — production songs, not automatic fictional speaker assignments
+
+The51 exact typed lyric events are preserved in a separate source witness, including original escapes, clocks, Styles and blank Names (projectionSHA256 cd7755d114041d46d12cc25d9b8c01559add22e051c08505d855bdcaddb4801b). Only short necessary excerpts appear here; the full song/transcript corpus is not reproduced.
+
+Lane locators: ED14events C410–423/E0413–0426/ASS452–465; insert20 C424–443/E0427–0446/ASS466–485; OP17 C444–460/E0447–0463/ASS486–502. Exact printed words do not by themselves establish singers, heard form, fictional source/listeners or synchronization.
 ### S1E10 - `チェケラッ!!`
 
 **Observation status:** `retrospective_backfill`  

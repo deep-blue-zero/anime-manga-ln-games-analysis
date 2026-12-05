@@ -813,14 +813,14 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### Group → Kanon @ S1E09
 
 - **State:** trusted singer/lyricist increasingly treated as the person expected to articulate collective meaning.
-- **Behavior toward her:** naming and song-representation problems repeatedly migrate toward Kanon; members even intensify pressure when she cannot produce an answer immediately.
+- **Behavior toward her:** naming and song-representation problems repeatedly migrate toward Kanon; members even intensify pressure when she cannot produce an answer immediately. The classroom follow-up includes a Sumire-associated two-part challenge to her previous assurance, with older split-owner dissent, and her admission that the assurance was a pretext. Accountability and pressure coexist; neither successful renegotiation nor habitual dishonesty follows.
 - **Counterpressure:** Kanon explicitly names the imbalance. The group therefore generates a new risk: reliance on integrative competence can become over-delegation.
 - **Confidence:** high.
 
 ### Ren → Kanon @ S1E09
 
 - **State:** incorporated collaborator; first-name-plus-honorific address stabilizing.
-- **Behavior:** offers a songwriting prompt (`この5人を見て感じたことを…`), but also challenges Kanon directly when she tries to avoid livestream exposure (`ずるいですよ`).
+- **Behavior:** challenges Kanon when she tries to avoid shared livestream exposure (`ずるいですよ`). The simple `この5人を見て感じたことを…` writing prompt is context-supported Keke, not secure Ren mentorship; remove it from this directional rule. The later C236 cause challenge is now strongly supported as Ren's; keep it separate from Keke's C238 complaint about lost practice time.
 - **Relational function:** Ren can now treat Kanon as a peer who may need accountability rather than only as former opponent or benevolent rescuer.
 - **Workflow friction:** lyric/composition sequencing expectations are mismatched; intimacy/shared purpose does not automatically produce efficient coordination.
 - **Confidence:** high.
@@ -828,7 +828,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### Kanon → Ren @ S1E09
 
 - **State:** trusted new member and composition collaborator.
-- **Behavior:** assumes reciprocal creative workflow but discovers process mismatch; accepts Ren's contribution rather than treating her as symbolic recruit only.
+- **Behavior:** assumes a reciprocal creative workflow but discovers a dependency-order mismatch; accepts Ren's composition/evaluation contribution and explicitly adapts her mother's school-naming purpose to the group's name. She also begins the first test without adequate notice, so the direction is not frictionless support.
 - **Relational implication:** S1E08's person-specific invitation becomes ordinary task interdependence.
 - **Confidence:** high.
 
@@ -842,31 +842,48 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 ### Chisato → group @ S1E09
 
 - **State:** internal dance specialist + evidence-based evaluator of collective capability.
-- **Behavior:** maps concrete strengths across all five and continues training logic without claiming total authority over song, registration, branding, or identity.
+- **Behavior:** contributes to distributed appraisal and supplies basic-training instruction without claiming total authority over song, registration, branding or identity. C075/C076/C083 retain their explicit owner/overlap qualifications; do not make the full inventory a personal Chisato evaluative rule. Her accepted C239–240 decision to set naming aside and resume proper practice supplies a second specific case of local task reprioritization. Chisato opens praise while Kanon praises her dance; Keke's practical threshold is a separate contribution.
 - **Relational implication:** specialist authority coexists with domain-distributed competence.
 - **Confidence:** high.
 
 ### Sumire → group @ S1E09
 
 - **State:** stage/show-business specialist inside the emerging collective.
-- **Behavior:** flags weak public image as professionally dangerous and keeps large-stage ambition alive, but accepts `Liella!` rather than forcing `ギャラクシー` as collective identity.
+- **Behavior:** flags weak public image as professionally dangerous and keeps large-stage ambition alive, but accepts `Liella!` rather than forcing `ギャラクシー` as collective identity. Her local C330/C333 assurance challenge, resistant retort and upright training response add ordinary practical agency; they do not make her every challenge's owner or prove an unlimited endurance model.
 - **Relational implication:** personal spotlight aspiration can pressure group branding without requiring domination of the group's name/current center.
 - **Confidence:** high.
 
 ### Ren → group / Yuigaoka @ S1E09
 
 - **State:** co-bearer rather than sole guardian.
-- **Behavior:** handles registration, accepts composition, practices, contributes standards, and frames victory as shared obligation.
+- **Behavior:** accepts composition, participates in naming/practice, evaluates lyrics and challenges fairness. Keke is the depicted phone operator. The winning aspiration C406 now has bounded attributed Ren support, alongside other evidence of shared standards. Accepted C236 strengthens Ren's local cause/fairness challenge; C238 remains Keke's own practice complaint rather than Ren's. C310 supervision is better supported than the short offscreen C309; adjacency does not close its owner.
 - **Institutional implication:** concern for Yuigaoka now travels through group participation rather than a return to unilateral restriction.
 - **Confidence:** high locally; future stress durability remains open.
+- **Counterguard:** exact title `君たちの名は？` and present required-name blank establish this episode's question independently of inherited earlier-pause causality. C353's final `か` and accepted ambiguity remain; no certified neither-stars-nor-ordinary-underdogs claim or exhaustive absence of earlier private names.
 
 ### Five-person formation → `Liella!` @ S1E09
 
 - **Transition:** unnamed functional formation → explicitly named collective.
-- **Basis of relation:** not sameness or one pre-existing goal, but connection among differentiated people/colors and openness to becoming something not yet predictable.
-- **Authority structure:** current evidence supports distributed domain authority: Chisato/dance, Ren/composition-registration-quality, Sumire/stage-branding, Keke/ecosystem-mobilization, Kanon/singing-lyrics-integrative meaning.
+- **Basis of relation:** the name does not require identical prior traits, skills or motives. It connects differentiated members within the school-idol/Love Live project they now pursue, while leaving future forms open.
+- **Authority structure:** current contributions are differentiated and overlapping: Chisato/basic training, Ren/composition and evaluation, Sumire/stage-image perspective, Keke/ecosystem publicity and depicted phone work, Kanon/singing-lyrics/current formulation. This supports local distributed contributions with unequal burdens; no exhaustive permanent role map or equal labor is demonstrated.
 - **Hierarchy caveat:** Kanon's representational centrality is real, but center/leadership are not collapsed into one permanent command role.
 - **Confidence:** high.
+
+### Keke → Kanon / Kanon → Keke @ S1E09
+
+Keke trusts Kanon's group understanding yet rejects the safe name with `つまらん`, provides the context-supported plain writing prompt and presses for output. Kanon tests the advice with `可可ちゃん`, complains and admits a pretext for leaving. Their differing practical and creative work coexist; neither absolute worship nor one-way control explains the sequence. After streaming, Keke herself voices C238's complaint that videos and naming have left no practice; this preserves both the promoter's initiative and her recognition of its cost. Kanon's C234 protest is strongly supported at the attributed AV level, with F009's Sumire dissent retained, and is local discomfort with this exposure/likes rather than Sumire's insect grievance.
+
+### Chisato → Ren / Chisato ↔ Kanon @ S1E09
+
+Chisato's reassurance responds to Ren's self-blame with qualified `と思う / だろうし`, not omniscience about all pupils. She monitors Kanon as well as later apologizing `頼ってばかりでごめん`; Kanon reciprocates before research and lyric return. Circle pleasure and the shared `ういっす` gesture/food lettering preserve familiarity. Visible café Chisato and later adult food presentation support a care-associated sequence; maker, decorator, sender and exact handoff remain open. No all-four apology or achieved equal workload is asserted.
+
+### Keke ↔ Sumire / audience → participants @ S1E09
+
+Specific prediction of Sumire's stage response, venue demonstration, interrupted branding and costume/label context coexist with Sumire's empty-box mockery, `さらっと言うな` and fatigue teasing. Accepted source-specific AV supports Keke placing the insect hat on Sumire; Sumire's ensuing performed cooperation is distinct from voluntary self-donning or prior consent. Exact C224/C225 short-word ownership remains OPEN and C227's directive owner qualified, so this does not establish a fully certain Keke/Chisato command chain. C234 is strongly supported as Kanon's exposure/likes protest at the attributed AV level, with historical F009's Sumire dissent preserved; withdraw it as a Sumire trait. Rising likes and comments are audience responses, not proof of anyone's consent, happiness or school enrollment.
+
+### Classroom friends → five-person group @ S1E09
+
+Three classroom friends reassure Kanon, say others discussed names and describe the group as newly begun and difficult to picture. Their softened criticism supplies ordinary social mediation rather than a school-wide verdict. Names-to-faces and every short turn remain qualified. This is a larger support ecology than a perfectly closed five-person family. The report of discussion and attempted naming help is a concrete counterexample to universal indifference. C340's seated/standing ownership and offscreen C347–349 turns remain open; hedged feedback is not a unanimous school verdict or a uniquely observed private breakthrough.
 
 ## Next step
 

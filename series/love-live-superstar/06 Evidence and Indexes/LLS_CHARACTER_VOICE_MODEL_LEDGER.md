@@ -907,14 +907,15 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 #### Mediated-visibility embarrassment
 
 - During livestream preparation Kanon attempts to remain on the filming side and later says `恥ずかしいからやめよっか`.
-- Public assembly competence therefore does not generalize to effortless comfort with casual livestream exposure.
+- Public assembly competence therefore does not generalize to effortless comfort with casual livestream exposure. The exact C234 `って　こんなのでいいねもらってもうれしくなーい` is now strongly supported as Kanon's at the attributed AV-report level, retaining F009's historical Sumire dissent. Preserve it as this exposure/likes protest rather than an insect-specific or universal publicity-aversion rule.
 
 #### Exploratory synthesis mode
 
-- After being told the group is still `真っ白`, Kanon initially answers only `そうかな` rather than mounting a rebuttal.
-- Later: `分からないけど` → low-energy pause → `でも` → `何かこの5人が何なのか分かった気がした`.
+- After the classroom friends' `真っ白` / unclear-image account, Kanon later answers `そうかな` and openly says she may have an idea; this is not her only subsequent speech or an observed internal silence.
+- Later: `分からないけど` → caption gap → `でも` → `ぜーんぶ` → `何かこの5人が何なのか分かった気がした`. Keep the exact words and caption chronology separate from heard pause, energy and cognitive interpretation.
 - Her final explanation of `Liella!` becomes fluent and metaphorically structured around `結ぶ`, `いろんな色の光`, `何色でもない`, and forms they themselves cannot yet imagine.
 - **Model rule:** uncertainty markers can precede—not negate—highly generative conceptual speech once an internal synthesis is forming.
+- Her playful `ごろりん / すやぁ`, mock-formal classroom retelling and complaints remain ordinary register evidence. Chisato/Kanon's reciprocal apology precedes research and lyric return; do not voice it as all four apologizing only after successful work.
 
 ### Hazuki Ren
 
@@ -925,6 +926,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - Her trial livestream begins with full institutional self-positioning: `わたくし結ヶ丘女子高等学校の生徒会長をしております / 葉月恋と申します`.
 - When she learns the stream has begun without sufficient notice: `こんなの断りもなく始めないでください / すぐ切ってください`.
 - Formality remains her default tool even inside comic unfamiliarity.
+- `最初からこうして準備させてくれればいいのです` qualifies the notice/preparation condition. Formal grammar can coexist with unfamiliarity, active participation and rebuke; it does not independently certify heard panic or permanent distance. A stop demand does not establish that the stream stopped; the exact first launch, off state and restart remain unestablished.
 
 #### Kanon address / peer accountability
 
@@ -933,7 +935,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 
 #### Competition-from-within mode
 
-- `勝たないといけませんね` shows that Ren's excellence/competitive vocabulary survives incorporation and is now expressed as shared group obligation rather than exclusionary gatekeeping.
+- `勝たないといけませんね` (C406) now has bounded attributed Ren body/voice support. Composition acceptance, lyric evaluation and reciprocal fairness independently support her standards from inside the group. Ren C236 and Keke C238 remain separate, as do Keke's writing prompt/phone operation; no formal-grammar or real-actor shortcut assigns the adjacent turns.
 
 ### Tang Keke
 
@@ -942,6 +944,7 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - Competition explanation and promotional planning produce Keke's familiar high-energy, declarative mode.
 - Stylized subtitle spellings/comic pronunciation should remain exact-locator evidence only and must not be generalized into invented phonetic caricature.
 - `レンレン` is **not re-attested in S1E09**. Preserve it as an available S1E08 affiliative form, not a mandatory default.
+- Preserve exact `まずぃあまどぇす（マジ甘です）`: the bracket is a reported subtitle gloss, not automatically separately spoken text. `つまらん` is an abrupt plain-form judgment within her otherwise stylized polite speech; `可可たちは` and the context-supported group-writing prompt add practical and fallible agency. Overlapping C083 retains Kanon/Chisato/overlap candidates; no invented accent or real-voice-actor recognition supplies it. Keke's accepted C238 practice complaint is her own complaint about lost rehearsal time alongside her promotional urgency, not Ren's formal accountability line. Local Keke-associated phone/voice evidence supports the quality threshold and entry initiative; short name-field questions C096/C098 remain qualified. C374's Keke-associated practice departure must stay separate from C375's running-plan turn, for which older Chisato and newer merged-speaker reports differ.
 
 ### Heanna Sumire
 
@@ -950,26 +953,36 @@ Current authority: [accepted S1E07 audit/reconciliation](../04%20Retrospective%2
 - `ショウビジネス的には致命的よね それって` turns an abstract identity problem into a professional branding diagnosis.
 - Jingu Stadium activates explicit large-audience fantasy language (`何万人もの注目`) and `ギャラクシー` self-branding.
 - She can nevertheless accept another naming proposal with understated `悪くないんじゃない`, demonstrating that theatrical branding language does not monopolize all evaluative speech.
+- Her classroom `さらっと言うな` has its own insect-label context. Withdraw C234 as Sumire's exact quotation: the source-specific audiovisual association strongly supports Kanon, while historical F009's Sumire attribution remains in provenance. Keke places the hat and Sumire subsequently performs cooperatively; neither that cooperation, a smile nor audience likes establishes consent, happiness or Kanon's insect-specific motive. The accepted local classroom account supports Sumire both at C330 `あなた昨日` and C333's completion of the assurance challenge; retain the earlier Ren/Sumire split as dissent. These bounded turns do not certify a stable bullying or dishonesty dynamic.
 
 ### Arashi Chisato
 
 #### Evidence-based optimism
 
-- When evaluating Love Live prospects, Chisato names concrete member capacities rather than asserting vague confidence.
-- Her speech remains concise and domain-aware: optimism is bounded by `勝てるかどうかは分からない`-type uncertainty rather than inflated certainty.
+- Chisato opens the praise and Kanon praises her dance; later appraisal/optimism is distributed. C075 Chisato/Kanon remains open, C076 preference qualified and C083 Kanon/Chisato/overlap variants persist. Her training instruction is separately supported; no complete personal optimism monologue is restored.
+- Her independent training instructions support concise, task-aware coaching. `幸せ`, circle examples and `まるなんだYO` preserve playful taste; YO is typography rather than proof of English code-switching. Chisato's reassurance to Ren and `頼ってばかりでごめん` to Kanon are bounded accepted actor contexts; she also participates in monitoring, so no infallible caretaker voice follows. Accepted C239–240 `とりあえず　名前のことは置いといて / 明日からは練習ちゃんとやらないと` adds Chisato's concrete reprioritization after the publicity attempt; its ownership rests on the bounded body/voice/context comparison, not grammar alone.
 
 ## Dual-subtitle pressure notes from S1E09
 
 - English's livestream/river joke should not be imported into Ren's Japanese voice; the Japanese supports literal unfamiliarity, not the same pun structure.
 - `何色でもない` is more literally a **not-yet-any-color** formulation than English “blank canvas.” The English is thematically compatible but loses the episode's recurring color/light grammar.
 - Naming semantics should preserve Kanon's own wording that `Liella!` was made from a French word meaning `結ぶ`; do not substitute later franchise etymology into the sealed S1E09 record.
+- Exact on-screen title is `君たちの名は？`; the later `私たちの名は` is a separate caption. C353 retains `普通の子が一つになって　何かを突破しようって感じもないですか`. The bounded auditory account retains final `か` and ambiguity; no categorical second denial or uniquely resolved interrogative contour should be scripted.
 
 ## Acoustic/performance rule additions
 
-- After Kanon's `そうかな`, a ~3.34 s low-energy interval precedes Chisato's call; 100 ms median mixed-track level is about −60.6 dBFS. Treat as a marked processing hinge, not proof of a named emotion.
-- After `分からないけど`, the ~1.46 s interval before `でも` is strongly low-energy (median about −63.8 dBFS); the following interval before `ぜーんぶ` becomes much more acoustically active.
-- The insert song begins only ~0.37 s after Kanon's spoken `何かこの5人が何なのか分かった気がした` begins, overlapping the act of verbal definition. Music enters **inside** the identity formulation.
-- Name acceptance and the final `私たちの名は` transition remain acoustically active rather than being isolated by silence.
+- **Bounded stream wording/owner guard:** retain current C224 `映ってるよ` and C225 `千砂都` exactly; their short-word/owner chain remains OPEN because two neutral AV reports give conflicting stop-like calls and body chains. Retain C227 `いくデス`, C229 `もっと隠すですぅ` and C233 `一気にいいね爆上げですぅ`. C227's owner remains qualified; heard variants do not repair these captions, prove a fully certain Keke/Chisato directive chain or introduce a masculine `だぞ` register.
+
+- **Bounded stream accompaniment:** accepted source-specific AV reports describe recurring comedic reed/plucked/pitched-percussion-like instrumental backing through the circle/hat foreground and likes/protest passage, distinct from voices and contact effects. This defeats an established blanket no-BGM claim for that middle/later passage. Early cheek-pinching/warning backing versus dry presentation remains contradictory; cue identity, fine instrumental patch, exact entrance/cutoff and level are unverified. The middle/later cue does not establish early continuous backing, exact entry/cutoff or fine sound/body synchronization.
+
+- After `そうかな`, the 3.34s caption gap is exact text arithmetic. Accepted native-MP3 component measurements can support scoped mixed-energy contrasts; they do not identify cognition, emotion, score absence, original AAC identity or subtitle/video timing. Historical normalization/decoder basis remains qualified rather than restored as verified.
+- The caption gaps around `分からないけど` → `でも` → `ぜーんぶ` are 1.46 s each. Accepted component results retain a marked bounded contrast in declared MP3 windows, with view/grid/aggregator stated separately; caption gaps are not proof of no speech, music or ambience. No numerical contrast uniquely establishes a thought process or heard absence.
+- First IN9-JP caption starts at18:43.310, 0.370 s after C367's18:42.940 start and before its18:46.070 end. This establishes overlapping caption intervals. Accepted qualitative form describes dialogue over the masked opening, later foreground expansion and return; exact audible onset and synchronization remain open; the full M2 event cannot be reduced to that arithmetic. Dreaming/English-looking syllables remain literal-source witnesses, not repaired from fresh phonetics.
+- The13.18s caption gap after approval contains a supported reported individual naming relay. Broad uptake is stronger than exact five/six-token segmentation or ownership of the soft release; final Kanon/Keke/ensemble lead alternatives remain open. The later shout has collective visual/context support, not exactly five isolated vocal tracks. Four ED production credits remain separate from heard line allocation. Decaying score, speech gap and unscored ambience are different boundaries.
+
+- **Short supervised-work turns:** the C293 `なったら？` echo is Kanon-associated in the accepted coarse source account. C310's supervision judgment has stronger Ren association than offscreen C309; keep the latter qualified. At the bed Chisato is at the mattress edge and Keke lies on it, not both co-lying. C262 `じぃ…` remains exact text with voiced owner/count open; four visible watchers do not certify four heard voices.
+
+- **C218 prompt:** plural greeting/introduction and Kanon taking the floor are supported, while the calm self-introduction prompt remains Chisato/Ren ambiguous. Polite style or presenting hands do not appoint a leader or certify the owner. Classroom C340 and offscreen C347–349 also retain their owner uncertainty.
 
 ## Next step
 
