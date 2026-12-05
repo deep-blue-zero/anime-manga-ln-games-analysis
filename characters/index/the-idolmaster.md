@@ -192,11 +192,14 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `hataya-misuzu-av-baseline`: GAME OTHER: Complete Phase-3 audiovisual baseline over Dear 001-037 without a narrative gap, five song-communication compilations, ten in-game 3DMVs, four authored MVs and full-mix comparisons, with dated 2026-12-05 guarded receiving. Fresh perceptual review is sampled stills and mixed-audio measures; it makes no isolated-voice or continuous-movement claim.; continuity `gakuen-idolmaster-mobile-game`
   - `hataya-misuzu-av-specialist-readings`: GAME OTHER: The core's audiovisual revision addendum, the dialogue and voice-acting specialist reading over Dear 001-037 and five song communications, and the guarded adjudication of three support scenes at Source Lock 1.2 revision 88. Measurements are mixed-stream and sampled-picture evidence, not isolated voice; individual Gate E remains open.; continuity `gakuen-idolmaster-mobile-game`
   - `hataya-misuzu-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-11-hataya-misuzu` — GKM CORE 11 HATAYA MISUZU](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/11_HATAYA_MISUZU/GKM_CORE_11_HATAYA_MISUZU.md)
+  - [`gkm-core-11-hataya-misuzu-evidence-matrix` — GKM CORE 11 Hataya Misuzu evidence and falsification matrix](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/11_HATAYA_MISUZU/GKM_CORE_11_HATAYA_MISUZU_EVIDENCE_MATRIX.md)
   - [`gkm-core-11-misuzu-av-revision-addendum` — Hataya Misuzu Phase-3 audiovisual revision addendum](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/11_HATAYA_MISUZU/GKM_CORE_11_HATAYA_MISUZU_AV_REVISION_ADDENDUM.md)
+  - [`gkm-misuzu-complete-audiovisual-baseline` — GKM Hataya Misuzu complete audiovisual baseline](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_COMPLETE_AUDIOVISUAL_BASELINE.md)
   - [`gkm-misuzu-dialogue-voice-acting-close-reading` — Hataya Misuzu dialogue and voice-acting close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_DIALOGUE_VOICE_ACTING_CLOSE_READING.md)
   - [`gkm-misuzu-guarded-dialogue-sonic-scope-20261205` — Hataya Misuzu guarded dialogue and sonic scope (2026-12-05)](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md)
 
@@ -241,11 +244,14 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `himesaki-rinami-av-baseline`: GAME OTHER: Complete Phase-3 audiovisual baseline over the complete Dear route (Dear 001-037, directly inspected at 720p or better), song communications, 3DMVs, official MVs, full-song presentations and breadth performances. Whole-mix and mixed-scene measures are corroboration only; the romance conclusion remains OPEN as the baseline scopes it.; continuity `gakuen-idolmaster-mobile-game`
   - `himesaki-rinami-av-specialist-readings`: GAME OTHER: The core's audiovisual revision addendum and the dialogue and voice-acting specialist reading over Dear 001-037 and seven song communications, with dated received-scene additions through 2026-12-05. Exact wording remains controlled by the source lock; acoustic evidence is mixed-source, with no isolated voice stem.; continuity `gakuen-idolmaster-mobile-game`
   - `himesaki-rinami-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-08-himesaki-rinami` — GKM CORE 08 HIMESAKI RINAMI](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI.md)
+  - [`gkm-core-08-himesaki-rinami-evidence-matrix` — GKM CORE 08 Himesaki Rinami evidence and falsification matrix](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md)
   - [`gkm-core-08-rinami-av-revision-addendum` — Himesaki Rinami Phase-3 audiovisual revision addendum](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI_AV_REVISION_ADDENDUM.md)
+  - [`gkm-rinami-complete-audiovisual-baseline` — GKM Himesaki Rinami complete audiovisual baseline](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md)
   - [`gkm-rinami-dialogue-voice-acting-close-reading` — Himesaki Rinami dialogue, register and voice-acting close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md)
 
 <a id="hisakawa-hayate"></a>
@@ -444,11 +450,14 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `juo-sena-av-baseline`: GAME OTHER: Complete Phase-3 audiovisual baseline over Dear 001-027 without a narrative gap (her Dear route ends at 027), six song-communication compilations, ten in-game 3DMVs, five authored MVs, full-mix presentations, a promotional video and Begrazia comparisons. Acoustic measures are full-mix proxies, not isolated-voice measurements.; continuity `gakuen-idolmaster-mobile-game`
   - `juo-sena-av-specialist-readings`: GAME OTHER: The core's audiovisual revision addendum and the dialogue and voice-acting specialist reading over Dear 001-027, the True End control and six song communications, with dated received-scene additions through 2026-12-05. Dear 028-037 is not part of the dialogue reading's spine; chapter metrics are scene-level mixtures.; continuity `gakuen-idolmaster-mobile-game`
   - `juo-sena-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-12-juo-sena` — GKM CORE 12 JUO SENA](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA.md)
+  - [`gkm-core-12-juo-sena-evidence-matrix` — GKM CORE 12 Juo Sena evidence and falsification matrix](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA_EVIDENCE_MATRIX.md)
   - [`gkm-core-12-sena-av-revision-addendum` — Juo Sena Phase-3 audiovisual revision addendum](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/12_JUO_SENA/GKM_CORE_12_JUO_SENA_AV_REVISION_ADDENDUM.md)
+  - [`gkm-sena-complete-audiovisual-baseline` — GKM Juo Sena complete audiovisual baseline](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md)
   - [`gkm-sena-dialogue-voice-acting-close-reading` — Juo Sena dialogue and voice-acting close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md)
 
 <a id="kanzaki-ranko"></a>
