@@ -66,5 +66,2118 @@
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "One previously received local guard and one local answer are projected publicly. No earlier part-02, part-04 or part-05 recording or answer is credited again.",
-  "adjudication": "GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips"
+  "adjudication": "GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips",
+  "write_through_20261205": {
+    "own_person_answers": [
+      {
+        "priority": "P0",
+        "Q": 762,
+        "part": "adv_csprt-3-0058_03",
+        "accepted_scope": "**Accept P0 own-person.** Temari challenges the no-speaking rule, accepts the tea and thanks Misuzu, asks why they are walking together, and adopts the spoken self-talk convention. Her quiet L129 and L136 turn lets nostalgia emerge before her expressly conditional L154 meal invitation. L33/38/53/81/129/136/154.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "36/U01"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 764,
+        "part": "adv_csprt-3-0065_03",
+        "accepted_scope": "**Accept P0 own-person.** Temari's tense questioning gives way to a grudging lunch concession, recognition and a softened request to pass on her thanks. L49/56/87/103/128/142/162/165. Temari's L142 trails off. Kotone identifies the maker at L156 and Temari acknowledges the connection at L165.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "36/U02"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 706,
+        "part": "adv_csprt-3-0001_03",
+        "accepted_scope": "**Accept P0 own-person.** Temari names the estrangement, commits to her own method, asks Misuzu to watch, answers the prospective reunion, and ends with energized rivalry. L34/47/54/57/61/84/93/113/117. The lexical close is heard within the cap. The exact final release/resonance remains reserved.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "36/U03"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 710,
+        "part": "adv_csprt-3-0012_03",
+        "accepted_scope": "**Accept P0 own-person.** Temari's curt L70 and soft L144 belong to the present-room layer. L42 and L160 are performed private thoughts. L101 voices projected or recalled encouragement within the L87/L124 framing. L160 resolves to hold back a little.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "36/U04"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 621,
+        "part": "adv_csprt-2-0021_01",
+        "accepted_scope": "**Accept P0.** Temari challenges Hiro’s given-name familiarity and rejects the friend label at L66. L91 challenges ‘kindness’ and L110 treats the reported aid as common sense. After L127 thanks, a pause, breath catch and sampled blush precede the soft L136 courteous reply. L136 answers gratitude and gives no evidence of agreement to L60 or L84.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "37/C"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 485,
+        "part": "adv_event_007_main-03",
+        "accepted_scope": "Temari failed greeting, apology and shame/frustration are separate from China tactful outward response, her formally inner alarm and later proposal to use singing. Hiro direct criticism is her own context.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "26/H01"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "No malicious intent, medical trauma or universal interpersonal incapacity follows. China inner alarm is player-audible, not her outward reply.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P1",
+        "Q": 486,
+        "part": "adv_event_007_main-04",
+        "accepted_scope": "Each gives her own idol-origin account; China questions/disagreement and Temari acknowledgment/praise have separate addressed turns.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "26/H02"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "Temari L468 praise is not proof China fully heard or absorbed it: she asks for repetition and blackout intervenes. H02 ends child119.117/parent1096.700; no next-part images. Earlier E007-04 singing is outside this guard. Source fade/noise scheduling remains distinct from the listeners fused cutoff impression.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 487,
+        "part": "adv_event_007_main-05",
+        "accepted_scope": "Temari inward fear contrasts with outward assurance; China proposes practical assistance and asks Temari to sing. The short H04 English solo is reported by all three first accounts; H05 separately contains China worry, Temari permission to be held back/offer to lead and spoken collective closing cue.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "26/H03",
+          "26/H04",
+          "26/H05"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "H03 opening syllable is clipped. Hand contact is reported/represented, not visually established continuous contact. H04 is a short solo with backing reported/source ducked, not an a-cappella mix, identified full song master, isolated technique or choir. China reported children response is not independent proof of causal therapeutic effect. H05 collective line is spoken; later team live and omitted gaps remain outside. Rendered Halloween spelling includes long vowel; black at76.189, not76.0.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P1",
+        "Q": 496,
+        "part": "adv_event_011_main-03",
+        "accepted_scope": "Temari own inward delight, restrained outward fan encounter, thanks to China and later outward account of being pleased/checking whether she seemed cold are separately assigned.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "26/H06"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "Do not treat her explicit later account as inward. Fan photograph is reported/scene-proposed without unseen physical action inferred. China final L407 second-line audio and completed text remain outside child124.085; only first line plus partial 悔しい is printed in-guard. L418 excluded. No chronological development from separate E008 is presumed.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 619,
+        "part": "adv_csprt-2-0015_02",
+        "accepted_scope": "Temari’s private food calculation is interrupted by Kotone’s energetic practical proposal. Temari gives a brief なるほど acknowledgment then objects to the social arrangement. Kotone claims she will secure a seat; completed joint dining and final agreement are not established.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "28/K02"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "No Part 01 earphone intimacy, rendered meal/vending prop or final assent. The brief practical acknowledgment must remain visible.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 535,
+        "part": "adv_event_019_main-02",
+        "accepted_scope": "Temari’s asserted ability to pack is distinct from actual completeness. Misuzu’s towel and toothbrush catch do not prove wholesale incapacity. The reassurance, peer ability appraisal and quiet assent are local.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "38/TA"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "TA-C7 transition decay/motion OPEN; no actual tour outcome; Misuzu comparative.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 564,
+        "part": "adv_event_026_main-01",
+        "accepted_scope": "Temari’s performed player-only envy precedes outward envy admission, acknowledgement of selected peers’ work, encouragement and conditional hope for a turn. Kotone refuses substitution.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "38/TB"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "TB-C9 precise onset/decay and tactical intent OPEN; no full cover, substitution or future selection.",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 593,
+        "part": "adv_csprt-1-0001_02",
+        "accepted_scope": "Temari spoken initiative, interrupted reaction/concession and protests, performed player-only appraisal; L137 complete within cap",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "29/SAKI_FOUR/B"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "No peer affection demonstrated, no performed exercise or song, no peer earshot of L66/L137",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 617,
+        "part": "adv_csprt-2-0001_01",
+        "accepted_scope": "Temari criticizes her unnamed former friend’s interference with training, rebukes Kotone for calling the friend terrible, and defends the friend’s consideration outside training, enjoyable company and cooking. The returned delivery traverses sharp complaint, a rebuke and a warmer or protective defense in that one conversation.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "47/TT1"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "L44 precedes L38 in authored and heard order; Kotone L69/L78 are inward and L82/L124 outward; No in-scene friend identity, voice, response or reconciliation; Temari’s private motive and uptake of Kotone’s closing mutter remain open",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 648,
+        "part": "adv_csprt-2-0037_01",
+        "accepted_scope": "Temari privately recognizes the bun, audibly reacts during the ordinary L72 ellipsis, publicly deflects with a calorie objection, then reluctantly accepts Sumika’s split and privately enjoys the food. Sumika closes with a separate inner observation.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "47/TT2"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "L72 is ten ellipsis glyphs without 。 and L76 audibly nonlexical; L64/L130/L176 belong to Temari’s inward voice and L182 to Sumika’s; L166 はむ is voiced; no distinct bite sound or visible prop supported; Earlier shopping, how Temari weighs calories, and what prompted Sumika’s question remain open",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      },
+      {
+        "priority": "P0",
+        "Q": 707,
+        "part": "adv_csprt-3-0002_03",
+        "accepted_scope": "Temari’s own embedded earlier rebuke warns Kotone against pushing away her dream, then her present interruption and stumbling passing-by explanation answer Kotone’s workplace account. Kotone reports her injury, the decision to miss the shift, and the later call and visit. Saki reacts to Kotone’s report.",
+        "person": "Tsukimura Temari",
+        "guards": [
+          "47/TT3"
+        ],
+        "separate_individual_gate": "OPEN",
+        "scope_qualifications": "L59/L66 are Temari’s assigned earlier voiced speech; Contrasting embarrassment and concern are supported readings; Temari denies worry and claims she was passing by; No witnessed visit, injury, caller or confession; Saki’s later judgment remains open; L74 authored restoration precedes L73, and L82 comes after onset L83. Describe backing return around the return to the cafeteria; the reported BGM gap is distinct from silence of the full mix",
+        "incremental_local_person_parts": 0,
+        "first_public_person_part_filing": true
+      }
+    ],
+    "recordings": [
+      {
+        "guard": "36/U01",
+        "script": "Resource/adv_csprt-3-0058_03.txt",
+        "git_blob": "b30370fe60f62a6d61b31acef9418b1a9efccea0",
+        "script_sha256": "53e6a0fb8c0192bdd5a443fad66727fe08fd4f7e53520b70d6bdcbba3b6ae263",
+        "script_bytes": 103294,
+        "provider_id": "STDh_16xGS4",
+        "provider_formats": "399+251",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          189.5,
+          272.25
+        ],
+        "child_interval_seconds": [
+          5.767,
+          88.517
+        ],
+        "parent_sha256": "fdb2529e73ea25f29ba6541abd16d18a6b94f0dc6ad42ce4c5a2a62d7128d7db",
+        "parent_bytes": 36220975,
+        "child_sha256": "f18ddeb1ea5ba9802d69f6e02dce9261f586850c18344ee628e2bff87f42b247",
+        "child_bytes": 14727809,
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "36/U02",
+        "script": "Resource/adv_csprt-3-0065_03.txt",
+        "git_blob": "f3175525d7bdd72ce545ff99e843d08e95d3ab41",
+        "script_sha256": "e974cdcefefb5d376c69ae3286517d7bd80bab300a649153410fe9f593df85cd",
+        "script_bytes": 102464,
+        "provider_id": "OKXe3CgTin8",
+        "provider_formats": "399+251",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          237.25,
+          317.5
+        ],
+        "child_interval_seconds": [
+          9.217,
+          89.467
+        ],
+        "parent_sha256": "87a3f9e33be8054112ca400c8530bc21322c38e8785ed7e2fe1a0914aeb85468",
+        "parent_bytes": 38907530,
+        "child_sha256": "80a17ce07063ab40cc8987734f07f364fa6537aa35a5d63d21ddea1f6554af41",
+        "child_bytes": 13801588,
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "36/U03",
+        "script": "Resource/adv_csprt-3-0001_03.txt",
+        "git_blob": "50707a5409d8ab437d83c245e70b9de23ef9233e",
+        "script_sha256": "97d5842447ecac3cf1ba174f683f0db3e0d29fab16592217eb1943100f09a035",
+        "script_bytes": 66515,
+        "provider_id": "9X8V92wUjIY",
+        "provider_formats": "137+251",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          187,
+          269.4
+        ],
+        "child_interval_seconds": [
+          7.0,
+          89.4
+        ],
+        "parent_sha256": "a8532479bbb12210b2c219924d49d7bd9143b9885880ceb982d96edfe2c851fc",
+        "parent_bytes": 41974874,
+        "child_sha256": "c11c673c5e70397e849a500be569aa3573a5899821c0824f45e51981f4a0f73d",
+        "child_bytes": 14222739,
+        "edition_correction": "137+251 is the retained H.264/Opus original; the older 399+251 display remains historical.",
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "36/U04",
+        "script": "Resource/adv_csprt-3-0012_03.txt",
+        "git_blob": "19531112044cd7212bf7026b9a3f02c339534500",
+        "script_sha256": "481c0d8026e503b38cb22543dc0edcd9375210d95b2537437a92cc390a0a30b1",
+        "script_bytes": 93011,
+        "provider_id": "VSuXqE8QHyE",
+        "provider_formats": "605+251",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          202.25,
+          277.9
+        ],
+        "child_interval_seconds": [
+          8.383,
+          84.033
+        ],
+        "parent_sha256": "df46243957e63519089c1c0bdcbba57dd6b7981ffa707ba77c1bec1b07f3d115",
+        "parent_bytes": 12862990,
+        "child_sha256": "dd5222d572a373b0641c0300159058d317ef618d3b769daf5ea85cbce54114dd",
+        "child_bytes": 3948545,
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "37/C",
+        "script": "Resource/adv_csprt-2-0021_01.txt",
+        "git_blob": "021d017bfdaaed9473c63a6bead524a5a793fac3",
+        "script_sha256": "e4b92ee7cff59600894c305290583f80d9680c1e1598e8c24fe327d7cfe1f4ea",
+        "script_bytes": 79415,
+        "provider_id": "1fYeebxeTkg",
+        "provider_formats": "135+140",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          0.15,
+          54.6
+        ],
+        "child_interval_seconds": [
+          0.184,
+          54.632
+        ],
+        "parent_sha256": "830b03b0ac91ac9b11c4cfaeace0fe9fc5ce35c8b5e7c30c8b8ded93c14d6dce",
+        "parent_bytes": 10362767,
+        "child_sha256": "adc0a76e79f46c138d3cfb8a08ae0ede0239c6cad58c45a62312cc0b90948609",
+        "child_bytes": 5267088,
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "26/H01",
+        "script": "Resource/adv_event_007_main-03.txt",
+        "git_blob": "1cc46f9ededb3b49f2cbe2d8fb3ab35b9f41a472",
+        "script_sha256": "744733c4432d2a0580652ad5d04ec57357ba016d9fc83e290b9c5d20211f4e7e",
+        "script_bytes": 314166,
+        "provider_id": "q7vJGR6y1eA",
+        "selected_language": "ja",
+        "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+        "parent_bytes": 436888780,
+        "child_sha256": "ea0f2c1698a73bbe4fba25d759f0f9f754188edf19bda7410e95a36712f8abdb",
+        "parent_interval_seconds": [
+          686.0,
+          826.94
+        ],
+        "child_interval_seconds": [
+          4.9500000000000455,
+          145.8900000000001
+        ],
+        "clock_note": "The admitted attend caps control over wider packet assembly bounds.",
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "26/H02",
+        "script": "Resource/adv_event_007_main-04.txt",
+        "git_blob": "a228bd778b97be3ef7451b0ab1bc218db8e40433",
+        "script_sha256": "81a43ac948cfbc3f9fead08f79fad65283a8576072dcc54362eb10fef0522fbf",
+        "script_bytes": 297123,
+        "provider_id": "q7vJGR6y1eA",
+        "selected_language": "ja",
+        "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+        "parent_bytes": 436888780,
+        "child_sha256": "51259df13c7ead48c9be42e9c064c5f8feef1df7a2df5092f0390494d43aa81b",
+        "parent_interval_seconds": [
+          984.0,
+          1096.7
+        ],
+        "child_interval_seconds": [
+          6.41700000000003,
+          119.117
+        ],
+        "clock_note": "The admitted attend caps control over wider packet assembly bounds.",
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "26/H03",
+        "script": "Resource/adv_event_007_main-05.txt",
+        "git_blob": "df6f7f1c139264589438274facdbd1eb76e37927",
+        "script_sha256": "92357a9bd1b6c31510f7ace4ce03c901e5665eca66bccd7ee02e6370ae53b707",
+        "script_bytes": 408462,
+        "provider_id": "q7vJGR6y1eA",
+        "selected_language": "ja",
+        "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+        "parent_bytes": 436888780,
+        "child_sha256": "0cf2f1ec83a95bad9215d0bf8ebbe4579f606092faf355232a307289b3cc10ab",
+        "parent_interval_seconds": [
+          1097.5,
+          1143.0
+        ],
+        "child_interval_seconds": [
+          4.416999999999916,
+          49.916999999999916
+        ],
+        "clock_note": "The admitted attend caps control over wider packet assembly bounds.",
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "26/H04",
+        "script": "Resource/adv_event_007_main-05.txt",
+        "git_blob": "df6f7f1c139264589438274facdbd1eb76e37927",
+        "script_sha256": "92357a9bd1b6c31510f7ace4ce03c901e5665eca66bccd7ee02e6370ae53b707",
+        "script_bytes": 408462,
+        "provider_id": "q7vJGR6y1eA",
+        "selected_language": "ja",
+        "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+        "parent_bytes": 436888780,
+        "child_sha256": "abfd4ada1d564f4f1230ed9fb4b74819c0999ce0eb2ae13089f3b92aa191f4f2",
+        "parent_interval_seconds": [
+          1178.0,
+          1347.0
+        ],
+        "child_interval_seconds": [
+          7.25,
+          176.25
+        ],
+        "clock_note": "The admitted attend caps control over wider packet assembly bounds.",
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "26/H05",
+        "script": "Resource/adv_event_007_main-05.txt",
+        "git_blob": "df6f7f1c139264589438274facdbd1eb76e37927",
+        "script_sha256": "92357a9bd1b6c31510f7ace4ce03c901e5665eca66bccd7ee02e6370ae53b707",
+        "script_bytes": 408462,
+        "provider_id": "q7vJGR6y1eA",
+        "selected_language": "ja",
+        "parent_sha256": "9febe1fa64b39c2923131395923a9e41d4b0c03edffaac21f4855cb84c95b1e9",
+        "parent_bytes": 436888780,
+        "child_sha256": "1250d26db8289ca235acaa4c18c9f9bd521d3b8a3fcc265db1236549b0af4460",
+        "parent_interval_seconds": [
+          1352.0,
+          1422.6
+        ],
+        "child_interval_seconds": [
+          5.916999999999916,
+          76.51699999999983
+        ],
+        "clock_note": "The admitted attend caps control over wider packet assembly bounds.",
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "26/H06",
+        "script": "Resource/adv_event_011_main-03.txt",
+        "git_blob": "0d306647409de7a1937cd94481a11680713f1aff",
+        "script_sha256": "4d20051a5d418a98ca4c51ff8e8c9ec91c1f5790bb59778c0b01ac02d01206d7",
+        "script_bytes": 246004,
+        "provider_id": "3P0x3La8i2c",
+        "selected_language": "ja",
+        "parent_sha256": "cfb37e1425f59c588d47f4fb5c84ec9a111ce55873bfdcec24d09cb0c1d5abf0",
+        "parent_bytes": 376120844,
+        "child_sha256": "63323792d0e0517607ae13cea23b9aeb830653a1525a6480e1177238b36b1fa5",
+        "parent_interval_seconds": [
+          604.0,
+          723.0
+        ],
+        "child_interval_seconds": [
+          5.085000000000036,
+          124.08500000000004
+        ],
+        "clock_note": "The admitted attend caps control over wider packet assembly bounds.",
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "28/K02",
+        "script": "Resource/adv_csprt-2-0015_02.txt",
+        "git_blob": "0aadc3bd46d2be97cb1ee58a3bc779a0365667de",
+        "script_sha256": "05c8b20b5905740832bb18e5e5e4ab41907d6c1e7900f91f1e47caedd3f7fbff",
+        "script_bytes": 91684,
+        "provider_id": "L4H3WtfYUHk",
+        "provider_formats": "137+251",
+        "selected_language": "ja",
+        "parent_sha256": "9519edc0170e293dcdf2751f067e1f4dcf8907e6fb75a960e2f78a8300a8392c",
+        "child_sha256": "5a2d731c3c618596eda2260c4ca38a873e7195451fbebef30f523bcabd84a51e",
+        "child_bytes": 16550461,
+        "parent_interval_seconds": [
+          66.2,
+          141.4
+        ],
+        "child_interval_seconds": [
+          4.633,
+          79.833
+        ],
+        "parent_minus_child_packet_offset_seconds": 61.567,
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "38/TA",
+        "script": "Resource/adv_event_019_main-02.txt",
+        "git_blob": "cfed63d04b9d89908ba290fae71f6a9e35abb029",
+        "script_sha256": "936a3f23f4b9d0dda83daf04c33c8c2fcd9265ebeb87e5cfa8c9123780c054d8",
+        "script_bytes": 242987,
+        "provider_id": "6A__1Zc8-nU",
+        "provider_formats": "134+140",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          165.121,
+          253.429
+        ],
+        "parent_audio_interval_seconds": [
+          165.120995465,
+          253.428995465
+        ],
+        "child_interval_seconds": [
+          5.654,
+          93.962
+        ],
+        "parent_sha256": "11ea7d7afa8eb9f27e86f03830bdc6c29915edfeb23a1c889ca5377af085d36c",
+        "parent_bytes": 12129156,
+        "child_sha256": "8ff67613a21ad77259fbe4721f87badaed8d1f31f7a08da29eab9d78448fa416",
+        "child_bytes": 4332262,
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "38/TB",
+        "script": "Resource/adv_event_026_main-01.txt",
+        "git_blob": "658a48bd6bbb4642140727d0d5c885adaf0f8c20",
+        "script_sha256": "9fc06014dea0e5711d99e4a6fa6caa99b2494feb7e6c69fb55baeccfe826ca6d",
+        "script_bytes": 272157,
+        "provider_id": "8Nh2Uxg0XUI",
+        "provider_formats": "299+140",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          131.834,
+          216.501
+        ],
+        "parent_audio_interval_seconds": [
+          131.833995465,
+          216.500995465
+        ],
+        "child_interval_seconds": [
+          4.318,
+          88.985
+        ],
+        "parent_sha256": "575defd7ca22162d4eb030fed50dede56290142ac40b9418d5bd40eb48fb2f7d",
+        "parent_bytes": 379117568,
+        "child_sha256": "5e5e5e02a8f5a1756c26c71ee14b1f6b9e89eddfef367e391f31e269e9f1e03a",
+        "child_bytes": 33981415,
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "29/SAKI_FOUR/B",
+        "script": "Resource/adv_csprt-1-0001_02.txt",
+        "git_blob": "ef45853bb92e1a8f09c2047b629e184c521acc60",
+        "script_sha256": "87cdf9a240a2d4cf9a4b0e4a43eaeb2d744fbfc9a39fbba8ef5ce4ffc078e26c",
+        "script_bytes": 80394,
+        "provider_id": "-4JfMfopHbw",
+        "provider_formats": "134+140-1",
+        "selected_language": "ja",
+        "parent_interval_seconds": [
+          83.401,
+          160.566
+        ],
+        "parent_audio_interval_seconds": [
+          83.401023,
+          160.566023
+        ],
+        "child_interval_seconds": [
+          5.401,
+          82.566
+        ],
+        "superseded_child_upper_seconds": 82.579,
+        "edge_qualification": "Tightened cap 82.566 s (supersedes 82.579 s) cuts before uploader-background-only 82.567 s (254A416F); L137 inward completely heard 3/3 (~81.3 s); pre-guard Part 01 L127 & menu/voice-toggle UI excluded.",
+        "parent_sha256": "95a2170e0aa033fc15486bb00f8345acc641fa5ced526041ed4a17f3e9b6cdf9",
+        "parent_bytes": 6954297,
+        "child_sha256": "be22b597453f25edad01ff5d478a539649af5b21dd5b28058aabd8fb1c344a0f",
+        "child_bytes": 3855287,
+        "public_physical_guard_disposition": "ALREADY_PUBLIC_REUSE_ZERO_NEW_GUARD"
+      },
+      {
+        "guard": "47/TT1",
+        "script": "Resource/adv_csprt-2-0001_01.txt",
+        "git_blob": "a2b6aa0207f7d202167a2f14cd1418d9dbe28ca2",
+        "script_sha256": "0b3d7f41e08432866a1de6e4a0c04c5702809bb864419d4befd172fcf475e18f",
+        "script_bytes": 74580,
+        "provider_id": "Y8VlGh8yHKw",
+        "selected_language": "ja",
+        "parent_sha256": "0fddcfe20b05f32fabf1e2ec498f28c6d361251dffcc53cac4fc55e6f29d15b0",
+        "child_sha256": "a6a7ba1eb47f140a0323a4a37bf3269a15aad0ee8e152bb7aff3d89e20052ace",
+        "parent_interval_seconds": [
+          9.5,
+          74.15
+        ],
+        "child_interval_seconds": [
+          9.5,
+          74.15
+        ],
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "47/TT2",
+        "script": "Resource/adv_csprt-2-0037_01.txt",
+        "git_blob": "e1b472d73a861fa590a0e15371f54b6a56cfe36b",
+        "script_sha256": "1e0ebce3d906a2b3f3b8dd38cd20817d811f5307911066abd4d0cbabfee14056",
+        "script_bytes": 109537,
+        "provider_id": "cQiG163-Vx0",
+        "selected_language": "ja",
+        "parent_sha256": "3a3d85c752a2634b3ee070c911e1e5701d7b4e5b68de6d91262c960f43312f15",
+        "child_sha256": "331b1d775679b77cc887e128a2bebd39d2f6de750b6b56301028aadd2e58564d",
+        "parent_interval_seconds": [
+          23.0,
+          90.18
+        ],
+        "child_interval_seconds": [
+          6.5,
+          73.68
+        ],
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      },
+      {
+        "guard": "47/TT3",
+        "script": "Resource/adv_csprt-3-0002_03.txt",
+        "git_blob": "10e3a5dd8e1cb4fb57cbd12f95186ddccbcff9ad",
+        "script_sha256": "48b861b08d184d95dc5023b5a191827d79b9af52393c94a9302685c0c67ebf6d",
+        "script_bytes": 84017,
+        "provider_id": "DtR-SMJKXGs",
+        "selected_language": "ja",
+        "parent_sha256": "f76af86682933d63df716202c0f050430164a5a387258b8c58fa1eb93e909865",
+        "child_sha256": "676214a81f059aa2f9d26fa2a09a31479613013e3b9e64dcfa69e1352ce2ee32",
+        "parent_interval_seconds": [
+          206.0,
+          291.04
+        ],
+        "child_interval_seconds": [
+          7.967,
+          93.007
+        ],
+        "public_physical_guard_disposition": "FIRST_PUBLIC_FILING_IN_THIS_TRANCHE"
+      }
+    ],
+    "retained_clause_dispositions": {
+      "36": [
+        {
+          "clause_id": "U01-C1",
+          "window": "U01",
+          "person_scope": "Temari & Misuzu (pair / technical)",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "One guarded object and two alternating Japanese speaking roles. Reserve opening Misuzu sound and any precision beyond the cap checks."
+        },
+        {
+          "clause_id": "U01-C2",
+          "window": "U01",
+          "person_scope": "Misuzu",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Polite tea offer and self-talk pretext show a locally performed way around the rule. No rendered bottle transfer."
+        },
+        {
+          "clause_id": "U01-C3",
+          "window": "U01",
+          "person_scope": "Temari",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Temari's prickliness softens toward gratitude, nostalgia and a conditional invitation. The L130 stop isolates the L129 pivot."
+        },
+        {
+          "clause_id": "U01-C4",
+          "window": "U01",
+          "person_scope": "Misuzu",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Misuzu answers the nostalgia and accelerates the proposed shop search in her L168 turn. A search or trip is prospective."
+        },
+        {
+          "clause_id": "U01-C5",
+          "window": "U01",
+          "person_scope": "Temari & Misuzu (pair / staging & score)",
+          "sealed_disposition": "MIXED / NUANCED",
+          "receiver_transition": "REVISE",
+          "receiver_qualification": "The riverbed has audible footsteps and space between turns. Authored outside-001 continues and the capped verifier hears it faintly. L130 is a later actual stop, followed by pretty-001. Parallel walking and tea exchange are staged by words, effects and single-character pictures."
+        },
+        {
+          "clause_id": "U01-C6",
+          "window": "U01",
+          "person_scope": "Temari & Misuzu (pair)",
+          "sealed_disposition": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_qualification": "Settled reconciliation and playful teasing versus earnest anticipation in Misuzu's private motive."
+        },
+        {
+          "clause_id": "U01-C7",
+          "window": "U01",
+          "person_scope": "Temari & Misuzu (pair)",
+          "sealed_disposition": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "Prior chapter, side art, uncapped edges stay excluded."
+        },
+        {
+          "clause_id": "U02-C1",
+          "window": "U02",
+          "person_scope": "Temari & Kotone (pair / technical)",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "Actual roles Temari and Kotone and two alternating speaking voices. Played L175 prosody is spoken despite the note."
+        },
+        {
+          "clause_id": "U02-C2",
+          "window": "U02",
+          "person_scope": "Temari",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Temari's guarded question, lunch concession and mediated gratitude. Her L142 line implies recognition rather than naming the cook aloud."
+        },
+        {
+          "clause_id": "U02-C3",
+          "window": "U02",
+          "person_scope": "Kotone",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Kotone's inner alarm, outward diversion, emphasized cooking attribution and spoken tease are separable. Bouten is verified from the written and visual layers."
+        },
+        {
+          "clause_id": "U02-C4",
+          "window": "U02",
+          "person_scope": "Misuzu (reported / indirect scope only)",
+          "sealed_disposition": "MIXED / NUANCED",
+          "receiver_transition": "REVISE",
+          "receiver_qualification": "Attribute cooking and peeking correctly to Kotone's report. Preserve indirect behavioral evidence and corroborative reaction."
+        },
+        {
+          "clause_id": "U02-C5",
+          "window": "U02",
+          "person_scope": "Misuzu",
+          "sealed_disposition": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "Central Misuzu appearance, voice and direct response are contradicted for this part and guard."
+        },
+        {
+          "clause_id": "U02-C6",
+          "window": "U02",
+          "person_scope": "Temari & Misuzu (pair)",
+          "sealed_disposition": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_qualification": "In-person thanks, Misuzu's later response, precise reverse-pattern backstory within _03 and definitive motive."
+        },
+        {
+          "clause_id": "U02-C7",
+          "window": "U02",
+          "person_scope": "Temari, Misuzu & Kotone",
+          "sealed_disposition": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "The side art and the adjacent bento negotiation are excluded from U02 performance."
+        },
+        {
+          "clause_id": "U03-C1",
+          "window": "U03",
+          "person_scope": "Misuzu",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Misuzu's calm exchange, separate approach and shared aspiration. The opening is already in progress."
+        },
+        {
+          "clause_id": "U03-C2",
+          "window": "U03",
+          "person_scope": "Temari",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Temari explicitly owns her own approach and requests a witness to future action."
+        },
+        {
+          "clause_id": "U03-C3",
+          "window": "U03",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "L93 sounds like tight two-voice spoken unison. Authored voice triggers do not measure heard onset, simultaneity or acoustic lag."
+        },
+        {
+          "clause_id": "U03-C4",
+          "window": "U03",
+          "person_scope": "Misuzu",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Misuzu warm, polite nap tease prepares the competitive reversal."
+        },
+        {
+          "clause_id": "U03-C5",
+          "window": "U03",
+          "person_scope": "Temari",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Temari's strongly projected closing challenge over emotional-001 supports renewed rivalry. Exact physical motion between sampled stills stays unestablished."
+        },
+        {
+          "clause_id": "U03-C6",
+          "window": "U03",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "MIXED / NUANCED",
+          "receiver_transition": "DOWNGRADE",
+          "receiver_qualification": "Opening onset and very end of final release remain bounded. Warm camaraderie is compatible with a trace of stung pride."
+        },
+        {
+          "clause_id": "U03-C7",
+          "window": "U03",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "UNSUPPORTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "A settled reconciliation, unchanged everyday unit membership or governing grief exceeds two explicitly separate routes and a prospective reunion."
+        },
+        {
+          "clause_id": "U03-C8",
+          "window": "U03",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_qualification": "Cause of estrangement, identity of the dream venue and later reunion."
+        },
+        {
+          "clause_id": "U03-C9",
+          "window": "U03",
+          "person_scope": "Technical / Cross-Cutting",
+          "sealed_disposition": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "A layout stub does not add Kotone as a third voice. No singing, English hearing credit or diegetic side illustrations."
+        },
+        {
+          "clause_id": "U03-C10",
+          "window": "U03",
+          "person_scope": "Technical / Cross-Cutting",
+          "sealed_disposition": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "Separate _02 and outside-guard evidence excluded."
+        },
+        {
+          "clause_id": "U04-C1",
+          "window": "U04",
+          "person_scope": "Vocal Trainer",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "Vocal Trainer introduction is a source-bounded comparative observation."
+        },
+        {
+          "clause_id": "U04-C2",
+          "window": "U04",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Two-voice inner boxes with heard spatial coloring, distinguished from L60's overlapping dry nonlexical sighs. Technical trigger parity gives no fine timing or interpersonal synchrony."
+        },
+        {
+          "clause_id": "U04-C3",
+          "window": "U04",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Brief dry outward responses and sighs frame guarded co-presence."
+        },
+        {
+          "clause_id": "U04-C4",
+          "window": "U04",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "MIXED / NUANCED",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "Support-page reading of unspoken anticipation stands. Distinct performance, familiar remembered phrasing and private framing can coexist. Audible reverb does not independently identify the production mechanism or isolated asset."
+        },
+        {
+          "clause_id": "U04-C5",
+          "window": "U04",
+          "person_scope": "Misuzu",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Misuzu privately resolves to work harder. Her decision answers an anticipated concern at the narrative level."
+        },
+        {
+          "clause_id": "U04-C6",
+          "window": "U04",
+          "person_scope": "Temari",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Temari privately resolves to do less and echoes Misuzu's wording as staged parallelism. Her line finishes before the visual fade completes."
+        },
+        {
+          "clause_id": "U04-C7",
+          "window": "U04",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "Advice spoken aloud in the present lesson is contradicted by the framed insert."
+        },
+        {
+          "clause_id": "U04-C8",
+          "window": "U04",
+          "person_scope": "Technical / Cross-Cutting",
+          "sealed_disposition": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "Reject a sung or three-voice reading, monochrome sprites and English speech. Final panels are gray-toned while the sprites retain color."
+        },
+        {
+          "clause_id": "U04-C9",
+          "window": "U04",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "UNSUPPORTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "No outward contract or completed reconciliation is enacted."
+        },
+        {
+          "clause_id": "U04-C10",
+          "window": "U04",
+          "person_scope": "Temari + Misuzu (Shared / Relational)",
+          "sealed_disposition": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_qualification": "Actual training, later follow-through, origin of quarrel, and any later spoken resolution."
+        },
+        {
+          "clause_id": "U04-C11",
+          "window": "U04",
+          "person_scope": "Technical / Cross-Cutting",
+          "sealed_disposition": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "Pre-guard trainer syllables, adjacent chapter, UI and post-cap fade are excluded."
+        }
+      ],
+      "37/C": [
+        {
+          "clause_id": "C-C1",
+          "window": "C",
+          "person_scope": "Hiro",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Hiro gives her view of the relationship, recounts prior aid and voices gratitude. The flutter is heard performance."
+        },
+        {
+          "clause_id": "C-C2",
+          "window": "C",
+          "person_scope": "Temari",
+          "sealed_disposition": "SUPPORTED",
+          "receiver_transition": "STRENGTHEN",
+          "receiver_qualification": "Temari rejects the label, gives a different account of what prior aid signifies and answers direct thanks after a flustered pause."
+        },
+        {
+          "clause_id": "C-C3",
+          "window": "C",
+          "person_scope": "Hiro, Temari",
+          "sealed_disposition": "MIXED / NUANCED",
+          "receiver_transition": "REVISE",
+          "receiver_qualification": "Preserve label asymmetry, the reported/acknowledged status of earlier aid and the specifically addressed reply. “Enacted friendship” needs this limit when used as a queue shorthand."
+        },
+        {
+          "clause_id": "C-C4",
+          "window": "C",
+          "person_scope": "Temari",
+          "sealed_disposition": "CONTRADICTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "Courteous acknowledgment of L127 earns no implied acceptance of Hiro’s relationship label or claim of affection."
+        },
+        {
+          "clause_id": "C-C5",
+          "window": "C",
+          "person_scope": "Hiro, Temari, China",
+          "sealed_disposition": "UNSUPPORTED",
+          "receiver_transition": "REJECT",
+          "receiver_qualification": "The setting shows no rescue or physical fan in the center picture and no China role. Scripted sound/wind and verbal report have their own narrower meanings."
+        },
+        {
+          "clause_id": "C-C6",
+          "window": "C",
+          "person_scope": "Hiro, Temari",
+          "sealed_disposition": "OUT_OF_SCOPE",
+          "receiver_transition": "PRESERVE",
+          "receiver_qualification": "The next-part pool sequence and display borders are outside C even though the last Temari caption holds beyond the cap."
+        },
+        {
+          "clause_id": "C-C7",
+          "window": "C",
+          "person_scope": "Temari",
+          "sealed_disposition": "INSUFFICIENT / OPEN",
+          "receiver_transition": "OPEN",
+          "receiver_qualification": "Temari’s private feelings, separately isolating masked fan hum and continuous wind movement. None is necessary to the grounded relation or register finding."
+        }
+      ],
+      "26_native": [
+        {
+          "clause_id": "W17-META-01",
+          "window": "H01-H11",
+          "queue_key": "ALL_8_KEYS",
+          "episode": "E007/E011/E020",
+          "disposition": "REVISE",
+          "script_anchors": "All 8 locked rev-88 scripts (commit f8ff5ef7b243f2f7e3b2723def31072874539ca9)",
+          "parent_clock_s": "All 11 guarded parent spans",
+          "proposition": "Local container audio language metadata ('eng') on all three parent MKVs reflects actual heard spoken language.",
+          "adjudicated_finding": "Refuted unanimously by all 15 independent blind/Stage-1 observers (10 blind pairs + 5 Stage-1 challengers): 100% of voiced speech across H01-H11 is native Japanese matching provider language 'ja', with English vocalizing occurring exclusively during Temari's solo singing in H04 (L475/L483). Container tag 'eng' is stale packaging metadata.",
+          "strongest_credible_alternative": "Katakana loanwords (e.g., リバーシ, パターン, フォロー) and unvoiced English text ('Nightmare' in H05 L611) appear inside Japanese dialogue, but never make the spoken track English."
+        },
+        {
+          "clause_id": "H01-Q485-01",
+          "window": "H01",
+          "queue_key": "Q485",
+          "episode": "E007-03",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-03.txt L265, L267, L268, L275, L371",
+          "parent_clock_s": "[686.000, 688.950]; [735.050, 739.050]",
+          "proposition": "Temari's L267 declaration that she will demonstrate is audibly delivered inside H01 [686.000, 826.940) s.",
+          "adjudicated_finding": "Revise scope wording: L275 (ttmr-003) finishes ~0.45 s pre-guard (<685.55 s). Inside H01, L267 is witnessed solely via its clearing visual textbox + walk-out footsteps (L265/L268) and Temari's voiced self-quotation at L371.",
+          "strongest_credible_alternative": "The held visual box at 686.05 s provides partial visual anchor for L267, but live vocal delivery of L267 occurred before the lower guard."
+        },
+        {
+          "clause_id": "H01-Q485-02",
+          "window": "H01",
+          "queue_key": "Q485",
+          "episode": "E007-03",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-03.txt L276-L284, L291-L307, L312-L399",
+          "parent_clock_s": "[689.050, 749.950]",
+          "proposition": "Temari's over-intense greeting collapses into bewildered apology and bruised mortification while Hiro deadpans a third failure (L334) and confirms Temari's self-accusation (L386).",
+          "adjudicated_finding": "Strongly upgraded by continuous audio + visual staging: fierce shadowed glare bark (L277 Shadow, L280 shake, L279 comical-001) immediately deflates into flustered apology (L305-L307), mortified exhales (L312), drained plea (L327), escalating tirade (L364-L379), and Hiro's airy, utterly sneer-free deadpan (L334, L386).",
+          "strongest_credible_alternative": "Comedic music (comical-001) and timing after L327 read slapstick on paper, yet contrite vocal delivery (L307) and Hiro's flat airy timbre show zero malice."
+        },
+        {
+          "clause_id": "H01-Q485-03",
+          "window": "H01",
+          "queue_key": "Q485",
+          "episode": "E007-03",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-03.txt L285, L296, L300, L301, L308",
+          "parent_clock_s": "[693.050, 713.950]",
+          "proposition": "Recipient response (男の子B L285, 母親B L296/L300/L308) supplies heard child crying, spoken scolding, and visible park crowd reaction.",
+          "adjudicated_finding": "Revise to record strictly off-screen, unvoiced text-only NPC boxes with zero child crying SFX, zero mother voice, zero park ambient crowd bed, and zero rendered jumping-out motion (急に出てきて is textually alleged only).",
+          "strongest_credible_alternative": "Public fright and scolding still hold narratively through text, L301 screen shake, and Temari's flinch/apology without fabricating NPC audio."
+        },
+        {
+          "clause_id": "H01-Q485-04",
+          "window": "H01",
+          "queue_key": "Q485",
+          "episode": "E007-03",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-03.txt L2, L404-L469",
+          "parent_clock_s": "[750.050, 789.550]",
+          "proposition": "China's L431 fear is strictly private interior speech contrasting with Hiro's calm external directness (L441/L452) and China's politely hedged candor (L462/L469), without proving malicious intent.",
+          "adjudicated_finding": "Quadruple convergence (L405 BGM silence + L431 isInner=true, paraffin, black vignette, Pale/futougou1_in, sad-01 impact sting, omitted actorId, heavy vocal reverb) isolates L431 privately; L442 daily-002 enters as Hiro calmly speaks blunt truth aloud (L441/L452). Matching cstm-0065 zombie outfits (L2) refute Temari's costume guess.",
+          "strongest_credible_alternative": "China eventually speaks candidly aloud at L469 (trauma remark), yet framed in apologetic formal courtesy distinct from both L431's private shriek and Hiro's flat deadpan."
+        },
+        {
+          "clause_id": "H01-Q485-05",
+          "window": "H01",
+          "queue_key": "Q485",
+          "episode": "E007-03",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-03.txt L473-L541",
+          "parent_clock_s": "[790.050, 826.940)",
+          "proposition": "Following Temari's genuine downcast hurt (L473-L489), China closes (L507-L536) proposing singing as Temari's existing strength, landing unaccompanied over silence before the cap.",
+          "adjudicated_finding": "Confirmed across all 3 witnesses + rev-88: authentic hurt pivot (L479 yowaki2-yowaki1_in, L481 regret, L485 sigh) leads into China's steadying breath (L493), warm proposal (L507-L514), and full-name unaccompanied affirmation (L536 after L537 2 s fade to silence ~821.55 s; complete text at 826.800 s). Zero singing inside H01.",
+          "strongest_credible_alternative": "Whether Temari acts on the suggestion and attracts park guests occurs strictly outside H01 in Episode 4."
+        },
+        {
+          "clause_id": "H01-Q485-06",
+          "window": "H01",
+          "queue_key": "Q485",
+          "episode": "E007-03",
+          "disposition": "REJECT",
+          "script_anchors": "adv_event_007_main-03.txt L265-L541",
+          "parent_clock_s": "[686.000, 826.940)",
+          "proposition": "Comic staging in H01 proves malicious intent by Temari or Hiro, or H01 includes audible crying/park crowd ambience or actual singing.",
+          "adjudicated_finding": "Rejected: all three blind receipts and rev-88 disprove malicious intent (Temari apologizes at L307 and voices hurt regret at L481; Hiro speaks without sneer), audible NPC crying/crowd bed, and any singing inside H01 (Episode 4 singing starts >=826.940 s).",
+          "strongest_credible_alternative": "None credible within [686.000, 826.940) s."
+        },
+        {
+          "clause_id": "H02-Q486-01",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-04.txt L312, L313, L315, L317, L320, L327",
+          "parent_clock_s": "[984.000, 991.083]",
+          "proposition": "Temari's full spoken prompt L312 asking why China wanted to become an idol opens unclipped inside H02 [984.000, 1096.700) s.",
+          "adjudicated_finding": "Revise for exact lower-edge onset: L313 BGM fade and initial ……ねえ。 (rendered ……ねぇ。) finish pre-guard (<984.000 s); あなたは、 straddles 984.000 s (6.417 s child), while どうして、アイドルになろうと思ったの？ is cleanly heard in silence with full caption visible at 00:07-00:08.",
+          "strongest_credible_alternative": "The complete semantic question stands unimpaired via audible continuation + visible caption + L320/L327 while withholding audio credit for the pre-guard prefix."
+        },
+        {
+          "clause_id": "H02-Q486-02",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-04.txt L334-L465",
+          "parent_clock_s": "[991.583, 1085.083]",
+          "proposition": "China (L337-L378) and Temari (L428-L440) separately state parallel live-admiration idol origins while China grows comfortable enough to ask back and playfully protest (L390-L412, L445-L465).",
+          "adjudicated_finding": "Strengthened by parallel delivery and score: China's unboxed reflective sigh (L334/L342) launches pretty-001 (L338) building to solemn close-up conviction (L378); China warmly asks back (L390) and playfully pushes past Temari's mild shy deflection (L399 -> L406/L412) without comic undercut; Temari yields with sigh (L419), uncrossed arms, verbatim mirror (L433), and heart-hand pose (L440).",
+          "strongest_credible_alternative": "China maintains formal polite speech (月村さん, わたくし) and Temari remains terse, showing increased trust within courteous boundaries rather than sudden casual informality."
+        },
+        {
+          "clause_id": "H02-Q486-03",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-04.txt L466-L482, L486, L496",
+          "parent_clock_s": "[1085.583, 1096.700)",
+          "proposition": "Temari voices aloud that China has strengths surpassing hers (L468), China asks to repeat (L474), and the blackout (L478-L496) interrupts before China can confirm taking it in.",
+          "adjudicated_finding": "Strengthened: rev-88 (tereru-c-001_in, no isInner, y=15 turn, dry ttmr-021 with actorId=ttmr) + all 3 blind witnesses verify L468 is dry hushed external speech (NOT inner thought). China catches that Temari spoke but asks to repeat (L474 ……え？ あの、今なんと――), cut off mid-clause by the blackout so uptake remains unconfirmed inside H02.",
+          "strongest_credible_alternative": "……え？ may mix genuine low-volume mishearing with mild disbelief; either way, the interruption prevents confirmed uptake before 1096.700 s."
+        },
+        {
+          "clause_id": "H02-Q486-04",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-04.txt L338, L474-L501",
+          "parent_clock_s": "[992.800, 1096.700)",
+          "proposition": "Scene ballad BGM is instantaneously hard-cut with zero fade at 01:54.5 by the electrical blackout SFX (as initially perceived by all three blind listeners).",
+          "adjudicated_finding": "Major shared blind-vs-script revision: rev-88 L479 explicitly schedules [bgmstop fadeTime=1] at L474 onset (~1089.58 s parent / 111.9 s child), 2.66 s prior to L478 (sud_se_adv_noise-01 at ~1092.1 s). Separate accounting is preserved for ballad fade (L479), electrical noise burst (L478), visual blackout swap (L480/L487 outstage-01-night/L481), and silent startled exchange (L486 30mm medium, L496 55mm close-up with Pale decal). Self-audit also fixes 03a's shot scale at L474 (L476 55mm close-up).",
+          "strongest_credible_alternative": "Faint fade tail masked by China's speech plus the jarring noise-01 burst explains why all three blind listeners fused silence with blackout perceptually, while L479 refutes an authored zero-fade hard-cut at 1092.1 s."
+        },
+        {
+          "clause_id": "H02-Q486-05",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "PRESERVE",
+          "script_anchors": "adv_event_007_main-04.txt L496, L501",
+          "parent_clock_s": "[984.000, 1096.700)",
+          "proposition": "The receiver-tightened H02 exclusive cap at parent 1096.700 s (child 119.117 s) cleanly captures L496 and excludes cross-chapter captionless part-05 frames toward 1097.000 s.",
+          "adjudicated_finding": "Strictly preserved: L496 (な、なに！？ 停電！？) completes audibly by ~1096.4 s (full caption 1096.500 s), outgoing fade lands at 1096.583 s (119.000 s child), and stopping at 1096.700 s excludes the superseded [1096.700, 1097.000) remainder and all Episode 5 frames.",
+          "strongest_credible_alternative": "Coordinator's original 1097.000 s upper bound adds zero Episode 4 dialogue while leaking cross-chapter visual frames."
+        },
+        {
+          "clause_id": "H02-Q486-06",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "REJECT",
+          "script_anchors": "adv_event_007_main-04.txt L1-L3, L468, L496",
+          "parent_clock_s": "[984.000, 1096.700)",
+          "proposition": "H02 depicts a handheld jack-o'-lantern bucket (claimed in 01b), actual singing, or Episode 5 inner panic inside [984.000, 1096.700) s.",
+          "adjudicated_finding": "Rejected: rev-88 L1-L3 confirms zero pumpkin props in propgroup (stationary 2D stage background art only, refuting 01b line 728); zero singing and zero inner thoughts occur inside H02.",
+          "strongest_credible_alternative": "None credible inside H02."
+        },
+        {
+          "clause_id": "H02-Q486-07",
+          "window": "H02",
+          "queue_key": "Q486",
+          "episode": "E007-04",
+          "disposition": "OPEN",
+          "script_anchors": "adv_event_007_main-04.txt L1-L311 (gap), L468, L474, L496",
+          "parent_clock_s": "[826.940, 984.000) and >=1096.700",
+          "proposition": "Unattended H01->H02 gap (157.060 s: E007-04 L1-L311), whether China ever later absorbs Temari's L468 praise, and the cause of the blackout inside H02.",
+          "adjudicated_finding": "Explicitly OPEN: E007-04 L1-L311 sits strictly outside attended windows, L468 goes unrepeated before cutoff, and 停電！？ is Temari's unverified immediate guess inside H02 (blackout aftermath is evaluated independently under Cohort C2).",
+          "strongest_credible_alternative": "Downstream Cohort C2 (H03-H05) covers selected Episode 5 windows independently without retroactively expanding H02."
+        },
+        {
+          "clause_id": "H03-Q487-01",
+          "window": "H03",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-05.txt L5, L6, L7, L12, L15",
+          "parent_clock_s": "[1097.500, 1101.083]",
+          "proposition": "H03's opening inner-thought cue L5 plays completely unclipped from its initial syllable inside [4.417, 49.917) s.",
+          "adjudicated_finding": "Revise to enforce mandatory partial-cue label: initial う、 straddles/precedes 4.417 s child (1097.500 s parent); credit strictly in-guard reverberant …嘘でしょ！？ 遊園地で停電なんて―― without assuming any unplayed pre-guard initial syllable.",
+          "strongest_credible_alternative": "L12 (_startTime 0.9) starts ~0.1 s after L5 near 1097.500 s, but unanimous 3-way blind clipping perception forbids crediting unplayed う、."
+        },
+        {
+          "clause_id": "H03-Q487-02",
+          "window": "H03",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-05.txt L5-L50, L100-L123",
+          "parent_clock_s": "[1097.500, 1141.283]",
+          "proposition": "H03 sharply separates Temari's reverberant private inner terror of darkness (L5, L19) from her dry externally directed defensive assurance (L37-L50) and verbal hand-holding exchange (L100-L115).",
+          "adjudicated_finding": "Strongly confirmed: reverberant silence + paraffin/black/cloudy box + closed lips (L5, L19) snap at 15.0 s to dry voices + dim stage + comical-001 (L24), exposing Temari's startled gasp (L41), blushing bluff (L50), and flustered safety pretext when China politely asks why Temari is holding her hand (L109-L115; authored L101 punipuni-01 masked by BGM). Wipe L117 closes cleanly before 49.917 s (03c PA-chime speculation self-corrected).",
+          "strongest_credible_alternative": "Taken out of context, Temari's L115 safety pretext could read as practical caution, but immediately preceding terror (L5, L19), blush, and stammer refute mere calm precaution."
+        },
+        {
+          "clause_id": "H03-Q487-03",
+          "window": "H03",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REJECT",
+          "script_anchors": "adv_event_007_main-05.txt L103-L104, L121-L122",
+          "parent_clock_s": "[1129.083, 1141.283]",
+          "proposition": "H03 visually depicts Temari grasping China's hand in the rendered game picture.",
+          "adjudicated_finding": "Rejected: all three blind observers (01c, 01d, 03c) confirmed zero hands or physical contact appear across 00:36-00:48; rev-88 confirms alternating single-actor focalLength=55 chest-up layouts (L104, L122) with zero two-shot or hand model.",
+          "strongest_credible_alternative": "Hand-holding is established solely as a verbally narrated exchange (L109/L115), never as rendered visual contact."
+        },
+        {
+          "clause_id": "H04-Q487-01",
+          "window": "H04",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-05.txt L197, L202, L151",
+          "parent_clock_s": "[1178.000, 1179.650]",
+          "proposition": "China's lexical opening words L197 (ど、どうしましょう……) are newly spoken inside H04 [7.250, 176.250) s.",
+          "adjudicated_finding": "Revise lower-edge boundary: spoken lexical onset falls <7.250 s child (<1178.000 s parent); in-guard credits only the held caption, fading serios-001 piano tail, and China's own trailing anxious whimper from kcna-006 (L202, NOT a child's voice).",
+          "strongest_credible_alternative": "The visible caption at 00:08 preserves the text visually while audio chronology places lexical utterance inside the omitted H03->H04 gap."
+        },
+        {
+          "clause_id": "H04-Q487-02",
+          "window": "H04",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-05.txt L3, L206-L368",
+          "parent_clock_s": "[1179.650, 1263.350]",
+          "proposition": "China proposes distributing sweets (L234) and Hiro delivers a distinct technical & interpersonal LED-lantern intervention (L310-L339) relieving Temari via switch-click SFX and warm lighting without a 3D lantern or candy prop.",
+          "adjudicated_finding": "Strengthened by cross-observer + script triangulation: China's earnest proposal (L234, dual ttmr-009+shro-004 L231-232, audition-001 L235) and Hiro's proud 3000-lumen LED lantern intervention (L310-L339) are realized via crisp switch click L331 (heard by 01d/03c, missed by 01c) + sustained warm amber actorlighting L332-L333 (seen by 01c/01d, self-corrected by 03c) + Temari's audible relief (L339), with zero 3D lantern or candy props in L3 propgroup.",
+          "strongest_credible_alternative": "Single-observer misses (01c click; 03c warm light) illustrate why independent multi-observer + script triangulation is essential."
+        },
+        {
+          "clause_id": "H04-Q487-03",
+          "window": "H04",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-05.txt L392-L484",
+          "parent_clock_s": "[1269.750, 1321.950]",
+          "proposition": "After China promises a song and asks Temari to sing (L392-L466), Temari delivers actual solo English melodic singing at authored L475/L483.",
+          "adjudicated_finding": "Decisively strengthened: all three independent blind listeners (01c, 01d, 03c) directly heard full-voiced resonant SOLO English singing with vibrato by Temari (Happy Halloween～♪ / Mischievous ghosts are coming～♪, single-channel ttmr-020/021 L481/L484, parent ~1312.25-1321.95 s, text visible 1318.0 s).",
+          "strongest_credible_alternative": "Printed lyrics and ♪ symbols in rev-88 alone could represent spoken delivery or group singing; direct native continuous audio proves actual solo melodic English singing."
+        },
+        {
+          "clause_id": "H04-Q487-04",
+          "window": "H04",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-05.txt L449, L473, L475-L484, L491",
+          "parent_clock_s": "[1312.250, 1322.750]",
+          "proposition": "Temari's L475/L483 singing is delivered a cappella in the audio mix, as a group/choir, or with observed continuous synchronized choreography.",
+          "adjudicated_finding": "Strictly revised: singing is SOLO (ttmr only, zero choir), **NOT a cappella in the audio mix** (rev-88 L482 ducks non-diegetic sud_bgm_adv_audition-001 to 0.3 and L491 restores to 1.0, so upbeat BGM plays continuously underneath despite no-mic dialogue L449), and zero continuous choreography is observed (1 fps stills show discrete arm poses + 02:28 rear view from sing-001_lp with no mic or rendered audience).",
+          "strongest_credible_alternative": "Diegetically the scene represents an unamplified plaza song during a blackout; that story premise stands without misreporting the heard audio mix as a cappella."
+        },
+        {
+          "clause_id": "H04-Q487-05",
+          "window": "H04",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REJECT",
+          "script_anchors": "adv_event_007_main-05.txt L371, L380, L406, L490, L513, L515, L519-L522",
+          "parent_clock_s": "[1254.750, 1347.000)",
+          "proposition": "Children crying (and ceasing to cry after Temari's song) or NPC children/MC voices are audibly heard in H04.",
+          "adjudicated_finding": "Rejected: 男の子C (L371), 女の子A (L380, L406), ──2時間後。 (L513), and 司会 (L519-L521) are ALL unvoiced text-only boxes with ZERO crying audio or child voices anywhere in H04. Crying stopping is purely verbally reported by China (L490). Only post-skip applause L522 (~174.5-176.250 s) over restored lit carousel L515 (themepark-in-00-night, seen by 01c/01d, self-corrected by 03c) is audible.",
+          "strongest_credible_alternative": "Masking of subtle crying under BGM is falsified by rev-88 containing zero crying [se] or NPC [voice] commands anywhere in H04."
+        },
+        {
+          "clause_id": "H05-Q487-01",
+          "window": "H05",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_007_main-05.txt L526-L560, L611-L612",
+          "parent_clock_s": "[1352.000, 1405.683]",
+          "proposition": "China's L526 sigh starts unclipped inside H05 and 司会 L611 audibly announces 'Nightmare' over crowd cheering.",
+          "adjudicated_finding": "Revised on two exact points: (1) L526/L533 opening sigh straddles 5.917 s child (1352.000 s parent), crediting trailing exhale + full verbal anxiety (L526-L559) over continuous halloween-001 BGM; (2) 司会 L611 ('Nightmare') is completely unvoiced text-only (English 'Nightmare' never spoken), and L612 is 1.503 s PA broadcast noise sud_se_adv_noise-01 (heard by 03c and self-corrected from cheer; missed by 01c/01d).",
+          "strongest_credible_alternative": "Broadband PA static at 55.6-57.5 s resembled distant cheering on blind listening, but exact asset identity (sud_se_adv_noise-01) settles it decisively."
+        },
+        {
+          "clause_id": "H05-Q487-02",
+          "window": "H05",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-05.txt L542, L562-L608, L619-L648",
+          "parent_clock_s": "[1363.083, 1418.583]",
+          "proposition": "Temari flips 引っぱる from permission (L562/L579) into leading/pulling (L604), shifts to given names (千奈、広 L619), and all three exit sequentially with footstep SFX (L619/L633/L645).",
+          "adjudicated_finding": "Strongly confirmed by vocal progression (steady reassurance L542 -> tender blushing permission L562/L579 -> proud leadership L604 -> warm given-name shift L619), China's touched breath catch (L633, uruuru1), Hiro's warm うん。 (L645), and three sequential exit footstep cues (L620, L634, L646).",
+          "strongest_credible_alternative": "In bare text, L604 (ついてきなさい！) could read brusquely; tender blushing L562, practice credit L587, and warm L619 refute bossiness."
+        },
+        {
+          "clause_id": "H05-Q487-03",
+          "window": "H05",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_007_main-05.txt L649, L650, L656-L658",
+          "parent_clock_s": "[1418.683, 1422.600)",
+          "proposition": "The final collective cue 一同 L649 (――ハッピーハロウィーン！, verified verbatim onscreen) fits cleanly inside H05's strict [5.917, 76.517) s cap as spoken/shouted unison (NOT sung) followed by applause and fade to solid black.",
+          "adjudicated_finding": "Confirmed 100% inside the strict cap (~72.6-75.0 s child / ~1418.68-1421.08 s parent, complete caption 1420-1421.600 s, applause L650): live visual readback confirms the rendered onscreen caption is verbatim ――ハッピーハロウィーン！ (exact match to rev-88 L649, correcting the dropped ー in blind transcripts), delivered as energetic spoken/shouted unison with zero singing; the closing fade passes mid-fade at 76.006 s child / 1422.089 s parent and reaches exact solid black at 76.189 s child / 1422.272 s parent (cleanly before the 76.517 s / 1422.600 s cap).",
+          "strongest_credible_alternative": "Any late musical start before 1422.600 s is ruled out by audio fade-out and chapter EOF at L658/L659."
+        },
+        {
+          "clause_id": "H05-Q487-04",
+          "window": "H05",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "DOWNGRADE",
+          "script_anchors": "adv_event_007_main-05.txt L649, L656-L658",
+          "parent_clock_s": "[1418.683, 1421.083]",
+          "proposition": "All three individual voices (Temari, China, Hiro) are independently identifiable by ear in the L649 collective unison shout.",
+          "adjudicated_finding": "Downgraded: while rev-88 authors three simultaneous voice channels (L656 ttmr-028, L657 shro-010, L658 kcna-033), all three independent blind observers unanimously distinguished ONLY China and Temari while Hiro remained blended/not independently isolable by ear.",
+          "strongest_credible_alternative": "Authored 3-channel script plus Hiro's immediately prior exit confirm 3-character intent without supporting a claim of 3-way acoustic isolation."
+        },
+        {
+          "clause_id": "H05-Q487-05",
+          "window": "H05",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "REJECT",
+          "script_anchors": "adv_event_007_main-05.txt L649-L658 vs H04 L475/L483",
+          "parent_clock_s": "[1352.000, 1422.600)",
+          "proposition": "H05 shows the trio visibly onstage or delivers team singing, or H04's solo singing supplies a later team stage or sung delivery in H05.",
+          "adjudicated_finding": "Rejected: L655 clears all actor models (empty purple-lit stage panning to black), zero singing occurs anywhere in H05, and H04's solo blackout-plaza vocalizing supplies NO later team stage or sung delivery in H05.",
+          "strongest_credible_alternative": "Narrative progression onto the concert stage occurs off-screen/post-chapter and is neither shown nor sung in H05."
+        },
+        {
+          "clause_id": "C2-Q487-06",
+          "window": "H03-H05",
+          "queue_key": "Q487",
+          "episode": "E007-05",
+          "disposition": "OPEN",
+          "script_anchors": "adv_event_007_main-05.txt L118-L196 (gap), L521-L533 (gap), post-L659",
+          "parent_clock_s": "[1143.000, 1178.000), [1347.000, 1352.000), >=1422.600",
+          "proposition": "Native audiovisual realization of the omitted H03->H04 (35.0 s) and H04->H05 (5.0 s) gaps and any post-chapter concert performance.",
+          "adjudicated_finding": "Explicitly OPEN: while rev-88 accounts textually for the PA announcement, Hiro's short-circuit diagnosis, and transitions in the omitted gaps, their native audiovisual playback is strictly excluded by the half-open guards, and any post-L659 concert lies beyond parent EOF 1422.661 s.",
+          "strongest_credible_alternative": "Physical container padding around clip boundaries touches adjacent cues, but strict guard quarantine withholds native credit."
+        },
+        {
+          "clause_id": "H06-Q496-01",
+          "window": "H06",
+          "queue_key": "Q496",
+          "episode": "E011-03",
+          "disposition": "STRENGTHEN",
+          "script_anchors": "adv_event_011_main-03.txt L187-L298",
+          "parent_clock_s": "[604.000, 669.900]",
+          "proposition": "H06 cleanly separates Temari's delighted private inner thoughts (L207/L229) from her deadpan external speech to the unvoiced fan NPC 客 (L195-L247), followed by China's photo suggestion (L280) and time-wipe elision (L293-L294).",
+          "adjudicated_finding": "Quadruple convergence confirms 6 unvoiced off-screen 客 turns, two reverberant darkened-vignette inner thoughts (L207/L229 isInner=true, kokoro, paraffin, omitted actorId keeping lips closed) contrasting with curt dry public replies (L198/L218/L240/L245), China's photo offer (L280), and clock-icon wipe L293-L294 switching daily-002 to pretty-001.",
+          "strongest_credible_alternative": "From 客's strictly external standpoint (unable to hear L207/L229), Temari's curt delivery plausibly read as annoyance (L247), while media + script establish shy private delight."
+        },
+        {
+          "clause_id": "H06-Q496-02",
+          "window": "H06",
+          "queue_key": "Q496",
+          "episode": "E011-03",
+          "disposition": "PRESERVE",
+          "script_anchors": "adv_event_011_main-03.txt L301-L360",
+          "parent_clock_s": "[669.900, 704.400]",
+          "proposition": "After the wipe, Temari privately thanks China (L301), tells China she was pleased the fan approached while checking whether she sounded cold (L320), and hears China's secondhand report that the fan left happily (L334).",
+          "adjudicated_finding": "Preserved verbatim in dry peer dialogue over pretty-001, keeping Temari's post-encounter private peer reflection distinct from both her earlier unspoken inner thoughts (L207/L229) and her curt public replies to 客; China's L334 account of the fan's happy expression remains strictly secondhand.",
+          "strongest_credible_alternative": "Because 客 is never visually shown or voiced, the fan's happy departure stands solely on China's verbal report (L334)."
+        },
+        {
+          "clause_id": "H06-Q496-03",
+          "window": "H06",
+          "queue_key": "Q496",
+          "episode": "E011-03",
+          "disposition": "REVISE",
+          "script_anchors": "adv_event_011_main-03.txt L262, L370-L408, L418 (outside)",
+          "parent_clock_s": "[652.800, 653.800]; [704.900, 723.000)",
+          "proposition": "L407 finishes fully voiced inside H06 (with chapter-closing L418 included) and zero footsteps are authored at China's L263 entry.",
+          "adjudicated_finding": "Revised on two exact findings: (1) Upper guard 723.000 s (124.085 s child) splits L407/L408 both audibly and visually — frame-accurate readback at 124.080 s child (722.995 s parent, 5 ms pre-cap) proves ONLY line 1 (それは今ちょうど見ましたわ！) plus partial line 2 (悔しい) print inside the guard, while the remaining text (ですわ～！, completing post-guard by 124.400 s / 723.315 s), line-2 audio, and chapter-closing L418 lie strictly outside; (2) rev-88 L262 authors sud_se_adv_run-out-02 (0.945 s) at China's entry, though perceptually masked across all three blind listeners.",
+          "strongest_credible_alternative": "Coarse 1 fps sampling at 02:04 blurred across the 124.085 s cap; frame-accurate readback restricts in-guard visual witness strictly to line 1 plus partial 悔しい without licensing post-guard completion ですわ～！ or line-2 audio past 124.085 s."
+        },
+        {
+          "clause_id": "H06-Q496-04",
+          "window": "H06",
+          "queue_key": "Q496",
+          "episode": "E011-03",
+          "disposition": "REJECT",
+          "script_anchors": "adv_event_011_main-03.txt L187-L408",
+          "parent_clock_s": "[604.000, 723.000)",
+          "proposition": "H06 contains camera shutter/flash SFX, depicted photo-taking, singing, or establishes inter-event temporal development linking E011-03 to Event 008's different addressed invitation.",
+          "adjudicated_finding": "Rejected: zero shutter/flash SFX, zero depicted photo-taking (elided by clock wipe), and zero singing occur in H06; NO inter-event temporal progression or causal link to Event 008 is established or assumed.",
+          "strongest_credible_alternative": "None credible within H06."
+        },
+        {
+          "clause_id": "H02-Q486-07",
+          "window": "H02",
+          "queue_key": "Q486",
+          "status": "OPEN",
+          "reason": "Unattended 157.060 s H01->H02 gap (E007-04 L1-L311), unrepeated L468 uptake, and unverified blackout cause inside H02 [984.000, 1096.700) s."
+        },
+        {
+          "clause_id": "C2-Q487-06",
+          "window": "H03-H05",
+          "queue_key": "Q487",
+          "status": "OPEN",
+          "reason": "Omitted E007-05 gaps H03->H04 (35.0 s, L118-L196) and H04->H05 (5.0 s, L521-L533) plus post-L659 concert live beyond parent EOF 1422.661 s."
+        }
+      ],
+      "26_independent_open": [
+        {
+          "clause_id": "H02-Q486-07",
+          "window": "H02",
+          "queue_key": "Q486",
+          "status": "OPEN",
+          "reason": "Unattended 157.060 s H01->H02 gap (E007-04 L1-L311), unrepeated L468 uptake, and unverified blackout cause inside H02 [984.000, 1096.700) s."
+        },
+        {
+          "clause_id": "C2-Q487-06",
+          "window": "H03-H05",
+          "queue_key": "Q487",
+          "status": "OPEN",
+          "reason": "Omitted E007-05 gaps H03->H04 (35.0 s, L118-L196) and H04->H05 (5.0 s, L521-L533) plus post-L659 concert live beyond parent EOF 1422.661 s."
+        }
+      ],
+      "28_K02": [
+        {
+          "window": "K02",
+          "decision": "STRENGTHEN relation-specific delivery; REVISE absolute no-consent wording",
+          "source": "Resource/adv_csprt-2-0015_02.txt",
+          "lines": [
+            5,
+            14,
+            18,
+            28,
+            31,
+            38,
+            55,
+            65,
+            71,
+            99,
+            115,
+            130,
+            139,
+            149,
+            156
+          ],
+          "accepted": "Temari’s private food calculation is interrupted by Kotone’s energetic practical proposal. Temari gives a brief なるほど acknowledgment then objects to the social arrangement. Kotone claims she will secure a seat; completed joint dining and final agreement are not established.",
+          "limits": "No Part 01 earphone intimacy, rendered meal/vending prop or final assent. The brief practical acknowledgment must remain visible."
+        }
+      ],
+      "28_relevant_receiving_qualifications": [
+        {
+          "id": "RX28-03",
+          "disposition": "REVISE zero-acknowledgment implication",
+          "detail": "Temari’s なるほど precedes her objection. Distinguish a practical acknowledgment from agreement to dine together; final social assent remains unresolved."
+        },
+        {
+          "id": "RX28-05",
+          "disposition": "PRESERVE actual modality scope",
+          "detail": "No staged challenger has a new MP4 read after the blind freeze: Stage 2 is retained native context plus newly disclosed source/peer comparison. The distinct verifier directly replays K03/K04/K05 only; K01/K02 retain their original three independent ears. Do not call Stage 2 a fresh audition or describe all-five verifier playback."
+        }
+      ],
+      "38_precision_open": {
+        "TA-C7": "Exact chime decay, sub-second motion and Misuzu's intention behind the chuckle.",
+        "TB-C9": "Exact acoustic edges, between-still motion and Temari motive at L298/L336."
+      },
+      "29_Temari": [
+        {
+          "person": "Tsukimura Temari",
+          "priority": "P0",
+          "Q": 593,
+          "part": "adv_csprt-1-0001_02",
+          "existing_recording": [
+            "SAKI_FOUR/B"
+          ],
+          "support": "Temari spoken initiative, interrupted reaction/concession and protests, performed player-only appraisal; L137 complete within cap",
+          "limits": "No peer affection demonstrated, no performed exercise or song, no peer earshot of L66/L137"
+        }
+      ],
+      "47": [
+        {
+          "clause_id": "TT1-C1",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "TT1 [9.5, 74.15) C/P delivers 100% spoken Japanese audio with zero pre-cap vocal carry (L18 ends before 9.500 s), zero post-cap leakage before 74.150 s, and empirical audio/visual playback placing Temari L44/L45 (……誰にも邪魔されないから。, preceded by audible sigh, _startTime 15.7497) BEFORE Kotone L38/L39 (_startTime 19.1497) despite reversed script file line order.",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Direct audition of TT1_Z1, TT1_Z2, TT1_Z5; native-PTS TT1_INDEPENDENT_EDGE_AND_ROLE_PANELS.jpg; caption crops TT1_9500_L17.png, TT1_20500_L44.png, TT1_74100_L124.png; rev-88 adv_csprt-2-0001_01.txt L17-L47.",
+          "guardrail_or_limit": "Pre-cap Temari L17 caption remains visually onscreen at exact frame 9.500 P/C with zero spoken audio carry."
+        },
+        {
+          "clause_id": "TT1-C2",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "Temari first criticizes an unnamed absent middle-school friend's interference with practice (L32, L44, L46, L56, L60), then abruptly rebukes Kotone for judging that friend (L88 はぁ？ / あなたに何がわかるの！, L89 cheek decals 1.0), and proceeds to defend the friend's consideration outside training (L102), enjoyable ordinary company and many good points (L107), and cooking skill (L111 料理……うまかったし！, soft hesitant onset bursting louder).",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Direct audition of TT1_Z2, TT1_Z4, TT1_Z5; rev-88 adv_csprt-2-0001_01.txt L32-L64, L87-L112; TT1 receiver panel; convergent blind accounts 01a/01b/03a.",
+          "guardrail_or_limit": "The rebuke L88 is directed specifically at Kotone, and all reported past events/quotes (ほどほどが一番) rest solely on Temari's present account without flashback footage."
+        },
+        {
+          "clause_id": "TT1-C3",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "Audiovisual staging sharply separates Kotone's unspoken inward reservations (L69/L78 isInner=true, paraffin, kokoro, reverberant mix in TT1_Z3, omitted actorId) from her dry outward placation (L82/L83) and dry outward closing line (L124/L125 めんどくさぁ……, no isInner=true), while L90 [bgmstop fadeTime=1] fades evening-001 smoothly under L88 into bare silence at L95 before L103 [bgmplay comical-001] launches on Temari's defense L102.",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0 staging context; 0 own-person P0 credit to Kotone)",
+          "evidence_basis": "Direct audition of TT1_Z3, TT1_Z4, TT1_Z5; TT1_74100_L124.png; rev-88 adv_csprt-2-0001_01.txt L69-L104, L124-L125.",
+          "guardrail_or_limit": "Strict own-person firewall: Kotone's lines provide conversational and staging context for Temari's Q617 turn only and accrue 0 own-person P0 credit for Kotone."
+        },
+        {
+          "clause_id": "TT1-C4",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "Temari's sudden pivot from heated complaint (L56/L60) to blushing protective defense (L88-L111) demonstrates outward behavioral ambivalence toward the unnamed friend (resenting training friction while fondly defending daily kindness, company, and cooking), yet admits competing compatible readings of her underlying emotional priority.",
+          "disposition": "MIXED / NUANCED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Prosodic/visual arc across TT1_Z2, TT1_Z4, TT1_Z5 (audible sigh L45, cheek decals 0.3 -> 1.0 across L55/L63/L89/L101, soft-to-loud L112) juxtaposed against rev-88 L56-L111.",
+          "guardrail_or_limit": "Do not collapse mixed outward cues into an unverified single private motive (pure nostalgia vs defensive pride against an outsider calling the friend 酷い友達)."
+        },
+        {
+          "clause_id": "TT1-C5",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "The absent middle-school friend is identified by personal name (Misuzu) inside TT1, speaks or appears in-scene, or achieves completed reconciliation with Temari during [9.5, 74.15).",
+          "disposition": "UNSUPPORTED",
+          "own_person_credit": "None (0 credit — rejected over-claim)",
+          "evidence_basis": "Complete rev-88 adv_csprt-2-0001_01.txt (only actors fktn and ttmr; zero occurrence of Misuzu/美鈴/秦谷 in-window), full MP4 inspection, TT1 receiver panel.",
+          "guardrail_or_limit": "Wider-series identification of Misuzu cannot be projected into Q617; the right static sidebar profile and post-cap 01:18 clip carry 0 credit."
+        },
+        {
+          "clause_id": "TT1-C6",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "TT1 audio is English (per parent .mkv tag eng), Kotone L38 plays before Temari L44 following raw file line order, or blind integer still 01:14 (chibi transition) depicts an in-cap picture inside [9.5, 74.15).",
+          "disposition": "CONTRADICTED",
+          "own_person_credit": "None (0 credit — contradicted claim)",
+          "evidence_basis": "Empirical Japanese hearing in TT1_Z1-Z5; rev-88 _startTime (L44 15.7497 < L38 19.1497) + TT1_20500_L44.png + TT1_Z2; native-PTS TT1 panel (74.133 P holds L124 complete; 74.200 gray and 74.300 chibi are >= 74.15).",
+          "guardrail_or_limit": "Container metadata tags, raw line indices, and ~1 fps bin-midpoint stills never override direct hearing, authored clip clocks, and native-PTS verification."
+        },
+        {
+          "clause_id": "TT1-C7",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "Temari's unstated private motive behind her reversal, the absent friend's own perspective or verbatim wording behind ほどほどが一番, and whether Temari hears or registers Kotone's outward closing mutter L124 (めんどくさぁ……) prior to the 74.15 s cut.",
+          "disposition": "INSUFFICIENT / OPEN",
+          "own_person_credit": "Tsukimura Temari (P0 — residual evidentiary limit)",
+          "evidence_basis": "Rev-88 adv_csprt-2-0001_01.txt ends immediately at L124-L127 (74.133 P) with no Temari inner monologue and no reaction frame after L124; absent friend has 0 lines.",
+          "guardrail_or_limit": "Retain strictly open; do not invent unshown reactions or private motives."
+        },
+        {
+          "clause_id": "TT1-C8",
+          "window_id": "TT1",
+          "request": "Q617",
+          "claim": "Pre-cap menu and L6/L17 dialogue (< 9.5 s), post-cap gray/chibi transitions, menu return, and ノスタルジックメモリー / 千奈 scene (>= 74.15 s), static left/right flanking portraits, and any own-person P0 credit to Kotone or the absent friend.",
+          "disposition": "OUT_OF_SCOPE",
+          "own_person_credit": "None (0 credit)",
+          "evidence_basis": "Half-open boundary [9.5, 74.15), TT1 receiver panel, and strict Temari-only P0 firewall.",
+          "guardrail_or_limit": "Zero narrative or own-person credit permitted from quarantined frames, sidebars, or co-present speakers."
+        },
+        {
+          "clause_id": "TT2-C1",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "TT2 [6.5, 73.68) C / [23.0, 90.18) P delivers 100% spoken Japanese audio with zero pre-cap vocal carry (L52 ends before 6.500 C), zero post-cap leakage before 73.680 C, and verified non-silent L72/L76: L72 displays exactly 10 ellipsis glyphs (30 dots, zero trailing period, TT2_35000_L72.png) with L75 actordisabletalk, while L76 ttmr-004 (TT2_Z2) audibly emits a dry non-lexical stifled throat-catch/swallow-gasp plus shaky longing sigh right as L71 comical-001 enters.",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Direct audition of TT2_Z1, TT2_Z2, TT2_Z5; TT2_23000_L48.png, TT2_35000_L72.png; TT2 receiver panel; rev-88 adv_csprt-2-0037_01.txt L48-L76.",
+          "guardrail_or_limit": "Pre-cap Sumika L48 caption remains visually onscreen at exact frame 23.000 P / 6.500 C with zero spoken audio carry."
+        },
+        {
+          "clause_id": "TT2-C2",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "TT2 cleanly distinguishes Temari's three reverberant unspoken inner monologues (L64/L65 shocked recognition 私が諦めた――肉まん！ in silence after L59 [bgmstop fadeTime=1] fades daily-002 across あたしは、; L130/L131 wrapper/braised-pork craving over comical-001; L176/L177 ecstatic pleasure んんんんん～～～～～っ♡　このほろっとしたおにく、美味し～～♡) from her dry outward calorie objection (L93/L95) and outward reluctant acceptance (L166/L167).",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Direct audition of TT2_Z1, TT2_Z2, TT2_Z3, TT2_Z4, TT2_Z5; TT2_75000_L166.png, TT2_82000_L176.png; rev-88 adv_csprt-2-0037_01.txt L57-L177.",
+          "guardrail_or_limit": "L64/L130/L176 all carry isInner=true, paraffin, kokoro, reverberant audio, and omitted actorId (brief startled mouth-part at 00:12 reflects L61/L62 facial override, not outward speech)."
+        },
+        {
+          "clause_id": "TT2-C3",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "At L166/L167 (TT2_Z4), Temari audibly voices soft spoken onomatopoeia はむ aloud with zero separate bite-crunch foley SFX heard and zero [se] command in rev-88 (paired only with visual eat-001_in mime L163); the scene then closes on Sumika's (清夏) own reverberant inward observation L182/L183 (目がキラッキラになっちゃって～。可愛いヤツだなぁ～♪), retained bright and complete through last in-cap PTS 90.167 P (73.667 C).",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0 — with Sumika closing framing; 0 own-person P0 credit to Sumika)",
+          "evidence_basis": "Direct audition of TT2_Z4, TT2_Z5; TT2_75000_L166.png, TT2_90167_L182.png; TT2 receiver panel (90.000-90.167 JOIN); rev-88 adv_csprt-2-0037_01.txt L163-L188.",
+          "guardrail_or_limit": "Strict own-person firewall: Sumika's split offer (L111-L148) and closing inward observation (L182) accrue 0 own-person P0 credit to Sumika."
+        },
+        {
+          "clause_id": "TT2-C4",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "Temari's sharp outward-vs-inward polarity (prickly calorie deflection L93 and reluctant 仕方なく L166 vs rapturous inner gourmet delight L64/L130/L176) illustrates playful prideful self-restraint eased by Sumika's face-saving offer, while her radiant cheek-cupping pose (L173-L175) straddles stylized inner-thought framing (paraffin/kokoro) and externally visible delight confirmed by Sumika's reference to sparkling eyes (L182).",
+          "disposition": "MIXED / NUANCED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "TT2_Z2-Z5 audio polarity; TT2 receiver panel; rev-88 L173-L185 (kirakira1_in + tereru-b-002_in inside paraffin alongside Sumika's L182 目がキラッキラ).",
+          "guardrail_or_limit": "Keep Sumika's external visual observation (sparkling eyes) strictly separate from Temari's unheard inward text."
+        },
+        {
+          "clause_id": "TT2-C5",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "Sumika or Temari overheard any isInner=true line (including Sumika praising Temari as cute aloud), Temari exhibits a diagnosed eating disorder, or a physical 3D meat-bun or wrapping-paper prop is visually rendered onscreen in TT2.",
+          "disposition": "UNSUPPORTED",
+          "own_person_credit": "None (0 credit — rejected over-claim)",
+          "evidence_basis": "Rev-88 adv_csprt-2-0037_01.txt (only prop is kokoro; L64/L130/L176/L182 all isInner=true), full MP4 & TT2 receiver panel visual inspection.",
+          "guardrail_or_limit": "Never pathologize comedic idol calorie banter or invent unrendered 3D food props."
+        },
+        {
+          "clause_id": "TT2-C6",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "TT2 audio is English (parent eng tag); daily-002 plays through ~10.8 s before cutting at ~11 s (01a claim); L72 is vocally silent or ends with a period 。; a separate crunch/bite foley SFX plays at L166; L182 is Temari's fourth inner thought; or the episode ends at nominal provider chapter marker 90.000 P.",
+          "disposition": "CONTRADICTED",
+          "own_person_credit": "None (0 credit — contradicted claim)",
+          "evidence_basis": "Empirical hearing in TT2_Z1 (daily-002 fades across あたしは、 per L59 fadeTime=1, silent before じゃーんっ！), TT2_Z2 (L76 catch+sigh), TT2_Z4 (voiced はむ, zero foley SFX), TT2_Z5 (Sumika voice at L183); TT2_35000_L72.png (30 dots, no 。); TT2_90167_L182.png & TT2 panel (90.000-90.167 P bright/complete).",
+          "guardrail_or_limit": "Retain exclusive 90.180 P (73.680 C) cap over nominal 90.000 P marker."
+        },
+        {
+          "clause_id": "TT2-C7",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "The unseen earlier store/shopping decision behind 私が諦めた, whether Temari consciously rationalizes the half-calorie pitch or simply accepts a convenient face-saving pretext, and whether Sumika's L81 question is triggered primarily by Temari's audible catch/sigh (L76), her fixed stare (L73), or both.",
+          "disposition": "INSUFFICIENT / OPEN",
+          "own_person_credit": "Tsukimura Temari (P0 — residual evidentiary limit)",
+          "evidence_basis": "Window begins at 23.0 P / 6.5 C after the convenience-store shopping occurred; neither character clarifies these internal causal weights inside [6.5, 73.68) C.",
+          "guardrail_or_limit": "Preserve strictly open without extrapolating unseen backstory."
+        },
+        {
+          "clause_id": "TT2-C8",
+          "window_id": "TT2",
+          "request": "Q648",
+          "claim": "Pre-cap hot-coffee dialogue (< 6.5 C / < 23.0 P), post-cap darkening/black fade (90.200-90.500 P) and #3 みんなで遊ぶ！ night school-gate scene (>= 91.000 P), Gaussian-blurred pillarbox margins, top-left/bottom UI chrome, and any own-person P0 credit to Sumika.",
+          "disposition": "OUT_OF_SCOPE",
+          "own_person_credit": "None (0 credit)",
+          "evidence_basis": "Half-open boundary [6.5, 73.68) C / [23.0, 90.18) P, TT2 receiver panel, and strict Temari-only P0 firewall.",
+          "guardrail_or_limit": "Zero narrative or own-person credit permitted from quarantined edges, blurred flanks, UI bars, or Sumika."
+        },
+        {
+          "clause_id": "TT3-C1",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "TT3 [7.967, 93.007) C / [206.0, 291.04) P delivers 100% spoken Japanese audio with zero pre-cap vocal carry (Saki L31 ends before 7.967 C), zero post-cap leakage before 93.007 C, and cleanly separates Kotone's present cafeteria narration (L40/L48/L52), the embedded earlier studio flashback assigned directly to Temari (L59/L66 ttmr-002, L54 bg2 danceroom, L62 coloreffect, L63 ttmr-trng, L64/L65 white fades), and Kotone's own decision to skip her shift after arguing (L83/L87).",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Direct audition of TT3_Z1, TT3_Z2, TT3_Z3, TT3_Z5; TT3_206000_L30.png, TT3_291000_L148.png; TT3 receiver panel; rev-88 adv_csprt-3-0002_03.txt L30-L88.",
+          "guardrail_or_limit": "Pre-cap Saki L30 caption remains visually onscreen at exact frame 206.000 P / 7.967 C with zero spoken audio carry."
+        },
+        {
+          "clause_id": "TT3-C2",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "TT3's empirically verified sound architecture maintains continuous daily-002 (L12) from opening through L52, ducks daily-002 to 0.1 (L49) across Temari's dry unreverberated flashback warning (L66), restores daily-002 to 1.0 (L74) on L73 (――って、さ。), fades daily-002 out over 1 s (L82 [bgmstop fadeTime=1]) into ~22 s of bare silence spanning L87, Saki L94, Kotone's call setup L101, and Temari's panicked interruption L106/L107, and launches comical-001 (L114) sharply on Kotone's workplace-visit reveal L113/L115.",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "Direct audition of TT3_Z1-Z5; rev-88 adv_csprt-3-0002_03.txt L12, L49, L66, L74, L82, L106-L115.",
+          "guardrail_or_limit": "Distinguish authored cues (L49/L74/L82/L114) from direct empirical audition confirming dry L66 voice and ~22 s bare silence before comical-001."
+        },
+        {
+          "clause_id": "TT3-C3",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "The alleged workplace visit is strictly hearsay relayed by Kotone from an evening phone call (L101/L113 んだって, unnamed caller with zero speaking turn), eliciting genuine surprise from Saki (L119 えっ、手毬が！？), parodic caricature and worry/loved teasing from Kotone (L126/L131/L148), and an explicit flushed denial plus passing-by counter-explanation from Temari (L138/L139 してないから！　たまたま近くを通ったからそれで……！, L140 cheek decals 1.0).",
+          "disposition": "SUPPORTED",
+          "own_person_credit": "Tsukimura Temari (P0 — with Kotone/Saki framing contrast; 0 own-person P0 credit to Kotone/Saki/caller)",
+          "evidence_basis": "Direct audition of TT3_Z4, TT3_Z5; TT3 receiver panel; rev-88 adv_csprt-3-0002_03.txt L101-L149.",
+          "guardrail_or_limit": "Strict own-person firewall: Kotone, Saki, and the unnamed workplace caller accrue 0 own-person P0 credit; L126 is Kotone's caricature, not a Temari quote."
+        },
+        {
+          "clause_id": "TT3-C4",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "Contrasting Temari's stern studio rebuke (L59) with her panicked pre-emptive interruption (L106), vivid cheek flush (L140), and stumbling trailing coincidence excuse (L138 それで……！) strongly cues embarrassment over exposed concern, yet Temari explicitly denies worrying on record while not explicitly denying appearing near/at the workplace.",
+          "disposition": "MIXED / NUANCED",
+          "own_person_credit": "Tsukimura Temari (P0)",
+          "evidence_basis": "TT3_Z2, TT3_Z4, TT3_Z5; TT3 receiver panel (258.000 & 282.000 flushed close-ups); rev-88 L59, L106, L138-L140.",
+          "guardrail_or_limit": "Do not convert Kotone's teasing inference (心配してくれた / 愛されてる) or Temari's blushing panic into a verbal confession by Temari."
+        },
+        {
+          "clause_id": "TT3-C5",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "Saki directly witnessed Temari's workplace visit, the workplace caller is named or has a speaking turn, Temari confesses worry or romantic love, or Kotone's physical lesson injury (ケガ) is visually observed in TT3's frames.",
+          "disposition": "UNSUPPORTED",
+          "own_person_credit": "None (0 credit — rejected over-claim)",
+          "evidence_basis": "Complete rev-88 adv_csprt-3-0002_03.txt (actors fktn, ttmr, hski only; zero caller voice; zero Temari confession), full MP4 and TT3 panel inspection (no visible bandage/injury).",
+          "guardrail_or_limit": "Keep hearsay visit, teasing attributions, and verbally reported injury strictly distinct from direct witness evidence."
+        },
+        {
+          "clause_id": "TT3-C6",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "TT3 audio is English (parent eng tag); a new warm heartfelt piano/acoustic BGM track enters at 00:16 or L66 ttmr-002 carries reverberant flashback vocal processing (01b claims); or blind integer still 01:33 (16:9 wrapper dissolve) depicts an in-cap gameplay picture inside [7.967, 93.007) C.",
+          "disposition": "CONTRADICTED",
+          "own_person_credit": "None (0 credit — contradicted claim)",
+          "evidence_basis": "Direct audition of TT3_Z1, TT3_Z2 (continuous daily-002 ducked to 0.1 at L49, dry close-miked L66), TT3_Z5; rev-88 L12/L49/L66/L74; native-PTS TT3 panel (291.033 P = 93.000 C holds L148 bright/complete; 291.066 black and 291.133-291.333 chibi are strictly outside cap).",
+          "guardrail_or_limit": "Reject both 01b's phantom 00:16 BGM switch/reverb and any in-scene credit for the post-cap 16:9 wrapper dissolve."
+        },
+        {
+          "clause_id": "TT3-C7",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "Temari's unconfessed private motive for appearing at/near Kotone's workplace, the exact unshown interaction during the workplace visit and evening phone call, the unshown specifics of Kotone's lesson injury and prior argument, and Saki's unshown judgment after L148.",
+          "disposition": "INSUFFICIENT / OPEN",
+          "own_person_credit": "Tsukimura Temari (P0 — residual evidentiary limit)",
+          "evidence_basis": "Zero Temari inner monologue in adv_csprt-3-0002_03.txt; flashback covers only L59; workplace visit/call are unshown hearsay; Saki has no speaking turn after L119.",
+          "guardrail_or_limit": "Retain strictly open without imputing unconfessed inner states or unseen events."
+        },
+        {
+          "clause_id": "TT3-C8",
+          "window_id": "TT3",
+          "request": "Q707",
+          "claim": "Pre-cap L6/L17/L23/L30 dialogue (< 7.967 C / < 206.0 P), post-cap black game pane (291.066 P), gray/chibi transitions (291.100-291.333 P), static flanking strips and the 01:33/01:34 16:9 wrapper artwork dissolve, and any own-person P0 credit to Kotone, Saki, or the unnamed workplace caller.",
+          "disposition": "OUT_OF_SCOPE",
+          "own_person_credit": "None (0 credit)",
+          "evidence_basis": "Half-open boundary [7.967, 93.007) C / [206.0, 291.04) P, TT3 receiver panel, and strict Temari-only P0 firewall.",
+          "guardrail_or_limit": "Zero narrative or own-person credit permitted from quarantined frames, wrapper graphics, or non-Temari speakers."
+        }
+      ],
+      "28_K02_native": [
+        {
+          "clause_id": "KY-01",
+          "cohort": "Y",
+          "window": "K02",
+          "label": "PRESERVE",
+          "a1_anchors": "adv_csprt-2-0015_02 L5-L156 (excluding pre-guard adv_csprt-2-0015_01 L133)",
+          "claim_component": "Part 02 cafeteria scope isolation, strict exclusion of Part 01 classroom shared-earphone encounter and L133 familiarity rebuke, and refutation of generic MKV 'eng' language tag.",
+          "basis": "Packet-identical video/audio streams (0.0 s residual), frame proofs 42C02108 (Part 01 L133 pre-guard), A5164B2D (66.000 s cut), C828E2E5 (66.200 s Part 02 reset), and 3/3 unanimous blind Japanese hearings.",
+          "strongest_credible_alternative": "Treating Part 01 and Part 02 as one merged relational sequence because both live inside parent upload L4H3WtfYUHk and Part 01's artwork frames the left border; defeated by separate script IDs, black scene cut, location reset, and strict guard discipline."
+        },
+        {
+          "clause_id": "KY-02",
+          "cohort": "Y",
+          "window": "K02",
+          "label": "STRENGTHEN",
+          "a1_anchors": "adv_csprt-2-0015_02 L5-L89 (voice ttmr-001..009, fktn-001..003; BGM comical-001 -> stop L64 -> panic-001 L77)",
+          "claim_component": "Temari's voiced inward calorie-vs-craving deliberation (L5-L28, isInner=true, paraffin L13), sharp voiced startle at Kotone's arrival (L31-L47), panicked accidental half-katsudon button press across BGM dropout (L64-L77), and sheepish partial concession (L89).",
+          "basis": "3/3 blind acoustic hearings converge on grave-melodrama-to-squeak vocal contrast, comedic BGM dropout at L64, and deflated admission at L89, anchored to exact rev-88 isInner=true and cue IDs (while candidly pruning 03c's unscripted button-press SFX and L18 extraneous exclamation mark).",
+          "strongest_credible_alternative": "Interpreting L5-L28 as audible muttering literally overheard by Kotone, or treating L65 as subconscious self-sabotage rather than startled motor error; script isInner=true + paraffin designates private thought, while startled error vs craving-aligned slip remains dual-readable."
+        },
+        {
+          "clause_id": "KY-03",
+          "cohort": "Y",
+          "window": "K02",
+          "label": "OPEN",
+          "a1_anchors": "adv_csprt-2-0015_02 L55-L156 (voice fktn-002..007, ttmr-010..013; SE L148 walk-in-02; motion L155 tereru-003_in)",
+          "claim_component": "Interpersonal valence of Kotone's interruption, separate tofu-hamburg choice, meal-splitting pitch, and seat-taking exit versus Temari's brief agreement turning into social objection (L139) and closing outcry (L156).",
+          "basis": "Audible delivery clearly differentiates deadpan bluntness (L55), breezy singsong choice (L99), bright calorie-split persuasion (L115, L130), unfazed departure (L149), and Temari's genuine なるほど…… snapping into defensive あなた objection (L139); however, the scene ends at L156 without consent or table dialogue, leaving casual accommodation, pragmatic negotiation, and playful teasing/steamrolling all genuinely supported.",
+          "strongest_credible_alternative": "Forcing a single settled verdict—either pure affectionate caretaking (leaning on L155 tereru-003_in) or pure boundary-trampling annoyance (leaning on L55 邪魔なんだけど and L139 あなた protest); neither eliminates the other within K02."
+        },
+        {
+          "clause_id": "KY-04",
+          "cohort": "Y",
+          "window": "K02",
+          "label": "REJECT",
+          "a1_anchors": "adv_csprt-2-0015_02 L1-L3, L55-L156",
+          "claim_component": "Any claim that K02 visually depicts an exact meal (half-katsudon or tofu hamburg), a ticket machine/purchase, an act of eating together, or Temari's private acceptance—or cites the static non-diegetic left-border earphone art as diegetic dining evidence.",
+          "basis": "Rev-88 L3 [propgroup] declares only black backdrop; env_2d_adv_school-cafeteria-00-noon renders solo busts only; 3/3 blind observers confirm zero rendered food, trays, machine, or shared seating inside the central viewport; the paired image is static non-diegetic left-border Part 01 art. Sharing is proposed in speech only.",
+          "strongest_credible_alternative": "Treating spoken food/button references plus cafeteria tables and L148 footsteps as confirming an accomplished shared meal; spoken proposal and exit establish intent only, not rendered depiction, completed purchase/eating, or private acceptance."
+        }
+      ],
+      "28_K02_native_scope_qualifications": {
+        "native_capability_summary": "Native read_file opened all five guarded local .mp4 clips (WINDOW_K01.mp4..WINDOW_K05.mp4) directly with continuous audible Japanese speech, BGM, and SFX alongside clear ~1 fps stills across all six blind/Stage-1 workers without remuxing or fallback.",
+        "outstanding_restrictions": [
+          "NO monograph closure, cross-song/cross-edition delivery transfer, or broader Gate E promotion is granted.",
+          "Receiver exclusive seam caps strictly enforced: K03 ends exclusive at 102.193 s child / 102.160 s parent (excluding 102.167 s P interstitial and Part 02 L9 / Ume / China); K04 ends exclusive at 121.093 s child / 121.060 s parent (excluding 121.067 s P cover and Part 02 hallway greeting / cookie reciprocity).",
+          "Neighboring parts strictly excluded: K01 Part 01 L189 (pre-guard), K02 Part 01 L133 classroom shared-earphone rebuke (pre-guard), K03 Part 02 council paperwork & Ume/China voices (post-cap), K04 Part 02 cookie reciprocity (post-cap), and K05 Part 02 L122 outdoor possessive promise (pre-guard).",
+          "K01 study-group proposal supplies NO completed study session or future ranking; Mao's constraints and Rinami's counsel do NOT establish Tsubame's unspoken motive.",
+          "K02 supplies NO visually displayed meal, purchase, vending machine, act of eating together, or Temari private acceptance.",
+          "K03 sampled pictures and off-screen clock-wipe transitions cannot validate continuous dancing or establish any ranking beyond spoken announcements; K03's public Ume-voice edition label confers ZERO Part 01 Ume/China audibility; Tsubame, Rinami, and Mao are three witnesses to a disagreement, not a settled account of Sena's motive.",
+          "K04 renders ZERO ice cream/popsicle prop inside the central viewport (blue popsicle is static non-diegetic right-border card art only) and distinguishes immediate park relief and temporary role suspension from longer-term recovery or Part 02 reciprocity.",
+          "K05 Sena L44/L75 are white-faded reverberant recollections supplying NO new in-person approach, co-present dialogue, recruitment agreement, or later outcome; Kotone's L100–L114 choice remains explicitly temporary and hedged.",
+          "Zero real-world voice-actor names, zero fabricated numeric acoustic measurements, zero continuous-motion inference from ~1 fps stills, zero new downloads, zero Git changes."
+        ]
+      },
+      "28_K02_native_corrections": [
+        {
+          "cohort": "Y",
+          "window": "K02",
+          "anchor": "Unscripted button-press SFX around L64-L65",
+          "frozen_observation": "Claimed a crisp electronic button-press/beep SFX around 00:36-00:37.",
+          "stage2_correction": "Rev-88 adv_csprt-2-0015_02.txt contains ZERO button-press [se] cue; only L64 [bgmstop] plus Temari's sharp vocal gasp onset (ttmr-007) and L77 sud_bgm_adv_panic-001 occur. Retracted (01c was correct not to invent an SFX here)."
+        },
+        {
+          "cohort": "Y",
+          "window": "K02",
+          "anchor": "Missed exit footstep SFX at L148",
+          "frozen_observation": "Omitted exit footsteps SFX at 01:16-01:17.",
+          "stage2_correction": "Rev-88 L148 scripts [se se=sud_se_adv_walk-in-02] at 72.100 s script time (~76.7 s child), which 01d detected and frozen 03c missed under BGM and voice."
+        },
+        {
+          "cohort": "Y",
+          "window": "K02",
+          "anchor": "Extraneous exclamation mark in L18 and misread background plaque at 01:17",
+          "frozen_observation": "Wrote 間違いない……！） (shared with 01d) and read the tiny 01:17 wall plaque as 返却口.",
+          "stage2_correction": "Rev-88 L18 has no exclamation mark (間違いない……）; matched by 01c). Tiny 01:17 wall plaque is a 2-character sign (read 定食 by 01d, marked illegible by 01c); 返却口 retracted as preview-resolution misread."
+        }
+      ],
+      "29_B_native": [
+        {
+          "clause_id": "B-D1",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "SUPPORTED",
+          "claim_tested": "L20 (Temari) and L31 (Saki) are two distinct student volunteers separated by trainer acknowledgment (L26), followed by trainer mediation (L51) and Temari's stiff aloud concession (L59).",
+          "evidence_summary": "Verified verbatim in adv_csprt-1-0001_02.txt (L20-L59) and unanimously confirmed by all three blind listeners: curt Temari volunteer (L20), trainer beginning to assign 月村さん (L26), energetic Saki cut-in (L31), Temari startled gasp + BGM stop (L38-L39), trainer delightedly greeting 高等部からの花海さん + comical-001 BGM onset (L45-L46), polite request to yield for 新入生 (L51), and Temari's stiffly formal aloud consent (L59).",
+          "paired_counterclaim_or_alternative": "Bounded strictly to observed guard interval and queue row; zero extrapolation beyond heard/printed cues."
+        },
+        {
+          "clause_id": "B-D2",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "SUPPORTED",
+          "claim_tested": "Temari's L66 ('（まだ入学したばかりなのに、度胸あるじゃない）') privately credits Saki's nerve and must NOT be conflated with an aloud concession or compliment to Saki.",
+          "evidence_summary": "Script L66 marks isInner=true with paraffin/kokoro staging (L64-L65) and omits actorId on voice L67; FRAME_CHECK_B.jpg (120.500 / 42.500, 9D3145C5) shows closed-mouth appraising pose; all three blind accounts clearly separated stiff aloud compliance (L59) from quiet unprojected internal appraisal (L66).",
+          "paired_counterclaim_or_alternative": "CONTRADICTED (conflating L66 with aloud speech/concession)"
+        },
+        {
+          "clause_id": "B-D3",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "SUPPORTED",
+          "claim_tested": "Second-half sequence cleanly distinguishes dual volunteering (L79/L86), Temari's direct complaints (L92, L106), Saki's insistence on coming first (L99, L111), trainer awarding this turn to Temari (L118), Saki claiming the following turn (L127), and Temari's private closing remark (L137).",
+          "evidence_summary": "Exact script match across L72-L137 and full convergence across all three blind accounts (including direct cut without visual transition between L66 and L72, L92 referencing Saki's offscreen first-half turn, L106 'ワガママ' vs L111 'やる気がある', trainer arbitration L118, Saki's two-beat pout-to-claim L127, and Temari's inward L137).",
+          "paired_counterclaim_or_alternative": "Bounded strictly to observed guard interval and queue row; zero extrapolation beyond heard/printed cues."
+        },
+        {
+          "clause_id": "B-D4",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "MIXED / NUANCED",
+          "claim_tested": "Per-cue heard affect adjudication across affection, irritation, competitive animation, and mixed appraisal.",
+          "evidence_summary": "interpersonal_affection_between_Temari_and_Saki: UNSUPPORTED — no blind listener heard interpersonal affection between Temari and Saki at any cue (trainer's L46/L118 reflect warm/amused adult instructor register, not peer affection).; irritation_and_tense_restraint: SUPPORTED in Temari at L38 (startled catch), L59 (tight, frosty reluctant formality), L92 (sharp indignant protest), L106 (blunt exasperated snap on 'ワガママ'), and L137 (exasperated/bewildered clipped inward '変なやつっ').; competitive_animation_and_drive: SUPPORTED in Saki at L31 (bright eager cut-in), L86 (high-energy cheerful echo), L99 (bold unapologetic insistence on being first), L111 (fiery defensive comeback), and second clause of L127 (instant fiery rebound after brief pout 'はぁ～い。').; mixed_grudging_appraisal_and_light_framing: MIXED / NUANCED at L66 (dry/grudgingly struck private sizing-up, varying across listeners from dryly evaluating to mildly impressed) and overall scene tone (genuine turn-priority friction set against bouncy rhythmic BGM comical-001 and amused trainer mediation L118).",
+          "paired_counterclaim_or_alternative": "Interpersonal peer affection between Temari and Saki is UNSUPPORTED (only warm/amused instructor register in trainer L46/L118); dry evaluation vs grudging admiration on L66 preserved intact."
+        },
+        {
+          "clause_id": "B-D5",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "UNSUPPORTED",
+          "claim_tested": "Window B contains audible singing, vocalization drills, or live piano accompaniment.",
+          "evidence_summary": "Zero singing, vocalization, or live piano occurs in [5.401, 82.566). L8 references an offscreen prior demo, and the first-half vocal turn between L66 and L72 is omitted without onscreen/audible performance. Only non-diegetic BGM (daily-002 -> comical-001) and spoken/inward dialogue are heard.",
+          "paired_counterclaim_or_alternative": "Bounded strictly to observed guard interval and queue row; zero extrapolation beyond heard/printed cues."
+        },
+        {
+          "clause_id": "B-D6",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "OUT_OF_SCOPE",
+          "claim_tested": "Pre-guard part 01 (L127), group episode menu ('手毬の独壇場' vs '手毬の独壇場……？'), and playback voice-setting popup ('ボイスあり (1.04 MB)') belong to attended story content or replace direct listening.",
+          "evidence_summary": "All sit strictly before 5.401 s (parent 80.000-82.900, child 2.000-4.900). The group menu serves strictly as documentary edition disambiguation distinguishing part 02 ('手毬の独壇場……？') from part 01 ('手毬の独壇場'), and the 'ボイスあり (1.04 MB)' UI toggle is documentary menu-selection evidence only.",
+          "paired_counterclaim_or_alternative": "Bounded strictly to observed guard interval and queue row; zero extrapolation beyond heard/printed cues."
+        },
+        {
+          "clause_id": "B-D7",
+          "cohort": "C1",
+          "window": "B",
+          "queue_line": 593,
+          "disposition": "SUPPORTED",
+          "claim_tested": "Final inward turn L137 ('（わざわざ張り合ってくるなんて……変なやつっ）') is completely heard inside the tightened exclusive cap 82.566 s (superseding 82.579 s) while excluding the post-dissolve uploader-background frame at 82.567 s.",
+          "evidence_summary": "All three blind listeners heard '変なやつっ' (clipped final glottal stop) complete around ~81.2-81.5 s (~1.1 s before cap). EXACT_END_B.jpg and SAMPLED_EXIT_FRAME_CHECKSUMS.json prove L137 remains faintly visible through parent 160.533 (child 82.533, 4AD41990) while parent 160.567 (child 82.567, 254A416F) displays uploader background only, validating the tightened 82.566 s cap.",
+          "paired_counterclaim_or_alternative": "Bounded strictly to observed guard interval and queue row; zero extrapolation beyond heard/printed cues."
+        }
+      ],
+      "29_B_native_scope_qualifications": {
+        "native_capability_summary": "Native read_file opened all four guarded local .mp4 clips (WINDOW_A.mp4..WINDOW_D.mp4) directly with continuous audible Japanese speech and BGM alongside ~1 fps sampled stills across all six isolated blind/Stage-1 workers without remuxing or fallback.",
+        "outstanding_restrictions": [
+          "NO Gate E promotion, person-level verdict, whole-event conclusion, song-identity admission, or publication gate is granted from these four windows alone.",
+          "Effective receiver exclusive caps enforced everywhere: A [9.234, 109.582), B [5.401, 82.566) (superseding 82.579), C [6.084, 102.232) (superseding 102.282), D [5.401, 91.031) (superseding 91.698).",
+          "Stream-specific clock offsets preserved: v:0 has exact 0.0 s PTS residual, while AAC 44100 samples/s a:0 has <=0.5 ms (0.000498866 s) MKV-to-MP4 timebase quantization residual.",
+          "All pre-guard and post-cap boundaries strictly excluded: A L288 / travel-Ume / L473 bedtime; B Part 01 L127 & menu/voice-toggle UI (documentary menu selection only); C Part 01 L167 rainbow chocolate (95.000 s P); D Part 02 L175 (184.000 s P).",
+          "Strict layer separations preserved: inward vs aloud speech (A L438, B L66/L137, C L124/L131); reported speech (C L75-L86) vs Saki's own gloss (C L91) with ZERO direct Ume turn; printed <em=> bouten dots (D L57/L96/L140) vs heard vocal stress; and D's three-way split (respect for Sena as council president vs temporary non-interference vs withheld producer verdict).",
+          "Zero singing, live concert enactment, vocalization drills, or onscreen cooking occurs in any of the four windows; non-diegetic side borders, banners, and D's angry confrontation wallpaper carry zero scene credit.",
+          "Zero real-world voice-actor names, zero fabricated numeric acoustic measurements, zero continuous-motion inference from ~1 fps stills, zero new downloads, zero Git changes."
+        ]
+      },
+      "29_B_native_corrections": [
+        {
+          "cohort": "C1",
+          "window": "B",
+          "anchor": "L92 caption transcription",
+          "frozen_observation": "03a wrote 'っ……さっきやったでしょ！' (dropped final う under rapid spoken compression).",
+          "stage2_correction": "adv_csprt-1-0001_02.txt L92 and B_135.000.jpg confirm 'っ……さっきやったでしょう！' (accurately transcribed by 01a and 01b)."
+        }
+      ],
+      "38_native": [
+        {
+          "clause_id": "TA-C1",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Misuzu, Temari",
+          "disposition": "SUPPORTED",
+          "claim": "Inside TA [5.654, 93.962) s C ([165.121, 253.429) s P v:0), all 23 turns are spoken aloud in-scene between Misuzu and Temari over unbroken gentle piano-and-strings BGM (L277 sud_bgm_adv_pretty-001) with zero singing and zero internal monologue, opening cleanly on Misuzu's spare-towel offer (L276-L297) and completing Temari's final compact warm assent (L419/L420 '………………………………うん。') prior to 93.962 s C.",
+          "basis": "3-of-3 blind audio convergence on WINDOW_TA.mp4 + locked rev-88 adv_event_019_main-02.txt L276-L420 (all standard spoken messages, single L277 BGM cue) + packet-exact receiver proof (v:0 shift 159.467 s, a:0 shift 159.466995 s) + E019_tight.jpg (clean transition at 165133 ms P, room at 165400 ms P, full L419 visible by 252200-253433 ms P). | Boundary/gap: Continuous sub-second motion between ~1 fps stills and exact millisecond decay of the pre-guard transition chime near 5.654 s C are tracked separately under TA-C7."
+        },
+        {
+          "clause_id": "TA-C2",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Temari",
+          "disposition": "CONTRADICTED",
+          "claim": "Temari's assertion that she packed fully and autonomously on her own (L309 'ていうか。荷造りぐらいひとりでできるんだけど？') holds true as a factual description of her packing in TA.",
+          "basis": "Directly contradicted in-scene by Misuzu pointing out Temari's forgotten dental kit (L326 'この歯磨きセットの入れ忘れは、あえて……だったのでしょうか？') and Temari's immediate flustered startled catch (L334 '……っ！', L331 kiduku-001_in) and embarrassed grumble (L340 '……そういうとこ、ホント意地が悪い。') without disputing the omission (3-of-3 blind convergence + rev-88 + E019_independent.jpg 194000 ms P). | Boundary/gap: None regarding the contradicted claim of complete autonomous packing."
+        },
+        {
+          "clause_id": "TA-C3",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Temari",
+          "disposition": "MIXED / NUANCED",
+          "claim": "Temari's TA P0 presentation combines defensive prickliness and sheepish embarrassment over packing (L284, L303, L309, L334, L340) with calm reassuring composure toward Misuzu (L362), bluntly prefaced yet explicit recognition of Saki and Kotone's genuine ability (L364 'あんなんでも、咲季とことねの実力は、確かだし。'), bouten-emphasized asserted resolve (L372 '<em\\=>やり遂げられるから</em>……絶対。'), and a soft unguarded closing smile and 'うん。' (L419/L420).",
+          "basis": "3-of-3 blind audio prosody shifts (bristling/muttered -> steady/reassuring -> quiet warm assent) + rev-88 L284-L420 (tereru-c-001_in, angry-c-001_in, ikari1-egao1_in, normal1-egao1_in, jiai1-egao1_in, yes-002-add_in) + high-res frames/E019/230000.jpg confirming bouten emphasis dots above やり遂げられるから. | Boundary/gap: Bounded strictly to Temari's in-scene demeanor in TA; grants no participant-wide closure and does not prove subsequent tour execution."
+        },
+        {
+          "clause_id": "TA-C4",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Misuzu",
+          "disposition": "MIXED / NUANCED",
+          "claim": "Misuzu (narrowly bounded TA respondent only) combines calm affectionate caretaking and slyly polite teasing (L276, L291, L297, L318, L326) with candid, wistful spoken worry over Temari traveling far away with people other than herself and Rin (L347, L349, L354), before melting into a soft chuckle (L379, L384), graciously accepting staying home (L404), and warmly asking for souvenir stories (L410).",
+          "basis": "3-of-3 blind audio prosody shifts (unruffled playful politeness -> tender vulnerable concern -> warm affectionate relief) + rev-88 L276-L411 (jiai1-egao1_in, yowaki1-ikari1_in, L381 actordisabletalk over L379 exhale, yes-002_in, glad-d-001_in) + E019_independent.jpg. | Boundary/gap: Strictly separate narrowly bounded credit for Misuzu on TA only; unstated private meaning of her L384 chuckle remains open (TA-C7)."
+        },
+        {
+          "clause_id": "TA-C5",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Temari, Saki, Kotone",
+          "disposition": "UNSUPPORTED",
+          "claim": "Temari's TA lines (L364, L372) establish that the Nagoya tour actually succeeded or prove longitudinal character growth across earlier unexamined episodes.",
+          "basis": "TA occurs in the dormitory the night before departure (dormitory-ttmr-hmszroom-00-night); L364 and L372 document Temari's pre-departure assessment and asserted resolve, providing zero direct evidence of later tour outcome or an earlier baseline episode. | Boundary/gap: Later event chapters and earlier episodes lie outside TA [5.654, 93.962) s C."
+        },
+        {
+          "clause_id": "TA-C6",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Kotone, Misuzu, Temari",
+          "disposition": "OUT_OF_SCOPE",
+          "claim": "Pre-guard Kotone and earlier sibling scenes (< 5.654 s C / < 165.121 s P, L258-L270 and L260-L261 transition), post-93.962 s C cut-to-black tail (253.500 s P), later tour outcomes, and static flanking pink-character pillarbox artwork hold evidentiary credit for TA.",
+          "basis": "Excluded with strictly 0 evidentiary credit by half-open guard [5.654, 93.962) s C, peripheral-border quarantine, and assignment scope (GEMINI_TWO_TEMARI_EVENT_WINDOWS.md). | Boundary/gap: Explicitly quarantined out of scope."
+        },
+        {
+          "clause_id": "TA-C7",
+          "window": "TA",
+          "request": "Q535",
+          "person_scope": "Misuzu, Temari",
+          "disposition": "INSUFFICIENT / OPEN",
+          "claim": "Exact millisecond decay of the pre-guard transition chime relative to 5.654 s C (165.121 s P), continuous sub-second motion between ~1 fps stills, and Misuzu's unstated private thought behind her soft chuckle (L384, brushed off in L400 'いえ、なんでもありません。') can be definitively determined from TA.",
+          "basis": "No millisecond audio-envelope trace or full-frame-rate visual sequence across the clip was inspected, and Misuzu explicitly declines to state what amused/moved her in L400. | Boundary/gap: Remains genuinely open without waveform inspection, full-fps visual audit, or explicit script disclosure of Misuzu's unstated thought."
+        },
+        {
+          "clause_id": "TB-C1",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari, Kotone",
+          "disposition": "SUPPORTED",
+          "claim": "Receiver inward guard [4.318, 88.985) s C ([131.834, 216.501) s P v:0) validly supersedes the wider authored card [4.205, 89.183) s C by visually excluding pre-guard Kotone L255 (still on screen at 131.733 s P) and post-cap 一同 L383 (already on screen at 216.700 s P), leaving only Temari and Kotone visible/audible across 16 turns over unbroken upbeat instrumental BGM with zero singing.",
+          "basis": "E026_tight.jpg (131733 ms P Kotone L255 -> 131833 ms P Temari blank box -> 216500 ms P complete L366 -> 216700 ms P 一同 L383) + TWO_EXACT_NATIVE_PACKET_RECEIVER.json (v:0 shift 127.516 s, a:0 shift 127.515995 s) + 3-of-3 blind audio convergence on WINDOW_TB.mp4 + rev-88 L261-L369 (no bgmstop/bgmplay, no singing). | Boundary/gap: Visual registration does not prove millisecond voice endpoints at 4.318 s C and 88.985 s C (tracked in TB-C9)."
+        },
+        {
+          "clause_id": "TB-C2",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari, Kotone",
+          "disposition": "CONTRADICTED",
+          "claim": "Temari shouted her jealous outburst (L270 '（ずううぅぅるううぅぅいいぃぃ！！）' and L277 '（なんで私じゃないのぉぉぉおお！？ 私も歌いたかったああぁぁよぉぉ！！）') aloud in-scene so that Kotone heard those words.",
+          "basis": "Contradicted by 5 converging proofs: (1) rev-88 L269 [paraffin] + explicit isInner=true on L270/L277; (2) omitted actorId on voice tags L276/L282 disabling 3D lip-sync (versus actorId=ttmr on spoken L267 and L299-L369); (3) prominent reverb/echo inner-voice audio processing contrasting with dry room dialogue (01a/01b); (4) closed mouth across all 16 sampled stills 00:09-00:24 plus frosted feathered thought UI (frames/E026/138000.jpg, 147000.jpg); and (5) Kotone's L290 ('くやしそ～じゃ～ん') reading Temari's visible expression/demeanor rather than replying to spoken words. | Boundary/gap: None regarding in-scene non-audibility of L270/L277; Temari's visible blush/tension did leak outwardly enough for Kotone's L290 visual tease."
+        },
+        {
+          "clause_id": "TB-C3",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari",
+          "disposition": "SUPPORTED",
+          "claim": "Distinct from her unspoken player-heard internal monologue (L270/L277), Temari subsequently admits her frustration and envy aloud directly to Kotone (L310 'だよね。悔しいし……羨ましいけど……', isInner absent, L317 actorId=ttmr), affirms respect for their job ownership (L318), sets a live-performance standard (L324), offers encouragement (L336), and states a conditional hope that a future 'my turn' might come if they make the live a big success (L363, L366).",
+          "basis": "3-of-3 blind audio convergence on dry in-room spoken turns L310-L366 + rev-88 adv_event_026_main-01.txt L310-L369 (all ordinary spoken messages with actorId=ttmr) + E026_independent.jpg (172000, 179000, 193000, 206000, 216000 ms P). | Boundary/gap: None for what was spoken aloud; unstated private tactical motive behind L298/L336 is separated into TB-C9."
+        },
+        {
+          "clause_id": "TB-C4",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari, Kotone",
+          "disposition": "CONTRADICTED",
+          "claim": "An actual role substitution of Temari for Kotone occurs in TB, or TB establishes that a future 'my turn' for Temari is guaranteed or has already occurred.",
+          "basis": "Directly contradicted by Kotone's emphatic refusal (L304 '絶対イヤだね！ これはあたしん仕事だ！', L306 '誰にもやらねー！'), Temari's explicit fair-play renunciation (L318 'それはあなたたちの仕事だ。横からとったりしない。'), and the explicitly conditional and uncertain wording of L363 + L366 ('ライブを大成功させたら。' + '『私の番』が来るかもしれない。'). | Boundary/gap: None regarding refutation of actual substitution or guaranteed/realized future turn."
+        },
+        {
+          "clause_id": "TB-C5",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari",
+          "disposition": "MIXED / NUANCED",
+          "claim": "Temari's TB P0 presentation blends intense unspoken envy and smug rival poking (L266 awkward stammer, L270/L277 player-only inner tantrum, L298 cool substitution offer, L336 teasingly emphatic '初星代表', L355 cool 'ふっ' deflection, L363 '期待してあげてるだけ') with candid spoken honesty (L310), principled fair-play boundaries (L318), high-standard encouragement (L324, L336), and openly competitive personal ambition (L363, L366).",
+          "basis": "3-of-3 blind audio prosody shifts across L266-L369 + rev-88 motion/facial cues (kyoto1-ikari1_in, kuyashigaru-b-001_in, niramu-002_in, sad-c-001_in, unique-niramu1_in, jito3-egao2_in) + E026_independent.jpg. | Boundary/gap: Bounded strictly to Temari P0 on TB [4.318, 88.985) s C; grants no participant-wide closure."
+        },
+        {
+          "clause_id": "TB-C6",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Kotone",
+          "disposition": "MIXED / NUANCED",
+          "claim": "Kotone (narrowly bounded TB respondent strictly within [4.318, 88.985) s C) shifts from cheeky visual teasing (L290 '手毬ぃ～…………くやしそ～じゃ～ん。' + unprinted opening hum 'ん～？'), to fierce loud protective ownership of her job (L304, L306), to quiet sobered receptiveness (L332 'うん……'), to flustered nervous protest under the weight of Temari's '初星代表' title (L347 + unprinted strained groan during L348 actordisabletalk).",
+          "basis": "3-of-3 blind audio convergence on Kotone's 5 in-window turns (including unprinted L292 hum and L349 strained groan) + rev-88 L286-L349 (jito2-neko_in, angry-001_in, yaruki-002_in, komari1-ikari1_in, jito2-yowaki2_in, L348 actordisabletalk) + E026_independent.jpg. | Boundary/gap: Strictly separate narrowly bounded credit for Kotone inside [4.318, 88.985) s C only; pre-guard L255 and post-cap L383+/L391 excluded."
+        },
+        {
+          "clause_id": "TB-C7",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari, Kotone",
+          "disposition": "UNSUPPORTED",
+          "claim": "TB establishes whether the live concert succeeds, whether Temari is later selected, or whether any performer other than Kotone responds to or endorses Temari's framing inside [4.318, 88.985) s C.",
+          "basis": "The concert is future to TB; although Temari uses plural 'あなたたち' (L318, L324, L363), strictly inside [4.318, 88.985) s C only Temari and Kotone appear or speak, providing zero in-window evidence of other performers' reactions or subsequent live/selection outcomes. | Boundary/gap: Post-cap reactions and later chapters sit outside TB [4.318, 88.985) s C."
+        },
+        {
+          "clause_id": "TB-C8",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Kotone, Saki, Ume, Temari",
+          "disposition": "OUT_OF_SCOPE",
+          "claim": "The trio's prior briefing and Kotone's pre-guard L255 (< 4.318 s C / < 131.834 s P), post-cap 一同 L383-L386 / Saki L387 / Kotone L391 (>= 88.985 s C / >= 216.501 s P), the later sung cover ('GO MY WAY!!'), and static top-left HUD title pill / device bars hold evidentiary credit for TB.",
+          "basis": "Excluded with strictly 0 evidentiary credit by receiver inward half-open guard [4.318, 88.985) s C, peripheral-chrome quarantine, and assignment brief (GEMINI_TWO_TEMARI_EVENT_WINDOWS.md). | Boundary/gap: Explicitly quarantined out of scope."
+        },
+        {
+          "clause_id": "TB-C9",
+          "window": "TB",
+          "request": "Q564",
+          "person_scope": "Temari, Kotone",
+          "disposition": "INSUFFICIENT / OPEN",
+          "claim": "Exact millisecond acoustic onset/tail endpoints of L267 ('へ、') relative to 4.318 s C and L369 ('かもしれない。') relative to 88.985 s C, continuous sub-second visual motion between ~1 fps stills, and Temari's unstated private tactical intent behind L298 (defensive deflection vs calculated pride-baiting) and L336 (deliberate pressuring vs playful rival pride) can be resolved definitively from TB.",
+          "basis": "Receiver explicitly notes visual guards do not fix millisecond voice endpoints without waveform inspection; continuous motion between ~1 fps stills was not observed directly; and Temari's unstated private tactical intent on L298 and L336 is not explicitly articulated in dialogue or script metadata. | Boundary/gap: Remains genuinely open without millisecond audio-waveform inspection, full-fps motion review, or explicit textual confirmation of private tactical intent."
+        }
+      ],
+      "38_native_scope_qualifications": {
+        "native_capability_summary": "All three isolated TE1 workers (01a, 01b, 03a) directly auditioned continuous Japanese speech, reverb/dry acoustics, and BGM via native read_file on WINDOW_TA.mp4 and WINDOW_TB.mp4 paired with discrete ~1 fps sampled visual stills (calibrated at ~+0.48-0.53 s bin midpoint). Stage-2 adjudication and the separate final verifier pair capped audio listening with native-PTS tight edge sheets and high-resolution receiver frames.",
+        "layer_separation_policy": "Strict four-layer separation plus explicit Player-Heard vs. Character-Audible split: TB L270/L277 (L269 [paraffin], isInner=true, omitted actorId disabling 3D lip-sync, prominent reverb processing, closed mouth across all 16 stills) are player-audible internal monologue ONLY, sharply distinguished from Temari's dry spoken-aloud turns L266 and L310-L366.",
+        "outstanding_restrictions": [
+          "NO_GATE_E_PROMOTION_GRANTED and NO_PARTICIPANT_WIDE_CLOSURE: Bounded two-window Temari P0 review (TA Q535 & TB Q564) with narrowly bounded in-window respondents (Misuzu on TA, Kotone on TB).",
+          "Receiver inward guard TB [4.318, 88.985) C strictly enforced over superseded wider card [4.205, 89.183) C.",
+          "Player-heard internal monologue (TB L270/L277) strictly separated from spoken-aloud dialogue (L266, L310-L366); zero inference of actual substitution, realized future turn, or tour/live outcome.",
+          "Single-evidence-object accounting (3 blind accounts on 1 child file per window); pre-guard/post-cap segments and peripheral borders/HUD pills quarantined at 0 credit.",
+          "Zero real-world voice-actor names, zero banned numeric acoustic measurement units, zero new downloads, zero Git changes."
+        ]
+      },
+      "38_native_corrections": [
+        {
+          "watchpoint_id": "WP1_BOUNDARY_AND_1FPS_BIN_QUANTIZATION",
+          "outcome": "RESOLVED_WITH_CANDID_SELF_CORRECTION",
+          "details": "Native-PTS sheets E019_tight.jpg and E026_tight.jpg confirmed clean visual boundaries under receiver guards TA [5.654, 93.962) C and TB [4.318, 88.985) C, and calibrated read_file's ~1 fps bin-midpoint lag (+0.48 s at TA 00:06; +0.534 s at TB 00:04 matching 132050 ms P = 4.534 s C). Self-correction on 03a: TA L419/L420 is actually the final line of E019-02 (L421 [timeline]) with parent cut-to-black at 253.500 s P (94.033 s C), disproving 03a's Stage-1 conjecture that further scene dialogue continued past 93.962 s C. Exact millisecond audio-tail clearance at TB 88.985 s C remains honestly INSUFFICIENT / OPEN without waveform measurement."
+        },
+        {
+          "watchpoint_id": "WP2_INTERNAL_MONOLOGUE_VS_IN_SCENE_AUDIBILITY",
+          "outcome": "CONFIRMED_3_OF_3_PLUS_SCRIPT_PROOF",
+          "details": "All 3 blind receipts (01a, 01b, 03a) converged 3-of-3 that TB L270/L277 are strictly player-heard internal thoughts not spoken aloud to Kotone, corroborated decisively by rev-88 L269 [paraffin], L270/L277 isInner=true, omitted actorId on L276/L282, and Kotone's L290 visual-appearance tease (くやしそ～じゃ～ん). Self-audit note: 01a and 01b documented the pronounced vocal reverb/echo and feathered/frosted nameplate UI more explicitly in their written tables than 03a did."
+        },
+        {
+          "watchpoint_id": "WP3_ANTI_CARICATURE_CROSS_WINDOW_BALANCE",
+          "outcome": "CONFIRMED_MIXED_NUANCED",
+          "details": "Both scripts and 3-of-3 blind audio confirm balanced, non-caricatured readings on Temari across TA and TB, captured formally in TA-C2/TA-C3 and TB-C2/TB-C3/TB-C4/TB-C5."
+        },
+        {
+          "watchpoint_id": "WP4_TB_ROSTER_AND_SCOPE_QUARANTINE",
+          "outcome": "CONFIRMED_3_OF_3_PLUS_RECEIVER_GUARD",
+          "details": "All 3 blind receipts strictly quarantined pre-guard Kotone L255 (< 4.318 s C) and post-cap 一同/Saki/Kotone L383+ (>= 88.985 s C) with 0 credit, matching E026_tight.jpg and receiver inward guard [4.318, 88.985) s C."
+        },
+        {
+          "watchpoint_id": "WP5_NONVERBAL_AUDIO_VS_PRINTED_TEXT_GAPS",
+          "outcome": "CONFIRMED_3_OF_3_PLUS_MINOR_03A_OCR_CORRECTION",
+          "details": "All 4 unprinted non-verbal audio cues (TA L304 sigh, TA L380 breath/exhale matching L381 actordisabletalk, TB L292 opening hum ん～？, TB L349 strained groan matching L348 actordisabletalk) converged 3-of-3 and align with authored script cues. Candid self-audit correction on 03a: 03a erroneously noted an absent terminal period on TB L355 ('かけるものだよ'), whereas rev-88 L355 and both 01a and 01b correctly show 'かけるものだよ。'. All 3 blind accounts missed tiny bouten emphasis dots on TA L372 (<em\\=>やり遂げられるから</em>, visible in high-res frames/E019/230000.jpg) and had minor compressed-UI stretched-vowel kana counts on TB L270/L277."
+        },
+        {
+          "watchpoint_id": "WP6_SINGING_ABSENCE_AND_BGM_CONTINUITY",
+          "outcome": "CONFIRMED_3_OF_3_PLUS_SCRIPT_PROOF",
+          "details": "Zero singing in both windows; single unbroken BGM in TA (L277 sud_bgm_adv_pretty-001) and single unbroken BGM in TB (no bgmstop/bgmplay across L245-L398)."
+        }
+      ],
+      "47_TT3_panel_hash_erratum": {
+        "signed_erratum_sha256": "8440cd37fddd9f671f5352eee45cbd4b34a8bcd17ceb2ee90c3f2526bfde3ff7",
+        "correct_panel_sha256": "4490ab19e4cd028bea2c9381830345a39b7a7d5db7c87608136832f7f8b0a783",
+        "meaning": "Normalized duplicate panel field only. Original three defective displays, original correct custody pin, verifier, final seal and native clause decisions remain historical."
+      }
+    },
+    "receipt_sha256": {
+      "M49-02_FORMAL_M49_158_GUARDS_203_ANSWERS_ACCEPTED": "3eb8aef8df3ee90b2f870e389d7986ddab356e9a223ba647a7f4f72d8d85127a",
+      "current_dispatch_readiness-PRIVATE_CHARACTER_EXACT_CURSOR_DEC03_PR780_CURRENT_HEAD_AUDITED_SENA_R5": "84d6bcf374bcf1ee7968f6d8c085f2050ba74e0edc0707abbf3409b5bf92beb4",
+      "dec05_public_receiving_gap_assessment-EXACT_GAP_INVENTORY": "2b0963ddea763b07cc6e1069bf35880ddb696b0e69e33180f318b97c2ad92725",
+      "temari_dec03_full_boundary_successor-09_PRINCIPAL_EXACT_FULL_TEMARI_R2_PRIVATE_ADOPTION": "4313f98fc4b5d9b5bdfbd2af162c1dd10c2d217263f426c9ea629abe2882b2f8",
+      "misuzu_dec03_full_boundary_successor-09_PRINCIPAL_EXACT_FULL_MISUZU_R3_PRIVATE_ADOPTION": "e8d582d24890dad3815b8425595c344582eba54e583b9fd9d48ea3f7209e900d",
+      "M36-01_SIGNED_EXACT_MANIFEST36_INDEPENDENT_INTAKE": "97e0bbecc6a714f147ea1c30585cc1ff7e841a065aaf378e2a4eb2ade5ebc49f",
+      "M36-02_EXACT_MANIFEST36_INTAKE_BINDINGS": "6dd1878b915d598a8b1469a965ffbefa0e49833b9c888c67e17dd7da0371d4a8",
+      "M37-01_SIGNED_EXACT_MANIFEST37_INDEPENDENT_INTAKE": "b2c6da99cf7ba46d890a7ffc852db992dd493ceb001452e5b8912b7f78308f91",
+      "M37-02_EXACT_MANIFEST37_INTAKE_BINDINGS": "d62d83f67799486167bd476cb330ee3a66afa1ab07b51a0fb547d194a58590b0",
+      "M26-02_SIGNED_WAVE17_FOURTEEN_BOUNDED_PERSON_SCOPE_ACCEPTANCE": "d5ff0ab6d4097892256f24c59ad0fd8b4a4f4e20b0142e2d7ad68677e0d5111f",
+      "M26-04_PRINCIPAL_EXACT_ELEVEN_WINDOWS_FOURTEEN_SCOPE_ADOPTION": "5cbb66f2a60b1a25c42122271428ebe6aaf725bf0c1d8c98a37ba1732aa4f683",
+      "M26-RECEIVER_READY_ELEVEN_GUARDED_WINDOWS": "e02a602f0433b4d56a9b7b8e39a918ceb50ee56f93de0a2c79354bd21ed0273b",
+      "M26-03_ELEVEN_RECEIVER_PACKET_IDENTITY": "4c2d8979553b134050ddc8ccd015b283a9d917658c95ca2cc6bf77cbf0529972",
+      "M26-THREE_ORIGINALS_INTAKE": "54910f31818eaeb40667600f3d3cee3ab28868d1c0a74dac67621589c40f6250",
+      "M28-01_SIGNED_EXACT_MANIFEST28_FIVE_WINDOWS_NINE_PERSON_INTAKE": "a9d155bc5aa1e501bcefbfc0ee71f2aac3720a97570d8d6c724b7b77c9153272",
+      "dec03_remaining25_28_30_34_principal_receiving-01_PRINCIPAL_FIFTEEN_SCOPE_EXACT_ADOPTION": "5218fdedae8e99bb817288fe0606f33b74db560a45fbfd4a918146367943e9bc",
+      "M28-INDEPENDENT_PACKET_CLOCK_AND_A1": "54e45c582214ed288e424bb0a76825afdf23eaaddfe0c2d18373678922672f46",
+      "M38-02_EXACT_SOURCE_ROLE_AND_PERSON_SCOPE_BINDING": "d8d2f0ae333acbe244ea48acf66da9efbd22430f361f679bd47c4ee3b51fcc7d",
+      "dec03_additional35_38_39_29_principal_receiving-01_PRINCIPAL_EXACT_SIX_GUARDS_SEVEN_PERSON_SCOPES_ADOPTION": "c7e4fda0f54d34bbd44f1cef5d8289a6b7eed2c0ff763894c0f3ef13fdf232b1",
+      "M29-02_EXACT_SOURCE_ROLE_AND_PERSON_SCOPE_BINDING": "fb96dbf31aecbf6d28c31044482bcb32a3365e8e483e3a38769222aacb9d92c3",
+      "M47-01_PRINCIPAL_EXACT_THREE_GUARD_THREE_TEMARI_P0_ADOPTION": "e22cf7aba320ec131668990f02a996ce4783ee596e3d2b79812dae93bcb011ac",
+      "M47-01_SIGNED_INDEPENDENT_MANIFEST47_TEMARI_INTAKE": "07a57ad335dffe69739e3535eaf70e4459feeff0de242ca40d44656eaa6e5058",
+      "M47-00_PRINCIPAL_SIGNED_PANEL_HASH_ERRATUM": "8440cd37fddd9f671f5352eee45cbd4b34a8bcd17ceb2ee90c3f2526bfde3ff7",
+      "M36-03_PRINCIPAL_EXACT_MANIFEST36_SEVEN_SCOPE_AND_APPLICABILITY_ADOPTION": "49e30d3fc0c4094a1d1c2e742c3d36aa4d05eccfc49e00a7c3c3f9ed18f3eb6f",
+      "M37-03_PRINCIPAL_EXACT_MANIFEST37_SIX_PERSON_SCOPED_ADOPTION": "3451d243fc084ca70991399db2f567c641d46cc5f0a136bc56991bb7aec43812",
+      "M26-04_SCOPED_DISPOSITION_E007_E011_E020_H01_H11": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6",
+      "M28-04_SCOPED_DISPOSITION_K01_K05": "b0587c7e07fb186ad8499befffc806c25b9e5aec121d6ba38d9da4d11ade21c5",
+      "M29-04_SCOPED_DISPOSITION_SAKI_A_D": "44b3fb395eaa148e324f88c4cba9871d7f285da59d544da8464f04e50cca9e68",
+      "M38-04_SCOPED_DISPOSITION_TEMARI_EVENTS_TA_TB": "69e6dfd9e7a7aa96cdc78d6e8c71ad5b3c5a3bf8baa8a6d244121821b6499566"
+    },
+    "new_playback_credit": 0,
+    "local_receiving_credit": 0,
+    "gate_decision": null,
+    "source_pin": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+    "local_counts_unchanged": [
+      158,
+      203
+    ],
+    "public_filing_scope": {
+      "new_physical_guards": 10,
+      "new_own_person_parts": 19,
+      "Temari": 16,
+      "Misuzu": 3
+    },
+    "scope_note": "Misuzu shares three first-filed guards and has three own answers; shared guards are credited once by the principal, not again by each character index."
+  }
 }

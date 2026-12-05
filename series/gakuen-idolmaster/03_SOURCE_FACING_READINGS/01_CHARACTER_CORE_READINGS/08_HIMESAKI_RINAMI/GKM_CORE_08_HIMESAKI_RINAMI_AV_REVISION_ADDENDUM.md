@@ -10,7 +10,7 @@ source_boundary: Routes GKM_CORE_08_HIMESAKI_RINAMI.md through the complete Phas
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving'
+last_updated: "2026-11-25 — Carbon write-through; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 parent_authority: GKM_CORE_08_HIMESAKI_RINAMI.md
 title: Himesaki Rinami Character-Core AV Revision Addendum
 legacy_supersession_notes:
@@ -133,3 +133,9 @@ Rinami does not adopt China’s Sena comparison as her own equal rating. Fan agr
 Rinami praises Kotone’s effort and explains their familiarity through the shared dorm. She asks whether work kept Kotone from studying. Kotone nominates insufficient study and hesitates at the follow-up. Rinami recalls that hardship assistance should exist and asks whether Kotone would like to look into it together. Her offer is a shared next step. Kotone’s thanks and praise stop short of confirming the cause, work type, application, eligibility or receipt. Rinami’s later surprised-sounding response addresses Sena. It leaves her private knowledge open.
 
 Rinami and Sena have different own Q715 scopes on the same guard. This receipt is spoken dialogue with separate text and score evidence. The initial and expanded sonic catalogue keeps its own evidence and attribution. [Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#two-answers-in-the-same-corridor)
+
+## Care, reciprocity and an earlier ambition — 2026-12-05
+
+In Q676 Rinami’s cool-pause offer responds to Kotone’s stated heat and family work. Her manner supports a temporary invitation to receive care; it does not establish head contact or a clinical effect. In Q644 the native accounts report Rinami’s gentle, coaxing delivery of her swap request; Mao’s thanks to Rinami are quieter and gentler than her ordinary exchange with Sena. Actual listening supports the vocal contrast; Sena’s statement about Mao’s expression is a different evidence channel. Invented craving, hidden dislike and privately planned rescue remain open.
+
+Q681 places Rinami’s admiration and wish for evaluation in heard inner turns during the explicitly earlier lesson. Her outward invitation to practice lets Mao’s warm answer become reciprocal help. Mao’s attempt is omitted, and neither objective failure nor durable recovery follows. The end-card blend in the retained cap carries no scene-action credit. These local voices coexist with Q515’s forceful command and Q715’s optional inquiry; there is no universal soft or maternal register. [Current received scenes](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact recording index](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json).

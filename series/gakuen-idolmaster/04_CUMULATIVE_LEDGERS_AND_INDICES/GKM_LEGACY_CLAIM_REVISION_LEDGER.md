@@ -918,3 +918,29 @@ The older formulations and V1 source remain in place. **STRENGTHEN** China’s a
 - **REVISE / OPEN — Q715.** Earlier living records described Rinami as identifying the material cause and finding aid. Part 02 supports Kotone’s lack of study time. In part 03 Rinami asks about work and offers a conditional joint search. Her exact later knowledge remains open, and SRC-0049’s withdrawn aid attribution retains its status. Sena’s statement about prior help remains her account, with the dorm proposal and comic accusation separately bounded.
 
 [Guarded Manifest 49 adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+## Temari and Misuzu guarded write-through — 2026-12-05
+
+| Bounded claim key | Earlier formulation or risk | Transition / current formulation | Evidence |
+| --- | --- | --- | --- |
+| TM-DEC05-Q619 | Absolute zero acknowledgment when Kotone proposes sharing. | REVISE: brief `なるほど` acknowledges the division arithmetic before Temari objects to dining together; final social assent is open. | Q619/K02 independent source-aware qualification RX28-03. |
+| TM-DEC05-Q621 | Softer courteous reply treated as agreeing to Hiro’s friendship label. | REJECT that inference; STRENGTHEN the distinct reply to actual thanks while preserving label refusal. | M37 C-C2/C3/C4, L60/L66/L127/L136. |
+| TM-DEC05-Q764 | Reported Misuzu care treated as directly heard/seen participation in part03. | REVISE attribution and REJECT direct participation. Kotone reports, Temari requests conveyed thanks. Misuzu expectation is retired source-inapplicable at zero answer credit. | M36 U02-C4/C5/C6; part02 written context separate. |
+| TM-DEC05-Q710 | Inserted advice treated as speech exchanged in the present lesson. | PRESERVE unspoken anticipation; REJECT present spoken advice or mutual contract; STRENGTHEN exact voice/layer attribution and separate private resolve. | M36 U04-C2–C10, L36–160. |
+| TM-DEC05-Q762 | Quiet creekside mix treated as lacking score throughout. | REVISE: faint outside-001 continues with footsteps before the later L130 stop and pretty-001 entrance. | M36 U01-C5, independently capped verifier qualification. |
+| TM-DEC05-Q706-EDITION | Older 399+251 format display. | REVISE current edition identity to retained137+251; preserve historical sealed display. No new recording or answer. | M36 independent/principal exact receiving. |
+| TM-DEC05-TT3-PANEL | Duplicated defective normalized panel-hash displays. | Administrative provenance correction only: correct `4490ab19e4cd028bea2c9381830345a39b7a7d5db7c87608136832f7f8b0a783`; preserve original displays and all24 native clause states. | Signed erratum hash in current Temari index. |
+
+[Current substantive owner](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu attribution owner](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md). Earlier historical arguments, native freezes and source-specific counts remain recoverable; these rows confer no individual Gate E or other gate.
+
+## Sena and Rinami received scopes — 2026-12-05
+
+The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
+
+Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474, Q723, Q746 and Q775. Rinami receives P0 Q676, Q644 and Q681. Six new physical guards are 39/A,B,C and 44/A,B,C. Nine other own-person answers use previously filed physical guards. Q517 uses B/C jointly for one person-part answer. Local receiving remains 158 guards/203 answers. Individual Gate E for Sena/Rinami and Gates F/G stay open.
+
+Sena’s interview remains public speech; Q516 distinguishes the answered childhood question from the unanswered final corridor invitation, and Mao’s later appraisal from Sena’s voice. Q517 distinguishes direct assurance to Tsubame, private fear after departure, later group challenge and conditional inner growth. Q652 preserves the separate praise/provocation/grievance receptions. Q474 claims permission without independent verification, and its pivot leaves the privilege challenge standing. Q723 leaves Misuzu’s original motive undisclosed; Q746 preserves frustration and commitment, with Misuzu recalled and Rinami present; Q775 preserves spoken gratitude and viewpoint-limited teasing. Rinami’s Q644 drink offer leaves taste and tactical rescue open; Q676’s temporary care leaves physical contact and recovery unproved; Q681’s practice invitation follows an omitted attempt in an explicitly earlier lesson. No inferred private motive, completed producing result, master comparison or continuous motion is added.
+
+[Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
+
+M44 operative precision retains A-C2’s heard sigh followed by the question without proving causal embarrassment. C-C8’s 49.233 child timestamp locates an excluded empty-box picture; actual L154 voice onset is unmeasured. Historical native labels/literals remain recoverable, with normalized accepted receiving governing current use.

@@ -10,7 +10,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03"
+last_updated: "2026-12-05 — guarded event/support write-through"
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 ---
 
 # Tsukimura Temari — audiovisual analysis
@@ -50,3 +51,7 @@ Temari thanks Misuzu for the blanket and tea offer, admits embarrassment and lat
 ## Five guarded SyngUp support scenes
 
 The latest guarded support observations cover Q766/A, Q788/B, Q789/C, Q713/D and Q714/E. The comparison identifies the recorded turns, their written roles and the remaining interpretive limits. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Accepted support and event scope — 2026-12-05
+
+Read the [current guarded adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) with the [exact recording and retained clause index](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). Sixteen additional Temari own-person answers distinguish ordinary shared pleasure, negotiated food, mediated gratitude, independent rivalry, peer defense, turn-taking, public embarrassment and the short Halloween solo. Q489 remains separately filed in the same guarded documents. P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E and Gates F/G remain open. The superseded request packet and historical rebuild/completion/checksum records retain their exact boundaries.
