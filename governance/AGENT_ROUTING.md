@@ -121,6 +121,8 @@ Every newly undertaken substantive sequential source reading uses the multi-agen
 
 The preferred long-series arrangement is fresh cloud architecture, local sequential readings and ledgers, fresh cloud substantial synthesis, then local required evidence completion and repository integration. These preferences do not grant write authority, weaken the initiation/continuation gates, or change specialized curation and housekeeping ownership. A transferred draft is not current authority until accepted through the existing process.
 
+For local media analysis, apply [topology Section 5.1](source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#51-gpu-acceleration-for-local-media-analysis): prefer suitable GPU acceleration, verify the actual processing device/backend, and record reasons for CPU use or fallback in the existing execution record.
+
 ## 7. Change-routing matrix
 
 | Requested change | Destination |

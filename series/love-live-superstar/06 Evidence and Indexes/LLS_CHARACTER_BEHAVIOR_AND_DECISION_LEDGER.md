@@ -1031,81 +1031,83 @@ Update after S1E10. Test whether the new Liella! identity changes conditional be
 
 ## S1E10 rules and revisions
 
+**S1E10 audit/reconciliation:** Japanese written/visible evidence and attributed audiovisual observations retain separate scopes. GPT personal hearing remains unestablished. Slashes or editorial ellipses in grouped examples can select separate source components; they do not imply one uninterrupted turn. See the [accepted source-specific account and remaining limits](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E10_GPT_AUDIT_RECONCILIATION_V2_4.md).
+
 ### LLS-BHV-KANON-028 — Better task fit in another member can prompt redistribution of visible centrality
 
-- **Character/state:** Kanon @ S1E10.
-- **Trigger:** mandatory Love Live! rap task reveals that Kanon cannot readily generate the form while Sumire demonstrates strong improvised rap/ad-lib ability.
-- **Perceived stakes:** preliminary eligibility plus credible performance representation.
-- **Observed response:** supports placing Sumire in the most visible/center position rather than protecting Kanon's prior center status.
-- **Decision language:** `今までは今まで / 大切なのはこれからだよ`, followed by explicit `Liella!` comparison.
-- **Model implication:** Kanon's integrative leadership can include yielding representation to a better-suited member; semantic centrality != permanent visible center.
-- **Counterexample/limit:** she remains highly influential in interpreting Sumire and collective meaning, so this is decentralization rather than disappearance of centrality.
-- **Evidence:** `04:24–04:42`; `06:24–07:19`; `07:49–08:06`.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN KANON integrative-not-unilateral model.
+- **Character/state:** Kanon @ S1E10; ordinary initiative, form-specific difficulty and continuing integrative work coexist.
+
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| Uncertain competition procedure | Entrant numbers and rumors undermine assumed selection rules; usable knowledge is needed | Obtain reliable rules without treating speculation as settled | Proposes actually attending the district briefing; inquiry replaces speculation | Addresses the five-member group rather than a single dependent recipient | Local administrative initiative, not a universal leadership monopoly; high | C021–037,00:49.56–01:29.77; especially C036–037 |
+| Rap novice who can sing | Her first attempt stalls despite trying; a mandatory task still needs a carrier | Complete the task while acknowledging a real limit | Says the form differs from singing and asks Chisato to try; stays engaged in experimentation | Familiar `ちぃちゃん` request recognizes another member's experience | She tries first; no automatic return to an evaluative singing block or refusal of unfamiliar work; high | C068–078,04:24.32–04:50.09 |
+| Member supporting all five as competitors | Sumire's history is offered as disqualification and later integrated skill is treated as insufficient | Make useful abilities available, win as five, and help Sumire accept the role; appointment pressure can still be difficult to receive | Confirms center, counters with her own former singing limit, offers `今までは今まで / 大切なのはこれからだよ`, asks Keke for support and argues `だからこそ` for Sumire | Reassures Sumire, asks the skeptical Keke for changed support, solicits Ren's analysis; Chisato supplies placement and Liella! continuation separately | `多分 / 思う` qualify her diagnosis; support is initially insufficient; all-center-like mindset is not formal abolition or sole Kanon authorship; high wording / medium inner-state reading | C127,C140,C143–144,C164–174,07:12–09:26.04; C246–258,14:18.16–14:55.07 |
+
+- **Model implication:** task-sensitive redistribution can coexist with Kanon's continuing influence. She plans parts on paper and considers another Sumire part; the café/planning work is practical authorship, not merely reassurance (C207). Her familiarity explanation of reported center criticism remains a hypothesis, and Chisato says she already offered it (C216–217).
+- **Revision state:** STRENGTHEN the integrative-not-unilateral model while correcting the division of staging and future-oriented turns.
 
 ### LLS-BHV-KEKE-015 — High Love Live stakes can harden prior ranking, but direct performance evidence can trigger decisive reversal
 
-- **Character/state:** Keke @ S1E10.
-- **Trigger:** first formal Love Live! assignment and uncertainty over who can carry rap/center.
-- **Perceived stakes:** competition survival and top-level result.
-- **Initial response:** rejects Sumire as too low-potential for an important first task and uses lack of prior center history as evidence of unsuitability.
-- **Revision evidence:** observes Sumire's improvisation, practice, singing and rehearsal.
-- **Revised response:** becomes the strongest defender of Sumire remaining center despite school/public preference for Kanon or Ren; explicitly says Sumire is suited to Liella!'s center.
-- **Model implication:** sacred-domain urgency increases Keke's harshness but does not make her incapable of updating; strong evidence can produce stronger commitment to the revised view.
-- **Evidence:** `06:15–06:48`; `07:19–08:29`; `13:26–13:40`; `17:51–18:42`.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN / ADD REVISION CAPACITY to LLS-BHV-KEKE-014.
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| Guarding a demanding contest standard | Sumire receives center despite Keke's concern about potential and prior nonselection | Protect the first Love Live! task and competitive seriousness; prior antagonism also shapes the exchange | Objects, reports prior dissent, yields to peers' counterarguments but sets demanding standards | `あなた / この人` and barbed imperatives toward Sumire contrast with concession to other members' arguments | Surprise at the rap and later reversal counter unchanging hostility; criticism is a character judgment, not narrator-certified incapacity; high | C108,C130,C136–155,06:15.68–08:29.77 |
+| Becoming persuaded by preparation | Covert observation and her stated hearing of Sumire's singing supply grounds for a changed assessment | Support a suitable center while retaining standards; no need to become uniformly gentle | Alters costume, makes the crown, insists against replacement, then explicitly owns `ふさわしいと思った` judgment; pursuit follows the offered gift | Support is specifically for `センターのあなた`; barbs and initial deflection continue before the softer bare name | Material care predates overt tenderness; praise is not objective optimality, every motive is not certified pure, and earlier insults retain cost; high work/wording, bounded attributed delivery | C191–204,11:00.88–12:04; C233–238,13:29.70–13:42.29; C315–337,18:25.03–19:57.92;576–653s practice observation |
+
+- **Local counter:** once Sumire proposes withdrawal Keke defends the already selected center and costume labor even before fully explaining her updated evaluation. Reversal is a sequence, not a single magical instant. The actual crown-holder after the recovery is Sumire; Keke follows rather than replacing her agency.
+- **Revision state:** STRENGTHEN / ADD REVISION CAPACITY to LLS-BHV-KEKE-014. The awkward `の` in C108 has positive bounded hearing support; do not manufacture a categorical unspoken-particle correction or language-interference cause.
 
 ### LLS-BHV-KEKE-016 — Personal burden may be concealed when disclosure could alter others' self-authored motive
 
-- **Character/state:** Keke @ S1E10.
-- **Trigger:** personally consequential requirement to win/produce results intersects with group participation.
-- **Perceived stakes:** Keke's own future plus preserving the others' reason for doing school idols.
-- **Observed response:** does not tell Kanon and the others; when Sumire asks why, says she does not want them doing school idols because they are worried about Keke.
-- **Positive function:** attempts to protect other members from obligation-driven participation.
-- **Risk:** creates information asymmetry and makes Keke's competitive pressure harder for the group to interpret/calibrate.
-- **Evidence:** corrected-Japanese confrontation `17:30–17:55`; paired English phone scene provides additional family/return detail but is not governing JT.
-- **Confidence:** high for concealment/results-pressure mechanism; exact external consequence remains bounded by source-language gap.
-- **Revision state:** OPEN.
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| Results/return condition not shared with peers | Sumire asks why Kanon and the others have not been told; personal future intersects collective activity | Pursue results without making others perform out of concern for her; privacy also limits their informed response | Confirms nondisclosure and says `可可のことを気にして スクールアイドルをやってほしくありません`; nevertheless wants Sumire as center for the stated task | Private explanation to Sumire differs from public sacred-contest admonition; ordinary `姐姐` contact also includes encouragement and practice talk | Stated non-obligation preference is not rejection of all help, proof of motive purity or complete trust; pride is an additional possible inference; high stated preference | Native928.000s app display; C295–303,17:30.39–17:55.13; audio-only call848–939s |
+
+- **Condition boundary:** the app's `結果が出なかったら帰るって約束でしょ。ちゃんと覚えているよ` is an in-world Japanese translation display, separate from the ASS and from the newly heard Mandarin. The latter supports the broad conditional return meaning and `姐姐` address; exact remote identity, destination, enforcement and results threshold remain unestablished. Sumire's `勝たなきゃ` is her stronger formulation. Ordinary earlier inquiry/encouragement in the visible chat remains positive family evidence.
+- **Privacy cost:** concealed stakes make Keke's competitive urgency harder for peers to calibrate. The preference protects self-authored participation in one sense while producing information asymmetry in another; no pure-altruism or complete-isolation rule follows.
+- **Revision state:** preserve the local mechanism and narrow the exact external parameters rather than leaving the whole condition English-only or declaring every detail resolved.
 
 ### LLS-BHV-SUMIRE-011 — Threatened replacement after meaningful entrustment can trigger fatalistic withdrawal and defensive devaluation
 
-- **Character/state:** Sumire @ S1E10.
-- **Trigger:** external/school feedback says Liella! may clear preliminaries more easily with Kanon or Ren as center.
-- **Perceived stakes:** repetition of a childhood/professional pattern in which important central recognition is ultimately withdrawn.
-- **Observed response:** says school opinion should be followed, devalues the preliminary/amateur competition, tries to defer her own spotlight to the final, and states `どうせ最後はいつも私じゃなくなるんだから`.
-- **Escalation:** when the group continues to insist, rejects pity and threatens to quit school idols rather than accept a sympathy center.
-- **Model implication:** apparent deference can mask pre-emptive self-removal when Sumire expects replacement; prestige language can become defensive under recognition threat.
-- **Evidence:** `12:59–13:53`; `16:11–16:51`.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN / REVISE LLS-BHV-SUMIRE-009 recognition model.
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| Performer with practiced improvisational resources | Keke doubts potential while a usable task skill is needed | Demonstrate competence and defend professional self-conception | Produces the self-introduction and invokes childhood experience plus specific ad-lib confidence | Dismissal from Keke sharpens the answer; group surprise/praise is also present | Improvisational confidence coexists with center uncertainty; no universal superiority, blood-type psychology or purely contemptuous reception; high | C106–117,06:15.68–06:48.38 |
+| Desired center becomes concrete | Actual position and responsibility evoke possible renewed rejection | Wants recognition while avoiding another disappointment | Ellipsis, conspicuously polite `つかぬことをお聞きしますが`, repeated confirmation and quiet attempted withdrawal | Kanon confirms, Chisato explains placement, Ren contributes precedent counterevidence, Keke dissents then concedes | Fluent demonstration before appointment is the counterexample; advice does not immediately become experienced trust; high text, bounded macro-action | C119–156,06:55.26–08:32.02 |
+| Negative feedback threatens entrusted role | Reported friends prefer Kanon/Ren or diagnose overstraining; Sumire expects replacement | Preserve dignity while still valuing the role | Invokes school representation, then professional superiority/final-round deferral, then `どうせ最後はいつも私じゃなくなるんだから`; later rejects pity and returns costume | Public bravado toward Kanon/Chisato differs from private vulnerability with Keke | Retreat begins before the phone discovery; practice, crown pursuit and eventual center enactment counter indifference; no actual unanimous poll or repeated revoked appointments is established; high wording / medium composite motive | C211–242,12:20.46–13:52.05; C272–289,16:14.23–17:08.83 |
+| Learns Keke's hidden personal stakes | Believes her centering might jeopardize needed results while pity threatens dignity | Protect Keke's chance and avoid humiliating consolation; motives can conflict | Presses `勝たなきゃ`, asks why others are not told, proposes Keke's possible motives and resists reassurance | `あんた / かのんたちは` in private differs from show-business boasting and family's `先食べてて` | Concern does not explain all earlier hesitation; self-protection is not disproved; the literal quit condition is continued centering, not a pity-only subordinate clause; medium/high | C283–303,C304–319,16:47.60–18:42.09; native928s |
+
+- **Literal escalation:** `それでも 私にセンターやれって言うなら / スクールアイドルやめる` specifies continued insistence on her center role. Pity is the surrounding dispute, not the exact grammatical condition. Ren attempts to explain Kanon's grounds but does not finish a definitive explanation (C274–275). Sumire's view of others' motives remains her belief.
+- **Ordinary countercontext:** private shrine practice continues past a sister's meal call (`お姉ちゃん / ご飯だよ` → `先食べてて`). Ending counts95–100, balancing-object endpoints and articulation drills show work without100 observed repetitions or exact foot/hand contacts. Remembered adults offer secondary roles as valuable; no clinical diagnosis or villainous casting conspiracy is required. Headphones, paper and rhythmic fingers support continued practice without proving their playback content.
+- **Revision state:** STRENGTHEN / REVISE LLS-BHV-SUMIRE-009 recognition model; preserve competing motives and the chronology rather than converting vulnerability into a timeless trait.
 
 ### LLS-BHV-SUMIRE-012 — Evidence-grounded recognition from a prior skeptic can counter replacement fatalism more effectively than pity
 
-- **Character/state:** Sumire @ S1E10.
-- **Trigger:** Keke, who initially opposed Sumire's center assignment, explicitly grounds a revised judgment in observed practice and singing.
-- **Perceived stakes:** whether center is a consolation role or a credible evaluation of competence.
-- **Observed response:** stops rejecting the assignment, accepts the center-specific costume/tiara recognition, completes the performance in center, and thanks Keke afterward.
-- **Why the source matters:** Keke's initial skepticism makes the endorsement harder to explain as generic reassurance or favoritism.
-- **Limitation:** one successful counterexample does not eliminate future recognition sensitivity.
-- **Evidence:** `18:15–19:58`; performance `20:20–21:46`; `22:02–22:06`.
-- **Confidence:** high locally / medium longitudinally.
-- **Revision state:** OPEN/STRENGTHEN countercondition.
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| Recipient testing a particular colleague's trust | Keke expressly offers a made-for-her center crown and gives practice/singing grounds; the object is recovered | Occupy the role without reducing it to pity and acknowledge enabling labor | Pursues/reaches, ends holding the crown, notices the name, answers renewed standards confidently, performs center and later thanks Keke | Former skeptic Keke's owned evaluation is especially relevant; direct `可可 / すみれ` and whole-group embrace add distinct forms of recognition | Here pity is Sumire’s rejected attribution of the others’ motives; the episode does not compare demonstrated genuine pity with merit-based care or establish their relative causal efficacy. No controlled proof that this is always more effective than every reassurance; no permanent cure, completed crown transfer or guaranteed result; high local wording/endpoints, medium function/longitudinal generalization | C315–339,18:25.03–20:01.42; `ノンフィクション!!`; C347–349,22:02.12–22:10.80 |
+
+- **Agency and limits:** Sumire, not Keke, is the eventual holder. Keke-associated `待て` (C328) is separate from Sumire's `この / 届いて` fragments.1-fps observation supports pursuit, leap/reach and bush/held-crown endpoints, not exact release/catch/contact or a gust-only cause. After performance she holds it toward Keke with gratitude and still holds it in the embrace. Offering/possible return and appreciative acknowledgment coexist without a completed ownership ritual.
+- **Result:** recognition becomes a specific usable counterexample, enacted through the assigned stage role and followed by reciprocal thanks. The group's comic affection does not erase Sumire's sharp protest or make future self-doubt impossible.
+- **Revision state:** strengthen the local countercondition; future durability remains open.
 
 ### LLS-BHV-REN-013 — Unfamiliar informal genre prompts structured experimentation and collaborative fit analysis rather than withdrawal/control
 
-- **Character/state:** Ren @ S1E10.
-- **Trigger:** mandatory rap form outside her established competence.
-- **Observed response:** attempts a carefully structured tanka/wordplay, accepts the mismatch, evaluates Chisato's best use, and later supplies nuanced Sumire capability analysis.
-- **Model implication:** unfamiliarity can expose stylistic mismatch without causing Ren to seize control or refuse participation; quality orientation now operates as internal group analysis.
-- **Evidence:** `05:13–06:00`; `14:18–14:46`.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN REN co-bearer/quality-within-group model.
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| New to the requested genre | Invited to introduce herself with rhyme | Participate despite declared ignorance and craft an appropriate utterance | Attempts a poem, corrects `俳句` to `短歌です`, protests the instruction and explains the pun | Formal `わたくし` and polite correction persist among peers | Off-task verbal craft is not generic inability or permanent pedantry; standard31-mora realization is unproved, plain lexical reading5/7/5/7/6; high utterance / medium strategy | C088–102,05:22.75–06:01.29 |
+| Asked to reason about competence | Center dispute demands fair comparison rather than automatic history-based exclusion | Assess quality without monopolizing the choice | Calls it difficult, recognizes high level, distinguishes best-in-group axes, contributes novice-stage comparison and tries to clarify Kanon's reasoning | Can question Keke's reasons and support Sumire while recognizing Chisato's dance contribution; politeness does not mean passivity | Past nonselection explanation remains conjectural; interrupted clarification is not assent to pity; no objective industry rule or final sovereignty; medium/high | C085–086,C137,C141,C159,C163,C245–256,C274–275;05:13–16:21.70 |
+
+- **Model implication:** experimentation, formal correction, praise and practical evaluation are internal group labor. A local mismatch neither restores solitary control nor licenses a timeless “knows every genre” model. The supported C099 Ren ownership rests on the attributed observation, not polite grammar or majority agreement.
+- **Revision state:** strengthen quality-within-group/co-bearer behavior at this boundary.
 
 ### LLS-BHV-CHISATO-013 — STRENGTHEN / DOMAIN-SPECIFY
 
-S1E10 gives Chisato adjacent rap exposure through dance training, but once she begins moving she becomes absorbed in dance. Ren explicitly argues that her dance should remain Liella!'s differentiating resource. Preserve Chisato as a diagnostic/dance specialist rather than assuming adjacent familiarity makes her universal performance authority. No fresh S1E06-style dependence/failure test occurs.
+| Context/state | Trigger / perceived stakes | Goal and competing motive | Response / escalation or de-escalation | Relationship-conditioned variation | Exception / confidence | Evidence |
+|---|---|---|---|---|---|---|
+| Dance specialist with some rap instruction | Kanon asks her to attempt the form; starting movement engages dance | Contribute relevant experience, but dance captures attention | Attempts playful introduction, then acknowledges forgetting rap as she becomes absorbed; accepts the dance-specialist allocation | Familiar request from Kanon; Ren explicitly values her dance as Liella!'s differentiating resource | Does not prove isolated rap incapacity or universal authority; no new personal-failure/dependence stress test; medium/high | C077–086,04:45.59–05:20.46 |
+
+- **Additional practical work:** explains Sumire's task-fit position (C128–129), supplies the Liella!/new-beginning continuation (C145–146), participates in filming setup, brings feedback and says she already offered the familiarity explanation (C211–217). Her courier/listener function matters alongside dance.
+- **Feedback guard:** the bounded new report associates C218–221 with her continuous voice, but sampled mouths and older Kanon-reader reports differ. Exact C218–221 ownership remains OPEN; preserve both candidates. Absence of a quotative ending does not settle whether a clause is reported criticism or her own tentative consideration; prior advocacy is a counterexample to unqualified endorsement. No school census, unanimous poll or malicious respondents follows.
+- **Confidence/revision:** high for practical staging, continuation and courier role; qualified for the exact continuous reader. Preserve the earlier dependence/failure question at its own boundary.
 
 ## Next step
 
