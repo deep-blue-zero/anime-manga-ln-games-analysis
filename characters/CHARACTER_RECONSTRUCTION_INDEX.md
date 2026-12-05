@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 308; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 310; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -54,7 +54,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 1 | 1 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 3 | 3 |
-| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 3 | 3 |
+| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 5 | 5 |
 | [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 17 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
@@ -330,6 +330,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `sayonara-lara:lara@anime` | [`sayonara-lara-lara-anime-literary-monograph-20261123-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lara-anime-literary-monograph-20261123-01) | `CANDIDATE` | `B` | `b7ca76f82dbe313393519d9dc2dd1ac861489101` |
 | `sayonara-lara:rowan@anime` | [`sayonara-lara-rowan-anime-literary-monograph-20261204-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-rowan-anime-literary-monograph-20261204-01) | `CANDIDATE` | `C` | `9c90caef2bdc394922eb4c45f157f2577de70fed` |
 | `shiboyugi:hakushi@light-novel` | [`shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
+| `shiboyugi:kinko@light-novel` | [`shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
+| `shiboyugi:momono@light-novel` | [`shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
 | `shiboyugi:shiro@light-novel` | [`shiboyugi-shiro-light-novel-sby-p054-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-shiro-light-novel-sby-p054-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `shiboyugi:yuuki@light-novel` | [`shiboyugi-yuuki-light-novel-sby-p001-monograph-20261115-01`](reconstruction_index/shiboyugi.md#shiboyugi-yuuki-light-novel-sby-p001-monograph-20261115-01) | `CANDIDATE` | `C` | `57a2a2026b88f3c9d09fbe0b4f90b62c4d768690` |
 | `shine-post:homare@television-anime` | [`shine-post-homare-television-anime-v2-monograph-20261124-01`](reconstruction_index/shine-post.md#shine-post-homare-television-anime-v2-monograph-20261124-01) | `CANDIDATE` | `C` | `7d20d2aaa6412717da53d6470d87ad3edcb98741` |
