@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 310; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 312; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -53,8 +53,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 4 | 4 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 1 | 1 |
-| [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 3 | 3 |
-| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 5 | 5 |
+| [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
+| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 6 | 6 |
 | [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 17 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
@@ -328,7 +328,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `rent-a-girlfriend:kazuya-kinoshita@manga` | [`rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01`](reconstruction_index/rent-a-girlfriend.md#rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01) | `CANDIDATE` | `B` | `1de2076a382ed3e41e8c1965ec2a2172e449c57a` |
 | `sayonara-lara:grace@anime` | [`sayonara-lara-grace-anime-literary-monograph-20261204-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-grace-anime-literary-monograph-20261204-01) | `CANDIDATE` | `C` | `9c90caef2bdc394922eb4c45f157f2577de70fed` |
 | `sayonara-lara:lara@anime` | [`sayonara-lara-lara-anime-literary-monograph-20261123-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lara-anime-literary-monograph-20261123-01) | `CANDIDATE` | `B` | `b7ca76f82dbe313393519d9dc2dd1ac861489101` |
+| `sayonara-lara:lisa@anime` | [`sayonara-lara-lisa-anime-literary-monograph-20261205-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lisa-anime-literary-monograph-20261205-01) | `CANDIDATE` | `C` | `f6d2b1bed210cac61e1730aa2ca589d3ac1da880` |
 | `sayonara-lara:rowan@anime` | [`sayonara-lara-rowan-anime-literary-monograph-20261204-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-rowan-anime-literary-monograph-20261204-01) | `CANDIDATE` | `C` | `9c90caef2bdc394922eb4c45f157f2577de70fed` |
+| `shiboyugi:beniya@light-novel` | [`shiboyugi-beniya-light-novel-sby-p005-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-beniya-light-novel-sby-p005-monograph-20261205-01) | `CANDIDATE` | `C` | `f6d2b1bed210cac61e1730aa2ca589d3ac1da880` |
 | `shiboyugi:hakushi@light-novel` | [`shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `shiboyugi:kinko@light-novel` | [`shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
 | `shiboyugi:momono@light-novel` | [`shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
