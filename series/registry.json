@@ -701,11 +701,13 @@
         "ANIME"
       ],
       "repository_path": "series/maebashi-witches/",
-      "canonical_entrypoint": "series/maebashi-witches/V1 Analysis/00_README_AND_CORPUS_MAP.md",
+      "canonical_entrypoint": "series/maebashi-witches/MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md",
       "canonical_entrypoint_status": "PRESENT_VERIFIED",
       "materialization_status": "PRESENT_REVIEWED",
       "migration_scope": "G5_T01_V1_ANALYSIS",
-      "authority_status": "GIT_PRIMARY"
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese TV anime analysis with audiovisual, character, musical, and ethical inquiry, preserving prior readings and traceable claim reconciliation."
     },
     {
       "series_id": "mahouka-yoru-no-tobari",
