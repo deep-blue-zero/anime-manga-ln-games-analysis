@@ -10,11 +10,64 @@ Recorded assessments of subjects in the `legend-of-the-galactic-heroes` namespac
 
 - Registry file: [`characters/reconstruction_capabilities/legend-of-the-galactic-heroes/yang-wen-li@original-novels.jsonl`](../reconstruction_capabilities/legend-of-the-galactic-heroes/yang-wen-li@original-novels.jsonl)
 
+<a id="legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01"></a>
+
+#### Assessment `legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `legend-of-the-galactic-heroes:yang-wen-li`
+- Scope: continuity `legend-of-the-galactic-heroes-original-novels`
+- Source boundary: The four reviewed items curated on legend-of-the-galactic-heroes:yang-wen-li@original-novels at basis\_commit, all canonical \(empty supersession arrays, veto false\), under series/legend-of-the-galactic-heroes/04 Specialist Synthesis/: the dedicated monograph 03\_YANG\_WENLI\_CHARACTER\_AND\_PHILOSOPHY.md \(primary sources M01-M10, G02, G03 and G04 in Japanese prose, chapter-level locators such as M03-C06, no page numbers\), read in full; section V \(Reinhard and Yang: recognition without intimacy\) and section VI \(Yang, Frederica and Julian: household as republican transmission\) of 04\_RELATIONSHIPS\_FAMILY\_FRIENDSHIP\_AND\_POLITICAL\_INHERITANCE.md, read at their anchors with all subsections; and section VIII \(Case E, Vermilion: obedience at the edge of victory\) of 10\_ETHICS\_CIVIL\_MILITARY\_RELATIONS\_AND\_POLITICAL\_VIOLENCE.md, read at its anchor. Discovery declined twelve files for this subject in PR \#769, including the uncited sections of Document 10, Document 09's Yang profile, Document 06, Document 11's voice notes, Document 12's gaiden notes and the Document 15 passage index \(blobs unchanged at basis\_commit\). Not yet decided by discovery: the uncited sections of Document 04, Document 14's per-volume Yang entries, Document 09's campaign studies, and Documents 05 and 07, which the monograph links. None of them was used. Original novels only; no anime or manga adaptation.
+- Temporal boundary: Original novels M01-M10 and gaiden G02-G04 as the monograph's developmental map locates them: childhood and academy \(M01-C02\), El Facil \(G04-C01-02\), the Ashbey inquiry and Econia \(G04\), Astarte, Iserlohn and Amritsar \(M01\), the coup \(M02-C03-06\), the inquiry and Geiersburg \(M03\), Vermilion \(M05-C07-09\), marriage, retirement and arrest \(M06\), the El Facil/Iserlohn remnant and the corridor campaign \(M07-M08\), and assassination \(M08-C05\). The living person ends at M08-C05; M09-M10 evidence is posthumous memory and use of his name, never his will. M05 is split at the ceasefire order and M06 at the arrest, which ends his retirement.
+- Basis commit: `68ebbf120f4f57c5dab2319488823886a378b833`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `66a77cfac5ee0ff777b860d269fc9f9a306b8145808bc859d4838a39c57c1193`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\), step 2's evidence-gaps check, and the owner's A/B boundary direction of 24 November 2026 in PR \#694, not yet recorded in the policy: A turns on the integration, individuation and transferability of the model within a declared scope; interpretations that predict the same behavior may coexist; divergent transfer conditions, missing evidence and unsettled dispositions are named and excluded rather than counted against the tier; held-out validation, analytical derivation, relationship labels and preserved source chronology are not barriers. Evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.2.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Illustrative lines only, never presented as quotation
+  - `DIALOGUE` condition: With his staff, Julian, Frederica, superiors or Reinhard's side, at a located state between M01 and M08-C05
+  - `DIALOGUE` condition: 私, hedged and questioning phrasing, self-deprecating irony and deflation, with firm limits on dictatorship, coups and glorified war
+  - `DIALOGUE` condition: Never grandiose or sovereign self-staging; irony thins but persists under stress
+  - `DIALOGUE` condition: Exact wording and longer conversational texture are unsupported
+  - `CROSS_SCENARIO` condition: Civil-military legitimacy dilemmas: an opportunity or invitation to take power, a lawful but disastrous order, a war that must be ended on bounded terms
+  - `CROSS_SCENARIO` condition: Predict from the located rule: refuse jurisdiction while a lawful civilian authority exists, refuse atrocity, accept bounded leadership only when no lawful government remains
+  - `CROSS_SCENARIO` condition: Keep his failure modes possible: under-assertion, avoidance, delay, and followers acting coercively for him
+  - `CROSS_SCENARIO` condition: Which cause of his reluctance decides is uncertain where they diverge
+  - `CROSS_SCENARIO` bounds: chronology From the coup \(M02\) to his departure for the Reinhard meeting \(M08-C05\); the M06 arrest separates the state with a functioning Alliance government from the remnant state without one. Childhood and posthumous Yang are excluded.; interlocutor A subordinate urging seizure of power \(as Schönkopf\), a civilian authority he distrusts but recognizes, a respected rival autocrat \(as Reinhard\), or his household \(Julian, Frederica\); a stranger with no history is a separate, lower-confidence transfer.; settings Military-political crisis comparable to those analyzed; No invented canonical event, line or location; No anime staging; The outcome of the unrealized Reinhard meeting is not supported
+  - `MUNDANE_SOCIAL` condition: At home or in Iserlohn's daily life with Julian or Frederica: tea, books, drinking, pension jokes, domestic incompetence and dependence on their labor
+  - `MUNDANE_SOCIAL` condition: Wider civilian society and strangers are excluded
+  - `ETHICAL_DELIBERATION` condition: Civil supremacy, refusal of sovereignty, proportional deception and bounded war termination
+  - `ETHICAL_DELIBERATION` condition: The cost of his choices and the critique of his restraint must remain in view
+  - `ETHICAL_DELIBERATION` condition: Dilemmas outside politics and war are excluded
+  - `ROMANCE_RELATIONSHIP` condition: Frederica only, married state M06-M08
+  - `ROMANCE_RELATIONSHIP` condition: Deep but indirect: affection carried through humor, evasion, dependence and his last thoughts, with Frederica the more direct partner
+  - `ROMANCE_RELATIONSHIP` condition: Courtship before marriage is not analyzed
+  - `PROFESSIONAL_CONTEXT` condition: Fleet command, staff work and testimony under inquiry, as in the command profile
+  - `PROFESSIONAL_CONTEXT` condition: Operational strategy, logistics and positional control; tactical detail is summarized
+  - `PROFESSIONAL_CONTEXT` condition: Peacetime politics and civilian office are excluded
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` B; `HUMOR_PLAY` C; `SOURCE_COMPLETENESS` B; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `campaign-detail-uncurated` (evidence gap): Document 09's campaign studies, Document 14's per-volume Yang entries, the uncited sections of Document 04 and Documents 05 and 07 await a discovery decision and were not used; tactical decisions rest on the monograph's summaries.
+  - `counterfactuals-unknowable` (evidence-backed limitation): The outcome of the planned Reinhard meeting and any alternative political career are explicitly speculative.
+  - `followers-coercion` (evidence-backed limitation): After his arrest his supporters use covert force in his name; his restraint coexists with others' coercion on his behalf.
+  - `gaiden-coverage` (evidence gap): G01 and G05 are not among the monograph's sources; no adaptation is in scope.
+  - `no-line-inventory` (evidence gap): No curated evidence inventories his conversational Japanese; the passage index \(Document 15\) and Document 11's voice notes are declined.
+  - `not-bloodless` (evidence-backed limitation): He destroys fleets, deceives and accepts severe casualties; his ethic is anti-waste, not nonviolence.
+  - `posthumous-not-living` (evidence-backed limitation): After M08-C05, appeals to Yang are memory and political use of his name, not evidence of his will.
+  - `reluctance-unranked` (evidence-backed limitation): The monograph keeps laziness, trauma, vocation, humility and principle as distinct causes of his reluctance without ranking them; they predict refusal together but not choices where they diverge.
+  - `vermilion-contested` (evidence-backed limitation): Vermilion is analyzed as defensible but not beyond criticism; a model must not present his obedience as simply correct or as cowardice.
+- Evidence at basis commit:
+  - [`legend-of-the-galactic-heroes:yang-wen-li@original-novels#dedicated-character-and-philosophy-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/68ebbf120f4f57c5dab2319488823886a378b833/series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md)
+  - [`legend-of-the-galactic-heroes:yang-wen-li@original-novels#logh-doc04-reinhard-yang-recognition`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/68ebbf120f4f57c5dab2319488823886a378b833/series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md#v-reinhard-and-yang-recognition-without-intimacy)
+  - [`legend-of-the-galactic-heroes:yang-wen-li@original-novels#logh-doc04-yang-household`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/68ebbf120f4f57c5dab2319488823886a378b833/series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md#vi-yang-frederica-and-julian-household-as-republican-transmission)
+  - [`legend-of-the-galactic-heroes:yang-wen-li@original-novels#logh-doc10-vermilion-obedience-adjudication`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/68ebbf120f4f57c5dab2319488823886a378b833/series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md#viii-case-e--vermilion-obedience-at-the-edge-of-victory)
+- Supersedes: `legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`
+
 <a id="legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01"></a>
 
 #### Assessment `legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`
 
-- Recorded status: `STALE` — historical record; not current readiness
+- Recorded status: `SUPERSEDED` — historical record; replaced by a successor assessment
 - Entity: `legend-of-the-galactic-heroes:yang-wen-li`
 - Scope: continuity `legend-of-the-galactic-heroes-original-novels`
 - Source boundary: Only legend-of-the-galactic-heroes:yang-wen-li@original-novels\#dedicated-character-and-philosophy-monograph, the canonical 03\_YANG\_WENLI\_CHARACTER\_AND\_PHILOSOPHY.md \(v1.0, 2026-08-10\) at basis\_commit, read in full. Its front matter names primary sources M01-M10, G02, G03 and G04 of Tanaka Yoshiki's Japanese prose. Its locators are volume-chapter \(for example M03-C09, G04-C08\), with a few quoted Japanese passages. It defers Yang's full relational treatment to Documents 04 and 06, case-by-case deception ethics to Document 10 and the verified Japanese term index to Document 15. Those documents, the Document 14 evidence ledger and the other LOGH syntheses are not curated on this subject and are not used. Anime, manga and other adaptations are outside the subject. The evaluator performed no primary-source inspection.
@@ -46,4 +99,5 @@ Recorded assessments of subjects in the `legend-of-the-galactic-heroes` namespac
   - `vermilion-contested` (evidence-backed limitation): Obedience at Vermilion is morally contested. Calling it simply correct erases casualties and collapse; calling it betrayal erases the civil-supremacy principle.
 - Evidence at basis commit:
   - [`legend-of-the-galactic-heroes:yang-wen-li@original-novels#dedicated-character-and-philosophy-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/589435c3ebada7c66aac6b44ed014876d9050423/series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md)
+- Superseded by: `legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`
 - Stale reason: reconstruction\_status.py currentness at main dc7af9d70563cee14c257405cd51de4b65ad7a88 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#769 \(character discovery evidence-gaps enrollments, merged at 0f1d071df50ae7cfb98104ec4d72354efd7a4d20\) added the reviewed evidence items logh-doc04-reinhard-yang-recognition, logh-doc04-yang-household and logh-doc10-vermilion-obedience-adjudication to the discovery row of legend-of-the-galactic-heroes:yang-wen-li@original-novels and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.

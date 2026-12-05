@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `ntr-netsuzou-trap` namespace of the [Ch
 
 #### Assessment `ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `ntr-netsuzou-trap:fujiwara`
 - Scope: continuity `ntr-netsuzou-trap-manga`
 - Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read in full with its front matter: the active\_provisional mainline literary monograph on Fujiwara \(18,956 bytes; exact Japanese manga V01-V06 and explicitly routed embedded material, located by VNN SNNNN image order\). Speech is written Japanese as the monograph characterizes it; it quotes almost none of his wording, and no acoustic voice is admitted. The project's Fujiwara evidence ledger, six-state operational model, relationship and ensemble syntheses, sequential readings, cumulative ledgers, local validation audit and LateWinter materials are cited or implied by the monograph but are not curated on this subject, and no claim rests on them beyond what the monograph states, including its own reports of the F-R01 to F-R04 forecast results. The LateWinter afterstory, external side stories, the V02 adult parallel, adaptations and translations are excluded. No primary source was inspected.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `ntr-netsuzou-trap` namespace of the [Ch
 - Basis commit: `998f0fc84030f819dd022014cec095840e47f918`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `652cb7dcc13646648cd5ab692d7a65d103c596132581ef3879121beb38e58ca7`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
   - `CROSS_SCENARIO` condition: Select the state first: the V06 default, or a located V01-V06 state with only what he has observed or retained there.
   - `CROSS_SCENARIO` condition: When he holds information another person lacks, present the located uses as available \(insinuation, withheld specifics, a taunt, a conditional access demand, silence framed as a favor, disclosure pressure, exposure\); do not forecast which, and do not make the access demand the default, since it was absent at the V04 and V05 windows.
@@ -47,6 +47,7 @@ Recorded assessments of subjects in the `ntr-netsuzou-trap` namespace of the [Ch
   - `unestablished-incidents` (evidence-backed limitation): The V02 bruising cause and the act and permission of the V01 room encounter are not established; only the located kick, holding and push are observed force.
 - Evidence at basis commit:
   - [`ntr-netsuzou-trap:fujiwara@manga#reviewed-mainline-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/998f0fc84030f819dd022014cec095840e47f918/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py currentness at main 68ebbf120f4f57c5dab2319488823886a378b833 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#804 \(character discovery, merged at 2868e32270000efe9b056b2ee84ab503122fb799\) added the reviewed evidence items reviewed-mainline-reconstruction-model, reviewed-mainline-evidence-ledger and reviewed-hotaru-fujiwara-relationship-synthesis to the discovery row of ntr-netsuzou-trap:fujiwara@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `ntr-netsuzou-trap:hotaru-mizushina@manga`
 

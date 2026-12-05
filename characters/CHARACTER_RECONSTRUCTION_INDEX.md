@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 308; `STALE` 5; `SUPERSEDED` 45
+- Recorded totals: `CANDIDATE` 309; `STALE` 5; `SUPERSEDED` 46
 
 ## Namespaces
 
@@ -24,7 +24,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 16 |
 | [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 1 | 1 |
-| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 1 | 1 |
+| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 2 | 2 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 4 | 5 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 4 | 4 |
@@ -39,7 +39,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 45 | 45 |
-| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 1 |
+| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 2 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -94,6 +94,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `a-sisters-all-you-need:itsuki-hashima@original-light-novels` | [`a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01`](reconstruction_index/a-sisters-all-you-need.md#a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01) | `CANDIDATE` | `B` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `ascendance-of-a-bookworm:benno@light-novel` | [`ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `STALE` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
+| `attack-on-titan:levi-ackerman@manga` | [`attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-20261205-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-20261205-01) | `CANDIDATE` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
 | `azur-lane:baltimore@mobile-game` | [`azur-lane-baltimore-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-baltimore-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `B` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
 | `azur-lane:bremerton@mobile-game` | [`azur-lane-bremerton-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-bremerton-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `C` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
 | `azur-lane:st-louis@mobile-game` | [`azur-lane-st-louis-mobile-game-character-monograph-20261118-01`](reconstruction_index/azur-lane.md#azur-lane-st-louis-mobile-game-character-monograph-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
@@ -181,7 +182,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:yorimichi04-retired-dark-stalker@original-light-novel` | [`konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:yunyun@original-light-novel` | [`konosuba-yunyun-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-yunyun-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `B` | `0b5993ec76a6019104a109cf09ea8b0d385e57ef` |
 | `konosuba:zesta@original-light-novel` | [`konosuba-zesta-original-light-novel-monograph-20261129-01`](reconstruction_index/konosuba.md#konosuba-zesta-original-light-novel-monograph-20261129-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
-| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `STALE` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
+| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01) | `CANDIDATE` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
+| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `SUPERSEDED` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
 | `lycoris-recoil:abe@television-anime` | [`lycoris-recoil-abe-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-abe-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:akutsu-hikaru@novels` | [`lycoris-recoil-akutsu-hikaru-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-akutsu-hikaru-novels-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:clarisse-akutsu@novels` | [`lycoris-recoil-clarisse-akutsu-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-clarisse-akutsu-novels-monograph-20261127-01) | `CANDIDATE` | `B` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
@@ -268,7 +270,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `my-hero-academia:uraraka-ochako@manga` | [`my-hero-academia-uraraka-ochako-manga-v2-model-ledgers-20261114-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-uraraka-ochako-manga-v2-model-ledgers-20261114-01) | `CANDIDATE` | `B` | `f4b3164218ddeacb5b94fbe9678d315beed44972` |
 | `my-hero-academia:uraraka-ochako@manga` | [`my-hero-academia-uraraka-ochako-manga-v2-model-ledgers-20261110-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-uraraka-ochako-manga-v2-model-ledgers-20261110-01) | `SUPERSEDED` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
 | `my-hero-academia:yaoyorozu-momo@manga` | [`my-hero-academia-yaoyorozu-momo-manga-v2-model-20261110-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-yaoyorozu-momo-manga-v2-model-20261110-01) | `CANDIDATE` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
-| `ntr-netsuzou-trap:fujiwara@manga` | [`ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01`](reconstruction_index/ntr-netsuzou-trap.md#ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01) | `CANDIDATE` | `C` | `998f0fc84030f819dd022014cec095840e47f918` |
+| `ntr-netsuzou-trap:fujiwara@manga` | [`ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01`](reconstruction_index/ntr-netsuzou-trap.md#ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01) | `STALE` | `C` | `998f0fc84030f819dd022014cec095840e47f918` |
 | `ntr-netsuzou-trap:hotaru-mizushina@manga` | [`ntr-netsuzou-trap-hotaru-mizushina-manga-monograph-20261121-01`](reconstruction_index/ntr-netsuzou-trap.md#ntr-netsuzou-trap-hotaru-mizushina-manga-monograph-20261121-01) | `CANDIDATE` | `C` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `ntr-netsuzou-trap:yuma-okazaki@manga` | [`ntr-netsuzou-trap-yuma-okazaki-manga-monograph-20261121-01`](reconstruction_index/ntr-netsuzou-trap.md#ntr-netsuzou-trap-yuma-okazaki-manga-monograph-20261121-01) | `CANDIDATE` | `C` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `one-punch-man:bang@manga` | [`one-punch-man-bang-manga-v04-v37-distributed-20261029-01`](reconstruction_index/one-punch-man.md#one-punch-man-bang-manga-v04-v37-distributed-20261029-01) | `CANDIDATE` | `D` | `6cab13c6799a7f6488fabbdef96804643979de08` |
