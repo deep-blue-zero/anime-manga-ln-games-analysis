@@ -3778,141 +3778,135 @@ The state, behavior, voice and relationship clauses need to share the corrected 
 
 ### S1E11 - `もう一度、あの場所で`
 
-**Observation status:** `retrospective_backfill`  
-**Hindsight discipline:** interpreted only through the canonical S1E01-S1E11 semantic boundary; S1E12+ evidence is not used to decide event meaning.  
-**Source bundle:** `LLS_s01e11_screenshots.zip`, Drive ID `1HzPuRgfsjUWz6Hq7NP9s8tENKa6ksbvj`  
-**Reverified source:** 144,192,696 bytes; SHA-256 `02a694be9a805fbf0db2c3e49c4fd9cdaf9710dcbbf77ccdc817f42e07d3c973`; ZIP CRC PASS.  
-**Complete audio:** SHA-256 `65bfb7f4007b979f3ecfca27545022994b8a2ac35db7ce9c2411c352a2f915a0`; MP3, 48 kHz, stereo, ffprobe duration 1423.128 s.  
-**Visual/text source:** 719 retained frames, 43 contact sheets, corrected Japanese ASS with 397 analytical cues; the bundled English spoken derivative is affected by known `AV-004`, so corrected Japanese remains governing and the full embedded English ASS is comparison-only.  
-**Canonical V2.2 baseline:** `LLS_S1E11_DEEP_READING_V2.md` remains canonical; this backfill adds performance-form/support-topology mechanisms rather than rewriting the historical episode reading.
+**Observation status:** `retrospective_reaudit`; original backfill and both frozen episode readings remain attributable history.<br>
+**Hindsight discipline:** evidence horizon S1E01–S1E11; no S1E12+ semantic evidence decides these events.<br>
+**Source bundle:** `LLS_s01e11_screenshots.zip`,144,192,696B, SHA-256 `02a694be9a805fbf0db2c3e49c4fd9cdaf9710dcbbf77ccdc817f42e07d3c973`.<br>
+**Complete audio:** MP3 SHA-256 `65bfb7f4007b979f3ecfca27545022994b8a2ac35db7ce9c2411c352a2f915a0`,48kHz stereo; current ffprobe1423.089667s. Historical1423.128s is retained as a reported metadata variant, not a synchronization proof.<br>
+**Current written/visual witness:**397 Japanese Dialogue plus5 Comment events;928 retained images in39 overviews with native details. Older719-frame/43-sheet counts describe the historical delivery. All ASS Name fields are blank. English is secondary; its known style-filter defect does not create Japanese evidence.<br>
+**AV route:** whole-unit historical continuous Japanese audio plus sampled1fps video is accepted with source-specific provenance and criticism. Fresh neutral checks after existing-work review cover370–436,635–687,1238–1271 and1333–1384s. GPU preparation used CUDA/scale_cuda/NVENC on RTX3080Ti; encoding is not perception. GPT personal hearing and continuous synchronized AV remain UNESTABLISHED. Timing below is approximate except explicitly identified ASS arithmetic. The [episode audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E11_GPT_AUDIT_RECONCILIATION_V2_4.md) preserves differing reports and provenance.
 
 #### Episode musical-dramaturgy thesis
 
-S1E11 is the first Season-1 episode in which the performance ledger has to distinguish **three different meanings of “not alone.”** At the old auditorium, visible friends are a direct performance scaffold: Kanon cannot initiate, the group closes around her and joins hands, and singing resumes. The Tokyo `独唱` requirement then makes that same dependence a practical problem because the formal task asks Liella! to foreground a single voice. Chisato responds by removing visible co-presence, but the episode refuses to convert this into an independence morality. Her own correction is `それに一人じゃない`; the others remain worried and physically nearby, and Kanon's final breakthrough comes from discovering that fear existed in childhood too.
+S1E11 revisits a meaningful performance site after multiple intervening successes. Childhood encouragement, current rehearsal difficulty and later public accomplishment are different configurations, not a controlled cure experiment. At the first visit all five are already present; contact and shared singing follow the hesitation. The vocal passage develops from unison to simultaneous, rhythmically aligned harmony. That successful social action remains useful even when Chisato later questions its portability.
 
-`私のSymphony ～澁谷かのんVer.～` is therefore not a “friendship was unnecessary” performance. It is a performance in which **relationship changes location**. Kanon alone occupies the bright performance axis; the other four are hidden in dark side-space rather than participating onstage; remembered relation and love of singing have become portable enough for her to execute the song; and Chisato physically returns to the stage after the number.
+The Tokyo rule requires a solo passage **within a song**. Chisato chooses a more demanding school arrangement; the institution does not command removal of the other performers. Kanon's later resolve has a positive purpose—being able to support others—and Chisato's `それに一人じゃない` adds a resource. Preparation, Aria's perspective, the phone call, remembered encouragement, self-care and an audience remain part of the event. “Carried relation” is an explanatory reading, not a uniquely isolated psychological mechanism.
 
-> **S1E11 revises Kanon's performance model from cure/restoration toward contextual recurrence plus fear-inclusive integration: a meaning-laden place can reactivate the block, visible co-presence can still repair it, and later solo capability becomes possible when support no longer has to remain visibly onstage at the instant of execution.**
+The final `私のSymphony ～澁谷かのんVer.～` supplies a completed local accomplishment, with an exposed beginning and developing accompaniment, rather than mere verbal assurance. Kanon is the sole onstage performer; all four friends watch at the rear doors. Pre-existing note/staff scenery acquires a changed expressive value without being literally created by the song. Solo execution leads back to collective introduction and the ED's differentiated-to-combined singing. This does not prove permanent fearlessness, every member's new independent ability or a future contest result.
 
 #### Episode-level significance screen
 
-- preliminary advancement and classmates' praise of Sumire: **M1 contextual confirmation**; important for S1E10 recognition durability but no standalone musical event.
-- childhood auditorium memory before present-day test: **M1 preparatory recurrence**; incorporated into Events 01 and 03.
-- present auditorium request -> initiation block -> hand-linked scaffold -> singing resumes: **M3**, `LLS-MD-S1E11-01`.
-- Tokyo `独唱` assignment and Kanon task-fit selection: **M2**, `LLS-MD-S1E11-02`.
-- Chisato's manufactured visible-absence test -> hidden observers -> fear integration -> `私のSymphony ～澁谷かのんVer.～` -> relational return: **M3**, one internally segmented event as `LLS-MD-S1E11-03`; splitting the setup from the song would obscure the causal performance architecture.
-- Keke's bare `すみれ`, Ren's private comic shame spiral and Keke's undisclosed results pressure: **M1/cross-ledger context**, not promoted as standalone music events.
-- standard ED after Liella!'s public introduction: **M0/M1** for this episode-specific backfill; no standalone event.
+- Advancement, classmates' praise and practical offers: M1 social context; Sumire's specific recognition and the pupils' audience purpose matter without becoming new musical numbers.
+- Childhood choir preparation/vocalise, encouragement, threshold and sound bridge: M2 contextual demonstration within the MD01 recurrence account below, with its own development and limits.
+- Present auditorium hesitation, contact, complete shared vocalise and return to coaching: M3 local restoration in `LLS-MD-S1E11-01`; Chisato's subsequent diagnosis is a separate M2 hypothesis.
+- Tokyo solo-part wording and distributed task allocation: M2 `LLS-MD-S1E11-02`.
+- Concealed arrangement, preparation/phone/self encounter, whole solo, audience response and relational return: M3 `LLS-MD-S1E11-03`.
+- Current five-voice ED arrangement and its differentiated/combined construction: M2 `LLS-MD-S1E11-04`, below. Calling it automatically standard/unchanged previously omitted material configuration.
+- OP `START!! True dreams`: M1 framing at approximately105–194s. The admitted whole-unit observation describes five-member singing, energetic band-backed opening, contrasting solo/group images and a stadium/group-name endpoint. The written17-lyric lane moves desire toward reaching another person and a shared beginning. This framing supports prospective collective ambition, without demonstrating the episode's school solo or identifying fictional authorship. No new independent causal M3 or exact key/onset claim is assigned merely because a familiar opening plays.
+- Ordinary choreography labor, differentiated timing correction, food tact, family inquiry and moral objections remain in the event account and four character homes; they are not disposable connective tissue.
 
 #### `LLS-MD-S1E11-01` - the old auditorium reactivates the block and makes visible co-presence physically causal
 
-**Event class:** `silence_or_music_withdrawal` + `rehearsal` + `musical_demonstration`  
-**Significance:** M3 - state-changing  
-**Envelope:** request `00:10:16.98-00:10:25.53`; initiation withdrawal `00:10:25.53-00:10:35.54`; relational-address/hand-link sequence approximately `00:10:35.54-00:11:06`; singing confirmed by direct visual behavior and later dialogue by approximately `00:11:10`.
+**Heading qualification:** the inherited caption is preserved. Contact is visibly involved in a successful sequence; its unique necessity or experimentally established physical causation is not accepted.<br>
+**Event class:** rehearsal, vocal demonstration, contextual recurrence and sound–image transition.<br>
+**Significance:** M3 for the current shared recovery; M2 for the childhood contextual demonstration.<br>
+**Envelope:** childhood sequence approximately360–436s; current first visit/request through the whole vocalise, ending/eyecatch and immediate coaching return approximately599–687s. These are related but distinct encounters, not one uninterrupted diegetic performance.
 
-**Pre-state.** Kanon has accumulated multiple successful public performances since S1E03. Any simple “cured stage fright” model predicts that an ordinary rehearsal request with friends present should now be easy.
+**Childhood development.** The historical whole-unit observations identify the children preparing with a short unsubtitled nonlexical vocalise. Exact practice repertoire and individual part assignments are not supplied by lyrics. Kanon's energetic reassurance and smile support the others. The fresh370–436s check begins within this already-established scene: reverberant vocal sounds at the start do not securely identify a new offstage singer. Under the later encouragement around377–403s no audible underscore is reported, including clear pauses. PA/applause, heartbeat around416s and tense strings around417–418s are separate layers. The strings carry over the whiteout into present rooftop practice, then fade; crows/outdoor ambience remain. Exact endpoint and the older5.5-second tail differ between reports and are not adopted as precise facts. C111/112 are current Chisato calling Kanon back, not childhood peers signaling a failed entrance. The supplied430–436s tail does not audibly establish a practice track merely because Chisato says `歌始まってる`. The whiteout and later account support the recalled failure context; a fully depicted fall, physiological diagnosis and repression cause are not established.
 
-**Trigger and acoustic form.** The request to sing a little ends at `10:25.53`; Kanon's first response `ごめん　ちょっと待って` begins at `10:35.54`, a roughly **10.01 s** initiation delay. Fresh V2.3 remeasurement of the reacquired mixed track gives 100 ms median level about **-29.3 dBFS** over the immediately preceding request and about **-40.7 dBFS** over the response-gap window. The gap is lower-energy, not absolute silence.
+**Current pre-state and trigger.** Successful intervening performances coexist with hesitation when Kanon revisits this meaningful school auditorium. The invitation/visit precedes the Tokyo solo-part announcement. At the current request she attempts to begin and says `ごめん　ちょっと待って`; the10.01s between ASS request-end and response-start is annotation arithmetic, not a measured duration of silence or exact reaction time. Earlier mixed-track medians remain attributed, window-specific reports; the source is lower-energy rather than proved absolutely silent.
 
-**Relational punctuation.** Kanon then receives/uses names rather than immediately self-regulating: Keke `かのん`, Chisato `ちぃちゃん`, then `みんな…`. The delay is therefore not just an acoustic blank; its dialogue structure repeatedly routes toward trusted people.
+**Contact and four-phrase development.** Keke's `かのん`, Kanon's `ちぃちゃん` toward Chisato, and `みんな…` orient differently toward trusted people; Chisato does not call herself Chii-chan. Chisato–Kanon contact is visible before Kanon–Keke contact and the wide connected line. A warm instrumental swell accompanies this broad action and fades before the vocalise. Around657.5–671.5s the bounded listening report distinguishes an initially unison nonlexical line, a rising phrase that separates into simultaneous pitches, fuller aligned chordal movement, and a held major-sounding finish with hall decay. Concurrent held pitches are distinguished from reverberant overlap. Exact four independent parts, named chord spelling, individual singer-part allocation and a highest-voice dependence remain uncertain. The old FFT peaks cannot alone count voices; the older all-unison report is retained as displaced dissent.
 
-**Visual support architecture.** The retained source makes the repair materially explicit. By about `10:45.72`, Chisato and Kanon are holding hands; subsequent frames expand the chain through the other members; by approximately `11:06`, the five are visibly singing together. Later corrected-Japanese dialogue directly confirms `かのんはちゃんと歌えましたし`.
+**Return and consequence.** Singing resolves locally, an eyecatch separates the setting return, and Chisato resumes demanding coaching. She corrects Sumire's rushing and Ren's holding back. In676–687s the count/claps stop at `はい` around683s while bright instrumental music continues beneath the collapse/sighs. This revises the older assertion that the whole practice track stops. No separate vocal playback is established, and the continuing instrumental's diegetic versus nondiegetic source remains uncertain.
 
-**Interpretation.** The location has reactivated a learned performance response that ordinary later performance success did not erase. Yet the episode simultaneously proves that S1E03's relational mechanism still works. Visible co-presence is not a placebo the story later discredits; it is an effective scaffold whose durability Chisato subsequently chooses to test.
+**Interpretation and causal field.** The shared event ENACTS a useful local recovery and DEMONSTRATES that later successes do not eliminate every meaningful-site difficulty. Chisato subsequently interprets the outcome through `みんながいるから / 一人じゃないって思えるから`; Keke positively values that companionship. Their argument does not retrospectively invalidate the shared success or prove that hand contact is its uniquely necessary cause. M2 diagnosis and M3 local restoration can coexist.
 
-**Causal field:** **DEMONSTRATES** trigger-specific recurrence and **ENACTS** visible relational scaffolding as a way to restore action.
+**Claim pressure:** reject global cure, global inability and a blanket unhealthy-crutch account; strengthen the value of shared support and the actual vocal development. Narrow the inherited causal heading and any automatic acoustic claims drawn from ASS gaps.
 
-**Claim pressure:**
-- “S1E03 cured Kanon's stage fright” -> **REJECT**.
-- “Kanon remains generally unable to sing publicly” -> **REJECT**; the recurrence is context-specific after extensive counterevidence.
-- S1E03 `一人じゃないから` -> **STRENGTHEN** as an effective present mechanism.
-- “friendship support was always an unhealthy crutch” -> **REJECT**; the episode first demonstrates that it works before testing whether it must be the only configuration.
+**Evidence/confidence:** strong for exact words, native contact identities, source-specific reported vocal development and the local outcome. Fine reaching initiative, subsecond sound/contact alignment, exact voice count and playback ontology remain limited. The actual whole vocal event is analyzed; an unknown titled repertoire is not a waiver of its form.
 
-**Evidence/confidence:** high for timing, lower-energy withdrawal, hand-link geometry and resumed group singing; exact song material in this rehearsal is not identified and is not needed for the claim.
-
-**Compact synthesis:**
-> The old stage does not reveal that Kanon learned nothing. It reveals that performance learning is indexed to meaning. The first repair is deliberately the old one—people, names, hands, shared singing—so the episode can later ask whether an effective scaffold has also become a necessary one.
+**Compact synthesis:** shared action succeeds in a place that still matters. Its beauty and usefulness do not establish either compulsory dependence or a defective form of support.
 
 ---
 
 #### `LLS-MD-S1E11-02` - `独唱` makes task-contingent authority bidirectional
 
-**Event class:** `audition_or_evaluation` + `choreography_or_performance_preparation`  
-**Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:11:47.94-00:12:33.16`.
+**Event class/significance:** evaluation and performance preparation; M2 diagnostic.<br>
+**Envelope:** approximately707.94–758s, including the announced task, nomination and subsequent hand-contact image.
 
-**Institutional task.** The Tokyo assignment appears visibly/textually as `独唱`, then specifies `歌を聴かせるソロパートを曲に取り入れてください`. Ren names the requirement a test of `純粋な歌唱力`.
+**Institutional wording and allocation.** `独唱` is specified as `歌を聴かせるソロパートを曲に取り入れてください`. Ren appraises the singing test. Keke C197 says `異論を唱える人はいませんよ`; Ren C198 separately says `かのんさんで決まりですね`. Sumire preserves a different-task competence claim, and Chisato gives the singing/origin rationale. The earlier fused Ren quotation loses distinct agency and is corrected.
 
-**Allocation.** The group turns to Kanon. Ren says there is no objection; Sumire explicitly distinguishes this task from one she might have taken herself; Chisato grounds the choice both in Kanon's singing and in Liella!'s origin when Kanon answered Keke through song.
+**Sound, gesture and creative boundary.** The existing account describes the peers' collective vocalized stare, written `じぃー` at C196, accompanying their gaze toward Kanon. It adds comic social pressure beyond the screen's task wording; no exact F0, independently counted mixed voices or beat alignment is certified. This evaluation contains no newly completed song or new lyric: the institution sets a constraint, the group nominates a performer, and Chisato's choreography labor remains distinct. Specific eventual repertoire choice, fictional composition and unseen veto terms are not established. The other members are immediate interlocutors; a pupil audience or contest jury does not evaluate a completed number here.
 
-**Longitudinal function.** S1E10 had moved center away from Kanon because rap/ad-lib fit Sumire. S1E11 moves the most exposed musical responsibility back toward Kanon because the formal requirement has changed. That is not restoration of a permanent protagonist hierarchy; it is the **second direction** of the same allocation rule.
+**Development and consequence.** The group moves from interpreting an external constraint to selecting an appropriate contribution, while Kanon initially reacts with surprise/hesitation. Accepted E10 context distributes appointment: Kanon confirms `センターだよ`, Chisato explains prominent placement and others contribute evaluation/support. E11 supplies the reverse direction of task-sensitive visibility, not Kanon's sole allocation system or permanent protagonist hierarchy. Sumire's local concession after specific praise is a counterexample to inevitable replacement fatalism; future ambiguous role-loss remains open.
 
-**Causal field:** **DEMONSTRATES** task-contingent authority and creates the constraint that makes Kanon's support dependence performance-relevant rather than merely therapeutic.
+**Causal field and rival.** The task DEMONSTRATES problem-specific distribution and makes Chisato's later portability concern dramatically relevant. It does not require companions to be absent, certify an objective singer ranking or dictate the later school setup. An ensemble song containing a solo part remains consistent with the rule. The existing visual account also records renewed hand contact between Chisato and Kanon at the nomination (reported Frame000740 around756.506s). This preserves bodily encouragement before the later portability concern, without establishing a precise initiator or unconscious motive; ordinary affectionate reassurance is a sufficient rival.
 
-**Claim pressure:**
-- S1E10 “center/visible responsibility can move by task fit” -> **STRENGTHEN**.
-- “S1E10 permanently demoted Kanon from center” -> **REJECT**.
-- “Kanon's semantic centrality requires universal technical centrality” -> **REJECT**; this assignment is specifically singing-fit, not protagonist privilege.
-- “Sumire interprets every later spotlight shift as replacement” -> **DOWNGRADE**; she accepts the cleanly differentiated vocal task after receiving real S1E10 recognition.
+**Evidence/confidence:** high for text and separate contributions; interpretive for the general allocation principle. No completed competition performance or future result follows from this planning event.
 
-**Evidence/confidence:** high for task wording, group gaze/decision and comparative rationale; this event does not itself prove how the later solo will be staged or whether the skill transfers beyond the autobiographical test.
-
-**Compact synthesis:**
-> Rap -> Sumire and `独唱` -> Kanon establish bidirectional role movement. Liella!'s plural identity does not require equal prominence at every moment; it requires that prominence remain answerable to the problem being solved.
+**Compact synthesis:** the previous entrusted role remains valuable while a changed problem brings another performer forward.
 
 ---
 
 #### `LLS-MD-S1E11-03` - `私のSymphony ～澁谷かのんVer.～` relocates support without converting solo capability into isolation
 
-**Event class:** `choreography_or_performance_preparation` + `silence_or_music_withdrawal` + `formal_live_performance` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Distributed envelope:** manufactured absence begins approximately `00:14:26.73`; concealed-observer field visible by `~00:17:21`; fear-integration hinge `00:18:27.97-00:19:18.81`; pre-lyric staging transition `00:19:18.81-00:19:52.01`; `私のSymphony ～澁谷かのんVer.～` lyric lane `00:19:52.01-00:21:22.85`; Chisato/relationship return approximately `00:21:35.82-00:21:51+`.  
-**Primary credit identification:** Japanese end credits directly identify the exact version `挿入歌「私のSymphony ～澁谷かのんVer.～」` and credit `歌：澁谷かのん (CV. 伊達さゆり)`.
+**Event class/significance:** preparation, withdrawal/thinning, in-world formal performance and expressive audiovisual construction; M3 local accomplishment.<br>
+**Distributed envelope:** apparent absences from approximately866.73s; all four rear observers by the school visit; phone/self encounter approximately1066–1159s; entrance/preparation and full song through its held ending/release around1285s; approach/embrace/group return approximately1295–1336s. ASS lyric lane C361–380 is1192.01–1282.85s; the last annotation is not the last sung/reverberant sound.<br>
+**Credit:** `挿入歌「私のSymphony ～澁谷かのんVer.～」`, `歌：澁谷かのん (CV. 伊達さゆり)` identifies this production version and credited singer. It does not establish fictional composition, every audible layer or accompaniment equipment.
 
-**A. The test changes support visibility, not social reality.** Chisato and the others manufacture reasons not to attend. Kanon immediately interprets one-performer attendance as a Liella! problem: `それじゃ　もうLiella!じゃないよ / 一人しかいないなんて`. Keke names the deception `ひどい` and `かわいそう`. On the day, Keke, Sumire and Ren nevertheless come and hide. The episode therefore builds a middle topology: **not visibly co-present onstage, not actually absent from the relational world**.
+**A. Arrangement and ethical counterpressure.** Chisato initially consults about the invitation/history. Only after the first visit/shared success and new task does the stronger dependency hypothesis lead to a principal request and apparent coordinated unavailability. The exact adult terms and literal truth of every excuse are undisclosed. Kanon protests `それじゃ　もうLiella!じゃないよ / 一人しかいないなんて`. Keke calls the setup `ひどい` and `かわいそう`; Ren C265 separately invokes childhood friendship, and Sumire calls the standard an ideal. Later success/gratitude do not establish complete prior informed consent or erase those objections.
 
-**B. Chisato explicitly blocks the individualist misreading.** Kanon says supporting others means she must, like Chisato, `一人でやり遂げなきゃいけない`. Chisato answers `それに一人じゃない` and points toward the earlier Kanon carried in memory. The target is not severance from others; it is performance capacity that can function without their bodies forming the immediate onstage scaffold.
+**B. Preparation and relational purpose.** Kanon practices, looks at photographs and independently asks Aria about her earlier self. Aria's blunt teasing and `でも　嫌じゃなかったよ` add an affectionate perspective without proving amnesia or exclusive access for Chisato. Kanon is not shown receiving Chisato's earlier private story to peers. The backstage exchange is a phone call. Kanon thanks Chisato and links completing this task herself to being able to support others. `それに一人じゃない` adds the remembered earlier self as a resource; it does not refute a literal assertion that nobody needs help.
 
-**C. Fear becomes continuity rather than disqualifier.** The remembered child says `歌は怖くない / 楽しいものだよ`. Current Kanon answers `怖い / 何でだろう　怖いよ`, then after a long no-dialogue interval reaches `そう　怖かったんだ　あの時も`. The next decisive continuity is `大好きなんでしょ　歌`. S1E11 therefore refuses the restoration fantasy that the authentic young Kanon was untouched by fear.
+**C. Fear and voice layers.** Child Kanon voices C329–330 `怖い / 何でだろう　怖いよ`; current Kanon C331–334 recognizes/reassures, including offscreen-current `それでも私は…` at C332 despite the pictured child close-up. The specific current-voice observation is accepted, with the historical sound-report child association preserved as dissent. Current Kanon lowers herself and cups the child's face with her right palm. External speech versus inner resonance remains open. Confident childhood encouragement can coexist with private fear; no explicit fearless-child doctrine or clinical repression mechanism is established. Reported thinning/exposure need not mean total score absence; residual sustained sound is retained.
 
-**D. Visual solo sovereignty is real.** The performance space becomes saturated with large colored musical-note forms while Kanon alone occupies the bright stage axis. The other four do not join the choreography or stand beside her. This is a genuine change from Event 01's hand-linked support geometry.
+**D. Entry and beginning.** The33.2s from ASS reassurance-end1158.81 to first lyric1192.01 is a text-clock interval covering action, entrance and preparation, not a silent reset. Existing completed source observations and measurements support strong pre-song thinning, an exposed breath/pickup and very thin early sustained accompaniment. Actual stereo-side energy appears shortly after the pickup, with instrumental energy continuing through a vocal gap; a wholly a cappella first verse is not accepted. Five-second rounded median zeroes do not establish a4.60-second absolute acoustic vacuum or zero reverb. The exact floor, dry-breath physiology, pitch spelling and hundredth-second synchronization are not current premises.
 
-**E. The social field is intentionally retained.** Source frames also cut to the others watching from dark concealed side-space. They are not a visible performance scaffold, but the event refuses to erase them from the frame system. The formal distinction is **execution = solo; relationship = offstage/internalized**.
+**E. Internal musical development.** The opening gives a relatively exposed solo foreground over thin sustained support. The admitted whole-song observers describe later piano/arpeggiated motion, strings, growing bass/percussion, broad refrain expansion and a final held vocal/release before applause. The fresh1238–1271s check discriminates piano/strings already in place, a cymbal/percussive swell around1242–1243.5s, a brief thinning/pickup and a clear steady drum-kit groove around1245–1246s. Kick, snare backbeat and hat/cymbal punctuation drive the received refrain while strings/piano thicken. This rejects the older no-drums-through-the-end claim. It does not date the first percussion of the entire song or identify every blended guitar/pad/bass source. A regular quadruple groove and approximately113–114BPM are useful attributed context; exact barlines and the proposed isolated two-beat join near `夢を`→`幕があがる` remain uncertain. Approximate equal phrase bins do not certify either that extension or its precise absence. Foreground solo is supported; a whole-song100%-no-doubling claim is stronger than the available discrimination.
 
-**F. Lyric/drama relation.** The lyric progresses through a loved thing kept protected, inability to see how it could become real, an unexpectedly shaped chance, an awkward first step, changed perception after movement, and a once-impossible stage. It is unusually resonant with Kanon's Season-1 arc, but remains a performance text rather than line-by-line documentary autobiography.
+**F. Text, space and audiovisual argument.** The20-lyric lane develops a protected loved thing, difficulty seeing its realization, an unexpectedly shaped chance, an awkward first step, changed vision through movement and a once-impossible stage. This resonates with Kanon's history without becoming documentary autobiography or fictional authorship. Notes/staves are already present before the song and in childhood. Framing, light, gesture and denser sound can revalue that ordinary site without creating a literal abstract world. Kanon alone occupies the performance space; all four friends watch from the rear doors, not three side-wing observers. Whether she knows their precise presence/planning is unestablished. The visually unshown sound system does not disprove ordinary instrumental playback. An expressive/supradiegetic reading remains an interpretation, not a proved accompaniment ontology.
 
-**G. Acoustic/staging transition.** `大好きなんでしょ　歌` ends at `19:18.81`; the first transcribed lyric begins at `19:52.01`, about **33.2 s** later. Fresh mixed-track measurement shows that interval is active rather than silent (about **-24.3 dBFS RMS** over the broad window), so the safe claim is an audiovisual conversion from inner resolution into presentation space—not a silent reset. The song then occupies a sustained active performance zone; exact instrumentation, harmony and vocal production are not asserted.
+**G. Outcome and aftermath.** The pupils receive a complete offering and applaud. Chisato approaches, jumps into the embrace and is caught; general turning/laughter and renewed group contact are supported by attributed AV. Exact1.5 clockwise turns, reaching initiative and the short stop-call's owner remain unused precision. Kanon invites collective identification, all five say `Liella!です`, and Kanon offers `私たちの歌`. The existing whole-unit sound account hears the ED instrumental introduction already beneath the final group dialogue, continuing through the greeting and invitation into the ending animation. Its exact first onset is not independently fixed by the fresh E excerpt. A second complete school song is not established by this production bridge.
 
-**H. Aftermath.** After the song, Chisato calls `かのんちゃん`, runs toward Kanon and embraces her on the colorful stage; subsequent competitive speech returns to plural Liella! grammar. Solo capacity has been added to the collective repertoire, not substituted for collective belonging.
+**Causal field:** the event ENACTS valued local action after acknowledged fear and REVISES the available forms of support. “Portable relation” integrates phone, preparation, memory and self-care without proving their exclusive causation, permanent cure, necessary isolation or all-five independent capacity.
 
-**Causal field:** **ENACTS** fear-inclusive solo capability and **REVISES** the location of support from visibly co-performing bodies toward internally portable relation/memory/love.
+**Claim pressure:** preserve a consequential solo and collective belonging; revise child/current owners, additive reassurance, observer geography, pre-existing stage props and detailed musical form. Reject a residue-free ethical validation, clinical cure and permanent-center inference. Keep competing source claims recoverable.
 
-**Claim pressure:**
-- S1E03 `歌える / 一人じゃないから` -> **STRENGTHEN / REVISE**: the mechanism remains valid, but “not alone” no longer requires visible co-presence onstage.
-- “mature Kanon must become fearless” -> **REJECT**.
-- “the authentic childhood Kanon was fearless” -> **REJECT** through `怖かったんだ　あの時も`.
-- “real capability means needing nobody” -> **REJECT**; Chisato explicitly denies this and the observers remain relationally present.
-- “Chisato's method is validated without ethical residue because it works” -> **REJECT**; the episode preserves Keke/Sumire objections and deception.
-- “one solo means Kanon is permanent center again” -> **REJECT**; Event 02 establishes a task-specific vocal assignment and S1E10 remains valid counterevidence.
+**Evidence/confidence:** strong for Japanese wording, credited version, visible performer/observer configuration, complete local achievement and attributed musical development. Precision remains property-specific; production credit is not a substitute for listening.
 
-**Evidence/confidence:** high for support-withdrawal setup, hidden observers, Japanese fear-integration wording, solitary visual axis, offstage observer cuts, lyric timing, physical post-song return, and direct end-credit confirmation that this exact version is sung by 澁谷かのん. The credit resolves overall singer identity but is not used to infer detailed vocal layering, instrumentation or harmony.
+**Compact synthesis:** the public solo adds a way to act within relation. The episode supplies Kanon's own work, an audience, ongoing care and disagreement, rather than a controlled demonstration that withholding support is necessary.
 
-**Compact synthesis:**
-> `私のSymphony ～澁谷かのんVer.～` changes the support topology rather than repudiating support. The group first proves that visible hands and bodies still work; Chisato then removes that visible scaffold, the others fail to remain emotionally absent, and Kanon discovers that the child she wants to recover was afraid too. Onstage she is genuinely alone in the bright performance geometry, but relationship survives in hidden observers, memory and immediate return. The achievement is therefore **solo execution with carried relation**, not independence as disconnection.
+#### `LLS-MD-S1E11-04` - differentiated ED voices return to combined singing across individual images
+
+**Event class/significance:** nondiegetic ending performance and episode framing; M2.<br>
+**Envelope:** current `未来は風のように` ED animation/vocal portion approximately1334–1415s, before preview. The existing whole-unit sound account also places an instrumental prelap under the final group dialogue before the animation, with exact first onset unresolved at the current scope. Fresh source check1333–1384s covers early allocation and the later combined transition, not the whole introduction or ending. This is not a verified series-first claim.<br>
+**Pre-state/trigger:** the school solo/reunion ends with plural Liella! identity and `私たちの歌`; its instrumental bridge is already reported beneath that dialogue before the animation/vocal portion. This does not prove a second completed diegetic school performance.
+
+**Internal development.** Whole-existing observations cover the five-member arrangement, early differentiated lines, combined refrain, later continuation/release and seasonal/private/group imagery. The fresh observer distinguishes five early solo timbres around1335.6–1369.8s, provisionally identifying Kanon, Keke, Chisato, Sumire and Ren through disclosed prior voice familiarity. These are qualified auditory labels, not deductions from faces or calibrated voiceprints. Around1370.2–1377.4s combined/unison singing continues across rapid individual shots; the older proposed clean singer handoffs at corresponding G390–391 are not adopted. Combined texture continues through the bounded end, and the existing whole-unit account supplies the later continuation and ending. The exact number singing in each combined segment and any subgroup-to-all-five boundary remain open. A denser mix or a changing picture does not settle them.
+
+**Text/image relation and consequence.** The14-lyric lane calls toward an uncertain future and shared movement; solo portraits, private/seasonal settings and group images can connect differentiated people to collective continuation after Kanon's local solo. Their changing images need not mean changing audible soloists. This is a bounded formal resonance, with production rotation/conventional ending as a live rival. It does not demonstrate equal capacities, permanent psychological integration, current-story season/date or a future competition victory. The production ending's accompaniment is not assigned to an unseen school player.
+
+**Evidence/confidence:** strong for a changing-solo-to-combined construction at the admitted observer resolution; names familiarity-qualified, exact ensemble count/boundary open. The clipped fresh opening does not identify the preceding call or very first instrumental onset, and its clipped ending alone does not certify the whole ED.
+
+**Compact synthesis:** distinct voices and continued combined sound support collective framing without equating each portrait with a new singing owner.
 
 #### S1E11 claim transitions
 
-- S1E03 contextual-performance model -> **STRENGTHEN / REVISE** toward autobiographically/meaning-conditioned recurrence after successful later performances.
-- S1E03 `一人じゃないから` -> **STRENGTHEN / EXPAND** from visible co-presence to support that can become internally portable at execution.
-- S1E10 task-contingent center/authority -> **STRENGTHEN** through the reverse-direction `独唱` allocation to Kanon.
-- “Sumire's center recognition is zero-sum and fragile under any later role shift” -> **DOWNGRADE** at this clean task-differentiated test.
-- “Kanon growth = restoration of a fearless pre-failure self” -> **REJECT / REVISE** to fear-inclusive autobiographical integration.
-- “Chisato's post-S1E06 support model is free of solitary-capability bias” -> **REVISE**: she still privileges durable autonomous capability and can become paternalistic, while explicitly rejecting absolute aloneness.
-- “solo capability and collective belonging are opposites” -> **REJECT**: the episode stages solo execution inside an offstage/remembered relational field and restores physical group relation after the song.
+- Linear cure/global incapacity alternatives → REJECT as exhaustive accounts; retain meaningful-site recurrence after intervening successes.
+- Shared support → STRENGTHEN through actual unison-to-harmony development and local recovery, without necessary-cause/voice-count inference.
+- Whole music stops at coaching call → REVISE: count/claps stop, instrumental music continues; fictional source unresolved.
+- Institutional solo requirement → PRESERVE as a solo passage within a group song; Chisato chooses the school arrangement.
+- Distributed task fit → STRENGTHEN through a reverse-direction appointment without sole Kanon allocation or objective ranking.
+- Adult literal fear-admission/child C332 → REVISE to child329/330 and current331–334, with dissent/mode limits.
+- Need-nobody correction → REVISE to additive support beside Kanon's explicit pro-social resolve.
+- Newly created abstract stage/three wing observers → REVISE to pre-existing props and four rear-door observers.
+- Whole first verse unaccompanied/no drums → REVISE to thin early accompaniment and later audible kit; exact layers/meter remain limited.
+- Standard unchanged ED/rapid portraits equal solo handoffs → REVISE to the current differentiated/combined arrangement, with name/headcount/firstness limits.
+- Permanent cure, necessary isolation, all-five independent ability and ethically residue-free success → REJECT as consequences of this local outcome.
 
 #### Cross-ledger write decision
 
-**No rewrite is required** for `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md`, or `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md`. The canonical V2.2 S1E11 pass already wrote the autobiographical-trigger recurrence, fear-integration state, Chisato paternalism/anti-isolation distinction, Keke ethical objection, Sumire role flexibility and Ren collaborative task analysis. V2.3 adds the **support-topology, acoustic-withdrawal, bidirectional task-allocation and solo-stage/hidden-observer mechanisms** beneath those states. The frozen Season-1 checkpoint is not mutated.
+The old “No rewrite is required” clause is historical and does not govern the audit. Accepted owner, chronology, pragmatic, spatial, agency and music corrections require current E11 write-through to state, behavior/decision, voice, relationship and music. Existing event identities MD01–03 and all historical headings/IDs remain; MD04 adds the materially reviewed ED. Original GPT/G readings and the frozen Season1 checkpoint remain unchanged. The episode addendum and claim ledger distinguish original argument, new audit, existing AV evidence, fresh checks, displaced alternatives and current limits.
 
 #### Open musical/performance questions after S1E11
 
@@ -3924,10 +3918,11 @@ S1E11 is the first Season-1 episode in which the performance ledger has to disti
 6. Does `私のSymphony ～澁谷かのんVer.～` recur later, and if so does performer configuration or support topology change?
 7. Exact instrumental, harmonic and detailed vocal-production claims for the S1E11 solo remain OPEN under current mixed-track limits.
 
+**Current disposition of test7:** material performance coverage is supplied: exposed beginning, developing accompaniment, audible refrain drums, whole outcome and release. Exact voicing, masked layers, disputed barline and100%-no-doubling remain genuinely unresolved precision; they do not substitute for missing required observation. The six future-facing tests remain unanswered in the E11 horizon.
+
 #### Episode backfill synthesis
 
-> **S1E11 turns Kanon's oldest failure location into a controlled comparison between two support architectures. The first visit produces a roughly ten-second initiation withdrawal; names, proximity and linked hands rebuild a visibly relational singing configuration. Love Live!'s `独唱` task then makes Kanon the correct specialist by the same task-fit rule that centered Sumire for rap. Chisato's controversial intervention removes visible co-presence but not relationship itself: the others hide nearby, Kanon rejects absolute aloneness, and the decisive realization is that childhood courage already contained fear. `私のSymphony ～澁谷かのんVer.～` places Kanon alone in the bright performance axis while retaining the others as dark-side observers, then restores physical relation after the song. The durable V2.3 result is therefore **contextual recurrence -> effective visible scaffold -> task-forced support redesign -> fear-inclusive continuity -> solo execution with carried relation -> reintegration**, not “friendship was a crutch” and not “Kanon is finally cured.”**
-
+> S1E11 develops meaningful-site recurrence, useful shared singing, a new solo-part constraint, a contested choice of school arrangement, fear-inclusive self-care, a complete pupil-facing solo and collective return. The shared vocalise becomes harmonically richer, coaching stops separately from continuing music, and the final solo grows from exposure/thin support into driving accompaniment. Four friends remain in the rear social field while Kanon performs. The ED moves from differentiated solo timbres into combined singing across individual pictures. Local accomplishment and relational resources coexist; neither cure nor compulsory isolation is established.
 
 ### S1E12 - Season 1 finale / `Song for All`
 
