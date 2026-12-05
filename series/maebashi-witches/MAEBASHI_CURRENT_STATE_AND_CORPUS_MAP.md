@@ -5,7 +5,7 @@ artifact_type: current_state_corpus_map
 scope: Maebashi Witches project routing, retained V1 analysis, and V2 audiovisual foundation
 generation: V2
 status: canonical
-source_boundary: "Existing V1 analysis of TV Episodes 1–12; V2 verified WebRip TV E01–E12 technical inventory locked on 2026-12-05; independent AV run MAEBASHI-V2-IND-AV-01 active with E01–E09 accepted within run (`draft_noncurrent`, midpoint architecture review complete), next MAEBASHI-E10"
+source_boundary: "Existing V1 analysis of TV Episodes 1–12; V2 verified WebRip TV E01–E12 technical inventory locked on 2026-12-05; independent AV run MAEBASHI-V2-IND-AV-01 E01–E12 + Independent Retrospective FROZEN on 2026-12-05T22:21:32Z (`draft_noncurrent`, zero V1 exposure), advancing to MAEBASHI-V2-V1-REC-01"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -30,14 +30,14 @@ project_initialization:
     - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md
     - V2 Analysis/07 Audits and Manifests/MAEBASHI_AV_COVERAGE_AND_RECONCILIATION_INDEX.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: MAEBASHI-E10
+  next_permitted_operation: MAEBASHI-V2-V1-REC-01
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: MAEBASHI-E01
   terminal_boundary: MAEBASHI-E12
-  committed_high_water_mark: MAEBASHI-E09
-  next_candidate_operation: MAEBASHI-E10
+  committed_high_water_mark: MAEBASHI-E12
+  next_candidate_operation: MAEBASHI-V2-V1-REC-01
   confirmation_between_units: false
   run_state: active
 ---
@@ -46,22 +46,22 @@ sequential_execution:
 
 ## Current authority and work state
 
-This is the project's single current entrypoint under `series/maebashi-witches/`. The **V2 procedural foundation is established, E01–E12 technical sources are locked, and `MAEBASHI-V2-IND-AV-01` is ACTIVE with E01–E09 accepted within the independent run (`9/12`, `draft_noncurrent`, E06 midpoint architecture review complete) and continuing to `MAEBASHI-E10`** under continuous owner authorization through E12, independent retrospective synthesis, and `MAEBASHI-V2-V1-REC-01` V1 reconciliation.
+This is the project's single current entrypoint under `series/maebashi-witches/`. The **V2 procedural foundation is established, E01–E12 technical sources are locked, and `MAEBASHI-V2-IND-AV-01` has COMPLETED AND FROZEN all 12 independent episodes plus the E12 Completion/Architecture Audit and Independent Full-Series Retrospective (`12/12`, `draft_noncurrent`, `freeze_utc: 2026-12-05T22:21:32Z`, zero V1 exposure), advancing under continuous owner authorization into `MAEBASHI-V2-V1-REC-01` (V1 corpus claim reconciliation and canonical V2 ledger population)**.
 
 The [V1 corpus map](V1%20Analysis/00_README_AND_CORPUS_MAP.md) remains the generation-local route to the existing analytical corpus. V1's twelve readings and existing specialist/comparative pieces retain their established analytical authority within their declared boundaries until an evidence-supported successor is accepted. Later explicit corrections already present within a V1 reading govern over its earlier formulation. No V1 artifact is superseded merely by opening or executing the independent V2 run.
 
 | Dimension | Present state |
 |---|---|
-| V2 independent run | `MAEBASHI-V2-IND-AV-01`: **ACTIVE** (`continuous_sequential`, `MAEBASHI-E01` through `MAEBASHI-E12`), **9/12 episodes accepted within run** (`MAEBASHI-E01`–`MAEBASHI-E09`, E06 midpoint architecture review complete; run-local state at [MAEBASHI_V2_INDEPENDENT_STATE.md](V2%20Analysis/03%20Longitudinal%20Ledgers/Independent%20AV/MAEBASHI_V2_INDEPENDENT_STATE.md)) |
-| V1 reconciliation run | `MAEBASHI-V2-V1-REC-01`: authorized after independent E01–E12 + retrospective freeze, **NOT_STARTED**, 0/12 episode audits accepted |
-| Current V2 findings | Zero promoted to canonical current authority; E01–E09 independent readings, unit transactions, and run-local cumulative state remain `draft_noncurrent` (`do_not_use_as_current_authority: true`) until post-freeze reconciliation |
+| V2 independent run | `MAEBASHI-V2-IND-AV-01`: **FROZEN (`2026-12-05T22:21:32Z`)** (`continuous_sequential`, `MAEBASHI-E01` through `MAEBASHI-E12`), **12/12 episodes accepted within run** + E12 completion/role-gap audit & [MAEBASHI_V2_INDEPENDENT_RETROSPECTIVE.md](V2%20Analysis/06%20Synthesis/Independent%20AV/MAEBASHI_V2_INDEPENDENT_RETROSPECTIVE.md) frozen (`draft_noncurrent`; final run-local state at [MAEBASHI_V2_INDEPENDENT_STATE.md](V2%20Analysis/03%20Longitudinal%20Ledgers/Independent%20AV/MAEBASHI_V2_INDEPENDENT_STATE.md)) |
+| V1 reconciliation run | `MAEBASHI-V2-V1-REC-01`: authorized now that the full independent E01–E12 + retrospective baseline is frozen, **READY_TO_RELEASE_V1**, 0/12 episode audits accepted |
+| Current V2 findings | Zero promoted to canonical current authority; all 26 frozen independent E01–E12 deliverables remain `draft_noncurrent` (`do_not_use_as_current_authority: true`) until post-freeze reconciliation acceptance |
 | Source reconnaissance | Complete; WebRip 1080p HEVC-10bit + Japanese AAC + JP-only ASS derivative + partial screenshot derivatives verified for E01–E12 |
-| Source delivery and lock | **VERIFIED** for E01–E12 technical inventory in [source manifest](V2%20Analysis/01%20Source%20Lock%20and%20Inventory/MAEBASHI_V2_SOURCE_MANIFEST.md) (4 technical provenance notes in anomaly ledger); E01–E09 inspected (previews quarantined) |
-| Required perception | **VERIFIED** across 45 fresh independent E01–E09 workers (5/episode; `gemini-4-neon-xhigh` observed runtime, `1.0 fps` video + continuous Japanese audio + targeted 1080p stills/subsecond bursts/WAV measurements); fresh probes run per episode for E10–E12 |
+| Source delivery and lock | **VERIFIED** for E01–E12 technical inventory in [source manifest](V2%20Analysis/01%20Source%20Lock%20and%20Inventory/MAEBASHI_V2_SOURCE_MANIFEST.md) (4 technical provenance notes in anomaly ledger); **12/12 episodes inspected** (E01–E11 previews quarantined; E12 full finale with no preview) |
+| Required perception | **VERIFIED** across 60 fresh independent E01–E12 workers (5/episode + 2 fresh blind retrospective contexts; `gemini-4-neon-xhigh` observed runtime, `1.0 fps` video + continuous Japanese audio + targeted 1080p stills/subsecond bursts/WAV measurements) |
 | Execution authority | Owner continuous-sequential authorization (2026-12-05): TV E01–E12 independent AV analysis, independent retrospective, and V1 reconciliation with canonical ledger updates; stop before monographs, specialist syntheses, final synthesis, supplemental materials, or reconstruction evaluations |
 | Sequential analysis lock | **OPEN** |
-| Permitted preparatory work | Per-episode clean AV segmentation/quarantine, fresh per-episode capability probes, and neutral packet dispatch with adopted E01 pilot & E06 midpoint safeguards |
-| Next narrative operation | `MAEBASHI-E10` (continuing `MAEBASHI-V2-IND-AV-01`) |
+| Permitted preparatory work | Pin V1 baseline commit receipt and execute `MAEBASHI-V2-V1-REC-01` claim-level audits, targeted neutral AV reinspections, and canonical V2 ledger population |
+| Next narrative operation | `MAEBASHI-V2-V1-REC-01` (V1 reconciliation & canonical ledger write-through) |
 
 Active run state is recorded in the YAML front matter (`sequential_execution` block) and mirrored in [AV coverage and reconciliation index](V2%20Analysis/07%20Audits%20and%20Manifests/MAEBASHI_AV_COVERAGE_AND_RECONCILIATION_INDEX.md). All independent E01–E12 observations, readings, transactions, run-local state, and retrospective remain `draft_noncurrent` with a true current-authority veto until post-freeze reconciliation acceptance.
 
