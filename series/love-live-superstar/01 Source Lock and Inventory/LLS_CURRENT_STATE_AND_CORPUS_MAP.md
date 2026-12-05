@@ -18,17 +18,18 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
-  next_permitted_operation: S1_CHECKPOINT_AUDIT
+  next_permitted_operation: S2E01_AUDIT
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: S1E01
   terminal_boundary: S3E12
-  committed_high_water_mark: S1E11
+  committed_high_water_mark: S1E12
   analytically_accepted_high_water_mark: S1E12
-  next_candidate_operation: S1_CHECKPOINT_AUDIT
-  checkpoint_publication: S1E12_pending_at_authoring
-  next_reading_gate: verified_S1E12_checkpoint_then_mandatory_S1_checkpoint_delta_synthesis_before_S2
+  next_candidate_operation: S2E01_AUDIT
+  checkpoint_publication: S1_CHECKPOINT_pending_at_authoring
+  season1_checkpoint_status: accepted_pendingpublication
+  next_reading_gate: verified_S1_CHECKPOINT_publication_and_exact_head_required_checks_before_S2E01_AUDIT
   confirmation_between_units: false
   run_state: active
 independent_av_run:
@@ -46,7 +47,7 @@ independent_av_run:
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-Current phase: **Owner-authorized GPT audit/reconciliation `LLS-GPT-AUDIT-REC-01` has accepted through S1E12 at source/analysis level: 12/32 historical audits and 12/36 reconciliations.** The [E12 account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E12_GPT_AUDIT_RECONCILIATION_V2_4.md) records the source accounting and limits; five exact current scopes have been applied and independently read back with PASS. The accepted [claim continuation LLS-CR-0814–LLS-CR-0857](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s1e12-accepted-source-specific-records) contains 44 accepted source-specific records (13 PRESERVE / 8 STRENGTHEN / 19 REVISE / 2 DOWNGRADE / 0 REJECT / 2 OPEN). The expected post-append census is 857 unique IDs, 884 physical rows, 75 OPEN and 782 non-OPEN; Volume02 would contain 189 rows. Root must verify that census with the completed transaction. The old claim baseline remains 813 unique IDs, 840 physical rows, 73 OPEN and 740 non-OPEN; Volume02 retains its 145 old rows and exact 196,445-byte prefix. All85 protected files remain unchanged. All44 obligations have property-specific dispositions, not universal AV certification; GPT hearing remains unestablished and C314 stays OPEN with its dependent mechanism unused. S1E11 author `7546b3800f3b0a442be69dedea4a5627495e59be` is verified merged through [PR800](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/800); the clean branch advanced through `a52a833757dcbba6786f9a76ace876528ac94d60` to main `03853065bc44c056c08793324a810e4427b38ecd`, whose [required audit passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/47519541529) 527 tests. The complete E12 transaction application/readback and publication remain pending root checks at authoring, with no future E12 commit or PR claimed. After the verified E12 checkpoint, the next candidate is `S1_CHECKPOINT_AUDIT`; no S2 audit opens before the mandatory Season1 checkpoint delta and synthesis. See the [execution receipt](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md).
+Current phase: **GPT audit/reconciliation has completed the S1E01–S1E12 episode frontier (12/32 historical audits and 12/36 reconciliations); the mandatory [Season 1 delta and bounded synthesis](../03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) is analytically accepted.** Source-analysis base `2278eb17c9c940fadbd89b73c46fc9973f926b3c` remains distinct from continuing execution base `436e65ddf9eb2186680d7a8cc98d45438a50b066`; the title-source tree is unchanged. E12 was externally merged through [PR #803](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/803), merge `2902d4bc808ed96681ee3aed9c2702e35b26cd5c`. The root-allocated continuation [LLS-CR-0858–LLS-CR-0993](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#season-1-checkpoint-accepted-source-specific-records) contains 136 accepted material-property records: 19 PRESERVE / 26 STRENGTHEN / 34 REVISE / 27 DOWNGRADE / 3 REJECT / 27 OPEN. The expected post-append census is 993 unique IDs / 1,020 physical rows / 102 OPEN / 891 non-OPEN, with 325 Volume02 rows and 27 unchanged legacy residuals. The entire prior 263,521-byte Volume02 prefix and its 189 rows remain protected. Counts describe dispositions, not errors, independent witnesses or audiovisual completion. The complete season-checkpoint transaction/readback, commit, new PR and required exact-head checks remain pending at authoring. The next candidate S2E01_AUDIT requires that verified Season 1 checkpoint; no source opens from a label alone. See the [execution receipt](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md).
 
 Preserved independent-lane closure: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN (`S1E01–S3E12`, 36/36 independent episode units, Season 1–3 independent checkpoints, and full S1–S3 independent retrospective synthesis all frozen in the `draft_noncurrent` lane prior to any cross-run V2 comparison). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
 
@@ -74,7 +75,7 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 - Frozen Season-1 horizon: **S1E01–S1E12**. Frozen Season-2 horizon: **S1E01–S2E12**. Neither checkpoint is rewritten by this amendment.
 - **S3E09 continuation hold: ACTIVE.** Its existing backfill-plus-audit release condition remains binding.
 - **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, committed independent high-water mark `S3E12`, next unit `NONE`) completed in the noncurrent lane while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
-- **Independent AV candidate (`LLS-V24-IND-AV-01`): COMPLETED_FROZEN_AWAITING_RECONCILIATION; accepted units 36/36 (`S1E01–S3E12`); capability VERIFIED.** Candidate readings are stored under [02 Episode Deep Readings/Independent AV V2.4](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) as `draft_noncurrent` (`do_not_use_as_current_authority: true`). The independent run did not write the five canonical V2 ledgers; accepted GPT audit/reconciliation deltas now reach those homes through S1E12 with the five-scope application and independent readback complete. The complete E12 transaction application/readback and publication remain pending root checks.
+- **Independent AV candidate (`LLS-V24-IND-AV-01`): COMPLETED_FROZEN_AWAITING_RECONCILIATION; accepted units 36/36 (`S1E01–S3E12`); capability VERIFIED.** Candidate readings are stored under [02 Episode Deep Readings/Independent AV V2.4](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) as `draft_noncurrent` (`do_not_use_as_current_authority: true`). The independent run did not write the five canonical V2 ledgers; accepted GPT audit/reconciliation deltas now reach those homes through S1E12 with the five-scope application and independent readback complete. E12 is verified merged through PR803; the Season 1 checkpoint delta is analytically accepted, with its complete canonical transaction checks and publication pending.
 - Newly accepted interpretations use **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN** transitions. Existing readings, checkpoints and ledgers remain recoverable; AV observations are contestable evidence rather than automatic corrections.
 
 ## Existing musical-dramaturgy backfill
@@ -191,3 +192,17 @@ The recoverable first-pass transcript-derived corpus is preserved under:
 The historical S3E09 pressure-test questions remain available in [the preserved next-operation record](LLS_PROJECT_CHANGELOG.md#preserved-block-superseded-s3e09-next-operation-text-and-deferred-questions). Its old command to begin S3E09 is superseded by the present state above. Read those questions only in a context permitted to see the existing V2 conclusions; keep them out of the independent observation packet before its freeze barrier.
 
 Recommended reasoning for architectural reconciliation and music backfill: **`DEEP_SYNTHESIS`**, with actual model/surface/capability selection recorded at execution time under the repository reasoning and capability policies.
+
+## Season 1 GPT reconciliation — latest current frontier
+
+This follow-up supersedes older E12-pending and S1-checkpoint-next notes in this map. The episode frontier is S1E12 and the mandatory [Season 1 delta and bounded synthesis](../03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) is analytically accepted. Historical original and independent checkpoint bytes remain unchanged.
+
+Source-analysis base `2278eb17c9c940fadbd89b73c46fc9973f926b3c` remains distinct from continuing execution base `436e65ddf9eb2186680d7a8cc98d45438a50b066`; the title-source tree is unchanged. E12 was externally merged through [PR #803](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/803), merge `2902d4bc808ed96681ee3aed9c2702e35b26cd5c`.
+
+The root-allocated continuation [LLS-CR-0858–LLS-CR-0993](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#season-1-checkpoint-accepted-source-specific-records) contains 136 accepted material-property records: 19 PRESERVE / 26 STRENGTHEN / 34 REVISE / 27 DOWNGRADE / 3 REJECT / 27 OPEN. The expected post-append census is 993 unique IDs / 1,020 physical rows / 102 OPEN / 891 non-OPEN, with 325 Volume02 rows and 27 unchanged legacy residuals. The entire prior 263,521-byte Volume02 prefix and its 189 rows remain protected. Counts describe dispositions, not errors, independent witnesses or audiovisual completion.
+
+The companion musical-index update restores 17 existing entries and repairs five summaries, including the E08-01 subtitle/acoustic-duration distinction, while retaining 46 original rows. All 68 named S1 identities remain existing identities; significant nested and unnumbered events retain their accepted body routes.
+
+GPT personal hearing and continuous synchronized AV remain unestablished. Attributed observations keep their actual channel and coverage. Exact actors including E12 C314/C329, acoustic and version precision, firstness/censuses, fine motion/clocks and counterfactual necessity retain their property-specific OPEN or bounded treatment. Agreement alone adds no verification.
+
+At this authoring checkpoint, the complete canonical transaction/readback, author commit, new checkpoint PR and exact-final-head Repository integration audit remain pending root verification. No future commit, PR number, merge or CI result is claimed. These authoring-state labels must be followed by actual execution receipts and the next latest-current follow-up. S2E01_AUDIT may begin only after the Season 1 checkpoint is committed, pushed, has an open PR and passes its required exact-head checks. The owner-authorized run then continues from that verified branch head while PR review and merge are pending.
