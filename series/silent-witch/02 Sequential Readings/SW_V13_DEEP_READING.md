@@ -31,8 +31,6 @@ recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 
 # Silent Witch — Japanese LN V13 deep reading
 
-*Principal's candidate after the five specialist reports and the repairs requested by the independent review (v0.3), pending the reviewer's recheck. It is not yet accepted, integrated or authoritative; the front-matter flags say so. The integrator owns the repository copy.*
-
 ## 1. Identity, authorization, and source contract
 
 **Unit.** Volume 13 of the Japanese light novel サイレント・ウィッチ, subtitled 沈黙の魔女の隠しごと, by 依空まつり, with frontispieces and text illustrations by 藤実なんな. It continues the arc that began in Southerndoor at V10. Its afterword calls it the volume in which Monica's friend Lana does her best, and says the fourteenth volume is being written (obs. 370, 371). The afterword also advertises another work by the author; that work is outside the run and was not consulted.
