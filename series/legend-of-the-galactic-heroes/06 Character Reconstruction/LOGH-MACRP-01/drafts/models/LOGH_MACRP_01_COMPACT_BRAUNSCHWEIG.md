@@ -20,6 +20,7 @@ subject: "Duke Otto von Braunschweig"
 state: "Braunschweig@G01 (pre-M01)..M02-C08 §Ⅴ (death)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S10 O080–O086, MECH-S10-08, §6, §7, §8; F-S05 O081, O101, O102, O111, §4; F-S11 O046; F-S13 O026"
+model_version: "LOGH-MACRP-01 compact draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md). Draft 0.1 carried no version line."
 supported_workstreams: [mechanisms and errors, cross-character discrimination (Littenheim)]
 analyst_exposure: POST_REVEAL
 ```
@@ -46,7 +47,7 @@ analyst_exposure: POST_REVEAL
 ## Voice (small sample)
 
 - Plain and commanding; 金髪の孺子 in council (M02-C04 §Ⅰ).
-- Archaic わし + おった in rage: 「最後に馬脚をあらわしおった」 (M02-C04 §Ⅵ).
+- Archaic わし + おった in rage: 「最後に馬脚をあらわしおった」 (M02-C04 §Ⅵ). わし also in panic: 「わしはここだ……早く早く、助けてくれ」 (G01-C03 §Ⅲ). The archaic first person belongs to him under stress generally, not to rage alone. [0.2: bounded (Review B C21)]
 - 提督 for Merkatz in the third person (M02-C06 §Ⅳ).
 - **Would sound wrong if:** he thanks a subordinate who rescued him; he accepts dissent as loyal.
 

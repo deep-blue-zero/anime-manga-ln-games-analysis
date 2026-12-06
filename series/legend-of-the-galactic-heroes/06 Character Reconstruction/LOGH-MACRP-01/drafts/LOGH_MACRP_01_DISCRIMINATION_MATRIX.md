@@ -15,6 +15,8 @@ model_kind: discrimination_matrix
 
 This is a working draft of the run's integrator (protocol Section 9.2). It compares the draft models of characters who are easily confused, by stating what each does differently under the same kind of pressure. It derives from the frozen finding records and the draft models in `models/`, and outranks neither them nor the frozen release (Section 9.3). Every cell is a summary; the model or finding named in the row carries the evidence and locators.
 
+**Revision 0.2 (after review).** Cells changed by targeted review fixes carry a `[0.2: ...]` note naming the review item. The tested version is draft 0.1 at commit `55e3b532`; see `LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`.
+
 **How to read it.**
 - A row is a *discriminator*: a situation type that separates the subjects. "—" means the source does not test that subject under that pressure (an evidence gap, not an absence).
 - Rule IDs (for example `RH-1`, `YH-3`) are the decision rules in the subjects' draft models; `F-Sxx §n` points to a frozen finding record.
@@ -31,7 +33,7 @@ Columns MM, RV, OB and MU adopt the frozen table of F-S04 §4.5 (specialist S04)
 | Means he accepts | Open force; coercion of states; conspiracy only under coalition necessity, with disgust | Covert means for a friend (G01); contest in the open (M09) | Any means if the aggregate outcome favours it, himself included as cost (OH-1) | Conventional, within mandate | The direct route; the charge (BIH-1) |
 | Response to correction | Instant from sovereign or peer; atones | Accepts from Mittermeyer; owns tactical errors; resists moral correction from enemies | Accepts the sovereign's rebuke tersely; ignores peers' outrage (OH-4) | Instant and apologetic, even when right | 「おれが軽率だった」 at once to Mittermeyer (BIH-5); escalates over a peer who blocks him (BIH-3) |
 | Risk tolerance | High personal; low for subordinates' honour | High when a prize appears | High with his own life; low with the regime | Moderate; protective | High; timing errors under eagerness |
-| Humour | Teasing peers; venom only for Oberstein, Lang, Flegel | Self-mocking, cynical aphorism | None shown | Self-deprecating, clumsy | Jokes the narrator grades poor |
+| Humour | Teasing peers; venom only for Oberstein, Lang, Flegel | Self-mocking, cynical aphorism | Dry definitional wit delivered without irony; no laughter (MODEL_OBERSTEIN §3; R-076) [0.2: was "None shown" (Review A F5; Review B C16)] | Self-deprecating, clumsy | Jokes the narrator grades poor |
 | Interiority access | Substantial NI | Substantial NI, including ambition | Almost none after M01 | Some NI (M03-C07) | Little; conduct and speech |
 | Self-reference to peers | おれ + 卿; お前 with Reuenthal when drinking | (model §6) | (model §6) | (model §6) | おれ; archaic humble diction reserved for the Emperor |
 
@@ -56,10 +58,10 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 
 | Discriminator | Reinhard | Yang | Julian (M09–M10) |
 |---|---|---|---|
-| Who can correct him | After M02, only the dead Kircheis reliably changes his course (RH-6); correction on strategy or ethics is accepted or met with silence (RH-1) | Self-checks against authoritarian reasoning (YH-1); finds sincere personal requests hard to refuse (YH-8) | States the reasoned position aloud, acts on it after an elder's input (JH-2) |
-| Lawful order versus advantage | Strength over prudence when his person or legitimacy is threatened (RH-4) | Lawful civilian order beats military advantage (YH-2) | Grounds obedience in the person (Yang), not the institution (JH-3) |
+| Who can correct him | After M02, the remembered Kircheis changes his course on Yang and war without other support; living advisers have prevailed in bounded form, jointly or with an independent reason (RH-6, 0.2); correction on strategy or ethics is accepted or met with silence (RH-1). He also checks himself against becoming Rudolf, to restrain a subordinate's zeal against enemies (「度をすぎればそれが予をルドルフにするぞ」, M07-C07 §Ⅱ) | Self-checks against authoritarian reasoning (YH-1); finds sincere personal requests hard to refuse (YH-8). [0.2: both have an anti-authoritarian self-check; they differ in its object (Reinhard: the treatment of enemies; Yang: the seizure of power), not in whether one exists (Review B C03, C06)] | States the reasoned position aloud, acts on it after an elder's input (JH-2) |
+| Lawful order versus advantage | Strength over prudence when his person or legitimacy is threatened (RH-4); a subordinate's sacrifice framed as duty overrides it (M09-C05 §Ⅲ, 0.2) | Lawful civilian order addressed to him beats military advantage (YH-2); a treaty obligation that others can be left to evade is not treated the same way (M06-C03 §Ⅱ) [0.2: Review B C04, C07] | Grounds obedience in the person (Yang), not the institution (JH-3) |
 | Insult or sanctimony from an equal or superior | Sharp remark, regret, repair blocked by fresh guilt (RH-2) | A single needle, then compliance (YH-3) | Sharpness or violence when Yang is disrespected; elders regulate (JH-4) |
-| Talk about himself | Dependence concealed until collapse; blushes, changes the subject (RH-7) | Joke, deflection, scratching his head (YH-6) | Self-diminution: "an ornament" (JH-6) |
+| Talk about himself | Dependence concealed until collapse; blushes, changes the subject (RH-7) | Joke, deflection, scratching his head (YH-6) | Self-comparison with Yang: calls himself "an ornament" (M08-C06 §Ⅴ); the narrator calls his M09 self-assessment objective, not self-derision (JH-6, 0.2) [Review A X9] |
 | A loss under his care | Grief as anger at the closest person (F-S13 M06) | Read as failed foresight; self-reproach (YH-9) | Over-functioning; violence redirected by Mashengo (JH-1; Mashengo M-08) |
 | Tainted but effective option | Consents, usually at Oberstein's urging, then guilt (RH-5) | Authorizes and owns the most fraught deception himself (F-S02 §8: Bagdash testimony; Lennenkamp's corpse) | — |
 | Leisure | Coffee, dull books, chess, riding; hates being lectured | Tea, brandy in tea, naps; preferences held in private, yielded when hosted (YH-7) | (model §8) |
@@ -71,8 +73,8 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Discriminator | Kircheis → Reinhard | Hilda → Reinhard | Frederica → Yang | Julian → Yang |
 |---|---|---|---|---|
 | How they correct him | Graduated braking within keigo: a look, a face-saving rationale, a principle turned back (KH-1) | Calibrated indirect correction: past tense, playful deflection, reductio from his premises (HL-1) | Intercepts his verbal attacks on outsiders in high keigo (FR-4); teasing in private (FR-5) | Rarely corrects; defends Yang's dignity against others (JH-4) |
-| Response to a relational injury from him | Formality: 「私は閣下の忠実な部下です」 (KH-4) | — (her self-reproach is about second-order effects, HL-2) | Bounded solitude, then high efficiency (FR-1, after loss) | Formality: 閣下 and a perfect salute (JH-5) |
-| Initiative beyond authority | Resignation without demand when privilege is removed (KH-5) | Commandeers resources for his life (HL-2) | Escalation ladder: law → publicity → personal connection → force (FR-2) | Over-functions to stay needed (JH-1) |
+| Response to a relational injury from him | Formality: 「私は閣下の忠実な部下です」 (KH-4) | — (her self-reproach is about second-order effects, HL-2) | — (gap: no attested response to an injury from Yang; FR-1 is a bereavement rule and was misfiled here) [0.2: Review A F6] | Formality: 閣下 and a perfect salute (JH-5) |
+| Initiative beyond authority | — (gap: no attested initiative beyond authority; KH-5, resignation without demand when privilege is removed, is the contrast, not an instance) [0.2: Review A F6] | Commandeers resources for his life (HL-2) | Escalation ladder: law → publicity → personal connection → force (FR-2) | Over-functions to stay needed (JH-1) |
 | Brokerage between the commander and others | — | Brokers Reinhard ↔ Annerose and Mittermeyer ↔ Evangeline (F-S13 M12) | Brokers Yang ↔ Julian (FR-6) | Is brokered (by Frederica) |
 | Address forms | ラインハルトさま in private; 閣下 in public; never おれ / お前 to him (Kircheis W9) | Frame-matching with self-repair (HL-5) | 閣下 on duty; あなた from the engagement | Never おれ in any state (Julian W3) |
 
@@ -85,10 +87,10 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Toward a stronger power | Betrays former protectors to the new master, pre-emptively (TRH-4); accepts any post with gain (TRH-6) | Performs humility, titles and flattery; contempt in private (RUH-1) | No flattery; accepts the sovereign's rebuke tersely (OH-4) |
 | A crisis he cannot master | Absence and re-entry after the outcome (TRH-1) | Deadline escalation under terminal illness; terrorist means (RUH-6) | Stays and offers himself as cost (OH-1: hostage offer) |
 | A capable rival or inferior | Co-opts rather than eliminates (TRH-5) | Tolerates and drafts an insolent inferior (RUH-2); pre-empts the betrayer (RUH-3) | Disperses concentrated power near the sovereign (OH-2) |
-| Binding others | Compromising knowledge (TRH-2) | Complicity: makes an accomplice kill an innocent (RUH-4) | Provocation as a lever on the sovereign (OH-3) |
+| Binding others | Compromising knowledge (TRH-2) | Complicity: makes an accomplice kill an innocent (RUH-4) | Provocation as a lever, on the sovereign and on a peer in council (OH-3, bounded in 0.2) |
 | Self-interest | Survival and gain | Old Fezzan's power; under terminal illness, plays without trump cards (RUH-6) | None shown; himself counted as cost |
-| Speech | Public over-talk is where he errs; private speech fluent (R-122) | 私 until M10; おれ late to Dominique (UNRESOLVED cause) | No laughter, no emotional appeal (Oberstein W) |
-| Humour | None attested | Restores face with a quip under stress (RUH-7) | None shown |
+| Speech | Public over-talk is where he errs; private speech fluent (R-122) | 私 until M10; おれ late to Dominique (UNRESOLVED cause) | No laughter; no emotional appeal from his own feeling, though he uses another's feeling as an instrumental lever (M02-C09 §Ⅲ) (Oberstein W) [0.2: Review A X3] |
+| Humour | Mocking: 「冗談ですよ」 after baiting Reuenthal (M09-C05 §Ⅳ; MODEL_TRUNICHT voice row) | Restores face with a quip under stress (RUH-7) | Dry definitional wit; no laughter (MODEL_OBERSTEIN §3). [0.2: the Trunicht and Oberstein cells said "None attested" / "None shown", contradicting both models (Review A F5; Review B C16)] |
 
 **Genuine similarity:** all three treat persons as instruments of a larger calculus, and all three are hated by those they use. The difference lies in whose interest the calculus serves.
 
@@ -126,7 +128,7 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Lang | A narrator-marked hinge at M06-C08 (R-072); humiliation becomes vendetta | Invokes the sovereign to silence argument | Front-stage/backstage contrast | MODEL_LANG |
 | Mecklinger | Withdraws under responsibility; fact-finding before force | — | Historian's measured blame; aesthetic irony | COMPACT_MECKLINGER |
 | Wahlen | Goal discipline; rescue over self-protection | Baited through his objective | 私 + 卿; rare narrator-marked joke | COMPACT_WAHLEN |
-| Lutz | Coherence-based authentication; delegates outside his domain | Beaten by deliberate incoherence | おれ to subordinates; 私事ながら to the Emperor | COMPACT_LUTZ |
+| Lutz | Coherence-based authentication; delegates outside his domain | Beaten by deliberate incoherence | おれ to subordinates. (私事ながら to the Emperor, M09-C04 §Ⅲ, is a single instance shared with Mecklinger, G01-C03 §Ⅲ; not a distinguishing marker) [0.2: downgraded (Review B C17)] | COMPACT_LUTZ |
 | Eisenach | Speech held in reserve; decisive intervention | — | Gesture code; rare full utterance | COMPACT_EISENACH |
 | Fahrenheit | Loyalty to the institution; open refusal of an unprofessional order | — | 私 to Reinhard; おれ privately | COMPACT_FAHRENHEIT |
 | Kempf | Competition-driven rashness; takes correction | Tactical haste in one campaign | Warm plain speech to his son; coarse ミュラーの孺子 under pressure | COMPACT_KEMPF |

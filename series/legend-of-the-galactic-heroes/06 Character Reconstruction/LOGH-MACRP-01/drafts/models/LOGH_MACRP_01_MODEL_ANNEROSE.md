@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G05 (as the Emperor's favourite) to M10-C10 §Ⅱ (Reinhard's deathbed)"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation rows R-001, R-011, R-023"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -74,7 +74,7 @@ A2 → A3 is a RELATIONSHIP change: Reinhard now has Hilda. The physical courage
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
 | Reinhard | わたし | ラインハルト | polite-intimate | M01-C03 §Ⅲ; M02-C09 §Ⅲ (F-S11 O023) |
-| Kircheis | わたし | ジーク, at every attested instance; unique to her | polite-intimate | M01-C01 §Ⅱ; M01-C03 §Ⅲ ×7; G01-C03 §Ⅴ; G01-C05 §Ⅱ; G05-GOLDEN |
+| Kircheis | わたし | ジーク, at every attested instance; unique to her as a vocative (the one other ジーク is Kircheis's self-reference in his dying message, M02-C09 §Ⅰ) [0.2: Review A F11] | polite-intimate | M01-C01 §Ⅱ; M01-C03 §Ⅲ ×7; G01-C03 §Ⅴ; G01-C05 §Ⅱ; G05-GOLDEN |
 | Hilda | わたし | フロイライン(・マリーンドルフ), then by explicit agreement first names; 「フロイライン・マリーンドルフ、いえ、ヒルダさん」 (M09-C09 §Ⅴ); ヒルダさん (M10-C01 §Ⅱ; M10-C03 §Ⅱ); solemn 皇妃ヒルデガルド (M10-C03 §Ⅱ) | です/ます | F-S11 O023 |
 
 **Would sound wrong if:**

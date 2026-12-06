@@ -20,6 +20,7 @@ subject: "Murai"
 state: "Murai@G04 (pre-M01)..M10-C09 §Ⅲ"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S08 O023–O028, M06, M07, §6, §7, §8; F-S09 O058–O060, M-07, §6, §8; F-S12 O130; F-S02 O050, O074; F-S04 §8; F-S13 O061"
+model_version: "LOGH-MACRP-01 compact draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md). Draft 0.1 carried no version line."
 supported_workstreams: [mechanisms and errors, professional vs personal, voice, discrimination (Fischer, Patrichev)]
 analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (run record Section 6)"
 ```
@@ -43,12 +44,12 @@ analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (r
 | M-07 dry self-reference | Template-thinker; "stretch your wings"; "I would meddle" | — | CANDIDATE_POLICY |
 | Correction-taking | Apologizes to Julian | — | OBSERVED |
 
-**Disconfirmer, not found:** Murai initiating a high-risk unconventional step on his own judgment. Whether his staff caution is temperament or a role Yang assigned him is UNRESOLVED; both are supported (F-S08 §6).
+**Disconfirmer, not found:** Murai initiating a high-risk unconventional step on his own judgment. Whether his staff caution is temperament or a role is now framed with a third option (0.2, Review B C14): in a retrospective self-report to Julian, Murai says 「私の任務はヤン提督のひきたて役だったんだ」; he weighed what role to play, settled it after Iserlohn fell, and deliberately voiced common-sense objections (M04-C05 §Ⅳ). This supports a self-chosen role. Temperament remains supported by his conduct (F-S08 §6); the weighting between them is UNRESOLVED.
 
 ## Voice
 
 - To Yang: 私 + polite style (F-S12 O130). 小官 to Chung (M07-C03 §Ⅱ). A scolding plain question to an officer (M02-C03).
-- A rare grin (G04) and a quiet laugh (M09-C07); humour is rare and narrator-flagged.
+- A rare grin (G04) and a quiet laugh (M09-C07); he also laughs twice while telling Julian about his role (M04-C05 §Ⅳ). Humour is uncommon and narrator-flagged, but not absent. [0.2: bounded (Review B C14)]
 - **Would sound wrong if:** banter or teasing; running in a crisis; claiming more talent than his rank.
 
 ## Relationships

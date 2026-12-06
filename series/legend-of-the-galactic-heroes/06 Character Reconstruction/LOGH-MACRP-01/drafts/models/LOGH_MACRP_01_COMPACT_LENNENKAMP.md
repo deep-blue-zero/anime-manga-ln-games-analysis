@@ -20,6 +20,7 @@ subject: "Helmut Lennenkamp"
 state: "Lennenkamp@G05-GOLDEN (pre-M01)..M06-C07 §Ⅳ (death)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S05 O010–O016, §4 (Lennenkamp/Kempf), §6, §8; F-S06 §5, §7 (O048); F-S08 §7; F-S11 O044"
+model_version: "LOGH-MACRP-01 compact draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md). Draft 0.1 carried no version line."
 supported_workstreams: [longitudinal states, mechanisms and errors, voice (partial), cross-character discrimination (Kempf, Wahlen)]
 analyst_exposure: POST_REVEAL
 ```
@@ -30,7 +31,7 @@ The baseline does not treat him at all (F-S05 §8: no hit in 05, 09 or 13). This
 
 | State | Locator | What is true |
 |---|---|---|
-| LE0 fair superior | G05-GOLDEN §0 | Colonel at Iserlohn. Kircheis: stiff, but one of Reinhard's best superiors, because he tried to be fair (RB). Tells Reinhard only future conduct counts. Objects to bringing court storms to the front; blocks an MP major's detention attempt on operational grounds. The narrator thinks he probably sent Reinhard on reconnaissance to avoid trouble (おそらく). |
+| LE0 fair superior | G05-GOLDEN §0 | Colonel at Iserlohn. Kircheis: stiff, but one of Reinhard's best superiors, because he tried to be fair (RB). Tells Reinhard only future conduct counts. Objects to bringing court storms to the front; blocks an MP major's detention attempt on operational grounds, but the narrator says Reinhard moved him to it (「むろん、大佐をうごかしたのはラインハルトである」) [0.2: Review A F9]. The narrator thinks he probably sent Reinhard on reconnaissance to avoid trouble (おそらく). |
 | LE1 siege commander | M05-C02 §Ⅲ–Ⅵ | Presses for an all-out assault; fears colleagues at Phezzan will monopolise glory; a warrior holds his post to the death (DS). Reuenthal privately: たんなる戦闘屋 (SA). A skilled pincer (narrator: 練達), but drawn under the fortress guns; the narrator: usually he rarely underrated enemies, but half his eye was on Reuenthal's scorn. Afterwards meekly accepts the no-pursuit order. |
 | LE2 High Commissioner | M06-C02 §Ⅱ to M06-C05 §Ⅱ | Narrator and Mecklinger (as historian): loyal, responsible, diligent, fair, disciplined; outside purely military matters inflexible, his virtues cornering himself and others (SA). Convinced Yang's idleness is a pretence; orders surveillance (narrator: prejudice that reaches the truth). Answers his own question to Ratzel: the victors must build a new order. On unproven denunciations "recommends" Yang's arrest; the narrator: 信じたのではない。信じたかった. Checks his smile so as not to seem to act from a grudge (NI). Yields to Oberstein's goading, resenting that it works. Dreams of a marshal's baton (NI). |
 | LE3 captive | M06-C07 §Ⅱ–Ⅳ | Leaves the opera smiling at a perfect pretext; wants the credit kept from Steinmetz (NI). Fires accurately at the intruders (narrator: もともと戦士). Realizes Lebello sold him; asks how he could face the Emperor whose trust he must repay (NI). Hangs himself. The narrator: a swollen, twisted desire for honour (SA). |
@@ -39,7 +40,7 @@ The baseline does not treat him at all (F-S05 §8: no hit in 05, 09 or 13). This
 
 | Rule | Behavior | Error | Status |
 |---|---|---|---|
-| Procedural fairness toward a subordinate | Rejects unsubstantiated suspicion; uses operational necessity as a shield (LE0) | Reverses in LE2 | OBSERVED (one gaiden episode) |
+| Procedural fairness toward a subordinate | Rests on Kircheis's appraisal and his own words (only future conduct counts); the MP block is narrated as prompted by Reinhard, not as his own initiative (LE0) [0.2: Review A F9] | Reverses in LE2 | OBSERVED (one gaiden episode) |
 | Comparison with a resented superior → rashness | Half an eye on Reuenthal | Drawn under the guns (M05-C02 §Ⅳ) | OBSERVED; the narrator links it to Kempf |
 | Defeat fixed on one person | Treats Yang's idleness as conspiracy | The narrator: belief shaped by want | OBSERVED (Mecklinger's こだわり passage) |
 | Duty discourse as self-legitimation | Order ranked above consent; answers his own question | Rejects correction from a subordinate (Ratzel) | OBSERVED |

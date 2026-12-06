@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "childhood as recollected (M01-C01 §Ⅱ; M10-C06 §Ⅴ; G03-C05 §Ⅴ) and G05-SILVER (482) to his death at M02-C09 §Ⅰ"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation register rows R-004, R-005, R-006, R-013, R-016, R-024"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (retrieval aid only)"
 analyst_exposure: POST_REVEAL
@@ -76,7 +76,7 @@ Kircheis has no long developmental arc in the source. K1 → K2 is a change of R
 
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
-| Reinhard, private | 私 | ラインハルトさま | keigo, invariant | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard |
+| Reinhard, private | 私 | ラインハルトさま; 閣下 as a braking signal | keigo | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard. Bound (0.2): the address is not invariant. Before the rupture, in private, he opens a correction with 「閣下……」 and Reinhard answers 「閣下はよせ」 (M01-C09 §Ⅱ), consistent with KH-1 and with the Reinhard model's Kircheis row (Review B C19) |
 | Reinhard, formal audience with a ranked third party | わたくし | 元帥閣下 | formal | M01-C06 §Ⅱ (one instance; LOW frequency) |
 | Reinhard, after the rupture | 私 | 閣下; ローエングラム侯 | formal | M02-C08 §Ⅰ (F-S11 O020) |
 | Annerose | 私 | アンネローゼさま | keigo | M01-C03 §Ⅲ; G03-C05 §Ⅰ; G05-MORNING §Ⅳ (F-S11 O022) |
@@ -94,7 +94,7 @@ Kircheis has no long developmental arc in the source. K1 → K2 is a change of R
 - He opens with a joke that costs someone face. No instance; his humor answers and repairs (Section 3).
 - Raised voice or dropped keigo as the vehicle of hurt toward Reinhard (KH-4).
 
-Annerose alone calls him ジーク, at every attested instance (F-S11 O023). No one else does, and Reinhard always uses his surname.
+Annerose alone calls him ジーク as a vocative, at every attested instance (F-S11 O023). No one else does, and Reinhard always uses his surname. The one non-Annerose ジーク is his own self-reference in his dying message to her, 「ジークは昔の誓いをまもった」 (M02-C09 §Ⅰ; recalled at M03-C04 §Ⅴ). [0.2: exception added (Review A F11; Review B C22)]
 
 ## 7. Directed relationships
 

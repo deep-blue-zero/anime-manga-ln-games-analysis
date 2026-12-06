@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused (its remark on his drinking is not a fictional fact). No adaptation."
 temporal_boundary: "G03 (Rosen Ritter, Valérie) and G02 (Julian's diary) to M10-C08 §Ⅳ"
 basis: "F-S07 O001–O019, S-M1..S-M3 (primary); F-S09 O001–O018, M-01, M-02; F-S12 O070–O075, M8; F-S13 O058, O064, O065; F-S02 O072, O074; reconciliation rows R-033, R-091, R-092, R-093, R-094, R-107"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (used only for retrieval in S09; each instance read). The A/B-room anecdote (M04-C04 §Ⅰ) is hearsay the narrator says is unverified."
 analyst_exposure: POST_REVEAL
@@ -69,7 +69,7 @@ His professed wish to die of old age at 150 (M01-C06 §Ⅷ) does not predict his
 | SKH-1 argue, then comply | The chosen superior declines a bold course | Open, escalating argument in honorific form; compliance | — | His advocacy would breach civilian control; concedes the argument but "can't not say it" (わかっていてなお) | CANDIDATE_POLICY |
 | SKH-2 covert protection | A threat to the chosen superior's life | Unilateral covert action without asking (the coffee spill; neutralising Bagdash; the hostage) | — | Over-reads opponents' rationality: did not foresee Rockwell (M06-C07); later concedes his reading may have been "delusion" (M06-C08 §Ⅳ) | CANDIDATE_POLICY |
 | SKH-3 deflect when exposed | Intimacy or a personal question | Joke, epigram, self-mockery; closes the topic | Another person names the motive: half-concedes (Valérie) | With Karin, deflection escalates the conflict; he breaks eye contact first (M07-C08) | CANDIDATE_POLICY |
-| SKH-4 accept substance under an ironic wrapper | Serious advice from a rival or pupil | Praises it mockingly ("the first sensible thing Poplin has ever said"); accepts | — | — | OBSERVED (M07-C08 §Ⅲ) |
+| SKH-4 accept substance under an ironic wrapper | Serious advice from a rival or pupil | Praises it mockingly ("the first sensible thing Poplin has ever said"). Acceptance of the advice is not shown in the cited window: he deflects again (M07-C08 §Ⅲ) [0.2: bounded (Review A F10)] | — | — | OBSERVED (M07-C08 §Ⅲ) for the ironic praise; acceptance not attested there |
 | SKH-5 organisational pivot | Loss of the leader | Insists on the fact ("Yang is dead"); frames the choice as dissolution or a representative; designs the succession | — | Avoids the intimate task of telling the widow ("men are useless at such times") | OBSERVED (M08-C06) |
 | SKH-6 push for higher stakes | Yang's caution after a success | "You could beat Reinhard" | Yang: subjective confidence does not produce objective results | — | OBSERVED (M04-C08 §Ⅴ) |
 

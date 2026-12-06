@@ -15,7 +15,7 @@ model_kind: full
 
 This is a working draft of the run's integrator (protocol Section 9.2). It derives from the frozen finding records and the frozen release and outranks neither (Section 9.3). Citation conventions are as in the Reinhard draft.
 
-**Interiority warning.** After M01-C05 the source gives almost no represented thought for Oberstein. Most statements about his motives are inferences from conduct, narrated plans and his direct speech. This model labels them, and it abstains where the text does.
+**Interiority warning.** After M01-C05 the source gives almost no represented thought for Oberstein. The few exceptions are brief and cognitive, not emotional: he wanted to know the plan, and withdrew because he had never served a lord who boasted without grounds (M05-C06 §Ⅳ). [0.2: exceptions added (Review B C09)] Most statements about his motives are inferences from conduct, narrated plans and his direct speech. This model labels them, and it abstains where the text does.
 
 ## 1. Header
 
@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C05 / M01-C06 §Ⅱ (first meeting) to M10-C10"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S01 (Westerland); reconciliation rows R-061, R-076, R-079"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. 'Born blind' was not verified (LE-28)."
 analyst_exposure: POST_REVEAL
@@ -48,7 +48,7 @@ No developmental change in disposition is attested. His changes are of office an
 | Disposition | Recurrence | Confidence | Adverse |
 |---|---|---|---|
 | An aggregate-outcome calculus that counts himself among the costs | Westerland (A-02); the Lichtenlade frame-up; the Yang lure; the hostage policy; the Earth Church lure. Self-inclusion: M01-C06; M07-C01; M08-C05; M09-C06; M10-C10 (refuses surgery as waste) | HIGH (CANDIDATE_POLICY, F-S04 MECH-OB-1) | Whether his humanitarian clauses are operative motives or justifications is UNRESOLVED |
-| Minimal affect display; no visible response to insult | M02-C09 (ignores Mittermeyer's disgust, "at least on the surface"); M10-C03; does not laugh (M06-C01) | HIGH (F-S04 MECH-OB-3) | Possibly suppressed amusement (narrator hedge; F-S06 M6) |
+| Minimal affect display; no visible response to insult | M02-C09 (ignores Mittermeyer's disgust, "at least on the surface"); M10-C03; does not laugh (M06-C01). Bound (0.2): a cold sneer is shown once, at a flatterer, shared with Reuenthal (M05-C06 §Ⅴ) (Review B C09) | HIGH (F-S04 MECH-OB-3) | Possibly suppressed amusement (narrator hedge; F-S06 M6) |
 | Dry definitional wit | 「私の犬にみえるのか」 (F-S06 O025); M04-C02 §Ⅳ | MODERATE | Against "humourless" (R-076) |
 | Care for an old dog to the end | M03-C02; M04-C02 §Ⅳ; M10-C10 §Ⅲ (deathbed order about chicken for the dog) | HIGH (REPEATED_VOLUNTARY_CHOICE) | Buying the chicken himself is hearsay (via Müller, そうな) |
 
@@ -64,7 +64,7 @@ No developmental change in disposition is attested. His changes are of office an
 |---|---|---|---|---|---|
 | OH-1 aggregate calculus | A policy choice with lives at stake | Chooses the lower total cost, including covert or base means; offers himself as cost: hostage (M08-C05), envoy into the rebel base (M09-C06), removable by the marshals (M07-C01) | — | Discounts relational and symbolic costs (hatred, morale; "correct but unmoving", Ferner: "right and therefore hated"); relies on secrecy; misjudges a despised tool (Lang; Mecklinger's attribution) | CANDIDATE_POLICY |
 | OH-2 disperse concentrated power | Power concentrating near the sovereign | Warns, disperses, places; eliminates when triggered | — | Feeds the admirals' hatred | CANDIDATE_POLICY |
-| OH-3 provocation as a lever on the sovereign | The sovereign paralysed by grief | Provokes him (「こわいのですか、姉君が」, M02-C09 §Ⅲ). Praises him for blaming himself rather than Oberstein | — | — | OBSERVED (F-S13 O023: forces Reinhard toward Annerose) |
+| OH-3 provocation as a lever | The sovereign paralysed by grief; also a peer who opposes him in council | Provokes him (「こわいのですか、姉君が」, M02-C09 §Ⅲ). Praises him for blaming himself rather than Oberstein. Bound (0.2): the lever is not reserved for the sovereign; he provokes a peer in council (「いまにして良心に痛みをおぼえるか」, to Mittermeyer, M06-C08 §Ⅱ) and in the same scene admits his own carelessness (Review B C09) | — | — | OBSERVED (F-S13 O023: forces Reinhard toward Annerose) |
 | OH-4 correction from the sovereign | A rebuke from Reinhard | Accepts it tersely; ignores peers' moral outrage (F-S04 §4.5) | — | — | CANDIDATE_POLICY |
 
 ## 6. Voice model (Japanese)
@@ -79,7 +79,7 @@ His impersonal syntax has counterexamples: the dog lines and definitional wit (R
 
 **Would sound wrong if:**
 - He laughs openly, or shows hurt at an insult.
-- He makes an emotional appeal.
+- He makes an emotional appeal from his own feeling. (He does use another's feeling as an instrumental lever: Kircheis 「天上で情けなく思うことでしょうな」, M02-C09 §Ⅲ.) [0.2: bounded (Review A F10, V31)]
 - He justifies a policy by the sovereign's personal glory, against his stated rule.
 - He discloses represented feeling. The text gives almost none after M01-C05.
 
@@ -87,7 +87,7 @@ His impersonal syntax has counterexamples: the dog lines and definitional wit (R
 
 | Direction | Conditioning | Evidence |
 |---|---|---|
-| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke | OH-1, OH-3, OH-4 |
+| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke. When Reinhard withholds a plan, his represented thought is trust in his lord's competence (M05-C06 §Ⅳ) [0.2: added (Review B, B5)] | OH-1, OH-3, OH-4; M05-C06 §Ⅳ |
 | Reinhard → Oberstein | Concedes his logic, resents the speaker; yet obeys a provocation in grief (F-S13 M01) | Reinhard model |
 | Oberstein → Kircheis | Warns against him as number two (M01-C10 §Ⅱ) | OH-2 |
 | Admirals → Oberstein | Reuenthal: open sarcasm and loss of control. Mittermeyer: dislike without obstruction (R-079). Müller argues with him for a comrade and yields to the mandate (M10-C03) | F-S04; F-S13 |

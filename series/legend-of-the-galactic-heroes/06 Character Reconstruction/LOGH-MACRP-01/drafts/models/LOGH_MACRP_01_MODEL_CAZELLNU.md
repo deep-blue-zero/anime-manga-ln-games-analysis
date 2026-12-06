@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G04-C01 (at 27) and G02 to M10-C09 §Ⅰ"
 basis: "F-S07 O036–O043, C-M1 (primary); F-S09 O043–O053, M-05; F-S12 O110–O112, M13; F-S13 O048, O056, O057; reconciliation rows R-031, R-042, R-090, R-096, R-097, R-098, A-16, A-17"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. The G04 snippet calling him a senior Yang 'cannot raise his head to' is low weight (F-S13 §7)."
 analyst_exposure: POST_REVEAL
@@ -93,7 +93,7 @@ Hortense to him: あなた with polite teasing; to Yang: ヤンさん (F-S12 O23
 | Direction | Conditioning | Evidence |
 |---|---|---|
 | Cazellnu → Yang | Senior friend; pierces his deflection; recruits Julian as Yang's "taster"; joins him at the cost of his post | CZH-4; F-S13 O056 |
-| Yang → Cazellnu | Counters with shared history ("you saddled me with Julian"); admits he skipped supper too (F-S13 O048); plain style to him in private | — |
+| Yang → Cazellnu | Counters with shared history ("you saddled me with Julian"); admits he skipped supper too (F-S13 O048); in private he takes a junior's speech toward him (narrator: 後輩としての言葉遣い), です/ます with 先輩, e.g. 「純真な少年をへんに洗脳しないでくださいよ、先輩」 (M03-C03 §Ⅱ). [0.2: corrected; 0.1 said "plain style to him in private", which transposed Cazellnu's own plain register onto Yang (Review B C01)] | M03-C03 §Ⅱ |
 | Cazellnu ↔ Hortense | Home deflation loop; she runs the covert pie channel, designs the invitation that avoids a father-daughter collision, would have divorced him had he abandoned his friend | F-S09 M-05, O046, O047, O050 |
 | Cazellnu → Julian | お前さん; instruction; argues Frederica's leadership to him | A-16 |
 | Cazellnu → Frederica | Proposes (credited to Attenborough) her leadership via Julian | A-16; R-096 |
@@ -120,7 +120,8 @@ Hortense's cooking is hers, not his preference. His private hobbies apart from c
 - **"Among the organizers of the extraction."** He was uninformed and joined afterwards (R-090; AE-04).
 - **"He persuades Frederica."** He argues to Julian; she accepts on her own reasons (R-096; AE-03).
 - **"Structural limits only."** Personal limits: indecision in combat, sarcasm without authority, humour that oversteps (R-097).
-- **Abstain on:** Yang's duty-context register toward him (F-S12 §7); the G04 prehistory beyond snippets.
+- **Yang's duty-context register toward him:** predict です/ます, as in private. Attested at an officers' lunch (M04-C05 §Ⅲ) and in a finance discussion aboard the flagship (「それはわかりますが」, M07-C04 §Ⅰ). Formal ceremonial or public settings remain unattested. [0.2: abstention narrowed (Review B C02)]
+- **Abstain on:** the G04 prehistory beyond snippets.
 
 ## 10. Known limits
 

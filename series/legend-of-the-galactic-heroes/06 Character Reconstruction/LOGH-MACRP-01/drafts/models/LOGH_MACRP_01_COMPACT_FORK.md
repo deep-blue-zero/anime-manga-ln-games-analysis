@@ -19,7 +19,8 @@ A compact model (run record §3: ELIGIBLE_WITH_LIMITS). It covers only the works
 subject: "Andrew Fork"
 state: "Fork@G03 (pre-M01)..M08-C05 §Ⅴ (death)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
-basis: "F-S08 O003, O057–O060, M15, §4, §6, §7, §8; F-S09 O077, §7"
+basis: "F-S08 O003, O035, O057–O060, M15, §4, §6, §7, §8; F-S09 O077, §7 (0.2: O035, which carries Patrichev's appraisal, added; Review A F12)"
+model_version: "LOGH-MACRP-01 compact draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md). Draft 0.1 carried no version line."
 supported_workstreams: [mechanisms (external behavioral model only)]
 analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (run record Section 6)"
 ```

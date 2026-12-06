@@ -20,6 +20,7 @@ subject: "Baron Heinrich von Kümmel"
 state: "Kümmel@M03-C04..M06-C01 §Ⅳ (death)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S10 O100, O101, MECH-S10-11, §6, §7, §8; F-S13 O046, §6; F-S05 O043; F-S04 O014"
+model_version: "LOGH-MACRP-01 compact draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md). Draft 0.1 carried no version line."
 supported_workstreams: [mechanism (motive frame with represented interiority); directed relationship (Kümmel ↔ Hilda)]
 analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (run record Section 6)"
 ```
@@ -33,7 +34,7 @@ analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (r
 
 ## Mechanism (MECH-S10-11, OBSERVED)
 
-- **Mortality plus fear of oblivion → a desire to leave a mark.** The motive is represented at M03-C09 §Ⅳ, before and apart from any Earth Church presence.
+- **Mortality plus fear of oblivion → a desire to leave a mark.** The motive is represented at M03-C09 §Ⅳ, before any Earth Church presence is shown. Bound (0.2): independence from the Church is not established. A Church agent later tells his superior that Kümmel has been readied 「一年以上も前から」, that a physician has been sent, and that his envy of Reinhard's 器量と健康 makes him easy to steer (M05-C10 §Ⅳ, the agent's report; the scene falls before 20 June 490, while M03-C09 covers April–May 489). The handler relationship is reported, never staged (Review B C11).
 - **Refusal of an intimate object triggers loss of control:** the pendant, not tactical failure. The aim is recognition and a moment's dominance, not a political outcome.
 - **Claims the folly as his own** at death.
 
@@ -56,7 +57,7 @@ analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (r
 
 ## Others' conduct after the plot
 
-- Kessler asks about his posthumous punishment (F-S05 O043). Mittermeyer says it was a pity Oberstein did not die: "a chance to prove he was human" (F-S04 O014).
+- Kessler asks about his posthumous punishment (F-S05 O043). [0.2: removed here. Mittermeyer's remark that it was a pity Oberstein did not die, 「奴が人間であると証明する、せっかくの好機であったのにな」, answers the bombing at Fezzan (「フェザーンでの不幸な事件」, M08-C01 §Ⅲ), not the Kümmel plot; F-S04 O014 carries the wrong occasion label (finding erratum FE-01, review disposition record §4; Review A F2; Review B C10).]
 
 ## Gaps and abstention
 

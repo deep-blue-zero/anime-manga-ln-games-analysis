@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C04 (arrest after the execution of a noble's kinsman) to M10-C10"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S05 (secondary); reconciliation rows R-020, R-025, R-026, R-060, R-064, R-075, R-079"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -77,7 +77,7 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 | Reinhard | 小官 or 私 | 閣下, 陛下, わが皇帝 | ございます | F-S11 O032 |
 | Evangeline | — | — | domestic | M10-C01 §Ⅰ |
 
-No given-name vocatives pass between him and Reuenthal in either direction (F-S11 O030). He keeps the bare surname even at the death (F-S13 O039).
+No bare given-name vocatives pass between him and Reuenthal in either direction (F-S11 O030). Reuenthal does tease him with the epithet that contains his given name, 疾風ウォルフ (「お気の毒だ、疾風ウォルフ」, M02-C08 §Ⅱ; twice at M08-C04 §Ⅰ). [0.2: bounded to bare given names (Review B C08)] He keeps the bare surname even at the death (F-S13 O039).
 
 **Would sound wrong if:**
 - He calls Reuenthal by his given name.
@@ -92,7 +92,7 @@ No given-name vocatives pass between him and Reuenthal in either direction (F-S1
 |---|---|---|
 | Mittermeyer → Reuenthal | Partisan loyalty under a duty ceiling: discretion at his own cost, protocol breach, arguments he would never use for himself (F-S13 O029, O035); blunt rebuke when Reuenthal talks toward disloyalty | MH-2, MH-4 |
 | Reuenthal → Mittermeyer | Armour off with him alone (narrator, M09-C07 §Ⅱ); refuses to let him pay; entrusts his son; last words | Reuenthal model |
-| Mittermeyer → Reinhard | Instant uptake of correction; loyalty pledged "whatever the emperor does" | MH-3; M09-C09 §Ⅳ |
+| Mittermeyer → Reinhard | Instant uptake of correction; loyalty pledged "whatever the emperor does". Correction and care also run from him to Reinhard: he backs Reuenthal in dissuading the Emperor from leading against Iserlohn, and the narrator says he worries over Reinhard's recurrent fevers (M07-C07 §Ⅳ) [0.2: added (Review B C23)] | MH-3; M09-C09 §Ⅳ; M07-C07 §Ⅳ |
 | Reinhard → Mittermeyer | Tolerates his protocol breach (M07-C09); late warmth (R-020) | — |
 | Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent | F-S06 O005, O011; MH-5 |
 | Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6); answers that his fairness is a virtue outside the military too (A-10) | — |

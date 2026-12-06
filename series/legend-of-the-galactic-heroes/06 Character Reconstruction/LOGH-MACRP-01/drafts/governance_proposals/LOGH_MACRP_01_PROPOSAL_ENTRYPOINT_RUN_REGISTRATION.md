@@ -48,18 +48,18 @@ Form A adds a single key to the YAML front matter and leaves the body of the doc
 +- run_id: LOGH-MACRP-01
 +  protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
 +  modes: MACRP-T with MACRP-R components; MACRP-F not authorized
-+  pass_state: active
++  pass_state: blocked
 +  run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
 +  held_artifacts: []
 +  outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
 +  next_authorized_action: >-
-+    Stage 4 (independent review, probe release, blind testing, baseline
-+    comparison and acceptance), then the completion record
++    Owner decisions on holds H1 and H2 and on the Section 10.4 route
++    (run record Sections 1 and 13); no further stage is authorized
 +  registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
  ---
 ```
 
-**Values that must be refreshed when the patch is applied.** `pass_state` and `next_authorized_action` are given as they stand at tranche 3. Copy their current values from the run record's Section 1 at the moment of application. The completion tranche refreshes this proposal with the final values (likely `pass_state: blocked` on holds H1 and H2, with the owner route as the next action). Every other line is fixed.
+**Values that must be refreshed when the patch is applied.** `pass_state` and `next_authorized_action` are given as they stand at the completion tranche (tranche 4): `blocked`, on holds H1 and H2 and the unmet Section 10.4 requirement, with owner decisions as the next action. If the run record's Section 1 has changed by the time of application, copy its current values. Every other line is fixed.
 
 **What the key does not do.** It confers no authority on any output of the run, does not make the run record an entrypoint, and adds no subject to any registry or index.
 
@@ -80,11 +80,11 @@ Use form B only if the owner prefers the record to be visible in the body, or if
 +|---|---|
 +| Protocol | `governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md` |
 +| Modes | MACRP-T with MACRP-R components; MACRP-F not authorized |
-+| `pass_state` | active (refresh from the run record at application) |
++| `pass_state` | blocked (refresh from the run record at application) |
 +| Run record | `../06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md` |
 +| Held artifacts | none |
 +| Output authority | `draft_noncurrent`; no output is current until accepted and promoted through the owner route |
-+| Next authorized action | Stage 4, then the completion record (refresh from the run record at application) |
++| Next authorized action | Owner decisions on holds H1 and H2 and on the Section 10.4 route (run record Sections 1 and 13; refresh at application) |
 ```
 
 ## 5. How to apply (for the owner or CI agent)

@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C04 to M09-C08 §Ⅴ"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S10 (Trunicht's killing); reconciliation rows R-063, R-064, R-065, R-080, R-121"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. Oberstein's private 'bird of prey' reason about Reuenthal is flagged by the narrator as possibly a later invention and is not used as interiority."
 analyst_exposure: POST_REVEAL
@@ -65,7 +65,7 @@ The selectors are: Mittermeyer's presence and privacy; drink; whether he is accu
 | RVH-3 error ownership downward | A tactical overreach on a decisive prize | Overreaches, corrects immediately, shields subordinates (M04-C08) | — | — | OBSERVED |
 | RVH-4 wound disclosure to an outsider | Privacy; a person outside the loyalty circle | Tells his mother story to Elfriede (F-S13 O037) after sealing it with Mittermeyer | — | — | OBSERVED; function a HYPOTHESIS (F-S13 M04) |
 | RVH-5 protective non-involvement of the friend | Mittermeyer offers sacrifice | Refuses; withholds Reinhard's challenge from him (F-S13 O038) | — | — | OBSERVED |
-| RVH-6 combativeness with Oberstein | Oberstein present | Open sarcasm; loss of self-control (M07-C01; M08-C01) | Mittermeyer restrains him (M07-C01) | Narrated as "childish" | CANDIDATE_POLICY |
+| RVH-6 combativeness with Oberstein | Oberstein present | Open sarcasm; loss of self-control (M07-C01; M08-C01) | Mittermeyer restrains him (M07-C01) | "Childish" is his own admission to Mittermeyer (「おとなげなかったと自分でもわかっている」, M07-C01 §Ⅰ), not the narrator's grading [0.2: Review A F7] | CANDIDATE_POLICY |
 
 ## 6. Voice model (Japanese)
 

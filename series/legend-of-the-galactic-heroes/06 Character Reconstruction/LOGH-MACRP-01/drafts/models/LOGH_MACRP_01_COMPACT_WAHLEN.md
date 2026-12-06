@@ -17,9 +17,10 @@ A compact model (run record §3: ELIGIBLE_WITH_LIMITS). It covers only the works
 
 ```yaml
 subject: "August Samuel Wahlen"
-state: "Wahlen@M02..M10-C10"
+state: "Wahlen@M01..M10-C10 (0.2: range start corrected; at Amritsar the Third Fleet is assigned to him, M01-C08 §Ⅵ; Review B C18)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S05 O020–O027, O030, §4 (Wahlen/Lutz); F-S06 §6; F-S11 O040"
+model_version: "LOGH-MACRP-01 compact draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md). Draft 0.1 carried no version line."
 supported_workstreams: [mechanisms and errors, professional vs personal, voice, cross-character discrimination (Lutz, Lennenkamp)]
 analyst_exposure: POST_REVEAL
 ```

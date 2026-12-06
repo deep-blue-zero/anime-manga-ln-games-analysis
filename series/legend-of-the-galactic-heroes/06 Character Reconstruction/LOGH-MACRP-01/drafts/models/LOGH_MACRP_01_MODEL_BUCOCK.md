@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C01 (with Hollande and Uranff) to M07-C06 §Ⅴ"
 basis: "F-S08 O001–O012, M01–M03 (primary); F-S09 O056, O057; F-S12 O120–O122, M11; F-S13 O060, M07; F-S02 O030 (Yang's response to his death); reconciliation rows R-037, R-100"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. The G03 わし lines are Grimmelshausen's, not Bucock's (F-S12 O120 correction)."
 analyst_exposure: POST_REVEAL
@@ -66,7 +66,7 @@ The selectors are: his office (vice-admiral, fleet commander-in-chief, retired, 
 | BUH-2 yield on procedure, redefine duty locally | A procedural threat; then a non-responsive chain of command | Yields tactically; after a controlled silence, fulfils the front commander's duty to his subordinates' lives; bounded to his own fleet | — | — | OBSERVED (M01-C08 §Ⅲ) |
 | BUH-3 accept a protective reframing | Total failure; a subordinate reframes death as abandoning others | Abandons suicide; survives to answer to the victor; offers to bear all responsibility | — | — | OBSERVED (M05-C04 → M05-C10) |
 | BUH-4 sort who may die | A last battle | Refuses the young ("an adults' banquet"); yields to a subordinate's free choice of risk (Chung) | — | — | OBSERVED (M07-C02 §Ⅴ) |
-| BUH-5 refuse concentrated office | An offer of dual office | Declines at once; two stated layers | — | — | OBSERVED (M02-C03 §Ⅰ) |
+| BUH-5 refuse concentrated office | An offer of dual office | Declines at once. One reason is stated, his 正論: one person holding both posts opens the road to dictatorial power. The other is represented thought (内心で考えた): spreading the targets of terror so that both commands do not lose their chief at once (M02-C03 §Ⅰ) [0.2: Review A F8] | — | — | OBSERVED (M02-C03 §Ⅰ) |
 | BUH-6 assume adversaries share his logic | An ambiguous signal of a coup | Reasons that no coup would happen while the main fleet is in the capital | — | Captured | OBSERVED (M02-C03 §Ⅳ; MODERATE as a pattern) |
 
 ## 6. Voice model (Japanese)

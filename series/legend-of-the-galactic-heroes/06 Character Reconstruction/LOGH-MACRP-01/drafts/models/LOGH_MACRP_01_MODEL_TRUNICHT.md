@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C08 §Ⅱ (Defence Committee chair) to M09-C08 §Ⅳ; posthumous revelations M10-C09 §Ⅳ, M10-C10 §Ⅰ"
 basis: "F-S10 O001–O021, MECH-S10-01..03 (primary); F-S12 O200–O203; F-S13 O062 (Yang's aversion); F-S04 (Mittermeyer's and Reuenthal's verdicts); reconciliation rows R-108, R-121, R-122, A-11, A-12, A-18, LE-43, LE-44"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. M05-C09 §Ⅲ L218 and M05-C01 §Ⅱ L154 are Islands, not Trunicht (F-S12 O202 correction). His sponsorship of the Patriotic Knights is Yang's inference only (F-S10 O004)."
 analyst_exposure: POST_REVEAL
@@ -48,7 +48,7 @@ The posthumous material (a three-way arrangement of old Fezzan, the Earth Cult a
 | Disposition | Recurrence | Confidence | Adverse |
 |---|---|---|---|
 | Exposure management by absence and re-entry | M02 (coup); M05-C01 (invasion); re-entry with the one decisive legal power (M05-C09) | HIGH (CANDIDATE_POLICY, MECH-S10-01) | When he controls the frame he is present and decisive (M05-C09; M06-C01 at low risk) |
-| Interest model of others | Yang co-optable (M02-C09 §Ⅵ); Reuenthal will not kill him, there being no benefit (M09-C08 §Ⅳ) | HIGH (CANDIDATE_POLICY, MECH-S10-02) | No case of a non-gainful choice from attachment or shame |
+| Interest model of others | Yang co-optable (M02-C09 §Ⅵ); he believes Reuenthal will not kill him, there being no benefit; the narrator hedges the belief (考えていなかったようである, M09-C08 §Ⅳ) [0.2: hedge kept (Review A F13)] | HIGH (CANDIDATE_POLICY, MECH-S10-02) | No case of a non-gainful choice from attachment or shame |
 | Shame absent as an inhibitor | Accepts the High Councillor post (M08-C08 §Ⅲ) | HIGH | — |
 | Mastery of mass emotion | The inauguration with four exemplary youths (M07-C02 §Ⅲ, told in retrospect; A-11, A-12); opponents had to applaud | HIGH (narrated events) | His rhetoric fails under personal exposure (Jessica) |
 | Self-intoxication when speaking in safety | M01-C04 §Ⅰ; M09-C08 §Ⅳ ("his tongue speeds up") | HIGH (narrator-stated) | — |
@@ -121,6 +121,7 @@ No meal, hobby, family scene or friendship is shown. **Do not supply them.**
 ## 9. Counter-structure and abstention
 
 - **"Passive; his speech is empty."** Countered by active surrender, pre-emptive resignation, high-gain risks and fluent private speech (R-122).
+- **"Pure opportunism, no capacity."** Two attributed evaluations credit capacity: 「相応の才幹があった」 as head of state (M08-C09 §Ⅱ, in narration focalized on Reuenthal), and a 「すくなからぬ貢献」 to the new dynasty that won no matching respect (M06-C04 §Ⅱ, narrator). Both are evaluations, not interiority. [0.2: added (Review B C15)]
 - **"Never wounded; others fall."** Yang's observation; the narrator flags it as possibly over- or under-estimating (M05-C01 §Ⅱ).
 - **"Needs popular support."** Does not survive regime change.
 - **Ceremonies** are correctly located at M07-C02 §Ⅲ (R-108; LE-44). His killing is at M09-C08 §Ⅳ (LE-43).

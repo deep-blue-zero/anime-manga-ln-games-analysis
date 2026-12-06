@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C03 §Ⅰ to M10-C09 §Ⅳ (the Fire Festival and his death)"
 basis: "F-S10 O030–O041, MECH-S10-04, MECH-S10-05 (primary); F-S11 O047, O048, MECH-S11-8/9; F-S05 O057, O058 (Lang's steering); reconciliation rows R-120, R-125, R-126, AE-13, AE-14, LE-47"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. The tumour reading of M10 relies on later text (M10-C05 §Ⅳ report; M10-C09 §Ⅳ narrator) and is POST_REVEAL."
 analyst_exposure: POST_REVEAL
@@ -68,7 +68,7 @@ The selectors are: whether he faces a stronger master or an inferior; the long h
 | RUH-3 pre-empt the betrayer | Anticipated betrayal | Prepares a trap; afterwards narrates it as the betrayer's failure of patience and imitation ("you never learned to wait") | — | — | OBSERVED (M04-C09) |
 | RUH-4 bind by complicity | An accomplice to secure | Leverage (the Elfriede photograph); makes him kill an innocent man | — | — | OBSERVED (M08-C08) |
 | RUH-5 withhold decisions; refuse rivals' framings | A subordinate's rivalry framing | "Don't run ahead; it isn't decided he failed"; no answer on disposal | — | — | OBSERVED (M04-C03; M04-C06) |
-| RUH-6 deadline escalation | Terminal illness | Plays without trump cards; leaves an evidence trail; terrorist means | — | Out-played (M04-C09 §Ⅴ, Reinhard and Hilda); captured by haste | OBSERVED (M10) |
+| RUH-6 deadline escalation | Terminal illness | Plays without trump cards; leaves an evidence trail; terrorist means | — | Captured by haste (M10). [0.2: the M04-C09 §Ⅴ out-play by Reinhard and Hilda is removed from this column; it predates the terminal-illness state that defines this rule (Review A F4)] | OBSERVED (M10) |
 | RUH-7 humour to restore face | Extreme stress before guards | Quips that he will imitate Trunicht, who hid until the coup was over | — | — | OBSERVED (M04-C09 §Ⅱ) |
 
 ## 6. Voice model (Japanese)

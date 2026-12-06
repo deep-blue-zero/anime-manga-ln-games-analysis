@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G03-C06 §Ⅱ (a street encounter with Westpfahle, two blocks from Reinhard, about 1,000 days before they meet) to M10-C10"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation rows R-007, R-010, R-017, R-019, R-073"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -95,7 +95,7 @@ The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-
 | Direction | Conditioning | Evidence |
 |---|---|---|
 | Hilda → Reinhard | H1: strategic binding. H2: calibrated counsel and initiative for his life. H3: uncertain about her feelings, 「わからないわ」; respects him; reads his proposal as duty (M09-C02 §Ⅳ; whether that reading is accurate is UNRESOLVED) | HL-1, HL-2 |
-| Reinhard → Hilda | Hears her, often does not comply, acknowledges her later (R-007). Sarcasm, then apology, without changing course (M07-C06 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model |
+| Reinhard → Hilda | Hears her, often does not comply, acknowledges her later (R-007); but her concrete reasons stop his relief of Lennenkamp (M05-C06 §Ⅲ), and with Reuenthal and Mittermeyer she halts his campaign against Iserlohn, the narrator calling the halt temporary (M07-C07 §Ⅳ) [0.2: Review B C03]. Sarcasm, then apology, without changing course (M07-C06 §Ⅰ); at M07-C07 §Ⅳ barbs and a scornful laugh end instead in a concession with weakened tone (Review B C05). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model |
 | Hilda → Annerose | Envoy; recipient-specific method (HL-3); first-name agreement; is entrusted with Reinhard | M04-C01 §Ⅱ; M09-C09 §Ⅴ; M10-C03 §Ⅱ |
 | Hilda → her father | Persuaded him to side with Reinhard (M02-C02 §Ⅳ; R-073). Plain, frank register | — |
 | Hilda → Kümmel | Indulgence from pity; reads him exactly during the hostage crisis; at the end can say only "you're a fool" (M06-C01 §Ⅰ–Ⅳ) | F-S13 O046 |

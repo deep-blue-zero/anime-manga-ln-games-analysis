@@ -16,6 +16,8 @@ model_kind: register_matrices
 
 This is a working draft of the run's integrator (protocol Section 9.2). It collects, subject by subject, the Japanese voice models of the 52 draft models in `models/`: who the subject addresses, with which self-reference and address forms, in which register, and which forms would sound wrong. **It was assembled mechanically** from the voice sections of the models and adds no claim of its own. The linguistic evidence comes from the frozen records of the two linguistic specialists (S11 for the Imperial side and third forces, S12 for the Alliance and the republic), as adjudicated in the models. It outranks neither them nor the frozen release (Section 9.3).
 
+**Revision 0.2 (after review).** Regenerated mechanically, with the same generator as draft 0.1, from the 0.2 models. Rows changed by targeted review fixes carry a `[0.2: ...]` note. The tested version is the matrices at commit `55e3b532`; see `LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`.
+
 **Medium limit.** This is written register in a novel, not performed voice. Narrator descriptions of tone are reported as the narrator's. Japanese runs are kept short (brief anchors only).
 
 **"Would sound wrong if".** Each item is a negative constraint with the strength its source gives (searched and absent; attested contrast; moderate; one instance). An item marked "attested contrast" means the form does occur, but only under a stated condition.
@@ -47,7 +49,7 @@ This is a working draft of the run's integrator (protocol Section 9.2). It colle
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
 | Reinhard | わたし | ラインハルト | polite-intimate | M01-C03 §Ⅲ; M02-C09 §Ⅲ (F-S11 O023) |
-| Kircheis | わたし | ジーク, at every attested instance; unique to her | polite-intimate | M01-C01 §Ⅱ; M01-C03 §Ⅲ ×7; G01-C03 §Ⅴ; G01-C05 §Ⅱ; G05-GOLDEN |
+| Kircheis | わたし | ジーク, at every attested instance; unique to her as a vocative (the one other ジーク is Kircheis's self-reference in his dying message, M02-C09 §Ⅰ) [0.2: Review A F11] | polite-intimate | M01-C01 §Ⅱ; M01-C03 §Ⅲ ×7; G01-C03 §Ⅴ; G01-C05 §Ⅱ; G05-GOLDEN |
 | Hilda | わたし | フロイライン(・マリーンドルフ), then by explicit agreement first names; 「フロイライン・マリーンドルフ、いえ、ヒルダさん」 (M09-C09 §Ⅴ); ヒルダさん (M10-C01 §Ⅱ; M10-C03 §Ⅱ); solemn 皇妃ヒルデガルド (M10-C03 §Ⅱ) | です/ます | F-S11 O023 |
 
 **Would sound wrong if:**
@@ -214,7 +216,7 @@ Not a constraint: 閣下 to her husband at work after marriage.
 
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
-| Reinhard, private | 私 | ラインハルトさま | keigo, invariant | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard |
+| Reinhard, private | 私 | ラインハルトさま; 閣下 as a braking signal | keigo | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard. Bound (0.2): the address is not invariant. Before the rupture, in private, he opens a correction with 「閣下……」 and Reinhard answers 「閣下はよせ」 (M01-C09 §Ⅱ), consistent with KH-1 and with the Reinhard model's Kircheis row (Review B C19) |
 | Reinhard, formal audience with a ranked third party | わたくし | 元帥閣下 | formal | M01-C06 §Ⅱ (one instance; LOW frequency) |
 | Reinhard, after the rupture | 私 | 閣下; ローエングラム侯 | formal | M02-C08 §Ⅰ (F-S11 O020) |
 | Annerose | 私 | アンネローゼさま | keigo | M01-C03 §Ⅲ; G03-C05 §Ⅰ; G05-MORNING §Ⅳ (F-S11 O022) |
@@ -232,7 +234,7 @@ Not a constraint: 閣下 to her husband at work after marriage.
 - He opens with a joke that costs someone face. No instance; his humor answers and repairs (Section 3).
 - Raised voice or dropped keigo as the vehicle of hurt toward Reinhard (KH-4).
 
-Annerose alone calls him ジーク, at every attested instance (F-S11 O023). No one else does, and Reinhard always uses his surname.
+Annerose alone calls him ジーク as a vocative, at every attested instance (F-S11 O023). No one else does, and Reinhard always uses his surname. The one non-Annerose ジーク is his own self-reference in his dying message to her, 「ジークは昔の誓いをまもった」 (M02-C09 §Ⅰ; recalled at M03-C04 §Ⅴ). [0.2: exception added (Review A F11; Review B C22)]
 
 
 ### Heydrich Lang (`MODEL_LANG`)
@@ -283,7 +285,7 @@ Across the defection the change in register tracks the addressee, not ideology (
 | Reinhard | 小官 or 私 | 閣下, 陛下, わが皇帝 | ございます | F-S11 O032 |
 | Evangeline | — | — | domestic | M10-C01 §Ⅰ |
 
-No given-name vocatives pass between him and Reuenthal in either direction (F-S11 O030). He keeps the bare surname even at the death (F-S13 O039).
+No bare given-name vocatives pass between him and Reuenthal in either direction (F-S11 O030). Reuenthal does tease him with the epithet that contains his given name, 疾風ウォルフ (「お気の毒だ、疾風ウォルフ」, M02-C08 §Ⅱ; twice at M08-C04 §Ⅰ). [0.2: bounded to bare given names (Review B C08)] He keeps the bare surname even at the death (F-S13 O039).
 
 **Would sound wrong if:**
 - He calls Reuenthal by his given name.
@@ -324,7 +326,7 @@ His impersonal syntax has counterexamples: the dog lines and definitional wit (R
 
 **Would sound wrong if:**
 - He laughs openly, or shows hurt at an insult.
-- He makes an emotional appeal.
+- He makes an emotional appeal from his own feeling. (He does use another's feeling as an instrumental lever: Kircheis 「天上で情けなく思うことでしょうな」, M02-C09 §Ⅲ.) [0.2: bounded (Review A F10, V31)]
 - He justifies a policy by the sovereign's personal glory, against his stated rule.
 - He discloses represented feeling. The text gives almost none after M01-C05.
 
@@ -350,7 +352,7 @@ The register matrix integrates F-S11 §4.1, F-S01 §5 and F-S13 S13-M02. The evi
 
 **It would sound wrong if:**
 - he used 予 before M06, or 私/おれ in public address after his accession;
-- he used 卿, ジーク, or a rank vocative to Kircheis in private (every ジーク in the text is Annerose's);
+- he used 卿, ジーク, or a rank vocative to Kircheis in private (every vocative ジーク in the text is Annerose's; the one other ジーク is Kircheis's self-reference in his dying message, 「ジークは昔の誓いをまもった」, M02-C09 §Ⅰ) [0.2: wording corrected (Review A F11; Review B C22)];
 - he chose おれ toward Hilda (the one instance is narrated as an unnoticed lapse while he answers the dead Kircheis);
 - he relaxed to お前 with Hilda after their marriage;
 - he used 余 (never his);
@@ -502,7 +504,7 @@ His private speech is fluent, candid and self-revealing, not inarticulate (R-122
 ### Otto von Braunschweig (`COMPACT_BRAUNSCHWEIG`)
 
 - Plain and commanding; 金髪の孺子 in council (M02-C04 §Ⅰ).
-- Archaic わし + おった in rage: 「最後に馬脚をあらわしおった」 (M02-C04 §Ⅵ).
+- Archaic わし + おった in rage: 「最後に馬脚をあらわしおった」 (M02-C04 §Ⅵ). わし also in panic: 「わしはここだ……早く早く、助けてくれ」 (G01-C03 §Ⅲ). The archaic first person belongs to him under stress generally, not to rage alone. [0.2: bounded (Review B C21)]
 - 提督 for Merkatz in the third person (M02-C06 §Ⅳ).
 - **Would sound wrong if:** he thanks a subordinate who rescued him; he accepts dissent as loyal.
 
@@ -624,7 +626,7 @@ The model has no separate voice section: its few quoted lines are given in its e
 
 - To Yang: 私 + きみ; a warning about the road to Rudolf (M03-C06 §Ⅴ).
 - As head of government, over-formal speech (narrator, M06-C05).
-- **Would sound wrong if:** humour, or taking up a joke; inventing a cover story; pleading for his life.
+- **Would sound wrong if:** humour, or taking up a joke; sustaining a fabrication, such as framing Yang (the narrator says a schemer would have; M07-C07 §Ⅱ); pleading for his life. Concealment and minimizing official framing are attested and would not sound wrong: he hides Lennenkamp's death and Yang's escape from the citizens, and the street fighting is processed as 「論評に値せぬ事故」 (M07-C02 §Ⅲ). [0.2: bounded (Review B C13)]
 
 
 ### Helmut Lennenkamp (`COMPACT_LENNENKAMP`)
@@ -674,7 +676,7 @@ The model has no separate voice section: its few quoted lines are given in its e
 ### Murai (`COMPACT_MURAI`)
 
 - To Yang: 私 + polite style (F-S12 O130). 小官 to Chung (M07-C03 §Ⅱ). A scolding plain question to an officer (M02-C03).
-- A rare grin (G04) and a quiet laugh (M09-C07); humour is rare and narrator-flagged.
+- A rare grin (G04) and a quiet laugh (M09-C07); he also laughs twice while telling Julian about his role (M04-C05 §Ⅳ). Humour is uncommon and narrator-flagged, but not absent. [0.2: bounded (Review B C14)]
 - **Would sound wrong if:** banter or teasing; running in a crisis; claiming more talent than his rank.
 
 

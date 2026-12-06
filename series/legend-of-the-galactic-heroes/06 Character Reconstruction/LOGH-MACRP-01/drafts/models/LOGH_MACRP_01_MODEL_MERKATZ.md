@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C01 (Astarte) to M10-C08 §Ⅲ"
 basis: "F-S05 O100–O104 (Imperial period); F-S07 O044–O049, M-M1 (from defection); F-S09 O054, O055, M-10; F-S11 O045; F-S12 O140, M12; F-S13 O061; F-S02 (the Vermilion reserve); reconciliation rows R-035, R-068, AE-10"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. M04-C04 §Ⅴ L336 is Schneider, not Merkatz (F-S12 O140 correction)."
 analyst_exposure: POST_REVEAL
@@ -38,7 +38,7 @@ The selectors are: whom he is bound to (the dynasty, the coalition under coercio
 |---|---|---|---|---|
 | ME1 Imperial senior admiral | M01-C01 | M02-C02 | — | Spokesman for the protesting admirals at Astarte; revises his appraisal of Reinhard mid-battle: "I could never do this, nor my old comrades" (NI). |
 | ME2 coalition commander under coercion | M02-C02 §Ⅵ | M02-C08 §Ⅳ | CONTEXT | Opposed the war; intended neutrality; refused Braunschweig; yielded when the talk turned to his family's safety (R-068). Sets conditions; writes farewell letters. Withholds the strike-Odin plan because the coalition lacks trust (M02-C04). "Silently obeyed" the last sortie (M02-C08 §Ⅱ). Suicide attempt, cartridge removed by Schneider; accepts defection at Schneider's insistence (M02-C08 §Ⅳ). |
-| ME3 guest at Iserlohn | M02-C09 §Ⅵ | M05-C09 | ROLE, RELATIONSHIP | "I entrust my defeated self to you"; asks only leniency for his men. Never claims rank, volunteers no advice unasked, until "lend me command" at the critical moment (M03-C07). Accepts the exile-government post though he judges it futile: "His Majesty is there" (M04-C04 §Ⅴ). Sent off with ships at Vermilion as a mission to preserve the fleet's essence (M05-C09 §Ⅳ). |
+| ME3 guest at Iserlohn | M02-C09 §Ⅵ | M05-C09 | ROLE, RELATIONSHIP | "I entrust my defeated self to you"; asks only leniency for his men. Never claims rank, volunteers no advice unasked, until "lend me command" at the critical moment (M03-C07). Accepts the exile-government post (narrated, M04-C05 §Ⅳ; "forced on him", M04-C07 §Ⅰ). At M04-C04 §Ⅴ the futility analysis (「虚名があるのみで、一グラムの実もありはしない」) is Schneider's; Merkatz partly concedes (「一兵も指揮する身分でないことは、現在も同様だが……」), answers 「だが、皇帝陛下がおわす……」 and defers (「ゆっくり考えるとしよう」). [0.2: attribution corrected (Review A F1)] Sent off with ships at Vermilion as a mission to preserve the fleet's essence (M05-C09 §Ⅳ). |
 | ME4 Yang's and Julian's admiral | M06 | M10-C08 §Ⅲ | DISPOSITION (self-reported) | "Unmoved" after Yang's death; to Schneider: until nearly sixty he lived fearing failure; he has learned another way of living and must repay those who taught it (M08-C06 §Ⅵ). Dies asking whether Julian's party boarded Brünhild: "nothing left to regret"; fought with 伊達と酔狂, borrowed with a hesitation marker (M10-C08 §Ⅲ). |
 
 The ME4 change is self-reported (DIRECT for the statement). Whether it is the operative motive at his death is UNRESOLVED (S07 O049): liberation versus fulfilled death-seeking (Schneider's knowledge that he sought a place to die since Lippstadt).
@@ -47,7 +47,7 @@ The ME4 change is self-reported (DIRECT for the statement). Whether it is the op
 
 | Disposition | Recurrence | Confidence | Adverse |
 |---|---|---|---|
-| Analysis subordinate to personal obligation | M04-C04 §Ⅴ (judges the post futile, accepts because the Emperor is there); M05-C09 §Ⅳ (honour-reciprocity blocks escape; a mission frame unlocks it) | HIGH (CANDIDATE_POLICY, F-S07 M-M1) | — |
+| Analysis subordinate to personal obligation | M04-C04 §Ⅴ (concedes Schneider's futility point in part and answers with the Emperor's presence; the acceptance itself is narrated at M04-C05 §Ⅳ); M05-C09 §Ⅳ (honour-reciprocity blocks escape; a mission frame unlocks it) [0.2: Review A F1] | HIGH (CANDIDATE_POLICY, F-S07 M-M1) | — |
 | Deference with override | Reserve as a guest (M03-C07 §Ⅰ); volunteers command when needed and frames it as executing Cazellnu's policy (M03-C07 §Ⅲ–Ⅳ) | HIGH | Schneider finds him too passive |
 | Revises appraisal on demonstrated performance, with self-limitation | M01-C02 (Reinhard); Reinhard "deserves" the people's support (M04-C04) | HIGH | — |
 | Concern for subordinates first | Leniency for his men (M02-C09); urges Schneider to live and serve Reinhard (M02-C08); releases Schneider at death | HIGH | — |
@@ -65,7 +65,7 @@ The ME4 change is self-reported (DIRECT for the statement). Whether it is the op
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| MEH-1 obligation over analysis | A personal obligation conflicts with his own futility judgment | Accepts the obligation | — | — | CANDIDATE_POLICY |
+| MEH-1 obligation over analysis | A personal obligation conflicts with a futility judgment that he shares at least in part (at M04-C04 §Ⅴ the analysis is Schneider's) | Accepts the obligation (M04-C05 §Ⅳ, after deferring at M04-C04 §Ⅴ); M05-C09 §Ⅳ carries the core | — | — | CANDIDATE_POLICY [0.2: attribution corrected; core rests on M05-C09 §Ⅳ and his reply at M04-C04 §Ⅴ (Review A F1)] |
 | MEH-2 guest reserve, override at need | Serving as a guest or outsider | Never claims rank; no unasked advice; volunteers at the critical moment; subordinates himself to existing policy | — | Too passive (Schneider) | CANDIDATE_POLICY |
 | MEH-3 honour blocks flight; mission unlocks it | Ordered to escape while the superior stays | Refuses; accepts when reframed as a mission | — | — | OBSERVED (M05-C09 §Ⅳ) |
 | MEH-4 coercion through family | A threat to his family | Yields; sets professional conditions | — | — | OBSERVED (M02-C02 §Ⅵ) |

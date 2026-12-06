@@ -16,6 +16,8 @@ model_kind: relationship_table
 
 This is a working draft of the run's integrator (protocol Section 9.2). It gathers, dyad by dyad, the directed relationship rows of the 52 draft models in `models/`, so that each direction of a relationship can be read side by side. **It was assembled mechanically** from the models' relationship sections (section 7 of the full models; the relationship sections of the compact models): it adds no claim the models do not make, and each row keeps its model's own evidence pointer. It outranks neither the models, the frozen finding records nor the frozen release (Section 9.3).
 
+**Revision 0.2 (after review).** Regenerated mechanically, with the same generator as draft 0.1, from the 0.2 models. Five rows differ from 0.1 (Yang → Cazellnu; both Reinhard → Hilda rows; Mittermeyer → Reinhard; Oberstein → Reinhard). The tested version is the table at commit `55e3b532`; see `LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`.
+
 **How to read it.** Each block is one dyad. Rows are directed (A → B is how A behaves toward B; ↔ is a mutual pattern; A / B is a comparison the model draws). "Source" names the model the row comes from. Where two models describe the same direction, both rows are kept: agreement between them is not independent corroboration (both derive from the same frozen findings), and a difference between them is a review item.
 
 **Priority dyads.** Dyads are ordered by how many models describe them, so the most cross-referenced relationships come first. The prioritized dyads of the declared scope (Reinhard ↔ Kircheis, Reinhard ↔ Annerose, Reinhard ↔ Hilda, Reinhard ↔ Yang, Yang ↔ Julian, Yang ↔ Frederica, Mittermeyer ↔ Reuenthal, Schönkopf ↔ Karin) are all present; most appear in the first blocks, and Reinhard ↔ Yang, which only two models describe from each side, appears later.
@@ -91,7 +93,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
 | Cazellnu → Yang | Senior friend; pierces his deflection; recruits Julian as Yang's "taster"; joins him at the cost of his post | CZH-4; F-S13 O056 | MODEL_CAZELLNU |
-| Yang → Cazellnu | Counters with shared history ("you saddled me with Julian"); admits he skipped supper too (F-S13 O048); plain style to him in private | — | MODEL_CAZELLNU |
+| Yang → Cazellnu | Counters with shared history ("you saddled me with Julian"); admits he skipped supper too (F-S13 O048); in private he takes a junior's speech toward him (narrator: 後輩としての言葉遣い), です/ます with 先輩, e.g. 「純真な少年をへんに洗脳しないでくださいよ、先輩」 (M03-C03 §Ⅱ). [0.2: corrected; 0.1 said "plain style to him in private", which transposed Cazellnu's own plain register onto Yang (Review B C01)] | M03-C03 §Ⅱ | MODEL_CAZELLNU |
 | Yang → Cazellnu | 先輩 with polite forms; Cazellnu refuses the joke (M03-C03 §Ⅱ); brandy and 3D chess after dinner (REPEATED, F-S09) | — | MODEL_YANG |
 
 ### Evangeline ↔ Mittermeyer
@@ -123,8 +125,8 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
 | Hilda → Reinhard | H1: strategic binding. H2: calibrated counsel and initiative for his life. H3: uncertain about her feelings, 「わからないわ」; respects him; reads his proposal as duty (M09-C02 §Ⅳ; whether that reading is accurate is UNRESOLVED) | HL-1, HL-2 | MODEL_HILDA |
-| Reinhard → Hilda | Hears her, often does not comply, acknowledges her later (R-007). Sarcasm, then apology, without changing course (M07-C06 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model | MODEL_HILDA |
-| Reinhard → Hilda | Hears her and often does not comply on Yang or war (M05-C06 §Ⅴ; M07-C06 §Ⅰ). Praises her on administration (M07-C03 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Apologizes to her (M07-C06 §Ⅰ; M10-C01 §Ⅴ). Does not press her for an answer to his proposal, though as an autocrat he could (M09-C04 §Ⅰ, §Ⅲ). Even late he sees her more as an adviser than as "the one woman" (narrator, M09-C09 §Ⅱ). | — | MODEL_REINHARD |
+| Reinhard → Hilda | Hears her, often does not comply, acknowledges her later (R-007); but her concrete reasons stop his relief of Lennenkamp (M05-C06 §Ⅲ), and with Reuenthal and Mittermeyer she halts his campaign against Iserlohn, the narrator calling the halt temporary (M07-C07 §Ⅳ) [0.2: Review B C03]. Sarcasm, then apology, without changing course (M07-C06 §Ⅰ); at M07-C07 §Ⅳ barbs and a scornful laugh end instead in a concession with weakened tone (Review B C05). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model | MODEL_HILDA |
+| Reinhard → Hilda | Hears her and often does not comply on Yang or war (M05-C06 §Ⅴ; M07-C06 §Ⅰ), but complies in bounded form when her reasons are concrete or joined by others (M05-C06 §Ⅲ, Lennenkamp's relief stopped; M07-C07 §Ⅳ, the Iserlohn campaign halted with Reuenthal and Mittermeyer, the narrator calling the halt temporary) [0.2: Review B C03]. Praises her on administration (M07-C03 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Apologizes to her (M07-C06 §Ⅰ; M10-C01 §Ⅴ). Does not press her for an answer to his proposal, though as an autocrat he could (M09-C04 §Ⅰ, §Ⅲ). Even late he sees her more as an adviser than as "the one woman" (narrator, M09-C09 §Ⅱ). | — | MODEL_REINHARD |
 
 ### Julian ↔ Yang
 
@@ -162,7 +164,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Mittermeyer → Reinhard | Instant uptake of correction; loyalty pledged "whatever the emperor does" | MH-3; M09-C09 §Ⅳ | MODEL_MITTERMEYER |
+| Mittermeyer → Reinhard | Instant uptake of correction; loyalty pledged "whatever the emperor does". Correction and care also run from him to Reinhard: he backs Reuenthal in dissuading the Emperor from leading against Iserlohn, and the narrator says he worries over Reinhard's recurrent fevers (M07-C07 §Ⅳ) [0.2: added (Review B C23)] | MH-3; M09-C09 §Ⅳ; M07-C07 §Ⅳ | MODEL_MITTERMEYER |
 | Reinhard → Mittermeyer | Tolerates his protocol breach (M07-C09); late warmth (R-020) | — | MODEL_MITTERMEYER |
 | Reinhard → Mittermeyer | Rank-mediated until a late personal warmth: hosting the couple (M09-C02 §Ⅰ), teasing him about Reuenthal's love life (M09-C03 §Ⅱ), and the private order not to die, "only you and I are left" (M09-C09 §Ⅳ). | — | MODEL_REINHARD |
 
@@ -178,7 +180,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke | OH-1, OH-3, OH-4 | MODEL_OBERSTEIN |
+| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke. When Reinhard withholds a plan, his represented thought is trust in his lord's competence (M05-C06 §Ⅳ) [0.2: added (Review B, B5)] | OH-1, OH-3, OH-4; M05-C06 §Ⅳ | MODEL_OBERSTEIN |
 | Reinhard → Oberstein | Concedes his logic, resents the speaker; yet obeys a provocation in grief (F-S13 M01) | Reinhard model | MODEL_OBERSTEIN |
 | Reinhard → Oberstein | Concedes his logic and resents the speaker (F-S13 S13-M01). Obeys a provocation in grief (F-S13 O023). | — | MODEL_REINHARD |
 

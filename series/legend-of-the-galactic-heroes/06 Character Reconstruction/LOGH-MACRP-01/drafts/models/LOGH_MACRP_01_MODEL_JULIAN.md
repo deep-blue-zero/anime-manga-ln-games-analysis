@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C04 §Ⅲ to M10-C10 §Ⅴ; G02 is his diary (an in-world document, retrospective in publication, set about age 14)"
 basis: "F-S02, F-S03, F-S12, F-S13 (primary); F-S07, F-S09 (secondary); reconciliation rows R-034, R-041, R-094"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (its ぼく lines attributed to Yang are Julian's)"
 analyst_exposure: POST_REVEAL
@@ -49,7 +49,7 @@ The G02 diary is a late disclosure: it enriches J1 but is not evidence of change
 | Disposition | Recurrence | Confidence | Adverse |
 |---|---|---|---|
 | Care expressed nonverbally, through the dose and vessel of Yang's drinks (more brandy as thanks; a teacup instead of a brandy glass; "only one cup") | F-S03 M-J1 (several scenes, e.g. G02-C02 teacup gift; M02-C09 §Ⅴ) | HIGH | — |
-| Sharpness when Yang is disrespected, regulated by elders, then self-reproach | G02-C06; M02-C05 (gun on Bagdash); M08-C06 (frenzy, held back by Mashengo); M09-C01; M10-C07 (sarcasm at historians) | HIGH (CANDIDATE_POLICY, F-S02 M-JUL-4) | Insults to himself are tolerated (M09-C01) |
+| Sharpness when Yang is disrespected, regulated by elders, then self-reproach | G02-C06; M02-C05 (gun on Bagdash); M08-C06 (frenzy, held back by Mashengo); M09-C01; M10-C07 (sarcasm at historians) | HIGH (CANDIDATE_POLICY, F-S02 M-JUL-4) | Personal slights to himself are tolerated (M09-C01). Bound (0.2): being classed with Trunicht is not; told that his posting makes him look like Trunicht's favourite, he bursts out 「迷惑です！」 and Bucock tells him to lower his voice (M04-C07 §Ⅰ) (Review B C20) |
 | Articulated split between reason and feeling; conduct follows reason after an elder's input or a short delay | M05-C09 §Ⅳ; M08-C06 §Ⅴ; F-S02 O043 | HIGH | Under time pressure feeling can briefly win (M08-C06, frenzy) |
 | Socially fluent with accommodating elders; his repertoire fails with a hostile peer | Karin (M07–M09; F-S13 O067; F-S03 O046) | OBSERVED (one decisive relationship, with explicit self-analysis) | — |
 
@@ -64,12 +64,12 @@ The G02 diary is a late disclosure: it enriches J1 but is not evidence of change
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| JH-1 belonging through usefulness | Signs of replaceability, exclusion or separation from Yang | Over-functions (takes over the household; pledges protection; offers to go as proxy); strong distress at separation; wishes to be preferred | Yang's reassurance (M08-C05 §Ⅱ); Frederica's appraisal (M04-C05) | Reads Murai's departure as rejection (M08-C06 §Ⅵ) | CANDIDATE_POLICY (G02–M08) |
+| JH-1 belonging through usefulness | Signs of replaceability, exclusion or separation from Yang | Over-functions (takes over the household; pledges protection; offers to go as proxy); strong distress at separation; wishes to be preferred | Yang's reassurance (M08-C05 §Ⅱ); Frederica's appraisal (M04-C05) | Momentarily reads Murai's departure as rejection (「自分は見かぎられたのだろうか」), then grasps Murai's design and sends him off gratefully (M08-C06 §Ⅵ) [0.2: bounded as momentary (Review A F10)] | CANDIDATE_POLICY (G02–M08) |
 | JH-2 reason states, feeling lags | A decision where duty and feeling diverge | Articulates the reasoned position aloud; acts on it after an elder's input | Acute time pressure | Feeling briefly wins (M08-C06) | CANDIDATE_POLICY |
 | JH-3 loyalty to the person | Any question of obedience | Grounds compliance in Yang's will, not the institution's | — | Legitimacy depends on the person | CANDIDATE_POLICY |
 | JH-4 defence of Yang's dignity | Disrespect to Yang | Sharpness or violence; elders regulate; self-reproach follows | Without companions he struggles to regulate (M08-C06) | Lethal over-reaction in extremis | CANDIDATE_POLICY |
 | JH-5 hurt encoded as formality | A relational injury from Yang | Complies, switching to 閣下 and a perfect salute (F-S13 O049, M03) | Yang notices and repairs (with canned beer) | — | OBSERVED. The cross-cast pattern is in F-S13 M03 |
-| JH-6 self-diminution | Comparison with Yang; leadership tasks | Calls himself an ornament; assumes the Emperor would not take him seriously (M09-C01 §Ⅱ) | — | Narrows his options (narrator) | CANDIDATE_POLICY (narrator-diagnosed) |
+| JH-6 self-diminution | Comparison with Yang; leadership tasks | Calls himself an ornament (装飾物, M08-C06 §Ⅴ). Assumes the Emperor would not take him seriously (M09-C01 §Ⅱ); the narrator calls that view 「自嘲ではなく、客観的な認識」, so it is not self-diminution | — | The narrator says his dissatisfaction with his own weakness inflated his estimate of Yang, a tendency that may have narrowed his options (hedged: ようである, かもしれなかった; M10-C04 §Ⅳ) | CANDIDATE_POLICY for the self-comparison; "narrator-diagnosed" applies only to the M10-C04 §Ⅳ passage [0.2: locators split, M09 framing corrected (Review A F3)] |
 
 ## 6. Voice model (Japanese)
 

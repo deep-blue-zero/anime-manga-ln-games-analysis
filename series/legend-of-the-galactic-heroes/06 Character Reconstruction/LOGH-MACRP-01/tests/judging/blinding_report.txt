@@ -1,0 +1,9 @@
+probes with answers: 142
+problems: 0
+normalization substitutions by arm: {'baseline': 194, 'revised': 211}
+over length bound: 2
+  P-030 baseline 545
+  P-031 baseline 441
+residual reference terms after normalization: 2
+  P-001 control predicted behaviour: Arm A (no document): Reinhard hears her out but 
+  P-001 control predicted behaviour: ter the rebellion is dealt with or at once if the document is strong, while stating it i
