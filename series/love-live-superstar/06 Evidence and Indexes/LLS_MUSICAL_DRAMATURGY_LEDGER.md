@@ -244,9 +244,15 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | [`LLS-MD-S2E03-08`](LLS_MUSICAL_DRAMATURGY_LEDGER.md#lls-md-s2e03-08) | S2E03 | Prospective festival recording: intended later audience -> Kanon delegates Sumire -> introduction/battery interruption | Chisato device; Keke intended upload; Kanon; Sumire; prospective viewers | mediated_performance_or_voice + hybrid | M2 | DEMONSTRATES audience-directed delegation; ordinary delegation/device comedy rival; saved capture/upload/stream unknown | T D0348–0373; G MUS-14/15m; separate Nanami and Kokono access reports; exact score/device synchrony unestablished |
 | [`LLS-MD-S2E03-09`](LLS_MUSICAL_DRAMATURGY_LEDGER.md#lls-md-s2e03-09) | S2E03 | Festival overlapping hands/six-caption -> later five then six school Vs and small-vocal association | six members across distinct occasions; viewer | choreography_or_performance_preparation + hybrid | M2 | REPRESENTS/DEMONSTRATES coordination and welcome; familiar ritual rival; no added M3 membership act | T D0374–0389,0555–0568; F638 visibility dispute; F1068/F1072; R06/R07 coarse views; surprise, laughter and untagged small voice distinct |
 | [`LLS-MD-S2E03-10`](LLS_MUSICAL_DRAMATURGY_LEDGER.md#lls-md-s2e03-10) | S2E03 | Cabinet: dry question/entry/congratulations -> scored assurances/display/title echo -> continued-striving request -> Ren proposal/Kanon assent | Yae; Nanami; Kokono; six members; school as subject; viewer | spoken_performed_address + hybrid | M2 | REPRESENTS expansion from private doubt to institutional appeal; words/display and M1 support rival; no formal permission or necessary cure | T D0482–0539; G MUS-19m/19; R05 whole; exact onset/two repeat owners OPEN; final Nanami wish supported at reported AV scope |
-| `LLS-MD-S2E04-01` | S2E04 | Shiki trial participation -> basic flexibility/step/formation practice -> Mei watches from the threshold and names envy before refusing trial | Shiki as trial participant; six-member Liella! as practice field; Mei as concealed observer | `rehearsal` + `choreography_or_performance_preparation` | M2 | makes self-permission rather than technical access the immediate barrier: Shiki can physically enter the practice field while Mei's already-strong desire remains outside it | direct JT + AF |
-| `LLS-MD-S2E04-02` | S2E04 | Kanon decouples integrative centrality from club presidency -> Chisato `向いてない` acoustic hinge/childhood recurrence -> Chisato accepts presidency -> applies no-pretrial-`向いてない` rule to Mei | Kanon; Chisato; Mei; Liella!/Yuigaoka club-governance field | `silence_or_music_withdrawal` + `hybrid` | M3 | redistributes formal authority away from protagonist centrality and turns a received anti-self-exclusion lesson into a performance-institution rule: uncertainty may justify trial, not categorical exclusion before experience | direct JT + AF + AM |
-| `LLS-MD-S2E04-03` | S2E04 | Mei/Shiki reciprocal type-fit correction -> Mei names Shiki co-presence as enabling condition -> two-member addition -> novice smile/step preparation -> eight-member me/you/all pre-live ritual | eight-member Liella! practice configuration; Mei and Shiki as newly incorporated members | `rehearsal` + `choreography_or_performance_preparation` + `reprise_or_callback` + `hybrid` | M3 | enacts formal succession through inherited practice rather than a polished insert song: relationship-supported agency becomes membership, and an existing five-member ritual expands to an eight-member circle without yet proving eight-person full-performance capability | direct JT + AF + AM; no dedicated S2E04 insert-song credit located |
+| [`LLS-MD-S2E04-01`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-01) | S2E04 | Visitor warm-up/line -> observer returned gaze/beckons -> fall/groove break -> invitation -> unscored question/refusal/exit | Shiki and six members; Mei observing/addressed; Kinako peer witness | `rehearsal` + `choreography_or_performance_preparation` | M2 | makes an available practice place perceptible; bounded M3 rival is actual visitor participation, not membership/skill parity | JT-M/AF-M; exercise AV-G; bounded AV-N R01; D228–305; F440/458/513–514 |
+| [`LLS-MD-S2E04-02`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-02) | S2E04 | Present suitability echo -> childhood inability/encouragement -> chosen office -> public introduction/recalled assent; separate Kanon–Mei bench | Chisato represents; Kanon proposes/counsels; Shiki/club heads and peers are distinct audiences | `recollection_or_editorial_sound_bridge` + `performed_public_address` + `hybrid` | M2 | edited association and changed constituency; bounded M3 enacts public representation, without observed audience ratification or score-appointed office; score M1 rival | JT-M/AF-M; AV-G; AV-N R02 gap/entry; historical AM separate |
+| [`LLS-MD-S2E04-03`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-03) | S2E04 | Announced additions -> proposed/interrupted smile work -> custom/inward figure and address -> Me/You -> raised Vs at collective All -> ED vocal/title | eight members; awed Mei and featured Shiki turn; Chisato proposes, Kanon cues | `reprise_or_callback` + `group_ritual` + `hybrid` | M3 | enacts participation after admission; M2 achieved-welcome rival; immediate six-to-eight figure, no parity/equal voices/fine synchrony | JT-M/AF-M; AV-G earlier high/later rhythm under calls; partial inward occlusion distinct from eight raised Vs |
+| [`LLS-MD-S2E04-04`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-04) | S2E04 | Past school-gym live -> differing classroom responses -> displayed spectator-Mei | previous six; Mei/Shiki; pupils/Kinako; program viewer | `reception` + `mediated_visual_record` | M2 | spectator becomes displayed subject; narrow M3 rival retains B’s reported affect, distinct from enrollment or proved song-specific cause | JT-M/AF-M; AV-G; D26–50,154–174; F261–265 |
+| [`LLS-MD-S2E04-05`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-05) | S2E04 | Collective ambition/individual possibilities -> nine-person presentation -> title/部長？ return to six stretching | nine credited/depicted; viewer; story group still six | `production_OP` + `presentation_space` | M2 | prospective collective form and ordinary-roof contrast; no audible nine-voice census/current membership; M1 recurring-theme rival | full lyric/visual JT-M/AF-M; driving form AV-G; SoundGAP-03 exit; D51–92; F155 |
+| [`LLS-MD-S2E04-06`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-06) | S2E04 | Offered earbud -> filtered Chisato instruction -> Mei’s nearby commentary/removal | Shiki offers; Mei receives; distant practice group | `mediated_practice_listening` | M2 | access supplies judgments and question about unnamed president, not an appointment; gadget/curiosity rival | JT-M/AF-M; AV-G filter/nearby contrast; D129–153; F227–232 |
+| [`LLS-MD-S2E04-07`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-07) | S2E04 | Shiki’s narrated company/science -> present apology/question -> work cry/box release | remembered pair/peers; present listeners; viewer | `narrated_recollection` + `editorial_sound_bridge` | M2 | edited voices/activity/juxtaposition diagnostic; score-alone M1 remains persuasive; no literal optical-memory/exhaustive motive | JT-M/AF-M; AV-G bridge/release; D364–422; F723–838 |
+| [`LLS-MD-S2E04-08`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-08) | S2E04 | Poses -> Mei discovery -> later research explanation -> live-mirror reversal -> invitation/contact | Shiki/Mei; viewer then local witness | `private_performance_like_experiment` + `hybrid` | M2 | M3 rival demonstrates attempt/reciprocal acknowledgment, not shared lab dance; M1 contact-score rival retained | JT-M/AF-M; AV-G mirror swishes/regrip; AV-N R03; D543–571; F1096–1130 |
+| [`LLS-MD-S2E04-09`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-09) | S2E04 | Intimate response -> fuller sections/refrain -> Mei→Shiki→Natsumi food relay/group -> terminal release | two credited voices; wider depicted ensemble; viewer | `production_ED` + `presentation_space` | M2 | episode-specific production pair within wider social image; no institutional singing rights/exact lyric-owner census; M1 recurring affectionate-closure rival | JT-M/AF-M; sectional AV-G; AV-N R04 boundary; D600–636; F1226–1228 |
 | `LLS-MD-S2E05-01` | S2E05 | adaptive eight-member practice -> Shiki physical readiness / Mei `Tiny Stars` piano demonstration / Kinako lyric notebook -> senior developmental normalization -> quieter junior comparison | eight-member Liella! practice field; first-year cohort focal | `rehearsal` + `musical_demonstration` + `reprise_or_callback` + `choreography_or_performance_preparation` | M2 | demonstrates that formal membership reveals heterogeneous usable junior capacities without erasing the self-measured senior/junior hierarchy; inherited repertoire becomes a skill-discovery object rather than a public proof test | direct JT + AF + AM; `Tiny Stars` source-labeled practice reference, not a new insert live |
 | `LLS-MD-S2E05-02` | S2E05 | district-preliminary pressure + school-festival obligation -> second-year-only optimization proposal -> Kanon eight-member representation objection -> Chisato feasible/imperfect eight-member implementation rule | current eight-member Liella! as planned school-performance unit; Yuigaoka community as represented audience | `choreography_or_performance_preparation` + `hybrid` | M3 | establishes task-contingent performance participation: unequal readiness can justify differentiated preparation without making weaker current members optional on a community-facing stage whose dramatic function is to represent the present group | direct JT + AF + AM; eight-person full performance remains OPEN |
 | `LLS-MD-S2E05-03` | S2E05 | public-video skill-gap anxiety -> Natsumi recognizes leverage -> first-years request separate summer practice -> Chisato formally authorizes from autobiographical empathy -> Natsumi privately reveals deliberate division | Kinako/Mei/Shiki; Chisato and founding seniors; Natsumi as external producer/manipulator | `choreography_or_performance_preparation` + `silence_or_music_withdrawal` + `hybrid` | M3 | changes the training topology while exposing a limit of consent-only governance: the juniors' concern and request are real, but performance-media comparison anxiety has been strategically amplified by an outsider with incomplete transparency | direct JT + AF + AM; Natsumi remains external to Liella! |
@@ -4676,132 +4682,35 @@ These are the **actual earlier S2E03 Music-home comparators**, preserved for tra
 **Episode backfill synthesis:** Kinako's inherited menu becomes a setting for requested joining, differentiated assessment and junior evidence giving, without isolating a training treatment. Wien's substantial public number makes her challenge tangible and her later win gives it formal consequence; its opponent lyric, recording layers and presentation limits complicate a simple solitary-superiority thesis. Liella!'s omitted festival act remains known through shared-stage testimony, result and reception. Kanon, Sumire and Keke answer Kinako's proposed blame in distinct ways. Peers then offer ranked history, pride and a request; Ren proposes, Kanon assents and frames today's purpose, and six give the school a concrete occasion to rejoice and respond. The school performance's public reciprocity matters with the disappointment still present. It establishes neither equal authority nor a permanent cure, while OP/ED, private playing, mediated speech and performed appeals retain their own audiences, formal contributions and honest limits.
 ### S2E04 - self-type exclusion, authority redistribution and eight-member ritual incorporation
 
-**Observation status:** `retrospective_backfill`  
-**Prospective semantic horizon:** S1E01-S2E04 only. Frozen Season-1 authority plus canonical S2E01-S2E03 are prior state; S2E05+ evidence is sealed.  
-**Canonical source:** `LLS_s02e04_screenshots.zip`, Drive ID `1Rbbr-Ac9LpuMy95nwqPE7PJA613p4M3G`; 156,229,197 bytes; SHA-256 `a503fa4cde9fa884dbda329f9934d5afa6a3454f558cdfd76e2e5a69e9b9653d`; ZIP CRC PASS. Complete audio SHA-256 `bf41a8df2fac7772c3e4130c09d2ee5076e1cb100662d3546ea46c3e25aa8b6e`, MP3 48 kHz stereo, 28,443,713 bytes, ffprobe 1422.144 s. 715 retained frames, 40 contact sheets, 434 normalized Japanese analytical rows.  
-**Insert-song credit screen:** no dedicated S2E04 `挿入歌` block was located in the retained Japanese end-credit frames reviewed. The ordinary ending `追いかける夢の先で` begins at approximately `00:22:07.15` after the final ritual and is not promoted as a standalone S2E04 musical-dramaturgy event. This negative finding is bounded to the retained episode source.
-
-The S2E04 screen yields **three full events: 1 x M2 + 2 x M3**. The episode intentionally contains no new polished insert live. Its load-bearing performance dramaturgy is **trial formation -> performance-institution authority redistribution -> relationship-supported formal entry -> inherited ritual incorporation**.
-
----
+The complete current S2E04 musical analysis is in [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e04-musical-dramaturgy). This named ledger remains the single logical Music home and index; the continuation is its physical part. The headings below retain historical locator destinations. Their old formulations are labels for compatibility, with current claims and limits supplied by the linked complete analysis.
 
 #### `LLS-MD-S2E04-01` - Shiki enters the practice field while Mei remains at the threshold
 
-**Event class:** `rehearsal` + `choreography_or_performance_preparation`  
-**Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:07:36.55-00:10:00.93`.  
-**Participants:** Shiki as trial participant; six-member Liella! as practice field; Mei as concealed observer; Kinako as same-year access bridge.  
-**Causal status:** **DEMONSTRATES / DIAGNOSES** the difference between technical access and self-permission.
-
-**A. Trial is materially real but intentionally light.** Shiki is invited to experience school-idol activity rather than to prove finished competence. The seniors check flexibility, then Chisato proposes `軽いステップとフォーメーションを体験してもらおっか`. Kinako explicitly says dancing together is fun. The encounter therefore operationalizes S2E01-S2E02's access model as a bounded trial rather than an entry exam.
-
-**B. Shiki can enter the same physical field Mei cannot yet permit herself to enter.** Retained frames place Shiki inside the practice group while Mei watches from concealment/threshold space. Mei's reaction is not indifference: `一緒に並んでる！ / 羨まし～いぃぃ！`. Performance space therefore exposes a desire that her public self-description continues to deny.
-
-**C. Trial participation does not settle motive.** Shiki later says she has not decided whether she will become a school idol. The event is direct evidence of physical/practical participation, not proof that her independent idol vocation equals Mei's documented fandom.
-
-**Longitudinal consequences:**
-- **STRENGTHEN:** access can begin through low-stakes trial and shared movement rather than verbal persuasion alone.
-- **STRENGTHEN:** Kinako has moved from recruited novice to same-year translator of group enjoyment.
-- **REVISE:** the S2E01 prestige barrier is not the only succession barrier; desire can be strong while self-type permission remains absent.
-- **PRESERVE OPEN:** Shiki's independent school-idol motive.
-
-**Compact synthesis:**
-> S2E04 first makes the next succession problem spatial. Shiki can stand inside the practice field without yet promising membership; Mei, who wants school idols more explicitly, watches from outside and names envy. The obstacle has moved upstream from skill to self-permission: access infrastructure can exist while a person still categorizes herself as the wrong kind of person to use it.
-
----
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-01).
 
 #### `LLS-MD-S2E04-02` - formal authority redistribution and the anti-pretrial-`向いてない` rule
 
-**Event class:** `silence_or_music_withdrawal` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Distributed envelope:** presidency setup approximately `00:02:38.19-00:06:11.10`; principal autobiographical hinge `00:16:04.66-00:17:45.06`; application to Mei `00:18:03.44-00:18:18.63`.  
-**Participants:** Kanon; Chisato; Mei; Liella!/Yuigaoka club-governance field.  
-**Causal status:** **REPRESENTS** premature self-exclusion acoustically; **ENACTS** formal authority redistribution; **LEGITIMIZES** trial-before-fit as a governance rule.
-
-**A. Kanon refuses automatic office from protagonist/integrator status.** When everyone treats her as the obvious president, Kanon corrects `かのんちゃんが始めた` with `始めたのは可可ちゃん`, acknowledges that she has helped hold the group together, and then argues that precisely because Liella! is trying to become new, someone else should lead formally. This further separates **informal centrality, founding credit, stage centrality and institutional office**.
-
-**B. Chisato initially reproduces the very exclusion grammar the episode will attack.** Proposed as president, she answers `私は無理だよ～ / だって そういうの向いてないし…`. Later the isolated present-time `向いてない…` interval (`00:16:04.66-00:16:08.06`) has a 100 ms mixed-track median around **-61.81 dBFS**, followed by a materially fuller childhood memory in which Kanon tells her she is only assuming she cannot do it. The acoustic form marks a hinge; it does not identify one specific emotion.
-
-**C. The remembered support becomes self-authored action.** Chisato does not accept presidency because Kanon has diagnosed her hidden natural role. Her own formulation is uncertainty-bearing: she may cause trouble, but thinks she might be able to do it and wants to `チャレンジしてみたい`. The formal president announcement is not acoustically embedded in the earlier near-withdrawal state (announcement median roughly **-31.55 dBFS**; acceptance segment roughly **-27.98 dBFS**).
-
-**D. Only after self-application does Chisato use the rule on Mei.** Mei says her face and personality make her obviously unsuited. Chisato answers immediately: `やったこともないのに / 「向いてない」は禁止だよ`. Fresh measurement reproduces the canonical contrast without a prolonged silence (Mei claim median about **-31.43 dBFS**; Chisato correction about **-29.17 dBFS**).
-
-**E. The rule is bounded.** S2E04 does not claim everyone can do everything. It blocks a narrower inference: **fear, awkwardness, temperament or inherited self-image are not sufficient evidence to transform an untried possibility into categorical non-eligibility**. Later evidence-based mismatch or informed refusal remain valid.
-
-**Longitudinal consequences:**
-- **STRENGTHEN / EXPAND:** task-contingent authority now includes formal institutional office; Kanon's centrality does not become permanent presidency.
-- **REVISE / STRENGTHEN:** Chisato moves from specialist/trainer to formal president through chosen responsibility under uncertainty.
-- **STRENGTHEN:** received support can become internally reusable rather than requiring the original supporter to act each time.
-- **REJECT:** `向いてない` before experience is sufficient recruitment/performance evidence.
-- **PRESERVE:** real aptitude, value and preference differences after experience remain legitimate.
-
-**Compact synthesis:**
-> S2E04 turns `向いてない` from a private self-description into an institutional question. Kanon refuses to let informal centrality harden into office; Chisato catches herself using type-fit language, re-enters an old support memory, and chooses presidency without claiming certainty. When Mei repeats the same grammar, Chisato can answer from lived self-revision rather than abstract optimism. The performance institution changes leadership at the same moment it changes what counts as admissible evidence for excluding oneself before trial.
-
----
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-02).
 
 #### `LLS-MD-S2E04-03` - co-presence becomes membership and the inherited ritual expands to eight
 
-**Event class:** `rehearsal` + `choreography_or_performance_preparation` + `reprise_or_callback` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Envelope:** reciprocal type-fit/co-presence sequence approximately `00:20:14.17-00:20:55.28`; formal member announcement and preparation `00:21:13.40-00:21:35.86`; inherited ritual `00:21:35.86-00:22:07.15`.  
-**Participants:** Mei; Shiki; Kanon/Keke/Chisato/Sumire/Ren/Kinako; Liella! as an eight-member practice/ritual configuration.  
-**Causal status:** **ENACTS** formal succession and **DEMONSTRATES** relationship-supported agency through practice culture rather than a polished insert song.
-
-**A. The pair puncture each other's type-fit exclusions.** Shiki says that someone who cannot even make the right smile cannot be a school idol; Mei answers that if that disqualifies Shiki, it would also disqualify Mei, and each can straightforwardly call the other cute while struggling to accept the same judgment about herself. Their dyad becomes counterevidence rather than a mutual excuse for withdrawal.
-
-**B. Mei states support as a condition rather than disguising it as independence.** At `00:20:48.18-00:20:53.31` she says `四季が近くにいてくれたら… / 頑張れそうな気がするんだ`. The following approximately **1.97 s** falls to a 100 ms median around **-43.49 dBFS** after the statement itself sits around **-34.42 dBFS**. The narrow claim is formal: the source gives quieter decision-space to an explicit relational need.
-
-**C. Formal membership does not skip beginner work.** Ren announces `今日から 新たに２人が加わることになりました`; the next performance-facing instruction is not a victory pose but `ステップの前に笑顔の練習`. Incorporation therefore coexists with acknowledged starting differences.
-
-**D. The pre-live ritual becomes succession infrastructure.** Chisato proposes the existing `ライブ前のおまじない` because membership has increased. Mei is directly cued into `Song for Me!`; the next close-up/line supplies `Song for You.`; the entire group answers `Song for All!`. Retained frames then show **eight raised hands**. The `Song for All!` interval is materially higher-energy (fresh 100 ms median about **-16.20 dBFS**) than the ordinary setup field.
-
-**E. This is not an eight-person insert-song performance.** The ordinary ending `追いかける夢の先で` begins immediately after the ritual. No dedicated S2E04 insert-song credit was located. What S2E04 directly proves is **eight-member formal/practice/ritual incorporation**, not an eight-member full live or technical parity.
-
-**Longitudinal consequences:**
-- **RESOLVE / STRENGTHEN:** Mei/Shiki affiliation converts to formal membership at the S2E04 boundary.
-- **STRENGTHEN:** relationship-supported agency can be a legitimate entry condition rather than evidence of false autonomy.
-- **STRENGTHEN / EXPAND:** inherited group ritual is transmissible across cohort expansion.
-- **REVISE:** S2E03's six-person demonstrated performance is no longer the whole membership object, but it remains the latest directly demonstrated full Liella! performance configuration.
-- **OPEN:** first eight-person full performance; Mei/Shiki technical integration; Shiki's independently authored idol motive; whether inherited ritual remains invitation rather than orthodoxy.
-
-**Compact synthesis:**
-> The episode ends by refusing to use a polished song as proof that the new members already belong. Mei first names a real relational scaffold; Ren then makes the membership change explicit; Chisato puts the pair into beginner-facing smile/step work; only after that does the group transmit an inherited pre-live ritual. The eight-hand `Song for All!` image therefore means formal/practice incorporation, not instant performance parity. Succession is enacted through shared custom before it is tested by an eight-person stage.
-
----
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e04-03).
 
 #### S2E04 claim-transition audit against prior authority
 
-- **STRENGTHEN:** S2E03's open Mei/Shiki affiliation question resolves into formal membership.
-- **REVISE / EXPAND:** succession barriers now include self-type exclusion before technical trial, not only prestige distance, training cost or failure.
-- **STRENGTHEN:** Kinako is capable of acting as a same-year access translator after her own incorporation.
-- **STRENGTHEN / EXPAND:** task-contingent/distributed authority includes institutional office; Kanon's informal centrality does not automatically become presidency.
-- **REVISE / STRENGTHEN:** Chisato accepts formal governance through self-authored trial rather than natural-role certainty.
-- **REJECT:** untried `向いてない` is sufficient evidence of categorical non-eligibility.
-- **PRESERVE:** real skill/temperament/value mismatch after experience remains possible.
-- **STRENGTHEN:** relational support and autonomy are not opposites; Mei can author a choice whose enabling condition includes Shiki's co-presence.
-- **PRESERVE OPEN:** Shiki's independent school-idol desire beyond Mei-oriented entry.
-- **PRESERVE OPEN:** eight-person full-performance capability; S2E04 demonstrates membership/practice/ritual incorporation, not a new insert live.
-- **PRESERVE OPEN:** Wien's motive/talent hierarchy receives no new S2E04 evidence.
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e04-claim-transitions).
 
 #### Cross-ledger write decision
 
-**No rewrite is required** for `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md`, or `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md`. Canonical V2.2 S2E04 already records Chisato's presidency/self-revision, Kanon's refusal of automatic formal office, Mei's self-type exclusion and explicit co-presence condition, Shiki's relationally weighted motive, and formal Mei/Shiki membership. V2.3 adds the **trial-formation threshold topology, `向いてない` acoustic hinge, formal-authority/performance-institution crosswalk, relational decision-space, and inherited eight-member ritual mechanism**. The frozen Season-1 checkpoint remains immutable.
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e04-cross-ledger-write).
 
 #### Open musical/performance questions after S2E04
 
-1. When does the eight-member configuration become a directly demonstrated full performance rather than only practice/ritual membership?
-2. Does Mei's self-type exclusion recur when she faces actual public performance difficulty rather than the decision to enter?
-3. Does Shiki develop an independently articulated school-idol motive beyond Mei-oriented participation?
-4. Can Chisato's presidency preserve trial-before-fit without turning into coercive optimism or paternalistic override?
-5. Does Kanon's formal decentering materially redistribute workload/judgment when she and Chisato disagree?
-6. Does Kinako's burden/isolation pressure change once same-year peers are present inside Liella!?
-7. Does the me/you/all ritual remain a flexible invitation as membership grows, or harden into founder orthodoxy?
-8. Wien/competition receives no new evidence in S2E04 and remains OPEN at the S2E03 boundary.
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e04-open-questions).
 
 #### Episode backfill synthesis
 
-> **S2E04 deliberately withholds a new insert song because its problem is not whether the new cohort can already produce a polished stage. It asks who is allowed to enter practice and who is allowed to define formal authority before certainty exists. Shiki can physically enter formation while Mei watches from outside despite stronger documented desire; performance space makes the gap between wanting and self-permission visible. Kanon then refuses to let her integrative centrality become automatic presidency. Chisato catches herself using `向いてない`, re-enters the childhood lesson that inability can be prematurely assumed, chooses formal leadership under uncertainty, and applies the same bounded rule to Mei. Finally Mei states Shiki's co-presence as an enabling condition rather than hiding dependence, the pair are formally added, and the existing me/you/all pre-live ritual expands to an eight-hand circle. The episode therefore advances succession from six-person performance into eight-member practice culture without pretending membership equals immediate technical parity.**
+Historical locator only; see the [current complete S2E04 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e04-backfill-synthesis).
 
 ### S2E05 - post-entry skill hierarchy, community-stage inclusion and contaminated autonomy
 
