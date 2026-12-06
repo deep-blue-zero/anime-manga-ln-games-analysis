@@ -56,6 +56,7 @@ corroboration (record §2.3).
   - `amended`: amended in the Phase IV freeze review;
   - `consolidated`: consolidated after the freeze-table defect described in record §7.4.
   It also lists any `field_edits` and `post_freeze_correction` applied.
+- **Crosswalk column order.** `characters` is the last column of the crosswalk table, after `adjudicated_in` and `notes`. It is never empty (`[]` when no character is named), so no row ends in a trailing tab. Read the tables by column name.
 - **Amendments.** Phase IV reviewer amendments may be cited in any of three forms, all equivalent (decision D-06):
   "RC-ADJ-Bxx-yy (as amended by REV-n)", "RC-ADJ-Bxx-yy (amended)" or `RC-REV-Bxx-yy`.
 - **Post-freeze corrections (`PFC-nn`).** These are source-verified corrections made after the freeze, each confirmed at
@@ -103,3 +104,4 @@ few third-party strings in the tables are replaced by `[wording withheld under D
 
 - **2026-12-06 — Phase VI re-audit corrections (VI-R7; coordinator rulings on the FX-A9 log) applied 2026-12-06: 1 applied, 1 adapted, 0 dissents.** The Locators bullet names four exceptions: the qualification table's columns published as recorded (VI-R7 N-1, adapted to the form those columns actually hold) and Crew B's own locators labelled `[Crew B form]`.
 - **2026-12-06 — FX-R8 check of contextual locator conversions applied 2026-12-06: 78 locator-presentation rows added, no publisher change.** The Locators bullet no longer excepts the qualification table's `transition_*` columns, whose six locators are now published in repository form. It names locators labelled as Crew A's as an exception instead.
+- **2026-12-06 — Integration audit follow-up.** Crosswalk column order note added: `characters` is published last so that no row ends in a trailing tab. No value changed.
