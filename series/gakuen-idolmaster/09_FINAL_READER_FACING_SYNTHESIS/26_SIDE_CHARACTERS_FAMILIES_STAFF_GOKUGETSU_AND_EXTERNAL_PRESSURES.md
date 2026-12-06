@@ -6,9 +6,9 @@ artifact_type: specialist_synthesis
 analytical_role: reader_facing_side_character_synthesis
 scope: "Comparative side-character synthesis at Source Lock 1.2"
 generation: V2
-version: "1.1"
+version: "1.2"
 created: "2026-12-03"
-last_updated: "2026-12-06 — bounded later-written-evidence routing; original chapter/inspection acceptance unchanged"
+last_updated: "2026-12-06 — Event031 deputy written portrait route; original chapter/inspection acceptance unchanged"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -165,4 +165,4 @@ The [sources and scope](26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md) identify the Jap
 
 ### Later written evidence — Source Lock 1.3
 
-The chapter above remains the reviewed Source Lock1.2 comparison. The later [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) adds an explicitly two-years-earlier rehearsal-room dispute and distinct unnamed industry witnesses. The [Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) adds the Amaya family's overlapping household and teaching roles, distinguishing direct exchanges from Tsubame's reports. Their material side-character consequences are integrated in the dated sections of the [living Phase6 analysis](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md#210a-the-amaya-family-school--source-lock-13-addition-2026-12-06). These are separately bounded extensions, with source and attribution limits in [the companion](26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md#source-lock-13--later-written-extension-and-qualification-limits). They neither alter the earlier chapter's inspection accounting nor enlarge an accepted portrait or recorded comparison by implication.
+The chapter above remains the reviewed Source Lock1.2 comparison. The later [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) adds an explicitly two-years-earlier rehearsal-room dispute and distinct unnamed industry witnesses. The [Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) adds the Amaya family's overlapping household and teaching roles, distinguishing direct exchanges from Tsubame's reports. Their material side-character consequences are integrated in the dated sections of the [living Phase6 analysis](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md#210a-the-amaya-family-school--source-lock-13-addition-2026-12-06). These are separately bounded extensions, with source and attribution limits in [the companion](26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md#source-lock-13--later-written-extension-and-qualification-limits). They neither alter the earlier chapter's inspection accounting nor enlarge an accepted portrait or recorded comparison by implication. The separately accepted [Event031 deputy/uncle portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_KENDO_DEPUTY_INSTRUCTOR.md) now gives the differentiated written account of that instructor. Its [individual acceptance and AV limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_KENDO_DEPUTY_INSTRUCTOR_SOURCE_AND_SCOPE.md#acceptance-at-this-boundary) keep the overlapping performed request open; this later supplementary completion is not expanded audiovisual acceptance of the chapter above.

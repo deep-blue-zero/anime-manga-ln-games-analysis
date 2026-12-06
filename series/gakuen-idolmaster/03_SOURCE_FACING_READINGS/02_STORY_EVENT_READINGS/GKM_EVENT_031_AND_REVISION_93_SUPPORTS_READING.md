@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-version: "1.1"
+version: "1.2"
 source_boundary: GAKUMAS V2 Source Lock 1.3, revision 93, twelve added A1 objects
 source_commit: 38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md, v2.3
@@ -13,7 +13,8 @@ governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_
 created: 2026-12-05
 author: /root/source13_event031_support_author
 publication_state: "Reviewed continuing-branch projection; main authority effective only after merge"
-projection_scope: "Metadata, public navigation and receipt apparatus only; accepted substantive analysis retained"
+projection_scope: "Earlier v1.1 metadata/public-navigation projection retained; v1.2 adds the visible L422 recipient-certainty qualification below, without changing the admitted source boundary"
+revision_note: "2026-12-06 — REVISE the former definite Producer-posture attribution and its dependent effortless-mastery inference. L422 names no recipient; Producer remains a contextual possibility. The technical correction, requested practice and broader craft/research findings are preserved. Earlier private candidates, review receipts and public Git history remain historical, not rewritten."
 ---
 
 # Event 031 and revision-93 supports: collaboration without interchangeability
@@ -50,7 +51,7 @@ The proposed work is an MV-like short act that moves seamlessly into a song. Mao
 
 Mao's instruction to Tsubame is particularly discriminating. She recognizes the usefulness of Tsubame's kendo experience but suggests more `外連味` in the staged sword action. Tsubame proposes studying action films, and Mao turns that into a shared research evening (E31.03 L36–80). Practical fighting knowledge and theatrical fighting are related without being identical. The advice does not ask Tsubame to become less capable; it asks her to shape skill for spectators.
 
-The family version reverses who enters whose technical environment. Mao has learned stage sword work and accepts an invitation to train at the Amaya school. The Producer has already joined the kendo practice and claims that experience itself is useful. Tsubame questions why he, rather than Mao, is learning the sword; when the two actually practice, the deputy instructor criticizes the Producer's posture (E31.05 L279–432). The exchange limits any heroic account of the Producer as effortlessly mastering every relevant discipline. It also shows Mao entering unfamiliar instruction without pretending that prior stage experience settles every difference.
+The family version reverses who enters whose technical environment. Mao has learned stage sword work and accepts an invitation to train at the Amaya school. The Producer has already joined the kendo practice and claims that experience itself is useful. Tsubame questions why he, rather than Mao, is learning the sword; when they practice, the deputy instructor criticizes an awkward stance (E31.05 L279–432). The Producer’s preceding reaction makes him a plausible addressee, but L422 does not name its recipient. His voluntary training is directly established; the rebuke is not conclusive proof that he, or Mao, failed at the technique. This sequence supplies no demonstration of the Producer effortlessly mastering every relevant discipline. It also shows Mao entering instruction without claiming that prior stage experience settles every difference.
 
 The new evidence therefore strengthens the inherited distinction between craft and compulsory identity. Mao can use a princely or action-oriented role professionally without the story declaring that role a false self. Tsubame's martial background can become performance material without making a staged fight equivalent to combat. Any later AV claim about coordination, action legibility, gesture, vocal chemistry or a seamless rendered transition needs actual perception of the relevant recording.
 
