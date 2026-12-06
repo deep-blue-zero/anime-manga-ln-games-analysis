@@ -1241,18 +1241,39 @@ Analyze `LLS_S2E02_DEEP_READING_V2.md` under the **S1E01-S2E02 only** seal. Pres
 
 ---
 
-## S2E04 boundary - leadership transfer, type-fit exclusion, and two new members
+## S2E04 boundary - filling an office, type-fit judgments, and two new members
 
+Current provenance: [S2E04 accepted reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E04_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e04-accepted-reconciliation) and [accepted source-specific records](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s2e04-accepted-source-specific-records).
+
+
+
+---
+
+##### 5. Arashi Chisato — choosing an unfamiliar office while retaining practical agency
+
+#### 5.1 Her first refusal and later choice are both consequential
+
+Kanon proposes Chisato after distinguishing Keke's initiative, her own coordinating history and the unfilled presidency. Chisato first answers `私は無理だよ～` and `そういうの向いてないし…`. This is a judgment about this job, not evidence of laziness or a settled incapacity to lead. Her later wish, `チャレンジしてみたいんだ`, is a positive counterexample to a fixed identity as dance specialist. [D188–200,493–495.]
+
+#### 5.2 Received encouragement becomes usable in her own decision
+
+Mei's `向いてない` is followed by Chisato's echo, a childhood recollection of Kanon's encouragement, and Chisato's comment to Kanon that Mei might be able to act. Chisato then volunteers while acknowledging that she might inconvenience others. The sequence supports an interpretation of encouragement reused in a new setting; it does not establish a universal cognitive rule or a musical cure. [D448–465,473–495.]
+
+R02's separately frozen report describes the late childhood image dissolving to the present, Keke's brisk advocacy and Sumire's check, Kanon's complaint and Chisato's quieter echo. Its988–1012s bounds begin and end in ongoing material. It cannot certify a later office-decision endpoint or an uninterrupted56.7-second structure. This is attributed coarse AV evidence, not the compiler's hearing. [D463–480 scene context;R02,1fps/~±1s.]
+
+Chisato introduces herself publicly as `スクールアイドル部 部長 嵐 千砂都です！`. The office is now occupied. This does not certify future administrative aptitude, create a probationary tenure, or make her the source of every decision. [D485–488.]
+
+#### 5.3 Her contributions extend beyond the presidency analogy
+
+She cooks at the takoyaki stall and wants Kanon to notice a pleasing round result. She asks Shiki whether the trial was only for Mei, offers a qualified reading of Mei's concern, and later proposes smile practice for both newcomers. She also proposes the pre-live charm. These are distinct acts of work, inquiry, interpretation and practical direction. The bench prohibition belongs to Kanon; Chisato's office does not confer a new entitlement to make Mei try. [D178–187,409–417,574–575,585–588; C A1/O034–039.]
 
 ---
 
 ##### 6. Shibuya Kanon — decentering formal office without withdrawing responsibility
 
-#### 6.1 The group already perceives her as leader
+#### 6.1 Members favor her, while Kinako reports an earlier assumption
 
-Kinako's `かのん先輩が部長だと思ってたっす` is revealing because it comes from a newcomer. Kanon's de facto group position is legible from outside.
-
-The founding members likewise converge on her quickly.
+Kinako's `かのん先輩が部長だと思ってたっす` reports what she had assumed as a new member. Other members quickly favor Kanon for the role. These are related observations, not proof that every member had believed an incumbent office already existed. Informal coordinating work and the unfilled office remain distinct. [D98–128.]
 
 #### 6.2 Kanon corrects the myth of singular origin
 
@@ -1262,7 +1283,7 @@ When Chisato says Kanon started school idols at Yuigaoka, Kanon answers:
 
 This preserves Keke's initiating agency. It is also consistent with the frozen Season-1 model in which Kanon is integrative but not the sole source of Liella!.
 
-#### 6.3 “Because I gathered everyone” becomes a reason to move office elsewhere
+#### 6.3 “Because I gathered everyone” becomes a reason to prefer another candidate
 
 Chisato counters that Kanon is the one who brought everyone together. Kanon does not deny that entirely. Instead:
 
@@ -1276,19 +1297,17 @@ The logic is generative rather than self-denigrating. There is no `足手まと�
 
 This matters because “Kanon refuses leadership” would be too broad. S1E10-S1E11 already showed that she can accept visible responsibility when the task fits. Here the task is **institutional office in a group entering a new cohort phase**. Kanon thinks another person should carry it.
 
-#### 6.4 S2E03 result-discounting does not recur under this episode's conditions
+#### 6.4 S2E03's favorite-warrant dispute is not retested here
 
-S2E04 contains no new competitive failure or talent-comparison event. Kanon does not continue the S2E03 `たまたま` / `何も結果は残してない` line of thought in current story time. She participates normally in group governance and recruitment.
+In the accepted E3 account, Kanon disputes whether the champions' attention and praise warrant calling Liella! favorites while defending the competition. Generalized private self-devaluation is a weaker interpretation. That exchange, the school thank-you live and Wien's later qualified appraisal retain their separate occasions.
 
-The correct transition is therefore not “resolved.” It is:
-
-> **S2E03 result-discounting is not current foreground state in S2E04; recurrence under an equivalent trigger remains OPEN.**
-
-This preserves trigger specificity.
+S2E04 supplies no comparable current competition or favorite-standing test. Kanon participates in governance and recruitment. This neither repeats the earlier dispute nor proves it cured; recurrence under relevant conditions remains OPEN. [D13–24 are recap; D188–197 concern current office; C O031/O110–111.]
 
 #### 6.5 Kanon remains part of Chisato's leadership even when not president
 
-Kanon's earlier childhood words become a causal resource in Chisato's present decision. That is an important form of influence which does **not** require Kanon to hold office in the present scene.
+Chisato's recollection supports the reading that Kanon's earlier encouragement may be usable in her present decision. That interpretation coexists with Chisato's own modal choice and does not require Kanon to hold office.
+
+After declining the office, Kanon still offers Mei a trial, speaks with her at the bench, addresses Chisato as `部長`, and cues Mei in the custom. Her influence is not withdrawn with her candidacy. [D285–305,502–542,582–596.]
 
 S2E04 therefore adds a distinction useful for later character simulation:
 
@@ -1298,30 +1317,17 @@ S2E04 therefore adds a distinction useful for later character simulation:
 
 ##### 7. Yoneme Mei — hidden fandom, type-based self-exclusion, and co-presence
 
-#### 7.1 Mei's interest is not uncertain
+#### 7.1 Fandom is well supported, with distinct evidence sources
 
-The evidence is overdetermined:
+Mei's private appreciation, envy at the trial and attention to potential presidents are her own depicted or written responses. Her displayed spectator images and collection add visual evidence. Shiki separately reports repeated watching, school choice and earlier company; those remain her testimony. Native inspection distinguishes `歴代スクールアイドル大全` (F000618) from `伝説のアイドル伝説 DVD-Box` (F000631). Keke's attributed three-year limited-release knowledge concerns the former; first personal sight concerns the latter. [D26–48,134–140,156–170,268–269,312–333,403–408; F000058,000261/264,000616/618/631.]
 
-- she watches Liella! repeatedly;
-- she reacts strongly to their live;
-- Shiki has images of her crying while watching;
-- her room contains Liella! material and rare school-idol media;
-- Shiki says Mei chose Yuigaoka because Liella! was there and wanted to try school idols;
-- Mei becomes jealous/agitated when Shiki stands in Liella!'s formation.
+At this boundary, Mei's broad disavowal of interest is inconsistent with that evidence. Her privacy objection is still substantive: she objects to others seeing her face while absorbed in a live. Captured images do not prove video, playback, posting or transmission. Interest does not settle whether or when she wishes to join. G4/JP additionally report blackboard work and catching the falling skeleton; these are attributed local actions, not a permanent character essence. [G4 §2.6; JP §§3.4,4.1.]
 
-At this boundary, “Mei is not interested” is not a viable descriptive model. It is a **defensive public claim**.
+#### 7.2 `たまたま` qualifies watching, not arrival
 
-#### 7.2 `たまたま` is a denial device, but not Kanon's exact mechanism
+Mei downplays watching what happened to be on. D165–167 does not say she accidentally arrived at the venue. This can be read as embarrassment about disclosing fandom, but does not cancel her objection to capture. Shiki has also invoked coincidence for the microphone's presence. [D141–149,156–170.]
 
-Mei says the live encounter was `たまたま`, then repeats that she merely happened to be there.
-
-This creates an interesting formal recurrence with Kanon's S1E03/S2E03 `たまたま`. But the mechanisms must not be collapsed.
-
-- **Kanon:** uses `たまたま` to discount positive evidence because accepting it would increase the legitimacy/stakes of her own aspiration.
-- **Mei:** uses `たまたま` to deny that observable fan behavior expresses an identity/desire she is embarrassed to expose.
-
-Common function: **self-protective downgrading of evidence**.  
-Different object: competence/legitimacy for Kanon; fandom/desire disclosure for Mei.
+The repeated word permits comparison with Kanon, without identifying their mechanisms. Accepted E3 Kanon minimizes the champions' attention as a warrant for favorite standing; Mei is answering evidence of her watching. The objects and occasions differ. A shared word does not establish a shared hidden motive. [C O045–049/O075–078; accepted E3 correction.]
 
 #### 7.3 Mei's self-exclusion is categorical
 
@@ -1333,7 +1339,7 @@ Her later argument is not “I need more practice” or “Liella! is too advanc
 
 She treats social presentation and temperament as prior proof of non-eligibility.
 
-This is precisely why the S2E01 prestige solution is insufficient for her. She does not need the seniors to explain that they were once beginners. She needs permission to stop treating her own current self-image as a final classification.
+This is precisely why the S2E01 prestige solution is insufficient for her. She does not need the seniors to explain that they were once beginners. Kanon contests her inference that face and personality determine suitability. That challenge is not permission Mei must obtain, nor a requirement that she try before she may refuse. [D504–515.]
 
 #### 7.4 Roughness is not the same as relational rejection
 
@@ -1345,9 +1351,11 @@ Mei's speech includes:
 - `お前`
 - `～ちまう`
 
-Yet the same person repeatedly protects Shiki from isolation, joined the science club without interest in science, worries about Shiki repeating middle-school social isolation, and later admits that Shiki's proximity would help her try.
+Yet the same person invited Shiki along, kept company with her, joined science despite lacking interest, remembers Shiki's spring-break wish, attempts to correct Kinako's fear, and later says what Shiki being near would mean to her. Care and irritation can coexist; these acts do not prove that every rough remark is protective. [D210–229,367–400,564–567.]
 
-The rough register must therefore not be modeled as a simple hostility marker.
+The rough register must therefore not be modeled as a simple hostility marker. Mei intends to address Shiki and speaks to a bewigged skeleton she has mistaken for her. Shiki is elsewhere; reception by Shiki is unestablished. The reported catching/steadying follows the reveal. [D217–225;existingVoice/Visualreports.]
+
+The separately frozen R01 report describes the trial refusal as a sharper question/retort followed by a loud departure protest and receding stairwell steps. Its sampled aftermath includes a small Shiki breath; it does not prove deception, regret, a broken friendship or any exact private cause. The report is coarse1fps/~±1s, and the earlier fall setup lies outside its lead-in. [D276–305 scene context;R01 nominal550–623s.]
 
 #### 7.5 The decisive line is relational rather than self-esteem based
 
@@ -1357,7 +1365,7 @@ Mei does not end by saying “I am cute after all” or “my personality is act
 >
 > `頑張れそうな気がするんだ。`
 
-This is a much stronger endpoint because it does not require false self-certainty. She can try while still embarrassed, rough-spoken, and unconvinced that she matches an imagined idol type.
+This is a tentative estimate of help she would welcome: `いてくれたら`, `頑張れそう` and `気がする` preserve uncertainty and her own anticipated benefit. It is not a necessary or exclusive condition. The case in which Shiki declines is unobserved. Mei can participate without first asserting that she now fits an ideal type. [D564–567.]
 
 The result **STRENGTHENS** the series' recurring relational-agency model: support can change what action is possible without erasing the actor's uncertainty.
 
@@ -1373,7 +1381,7 @@ Shiki says:
 >
 > `それで 全然平気だった`
 
-That statement should be preserved as her own account. Chisato later interprets her as lonely, but the episode does not require us to retroactively declare every earlier solitary moment secretly miserable.
+That statement should be preserved as her own account. Kanon later advances the shy/lonely interpretation at the bench. Chisato earlier suggests that Mei may not want to leave Shiki alone. Neither statement requires treating every earlier solitary moment as secretly miserable. At the earlier introduction R01 reports her brief `うん` after Kanon’s `友達？` (D277 scene context); later, asked about their history, she says `友達？` and `友達… 分からない` at D364/366. A brief affirmative and later difficulty naming the relationship can coexist. [D277,362–366,409–422,524–542;R01 local~0–2s.]
 
 What changes the model is that Mei becomes a stable exception.
 
@@ -1383,48 +1391,25 @@ Shiki's account says Mei first invited her along, then was with her every day, t
 
 Shiki therefore has concrete evidence that Mei's relationship commitment is enacted rather than merely verbal.
 
-#### 8.3 Shiki's care is highly indirect
+#### 8.3 Practical interventions coexist with direct speech and interpersonal costs
 
-S2E02 already showed her using Kinako as an intermediary. S2E04 strengthens this pattern dramatically:
+Shiki offers an earbud and explains the roof microphone as experimental equipment; shows captured spectator images; uses a mirror; asks whether Mei wants to miss the entry opportunity; approaches Kanon and Chisato for an elided conversation; tries practice; reveals Mei's watching; guides the group to Mei's room; and later tells Mei to leave for idols and stay out of the science room. [D129–173,201–203,230–255,281–283,306–308,436–452.]
 
-- places/uses a microphone around Liella! practice;
-- photographs Mei's live reaction;
-- exposes Mei's hidden interest to the group;
-- personally trials school-idol practice;
-- attempts to push Mei toward Liella! by saying the science club will be fine without her;
-- ultimately threatens the science-room refuge itself (`科学室にも来ないで`) when Mei keeps refusing school idols while lacking interest in science.
+These acts can make opportunities visible, embarrass or pressure. The microphone's installer, permission and full plan are not established. The skeleton's placement does not identify its installer. Kinako's earlier intermediary role is prior evidence; it does not prove that she arranged the current trial. Shiki also directly questions, praises and narrates at length, countering a rule that she always substitutes tools for words. Mei's capture objection and room exclusion remain real costs even if help was intended.
 
-The behavior is caring but controlling/indirect. Shiki often manipulates the **environment** rather than stating a vulnerable relational request.
+Existing final G and Visual report Kanon's V sign at F000440 toward the observer. Later Mei beckons Shiki toward the doorway, while their reading of Shiki's answering hand is an invitation toward the group. Blind JP's Shiki-peace/shooing reading remains a corrected historical alternative. These reports restore the two directions and returned gaze without claiming subsecond motion or intent. [D230–273 scene context;F000440;G4 ADJ02/03.]
 
-That distinction should enter the model.
+#### 8.4 Her own stake is positive, while its exact motive weights remain open
 
-#### 8.4 Shiki's own idol motive remains more ambiguous than Mei's
+Shiki's trial, her words about researching Mei's interest, concern about making a smile and eventual participation give affirmative personal stakes in what joining involves. Existing G4 reports private steps/poses; the final G corrects the blind JP claim that she learned that routine on the roof, since the proposed steps were interrupted. The separately frozen R03 report now adds a coarse1fps sequence of rising from a stool, alternating raised arms, a wide stance/bend and stepping/turning before Mei's voiced discovery. It reports stool/floor/cloth sounds and sparse piano, not a wholly dry room or an identified local playback device. Dance, stretching and imitation remain interpretations of those sampled poses; the precise arrival and extent of Mei's witnessing remain unknown. The excerpt ends before Shiki's later explanation/contact. [D540–550 scene context;R03 nominal1164–1200s,~±1s.] [D230–255,548–555,570–599; G4 §2.7/2.12, JP §3.7 as corrected.]
 
-Asked if she entered the school-idol trial only for Mei, Shiki does not provide an independent passion speech. Later she says:
+Keep the full research explanation: `別に 好きじゃない。` / `ただ メイが興味あるみたいだから 調べていただけ。` This explains the research; it is not an exhaustive explanation of joining. The later research explanation follows Mei’s discovery/comment at D546–547 and is not information Mei had before that encounter. Her `まだ決めてない` at D296 may be genuine. Mei's accusation is not objective proof of pretense. Intrinsic attraction, company, experimentation, embarrassment and concern can coexist without established weights.
 
-> `別に 好きじゃない。`
->
-> `ただ メイが興味あるみたいだから…`
+#### 8.5 Difficulty making a smile well is a specific self-assessment
 
-Her embarrassment complicates literal acceptance of the denial, but the current seal still does not justify treating her internal school-idol desire as identical to Mei's documented fandom.
+Shiki's consecutive wording is `こんな…` / `笑顔一つ 上手につくれない子に` / `スクールアイドルなんて 無理。` It is not inability to feel pleasure or a demonstrated failure of every expression. [D553–555.]
 
-The strongest current formulation is:
-
-> **Shiki's entry is securely relationally motivated; independent school-idol interest is plausible but not yet fully established.**
-
-#### 8.5 “I cannot smile” is Shiki's own type-fit problem
-
-Shiki later says:
-
-> `こんな… 笑顔も作れないのに`
->
-> `スクールアイドルなんて 無理。`
-
-This mirrors Mei's self-exclusion but in a different domain. Mei thinks face/personality disqualify her; Shiki thinks inability to produce a certain expressive smile disqualifies her.
-
-Mei immediately supplies counterevidence by calling Shiki cute. Shiki does the same to Mei.
-
-The pair can recognize suitability/value in the other more easily than in themselves.
+After Mei's `それ言ったら 私はどうなる`, Shiki first calls Mei cute. Mei offers the comparative `お前の方が かわいいだろ`, then a direct `かわいい`; Shiki protests and asks her not to say it. They appraise each other positively, but neither tests the other's stage technique. Existing G reports a later smile and returned contact, with limits on exact motion/first-ever claims. No explicit entry contract, private decision instant or total cure follows. [D556–569; F001130/1135/1136; G4 §2.12.]
 
 #### 8.6 Formal entry does not erase motive asymmetry
 
@@ -1433,11 +1418,11 @@ By the endpoint Shiki is formally a new member. That fact is direct. It does not
 For simulation, preserve:
 
 - terse/elliptical speech;
-- indirect environmental intervention;
-- strong Mei orientation;
-- comfort with solitude as self-description;
-- difficulty with overt self-display;
-- willingness to enter a shared activity when relational conditions make it meaningful.
+- practical arrangements and direct questions/praise;
+- strong Mei orientation alongside science and her own trial/research;
+- comfort alone as her account, with a brief earlier affirmative and later historical-label uncertainty;
+- concern about making a smile well, not inability to enjoy anything;
+- eventual co-participation without an exhaustive motive statement or guaranteed future alignment.
 
 ---
 
@@ -1445,13 +1430,13 @@ For simulation, preserve:
 
 #### 9.1 S2E03 burden logic does not generalize across all contexts
 
-S2E03 showed that competitive failure could reactivate `the group might have done better without me`. S2E04 gives no equivalent failure trigger.
+Accepted E3 records Kinako blaming herself after the competition and receiving differentiated responses. It does not establish a withdrawal request. S2E04 gives no equivalent result trigger; apologies for apparently bothering Mei concern another object.
 
 Under ordinary school/recruitment conditions Kinako is energetic and outward-facing:
 
 > `もちろんっす！`
 >
-> `もし興味があったら いつでも`
+> `興味があったら いつでも来て下さいっす`
 >
 > `屋上で待ってますっす～！`
 
@@ -1472,11 +1457,11 @@ Those claims are compatible:
 - Kinako could choose the activity even while alone;
 - she still values the arrival of same-year peers.
 
-#### 9.3 Kinako becomes an access bridge
+#### 9.3 Kinako advocates from experience without arranging every entry
 
-Shiki can use Kinako as a route into Liella!, and Kinako enthusiastically describes dancing together as fun. This is a reversal of S2E01's newcomer position: Kinako now translates group experience outward.
+Shiki approaches Kanon and Chisato; their conversation's content is elided. Kinako welcomes Shiki as a trial participant and says dancing together is fun. That is positive peer testimony, not proof Kinako arranged the trial. Her prior intermediary role is separate. [D201–203,237–255.]
 
-But she remains junior. The episode does not suddenly make her training authority or group governor.
+The three pupils have distinct agency: B reports being moved and considers trying, A suggests the opportunity, and C later asks about club. Kinako overreads B's interest as a request for a form; B qualifies it. Her later standing invitation differs in form, without proving a single lesson learned offscreen. Mei tries to correct the anger assumption before Kinako escapes. Kinako remains junior, with no new training or governance jurisdiction. [D28–48,204–215.]
 
 #### 9.4 Current transition
 
@@ -1503,9 +1488,11 @@ At S2E03:
 
 At S2E04 Ren explicitly announces:
 
-> `今日から 新しいメンバーが２人増えます。`
+> `今日から`
+>
+> `新たに２人が加わることになりました。`
 
-This is direct membership evidence for Mei and Shiki.
+The arrangement is announced as settled and effective from today. With their subsequent presence, this directly establishes membership of Mei and Shiki. Ren's selection power, an audition and a membership form are unspecified.
 
 #### 10.2 The conversion routes differ
 
@@ -1528,8 +1515,8 @@ Entry through:
 - shame/guardedness;
 - categorical type-fit exclusion;
 - relationship concern for Shiki;
-- Chisato's challenge to premature `向いてない`;
-- explicit reliance on Shiki's proximity.
+- Kanon's challenge to premature `向いてない`;
+- tentative expectation that Shiki's company would help.
 
 ##### Shiki
 
@@ -1538,7 +1525,7 @@ Entry through:
 - strong Mei orientation;
 - indirect facilitation;
 - experimental trial;
-- a self-image incompatible with school-idol smiling/display;
+- Shiki doubts she can make a smile well enough for the role;
 - reciprocal recognition with Mei;
 - formal joining alongside her.
 
@@ -1548,15 +1535,15 @@ S2E04 therefore rejects any one-size-fits-all junior pipeline.
 
 Shiki creates much of the episode's action herself. Mei already possesses a private knowledge/fandom archive. Kinako recruits peers. The seniors do not manufacture junior desire from nothing.
 
-Their strongest intervention is to create conditions where existing desire can become actionable without demanding that each junior first become a polished version of the founders.
+Members offer access and interpretations with imperfect knowledge, while the juniors retain choices and distinct reasons. No prior trial by Mei or exhaustive confession by either is shown as a condition of these two additions. This local result does not publish a general admissions policy. B's qualified interest and Mei's departure remain counterexamples to equating an invitation with conversion.
 
 #### 10.4 Expanded group ritual
 
-At the ending, the old members invite Mei/Shiki into the `Song for Me / Song for You / Song for All` pre-live ritual.
+After Ren announces membership, Chisato proposes smile practice and later the pre-live charm; Kanon cues Mei. The `Song for Me / Song for You / Song for All` succession gives both newcomers parts in an existing custom. [D570–599.]
 
-This is an important succession artifact because it is **practice transmission**, not just naming. The newcomers are brought into an existing ritual while visibly reacting in their own ways—Mei with acute embarrassment, Shiki more minimally.
+This is an important succession artifact because it is **practice transmission**, not just naming. Mei’s `恐れ多い` retains awe/reverence as well as embarrassment. After her hesitant `Song for Me`, Shiki gives the featured individual `Song for You` response before the collective turn. They participate differently in the same sequence. [D590–599;existingVoice2.10.]
 
-Tradition is functioning as an offered group practice rather than a purity test.
+The group can enact this custom as eight while remaining beginners in other respects. Inward signs with limited occlusion and later eight raised Vs are separate views; no palm-stack, exact first mover, equal vocal shares or perfect beat synchronization is established here. The ED pair credit is a production layer, not a school membership decision or skill test. [F001161–1163,001175; G4 §2.13/2.14 at reported AV scope.]
 
 ---
 
@@ -1564,9 +1551,9 @@ Tradition is functioning as an offered group practice rather than a purity test.
 
 #### 11.1 De facto leadership ≠ formal office
 
-The group's assumption that Kanon is president demonstrates that her informal role is real. Her refusal demonstrates that this role does not automatically own every authority surface.
+Kinako reports having assumed that Kanon already held office; several other members now favor her. Those are different propositions. Kanon proposes another member for the previously unfilled position, while continuing her coordinating and expressive work. [D98–128,188–197,502–542,582–596.]
 
-This is one of the cleanest institutional versions yet of the frozen Season-1 task-fit principle.
+Different people exercise different responsibilities here. Chisato’s choice under uncertainty and Kanon’s continuing initiative do not establish best administrative fit.
 
 #### 11.2 Chisato's presidency expands, rather than replaces, domain authority
 
@@ -1576,7 +1563,7 @@ Do not infer from title alone that she now outranks every member in every decisi
 
 #### 11.3 Ren's role remains differentiated
 
-Ren is excluded from the club-president candidate discussion in practical terms because she already carries student-council responsibility. This preserves workload/role differentiation rather than accumulating every institutional office on one person.
+Kinako and Mei separately mention Ren's student-council duties when considering candidates. This is a practical workload concern, not statutory ineligibility. Ren convenes the presidents' meeting and later announces two additions; her procedural contributions need not imply unilateral selection authority. [D92–128,134–140,481–492,570–571.]
 
 #### 11.4 Shiki is already a club leader before joining Liella!
 
@@ -1586,34 +1573,46 @@ The club-presidents' meeting identifies Shiki as:
 
 This complicates any simplistic “junior = inexperienced subordinate” model. Shiki is junior to the second-years in school-idol experience but already exercises formal leadership in her own domain.
 
-Authority remains multidimensional.
+The current room sign reads `科学愛好会 仮部室`; the earlier sign reads `科学部`. The meeting board's `結ヶ丘女子高校 第一回 部長会` and spoken full school name are distinct attestations. Shiki's one-member survival assurance is her claim, not an independently verified charter; later science arrangements remain open. [F000299,000797,000963; D441–446,481–488.]
+
+Authority remains multidimensional. Technical count and clock distinctions are received in the episode addendum’s source-record note; narrative role distinctions do not certify technical coverage.
 
 ---
 
+
+#### 11.5 Ordinary work, knowledge and listening retain their own value
+
+Keke's initiating credit is preserved by Kanon. Her collection expertise has two different warrants: an attributed three-year limited-release claim about `歴代スクールアイドル大全` and her first sight of `伝説のアイドル伝説 DVD-Box`. She is excited before knowing whose room it is, predicts a golden rookie from knowledge, and is checked by Sumire's `がっつくな`. Sumire also objects to Kinako's shortlist implication, cautions the concealed group and offers a model that Keke interrupts. These are distinct acts, not interchangeable comic support. [D188–197,312–333,340–341,466–471,576–581.]
+
+Mei's remembered invitations and continued company coexist with frustration about groups; Shiki's science interest, different books, apparatus and turtle setting coexist with her attention to Mei. Existing G/JP report catching the model, turtle interaction and Kanon's playful handling of Chisato's bun. They are attributed local observations; exact motion, intention, repeated habit and tiny-object identifications are not inferred. [D216–229,363–400; G4 §§2.6,2.8,2.12; JP §4.]
+
+Natsumi carries out physical moving work, complains about her back, calls herself `オニナッツ`, and anticipates filming and editing after returning. `編集もやらなきゃですの…` and `ああ 忙しい～` preserve both tasks and her written register. No present recording, economic necessity, persona sincerity or future affiliation is established by that cameo. [D423–429.]
+
+---
 
 ### Compact S2E04 endpoint
 
 #### 20. S2E04 endpoint state
 
-At the end of S2E04, the strongest sealed state is:
+At the end of S2E04, the strongest bounded state is:
 
-- **Liella! expands from six to eight members** through the formal addition of Mei and Shiki.
-- **Kinako is no longer the sole first-year member** and has begun functioning as a same-year access bridge/recruiter.
-- **Mei's obstacle is not lack of idol desire but self-type exclusion plus relational concern**; she can choose participation when Shiki's proximity is treated as legitimate support rather than disqualifying dependence.
-- **Shiki joins with a securely relational motive**, while the depth of independent school-idol aspiration remains more OPEN than Mei's.
-- **Chisato becomes school-idol-club president** after revising her own `向いてない` response into `チャレンジしてみたい`.
-- **Kanon remains informally central while refusing automatic conversion of that centrality into formal office**, strengthening the task-contingent/distributed-authority model.
-- **S2E03 Kanon result-discounting does not recur in a non-competition episode**, but remains an OPEN triggered vulnerability rather than being erased.
-- **S2E03 Kinako failure-based burden logic likewise does not recur under ordinary recruitment conditions**; it remains failure-conditioned rather than globally active.
-- **Wien receives no new S2E04 semantic development** beyond recap repetition.
-- The current succession model now requires not only developmental transparency, pacing, honest standards, failure-safe belonging, and junior agency, but also **permission to try before identity-based “fit” is known and room for relationship-supported entry**.
+- Liella! expands from six to eight through Mei and Shiki's announced addition. Kinako is no longer the sole first-year; the three juniors retain different histories.
+- Chisato chooses the previously unfilled presidency and publicly represents the club. She retains work, inquiry and practice-direction agency; future administration is untested.
+- Kanon distinguishes Keke's initiative, her own coordinating work and office, then continues inviting, counseling and cueing. No completed equal-authority constitution or office transfer is established.
+- Mei's fandom coexists with a privacy boundary, self-type doubts, an initial refusal and concern about Shiki. Her later conditional names help she expects, not necessary dependence or completed self-esteem repair.
+- Shiki's trial, research, smile concern, science interests and participation give positive personal stakes. Their onset and motive weights remain open; her stated solitude need not be false.
+- Shiki's science office and current/earlier labels remain distinct; one-member continuation is her assurance, and future arrangements are not shown.
+- The two newcomers do a group custom after membership is announced. No completed smile drill, eight-person stage performance, equal voices or ED-granted rights follows.
+- Accepted E3 Kanon disputed the favorite-warrant inference, not necessarily all private worth; no equivalent test occurs now. Kinako's prior self-blame is not an attested withdrawal request and is not globally active in ordinary outreach.
+- Wien receives no new current encounter or motive disclosure beyond selected recap. Performance result, school live and later appraisal retain their occasions.
+- Access can accommodate varied reasons and uncertainty. A newcomer can decline before trying; these two are admitted without an on-screen exhaustive motive account or proof of polished fit. No single senior-owned conversion mechanism is demonstrated.
 
 The key progression through the first four Season-2 episodes is now:
 
 > **S2E01 — visible senior excellence can become an entry barrier**  
 > **S2E02 — ethical training requires pacing + honest standards + junior choice**  
 > **S2E03 — belonging must survive failure and external comparison**  
-> **S2E04 — entry must also survive the newcomer's own premature category of who is “the sort of person” allowed to try**
+> **S2E04 — a premature fit judgment can be challenged while the newcomer retains the choice to try or decline**
 
 ---
 
