@@ -894,53 +894,57 @@ S1E12 should test the durability and competitive consequence of S1E11's Kanon/Ch
 
 ## S2E01 boundary — first seniority / succession-access state
 
+**S2E01 reconciliation authority:** [accepted episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E01_GPT_AUDIT_RECONCILIATION_V2_4.md) and [72 attributable revisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s2e01-accepted-source-specific-records), at S1E01–S2E01 only.
+
 ### Shibuya Kanon @ S2E01
 
 - **Frozen prior state:** S1E12 Kanon can experience consequential defeat without identity-negation; competitive ambition has become reciprocal collective desire rather than a total worth test.
-- **Stated/enacted desire:** championship ambition remains active through extra training and explicit renewed victory target; simultaneously develops a desire to work with new first-years.
+- **Stated/enacted desire:** Kanon calls for reaching more listeners, and all five voice the aim of winning. She trains and renews that goal. On the call she says that talking with Kinako made her want to work with first-years.
 - **New public/relationship role:** becomes a `先輩`; the role is institutionally real but subjectively novel, as shown by delighted surprise at `かのん先輩`.
-- **Recruitment problem recognized:** current Liella! achievement is intimidating novices who infer that senior-level competence is required at entry.
-- **New relational strategy:** acknowledges senior/junior asymmetry, discloses her own growth history, says directly that she wants to do school idols with Kinako, and offers a shared future/experience rather than an unsupported total talent verdict.
-- **Burden-model delta:** does not decide that Kinako should stay away merely because Kinako is intimidated; leaves the invitation open with `待ってるから`.
-- **Competition/inclusion integration:** rejects five-only competitive optimization as `自己満足` in this context while refusing to pretend training is easy.
-- **Frozen-claim transitions:** competition model **PRESERVE/STRENGTHEN**; integrative leadership **STRENGTHEN/EXPAND into early mentorship**; over-protective cost assignment receives positive counterevidence.
+- **At home:** her mother acknowledges the daily effort, Aria remembers the entrance ceremony, and Kanon lowers her voice beside Manmaru. Later Aria tells Kanon how seeing a live moved her and suggests letting others watch. Kanon echoes Aria's `うまく 伝わらない…` over the image of Kinako on the balcony and wonders whether to show footage.
+- **Recruitment problem recognized:** after the school friends report back, Kanon reflects on how high the level looks. Some first-years reportedly doubt they could keep up. An apparent entry requirement is one reading of that concern.
+- **New relational strategy:** at the café Kanon answers Kinako's question with her own first year's experience. At night she names Kinako as the person she wants to work with, explains how others helped her grow and invites her to watch a weekend rehearsal.
+- **Burden-model delta:** Kanon allows that being among seniors may be daunting and leaves the invitation open with `待ってるから`.
+- **Competition/inclusion integration:** Kanon wants victory and new companions. Her own reflection is `レベルが高そう… か`. Ren questions describing practice as easy. In the discussion of continuing as five, Sumire asks the `自己満足` question.
+- **Frozen-claim transitions:** competition model **PRESERVE/STRENGTHEN**. Guiding, explaining and inviting strengthen the early mentorship reading. Leaving this choice with Kinako gives local counterevidence to preemptively excluding someone on her behalf.
 - **OPEN:** practical teaching skill, junior-failure tolerance, senior over-responsibility, workload boundary, durability of mentorship under higher competition pressure.
 - **Confidence:** high episode-locally.
 
 ### Sakurakoji Kinako @ S2E01
 
-- **Entry state:** first-year from Hokkaido entering an unfamiliar Tokyo/school environment; initially lost, physically overwhelmed by city scale, and socially below an already accomplished senior group.
-- **Stated/enacted interest:** curious about school idols and engages with Kanon's invitations, but doubts whether she can match Liella!'s level.
-- **Primary avoidance pressure:** perceived eligibility/competence gap rather than lack of attraction to the activity.
+- **Entry state:** a first-year from Hokkaido who wanted to live in the city. She arrives hot and lost with her suitcase, enjoys the shrine, and needs help finding her home. At the school she hesitates over entering uninvited before following the rehearsal counts.
+- **Stated/enacted interest:** Kinako expresses wonder at practice and later asks Kanon what school idols do.
+- **Expressed concern:** Kinako is interested and wonders whether the activity would suit her. Mei tells her what first-years say about practice. At the return to the album, Kinako echoes `練習についていけない… か`.
 - **Defensive/social strategy:** comic face-saving exaggeration about Tokyo familiarity can mask confusion or vulnerability.
-- **Self-rule counterevidence:** argues `やってもないのに / 向いているかどうかなんて / 分からないでしょ？`, showing that she can cognitively reject pre-emptive fatalism even while struggling to apply that rule to herself.
+- **Independent inquiry:** Kinako asks about school idols at the café, watches a performance already playing on her phone, looks up at a related stage image in the street before Kanon calls to her, stops at the notice welcoming observers, and seeks a peer's advice. `私が… / アイドル…` puts herself into the question before the personal rooftop performance.
 - **Voice/address:** recurrent `～っす`; formal `桜小路きな子と申します`; `かのん先輩`; some first-name self-reference.
-- **Relationship to Kanon:** practical guide/senior/recruiter; admiration remains asymmetric, but Kanon's disclosure makes current senior competence legible as acquired rather than innate prerequisite.
-- **Endpoint:** interested and explicitly welcomed at a recruitment/performance threshold; formal later membership state is **OPEN** under this seal.
+- **Relationship to Kanon:** Kanon guides her home. After obliging Kanon's request to hear `かのん先輩` again, Kinako calls her an odd person. She later tells Mei that Kanon invited her to the club. At their night encounter she admires Kanon's practice. At night Kanon describes how others helped her grow. Kinako's judgment of her own capacity remains open.
+- **Endpoint:** after travelling linked to Shiki, Kinako continues up the final stairs separately and says she cannot stop. She watches the five perform for her, exclaims during a break in the sung address and later says `かのん先輩…`. Fascination, shock and comic overwhelm all fit her response. Consent to the journey, a membership reply and the ability to sustain practice remain **OPEN**.
 - **Confidence:** high for observable S2E01 state; medium for broader dispositions.
 
 ### Tang Keke @ S2E01
 
-- **Frozen prior OPEN:** personal results pressure concealed from the group, Sumire as established private carrier.
-- **New information:** Sunny Passion recognition has produced a reprieve only `次の大会まで`.
-- **Nondisclosure:** explicitly repeats `かのんたちには ないしょデスよ`; when Sumire begins to infer that this means they must win, Keke cuts her off.
-- **Transition:** protective burden compartmentalization **STRENGTHENED**, not resolved.
-- **Recruitment mode:** rapid enthusiastic classification of Kinako as prospective junior/member persists and can unintentionally increase status pressure.
+- **Frozen prior OPEN:** the S1 account recorded concealed results pressure and identified Sumire as a peer who knew of it.
+- **New information:** Keke says Sunny Passion's recognition brought her a reprieve, `ひとまず / 次の大会まで`. The grantor, enforcement and required result are unspecified.
+- **Nondisclosure:** when Sumire begins to infer that they must win, Keke interrupts her and asks her to keep the matter from Kanon and the others, `かのんたちには ないしょデスよ`.
+- **Transition:** continued selective disclosure **STRENGTHENED**. Protecting teammates remains a possible motive alongside wanting control over her own information.
+- **Recruitment mode:** rapid enthusiastic classification of Kinako as prospective junior/member persists and can crowd a newcomer. Keke also makes an oversized decoration to show her school can hold its own, enjoys the seat behind Kanon, predicts her banner will attract pupils, and reports `ゼロ` at the box check.
 - **OPEN:** whether missing information becomes structurally decision-relevant as recruitment/competition interact.
-- **Confidence:** high.
+- **Confidence:** high for the reported reprieve, its stated horizon and the secrecy request. Keke's motive and any precise victory condition remain open.
 
 ### Heanna Sumire @ S2E01
 
-- **Recognition state:** incoming students directly seek photos/autographs; Sumire receives real public recognition without converting it into a grievance or center claim.
-- **Transition:** S1 recognition-security counterexample **STRENGTHENED locally**; genuine later desired-role loss remains untested.
-- **Publicity judgment:** `名前だけ 一人歩きしてもね…` distinguishes reputation from current proof and anticipates the juniors' image-based intimidation.
+- **Recognition state:** a pupil recognizes Sumire by name and a fan asks her for an autograph. She appears flustered. The montage also shows attention to other members. Sumire makes no role grievance in this encounter.
+- **Transition:** evidence of named public recognition **STRENGTHENED locally**. Its effect under an actual desired-role loss remains **OPEN**.
+- **Group purpose:** Sumire asks whether continuing as five might become self-satisfaction and invokes what she has heard about school idols. Her voice continues as the picture turns to Kanon.
+- **Judgment during scouting:** when Keke ranks music-course pupils above her, Sumire objects, `音楽科だからって / 上とは限らないでしょ`. She starts to invoke her own show-business experience.
 - **Private role:** continues to carry Keke's concealed Shanghai/results burden and actively checks its current status.
 - **OPEN:** cost of secret-bearing; response to actual junior competition for a desired role.
 - **Confidence:** high locally.
 
 ### Arashi Chisato @ S2E01
 
-- **Specialist role:** choreography authority remains explicit (`かのんちゃんは ０の位置 / すみれちゃんは ２の位置`).
+- **Specialist role:** faces the trainees and urges them on during the conditioning drill. In a separate rehearsal she directs the formation check (`かのんちゃんは ０の位置 / すみれちゃんは ２の位置`) and calls for a restart. She also voices `名前だけ 一人歩きしてもね…`, apologizes for the mistaken welcome, proposes the escort, and reminds Kanon to ease up while still aiming to win.
 - **Transition:** domain-specific authority **PRESERVED**; S1E11 paternalism/autonomy-test risk receives no fresh stress test.
 - **Succession question:** whether advanced coaching can be scaled to beginners without turning expertise into an entry barrier remains OPEN.
 - **Confidence:** high for specialist continuity.
@@ -948,8 +952,8 @@ S1E12 should test the durability and competitive consequence of S1E11's Kanon/Ch
 ### Hazuki Ren @ S2E01
 
 - **Founding-five assumption:** acknowledges she too had imagined pursuing the next championship with the same five.
-- **Expansion response:** supports first-year recruitment and interprets it through `一つの紐と紐が結ばれて つながっていく`, connecting succession to Yuigaoka's founding ideal rather than protecting founder exclusivity.
-- **Institutional state:** ordinary course expands; music facilities become more permeable to ordinary-course students; school ecology broadens.
+- **Expansion response:** Ren supports recruiting first-years. She describes strands connecting, `一つの紐と紐が結ばれて / つながっていく`, and says she thinks this is also what her mother wished.
+- **Institutional state:** Ren gives the entrance address. She later reports that the ordinary course has grown to three classes and that a decision has been made to open music-course facilities to it. She hopes students will pursue more varied activities.
 - **Transition:** collaborative/co-bearing/inclusion model **STRENGTHENED** under non-crisis conditions.
 - **OPEN:** course hierarchy may be softened rather than fully structurally resolved; sole-duty relapse under genuine threat remains untested.
 - **Confidence:** high.
@@ -957,34 +961,36 @@ S1E12 should test the durability and competitive consequence of S1E11's Kanon/Ch
 ### Yoneme Mei @ S2E01
 
 - **First boundary only:** visible/intense attention toward Liella! can switch into rough defensive speech when noticed (`な～に見てんだ！`).
-- **Relationship:** pre-existing familiarity with Shiki is visible.
+- **Relationship:** speaks familiarly to Shiki about their seats and middle school. She asks Kinako about knowing Kanon, tells her what first-years say about Liella!, and qualifies her account with `私は よく知らね～けど`. She notices the commotion as Kinako and Shiki pass the classroom. Later, looking through the rooftop door, she delights in seeing the performers so close.
 - **Not established:** later group status, full motive structure, stable baseline beyond this exposure context.
 - **Confidence:** low-medium.
 
 ### Wakana Shiki @ S2E01
 
 - **First boundary only:** terse analytical/literal phrasing; technical-device/experiment behavior; familiar interaction with Mei.
-- **Voice evidence:** `平等なランダム配置によってここに導かれた`; technical `足関節神経ブロック…` vocabulary.
-- **Caution:** ambiguous `自分に正直に` is not assigned to Shiki as a voice marker at this boundary.
+- **Voice evidence:** `平等なランダム配置によって / 導き出されたもの つまり偶然`, a greeting to Mei, and the device report `足関節神経ブロック 一部シンクロ完了`. Her later `必然` gives the seating exchange a counterpart.
+- **Local intervention:** Shiki calmly tells Kinako `自分に 正直に` after Natsumi's advice. She reports partial synchrony. The two travel with the apparatus at adjacent ankles. By the last ascent they are separate, and Shiki calls `ファイトー` from behind. How separation occurred, what kept Kinako moving and what Shiki intended remain open.
 - **Confidence:** medium for analytical/technical register; broader model OPEN.
 
 ### Onitsuka Natsumi @ S2E01
 
-- **First boundary only:** self-brand `オニナッツ`, self-described CEO, livestream/subscriber/superchat/private-life-content orientation, `ですの` stylization and money/time vocabulary.
-- **Local decision rule:** when an activity appears unsuited to a person, states that effort cannot make a bad fit work; one sample only.
-- **Counterpressure:** Kinako explicitly challenges knowing suitability before trying.
-- **Not established:** deeper motive, later group role, generality of the efficiency rule.
+- **First boundary only:** uses the brand `オニナッツ` and a card reading `株式会社オニナッツ`, `代表取締役社長`, `CEO` and `鬼塚 夏美 / onitsuka natsumi`. She promotes a private-life video for tomorrow, a recurring Sunday stream, subscriptions, tips and gifts. `ですの` and money/time wordplay recur. The card and announcements establish her self-presentation.
+- **Local advice:** on seeing Kinako's troubled expression, Natsumi listens and twice offers her given name. She allows that effort can fail in a genuine mismatch, then asks how one could know the fit before trying.
+- **Work:** her projected camera greeting gives way to a plainer reply to Kinako, then renewed promotion. During the later encounter she requests a retake and estimates five minutes lost. At the end, the edit juxtaposes the nearby celebration with her complaint beside a mounted phone that noise means another take. The phone's recording state and subject remain unknown.
+- **Not established:** deeper motive, later group role, a general decision rule from this exchange.
 - **Confidence:** low-medium.
 
 ### Liella! / cohort ecology @ S2E01
 
 - **Frozen prior state:** differentiated five-person cooperative system; five-member form explicitly not frozen as immutable.
-- **New problem:** accumulated public achievement and complementary expertise are perceived by first-years as an entry prerequisite.
-- **Group decision:** founding five choose recruitment/expansion rather than preserve five-person competitive efficiency.
-- **Succession formulation:** acquired competence must become transmissible as a developmental history, not merely displayed as current excellence.
-- **Authority:** specialist/task distribution among founders persists; junior access to authority remains OPEN because no newcomer yet exercises internal role authority in S2E01.
-- **Transition:** five-member non-immutability **STRENGTHEN**; connected heterogeneity **REVISE/EXPAND** to include an external access problem; competition-as-one-value-among-several **PRESERVE/STRENGTHEN**.
-- **Confidence:** high.
+- **Public standing:** Liella!'s Tokyo result is `次点`. Sunny Passion is shown with `overall victory`. Yuna pays respect to entrants and supporters. Mao takes up the strongest-opponent question. The interview shifts to who most moved the winners. Both name Liella!. The profile `@yuigaoka_liella` shows 325 following and 104,250 followers. Keke reports that the follower count doubled and that some sites consider Liella! a contender for the next championship. Kanon credits Sunny Passion's recognition. In the classroom Mei reports a different prediction to Kinako: reaching the finals.
+- **Who reports to whom:** Yae announces the finding and Kokono says a first-year finally spoke. To the seniors, Nanami describes Kanon's reputed singing and Sumire's past work, Yae describes Ren's activities and Keke's costume work, and Kokono describes Chisato's dance achievement. In the classroom Mei separately tells Kinako what first-years say. Kinako asks how extraordinary the five really are.
+- **New problem:** some first-years reportedly doubt they could keep up. Real workload, an inferred competence prerequisite and a preference to watch or pursue another activity are live explanations. The founders' own search for `逸材` gives the prestige reading some support.
+- **Group decision:** Kanon and Ren recall expecting to pursue victory as five. Keke already imagines a sixth member, and Chisato directs her question to `２人`. All five take up the proposal to seek new companions on the call, before the later rooftop debate.
+- **Succession formulation:** the five perform for Kinako on the school roof. Kanon, one of the five costumed founders, asks her to watch the current Liella!. Kinako's spoken surprise enters a break in their sung address. Whether they can teach a beginner through the work that produced their present skill remains open. Their polish could still intimidate another spectator.
+- **Authority:** the founders share the performing parts. Kanon introduces the number. In-world song choice, arrangement, choreography, staging responsibility and veto remain unassigned. Junior access to authority remains OPEN.
+- **Transition:** five-member non-immutability **STRENGTHEN**; connected heterogeneity **REVISE/EXPAND**: some first-years reportedly worry about keeping up, and the founders’ visible competence may contribute to that concern; competition-as-one-value-among-several **PRESERVE/STRENGTHEN**.
+- **Confidence:** high for the observed recruitment check, reported worry, collective call response and enacted welcome.
 
 ## Next step
 
