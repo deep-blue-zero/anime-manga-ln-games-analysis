@@ -18,6 +18,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It colle
 
 **Revision 0.2 (after review).** Regenerated mechanically, with the same generator as draft 0.1, from the 0.2 models. Rows changed by targeted review fixes carry a `[0.2: ...]` note. The tested version is the matrices at commit `55e3b532`; see `LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`.
 
+**Revision 0.3 (after the U4 review).** Regenerated mechanically, with the same generator, from the models after the U4 draft 0.3 fixes. The voice blocks of fifteen compact subjects differ from 0.2 (Bagdash, Benemünde, Boltik, Boris Konev, Dominique, Eisenach, Evangeline, Fahrenheit, Fischer, Ivan Konev, Jessica, Kesselring, Lichtenlade, Littenheim, Patrichev); Evangeline and Littenheim now have voice sections. Changed items carry their model's `[0.3: ...]` note. The full models are unchanged since 0.2. See `LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`.
+
 **Medium limit.** This is written register in a novel, not performed voice. Narrator descriptions of tone are reported as the narrator's. Japanese runs are kept short (brief anchors only).
 
 **"Would sound wrong if".** Each item is a negative constraint with the strength its source gives (searched and absent; attested contrast; moderate; one instance). An item marked "attested contrast" means the form does occur, but only under a stated condition.
@@ -475,15 +477,17 @@ His private speech is fluent, candid and self-revealing, not inarticulate (R-122
 ### Bagdash (`COMPACT_BAGDASH`)
 
 - Frank to the man he tried to kill: "everything would have worked but for you" (M02-C05 §Ⅴ); Yang smiles wryly.
+- Recipient conditioning: 私 + polite to Yang and to Schönkopf (M02-C05 §Ⅴ; M02-C09 §Ⅵ); おれ + plain to Julian (M02-C05 §Ⅴ) [0.3: added (U4 G2-F11)].
 - Reports "with irony" (M10-C02 §Ⅱ). A whisper to Schönkopf, checking his watch (M06-C07 §Ⅲ); the S12 lines there are leads only.
-- **Would sound wrong if:** professions of ideological conversion; moral outrage about propaganda.
+- **Would sound wrong if:** moral outrage about propaganda. [0.3: "professions of ideological conversion" removed: he professes conversion twice, 「転向します」 (M02-C05 §Ⅴ) and 「私は転向者だ」 (M02-C07 §Ⅲ), and calls principles 生きるための方便; no frozen record states the removed item (U4 G2-F01)]
 
 
-### Countess Benemünde (`COMPACT_BENEMUNDE`)
+### Marchioness Benemünde (`COMPACT_BENEMUNDE`)
 
 - わたし + そなた + archaic おろう to Glaser: 「そなた、知っておろうな？」 (G01-C05 §Ⅳ).
 - Sarcastic hyper-honorifics about the Emperor's "busyness" to Lichtenlade (G01-C06 §Ⅰ).
 - Imperious plain speech to her escort (G01-C06 §Ⅲ).
+- 妾 with archaic endings (ぬ, たもれ) to Lichtenlade and at the tribunal: 「妾にお話しくださらぬのか」 (G01-C06 §Ⅰ); 「待ってたもれ」 (G01-C06 §Ⅲ). Against わたし to Glaser, the court persona marks her standing as the Emperor's favourite. [0.3: added from the reviewer's own search (U4 G1-F13)]
 
 
 ### Nicolas Boltik (`COMPACT_BOLTIK`)
@@ -491,14 +495,14 @@ His private speech is fluent, candid and self-revealing, not inarticulate (R-122
 - To Reinhard: 私ども + 閣下 + ございます; compliant formulae: これは手きびしいおっしゃりようで, おどろきましたな (M04-C01 §Ⅲ).
 - Back in his office: 「金髪の孺子め、とほうもない恫喝を」 (M04-C02 §Ⅰ).
 - Ingratiating to Rubinsky (M01-C03 §Ⅰ).
-- **Would sound wrong if:** one register used both up and down (F-S11 W28, attested by the narrator); an open challenge to a superior.
+- **Would sound wrong if:** one register used both up and down (F-S11 W28, attested by the narrator). [0.3: "an open challenge to a superior" removed: it traces to no frozen record, and this compact was drafted after the Supplement 1 index was seen (U4 G1-F16)]
 
 
 ### Boris Konev (`COMPACT_BORIS_KONEV`)
 
 - To Yang: ヤン + あんた, no rank deference; the only adult who calls Yang あんた to his face in F-S12's retrieval. Yang answers ボリス + plain (F-S12 O091). Deadly serious at one point (narrator).
 - Cynical aphorisms to Julian.
-- **Would sound wrong if:** 閣下 or polite deference to Yang; reverence for any hierarchy; sentimental praise to its object.
+- **Would sound wrong if:** 閣下 or polite deference to Yang; inward reverence for any hierarchy (outward 閣下 deference to Rubinsky is attested, M02-C07 §Ⅰ); sentimental praise to its object [0.3: bound (U4 G2-F24)].
 
 
 ### Otto von Braunschweig (`COMPACT_BRAUNSCHWEIG`)
@@ -511,7 +515,8 @@ His private speech is fluent, candid and self-revealing, not inarticulate (R-122
 
 ### Dominique Saint-Pierre (`COMPACT_DOMINIQUE`)
 
-- わたし + あなた + わ / かしら / のね to Rubinsky (F-S11 O053).
+- To Rubinsky: わたし + わ / かしら / のね, with あなた in M05–M07 (M05-C03 §Ⅳ; M07-C09 §Ⅵ) and あんた from M08 on (「そう言うあんたはどうなのよ」, M08-C08 §Ⅱ; 「あんたが焦る理由は」, M10-C03 §Ⅲ) [0.3: address corrected (U4 G1-F06; finding erratum FE-11)].
+- To Rupert: light and teasing, あなた + かしら (「どうぞ、なにかしら」, M04-C03 §Ⅲ). To Elfriede: friendly plain speech (「どう、元気？」, M08-C08 §Ⅱ). Under interrogation: calm polite わたし + ません (「でも、わたしは同情しません」, M10-C09 §Ⅳ). [0.3: three interlocutors added (U4 G1-F07)]
 - Rubinsky's late おれ to her (M10-C03 §Ⅲ): illness, suspicion or intimacy, UNRESOLVED (F-S11 §6).
 - **Would sound wrong if:** sentimental pity for Rubinsky voiced aloud; deference to him.
 
@@ -527,7 +532,7 @@ His private speech is fluent, candid and self-revealing, not inarticulate (R-122
 
 ### Ernst von Eisenach (`COMPACT_EISENACH`)
 
-- A rare full utterance at the vigil (M10-C10 §Ⅱ).
+- No direct utterance is attested in the windows checked; 「しまった」 is club hearsay (M07-C01 §Ⅴ). [0.3: "a rare full utterance at the vigil" removed: the vigil rebuke is Mittermeyer's (M10-C10 §Ⅱ) (U4 G1-F01; FE-03)]
 - Tugs Mittermeyer's sleeve at the hearing (M07-C09).
 - **Would sound wrong if:** verbose ordinary talk (disconfirmer; none found).
 
@@ -539,18 +544,22 @@ The model has no separate voice section: its few quoted lines are given in its e
 
 ### Evangeline Mittermeyer (`COMPACT_EVANGELINE`)
 
-The model has no separate voice section: its few quoted lines are given in its episode or state table, and the sample is too small for a register matrix.
+[0.3: section added; the compact had no voice row (U4 G1-F11).]
+
+- わたくし with ですわ in a measured reply to her husband (M06-C04 §Ⅱ); わたし in an emotional appeal (M09-C06 §Ⅴ).
+- あなた and ウォルフ to her husband (M09-C06 §Ⅴ; M10-C01 §Ⅰ; M10-C10 §Ⅴ). Polite feminine endings such as ですわ throughout.
+- Attested with her husband and his guests only; her speech elsewhere is a gap.
 
 
 ### Adalbert von Fahrenheit (`COMPACT_FAHRENHEIT`)
 
-- 私 to Reinhard on surrender (M02-C09 §Ⅰ); private おれ with あのお人 for Merkatz (M07-C01 §Ⅴ); おれ + 卿 to Bittenfeld (M08-C03 §Ⅱ); self-mocking おれ at the end.
-- **Would sound wrong if:** reverent dynastic piety; silent obedience to an unprofessional order.
+- 私 to Reinhard on surrender (M02-C09 §Ⅰ); 小官 to Braunschweig's camp as a coalition admiral (M02-C08 §Ⅱ); private おれ with あのお人 for Merkatz (M07-C01 §Ⅴ); self-mocking おれ at the end (M08-C03 §Ⅳ–Ⅴ). [0.3: "おれ + 卿 to Bittenfeld (M08-C03 §Ⅱ)" removed: that line is Bittenfeld's reply to him; Fahrenheit's line in the exchange has neither form (U4 G1-F02; finding erratum FE-04)]
+- **Would sound wrong if:** reverent dynastic piety after he serves Reinhard [0.3: bound: as a coalition admiral he states the aim in formal dynastic terms, ゴールデンバウム王朝を守護したてまつる (M02-C08 §Ⅱ) (U4 G1-F09)]; silent obedience to an unprofessional order.
 
 
 ### Edwin Fischer (`COMPACT_FISCHER`)
 
-- 私 + plain がね (M07-C03 §Ⅱ); the narrator calls him unobtrusive. F-S12 rates the voice evidence LOW and notes one M10-C02 §Ⅳ line wrongly taken as his. The joke is reported speech.
+- 私 + plain がね among colleagues: 「私はそのつもりだがね」 (M07-C03 §Ⅱ); 閣下 + polite to Chung, then plain to Murai in the same turn (M07-C03 §Ⅱ); a plain exclamation of relief: 「こいつはおどろいたな」 (M05-C04 §Ⅴ); reported 私 + polite to Yang in the joke (M10-C02 §Ⅳ, 〜という). The narrator calls him unobtrusive. F-S12 rates the voice evidence LOW. [0.3: corrected. F-S12's note that an M10-C02 §Ⅳ line was wrongly taken as his uses 0-based numbering; the line is the joke the narrator attributes to him (U4 G2-F02; finding erratum FE-07)]
 - **Would sound wrong if:** talkative; boastful about battle command.
 
 
@@ -570,7 +579,8 @@ The model has no separate voice section: its few quoted lines are given in its e
 ### Ivan Konev (`COMPACT_IVAN_KONEV`)
 
 - Plain, calm, literal; mock-polite ポプランさん (F-S12 O090).
-- **Would sound wrong if:** theatrical boasting; visible irritation at Poplin's irony.
+- To Poplin: おれ + お前さん, plain style, with barbs (M04-C08 §Ⅴ; M05-C07 §Ⅱ). To Murai, polite: 「…参謀長、お時間をとらせて申しわけありませんでした、失礼します」 (G02-C03). To Julian: ミンツくん (G02-C02) [0.3: registers added (U4 G2-F21)].
+- **Would sound wrong if:** theatrical boasting, apart from the one unison combat boast (M01-C08 §Ⅴ); visible irritation at Poplin's irony [0.3: bound (U4 G2-F04)].
 
 
 ### Jessica Edwards (`COMPACT_JESSICA`)
@@ -578,7 +588,7 @@ The model has no separate voice section: its few quoted lines are given in its e
 - Public: formal polite style; 申します; refuses Trunicht's sympathy addressing him by title (委員長); then a series of questions (F-S12 O190).
 - Private to Yang (G04): feminine plain わ, ね, よ, あなた and the vocative ヤン.
 - After bereavement (M01): 「あなたは出世なさったわね、ヤン」. Whether the honorific marks distance or plain courtesy to a famous admiral is UNRESOLVED (F-S12 R5).
-- **Would sound wrong if:** a public challenge in rough style (moderate strength, F-S12 §4); shouting instead of asking.
+- **Would sound wrong if:** in non-violent settings, a public challenge in rough style (moderate strength, F-S12 §4) or shouting instead of asking. Under armed violence she leaves the polite register: 「およしなさい！」, a plain question 「…やっていいというの？」, and an order, 「…でておいき！」 (M02-C05 §Ⅳ) [0.3: bound (U4 G2-F26)].
 
 
 ### Karin (Katerose von Kreutzer) (`COMPACT_KARIN`)
@@ -611,10 +621,11 @@ The model has no separate voice section: its few quoted lines are given in its e
 | Flattery as pressure | 「聡明なあなたにはおわかりでしょうが」; 「賢明なあなたにはおわかりでしょう」 | M03-C04; M03-C07 |
 | Julian | ですな + ミンツ少尉, repeated pointedly (narrator: ことさらに名を呼ぶ) | M04-C07 §Ⅳ |
 | Rubinsky, front stage | 私 + 閣下 / 自治領主閣下 + ironic polish | M03-C03; M03-C09 |
-| Degsby, backstage | どうですかな → あんた + plain + 私 | M04-C07 §Ⅴ |
+| Degsby, backstage | どうですかな → あんた + plain + 私, and おれ (「おれはルビンスキーを蹴おとす」) [0.3: おれ added (U4 G1-F05)] | M04-C07 §Ⅴ |
+| Dominique, in private | おれ + plain, at ease: 「親父の代理としては力不足だがね」; 「おれは他人に利用されるのはごめんだ」 [0.3: added (U4 G1-F05)] | M04-C03 §Ⅲ |
 | Rubinsky, revolt | おれ + あんた (narrator: 声と言葉が、粗野なものに一変した) | M04-C09 §Ⅱ |
 
-**Would sound wrong if:** あんた or おれ to Rubinsky's face before M04-C09 (F-S11 W26, attested contrast); plain warmth to anyone; an unpolished threat in front-stage settings. "あんた only in revolt" is false: it appears earlier backstage (F-S11 §6).
+**Would sound wrong if:** あんた or おれ to Rubinsky's face before M04-C09 (F-S11 W26, attested contrast). [0.3: two items removed. "Plain warmth to anyone" traces to no frozen record, and he speaks plainly and at ease with Dominique (M04-C03 §Ⅲ) (U4 G1-F05). "An unpolished threat in front-stage settings" traces to no frozen record either; the source does not contradict it, but this compact was drafted after the Supplement 1 index was seen, so untraced content is removed (U4 group 1 review §7)] "あんた only in revolt" is false: it appears earlier backstage (F-S11 §6).
 
 
 ### Heinrich von Kümmel (`COMPACT_KUMMEL`)
@@ -640,13 +651,18 @@ The model has no separate voice section: its few quoted lines are given in its e
 ### Klaus von Lichtenlade (`COMPACT_LICHTENLADE`)
 
 - あなた + ますぞ to Benemünde (G01-C06 §Ⅰ).
-- A reported reply to the Emperor with 臣 (M01-C06 §Ⅰ, 伝えられた).
+- A reported reply to the Emperor with 臣 (M01-C06 §Ⅰ, 伝えられた), and direct 臣 + いたしました to Friedrich IV (M01-C06 §Ⅲ).
+- 卿 + plain downward: to the three military chiefs (M01-C06 §Ⅲ) and to the finance minister (G01-C02 §Ⅲ).
+- わし + 卿ら under arrest: 「わしは帝国宰相だ」 (M02-C09 §Ⅱ). [0.3: three attested forms added from the reviewer's own search (U4 G1-F10)]
 - 下賤の者 to Reuenthal (M02-C09).
 
 
 ### Wilhelm von Littenheim (`COMPACT_LITTENHEIM`)
 
-The model has no separate voice section: its few quoted lines are given in its episode or state table, and the sample is too small for a register matrix.
+[0.3: section added; the compact had no voice row (U4 G1-F12).]
+
+- In council, polite hedged proposals to Braunschweig: 〜なさるべきでしょう; 〜はいかがなものか (M02-C02 §Ⅵ).
+- Under panic, 私 with plain imperatives and the self-correcting euphemism: 「なぜ私の逃げ――転進するのを邪魔するか」 (M02-C06 §Ⅰ); 「殺せ！」 (M02-C06 §Ⅱ).
 
 
 ### Cornelius Lutz (`COMPACT_LUTZ`)
@@ -685,7 +701,8 @@ The model has no separate voice section: its few quoted lines are given in its e
 - To Yang: 私 + polite; endings 〜ですて / 〜ですぞ / 〜ますて (G04-C05, G04-C07). Mock courtesy to a commandant (G04-C07).
 - Voices Yang's thoughts aloud (narrator, G04-C09). Yang → Patrichev: plain with 貴官 (G04-C08 §Ⅱ).
 - Irony with little venom "perhaps from his character" (narrator, G04-C06).
-- **Would sound wrong if:** sharp or venomous sarcasm; contempt for official principle.
+- To Imperial officers, plain style with あんた: 「あんたらの国とちがって」 (G04-C06 §Ⅱ); 「大佐どの、あんたは」 (G04-C07 §Ⅰ) [0.3: added (U4 G2-F14)].
+- **Would sound wrong if:** sharp or venomous sarcasm toward allies; contempt for official principle. [0.3: bound: toward adversaries pointed irony is attested, a mock honorific the narrator marks as いやみ (G04-C07 §Ⅱ) and a jab at Imperial lineage (G04-C06 §Ⅱ) (U4 G2-F14)]
 
 
 ### Olivier Poplin (`COMPACT_POPLIN`)

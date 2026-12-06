@@ -17,6 +17,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It compa
 
 **Revision 0.2 (after review).** Cells changed by targeted review fixes carry a `[0.2: ...]` note naming the review item. The tested version is draft 0.1 at commit `55e3b532`; see `LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`.
 
+**Revision 0.3 (after the U4 review).** Three cells that restate compact models are aligned with their U4 draft 0.3 fixes (Eisenach, Kesselring, Ivan Konev); each carries a `[0.3: ...]` note. See `LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`.
+
 **How to read it.**
 - A row is a *discriminator*: a situation type that separates the subjects. "—" means the source does not test that subject under that pressure (an evidence gap, not an absence).
 - Rule IDs (for example `RH-1`, `YH-3`) are the decision rules in the subjects' draft models; `F-Sxx §n` points to a frozen finding record.
@@ -117,8 +119,8 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Fahrenheit / Merkatz | The same order (Braunschweig's sortie) | Fahrenheit refuses openly; Merkatz silently obeys, under family coercion | F-S05 §4 |
 | Fischer / Murai / Patrichev | Yang's staff; procedural stabilizers | Fischer decides rarely and decisively; Murai questions, then executes; Patrichev speaks impulsively | F-S08 O031 |
 | Braunschweig / Littenheim | Rivalry drives both | Braunschweig errs by status and face; Littenheim by panic | F-S10 §4 |
-| Poplin / Ivan Konev | A running gag | Poplin's irony needs uptake; Konev's literalness defeats it and usually wins | F-S12 O081; F-S09 §8 |
-| Kesselring / Boltik / Lang | Front-stage / backstage dual register (MECH-S11-8) | Kesselring cannot hold the front stage once kinship is invoked; Boltik's masks are narrator-marked; Lang's contrast is attested by others | F-S11 §4 |
+| Poplin / Ivan Konev | A running gag | Poplin's irony needs uptake; Konev's literalness defeats it and usually wins. Konev can also be openly barbed (M04-C08 §Ⅴ; M05-C07 §Ⅱ) [0.3: bound (U4 G2-F21)] | F-S12 O081; F-S09 §8 |
+| Kesselring / Boltik / Lang | Front-stage / backstage dual register (MECH-S11-8) | Kesselring drops the front stage when he moves openly against his father, before any kinship address; the given name with お前 then triggers rage (M04-C09 §Ⅱ). Kinship raised earlier leaves his keigo intact (M03-C09 §Ⅱ) [0.3: "cannot hold the front stage once kinship is invoked" corrected (U4 G1-F04; finding erratum FE-08)]; Boltik's masks are narrator-marked; Lang's contrast is attested by others | F-S11 §4 |
 
 ## 8. Admirals missing from baseline document 13 (R-067)
 
@@ -129,7 +131,7 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Mecklinger | Withdraws under responsibility; fact-finding before force | — | Historian's measured blame; aesthetic irony | COMPACT_MECKLINGER |
 | Wahlen | Goal discipline; rescue over self-protection | Baited through his objective | 私 + 卿; rare narrator-marked joke | COMPACT_WAHLEN |
 | Lutz | Coherence-based authentication; delegates outside his domain | Beaten by deliberate incoherence | おれ to subordinates. (私事ながら to the Emperor, M09-C04 §Ⅲ, is a single instance shared with Mecklinger, G01-C03 §Ⅲ; not a distinguishing marker) [0.2: downgraded (Review B C17)] | COMPACT_LUTZ |
-| Eisenach | Speech held in reserve; decisive intervention | — | Gesture code; rare full utterance | COMPACT_EISENACH |
+| Eisenach | Speech held in reserve; decisive intervention | — | Gesture code; no direct utterance attested in the windows checked [0.3: "rare full utterance" removed: the vigil rebuke is Mittermeyer's (U4 G1-F01; finding erratum FE-03)] | COMPACT_EISENACH |
 | Fahrenheit | Loyalty to the institution; open refusal of an unprofessional order | — | 私 to Reinhard; おれ privately | COMPACT_FAHRENHEIT |
 | Kempf | Competition-driven rashness; takes correction | Tactical haste in one campaign | Warm plain speech to his son; coarse ミュラーの孺子 under pressure | COMPACT_KEMPF |
 

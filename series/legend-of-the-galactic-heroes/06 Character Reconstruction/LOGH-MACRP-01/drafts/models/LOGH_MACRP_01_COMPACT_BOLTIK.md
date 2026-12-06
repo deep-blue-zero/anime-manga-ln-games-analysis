@@ -20,6 +20,7 @@ subject: "Nicolas Boltik"
 state: "Boltik@M01-C03..M08-C08 §Ⅱ (death in prison)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S10 O060–O064, MECH-S10-07, §4, §6, §7, §8; F-S11 O051, W28, MECH-S11-8; F-S05 O035"
+model_version: "LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
 supported_workstreams: [mechanisms and errors, Japanese register (front stage / backstage)]
 analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (run record Section 6)"
 ```
@@ -37,7 +38,7 @@ analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (r
 
 | Rule | Behavior | Error | Status |
 |---|---|---|---|
-| MECH-S10-07 setback → status fear → ambition reframe → bold continuation | M04-C02 §Ⅰ | Over-contrivance (Reinhard, Rupert and Rubinsky agree) | OBSERVED (M04) |
+| MECH-S10-07 setback → status fear → ambition reframe → bold continuation | M04-C02 §Ⅰ | Over-contrivance: Reinhard's verdict (小細工), with which Rupert agrees. Rubinsky's verdict differs: haste (功をあせった) and Reinhard's superiority (一枚上手) (M04-C06 §Ⅴ) [0.3: "Reinhard, Rupert and Rubinsky agree" corrected (U4 G1-F16)] | OBSERVED (M04) |
 | Guilt managed by derogating the betrayed patron | Rubinsky's faults enumerated | — | OBSERVED (NI) |
 | Ingratiation as habit | Rubinsky; Reinhard; the farewell party | Ends as another's tool | OBSERVED |
 | Limit on lethal means | Refuses the explosion | Scruple or exposure-risk avoidance: UNRESOLVED | OBSERVED (one case) |
@@ -48,7 +49,7 @@ analyst_exposure: "POST_REVEAL; drafted after the Supplement 1 index was seen (r
 - To Reinhard: 私ども + 閣下 + ございます; compliant formulae: これは手きびしいおっしゃりようで, おどろきましたな (M04-C01 §Ⅲ).
 - Back in his office: 「金髪の孺子め、とほうもない恫喝を」 (M04-C02 §Ⅰ).
 - Ingratiating to Rubinsky (M01-C03 §Ⅰ).
-- **Would sound wrong if:** one register used both up and down (F-S11 W28, attested by the narrator); an open challenge to a superior.
+- **Would sound wrong if:** one register used both up and down (F-S11 W28, attested by the narrator). [0.3: "an open challenge to a superior" removed: it traces to no frozen record, and this compact was drafted after the Supplement 1 index was seen (U4 G1-F16)]
 
 ## Domains and gaps
 

@@ -18,6 +18,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It gathe
 
 **Revision 0.2 (after review).** Regenerated mechanically, with the same generator as draft 0.1, from the 0.2 models. Five rows differ from 0.1 (Yang → Cazellnu; both Reinhard → Hilda rows; Mittermeyer → Reinhard; Oberstein → Reinhard). The tested version is the table at commit `55e3b532`; see `LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`.
 
+**Revision 0.3 (after the U4 review).** Regenerated mechanically, with the same generator, from the models after the U4 draft 0.3 fixes. Eleven rows differ from 0.2, all from compact models (Mittermeyer → Evangeline; Jessica → Yang; Yang → Jessica; Bagdash ↔ Boris Konev; Julian → Bagdash; Boris ↔ Ivan Konev; Boris → Julian; Boris ↔ Yang; Kesselring → Degsby; Kesselring → Dominique; Poplin → Mashengo, formerly "Poplin, Schönkopf → Mashengo"). Each carries its model's `[0.3: ...]` note. The full models are unchanged since 0.2. See `LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`.
+
 **How to read it.** Each block is one dyad. Rows are directed (A → B is how A behaves toward B; ↔ is a mutual pattern; A / B is a comparison the model draws). "Source" names the model the row comes from. Where two models describe the same direction, both rows are kept: agreement between them is not independent corroboration (both derive from the same frozen findings), and a difference between them is a review item.
 
 **Priority dyads.** Dyads are ordered by how many models describe them, so the most cross-referenced relationships come first. The prioritized dyads of the declared scope (Reinhard ↔ Kircheis, Reinhard ↔ Annerose, Reinhard ↔ Hilda, Reinhard ↔ Yang, Yang ↔ Julian, Yang ↔ Frederica, Mittermeyer ↔ Reuenthal, Schönkopf ↔ Karin) are all present; most appear in the first blocks, and Reinhard ↔ Yang, which only two models describe from each side, appears later.
@@ -102,7 +104,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 |---|---|---|---|
 | Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent | F-S06 O005, O011; MH-5 | MODEL_MITTERMEYER |
 | Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6); answers that his fairness is a virtue outside the military too (A-10) | — | MODEL_MITTERMEYER |
-| Mittermeyer → Evangeline | decisive in battle, hesitant and inarticulate with her (F-S04 O006). His characteristic error is assuming her consent out of trust. She is the one person he consults on a political question (F-S13 O040). | — | COMPACT_EVANGELINE |
+| Mittermeyer → Evangeline | decisive in battle, hesitant and inarticulate with her (F-S04 O006). His characteristic error is assuming her consent out of trust [0.3: weakly supported; see the mechanism bound (U4 G1-F11)]. She is the one person he consults on a political question (F-S13 O040). | — | COMPACT_EVANGELINE |
 
 ### Frederica ↔ Yang
 
@@ -415,8 +417,8 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Jessica → Yang | active, practical friendship independent of Lap; seeks his reassurance; urges his promotion. | — | COMPACT_JESSICA |
-| Yang → Jessica | silent disagreement; does not argue. | — | COMPACT_JESSICA |
+| Jessica → Yang | active, practical friendship, which she frames through Lap (「ジャン・ロベールに怒られるわ」; 「ふたりそろって遊びに来てくれると嬉しいわ」, G04-C04 §Ⅳ); seeks his reassurance; urges his promotion [0.3: "independent of Lap" removed (U4 group 2 review, JS-15)]. | — | COMPACT_JESSICA |
+| Yang → Jessica | mixed and changing. He silently disagrees about moral shame and promotion and does not argue (NI, M01-C04 §Ⅱ); but he also silently agrees that someone must 糾弾 the leaders, and reassures her: 「いや、そんなことはないよ」 (M01-C04 §Ⅱ). On news of her death he says not a word about it (M02-C05 §Ⅴ); later he recalls having to measure the time he needed to recover (M02-C07) [0.3: one-sided row corrected (U4 G2-F06)]. | — | COMPACT_JESSICA |
 
 ### Kessler ↔ Mittermeyer
 
@@ -532,13 +534,13 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Bagdash ↔ Boris Konev | an indispensable intelligence pair (M10-C02). | — | COMPACT_BAGDASH |
+| Bagdash ↔ Boris Konev | an indispensable intelligence pair in narration (M10-C02); Julian reaches Boris through Bagdash (M10-C05 §Ⅲ). No exchange between the two men is represented [0.3: bound (U4 group 2 review, BG-16)]. | — | COMPACT_BAGDASH |
 
 ### Bagdash ↔ Julian
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Julian → Bagdash | quietly disagrees with tasking him (M05-C05); later overrides his advice. | — | COMPACT_BAGDASH |
+| Julian → Bagdash | open distrust at first: 「提督、ぼくはこの男を信用していません」, with a drawn gun (M02-C05 §Ⅴ). Later, quiet disagreement with tasking him (M05-C05) and an override of his advice (M07-C05) [0.3: the relationship changes over time (U4 G2-F11)]. | — | COMPACT_BAGDASH |
 
 ### Bagdash ↔ Yang
 
@@ -580,13 +582,13 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Boris ↔ Ivan Konev | their kinship is named as Julian's guess (M04-C09); no interaction found (F-S08 §7). | — | COMPACT_BORIS_KONEV |
+| Boris ↔ Ivan Konev | cousins. Julian guesses it (M04-C09 §Ⅳ); the narrator states it, イワン・コーネフの従兄 (M06-C03 §Ⅰ); Ivan mentions a cousin on Fezzan he has never met (M04-C05 §Ⅳ). No interaction found (F-S08 §7) [0.3: kinship stated (U4 G2-F05)]. | — | COMPACT_BORIS_KONEV |
 
 ### Boris ↔ Julian
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Boris → Julian | criticizes his over-loyalty, privately. | — | COMPACT_BORIS_KONEV |
+| Boris → Julian | criticizes his over-loyalty, privately (M07-C04 §Ⅳ); the criticism continues after Yang's death (M08-C09 §Ⅱ) [0.3 (U4 G2-F23)]. | — | COMPACT_BORIS_KONEV |
 
 ### Boris ↔ Marinesk
 
@@ -604,7 +606,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Boris ↔ Yang | a civilian old acquaintance; adversarial questioning as a form of trust. | — | COMPACT_BORIS_KONEV |
+| Boris ↔ Yang | a civilian childhood friend (幼なじみ, M06-C03 §Ⅰ); questions him adversarially (M07-C04 §Ⅳ); tells Julian he likes him (M06-C08 §Ⅰ). That the questioning is a form of trust is inference (AI) [0.3: AI mark added (U4 G2-F24)]. | — | COMPACT_BORIS_KONEV |
 
 ### Boris Konev ↔ Poplin
 
@@ -706,7 +708,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Kesselring → Degsby | blackmail; misjudges his fear. | — | COMPACT_KESSELRING |
+| Kesselring → Degsby | blackmail. The appeal to ambition misfires; the blackmail works [0.3: "misjudges his fear" is not shown (U4 G1-F15)]. | — | COMPACT_KESSELRING |
 
 ### Dominique ↔ Elfriede and child
 
@@ -718,7 +720,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Kesselring → Dominique | drinks at her place; her part in his death is disclosed later (M05-C03 §Ⅳ). | — | COMPACT_KESSELRING |
+| Kesselring → Dominique | drinks at her place and speaks to her plainly (M04-C03 §Ⅲ); trusts her. Her part in his death is disclosed by his father in the death scene (「あの売女！」, M04-C09 §Ⅱ); M05-C03 §Ⅳ is her own later account [0.3 (U4 G1-F15; finding erratum FE-12)]. | — | COMPACT_KESSELRING |
 
 ### Dominique ↔ Rupert
 
@@ -958,7 +960,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Poplin, Schönkopf → Mashengo | teasing about his drinking capacity. | — | COMPACT_MASHENGO |
+| Poplin → Mashengo | laments and curses his drinking capacity (M07-C05 §Ⅰ). Schönkopf only takes turns with Poplin refilling Julian's glass [0.3: Schönkopf removed from the teasing (U4 G2-F18)]. | — | COMPACT_MASHENGO |
 
 ### Mecklinger ↔ Reinhard
 
