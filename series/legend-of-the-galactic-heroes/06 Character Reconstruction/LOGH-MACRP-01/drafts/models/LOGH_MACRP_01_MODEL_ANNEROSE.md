@@ -24,11 +24,11 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G05 (as the Emperor's favourite) to M10-C10 §Ⅱ (Reinhard's deathbed)"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation rows R-001, R-011, R-023"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
-interiority_note: "Her interior is narrated rarely (M10-C03 §Ⅱ; M10-C10 §Ⅱ). Elsewhere she is seen from outside or through Kircheis, Reinhard or Hilda. Hilda explicitly cannot imagine her feelings (M10-C01 §Ⅱ). The narrator marks one of her replies as 'rather complex' without explaining it (G01-C03 §Ⅴ). Opacity is a property of the source, and this model abstains accordingly."
+interiority_note: "Her interior is narrated rarely (G01-C06 §Ⅱ; M10-C03 §Ⅱ; M10-C10 §Ⅱ) [0.4: G01-C06 §Ⅱ added (U5 G1-F05)]. Elsewhere she is seen from outside or through Kircheis, Reinhard or Hilda. Hilda explicitly cannot imagine her feelings (M10-C01 §Ⅱ). The narrator marks one of her replies as 'rather complex' without explaining it (G01-C03 §Ⅴ). Opacity is a property of the source, and this model abstains accordingly."
 ```
 
 ## 2. States
@@ -37,7 +37,7 @@ The selectors are: whether Kircheis is alive; her residence (court, or withdrawa
 
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
-| A1 court favourite | G05 | M02-C09 §Ⅰ | — | Exerts influence on Reinhard by brief admonition and through Kircheis. Bakes and gives. |
+| A1 court favourite | G05 | M02-C09 §Ⅰ | — | Exerts influence on Reinhard by soft questions and suggestions, by a brief admonition on teasing or attitude (「すこしは他人に功績をわけておあげなさい」, G01-C03 §Ⅴ), and through Kircheis. When his course or his justified anger is at stake she questions or suggests, then falls silent or yields; she does not command (G01-C06 §Ⅱ; G01-C05 §Ⅴ; G05-GOLDEN) [0.4: condition added (U5 G1-F05)]. Bakes and gives. |
 | A2 withdrawal | M02-C09 §Ⅲ (leaves Schwarzen, sets terms) | M09-C09 §Ⅴ | RELATIONSHIP (Kircheis's death) | Will not see Reinhard, except that he may come when he is tired; "you must not be tired yet" (M02-C09 §Ⅲ). Self-accusation over Kircheis (M04-C01 §Ⅱ). Practical charity continues (Konrad). |
 | A3 re-engagement | M09-C09 §Ⅴ (blessing after the proposal) | M10-C10 | RELATIONSHIP, CONTEXT | Hands Reinhard's care to Hilda (M09-C09 §Ⅴ; M10-C03 §Ⅱ). Attends the wedding, having skipped the coronation (M10-C01 §Ⅱ). Physical courage and command when the empress and the newborn are attacked (M10-C06 §Ⅱ–Ⅲ). Nurses Reinhard at the end (M10-C10 §Ⅱ). |
 
@@ -47,11 +47,11 @@ A2 → A3 is a RELATIONSHIP change: Reinhard now has Hilda. The physical courage
 
 | Disposition | Recurrence | Confidence | Adverse |
 |---|---|---|---|
-| Correction without punishment: she lets the misdeed reveal itself, smiles reprovingly, then restores | G01-C05 §Ⅱ (the lettuce trick, recollected; washes the pockets); M02-C08 §Ⅰ (Reinhard's recollection that she never scolds); G01-C03 §Ⅱ ("share a little of the credit") | HIGH | — |
+| Correction without punishment: no accusation or scolding for a concealed misdeed; the truth comes out indirectly, then a reproving smile or a sorrowful look, then restoration | G01-C05 §Ⅱ (the lettuce trick, recollected; washes the pockets); M02-C08 §Ⅰ (Reinhard's recollection that she never scolds); G01-C03 §Ⅴ ("share a little of the credit", a brief verbal admonition on attitude) [0.4: locator corrected from G01-C03 §Ⅱ (U5 G1-F05)] | HIGH for the non-punitive family; the steps are not a fixed script [0.4 (U5 G1-F06)] | — |
 | Care through food given at partings, baked by her own hand | M01-C01 §Ⅱ; G01-C02 §Ⅲ (pancakes even when she must hurry back); G01-C03 §Ⅴ; M01-C03 §Ⅲ (her statement that baking is a pleasure) | HIGH: EXPLICIT_PREFERENCE for baking; REPEATED_VOLUNTARY_CHOICE for food as a parting gift, on four occasions | Her own taste in food or drink is UNKNOWN |
 | Influence by request, delegation and arranged privacy | G01-C05 §Ⅴ (asks Kircheis to watch Reinhard); M01-C03 §Ⅲ (asks Kircheis to scold him; sends Reinhard to the cellar first); M02-C08 §Ⅱ (letter: consult Siegfried); M10-C01 §Ⅱ (Hilda infers that Annerose advised the renaming) | HIGH (F-S01 MECH-A1) | Whether the cellar errand was meant to make privacy is UNRESOLVED (F-S03 O028) |
 | Self-blame | M04-C01 §Ⅱ (「罪の深い女」); M10-C01 §Ⅱ (she made a devoted person unhappy) | HIGH (direct speech) | — |
-| Practical agency | G05-MORNING §Ⅳ (bought the father's burial plot); M04-C01 §Ⅱ (shelters Konrad of the enemy Mohdel house; accepts guards, will not move); M10-C06 §Ⅱ–Ⅲ (assassin) | HIGH | Against the baseline's "without moral authorship" (R-011) |
+| Practical agency | G05-MORNING §Ⅳ (bought the father's burial plot); M04-C01 §Ⅱ (shelters Konrad of the enemy Mohdel house; will not move) [0.4: guard clause removed: compressed into this row it read as her first answer (U5 G1-F13)]; M10-C06 §Ⅱ–Ⅲ (assassin) | HIGH | Against the baseline's "without moral authorship" (R-011) |
 
 ## 4. Values and appraisal
 
@@ -64,7 +64,7 @@ A2 → A3 is a RELATIONSHIP change: Reinhard now has Hilda. The physical courage
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| AN-1 indirect correction | Reinhard (or the children) misbehaves within the household | Lets it reveal itself, then a brief admonition or a reproving smile; restores | — | An incentive to conceal: the children hide things from her (G01-C05 §Ⅱ; F-S03 M-A1) | CANDIDATE_POLICY |
+| AN-1 indirect correction | Reinhard (or the children) misbehaves within the household | For a concealed misdeed: no accusation and no verbal reproof; the truth comes out indirectly, then a reproving smile or a sorrowful look; restores (G01-C05 §Ⅱ; M02-C08 §Ⅰ). A brief verbal admonition is attested for teasing or attitude (G01-C03 §Ⅴ). Where his course or his justified anger is at stake: a soft question or suggestion, then silence or yielding; she does not command (G01-C06 §Ⅱ; G01-C05 §Ⅴ; G05-GOLDEN) [0.4: behaviour split by occasion (U5 G1-F05, F06)] | — | An incentive to conceal: the children hide things from her (G01-C05 §Ⅱ; F-S03 M-A1) | CANDIDATE_POLICY |
 | AN-2 influence through a third party | She wants Reinhard steered | Asks an intimate (Kircheis; later, by inference, Hilda) to do it, or writes. She does not confront him at length herself | — | The mediation can backfire: the letter to Kircheis feeds Reinhard's jealousy (M02-C08 §Ⅱ; R-023) | CANDIDATE_POLICY |
 | AN-3 withdrawal with terms | A loss for which she holds herself responsible, and Reinhard's need of her | Sets distance and terms, keeps practical charity going, refuses to relocate under pressure (M02-C09 §Ⅲ; M04-C01 §Ⅱ) | Hilda overrides Reinhard and calls her (M10-C03 §Ⅱ): she comes | Reinhard may have been hurt (narrator, M09-C09 §Ⅴ) | OBSERVED (A2). Rival readings: strategy (narrator) or grief-driven self-punishment (F-S01 MECH-A2) |
 | AN-4 protective command under physical threat | Family physically endangered | Throws a statue at the assassin, shields Hilda bodily, orders Kessler (「ご出産なさいます」), with pride in her eyes (M10-C06 §Ⅱ–Ⅲ) | — | — | OBSERVED (one occurrence) |
@@ -88,8 +88,8 @@ A2 → A3 is a RELATIONSHIP change: Reinhard now has Hilda. The physical courage
 
 | Direction | Conditioning | Evidence |
 |---|---|---|
-| Annerose → Reinhard | A1: brief admonition, delegated watching. A2: distance with terms. A3: hands him to Hilda; nurses him at the end | AN-1 to AN-3; M10-C10 §Ⅱ |
-| Reinhard → Annerose | Accepts her correction without argument (G01-C03 §Ⅱ). Honest toward her through evasion rather than falsehood (G01-C05 §Ⅴ). Never visits her himself when he wants something (F-S13 §7) | Reinhard model RH-7 |
+| Annerose → Reinhard | A1: soft question or brief admonition, delegated watching [0.4 (U5 G1-F05)]. A2: distance with terms. A3: hands him to Hilda; nurses him at the end | AN-1 to AN-3; M10-C10 §Ⅱ |
+| Reinhard → Annerose | Accepts a light correction (「はい、わかっています」, G01-C03 §Ⅴ). Where his course is at stake he argues or shifts the point rather than simply accepting (G01-C06 §Ⅱ; G01-C05 §Ⅴ; G05-GOLDEN) [0.4: corrected; the locator was G01-C03 §Ⅱ (U5 G1-F05)]. Honest toward her through evasion rather than falsehood (G01-C05 §Ⅴ). Never visits her himself when he wants something (F-S13 §7) | Reinhard model RH-7 |
 | Annerose → Kircheis | Delegates; entrusts; her love is UNRESOLVED | Section 4 |
 | Annerose → Hilda | Reciprocal first-name agreement (M04-C01 §Ⅱ); thanks her for loving her brother (M09-C09 §Ⅴ); "the past with me, the future with you and the child" (M10-C03 §Ⅱ) | F-S11 O023; F-S01 O069 |
 | Annerose → enemies' kin | Shelters Konrad of the Mohdel house (M04-C01 §Ⅱ) | F-S01 O045 |

@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "El Facil (recollected) and G02 to M10-C10 §Ⅴ"
 basis: "F-S02, F-S03, F-S12, F-S13 (primary); F-S07 (secondary); reconciliation rows R-031, R-032, R-039, R-040, R-045, R-046, R-048, R-094, R-096"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.1"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -78,13 +78,16 @@ The F2 → F3 shift from executing to originating policy, and the erosion of her
 | Yang, from the engagement, in private | わたし | あなた | intimate | F-S12 O062–O063 |
 | Yang at work after marriage | — | 閣下 (teasing) | polite | F-S12 O064 |
 | Others, about the dead Yang (F3) | — | あの人; inner あなた | — | F-S12 O066 |
-| A formal founding declaration | わたくし (once) | — | formal | M08-C09 §Ⅲ (F-S12 O067; R-048) |
+| A formal founding declaration | わたくし | — | formal | M08-C09 §Ⅲ (F-S12 O067; R-048) |
+| Accepting the political leadership, before her comrades | わたし | — | polite and humble: 「わたしは、政治上の代表をつとめさせていただきます。いたらぬ身ですけど」 | M08-C06 §Ⅴ [0.4 (U5 G1-F07)] |
+| Bucock, a trusted senior admiral, in private | わたくし, once, in a warm turn | ビュコック閣下 | です/ます with わ: 「わたくしもビュコック閣下が好きですわ」; 「ではヤン提督は査問から解放されますわ」 | M03-C06 §Ⅱ–Ⅲ [0.4: row added (U5 G1-F07)] |
+| Hostile officials, at the inquiry | — | — | formal demands without わ: 「…かさねて要求いたします」; 「軍法会議には該当いたしません」 | M03-C05 §Ⅳ [0.4: row added (U5 G1-F07)] |
 | An outsider, intercepting | — | — | high keigo | M05-C05 §Ⅰ |
 
 **Would sound wrong if:**
 - あなた to Yang on duty before the engagement (F-S12 Frederica W1).
 - Plain style or わたし in a formal founding declaration (W2; one instance, moderate).
-- Habitual わたくし. It occurs once, on a formal public occasion (R-048).
+- Habitual わたくし. It occurs twice: to Bucock in private, in a warm turn with ですわ (M03-C06 §Ⅱ), and in the founding declaration (M08-C09 §Ⅲ). わたし stays dominant, including in her formal acceptance of the leadership (M08-C06 §Ⅴ) [0.4: count corrected; finding erratum FE-15 (U5 G1-F07)].
 - A public breakdown that interrupts duty (FR-1).
 
 Not a constraint: 閣下 to her husband at work after marriage.

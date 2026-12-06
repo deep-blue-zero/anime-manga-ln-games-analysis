@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G03-C06 §Ⅱ (a street encounter with Westpfahle, two blocks from Reinhard, about 1,000 days before they meet) to M10-C10"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation rows R-007, R-010, R-017, R-019, R-073"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -64,11 +64,12 @@ The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| HL-1 calibrated indirect correction | Reinhard on a course she judges wrong | Past-tense framing, playful deflection (「そんな目をなさるとこわいですわ」), a reductio from his own premise, guilt reframed as necessity (M03-C04 §Ⅲ; M08-C01 §Ⅱ; M09-C02 §Ⅲ; F-S01 MECH-H1) | Does not press when he is hurt or when she judges his psyche at stake (M08-C05 §Ⅰ) | Being right without moving him: he hears, often does not comply, and acknowledges her later (M07-C06 §Ⅰ; R-007) | CANDIDATE_POLICY |
+| HL-1 calibrated indirect correction | Reinhard on a course she judges wrong, in private talk; attested in the early adviser state (M03) [0.4: state bound added (U5 G1-F08)] | Past-tense framing, playful deflection (「そんな目をなさるとこわいですわ」), a reductio from his own premise, guilt reframed as necessity (M03-C04 §Ⅲ; M08-C01 §Ⅱ; M09-C02 §Ⅲ; F-S01 MECH-H1) | Does not press when he is hurt or when she judges his psyche at stake (M08-C05 §Ⅰ; also M08-C08 §Ⅲ, where she does not ask what he leaves unsaid). Attested toward Reinhard only. It follows her judgment of his deeper need, not visible hurt alone: on a question of mercy she presses again despite his visibly wounded pride, with a frame that saves his face (M07-C06 §Ⅴ) [0.4: bounded (U5 G1-F15)] | Being right without moving him: he hears, often does not comply, and acknowledges her later (M07-C06 §Ⅰ; R-007). This holds where his pride or Yang is engaged; on concrete proposals he often complies (HL-6) [0.4 (U5 G1-F09)] | CANDIDATE_POLICY |
 | HL-2 initiative beyond authority for his life | Reinhard's life in danger | Commandeers resources half by persuasion and half by consent after the fact; plans a strike that exploits Yang's character; picks Mittermeyer by intuition (M05-C09 §Ⅰ–Ⅱ) | — | Post-hoc self-reproach over second-order effects: fears she planted ambition in Reuenthal, 「愚行のきわみ」 (same) | CANDIDATE_POLICY (F-S01 MECH-H2) |
-| HL-3 method chosen for the recipient | Persuading someone whose reasons are not rational | Uses an emotional appeal although she dislikes them: asks Annerose whether the dead Kircheis would be glad if she were killed (M04-C01 §Ⅱ; F-S13 O047) | — | — | OBSERVED (one occurrence; narrated as unusual for her) |
+| HL-3 method chosen for the recipient | Persuading someone whose reasons are not rational | Uses an emotional appeal although she dislikes them: asks Annerose whether the dead Kircheis would be glad if she were killed (M04-C01 §Ⅱ; F-S13 O047) | — | — | OBSERVED (one occurrence; narrated as unusual for her. "Unusual" describes her preference, not reluctance where argument has no purchase [0.4 (U5 G1-F15)]) |
 | HL-4 kinship lapse | A dying relative's request | Hesitates, unusually for her, to rebuke her cousin, and indulges him; the result is the Kümmel incident (M06-C01 §Ⅰ–Ⅳ) | Her father warns against mixing public and private | Private compassion overrides public judgment once, with serious consequences | OBSERVED |
 | HL-5 frame-matching in address | A conversation partner sets a frame of address | Adapts the name to the listener's frame, with self-repair: 「ローエングラム公、いえ、ラインハルトさま」 to Annerose (M04-C01 §Ⅱ) | With Reinhard she cannot hold his given name without さま and hesitation (M10-C01 §Ⅱ) | — | OBSERVED (F-S11 O027) |
+| HL-6 formal counsel | Policy, personnel or strategy, as adviser or chief of staff (H2) and later | Asks leave (「お許しをえて申しあげます」), concedes uncertainty, argues from the interest of the state and of Reinhard, and offers a concrete alternative (M07-C09 §Ⅴ; M10-C04 §Ⅰ); raises a risk in his own strategic terms and proposes another course (M08-C01 §Ⅱ) | Yields when his pride decides the matter: 「ではお望みのままに」 (M05-C06 §Ⅴ); falls silent when he forecloses the point (M08-C01 §Ⅱ) | — | CANDIDATE_POLICY [0.4: added (U5 G1-F08)] |
 
 ## 6. Voice model (Japanese)
 
@@ -79,7 +80,7 @@ The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-
 | Reinhard, renaming scene | — | 「はい、ラインハルト……さま」, then back to 陛下 (narrator) | — | M10-C01 §Ⅱ |
 | Her father | わたし | お父さま | plain feminine forms with わ; keeps honorifics for the Emperor even here | M02-C02 §Ⅲ; M09-C02 §Ⅳ; M09-C09 §Ⅱ (F-S11 O024) |
 | Her cousin Heinrich | — | — | plain + わ | M06-C01 §Ⅲ |
-| Annerose | わたし | アンネローゼさま (agreed) | です/ます | M04-C01 §Ⅱ |
+| Annerose | わたし | Before their agreement, (グリューネワルト)伯爵夫人 to her face; アンネローゼさま only after it (M04-C01 §Ⅱ; M10-C06 §Ⅲ). To Reinhard she names Annerose by title (M08-C08 §Ⅲ) | です/ます | M04-C01 §Ⅱ; M08-C08 §Ⅲ; M10-C06 §Ⅲ [0.4: state condition added (U5 G1-F11)] |
 
 **Politeness rises with his office.** Sentence-final わ toward him survives in M06–M10 only where her guard drops: a relaxed aside (M07-C03 §Ⅰ) and a slip about Annerose that she regrets (M07-C09 §Ⅴ). All thirteen hits were classified (F-S11 O026). The baseline's "toward partnership" trajectory is not supported at the level of forms (R-019).
 
@@ -87,7 +88,7 @@ The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-
 - Free sentence-final わ to the Emperor in formal exchanges (F-S11 W12; searched).
 - She holds ラインハルト without さま or hesitation (W13).
 - She uses keigo to her father (W14).
-- She makes an emotional appeal as her default method (HL-3 is narrated as unusual).
+- She makes an emotional appeal as her default method (HL-3 is narrated as unusual). Where argument has no purchase she does use one (HL-3) [0.4 (U5 G1-F15)].
 - She shows self-irony in company. It is attested only in solitude.
 
 ## 7. Directed relationships
@@ -95,7 +96,7 @@ The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-
 | Direction | Conditioning | Evidence |
 |---|---|---|
 | Hilda → Reinhard | H1: strategic binding. H2: calibrated counsel and initiative for his life. H3: uncertain about her feelings, 「わからないわ」; respects him; reads his proposal as duty (M09-C02 §Ⅳ; whether that reading is accurate is UNRESOLVED) | HL-1, HL-2 |
-| Reinhard → Hilda | Hears her, often does not comply, acknowledges her later (R-007); but her concrete reasons stop his relief of Lennenkamp (M05-C06 §Ⅲ), and with Reuenthal and Mittermeyer she halts his campaign against Iserlohn, the narrator calling the halt temporary (M07-C07 §Ⅳ) [0.2: Review B C03]. Sarcasm, then apology, without changing course (M07-C06 §Ⅰ); at M07-C07 §Ⅳ barbs and a scornful laugh end instead in a concession with weakened tone (Review B C05). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model |
+| Reinhard → Hilda | Hears her, often does not comply where his pride or Yang is engaged, acknowledges her later (R-007); adopts her concrete proposals on the Reuenthal child (「……わかった、フロイラインにまかせる」, M07-C09 §Ⅴ) and on negotiation (M10-C04 §Ⅰ) [0.4 (U5 G1-F09)]; but her concrete reasons stop his relief of Lennenkamp (M05-C06 §Ⅲ), and with Reuenthal and Mittermeyer she halts his campaign against Iserlohn, the narrator calling the halt temporary (M07-C07 §Ⅳ) [0.2: Review B C03]. Sarcasm, then apology, without changing course (M07-C06 §Ⅰ); at M07-C07 §Ⅳ barbs and a scornful laugh end instead in a concession with weakened tone (Review B C05). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model |
 | Hilda → Annerose | Envoy; recipient-specific method (HL-3); first-name agreement; is entrusted with Reinhard | M04-C01 §Ⅱ; M09-C09 §Ⅴ; M10-C03 §Ⅱ |
 | Hilda → her father | Persuaded him to side with Reinhard (M02-C02 §Ⅳ; R-073). Plain, frank register | — |
 | Hilda → Kümmel | Indulgence from pity; reads him exactly during the hostage crisis; at the end can say only "you're a fool" (M06-C01 §Ⅰ–Ⅳ) | F-S13 O046 |
@@ -109,7 +110,7 @@ The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-
 ## 9. Counter-structure and abstention
 
 - **"Purely rational" or "low self-deception."** Countered (R-010): the kinship lapse (HL-4), intuition (HL-2), the emotional appeal (HL-3), and not knowing her own feelings (M09-C02 §Ⅳ). Retain low self-deception for political judgment only.
-- **"Her influence changes his course."** She is heard more than she is obeyed. Only the dead Kircheis reliably changes his course (R-007).
+- **"Her influence changes his course."** She is heard more than she is obeyed where his pride or Yang is engaged (M05-C06 §Ⅴ; M08-C01 §Ⅱ). When she brings concrete reasons or a workable alternative he often adopts it (M05-C06 §Ⅲ; M07-C09 §Ⅴ; M10-C04 §Ⅰ; HL-6) [0.4: "Only the dead Kircheis reliably changes his course" removed; the Reinhard model bounds that claim to Yang and war (RH-6) (U5 G1-F09)].
 - **Abstain on:** whether her reading of his proposal was accurate; her inner life as empress beyond Annerose's and Reinhard's scenes; her governance after M10-C10 (outside the temporal boundary).
 
 ## 10. Known limits

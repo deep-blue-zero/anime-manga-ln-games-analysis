@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C04 to M09-C08 §Ⅴ"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S10 (Trunicht's killing); reconciliation rows R-063, R-064, R-065, R-080, R-121"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. Oberstein's private 'bird of prey' reason about Reuenthal is flagged by the narrator as possibly a later invention and is not used as interiority."
 analyst_exposure: POST_REVEAL
@@ -51,7 +51,7 @@ The selectors are: Mittermeyer's presence and privacy; drink; whether he is accu
 
 ## 4. Values and appraisal
 
-- **Ambition as legitimate in a turbulent age** (his statement, M07-C09). Reinhard must keep proving his superiority (M04-C06, NI). Oberstein is unworthy as an opponent.
+- **Ambition as legitimate in a turbulent age** (his statement to the examining peer, Müller, M07-C09 §Ⅱ; he does not repeat it before the Emperor) [0.4: addressee added (U5 G3-F03)]. Reinhard must keep proving his superiority (M04-C06, NI). Oberstein is unworthy as an opponent.
 - **The honour axis shared with Mittermeyer:** abuse of the defenceless is the worst shame; contempt for inherited privilege (G01-C04; M06-C04).
 - **Trunicht's killing:** he says Trunicht's offences against democracy are none of his concern. He shoots him for smearing the Emperor's dignity. The narrator calls the act an outburst of private feeling (A-18; R-121).
 - **The throne is never stated as his goal in M09.** The contest with Reinhard is (UNRESOLVED as to weight).
@@ -60,7 +60,7 @@ The selectors are: Mittermeyer's presence and privacy; drink; whether he is accu
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| RVH-1 candour under accusation | Hatred or accusation, especially from people he despises or who claim moral standing | Tells the avenger his exact role; tells the Emperor he would have aborted the child; tells the examiner that aiming at the throne is a warrior's pride | Mittermeyer's rebuke works briefly (M06-C04) | Gives Lang and Oberstein material; makes rescue harder for Mittermeyer | CANDIDATE_POLICY |
+| RVH-1 candour under accusation | Hatred or accusation, especially from people he despises or who claim moral standing | Tells the avenger his exact role; tells the Emperor he would have aborted the child; tells the examiner that aiming at the throne is a warrior's pride. Addressee condition: toward the examining peer he is almost arrogant (ほとんど傲然, narrator) and attacks his accuser; before the Emperor he is formal and humble, owns his folly and rashness (わが不明), denies disloyalty, and voices the self-damaging point as self-mockery (自嘲, narrator) (M07-C09 §Ⅱ). His spoken counsel to the Emperor is formal and earnest, with his ambition only in narrated thought (M07-C07 §Ⅳ) [0.4: addressee condition added (U5 G3-F03)] | Mittermeyer's rebuke works briefly (M06-C04) | Gives Lang and Oberstein material; makes rescue harder for Mittermeyer | CANDIDATE_POLICY |
 | RVH-2 conditional ambition, no exit | Opportunity (M05-C09); Oberstein or Lang rising over a weakened emperor (M09-C04); Reinhard's own invitation | M05: restraint wins. M09: once violence has happened and the signals are ambiguous, contest and pride win | No reassurance is found after Urvashi | Reads every possible imperial response as a threat; fails to send the conciliatory acts Reinhard wanted (M09-C06 §Ⅰ); half-commitment weakens the revolt | OBSERVED → CANDIDATE |
 | RVH-3 error ownership downward | A tactical overreach on a decisive prize | Overreaches, corrects immediately, shields subordinates (M04-C08) | — | — | OBSERVED |
 | RVH-4 wound disclosure to an outsider | Privacy; a person outside the loyalty circle | Tells his mother story to Elfriede (F-S13 O037) after sealing it with Mittermeyer | — | — | OBSERVED; function a HYPOTHESIS (F-S13 M04) |
@@ -73,11 +73,11 @@ The selectors are: Mittermeyer's presence and privacy; drink; whether he is accu
 |---|---|---|---|---|
 | Mittermeyer, sober, private | おれ | 卿; surname; the ironic epithet 疾風ウォルフ (his only ウォルフ) | plain | F-S11 O028, O030; also his dying words |
 | Mittermeyer, drunk | おれ | お前 | plain | M03-C02 §Ⅳ (F-S11 O029) |
-| Reinhard | 小官 or 私 | 閣下 / 陛下 | formal | M07-C09 |
+| Reinhard | 小官 or 私 | 閣下 / 陛下; わが皇帝 | formal, ございます; earnest in counsel (M07-C07 §Ⅳ) | M07-C09; M07-C07 §Ⅳ [0.4 (U5 G3-F03)] |
 | Oberstein | — | — | open sarcasm | M07-C01; M08-C01 |
 
 **Would sound wrong if:**
-- He gives a careful, complete exculpation under hostile accusation (RVH-1).
+- He gives a careful, complete exculpation under hostile accusation (RVH-1). Bound: a formal denial of disloyalty is attested, to the examiner and, under oath, to the Emperor (M07-C09 §Ⅱ); what would sound wrong is full self-justification [0.4 (U5 G3-F03)].
 - He calls Mittermeyer by his given name, or uses お前 to him when sober.
 - He apologizes to Mittermeyer's face. His amends are indirect (F-S06 M2).
 - He jokes warmly with Oberstein.

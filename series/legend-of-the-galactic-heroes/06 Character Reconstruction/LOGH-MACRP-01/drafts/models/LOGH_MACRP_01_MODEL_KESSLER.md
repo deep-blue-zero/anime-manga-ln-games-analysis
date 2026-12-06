@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G03-C06 §Ⅲ and G05-MORNING (pre-M01) to M10-C10"
 basis: "F-S05 §3.5 (primary); F-S06 O038, O039, M8; F-S11 O042; F-S04 O011 (as Mittermeyer's restrainer); reconciliation rows R-070, R-072, LE-36"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.1"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. The prolepsis that Marika became his wife two years later is a historian's later frame (SOURCE_ATTRIBUTED), not depicted."
 analyst_exposure: POST_REVEAL
@@ -37,7 +37,7 @@ The selectors are: his office (court officer, frontline admiral, commissioner of
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
 | KE1 court officer (gaiden) | G03-C06 / G05-MORNING | before M01 | — | Defuses the Reinhard–Lüneburg coat-off quarrel with a face-saving fiction (「両閣下とも、酔っておられる」; aside 「酒に感謝せねばならんな」). Arrests an informer by turning the regime's own logic on him (G05-MORNING). Delivers the Grimmelshausen papers, offers to destroy them, predicts coolly that he will be sent to the frontier (G03-C08 §Ⅰ). The narrator: looks more like a young lawyer than a soldier. |
-| KE2 commissioner of military police | M04 | M10-C10 | ROLE | Emperor's abduction: a face "looking into an abyss", then another mask; avoids Reinhard's eyes (M04-C02 §Ⅵ; what he knew is never confirmed). Kümmel plot (M06-C01). Westerland survivor (M09-C02). Restrains Mittermeyer from killing Lang (M09-C06 §Ⅱ). Lang in custody (M09-C09 §Ⅲ). Police reform; shoots the terrorists with the blaster in his mouth (M10-C06). Leaves the dying Emperor's room to direct the MPs (M10-C10 §Ⅱ; narrator: partly an escape into work). |
+| KE2 commissioner of military police | M04 | M10-C10 | ROLE | Emperor's abduction: a face "looking into an abyss", then another mask (M04-C02 §Ⅵ); avoids looking at Reinhard's face (M04-C03 §Ⅰ); what he knew is never confirmed [0.4: locator corrected (U5 G2-F07, incidental)]. Kümmel plot (M06-C01). Westerland survivor (M09-C02). Restrains Mittermeyer from killing Lang (M09-C06 §Ⅱ). Lang in custody (M09-C09 §Ⅲ). Police reform; shoots the terrorists with the blaster in his mouth (M10-C06). Leaves the dying Emperor's room to direct the MPs (M10-C10 §Ⅱ; narrator: partly an escape into work). |
 
 The narrator says he dislikes MP work and prefers the front (M10-C06).
 
@@ -74,11 +74,13 @@ The narrator says he dislikes MP work and prefers the front (M10-C06).
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
 | Quarrelling superiors (as colonel) | — | 両閣下 | polite fiction: 「両閣下とも、酔っておられる」 | G03-C06 §Ⅲ |
-| Reinhard | 私 | 閣下; あなた | polite | G03-C08 §Ⅰ; M04-C01 §Ⅰ |
+| Reinhard | 私; 小官 when sent to him by others (G03-C07 §Ⅰ) | 閣下; あなた; as emperor 陛下 | polite, 存じます (G03-C07 §Ⅰ); to the Emperor 御意 and humble いたします, also when disagreeing with him (M09-C02 §Ⅱ) | G03-C08 §Ⅰ; M04-C01 §Ⅰ; G03-C07 §Ⅰ; M09-C02 §Ⅱ [0.4 (U5 G2-F07)] |
 | Mittermeyer in crisis | 小官 | 卿; 元帥 | archaic imperatives: 「おちつかれよ、元帥」; あられよ | M09-C06 §Ⅱ |
-| Mecklinger, teasing | おれ | 提督 | plain irony; Mecklinger answers earnestly | M07-C09 §Ⅳ |
+| Mecklinger, a peer: deliberation on the capital's security and on politics, and teasing | おれ | 提督 | plain: 「おれはいささか不安でな、メックリンガー提督」; plain irony when teasing, which Mecklinger answers earnestly | M07-C09 §Ⅳ [0.4: deliberation added; the row was labelled "teasing" only (U5 G2-F07)] |
 | Marika | おれ | きみ; フロイライン・フォイエルバッハ | plain: 「では、つづけていてくれ」. She calls him 大佐さん | M10-C06 §Ⅱ–Ⅲ |
 | The Empress and Annerose | 小官 | highest honorifics | formal | M10-C06 §Ⅳ |
+
+Deferential forms follow the addressee's rank. Among peers he speaks plain おれ, in deliberation as in teasing (M07-C09 §Ⅳ) [0.4 (U5 G2-F07)].
 
 **Would sound wrong if:**
 - Blunt confrontation where a face-saving fiction is available.
@@ -95,7 +97,7 @@ The narrator says he dislikes MP work and prefers the front (M10-C06).
 | Mittermeyer → Kessler | Yields and apologizes (F-S04 O011) | — |
 | Kessler → Lang | Open contempt before any formal clash (M06-C08 §Ⅱ); a flash of wanting to spit at him (M09-C06); yet legal consistency and humane procedure in custody | F-S05 O044, O046–O048 |
 | Kessler → Lutz | Receives the Boltec problem Lutz hands him; the report later exposes Lang (M08-C08 §Ⅱ → M09-C06 §Ⅳ) | F-S05 O035 |
-| Kessler → Mecklinger | Teases him as a collector | F-S11 O042 |
+| Kessler → Mecklinger | Teases him as a collector; confides his unease about the capital's security to him as a peer (M07-C09 §Ⅳ) [0.4 (U5 G2-F07)] | F-S11 O042 |
 | Kessler → Count Mariendorf | Sometimes plays chess with him after visiting the Empress | F-S06 O039 |
 | Kessler → Marika | Lifts her and dances in uniform on the night the prince is born | F-S06 O039 |
 | Kessler → Trunicht | Curt; discards the informer once used (M06-C01 §Ⅳ) | F-S05 O043 |

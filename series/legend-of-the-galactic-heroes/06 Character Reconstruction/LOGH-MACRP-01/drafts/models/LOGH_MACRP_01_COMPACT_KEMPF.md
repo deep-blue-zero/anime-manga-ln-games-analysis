@@ -20,6 +20,7 @@ subject: "Karl Gustav Kempf"
 state: "Kempf@G03-C08 (captain)..M03-C08 §Ⅵ (death)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S05 O001–O009, M-KEMPF-1, §4 pairs; F-S11 O044; F-S04 O040 (Müller's view)"
+model_version: "LOGH-MACRP-01 compact draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: no version line (draft 0.1)"
 supported_workstreams: [mechanisms and errors, longitudinal states, cross-character discrimination (Müller, Lennenkamp), voice (partial)]
 analyst_exposure: POST_REVEAL
 ```
@@ -38,7 +39,7 @@ analyst_exposure: POST_REVEAL
 
 ## Voice
 
-- Warm plain speech to his son: 「あたりまえだ、帰ってくるさ」 (M03-C04 §Ⅳ).
+- Warm plain speech to his wife: 「あたりまえだ、帰ってくるさ」 (M03-C04 §Ⅳ) [0.4: addressee corrected from "his son"; finding erratum FE-14 (U5 G2-F06)].
 - Under pressure, the coarse ミュラーの孺子, which startles his subordinates (M03-C07 §Ⅳ).
 - Courteous broadcast greeting to the enemy (M03-C07 §Ⅰ).
 - **Would sound wrong if:** he admits difficulty in a report to Odin while the status wound is open; coarse speech at M01, where he is consultative.
@@ -51,8 +52,8 @@ analyst_exposure: POST_REVEAL
 
 ## Domains and gaps
 
-- Remittances are mentioned (F-S06 §7). A son is shown once.
-- Off-duty and family life beyond one line, and any non-military social setting, are gaps. **Do not supply them.**
+- Remittances are mentioned (F-S06 §7). His family, a wife and two sons, is shown in one scene with him (M03-C04 §Ⅳ); the sons appear again when his death is reported (M03-C09 §Ⅳ) [0.4: corrected from "A son is shown once" (U5 G2-F06)].
+- Off-duty and family life beyond that one scene, and any non-military social setting, are gaps [0.4: "beyond one line" corrected (U5 G2-F06)]. **Do not supply them.**
 
 ## Abstention and limits
 

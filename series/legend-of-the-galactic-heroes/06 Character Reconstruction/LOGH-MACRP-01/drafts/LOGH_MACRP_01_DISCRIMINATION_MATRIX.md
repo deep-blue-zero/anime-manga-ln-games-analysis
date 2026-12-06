@@ -19,6 +19,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It compa
 
 **Revision 0.3 (after the U4 review).** Three cells that restate compact models are aligned with their U4 draft 0.3 fixes (Eisenach, Kesselring, Ivan Konev); each carries a `[0.3: ...]` note. See `LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`.
 
+**Revision 0.4 (after the U5 targeted source review).** Eight cells that restate models are aligned with their U5 draft 0.4 fixes (Kircheis, Hilda and Julian, two cells, in CG4; Trunicht in CG5; Annerose in CG6; Braunschweig / Littenheim; Kempf); each carries a `[0.4: ...]` note. See `LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`.
+
 **How to read it.**
 - A row is a *discriminator*: a situation type that separates the subjects. "—" means the source does not test that subject under that pressure (an evidence gap, not an absence).
 - Rule IDs (for example `RH-1`, `YH-3`) are the decision rules in the subjects' draft models; `F-Sxx §n` points to a frozen finding record.
@@ -74,8 +76,8 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 
 | Discriminator | Kircheis → Reinhard | Hilda → Reinhard | Frederica → Yang | Julian → Yang |
 |---|---|---|---|---|
-| How they correct him | Graduated braking within keigo: a look, a face-saving rationale, a principle turned back (KH-1) | Calibrated indirect correction: past tense, playful deflection, reductio from his premises (HL-1) | Intercepts his verbal attacks on outsiders in high keigo (FR-4); teasing in private (FR-5) | Rarely corrects; defends Yang's dignity against others (JH-4) |
-| Response to a relational injury from him | Formality: 「私は閣下の忠実な部下です」 (KH-4) | — (her self-reproach is about second-order effects, HL-2) | — (gap: no attested response to an injury from Yang; FR-1 is a bereavement rule and was misfiled here) [0.2: Review A F6] | Formality: 閣下 and a perfect salute (JH-5) |
+| How they correct him | Graduated braking within keigo: a look, a face-saving rationale, a principle turned back (KH-1). In private he may open with a direct request or a gentle correction, framed in Reinhard's own interest (KH-1) [0.4 (U5 G1-F03)] | Early and in private talk: past tense, playful deflection, reductio from his premises (HL-1). Formal counsel later: asks leave, offers a concrete alternative, yields where his pride decides (HL-6) [0.4 (U5 G1-F08)] | Intercepts his verbal attacks on outsiders in high keigo (FR-4); teasing in private (FR-5) | Objects openly in private, then apologizes for impertinence and stops pressing (JH-6); defends Yang's dignity against others (JH-4) [0.4: "Rarely corrects" corrected (U5 G1-F12)] |
+| Response to a relational injury from him | Formality: 「私は閣下の忠実な部下です」 (KH-4) | — (her self-reproach is about second-order effects, HL-2) | — (gap: no attested response to an injury from Yang; FR-1 is a bereavement rule and was misfiled here) [0.2: Review A F6] | Open objection first, then formality: 閣下 and a perfect salute (JH-5) [0.4 (U5 G1-F12)] |
 | Initiative beyond authority | — (gap: no attested initiative beyond authority; KH-5, resignation without demand when privilege is removed, is the contrast, not an instance) [0.2: Review A F6] | Commandeers resources for his life (HL-2) | Escalation ladder: law → publicity → personal connection → force (FR-2) | Over-functions to stay needed (JH-1) |
 | Brokerage between the commander and others | — | Brokers Reinhard ↔ Annerose and Mittermeyer ↔ Evangeline (F-S13 M12) | Brokers Yang ↔ Julian (FR-6) | Is brokered (by Frederica) |
 | Address forms | ラインハルトさま in private; 閣下 in public; never おれ / お前 to him (Kircheis W9) | Frame-matching with self-repair (HL-5) | 閣下 on duty; あなた from the engagement | Never おれ in any state (Julian W3) |
@@ -91,7 +93,7 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | A capable rival or inferior | Co-opts rather than eliminates (TRH-5) | Tolerates and drafts an insolent inferior (RUH-2); pre-empts the betrayer (RUH-3) | Disperses concentrated power near the sovereign (OH-2) |
 | Binding others | Compromising knowledge (TRH-2) | Complicity: makes an accomplice kill an innocent (RUH-4) | Provocation as a lever, on the sovereign and on a peer in council (OH-3, bounded in 0.2) |
 | Self-interest | Survival and gain | Old Fezzan's power; under terminal illness, plays without trump cards (RUH-6) | None shown; himself counted as cost |
-| Speech | Public over-talk is where he errs; private speech fluent (R-122) | 私 until M10; おれ late to Dominique (UNRESOLVED cause) | No laughter; no emotional appeal from his own feeling, though he uses another's feeling as an instrumental lever (M02-C09 §Ⅲ) (Oberstein W) [0.2: Review A X3] |
+| Speech | Public over-talk is where he errs; candid speech is fluent, and is attested only to Reuenthal in the governor-general's office when Trunicht believes himself safe (R-122) [0.4: "private" conditioned (U5 G4-F01)] | 私 until M10; おれ late to Dominique (UNRESOLVED cause) | No laughter; no emotional appeal from his own feeling, though he uses another's feeling as an instrumental lever (M02-C09 §Ⅲ) (Oberstein W) [0.2: Review A X3] |
 | Humour | Mocking: 「冗談ですよ」 after baiting Reuenthal (M09-C05 §Ⅳ; MODEL_TRUNICHT voice row) | Restores face with a quip under stress (RUH-7) | Dry definitional wit; no laughter (MODEL_OBERSTEIN §3). [0.2: the Trunicht and Oberstein cells said "None attested" / "None shown", contradicting both models (Review A F5; Review B C16)] |
 
 **Genuine similarity:** all three treat persons as instruments of a larger calculus, and all three are hated by those they use. The difference lies in whose interest the calculus serves.
@@ -100,7 +102,7 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 
 | Discriminator | Annerose | Mittermeyer | Cazellnu | Frederica | Yang |
 |---|---|---|---|---|---|
-| Household role | Corrects indirectly; a brief admonition or reproving smile (AN-1) | Household managed by Evangeline (F-S04 §7) | Home deflation loop: his humour and gallantry deflated by Hortense (CZH-5) | Cooking "not her forte" (self-report) | Never complains about his wife's cooking (motive UNKNOWN) |
+| Household role | Corrects indirectly: for a concealed misdeed no reproof, then a reproving smile or a sorrowful look; a brief admonition for teasing or attitude (AN-1) [0.4 (U5 G1-F05, F06)] | Household managed by Evangeline (F-S04 §7) | Home deflation loop: his humour and gallantry deflated by Hortense (CZH-5) | Cooking "not her forte" (self-report) | Never complains about his wife's cooking (motive UNKNOWN) |
 | Hospitality | (model) | Hosts Reuenthal; wife serves homemade dishes | A regular host of the Yangs; teases guests for not bringing cognac | Trousers and holster as aide (REPEATED) | Preferences held in private, yielded when hosted (YH-7) |
 | Stable tastes (category) | Her cooking ranks above court food for Reinhard (his preference, not hers) | Likes his wife's cooking (EXPLICIT); bouillon fondue | Brandy and 3D chess with Yang (REPEATED) | Alcohol UNKNOWN | Tea over coffee (EXPLICIT); brandy in tea (REPEATED); naps |
 | Intimate declaration | — | Seven years of hesitation; yellow roses (F-S04 O006) | Introduces Hortense in a voice straining to hide embarrassment (G04) | Forgets to say yes (F-S13 O052) | Four attempts at her name; a list of disqualifications |
@@ -118,7 +120,7 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Lichtenlade / Franz von Mariendorf | Senior civil nobles against in-law domination | Lichtenlade blocks others' in-law power to keep his own; Franz steps away from it | F-S05 §4 |
 | Fahrenheit / Merkatz | The same order (Braunschweig's sortie) | Fahrenheit refuses openly; Merkatz silently obeys, under family coercion | F-S05 §4 |
 | Fischer / Murai / Patrichev | Yang's staff; procedural stabilizers | Fischer decides rarely and decisively; Murai questions, then executes; Patrichev speaks impulsively | F-S08 O031 |
-| Braunschweig / Littenheim | Rivalry drives both | Braunschweig errs by status and face; Littenheim by panic | F-S10 §4 |
+| Braunschweig / Littenheim | Rivalry drives both; from the enthronement an alliance bound by hatred of the new regime lies over it (COMPACT_LITTENHEIM) [0.4 (U5 G4-F06)] | Braunschweig errs by status and face; Littenheim by panic | F-S10 §4 |
 | Poplin / Ivan Konev | A running gag | Poplin's irony needs uptake; Konev's literalness defeats it and usually wins. Konev can also be openly barbed (M04-C08 §Ⅴ; M05-C07 §Ⅱ) [0.3: bound (U4 G2-F21)] | F-S12 O081; F-S09 §8 |
 | Kesselring / Boltik / Lang | Front-stage / backstage dual register (MECH-S11-8) | Kesselring drops the front stage when he moves openly against his father, before any kinship address; the given name with お前 then triggers rage (M04-C09 §Ⅱ). Kinship raised earlier leaves his keigo intact (M03-C09 §Ⅱ) [0.3: "cannot hold the front stage once kinship is invoked" corrected (U4 G1-F04; finding erratum FE-08)]; Boltik's masks are narrator-marked; Lang's contrast is attested by others | F-S11 §4 |
 
@@ -133,7 +135,7 @@ The first five rows adopt the frozen table of F-S07 (specialist S07, "under iden
 | Lutz | Coherence-based authentication; delegates outside his domain | Beaten by deliberate incoherence | おれ to subordinates. (私事ながら to the Emperor, M09-C04 §Ⅲ, is a single instance shared with Mecklinger, G01-C03 §Ⅲ; not a distinguishing marker) [0.2: downgraded (Review B C17)] | COMPACT_LUTZ |
 | Eisenach | Speech held in reserve; decisive intervention | — | Gesture code; no direct utterance attested in the windows checked [0.3: "rare full utterance" removed: the vigil rebuke is Mittermeyer's (U4 G1-F01; finding erratum FE-03)] | COMPACT_EISENACH |
 | Fahrenheit | Loyalty to the institution; open refusal of an unprofessional order | — | 私 to Reinhard; おれ privately | COMPACT_FAHRENHEIT |
-| Kempf | Competition-driven rashness; takes correction | Tactical haste in one campaign | Warm plain speech to his son; coarse ミュラーの孺子 under pressure | COMPACT_KEMPF |
+| Kempf | Competition-driven rashness; takes correction | Tactical haste in one campaign | Warm plain speech to his wife [0.4: addressee corrected (U5 G2-F06)]; coarse ミュラーの孺子 under pressure | COMPACT_KEMPF |
 
 ## 9. Limits
 

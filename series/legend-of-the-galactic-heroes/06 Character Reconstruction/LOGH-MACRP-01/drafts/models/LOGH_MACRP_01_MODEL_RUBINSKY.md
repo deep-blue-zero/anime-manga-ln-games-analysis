@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C03 §Ⅰ to M10-C09 §Ⅳ (the Fire Festival and his death)"
 basis: "F-S10 O030–O041, MECH-S10-04, MECH-S10-05 (primary); F-S11 O047, O048, MECH-S11-8/9; F-S05 O057, O058 (Lang's steering); reconciliation rows R-120, R-125, R-126, AE-13, AE-14, LE-47"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. The tumour reading of M10 relies on later text (M10-C05 §Ⅳ report; M10-C09 §Ⅳ narrator) and is POST_REVEAL."
 analyst_exposure: POST_REVEAL
@@ -54,7 +54,7 @@ The selectors are: whether he faces a stronger master or an inferior; the long h
 
 - **The highest play is politics and strategy; refined stratagem becomes art; force is lowest** (narrator, M01-C07 §Ⅰ). His own terminal act contradicts this; the narrator attributes it to the tumour.
 - **Professed principle versus conduct:** Fezzan prefers wealth to blood, yet he engineers prolonged war and a child emperor's abduction (F-S10 O034).
-- **Succession is not hereditary:** it needs merit and popularity (to Kesselring, M03-C09 §Ⅱ). Succession is framed as combat even in a private proposal (M07-C09 §Ⅵ).
+- **Succession, as told to his son:** to Kesselring, the son he had appointed his aide in order to keep him under watch (M03-C09 §Ⅱ), he says the office is not hereditary and needs merit and popularity (M03-C09 §Ⅱ). This is one statement to one addressee, not a stated general value. No succession plan is shown; in Boltik's view the office requires the Grand Bishop's support (M04-C02 §Ⅰ) [0.4: addressee and bound added. The sentence reading succession as combat into M07-C09 §Ⅵ is withdrawn: that line is inaudible, does not mention succession, and Section 9 abstains on it (U5 G4-F03)].
 - **"Obey outwardly, defy inwardly"** toward the Earth Cult (M03-C03).
 - **"People understand what is below their own level"** (M05-C03 §Ⅳ).
 - **Paternity:** a day off for the mother's anniversary, an admitted regret that he wronged her "all along" (M03-C09 §Ⅱ), and the counterfactual that he could have supported a scholar or artist son "endlessly" (M05-C03 §Ⅳ). The narrated reason for appointing Kesselring is surveillance. Sincerity is UNRESOLVED (R-125; AE-13).
@@ -123,7 +123,7 @@ The selectors are: whether he faces a stronger master or an inferior; the long h
 - **"Paternity purely instrumental."** Overstated; UNRESOLVED (R-125; AE-13).
 - **"Pure calculator."** Curiosity is a narrated co-motive (M01-C07).
 - **Fire Festival** first at M10-C09 §Ⅳ (LE-47).
-- **Abstain on:** the meaning of "so that it could kill me"; the sincerity of his regret; whether the late おれ marks illness, suspicion or intimacy.
+- **Abstain on:** the meaning of "so that it could kill me"; the sincerity of his regret; whether the late おれ marks illness, suspicion or intimacy; how he would arrange succession (no plan is shown) [0.4 (U5 G4-F03)].
 
 ## 10. Known limits
 

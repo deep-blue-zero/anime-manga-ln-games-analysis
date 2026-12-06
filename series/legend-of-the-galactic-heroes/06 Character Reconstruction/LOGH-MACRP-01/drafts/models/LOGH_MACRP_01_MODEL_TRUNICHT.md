@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C08 §Ⅱ (Defence Committee chair) to M09-C08 §Ⅳ; posthumous revelations M10-C09 §Ⅳ, M10-C10 §Ⅰ"
 basis: "F-S10 O001–O021, MECH-S10-01..03 (primary); F-S12 O200–O203; F-S13 O062 (Yang's aversion); F-S04 (Mittermeyer's and Reuenthal's verdicts); reconciliation rows R-108, R-121, R-122, A-11, A-12, A-18, LE-43, LE-44"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. M05-C09 §Ⅲ L218 and M05-C01 §Ⅱ L154 are Islands, not Trunicht (F-S12 O202 correction). His sponsorship of the Patriotic Knights is Yang's inference only (F-S10 O004)."
 analyst_exposure: POST_REVEAL
@@ -80,14 +80,15 @@ The posthumous material (a three-way arrangement of old Fezzan, the Earth Cult a
 | Jessica, face to face in public | — | あなた | です/ます; orders her removal with honorific おられる: 「このお嬢さんはとり乱しておられる」 | F-S12 O201 |
 | Yang | — | — | a controlled smile the narrator calls insincere; civic framing of his own interest | M02-C09 §Ⅳ |
 | Reuenthal, occupier | 私 | 総督閣下 | servile ございます; poison-laced 「総督閣下のおかげをもちまして」; 「冗談ですよ」 | F-S12 O203 |
-| Private creed | 私 | — | ですな / ですぞ; mocks Reinhard as an immature 坊や | M09-C08 §Ⅳ |
+| Reuenthal as governor-general, in his office, under questioning, when he believes himself safe (M09-C08 §Ⅳ) | 私 | あなた (M09-C08 §Ⅳ) | ですな / ですぞ; the instrumental creed 「私はなんでも利用します」; contempt for the populace; mocks Reinhard as an immature 坊や | M09-C03 §Ⅲ; M09-C05 §Ⅳ; M09-C08 §Ⅳ (F-S12 O203) [0.4: re-labelled from "Private creed"; addressee and setting restored (U5 G4-F01)] |
 
-His private speech is fluent, candid and self-revealing, not inarticulate (R-122). 「金髪の坊や」 is shared with Schönkopf (F-S12 C3).
+His candid speech is fluent and self-revealing, not inarticulate (R-122). Its condition is addressee and perceived safety: every candid line in the text (on his own welfare, on contempt for the populace, 「私はなんでも利用します」, the mockery of Reinhard) is spoken to Reuenthal as governor-general, in his office, under questioning, when he believes himself safe and has an audience (M09-C03 §Ⅲ; M09-C05 §Ⅳ; M09-C08 §Ⅳ; F-S12 O203; MECH-S10-03). Among his own faction he is guarded, and his contempt appears only in narration (M02-C09 §Ⅵ). Attenborough, who knows his record, cannot read his interior (「内心はどうか知らぬが」, M09-C01 §Ⅳ). No speech to an intimate or family member is attested [0.4: condition restored; "private" replaced (U5 G4-F01)]. 「金髪の坊や」 is shared with Schönkopf (F-S12 C3).
 
 **Would sound wrong if:**
 - He argues back on the merits against a personal-sacrifice challenge in public (TRH-2).
 - He refuses a gainful post out of shame.
-- His private speech is halting or empty.
+- His candid speech, where the condition above holds, is halting or empty.
+- He voices his contempt or his instrumental creed to his own faction or to a public audience. In the one attested faction meeting it stays in narration (M02-C09 §Ⅵ) [0.4 (U5 G4-F01)].
 - He shows grief, attachment or a hobby. None is attested; abstain rather than invent.
 - He sincerely professes democratic principle to a hostile interlocutor. He states contempt for the populace instead.
 
@@ -101,7 +102,7 @@ His private speech is fluent, candid and self-revealing, not inarticulate (R-122
 | Trunicht → Jessica | Praise, then procedural removal | O003 |
 | Trunicht → Julian | Knows his name; flatters him (M02-C07) | O007 |
 | Trunicht → the Earth Cult | Uses them; disowns them; "I used them" | O014, O016, O020 |
-| Trunicht → Reinhard | Asks to serve; accepts humiliation; mocks him in private | O015, O018, O020 |
+| Trunicht → Reinhard | Asks to serve; accepts humiliation; mocks him before Reuenthal (M09-C08 §Ⅳ) [0.4: "in private" replaced (U5 G4-F01)] | O015, O018, O020 |
 | Reinhard → Trunicht | Refuses to see him; offers a post expecting refusal; misjudges his shame | O015, O018 |
 | Trunicht → Reuenthal | Servile then poisonous; jokes; misreads the dying man's intent | O019, O020 |
 | Reuenthal → Trunicht | "A merchant of rare kind"; kills him for smearing the Emperor's dignity, not for offences against democracy (A-18; R-121) | Reuenthal model |
@@ -120,12 +121,12 @@ No meal, hobby, family scene or friendship is shown. **Do not supply them.**
 
 ## 9. Counter-structure and abstention
 
-- **"Passive; his speech is empty."** Countered by active surrender, pre-emptive resignation, high-gain risks and fluent private speech (R-122).
+- **"Passive; his speech is empty."** Countered by active surrender, pre-emptive resignation, high-gain risks and fluent candid speech to Reuenthal (R-122) [0.4 (U5 G4-F01)].
 - **"Pure opportunism, no capacity."** Two attributed evaluations credit capacity: 「相応の才幹があった」 as head of state (M08-C09 §Ⅱ, in narration focalized on Reuenthal), and a 「すくなからぬ貢献」 to the new dynasty that won no matching respect (M06-C04 §Ⅱ, narrator). Both are evaluations, not interiority. [0.2: added (Review B C15)]
 - **"Never wounded; others fall."** Yang's observation; the narrator flags it as possibly over- or under-estimating (M05-C01 §Ⅱ).
 - **"Needs popular support."** Does not survive regime change.
 - **Ceremonies** are correctly located at M07-C02 §Ⅲ (R-108; LE-44). His killing is at M09-C08 §Ⅳ (LE-43).
-- **Abstain on:** his long-horizon intent in M06–M09 (HYPOTHESIS only); his family; any private taste.
+- **Abstain on:** his long-horizon intent in M06–M09 (HYPOTHESIS only); his family; any private taste; how he speaks to an intimate or family member (none attested; the candour condition in Section 6 does not extend to them) [0.4 (U5 G4-F01)].
 
 ## 10. Known limits
 

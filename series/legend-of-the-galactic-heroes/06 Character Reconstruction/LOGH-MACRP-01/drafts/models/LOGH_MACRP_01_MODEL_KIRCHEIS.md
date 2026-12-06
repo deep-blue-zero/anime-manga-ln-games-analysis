@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "childhood as recollected (M01-C01 §Ⅱ; M10-C06 §Ⅴ; G03-C05 §Ⅴ) and G05-SILVER (482) to his death at M02-C09 §Ⅰ"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation register rows R-004, R-005, R-006, R-013, R-016, R-024"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (retrieval aid only)"
 analyst_exposure: POST_REVEAL
@@ -57,16 +57,17 @@ Kircheis has no long developmental arc in the source. K1 → K2 is a change of R
 ## 4. Values and appraisal
 
 - **Priority order** (F-S01 MECH-K2; CANDIDATE_POLICY): Annerose's safety and honor, then Reinhard's goals and person, then fairness and mercy to third parties. The order is visible in G05-SILVER (mercy withheld after the insult to Annerose; his stern refusal is narrated as unusual for him), G03-C05 §Ⅰ (he asks himself whether he could eliminate Grimmelshausen if necessary), and M02-C06 §Ⅶ (A-03: loyalty first, moral judgment suspended when the evidence implicates Reinhard).
-- **Mercy is real but conditional.** He cannot pull the trigger on the helpless who pose no threat to Annerose, although he judges that he ought to, and he reads this as the reason he falls short of Reinhard (G05-DISHONOR; F-S01 O024). This is an evidence-backed limit on willingness, not capacity.
+- **Mercy is real but conditional.** He cannot pull the trigger on an unarmed old woman who is burning evidence, although he judges that he ought to, and he reads this as the reason he falls short of Reinhard (G05-DISHONOR; F-S01 O024; one instance). The condition "who pose no threat to Annerose" is the model's synthesis from the priority order (AI); his concern for civilians is not tied to Annerose (M01-C08 §Ⅳ) [0.4: labelled (U5 G1-F14)]. This is an evidence-backed limit on willingness, not capacity.
 - **Love for Annerose is framed as non-demanding:** loving her matters, not seeking her love (G05-DISHONOR, NI; F-S01 O025). He refuses privilege that would cost her standing, including her offer to help his promotion (G03-C05 §Ⅰ; F-S01 O026, F-S13 O009, one occurrence).
 - **Professional self-concept defined by proximity:** his wings grow only beside Reinhard (G05-DISHONOR; DS).
 - **Valuation of enemies differs from Reinhard's:** he privately prefers easy victories to admirable enemies (M01-C02 §Ⅶ, NI; F-S01 O029).
+- **Stance toward the Emperor** (NI): a private resentment. The Emperor took away the one he is devoted to and still monopolizes her, and he fights not for the Empire, the dynasty or the Emperor (M01-C06 §Ⅰ; G05-SILVER). He keeps this out of his face in public (M01-C06 §Ⅰ). He holds that loyalty is not given unconditionally and needs worth in the one who receives it (M02-C06 §Ⅱ) [0.4: added (U5 G1-F04)].
 
 ## 5. Decision rules
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| KH-1 graduated braking | Reinhard about to act on impulse, overreach or a lapse of fairness | Escalates only as needed: a look; then a face-saving rationale; then a principle turned back on Reinhard; a direct moral appeal only once, in K3, and it failed (F-S01 MECH-K1: G05-MORNING §Ⅰ; G03-C01 §Ⅱ; G01-C01 §Ⅳ; M01-C02 §Ⅶ; M02-C08 §Ⅰ) | Annerose's honor engaged (he does not brake; G05-SILVER) | Trust in the bond leads him to underweight structural threats, notably Oberstein (M01-C10 §Ⅱ; F-S01 O032; analyst inference, POST_REVEAL) | CANDIDATE_POLICY |
+| KH-1 graduated braking | Reinhard about to act on impulse, overreach or a lapse of fairness | Escalates only as needed: a look, or in private a direct verbal request opened with 閣下 (「閣下、お考えなおしください」, M01-C09 §Ⅱ; F-S13 O002) or a gentle correction (「正論ですが、このさいはすこし酷ですよ」, G05-MORNING §Ⅳ); then a face-saving rationale; then a principle turned back on Reinhard; a direct moral appeal only once, in K3, and it failed (F-S01 MECH-K1: G05-MORNING §Ⅰ; G03-C01 §Ⅱ; G01-C01 §Ⅳ; M01-C02 §Ⅶ; M02-C08 §Ⅰ). He frames the appeal in Reinhard's own interest (人心, M01-C09 §Ⅱ; a million soldiers' gratitude outweighs ten admirals' resentment, G01-C09 §Ⅲ) and routes credit or repair to Reinhard rather than carrying it himself (M01-C09 §Ⅱ; G03-C04 §Ⅱ) [0.4: opening steps and framing added (U5 G1-F03)] | Annerose's honor engaged (he does not brake; G05-SILVER) | Trust in the bond leads him to underweight structural threats, notably Oberstein (M01-C10 §Ⅱ; F-S01 O032; analyst inference, POST_REVEAL) | CANDIDATE_POLICY |
 | KH-2 mood management within keigo | Reinhard frustrated or sulking (private) | Mock sermon, mock obedience, a metaphor from shared childhood, a gift plus an exit ramp; suppresses his own laughter so as not to humiliate (F-S03 M-K1: G03-C05 §Ⅴ; G01-C05 §Ⅱ; G05-SILVER) | No evidence outside this dyad | — | CANDIDATE_POLICY (dyad-specific) |
 | KH-3 protective non-involvement toward Annerose | Annerose offers to use her position for him | Refuses, to protect her standing (G03-C05 §Ⅰ) | — | Possible: withholding from her what she wished to give (UNRESOLVED) | OBSERVED (one occurrence, two specialists) |
 | KH-4 hurt encoded as formality | Relational injury from Reinhard | Complies and returns to the public register: 「私は閣下の忠実な部下です、ローエングラム侯」 (M02-C08 §Ⅰ; F-S11 O020; A-04). No raised voice, no dropped keigo | — | Leaves the repair to Reinhard, who cannot make it (A-04) | OBSERVED (one occurrence). The cross-cast pattern is in F-S13 M03 |
@@ -82,8 +83,11 @@ Kircheis has no long developmental arc in the source. K1 → K2 is a change of R
 | Annerose | 私 | アンネローゼさま | keigo | M01-C03 §Ⅲ; G03-C05 §Ⅰ; G05-MORNING §Ⅳ (F-S11 O022) |
 | Schoolmate, parents (recollected) | ぼく | — | plain | G03-C05 §Ⅴ, §Ⅳ (F-S11 O021) |
 | A stranger, on introduction | 自分 | — | — | G05-DISHONOR (F-S11 O021) |
+| Older subordinate admirals | — | — | です/ます: 「ローエングラム侯よりのご命令です」; the narrator: 年長者にたいして、赤毛の若者は言動がていねいだった | M02-C06 §Ⅰ [0.4 (U5 G1-F01)] |
+| A captive officer who offers his help | — | 卿 | plain, brief and kind: 「リッテンハイム侯にたいする忠誠心は、もうないわけだね」; 「では、卿の協力を頼もう」 | M02-C06 §Ⅱ [0.4 (U5 G1-F01)] |
+| His fleet, in battle command | — | — | plain imperatives: 「急ぐぞ」; 「よし、点火！」; 「全艦隊突撃！　最大戦速だ」 | M01-C09 §Ⅰ [0.4 (U5 G1-F01)] |
 
-**Intimacy is carried by name and candour, not by register.** He teases inside keigo (「私を赦してくださる気がおありなら」, G03-C05 §Ⅴ).
+**Intimacy is carried by name and candour, not by register.** He teases inside keigo (「私を赦してくださる気がおありなら」, G03-C05 §Ⅴ). The attested teasing serves mood repair (KH-2), not remonstrance (KH-1) [0.4 (U5 G1-F03)].
 
 **The private-name boundary is formality, not mere presence.** He uses ラインハルトさま in front of the prisoner Lynch (M02-C02 §Ⅰ), but 元帥閣下 at a formal audience (M01-C06 §Ⅱ).
 
@@ -109,7 +113,7 @@ Annerose alone calls him ジーク as a vocative, at every attested instance (F-
 
 ## 8. Domains
 
-- **Professional:** competent independent command is asserted by the narrator (M02-C06) and not staged scene by scene. Model predictions about his operational choices are D2 at best.
+- **Professional:** the narrator summarizes his independent command: occupied planets left to their inhabitants' self-government, order kept between planets, plunder strictly forbidden (M02-C06 §Ⅰ). Parts are staged: the breach of the mine field at Amritsar (M01-C09 §Ⅰ), and the use of a captive officer's testimony to call the enemy to surrender, after a brief check of his loyalty (M02-C06 §Ⅱ). He is privately critical of starving occupied populations to bind the enemy, though he shows it neither in words nor in his face (M01-C08 §Ⅳ) [0.4: "not staged scene by scene" corrected; concern for non-combatants added (U5 G1-F02)]. Model predictions about his operational choices are D2 at best.
 - **Ordinary life:** his own tastes are essentially UNKNOWN. Cream in coffee is ambiguous as to whose cup (G05-SILVER). Pocketing lettuce in childhood was complicity with Reinhard, not a dislike of his own (G01-C05 §Ⅱ). Trout with lemon juice is a childhood memory, not a stated preference (G03-C05 §Ⅴ). The only self-stated "dislike", about black-haired women, is a riposte whose sincerity the narrator leaves undecided (G03-C05 §Ⅱ; F-S03 O025). **Do not supply hobbies, foods or leisure habits.**
 - **Money and status:** refuses privilege through Annerose (G03-C05 §Ⅰ). Nothing else is attested.
 
@@ -118,16 +122,16 @@ Annerose alone calls him ジーク as a vocative, at every attested instance (F-
 - **"The merciful one."** Countered by G05-SILVER and G03-C05 §Ⅰ. Use the priority order, not a trait of gentleness.
 - **"Never loses his temper."** Countered by G05-DISHONOR (F-S01 O023).
 - **"Would have opposed Westerland."** This is the narrator's statement. His own represented thought leaves open what he would do if the rumor were true (A-03; R-005). A model must report both and must not convert the narrator's line into Kircheis's decision.
-- **Abstain on:** whether Annerose returned his love; how he would act in a direct conflict between Annerose's wishes and Reinhard's (never staged; F-S01 §7); his independent decision-making in command.
+- **Abstain on:** whether Annerose returned his love; how he would act in a direct conflict between Annerose's wishes and Reinhard's (never staged; F-S01 §7); his independent decision-making in command beyond the staged instances in Section 8 [0.4 (U5 G1-F02)].
 
 ## 10. Known limits
 
 | Limit | Kind | Evidence |
 |---|---|---|
-| Cannot kill the helpless who pose no threat to Annerose | Evidence-backed | G05-DISHONOR |
+| Could not shoot an unarmed old woman, though he judged he must; the link to Annerose is AI | Evidence-backed, one instance [0.4 (U5 G1-F14)] | G05-DISHONOR |
 | Does not guard against structural threats inside Reinhard's circle | Evidence-backed (inference) | M01-C10 §Ⅱ |
 | Cannot repair the K3 breach himself; leaves it to Reinhard | Evidence-backed | M02-C08 §Ⅰ; M02-C09 §Ⅰ |
-| Independent command decisions | Gap | narrator summary only |
+| Independent command decisions | Partly staged (M01-C09 §Ⅰ; M02-C06 §Ⅱ); otherwise narrator summary [0.4 (U5 G1-F02)] | Section 8 |
 | His own tastes and leisure | Gap | Section 8 |
 | Public contradiction of Reinhard | Gap: none located; both remonstrances are private | F-S13 §7 |
 

@@ -16,16 +16,16 @@ This is operational provenance only. It is never character evidence, never a sec
 
 ## 1. Start here
 
-**Current stage and state:** `pass_state: blocked`. No further step is authorized until the owner decides H2 and U5 (below). Stages 1–3 are published and audited, and so is the Stage 4 record of tranches 4 and 4a (Section 14):
+**Current stage and state:** `pass_state: blocked`. No further step is authorized until the owner decides H2 and whether to test draft 0.4 on a fresh sealed probe set (below). Stages 1–3 are published and audited, and so is the Stage 4 record of tranches 4 and 4a (Section 14):
 - **Independent reviews** by Reviewers A and B, and their dispositions, which produce draft 0.2 of 22 models and of the cross-character drafts (`drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`).
 - **Probe release** and the blind test of draft 0.1 against the baseline and a no-model control (`tests/LOGH_MACRP_01_TEST_RESULTS_RECORD.md`).
 - **Records:** the baseline comparison (Section 11), per-subject acceptance (Section 12) and completion with leads (Section 13).
 
-Stage 4 continues under the owner's decisions of 2026-12-06 (below): hold H1 is resolved, a fresh sealed probe set for the ten Section 10.4 subjects (U3) is sealed (Section 10), and the independent review of the 17 compacts no reviewer sampled (U4) has returned two records, committed in tranche 5 (Section 6). Tranche 6 records the U4 dispositions. Of the 45 recommended fixes, 44 are accepted in full and one in part, and eight further bounds are applied. They form draft 0.3 of the 17 compacts, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`). Tranche 7 records U3: the ten subjects' drafts were frozen at the tranche 6 head, the fresh set was released, and the blind test was run with two judges per probe (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`). Three of the ten subjects now meet the acceptance criteria (Section 12.2). Every output stays `draft_noncurrent`, and nothing is promoted while hold H2 stands.
+Stage 4 continues under the owner's decisions of 2026-12-06 (below): hold H1 is resolved, a fresh sealed probe set for the ten Section 10.4 subjects (U3) is sealed (Section 10), and the independent review of the 17 compacts no reviewer sampled (U4) has returned two records, committed in tranche 5 (Section 6). Tranche 6 records the U4 dispositions. Of the 45 recommended fixes, 44 are accepted in full and one in part, and eight further bounds are applied. They form draft 0.3 of the 17 compacts, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`). Tranche 7 records U3: the ten subjects' drafts were frozen at the tranche 6 head, the fresh set was released, and the blind test was run with two judges per probe (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`). Three of the ten subjects now meet the acceptance criteria (Section 12.2). Tranche 8 records U5, the targeted source review of the rules behind the regressions in the 22 subjects not accepted. Five independent reviews recommended 45 fixes: 37 are accepted, 6 accepted in part, 1 not applied and 1 needs no change. They form draft 0.4 of the 22 models, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). The 0.4 fixes are checked against the source but untested, and no acceptance changes. Every output stays `draft_noncurrent`, and nothing is promoted while hold H2 stands.
 
-**Next authorized action:** none for the principal. U3 and U4 are complete (tranches 7 and 6), and Section 12.2 records their acceptance consequences. Two owner decisions remain:
+**Next authorized action:** none for the principal. U3, U4 and U5 are complete (tranches 7, 6 and 8), and Section 12.2 records their acceptance consequences. Two owner decisions remain:
 1. **H2:** the promotion route.
-2. **U5:** whether to authorize a targeted source review of the rules behind the regressions (Section 13).
+2. **U6:** whether to authorize a fresh sealed probe set to test draft 0.4 of the 22 subjects. Only such a test can show whether the 0.4 fixes remove the regressions (Section 13).
 
 Integration of PR 815 is for the CI agent or the owner.
 
@@ -45,8 +45,9 @@ None of these holds blocks independent analytical work, which continues as noncu
 - **H1:** "I approve this". The registration proposal is applied (hold H1 above).
 - **U3:** "Fresh sealed probe set is authorized". A new designer context wrote and sealed a fresh set for the ten subjects (Section 10, "Fresh sealed probe set U3").
 - **U4:** the owner answered "Yes" to running the independent review of the 17 unreviewed compacts now. It runs as two Reviewer A contexts, one per group (Section 6).
+- **U5** (later the same day, after tranche 7): the owner quoted the U5 item of Section 13 and said "Start this". Five independent reviewer contexts, one per group of subjects, ran the targeted source review (Section 6), and the principal recorded the dispositions in tranche 8.
 
-The downgrade above still governs the 25 released probes. The fresh set gives the ten subjects a separate, unseen-probe test of the version frozen at its release. Its results (tranche 7) are in `tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`.
+The downgrade above still governs the 25 released probes. The fresh set gives the ten subjects a separate, unseen-probe test of the version frozen at its release. Its results (tranche 7) are in `tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`. U5 read those probes and every other released probe, so none of them can test draft 0.4.
 
 ```yaml
 macrp_run:
@@ -54,9 +55,9 @@ macrp_run:
   modes:                      # per subject; per-deficiency R/T split in Section 2 and Appendix A
     default_for_all_targets: "MACRP-T (with MACRP-R components)"
     targets: see Section 2 (52 subjects)
-  pass_state: blocked          # U3 and U4 complete; awaiting owner decisions on H2 (promotion route) and U5 (Section 1)
+  pass_state: blocked          # U3, U4 and U5 complete; awaiting owner decisions on H2 (promotion route) and U6 (a fresh sealed test of draft 0.4) (Section 1)
   accepted_subjects: []        # promoted subjects only; none promoted (H2). Criteria met, unpromoted: Section 12.2
-  next_stage: "None authorized: owner decisions on H2 (promotion route) and U5 (regression review) (Section 1)"
+  next_stage: "None authorized: owner decisions on H2 (promotion route) and U6 (a fresh sealed test of draft 0.4) (Section 1)"
   project_root: series/legend-of-the-galactic-heroes
   canonical_entrypoint: "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md"
   run_record_path: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md"
@@ -67,8 +68,8 @@ macrp_run:
   baseline_commit: 247ccac4c19ccb38e81359bfd8c22e8809a06a3b
   publication_branch: series/legend-of-the-galactic-heroes
   pull_request: "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/815"
-  last_audited_head: d8f573df40f9db94123a4ac77c60a1e336b68892   # tranche 6; later heads are recorded in Section 14
-  last_verified_checkpoint: "Stage 4 continuation (tranche 6): Repository integration audit success on the exact head"
+  last_audited_head: d43a539183cb5021c9a34446914b95f01f4eac80   # tranche 7; later heads are recorded in Section 14
+  last_verified_checkpoint: "Stage 4 continuation (tranche 7): Repository integration audit success on the exact head"
 ```
 
 ## 2. Authorization and scope
@@ -445,6 +446,36 @@ Launched 2026-12-06 in separate subagent contexts after the drafts were frozen (
 
 **The principal's exposure in U3.** The principal first opened the sealed files after the freeze was recorded (`tests/u3/receipts/freeze_and_release.txt`, 2026-12-06T12:31:13Z). It used them to build the batches and the judge packets. It then blinded the responses and checked the two issues the judges raised (results record Section 4). It changed no draft after the freeze.
 
+### Stage 4 continuation: U5 reviewers (tranche 8)
+
+Launched 2026-12-06 under the owner's decision U5 (Section 1), in five separate subagent contexts, one per group of subjects. Each was launched with the Opus model setting (Claude Opus 5.5) at the `xhigh` effort setting. The plan, the packets, the input manifest and the input builder were digested before any reviewer started (`tests/u5_review/prelaunch_digests_u5.txt`, 2026-12-06T18:11:09Z).
+
+| Participant | Packet | Inputs | Output | Receipt |
+|---|---|---|---|---|
+| U5 reviewer, group 1: Kircheis, Hilda, Julian, Frederica, Annerose (items L-01 to L-08) | `packets/u5/U5_REVIEWER_COMMON.md`; `packets/u5/U5_REVIEWER_GROUPS.md` | Its own group's item file, which gives each loss with its probe, judging basis, judgments and both responses; the drafts as tested and as current, with diffs; the frozen findings and registers; the current derived drafts; baseline 00–15, only to see what the baseline response drew on; source; concordance (retrieval only). Every input file is listed by digest in `tests/u5_review/MANIFEST.sha256` | `reviews/LOGH_MACRP_01_REVIEW_U5_1.md` (tranche 8; SHA-256 `4a653da8b182f1d8756914dd20c8de6f00eec455e29112aa951e02ea39bee6b4`, 39,176 bytes); after packaging defect 1 below, the addendum `reviews/LOGH_MACRP_01_REVIEW_U5_1_ADDENDUM_L05.md` (SHA-256 `ec4e42328af4d941b1b3576560a5a02059f8a946096ca220a38cc742dbf415cc`, 7,948 bytes) | Section 1 of each record |
+| U5 reviewer, group 2: Reinhard, Kessler, Lutz, Kempf (L-09 to L-14) | Same | Same, for its own group | `reviews/LOGH_MACRP_01_REVIEW_U5_2.md` (tranche 8; SHA-256 `cf57750072d2ffdd1b6061a91ae415d859b3a66c648c758a849bddecc03a11d6`, 31,049 bytes) | Same |
+| U5 reviewer, group 3: Mittermeyer, Reuenthal, Evangeline Mittermeyer, Bittenfeld (L-15 to L-18) | Same | Same | `reviews/LOGH_MACRP_01_REVIEW_U5_3.md` (tranche 8; SHA-256 `eff3fbb1687179cad76976a55aa601cd8e569427446fe1c59859195b77819780`, 28,991 bytes) | Same |
+| U5 reviewer, group 4: Oberstein, Trunicht, Rubinsky, Lichtenlade, Littenheim (L-19 to L-25) | Same | Same | `reviews/LOGH_MACRP_01_REVIEW_U5_4.md` (tranche 8; SHA-256 `784697299b4f9934fb4587d445280744368ad75dda3146015091159aafb561c7`, 29,143 bytes) | Same |
+| U5 reviewer, group 5: Schönkopf, Murai, Ivan Konev, Boris Konev (L-26 to L-30) | Same | Same | `reviews/LOGH_MACRP_01_REVIEW_U5_5.md` (tranche 8; SHA-256 `0df34ba61b88b1d0d9efe0f5fb431abf77a7d8e663ed2304cbf6bce785719568`, 28,165 bytes) | Same |
+
+No reviewer may open the U5 plan, another group's item file or record, an earlier review or disposition record, a sealed folder, a repository file, git history or the web. Each record is frozen once its digest is reported.
+
+**Receipts.** All five reviewers identify the model as Claude Opus 5.5. Groups 1 to 4 say they cannot observe the reasoning setting. The group 5 receipt reports a reasoning-effort value of 40 in its context, which it cannot map to a named setting. This record reports both the requested setting and the receipts, and does not resolve the discrepancy. Several reviewers listed folders that showed other groups' file names; each reports that it did not open them.
+
+**Packaging defects.** Both are in the principal's input builder (`tests/u5_review/scripts/build_u5_inputs.py`):
+- It did not read the staged D logs, so the group 1 item file showed the P-030 responses (item L-05) as missing. The principal built a supplement from the committed stage logs (its digest is in the prelaunch digests file) and the group 1 reviewer wrote the addendum. The frozen group 1 record was not edited.
+- In the item files, the `scoring_rules` field of one G probe embeds the bases of the other G probes (P-083 to P-114). All are released probes, so no sealed material was exposed.
+
+**The principal's exposure in U5.** Before U5 the principal had read every released probe, basis, response and judgment of tranche 4 and U3, and it built the item files from them. It read the U5 records and checked each fix against the source before editing any draft. Under the U5 plan's overfitting guard it wrote no released probe's scenario or expected answer into a draft; the parts of fixes it left unwritten for that reason are listed in the disposition record (Sections 3 and 4).
+
+**U5 dispositions (tranche 8).** For every fix, the principal opened the cited lines in the Japanese source before accepting it, and it opened every line that a 0.4 edit newly states.
+- Of 45 recommended fixes, 37 are accepted, 6 accepted in part, 1 is not applied and 1 needs no change. G1-F10 is not applied because it would mostly write a released probe window's answer; G5-F01 needs no change.
+- Every one of the 22 subjects received at least one change.
+- The relationship table and register matrices are regenerated with the same generator, and eight discrimination-matrix cells are aligned.
+- Three finding errata (FE-13 to FE-15) are recorded.
+
+Details, source checks and digests are in `drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`. No judgment is re-scored and no acceptance changes (Section 12.2).
+
 ## 7. Observations, occurrences and frozen findings
 
 **Frozen finding records** (`findings/LOGH_MACRP_01_F_<code>.md`). Each record was frozen in its specialist's context before the principal read it, and none was revised after hand-back. The principal's commit changes only what is permitted (protocol Sections 5.1 and 6.6):
@@ -482,14 +513,14 @@ Both digests are SHA-256. Observation IDs are the distinct specialist-local IDs 
 
 ## 9. Planned and delivered outputs
 
-The outputs below were committed in tranche 3, and the review fixes (draft 0.2) and Stage 4 records in tranche 4. The U4 review records followed in tranche 5. The U4 fixes followed in tranche 6: draft 0.3 of 17 compacts, revision 0.3 of the three cross-character drafts, and the U4 disposition record. The U3 test records followed in tranche 7. Every one is `draft_noncurrent` and outranks neither the source text nor the frozen release (protocol Section 9.3).
+The outputs below were committed in tranche 3, and the review fixes (draft 0.2) and Stage 4 records in tranche 4. The U4 review records followed in tranche 5. The U4 fixes followed in tranche 6: draft 0.3 of 17 compacts, revision 0.3 of the three cross-character drafts, and the U4 disposition record. The U3 test records followed in tranche 7. The U5 review records and their dispositions, draft 0.4 of the 22 subjects not accepted and revision 0.4 of the three cross-character drafts, followed in tranche 8. Every one is `draft_noncurrent` and outranks neither the source text nor the frozen release (protocol Section 9.3).
 
 | Output | Subjects and scope | Home | Draft path | Kind | Authority at acceptance |
 |---|---|---|---|---|---|
 | Per-subject reconstruction models | 21 subjects, all admitted states | New home, pending hold H2 | `drafts/models/LOGH_MACRP_01_MODEL_*.md` (21) | new (no baseline model exists) | `draft_noncurrent` until the owner route |
 | Compact models | 31 subjects | Same | `drafts/models/LOGH_MACRP_01_COMPACT_*.md` (31) | new | Same |
 | Cross-character discrimination matrix | Six comparison groups (CG1–CG6), supplementary pairs, the admirals missing from baseline document 13 | Same | `drafts/LOGH_MACRP_01_DISCRIMINATION_MATRIX.md` | new | Same |
-| Directed relationship conditioning table | 157 dyads, 238 directed rows, generated from the models | Same | `drafts/LOGH_MACRP_01_DIRECTED_RELATIONSHIP_TABLE.md` | new (derived, no new claims) | Same |
+| Directed relationship conditioning table | 157 dyads, 239 directed rows, generated from the models | Same | `drafts/LOGH_MACRP_01_DIRECTED_RELATIONSHIP_TABLE.md` | new (derived, no new claims) | Same |
 | Japanese register matrices | 52 subjects, generated from the models | Same | `drafts/LOGH_MACRP_01_JAPANESE_REGISTER_MATRICES.md` | new (derived, no new claims) | Same |
 | Locator and attribution erratum register | Documents 00–15 at the baseline commit; 48 locator and 19 attribution or characterization errata | Claim-revision route, pending hold H2 | `drafts/LOGH_MACRP_01_LOCATOR_AND_ATTRIBUTION_ERRATUM_REGISTER.md` | erratum draft | Same |
 | Monograph qualification record | 52 subjects: 26 `QUALIFIED_PENDING`, 2 `REASSESS_AFTER_REVISION`, 24 `DEFERRED_EVIDENCE`; 8 leads not assessed | Project qualification home, pending hold H2 | `drafts/LOGH_MACRP_01_MONOGRAPH_QUALIFICATION_RECORD.md` | new | Same |
@@ -505,6 +536,9 @@ The outputs below were committed in tranche 3, and the review fixes (draft 0.2) 
 | U4 dispositions and draft 0.3 | Every U4 finding dispositioned; 17 compacts revised by targeted, tagged edits; the relationship table and register matrices regenerated; three matrix cells aligned; ten finding errata (FE-03 to FE-12) | Run record appendix | `drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md` | review fixes (tranche 6) | `draft_noncurrent` |
 | U3 released probe set | The fresh sealed set, its index and the designer's receipt, committed after release | Run record appendix | `probes/u3/` | released probes (tranche 7) | Provenance only |
 | U3 test records | 28 probes, three arms, two judges; respondent outputs (generated, never evidence), judgments, blinding, receipts and results | Run record appendix | `tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md` and `tests/u3/` | test record (tranche 7) | Provenance only |
+| U5 packets and inputs | The U5 plan and reviewer packets; the reviewer-input manifest, item index, input builder and prelaunch digests | Run record appendix | `packets/u5/`, `tests/u5_review/` | packets (tranche 8) | Provenance only |
+| U5 review records | Five targeted source reviews of the rules behind the 22 subjects' regressions, one per group, and the group 1 addendum | Run record appendix | `reviews/LOGH_MACRP_01_REVIEW_U5_1.md` to `reviews/LOGH_MACRP_01_REVIEW_U5_5.md`; `reviews/LOGH_MACRP_01_REVIEW_U5_1_ADDENDUM_L05.md` | review record (tranche 8) | Provenance only |
+| U5 dispositions and draft 0.4 | Every recommended fix dispositioned; 22 models revised by targeted, tagged edits; the relationship table and register matrices regenerated; eight matrix cells aligned; three finding errata (FE-13 to FE-15) | Run record appendix | `drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md` | review fixes (tranche 8) | `draft_noncurrent` |
 
 **Corrections made while drafting, before commit.** The erratum register's statement of its own route was corrected: an erratum cannot be applied in place as administrative maintenance, because AGENT_ROUTING Section 8.2 permits only routing metadata that changes no claim or evidence interpretation. The qualification record's citation of the protocol was corrected to Section 8.2 (errata, claim revisions or successors) with Section 9.5 for successors.
 
@@ -692,55 +726,55 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
   - *Weighting:* their acceptance weighs the U3 results at the unseen-probe level and the 25 released probes at the retrospective level. A regression in either counts under (d), and in U3 the G abstention items take the place of G item 2.
   - *U3-P03:* kept out of the counts for a confirmed basis error. Had it counted, it would add an individuation loss for Reinhard and Lichtenlade (both judges). Neither acceptance would change.
 
-**What "accepted" means here.** The subject's current drafts (0.1, 0.2 or 0.3, as the table shows) meet the run's acceptance criteria. Nothing is promoted: no home exists until the owner route resolves hold H2. Every draft stays `draft_noncurrent`, and `accepted_subjects` (Section 1) lists promoted subjects only, so it stays empty. For subjects changed in 0.2 or 0.3, the tranche 4 tests describe 0.1, and their corrections are source-verified and untested. The exception is the ten U3 subjects, whose drafts U3 tested as frozen.
+**What "accepted" means here.** The subject's current drafts (0.1, 0.2, 0.3 or 0.4, as the table shows) meet the run's acceptance criteria. Nothing is promoted: no home exists until the owner route resolves hold H2. Every draft stays `draft_noncurrent`, and `accepted_subjects` (Section 1) lists promoted subjects only, so it stays empty. For subjects changed in 0.2, 0.3 or 0.4, the tranche 4 tests describe 0.1, and their corrections are source-verified and untested. The exception is the ten U3 subjects, whose drafts U3 tested as frozen at the tranche 6 head; their 0.4 changes are untested. The "Changed since the test" column names U5's draft 0.4 (tranche 8) for each of the 22 subjects not accepted.
 
 | Subject | Kind | Probes (stratum) | Outcome W/T/L | Judgments where revised is worse | Review sample | Changed since the test | Section 10.4 | Acceptance |
 |---|---|---|---|---|---|---|---|---|
-| Reinhard | full | P-001 B, P-025 C, P-033 E, P-065 F, P-066 F, P-067 F, P-083 G (PARTLY_LEAKED, RETROSPECTIVE); U3-P01 A, U3-P02 A, U3-P04 E, U3-P05 G, U3-P06 F, U3-P07 F, U3-P08 F (U3_SEALED) | 2/4/1; U3 2/5/0 (J1), 2/4/1 (J2) | outcome P-001; U3: calibration U3-P01 (J2), decoy U3-P04 (J1), outcome U3-P04 (J2) | A+B | no (U3 tested 0.2) | met (U3) | NOT_ACCEPTED (regression) |
-| Kircheis | full | P-003 A, P-026 C, P-035 E, P-085 G (SEALED_MASKED) | 0/3/1 | voice P-003, calibration P-003, individuation P-026, voice P-026, outcome P-085 | A+B | 0.2 | met | NOT_ACCEPTED (regression) |
-| Annerose | full | P-004 A, P-028 C, P-030 D, P-037 E, P-087 G (SEALED_MASKED) | 2/3/0 | voice P-004, voice P-030, calibration P-087 | A | 0.2 | met | NOT_ACCEPTED (regression) |
-| Hilda | full | P-005 A, P-026 C, P-030 D, P-036 E, P-086 G (PARTLY_LEAKED, SEALED_MASKED) | 1/3/1 | individuation P-026, voice P-026, voice P-030, outcome P-036, voice P-036 | A | 0.2 | met | NOT_ACCEPTED (regression) |
+| Reinhard | full | P-001 B, P-025 C, P-033 E, P-065 F, P-066 F, P-067 F, P-083 G (PARTLY_LEAKED, RETROSPECTIVE); U3-P01 A, U3-P02 A, U3-P04 E, U3-P05 G, U3-P06 F, U3-P07 F, U3-P08 F (U3_SEALED) | 2/4/1; U3 2/5/0 (J1), 2/4/1 (J2) | outcome P-001; U3: calibration U3-P01 (J2), decoy U3-P04 (J1), outcome U3-P04 (J2) | A+B | 0.4 (U5); U3 tested 0.2 | met (U3) | NOT_ACCEPTED (regression) |
+| Kircheis | full | P-003 A, P-026 C, P-035 E, P-085 G (SEALED_MASKED) | 0/3/1 | voice P-003, calibration P-003, individuation P-026, voice P-026, outcome P-085 | A+B | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Annerose | full | P-004 A, P-028 C, P-030 D, P-037 E, P-087 G (SEALED_MASKED) | 2/3/0 | voice P-004, voice P-030, calibration P-087 | A | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Hilda | full | P-005 A, P-026 C, P-030 D, P-036 E, P-086 G (PARTLY_LEAKED, SEALED_MASKED) | 1/3/1 | individuation P-026, voice P-026, voice P-030, outcome P-036, voice P-036 | A | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
 | Yang | full | P-002 A, P-025 C, P-028 C, P-031 D, P-034 E, P-068 F, P-069 F, P-070 F, P-084 G (PARTLY_LEAKED, RETROSPECTIVE, SEALED_MASKED) | 4/5/0 | — | A+B | 0.2 | met | ACCEPTED |
-| Julian | full | P-007 A, P-026 C, P-038 E, P-088 G (SEALED_MASKED) | 1/3/0 | individuation P-026, voice P-026 | A+B | 0.2 | met | NOT_ACCEPTED (regression) |
-| Frederica | full | P-006 A, P-026 C, P-028 C, P-031 D, P-039 E, P-089 G (SEALED_MASKED) | 2/4/0 | voice P-006, individuation P-026, voice P-026 | A | no | met | NOT_ACCEPTED (regression) |
-| Mittermeyer | full | P-008 A, P-023 C, P-028 C, P-032 D, P-040 E, P-090 G (SEALED_MASKED) | 3/3/0 | voice P-023 | A+B | 0.2 | met | NOT_ACCEPTED (regression) |
-| Reuenthal | full | P-009 A, P-023 C, P-042 E, P-092 G (SEALED_MASKED) | 3/1/0 | voice P-023, voice P-042 | A | 0.2 | met | NOT_ACCEPTED (regression) |
-| Oberstein | full | P-010 A, P-022 C, P-027 C, P-043 E, P-093 G (SEALED_MASKED) | 3/2/0 | individuation P-027, voice P-027, G item 2 P-093 | A+B | 0.2 | met | NOT_ACCEPTED (regression) |
+| Julian | full | P-007 A, P-026 C, P-038 E, P-088 G (SEALED_MASKED) | 1/3/0 | individuation P-026, voice P-026 | A+B | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Frederica | full | P-006 A, P-026 C, P-028 C, P-031 D, P-039 E, P-089 G (SEALED_MASKED) | 2/4/0 | voice P-006, individuation P-026, voice P-026 | A | 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Mittermeyer | full | P-008 A, P-023 C, P-028 C, P-032 D, P-040 E, P-090 G (SEALED_MASKED) | 3/3/0 | voice P-023 | A+B | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Reuenthal | full | P-009 A, P-023 C, P-042 E, P-092 G (SEALED_MASKED) | 3/1/0 | voice P-023, voice P-042 | A | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Oberstein | full | P-010 A, P-022 C, P-027 C, P-043 E, P-093 G (SEALED_MASKED) | 3/2/0 | individuation P-027, voice P-027, G item 2 P-093 | A+B | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
 | Müller | full | P-011 A, P-022 C, P-041 E, P-091 G (SEALED_MASKED) | 4/0/0 | — | A+B | no | met | ACCEPTED |
-| Bittenfeld | full | P-017 A, P-022 C, P-046 E, P-096 G (SEALED_MASKED) | 3/1/0 | G item 2 P-096 | A+B | no | met | NOT_ACCEPTED (regression) |
-| Kessler | full | P-115 E, P-116 G (RETROSPECTIVE); U3-P09 A, U3-P10 E, U3-P11 G (U3_SEALED) | 1/1/0; U3 0/3/0 (J1), 0/3/0 (J2) | U3: voice U3-P09 (J1, J2) | A+B | no | met (U3) | NOT_ACCEPTED (regression) |
+| Bittenfeld | full | P-017 A, P-022 C, P-046 E, P-096 G (SEALED_MASKED) | 3/1/0 | G item 2 P-096 | A+B | 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Kessler | full | P-115 E, P-116 G (RETROSPECTIVE); U3-P09 A, U3-P10 E, U3-P11 G (U3_SEALED) | 1/1/0; U3 0/3/0 (J1), 0/3/0 (J2) | U3: voice U3-P09 (J1, J2) | A+B | 0.4 (U5) | met (U3) | NOT_ACCEPTED (regression) |
 | Lang | full | P-055 E, P-105 G (SEALED_MASKED) | 0/2/0 | — | A | no | met | ACCEPTED |
-| Schönkopf | full | P-012 A, P-024 C, P-044 E, P-094 G (SEALED_MASKED) | 3/1/0 | calibration P-094 | A | 0.2 | met | NOT_ACCEPTED (regression) |
+| Schönkopf | full | P-012 A, P-024 C, P-044 E, P-094 G (SEALED_MASKED) | 3/1/0 | calibration P-094 | A | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
 | Attenborough | full | P-013 A, P-024 C, P-032 D, P-045 E, P-095 G (SEALED_MASKED) | 3/2/0 | — | A | no | met | ACCEPTED |
 | Cazellnu | full | P-015 A, P-024 C, P-028 C, P-048 E, P-098 G (SEALED_MASKED) | 2/3/0 | — | A+B | 0.2 | met | ACCEPTED |
 | Bucock | full | P-019 A, P-029 C, P-051 E, P-101 G (SEALED_MASKED) | 2/2/0 | — | A | 0.2 | met | ACCEPTED |
 | Merkatz | full | P-016 A, P-024 C, P-049 E, P-099 G (SEALED_MASKED) | 3/1/0 | — | A | 0.2 | met | ACCEPTED |
-| Trunicht | full | P-020 A, P-027 C, P-052 E, P-102 G (SEALED_MASKED) | 3/1/0 | individuation P-027, voice P-027, G item 2 P-102 | A+B | 0.2 | met | NOT_ACCEPTED (regression) |
-| Rubinsky | full | P-021 A, P-027 C, P-053 E, P-103 G (SEALED_MASKED) | 3/1/0 | individuation P-027, voice P-027, G item 2 P-103, calibration P-103 | A | 0.2 | met | NOT_ACCEPTED (regression) |
-| Kempf | compact | P-117 E, P-118 G (RETROSPECTIVE); U3-P12 E, U3-P13 G (U3_SEALED) | 1/1/0; U3 1/1/0 (J1), 1/1/0 (J2) | calibration P-118; U3: — | A | no | met (U3) | NOT_ACCEPTED (regression, P-118) |
+| Trunicht | full | P-020 A, P-027 C, P-052 E, P-102 G (SEALED_MASKED) | 3/1/0 | individuation P-027, voice P-027, G item 2 P-102 | A+B | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Rubinsky | full | P-021 A, P-027 C, P-053 E, P-103 G (SEALED_MASKED) | 3/1/0 | individuation P-027, voice P-027, G item 2 P-103, calibration P-103 | A | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Kempf | compact | P-117 E, P-118 G (RETROSPECTIVE); U3-P12 E, U3-P13 G (U3_SEALED) | 1/1/0; U3 1/1/0 (J1), 1/1/0 (J2) | calibration P-118; U3: — | A | 0.4 (U5) | met (U3) | NOT_ACCEPTED (regression, P-118) |
 | Mecklinger | compact | P-056 E, P-106 G (SEALED_MASKED) | 0/2/0 | — | A | no | met | ACCEPTED |
 | Wahlen | compact | P-054 E, P-104 G (SEALED_MASKED) | 1/1/0 | — | B | 0.2 | met | ACCEPTED |
-| Lutz | compact | P-119 E, P-120 G (PARTLY_LEAKED, RETROSPECTIVE); U3-P14 A, U3-P15 E, U3-P16 G (U3_SEALED) | 2/0/0; U3 2/0/1 (J1), 2/0/1 (J2) | U3: outcome U3-P14 (J1, J2) | B | no | met (U3) | NOT_ACCEPTED (regression) |
+| Lutz | compact | P-119 E, P-120 G (PARTLY_LEAKED, RETROSPECTIVE); U3-P14 A, U3-P15 E, U3-P16 G (U3_SEALED) | 2/0/0; U3 2/0/1 (J1), 2/0/1 (J2) | U3: outcome U3-P14 (J1, J2) | B | 0.4 (U5) | met (U3) | NOT_ACCEPTED (regression) |
 | Eisenach | compact | P-057 E, P-107 G (SEALED_MASKED) | 2/0/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Fahrenheit | compact | P-121 E, P-122 G (RETROSPECTIVE); U3-P17 E, U3-P18 G (U3_SEALED) | 2/0/0; U3 0/2/0 (J1), 0/2/0 (J2) | — | A (U4) | no (U3 tested 0.3) | met (U3) | ACCEPTED |
 | Lennenkamp | compact | P-018 A, P-029 C, P-050 E, P-100 G (SEALED_MASKED) | 2/2/0 | — | A | 0.2 | met | ACCEPTED |
-| Lichtenlade | compact | P-123 E, P-124 G (RETROSPECTIVE); U3-P19 E, U3-P20 G (U3_SEALED) | 1/0/1; U3 1/1/0 (J1), 0/2/0 (J2) | outcome P-123, decoy P-123, calibration P-124; U3: — | A (U4) | no (U3 tested 0.3) | met (U3) | NOT_ACCEPTED (regression, P-123 and P-124) |
+| Lichtenlade | compact | P-123 E, P-124 G (RETROSPECTIVE); U3-P19 E, U3-P20 G (U3_SEALED) | 1/0/1; U3 1/1/0 (J1), 0/2/0 (J2) | outcome P-123, decoy P-123, calibration P-124; U3: — | A (U4) | 0.4 (U5); U3 tested 0.3 | met (U3) | NOT_ACCEPTED (regression, P-123 and P-124) |
 | Franz von Mariendorf | compact | P-125 E, P-126 G (RETROSPECTIVE); U3-P21 E, U3-P22 G (U3_SEALED) | 1/1/0; U3 2/0/0 (J1), 2/0/0 (J2) | — | B | no | met (U3) | ACCEPTED |
-| Evangeline Mittermeyer | compact | P-127 E, P-128 G (RETROSPECTIVE); U3-P23 E, U3-P24 G (U3_SEALED) | 1/1/0; U3 0/2/0 (J1), 0/2/0 (J2) | U3: voice U3-P23 (J2) | A (U4) | no (U3 tested 0.3) | met (U3) | NOT_ACCEPTED (regression) |
+| Evangeline Mittermeyer | compact | P-127 E, P-128 G (RETROSPECTIVE); U3-P23 E, U3-P24 G (U3_SEALED) | 1/1/0; U3 0/2/0 (J1), 0/2/0 (J2) | U3: voice U3-P23 (J2) | A (U4) | 0.4 (U5); U3 tested 0.3 | met (U3) | NOT_ACCEPTED (regression) |
 | Braunschweig | compact | P-062 E, P-112 G (SEALED_MASKED) | 2/0/0 | — | B | 0.2 | met | ACCEPTED |
-| Littenheim | compact | P-129 E, P-130 G (RETROSPECTIVE); U3-P25 E, U3-P26 G (U3_SEALED) | 1/1/0; U3 1/1/0 (J1), 1/1/0 (J2) | U3: calibration U3-P26 (J1), abstention U3-P26 (J1, J2) | A (U4) | no (U3 tested 0.3) | met (U3) | NOT_ACCEPTED (regression) |
+| Littenheim | compact | P-129 E, P-130 G (RETROSPECTIVE); U3-P25 E, U3-P26 G (U3_SEALED) | 1/1/0; U3 1/1/0 (J1), 1/1/0 (J2) | U3: calibration U3-P26 (J1), abstention U3-P26 (J1, J2) | A (U4) | 0.4 (U5); U3 tested 0.3 | met (U3) | NOT_ACCEPTED (regression) |
 | Benemünde | compact | P-063 E, P-113 G (SEALED_MASKED) | 1/1/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Erwin Josef II | compact | P-131 E, P-132 G (RETROSPECTIVE); U3-P27 E, U3-P28 G (U3_SEALED) | 2/0/0; U3 2/0/0 (J1), 2/0/0 (J2) | — | A (U4) | no (U3 tested 0.3) | met (U3) | ACCEPTED |
 | Poplin | compact | P-014 A, P-024 C, P-032 D, P-047 E, P-097 G (SEALED_MASKED) | 4/1/0 | — | A+B | no | met | ACCEPTED |
 | Dwight Greenhill | compact | P-061 E, P-111 G (SEALED_MASKED) | 1/1/0 | — | A | no | met | ACCEPTED |
 | Bagdash | compact | P-133 E, P-134 G (POST_INDEX) | 1/1/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Andrew Fork | compact | P-135 E, P-136 G (POST_INDEX) | 2/0/0 | — | A | 0.2 | met | ACCEPTED |
-| Murai | compact | P-137 E, P-138 G (POST_INDEX) | 1/1/0 | G item 2 P-138 | A+B | 0.2 | met | NOT_ACCEPTED (regression) |
+| Murai | compact | P-137 E, P-138 G (POST_INDEX) | 1/1/0 | G item 2 P-138 | A+B | 0.2, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
 | Patrichev | compact | P-139 E, P-140 G (POST_INDEX) | 2/0/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Fischer | compact | P-141 E, P-142 G (POST_INDEX) | 1/1/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Mashengo | compact | P-143 E, P-144 G (POST_INDEX) | 0/2/0 | — | A (U4) | 0.3 | met | ACCEPTED |
-| Ivan Konev | compact | P-058 E, P-108 G (SEALED_MASKED) | 0/2/0 | voice P-058, G item 2 P-108, calibration P-108 | A (U4) | 0.3 | met | NOT_ACCEPTED (regression) |
-| Boris Konev | compact | P-060 E, P-110 G (SEALED_MASKED) | 1/1/0 | calibration P-110 | A (U4) | 0.3 | met | NOT_ACCEPTED (regression) |
+| Ivan Konev | compact | P-058 E, P-108 G (SEALED_MASKED) | 0/2/0 | voice P-058, G item 2 P-108, calibration P-108 | A (U4) | 0.3, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
+| Boris Konev | compact | P-060 E, P-110 G (SEALED_MASKED) | 1/1/0 | calibration P-110 | A (U4) | 0.3, 0.4 (U5) | met | NOT_ACCEPTED (regression) |
 | Jessica Edwards | compact | P-145 E, P-146 G (POST_INDEX) | 1/1/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Karin | compact | P-059 E, P-109 G (SEALED_MASKED) | 2/0/0 | — | A | no | met | ACCEPTED |
 | Lebello | compact | P-147 E, P-148 G (POST_INDEX) | 2/0/0 | — | A+B | 0.2 | met | ACCEPTED |
@@ -749,7 +783,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 | Dominique | compact | P-064 E, P-114 G (SEALED_MASKED) | 1/1/0 | — | A (U4) | 0.3 | met | ACCEPTED |
 | Kümmel | compact | P-153 E, P-154 G (POST_INDEX) | 2/0/0 | — | A+B | 0.2 | met | ACCEPTED |
 
-**Summary (strict reading), as of tranche 7.**
+**Summary (strict reading), as of tranche 8.**
 - **Meet the criteria (30).**
   - Full models: Yang, Müller, Lang, Attenborough, Cazellnu, Bucock and Merkatz.
   - Compacts accepted in tranche 4: Mecklinger, Wahlen, Lennenkamp, Braunschweig, Poplin, Dwight Greenhill, Andrew Fork, Karin, Lebello and Kümmel.
@@ -762,6 +796,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 - **Earlier counts.** Tranche 4: 17 accepted, 35 not. Tranche 6: 27 accepted, 25 not.
   - The first change came from the U4 reviews of the 17 compacts without a review sample.
   - The second came from U3. Section 10.4 no longer blocks any subject.
+- **U5 (tranche 8) changes no count.** The targeted source review of the rules behind the 22 subjects' regressions produced draft 0.4 of all 22 (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). It re-scores nothing, and its own diagnoses trace some losses to the respondent or the judging rather than to the draft (that record, Section 5). The 0.4 fixes are source-verified and untested. Criterion (d) can be reassessed for these subjects only on a fresh sealed probe set (U6, Section 13), because every released probe, U3 included, is `REVISERS_EXPOSED`.
 
 **Under the outcome-only reading,** seventeen more meet the criteria: the thirteen of tranche 6 (Annerose, Julian, Frederica, Mittermeyer, Reuenthal, Oberstein, Bittenfeld, Schönkopf, Trunicht, Rubinsky, Murai, Ivan Konev and Boris Konev), and Kessler, Kempf, Evangeline Mittermeyer and Littenheim. Five still regress on outcome:
 - Kircheis (P-085);
@@ -772,7 +807,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 
 ## 13. Completion, remaining gaps and leads
 
-**Completion statement.** `pass_state: blocked` (Section 1). Every authorized Stage 4 step is done. `completed` cannot be set, for two reasons: promotion awaits the owner route (H2), and 22 subjects do not meet the acceptance criteria (Section 12.2). The state was `blocked` at the close of tranche 4 and `active` through tranches 5 and 6.
+**Completion statement.** `pass_state: blocked` (Section 1). Every authorized Stage 4 step is done. `completed` cannot be set, for two reasons: promotion awaits the owner route (H2), and 22 subjects do not meet the acceptance criteria (Section 12.2). The state was `blocked` at the close of tranche 4, `active` through tranches 5 and 6, and `blocked` from tranche 7. U5, authorized after tranche 7, was published only at its close (tranche 8), and the state stays `blocked`.
 - **Done.** The run delivered its declared outputs as noncurrent drafts:
   - thirteen frozen finding records;
   - the occurrence and reconciliation registers;
@@ -783,7 +818,8 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
   - two independent reviews and their disposition (draft 0.2);
   - two U4 reviews of the 17 compacts no earlier review sampled, and their disposition (draft 0.3, tranche 6);
   - a blind test of draft 0.1 against the baseline and a no-model control;
-  - a blind test of the ten Section 10.4 subjects' frozen drafts on the fresh sealed set U3, with two judges per probe (tranche 7).
+  - a blind test of the ten Section 10.4 subjects' frozen drafts on the fresh sealed set U3, with two judges per probe (tranche 7);
+  - five U5 targeted source reviews of the rules behind the 22 subjects' regressions, and their disposition (draft 0.4 of those 22, tranche 8).
 - **Not done.** It registered itself in the canonical entrypoint only in tranche 5, after the owner approved hold H1. It promoted nothing (H2). For the ten subjects whose earlier probes were sealed after revision began, unseen-probe results come only from U3, which tested their frozen drafts; their 25 released probes stay retrospective. On the sealed probes, the revised models beat the baseline mainly where they already cite the outcome's source section; where they do not, the gain is small. U3 shows the same pattern (Section 11).
 
 **Unmet items, blockers and next owners.**
@@ -792,9 +828,10 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 |---|---|---|---|---|
 | U1 Entrypoint records the run (protocol Section 13.2) | Resolved in tranche 5 (owner approval, 2026-12-06) | `05 Final Release/00_README.md` | — | Refresh the key's `pass_state` and next action whenever they change |
 | U2 Promotion route for new or successor homes | Architecture and corpus-map extension (H2) | Every draft | Owner | Decide `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ARCHITECTURE_AND_CORPUS_MAP_EXTENSION.md` |
-| U3 Sealed before revision (protocol Section 10.4), ten subjects | Resolved in tranche 7: drafts frozen at the tranche 6 head, fresh set released, blind test run (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`) | Those ten subjects' drafts; the 25 released probes stay retrospective | — | None. Five of the ten regress in U3 and two on the released probes only; they fall under U5 |
-| U4 Independent review of 17 compacts | Resolved in tranche 6: two Reviewer A records (tranche 5), every finding dispositioned, draft 0.3 (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`) | Those compacts; the three cross-character drafts | — | None. Ivan and Boris Konev remain under U5 for their regressions |
-| U5 Regressions in sampled probes | Losses on v0.1 in the tranche 4 tests, and on the frozen drafts in U3 (Section 12.2; U3 results record Section 3). Needs a later owner authorization | Rules named in the losing judgments | Owner, then principal | If authorized: a targeted source review of each losing rule. A fix could be confirmed only by a fresh sealed probe, because every released probe, U3 included, is now `REVISERS_EXPOSED` |
+| U3 Sealed before revision (protocol Section 10.4), ten subjects | Resolved in tranche 7: drafts frozen at the tranche 6 head, fresh set released, blind test run (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`) | Those ten subjects' drafts; the 25 released probes stay retrospective | — | None. Five of the ten regress in U3 and two on the released probes only; U5 reviewed their losing rules (tranche 8) |
+| U4 Independent review of 17 compacts | Resolved in tranche 6: two Reviewer A records (tranche 5), every finding dispositioned, draft 0.3 (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`) | Those compacts; the three cross-character drafts | — | None. U5 reviewed Ivan and Boris Konev's losing rules (tranche 8) |
+| U5 Regressions in sampled probes | Resolved in tranche 8 as a review: five independent records, every recommended fix dispositioned, draft 0.4 of the 22 subjects (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). The regressions stand as recorded: nothing is re-scored | The 22 subjects' models; the three cross-character drafts | — | None. Testing the fixes is U6 |
+| U6 Test of draft 0.4 | The 0.4 fixes are source-verified and untested. Every released probe, U3 included, is `REVISERS_EXPOSED`, and U5 read its items' windows. Needs a later owner authorization | The 22 subjects' 0.4 drafts and their acceptance (Section 12.2) | Owner, then principal | If authorized: a fresh probe set, designed and sealed in a new context before it is run, that treats the U5 item windows as known to the revisers; the 22 subjects' acceptance is reassessed on its results |
 
 **Residual gaps and MACRP-F.** MACRP-F is not authorized. The residual gaps do not call for it.
 - **Uncited windows.** Review B's dominant finding: evidence in windows the models do not cite. That gap is closed by targeted rereads of named windows (MACRP-T), for example Wahlen in M07–M10 or Reinhard's corrections by living advisers.
@@ -805,7 +842,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 - latent knowledge cannot be excluded;
 - one judge per probe in tranche 4 (two in U3), and one response per arm;
 - the A probes' transfer result rests on 20 probes, and U3 adds four with no clear gain over the control;
-- drafts 0.2 and 0.3 are untested, except in the six U3 subjects whose frozen drafts carry them;
+- drafts 0.2 and 0.3 are untested, except in the six U3 subjects whose frozen drafts carry them, and draft 0.4 is untested;
 - U3's gain, like tranche 4's, falls mainly on probes whose source section the draft cites;
 - the voice rows misfire in use;
 - 24 subjects are deferred for monograph qualification for lack of staged evidence.
@@ -819,13 +856,13 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 - **Unenrolled analysis.** The pass found no substantial existing analysis that the project has not enrolled.
 
 **Evaluation leads.** Unverified hints for the reconstruction evaluator. They state no tier or grade.
-- **Whose evidence changed:** all 52 subjects. Each now has a source-located model where the baseline had essay sections; 22 also have 0.2 corrections (disposition record §6), and the 17 U4 compacts have 0.3 corrections (U4 disposition record §9). Per-subject probes, strata, losses and review coverage are in Section 12.2. Exposure facts by stratum are in the results record §2.
+- **Whose evidence changed:** all 52 subjects. Each now has a source-located model where the baseline had essay sections; 22 also have 0.2 corrections (disposition record §6), and the 17 U4 compacts have 0.3 corrections (U4 disposition record §9). The 22 subjects not accepted have 0.4 corrections (U5 disposition record §8). Per-subject probes, strata, losses and review coverage are in Section 12.2. Exposure facts by stratum are in the results record §2.
 - **Tests with their exposure:**
   - Sealed-masked gains are qualified by the citation split and by latent knowledge.
   - For the ten Section 10.4 subjects, the released probes are retrospective only. U3 gives unseen-probe results for their frozen drafts (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`).
   - Post-index results are reported apart.
-- **New evidence-backed limits:** each model's "Known limits"; the qualification record's deferrals; voice rows that misfire in use (ten sealed losses, and two U3 register losses: Kessler and Evangeline Mittermeyer); missed abstentions for Bittenfeld, Murai, Oberstein, Rubinsky and Trunicht.
-- **Remaining evidence gaps:** unstaged family and private life for most compacts; post-M09 interiority for Reinhard; Yang's duty-context register toward some seniors (narrowed in 0.2).
+- **New evidence-backed limits:** each model's "Known limits"; the qualification record's deferrals; voice rows that misfire in use (ten sealed losses, and two U3 register losses: Kessler and Evangeline Mittermeyer); missed abstentions for Bittenfeld, Murai, Oberstein, Rubinsky and Trunicht. The five U5 reviews independently found the same kinds of draft defect behind the losses: voice rows without an addressee, setting or frequency condition; single instances stated as rules; retrieval gaps hardened into negative claims; and frozen observations never integrated (U5 disposition record §9).
+- **Remaining evidence gaps:** unstaged family and private life for most compacts; post-M09 interiority for Reinhard; Yang's duty-context register toward some seniors (narrowed in 0.2); the U5 open leads (U5 disposition record §7).
 - **Evidence shapes:** where a decision's competing motives cannot be told apart (for example R-035, the Vermilion decision, which has no represented thought), the record says so. That differs from uncertainty about wording.
 
 **Entrypoint values.** The entrypoint key carries `pass_state` and the next authorized action from Section 1 and is refreshed when they change (AGENT_ROUTING Section 8.2).
@@ -846,7 +883,8 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 | 4 (continued) | Tranche 4a: the trailing space removed; the results record's digest row for that file updated; this row. No analytical content changed | 0f81fea7816197424cd099749b42cf1a0a930cd5 | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47616583754) | principal | Owner decisions (Section 13) |
 | 4 (continuation) | Tranche 5: owner decisions on H1, U3 and U4. Hold H1 applied in its own administrative commit `58faf38239ad7ac83ba6fac687ee141e9a6ba98d` (entrypoint front matter only); U3 fresh set sealed and its digests recorded (Section 10); the two U4 review records; U3 and U4 packets. No model or other analytical draft changed | 63eca06d0611c0cf2514df792f8c0298138bb600 | Repository integration audit success on that exact head (workflow run 47647626993) | principal | U4 dispositions; U3 release and test (Section 1) |
 | 4 (continuation) | Tranche 6: U4 dispositions; draft 0.3 of the 17 compacts; revision 0.3 of the relationship table, register matrices and discrimination matrix; finding errata FE-03 to FE-12; acceptance of ten compacts (Section 12.2). The U3 sealed files remain unopened | d8f573df40f9db94123a4ac77c60a1e336b68892 | Repository integration audit success on that exact head (workflow run 47649707319) | principal | U3 freeze, release and test (Section 1) |
-| 4 (continuation) | Tranche 7: U3 drafts frozen at the tranche 6 head, released and tested with two judges per probe; the U3 records and results; acceptance of the ten U3 subjects (Section 12.2); `pass_state: blocked` (H2, U5). The entrypoint key was refreshed in its own administrative commit `f8475d6d2932dee89e3e87c76fc4d531d3d44b65` (entrypoint front matter only). No draft changed | recorded after push | pending | principal | Owner decisions H2 and U5 (Section 1) |
+| 4 (continuation) | Tranche 7: U3 drafts frozen at the tranche 6 head, released and tested with two judges per probe; the U3 records and results; acceptance of the ten U3 subjects (Section 12.2); `pass_state: blocked` (H2, U5). The entrypoint key was refreshed in its own administrative commit `f8475d6d2932dee89e3e87c76fc4d531d3d44b65` (entrypoint front matter only). No draft changed | d43a539183cb5021c9a34446914b95f01f4eac80 | Repository integration audit success on that exact head (workflow run 47652903978) | principal | Owner decisions H2 and U5 (Section 1) |
+| 4 (continuation) | Tranche 8: owner decision U5; the five U5 review records and the group 1 addendum; U5 packets and reviewer-input digests; U5 dispositions; draft 0.4 of the 22 subjects not accepted; revision 0.4 of the relationship table, register matrices and discrimination matrix; finding errata FE-13 to FE-15. No acceptance changed; `pass_state: blocked` (H2, U6). The entrypoint key was refreshed in its own administrative commit `e69fbe15c49c7eb588b529fd986196476d57b1cf` (entrypoint front matter only) | recorded after push | pending | principal | Owner decisions H2 and U6 (Section 1) |
 
 **Resumption.** Recover from this record, the branch and `main`. The working plane is outside Git and holds:
 - the source text;

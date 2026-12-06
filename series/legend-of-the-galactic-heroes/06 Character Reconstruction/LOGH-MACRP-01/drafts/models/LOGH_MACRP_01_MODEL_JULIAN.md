@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C04 §Ⅲ to M10-C10 §Ⅴ; G02 is his diary (an in-world document, retrospective in publication, set about age 14)"
 basis: "F-S02, F-S03, F-S12, F-S13 (primary); F-S07, F-S09 (secondary); reconciliation rows R-034, R-041, R-094"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (its ぼく lines attributed to Yang are Julian's)"
 analyst_exposure: POST_REVEAL
@@ -68,7 +68,8 @@ The G02 diary is a late disclosure: it enriches J1 but is not evidence of change
 | JH-2 reason states, feeling lags | A decision where duty and feeling diverge | Articulates the reasoned position aloud; acts on it after an elder's input | Acute time pressure | Feeling briefly wins (M08-C06) | CANDIDATE_POLICY |
 | JH-3 loyalty to the person | Any question of obedience | Grounds compliance in Yang's will, not the institution's | — | Legitimacy depends on the person | CANDIDATE_POLICY |
 | JH-4 defence of Yang's dignity | Disrespect to Yang | Sharpness or violence; elders regulate; self-reproach follows | Without companions he struggles to regulate (M08-C06) | Lethal over-reaction in extremis | CANDIDATE_POLICY |
-| JH-5 hurt encoded as formality | A relational injury from Yang | Complies, switching to 閣下 and a perfect salute (F-S13 O049, M03) | Yang notices and repairs (with canned beer) | — | OBSERVED. The cross-cast pattern is in F-S13 M03 |
+| JH-5 hurt encoded as formality | A relational injury from Yang | First objects openly (「ことわってください、こんな命令」; 「理不尽な命令でも、ですか？」) and turns Yang's argument back; then complies, switching to 閣下 and a perfect salute (M04-C05 §Ⅱ; F-S13 O049, M03). The formal compliance follows an open objection; it does not replace it [0.4 (U5 G1-F12)] | Yang notices and repairs (with canned beer) | — | OBSERVED. The cross-cast pattern is in F-S13 M03 |
+| JH-6 candid private objection to Yang | Disagreement with Yang's course, in private | States it directly, with ぼく inside keigo; presses, and calls out an evasion (「そんな言いかたで口封じをなさるのは卑怯です」); then apologizes for impertinence (「ぼくこそ生意気なことを申しあげてすみません」) and stops pressing out of concern for Yang (M05-C07 §Ⅰ; M04-C05 §Ⅳ) | — | — | OBSERVED [0.4: added (U5 G1-F12)] |
 | JH-6 self-diminution | Comparison with Yang; leadership tasks | Calls himself an ornament (装飾物, M08-C06 §Ⅴ). Assumes the Emperor would not take him seriously (M09-C01 §Ⅱ); the narrator calls that view 「自嘲ではなく、客観的な認識」, so it is not self-diminution | — | The narrator says his dissatisfaction with his own weakness inflated his estimate of Yang, a tendency that may have narrowed his options (hedged: ようである, かもしれなかった; M10-C04 §Ⅳ) | CANDIDATE_POLICY for the self-comparison; "narrator-diagnosed" applies only to the M10-C04 §Ⅳ passage [0.2: locators split, M09 framing corrected (Review A F3)] |
 
 ## 6. Voice model (Japanese)

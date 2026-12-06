@@ -20,7 +20,7 @@ subject: "Evangeline Mittermeyer"
 state: "Evangeline@backstory..M10-C10 §Ⅴ (0.3: range end corrected; she appears at the Emperor's sickroom and in the closing scene, M10-C10 §Ⅳ–Ⅴ; U4 G1-F11)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S05 O130–O133, §7, §8; F-S04 O006; F-S06 §6, §8 (O007, O012, O013); F-S13 O040, M12, §7, §8"
-model_version: "LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
+model_version: "LOGH-MACRP-01 compact draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
 supported_workstreams: [directed relationship (Evangeline ↔ Mittermeyer), values]
 analyst_exposure: POST_REVEAL
 ```
@@ -50,16 +50,16 @@ analyst_exposure: POST_REVEAL
 
 ## Relationships
 
-- **Mittermeyer → Evangeline:** decisive in battle, hesitant and inarticulate with her (F-S04 O006). His characteristic error is assuming her consent out of trust [0.3: weakly supported; see the mechanism bound (U4 G1-F11)]. She is the one person he consults on a political question (F-S13 O040).
+- **Mittermeyer → Evangeline:** decisive in battle, hesitant and inarticulate with her when the stakes are intimate: the proposal (M03-C02 §Ⅳ) and bringing Felix home (M09-C09 §Ⅳ); otherwise he speaks to her freely (M10-C01 §Ⅲ) (F-S04 O006) [0.4: condition restored (U5 G3-F07)]. His characteristic error is assuming her consent out of trust [0.3: weakly supported; see the mechanism bound (U4 G1-F11)]. She is the one person he consults on a political question (F-S13 O040).
 - **Hilda as broker** between Mittermeyer and Evangeline (F-S13 M12).
 
 ## Voice
 
 [0.3: section added; the compact had no voice row (U4 G1-F11).]
 
-- わたくし with ですわ in a measured reply to her husband (M06-C04 §Ⅱ); わたし in an emotional appeal (M09-C06 §Ⅴ).
-- あなた and ウォルフ to her husband (M09-C06 §Ⅴ; M10-C01 §Ⅰ; M10-C10 §Ⅴ). Polite feminine endings such as ですわ throughout.
-- Attested with her husband and his guests only; her speech elsewhere is a gap.
+- First person: わたし is usual (M03-C02 §Ⅳ; M09-C06 §Ⅴ; M09-C09 §Ⅳ). わたくし is attested once, in a serious statement to her husband of why she accepted him (M06-C04 §Ⅱ). The text supports no split between a measured わたくし and an emotional わたし [0.4: corrected (U5 G3-F05)].
+- あなた and ウォルフ to her husband (M09-C06 §Ⅴ; M10-C01 §Ⅰ; M10-C10 §Ⅴ). With him her endings range across ですわ (M06-C04 §Ⅱ; M10-C01 §Ⅰ), ですよ (M10-C01 §Ⅲ), の, ちょうだい and plain わかってます (M09-C09 §Ⅳ) [0.4: "ですわ throughout" corrected (U5 G3-F05)].
+- Outside her husband and his guests, one short utterance to the Emperor is attested (M09-C02 §Ⅰ); her speech to others is otherwise a gap [0.4: gap claim corrected (U5 G3-F06). The correction rests on a released probe's window only, so the utterance's form is not generalized here].
 
 ## Gaps and abstention
 

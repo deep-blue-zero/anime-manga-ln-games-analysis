@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C04 (arrest after the execution of a noble's kinsman) to M10-C10"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S05 (secondary); reconciliation rows R-020, R-025, R-026, R-060, R-064, R-075, R-079"
-model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -66,6 +66,7 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 | MH-3 correction uptake by source | Correction | From the sovereign: instant. From a respected peer framing responsibility: yields, apologizes, offers atonement. From the friend: accepts. From a subordinate: brushes it off aloud, accepts it silently | — | — | CANDIDATE_POLICY (F-S04 MECH-MM-4) |
 | MH-4 protective fiction for the friend | The friend's dangerous private words | Feigned amnesia; "I didn't hear it"; accepts the "drunken joke" | — | A poor liar; the worry persists (F-S06 M3) | CANDIDATE_POLICY |
 | MH-5 trust-based assumption of consent | Domestic decisions | Assumes Evangeline's consent (bringing Felix home) and brokers through Hilda (F-S13 O040) | — | — | OBSERVED |
+| MH-6 standing discipline in occupation | Command of an occupied planet; soldiers' crimes against civilians | Announces in advance that killing civilians, rape and plunder are punished by shooting after summary trial; enforces it publicly on ordinary soldiers and refuses their commander's plea for leniency. The narrator: generous to his men, but merciless toward misconduct (容赦というものを知らず) | — | — | OBSERVED (M04-C09 §Ⅲ). Lethal discipline is therefore standing policy as well as the outrage override of MH-1 [0.4: added (U5 G3-F02)] |
 
 ## 6. Voice model (Japanese)
 
@@ -74,6 +75,7 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 | Reuenthal, sober, private | おれ | 卿; bare surname | plain | F-S11 O028: the general register among Imperial admirals of comparable rank, not a mark of this friendship |
 | Reuenthal, drinking and bantering about women | おれ | お前 | plain | M03-C02 §Ⅳ; M04-C06 §Ⅰ (F-S11 O029; the narrator marks it as undignified) |
 | Müller and peers | おれ | 卿 | plain | M02-C09 §Ⅱ |
+| Offenders, a pleading unit commander, subordinates; acting in a disciplinary or official capacity | おれ; vows with his full name (「ウォルフガング・ミッターマイヤーに二言があると思うなよ」) | 卿 (to a commander pleading for leniency, M04-C09 §Ⅲ; to Bayerlein, M08-C07 §Ⅲ; also G01-C04 §Ⅱ) | hard plain imperatives (胆に銘じておけ); toward Lang, mock-honorific diction turning to 卿 (M09-C06 §Ⅱ). きさま is attested once, shouted at a messenger in shocked anger (M09-C06 §Ⅰ) | M04-C09 §Ⅲ; M08-C07 §Ⅲ; M09-C06 §Ⅰ–Ⅱ [0.4: row added (U5 G3-F01)] |
 | Reinhard | 小官 or 私 | 閣下, 陛下, わが皇帝 | ございます | F-S11 O032 |
 | Evangeline | — | — | domestic | M10-C01 §Ⅰ |
 
