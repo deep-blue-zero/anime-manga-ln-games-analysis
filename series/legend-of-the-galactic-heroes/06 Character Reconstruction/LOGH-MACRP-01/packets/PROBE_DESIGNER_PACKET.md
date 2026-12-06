@@ -77,3 +77,11 @@ Roughly 90–120 probes. Keep each probe's `conditions` concise (a short paragra
 
 ### Amendment 1 (sent to the probe designer by message after launch, before any revision)
 After the eligibility determination, the E-and-G-only list was recomputed over eligible subjects with the same rule: SI Wahlen, Lang, Mecklinger, Eisenach; SR Ivan Konev, Karin, Boris Konev, Dwight Greenhill; ST Braunschweig, Benemünde, Dominique. Removed: Lichtenlade, Fischer, Jessica Edwards, Lap, Friedrich IV, the Grand Bishop, Kümmel. Full battery, comparison groups and Test F list unchanged.
+
+### Amendment 2 (sent by message after the sealed set was handed back, before any revised model was committed)
+Protocol Section 10.2 requires E and G for every changed subject, and every eligible target receives a model. The designer was therefore asked to add at least one E and one G probe for each of the 20 targets that the E-and-G-only rule had left out:
+- Imperial: Kessler, Kempf, Lutz, Fahrenheit, Lichtenlade, Franz von Mariendorf, Evangeline Mittermeyer, Littenheim, Erwin Josef II.
+- Alliance and republican: Bagdash, Andrew Fork, Murai, Patrichev, Fischer, Mashengo, Jessica Edwards, Lebello.
+- Fezzan and third forces: Kesselring, Boltik, Kümmel.
+
+For a subject where the source supports no meaningful E probe, a sealed note giving the reason replaces that probe. The new probes are numbered from P-115 in a separate sealed supplement with its own digest and scenario-free index. The original sealed set is not modified. The message contained subject names only, with no diagnosis or model content.
