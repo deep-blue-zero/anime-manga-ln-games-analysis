@@ -1,0 +1,70 @@
+{
+  "schema": "silent-witch/single-operation-path-manifest/v1",
+  "artifact_id": "SW_V13_OPERATION_PATH_MANIFEST",
+  "artifact_type": "sequential_transaction_path_manifest",
+  "generation": "V1",
+  "status": "canonical",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": false,
+  "do_not_use_as_literary_evidence": true,
+  "series_id": "silent-witch",
+  "stable_branch": "series/silent-witch",
+  "owner_instruction": "2026-12-05: advance the canonical Silent Witch analytical boundary through Volume 13, including a comprehensive sequential deep reading and all warranted downstream analytical revisions and synthesis work; V13 is the sole newly authorized narrative unit",
+  "run_mode": "single_operation",
+  "authorized_start": "V13",
+  "terminal_boundary": "V13",
+  "standing_exclusions": [
+    "No upload of raw EPUBs, normalized text, locator maps, images or derivative archives to Git or Drive.",
+    "No merge into main by this author; the CI agent merges the branch PR.",
+    "Web serial, side stories, the Rosalie web work, adaptations, translations, commentary and publisher previews are outside the operation.",
+    "The frozen independent G2 and the V1-G2 comparison are not modified; they serve only as diagnostic leads after the V13 observation record is stable."
+  ],
+  "lock_commit_sha": "d8211ccf64c54282705be940d23428c1f8f3250f",
+  "branch_head_before_operation": "390f743d3588244e0810d28e8abff747570b87ef",
+  "canonical_entrypoint": "series/silent-witch/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "source_lock_register": "series/silent-witch/01 Source Lock and Inventory/SW_LNJP_SOURCE_LOCK_REGISTER.md",
+  "derivative_retention": "LOCAL_ONLY_OWNER_REQUEST",
+  "drive_upload_performed": false,
+  "unit": {
+    "unit": "V13",
+    "witness_id": "SW-LNJP-V13",
+    "source_epub_sha256": "2f02f73eafecafec642118fd4d0dce28d92e49ecc36fc7565c2a3ac8db5bfb31",
+    "derivative_package_sha256": "d77e6a86628c331885ad30c817ea55720477b355c6dfbd33885c79566ca98450",
+    "entry_record_sha256": "d018cd4ddabfe397c591784a11ce8100672fbf35d27a96d3e57ca84349c92681",
+    "entry_freeze": "SW-FR-V13-ENTRY",
+    "exit_freeze": "SW-FR-V13-EXIT",
+    "reading": "series/silent-witch/02 Sequential Readings/SW_V13_DEEP_READING.md",
+    "observations": "SW-E-LNJP-V13-001..392",
+    "cited_locators_verified": 578,
+    "quoted_fragments_verified": 229,
+    "ledger_records_added": {
+      "SW-S": 29,
+      "SW-R": 35,
+      "SW-K": 25,
+      "SW-W": 16,
+      "SW-P": 9,
+      "SW-F": 22,
+      "SW-RD": 5,
+      "SW-U": 1,
+      "SW-C": 7,
+      "SW-CR": 26
+    },
+    "claims_reviewed": 104,
+    "participation": {
+      "principal": "dedicated native subagent context",
+      "specialists": [
+        "S1 Japanese voice, address and silence",
+        "S2 focalization, knowledge, chronology and construction",
+        "S3 character autonomy, ordinary life and relationships",
+        "S4 institutions, politics and magic",
+        "S5 visual channel, character list and afterword"
+      ],
+      "reviewer": "distinct native subagent context; source-first sample sealed before the candidate",
+      "integrator": "separate session; sole repository writer"
+    },
+    "semantic_retention_gate": "PASS_WITH_DOCUMENTED_RESIDUALS",
+    "character_models": 0
+  },
+  "notes": "The operation's downstream revision of analytical products is recorded in the entrypoint and in later commits; this manifest records the V13 unit transaction. Commit hashes after the lock are recovered from Git history."
+}
