@@ -18,10 +18,11 @@ character_reconstruction_runs:
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    None for the run's principal: the fresh sealed probe set (U3) and the review
-    of 17 compacts (U4) are complete. Awaiting owner decisions on hold H2, the
-    promotion route, and on U5, a targeted review of the rules behind the
-    regressions (run record Sections 1 and 13)
+    None for the run's principal: U3, U4 and U5, the targeted source review of
+    the rules behind the regressions, are complete. U5's fixes form draft 0.4 of
+    22 models, checked against the source but untested. Awaiting owner decisions
+    on hold H2, the promotion route, and on U6, a fresh sealed probe set to test
+    draft 0.4 (run record Sections 1 and 13)
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
