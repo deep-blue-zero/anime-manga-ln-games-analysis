@@ -5,11 +5,11 @@ artifact_type: source_scope_inventory
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.22"
+version: "1.23"
 last_updated: "2026-10-14"
 status: canonical
 scope: "Public-safe collection inventory, V01 technical lock, local-collection fingerprint verification, witness lanes, exclusions and recovery"
-source_boundary: "Accepted foundation; Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes read and closed; no other unit in any lane analyzed."
+source_boundary: "Accepted foundation; Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes read and closed; V13 locked and admitted 2026-12-05 as a single operation; no other unit in any lane analyzed."
 created: "2026-10-12"
 canonical_home: "series/silent-witch/01 Source Lock and Inventory/SW_SOURCE_AND_CONTINUITY_MAP.md"
 supersedes: []
@@ -75,6 +75,12 @@ Pre-reading exposure from the retained audit’s stored samples is disclosed in 
 
 Disclosure-order note for future admission decisions: this edition’s colour frontispieces and in-book character card disclose the heroine’s name and two later scenes before the prologue. Edition-level paratext can therefore pre-empt narrative withholding, and future companion audits should check image-only front matter as well as prose.
 
+### V13 addition and admission, 2026-12-05
+
+A thirteenth numbered volume, サイレント・ウィッチ XIII　沈黙の魔女の隠しごと, joined the local collection through the owner's Calibre import of 2026-11-11, recorded in the collection's `CALIBRE_IMPORT_2026-11-11.md` and `calibre_import_manifest_2026-11-11.json`. The Drive propagation manifest of the same date records the replicated object `1INeAbiFTxXLSA-ki2GdgqyeXRJIYTwV6` at 20,623,089 bytes; the Drive object was not re-fetched for this record. The older retained audit manifest has no V13 row. At admission all sixteen previously locked witnesses were rehashed in the collection and still equal their locked evidence copies byte for byte.
+
+The owner authorized V13 alone on 2026-12-05 as a single operation, with downstream revision of the analytical products. The witness is locked as `SW-LNJP-V13` in the [source lock register](SW_LNJP_SOURCE_LOCK_REGISTER.md): colophon electronic edition 2026-11-10 ver.001, publisher layout `item/standard.opf`, delivered through Kobo store processing that wraps text in span elements, so V13 element ordinals are not comparable with V01–V12, while base text and block boundaries are unaffected. Its identity rests on the Calibre import record rather than the retained audit. No companion, web or adaptation witness is admitted.
+
 ## Verified bootstrap reconnaissance boundary and its limits
 
 On 2026-10-12 the connector listed and read metadata for all 18 direct objects in [the specified source folder](#recovery-and-future-ingestion-dependency): twelve numbered Japanese-LN EPUBs, four companion EPUBs, and the retained [AUDIT_REPORT.md](#recovery-and-future-ingestion-dependency) and [audit_manifest.json](#recovery-and-future-ingestion-dependency). Both audit artifacts were fetched; the complete schema-v2 manifest was decoded and its inventory, metadata, integrity, correction history and exclusion fields inspected.
@@ -107,6 +113,7 @@ Edition/language boundary: supplied reflowable EPUB witnesses whose retained eff
 | main-10 | 1jZPdtfB7zqfJot-h1T4k1Mk93IFU1LPf | 17,190,113 | `54d547b09f690895a0561104130bf088bd82d3a0c46734773a2c3c5a5a42c9c1` |
 | main-11 | 1tdMKKV-OeirdaTaBpuMqczSJjDN6bHeE | 18,283,771 | `cb81975b7967cf61f050a7fea53b39b13d627eb70af56e26af025e85c4207a4a` |
 | main-12 | 1OJCXk0VetLBW3lRo7alhlI_G9Iuzhxml | 20,781,154 | `91ed29af0e3031de6167f09952767a479ed87de5045d5fb11aec4b8060663c37` |
+| main-13 | 1INeAbiFTxXLSA-ki2GdgqyeXRJIYTwV6 | 20,623,089 | `2f02f73eafecafec642118fd4d0dce28d92e49ecc36fc7565c2a3ac8db5bfb31` |
 | after-04 | 1qb456_DaN1obMgMKNSDELsT4HJv8fXGn | 23,490,806 | `101a1341d139a593c284010da5fb83f524183528ff4199d563346cb3254fc24a` |
 | another-01 | 1ClQ5kH6HLbo7qpegNRd-h2dCs6HLbVO7 | 19,598,231 | `cf094b9195fcff80859174d79fa742965c5dd3198546e4a3d999d7a966b726c1` |
 | another-02 | 16hDoUt0JyMZ28brTuDxfoxT6-Wdn1L9h | 17,222,919 | `ac2cf27be4b48363d5bca1f28458464a89564867719eb802005e9018036fa403` |
@@ -128,7 +135,7 @@ Each stable ID resolves through the supplied source folder and Drive's file-ID r
 
 | Lane | Identity / continuity | Current analytical admission |
 |---|---|---|
-| Numbered published Japanese LN | `SW-LNJP-V<NN>`; intended I–XII primary track | DESIGNATED_PRIMARY_TRACK; V01 CLOSED 2026-10-14. V02–V12 admitted one at a time under the 2026-10-14 continuous run; V02 to V04 CLOSED 2026-10-14. Lane high-water mark V04. |
+| Numbered published Japanese LN | `SW-LNJP-V<NN>`; intended I–XII primary track | DESIGNATED_PRIMARY_TRACK; V01 CLOSED 2026-10-14. V02–V12 admitted one at a time under the 2026-10-14 continuous run; V02 to V04 CLOSED 2026-10-14. Lane high-water mark V04. *Current, 2026-12-05:* V01–V12 closed under the completed 2026-10-14 runs; XIII (`SW-LNJP-V13`), added to the collection on 2026-11-11, locked and admitted on 2026-12-05 as a separately authorized single operation. |
 | Published Japanese companions | Independent `SW-LNJP-AFTER04`, `SW-LNJP-EXTRA09`, `SW-LNJP-ANOTHER-UPPER/LOWER` | AFTER04 read and closed after V04 (2026-10-14); EXTRA09 read and closed after V09 (2026-10-14); ANOTHER-UPPER read and closed after V12 (2026-10-14); ANOTHER-LOWER read and closed after ANOTHER-UPPER (2026-10-14); inside the continuous run at the admission points the corpus map records; not fractional numbered volumes. |
 | Original web main | [N8356GA](https://ncode.syosetu.com/n8356ga/), サイレント・ウィッチ | METADATA_RECONNOITERED_UNADMITTED; separate web witness, no episode ingestion/comparison. |
 | Web gaiden | [N5194GP](https://ncode.syosetu.com/n5194gp/), サイレント・ウィッチ（外伝） | METADATA_RECONNOITERED_UNADMITTED; distinct supplemental web corpus, contains later/end-state disclosures. |
