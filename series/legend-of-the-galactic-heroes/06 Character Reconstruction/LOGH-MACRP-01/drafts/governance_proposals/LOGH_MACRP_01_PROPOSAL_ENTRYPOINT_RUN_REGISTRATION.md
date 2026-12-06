@@ -14,6 +14,8 @@ macrp_run_id: LOGH-MACRP-01
 
 **This is a proposal. The run has not applied it and will not apply it.** It resolves hold H1 in the run record (Section 1) only when the owner, or the CI agent acting for the owner, applies it through a reviewed governance change.
 
+**Status (2026-12-06): applied.** The owner approved this proposal in the session executing the run. On that approval the principal applied form A, with `pass_state` and `next_authorized_action` refreshed from the run record, as a separate administrative commit touching only the entrypoint's front matter (`58faf38239ad7ac83ba6fac687ee141e9a6ba98d`). The routing preflight passed on that change. Hold H1 is resolved; the run record's Section 14 records the commit and its audit. Sections 2–6 below are kept as written, as the record of what was proposed.
+
 ## 1. Why a change is needed
 
 Protocol Section 13.2 requires the project's canonical entrypoint to record an executing run under its own key or prose section: the run ID, its modes, its `pass_state`, the run record's path, the artifacts it holds and the next authorized action. Later writers coordinate through that record, and the run record must never act as a second entrypoint.
