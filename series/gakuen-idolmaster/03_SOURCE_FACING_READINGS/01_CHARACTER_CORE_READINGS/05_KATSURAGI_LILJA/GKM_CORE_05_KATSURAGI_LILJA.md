@@ -20,6 +20,12 @@ last_updated: '2026-08-15'
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): branch labels for P1 ending-true-01 and Dear 037, a bounded §12.3 recording the romance-coded Lilja–Producer thread as OPEN, a graded refusal repertoire, dated event, support and cross-track integrations in the body, and a Phase-4/5 integration pointer section; cited A1 lines re-read; no audiovisual evidence used"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA / 葛城リーリヤ
@@ -653,6 +659,14 @@ The synthesis above rests on the following specific, track-labelled items. Choic
 Scope: these are modular C4 items or labelled branch items unless stated otherwise; none dates a Dear chapter. Counterevidence: private pleasures are repeatedly pulled toward the idol surface; the anime-talk scene ends with the Producer suggesting the trait could serve idol work and Lilja saying she is still embarrassed to show it to anyone but him and her friends (`adv_cidol-kllj-3-005_03` L95–L104). §13.4's tension therefore stands.
 
 ---
+
+## 13.6 Asking for help and recognizing a fictional pair — Source Lock 1.3, 2026-12-06
+
+Event031's Mao-Producer dorm construction gives Lilja an ordinary vulnerability with her own words. Sumika calls to Mao for help, and Lilja explains that a large spider has appeared in their shared room. After an elided intervention, Sumika says it has gone and Mao describes a peaceful departure. Lilja then praises the seniors' combination and compares Mao and Tsubame to `シルヴェスタのロウとマルク`. Tsubame asks her to stop using that comparison ([main-03 L167–311](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311); Lilja at L190, L293, L307).
+
+The fear and the analogy belong to the same local encounter without being the same response. Lilja can need practical help, then use a familiar fictional pair to make another relationship legible. This **STRENGTHENS** the ordinary-life and fandom account beyond a generic timid beginner. It also extends the earlier C3 insect-help example (§13.5) with an event witness, without asserting that both scenes share a timeline. Her fiction vocabulary interprets other people here; this is not another demonstrated act of stage authorship, and neither the analogy nor the seniors' combination proves romance, literal fictional abilities or universal perfect teamwork.
+
+The removal method remains off page, Mao's tentative species explanation is not an established zoological fact, and Lilja's appraisal is her judgment. The source supplies written hesitations and polite senior address, not newly heard fear, enthusiasm or seen continuous motion. **PRESERVE** LILJA-C18's performance-authorship test while **STRENGTHENING** LILJA-C26 with differentiated ordinary conduct. [Full Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Exact source identities and A1 routes](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) · [Integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md). The original210-object/5,791-message account and prior portrait/readiness and AV decisions retain their stated boundaries.
 
 # 14. Failure: from “of course I lost” to grief without resignation
 

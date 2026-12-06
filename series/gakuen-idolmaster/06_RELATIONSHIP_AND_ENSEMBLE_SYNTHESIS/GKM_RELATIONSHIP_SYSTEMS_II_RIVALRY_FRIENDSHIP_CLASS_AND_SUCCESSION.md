@@ -5,17 +5,17 @@ analytical_role: relationship_systems_synthesis
 scope: RELATIONSHIP_SYSTEMS_II_RIVALRY_FRIENDSHIP_CLASS_AND_SUCCESSION
 generation: V2
 status: canonical
-source_boundary: 'GAKUMAS V2 Source Lock 1.0 through completed Phases 0-5 and Phase-6 Relationship Systems I: governing character-core readings for Saki, Temari, Kotone, China, Hiro, Ume, Sena, and Tsubame; four canonical numbered-event readings; eight canonical support-card readings covering 498/498 support scripts and 9,777/9,777 support messages; cumulative relationship and institution ledgers; and already-integrated audiovisual findings. Producer relations are interpreted as route-bounded relation systems and are not concatenated into one unsupported simultaneous biography.'
+source_boundary: 'GAKUMAS V2 Source Lock 1.0 through completed Phases 0-5 and Phase-6 Relationship Systems I: governing character-core readings for Saki, Temari, Kotone, China, Hiro, Ume, Sena, and Tsubame; four canonical numbered-event readings; eight canonical support-card readings covering 498/498 support scripts and 9,777/9,777 support messages; cumulative relationship and institution ledgers; and already-integrated audiovisual findings. Producer relations are interpreted as route-bounded relation systems and are not concatenated into one unsupported simultaneous biography. The dated 2026-12-06 additions use the separately admitted Source Lock 1.3 / revision93 textual communication, Event031 and support readings; historical corpus accounting and earlier audiovisual scopes are preserved.'
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
 source_revision: 32
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
-version: '2.5'
+version: '2.6'
 created: '2026-08-24'
-revised: '2026-12-03 — Tsubame relationship scope and Manifest 41 support comparisons'
-revision_note: '2026-12-03. Qualifies the Dear retirement and wager chronology, Event 005 objections and rehearsal permission and health acts. 2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable. 2026-12-03. Adds three locally bounded support scenes to §§4.4, 8.5 and 10.3 under Source Lock 1.2 revision 88.'
+revised: '2026-12-06 — Source Lock1.3 dated relationship integration; 2026-12-03 — Tsubame relationship scope and Manifest 41 support comparisons'
+revision_note: '2026-12-06. Adds independently reviewed Source Lock1.3 textual Hanami, Mao–Tsubame, audience and Producer relationship findings with distinct affiliations and earlier evidence preserved. 2026-12-03. Qualifies the Dear retirement and wager chronology, Event 005 objections and rehearsal permission and health acts. 2026-11-25. Adds the Rinha witness to the boundaries of brokerage, rehearsal access and consent to coaching. Corrects the scope of shared Producer states after the Kanae tranche. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): one coordinated §9 edit modelling the Producer branch by branch (new §9.2.1, §9.2.2, §9.13), Sena–Tsubame bounds and stages (§5), U1 trio and Worst Three corrections (§3, §4), China–Kanae succession (new §8.7.2, SL1.2), and narrowed open questions; earlier formulations kept recoverable. 2026-12-03. Adds three locally bounded support scenes to §§4.4, 8.5 and 10.3 under Source Lock 1.2 revision 88.'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -583,6 +583,8 @@ Their history includes childhood proximity, ordinary family/home access, fandom,
 
 Tsubame's despair is powerful precisely because she remembers another relation to Sena.
 
+**STRENGTHEN — Source Lock 1.3, 2026-12-06.** In Event031's family-home/Tsubame-Producer construction, Tsubame recounts Sena joining the Amaya school at her parents' suggestion. Tsubame says she overwhelmingly beat Sena in calligraphy and kendo, then was rebuked by her own grandfather for deficient spirit (`adv_event_031_main-05.txt` L205–246). This is Tsubame's memory, not Sena's self-account, an enacted childhood scene or a current idol ranking. The school combines calligraphy with kendo. Its Juo-family contact is traced to an unnamed pupil (L115–126, L173–191); neither that pupil nor the Amaya grandfather is identified as Juo Kunio by these lines. [Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md)
+
 ## 5.2 Tsubame is simultaneously fan, rival, witness, and officeholder
 
 Tsubame's relation to Sena contains categories that would be mutually exclusive in a simpler rivalry story.
@@ -909,6 +911,8 @@ Tsubame studies Ume's movement because Ume exceeds her in one physical domain. I
 
 **Tsubame as the senior who loses and blesses (2026-11-15; GKM-SAA-097).** In other idols' Dear tracks Tsubame is repeatedly the senior obstacle at the Selection who loses and then publicly acknowledges the winner. In `D-SUMIKA` she concedes to Sumika and acknowledges Lilja and REVERSI (`adv_dear_ssmk_032.txt` L113–L177); in `D-SAKI` she tells Saki that she has found a weapon of her own (`adv_dear_hski_032.txt` L31–L68); in `D-RINAMI` she says she has watched Rinami's effort since their first year (`adv_dear_hrnm_032.txt` L20–L55); in SL1.1 `D-KOTONE` she tells Kotone to be proud that she beat her (`adv_dear_fktn_032.txt` L22–L84). In `D-SUMIKA` the reflex 'この私が、星南以外に負けるだと！？' (L31) persists late in the year, so the individuation of `D-TSUBAME` is route-specific. In `D-MAO` Tsubame is relieved when Mao enters 100 Pro (`adv_dear_amao_022.txt` L203–L226). This answers the Tsubame core's falsifier about blocking juniors from surpassing her; the core owns that claim.
 
+**STRENGTHEN / COMPLICATES — Source Lock 1.3, 2026-12-06.** The hero-show support gives Tsubame and Ume reciprocal recognition during practice, followed by Tsubame's recognition that children cannot follow their pace (`adv_csprt-2-0085_01.txt` L91–193). Recognizing the problem does not ensure that the public act is calibrated: the monster is defeated almost immediately, Ume admits they overdid it, and Sena explains that her costume prevented ordinary movement (`_02.txt` L27–76, L121–156). Sena's constraint must accompany Tsubame's claim that she was too weak. Ume reports audience excitement; Tsubame doubts the meaning of the relayed adult praise; Rinami later says Tsubame has seemed happy throughout, and Sena asks whom the event was for (L95–115, L181–191). These are different participants' judgments, not a narrator-certified verdict of success or failure. The case preserves teachability while testing the gap between enjoying a heroic role and making it legible to the audience. Actual heard delivery and performed combat are not inspected by the revision93 textual reading. [Source-facing analysis](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md)
+
 ## 7.5 Stopping can be legitimate care
 
 Tsubame calling for a rest during Hiro’s run and ending Kotone’s separate rehearsal early are important because Gakumas often celebrates determination.
@@ -935,6 +939,20 @@ A more experienced person may be correct about talent and still be wrong about o
 The healthy senior/junior relation therefore asks:
 
 > **Can the junior use what the senior knows without becoming the answer to the senior's unfinished life?**
+
+---
+
+## 7.7 Mao and Tsubame: complementary peers, with friction and limits (Source Lock 1.3, 2026-12-06)
+
+**STRENGTHEN the domain-specific model; preserve unresolved costs.** Their new collaboration provides a same-year test of distributed expertise. In Mao communication023, Mao admires Tsubame's singing, dance and presence while discovering a real gap in her own villain-role repertoire (`adv_cidol-amao-3-023_01.txt` L88–128; `_02.txt` L76–106). Tsubame's communication020 makes the reciprocal limitation explicit: her acting preparation is largely schoolwork, and she recognizes Mao's stronger experience (`adv_cidol-atbm-3-020_01.txt` L27–40). Later Mao asks for criticism, Tsubame qualifies her judgment by familiarity with the everyday Mao, and they agree to exchange acting guidance for song/dance advice (`_03.txt` L31–89, L243–280). Neither person's expertise is universal, and receiving help need not mean a total loss of standing. The labor adjustment belongs with §9.4, not a claim that goodwill makes all work sustainable.
+
+Event031 adds different evidence of the same pair. Its dorm/Mao-Producer construction shows conflict over private space, meals and chores, followed by practical help for juniors. Afterward each admits fallibility in senior responsibility; Tsubame discloses her hero ideal and asks whether Mao will laugh (`adv_event_031_main-02.txt` L80–138, L242–403; `main-03.txt` L94–160, L167–396, L480–585). Mao's acceptance grants this disclosure a particular answer. Rinami's report of the argument and Sena's impression of enjoyment remain observer testimony. They cannot overrule the pair's complaints or certify all quarrels as affectionate. The separate family-home/Tsubame-Producer construction gives a different household, instructional setting and naming episode. It must not be appended as the next phase of one confirmed stay. §9.2.4 and the continuity ledger retain those affiliations; no dispatch selector is established.
+
+The communication's embedded history also matters. `adv_cidol-amao-3-023_02.txt` L117 explicitly moves two years earlier. Mao defends Rinami's booked rehearsal and the irrepeatable stakes of a live; Tsubame backs the equal-right claim with courteous address and an intimidating training offer (L142–286). These are peer actions in the earlier state, not present council-office enforcement. The room rule does not prevent coercive pressure by older students, and the successful intervention supplies no demonstrated administrative remedy. The textual history strengthens their shared record without settling the ethics of every means used.
+
+Ordinary leisure keeps the partnership from becoming only a production device. In support3-0116 Tsubame distinguishes little gaming opportunity from disinterest. Mao teaches, competes and admits limits to her own rank; Tsubame loses, improves and wins once in five racing plays, then later stops a fighting-game rematch because it is time to return (`adv_csprt-3-0116_01.txt` L39–170; `_02.txt` L100–181; `_03.txt` L84–184). This is counterevidence to instant mastery and an inability ever to stop before winning. It does not establish a universal improvement rate or end to overwork. The separate cinema scene likewise permits shared pleasure with different interpretations of a ninkyo film (`adv_cidol-amao-3-023_03.txt` L116–305). These communication and C4 support states are comparable, not one proven calendar. Their partnership remains differentiated, contentious and capable of disclosure; a romance label, unrestricted force and final conflict resolution remain unsupported.
+
+[Communication and arcade reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) · [Event031 and other support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Source identity crosswalk](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv)
 
 ---
 
@@ -1135,6 +1153,12 @@ Asari names the burden of simultaneously producing two idols and identifies Prim
 
 This is a different basis for simultaneous production from Re;IRIS joining its three apparent individual relationships into a unit. Kanae’s Dear 010 L199–234 separately gives a particular permission. Kanae requests help in supporting China so that she can do her own idol work, gives a specific fan-club case, and receives the Producer’s assent. Read the Dear negotiation and the Produce school event at their own state boundaries. Each licenses its particular shared arrangement. Neither draws the Producers assigned to other main routes into the same biography. [Source Lock 1.2 Kanae reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/14_HIWATARI_KANAE/GKM_HIWATARI_KANAE_SOURCE_LOCK_12_READING.md)
 
+### 9.2.4 Event031: one shared project, two Producer affiliations (Source Lock 1.3, 2026-12-06)
+
+**STRENGTHEN locally; PRESERVE route separation.** Parts01–03 present Mao as the Producer's idol and arrange a week in Mao's dorm room. Parts04–06 present Tsubame as his idol and a stay of several days in the Amaya home; Mao calls him Tsubame's Producer (`adv_event_031_main-01.txt` L85–120, L263–285; `main-02.txt` L67–138; `main-04.txt` L182–213, L275–344; `main-05.txt` L19–56). Each arrangement creates a collaboration between Mao and Tsubame. Neither establishes the other principal's regular assignment in every route. The scripts establish no explicit branch/choice selector between the constructions, so their technical dispatch remains OPEN. They are not a confirmed consecutive pair of cohabitations, and similarity to the two new communication sequences establishes no exact interleaving.
+
+The family version preserves Tsubame's objection to being consulted after her mother and Mao. The Producer has arranged dorm cover, which answers a practical obligation without erasing the process objection. Later comic uncertainty about how he knew a private conversation supplies no demonstrated surveillance mechanism or staged theft (`main-04.txt` L203–213, L275–344; `main-06.txt` L571–596). These are particular tests of §§9.5–9.6, not a universal judgment on Producer ethics. The separately admitted `adv_event_unit_introduction-01.txt` L7–19 names neither members nor Event031 and cannot supply a missing join. [Event/source reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Current continuity and branch controls](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_BRANCH_DIVERGENCE_LEDGER.md)
+
 ## 9.3 Producer value begins where self-management stops being enough
 
 The Producer is most useful when a character's existing strengths are insufficient to diagnose their own next problem.
@@ -1176,6 +1200,8 @@ It includes:
 This is why Producer relationships can become unusually intimate quickly. The role has access to high-consequence parts of a young performer's life.
 
 That access is useful and ethically dangerous for the same reason.
+
+**STRENGTHEN / COMPLICATES — Source Lock 1.3, 2026-12-06.** Tsubame initially says she will prepare with the Producer because Mao's time is finite, correcting his first diagnosis of misplaced stubbornness (`adv_cidol-atbm-3-020_01.txt` L62–85). Consideration for one partner still allocates work to another. In `_03.txt` L194–280 the Producer says that rehearsal help alongside new-song preparation has exhausted him. Tsubame moves from an exercise explanation to concern and apology, admits excessive reliance, and accepts Mao's acting guidance while Mao requests song/dance advice. This is direct evidence that the material cost became visible and the work arrangement changed. His planned day off is not shown recovery or proof of long-term sustainability. The case qualifies the positive orchestration model: peer expertise can reduce exclusive dependence, but the help must be budgeted across actual people. It is not evidence of a universal illness, omniscience or effortless capacity. [Communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) · [Combined peer model](#77-mao-and-tsubame-complementary-peers-with-friction-and-limits-source-lock-13-2026-12-06)
 
 ## 9.5 The central risk is not simple control; it is monopoly of interpretation
 
@@ -1835,6 +1861,8 @@ High-value propositions:
 - China next presidency and distributed council handoff;
 - `Campus mode!!`, dorm care, and festival memory as inherited function.
 
+- **Source Lock 1.3** — Mao/Tsubame communication023/020, Event031's separate affiliations and support3-0116 supply the same-year partnership in §7.7; support2-0085 supplies the audience-pace/costume constraint in §7.4; Event031 part05 supplies bounded childhood testimony in §5.1. [Communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) · [Event/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Original keys and routes](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv).
+
 ## 16.5 Producer as relational node
 
 Primary analytical homes:
@@ -1857,6 +1885,8 @@ High-value propositions:
 - orchestration without social replacement.
 
 ---
+
+**Current reading of the dated index above — Source Lock 1.3, 2026-12-06.** The November15 reference to U1 as the only shared-Producer state records its earlier boundary. Current §§9.2.2–9.2.4 distinguish U1, the separately admitted China–Kanae assignment and Event031's two local affiliations. No one state makes every route simultaneous. The new communications' allocation of finite time and actual exhaustion are treated in §9.4. [Communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) · [Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md)
 
 # 17. Phase-6 state and handoff
 

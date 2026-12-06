@@ -12,6 +12,12 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 claim revisions: REVISE, STRENGTHEN, DOWNGRADE and ADD transitions for existing TMR claims, with four new revision-86 support rows (TMR-R86-C03 to TMR-R86-C06)."
 status: "active provisional matrix; must be revised after events, support cards, Misuzu/Rinha passes, and AV inspection"
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # TSUKIMURA TEMARI — EVIDENCE AND FALSIFICATION MATRIX
@@ -247,3 +253,14 @@ The received source/performance increments below supplement the earlier matrix; 
 | P0 Q707 / 47/TT3 | Temari’s own embedded earlier rebuke warns Kotone against pushing away her dream, then her present interruption and stumbling passing-by explanation answer Kotone’s workplace account. Kotone reports her injury, the decision to miss the shift, and the later call and visit. Saki reacts to Kotone’s report. L59/L66 are Temari’s assigned earlier voiced speech; Contrasting embarrassment and concern are supported readings; Temari denies worry and claims she was passing by; No witnessed visit, injury, caller or confession; Saki’s later judgment remains open; L74 authored restoration precedes L73, and L82 comes after onset L83. Describe backing return around the return to the cafeteria; the reported BGM gap is distinct from silence of the full mix [Scoped adjudication](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). | [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0002_03.txt#L40-L148) |
 
 [Full source/guard index](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). Individual Gate E remains open; new listening and local answer credit are zero.
+
+
+## Source Lock 1.3 — a host-communication peer witness (2026-12-06)
+
+This dated addition uses revision93 at `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. The earlier source locks, claims, confidence judgments and recorded scopes retain their own boundaries. The [31-row source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) supplies the original-object bindings.
+
+| Source / story state | Written increment and body route | Disposition / counterevidence |
+| --- | --- | --- |
+| `adv_cidol-amao-3-023_01.txt` L153, L187, L206; C1 within M-MAO023, externally unplaced against D-TEMARI | Temari’s interrupted greeting/exclamation, question about what happened, and appraisal of Mao as normally diligent give her own reading of the apparent change. [Core §12.6](GKM_CORE_02_TSUKIMURA_TEMARI.md#126-a-seniors-apparent-change--source-lock-13-2026-12-06) · [Pinned A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226) | **PRESERVE** existing broad character claims and confidence; receive one bounded own-behavior witness without a new global claim ID. Mao’s acting brief and L226 inner apology are not Temari’s established knowledge. Her three acts do not establish global timidity, hostility, permanent change in Mao or heard affect. |
+
+This is written source receiving only. Existing revision88 audiovisual evidence, portrait declarations, individual Gate E and the open questions above are unchanged.

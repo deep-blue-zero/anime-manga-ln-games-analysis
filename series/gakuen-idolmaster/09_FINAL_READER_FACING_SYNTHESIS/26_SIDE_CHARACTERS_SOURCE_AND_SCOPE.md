@@ -6,14 +6,15 @@ artifact_type: evidence_matrix
 analytical_role: reader_facing_side_character_evidence
 scope: "Evidence, countercases and qualification routes for Document 26"
 generation: V2
-version: "1.0"
+version: "1.1"
 created: "2026-12-03"
+last_updated: "2026-12-06 — bounded later-written-evidence routing; original chapter/inspection acceptance unchanged"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 source_lock: "GAKUMAS V2 Source Lock 1.2"
-source_boundary: "Japanese revision 88 at f8ff5ef7b243f2f7e3b2723def31072874539ca9; named Dear, support, event and other written tracks; prior recorded evidence at its cited bounds"
+source_boundary: "Japanese revision 88 at f8ff5ef7b243f2f7e3b2723def31072874539ca9; named Dear, support, event and other written tracks; prior recorded evidence at its cited bounds; dated1.3 written reading/qualification routing is supplementary, not expanded acceptance of the original1.2 comparative chapter"
 source_commit: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 source_revision: 88
 governing_method: "GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.3"
@@ -380,3 +381,19 @@ The [living character cores](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READ
 ## Related analytical work
 
 The [current-state corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md) routes the active project. The [Phase 6 side-character synthesis](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) retains the source-facing account of side characters, institutions and public pressures. [Relationship Systems I](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_RELATIONSHIP_SYSTEMS_I_HANAMI_REVERSI_AND_SYNGUP.md) and [Relationship Systems II](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_RELATIONSHIP_SYSTEMS_II_RIVALRY_FRIENDSHIP_CLASS_AND_SUCCESSION.md) give the separate relationship histories. The [side-character ledger](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_NPC_AND_SIDE_CHARACTER_LEDGER.md) routes smaller roles, mentions and collective actors. Chapter 26 uses those analyses to compare how outside people affect another person's choices and what those people can still decide.
+
+
+## Source Lock 1.3 — later written extension and qualification limits
+
+The revision88 chapter and its121-object author-diagnostic/44-object independent-readback accounting above remain historical acceptance statements. The later written admission is revision93 at `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. The [source declaration](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261205.md), [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) and [integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) identify the21 new objects and10 inherited revisions. They are not additional perceptual inspection, not additions to the earlier121/44 counts, and not retrospective Gate E or whole-source review credit for this chapter.
+
+The dated [source-facing side-character passages](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md#210a-the-amaya-family-school--source-lock-13-addition-2026-12-06) integrate the following bounded consequences:
+
+| Later witness | Precise evidence and consequence | Countercase, identity and qualification limit |
+| --- | --- | --- |
+| Amaya family school | [Event031 main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-05.txt#L19-L134) L19–56: direct mother speech; L64–134: mother/family as teachers, school disciplines and facilities; L312: the deputy addressed as uncle, then by instructional office. L144–191 reports paternal support and an unnamed Juo pupil; L205–246 reports the grandfather's rebuke; L345–348 rejects the son-in-law joke. | Direct mother/deputy exchanges and reported father/grandfather differ. The unnamed pupil is not identified as a named Juo, and the Amaya grandfather is not Kunio. Affection, instruction, ethics and teasing do not make one uniform family authority or a settled marriage intention. |
+| Rinami and Kana under senior pressure | [Mao023 part02](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt#L117-L286) L117 supplies two-years-earlier narration; L124–286 gives the booked-room conflict, Mao's right/fan arguments and Tsubame's effective intervention; L316–321 returns to present. | New historical witness for Kana and Rinami; no completed later career, current office or formal school remedy. Collective seniors do not become individually qualified portraits. |
+| Separate film-industry witnesses | [Mao023 part03](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_03.txt#L58-L91) L58–91: staff assumption and Mao's idol self-introduction; L243–305: Mao's response to an unnamed former child-actor rival's film work. | The staff member and film rival are different roles. The rival is not proven to be 龍月真希, Shion or an existing unnamed witness. Maki's existing deferral is not resolved by another person's unbound success. |
+| Generic introduction and inherited revisions | The four-message unit introduction names only Asari and Producer. The [ten-object readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) separates address/orthography, Ume entrustment and the added Rinha setting command. | No named new unit or branch selector; no new Asari or Rinha psychological portrait, heard register, recorded outfit, song or move. Ume's entrusted task is not evidence of actual delivery. |
+
+The [communication/arcade reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [Event031/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) give the complete accepted arguments and source-level locators. The earlier49-person assessment,31 accepted routes and11 deferrals are the reviewed Source Lock1.2 cohort, not a claim that the newly differentiated Amaya roles and unnamed witnesses have already passed person-level qualification. The later witnesses are recorded at their actual scope in the [NPC ledger](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_NPC_AND_SIDE_CHARACTER_LEDGER.md) and [participant index](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPORT_AND_EVENT_PARTICIPANT_INDEX.md). Reassess a new independent portrait when attributed choices, interlocutor contrast or another individuating context supply the missing person-level evidence; no count or accepted boundary is changed solely by this routing note. Existing Producer, Rinha, Asari and other accepted portraits retain their own declarations until separately reviewed updates are accepted.

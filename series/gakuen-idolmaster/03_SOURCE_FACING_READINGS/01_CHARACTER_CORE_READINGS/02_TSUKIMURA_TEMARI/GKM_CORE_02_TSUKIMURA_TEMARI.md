@@ -17,6 +17,12 @@ status: "canonical Phase-3 source-facing artifact; provisional, not a definitive
 audiovisual_status: "Existing music/MV baseline and specifically received dialogue/performance scopes are integrated at their recorded evidence levels; remaining own-person requests and individual Gate E remain open."
 historical_phase3_audiovisual_status: "textual and scripted-dramaturgy analysis complete; music/MV and selected dialogue-performance evidence requested but not yet inspected"
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 02 — TSUKIMURA TEMARI / 月村手毬
@@ -1116,6 +1122,12 @@ Their own core readings may reveal costs Temari does not see.
 ## 12.5 Re;IRIS is a second social technology
 
 Within U1, Saki and Kotone make conflict more distributed. Temari cannot make one person the sole caretaker, origin, or rival. The unit’s health may depend precisely on having several partially overlapping relationships.
+
+## 12.6 A senior’s apparent change — Source Lock 1.3, 2026-12-06
+
+**PRESERVE the broader model; add this scene-level peer witness.** In Mao’s rank-3 communication023, Temari’s greeting breaks into an extended exclamation at L153. She asks what has happened at L187 and reacts with “あの真面目な有村先輩” — that normally diligent Arimura-senpai — at L206. Her prior appraisal of Mao makes this particular encounter intelligible. Mao has told her not to address her casually, called herself an evil idol and announced that she might skip the vocal lesson (L177–217). Temari’s question and appraisal answer the unexpected conduct Mao presents; they supply no completed lesson-skipping event or general judgment about Mao’s character. [Pinned Japanese A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226)
+
+The earlier acting brief belongs to the Mao–Producer exchange. Mao’s apology to Temari at L226 is explicitly inner speech. Temari’s own turns do not establish that she knows the acting purpose. Her interrupted greeting, question and diligence appraisal are three different written acts, not evidence of general timidity, hostility or a settled belief that Mao has permanently changed. This is C1 within the host communication M-MAO023, with no fixed placement in D-TEMARI. It adds no heard affect, new audiovisual observation, portrait-boundary expansion or Gate E completion. The [complete communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) retains the role experiment and its limits; the [revision93 source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds the original name, source blob, raw hash and A1 route.
 
 ---
 

@@ -22,6 +22,12 @@ continuity_tracks:
 - M-TSUBAME
 reasoning_route: GPT-5.6 Sol — Extra High
 last_updated: '2026-08-16'
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 13 — AMAYA TSUBAME / 雨夜燕
@@ -414,6 +420,8 @@ These quirks are not disposable comic garnish. They reveal that the severe vice 
 
 ---
 
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** In Event031's dorm/Mao-Producer version Tsubame tells Mao that she wanted to become an anime-like hero of justice and asks whether Mao will laugh. Mao refuses and proposes the strongest hero and invincible prince together (adv_event_031_main-03.txt L480–585). This strengthens TSB-031/033 with relationship-specific disclosure, not a newly discovered first origin or established romantic confession. Support2-0085 shows her enjoying hero play and recognizing that children cannot follow her practice fight, yet the public act still ends almost instantly (adv_csprt-2-0085_01.txt L141–193; `adv_csprt-2-0085_02.txt` L83–191). Heroic intention and technical competence do not guarantee audience calibration. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
+
 # 14. Saving people through performance: arrogance acknowledged, not erased
 
 Tsubame's mature idol ideal is explicitly salvific.
@@ -498,6 +506,8 @@ The limits stay visible. Tsubame remarks that most first-years avoid her because
 
 ---
 
+**Source Lock 1.3 — December 5, 2026; STRENGTHEN / EXTENDS.** With Mao, Tsubame can name a specific skill gap and prepare to receive instruction. She says that she wants to spare Mao's finite time, correcting the Producer's first assumption that she is simply being stubborn. The arrangement nevertheless spends the Producer's labor; when his fatigue becomes visible, Tsubame asks about his condition, apologizes and admits relying too heavily on him. Mao offers acting instruction and requests song/dance advice in return. This establishes reciprocal correction at the local communication state, without proving that Tsubame always budgets other people's time successfully. (`adv_cidol-atbm-3-020_01.txt` L27–85; `adv_cidol-atbm-3-020_03.txt` L194–280.) [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) Specialist contribution: `/root/dec05_new_material_inventory`.
+
 # 17. The ordinary self is stranger than the public disciplinarian
 
 Produce Events reveal a substantial private specificity:
@@ -538,6 +548,10 @@ Tsubame's self-authorship therefore occurs not only at the level of rivalry. It 
 **Care asymmetry (2026-11-15, HSCA-111) — STRENGTHEN.** Tsubame enforces health limits on juniors that she minimizes for herself. She stops Hiro's run when she sees her colour (`adv_csprt-2-0056_01` L91–L140) and ends Kotone's lesson on her own judgment because health is an idol's capital (`adv_csprt-2-0079_02` L116–L178). For herself, she plans double Sena's training and dismisses a rival's warning (`adv_csprt-3-0056_02` L90–L127). In Event 021 she presses the pale Sena to rest while refusing rest for herself, until Rinami forbids council work to both (`adv_event_021_main-01` L148–L275; Events 021+ §2.1).
 
 ---
+
+**Source Lock 1.3 — December 5, 2026; STRENGTHEN, ordinary play.** Tsubame says she has seldom had opportunities to play arcade games, not that she lacks interest. She has sometimes visited with Sena for photo-booth pictures. Mao's zombie-shooting suggestion excites her, and she distinguishes useful target-priority judgment from shooting experience. In the racing game she learns through repeated losses and wins once across five attempts according to Mao's retort; the scene does not establish immediate universal mastery. In the fighting game she accepts the difference from real combat and defers a rematch because it is time to return. A separate movie outing shows her moved by a ninkyo ending that Mao enjoys without sharing her interpretation of its relevance to the song. (`adv_csprt-3-0116_01.txt` L39–66,L98–170; `adv_csprt-3-0116_02.txt` L100–181; `adv_csprt-3-0116_03.txt` L27–113; `adv_cidol-amao-3-023_03.txt` L116–243.) [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) Specialist contribution: `/root/dec05_new_material_inventory`.
+
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** Event031's family-home/Tsubame-Producer version gives Tsubame's explanation that family members are also teachers; her mother receives polite speech, and `叔父君` becomes `師範代` in the dojo (adv_event_031_main-05.txt L64–89, L312). The Amaya school teaches calligraphy and kendo; Tsubame reports a doting father, Juo-family connections and a grandfather's rebuke after she overwhelmingly beat Sena in trial lessons (L115–246). These are her reports, not direct childhood scenes or wealth measurements. The uncle's marriage joke is explicitly rejected (L345–348). In the dorm version she favors her household's miso soup and objects to rice with okonomiyaki (adv_event_031_main-02.txt L242–318). The family combines affection, discipline and roles; no engagement or fixed level of prosperity is established. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
 
 # 18. Formality and `貴様`: register as controlled combat
 
@@ -901,6 +915,8 @@ Once the goal and method are aligned, extreme effort itself is not presented as 
 
 ---
 
+**Source Lock 1.3 — December 5, 2026; STRENGTHEN.** The C4 arcade story supplies a low-stakes limit as well: Tsubame postpones another fighting-game attempt when it is time to go home, rather than remaining until victory (`adv_csprt-3-0116_03.txt` L84–113; Source Lock 1.3, STRENGTHEN). This local decision does not resolve her separate overwork patterns. [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) Specialist contribution: `/root/dec05_new_material_inventory`.
+
 # 31. Fan relationship: support is not an abstraction
 
 Produce Events and song communications give Tsubame a more developed fan ethic than a pure rivalry reading would predict.
@@ -1176,6 +1192,8 @@ Evidence, by track: in Event 013's first-day flashback Tsubame tells the class, 
 
 In the costume exchange, Mao gives Tsubame the choice of a different design. Tsubame’s turn from a raised objection to a hesitant acceptance appears beside sampled images of her looking away. She keeps the embroidery after hearing what Mao saw in her performance. [Costume exchange on the original recording](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#the-gold-dragon-on-tsubames-costume).
 
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** Event031 extends the Mao relation through two separately retained versions. In the dorm version both acknowledge failures in caring for juniors before Tsubame discloses her hero aspiration (adv_event_031_main-03.txt L342–396, L480–585). In the family version Tsubame proposes `乖` to advertise apparent opposition followed by coordination; Mao proposes `轟` for resounding audience reach and both approve `乖轟` (adv_event_031_main-06.txt L228–342, L520–560). Their quarrels do not prevent cooperation, but they are not all silently reclassified as affection. The separate dorm proposal `プリンスマイル＆ツバメロディ` is rejected (adv_event_031_main-03.txt L672–695). A thief in a bear costume is later exaggerated by school rumor into defeating a bear; Tsubame rejects the rumor (adv_event_031_main-06.txt L364–475, L608–618). [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
+
 ## Rinami (added 2026-11-15, GKM-SAA-097; GKM-SAA-104 / GKM-SAA-108)
 
 **State:** first-year classmate and mediator → council colleague → Selection opponent who beats Tsubame in D-RINAMI.
@@ -1329,6 +1347,15 @@ Owner decision on GKM-SAA-104 and GKM-SAA-108, as amended on 2026-11-15: event a
 | D-SENA 025–026 | `adv_dear_jsna_025` L606–L613; `adv_dear_jsna_026` L84–L90 | Saki never let Tsubame help; Sena's inner judgment that aiming at Sena held Tsubame back | Sena core | — | §14, §22 |
 
 ---
+
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Revision93 communication020/023; support3-0116 | Finite-time/Producer-labor repair (§16), play/film (§17), going-home limit (§30) | [Source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) |
+| Event031 parts01–06; support2-0085 | Hero disclosure/audience calibration (§13), household/family reports (§17), separate partnership/unit versions (§38 Mao) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
 
 # 44. Event/support verification targets
 

@@ -2,13 +2,13 @@
 title: "Gakuen Idolmaster V2 - Voice Performance State Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.9"
-source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
+version: "2.10"
+source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
-revised: "2026-11-25"
-revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
-status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
+last_updated: "2026-12-06 — Source Lock1.3 typed availability, not perceptual coverage; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
+revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
+revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
+status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13);1.3 retained availability only"
 ---
 
 # VOICE PERFORMANCE STATE LEDGER
@@ -636,3 +636,11 @@ Sena’s interview remains public speech; Q516 distinguishes the answered childh
 [Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
 
 M44 operative precision retains A-C2’s heard sigh followed by the question without proving causal embarrassment. C-C8’s 49.233 child timestamp locates an excluded empty-box picture; actual L154 voice onset is unmeasured. Historical native labels/literals remain recoverable, with normalized accepted receiving governing current use.
+
+## Source Lock 1.3 availability referral; no new performed-state evidence — 2026-12-06
+
+The newly retained sources are **AVAILABLE_UNINSPECTED**. [Typed availability and edition record](GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) · [scoped request overlay](GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md#source-lock-13-availability-and-scoped-request-overlay--2026-12-06). This filing adds no actual listening, picture or continuous-motion observation and therefore adds **no new voice-state row or revision of an accepted performed-state finding**.
+
+Mao’s written villain/dialect play, Tsubame’s quoted acted lines, Event031 rehearsal roles and the authored short-act→song plan identify questions for source-directed sonic reassessment before a1.3 monograph claims integration. They do not establish timbre, prosody, emotional delivery, a performer identity or song-part allocation. The six わたし/私 orthographic revisions do not establish a new spoken word, and a `hski` voice-asset stem under an unknown display supplies script attribution rather than heard recognition. The authored `sud_bgm_adv_inst-unit-006` commands remain script evidence, not a heard composition or onset.
+
+Preserve every old recording’s admitted edition and guard. Accepted1.2 Tsubame Gate E and other individual decisions keep their original boundaries; no new or reopened Gate E follows merely from retained availability. Rinha selected-scene evidence, Kanae accepted early scopes and the exact-CD/native-UI/C073 residuals retain their separate routes. No performer acoustic metric or readiness promotion is added.

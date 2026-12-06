@@ -9,6 +9,12 @@ source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1, source-to-analysis audit 2026-11-15: REVISE KOTO-C09 (evidence attribution), KOTO-C13 (scope), KOTO-C23 (qualify 'reciprocal'), KOTO-C02, C07, C28; STRENGTHEN C06, C08, C10, C12, C16, C21, C22, C24, C27; ADD KOTO-C31; OPEN kept for romance status and institutional asymmetry; first explicit version field, the Phase-3 matrix being v2.0"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # FUJITA KOTONE — EVIDENCE AND FALSIFICATION MATRIX
@@ -284,3 +290,16 @@ The initial claim IDs keep their Phase 3 evidence with a dated subsequent result
 | KOTO-C28 | **STRENGTHEN with a restrictive case.** Q491/F01–F02 shows a limited task prompt and explicitly reciprocal friendship. Q619/K02 gives the opposite pressure: a good practical suggestion leaves the social proposal unsettled. In Q661 Kotone receives a separate request before accepting. | A one-time intervention does not prove that she always knows another person’s interests. Sumika cannot hear Kotone’s inner remarks. F03/F04 and R04 are comparisons with existing scope rather than new numbered Kotone rows. |
 
 Q618/Q555/Q572 retain their published answers and technical limits. The six P0 and six P1 parts together furnish the dialogue scope for individual consideration. The principal disposition and full portrait have separate homes.
+
+
+## Source Lock 1.3 — Kotone's valued offer at the dorm (2026-12-06)
+
+| Existing claim | Bounded new evidence and transition | Counterevidence and falsification boundary |
+| --- | --- | --- |
+| KOTO-C22 | **STRENGTHEN / COMPLICATES** the exchange-grammar account specifically. Kotone welcomes a promised Hatsumi-chan stamp and calls the offered benefit too precious to use. Mao explains the full-card offer of her time for cleaning, massage or food. [Exact main-03 L94–160](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L94-L160). | A senior's nonmonetary time can have legible value while the benefit remains unused. A promised stamp, full-card rule and valued offer are distinct states. No completed card, redemption, delivered service, universal debt-free trust or hidden motive is established. |
+| KOTO-C03 | **PRESERVE** the existing causal claim about overwork masking idol capacity. Receive Kotone's early-sleep/rising statement as a local self-report. | This scene supplies no causal rest-to-capacity intervention or independent measurement of sleep compliance or idol performance. The original claim and falsifiers remain unchanged. |
+| KOTO-C28 | **PRESERVE** the existing social/audience-intelligence claim. Receive the outward appearance question and inward food hypothesis in Mao023 as differentiated ordinary conduct. | An unanswered tentative explanation neither establishes an interpretive error nor decisively tests broad social/audience intelligence. It is not a diagnosis, spoken accusation or evidence that Kotone knew the acting brief. |
+
+In [Mao023 part01 L238–261](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L238-L261), Kotone asks about the unfamiliar appearance, then privately wonders if Mao ate something bad. Keep that tentative private explanation separate from the outward question and the acting purpose known elsewhere in the script.
+
+The [source-facing reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) supply the argument and original-name/commit/blob/raw-hash/A1 bindings. This written addition changes no original Phase3 message count and credits no new perception, voice performance or gate. Prior portrait/readiness and AV decisions retain their stated boundaries.

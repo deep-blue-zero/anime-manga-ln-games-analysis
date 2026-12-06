@@ -5,7 +5,7 @@ scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
 status: canonical
-source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion. Current textual scope additionally includes the bounded, independently reviewed Source Lock 1.3 revision 93 additions analyzed on 2026-12-05 and integrated on 2026-12-06; the preceding revision 88 recorded scopes and OPEN Gate E remain unchanged."
 historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Rinami complete character bundle (210 source objects / 6,057 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 individual_gate_e: OPEN
 source_revision: 88
@@ -23,6 +23,14 @@ last_updated: "2026-08-15; 2026-12-05 — further scoped own-person receiving an
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): adds the Producer-side mechanics of the romance with the conclusion kept OPEN, relocates the Dear 020 memory line, corrects inner-speech, branch and sequence labels, integrates dated event, support and cross-track evidence into the body, and adds a Phase-4/5 integration pointer section"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
+source_lock_13_further_receiving_date: "2026-12-06"
+source_lock_13_further_receiving_scope: "Additional bounded written ordinary-conduct/history witnesses; existing source13 metadata and all earlier recorded/portrait/readiness scopes preserved"
 ---
 
 # GKM CORE 08 — HIMESAKI RINAMI / 姫崎莉波
@@ -317,6 +325,8 @@ Two items were not verified, hidden sweets and her own weight worries, and are n
 Limit: much of this texture also lives in the ledgers. It is recorded here because it bears on §5's claim that care is also her own pleasure.
 
 ---
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** At the menu contest Rinami praises Saki's rice texture, voices a calorie concern about Mao's apparent okonomiyaki before learning of its oatmeal substitution, and finds the two dishes hard to choose between (`adv_csprt-3-0117_01.txt` L33, L102–154). These are her stated appraisals, not an external nutrition test or evidence that retroactively verifies the previously unverified personal weight-worry item. In the separate hero-show support she narrates the ending and later observes that Tsubame has seemed happy throughout (`adv_csprt-2-0085_02.txt` L66, L181). Her observer testimony does not by itself establish that the show was well calibrated or that every quarrel is affection. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
 
 # 6. Romance is explicit, but its professional fusion is the real analytical problem
 
@@ -982,6 +992,12 @@ STRENGTHEN. Events and support stories give the pre-Producer history its own sce
 **STRENGTHEN — recorded first-year initiative (2026-12-02, Q515).** Rinami's opening concern and resolve at L470/L479 are inward language for the player. Her classmates receive the hesitant outward approach that follows. The music drops away around the strained onset, exposing an intake of breath. Her forceful command begins unaccompanied, and new backing enters during its sustained continuation. She then speaks more steadily and makes the fans' experience the reason for stopping the fighting. The named classmates give separate apologies, with Sena also voicing agreement. Rinami's throat-clear and final acknowledgment are complete before the guard. Her closing delivery admits self-conscious recovery, a poised or playful reset, or a mixture. The cause of the escalation and wider class effect remain open. The recording establishes a first-year act of initiative, while the later present-day statement about becoming class representative retains written-source status outside this guard. [Concern, command and explanation](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
 - **Support (C4).** As a first-year she first mistook the dependable Mao for a senior (`adv_csprt-3-0051_01.txt` L108). She tells a still-formal Mao `有村さんは、カッコいいよ` (`adv_csprt-2-0075_02.txt` L142). In a later beach story she turns Mao's protective logic back onto Mao (`adv_csprt-2-0020_01.txt` L128–L150).
 
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** Rinami reports hearing Mao and Tsubame's dorm argument in Event031's dorm/Mao-Producer construction (`adv_event_031_main-02.txt` L377). Their later reciprocal acknowledgment of imperfect senior care and private disclosure are their own words, rather than Rinami's account of them (adv_event_031_main-03.txt L342–396, L480–585). Keep the family-home/Tsubame-Producer construction of parts04–06 separate. This new observer position adds peer context without making Rinami the authority over both participants' private motives. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
+
+**A rehearsal defended in her own words — Source Lock 1.3, 2026-12-06 (STRENGTHEN).** Mao023 part02 explicitly places the next scene two years earlier (narration L117). Rinami rehearses with Kana for a live two days away. When older students try to take their reserved room, Rinami explains that this is the last opportunity for the unit to practise together and begins to reject the dismissal of their live as play (L124–179). Mao then supplies the equal-rights and fan-occasion arguments, and Tsubame's later intervention helps end the pressure. Rinami contributes resistance before receiving that defense; she is not merely a silent object of somebody else's protection. [Exact historical scene](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt#L117-L286).
+
+Keep Rinami's interrupted reply distinct from Mao's subsequent speech and Kana's independent contribution. This is earlier ensemble conduct, not present council office, a shown formal school remedy or a new performed song. L316–321 returns the communication to present training. The [accepted communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) preserve the temporal marker and source identity. Earlier classroom initiative, Dear outcomes and all recorded guards retain their own boundaries.
+
 ### Rinami in other idols' routes: a track-bound index (2026-11-15, GKM-SAA-227)
 
 STRENGTHEN. These states are C1 within another idol's Dear route, or C3 within one Unit Story branch. They are mutually exclusive with D-RINAMI and are not merged with it.
@@ -1212,6 +1228,15 @@ This index implements GKM-SAA-104 and GKM-SAA-108 for Rinami, together with her 
 **What Phase 5 answered (GKM-SAA-108).** §30 lists event and support passes, and a Sena/Rinami bilateral synthesis, among the later work that should revise this core. The rows above are that revision for events and supports. They strengthen RINAMI-C04, C05, C07, C12, C13, C14 and C28. They supply the before-state that RINAMI-C01 and C30 anticipated. They give §22 a Sena-side voice. None of them replaces the governing thesis. Several CSL items were left indexed during the 2026-11-15 pass because their A1 lines were not re-read in that pass. **REVISE — Q708, 2026-12-03.** The entry above now integrates China choosing Rinami as an idol model and Rinami's own response (§22, 2026-12-03). The earlier quick check had attributed the relevant admiration to Sena. The pinned part 03 puts the chosen model at L71 and introduces Sena as China's comparator at L101. **REVISE — Q715, 2026-12-03.** Rinami’s optional joint inquiry with Kotone now enters §22 and the matrix. The Ume/Saki relay, the Hiro and Valentine stories, and the laundry story with Mao remain indexed in this table, the CSL and the support readings. The separate Saki sister-separation row also retains its indexed status. Two GKM-SAA-222 ordinary-life items, hidden sweets and her own weight worries, could not be verified in A1 and are not recorded. After verification, the real older sisters at H.O.F. (§9), the handshake `最初のお客さん` (§3), the rural home, onsen and related items (§5), and the `わね` and address-variant items (§22) were re-read and integrated.
 
 ---
+
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Support3-0117 part01; support2-0085 part02; Event031 parts02–03 | Situated food/narrator appraisals (§5); distinct observer and principal speakers (§23) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
+| Mao023 part02 | Explicit two-years-earlier rehearsal, Rinami's own resistance and received room-rights defense (§23) | [Communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) |
 
 # 29. High-load locator set
 

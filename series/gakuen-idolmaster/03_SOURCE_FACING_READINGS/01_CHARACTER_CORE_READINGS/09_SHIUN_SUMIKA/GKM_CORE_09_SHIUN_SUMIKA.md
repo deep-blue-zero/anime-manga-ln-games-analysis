@@ -20,6 +20,12 @@ last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN / OPEN; no claim rejected): corrects §8, §10 and §14.3, scopes §6 and §7, adds dated event and support integrations under owner decision 1 as amended, and adds the Phase-4/5 integration pointer section"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 09 — SHIUN SUMIKA / 紫雲清夏
@@ -201,6 +207,10 @@ In the later shop conversation, Sumika recounts how overwork caused an elderly r
 Together these make the brightness of this section operational competence, not decoration. Several scenes also show the cost already noted for support 3-0111 (§8): her media ease can run ahead of consent. The most direct Lilja instance is support 3-0008_01. Lilja complains about Sumika's surprise shots and asks her to delete an unflattering one; Sumika protests that it belongs to her "cute Lilja collection" and promises to show it to no one else (`adv_csprt-3-0008_01.txt` L45–L93). Lilja answers that the problem is an idol's image, not who sees the photo, and Sumika turns it into an offer to make the photos cuter (L100–L139). In support 3-0111_02 she does show a cosplay photo to Saki before Lilja consents (§8). That is a separate support scene, not sequenced with 3-0008, so it contrasts with the promise rather than demonstrably breaking it. She also films Mao's 「子猫ちゃん」 for a promotion video without saying so (`adv_csprt-2-0033_01.txt` L93–L129), and photographs Temari after Temari refuses (`adv_csprt-3-0036_01.txt` L132–L139; `_03` L91–L98). Counterevidence: Sumika does offer Lilja a privacy promise (3-0008_01 L87), and the Mao and Temari scenes end in acceptance; Mao agrees to further shoots (`adv_csprt-2-0033_02.txt` L44–L62), and Temari thanks her for the photo (`adv_csprt-3-0036_03.txt` L131–L150). All are C4.
 
 ---
+
+**Ordinary need for help — Source Lock 1.3, 2026-12-06.** In Event031's Mao-Producer dorm construction, Sumika calls directly to Mao for help. Lilja explains that a large spider is in their shared room, and Sumika emphatically says she cannot handle it and has never seen one so large (main-03 L167–205). After an omitted intervention she expresses relief that it has gone (L266). Mao's tentative huntsman-spider explanation and statement about Hokkaido belong to Mao, not an established species identification or Sumika's own account of why she is afraid. The older students' actual removal method is unshown. [Exact exchange](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311).
+
+This **STRENGTHENS** the portrait of an ordinarily sociable person who can make a specific vulnerability somebody else's concern, rather than always managing the room or remaining Lilja's unshaken protector. The direct call, her stated inability and her later relief supply different pieces of conduct. They do not prove a general phobia, permanent helplessness, a new trauma mechanism or a stage-like performance of fear. Lilja owns the later fictional-duo comparison; it is not Sumika's attribution. Keep this event state separate from Dear-story disclosure and the independent shore scene. The [full Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) supply the source boundary and locators. The original204-object/5,682-message count and prior portrait/readiness and AV decisions remain intact.
 
 # 4. Expectation is the real trauma amplifier
 

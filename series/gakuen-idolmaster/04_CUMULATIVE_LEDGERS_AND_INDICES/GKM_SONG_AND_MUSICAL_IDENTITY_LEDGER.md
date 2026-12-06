@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Song and Musical Identity Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.17"
-source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
+version: "2.18"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scene soundtrack and repertoire boundaries for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scene soundtrack and repertoire boundaries for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -619,3 +619,14 @@ The existing music studies retain their distinct sung, staged or mixed evidence.
 **Temari Q487/H04 — bounded performed instance.** Three first observers hear a short English Halloween solo over lowered backing around the retained E007 parent1312.25–1321.95s. Japanese A1 part05 assigns L475/L483 through L481/L484 and ducks the backing at L482. The heard instance bears on using a musical skill in a social emergency. China reports the children’s response. Her report is not an independently measured causal effect. The excerpt supplies neither an a-cappella master, a complete identified song, isolated technique, a choir nor the later team performance. H05’s L649 collective cue is spoken. [Source and exact guard](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#public-address-fear-and-a-useful-skill).
 
 The Q706 joined phrase is spoken. Q593 gives no exercise or song. Q564’s desired cover opportunity and earlier moon-viewing or birthday-song recollections do not acquire a full performance through these guards. Existing musical editions keep their own listening, image, source and measurement boundaries.
+
+## Source Lock 1.3 — authored short-act and song design, 2026-12-05
+
+The [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [Event 031/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) add textual production design at revision 93, `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. **STRENGTHEN** the bounded account of acting and song as coauthored performance work (**EXTENDS** the repertoire questions). Actual musical realization remains **OPEN**.
+
+| character | song | official_title_JA | release_or_story_state | solo_unit_ensemble | composition_arrangement | vocal_profile | dramatic_function | AV_status | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mao and Tsubame | new short-act/song project | exact official song title not established by these cited A1 spans | separate communication tracks; E031-MAO parts01–03 and E031-TSUBAME parts04–06 | planned duo | no new heard composition/arrangement finding | no new heard vocal finding | Producer proposes an MV-like short act and seamless entry into song; complementary acting and performance knowledge become shared work. | textual design; AV-C for authored commands; listening pending | Event03101 L85–96 and Event03105 L323–338 state the design. Tsubame020_03 L243–280 explicitly exchanges Mao's acting guidance for song/dance advice. Preserve the two recruitment/cohabitation premises and the communications' local order; no exact cross-track interleaving, completed live or audience effect is certified. |
+| Mao and Tsubame | `sud_bgm_adv_inst-unit-006` (cue identity) | no song/master identity inferred by ear | Tsubame communication020 part03 L250; Event031 part03 L602 | instrumental cue under dialogue/rehearsal | cue assignment only | not applicable to the cue assignment | The same authored cue ID occurs around renewed peer collaboration and the later quoted rehearsal. | AV-C only; exact-recording listening pending | Event03103 authors `fadeTime=1 offsetTime=23`; Tsubame020_03 supplies no offset in the cited cue. Shared ID does not establish a heard master match, affect, tempo, instrumentation, vocal allocation or a completed seamless transition. Event03103 L607/L621 and Tsubame020_03 L288/L298/L314 are quoted rehearsal dialogue, not a full sung take. |
+
+The [versioned source delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds exact A1 paths, Git blobs and archive hashes. Retain the prior musical baselines and recording editions. Available recordings, acquisition metadata and matching captions alone supply no new perceptual credit; no original-boundary request, individual Gate E or Gate F/G closes through these rows.

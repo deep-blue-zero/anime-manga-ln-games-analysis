@@ -13,6 +13,12 @@ last_updated: '2026-08-15'
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim wording changed or rejected): dated counterpressure and evidence additions to LILJA-C16, C25 and C30, and a new Source Lock 1.1 claim LILJA-R86-C03 for Communication 022"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA EVIDENCE MATRIX
@@ -88,3 +94,13 @@ These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_05_KATS
 ## Guarded Event 012 evidence — 2026-11-26
 
 **STRENGTHEN within the named guards.** Lilja’s quieter inward account makes continuing to run a condition she uses to justify standing beside Sumika. In the later exchange she says aloud that she wants to become an idol and asks Saki to teach her. The spoken choice supplies initiative where the quieter self-account laid out a constraint. Her final reflective delivery has its own presentation, with no demonstrated in-story audience. Lilja proposes leaving the larger-stage promise open, then asks Sumika to support and guide her. The listeners report a measured request with its own rising end. This gives her an initiative of her own in the agreement. Her next spoken answer and individual inward line before the show have separate roles. The picture and dialogue leave actual hand contact and the stage result open. [Guarded Event 012 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+
+## Source Lock 1.3 — Lilja's dorm-room request and comparison (2026-12-06)
+
+| Existing claim | Dated transition and new evidence | Counterpressure / surviving test |
+| --- | --- | --- |
+| LILJA-C26 | **STRENGTHEN**, source-local. In Event031 main-03 Lilja explains the shared room's spider problem (L190), appraises the seniors' combination (L293), and names the シルヴェスタ pair ロウ/マルク as her comparison (L307). [Exact written sequence](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311). | Her practical need, reported outcome and fictional comparison are separate evidence. Do not infer an observed removal method, measured fear, all-insect phobia, universal teamwork or a joined timeline with the earlier C3 insect request. |
+| LILJA-C18 | **PRESERVE** the existing performance-authorship claim; extend its ordinary contextual base. Familiar fiction becomes an explicit way of interpreting peers. | This analogy alone is not new stage authorship or proof of the pair's private motives. Tsubame's L311 objection remains direct counterpressure to treating it as an accepted mutual definition. The original authorship falsifier stays live. |
+
+The [source-facing reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) bind the original script, commit, blob, raw hash and A1 route. This is a written Source Lock1.3 addition, with no new AV inspection, old count revision or gate credit.

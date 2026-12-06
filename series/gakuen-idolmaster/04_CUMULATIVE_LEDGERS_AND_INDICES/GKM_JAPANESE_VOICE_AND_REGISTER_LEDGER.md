@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Japanese Voice and Register Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.9"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.10"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -843,3 +843,38 @@ Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474
 Sena’s interview remains public speech; Q516 distinguishes the answered childhood question from the unanswered final corridor invitation, and Mao’s later appraisal from Sena’s voice. Q517 distinguishes direct assurance to Tsubame, private fear after departure, later group challenge and conditional inner growth. Q652 preserves the separate praise/provocation/grievance receptions. Q474 claims permission without independent verification, and its pivot leaves the privilege challenge standing. Q723 leaves Misuzu’s original motive undisclosed; Q746 preserves frustration and commitment, with Misuzu recalled and Rinami present; Q775 preserves spoken gratitude and viewpoint-limited teasing. Rinami’s Q644 drink offer leaves taste and tactical rescue open; Q676’s temporary care leaves physical contact and recovery unproved; Q681’s practice invitation follows an omitted attempt in an explicitly earlier lesson. No inferred private motive, completed producing result, master comparison or continuous motion is added.
 
 [Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
+
+## Source Lock 1.3 — written register and source-edition corrections, 2026-12-05
+
+The [revision readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) and [31-object delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) bind revision 93, `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`, to the retained revision-88 witnesses. **REVISE** the following current written witnesses; **PRESERVE** the scenes' otherwise unchanged propositions and earlier source/recording scopes. These are retained-source corrections, not newly occurring stages of intimacy or personality development. Physical lines below refer to revision 93.
+
+| character | source | interlocutor/state | linguistic feature | example | interpretation | confidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sena | `adv_cidol-hrnm-3-007_02.txt` M28/L162 | Rinami's Producer; C-RINAMI | address without honorific | `やるわね、プロデューサー。` replaces `プロデューサーさん` | REVISE the written suffix witness; her recognition of Rinami's growth remains. | high textual; newer delivery uninspected |
+| Sena | `adv_dear_hrnm_033.txt` M53/L371 | Rinami's Producer; D-RINAMI | address without honorific | `辣腕ね、莉波のプロデューサー。` replaces `プロデューサーさん` | REVISE the written address; the festival appraisal remains. | high textual; newer delivery uninspected |
+| Misuzu | `adv_dear_atbm_002.txt` M4/L30 | Tsubame; D-TSUBAME | named entrustment recipient | `今日の提出物なら、佑芽さんに\n預けておいたはずですが……？` | REVISE `花海さん` to `佑芽さん`: Ume is the person Misuzu says she entrusted the submissions to, not the addressee of this turn. Completed delivery is unverified. | high for wording and attribution |
+| Saki | `adv_dear_hski_032.txt` M49/L372 | Producer/Tsubame; D-SAKI | written first person | `わたしと燕先輩の合同特訓を……` | REVISE `私` to `わたし`; PRESERVE joint-training proposition. | high textual |
+| Saki | `adv_dear_hume_017.txt` M52/L338 | Ume's Producer; D-UME | written first person in another idol's route | `わたしの敵で……本当によかった。` | REVISE `私` to `わたし`; Saki remains the speaker. | high textual |
+| Sena | `adv_dear_jsna_016.txt` M26/L204 | Kotone; D-SENA | written first person | `私も、同じ気持ちよ。` | REVISE `わたし` to `私`; PRESERVE acknowledgment of their contest. | high textual |
+| Rinami | `adv_dear_jsna_031.txt` M34/L298 | Sena; D-SENA | written first person in another idol's route | `見てくれた？　いまの私を。` | REVISE `わたし` to `私`; Rinami remains the speaker. | high textual |
+| Hiro | `adv_dear_shro_010.txt` M49/L175 | Producer; D-HIRO | written first person | `そんなわたしに、いちばん向いてないと\n思ったから。` | REVISE `私` to `わたし`. The earlier audit row GKM-SAA-217's `私 once (Dear 010 L175)` describes its old-lock witness; it is not a current revision-93 exception. | high textual |
+| Misuzu | `adv_dear_ttmr_019.txt` M48/L300 | Temari; D-TEMARI | written first person and line break | `次の『H.I.F』では、\nわたしが挑戦者です。` | REVISE `私` to `わたし` and retain the written break; PRESERVE her explicit challenger claim. | high textual |
+
+The six `私`/`わたし` corrections establish orthography, not a newly spoken word *watashi* or a measured pause. The two removed suffixes need a matching newer recording before a heard-form claim changes. Separately, `adv_cidol-hmsz-3-018_01.txt` L3 adds `overwritecharactersettinggroup` with `name=燐羽 setting=gkgt`; its 35 messages and flags are unchanged and subsequent raw line coordinates shift by one. **REVISE presentation-command provenance only.** This is neither new Rinha dialogue nor an observed name color, voice, costume or story state.
+
+### New written registers and attributed roles
+
+These additions **STRENGTHEN** the bounded register repertoire, with **EXTENDS** or **COMPLICATES** as optional descriptions of the evidence relation. They supply no new listening, timbre, prosody or motion observation. The [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [Event 031/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) retain the complete contexts.
+
+| character | source | interlocutor/state | linguistic feature | example | interpretation | confidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mao | `adv_cidol-amao-3-023_01.txt` L138/L217/L226; `_03` L78–91 | villain experiment; private apology; professional introduction | ruby self-renaming, inner/outward distinction and emphasis | `悪村麻央《わるむらまお》`; inward `ごめんよ、手毬`; emphasized `アイドル` | STRENGTHEN authored role experimentation and chosen professional address. Announced transgressions, inward unease and polite professional correction are different acts. | high textual |
+| Tsubame | `adv_cidol-amao-3-023_02.txt` L117/L239/L272; `adv_cidol-atbm-3-020_02.txt` L28 | two-years-earlier seniors; present instructor | recipient-specific courtesy | `ルールは守ってください、先輩`; `ありがとうございます、師範代` | STRENGTHEN formal competence. Courtesy can accompany pressure in the historical intervention; no present council office is inferred. | high textual |
+| Tsubame | `adv_event_031_main-05.txt` L64–82/L312 | mother and uncle/instructor; E031-TSUBAME | reported family keigo and explicit title repair | `家族ではあるが、師でもある`; `叔父君……ではなく、師範代` | STRENGTHEN role-conditioned address. Her account distinguishes earlier ordinary speech from the later family/teacher relation. | high textual |
+| Tsubame, Producer and Mao | `adv_cidol-atbm-3-020_02.txt` L126–182; `_03` L215–280 | rehearsal versus current exchange | quoted role speech; explicit apology and accepted help | quoted `貴様の話など信じられん`; current `すまなかった`; `演劇では、貴様を頼らせてもらうぞ` | STRENGTHEN contextual interpretation of rough diction. Rehearsal insults are not sincere personal judgments; concern/apology are stated, without a guessed softer sound. | high textual |
+| Mao; Rinami observing | `adv_event_031_main-02.txt` L296–318; `adv_csprt-3-0117_01.txt` L82/L174/L182 | food dispute and competitive play; separate C4/event tracks | written Kansai-style switch | `なんやと？`; `次はボクの番や！`; Rinami's inward `コテコテの関西弁` question | STRENGTHEN playful/competitive use alongside the older distress/family witnesses. Native-versus-acquired dialect and actual phonology stay OPEN. | high textual |
+| Ume and Saki | `adv_csprt-3-0117_02.txt` L31–65 | embedded council-commission recollection; C4 | office formality contrasted with sibling response | Ume `花海さん`; Saki `他人行儀ね` | STRENGTHEN consciously marked office address; neither vanished intimacy nor a universal new sibling register follows. | high textual |
+| Sena | `adv_csprt-2-0085_02.txt` L27–28/L138–147 | children's hero show; C4 | masked villain role versus ordinary explanation | `name=怪人`, `jsna-001`, `actorId=jsna`; later `怪人の着ぐるみ` | STRENGTHEN speaker/role separation. The acted `私のもの` line is no new ordinary possessiveness claim; costume restriction qualifies the combat appraisal. | high script attribution; uninspected sound |
+| Saki (script-identified; display unknown) | `adv_event_031_main-02.txt` L49–50 | dawn running announcement; E031-MAO | displayed-name/asset distinction | `name=？？？`; `さあ、ランニングの時間よ！`; `hski-001`, `actorId=hski` | STRENGTHEN source attribution only. No heard recognition, character-level recognition or universal daily schedule is established. | high script attribution; uninspected sound |
+
+Earlier Source Locks 1.0–1.2 register findings and edition-bound AV observations remain available at their recorded scopes. Source Lock 1.3 does not retroactively alter the recordings that supported them.
