@@ -20,13 +20,18 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`azu-fran-comparison` — Azu × fran — IDOLY PRIDE](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
+  - [`azu-v2-behavior-decision-ledger` — Niisato Azu E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0004–0006 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`azu-v2-character-state-ledger` — Niisato Azu (MAEBASHI-V2-SUBJ-0002) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`azu-v2-directed-relationship-matrix` — Niisato Azu directed relationship records MAEBASHI-V2-REL-0001, 0006, 0007, 0009, 0013, 0016, 0020 and 0032 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`azu-v2-voice-register-ledger` — Niisato Azu E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0002 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="choco"></a>
 
@@ -42,14 +47,19 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`choco-cyan-comparison` — Choco × Lucky Cyan — To Be Hero X](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`choco-kotone-comparison` — Comparative analysis](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CHOCO_KOTONE_COMPARATIVE_ANALYSIS.md)
+  - [`choco-v2-behavior-decision-ledger` — Mitsumata Choko E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0010–0012 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`choco-v2-character-state-ledger` — Mitsumata Choko (MAEBASHI-V2-SUBJ-0004) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`choco-v2-directed-relationship-matrix` — Mitsumata Choko directed relationship records MAEBASHI-V2-REL-0004, 0007, 0011a, 0011b, 0024 and 0029–0031 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`choco-v2-voice-register-ledger` — Mitsumata Choko E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0004 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="eiko"></a>
 
@@ -65,13 +75,18 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-eiko-episodes`: ANIME EPISODE MAEBASHI-E01, MAEBASHI-E08, MAEBASHI-E09, MAEBASHI-E10, MAEBASHI-E11, MAEBASHI-E12; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`eiko-oikura-comparison` — Eiko × Oikura Sodachi — Monogatari](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
+  - [`eiko-v2-behavior-decision-ledger` — Zen Eiko E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0017–0018 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`eiko-v2-character-state-ledger` — Zen Eiko (MAEBASHI-V2-SUBJ-0007) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`eiko-v2-directed-relationship-matrix` — Zen Eiko directed relationship records MAEBASHI-V2-REL-0010, 0034 and 0035 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`eiko-v2-voice-register-ledger` — Zen Eiko E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0007 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="keroppe"></a>
 
@@ -87,13 +102,18 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`keroppe-naoki-comparison` — Keroppe × Naoki — SHINE POST](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
+  - [`keroppe-v2-behavior-decision-ledger` — Keroppe E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0015–0016 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`keroppe-v2-character-state-ledger` — Keroppe (MAEBASHI-V2-SUBJ-0006) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`keroppe-v2-directed-relationship-matrix` — Keroppe directed relationship records MAEBASHI-V2-REL-0005, 0011b and 0014–0016 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`keroppe-v2-voice-register-ledger` — Keroppe E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0006 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="kyouka"></a>
 
@@ -109,13 +129,18 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`kyouka-queen-comparison` — Kyouka × Queen — To Be Hero X](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
+  - [`kyouka-v2-behavior-decision-ledger` — Kitahara Kyoka E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0007–0009 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`kyouka-v2-character-state-ledger` — Kitahara Kyoka (MAEBASHI-V2-SUBJ-0003) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`kyouka-v2-directed-relationship-matrix` — Kitahara Kyoka directed relationship records MAEBASHI-V2-REL-0002, 0006, 0008, 0014, 0024, 0025 and 0028 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`kyouka-v2-voice-register-ledger` — Kitahara Kyoka E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0003 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="mai"></a>
 
@@ -131,13 +156,18 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`mai-misuzu-comparison` — Mai × Misuzu Hataya — Gakuen Idolmaster](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
+  - [`mai-v2-behavior-decision-ledger` — Kamiizumi Mai E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0013–0014 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`mai-v2-character-state-ledger` — Kamiizumi Mai (MAEBASHI-V2-SUBJ-0005) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`mai-v2-directed-relationship-matrix` — Kamiizumi Mai directed relationship records MAEBASHI-V2-REL-0003, 0008, 0009, 0011a, 0015, 0019 and 0021 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`mai-v2-voice-register-ledger` — Kamiizumi Mai E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0005 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="yuina"></a>
 
@@ -153,11 +183,16 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`yuina-role-analysis` — Character-role analysis](../../series/maebashi-witches/V1%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YUINA_CHARACTER_ROLE_ANALYSIS.md)
   - [`yuina-sakuta-comparison` — Yuina × Sakuta Azusagawa — Rascal Does Not Dream](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
+  - [`yuina-v2-behavior-decision-ledger` — Akagi Yuina E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0001–0003 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`yuina-v2-character-state-ledger` — Akagi Yuina (MAEBASHI-V2-SUBJ-0001) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
+  - [`yuina-v2-directed-relationship-matrix` — Akagi Yuina directed relationship records MAEBASHI-V2-REL-0001–0005 and REL-0033 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`yuina-v2-voice-register-ledger` — Akagi Yuina E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0001 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
