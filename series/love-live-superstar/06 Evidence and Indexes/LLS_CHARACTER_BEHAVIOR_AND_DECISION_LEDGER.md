@@ -1356,65 +1356,64 @@ Ren reports continuation assurance and her father’s offer of funds. She tells 
 
 ## S2E01 rules and frozen-claim transitions
 
+**S2E01 reconciliation authority:** [accepted episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E01_GPT_AUDIT_RECONCILIATION_V2_4.md) and [72 attributable revisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s2e01-accepted-source-specific-records), at S1E01–S2E01 only.
+
 ### LLS-BHV-KANON-S2-001 — Prestige-gap recruitment through developmental disclosure
 
 - **Character/state:** Kanon @ S2E01, first-time senior after frozen S1E12 endpoint.
-- **Trigger:** a prospective junior is interested but interprets current Liella! achievement as proof she cannot belong/keep up.
-- **Perceived stakes:** preserve genuine access to school-idol experience without lying about competitive practice difficulty or making an unsupported talent judgment.
-- **Observed response:** acknowledges senior-only intimidation; says she personally wants to do school idols with Kinako; discloses that she herself was not already the current senior at entry and grew because others were present; offers a future/shared experience; leaves the invitation open with `待ってるから`.
+- **Trigger:** after hearing reports about first-years' worries, Kanon meets an interested junior who admires her night practice. Kinako is already watching the display when Kanon finds her.
+- **Perceived stakes:** Kanon wants Kinako to have an opportunity to see what they do together. Ren raised the separate concern about advertising practice as easy.
+- **Observed response:** Kanon raises possible discomfort at being among seniors, says she wants to do school idols with Kinako, and explains how others helped her grow. She offers a weekend rehearsal to watch and leaves the invitation open with `待ってるから`.
 - **Contrast:** S1 Kanon sometimes estimated another person's costs or limits for them; here she does not convert Kinako's hesitation into a unilateral exclusion decision.
 - **Limitation:** `最初は 何もできなかった` is rhetorical compression, not literal evidence that S1E01 Kanon had no existing abilities.
 - **Confidence:** high episode-locally.
 - **Revision state:** NEW / STRENGTHEN candidate.
 
-### LLS-BHV-KANON-S2-002 — Competitive efficiency does not exhaust group-design values
+### LLS-BHV-KANON-S2-002 — Victory and recruitment wishes; rooftop rule withdrawn
 
-- **Trigger:** first-year intimidation creates a choice between difficult recruitment work and continuing as the already effective five.
-- **Perceived stakes:** championship probability/efficiency versus the connective purpose Kanon assigns to school-idol activity.
-- **Observed response:** preserves the desire to win and refuses to call practice easy, but rejects five-only closure here as `自己満足`.
-- **Current rule:** **when insider-only optimization conflicts with a personally central inclusion/connection value, Kanon may reject optimization even while preserving high performance standards.**
-- **Limitation:** not evidence that all small groups or selective roles are morally wrong.
-- **Confidence:** high locally.
-- **Revision state:** frozen competition model PRESERVE / STRENGTHEN.
+- **Trigger:** on the call Kanon recalls expecting to compete as five and describes a wish that developed while talking with Kinako.
+- **Observed response:** she wants to work with incoming students and proposes looking for new companions. The five answer.
+- **Later debate:** Ren questions understating practice demands. Chisato recalls the victory goal, Keke raises the problem of recruiting, and Chisato floats continuing as five. Ren asks whether this means giving up on newcomers. Chisato calls it a lonely possibility. Sumire then asks `自己満足になっちゃうんじゃないの？` and continues speaking over the cut to Kanon.
+- **Rule status:** REJECT the Kanon-specific decision rule formerly based on that question. PRESERVE her independently expressed competitive and recruiting wishes. The episode supplies no vote or comparative estimate of championship chances.
 
 ### LLS-BHV-KEKE-016 — STRENGTHEN / TEMPORAL SPECIFICATION
 
 - **Frozen rule:** Keke selectively conceals personal results pressure from the group to protect others' motivation.
 - **S2E01 evidence:** reprieve is explicitly `次の大会まで`; she tells Sumire `かのんたちには ないしょデスよ` and cuts off Sumire's inference that they now must win.
-- **Updated rule:** burden compartmentalization remains active after the S1 freeze and now has a clearer next-competition time horizon.
+- **Updated rule:** Keke attributes a temporary reprieve to Sunny Passion's recognition and asks Sumire to keep it from Kanon and the others. Protecting teammates and retaining control over personal information are plausible reasons. The exact result required, the grantor and enforcement remain open.
 - **OPEN:** whether the hidden information becomes relevant to recruitment, competition, or collective decision-making.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN.
+- **Confidence:** high for Keke's reported time horizon and request to Sumire. Her motive remains open.
+- **Revision state:** STRENGTHEN the evidence of selective disclosure and its time horizon.
 
 ### LLS-BHV-SUMIRE-013 — STRENGTHEN / REAL PUBLIC RECOGNITION
 
-- **Trigger:** incoming students recognize Sumire and request photos/autographs.
-- **Observed response:** receives the recognition without role grievance, replacement fatalism, or demand for increased internal status.
-- **Current implication:** credible external recognition continues to buffer the old assumption that only center-level selection counts.
+- **Trigger:** one pupil identifies Sumire and a fan asks her for an autograph. Other requests follow in a montage with several recipients.
+- **Observed response:** appears flustered at the autograph request (`え？`, `うわわ`). She makes no demand for a different role in this encounter.
+- **Current implication:** the encounter shows that Sumire can receive recognition outside an internal role decision.
 - **Limitation:** no actual loss of a desired role occurs here; the frozen genuine-replacement test remains OPEN.
-- **Confidence:** high locally.
-- **Revision state:** STRENGTHEN.
+- **Confidence:** high for named public recognition here.
+- **Revision state:** STRENGTHEN the local recognition example. DOWNGRADE the inference that recognition buffers a later role loss.
 
-### LLS-BHV-REN-S2-001 — Stable institution + new cohort opportunity favors connection over gatekeeping
+### LLS-BHV-REN-S2-001 — Ren supports recruiting first-years and widening participation in a non-crisis setting
 
 - **Character/state:** Ren @ S2E01 after frozen co-bearing revision.
 - **Trigger:** founding five consider whether to recruit less-experienced first-years while pursuing the championship.
 - **Perceived stakes:** future of Liella!, school continuity/identity, connection across students.
-- **Observed response:** supports recruitment and explains it through `結ぶ` / connecting strands; does not invoke current excellence as a reason to exclude novices.
+- **Observed response:** supports recruitment and describes strands connecting. `母の願いでもあると思います` marks her interpretation. Later she questions advertising practice as easy.
 - **Contrast:** S1E02 prestige gatekeeping under inherited survival threat.
 - **Limitation:** S2E01 is non-crisis; does not prove gatekeeping cannot recur under severe threat.
-- **Confidence:** high.
+- **Confidence:** high for Ren’s expressed support, her qualified interpretation of her mother’s wish and her report of the facilities decision.
 - **Revision state:** NEW / STRENGTHEN frozen co-bearing model.
 
 ### LLS-BHV-LIELLA-S2-001 — Visible aggregate achievement can become a novice entry barrier
 
 - **System/state:** five-member Liella! @ S2E01.
-- **Trigger:** newcomers encounter public reputation and the current competence of all five without direct knowledge of the developmental path that produced it.
-- **Perceived stakes from newcomer side:** ability to keep up, legitimacy of joining, risk of being inadequate beside accomplished seniors.
-- **Observed response:** first-years admire Liella! but avoid joining because the level appears too high.
-- **System implication:** internal differentiated competence, while healthy for workload/task distribution, can externally naturalize an elite threshold.
-- **Countercondition introduced:** autobiographical growth disclosure + personal invitation + performative demonstration of first-step/development grammar.
-- **Confidence:** high episode-locally.
+- **Trigger:** pupils encounter Liella!'s reputation, its recruiting efforts and other clubs' offers. Different pupils have different information about the five.
+- **Reported concern:** Mei tells Kinako that first-years worry about keeping up with practice. Reading present skill as a condition of entry is one possible explanation.
+- **Observed response:** some pupils seek signatures or photographs. One group excuses itself when Keke approaches, and Keke finds zero submissions at the box check. Friends report back to the seniors. Separately, Mei tells Kinako that first-years worry about keeping up.
+- **System implication:** expertise can look like an entry requirement. The seniors themselves scout for `逸材` and disagree about the significance of music-course status. Real workload, enthusiasm for watching and other interests remain viable explanations.
+- **Countercondition introduced:** the notice welcomes observers. Kanon offers Kinako a particular visit, and the five perform a welcome that includes first-step anxiety and what the newcomer might give them. Accessibility to sustained training remains open.
+- **Confidence:** high for the empty-box check, the observed pupil responses and the reported concern. Their relative contribution to nonapplication remains open.
 - **Revision state:** REVISE / EXPAND frozen connected-heterogeneity claim.
 
 ### LLS-BHV-KINAKO-S2-001 — Interest plus senior prestige gap can produce eligibility hesitation
@@ -1423,25 +1422,23 @@ Ren reports continuation assurance and her father’s offer of funds. She tells 
 - **Trigger:** attraction to school-idol activity while encountering accomplished senior-only Liella!.
 - **Perceived stakes:** inability to keep up / apparent lack of suitability.
 - **Observed response:** curiosity coexists with self-doubt and distance rather than simple refusal.
-- **De-escalation condition observed:** Kanon's direct relational invitation, disclosure of acquired competence, and invitation to witness the live reduce the prestige interpretation enough for further approach.
+- **Subsequent action:** Kinako looks at the observation notice and asks Natsumi about apparent fit. After travelling linked to Shiki, she continues separately up the last stairs, saying `止～ま～れ～な～い～！`. On the roof she watches and exclaims within the song. These actions establish inquiry, constrained arrival and reception. Whether the invitation reduced her doubts remains open.
 - **Confidence:** high locally / longitudinally open.
 - **Revision state:** NEW.
 
-### LLS-BHV-KINAKO-S2-002 — Pre-experience suitability fatalism can be challenged explicitly
+### LLS-BHV-KINAKO-S2-002 — Kinako seeks advice about apparent fit; attributed maxim withdrawn
 
-- **Trigger:** Natsumi argues that effort cannot overcome being unsuited to an activity.
-- **Observed response:** Kinako says one cannot know whether something suits a person before trying it.
-- **Model implication:** Kinako possesses an anti-fatalistic evaluative principle even while not yet consistently applying it to her own school-idol hesitation.
-- **Confidence:** medium-high locally.
-- **Revision state:** NEW.
+- **Observed action:** Kinako asks what Natsumi would do when interested in something that seems a poor fit, `興味はあるけど / 自分には向いてなさそうな時`.
+- **Attribution:** the earlier full-scene accounts identify Natsumi as giving both parts of the answer through `分からないでしょ？`. Shiki then says `自分に 正直に` to Kinako.
+- **Revision state:** REJECT the former Kinako maxim and the inference that she fails to follow it. PRESERVE her initiative in asking.
 
-### LLS-BHV-NATSUMI-S2-001 — Apparent poor fit may prompt cut-loss reasoning
+### LLS-BHV-NATSUMI-S2-001 — Advice distinguishes actual mismatch from apparent poor fit
 
 - **Character/state:** Natsumi @ first S2E01 boundary.
 - **Trigger:** hypothetical activity that appears not to suit the person considering it.
-- **Observed response:** says effort cannot make a bad fit work (`向いてないことを いくら頑張ったって / ダメなものは ダメですの`).
+- **Observed response:** notices Kinako's expression and answers her question. `ダメなものは ダメですの` concerns an actual mismatch. Natsumi continues `でも やってもないのに / 向いているかどうかなんて / 分からないでしょ？` in the existing AV accounts.
 - **Limitation:** one advisory sample; comedic/self-branding context; not yet a stable general worldview.
-- **Confidence:** low-medium.
+- **Confidence:** the full-scene accounts support this local reply. Confidence is low-medium for a recurring decision rule.
 - **Revision state:** NEW / OPEN.
 
 ### LLS-BHV-MEI-S2-001 — Exposed interest may trigger defensive roughness
@@ -1449,7 +1446,7 @@ Ren reports continuation assurance and her father’s offer of funds. She tells 
 - **Character/state:** Mei @ first S2E01 boundary.
 - **Trigger:** intense attention toward Liella! is noticed by another person.
 - **Observed response:** rough defensive speech (`な～に見てんだ！`).
-- **Limitation:** very small sample; target/context-specificity unknown.
+- **Limitation:** context-specific. Mei also explains Liella!'s reputation to Kinako, then distances herself from the account with `私は よく知らね～けど`. At the rooftop door she voices delight at seeing the group close up with Shiki present. Being seen does not invariably elicit the sharp reply.
 - **Confidence:** low-medium.
 - **Revision state:** NEW / OPEN.
 
@@ -1458,11 +1455,11 @@ Ren reports continuation assurance and her father’s offer of funds. She tells 
 - Five-member Liella! as immutable final form: **STRENGTHEN rejection/non-immutability**.
 - Competition as one value among several: **PRESERVE / STRENGTHEN**.
 - Task-contingent founding-five authority: **PRESERVE**, junior access to authority OPEN.
-- Keke protected nondisclosure: **STRENGTHEN**.
-- Sumire recognition stability: **STRENGTHEN locally**.
+- Keke's nondisclosure request and its time horizon: **STRENGTHEN**. Protective motive: **OPEN**.
+- Sumire's public recognition: **STRENGTHEN locally**. Its effect under a desired-role loss: **OPEN**.
 - Chisato specialist authority/paternalism risk: **PRESERVE / OPEN**.
 - Ren collaborative co-bearing: **STRENGTHEN under non-crisis conditions**.
-- Connected heterogeneity: **REVISE / EXPAND** to include external prestige/access cost.
+- Connected heterogeneity: **REVISE / EXPAND**: some first-years reportedly worry about keeping up. The founders’ visible competence may contribute to that concern.
 
 ## Next step
 
