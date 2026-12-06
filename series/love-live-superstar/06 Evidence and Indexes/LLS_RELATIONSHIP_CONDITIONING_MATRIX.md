@@ -1612,88 +1612,108 @@ Advance directional states only after `LLS_S2E02_DEEP_READING_V2.md` is analyzed
 - **Evidence:** D/E0284–0312,0420–0481,0482–0612; F801,F837,F969; H R03–R07; Music MD02–04 distinguish the rival's depicted act, Liella!'s festival residue and the later school performance.
 
 ---
-## S2E04 directional updates - leadership transfer, dyadic repair, and junior integration
+## S2E04 directional updates - an unfilled office, uneven candor, and junior integration
+
+Current provenance: [S2E04 accepted reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E04_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e04-accepted-reconciliation) and [accepted source-specific records](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s2e04-accepted-source-specific-records).
+
 
 ### Relationship analysis
 
 ### 12.1 Mei → Shiki
 
-Mei repeatedly chooses proximity even while presenting herself as someone rough and independent.
+Mei initiates contact in the earlier account, keeps daily company and joins science despite lacking interest. She remembers Shiki's spring-break wish to make an effort in high school and asks what Shiki intends to do. These are different acts, not proof that every choice is a protective sacrifice. In the earlier science room Mei intends to advise Shiki but actually speaks to a bewigged skeleton mistaken for her; Shiki’s reception is unestablished. The reported catching/steadying follows the reveal. [D217–225;existingVoice/Visualreports.] She can also value company for herself. [D216–229,292–303,363–400,432–452.]
 
-Evidence includes:
+Her `私がいなくなったら` imagines **her own** absence darkening the room, not Shiki's departure. At the bench she reports feeling unwelcome after Shiki's words; later `四季が近くにいてくれたら…／頑張れそうな気がするんだ` states expected help. That is tentative, not only-if dependence. [D175–177,517–523,566–567.]
 
-- approaching Shiki in middle school;
-- staying with her daily;
-- joining a science club despite no science interest;
-- worrying that Shiki will reproduce middle-school isolation;
-- refusing to leave the relation easily even when Shiki tells her to go;
-- finally saying Shiki's proximity would make school-idol effort feel possible.
+Episode-bound condition:
 
-Current rule:
+> **When Mei cares about Shiki and is uncertain what Shiki wants, she may show concern through company, remembered details, questions or argument, then state something she herself would welcome.**
 
-> **when Mei values a person but fears exposing dependence/desire, she may express care through presence, practical loyalty, irritation, or argument before she states need directly.**
+This does not establish inability to act separately. Her initial refusal, public self-type doubts and later invitation all retain agency; future disagreement remains untested.
 
 ### 12.2 Shiki → Mei
 
-Shiki is less verbally expressive but equally active:
+Shiki offers listening access, shows a spectator record, uses a mirror, asks direct questions, tries the activity herself, tells others Mei was watching and guides the group to her room. Her prior knowledge of Mei's preferences and sight is useful, but not omniscience. The roof microphone's installer/permission and the skeleton's maker are unestablished. Kinako's prior intermediary role must not be substituted for the current elided conversation with Kanon and Chisato. [D129–173,201–203,230–255,281–283,306–308,351–361.]
 
-- monitors Mei's hidden school-idol investment;
-- engineers opportunities for exposure/entry;
-- uses Kinako/Liella! as intermediaries;
-- is willing to remain alone in science club if that frees Mei;
-- eventually joins with Mei rather than requiring the pair to separate.
+Her advice can expose or pressure, as well as help. Mei's capture objection is a boundary, and `科学室にも来ないで` excludes her from a valued space. A beneficial purpose does not make every method harmless. Shiki can also praise Mei directly and speak at length; she is not restricted to environmental intervention. [D156–170,363–400,436–452,557.]
 
-Current rule:
+Episode-bound condition:
 
-> **Shiki often tries to solve Mei's blocked desire by altering conditions around her rather than beginning with direct emotional disclosure.**
+> **When Shiki engages Mei's hesitation, she can change access or reveal information, ask directly and participate herself. The local outcome can be encouragement, embarrassment, pressure or hurt.**
 
-### 12.3 Mutual self-erasure is the relationship's failure mode
+The separate R01 report adds a sharper refusal, departure, receding stairwell steps and a small Shiki aftermath breath at coarse1fps/~±1s. Those delivery/access observations do not prove a deliberate bad-guy role, regret, total rupture or a private wish. [D276–305 scene context;R01 nominal550–623s.]
 
-Each person tries to “release” the other:
+Keep attempted release, defensive frustration, personal attachment and mixed idol interest as serious alternatives with unknown weights. Later participation does not prove earlier certainty, a complete master plan or false comfort alone.
 
-- Shiki: the science club will be fine; go to Liella!.
-- Mei: the issue is Shiki; Mei is not suited anyway.
+### 12.3 Uneven conflict becomes a joint proposal, not proved mutual self-erasure
 
-This looks altruistic but prevents either from stating the shared preference that they remain connected.
+On the roof Mei asks what Shiki will do, then leaves after her undecided answer. At night Mei again asks about Shiki’s intention (D434–435); Shiki urges her toward the good people in idols (D436–438), and Mei redirects the question from herself to Shiki (D439–440). Shiki’s assurance (D441–446), Mei’s renewed fit objection (D447–448) and room ban (D449–452) follow. Mei later tells Kanon she feels in the way (D517–520), then makes her joint proposal at D564–567.
 
-The repair is explicit co-presence, not heroic separation.
+These are not equally evidenced reciprocal self-removals. Care, rejection, defense and pressure can coexist, with mixed confidence for private causes. The remembered `邪魔？` / `邪魔なのは 私の方だろ？` (D381/383), present `むしろ迷惑` (D452), and Mei’s later `私が／邪魔だって…` (D517–520 context) are differently situated. The last is Mei’s account of the injury, not Shiki’s literal wording.
 
-### 12.4 Chisato → Mei
+Shiki's unilateral `素直になった方がいい` becomes Mei's `少しだけ 素直になってみないか？`. Mei then states her own anticipated benefit. The proposal is joint in wording, while the prior knowledge, costs and actions remain asymmetric. [D436–438,564–567.]
 
-Chisato's intervention is unusually direct for a new senior-junior relation. She rejects the `向いてない` category, then gives a relational interpretation.
+Existing G4/JP reports describe a returned grip and later smiles. Static hand configurations and those reported movements support bounded reciprocal participation; they are not a spoken entry contract, an exact private decision timestamp, a first-ever pure smile or proof the relation is now fully equal. Neither girl tests the other's stage smile. [F001130/1135/1136;G4 §2.12;JP §3.7 as qualified.]
 
-The key ethical constraint is that she does **not** physically or institutionally force membership. Mei must still decide.
+R03 separately supplies sampled private poses and a small reaction when Mei speaks, while explicitly leaving arrival/witness extent and dance/stretching/imitation uncertain. It ends before the later explanation/contact and therefore does not independently establish their sequence or consent. [D540–550 scene context;R03 nominal1164–1200s.]
 
-### 12.5 Kanon → Chisato
+### 12.4 Kanon → Mei; Chisato's different interventions
 
-The current relation demonstrates delayed support transmission. Kanon's childhood intervention remains usable by Chisato years later, and Kanon's present proposal gives Chisato a new role opportunity.
+Kanon offers a trial and later challenges Mei's face/personality inference at the bench. Her leading questions and confident similarity claims can encourage and pressure. She then uses qualified interpretation and an unfinished thought; she is not an omniscient translator of both girls' motives. Her stated basis is seeing the roof, while the classroom insert supplies viewer evidence. Mei initially rejects `そっくり`, then later chooses `似た者同士` herself at D564. This is consequential uptake without proving every adjective in Kanon’s account or a psychological cure. Mei retains the right to decline before trying. [D285–305,502–542.]
 
-Kanon's influence therefore operates through both old memory and current trust without requiring Kanon to become president herself.
+Chisato instead asks Shiki whether the trial was only for Mei and suggests why Mei might hesitate to leave her. She speaks **to Kanon about Mei** after remembering childhood support and later proposes practical smile work to **both newcomers**. Those positive directions survive the correction; none is the Kanon→Mei bench encounter or an office-earned counseling right. [D409–417,473–480,574–575.]
+
+### 12.5 Kanon → Chisato, and Chisato's response
+
+Kanon's childhood encouragement is remembered by Chisato, and her current proposal opens an unfamiliar role. Chisato initially refuses, then volunteers to try despite possible inconvenience and introduces herself as president. She is an active receiver who uses support and makes a choice; Kanon does not simply transmit an office she owns. [D188–200,454–465,485–495.]
+
+Kanon recognizes Chisato as `部長` while retaining counseling and motto/cueing initiative. Formal representation, dance work, encouragement and expressive leadership coexist in different acts. Future administration and responses to disagreement are untested. [D502–542,582–596.]
+
+Existing G/JP reports add Kanon handling Chisato’s bun while the group hides outside Mei’s room. This local playful contact gives the declared ordinary-relation route an example; it does not prove a stable habit, permission for every observer or what every member heard. [D334–350 scene context;G4§2.8/JP4 reportedAV.]
+
+### 12.6 Kinako ⇄ Mei, and Kinako → Shiki
+
+Kinako twice reads Mei's narrowed eyes as anger at idol conversation. Mei's attempt to say she is not angry is cut off; Shiki later explains poor sight and difficulty speaking. Kinako changes her own interpretation, not the class's collective knowledge. The medical severity and reason for not wearing glasses are not established.
+
+Existing final G and Visual report Kanon's V sign at F000440 toward the observer. Later Mei beckons Shiki toward the doorway, while their reading of Shiki's answering hand is an invitation toward the group. Blind JP's Shiki-peace/shooing reading remains a corrected historical alternative. These reports restore the two directions and returned gaze without claiming subsecond motion or intent. [D230–273 scene context;F000440;G4 ADJ02/03.] [D43–48,210–215,351–361.]
+
+Kinako's pleasure in another first-year and account of enjoyable dancing are positive peer support. Shiki's current approach is to Kanon and Chisato; Kinako's testimony does not prove she arranged the trial. A, B and C have their own remarks and levels of uptake. [D28–40,204–209,237–255.]
+
+### 12.7 Keke's valuation and Sumire's active checks
+
+Keke recognizes the compendium and DVD box, celebrates the archive before knowing its owner and later predicts promise from Mei's knowledge. Her release claim and personal first sight are separate. Sumire checks her eagerness with `がっつくな`, cautions the hidden group and answers Kinako's shortlist implication. These are situated exchanges rather than evidence of one fixed person always controlling another. [D119–124,312–333,340–341,466–471.]
+
+At the final gathering Sumire offers an example, Keke interrupts and Sumire objects. D498 separately preserves Sumire's positive office assent. A nearby untagged déjà-vu remark is not assigned by role stereotype. [D273,498,576–581.]
+
+### 12.8 Ren → club participants and the institutional audience
+
+Ren convenes the presidents' meeting for a practical reason and receives the representatives' introductions. Kinako and Mei independently consider her council workload. Later she announces two settled additions from today. These procedural contributions are distinct from choosing the members or being legally excluded from another office. [D92–140,481–492,570–571.]
+
+The current science association/temporary room and earlier science club are separate labels. Shiki's one-member assurance is her statement to Mei, not a charter verified by the signs. The later fate of that group remains open. [D441–446;F000299,000797,000963.]
+
+Looking has different functions in the reported alley concealment, peers watching the meeting through a door and newcomers later standing on the roof side of a closed door. Some alley access by Chisato, Kanon and Keke is supported by composition and subsequent words; no complete count of who heard every utterance is established. [D432–501,570–573 scene context;F001144–1147;existingVisual/G4reports.]
 
 ---
-
 
 ### First-year cohort and Liella integration
 
-- indirect environmental intervention;
-- strong Mei orientation;
-- comfort with solitude as self-description;
-- difficulty with overt self-display;
-- willingness to enter a shared activity when relational conditions make it meaningful.
+#### 8. Wakana Shiki — bounded cohort position
+
+The following is a cohort consequence of the directional analysis, not an unowned continuation of a character list. Preserve her practical arrangements and direct speech, Mei orientation and own science/trial/research, reported comfort alone, an earlier brief affirmative and later uncertainty over the historical `友達` label, concern about making a smile well and eventual participation. No complete motive hierarchy, guaranteed co-dependence or future agreement is established.
 
 ---
 
-#### 9. Sakurakoji Kinako — from sole junior to peer recruiter
+##### 9. Sakurakoji Kinako — from sole junior to peer recruiter
 
 #### 9.1 S2E03 burden logic does not generalize across all contexts
 
-S2E03 showed that competitive failure could reactivate `the group might have done better without me`. S2E04 gives no equivalent failure trigger.
+Accepted E3 records Kinako blaming herself after the competition and receiving differentiated responses. It does not establish a withdrawal request. S2E04 gives no equivalent result trigger; apologies for apparently bothering Mei concern another object.
 
 Under ordinary school/recruitment conditions Kinako is energetic and outward-facing:
 
 > `もちろんっす！`
 >
-> `もし興味があったら いつでも`
+> `興味があったら いつでも来て下さいっす`
 >
 > `屋上で待ってますっす～！`
 
@@ -1714,11 +1734,11 @@ Those claims are compatible:
 - Kinako could choose the activity even while alone;
 - she still values the arrival of same-year peers.
 
-#### 9.3 Kinako becomes an access bridge
+#### 9.3 Kinako advocates from experience without arranging every entry
 
-Shiki can use Kinako as a route into Liella!, and Kinako enthusiastically describes dancing together as fun. This is a reversal of S2E01's newcomer position: Kinako now translates group experience outward.
+Shiki approaches Kanon and Chisato; their conversation's content is elided. Kinako welcomes Shiki as a trial participant and says dancing together is fun. That is positive peer testimony, not proof Kinako arranged the trial. Her prior intermediary role is separate. [D201–203,237–255.]
 
-But she remains junior. The episode does not suddenly make her training authority or group governor.
+The three pupils have distinct agency: B reports being moved and considers trying, A suggests the opportunity, and C later asks about club. Kinako overreads B's interest as a request for a form; B qualifies it. Her later standing invitation differs in form, without proving a single lesson learned offscreen. Mei tries to correct the anger assumption before Kinako escapes. Kinako remains junior, with no new training or governance jurisdiction. [D28–48,204–215.]
 
 #### 9.4 Current transition
 
@@ -1732,7 +1752,7 @@ The S2E01-S2E02 access arc is:
 
 ---
 
-#### 10. Liella! succession — affiliation becomes membership, but not through one template
+##### 10. Liella! succession — affiliation becomes membership, but not through one template
 
 #### 10.1 S2E03's OPEN conversion question is answered locally
 
@@ -1745,9 +1765,11 @@ At S2E03:
 
 At S2E04 Ren explicitly announces:
 
-> `今日から 新しいメンバーが２人増えます。`
+> `今日から`
+>
+> `新たに２人が加わることになりました。`
 
-This is direct membership evidence for Mei and Shiki.
+The arrangement is announced as settled and effective from today. With their subsequent presence, this directly establishes membership of Mei and Shiki. Ren's selection power, an audition and a membership form are unspecified.
 
 #### 10.2 The conversion routes differ
 
@@ -1770,8 +1792,8 @@ Entry through:
 - shame/guardedness;
 - categorical type-fit exclusion;
 - relationship concern for Shiki;
-- Chisato's challenge to premature `向いてない`;
-- explicit reliance on Shiki's proximity.
+- Kanon's challenge to premature `向いてない`;
+- tentative expectation that Shiki's company would help.
 
 ##### Shiki
 
@@ -1780,7 +1802,7 @@ Entry through:
 - strong Mei orientation;
 - indirect facilitation;
 - experimental trial;
-- a self-image incompatible with school-idol smiling/display;
+- Shiki doubts she can make a smile well enough for the role;
 - reciprocal recognition with Mei;
 - formal joining alongside her.
 
@@ -1790,19 +1812,15 @@ S2E04 therefore rejects any one-size-fits-all junior pipeline.
 
 Shiki creates much of the episode's action herself. Mei already possesses a private knowledge/fandom archive. Kinako recruits peers. The seniors do not manufacture junior desire from nothing.
 
-Their strongest intervention is to create conditions where existing desire can become actionable without demanding that each junior first become a polished version of the founders.
+Members offer access and interpretations with imperfect knowledge, while the juniors retain choices and distinct reasons. No prior trial by Mei or exhaustive confession by either is shown as a condition of these two additions. This local result does not publish a general admissions policy. B's qualified interest and Mei's departure remain counterexamples to equating an invitation with conversion.
 
 #### 10.4 Expanded group ritual
 
-At the ending, the old members invite Mei/Shiki into the `Song for Me / Song for You / Song for All` pre-live ritual.
+After Ren announces membership, Chisato proposes smile practice and later the pre-live charm; Kanon cues Mei. The `Song for Me / Song for You / Song for All` succession gives both newcomers parts in an existing custom. [D570–599.]
 
-This is an important succession artifact because it is **practice transmission**, not just naming. The newcomers are brought into an existing ritual while visibly reacting in their own ways—Mei with acute embarrassment, Shiki more minimally.
+This is an important succession artifact because it is **practice transmission**, not just naming. Mei’s `恐れ多い` retains awe/reverence as well as embarrassment. After her hesitant `Song for Me`, Shiki gives the featured individual `Song for You` response before the collective turn. They participate differently in the same sequence. [D590–599;existingVoice2.10.]
 
-Tradition is functioning as an offered group practice rather than a purity test.
-
----
-
-
+The group can enact this custom as eight while remaining beginners in other respects. Inward signs with limited occlusion and later eight raised Vs are separate views; no palm-stack, exact first mover, equal vocal shares or perfect beat synchronization is established here. The ED pair credit is a production layer, not a school membership decision or skill test. [F001161–1163,001175; G4 §2.13/2.14 at reported AV scope.]
 
 ---
 
