@@ -35,7 +35,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`love-live-superstar`](characters/index/love-live-superstar.md) | 11 |
 | [`lycoris-recoil`](characters/index/lycoris-recoil.md) | 21 |
 | [`maebashi-witches`](characters/index/maebashi-witches.md) | 7 |
-| [`makeine`](characters/index/makeine.md) | 20 |
+| [`makeine`](characters/index/makeine.md) | 21 |
 | [`mass-effect`](characters/index/mass-effect.md) | 2 |
 | [`medalist`](characters/index/medalist.md) | 2 |
 | [`monogatari-series`](characters/index/monogatari-series.md) | 5 |
@@ -253,6 +253,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Gunther](characters/index/ascendance-of-a-bookworm.md#gunther) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gunther@light-novel` | — |
 | [Gustav](characters/index/ascendance-of-a-bookworm.md#gustav) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gustav@light-novel` | — |
 | [Hagen](characters/index/konosuba.md#hagen) | Original light-novel continuity, scoped current monograph | `konosuba:hagen@original-light-novel` | ハーゲン |
+| [Hakamada Sousuke](characters/index/makeine.md#hakamada-sousuke) | Makeine light novel | `makeine:hakamada-sousuke@light-novel` | 袴田 草介 |
 | [Hakushi](characters/index/shiboyugi.md#hakushi) | Japanese light-novel continuity | `shiboyugi:hakushi@light-novel` | 白津川真実; 白士; Shiratsugawa Manami |
 | [Hanako](characters/index/blue-archive.md#hanako) | Blue Archive game | `blue-archive:hanako@game` | — |
 | [Hanami Saki](characters/index/the-idolmaster.md#hanami-saki) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph | `the-idolmaster:hanami-saki@mobile-game` | 花海咲季 |
