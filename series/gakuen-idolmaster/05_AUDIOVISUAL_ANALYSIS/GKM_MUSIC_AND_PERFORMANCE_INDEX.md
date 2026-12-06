@@ -11,6 +11,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded scene scores for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Music, MVs and visual performance
@@ -101,3 +102,8 @@ The excerpts compare Mao’s score change near the Dear 022 shout, the stop and 
 Eleven new recording guards and eleven separately scoped person-part answers bring the dated public subtotal from 120 guards and 144 answers to 131 guards and 155 answers. China receives ten new own-person answers. Misuzu receives a separate Q577 answer in the same CX1 guard as China. Event 011 H08 was already filed for Mao. China’s Q497 adds her answer there without a new physical guard. The separate local matrix recorded 148 guards and 192 own-person answers at the Manifest 45 checkpoint. Individual Gate E, source fidelity and standalone use passed for China at Source Lock 1.2 revision 88. Five numbered monographs and thirty person-level portraits are complete at their declared boundaries. The thirteen historical Phase 3 assignments and separate Gates F and G retain their scopes. [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md) · [Source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA_SOURCE_AND_SCOPE.md) · [Guarded dialogue and sonic scope](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 [Exact recording index](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+
+## Manifest50: dialogue score and sound-effect limits — 2026-12-06
+
+RA's current authored backing is daily-001 atL57 after theL46stop, correcting daily-002 attribution. Heard behavior and cue identity retain separate warrant. RB's reflective-to-firmer pledge occurs over unchanged score; no new music transition or song is established. Later bounded hearing refutes the initial shared near15-second crackle placement, but exact extinction under the mix remains OPEN-RB-01. RC distinguishes push-off and glide while the same-asset retrigger seam remains MIXED; neither an authored command nor caption progress measures a rendered shake onset. [Current two-character musical and picture qualifications](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Sources/editions and all media clauses](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). These three dialogue guards supply no new singing, repertoire edition, isolated stem or continuous choreography. Existing historical song studies retain their source-specific claims; individual GateE remains OPEN for Temari and Lilja.

@@ -19,6 +19,7 @@ revision_note: '2026-12-06. Adds independently reviewed Source Lock1.3 textual H
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM RELATIONSHIP SYSTEMS II - RIVALRY, FRIENDSHIP, CLASS, AND SUCCESSION
@@ -1997,3 +1998,10 @@ The event examples also preserve other people’s agency. China redirects the fa
 The performed observations below reuse the accepted native mixed-sound and sampled-picture records; this filing adds no new media inspection.
 
 Q652 keeps Sena’s explanation distinct from Rinami’s praise reading, Mao’s provocation reading and Tsubame’s grievance. Q750’s agreement and challenge, Q793’s thanks and current non-interference and Q775’s gratitude and teasing do not establish approval, privately intended dominance or mutual relationship labels. Q723 permits refusal and deferred explanation; Q746 lets frustration coexist with a continuing wish to produce Misuzu, whose quoted voice is recalled. Q474’s pivot does not answer the kinship/privilege criticism. Q516/Q517 preserve Mao’s earlier answer, later renewed invitation response, Tsubame’s departure and the different audiences of outward and inward Sena speech. Rinami’s Q644 exchange can save face without proving invented taste; Q676 responds to Kotone’s stated circumstances; Q681 gives her own earlier ambitions and cooperation rather than treating her only as Mao’s caretaker. [Sena receiving](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md) · [Rinami receiving](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md).
+
+
+## Ordinary peer care and the value of a shared evening — Manifest50, 2026-12-06
+
+Support2-0061 part01 shows Rinami's appreciation of stretching knowledge meeting Temari's modest thanks and agreement to practise again; body-balance praise instead elicits inward alarm before a stage/dance clarification meets private delight. Rinami does not hear those thoughts. Support3-0031 part03 lets Temari and Lilja share pleasure and wistfulness, then answer a tentative idol-career analogy differently: Temari voices conditional reluctance to end, Lilja a practical pledge, and Temari a qualified competitive renewal. Their brief closing breath remains disputed. Support3-0049 part02 supplies help for a specific novice task, with standing success and enjoyment before new gliding difficulty.
+
+These cases **STRENGTHEN** local distributed support and qualified peer-rival possibility. They also preserve counterpressure to making rivalry a necessary permission for every form of care. They show no durable redistribution of crisis labor, universal reconciliation or resolved Producer dependence. Their modular C4 states supply no common calendar. The upright/right-hip/lowered-gaze picture is no bow; discrete hand endpoints are no continuous heart gesture. Lilja's single-right-fist pledge posture is no clasped prayer or continuous nod. [Current two-character argument](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact sources/editions/caps and unresolved claims](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The relationship model receives these particular ordinary exchanges without reopening unrelated Hanami, REVERSI or SyngUp continuity decisions.

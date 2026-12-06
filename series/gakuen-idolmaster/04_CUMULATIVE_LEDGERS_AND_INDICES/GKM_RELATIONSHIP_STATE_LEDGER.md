@@ -7,6 +7,7 @@ source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
 last_updated: "2026-12-06 — Source Lock1.3 bounded state and institution findings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Systems I + II and Kaya Rinha evidence matrix; dated1.3 textual additions"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # RELATIONSHIP STATE LEDGER
@@ -1160,3 +1161,16 @@ These additions use the accepted revision93 textual readings: [Mao/Tsubame commu
 **Version-only preservation.** The two removed address suffixes, six revised first-person spellings and Rinha’s added `gkgt` presentation command correct version-specific language/source provenance, not a psychological or institutional event. Preserve their earlier scene readings and actual recording editions; no new personality, romance, in-world narrator identity or observed outfit is established. The separate Misuzu→Ume entrustment revision names the reported recipient but does not prove delivery. [Complete inherited revision controls](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md)
 
 **Continuity and refusal limits.** Event031 parts01–03 and04–06 retain their distinct Producer affiliations, recruitments and stays. No explicit A1 selector, complete interleaving with the communications or join from the separate generic unit introduction is established. Mao023’s two-years-earlier scene, current preparation, C4 supports, recollections and future undertakings stay distinct. A practical benefit does not erase a consultation objection, and one stopping or apology instance does not certify global resolution. Nonassigned ledgers and monographs retain their own outstanding write-through obligations.
+
+
+## Manifest50 recipient-specific appreciation and peer aid — 2026-12-06
+
+These are SourceLock1.2/revision88 support-local witnesses. Their separately received person scopes do not create a common chronology or an additional person's answer. [Current two-character adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact identities and scope](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json).
+
+| relationship | story_state | source_id | interaction_mode | power_or_dependency | change | continuity_class | confidence | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Temari ↔ Rinami | support2-0061 part01,50/RA | TemariP0Q677; sourceL72–171 | Senior appreciation, modest thanks/agreement and differently prompted private alarm/delight | Specific expertise and sensitivity coexist; Rinami is not shown hearing Temari's inner turns | STRENGTHEN ordinary support-local care; PRESERVE eating and broadpersona tests | C1 internal; C4 externally | High for addressed/inner distinction and retained native contrast | Rinami has zero own-person credit. No measured body outcome or lasting care reallocation. |
+| Temari ↔ Lilja | support3-0031 part03,shared50/RB | Separate TemariP0Q739 and LiljaP0Q739 | Shared pleasure/wistfulness, hedged analogy, conditional career reluctance and practical pledge followed by qualified rivalry | Neither participant's sentence supplies the other's private motive or universal doctrine | STRENGTHEN qualified peer-rival possibility and differentiated ordinary pleasure | C1 internal; C4 externally | High for delivered turns; closing breath interpretation MIXED | Exact crackle extinction OPEN. Corrected upright/one-right-fist/discrete-hand pictures reject false bow, clasped prayer and continuous gesture. No real career-failure or sustainable-rest test. |
+| Temari ↔ Lilja | support3-0049 part02,50/RC | TemariP0Q740 | Denied imputation, standing success/joy, gliding refusal and conditional acceptance of aid | Task-specific expertise permits novice help without making Temari continuously helpless | STRENGTHEN ordinary aid; PRESERVE broader dependence confidence/falsifiers | C1 internal; C4 externally | High for local source/delivery; unpictured acts OPEN | Lilja has zero own-person Q740 credit. No shown hand contact/release/fall, lasting redistribution of crisis labor or resolved Producer dependence. RC shake inference withdrawn and exact claim OPEN. |
+
+Original counts, historical AV generations and the distinct Source1.3 relational additions remain intact. This ledger receiving supplies no fresh author hearing, motion or individual gate/portrait acceptance.

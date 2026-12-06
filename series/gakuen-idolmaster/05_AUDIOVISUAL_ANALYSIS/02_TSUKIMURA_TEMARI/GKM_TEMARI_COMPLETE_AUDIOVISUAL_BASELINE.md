@@ -14,7 +14,8 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 correction: REVISE of the Dear 035 address attribution in §5.9 and §7.1 from the A1 text; no audiovisual material was re-inspected."
 status: "canonical completed Phase-3 Temari audiovisual baseline"
 evidence_boundary: "direct inspection of supplied audio/video, exact Japanese dialogue sources, rendered staging, keyframe/contact-sheet evidence, and conservative full-mix/scene signal metrics; no isolated vocal stems"
-guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 50. Historical evidence and measurement boundaries retain their own scope."
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — COMPLETE AUDIOVISUAL BASELINE
@@ -622,3 +623,12 @@ The received support cases give ordinary appetite and company analytical weight.
 The event excerpts further distinguish greeting failure, shared idol origins, fear, useful musical skill, professional envy and pleasure in recognition. The short H04 English solo is heard over lowered backing; H05’s later collective cue is spoken and the team performance falls outside the cap. Temari’s Q496 self-assessment is spoken to China. These findings add local consequences to the baseline without treating separate Event 008/011 cases as a settled developmental sequence.
 
 [Full character-local adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact guard and clause index](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E and corpus Gates F/G remain open. Historical source manifests, acoustic measurements and completion records retain their original dates and evidence boundaries.
+
+
+## Manifest50 current receiving — 2026-12-06
+
+Rinami's differently framed praises receive distinct outward and private responses. The sparkler exchange supports a tentative shared-time reflection and qualified peer-rival renewal, while skating supplies standing success, enjoyment and conditional aid alongside embarrassment. These ordinary states widen the local model without solving Producer dependence, unconditional self-worth or durable crisis-labor redistribution.
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN C05/C06 only within those local predicates.** The six factual errata correct RA's cue/intact edge box, RB's upright76 posture, right-chest hand and distinct96.517 left-hip/99.934 right-chest endpoints, and Lilja's single-right-fist states. False bow/dissolve/clasped-hands/continuous-gesture readings are rejected where dependent on them. Withdraw the caption/typewriter-derived101.75–102.05 shake-onset/peak band; actual shake/release and exact crackle extinction remain OPEN. All historical measurements, release manifests and native clause states retain their identity.
+
+[Current detailed character scope](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Exact guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The earlier Q677/Q739/Q740 pending lists are historical checkpoints. Current Temari pending is P0Q794/P1Q747. GateE and corpus GatesF/G remain OPEN; this adds no song rendition, source1.3 or private-body acceptance.

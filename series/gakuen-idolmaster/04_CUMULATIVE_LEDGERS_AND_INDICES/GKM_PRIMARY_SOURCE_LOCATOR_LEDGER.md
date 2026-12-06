@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Primary Source Locator Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.18"
+version: "2.19"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
@@ -1844,3 +1844,23 @@ The [Mao/Tsubame communication and support reading](../03_SOURCE_FACING_READINGS
 | GKM-R93-08J | Misuzu remains speaker; written self-reference and line break | `adv_dear_ttmr_019.txt` | `transcripts_raw/05_dear_idol/ttmr=Temari_Tsukimura/dear_019.txt` | D-TEMARI; revision93 comparison with revision88 | M48/L300 | `次の『H.I.F』では、\nわたしが挑戦者です。` |
 
 These coordinates do not retarget an old recording to a newer script. In the Misuzu communication the added command shifts subsequent raw physical line numbers by one while leaving all messages/flags unchanged. The six 私/わたし changes do not establish a new spoken word or audible pause. The two suffix corrections establish current written address only. The prior Source Locks1.0–1.2 locator groups, dates and AV guards remain intact. Intro members, exact cross-track dispatch/interleaving and new perceptual performance findings remain OPEN.
+
+## Manifest 50 — exact revision 88 support locators, 2026-12-06
+
+[M50 source-aware adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [exact guard, source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Three physical guards support four own-person P0 answers: Temari Q677/Q739/Q740 and Lilja Q739. RB is shared once; Rinami in RA and Lilja in RC receive zero own-person credit. These locators receive the principal’s accepted 1.2 scope and do not extend the revision 93 source groups above. Public YouTube timestamps below are navigation into the identified parent; exact guard and child hashes remain controlling.
+
+| ID | Bounded claim | Original name | Raw path | Scope | Physical lines | Japanese anchor |
+| --- | --- | --- | --- | --- | --- | --- |
+| LOC-M50-RA | Temari’s outward modesty, gratitude and assent versus two separately marked private reactions | [adv_csprt-2-0061_01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0061_01.txt) | transcripts_raw/04_support_card_stories/support_series_2/story_0061/part_01.txt | C4; rev88 f8ff5ef7; M50/RA child [9.001,78.094), parent video [39.001,108.094); [lOOEOJXCjH4 at39s](https://www.youtube.com/watch?v=lOOEOJXCjH4&t=39) | L72–108; L120–144; L145–171; score L46/L57 | 姫崎先輩 / はい、もちろんです / isInner at L132/L162 |
+| LOC-M50-RB | Separate Temari and Lilja Q739 answers on the same firework conversation | [adv_csprt-3-0031_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0031_03.txt) | transcripts_raw/04_support_card_stories/support_series_3/story_0031/part_03.txt | C4; rev88 f8ff5ef7; M50/RB child [0.018,99.966), parent video [0.001,99.949); [J3XyJmzENKs](https://www.youtube.com/watch?v=J3XyJmzENKs&t=0) | L18–59; L69–110; L118–148; effect L15 | 名残惜しい / かもしれません / 走り続けます / 私だって、負けないから |
+| LOC-M50-RC | Temari’s denied imputation, distinct standing/gliding responses, conditional aid and closing alarm; no observed fall | [adv_csprt-3-0049_02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0049_02.txt) | transcripts_raw/04_support_card_stories/support_series_3/story_0049/part_02.txt | C4; rev88 f8ff5ef7; M50/RC child [8.401,107.727), parent video [92.401,191.727); [a53EFEyqIbo at92s](https://www.youtube.com/watch?v=a53EFEyqIbo&t=92) | L23–40; L60–124; L169–199; authored shake L192 | 雑魚がって？ / 言ってません！ / 離さない、なら / 転んじゃう |
+
+**Identity and clock qualification.** The approved child hashes are RA `c2fbe79d012e9c0f3ac63bf2d22f107e3c016ab41eceb5c678aacfce257bc7b0`, RB `6205bf1b126e684cb226a305317aaed571f82984780606393651893b75c28d4f` and RC `1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f7`. RC is 17,360,172 bytes. The historical 63-character `1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f` is an invalid digest; its original occurrences remain historical records, qualified by the corrected binding. Authored clip times, rendered parent video and child clocks are separate. Parent audio uses rational residual envelopes, not a universal sample-exact video shift. No excluded boundary sliver receives hearing credit.
+
+**Operative corrections to frozen witness descriptions.** RA’s running authored cue is L57 daily-001 after L46 stop, and the native-reported L162 thought box and cheek-cupping remain intact at child 78.033/78.067. RB 76.000 is upright with right hand at hip and lowered gaze, not a physical bow; RB 96.517 has left hand at hip, while 99.934/99.950 have right hand at chest. Lilja’s right fist is down at 90.000 and singly at chest at 91.000; clasped/prayer hands and a continuous nod are rejected. These precise corrections can defeat interpretations dependent on the false poses; they are not blanket immaterial changes.
+
+**REVISE the frozen 03c inference, preserving its bytes.** A displayed caption/blink beat underway at RC 102.200 does not establish rendered shake, onset or peak. Withdraw its caption/typewriter-to-shake inference and 101.75–102.05 onset band. OPEN-RC-01 / RC-C6 retains continuous shake, exact onset/peak and off-frame release; post 107.727 outcome is excluded. OPEN-RB-01 / RB-MED-C2 retains exact effect cessation. The five disagreements remain separately attributed in the index: closing breath/affect, sparkler cutoff, inner spatial processing, gliding retrigger seam and corrected finite pose/chirality evidence.
+
+Actual native delivery comprises mixed audio and finite JPEG-delivered pictures (51 source points; compression parameters unknown). RB pictures are 1080×1920 portrait, RA/RC 1920×1080 landscape. Nominal preview cadence has unexposed exact PTS; specified finite points do not establish a continuous pan, nod or shake, unseen contact or between-point absence. Operative testimony uses the separately recovered initial version from recovery 17 and later supplements; altered original-path counterversions and the historical post-freeze immutability failure remain preserved, not silently recertified.
+
+LOC-HSCA-006E above retains its proposed E001-dub connection as inference only. This guard confirms the local imputation/denial sequence and supplies no new direct E001 connection. Source Lock 1.3 locator groups and old edition-qualified sources remain unchanged.

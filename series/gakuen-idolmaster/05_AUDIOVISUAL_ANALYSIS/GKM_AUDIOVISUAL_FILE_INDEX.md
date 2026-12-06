@@ -11,6 +11,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded report and source routes for Mao, Lilja and Sumika; 2026-12-03 — Kotone guarded report and recording index; 2026-12-03 — Events 017 and 018 reconciliation record; 2026-12-03 — Manifest 41 scoped support receiving"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Audiovisual file index
@@ -163,3 +164,8 @@ Manifest 49 files three distinct physical guards and four own-person P0 answers.
 ## Temari and Misuzu guarded write-through — 2026-12-05
 
 The maintained [Temari scope](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [recording index](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) now carry sixteen additional own-person answers, with Q489 preserved. [Misuzu’s guarded scope](11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) and [recording index](11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json) carry three shared-support own answers and Q764’s reported-only retirement. Read each alongside the current baseline, dialogue reading and core addendum. Ten physical guards are first filed once across the pair; eight are reused. Historical request packets, release/checksum tables, source manifests and September measurement accounts retain their dates and bytes. Individual Gate E and Gates F/G remain open.
+
+
+## Manifest50 exact sources and current receivers — 2026-12-06
+
+[Substantive two-character adjudication](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard/source/observation index](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Three physical guards correspond to four own-person answers: TemariQ677/RA,Q739/RB,Q740/RC and LiljaQ739/RB. SharedRB is counted once; RinamiRA/LiljaRC receive zero own credit. The child hashes, separate parent/child clocks,52 joins,26 states, six factual errata, five disagreements and both OPENs are retained with qualified recovered-initial/counterversion history. Current [Temari](02_TSUKIMURA_TEMARI/README.md) and [Lilja](05_KATSURAGI_LILJA/README.md) homes route dialogue, core/matrix and current evidence successors; frozen releases preserve their own bytes. Public and adopted local totals now161guards/207answers, with17P0/13P1 pending, no duplicate receiving or gate/portrait credit.

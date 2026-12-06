@@ -19,6 +19,7 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA EVIDENCE MATRIX
@@ -104,3 +105,15 @@ These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_05_KATS
 | LILJA-C18 | **PRESERVE** the existing performance-authorship claim; extend its ordinary contextual base. Familiar fiction becomes an explicit way of interpreting peers. | This analogy alone is not new stage authorship or proof of the pair's private motives. Tsubame's L311 objection remains direct counterpressure to treating it as an accepted mutual definition. The original authorship falsifier stays live. |
 
 The [source-facing reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) bind the original script, commit, blob, raw hash and A1 route. This is a written Source Lock1.3 addition, with no new AV inspection, old count revision or gate credit.
+
+
+## Manifest50 claim receiving — 2026-12-06
+
+The rows below receive revision88 recordings without replacing historical claim wording, confidence or falsifiers. All transitions follow the governed claim translation.
+
+| Existing claim | Disposition | Received increment | Surviving countertest |
+| --- | --- | --- | --- |
+| LILJA-C26 | **STRENGTHEN, local** | Q739 pleasure, regret, lexical check and tentative idol-life analogy followed by practical effort pledge. | Leisure reconnects to work; original confidence and non-idol-life counterpressure preserved. |
+| LILJA-C01 / LILJA-C30 | **PRESERVE** | The firmer practical pledge is a neighboring resolve witness. | No fear trial, sustainable rest, resolved autonomy or closed arc; original confidence/falsifiers preserved. |
+
+[Exact scene argument](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [26 states, five disagreements, six factual errata and both OPENs](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The false bow/clasped-hands/continuous-gesture and caption-derived shake-onset interpretations receive no support. This is no fresh author perception, new source1.3 answer, GateE or private-body acceptance.

@@ -6,6 +6,7 @@ generation: V2
 status: canonical
 source_boundary: "GAKUMAS V2 Source Lock 1.2, Japanese revision 88. Each recording retains its own edition and guard."
 last_updated: "2026-12-03"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Katsuragi Lilja — scoped audiovisual addendum
@@ -27,3 +28,13 @@ The selected exchanges show how Lilja chooses a teachable task, responds to an u
 | P1 Q501 | `adv_event_012_main-04.txt` | 43/RC, 43/RD | Lilja asks how to tackle Saki’s lesson, assents to the smaller steps, responds to Ume as a competitor, praises Sumika and begins a pledge to help her. | The pledge is interrupted. Lilja has no direct hallway turn. No audible L179 assent inside RC. |
 
 P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open at this report’s dated public evidence boundary. [P1 Q501 exact caps](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#event-012-part-04--q501). Gate E stays open.
+
+
+## Manifest50 Q739 claim and evidence successor — 2026-12-06
+
+| Existing claim | Received result | Limits preserved |
+| --- | --- | --- |
+| LILJA-C26 | **STRENGTHEN** ordinary felt pleasure, regret and a tentative idol-life analogy, followed by a practical effort pledge. | Leisure reconnects to work. Stable rest and nonachievement worth remain different questions. |
+| LILJA-C01/C30 | **PRESERVE** broad confidence/falsifiers; the pledge adds a neighboring local resolve witness. | No fear trial, completed autonomy or final arc closure. |
+
+Core§§13.7/17.2 now receive those ordinary conduct and voice consequences. The corrected90/91 pictures show a lowered RIGHT fist then a single RIGHT fist at the chest/ribbon, with left arm down. A clasped prayer, two-hand lift or continuous nod is rejected. Exact crackle extinction remains OPEN-RB-01. Lilja's Q739 uses the sharedRB once; her RC appearance has zero own Q740 credit. [Current local dialogue and evidence](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Sources and all native clause states](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Earlier pending lists are dated checkpoints; current remaining requests are P0Q735/Q769 and P1Q523/Q658. GateE and GatesF/G remain OPEN. Historical R1 matrix/specialists and original receipts preserve their bytes and source boundaries; no private manuscript acceptance follows.

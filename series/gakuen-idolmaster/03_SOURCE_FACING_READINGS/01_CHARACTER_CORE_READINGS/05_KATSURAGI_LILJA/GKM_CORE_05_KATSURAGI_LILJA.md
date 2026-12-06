@@ -26,6 +26,7 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA / 葛城リーリヤ
@@ -668,6 +669,12 @@ The fear and the analogy belong to the same local encounter without being the sa
 
 The removal method remains off page, Mao's tentative species explanation is not an established zoological fact, and Lilja's appraisal is her judgment. The source supplies written hesitations and polite senior address, not newly heard fear, enthusiasm or seen continuous motion. **PRESERVE** LILJA-C18's performance-authorship test while **STRENGTHENING** LILJA-C26 with differentiated ordinary conduct. [Full Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Exact source identities and A1 routes](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) · [Integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md). The original210-object/5,791-message account and prior portrait/readiness and AV decisions retain their stated boundaries.
 
+## 13.7 The pleasure of a brief shared evening — Manifest50, 2026-12-06
+
+Support3-0031 part03 adds a felt leisure witness with Temari. Lilja finds a tentative favorite in the sparkler, regrets its reported ember drop and checks the word 名残惜しい. She suggests, rather than declares, that knowing an end may intensify beauty, then tentatively compares idol life. Her softer, tender delivery and later firmer practical pledge preserve different attitudes within that one exchange. When Temari says she would dislike ending idol work quickly, Lilja proposes continuing to run so the brilliant moment lasts longer.
+
+**STRENGTHEN LILJA-C26** with this differentiated pleasure and thought. The counterpressure survives: leisure returns to an effort project, so neither intrinsic rest nor worth outside achievement is settled. **PRESERVE C01/C30**, their confidence and unfinishedness. This is a neighboring resolve witness, no demonstrated fear trial or sustainable-work outcome. The finite pictures show her RIGHT fist down at90.000 and single RIGHT fist at chest/ribbon at91.000, left arm down; clasped prayer and a continuous nod are rejected. No ember trajectory or tears are visually established. [Q739's current scope](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Exact recording/source observations](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). This is the revision88/C4 support boundary, independent of the Source1.3 spider/fandom addition above and original source counts.
+
 # 14. Failure: from “of course I lost” to grief without resignation
 
 Lilja's changing relationship to failure is one of the best longitudinal indicators of growing self-regard.
@@ -806,6 +813,10 @@ The AV pass should test whether this textual development is accompanied by audib
 - **Attribution caution (STRENGTHEN).** Not every harsh line attributed to Lilja is hers. In Event 001 Sumika dubs a cutting remark over Lilja ('……足を引っ張らないでくださいね？', with the speaker shown as リーリヤ？) and then admits the アテレコ; Lilja protests that she would never say such a thing (`adv_event_001_main-02` L341–L382). The misattribution recurs later in the event (`adv_event_001_main-05` L90–L102). In a later support story Temari still voices that image ('……いつまで怯えてるんだよ、雑魚がって？'), and Lilja again denies having said anything like it (`adv_csprt-3-0049_02` L33–L40, C4). The support story gives no explicit callback to Event 001, so the link is an inference; the shared word could be coincidental. The Events 001–005 reading (§6.7) and the Support Series 3 Part 026–050 reading (§25) receive the matching cross-reference separately.
 
 ---
+
+## 17.2 Tentative reflection can finish as a practical pledge — Manifest50, 2026-12-06
+
+Lilja's Q739 delivery keeps the lexical check, regret and hedged idol analogy soft and reflective before firmer articulation of the effort pledge. The shift supports local ownership of her proposition without converting every pause into immaturity or equating firmness with global resolution. Temari's closing breath remains disputed, rather than evidence of one exclusive shared motive. The authored score remains unchanged through the pledge; a dramatic music switch cannot explain away the reported contrast. Exact sparkler-sound extinction under the mix stays OPEN. These are retained native observations, not fresh hearing, isolated physiology or continuous gesture inspection. [Current scene evidence](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06). Earlier Phase3 provisional statements above retain their historical generation; this dated entry receives only the specified support performance.
 
 # 18. V1 claim-revision ledger — Lilja-specific transitions
 

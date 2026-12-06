@@ -9,6 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: '2026-11-25'
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Katsuragi Lilja audiovisual reconciliation
@@ -36,3 +37,10 @@ The later native excerpts record Lilja’s animated recommendation to Tsubame wi
 ## Guarded coaching and support dialogue — 2026-11-26
 
 Lilja’s quieter inward account makes continuing to run a condition she uses to justify standing beside Sumika. In the later exchange she says aloud that she wants to become an idol and asks Saki to teach her. The spoken choice supplies initiative where the quieter self-account laid out a constraint. Her final reflective delivery has its own presentation, with no demonstrated in-story audience. Lilja proposes leaving the larger-stage promise open, then asks Sumika to support and guide her. The listeners report a measured request with its own rising end. This gives her an initiative of her own in the agreement. Her next spoken answer and individual inward line before the show have separate roles. The picture and dialogue leave actual hand contact and the stage result open. [Guarded Event 012 adjudication](../GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+
+## Felt leisure and a qualified effort pledge — Manifest50, 2026-12-06
+
+Lilja's Q739 answer gives ordinary shared leisure its own differentiated texture: pleasure, a tentative preference, regret, a lexical check and an explicitly tentative analogy between transient beauty and idol life. Her firmer practical pledge follows Temari's conditional reluctance, rather than completing a universal philosophy of loss. **STRENGTHEN LILJA-C26; PRESERVE C01/C30's broader tests.** The pleasure turns toward sustained effort, so stable nonachievement worth and rest remain open.
+
+The qualified pictures reject clasped prayer or a continuous nod: RIGHT fist down at90.000, single RIGHT fist at chest/ribbon at91.000, left arm down. Later bounded hearing rejects the initial shared15-second crackle placement; exact extinction stays OPEN-RB-01. The shared guard also keeps Temari's breath interpretation disputed. [Current local dialogue/evidence successor](GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Source and observations](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). RB supplies one own-person answer for Lilja; RC supplies zero. Her remaining P0Q735/Q769 and P1Q523/Q658 and GateE stay open. The frozen R1 specialists and release records preserve their evidence boundaries.

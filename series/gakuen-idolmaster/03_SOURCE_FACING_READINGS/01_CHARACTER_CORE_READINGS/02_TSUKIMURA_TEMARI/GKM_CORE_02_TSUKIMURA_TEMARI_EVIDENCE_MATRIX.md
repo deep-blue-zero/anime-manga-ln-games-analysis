@@ -18,6 +18,7 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — EVIDENCE AND FALSIFICATION MATRIX
@@ -264,3 +265,17 @@ This dated addition uses revision93 at `38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 | `adv_cidol-amao-3-023_01.txt` L153, L187, L206; C1 within M-MAO023, externally unplaced against D-TEMARI | Temari’s interrupted greeting/exclamation, question about what happened, and appraisal of Mao as normally diligent give her own reading of the apparent change. [Core §12.6](GKM_CORE_02_TSUKIMURA_TEMARI.md#126-a-seniors-apparent-change--source-lock-13-2026-12-06) · [Pinned A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226) | **PRESERVE** existing broad character claims and confidence; receive one bounded own-behavior witness without a new global claim ID. Mao’s acting brief and L226 inner apology are not Temari’s established knowledge. Her three acts do not establish global timidity, hostility, permanent change in Mao or heard affect. |
 
 This is written source receiving only. Existing revision88 audiovisual evidence, portrait declarations, individual Gate E and the open questions above are unchanged.
+
+
+## Manifest50 claim receiving — 2026-12-06
+
+The rows below receive revision88 recordings without replacing historical claim wording, confidence or falsifiers. All transitions follow the governed claim translation.
+
+| Existing claim | Disposition | Received increment | Surviving countertest |
+| --- | --- | --- | --- |
+| TMR-C02 | **PRESERVE** | Q677 outward modesty/thanks and private alarm/delight; Q740 caught bravado and novice joy. | No false-mask totalization or completed persona integration; original confidence/falsifier preserved. |
+| TMR-C05 | **STRENGTHEN, qualified** | Q739 receptive contemplation and renewed peer-rival answer; breath warmth/pride alternatives retained. | No proof rivalry is necessary for all care or one exclusive breath motive; original confidence retained. |
+| TMR-C06 | **STRENGTHEN, local** | Q677 Rinami stretching care and appreciation; Q740 Lilja novice aid with standing success and enjoyment. | No lasting redistribution of crisis labor, restored unit or chronological stage; original confidence/falsifier retained. |
+| TMR-C03 / TMR-P04 / TMR-B02 | **PRESERVE** | Q740 pressures uninterrupted helplessness; Q677 supplies neighboring body-comment sensitivity. | No laziness/dependence resolution, eating-permission event, objective weight measure or diagnosis; original tests/confidence unchanged. |
+
+[Exact scene argument](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [26 states, five disagreements, six factual errata and both OPENs](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The false bow/clasped-hands/continuous-gesture and caption-derived shake-onset interpretations receive no support. This is no fresh author perception, new source1.3 answer, GateE or private-body acceptance.

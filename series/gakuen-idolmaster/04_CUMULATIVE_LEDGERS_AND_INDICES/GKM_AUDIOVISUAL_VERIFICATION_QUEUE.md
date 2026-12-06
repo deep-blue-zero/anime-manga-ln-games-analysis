@@ -9,6 +9,7 @@ last_updated: "2026-12-06 — Source Lock1.3 typed availability, not perceptual 
 revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
 revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated;1.3 retained availability only"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # AUDIOVISUAL VERIFICATION QUEUE
@@ -1460,3 +1461,19 @@ The new Mao/Tsubame role-play and short-act/duet sources require sonic reassessm
 | AV-MUSIC-20261205-KAIGOU-UNBALANCE | PENDING_CLASSIFICATION | 有村麻央・雨夜燕 | Music work: アンバランス; lyrics TEXT, not A1 ADV | アンバランス / retained music components — Which distinct retained sound, picture and lyric-text components remain to be examined after accepted-edition reuse and alias checks? | Availability route from actual dispatch05; a principal must name the material claim before selecting priority or an inspection scope. | Use only this group’s retained hashes in the typed register. Lyric text is examined as TEXT; no repeat listening to verified common sound. Reuse AV-R93-MV/3DMV requests for their own components; this group adds the separate WAV/lyric route, not duplicate MV listening. | アンバランス 有村麻央・雨夜燕 | AVAILABLE_UNINSPECTED; component and claim scoping pending |
 
 For the new text context see the [Mao/Tsubame93 reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md), [Event031 and supports](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [inherited revision readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md). The authored `inst-unit-006` cue and short-act→song plan do not close any sound/composition question. No whole-corpus replay or duplicate inspection of alias editions is commissioned by this filing.
+
+
+## Manifest50 three support parts, four own-person answers — 2026-12-06
+
+The original Phase5 commissioning rows retain their historical priorities and questions. This dated receiving answers only the four named own-person predicates at SourceLock1.2/revision88. No other participant or part inherits credit. In particular, the old skating shorthand about dependence must be read with the standing-success/joy counterevidence and not as a settled psychological diagnosis.
+
+| Person / request | Locked Japanese part / physical guard | Current bounded disposition |
+| --- | --- | --- |
+| Tsukimura Temari P0Q677 | adv_csprt-2-0061_01 /50/RA | **STRENGTHEN local delivery; PRESERVE broader tests.** Differently framed praises receive modesty/thanks, private body-comment alarm and later private delight. The thoughtbox remains intact at78.033/78.067; current authored score isL57daily-001. No objective weight result, food permission or peer hearing of inner speech. |
+| Tsukimura Temari P0Q739 | adv_csprt-3-0031_03 /50/RB | **STRENGTHEN qualified peer-rival possibility.** Nonlexical contemplation, conditional career reluctance and renewed resolve. Upright/right-hip/lowered-gaze at76.000 is no bow; closing breath remains disputed and hand endpoints are separate. |
+| Katsuragi Lilja P0Q739 | adv_csprt-3-0031_03 /same50/RB | **STRENGTHEN ordinary pleasure/tentative analogy; PRESERVE fear/rest/unfinishedness tests.** Tender reflection turns to practical effort pledge. Corrected single RIGHT-fist states reject clasped prayer or continuous nod. |
+| Tsukimura Temari P0Q740 | adv_csprt-3-0049_02 /50/RC | **STRENGTHEN ordinary aid, PRESERVE broad dependence tests.** Self-imputed taunt is denied; standing success/joy, caught boast, gliding refusal and conditional aid remain separate. No actual contact/release/fall or excluded outcome established. |
+
+Three physical guards add four own-person P0 answers once: adopted local and public158/203→161/207. Current remaining Temari requests are P0Q794/P1Q747; Lilja's are P0Q735/Q769 and P1Q523/Q658. The full1.2 ledger has152P0 and55P1 answers,17ownP0 and13centralP1 pending; Source1.3 availability targets add none. Both individual GateE and GatesF/G remain OPEN, with no private-body or portrait acceptance.
+
+**OPEN-RB-01↔RB-MED-C2** retains exact sparkler crackle extinction under mixed sound. Later bounded hearing rejects the shared initial near15-second placement. **OPEN-RC-01↔RC-C6** retains shake existence/continuity/onset/peak, release and excluded aftermath. Withdraw the frozen03c caption/typewriter-derived101.75–102.05 onset band: the displayed beat underway at102.200 cannot measure a shake. All26 clause states, five disagreements, six factual errata and qualified05P recovery/counterversion history remain effective. [Substantive receiving](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact guards, identities and observations](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). No redundant replay is commissioned by this filing.

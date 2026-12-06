@@ -11,6 +11,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Audiovisual analysis
@@ -144,3 +145,8 @@ Eight public Hiro answers use five new recording guards and three previously fil
 ## Manifest 49 support dialogue — 2026-12-03
 
 Manifest 49 files three distinct physical guards and four own-person P0 answers. Sena receives Q622, Q680 and Q715. Rinami receives a separate Q715 on the shared corridor guard. The public subtotal moves from 139 guards and 166 answers to 142 guards and 170 answers. Local receiving already includes all four answers at 158 guards and 203 answers. Read the festival, SR park and shared corridor on their actual editions. The character entries describe the individual dialogue and scope. [Sena’s current findings](12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#three-distinct-sena-turns-in-the-guarded-supports--2026-12-03) · [Rinami’s current findings](08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#an-optional-next-step-and-a-distinct-surprised-reply--2026-12-03) · [Guarded Manifest 49 adjudication](GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+
+## Manifest50: Temari and Lilja's ordinary care and shared leisure — 2026-12-06
+
+Three guarded support recordings now file four already received own-person answers: TemariQ677/Q739/Q740 and LiljaQ739. The public predecessor158guards/203answers becomes161/207, matching the adopted local total; no new listening credit is created by publication. Current own pending totals are17P0 and13centralP1. Six individual passes/sevenOPEN and GatesF/G retain their decisions. Source1.3 textual/performance referrals remain separate. [Substantive adjudication](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact source/guard/observation index](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [Temari current home](02_TSUKIMURA_TEMARI/README.md) · [Lilja current home](05_KATSURAGI_LILJA/README.md). Six corrected cue/picture facts, five disagreements, both media OPENs and the withdrawn caption-derived shake onset remain operative. Earlier subtotal paragraphs are historical transaction checkpoints.

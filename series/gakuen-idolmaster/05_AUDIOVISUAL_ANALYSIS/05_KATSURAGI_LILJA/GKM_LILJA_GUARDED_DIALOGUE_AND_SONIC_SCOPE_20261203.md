@@ -6,6 +6,7 @@ generation: V2
 status: canonical
 source_boundary: "GAKUMAS V2 Source Lock 1.2, Japanese revision 88. Each recording retains its own edition and guard."
 last_updated: "2026-12-03"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Katsuragi Lilja — guarded dialogue and sonic scope
@@ -53,3 +54,16 @@ H10’s brighter scene backing under the ordinary return plans, M02’s distinct
 | P1 Q501 | `adv_event_012_main-04.txt` | 43/RC, 43/RD | Lilja asks how to tackle Saki’s lesson, assents to the smaller steps, responds to Ume as a competitor, praises Sumika and begins a pledge to help her. | The pledge is interrupted. Lilja has no direct hallway turn. No audible L179 assent inside RC. |
 
 P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open at this report’s dated public evidence boundary. Individual Gate E remains open.
+
+
+## Manifest50: Lilja's sparkler analogy and practical pledge — 2026-12-06
+
+**STRENGTHEN LILJA-C26, bounded P0 Q739 /50/RB.** Support3-0031 part03 at revision88, child[0.018,99.966), lets Lilja feel pleasure, choose a tentative favorite, regret the reported ember drop and check the word 名残惜しい. Her tender, pause-rich delivery qualifies the suggestion that knowing an ending may make something beautiful. The ensuing idol analogy is explicitly hedged, not an absolute doctrine about all loss. Temari's receptive response and conditional career reluctance are Temari's own scope.
+
+Lilja then articulates a practical effort pledge: keep running so the brilliant moment lasts longer. The native hearing describes firmer articulation and focused brows over unchanged backing. The finite pictures show a lowered RIGHT fist at90.000 and a single RIGHT fist at chest/ribbon at91.000, with the left arm down. They reject clasped prayer, a two-hand lift and continuous-nod proof. **PRESERVE LILJA-C01/C30**, their confidence and falsifiers: this neighboring resolve is no fear trial, sustainable-rest outcome or completed autonomy. Leisure reconnects to work, so it also preserves the ordinary-life counterpressure.
+
+The ember's movement and any tears are not visually established. All three initial observers misplaced crackling near15 seconds; later bounded native hearing contradicts that persistence over approximately8.5–16. Exact extinction under mixed voice/score remains **OPEN-RB-01/RB-MED-C2**. No authored cue clock supplies its rendered end. Temari's closing breath disagreement remains MIXED without one exclusive camaraderie/pride motive.
+
+The [source-aware adjudication](../GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) and [guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) contain all26 clause states, five disagreements, six operative factual errata, qualified custody and JPEG/portrait/cadence limits. The earlier NON_SUBSTANTIVE pose label does not protect an interpretation requiring clasped hands or continuous gesture. Lilja has one own-person Q739 answer in the shared RB guard and **zero own Q740 credit in RC**. The broader RC-C6 shake inference remains OPEN and its caption-derived onset band is withdrawn.
+
+This publication adds no fresh hearing or motion by its author, no new musical rendition and no source1.3 credit. The historical R1 baseline, dialogue/music studies, matrix, map, original source manifest and checksum records retain their release scope. The current Carbon reading and this section are their later scene-specific dialogue/evidence successor. Current pending Lilja requests are P0 Q735/Q769 and central P1 Q523/Q658. Individual Gate E and corpus Gates F/G remain OPEN; private portrait-body receiving is separate.

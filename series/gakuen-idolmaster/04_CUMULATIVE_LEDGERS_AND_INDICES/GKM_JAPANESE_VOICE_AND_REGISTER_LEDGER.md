@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Japanese Voice and Register Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.10"
+version: "2.11"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
@@ -878,3 +878,16 @@ These additions **STRENGTHEN** the bounded register repertoire, with **EXTENDS**
 | Saki (script-identified; display unknown) | `adv_event_031_main-02.txt` L49–50 | dawn running announcement; E031-MAO | displayed-name/asset distinction | `name=？？？`; `さあ、ランニングの時間よ！`; `hski-001`, `actorId=hski` | STRENGTHEN source attribution only. No heard recognition, character-level recognition or universal daily schedule is established. | high script attribution; uninspected sound |
 
 Earlier Source Locks 1.0–1.2 register findings and edition-bound AV observations remain available at their recorded scopes. Source Lock 1.3 does not retroactively alter the recordings that supported them.
+
+## Manifest 50 — praise, transience and conditional aid, 2026-12-06
+
+The rows below receive **Source Lock 1.2 / revision 88** evidence, separately from the revision 93 written corrections above. Exact A1 wording/inner flags and retained native hearing have different responsibilities; the author of this ledger update did not hear the recordings. [M50 source-aware adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [exact guard, source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). C4 support scenes supply local comparisons, not an ordered developmental stage or a universal true/private voice.
+
+| character | source_id | interlocutor | story_state | form_of_address | register_feature | exact Japanese | interpretive relevance | confidence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Temari — Q677 | adv_csprt-2-0061_01 L79/L89–108/L126–162; M50/RA | Rinami outwardly; private thoughts marked isInner | C4; child [9.001,78.094) | 姫崎先輩; polite gratitude | flustered modesty, completed thanks and ready assent differ from two private responses | た、たまたま！ / はい、もちろんです！; inner 太ったかな and 優しい | STRENGTHEN ordinary peer/care variation: reserved outward wording coexists with private alarm and delight. L132/L162 remain private thoughts, with no evidence that Rinami hears them. No objective weight result, diagnosis or attribution of Rinami’s knowledge follows. | high A1 attribution; native-reported local contrast; inner spatial processing MIXED |
+| Temari — Q739 | adv_csprt-3-0031_03 L18/L39/L59/L91–110/L134–141; M50/RB | Lilja | C4; child [0.018,99.966) | リーリヤ; ordinary peer plain speech | wistful wish, printed ellipsis with voiced nonlexical sound, conditional career reluctance and rival reply | ずっと、続けばいいのに / 私だって、負けないから | STRENGTHEN qualified peer-rival possibility. L91’s twelve printed dots have a ttmr voice cue at L98; native witnesses report a quiet contemplative exhale/murmur, not lexical silence. The closing soft breath and camaraderie/pride weighting remain MIXED, not a single settled motive. | high A1; supported local delivery; closing qualification retained |
+| Lilja — Q739 | adv_csprt-3-0031_03 L23/L48/L69–86/L103/L118–128; M50/RB | Temari | C4; same physical RB guard | polite peer address; inclusive わたしたち | tentative vocabulary check and repeated hedges precede a practical continued-effort pledge | 好きかもしれないです / 名残惜しい / かもしれません / 走り続けます | STRENGTHEN source-local shared leisure and a tentative analogy to idol life. The analogy is Lilja’s proposal, not an absolute doctrine; the pledge reconnects leisure to work. PRESERVE broader fear/rest/autonomy questions: this is no direct resolution test. | high A1; native-reported tender then firmer local delivery |
+| Temari — Q740 | adv_csprt-3-0049_02 L23–40/L60–83/L101–123/L169–198; M50/RC | Lilja; Lilja’s answer is contextual | C4; child [8.401,107.727) | リーリヤ; plain peer condition | projected quoted taunt, denial, first-success boast and conditional acceptance of help | 雑魚がって？ / 言ってません！ / リーリヤが、離さない、なら | REVISE any literal attribution of the taunt to Lilja: Temari imputes it and Lilja denies it. PRESERVE LOC-HSCA-006E’s E001-dub connection as an inference only. Standing delight, later gliding refusal and accepted aid concern different tasks; neither generic dependence nor its resolution follows. | high A1 role sequence; native-reported local contrasts |
+
+The new contrast adds source-local counterpressure to TMR-C02/C03/P04/B02 without changing their broad confidence or falsifiers; it strengthens only the qualified peer/care evidence of TMR-C05/C06. Lilja’s C26 gains shared-leisure evidence while C01/C30 retain their wider questions. No private body, individual Gate E or Gate F/G is revised by these register rows. The earlier Source Lock 1.3 wording/attribution rows and all old editions remain intact.

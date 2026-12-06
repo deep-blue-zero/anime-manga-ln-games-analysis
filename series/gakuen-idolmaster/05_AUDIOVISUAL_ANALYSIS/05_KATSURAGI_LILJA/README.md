@@ -11,6 +11,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
 last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Katsuragi Lilja — audiovisual analysis
@@ -23,7 +24,7 @@ The [December 3 guarded dialogue and sonic scope](GKM_LILJA_GUARDED_DIALOGUE_AND
 
 The later [Festival game](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-coach-becomes-an-opponent) review covers Lilja asking to continue, the change from coaching to competition and her declaration that she won the ball-toss round.
 
-Start with the integrated baseline. Use the textual core and AV addendum together for the character reading.
+Use the integrated baseline for its original scope, then the current guarded/Carbon successors and scoped core addendum below. Read the textual core with these dated evidence layers.
 
 | Purpose | Files |
 | --- | --- |
@@ -40,3 +41,8 @@ Start with the integrated baseline. Use the textual core and AV addendum togethe
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 
 [Café, cinema and nickname readback](../GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md) locates Lilja’s recorded exchanges in support 3-0082 and Event 001 part 5.
+
+
+## Current Manifest50 receiving — 2026-12-06
+
+Lilja's own P0Q739 is answered only in50/RB, shared physically with Temari's separate answer. Her felt pleasure, tentative idol analogy and practical effort pledge now have [current dialogue and evidence receiving](GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06). [Manifest50 adjudication](../GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact guards, sources and observations](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The current Carbon update and scoped core addendum qualify the original R1 baseline, dialogue/music studies and evidence matrix without rewriting their release bytes. Lilja inRC receives zero own Q740 credit. **Current pending: P0Q735/Q769, central P1Q523/Q658; GateE remains OPEN.** The exact crackle extinction and the separately scoped RC shake/release question remain open. No private portrait or source1.3 promotion is granted.

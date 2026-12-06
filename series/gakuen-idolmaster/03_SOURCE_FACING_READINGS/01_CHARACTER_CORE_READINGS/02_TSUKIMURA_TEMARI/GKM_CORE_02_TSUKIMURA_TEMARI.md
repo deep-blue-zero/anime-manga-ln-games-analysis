@@ -23,6 +23,7 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM CORE 02 — TSUKIMURA TEMARI / 月村手毬
@@ -862,6 +863,12 @@ Support-card and event passes should search specifically for unproductive pleasu
 
 ---
 
+## 7.6 Praise about knowledge, body and stage answers different needs — Manifest50, 2026-12-06
+
+In support2-0061 part01, Rinami's praise of Temari's stretching knowledge first receives modesty, polite thanks and agreement to practise together again. A later muscle/fat-balance compliment instead produces a guarded outward reply and private alarm about weight. When Rinami explains the dancing and stage-presence meaning, subdued thanks precede private delight in the senior's kindness. The heard contrast reinforces the script's outward/inward division without making Rinami a hearer of Temari's thoughts. Temari's uncertain belief that she had lost weight remains her belief, not a measured outcome.
+
+This **STRENGTHENS** the local ordinary-care basis of TMR-C06 and supplies body-comment sensitivity beside TMR-B02; it **PRESERVES** B02's actual eating-permission claim and broader tests. The scene contains no food transaction or diagnosis. It also preserves TMR-C02's rejection of a singular false-mask account: controlled thanks and private feeling are both Temari's, with different immediate stimuli. The actual edge pictures keep her private thoughtbox and cheek-cupping intact. [Q677's exact scope and corrected cue/pictures](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06). This is revision88/C4 support evidence, separate from Source1.3 textual receiving and all historical source counts.
+
 # 8. Failure and rivalry
 
 ## 8.1 Temari refuses therapeutic reinterpretation of losing
@@ -1131,6 +1138,14 @@ The earlier acting brief belongs to the Mao–Producer exchange. Mao’s apology
 
 ---
 
+## 12.7 Lilja: shared pleasure, conditional resolve and novice help — Manifest50, 2026-12-06
+
+The sparkler exchange lets Temari share ordinary wonder and wistfulness before Lilja offers a tentative analogy about a finite idol career. Temari's pause has heard nonlexical contemplation, followed by receptive agreement and a conditional reluctance to end idol work quickly. Lilja's practical pledge then draws moved recognition and Temari's qualified competitive answer. Warmth and pride can coexist; the closing breath is disputed. The upright/right-hip/lowered-gaze picture at76.000 supplies no physical bow, and the left-hip96.517/right-chest99.934 states supply no continuous heart gesture. **STRENGTHEN TMR-C05** for this qualified peer-rival possibility without turning rivalry into a necessary condition of every care relationship.
+
+The skating support shows another aspect of their relationship. Temari herself imputes the harsh 雑魚 judgment, which Lilja denies. She then experiences standing unaided as a joyful success before gliding becomes a new frightening task. Her conditional acceptance of help is followed by wonder, enjoyment, boasting and alarm. Those distinctions counter a model of uninterrupted helplessness. **STRENGTHEN TMR-C06** locally while **PRESERVING TMR-C03/P04** and their broader laziness/dependence confidence and falsifiers. Hands/skates, actual release or a fall are not pictured; prolonged care redistribution and Producer-dependence remain different tests.
+
+The two modular supports are not dated stages of one development. Neither the finite-time analogy nor skating as live preparation proves leisure wholly independent of work. [Q739/Q740 exact evidence and alternatives](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Source/edition/guard index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The RC shake-onset band inferred from caption/typewriter progress is withdrawn; exact crackle extinction and actual shake/release remain open. Lilja's comparative help inRC grants her zero own-person Q740 credit.
+
 # 13. Songs and provisional musical identity
 
 ## 13.1 Textual status versus audiovisual status
@@ -1237,6 +1252,10 @@ The distinction among:
 is analytically decisive. English “cool” can obscure the extent to which Temari and the Producer are redefining the category from within.
 
 ---
+
+## 14.9 Ordinary restraint does not erase the inward voice — Manifest50, 2026-12-06
+
+Q677 distinguishes flustered modesty, courteous thanks and inward alarm/delight without making private thought available to the peer. Q739's printed twelve-dot turn includes a heard nonlexical event rather than mathematical silence; the closing half-chuckle versus gather-resolve inhale/sigh stays disputed. Q740 contrasts wounded imputation, first-standing joy, caught bravado, gliding refusal and conditional acceptance of help. These are native-reported mixed-sound observations with finite JPEG picture controls, not new isolated-voice measurements or continuous motion by this core's integrator. They refine the relation-specific repertoire while preserving the larger claims' confidence and countertests. [Current dialogue/evidence successor](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06).
 
 # 15. Institutional fit and friction
 

@@ -9,6 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-12-05 — accepted Temari event/support scope write-through"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Tsukimura Temari — guarded dialogue and sonic scope
@@ -109,3 +110,24 @@ Q648: [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8f
 Q707: [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0002_03.txt#L40-L148).
 
 The existing musical baseline retains its source-specific claims. H04 adds only the short performed instance described above. P0 Q677, Q739, Q740 and Q794 and P1 Q747 remain unresolved own-person requests. Technical custody of their matched parts does not decide them. The [character qualification and readiness record](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) retains seven open individual Gate E obligations. Corpus Gates F and G also remain open; this record grants none.
+
+
+## Manifest50: appreciation, shared leisure and novice help — 2026-12-06
+
+Three exact guards answer Temari's own P0 Q677, Q739 and Q740. Their [source-aware adjudication](../GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) and [guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) retain the revision88 source, editions, half-open caps and every clause state. Rinami in RA and Lilja in RC are comparative participants with zero own-person credit.
+
+**Q677 /50/RA, support2-0061 part01, child[9.001,78.094).** Rinami's recognition of Temari's stretching knowledge receives flustered modesty, polite thanks and agreement to practise again. The muscle/fat-balance compliment then meets a guarded outward answer and private weight alarm; the later stage/dance clarification receives subdued thanks followed by private delight. Source L72–171 separates those stimuli and marks the inward turns. Heard inward delivery is not speech Rinami hears, and Temari's uncertain weight belief is no measured change or eating permission. At78.033/78.067 the thoughtbox and cheek-cupping remain intact. The running authored BGM is L57 daily-001 after L46 stop, correcting the earlier daily-002 attribution. The faint-versus-prominent inner sheen disagreement stays MIXED, without an isolated processing explanation.
+
+**Q739 /50/RB, support3-0031 part03, child[0.018,99.966).** Temari warmly introduces the sparkler, regrets the final firework and wishes it could continue. Lilja's later idol-life analogy remains tentative. Temari's twelve-dot source turn includes a heard nonlexical event; her receptive answer and conditional reluctance to end idol work early are distinct from a demonstrated response to career failure. At76.000 she is upright with right hand on hip and lowered gaze, not physically bowed. The closing breath's warm half-chuckle versus gather-resolve inhale/sigh remains disputed. Arms-down93.517, left-hip96.517 and right-chest99.934/99.950 are separate pictures, not a continuous heart gesture. **STRENGTHEN TMR-C05** only for qualified peer-rival possibility, preserving warmth/pride alternatives and non-rival care as counterpressure.
+
+**Q740 /50/RC, support3-0049 part02, child[8.401,107.727).** Temari supplies the harsh 雑魚 imputation and Lilja explicitly denies saying it. Lilja proposes release; Temari then discovers the pleasure of standing herself, boasts and is caught. Gliding is a new task: refusal, the offer of a hand and conditional acceptance of help precede wonder, enjoyment, another boast and alarm. Novice success and joy must accompany the embarrassment. **STRENGTHEN TMR-C06** only with ordinary support-local help; **PRESERVE TMR-C02/C03/P04** and their broader confidence/falsifiers. The pictured crop establishes no hands, skate contact, actual release or fall. Push-off/glide sound and the indistinguishable same-asset retrigger seam retain different statuses.
+
+### Effective corrections and remaining media questions
+
+The six factual errata govern: RA's current cue and intact thoughtbox; RB's anatomical RIGHT chest hand, upright76 posture and distinct left-hip/right-chest endpoints; Lilja's single RIGHT-fist states. Do not reconstruct emotion from the false bow, clasped hands or continuous gesture. An earlier NON_SUBSTANTIVE label remains historical, not an exemption from correction.
+
+**REVISE** the frozen03c caption/typewriter-derived101.75–102.05 shake-onset/peak inference. The caption beat underway at102.200 cannot establish rendered shake existence or its exact onset/peak. OPEN-RC-01/RC-C6 survives, with release and excluded aftermath also unresolved. OPEN-RB-01/RB-MED-C2 retains exact crackle extinction under the mixed backing. The later bounded hearing refutes the three initial accounts' roughly15-second crackle placement without measuring an exact earlier cutoff. All five disagreements and26 clause states remain in the index.
+
+The accepted native route used continuous mixed hearing with approximately one-picture-per-second previews, followed by four unique WAV assets and51 finite JPEG picture points, with unknown JPEG encoding parameters. RB is portrait; repeated delivery of one WAV is one asset. This receiving adds no hearing, motion inspection or measurement by its author. Original-path05P immutability failed; recovered initial17 bytes and altered original-path counterversions remain distinct. The64-character RC digest and receipt identities are in the index.
+
+**Current readiness after Manifest50:** Temari P0 Q794 and P1 Q747 remain pending. Individual Gate E remains OPEN, as do corpus Gates F/G. Three physical guards add four own-person answers across the two characters, moving already adopted local158/203 to161/207; this filing creates no second local credit. Source Lock1.3 textual work and private monograph-body receiving are separate.

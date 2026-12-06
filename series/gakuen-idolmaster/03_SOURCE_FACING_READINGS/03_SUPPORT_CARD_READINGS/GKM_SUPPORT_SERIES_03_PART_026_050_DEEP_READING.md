@@ -18,6 +18,7 @@ revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of ev
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM SUPPORT SERIES 03 PART 026–050 DEEP READING
@@ -245,6 +246,8 @@ Part 3 makes the inheritance explicit. Rinami takes China to a quiet place to wa
 ---
 
 # 7. `story_0031` — Lilja and Temari: teaching competence and a shared theory of fleeting brilliance
+
+**Manifest50 source-aware receiving — 2026-12-06 (part03 only).** Temari's initial wish that it continue has the fireworks/evening as immediate referent; Lilja's later idol analogy cannot turn it retroactively into a complete career doctrine. Lilja's 名残惜しい lexical check and explicit hedges keep her reflection tentative. Temari's printed twelve-dot turn contains a heard nonlexical event, followed by receptivity and conditional reluctance. Lilja's practical pledge is firmer over unchanged score, with RIGHT fist down90.000 then single RIGHT fist at chest/ribbon91.000, left arm down. A clasped prayer or continuous nod is rejected. Temari's76.000 upright/right-hip/lowered-gaze picture is no bow; her closing breath keeps warmth/pride/resolve alternatives. The earlier §7 formulation survives as a bounded interpretive relation, not a universally adopted doctrine or completed response to actual career loss. Parts01/02's invitation and instruction remain separately textual in this M50 attendance. [Temari/Lilja Q739 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md#rb--a-tentative-analogy-and-two-different-answers) · [Exact shared guard and OPEN crackle limit](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json).
 
 Lilja impulsively buys handheld fireworks because they are a Japanese summer custom she wants to try. Sumika is unavailable, so Lilja asks Temari. Temari is surprised but keeps the promise and shows up.
 
@@ -615,6 +618,8 @@ Part 3 adds reciprocity. Sena made chocolates for student-council members and gi
 
 # 25. `story_0049` — Lilja and Temari: vulnerability creates a new teacher–learner direction
 
+**Manifest50 source-aware receiving — 2026-12-06 (part02 only).** Temari voices the 雑魚 imputation and Lilja explicitly denies it. First standing alone brings Temari joy and a caught boast before gliding becomes a different frightening task. Conditional acceptance of help, wonder, enjoyment, further boasting and closing alarm remain distinct. This **STRENGTHENS** ordinary assistance while **PRESERVING** broader dependence/laziness tests; it supplies no enduring diagnosis or completed redistribution of care. The crop establishes no hands/skate contact, actual release or fall. Withdraw the frozen03c caption/typewriter-derived101.75–102.05 shake-onset/peak band; the caption underway at102.200 cannot establish a rendered shake. Exact shake/release and excluded aftermath remain OPEN-RC-01. Lilja's contribution is context with zero own-person Q740 credit. Parts01/03 retain textual scope rather than inheriting this part02 attendance. [Temari Q740 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md#rc--novice-assistance-includes-success-and-pleasure) · [Exact source/guard and clause states](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json).
+
 Temari needs skating practice for work and assumes that Lilja's northern-European background makes her a suitable teacher. The assumption is only partly accurate—Lilja says she is not especially good compared with peers back home—but she is competent enough to help.
 
 Temari is openly terrified. She asks Lilja not to move away, refuses to stand alone, and imagines insulting judgments that Lilja never expressed. Lilja responds with reassurance and very gradual progression.
@@ -829,6 +834,8 @@ These are textual register findings only. Delivery intensity remains an AV quest
 ---
 
 # 31. Audiovisual verification queue additions
+
+**Current disposition of targets7–8 — Manifest50, 2026-12-06.** The original numbered requests below remain historical commissioning text. Target7/support3-0031 part03 now has separate bounded P0Q739 answers for Temari and Lilja in shared50/RB. Target8/support3-0049 part02 now has Temari's bounded P0Q740 answer in50/RC; Lilja has zero own Q740 credit. Current source-aware findings and their counterevidence sit in§§7/25 above. Exact crackle extinction and actual shake/release remain OPEN, with no blanket clause closure or individual GateE decision. [Current queue dispositions](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md#manifest50-three-support-parts-four-own-person-answers--2026-12-06).
 
 Textual progression is not blocked by AV, but the following are high-value discrimination targets.
 

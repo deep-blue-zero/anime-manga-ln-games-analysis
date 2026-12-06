@@ -9,6 +9,7 @@ last_updated: "2026-12-06 — Source Lock1.3 typed availability, not perceptual 
 revised: "2026-12-06 — availability-only extension; prior 2026-11-15"
 revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: v2.5 correction (source-to-analysis audit 2026-11-15; transitions REVISE in scope and STRENGTHEN): the SUGAR FLAVOR commu row now names both non-additive C4 commu versions (GKM-SAA-076); AV-HKNE-R88-05 records the Kanae step backgrounds as AV-C staging evidence (GKM-SAA-265); no media identity changed"
 status: "active; Phase-3 character audiovisual crosswalk complete at 13/13;1.3 retained availability only"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # AUDIOVISUAL SOURCE CROSSWALK
@@ -821,3 +822,18 @@ Private retrieval URLs and provider object identifiers are withheld. Stable inta
 | retained object `GKM-AV13-bfd6a6d0838a` | Music work; no A1 scene identity asserted | 有村麻央・雨夜燕 | Separate music edition; no story-state equivalence | アンバランス | 学園アイドルマスター_初星学園_アンバランス.wav | Human retrieval: アンバランス | Private custody; no public retrieval URL | GKM-AV13-bfd6a6d0838a; official lossless instrumental WAV; SHA256 bfd6a6d0838a420810a2328eea9e7c7e9ccb9014633b7c4b66b99c704376b688 | AVAILABLE_UNINSPECTED; No exact-scope inspection-transfer certificate in bounded 809-row index |
 
 Twenty lyrics are linked from the [paratext register](GKM_OFFICIAL_PARATEXT_AND_CREATOR_COMMENTARY_REGISTER.md#source-lock-13-lyric-text-availability--2026-12-06), rather than inserted as AV recordings. The two Event031 side sources and the portrait alternate overlap. Existing `lYafXo-rjU8` credit citation is retained, while the two `eozOTyi6Jks` hashes are alternate encodes of one upload. Full caption-identity and reuse limits are in the intake note. No historical source row, accepted guard or old edition is replaced.
+
+
+## Manifest50 exact guarded source joins — 2026-12-06
+
+The three exact revision88 recordings below supply four own-person predicates. Provider labels identify the retained capture; native Japanese hearing is separately attributable. All intervals are half-open. The parent video column projects the actual approved child cap, not the slightly wider requested parent interval or an authored cue onset.
+
+| Guard / own scope | Locked script | Provider / supplied selected formats | Child cap [s) | Projected parent video [s) | Parent / child SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| 50/RA /Tsukimura Temari P0Q677 | [Resource/adv_csprt-2-0061_01.txt ](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0061_01.txt) | [lOOEOJXCjH4](https://www.youtube.com/watch?v=lOOEOJXCjH4) /137+140-1 | [9.001,78.094) | [39.001,108.094) | `714b36a73f49fcb167df1158c8459f60e0a8570976833bf769072b65cb0d372b` / `c2fbe79d012e9c0f3ac63bf2d22f107e3c016ab41eceb5c678aacfce257bc7b0` |
+| 50/RB /Tsukimura Temari P0Q739; Katsuragi Lilja P0Q739 | [Resource/adv_csprt-3-0031_03.txt ](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0031_03.txt) | [J3XyJmzENKs](https://www.youtube.com/watch?v=J3XyJmzENKs) /299+140 | [0.018,99.966) | [0.001,99.949) | `260e5fd16b87d20622ae60b5f77b718886dda5e08181fa3c813a3e3c6be1f8c4` / `6205bf1b126e684cb226a305317aaed571f82984780606393651893b75c28d4f` |
+| 50/RC /Tsukimura Temari P0Q740 | [Resource/adv_csprt-3-0049_02.txt ](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0049_02.txt) | [a53EFEyqIbo](https://www.youtube.com/watch?v=a53EFEyqIbo) /137+140 | [8.401,107.727) | [92.401,191.727) | `76b26f233a7beab0264f513aaf8d57d655415e9ff5e38ad04bb841588901f61a` / `1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f7` |
+
+The [curated index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) supplies complete object bytes, script blobs/raw hashes, exact rational audio projections/residual limits,52 source-observation joins, all26 clause states and observation IDs. Parent audio is millisecond-quantized and child audio uses1/44100; one sample-exact universal offset is not asserted. The corrected64-character RC digest governs; the historical63-character string and its disqualified verification label remain preserved history. RB's portrait JPEG delivery differs from RA/RC landscape. Finite JPEG states and approximate preview cadence establish no continuous gesture/pan/shake or off-frame contact. The initial05P original-path integrity failure remains recorded, with recovered initial17 and altered counterversions separate.
+
+SharedRB is counted once physically. RinamiRA and LiljaRC receive zero own-person credit. Current receiving161guards/207answers is an adopted local count and this public filing, not new media inspection. Source1.3's retained availability and historical Phase3 source manifests are separate. [Actual findings, six factual errata and shake-inference withdrawal](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md).

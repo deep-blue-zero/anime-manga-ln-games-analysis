@@ -1304,9 +1304,128 @@
     "42-custody": "a51cf006c40781690e4ee65f54722e6b8f24613c072d6894693b1c30d71caec3",
     "26-sealed-disposition": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6"
   },
-  "readiness": "P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open.",
+  "readiness": "P0 Q735/Q769 and central P1 Q523/Q658 remain open after Manifest50.",
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
-  "adjudication": "GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md"
+  "adjudication": "GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md",
+  "write_through_20261206_manifest50": {
+    "source_lock": "1.2 revision88",
+    "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+    "previous_dated_readiness": "P0 Q735, Q739 and Q769 and central P1 Q523 and Q658 remain open.",
+    "adjudication": "../GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md",
+    "shared_guard_and_observation_index": "../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json",
+    "own_person_answers": [
+      {
+        "person": "Katsuragi Lilja",
+        "priority": "P0",
+        "Q": 739,
+        "part": "adv_csprt-3-0031_03",
+        "guards": [
+          "50/RB"
+        ],
+        "accepted_scope": "Native-reported tender preference/regret, tentative vocabulary/beauty/transience/idol analogy and steady practical effort pledge; corrected single-right-fist sampled states; shared physical RB guard.",
+        "limits": [
+          "visible ember trajectory",
+          "15-second crackle cutoff",
+          "falling tears",
+          "clasped/prayer/two-handed pose at90–91",
+          "continuous nod",
+          "absolute philosophical doctrine",
+          "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+          "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+          "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+        ],
+        "clause_ids": [
+          "RB-LJ-C1",
+          "RB-LJ-C2",
+          "RB-LJ-C3"
+        ]
+      }
+    ],
+    "physical_guards": [
+      {
+        "guard": "50/RB",
+        "physical_guard_key": "M50/RB",
+        "provider_id": "J3XyJmzENKs",
+        "provider_url": "https://www.youtube.com/watch?v=J3XyJmzENKs",
+        "selected_format_supplied_metadata": "299+140",
+        "source": {
+          "script": "Resource/adv_csprt-3-0031_03.txt",
+          "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "git_blob": "f858cd19829d648fc39b9076553e59468fef7b26",
+          "sha256": "bc9b58da3c1dde814e2ebdd6b3a3effe78dc395d77f6058691d1102f80f53b13",
+          "bytes": 84190,
+          "pinned_source_physical_line_count": 149
+        },
+        "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0031_03.txt",
+        "child_half_open_seconds": [
+          0.018,
+          99.966
+        ],
+        "child_bytes": 26020940,
+        "child_sha256": "6205bf1b126e684cb226a305317aaed571f82984780606393651893b75c28d4f",
+        "parent_video_projection_half_open_seconds_exact": "[1/1000, 99949/1000)",
+        "parent_video_minus_child_seconds_exact": "-17/1000",
+        "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+        "first_last_attended_child_video_pts_seconds": [
+          0.034,
+          99.95
+        ],
+        "own_person_answers": [
+          {
+            "person": "Tsukimura Temari",
+            "Q": 739,
+            "priority": "P0",
+            "part": "adv_csprt-3-0031_03"
+          },
+          {
+            "person": "Katsuragi Lilja",
+            "Q": 739,
+            "priority": "P0",
+            "part": "adv_csprt-3-0031_03"
+          }
+        ],
+        "contextual_zero_credit": [],
+        "parent_identity_receipted_by_technical_verifier": {
+          "parent_bytes": 25924007,
+          "parent_sha256": "260e5fd16b87d20622ae60b5f77b718886dda5e08181fa3c813a3e3c6be1f8c4",
+          "parent_duration_s": 100.496
+        },
+        "original_requested_parent_half_open_seconds": [
+          0.0,
+          99.95
+        ],
+        "source_clock_receipt_sha256": "0ba4cdc5e1c99cf73d9be1e2c2ca6adfcc5c5a6afd0f65a71dbbe1d654360d82",
+        "parent_audio_projection_half_open_seconds_exact": "[109/220500, 3148409/31500)",
+        "audio_parent_minus_child_modal_seconds_exact": "-5/294",
+        "audio_max_absolute_packet_pts_residual_seconds": 0.0004988662131519275
+      }
+    ],
+    "own_credit_exclusions": [
+      "Rinami in50/RA has0 own credit",
+      "Lilja in50/RC has0 own credit"
+    ],
+    "effective_clause_states": "The linked shared index preserves26 native states, five disagreements, six factual errata, both OPENs and the extra caption-to-shake inference withdrawal.",
+    "historical_reports": "Original-path05P immutability failed. Recovered initial17 and altered original-path counterversions remain distinct; no blanket immutable-history claim.",
+    "local_receiving": {
+      "before": [
+        158,
+        203
+      ],
+      "after": [
+        161,
+        207
+      ],
+      "delta": [
+        3,
+        4
+      ],
+      "own_P0_pending": 17,
+      "central_P1_pending": 13
+    },
+    "gate_E": "OPEN",
+    "new_inspection_credit": 0,
+    "private_body_receiving": "Separate; not granted here"
+  }
 }

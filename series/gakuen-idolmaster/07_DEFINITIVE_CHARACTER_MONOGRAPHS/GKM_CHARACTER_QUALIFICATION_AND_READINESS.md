@@ -9,6 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-12-06 — Source Lock 1.3 textual receiving and bounded readiness overlay; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Kotone individual acceptance; 2026-12-03 — three-support readiness; 2026-12-02 — bounded Shuka portrait and source routing"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Character qualification and evidence readiness
@@ -346,3 +347,15 @@ The exact common-introduction capture and exact revision93 recordings for the te
 New family, staff or role-labelled witnesses are reviewed for person-level qualification when the admitted evidence materially supports a differentiated portrait. Tsubame's mother and the Amaya deputy instructor supply concrete triage routes in the new reading; no qualification outcome is assigned here. Kana's earlier rehearsal instead belongs to the scope/revision assessment of her existing accepted portrait, whose prior decision is retained. Record actual source-grounded assessments, gaps and reassessment triggers in this existing register. An unassessed person is not added to the 49-person checkpoint or given a placeholder monograph by this filing.
 
 Local source-facing application, private manuscript revision, independent portrait acceptance and audited publication remain separate states. Gates F and G and Phase 7 exit remain open. The [current-state map](../CURRENT_STATE_AND_CORPUS_MAP.md) remains the project entrypoint; main authority advances only through the reviewed publication and merge.
+
+
+## Manifest50 individual readiness receiving — 2026-12-06
+
+**STRENGTHEN bounded answers; preserve individual decisions.** Temari P0Q677/RA,Q739/RB,Q740/RC and Lilja P0Q739/RB are received at Japanese SourceLock1.2/revision88. Three guards add four answers: the adopted local and publicly filed subtotal advances158/203→161/207, leaving17ownP0 and13centralP1 pending. The narrow answers survive with corrected cue/pictures, all five disagreements and two media OPENs. Their existence does not settle every clause within an answered request.
+
+| Person | Remaining own-person requests | Retained decision and next work |
+| --- | --- | --- |
+| Tsukimura Temari | P0Q794; P1Q747. | GateE OPEN. Use the reconciled current package; receive private body separately and complete the remaining applicable own questions and individual sonic/fidelity/standalone decisions. |
+| Katsuragi Lilja | P0Q735/Q769; central P1Q523/Q658. | GateE OPEN. Q739 adds felt pleasure, tentative reflection and practical resolve, not a fear/rest/finished-autonomy test. Private body receiving and remaining own questions remain distinct. |
+
+RinamiRA/LiljaRC have zero own credit. Six individual passes/sevenOPEN and six accepted numbered/31person-level portraits retain their declared boundaries. Source1.3 receiving and required expansion remain separate; M50 supplies no source1.3 performance credit. [Actual scene argument](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Sources/guards/observations](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Earlier dated request lists are historical checkpoints. The false bow/clasped-hands/continuous-gesture interpretations and caption-derived shake-onset band are not carried into current models. No new GateE/F/G or portrait acceptance follows from public write-through.
