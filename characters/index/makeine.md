@@ -68,7 +68,7 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope. Version 2.0 declares a narrow scope (QUALIFIED_NARROW_SCOPE): an external portrait of his conduct with Yakishio Lemon, Asagumo Chihaya and Nukumizu Kazuhiko, V01–V09.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Ayano Mitsuki novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/ayano-mitsuki/MAKEINE_AYANO_MITSUKI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
 
@@ -115,6 +115,28 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Gondou Asami novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/gondou-asami/MAKEINE_GONDOU_ASAMI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+
+<a id="hakamada-sousuke"></a>
+
+### Hakamada Sousuke
+
+- Entity ID: `makeine:hakamada-sousuke`
+- Entity aliases:
+  - 袴田 草介 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Makeine light novel
+
+- Analysis subject ID: `makeine:hakamada-sousuke@light-novel`
+- Series: `makeine`
+- Continuity: `makeine-light-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed narrow-scope monograph over the locked Japanese prose boundary (V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09): the V01 rejection arc and peer role, short later main-line cameos, and the V08_5 year-one analepsis that holds all of his rendered interior thought. It abstains on his romantic interior with Himemiya Karen and on any regret about Yanami Anna. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+- Reviewed current evidence:
+  - [`novel-boundary-monograph` — Hakamada Sousuke novel-boundary character monograph, narrow scope (V01–BW_V09)](../../series/makeine/characters/hakamada-sousuke/MAKEINE_HAKAMADA_SOUSUKE_NOVEL_V09_CHARACTER_MONOGRAPH.md)
 
 <a id="himemiya-karen"></a>
 
@@ -179,7 +201,7 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope. Version 2.0 declares a narrow scope (QUALIFIED_NARROW_SCOPE): the four passages in which she is named and acts (V08_5, the BW_V08_5 poll story, V09 and the BW_V09 poll sequel); the unnamed V08 newspaper girl is strongly implied, not stated, to be her.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Koikawa Tsukushi novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/koikawa-tsukushi/MAKEINE_KOIKAWA_TSUKUSHI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
 
@@ -377,7 +399,7 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope. Version 2.0 declares a narrow scope (QUALIFIED_NARROW_SCOPE; its §1.4): the Literature Club, Tsukinoki Koto and Komari Chika system in V01–V06, plus his alumni appearances in V08 and V08_5.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Tamaki Shintarou novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/tamaki-shintarou/MAKEINE_TAMAKI_SHINTAROU_NOVEL_V09_CHARACTER_MONOGRAPH.md)
 

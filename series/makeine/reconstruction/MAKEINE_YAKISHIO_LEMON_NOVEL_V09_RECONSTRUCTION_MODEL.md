@@ -16,10 +16,10 @@ validation_remediation_commit: "6390201e40fa2dc71fe993e927291a5133c78690"
 downstream_evidence_basis_commit: "da7a1ca4c7b33f86ad7f17d12f3e1682c5f3c046"
 version: "1.0"
 model_version: "1.0"
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/makeine/reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md]
+do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
