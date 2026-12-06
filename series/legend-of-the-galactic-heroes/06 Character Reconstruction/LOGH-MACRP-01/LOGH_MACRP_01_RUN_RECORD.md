@@ -16,16 +16,20 @@ This is operational provenance only. It is never character evidence, never a sec
 
 ## 1. Start here
 
-**Current stage and state:** `pass_state: blocked`. No further step is authorized until the owner decides H2 and whether to test draft 0.4 on a fresh sealed probe set (below). Stages 1–3 are published and audited, and so is the Stage 4 record of tranches 4 and 4a (Section 14):
+**Current stage and state:** `pass_state: active`. The owner has decided H2 and authorized U6, a fresh sealed probe set to test draft 0.4 of the 22 subjects not accepted (below). U6 is in progress. Stages 1–3 are published and audited, and so is the Stage 4 record of tranches 4 and 4a (Section 14):
 - **Independent reviews** by Reviewers A and B, and their dispositions, which produce draft 0.2 of 22 models and of the cross-character drafts (`drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md`).
 - **Probe release** and the blind test of draft 0.1 against the baseline and a no-model control (`tests/LOGH_MACRP_01_TEST_RESULTS_RECORD.md`).
 - **Records:** the baseline comparison (Section 11), per-subject acceptance (Section 12) and completion with leads (Section 13).
 
-Stage 4 continues under the owner's decisions of 2026-12-06 (below): hold H1 is resolved, a fresh sealed probe set for the ten Section 10.4 subjects (U3) is sealed (Section 10), and the independent review of the 17 compacts no reviewer sampled (U4) has returned two records, committed in tranche 5 (Section 6). Tranche 6 records the U4 dispositions. Of the 45 recommended fixes, 44 are accepted in full and one in part, and eight further bounds are applied. They form draft 0.3 of the 17 compacts, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`). Tranche 7 records U3: the ten subjects' drafts were frozen at the tranche 6 head, the fresh set was released, and the blind test was run with two judges per probe (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`). Three of the ten subjects now meet the acceptance criteria (Section 12.2). Tranche 8 records U5, the targeted source review of the rules behind the regressions in the 22 subjects not accepted. Five independent reviews recommended 45 fixes: 37 are accepted, 6 accepted in part, 1 not applied and 1 needs no change. They form draft 0.4 of the 22 models, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). The 0.4 fixes are checked against the source but untested, and no acceptance changes. Every output stays `draft_noncurrent`, and nothing is promoted while hold H2 stands.
+Stage 4 continues under the owner's decisions of 2026-12-06 (below): hold H1 is resolved, a fresh sealed probe set for the ten Section 10.4 subjects (U3) is sealed (Section 10), and the independent review of the 17 compacts no reviewer sampled (U4) has returned two records, committed in tranche 5 (Section 6). Tranche 6 records the U4 dispositions. Of the 45 recommended fixes, 44 are accepted in full and one in part, and eight further bounds are applied. They form draft 0.3 of the 17 compacts, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`). Tranche 7 records U3: the ten subjects' drafts were frozen at the tranche 6 head, the fresh set was released, and the blind test was run with two judges per probe (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`). Three of the ten subjects now meet the acceptance criteria (Section 12.2). Tranche 8 records U5, the targeted source review of the rules behind the regressions in the 22 subjects not accepted. Five independent reviews recommended 45 fixes: 37 are accepted, 6 accepted in part, 1 not applied and 1 needs no change. They form draft 0.4 of the 22 models, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). The 0.4 fixes are checked against the source but untested, and no acceptance changes. Tranche 9 records the owner's decisions on H2 and U6, the seal of the U6 set in two halves (Section 10), the check of the errata that rested on one specialist (Section 13), and the draft architecture v1.1 that route A calls for. Every output stays `draft_noncurrent`. Nothing is promoted until the owner's route A change lands (hold H2).
 
-**Next authorized action:** none for the principal. U3, U4 and U5 are complete (tranches 7, 6 and 8), and Section 12.2 records their acceptance consequences. Two owner decisions remain:
-1. **H2:** the promotion route.
-2. **U6:** whether to authorize a fresh sealed probe set to test draft 0.4 of the 22 subjects. Only such a test can show whether the 0.4 fixes remove the regressions (Section 13).
+**Next authorized action:** continue U6. Both halves of the set are sealed and their digests are recorded (Section 10). Next, the principal:
+1. freezes the 22 subjects' drafts;
+2. releases the sealed files;
+3. runs the respondents and the judges under the plan fixed before the designers were launched (`packets/u6/U6_TEST_PLAN.md`);
+4. reassesses the 22 subjects' acceptance (Section 12.2).
+
+For H2, the next step is the owner's: review the draft architecture v1.1 and make the route A promotion change (Section 13, U2).
 
 Integration of PR 815 is for the CI agent or the owner.
 
@@ -34,7 +38,7 @@ Integration of PR 815 is for the CI agent or the owner.
 | Hold | Why | Next owner |
 |---|---|---|
 | H1. Entrypoint registration of this run | **Resolved 2026-12-06.** Protocol Section 13.2 requires the canonical entrypoint to record the run. The owner approved the drafted proposal in the session executing this run, and the principal applied its form A, with `pass_state` and the next action refreshed, as a separate administrative commit that touches only the entrypoint's front matter (`58faf38239ad7ac83ba6fac687ee141e9a6ba98d`; Section 14; AGENT_ROUTING Section 8.2). The entrypoint key is refreshed whenever the run's state changes. | — |
-| H2. Promotion route for new or successor homes | Promotion would add homes to a frozen architecture and corpus map, and would introduce successors to frozen documents 02/03 and others. That needs the owner-reviewed governance route. All outputs of this run stay `draft_noncurrent` until then. Options, a proposed routing record and a promotion sequence: `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ARCHITECTURE_AND_CORPUS_MAP_EXTENSION.md`. | Owner |
+| H2. Promotion route for new or successor homes | Promotion would add homes to a frozen architecture and corpus map, and would introduce successors to frozen documents 02/03 and others. That needs the owner-reviewed governance route. All outputs of this run stay `draft_noncurrent` until then. Options, a proposed routing record and a promotion sequence: `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ARCHITECTURE_AND_CORPUS_MAP_EXTENSION.md`. **Decided 2026-12-06** (owner decisions below; that proposal, Section 7): route A, a successor architecture v1.1. The draft successor is `drafts/governance_proposals/LOGH_Multi_Document_Synthesis_Architecture_v1.1_DRAFT.md`. **Pending:** the owner-reviewed governance change that promotes v1.1 and marks v1.0 superseded in one commit (protocol Section 9.5). It is not a commit on this branch. Until it lands, v1.1 stays a draft, v1.0 stays current, and nothing is promoted. | Owner |
 | H3. State labels of P-068 (Yang, F) and P-073 (Julian, F-reserve) | The designer's index labels both `G02(pre-M01)`. Section 3 of this record and F-S12 §1 place G02, Julian's Iserlohn diary, within the M01–M02 period, and architecture document 01 places it in late 796–797. The index is a sealed designer artifact and its bytes are not edited (checklist, "Correcting analysis"). The correction will be recorded here as an attributable erratum after the internal chronology is verified in the Japanese text of G02. Until then, neither probe is administered under the `pre-M01` selector. At release, the designer confirms each probe's state against its sealed definition. **Status (tranche 3b): correction issued.** The designer's Correction 01 (`probes/LOGH_MACRP_01_PROBE_CORRECTION_01.md`) checks the dated G02 diary against M01 and M02 and the sealed definitions, and corrects both labels to `G02(M01–M02)`; the principal also checked the source (Section 10). P-068 is administered only with the corrected state; P-073 is not run. The hold's condition is met; the CI agent may confirm. | CI agent (primary-source check), then the probe designer at release |
 
 None of these holds blocks independent analytical work, which continues as noncurrent drafts (protocol Section 15, "Stops"). H3 affects only the administration of P-068 and P-073.
@@ -46,8 +50,10 @@ None of these holds blocks independent analytical work, which continues as noncu
 - **U3:** "Fresh sealed probe set is authorized". A new designer context wrote and sealed a fresh set for the ten subjects (Section 10, "Fresh sealed probe set U3").
 - **U4:** the owner answered "Yes" to running the independent review of the 17 unreviewed compacts now. It runs as two Reviewer A contexts, one per group (Section 6).
 - **U5** (later the same day, after tranche 7): the owner quoted the U5 item of Section 13 and said "Start this". Five independent reviewer contexts, one per group of subjects, ran the targeted source review (Section 6), and the principal recorded the dispositions in tranche 8.
+- **U6** (after tranche 8): the owner quoted the question "Do you want to authorize U6, a fresh sealed probe set designed in a new context, to test draft 0.4 of the 22 subjects?" and answered "Yes". The set is designed in two halves by two new contexts (Section 10).
+- **H2** (after tranche 8, replying to a recap of the H2 proposal): "D1: I choose Option A, 1.1 architecture"; "D2: I go with your proposal"; "D3: I'll go with "Promote every model""; D4, how strict the corrections ledger is: "No. Check them first. This is a bounded task."; "D5: I go with the recommendation, "Yes, after it is updated for the acceptance results"". The proposal's Section 7 records how each decision is applied. Under D3, every model is eligible for promotion, full and compact alike. The protocol still lets a subject's drafts be promoted only once the subject is accepted (Sections 9.2 and 12.2), so a subject still not accepted after U6 stays a draft unless the owner amends the protocol or decides otherwise.
 
-The downgrade above still governs the 25 released probes. The fresh set gives the ten subjects a separate, unseen-probe test of the version frozen at its release. Its results (tranche 7) are in `tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`. U5 read those probes and every other released probe, so none of them can test draft 0.4.
+The downgrade above still governs the 25 released probes. The fresh set gives the ten subjects a separate, unseen-probe test of the version frozen at its release. Its results (tranche 7) are in `tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`. U5 read those probes and every other released probe, so none of them can test draft 0.4. U6 is the fresh set for that test.
 
 ```yaml
 macrp_run:
@@ -55,9 +61,9 @@ macrp_run:
   modes:                      # per subject; per-deficiency R/T split in Section 2 and Appendix A
     default_for_all_targets: "MACRP-T (with MACRP-R components)"
     targets: see Section 2 (52 subjects)
-  pass_state: blocked          # U3, U4 and U5 complete; awaiting owner decisions on H2 (promotion route) and U6 (a fresh sealed test of draft 0.4) (Section 1)
+  pass_state: active           # U6 authorized and sealed (tranche 9); H2 decided (route A), its promotion change pending with the owner (Section 1)
   accepted_subjects: []        # promoted subjects only; none promoted (H2). Criteria met, unpromoted: Section 12.2
-  next_stage: "None authorized: owner decisions on H2 (promotion route) and U6 (a fresh sealed test of draft 0.4) (Section 1)"
+  next_stage: "U6: freeze the 22 subjects' drafts, release the sealed set, test, and reassess acceptance (Section 1)"
   project_root: series/legend-of-the-galactic-heroes
   canonical_entrypoint: "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md"
   run_record_path: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md"
@@ -68,8 +74,8 @@ macrp_run:
   baseline_commit: 247ccac4c19ccb38e81359bfd8c22e8809a06a3b
   publication_branch: series/legend-of-the-galactic-heroes
   pull_request: "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/815"
-  last_audited_head: d43a539183cb5021c9a34446914b95f01f4eac80   # tranche 7; later heads are recorded in Section 14
-  last_verified_checkpoint: "Stage 4 continuation (tranche 7): Repository integration audit success on the exact head"
+  last_audited_head: 898c3b45be70766846c408b121e0823c477ffa06   # tranche 8; later heads are recorded in Section 14
+  last_verified_checkpoint: "Stage 4 continuation (tranche 8): Repository integration audit success on the exact head"
 ```
 
 ## 2. Authorization and scope
@@ -476,6 +482,21 @@ No reviewer may open the U5 plan, another group's item file or record, an earlie
 
 Details, source checks and digests are in `drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`. No judgment is re-scored and no acceptance changes (Section 12.2).
 
+### Stage 4 continuation: U6 designers and the erratum checker (tranche 9)
+
+Three new participants, each launched in its own separately initialized subagent context with the Opus model setting at the `xhigh` effort setting. None of them saw a model, finding record, review, disposition record, test response or result.
+
+| Participant | Packet | Inputs | Output | Receipt |
+|---|---|---|---|---|
+| U6-1 probe designer (11 subjects) | `packets/u6/U6_PROBE_DESIGNER_PACKET.md` | Japanese source; baseline 00–15; every released probe set | Five sealed files (Section 10) | Sealed with the set; committed after release |
+| U6-2 probe designer (11 subjects) | the same packet | the same | Five sealed files (Section 10) | Sealed with the set; committed after release |
+| Erratum checker (owner decision D4) | `packets/errata_check/CHECKER_PACKET.md`, with `ROWS.md` | Japanese source; baseline 00–15; the 29 rows to check | `reviews/LOGH_MACRP_01_ERRATUM_CHECK_D4.md` | In that record, Section "Receipt" |
+
+- **Prelaunch digests.** The U6 plan, the designer packet and the seven released-probe files given to the designers were hashed before either designer was launched (`packets/u6/U6_PRELAUNCH_DIGESTS.txt`).
+- **Independence.** The two designers worked in separate contexts, and neither was given the other's output folder. Each was told to avoid every released probe's encounter, withheld passage and decisive outcome, and to stay out of the same chapter section, for the same subject, as the thirty probes U5 studied.
+- **Hand-back.** Each designer's reply carried only file names, digests, byte lengths and counts by test type, and reported no blocker. Their receipts are sealed with the sets and are committed after release, with what each reports of its own model setting. The erratum checker reports running as Claude Opus 5.5 and seeing a reasoning-effort value of 40 in its context, which does not match the `xhigh` launch setting; it could not verify the setting further. U5's group 5 receipt showed the same kind of mismatch (above).
+- **Principal's exposure.** The principal wrote both packets and the U6 plan, and has read every released probe and the U5 records. The principal has opened no U6 sealed file and will not open one until the freeze is recorded.
+
 ## 7. Observations, occurrences and frozen findings
 
 **Frozen finding records** (`findings/LOGH_MACRP_01_F_<code>.md`). Each record was frozen in its specialist's context before the principal read it, and none was revised after hand-back. The principal's commit changes only what is permitted (protocol Sections 5.1 and 6.6):
@@ -513,7 +534,7 @@ Both digests are SHA-256. Observation IDs are the distinct specialist-local IDs 
 
 ## 9. Planned and delivered outputs
 
-The outputs below were committed in tranche 3, and the review fixes (draft 0.2) and Stage 4 records in tranche 4. The U4 review records followed in tranche 5. The U4 fixes followed in tranche 6: draft 0.3 of 17 compacts, revision 0.3 of the three cross-character drafts, and the U4 disposition record. The U3 test records followed in tranche 7. The U5 review records and their dispositions, draft 0.4 of the 22 subjects not accepted and revision 0.4 of the three cross-character drafts, followed in tranche 8. Every one is `draft_noncurrent` and outranks neither the source text nor the frozen release (protocol Section 9.3).
+The outputs below were committed in tranche 3, and the review fixes (draft 0.2) and Stage 4 records in tranche 4. The U4 review records followed in tranche 5. The U4 fixes followed in tranche 6: draft 0.3 of 17 compacts, revision 0.3 of the three cross-character drafts, and the U4 disposition record. The U3 test records followed in tranche 7. The U5 review records and their dispositions, draft 0.4 of the 22 subjects not accepted and revision 0.4 of the three cross-character drafts, followed in tranche 8. Tranche 9 adds the U6 packets, the erratum check under owner decision D4 and the draft architecture v1.1. Every one is `draft_noncurrent` and outranks neither the source text nor the frozen release (protocol Section 9.3).
 
 | Output | Subjects and scope | Home | Draft path | Kind | Authority at acceptance |
 |---|---|---|---|---|---|
@@ -539,6 +560,9 @@ The outputs below were committed in tranche 3, and the review fixes (draft 0.2) 
 | U5 packets and inputs | The U5 plan and reviewer packets; the reviewer-input manifest, item index, input builder and prelaunch digests | Run record appendix | `packets/u5/`, `tests/u5_review/` | packets (tranche 8) | Provenance only |
 | U5 review records | Five targeted source reviews of the rules behind the 22 subjects' regressions, one per group, and the group 1 addendum | Run record appendix | `reviews/LOGH_MACRP_01_REVIEW_U5_1.md` to `reviews/LOGH_MACRP_01_REVIEW_U5_5.md`; `reviews/LOGH_MACRP_01_REVIEW_U5_1_ADDENDUM_L05.md` | review record (tranche 8) | Provenance only |
 | U5 dispositions and draft 0.4 | Every recommended fix dispositioned; 22 models revised by targeted, tagged edits; the relationship table and register matrices regenerated; eight matrix cells aligned; three finding errata (FE-13 to FE-15) | Run record appendix | `drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md` | review fixes (tranche 8) | `draft_noncurrent` |
+| U6 packets | The U6 test plan (fixed before the designers were launched), the designer packet and the prelaunch digests | Run record appendix | `packets/u6/` | packets (tranche 9) | Provenance only |
+| Erratum check (owner decision D4) | The 27 errata that rested on one specialist, and the single-specialist parts of LE-36 and AE-15, checked in the Japanese text by an independent checker; the principal's grep and window checks; register grades updated | Run record appendix | `reviews/LOGH_MACRP_01_ERRATUM_CHECK_D4.md`; `packets/errata_check/`; grades in `drafts/LOGH_MACRP_01_LOCATOR_AND_ATTRIBUTION_ERRATUM_REGISTER.md` | check record (tranche 9) | Provenance only; the checked rows are eligible for the claim-revision ledger |
+| Draft architecture v1.1 (owner decision D1, route A) | v1.0's text unchanged apart from its front matter and one relative link rebased for the draft's folder (restored at promotion), with a version note, four Part IV rows, the project layer in Part X, Part XII (the reconstruction layer and the claim-revision route) and Part XIII (extension rule and revision history) | `00 Frameworks/` at promotion, as v1.0's successor | `drafts/governance_proposals/LOGH_Multi_Document_Synthesis_Architecture_v1.1_DRAFT.md` | successor draft (tranche 9) | `draft_noncurrent` until the owner's governance change promotes it and marks v1.0 superseded |
 
 **Corrections made while drafting, before commit.** The erratum register's statement of its own route was corrected: an erratum cannot be applied in place as administrative maintenance, because AGENT_ROUTING Section 8.2 permits only routing metadata that changes no claim or evidence interpretation. The qualification record's citation of the protocol was corrected to Section 8.2 (errata, claim revisions or successors) with Section 9.5 for successors.
 
@@ -608,6 +632,36 @@ The outputs below were committed in tranche 3, and the review fixes (draft 0.2) 
     - On the primary judgment, revised against baseline is 11/15/1 (U3-J1) and 10/15/2 (U3-J2), over 27 counted probes.
     - U3-P03 is reported apart: its basis gives Reinhard the sympathy that G01-C02 §Ⅴ L387–389 gives to Kircheis.
   - *Committed files:* the sealed set, index and receipt in `probes/u3/`, with front matter prepended and their working-plane digests in it; the two JSONL files, unchanged, in `tests/u3/release/`.
+
+**Fresh sealed probe set U6** (owner decision, 2026-12-06: "Yes"; Section 1).
+- **Purpose.** Route U6 of Section 13: probes for the 22 subjects not accepted, sealed before any further revision, to test draft 0.4 at the unseen-probe level. Every released probe, U3 included, is `REVISERS_EXPOSED`.
+- **Designers.** Two new, separately initialized subagent contexts, U6-1 and U6-2, each covering 11 subjects (Section 6). Packet: `packets/u6/U6_PROBE_DESIGNER_PACKET.md`, SHA-256 `82d6415d0ba6893e81ca8d7ce38833244b7baabcb66998ad8d9c98c93c418289`. Plan, fixed before launch: `packets/u6/U6_TEST_PLAN.md`, SHA-256 `42ca27a9eb0018c02bc0893b123fb40e078b6da516549f858f89d897e2935bb2`.
+- **Halves.** U6-1: Reinhard, Kircheis, Annerose, Hilda, Mittermeyer, Reuenthal, Bittenfeld and Kessler (full); Kempf, Lutz and Evangeline Mittermeyer (compact). U6-2: Oberstein, Julian, Frederica, Schönkopf, Trunicht and Rubinsky (full); Lichtenlade, Littenheim, Murai, Ivan Konev and Boris Konev (compact).
+- **Required composition.** Each full subject: an A or B probe, an E, a G and coverage in a C probe. Each compact subject: an E and a G, with an A wherever the source offers an unreleased, usable encounter, or a sealed note saying why not. At least four untargeted probes in each half; every A and C probe control-eligible; an answer slot for speech or register in every A and C probe.
+- **Independence from the released sets.** No reuse of any released probe's encounter, withheld passage or decisive outcome. For the thirty probes U5 studied, no probe on the same subject in the same chapter section.
+- **Custodian.** Each designer's sealed folder on the working plane. The principal and every reviser are instructed not to open either folder until the drafts are frozen. Each designer's reply carried only file names, digests, byte lengths and counts by test type. The principal re-computed every digest with a hashing command, without displaying content. Sealing is procedural: the principal has technical file-system access.
+- **Sealed files, U6-1:**
+
+  | File | SHA-256 | Bytes |
+  |---|---|---|
+  | `LOGH-MACRP-01_U6-1_PROBE_SET.md` | `5395f5d91fd630897738b65183525e0d8fcdd433e294a88bb8397e76034d8686` | 123,852 |
+  | `LOGH-MACRP-01_U6-1_INDEX.md` | `951478024ec37db6181c2914a27690071b93cdb90fecba3729fdceb1d1123051` | 5,360 |
+  | `U6-1_RESPONDENT_CONDITIONS.jsonl` | `27c373d6c47978ee3811dbb1a7c3d0ad11501cb0e5f044db146ebf8caf42fbc7` | 46,703 |
+  | `U6-1_JUDGE_BASIS.jsonl` | `800167d377c393a51f8314baf8633834ab14155f84f40178d11eb47f798f5ca5` | 64,667 |
+  | `U6-1_DESIGNER_RECEIPT.md` | `47a4c060e81708e36d58c82bb394009445aa4dd8c50aba43b6183b05441f465f` | 7,364 |
+- **Sealed files, U6-2:**
+
+  | File | SHA-256 | Bytes |
+  |---|---|---|
+  | `LOGH-MACRP-01_U6-2_PROBE_SET.md` | `876041e9c50e257e3be530aff2554356e208dd5798d5a565b40d3b67d3921030` | 117,192 |
+  | `LOGH-MACRP-01_U6-2_INDEX.md` | `605b5d960ddb84cd7543d171fa48671002ab64d4ae709e581391abc33ead5b9c` | 3,057 |
+  | `U6-2_RESPONDENT_CONDITIONS.jsonl` | `9ac510d9d9d43a6dcbb704f814fd2447d8789a857f436e66a035e1a5f6a75c7a` | 40,132 |
+  | `U6-2_JUDGE_BASIS.jsonl` | `eaf7433f1677bacc8401be22f9e171fcc224fa3dc344c5e577031ca8e6228f86` | 61,317 |
+  | `U6-2_DESIGNER_RECEIPT.md` | `8f8365f4fd9088295c290ac0eefcbd812a0192381d0ac625a6dc2fcf14bfe54d` | 8,151 |
+- **Counts** (reported by the designers): U6-1: A 11, B 0, C 4, E 11, G 9; total 35. U6-2: A 10, B 0, C 3, E 11, G 11; total 35. Together, 70 probes.
+- **Order.** Tranche 9 publishes these digests before any revision made after the seal. No draft of the 22 subjects has changed since tranche 8, and none will change before the freeze. The set tests draft 0.4 as frozen at release, which the release record will name.
+- **Exposure.** `SEALED_FROM_REVISERS` by procedure. Outcome exposure at best `MASKED`; latent knowledge `CANNOT_BE_EXCLUDED`.
+- **Acceptance reading.** Fixed in the plan before any probe existed (`packets/u6/U6_TEST_PLAN.md`, Section 6). A U6 regression on either judge keeps a subject unaccepted. An earlier regression does not count against draft 0.4 if U5 dispositioned it and draft 0.4 shows no regression in U6. The U3 reading and the outcome-only reading are reported alongside.
 
 **G02 state selectors (P-068, P-073): Correction 01.**
 - The index labels both probes `G02(pre-M01)`, while the run's chronology places G02 within the M01–M02 period (hold H3). The principal checked the source: G02-C01 refers to the Amritsar defeat as past, and a diary entry in G02-C02 is dated 七九六年一二月一九日, after the end of M01.
@@ -797,6 +851,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
   - The first change came from the U4 reviews of the 17 compacts without a review sample.
   - The second came from U3. Section 10.4 no longer blocks any subject.
 - **U5 (tranche 8) changes no count.** The targeted source review of the rules behind the 22 subjects' regressions produced draft 0.4 of all 22 (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). It re-scores nothing, and its own diagnoses trace some losses to the respondent or the judging rather than to the draft (that record, Section 5). The 0.4 fixes are source-verified and untested. Criterion (d) can be reassessed for these subjects only on a fresh sealed probe set (U6, Section 13), because every released probe, U3 included, is `REVISERS_EXPOSED`.
+- **U6 (tranche 9) changes no count yet.** The owner authorized U6, and its two halves are sealed (Section 10). The 22 subjects' acceptance is reassessed when its results are recorded, under the reading fixed in `packets/u6/U6_TEST_PLAN.md`, Section 6.
 
 **Under the outcome-only reading,** seventeen more meet the criteria: the thirteen of tranche 6 (Annerose, Julian, Frederica, Mittermeyer, Reuenthal, Oberstein, Bittenfeld, Schönkopf, Trunicht, Rubinsky, Murai, Ivan Konev and Boris Konev), and Kessler, Kempf, Evangeline Mittermeyer and Littenheim. Five still regress on outcome:
 - Kircheis (P-085);
@@ -807,7 +862,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 
 ## 13. Completion, remaining gaps and leads
 
-**Completion statement.** `pass_state: blocked` (Section 1). Every authorized Stage 4 step is done. `completed` cannot be set, for two reasons: promotion awaits the owner route (H2), and 22 subjects do not meet the acceptance criteria (Section 12.2). The state was `blocked` at the close of tranche 4, `active` through tranches 5 and 6, and `blocked` from tranche 7. U5, authorized after tranche 7, was published only at its close (tranche 8), and the state stays `blocked`.
+**Completion statement.** `pass_state: blocked` (Section 1). Every authorized Stage 4 step is done. `completed` cannot be set, for two reasons: promotion awaits the owner route (H2), and 22 subjects do not meet the acceptance criteria (Section 12.2). The state was `blocked` at the close of tranche 4, `active` through tranches 5 and 6, and `blocked` from tranche 7. U5, authorized after tranche 7, was published only at its close (tranche 8), and the state stayed `blocked`. After tranche 8 the owner decided H2 and authorized U6, and the state is `active` from tranche 9.
 - **Done.** The run delivered its declared outputs as noncurrent drafts:
   - thirteen frozen finding records;
   - the occurrence and reconciliation registers;
@@ -819,19 +874,21 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
   - two U4 reviews of the 17 compacts no earlier review sampled, and their disposition (draft 0.3, tranche 6);
   - a blind test of draft 0.1 against the baseline and a no-model control;
   - a blind test of the ten Section 10.4 subjects' frozen drafts on the fresh sealed set U3, with two judges per probe (tranche 7);
-  - five U5 targeted source reviews of the rules behind the 22 subjects' regressions, and their disposition (draft 0.4 of those 22, tranche 8).
-- **Not done.** It registered itself in the canonical entrypoint only in tranche 5, after the owner approved hold H1. It promoted nothing (H2). For the ten subjects whose earlier probes were sealed after revision began, unseen-probe results come only from U3, which tested their frozen drafts; their 25 released probes stay retrospective. On the sealed probes, the revised models beat the baseline mainly where they already cite the outcome's source section; where they do not, the gain is small. U3 shows the same pattern (Section 11).
+  - five U5 targeted source reviews of the rules behind the 22 subjects' regressions, and their disposition (draft 0.4 of those 22, tranche 8);
+  - the check of the single-specialist errata, and a draft successor architecture v1.1 for the owner's route A (tranche 9).
+- **Not done.** It registered itself in the canonical entrypoint only in tranche 5, after the owner approved hold H1. It promoted nothing: H2 is decided, but route A's promotion change is the owner's and has not landed. For the ten subjects whose earlier probes were sealed after revision began, unseen-probe results come only from U3, which tested their frozen drafts; their 25 released probes stay retrospective. On the sealed probes, the revised models beat the baseline mainly where they already cite the outcome's source section; where they do not, the gain is small. U3 shows the same pattern (Section 11).
 
 **Unmet items, blockers and next owners.**
 
 | Item | Blocker | Affected artifacts | Next owner | Next action |
 |---|---|---|---|---|
 | U1 Entrypoint records the run (protocol Section 13.2) | Resolved in tranche 5 (owner approval, 2026-12-06) | `05 Final Release/00_README.md` | — | Refresh the key's `pass_state` and next action whenever they change |
-| U2 Promotion route for new or successor homes | Architecture and corpus-map extension (H2) | Every draft | Owner | Decide `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ARCHITECTURE_AND_CORPUS_MAP_EXTENSION.md` |
+| U2 Promotion route for new or successor homes | Decided 2026-12-06: route A, a successor architecture v1.1 (the proposal, Section 7). Pending: the owner-reviewed governance change that promotes v1.1 and marks v1.0 superseded in one commit; it is not a commit on this branch (protocol Section 9.5) | Every draft; `drafts/governance_proposals/LOGH_Multi_Document_Synthesis_Architecture_v1.1_DRAFT.md` | Owner | Review the v1.1 draft; make the promotion change. Then, in order: the claim-revision ledger, the accepted subjects' models, the regenerated tables, the qualification record updated for the acceptance results (D5) |
 | U3 Sealed before revision (protocol Section 10.4), ten subjects | Resolved in tranche 7: drafts frozen at the tranche 6 head, fresh set released, blind test run (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`) | Those ten subjects' drafts; the 25 released probes stay retrospective | — | None. Five of the ten regress in U3 and two on the released probes only; U5 reviewed their losing rules (tranche 8) |
 | U4 Independent review of 17 compacts | Resolved in tranche 6: two Reviewer A records (tranche 5), every finding dispositioned, draft 0.3 (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`) | Those compacts; the three cross-character drafts | — | None. U5 reviewed Ivan and Boris Konev's losing rules (tranche 8) |
 | U5 Regressions in sampled probes | Resolved in tranche 8 as a review: five independent records, every recommended fix dispositioned, draft 0.4 of the 22 subjects (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). The regressions stand as recorded: nothing is re-scored | The 22 subjects' models; the three cross-character drafts | — | None. Testing the fixes is U6 |
-| U6 Test of draft 0.4 | The 0.4 fixes are source-verified and untested. Every released probe, U3 included, is `REVISERS_EXPOSED`, and U5 read its items' windows. Needs a later owner authorization | The 22 subjects' 0.4 drafts and their acceptance (Section 12.2) | Owner, then principal | If authorized: a fresh probe set, designed and sealed in a new context before it is run, that treats the U5 item windows as known to the revisers; the 22 subjects' acceptance is reassessed on its results |
+| U6 Test of draft 0.4 | Authorized 2026-12-06. Both halves sealed in tranche 9 (Section 10); freeze, release and test not yet run | The 22 subjects' 0.4 drafts and their acceptance (Section 12.2) | Principal | Freeze the drafts, release, test under `packets/u6/U6_TEST_PLAN.md`, reassess acceptance |
+| U7 Single-specialist errata (owner decision D4) | Resolved in tranche 9. An independent checker confirmed all 27 rows, and the single-specialist parts of LE-36 and AE-15, in the Japanese text: 18 as written and 11 with a correction. The principal confirmed all 94 anchors (each on its named line, in the expected section, and absent from the chapter a baseline locator named) and read the source window at each attribution anchor. The register's grades and corrections are updated | `drafts/LOGH_MACRP_01_LOCATOR_AND_ATTRIBUTION_ERRATUM_REGISTER.md`; `reviews/LOGH_MACRP_01_ERRATUM_CHECK_D4.md` | Owner (route A) | None for the run. At the ledger step of route A, every register row is eligible, because none now rests on one specialist alone |
 
 **Residual gaps and MACRP-F.** MACRP-F is not authorized. The residual gaps do not call for it.
 - **Uncited windows.** Review B's dominant finding: evidence in windows the models do not cite. That gap is closed by targeted rereads of named windows (MACRP-T), for example Wahlen in M07–M10 or Reinhard's corrections by living advisers.
@@ -884,7 +941,8 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 | 4 (continuation) | Tranche 5: owner decisions on H1, U3 and U4. Hold H1 applied in its own administrative commit `58faf38239ad7ac83ba6fac687ee141e9a6ba98d` (entrypoint front matter only); U3 fresh set sealed and its digests recorded (Section 10); the two U4 review records; U3 and U4 packets. No model or other analytical draft changed | 63eca06d0611c0cf2514df792f8c0298138bb600 | Repository integration audit success on that exact head (workflow run 47647626993) | principal | U4 dispositions; U3 release and test (Section 1) |
 | 4 (continuation) | Tranche 6: U4 dispositions; draft 0.3 of the 17 compacts; revision 0.3 of the relationship table, register matrices and discrimination matrix; finding errata FE-03 to FE-12; acceptance of ten compacts (Section 12.2). The U3 sealed files remain unopened | d8f573df40f9db94123a4ac77c60a1e336b68892 | Repository integration audit success on that exact head (workflow run 47649707319) | principal | U3 freeze, release and test (Section 1) |
 | 4 (continuation) | Tranche 7: U3 drafts frozen at the tranche 6 head, released and tested with two judges per probe; the U3 records and results; acceptance of the ten U3 subjects (Section 12.2); `pass_state: blocked` (H2, U5). The entrypoint key was refreshed in its own administrative commit `f8475d6d2932dee89e3e87c76fc4d531d3d44b65` (entrypoint front matter only). No draft changed | d43a539183cb5021c9a34446914b95f01f4eac80 | Repository integration audit success on that exact head (workflow run 47652903978) | principal | Owner decisions H2 and U5 (Section 1) |
-| 4 (continuation) | Tranche 8: owner decision U5; the five U5 review records and the group 1 addendum; U5 packets and reviewer-input digests; U5 dispositions; draft 0.4 of the 22 subjects not accepted; revision 0.4 of the relationship table, register matrices and discrimination matrix; finding errata FE-13 to FE-15. No acceptance changed; `pass_state: blocked` (H2, U6). The entrypoint key was refreshed in its own administrative commit `e69fbe15c49c7eb588b529fd986196476d57b1cf` (entrypoint front matter only) | recorded after push | pending | principal | Owner decisions H2 and U6 (Section 1) |
+| 4 (continuation) | Tranche 8: owner decision U5; the five U5 review records and the group 1 addendum; U5 packets and reviewer-input digests; U5 dispositions; draft 0.4 of the 22 subjects not accepted; revision 0.4 of the relationship table, register matrices and discrimination matrix; finding errata FE-13 to FE-15. No acceptance changed; `pass_state: blocked` (H2, U6). The entrypoint key was refreshed in its own administrative commit `e69fbe15c49c7eb588b529fd986196476d57b1cf` (entrypoint front matter only) | 898c3b45be70766846c408b121e0823c477ffa06 | Repository integration audit success on that exact head (workflow run 47689122967) | principal | Owner decisions H2 and U6 (Section 1) |
+| 4 (continuation) | Tranche 9: owner decisions on H2 (D1–D5) and U6; U6 plan, packet and prelaunch digests; the two U6 halves sealed and their digests recorded (Section 10); the erratum check under D4 and the register's grades; the draft architecture v1.1; the H2 proposal's Section 7. `pass_state: active` (U6). The entrypoint key was refreshed in its own administrative commit `5f719c25022a6f92a21244f6df9ff6ca35e9e941` (entrypoint front matter only). No model or cross-character draft changed; the U6 sealed files remain unopened | recorded after push | pending | principal | U6 freeze, release and test (Section 1) |
 
 **Resumption.** Recover from this record, the branch and `main`. The working plane is outside Git and holds:
 - the source text;

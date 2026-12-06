@@ -143,3 +143,25 @@ Each step leaves the run folder unchanged; the run record stays the provenance o
 - It creates no current artifact and no competing authority; the proposed routing record exists only as text in this draft.
 - It assigns and predicts no reconstruction capability grade.
 - It admits no source and reopens no sequential analysis.
+
+## 7. Owner decisions (2026-12-06) and how they are applied
+
+Added in tranche 9. The owner decided D1–D5 in the session executing this run, replying to a recap of this proposal. Sections 1–6 above are left as written. Where they recommend something the owner decided otherwise, this section governs.
+
+| ID | Owner's decision | How it is applied |
+|---|---|---|
+| D1 | "I choose Option A, 1.1 architecture" | Route A. The draft successor is `LOGH_Multi_Document_Synthesis_Architecture_v1.1_DRAFT.md` in this folder. Apart from its front matter, and one relative link rebased so that it resolves from the draft's folder, it is v1.0's text, byte for byte, with targeted additions: a version note, four rows in Part IV, the project layer in Part X, Part XII (the layer and the claim-revision route) and Part XIII (the extension rule and revision history). It is `draft_noncurrent`. The option B routing record in Section 3 is not used; its content is carried into Part XII. |
+| D2 | "I go with your proposal" | The model home is `06 Character Reconstruction/models/`, and the tables and the qualification record go in `06 Character Reconstruction/`, as proposed. Route A has no separate routing record, so the claim-revision ledger needs its own file. The draft puts it at `03 Evidence and Crosswalk/LOGH_CLAIM_REVISION_LEDGER.md`, beside documents 14 and 15, because the ledger corrects documents 00–15 for every reader, not only for reconstruction. The owner may move it when reviewing the draft. |
+| D3 | "Promote every model" | Every model is eligible for promotion, full and compact alike; none is kept back as provenance because of its kind. Each is promoted once its subject is accepted. See the protocol limit below. |
+| D4 | "No. Check them first." | The 27 rows that rest on one specialist, and the single-specialist parts of LE-36 and AE-15, are checked in the Japanese text before any of them enters the ledger. The check and its results are in run record Section 13. |
+| D5 | "Yes, after it is updated for the acceptance results" | The qualification record becomes the project's qualification home once it is updated for the acceptance results, including those of U6. |
+
+**D3 and the protocol.** The MACRP protocol lets a subject's drafts be promoted only once the subject is accepted. Section 12.2 says "A subject with an unmet item keeps its drafts noncurrent", and Section 9.2 says the same of drafts generally. The run follows that policy and cannot change it. So a subject that is still not accepted after U6 keeps its drafts noncurrent. Promoting it anyway would need either an owner amendment to the protocol, made as a separate governance change outside this run, or a new owner decision.
+
+**The route A promotion change.** This is for the owner, or an agent the owner authorizes. It is not a commit on the run's branch (protocol Section 9.5). One owner-reviewed governance change does the following in a single commit:
+1. Adds `00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md`. Its body is the draft's body, with the Part V link to Document 10 restored to v1.0's form (`../04 Specialist Synthesis/…`). Its front matter has `status: canonical`, `supersedes` listing the v1.0 path, `superseded_by: []` and `do_not_use_as_current_authority: false`, and drops the draft-only keys (`artifact_type`, `do_not_use_as_literary_evidence`, `macrp_run_id`, `draft_note`).
+2. Changes only the front matter of v1.0: `status: superseded`, `superseded_by` listing the v1.1 path, and `do_not_use_as_current_authority: true` (AGENT_ROUTING Section 8.2).
+   - v1.0 is not byte-locked. The release's checksum sidecar records the release ZIP, not this file, and a recorded hash is not a lock (protocol Section 9.5).
+3. Optionally, because the entrypoint's document map is frozen, adds one front-matter pointer to the entrypoint: `governing_architecture: series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md`.
+
+The promotion sequence in Section 4 then follows, in order: the claim-revision ledger with the accepted corrections; the models of accepted subjects; the tables regenerated from the promoted models; and the qualification record.
