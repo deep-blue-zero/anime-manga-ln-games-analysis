@@ -22,11 +22,12 @@ This is operational provenance for one Multi-Agent Character Reconstruction Pass
 **Current stage and state:**
 - Stage 1 (configuration and baseline): `COMPLETED`. Tranche 1 was published on PR #819, and the exact-head repository audit passed at `a41e89df`. The owner-side correction `0890fb88` fixed the test-strategy sentence (Section 10).
 - Stage 2 (independent findings): `COMPLETED` with this tranche. The 24 wave-1 finding records are frozen and committed under `findings/`, and the targeted-evidence record is published beside this record.
-- Stage 3 (drafts): `IN_PROGRESS` in the working plane, outside Git. Seven integration drafts are under independent fidelity, adversarial and self-containment review: Natsuki, Yuuko, Mizore, Mayu, Kanade, Nozomi and the Kaori revision. Broad-cast drafts are being written for Taki and Azusa.
+- Stage 3 (drafts): `COMPLETED` with tranche 3. Seven drafts were revised to v0.2 after independent fidelity, adversarial and self-containment reviews, then frozen: Kanade, Mizore, Nozomi, Yuuko, Natsuki, Mayu and the Kaori revision. Azusa was reviewed and revised to v0.2. Taki, Haruka and Hazuki were drafted but not reviewed (budget). Four reciprocal audits ran on the frozen drafts. Tranche 3 commits the drafts, reviews, reciprocal audits, reconciliation records, ledger change sets and the qualification register under this folder, all `draft_noncurrent` (Sections 7 and 9).
+- Stage 4 (tests and acceptance): `IN_PROGRESS`. Sealed tests were administered to 19 respondents (Section 10). Blinded judging and the tally are pending. No subject is accepted.
 
-**Next authorized action:** finish the stage-3 reviews and revision rounds and freeze the revised drafts. Then run the reciprocal audits and administer the sealed tests (Section 10). After that, publish tranche 3: drafts, reviews, the qualification register and the ledger change sets.
+**Next authorized action:** run the blinded judges on the test administrator's bundles, then the tally (Section 10). Then run one bounded patch round per tested subject (reciprocal-audit revisions and test defects) with narrow verification of the changes, as budget allows; anything not done stays a recorded obligation (Section 13). Acceptance follows (Section 12).
 
-**Open blockers and holds:** none.
+**Open blockers and holds:** no owner hold. The weekly execution budget is the binding limit: at tranche 3 most of it was spent, so the remaining steps are paced to it and may resume after it resets (Section 13).
 - The reread test was met at run level by the union of participants' reading (Section 2 and the targeted-evidence record). On 2026-12-06 the owner chose to **waive** it as a recorded deviation rather than seek MACRP-F (Section 2, owner directions). No owner hold applies.
 - Current-state findings CS-02 and CS-03 (Section 3) remain recorded obligations. They do not block this run's declared scope.
 
@@ -37,7 +38,7 @@ macrp_run:
     all_in_scope_subjects: MACRP-R + MACRP-T   # see Section 2; no MACRP-F
   pass_state: active
   accepted_subjects: []
-  next_stage: 3 drafts frozen
+  next_stage: 4 judging and tally
   owner_deviations:
     - 2026-12-06 reread test met at run level by union coverage; owner waived it (no MACRP-F); see Section 2
   project_root: series/sound-euphonium
@@ -61,8 +62,8 @@ macrp_run:
   baseline_commit: b477642a04756102962cbef6cefd2857f8ccb79b
   publication_branch: series/sound-euphonium
   pull_request: 819
-  last_audited_head: a41e89df161278f9e70399fd152011151e4d45c5   # tranche 1; repository audit passed
-  last_verified_checkpoint: tranche 1 (a41e89df161278f9e70399fd152011151e4d45c5)
+  last_audited_head: 2cb091968eed06f87645e9d7a3ebf6d2fc3ee23e   # tranche 2; exact-head repository audit passed
+  last_verified_checkpoint: tranche 2 (2cb091968eed06f87645e9d7a3ebf6d2fc3ee23e)
 ```
 
 ## 2. Authorization and scope
@@ -281,6 +282,22 @@ Wave 1 covers the 24 specialists and auditors and the three probe designers. Wav
 | `REV-F-KAORI.md` | W3 | `5edfc40c7dd238f4d8b1f24fddee16cd17c3cabe976791036716d7647c1a230e` |
 | `REV-X-KAORI.md` | W3 | `fa241fbed8793f3e07bb47cc5cd4021e4cf425863c7568de6d909e3a9c60c253` |
 | `REV-S-KAORI.md` | W3 | `fe291883a71d90c87fc35f567c02db5ecf3abf2645a34f468d5134d8a7787869` |
+| `REV-F-AZUSA.md` | W3 | `aade9a0aa683630a5a800dcedaeaebd0ca90dcedd040e697534fc31aedf2abef` |
+| `REV-X-AZUSA.md` | W3 | `928bc5dd45c833f124790ad7a1edfc7d5625e896dce7fbea9a9cd323710ab756` |
+| `REV-S-AZUSA.md` | W3 | `ce52167f6bea5a560986c7aeeb7ec19c56a9bb544132dd6cb800a0eb9634d41d` |
+| `INT-HARUKA.md` | W2 | `0e41830609e9d5899a43d640a6565580c6173159e5f87c3860e14a10327ea0df` |
+| `INT-HAZUKI.md` | W2 | `6134e2a39021f171e24a36c73eaa363a151ad3a472c97390de5f93cdb43eb3a8` |
+| `RECIP-KUMIKO-KANADE.md` | W4 | `4e53ff10a208b951c5de647330b09245fa5ecd50889fc8959cd029de70eb46dc` |
+| `RECIP-YUUKO-NATSUKI.md` | W4 | `72e92066b9bf3825405cc87347d22194a968f9619e8f508a98470b278d67f813` |
+| `RECIP-MIZORE-NOZOMI.md` | W4 | `bd7c2f09078ce21fb65faa7ca74d05011a263d612405421dc14d6f5af77e9aff` |
+| `RECIP-ASUKA-KAORI.md` | W4 | `9c55f1c21f3cc18d18bec46ecf046b0060ed510913eac1fdb485dde2a2a712b3` |
+| `REG-AUTHOR.md` | W4 | `51f1285111f541f87e598ecfa66636758261c54261b4c94090a5f4ee0707c48b` |
+| `TEST_ADMIN.md` | W4 | `cadede81249535e0ae7c35691580b32257b9032c139a638b27f14f5d57a17522` |
+| `JUDGE.md` | W4 | `415a66bd00e89ad191ab01b53b275284c7b0b345e2e4288a2fa51030026e208c` |
+| `test_admin/PHASE1_MANIFEST.sha256` (selection record, item key and 68 respondent-side files; written by the test administrator) | W4 | `5ec48f5b800550cbc3bdd1a3d072d665e8cd4ad45b5d0f700ed4bc8e8767594b` |
+| `test_admin/RESPONSES_MANIFEST.sha256` (37 response files; written by the principal) | W4 | `dbf6ba5ebb858a26bcc6ca371e0ba2fd5e2e1a51800d09903098fc36a8b98303` |
+
+**Execution provenance (runtime launch settings).** The principal launched every participant through the runtime's subagent interface and kept the launch parameters in the working-plane agent log. *Runtime-verified:* every substantive participant (specialists, integration authors, reviewers, reciprocal auditors, the register author, the test administrator, respondents and judges) was launched with the runtime's alias for the owner-specified model and at the owner-specified reasoning level (Extra). Two clerical tasks with no analytical content ran otherwise: the coverage-range compiler on a smaller model, and the custodian's count matrix without an explicit reasoning setting. The first launch of RECIP-ASUKA-KAORI omitted the reasoning setting; it was stopped after its digest check, produced nothing and was relaunched correctly (D-06). *Participant-recorded:* each Receipt states the model identity the participant observed. The repository carries no model identifier strings, because an operator rule of this execution environment forbids writing them into repository artifacts. Each string is replaced by a marker saying it was withheld and whether it matches the owner-specified model. Every marker in the committed records says it does. The unredacted Receipts stay in the working plane; the digests in Section 7 and in the publication manifest tie each committed copy to its original. Where a Receipt says `UNKNOWN`, the participant could not observe the setting; the runtime launch parameter above still applies.
 
 **Receipts (wave 1).** Each frozen finding record opens with a Receipt section. The table condenses those Receipts. A clerical participant extracted it from the records, and the principal reviewed the extraction. Every cell is self-reported by the participant, not observed. Model identifiers are redacted as `[model]`. The source ranges each participant read are in its finding record and summarised in the targeted-evidence record §2. Integration authors and reviewers record their Receipts in their own files, which are committed with tranche 3.
 
@@ -322,61 +339,88 @@ Wave 1 covers the 24 specialists and auditors and the three probe designers. Wav
 | D-03 | The run set no bound on the union of participants' reading, so the reread test was met at run level. | Whole run | A4 was issued; the owner waived the test (Section 2). Targeted-evidence record §4. |
 | D-04 | Three integration authors exceeded the wave-2 limit of about 10% of a volume for additional reading: INT-YUUKO (V13, about 12%), INT-KANADE (V14, 14.2%) and INT-NOZOMI (V13, 11.5%). | Those volumes | Disclosed in their Receipts. Included in the union figures, which already exceed the reread threshold. |
 | D-05 | Three fidelity reviewers disclosed reading beyond the A4 window of about ±5 paragraphs. REV-F-YUUKO made two over-window reads. REV-F-MAYU reached about 10.5% of V14 and read two dense scenes nearly whole. REV-F-MIZORE reached 12.2% of V09 and 10.7% of V02. Reviews still running at this checkpoint report in tranche 3. | Located scenes around cited locators | Disclosed in each review's Receipt. The reads verified existing locators; no new selection followed. The reads are counted with the union coverage disclosed in the targeted-evidence record. |
+| X-03 | INT-AZUSA's revision round ran a search over `findings/REV-*.md` that displayed three locator lines from the Mizore and Yuuko reviews. RECIP-ASUKA-KAORI saw two finding-record file names in a search result and opened neither. | Azusa's integration author saw three locators from other subjects' reviews; no probe material. | Self-reported. The author states the lines were unused. No effect on any tested subject. Minor cross-subject exposure. |
+| D-06 | The first launch of RECIP-ASUKA-KAORI omitted the owner-required reasoning setting. | None: it was stopped after its digest check, with an empty scratch directory and no output. | Relaunched with the required setting. |
+| D-07 | Budget deviation: one control respondent answered all seven control-arm (C) packets in sequence, instead of one respondent per packet. | The control respondent saw the other subjects' control items. | Cross-packet exposure can only help the control arm, so comparisons of the revised arm with the control are conservative. Recorded in the arm key and in the results. |
+| D-08 | One regression respondent's reply to the principal described the form of its answers (an abstention and a low-confidence prediction). | The principal only. | The principal neither judges nor revises. Recorded. |
+| D-09 | The test administrator found defects in the sealed sets at selection: prompts that cite other probe IDs; header-only respondent prompts for many PD-3 J, B and E items and most PD-1 E items; one dependent sub-item; ten in-packet overlaps; PD-3 stored with CRLF. | Respondents saw prompts rendered from header metadata where the designer gave none. | Affected items were rendered from metadata, leaking items were staged into continuation files, and overlaps were listed for the judges (`CONFOUNDED` is available). Judges treat a missing stimulus as a possible probe defect. |
 
 ## 7. Observations, occurrences and frozen findings
 
 **Frozen finding records (stage 2, wave 1).** The 24 records were frozen in the working plane, each byte-hashed on return, and are committed under `findings/` beside this record. The committed copies differ from the frozen originals in four ways only, all made by script (the working-plane sanitizer):
 - any run of Japanese source text longer than 20 characters that matches the locked text is shortened to a brief anchor with an ellipsis;
-- model identifiers in Receipts are replaced by a withheld marker;
+- model identifiers in Receipts are replaced by a marker recording that the identifier was withheld and whether it matches the owner-specified model (tranche 3 restated the tranche-2 marker this way; see execution provenance in Section 6);
 - local absolute paths are made relative: the repository root is removed, and the working-plane root becomes `<working plane>/` (three records);
 - line endings are normalized from CRLF to LF, the repository's byte convention.
 
 The original digests let a reader confirm which frozen record each committed copy derives from. No other byte was changed. The records are retrospective source observations under the common packet's evidence rules. They are not character models and not current authority (`draft_noncurrent`; each carries `do_not_use_as_literary_evidence: true`).
 
-| Participant | Frozen original SHA-256 (working plane) | Committed SHA-256 (`findings/`) | Verbatim runs truncated | Model identifiers redacted |
+| Participant | Frozen original SHA-256 (working plane) | Committed SHA-256 (`findings/`) | Verbatim runs truncated | Model identifiers marked |
 |---|---|---|---|---|
-| AUD-KAORI-F | `bda1bcc60468a6b9837c3e6813962c9a82cb9864f24fda91cad4cc9e177e369f` | `3d8d40764245de97cc49c3827c72b9f26fef581cc8d847369d5f72e9d629372b` | 0 | 2 |
-| AUD-KAORI-X | `f7f929381fbdc5bfee7a90e1926e98dff846fbd04271a68459d009c50b1c0c6e` | `10f10d5c83ff8a614828e3839139b5c7a5a01fa4dc6e3d52f73f0fbfa3034290` | 0 | 1 |
-| S-GRP-ADULTS | `d9702f956a766832f3550dae23108536d1dbaa325f32a54b2f6ed2a101241dc5` | `ba495cd2825f3cfc1f896c810a8ff3a218cebd777011b8c874238be1e076855b` | 0 | 2 |
-| S-GRP-JUNIORS | `29599612eaad4fb1ca07458c4600c06d550be890d3ca5fe93591199d942bb3a6` | `3a29e2e68a99ead2b18b7df2ecbe1fdfe828af8fae5811bc1a8f6824887f1aeb` | 3 | 1 |
-| S-GRP-RIKKA | `c2bc1011314f5bf38abed34bab4b7535a153e498bd5a5121f68b9f8b41b2be24` | `5e3534e8877d9a0152737765a2f27264656e2e10e1fa1c57b60913f0e6cd200a` | 0 | 2 |
-| S-GRP-SENIORS | `e33e9a6686ddf2b00e3b77686edcb803de6392b90f24a72e25eae51cfcc0de55` | `5f4ce9cd5aebb5b3d6a941ae613bb5b3a50a05cd4239099451a1eb2544c7d95b` | 0 | 2 |
-| S-GRP-Y1 | `15d4af7f6f86232b5c88e7da04a63fa46ab82ee267cf587c471dab8e5fae76ad` | `36d5ddcfcdd233d631b84b76cf0708d9035a779b6159ed8d10030fafc3007703` | 2 | 2 |
-| S-PSY-KANADE | `71b3f2bc03bd9775c48f4a1a0a770627f110bf4fad555f79b99acd818001a8d0` | `763a6ff2211df6231c2d8b32ed97781bc5fb0b17e4aa9b2cd324ec4e8dee2775` | 0 | 2 |
-| S-PSY-MAYU | `561957208badeed62109866e1452a465b9cd2fed926ad0f15cd489fec409324d` | `35561b45fc2f037e1eda00b751044f53415d8ff8eaf3f6e0cc9c8bfb9585dd68` | 0 | 1 |
-| S-PSY-MIZORE | `6e880848b6232bf36d084905309ef3b6a337ff7510f95559be856f54b0af32f8` | `0246ea5951d9153cf42ec500f91f872acfc25aada231e36f22b6d8af44a22a74` | 0 | 1 |
-| S-PSY-NATSUKI | `72b13eb15b739981bc89ea873d7724478fa286de33c3a322b445534d60352ccf` | `9a016ec4f44dd72167c1f925b3eb1c59f2a5c1bc236e41a36c48a533fb8435a0` | 3 | 2 |
-| S-PSY-NOZOMI | `686e2b527939fb29cc27ab6fa6ba09a902482dc078aec572df74b1563108c4de` | `716ff9b323b27a1245aac8e4077a649755b9057c36d1f0bc7442faaf352bae1b` | 0 | 1 |
-| S-PSY-YUUKO | `248714aae453fe2ee0460f9ff3dca09689bf0b2047d364bf3deae72a4454b468` | `dcf63a4a5880ec11647afc437ba164779ef178b2f30de271f776b29a75ec4f53` | 0 | 1 |
-| S-RC | `2de8c4c53eb110f5b9736da82543d85e513e5c3bd67e2475ff9681197f8540ce` | `93d031a7688587a45801beffe5f2b5fb783ee77cee2514c3367d9e2e53a3f173` | 0 | 1 |
-| S-REL-ASUKA-KAORI | `21c0c26bdc5ccbd7b6fa5089bc34053008b9a98f22de80fdba372c3eeaedd03f` | `67e57e9b7930161438b3595a29183246e59dacef03de660c53d5735c003556a6` | 0 | 2 |
-| S-REL-KANADE | `4ef89b32908a5fd418976d5a3142aa5ef791a2312a23ece6b2b7d6e320247225` | `2984bb4084b2c4430391cbc49bedb3ecf2b3978063648dfa4de092766feb4fa6` | 0 | 2 |
-| S-REL-MIZORE-NOZOMI | `405355b2f2a0fd5d02ced67c986550a9ced7af85607700350e029020aa1593d7` | `b541505f1a0cfc92c44300232eefddd80771cc618f718b8bb414509486a0637c` | 0 | 1 |
-| S-REL-YUUKO-NATSUKI | `42ef6fe6b44361d0cbb303b9962b49db9d867e4bc25703978f98668abcbc564d` | `24459484050c90c9498c77390120a6e38d21ac39b788f4b4fcfd9403306a0981` | 0 | 2 |
-| S-VOX-KANADE | `2f1d08fcd0c56d1de478b0db878a238a4b821f0ad7731e540919026bfee3cbed` | `b6a2e5ae63891a12d9bc7f9456dd9abba86b076073c1acbb5f919b050c9b78e8` | 4 | 1 |
-| S-VOX-MAYU | `6b32b40e7cdc2f501f1a4c78facc45fc9b6a2d7655d718579f664d9a1cc69ebd` | `e5fae9aa796ea9447cacdc254164ef9cc8981540cb4e16451aa27556b5f3a04b` | 0 | 2 |
-| S-VOX-MIZORE | `f12affe4b879283c96b41167391c89d6728456c858ee5e56a025d5a029216436` | `e8cb0f7edeffba5fb2b66f568e66a119e11be4d7054e3ae5de9f3617ec3e333a` | 0 | 2 |
-| S-VOX-NATSUKI | `59821df7104a1446d9698b7a6432f476e92c22a821b0cd3338d72a69c16f32f7` | `d2f4df7379dd8e777d45f26a2c3d05fe6ff77e42e0a7c48cd806fe30a9181980` | 0 | 2 |
-| S-VOX-NOZOMI | `f458d25f8095ddd1f9812fc8364ecc7294ff17bafa1b1aeae6a8ab4e8d0f8ce5` | `9963f078df37cc0a9637b34bfe4a752714022761ccb4809071432831f2832bbe` | 0 | 2 |
-| S-VOX-YUUKO | `2df58984fb20a3bb55eb03ed831b0f4fcda3db05c1bbd200a18f7928da9a2eea` | `312c34c7a25b74b728d3e1f182b1238384d956dd2ff18e7b5103e13dd320ed33` | 0 | 2 |
+| AUD-KAORI-F | `bda1bcc60468a6b9837c3e6813962c9a82cb9864f24fda91cad4cc9e177e369f` | `c7d0a2d2a803deff03b6bc559dde35d912da15d12c1b43cb54409fca9674b236` | 0 | 2 |
+| AUD-KAORI-X | `f7f929381fbdc5bfee7a90e1926e98dff846fbd04271a68459d009c50b1c0c6e` | `697a08075180f107c3126bff79bf419568f2327a8583c4784a55b298e0917f5c` | 0 | 1 |
+| S-GRP-ADULTS | `d9702f956a766832f3550dae23108536d1dbaa325f32a54b2f6ed2a101241dc5` | `4e75d0e12b0925b71b9e144c7cd76e22fdddf03ccb88459d5892dc9a3b524cbd` | 0 | 2 |
+| S-GRP-JUNIORS | `29599612eaad4fb1ca07458c4600c06d550be890d3ca5fe93591199d942bb3a6` | `a17ecdc72f2f69d3c5991e0931f2f3221304ea392b79bf9650b393b71a352176` | 3 | 1 |
+| S-GRP-RIKKA | `c2bc1011314f5bf38abed34bab4b7535a153e498bd5a5121f68b9f8b41b2be24` | `4ce67ebfa76c075c22ac22c2e4e77e2bb9951a6321bea88d8f73f634dfb1c01b` | 0 | 2 |
+| S-GRP-SENIORS | `e33e9a6686ddf2b00e3b77686edcb803de6392b90f24a72e25eae51cfcc0de55` | `2bfebe2ebf5ba597a4799863206fd5cd76f0bec80767d09b1b7aac77dbf5729a` | 0 | 2 |
+| S-GRP-Y1 | `15d4af7f6f86232b5c88e7da04a63fa46ab82ee267cf587c471dab8e5fae76ad` | `6c1195c2550899a8a6f3c6b2f6aa4c28e6c59097d385e5de42d95edf666521d0` | 2 | 2 |
+| S-PSY-KANADE | `71b3f2bc03bd9775c48f4a1a0a770627f110bf4fad555f79b99acd818001a8d0` | `45e5c28fe27193ced012727848657fe0b9a546542a16bf533433d8339ed52798` | 0 | 2 |
+| S-PSY-MAYU | `561957208badeed62109866e1452a465b9cd2fed926ad0f15cd489fec409324d` | `662bf69e88b3deb5f7e623b1ae8e2147639529128be3f94d5c231d12e72e1de9` | 0 | 1 |
+| S-PSY-MIZORE | `6e880848b6232bf36d084905309ef3b6a337ff7510f95559be856f54b0af32f8` | `0711b3cd7682917edc09e7e7bcbc732d57f1e965b97d5c5bdc2c7bfca70e6dca` | 0 | 1 |
+| S-PSY-NATSUKI | `72b13eb15b739981bc89ea873d7724478fa286de33c3a322b445534d60352ccf` | `98d3f746558d5a087f4a82f3999d2260c6e0d2c126aade1f001a9988fbe3d183` | 3 | 2 |
+| S-PSY-NOZOMI | `686e2b527939fb29cc27ab6fa6ba09a902482dc078aec572df74b1563108c4de` | `26733ec60663e91b44a1861c639a3059868ac0b382febebb01c6a849fd95f94a` | 0 | 1 |
+| S-PSY-YUUKO | `248714aae453fe2ee0460f9ff3dca09689bf0b2047d364bf3deae72a4454b468` | `dda59c1a50831bc4fbe868902b5f22d385da675aa150ac424725bfb746f836a1` | 0 | 1 |
+| S-RC | `2de8c4c53eb110f5b9736da82543d85e513e5c3bd67e2475ff9681197f8540ce` | `d141c926b778997789d844489bc1e90da138fb4649f164e69fb2cb058622401d` | 0 | 1 |
+| S-REL-ASUKA-KAORI | `21c0c26bdc5ccbd7b6fa5089bc34053008b9a98f22de80fdba372c3eeaedd03f` | `6ea733d1e5941f3210b12a3ef1ccb4ab3f3a398d18e9c501cde3b7d83ebaba99` | 0 | 2 |
+| S-REL-KANADE | `4ef89b32908a5fd418976d5a3142aa5ef791a2312a23ece6b2b7d6e320247225` | `5d02dcefbd6456cef3bfb739a40ac85b560f9c9b1af9b001421f2dc737389870` | 0 | 2 |
+| S-REL-MIZORE-NOZOMI | `405355b2f2a0fd5d02ced67c986550a9ced7af85607700350e029020aa1593d7` | `bf8cc2fd20af62e163c2f3f1070460985eea3531cc36c1adc000dec5b224984d` | 0 | 1 |
+| S-REL-YUUKO-NATSUKI | `42ef6fe6b44361d0cbb303b9962b49db9d867e4bc25703978f98668abcbc564d` | `11aa289e66dce62c20c10df94caeed2e37125ff9b08a3b8ff9b5f170c298414a` | 0 | 2 |
+| S-VOX-KANADE | `2f1d08fcd0c56d1de478b0db878a238a4b821f0ad7731e540919026bfee3cbed` | `22698d0e39c22db43ca6217d72c2336e065eafd8b866dfa2e1c3a9b601a8f39c` | 4 | 1 |
+| S-VOX-MAYU | `6b32b40e7cdc2f501f1a4c78facc45fc9b6a2d7655d718579f664d9a1cc69ebd` | `e8f02ab25d0f11349ef000b4e44441a9cdcf7dc6bcf90571e246f93e7c9ba533` | 0 | 2 |
+| S-VOX-MIZORE | `f12affe4b879283c96b41167391c89d6728456c858ee5e56a025d5a029216436` | `ab8e51fa1896ac887375272e8f70258eb2cfd61f4b98f8dc6e1ae021e4164920` | 0 | 2 |
+| S-VOX-NATSUKI | `59821df7104a1446d9698b7a6432f476e92c22a821b0cd3338d72a69c16f32f7` | `0d1a42ce79376ff68049e5cc53f96044d99173730d6785dc9b07a67616f462a2` | 0 | 2 |
+| S-VOX-NOZOMI | `f458d25f8095ddd1f9812fc8364ecc7294ff17bafa1b1aeae6a8ab4e8d0f8ce5` | `9e9dac7e6c1de096fa396dc33c0975666fa5343a64e0b525af4f7127f47b497c` | 0 | 2 |
+| S-VOX-YUUKO | `2df58984fb20a3bb55eb03ed831b0f4fcda3db05c1bbd200a18f7928da9a2eea` | `0639c93d0582e6c03c4c1ed41b3743411bf5c783d9e0b82e4a4782cfce346970` | 0 | 2 |
 
 Each record's tier and qualification labels are triage (defect D-02, Section 6). The integration authors decided qualification recommendations under initiation §5.5.1. The occurrence register for each subject sits in its integration author's reconciliation file, published with tranche 3.
 
+**Tranche 3 publication.** Tranche 3 commits 110 files under this folder by the same script rules: 28 review records under `reviews/` (fidelity, adversarial and self-containment reviews for eight subjects, and four reciprocal audits); 57 draft files under `drafts/<NAME>/` for eleven subjects (current drafts, the reviewed predecessors they revise, reconciliation records and ledger change sets); the qualification register under `drafts/REGISTER/`; and the 24 wave-1 finding records restated with the new marker. `HIBIKE_MACRP_T3_PUBLICATION_MANIFEST_2026-12-A.json` lists, for every file, the working-plane source digest, the committed digest, and the counts of shortened runs, marked identifiers and redacted paths. Two review records carried `supersedes` values of their own and lacked part of the draft quartet; the script renamed the existing key with a `source_` prefix and added the quartet.
+
 ## 8. Reconciliation register
 
-Pending (stage 3).
+Each integration author kept a reconciliation record: an occurrence register, rival readings and how each was resolved, and every reviewer item with its response. The record is `drafts/<NAME>/INT-<NAME>_RECONCILIATION.md`; where a revision round ran, the reviewed predecessor is preserved beside it. Cross-subject reconciliation is in the four reciprocal audits under `reviews/`. Their required revisions came after the drafts were frozen and are not yet applied (Section 13).
 
 ## 9. Planned and delivered outputs
 
 | Output | Subject and state | Canonical home | Draft path (tranche 3) | New, revised or successor | Authority at acceptance | Acceptance reviews |
 |---|---|---|---|---|---|---|
-| Qualification register | whole cast | `04 Character Modeling/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md` | same path, `draft_noncurrent` | new | `active_provisional` | fidelity sample; Reviewer B |
-| Monographs or bounded profiles for each subject that qualifies | per qualification decision | `04 Character Modeling/HIBIKE_<NAME>_CHARACTER_MONOGRAPH.md` (or `_PROFILE.md` for bounded profiles) | same path, `draft_noncurrent` | new | `active_provisional` | self-containment / fidelity / name-and-reference / rule audit |
-| Kaori monograph revision (if the audits require it) | Kaori | `04 Character Modeling/HIBIKE_KAORI_CHARACTER_MONOGRAPH.md` | `08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/drafts/HIBIKE_KAORI_CHARACTER_MONOGRAPH_v0.2_DRAFT.md` | revised in place at acceptance; draft retired | `active_provisional` | fidelity / adversarial / self-containment |
+| Qualification register | whole cast | `04 Character Modeling/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md` | `08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/drafts/REGISTER/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md` (`draft_noncurrent`) | new | `active_provisional` | fidelity sample; Reviewer B |
+| Monographs or bounded profiles for each subject that qualifies | per qualification decision | `04 Character Modeling/HIBIKE_<NAME>_CHARACTER_MONOGRAPH.md` (or `_PROFILE.md` for bounded profiles) | `08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/drafts/<NAME>/` (`draft_noncurrent`) | new | `active_provisional` | self-containment / fidelity / name-and-reference / rule audit |
+| Kaori monograph revision (if the audits require it) | Kaori | `04 Character Modeling/HIBIKE_KAORI_CHARACTER_MONOGRAPH.md` | `08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/drafts/KAORI/HIBIKE_KAORI_CHARACTER_MONOGRAPH_v0.2_DRAFT.md` | revised in place at acceptance; draft retired | `active_provisional` | fidelity / adversarial / self-containment |
 | Kaori independent audit | Kaori v0.1 | `08 Audits and Manifests/HIBIKE_KAORI_CHARACTER_MONOGRAPH_AUDIT.md` | run folder | new | canonical audit record at acceptance | — |
 | Reciprocal audits | Asuka–Kaori; Mizore–Nozomi; Yuuko–Natsuki; Kumiko–Kanade; others as supported | `08 Audits and Manifests/HIBIKE_<A>_<B>_RECIPROCAL_MODEL_AUDIT.md` | run folder | new | canonical audit record at acceptance | — |
 | Ledger additions | per subject | the six cumulative ledgers | run folder (separable change sets) | revised | as ledger | fidelity sample |
 | Method revision note | qualification home | `00 Frameworks and Methods/HIBIKE_CHARACTER_MODELING_METHOD.md` | run folder | revised | as method | — |
+
+**Draft location.** Drafts stay in the run folder until acceptance, so `04 Character Modeling/` holds only current authority. Acceptance moves each accepted draft to its canonical home. This departs from the tranche-1 plan, which put new drafts at their canonical paths.
+
+**Delivered at tranche 3** (all `draft_noncurrent`; tiers are project-local, never global grades):
+
+| Subject | Draft | Independent reviews | Reciprocal audit | Sealed tests |
+|---|---|---|---|---|
+| Kanade | v0.2, frozen | fidelity, adversarial, self-containment; revised | Kumiko–Kanade: pass with 13 required revisions | administered; judging pending |
+| Mizore | v0.2, frozen | same; revised | Mizore–Nozomi: pass with 15 required revisions per draft | administered; judging pending |
+| Nozomi | v0.2, frozen | same; revised | Mizore–Nozomi (as above) | administered; judging pending |
+| Yuuko | v0.2, frozen | same; revised | Yuuko–Natsuki: pass with required revisions | administered; judging pending |
+| Natsuki | v0.2, frozen | same; revised | Yuuko–Natsuki (as above) | administered; judging pending |
+| Mayu | v0.2, frozen | same; revised | none (Kanade–Mayu audit not run; budget) | administered, including the Kanade–Mayu D probe; judging pending |
+| Kaori | v0.2 revision of the v0.1 monograph, frozen | independent fidelity and adversarial audits of v0.1; three reviews of the v0.2 draft; revised | Asuka–Kaori: Kaori draft pass with bound, 3 required revisions | administered, with a v0.1 baseline arm; judging pending |
+| Azusa | v0.2 | fidelity, adversarial, self-containment; revised | none | not administered (budget; PD-2 holds E and G probes) |
+| Taki | v0.1 | none (budget) | none | not administered |
+| Haruka | v0.1 | none (budget) | none | not administered |
+| Hazuki | v0.1 | none (budget) | none | not administered |
+
+**Qualification register (draft).** A separate register author decided every assessed character under initiation §5.5.1 from the group and census dossiers and the integration authors' recommendations: 33 `QUALIFIED_PENDING` (project-local Tier A 9, Tier B 24); 2 `REASSESS_AFTER_REVISION` (Kumiko and Asuka, prior Tier A retained, because of the reciprocal-audit findings); 0 `COMPLETE_AT_BOUNDARY` (no draft has passed acceptance); 56 `DEFERRED_EVIDENCE` entries (20 with a Tier C bounded-profile note); 8 noticed but unassessed. It overturned no integration author's outcome. It decided several cases against a dossier's triage label and records each with its reason. Each qualified character without an accepted monograph is an outstanding production obligation.
 
 ## 10. Test strategy and results
 
@@ -404,6 +448,15 @@ Pending (stage 3).
 - Taki, Azusa, Hazuki and Haruka have E and G but no F. A monograph for one of them may count as a central-subject monograph under the F rule. In that case its F test either runs on a supplementary sealed set or is recorded as an omission with the reason.
 - Midori has no G and Tsubame has no E. Under the coverage obligation above, either needs a supplementary sealed set before a draft is written.
 
+**Administration (tranche 3).** A test administrator, separate from every author, reviser, respondent and judge, applied the frozen selection rule (`TEST_ADMIN.md`): all E and G probes for every changed subject; a stratified, deterministically drawn sample of A, B, C, F and J; one D probe per configuration; and two untargeted regression probes for each existing audited model. The principal saw only counts, file names and digests.
+- Selected: 150 distinct probes. Per subject, E/G/A/B/C/F/J: Kanade 7/3/3/1/1/2/3; Mizore 5/4/3/1/1/2/3; Nozomi 4/4/3/1/1/2/3; Yuuko 5/4/3/1/1/2/3; Natsuki 5/6/3/1/1/2/3; Mayu 6/4/3/1/1/2/3; Kaori 9/7/3/1/1/2/3. Plus 5 D and 8 regression probes.
+- Arms and respondents (19): `R`, one per subject, with only the frozen v0.2 monograph; `C`, the control, with no document (one combined respondent for all seven packets, D-07); `B0`, for Kaori and the Asuka–Kaori D probe, with the v0.1 baseline; `G0`, one per existing model, with its current monograph; and six D packets presented turn by turn.
+- Items per packet (R/C): Kanade 20/6, Mizore 19/6, Nozomi 18/6, Yuuko 19/6, Natsuki 21/6, Mayu 20/6, Kaori 26/6; Kaori B0 26; regression 2 each; D 1 each.
+- Each respondent got byte-identical copies of its documents in an isolated folder and was told to open nothing else. Items whose wording would disclose another item's outcome were staged into continuation files, opened only after earlier answers were saved. All 37 response files match the respondents' reported digests.
+- The tested drafts are the frozen v0.2 files. The reciprocal audits came after freezing, so their revisions are not in the tested files.
+- Not administered (budget): the E and G probes PD-2 holds for Azusa, Taki, Haruka and Hazuki. Under the coverage obligation, none of the four can be promoted on test evidence.
+- Pending: blinded judging (neutral labels randomized per item; judges separate from respondents) and the tally. The probe sets, selection record, responses, bundles and judgments will be committed with the results.
+
 ## 11. Baseline comparison
 
 Pending (stage 4).
@@ -418,12 +471,19 @@ Pending (stage 4). No MACRP-F proposal: the owner chose to waive the run-level r
 - Asuka-side obligation: the Asuka monograph should not use V10/S03/P0100 and P0107 as Asuka evidence (from the Kaori integration).
 - Errata candidates in frozen readings and mutable ledgers, routed to the ledger change sets in tranche 3.
 - CS-02 and CS-03.
+- Reciprocal-audit obligations for the existing audited models (no edits in this run):
+  - Kumiko: a challenge-before-recognition contradiction; a post-graduation state mislabel (V14/S14); a care reversal (V12/S03/P0462-0464); a claim citing V09/S04/P0481-0553 that the checked paragraphs do not support; and her role as the Mizore–Nozomi pair's dual confidant and relay is missing (RECIP-KUMIKO-KANADE, RECIP-YUUKO-NATSUKI, RECIP-MIZORE-NOZOMI OBL-KUMIKO-01).
+  - Asuka: its Kaori side `NEEDS_TARGETED_SOURCE_REVIEW` (RECIP-ASUKA-KAORI): ownership at P0100, merged chronology around the letter, a V07/S01 post-graduation mislabel, the addressee of a cold dismissal, a V03/S04 counterexample, no Y2 Kaori content, and misattributed V12 advice. Its Nozomi-gatekeeping citation set needs the later compound account (OBL-ASUKA-01).
+  - Reina: no Mizore or Nozomi content (OBL-REINA-01). Shuuichi: one low-priority item (OBL-SHUUICHI-01).
+- Post-test patch round outstanding: each tested draft carries reciprocal-audit required revisions (Kanade 13; Mizore and Nozomi 15 each; Yuuko and Natsuki as listed in RECIP-YUUKO-NATSUKI; Kaori 3), plus any defects the judges find.
+- Not run (budget): the Kanade–Mayu reciprocal audit; reviews of Taki, Haruka and Hazuki; tests for Azusa, Taki, Haruka and Hazuki.
+- Erratum lead: the V12/S03/P0854 line attributed to Midori in the V12 reading is Hazuki's (INT-HAZUKI).
 
 ## 14. Checkpoints and resumption
 
 | Stage | Stage state | Commit | Audit (head and result) | Verified by | Next authorized action |
 |---|---|---|---|---|---|
 | 1 Configuration and baseline | COMPLETED | `a41e89df161278f9e70399fd152011151e4d45c5` (tranche 1); `0890fb88ad2e3f6725718e9c22bc8806ef5139e6` (owner-side strategy correction) | repository audit passed at `a41e89df` | principal; CI audit | — |
-| 2 Independent findings frozen | COMPLETED | this tranche (tranche 2) | pending | principal | exact-head audit of tranche 2 |
-| 3 Drafts | IN_PROGRESS (working plane) | — | — | — | reviews, revision rounds, reciprocal audits, freeze; publish tranche 3 |
-| 4 Acceptance and completion | PLANNED | — | — | — | — |
+| 2 Independent findings frozen | COMPLETED | `2cb091968eed06f87645e9d7a3ebf6d2fc3ee23e` (tranche 2) | repository audit passed at `2cb09196` | principal; CI audit | — |
+| 3 Drafts | COMPLETED | this tranche (tranche 3) | pending | principal | exact-head audit of tranche 3 |
+| 4 Acceptance and completion | IN_PROGRESS (tests administered) | — | — | — | judging, tally, patch round, acceptance |

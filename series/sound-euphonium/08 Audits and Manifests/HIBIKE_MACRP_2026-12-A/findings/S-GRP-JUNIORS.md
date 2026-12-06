@@ -81,7 +81,7 @@ None of these concerns this corpus, and none was used.
 - I cannot exclude that recall primed which windows I chose to read.
 - One item in my own working notes (a takoyaki-skill claim about Suzume) could not be located in the text. I dropped it.
 
-**Model and effort.** The runtime exposes the model ID [model identifier withheld from repository]. Effort is UNKNOWN.
+**Model and effort.** The runtime exposes the model ID [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]. Effort is UNKNOWN.
 
 ## 2. Selection method
 

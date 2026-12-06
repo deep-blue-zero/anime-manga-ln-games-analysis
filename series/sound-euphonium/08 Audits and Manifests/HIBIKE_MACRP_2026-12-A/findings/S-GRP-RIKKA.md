@@ -85,7 +85,7 @@ None was used as evidence.
 
 **Latent knowledge statement.** I recognized the work: Takeda Ayano's *Sound! Euphonium* light novels, including the Rikka two-volume side story. I had a general awareness that Azusa, Amika and some Rikka names exist. I did not use recalled events or details. Every detail below was checked in the text files. The one place where recall could have tempted me is the romanization of 名瀬, and I mark it UNRESOLVED rather than supplying it.
 
-**Model/effort.** The runtime-exposed model name is "[model identifier withheld from repository]" ([model identifier withheld from repository]). Effort: UNKNOWN.
+**Model/effort.** The runtime-exposed model name is "[model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]" ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort: UNKNOWN.
 
 ---
 

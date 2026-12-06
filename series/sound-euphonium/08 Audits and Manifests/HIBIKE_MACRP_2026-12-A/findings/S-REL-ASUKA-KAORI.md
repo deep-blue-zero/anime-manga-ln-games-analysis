@@ -95,7 +95,7 @@ Source was read before baseline interpretation for every decisive passage. A few
 - I did not use recalled knowledge as evidence. Every claim below was checked against the locked text. Where recall suggested a detail I did not find in my windows, I omitted it.
 - The anime framing was actively resisted where the text is weaker. Example: no formal relationship label appears in any window I read.
 
-**Model and effort.** The runtime environment names the model as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort is UNKNOWN.
+**Model and effort.** The runtime environment names the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort is UNKNOWN.
 
 ---
 

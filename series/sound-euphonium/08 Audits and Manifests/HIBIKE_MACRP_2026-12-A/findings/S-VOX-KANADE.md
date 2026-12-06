@@ -116,7 +116,7 @@ None of these carries character content.
 - I did not use recalled events or details as evidence. Every claim below is locator-backed.
 - Where I held a prior expectation (for example, more dialect in her speech), I treated it as a hypothesis and tested it against the concordance. The result, which contradicts that expectation, comes from the source.
 
-**Model and effort.** The runtime reports model [model identifier withheld from repository]. Effort is UNKNOWN.
+**Model and effort.** The runtime reports model [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]. Effort is UNKNOWN.
 
 **Working-plane tools written (nothing committed).** Under `tools/`:
 - `S-VOX-KANADE_locate.py`, `_windows.py`, `_bridges.py`, `_candidates.py`, `_gaps.py`: location, windows and candidate quotes.

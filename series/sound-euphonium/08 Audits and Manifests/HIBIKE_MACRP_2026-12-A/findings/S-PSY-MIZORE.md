@@ -56,7 +56,7 @@ Notation: locators are `HIBIKE-VXX / SNN / P####`. Abbreviated as `VXX/SNN/P####
   - `08 Audits and Manifests`: I deliberately did **not** open `HIBIKE_MACRP_2026-12-A/HIBIKE_MACRP_RUN_RECORD_2026-12-A.md`, to keep this record independent of any run-level diagnosis. Its file name appeared in a directory listing only.
 - **Instructions auto-loaded by my runtime (observed, not used as evidence):** the workspace `AGENTS.md` (placement and git rules), a user MEMORY index, and a git-status snapshot of an unrelated branch. The coordinator's A1 notice arrived as a runtime message.
 - **Latent knowledge statement:** I recognized the work as *Sound! Euphonium* (Takeda Ayano). I am aware that anime adaptations exist, including a film centered on Mizore and Nozomi, and I have general background recall of the series. I used no recalled or adaptation detail as evidence. Every claim below was checked against the HIBIKE text files. Where recall and text might diverge, I followed the text. Example: I re-checked and **withdrew** an early working note that Mizore was "oblivious" to Nozomi after the V09 breakthrough, because V09/S04 P0738-0739 and P0756 show the opposite.
-- **Model and effort:** model [model identifier withheld from repository]. Effort setting: UNKNOWN (not exposed as a user-facing value).
+- **Model and effort:** model [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]. Effort setting: UNKNOWN (not exposed as a user-facing value).
 
 ---
 

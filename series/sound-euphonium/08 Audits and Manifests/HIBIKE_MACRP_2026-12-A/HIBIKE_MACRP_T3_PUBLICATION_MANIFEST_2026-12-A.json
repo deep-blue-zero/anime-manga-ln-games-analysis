@@ -1,0 +1,1114 @@
+[
+ {
+  "source": "findings/REV-F-AZUSA.md",
+  "source_sha256": "f403bf2b903463f9d52eb4223060ed2d15bd7656841c22449d3a6fe3987ed6a5",
+  "committed": "reviews/REV-F-AZUSA.md",
+  "committed_sha256": "1bec8869d2db9444199a0ea313325ea2f4a43011a69e1bbf117c8d5cb8f11352",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 3,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-KANADE.md",
+  "source_sha256": "ecdce44d99dd54881bae6a456ac6350938204d93125c3be2e2fabd3fe9d527ce",
+  "committed": "reviews/REV-F-KANADE.md",
+  "committed_sha256": "4e48dcb3eb0c80308648be56a38631366a361fb48cc8ff860ccd2eb822e8508f",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-KAORI.md",
+  "source_sha256": "57e57850a684ec61fd6ae3a508ccf91e04477672f395158a244ee1c834f4e4dd",
+  "committed": "reviews/REV-F-KAORI.md",
+  "committed_sha256": "123d7e6ee4328d5199ec1a42a49f73e3211ce39f625ee7cffb7c647849cf9fb0",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-MAYU.md",
+  "source_sha256": "f958a7caf4522f218065dfbc80979d65253135bb1fe9ad1db1d2b9510d5f6903",
+  "committed": "reviews/REV-F-MAYU.md",
+  "committed_sha256": "3815fb3e02f4e9bff1f6b64c8afce6dd7b8ebe013ac32741c6da31a7a6702746",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-MIZORE.md",
+  "source_sha256": "7ead4005e67f6f697a08aa5d76913fa50e7d1322c286c8a9d01c2cfeac86ccec",
+  "committed": "reviews/REV-F-MIZORE.md",
+  "committed_sha256": "6863a6647b422d8e301f1fa67aa32ccbead301273134060180cfa228b2ba7122",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-NATSUKI.md",
+  "source_sha256": "a11126204175d8a39a0823bbac836edbeba6fe2480d0f6cc0075e7150d5bb463",
+  "committed": "reviews/REV-F-NATSUKI.md",
+  "committed_sha256": "b464ebcf5170ead79f67b6084dfd902e382c7b01286748367d7056d5c39e6363",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 2,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-NOZOMI.md",
+  "source_sha256": "91d5f5427227aa872f9a0704a7f68c858c93e714d4d0987ec56d409c363752e6",
+  "committed": "reviews/REV-F-NOZOMI.md",
+  "committed_sha256": "c8d7d7304dde50b1d6fd5e341bfc7ba3686f0db8db529de7626b55322c48167e",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-F-YUUKO.md",
+  "source_sha256": "049421b7de242bd914794241e51d389b5c674ceb9269cb4907504168ef734811",
+  "committed": "reviews/REV-F-YUUKO.md",
+  "committed_sha256": "f66c71a920d4b5abb04a66307b2ddc58c57efeddbe0544104d7ed66bf60187b6",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-S-AZUSA.md",
+  "source_sha256": "3f423511ac9dd5d4745c41ce19d60ed9c464133cc66b6f5ae34af80d517735e7",
+  "committed": "reviews/REV-S-AZUSA.md",
+  "committed_sha256": "c5571547c59451b2eecc53d631a2cf1e9a670856e428b78f8f0c55a41d2dfc7b",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 2,
+  "front_matter_changes": [
+   "supersedes renamed source_supersedes; set []",
+   "superseded_by added",
+   "do_not_use_as_current_authority added"
+  ]
+ },
+ {
+  "source": "findings/REV-S-KANADE.md",
+  "source_sha256": "e74211a0c4b9dd8c6bddb7796ec8620c1e458032fa06f4ea0d9bcd5b2c588ea2",
+  "committed": "reviews/REV-S-KANADE.md",
+  "committed_sha256": "a722c25a9c8dfd05095324ec293a1bb8cdc72ebbc37533f032015bce3f6f2fe5",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-S-KAORI.md",
+  "source_sha256": "575200843bc6b82b894d964cf43b6eb36121a9560be4bf61cff7184da01f495f",
+  "committed": "reviews/REV-S-KAORI.md",
+  "committed_sha256": "122f4bfc5ff7c29465f9e10532fa13e2bb00afc95eceb8fbd67d07a116495c1e",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": [
+   "supersedes renamed source_supersedes; set []",
+   "superseded_by added",
+   "do_not_use_as_current_authority added"
+  ]
+ },
+ {
+  "source": "findings/REV-S-MAYU.md",
+  "source_sha256": "bdd2ddb2d3401867432db657f31a547b32afd1fae44ea94578e5dca844572c12",
+  "committed": "reviews/REV-S-MAYU.md",
+  "committed_sha256": "e814cf4aeaee46d93c0748069fd6b7271755c85261701e0110d9e23a0cd01e86",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-S-MIZORE.md",
+  "source_sha256": "3593eaa8d51771e47fba7089890bf6696d486b837938950c65c7b6884694e2d2",
+  "committed": "reviews/REV-S-MIZORE.md",
+  "committed_sha256": "3dbba7051d18d97ac72a55d517280312ef880acbefd0b9c2da4f7a4be3b75690",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-S-NATSUKI.md",
+  "source_sha256": "b8c4bd12f52e47eb51f8f149732b2ae9ed83f1e7ce2266ddbb0af05e17c21af0",
+  "committed": "reviews/REV-S-NATSUKI.md",
+  "committed_sha256": "69cfca94afb35e4c3aff8ef1d8918e3ac43170cf1ab4f9f0cfc376ecaa78c00e",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-S-NOZOMI.md",
+  "source_sha256": "f53424a2c7744d8bbb89127d915c0814bf2ef76c8d3fcdd5c71c3a5982b4c6ca",
+  "committed": "reviews/REV-S-NOZOMI.md",
+  "committed_sha256": "86f707432ce783d6b9f264cbc0f99dcfa8455907652f9b574ab07262a2110a38",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-S-YUUKO.md",
+  "source_sha256": "bd10a14a8a3912333d010ac346bbe78ede63317361ac9ad60adff37f2515f937",
+  "committed": "reviews/REV-S-YUUKO.md",
+  "committed_sha256": "3ea109d5fcfe195850dfcaf07cba3e382ee8b65ef84ae6b5d0e33315286f2209",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-AZUSA.md",
+  "source_sha256": "e59d59a2eac7684cd07731ea41210c581a4d13d573744bdccabd16ea9a4c6d5a",
+  "committed": "reviews/REV-X-AZUSA.md",
+  "committed_sha256": "a6100c6d8fe1d676b39c1b1c8fc9735f5ff2b7c19a8225d20b69ba6d2841f8d2",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-KANADE.md",
+  "source_sha256": "aed7428d4e4f8483f882e86e9bc915961b532049f6e144d599df77646d90bd1b",
+  "committed": "reviews/REV-X-KANADE.md",
+  "committed_sha256": "3ffb8e951296319de785195283eba81b66314c5c82f1afd8110fe7fdf0406cc0",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-KAORI.md",
+  "source_sha256": "4d37c98548f81780840518a02c26db46198fdbb0cd1723aa5425b3580e90902d",
+  "committed": "reviews/REV-X-KAORI.md",
+  "committed_sha256": "f7f8b62ef13f7a840cc34b1c0ac8fbe5e41e92d703309d72c52e4701990d14f1",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-MAYU.md",
+  "source_sha256": "17dbc48391a3c7ef10dba485a39ff30b24648e59cfb9d3dfc6f8ba87835ac27e",
+  "committed": "reviews/REV-X-MAYU.md",
+  "committed_sha256": "4c3b2034bf1a1c0e6da325c8ba8cd6ddb05bdb9e26c9e55c90bfabe0cf3b8e06",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-MIZORE.md",
+  "source_sha256": "04b00ab6fc825ff6a8d5bf59209a730cfa5ae64d2886778ffef771edefcb1d65",
+  "committed": "reviews/REV-X-MIZORE.md",
+  "committed_sha256": "20bf51e68798dcdb3b4f2aeae3b29ec2c34a3d5e81e257ba76baca1b609f6d8c",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-NATSUKI.md",
+  "source_sha256": "cba06738ea24d631a47921c37ef762b503d7bb355615c9ebb845c8334424688b",
+  "committed": "reviews/REV-X-NATSUKI.md",
+  "committed_sha256": "6c1bd3dccec214c8a0bd9f3ae11a2026b0c96c2d5e48f3ddc7416c9faa33109c",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-NOZOMI.md",
+  "source_sha256": "4927cb22058c4334407a7e076f92a411c9c200fd9df72cd0f1156efcf3049f65",
+  "committed": "reviews/REV-X-NOZOMI.md",
+  "committed_sha256": "282fe8bb1da0af14b49e2175dc727ec1871a1fe80484e250d45a0a3d9df2001b",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/REV-X-YUUKO.md",
+  "source_sha256": "fe80c6ce248ec356e3614c3d7817890f54d56016bac6633004d656ab646e764c",
+  "committed": "reviews/REV-X-YUUKO.md",
+  "committed_sha256": "27ea38558777981ad5b891e2c1d22c54e1470c60262ee54014b02d6afb70dd84",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/RECIP-ASUKA-KAORI.md",
+  "source_sha256": "64ee789066ad1ed8a610bcf6738cc3d4aa85bd1d1867f5dd66150d38194e0c4a",
+  "committed": "reviews/RECIP-ASUKA-KAORI.md",
+  "committed_sha256": "9bc1001e09287d8750e903037f9ff6a325a88cb4dd5e2cb68a34115a9e37a12b",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 3,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/RECIP-KUMIKO-KANADE.md",
+  "source_sha256": "96ccef30a911bb78e2192a4c76e8ab9064c9e0a99eca0858d56be3926334371f",
+  "committed": "reviews/RECIP-KUMIKO-KANADE.md",
+  "committed_sha256": "8ea86bd936630a18d52d2f5dc700896736a9f281ac41b6b8eb25bce4c1501228",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 2,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/RECIP-MIZORE-NOZOMI.md",
+  "source_sha256": "6d6f933f999d7aaac77f66ee79059e803548f987063a0fde25c3c27348d54132",
+  "committed": "reviews/RECIP-MIZORE-NOZOMI.md",
+  "committed_sha256": "36eed69efb0df024ccfbf21a7dd5ad257494ff0221f87f52a1c333d11dc0b2f3",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 2,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/RECIP-YUUKO-NATSUKI.md",
+  "source_sha256": "7d3b5f82806fe6c0bac578ec8abb3dbff865c711c112baa7fb394dc0d15baba0",
+  "committed": "reviews/RECIP-YUUKO-NATSUKI.md",
+  "committed_sha256": "511cf12d430a496232b8ea60686c9c10f544d032b1e5da04c5c46ec768c1cbb9",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 2,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/AZUSA/HIBIKE_AZUSA_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "6e6a91ee33f9f79703118d727f81487667106005ac08014d7100d44da7b765c5",
+  "committed": "drafts/AZUSA/HIBIKE_AZUSA_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "6e6a91ee33f9f79703118d727f81487667106005ac08014d7100d44da7b765c5",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/AZUSA/HIBIKE_AZUSA_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "7fc3eb44b735731d4958a2b589ac49a0c7cff433114cead2e2d647de2ec23110",
+  "committed": "drafts/AZUSA/HIBIKE_AZUSA_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "7fc3eb44b735731d4958a2b589ac49a0c7cff433114cead2e2d647de2ec23110",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/AZUSA/INT-AZUSA_LEDGER_CHANGES.md",
+  "source_sha256": "dd3258a2b194bd23732b864f43af272e6db6f4c55f438ef43590e443be9ff26d",
+  "committed": "drafts/AZUSA/INT-AZUSA_LEDGER_CHANGES.md",
+  "committed_sha256": "dd3258a2b194bd23732b864f43af272e6db6f4c55f438ef43590e443be9ff26d",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/AZUSA/INT-AZUSA_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "1af5a86aafd156c83fbef7334730f2ea92171d2a81e068ea39edcb04d3e2df0e",
+  "committed": "drafts/AZUSA/INT-AZUSA_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "1af5a86aafd156c83fbef7334730f2ea92171d2a81e068ea39edcb04d3e2df0e",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/AZUSA/INT-AZUSA_RECONCILIATION.md",
+  "source_sha256": "524aa3a24e76b091891cdfefd8c4ffc5e04b47bb434fac395be9b4d07a0966bc",
+  "committed": "drafts/AZUSA/INT-AZUSA_RECONCILIATION.md",
+  "committed_sha256": "c8cbdba7d5a63df67ee97695df047795414ec7531d6dab42c7b478f12f408afb",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 4,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/AZUSA/INT-AZUSA_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "c2da1f09e5be208053a2bd41303ce6a1393781a127213ec9e8e84455865db12b",
+  "committed": "drafts/AZUSA/INT-AZUSA_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "1658747c4c54abdd14492ff1f7bfc4d2c72150b457184be6405b80aae5081619",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/HARUKA/HIBIKE_HARUKA_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "ed886b19579728b16dc8ef54da92f001acc0f98cdad1c49d75a4049ef399df3b",
+  "committed": "drafts/HARUKA/HIBIKE_HARUKA_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "c8879103b82cbedbd61159ec26b494ad58f591e64661c72434704d0980e0ba3b",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/HARUKA/INT-HARUKA_LEDGER_CHANGES.md",
+  "source_sha256": "fbad0b67825e2269d6c802d97788b21c0f2093f0a67627ba23af3266ae1e411f",
+  "committed": "drafts/HARUKA/INT-HARUKA_LEDGER_CHANGES.md",
+  "committed_sha256": "d901e16c483502791d1c31ff16e9162950a955e793fda3f5d23d3e4859716735",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/HARUKA/INT-HARUKA_RECONCILIATION.md",
+  "source_sha256": "0d9c48bbda8d029c1258b147c4370956b1d861ebfe681adee01f7433158a3dc6",
+  "committed": "drafts/HARUKA/INT-HARUKA_RECONCILIATION.md",
+  "committed_sha256": "1b93426b61515ed7d23b7236d8b55c5571a7aacbc31a9a49c84638dd565f71fa",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 2,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/HAZUKI/HIBIKE_HAZUKI_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "137d4446878d31d7bb9be45d448337a36fc94299bfe7e60305c35b9e5a134cc6",
+  "committed": "drafts/HAZUKI/HIBIKE_HAZUKI_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "c6e6f9f7c41611ac71696bda65f1120151ad305294802fd31b0e769d542f40ee",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/HAZUKI/INT-HAZUKI_LEDGER_CHANGES.md",
+  "source_sha256": "8cccdbd1284193eb7f64452982fb5506d3d3d73a39d2e5d10a242df1f8a6cffe",
+  "committed": "drafts/HAZUKI/INT-HAZUKI_LEDGER_CHANGES.md",
+  "committed_sha256": "8cccdbd1284193eb7f64452982fb5506d3d3d73a39d2e5d10a242df1f8a6cffe",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/HAZUKI/INT-HAZUKI_RECONCILIATION.md",
+  "source_sha256": "9e350ef2957bd9a3a4dc76f92bfe285d8c37c94cf163eed98a64b44885f0856d",
+  "committed": "drafts/HAZUKI/INT-HAZUKI_RECONCILIATION.md",
+  "committed_sha256": "a600af35483a5987d922f8bc1e97a80631d8bce5fb459274d231d6d2df2d9d53",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KANADE/HIBIKE_KANADE_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "2b7a4812a8b71d0c101ddb4958bc63de0b89b5323ecbc7daef76f9fb56aefe20",
+  "committed": "drafts/KANADE/HIBIKE_KANADE_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "2b7a4812a8b71d0c101ddb4958bc63de0b89b5323ecbc7daef76f9fb56aefe20",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KANADE/HIBIKE_KANADE_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "005ac52bf9f7a069c5c7ea93a3530f7ad18ba5439352e9d0dfa8ce15f6515c99",
+  "committed": "drafts/KANADE/HIBIKE_KANADE_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "005ac52bf9f7a069c5c7ea93a3530f7ad18ba5439352e9d0dfa8ce15f6515c99",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KANADE/INT-KANADE_LEDGER_CHANGES.md",
+  "source_sha256": "45576e720a63e7a9ea559c488b07c8c45e786d106088ba0052138e2bff0d0095",
+  "committed": "drafts/KANADE/INT-KANADE_LEDGER_CHANGES.md",
+  "committed_sha256": "45576e720a63e7a9ea559c488b07c8c45e786d106088ba0052138e2bff0d0095",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KANADE/INT-KANADE_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "03717fa21e3defa07667a077ab6ade97bafcb66fb05c415470f18546042cb7dd",
+  "committed": "drafts/KANADE/INT-KANADE_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "03717fa21e3defa07667a077ab6ade97bafcb66fb05c415470f18546042cb7dd",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KANADE/INT-KANADE_RECONCILIATION.md",
+  "source_sha256": "2db58f3d9d6daa418eb24dd56db9b6583827fdbd6f10c648b10d1e4512e7066d",
+  "committed": "drafts/KANADE/INT-KANADE_RECONCILIATION.md",
+  "committed_sha256": "2db58f3d9d6daa418eb24dd56db9b6583827fdbd6f10c648b10d1e4512e7066d",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KANADE/INT-KANADE_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "bd0fd1ef97bb1601591b3968681ba9495028d098e74e1a4ac314c78b7f960172",
+  "committed": "drafts/KANADE/INT-KANADE_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "bd0fd1ef97bb1601591b3968681ba9495028d098e74e1a4ac314c78b7f960172",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KAORI/HIBIKE_KAORI_CHARACTER_MONOGRAPH_v0.2_DRAFT.md",
+  "source_sha256": "0586aae7f79f1ddea1ea5f57791ccb7bd3bb7f4b06e09d108d233b61bf577367",
+  "committed": "drafts/KAORI/HIBIKE_KAORI_CHARACTER_MONOGRAPH_v0.2_DRAFT.md",
+  "committed_sha256": "0586aae7f79f1ddea1ea5f57791ccb7bd3bb7f4b06e09d108d233b61bf577367",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KAORI/HIBIKE_KAORI_CHARACTER_MONOGRAPH_v0.2_REVIEWED_R1.md",
+  "source_sha256": "010a692822856567173391ca8cfc570656ea014c048938d2d35c87272a13ca0a",
+  "committed": "drafts/KAORI/HIBIKE_KAORI_CHARACTER_MONOGRAPH_v0.2_REVIEWED_R1.md",
+  "committed_sha256": "010a692822856567173391ca8cfc570656ea014c048938d2d35c87272a13ca0a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KAORI/INT-KAORI_LEDGER_CHANGES.md",
+  "source_sha256": "eee5cf26261f0cd6891e0e32514126220f21a1f8d067f0ec10aa6bf0e4942bdc",
+  "committed": "drafts/KAORI/INT-KAORI_LEDGER_CHANGES.md",
+  "committed_sha256": "eee5cf26261f0cd6891e0e32514126220f21a1f8d067f0ec10aa6bf0e4942bdc",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KAORI/INT-KAORI_LEDGER_CHANGES_v0.2_REVIEWED_R1.md",
+  "source_sha256": "234e6722837f864238d333445eb5ce6d9e88fb831b153c26d0afba2a5063cf33",
+  "committed": "drafts/KAORI/INT-KAORI_LEDGER_CHANGES_v0.2_REVIEWED_R1.md",
+  "committed_sha256": "234e6722837f864238d333445eb5ce6d9e88fb831b153c26d0afba2a5063cf33",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KAORI/INT-KAORI_RECONCILIATION.md",
+  "source_sha256": "a67398bda8690e264647f647f92d8b5a1b0894b630fcf6a2f643c40b9368498c",
+  "committed": "drafts/KAORI/INT-KAORI_RECONCILIATION.md",
+  "committed_sha256": "8791136477bdf9db72c46ace6cb09d74edc7c29cc6b8a2bbba40889d6332bc6a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/KAORI/INT-KAORI_RECONCILIATION_v0.2_REVIEWED_R1.md",
+  "source_sha256": "5b76ecb06994f7f1cfb16221e5fd47f53d9f4c5313a5cd5f3a7a1e211ef06ec2",
+  "committed": "drafts/KAORI/INT-KAORI_RECONCILIATION_v0.2_REVIEWED_R1.md",
+  "committed_sha256": "69d959dcb55b81669b30bc9c68c1dbcf1c35fb1c2fcdf3c0e6c8b3ef960f5f82",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MAYU/HIBIKE_MAYU_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "5a663aae80a000f0e8d3c9b317d094a9c34c5f705571572213ed734b337ae17e",
+  "committed": "drafts/MAYU/HIBIKE_MAYU_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "21e37282555bb8f580c980752302a6f6599afd19607c3344458c3d7954713eb4",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MAYU/HIBIKE_MAYU_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "8676bf403439da3769b377e5549f8a8bb49397b3becf1a0bd28b2ef1c037332e",
+  "committed": "drafts/MAYU/HIBIKE_MAYU_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "8676bf403439da3769b377e5549f8a8bb49397b3becf1a0bd28b2ef1c037332e",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MAYU/INT-MAYU_LEDGER_CHANGES.md",
+  "source_sha256": "c84fcabe288b5e71751ef2b8a6ed342d8eeec6b88c51e5caa4ed1fb5b9cddec9",
+  "committed": "drafts/MAYU/INT-MAYU_LEDGER_CHANGES.md",
+  "committed_sha256": "52fe191f0257fd7516a18036b7a43b0ad905edfa6cec61e7f46264473c93341d",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MAYU/INT-MAYU_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "1b28afc2b7bf159d20e57d9c2782d1561e596c98d123c8dee4df1d24eb69e09a",
+  "committed": "drafts/MAYU/INT-MAYU_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "1b28afc2b7bf159d20e57d9c2782d1561e596c98d123c8dee4df1d24eb69e09a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MAYU/INT-MAYU_RECONCILIATION.md",
+  "source_sha256": "0170192aae71fa6eac4d24ec8a1518556186e461b92178c0fcce711541cceecc",
+  "committed": "drafts/MAYU/INT-MAYU_RECONCILIATION.md",
+  "committed_sha256": "0170192aae71fa6eac4d24ec8a1518556186e461b92178c0fcce711541cceecc",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MAYU/INT-MAYU_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "0ec3054cc69e6f694520d560939ef2addd7d6bdccfb9954c448691ad838bf862",
+  "committed": "drafts/MAYU/INT-MAYU_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "0ec3054cc69e6f694520d560939ef2addd7d6bdccfb9954c448691ad838bf862",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MIZORE/HIBIKE_MIZORE_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "f71c1c4698f816d3859a47621d3c229b371d2b5af56ddb587ccb47cc52eadd6a",
+  "committed": "drafts/MIZORE/HIBIKE_MIZORE_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "cc13d0d0ebf94d51cf54118496da46401ce2fd38453b2a0be434315735890658",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MIZORE/HIBIKE_MIZORE_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "01b042527597a357ccbefc6c11ace3dfbc6f94f20585b077f63eaf1671d070a6",
+  "committed": "drafts/MIZORE/HIBIKE_MIZORE_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "63ed06fd612f47ca2b8e1ea61f280c1a50ec046ca4f7cbbe904d053a219817d9",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MIZORE/INT-MIZORE_LEDGER_CHANGES.md",
+  "source_sha256": "f83389cc4156a36aa8ac4699074df499fc7e3869fde00058b93a847930153689",
+  "committed": "drafts/MIZORE/INT-MIZORE_LEDGER_CHANGES.md",
+  "committed_sha256": "f83389cc4156a36aa8ac4699074df499fc7e3869fde00058b93a847930153689",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MIZORE/INT-MIZORE_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "19c532968ffc97d0a06c181c9453553be07dafef7d39c13f86bcadfee07430c5",
+  "committed": "drafts/MIZORE/INT-MIZORE_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "19c532968ffc97d0a06c181c9453553be07dafef7d39c13f86bcadfee07430c5",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/MIZORE/INT-MIZORE_RECONCILIATION.md",
+  "source_sha256": "5adbe27ef61dc980cd934d1f5a5298d215113869e2c7d61eff3b9261df621bf6",
+  "committed": "drafts/MIZORE/INT-MIZORE_RECONCILIATION.md",
+  "committed_sha256": "fdc18ff73139125d2c3b2508b232d06b91401c46bce20d51b41b270d902c6314",
+  "verbatim_runs_shortened": 3,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": [
+   "trailing whitespace removed on 1 lines"
+  ]
+ },
+ {
+  "source": "drafts/MIZORE/INT-MIZORE_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "f54aff2fa6890bd97f694ed4558a75adf1cb348b9f6348f2ef00a9f9e6068996",
+  "committed": "drafts/MIZORE/INT-MIZORE_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "27587257d743355b246bfb4afb865d840904ccc33f3b9a0033803204c629714c",
+  "verbatim_runs_shortened": 3,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": [
+   "trailing whitespace removed on 1 lines"
+  ]
+ },
+ {
+  "source": "drafts/NATSUKI/HIBIKE_NATSUKI_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "039a7ea2aeb89defe76bcb2c0de9633c6a2a821400fa8ece4521430c13a7eb15",
+  "committed": "drafts/NATSUKI/HIBIKE_NATSUKI_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "7479584df2862a5723968e55e0725f6dbf36a6443f5efa8137219c88caf23e41",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NATSUKI/HIBIKE_NATSUKI_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "ea18fa3216de1e8eec85f4e589ae17a28eca2c043ff6b85d7ab070cfbdba988c",
+  "committed": "drafts/NATSUKI/HIBIKE_NATSUKI_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "ea18fa3216de1e8eec85f4e589ae17a28eca2c043ff6b85d7ab070cfbdba988c",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NATSUKI/INT-NATSUKI_LEDGER_CHANGES.md",
+  "source_sha256": "e93e8d4a3361a75846f8219b6b5dcdc66fca3fe86e003a2240bc411ac5950137",
+  "committed": "drafts/NATSUKI/INT-NATSUKI_LEDGER_CHANGES.md",
+  "committed_sha256": "e93e8d4a3361a75846f8219b6b5dcdc66fca3fe86e003a2240bc411ac5950137",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NATSUKI/INT-NATSUKI_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "adddf16bec2c1ab3394798646d024a96ff048d27038cd08f0420d33d1f537501",
+  "committed": "drafts/NATSUKI/INT-NATSUKI_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "adddf16bec2c1ab3394798646d024a96ff048d27038cd08f0420d33d1f537501",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NATSUKI/INT-NATSUKI_RECONCILIATION.md",
+  "source_sha256": "83862d9907f3bee141654e5175323f053e4b43f794415dea7021d6ed1afc80e8",
+  "committed": "drafts/NATSUKI/INT-NATSUKI_RECONCILIATION.md",
+  "committed_sha256": "83862d9907f3bee141654e5175323f053e4b43f794415dea7021d6ed1afc80e8",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NATSUKI/INT-NATSUKI_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "640958f117d5fb07febc7d654beb050801ee07ac07ec6620378a3622934060fd",
+  "committed": "drafts/NATSUKI/INT-NATSUKI_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "640958f117d5fb07febc7d654beb050801ee07ac07ec6620378a3622934060fd",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NOZOMI/HIBIKE_NOZOMI_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "bc67a2f13c0d9c77a9342a1f17a0185f037bdcfb5d9ed5c1129a0aed29330dd4",
+  "committed": "drafts/NOZOMI/HIBIKE_NOZOMI_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "4e7fa94e140520c1149b088cafb4d4c54dbf5694c93d7ef1bcf33f8921db2e38",
+  "verbatim_runs_shortened": 2,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NOZOMI/HIBIKE_NOZOMI_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "37012dfedecc94380d815e3f7d19ac7593e30510b406f2e4ab93163f0fb1686c",
+  "committed": "drafts/NOZOMI/HIBIKE_NOZOMI_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "1a8e382ce5f56dfe766ae9a5322b2db13fa9ed22043774a4ea68cc1af66c3a66",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NOZOMI/INT-NOZOMI_LEDGER_CHANGES.md",
+  "source_sha256": "2f0279268a2e1877d39e513bc65d8fd4f299245176897d08cff0366813f99b27",
+  "committed": "drafts/NOZOMI/INT-NOZOMI_LEDGER_CHANGES.md",
+  "committed_sha256": "2f0279268a2e1877d39e513bc65d8fd4f299245176897d08cff0366813f99b27",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NOZOMI/INT-NOZOMI_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "702caeeafad7000183f739be1837ae374c4ee49b8b66f21f0f8e3b4d342ed68a",
+  "committed": "drafts/NOZOMI/INT-NOZOMI_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "702caeeafad7000183f739be1837ae374c4ee49b8b66f21f0f8e3b4d342ed68a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NOZOMI/INT-NOZOMI_RECONCILIATION.md",
+  "source_sha256": "89ced58e75ab23e3d452ba1c408e8e47179cb04725c86ed0c0a7e28140d08bd7",
+  "committed": "drafts/NOZOMI/INT-NOZOMI_RECONCILIATION.md",
+  "committed_sha256": "89ced58e75ab23e3d452ba1c408e8e47179cb04725c86ed0c0a7e28140d08bd7",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/NOZOMI/INT-NOZOMI_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "96f461aec3dd6d75c21fc0dd120417bfe4767b5f7798f64dfddbd8576c8c5211",
+  "committed": "drafts/NOZOMI/INT-NOZOMI_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "79ed866cfd2cd3bc2bb17d1ccb6cd3c09f5ff5e9099f9de9da2e9d79f15d1657",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/REGISTER/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md",
+  "source_sha256": "89d7e042303eedf60d282f3e04d6ea2742433a9a77ac44aee680e123d3d57f76",
+  "committed": "drafts/REGISTER/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md",
+  "committed_sha256": "89d7e042303eedf60d282f3e04d6ea2742433a9a77ac44aee680e123d3d57f76",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/TAKI/HIBIKE_TAKI_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "ce35a42071241809d25f95b88091461df43b772f0f8163577d9c6ba6a8f20cb9",
+  "committed": "drafts/TAKI/HIBIKE_TAKI_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "ce35a42071241809d25f95b88091461df43b772f0f8163577d9c6ba6a8f20cb9",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/TAKI/INT-TAKI_LEDGER_CHANGES.md",
+  "source_sha256": "6c311d86caf9c1f7f2aa570393f35bc90363b3f31c135e42234555904262308f",
+  "committed": "drafts/TAKI/INT-TAKI_LEDGER_CHANGES.md",
+  "committed_sha256": "6c311d86caf9c1f7f2aa570393f35bc90363b3f31c135e42234555904262308f",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/TAKI/INT-TAKI_RECONCILIATION.md",
+  "source_sha256": "397e1053d0d8615c0deb694676b34f8297b0fa6b26a03d7c152bbfcd6e34b094",
+  "committed": "drafts/TAKI/INT-TAKI_RECONCILIATION.md",
+  "committed_sha256": "fbd740cf675bbb004aa4fcb722d3bcfb6aac7ef08fe39c8e7f6a5a9f007ec19a",
+  "verbatim_runs_shortened": 2,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/YUUKO/HIBIKE_YUUKO_CHARACTER_MONOGRAPH.md",
+  "source_sha256": "a6a63459f63aa1f507042e70414fa06ef94e72e4548fbf3633ae87066ff56f39",
+  "committed": "drafts/YUUKO/HIBIKE_YUUKO_CHARACTER_MONOGRAPH.md",
+  "committed_sha256": "b0f9bb98a031fe087ef62a8f3a441b9228ef512535885e1338514b55152d53ef",
+  "verbatim_runs_shortened": 7,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/YUUKO/HIBIKE_YUUKO_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "source_sha256": "ecfb7586b5fb87663cf46390ab8fd669c106ddaa3a7b6b4c22e11c7a74b105aa",
+  "committed": "drafts/YUUKO/HIBIKE_YUUKO_CHARACTER_MONOGRAPH_v0.1_REVIEWED.md",
+  "committed_sha256": "c703cfba2fed0fd94ac9f4fbe1a2ed43945ae5823c485639fa6c5e0955b70331",
+  "verbatim_runs_shortened": 1,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/YUUKO/INT-YUUKO_LEDGER_CHANGES.md",
+  "source_sha256": "e12804964608688ba891bd4992086ea18510dc27f4139537704c63e4eda65456",
+  "committed": "drafts/YUUKO/INT-YUUKO_LEDGER_CHANGES.md",
+  "committed_sha256": "e12804964608688ba891bd4992086ea18510dc27f4139537704c63e4eda65456",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/YUUKO/INT-YUUKO_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "source_sha256": "3080aad37289ba5a6c62900cd64e40ee0750ec218fb7175d0af0c4ccb32eb63d",
+  "committed": "drafts/YUUKO/INT-YUUKO_LEDGER_CHANGES_v0.1_REVIEWED.md",
+  "committed_sha256": "3080aad37289ba5a6c62900cd64e40ee0750ec218fb7175d0af0c4ccb32eb63d",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/YUUKO/INT-YUUKO_RECONCILIATION.md",
+  "source_sha256": "641595b77d14630b94ce442f5ec4a8c092b19923f2b607780915c03b9bf21b99",
+  "committed": "drafts/YUUKO/INT-YUUKO_RECONCILIATION.md",
+  "committed_sha256": "641595b77d14630b94ce442f5ec4a8c092b19923f2b607780915c03b9bf21b99",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "drafts/YUUKO/INT-YUUKO_RECONCILIATION_v0.1_REVIEWED.md",
+  "source_sha256": "fd82d9e9403438e118cf8bac21657a483b7f7377ab14db61cf32a2581296b933",
+  "committed": "drafts/YUUKO/INT-YUUKO_RECONCILIATION_v0.1_REVIEWED.md",
+  "committed_sha256": "fd82d9e9403438e118cf8bac21657a483b7f7377ab14db61cf32a2581296b933",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 0,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/AUD-KAORI-F.md",
+  "source_sha256": "bda1bcc60468a6b9837c3e6813962c9a82cb9864f24fda91cad4cc9e177e369f",
+  "committed": "findings/AUD-KAORI-F.md",
+  "committed_sha256": "c7d0a2d2a803deff03b6bc559dde35d912da15d12c1b43cb54409fca9674b236",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/AUD-KAORI-X.md",
+  "source_sha256": "f7f929381fbdc5bfee7a90e1926e98dff846fbd04271a68459d009c50b1c0c6e",
+  "committed": "findings/AUD-KAORI-X.md",
+  "committed_sha256": "697a08075180f107c3126bff79bf419568f2327a8583c4784a55b298e0917f5c",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-GRP-ADULTS.md",
+  "source_sha256": "d9702f956a766832f3550dae23108536d1dbaa325f32a54b2f6ed2a101241dc5",
+  "committed": "findings/S-GRP-ADULTS.md",
+  "committed_sha256": "4e75d0e12b0925b71b9e144c7cd76e22fdddf03ccb88459d5892dc9a3b524cbd",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-GRP-JUNIORS.md",
+  "source_sha256": "29599612eaad4fb1ca07458c4600c06d550be890d3ca5fe93591199d942bb3a6",
+  "committed": "findings/S-GRP-JUNIORS.md",
+  "committed_sha256": "a17ecdc72f2f69d3c5991e0931f2f3221304ea392b79bf9650b393b71a352176",
+  "verbatim_runs_shortened": 3,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-GRP-RIKKA.md",
+  "source_sha256": "c2bc1011314f5bf38abed34bab4b7535a153e498bd5a5121f68b9f8b41b2be24",
+  "committed": "findings/S-GRP-RIKKA.md",
+  "committed_sha256": "4ce67ebfa76c075c22ac22c2e4e77e2bb9951a6321bea88d8f73f634dfb1c01b",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-GRP-SENIORS.md",
+  "source_sha256": "e33e9a6686ddf2b00e3b77686edcb803de6392b90f24a72e25eae51cfcc0de55",
+  "committed": "findings/S-GRP-SENIORS.md",
+  "committed_sha256": "2bfebe2ebf5ba597a4799863206fd5cd76f0bec80767d09b1b7aac77dbf5729a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-GRP-Y1.md",
+  "source_sha256": "15d4af7f6f86232b5c88e7da04a63fa46ab82ee267cf587c471dab8e5fae76ad",
+  "committed": "findings/S-GRP-Y1.md",
+  "committed_sha256": "6c1195c2550899a8a6f3c6b2f6aa4c28e6c59097d385e5de42d95edf666521d0",
+  "verbatim_runs_shortened": 2,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-PSY-KANADE.md",
+  "source_sha256": "71b3f2bc03bd9775c48f4a1a0a770627f110bf4fad555f79b99acd818001a8d0",
+  "committed": "findings/S-PSY-KANADE.md",
+  "committed_sha256": "45e5c28fe27193ced012727848657fe0b9a546542a16bf533433d8339ed52798",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-PSY-MAYU.md",
+  "source_sha256": "561957208badeed62109866e1452a465b9cd2fed926ad0f15cd489fec409324d",
+  "committed": "findings/S-PSY-MAYU.md",
+  "committed_sha256": "662bf69e88b3deb5f7e623b1ae8e2147639529128be3f94d5c231d12e72e1de9",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-PSY-MIZORE.md",
+  "source_sha256": "6e880848b6232bf36d084905309ef3b6a337ff7510f95559be856f54b0af32f8",
+  "committed": "findings/S-PSY-MIZORE.md",
+  "committed_sha256": "0711b3cd7682917edc09e7e7bcbc732d57f1e965b97d5c5bdc2c7bfca70e6dca",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-PSY-NATSUKI.md",
+  "source_sha256": "72b13eb15b739981bc89ea873d7724478fa286de33c3a322b445534d60352ccf",
+  "committed": "findings/S-PSY-NATSUKI.md",
+  "committed_sha256": "98d3f746558d5a087f4a82f3999d2260c6e0d2c126aade1f001a9988fbe3d183",
+  "verbatim_runs_shortened": 3,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-PSY-NOZOMI.md",
+  "source_sha256": "686e2b527939fb29cc27ab6fa6ba09a902482dc078aec572df74b1563108c4de",
+  "committed": "findings/S-PSY-NOZOMI.md",
+  "committed_sha256": "26733ec60663e91b44a1861c639a3059868ac0b382febebb01c6a849fd95f94a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-PSY-YUUKO.md",
+  "source_sha256": "248714aae453fe2ee0460f9ff3dca09689bf0b2047d364bf3deae72a4454b468",
+  "committed": "findings/S-PSY-YUUKO.md",
+  "committed_sha256": "dda59c1a50831bc4fbe868902b5f22d385da675aa150ac424725bfb746f836a1",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-RC.md",
+  "source_sha256": "2de8c4c53eb110f5b9736da82543d85e513e5c3bd67e2475ff9681197f8540ce",
+  "committed": "findings/S-RC.md",
+  "committed_sha256": "d141c926b778997789d844489bc1e90da138fb4649f164e69fb2cb058622401d",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-REL-ASUKA-KAORI.md",
+  "source_sha256": "21c0c26bdc5ccbd7b6fa5089bc34053008b9a98f22de80fdba372c3eeaedd03f",
+  "committed": "findings/S-REL-ASUKA-KAORI.md",
+  "committed_sha256": "6ea733d1e5941f3210b12a3ef1ccb4ab3f3a398d18e9c501cde3b7d83ebaba99",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-REL-KANADE.md",
+  "source_sha256": "4ef89b32908a5fd418976d5a3142aa5ef791a2312a23ece6b2b7d6e320247225",
+  "committed": "findings/S-REL-KANADE.md",
+  "committed_sha256": "5d02dcefbd6456cef3bfb739a40ac85b560f9c9b1af9b001421f2dc737389870",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 1,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-REL-MIZORE-NOZOMI.md",
+  "source_sha256": "405355b2f2a0fd5d02ced67c986550a9ced7af85607700350e029020aa1593d7",
+  "committed": "findings/S-REL-MIZORE-NOZOMI.md",
+  "committed_sha256": "bf8cc2fd20af62e163c2f3f1070460985eea3531cc36c1adc000dec5b224984d",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-REL-YUUKO-NATSUKI.md",
+  "source_sha256": "42ef6fe6b44361d0cbb303b9962b49db9d867e4bc25703978f98668abcbc564d",
+  "committed": "findings/S-REL-YUUKO-NATSUKI.md",
+  "committed_sha256": "11aa289e66dce62c20c10df94caeed2e37125ff9b08a3b8ff9b5f170c298414a",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-VOX-KANADE.md",
+  "source_sha256": "2f1d08fcd0c56d1de478b0db878a238a4b821f0ad7731e540919026bfee3cbed",
+  "committed": "findings/S-VOX-KANADE.md",
+  "committed_sha256": "22698d0e39c22db43ca6217d72c2336e065eafd8b866dfa2e1c3a9b601a8f39c",
+  "verbatim_runs_shortened": 4,
+  "model_identifiers_marked": 1,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-VOX-MAYU.md",
+  "source_sha256": "6b32b40e7cdc2f501f1a4c78facc45fc9b6a2d7655d718579f664d9a1cc69ebd",
+  "committed": "findings/S-VOX-MAYU.md",
+  "committed_sha256": "e8f02ab25d0f11349ef000b4e44441a9cdcf7dc6bcf90571e246f93e7c9ba533",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-VOX-MIZORE.md",
+  "source_sha256": "f12affe4b879283c96b41167391c89d6728456c858ee5e56a025d5a029216436",
+  "committed": "findings/S-VOX-MIZORE.md",
+  "committed_sha256": "ab8e51fa1896ac887375272e8f70258eb2cfd61f4b98f8dc6e1ae021e4164920",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-VOX-NATSUKI.md",
+  "source_sha256": "59821df7104a1446d9698b7a6432f476e92c22a821b0cd3338d72a69c16f32f7",
+  "committed": "findings/S-VOX-NATSUKI.md",
+  "committed_sha256": "0d1a42ce79376ff68049e5cc53f96044d99173730d6785dc9b07a67616f462a2",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-VOX-NOZOMI.md",
+  "source_sha256": "f458d25f8095ddd1f9812fc8364ecc7294ff17bafa1b1aeae6a8ab4e8d0f8ce5",
+  "committed": "findings/S-VOX-NOZOMI.md",
+  "committed_sha256": "9e9dac7e6c1de096fa396dc33c0975666fa5343a64e0b525af4f7127f47b497c",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ },
+ {
+  "source": "findings/S-VOX-YUUKO.md",
+  "source_sha256": "2df58984fb20a3bb55eb03ed831b0f4fcda3db05c1bbd200a18f7928da9a2eea",
+  "committed": "findings/S-VOX-YUUKO.md",
+  "committed_sha256": "0639c93d0582e6c03c4c1ed41b3743411bf5c783d9e0b82e4a4782cfce346970",
+  "verbatim_runs_shortened": 0,
+  "model_identifiers_marked": 2,
+  "local_paths_redacted": 0,
+  "front_matter_changes": []
+ }
+]

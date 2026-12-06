@@ -115,7 +115,7 @@ Exception: for V05/V06 focalization I saw the V05 deep-reading line saying the f
 - Romanized readings are conventional and are given only as identifiers. Where ruby was confirmed in the locator index I say so. The ruby for 名瀬 was not visible, so its reading is unverified.
 - I did not use recalled plot knowledge as evidence. Where my memory suggested a role I could not verify, I left it out or marked it.
 
-**Model and effort.** Model: [model identifier withheld from repository], as exposed by the runtime. Effort: UNKNOWN.
+**Model and effort.** Model: [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes], as exposed by the runtime. Effort: UNKNOWN.
 
 ## 2. Selection method
 

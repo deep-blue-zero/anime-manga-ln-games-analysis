@@ -208,7 +208,7 @@ macrp_run:
   - 03 Longitudinal Ledgers/HIBIKE_MUSIC_PEDAGOGY_PERFORMANCE_LEDGER.md
   - 03 Longitudinal Ledgers/HIBIKE_INSTITUTIONAL_STATE_LEDGER.md
   - 00 Frameworks and Methods/HIBIKE_CHARACTER_MODELING_METHOD.md
-  next_authorized_action: freeze independent finding records and publish them (tranche 2); writers touching a held artifact coordinate through the run record
+  next_authorized_action: blinded judging and tally of the administered sealed tests, then a bounded patch round and acceptance as budget allows (tranche 4); writers touching a held artifact coordinate through the run record
 legacy_supersession_notes:
 - 'legacy supersedes: V2 Phase-1 sequential-complete pre-audit state of this same mutable corpus map'
 ---
@@ -906,8 +906,8 @@ None invalidates completion of the initial V01-V14 lock. Any later admission req
 - **Scope:** priority expansion subjects Kanade, Mizore, Nozomi, Yuuko, Natsuki and Mayu; Kaori independent audit and Asuka-Kaori reciprocal investigation; whole-cast qualification audit including Rikka/Tachibana, teachers, family and adults; reciprocal configurations Mizore-Nozomi, Yuuko-Natsuki, Kumiko-Kanade and others the evidence supports.
 - **Held artifacts:** the run folder; the Kaori monograph; the planned `04 Character Modeling/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md`; the six mutable cumulative ledgers (character state, relationship state, voice/register, behavior/gesture, music/pedagogy/performance, institutional state); and a revision note in `HIBIKE_CHARACTER_MODELING_METHOD.md`. Any other writer that would update one of these coordinates through the run record. Frozen readings, checkpoints, locator indexes, the source lock, existing audits and the immutable blind prediction are untouched.
 - **Authority treatment:** every output stays `draft_noncurrent` until the run's acceptance tranche; nothing in the run is current authority before then.
-- **Stage (tranche 2):** stage 2 is complete. The 24 independent finding records are frozen and committed in the run folder, together with a targeted-evidence record. The reread test was met at run level by the union of participants' reading (no per-unit records). The owner waived it on 2026-12-06 as a recorded deviation: no MACRP-F, and no change to any sequential reading or high-water mark. Stage 3 (drafts and independent reviews) is in progress in the working plane.
-- **Next authorized action:** finish the reviews and revision rounds, run the reciprocal audits and the sealed tests, then publish tranche 3 (drafts, reviews, qualification register and ledger change sets).
+- **Stage (tranche 3):** stages 2 and 3 are complete. Tranche 3 commits, under the run folder and all `draft_noncurrent`: v0.2 drafts for Kanade, Mizore, Nozomi, Yuuko, Natsuki and Mayu and the Kaori v0.2 revision, each revised after independent fidelity, adversarial and self-containment reviews and then frozen; a reviewed Azusa v0.2; unreviewed drafts for Taki, Haruka and Hazuki; four reciprocal audits; reconciliation records, ledger change sets and the first qualification register. The reread test was waived by the owner on 2026-12-06 (no MACRP-F). Sealed tests were administered to 19 respondents; judging is pending and nothing is accepted. The Kumiko and Asuka monographs carry new recorded obligations from the reciprocal audits; they were not edited.
+- **Next authorized action:** blinded judging and the tally, then one bounded patch round per tested draft and acceptance, as the execution budget allows; anything left becomes a recorded obligation in the run record.
 
 ---
 

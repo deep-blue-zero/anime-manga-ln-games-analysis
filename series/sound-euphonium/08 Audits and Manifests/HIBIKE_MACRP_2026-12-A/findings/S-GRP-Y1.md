@@ -167,7 +167,7 @@ None bore on the analysis, and no git command was run.
 - One recall was wrong. I had loosely placed Tomoe in Kumiko's year, but the text makes her a third-year when Kumiko is a second-year (V08/S03/P0042).
 - No adaptation content was used.
 
-**Model and effort.** The runtime reports [model identifier withheld from repository] ([model identifier withheld from repository]). Effort is UNKNOWN.
+**Model and effort.** The runtime reports [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort is UNKNOWN.
 
 ---
 

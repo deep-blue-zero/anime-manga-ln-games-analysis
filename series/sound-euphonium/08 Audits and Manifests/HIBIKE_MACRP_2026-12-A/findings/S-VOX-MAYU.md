@@ -111,7 +111,7 @@ I read the decisive passages in the source before I read the baseline's interpre
 **Latent knowledge.** I recognized the work. Before reading, I recalled only that Mayu is a transfer euphonium player from Seira. None of that recall is used as evidence.
 
 **Run facts.**
-- Model exposed: [model identifier withheld from repository] ([model identifier withheld from repository]). Effort setting: UNKNOWN.
+- Model exposed: [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort setting: UNKNOWN.
 - Auto-loaded instructions: the workspace `AGENTS.md` and the user memory index. Neither bears on content.
 
 ## 2. Selection method

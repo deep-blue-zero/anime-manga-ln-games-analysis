@@ -109,7 +109,7 @@ None was used as evidence.
 - I deliberately used that knowledge once, only as a contamination check. I noted that the novel's V01 contains no scene of Yuuko apologising to or pleading with Reina, a scene I associate with an adaptation.
 - No recalled detail is used as evidence. Every claim below rests on the locators given.
 
-**Model/effort.** The runtime exposes the model ID [model identifier withheld from repository]. Effort: UNKNOWN.
+**Model/effort.** The runtime exposes the model ID [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]. Effort: UNKNOWN.
 
 ## 2. Selection method
 

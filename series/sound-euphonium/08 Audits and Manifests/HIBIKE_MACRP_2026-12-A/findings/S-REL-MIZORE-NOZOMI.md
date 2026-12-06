@@ -82,7 +82,7 @@ do_not_use_as_literary_evidence: true
 - I chose passages by name-mention density, not from memory.
 - Two places where memory could have biased me, both checked against the text: the "promise" scene and the hug scene. In both I corrected my own first attribution after rereading speaker tags (V09 S04 P1259–P1287).
 
-**Model / effort.** The runtime reports the model as [model identifier withheld from repository] Effort: UNKNOWN.
+**Model / effort.** The runtime reports the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] Effort: UNKNOWN.
 
 ## 2. Selection method
 

@@ -124,7 +124,7 @@ None was used as evidence.
 - I recognize the work and recall its general shape from training, including that adaptations exist which centre the Nozomi/Mizore story. I recalled nothing about Nozomi beyond my inputs that I could not then locate in the text.
 - Recalled knowledge was not used as evidence. Every claim below rests on a located paragraph.
 
-**Model and effort.** Model: [model identifier withheld from repository] (as exposed by the runtime). Effort setting: UNKNOWN.
+**Model and effort.** Model: [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] (as exposed by the runtime). Effort setting: UNKNOWN.
 
 ---
 

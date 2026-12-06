@@ -78,7 +78,7 @@ do_not_use_as_literary_evidence: true
 - I did not use recalled knowledge as evidence. Every claim below was located in the working-plane text. Where recall might have shaped selection (for example, expecting Kanade to hold an office in her final year), I verified it in source (V14 S12) before using it.
 - No anime, film or other adaptation detail is used.
 
-**Model/effort.** The runtime exposes the model as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort is UNKNOWN.
+**Model/effort.** The runtime exposes the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort is UNKNOWN.
 
 ## 2. Selection method
 

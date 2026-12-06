@@ -88,7 +88,7 @@ Neither concerns Kaori, and neither was used as evidence.
 - Recall may have influenced where I searched first. To counter that, backtesting was driven by grep hits, not by memory.
 
 **Model and effort.**
-- Model: the runtime reports [model identifier withheld from repository] ([model identifier withheld from repository]).
+- Model: the runtime reports [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]).
 - Effort or reasoning settings: `UNKNOWN`.
 
 ## 2. Selection method

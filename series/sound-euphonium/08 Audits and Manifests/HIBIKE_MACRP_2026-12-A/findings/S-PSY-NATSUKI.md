@@ -85,7 +85,7 @@ Before the baseline, the only baseline contact was a file-name inventory of 03/0
 
 **Latent knowledge statement.** I recognise the work and recall general franchise facts (for example that V13 is a Natsuki-centred spinoff). None of this was used as evidence. Every claim below rests on the cited V01–V14 text or on the baseline files named above.
 
-**Model/effort.** Runtime model exposed as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort `UNKNOWN` (not exposed).
+**Model/effort.** Runtime model exposed as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort `UNKNOWN` (not exposed).
 
 ## 2. Selection method
 

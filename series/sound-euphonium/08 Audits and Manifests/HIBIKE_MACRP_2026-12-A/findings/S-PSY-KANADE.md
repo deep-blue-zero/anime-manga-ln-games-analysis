@@ -79,7 +79,7 @@ None of these supplied content evidence.
 
 **Latent knowledge.** I recognise this series, including its adaptations, from pretraining. Recalled plot or character knowledge was **not** used as evidence. Every claim below rests on a V01–V14 locator I displayed. One residual risk: recognition may have steered where I looked. I mitigated this by driving selection from Grep hits rather than from expectation.
 
-**Model/effort.** [model identifier withheld from repository] ([model identifier withheld from repository]). The effort level is not exposed to me as a named setting: UNKNOWN.
+**Model/effort.** [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). The effort level is not exposed to me as a named setting: UNKNOWN.
 
 ## 2. Selection method
 

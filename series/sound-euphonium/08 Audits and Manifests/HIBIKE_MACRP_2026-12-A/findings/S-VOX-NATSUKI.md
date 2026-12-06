@@ -69,7 +69,7 @@ Locators follow `HIBIKE-VXX / SNN / P####`. Inside tables, the series prefix is 
 
   None of these bears on this corpus.
 - **Latent knowledge statement.** I recognized the work (響け！ユーフォニアム) and have general background knowledge of the novels and the anime adaptations, including the broad outline of Natsuki's arc. I used no recalled detail as evidence. Every claim below rests on a locator I read in the text files, or is marked as a baseline citation.
-- **Model and effort.** [model identifier withheld from repository] ([model identifier withheld from repository]). The system context exposes a reasoning-effort value of 40. Other settings: UNKNOWN.
+- **Model and effort.** [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). The system context exposes a reasoning-effort value of 40. Other settings: UNKNOWN.
 
 ## 2. Selection method
 

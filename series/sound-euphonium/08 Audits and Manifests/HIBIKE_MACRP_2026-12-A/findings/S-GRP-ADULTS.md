@@ -52,7 +52,7 @@ Workstreams 1–11 were run at evidence-proportional depth, as the brief directs
   - **Disclosure:** a helper script I had placed in the shared session scratchpad was overwritten by another process. The resulting traceback showed a foreign file-path string. I did not open any other participant's files, and I moved to a private scratch directory. My paragraph log was recovered by Grep of line-initial `VXX/S` entries. The ranges above match my own reads.
 - **Instructions auto-loaded by the runtime:** the workspace `AGENTS.md` (repository layout and version-control rules) and the user's auto-memory index (`MEMORY.md`, entries about other projects). Neither was used as evidence.
 - **Latent knowledge statement:** I recognised the work as the *Sound! Euphonium* light-novel series and hold general background knowledge of it. I did not use recalled events or details as evidence. Every claim below rests on text I inspected. Where my expectations could have shaped selection — for example, looking for Taki's late wife — the locator was found by Grep and read in context. Names were verified by Grep.
-- **Model/effort:** the runtime exposes the model as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort: UNKNOWN.
+- **Model/effort:** the runtime exposes the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort: UNKNOWN.
 
 ## 2. Selection method
 

@@ -112,7 +112,7 @@ do_not_use_as_literary_evidence: true
   - I recognized the work (*Sound! Euphonium*). I know that a film adaptation centred on the Mizore/Nozomi arc exists.
   - I did not use recalled details as evidence. Every claim below rests on the locators given.
   - Where my memory suggested a detail the text does not give, I deliberately left it unstated. The clearest case is the flavour of the shaved-ice syrup. The text gives only a clear syrup (V09/S03/P0621-0622).
-- **Model/effort.** The runtime exposes the model as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort is UNKNOWN.
+- **Model/effort.** The runtime exposes the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort is UNKNOWN.
 
 ## 2. Selection method
 

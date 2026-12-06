@@ -79,7 +79,7 @@ do_not_use_as_literary_evidence: true
   - I recognized the work (*Sound! Euphonium*). I have general latent familiarity with the franchise, including an anime adaptation of Kumiko's third year, and I am aware that adaptations diverge from the novels.
   - I did not use any recalled event or detail as evidence. Every claim below rests on text I inspected.
   - Where my working notes were ambiguous I re-checked the line, inside already-read ranges. This happened twice. One re-check (V14 S14 P0810–P0811) corrected a provisional reading of my own; see §5.
-- **Model/effort:** the runtime names the model as [model identifier withheld from repository]. Effort: UNKNOWN.
+- **Model/effort:** the runtime names the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]. Effort: UNKNOWN.
 
 ## 2. Selection method
 

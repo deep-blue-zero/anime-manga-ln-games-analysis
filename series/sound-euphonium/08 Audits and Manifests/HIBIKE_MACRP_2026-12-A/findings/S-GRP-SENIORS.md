@@ -95,7 +95,7 @@ No git was run.
 - I did not use recalled knowledge as evidence. The Tomoe jaw detail was verified in source at V08/S04/P0918 before I relied on it.
 - Every claim below rests on the locators given. Where I could not find a detail in the text, I say so or leave it out. One example: an earlier working note said Haruka gave Asuka a "sunflower" postcard; I could not verify "sunflower", so the record says only "postcard".
 
-**Model / effort.** Model as exposed by the runtime: [model identifier withheld from repository] ([model identifier withheld from repository]). Effort: UNKNOWN.
+**Model / effort.** Model as exposed by the runtime: [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort: UNKNOWN.
 
 ## 2. Selection method
 

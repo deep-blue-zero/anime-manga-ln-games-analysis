@@ -75,7 +75,7 @@ do_not_use_as_literary_evidence: true
 
 **Latent knowledge.** I recognise the work and know that screen adaptations exist, including one centred on this pair. No recalled detail is used here: every claim below is tied to a locator in V01–V14.
 
-**Model / effort.** [model identifier withheld from repository] ([model identifier withheld from repository]). Effort level: UNKNOWN.
+**Model / effort.** [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort level: UNKNOWN.
 
 **Tools written.**
 - `tools/S-VOX-MIZORE_concordance.py` finds mentions and writes the context windows.

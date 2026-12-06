@@ -114,7 +114,7 @@ do_not_use_as_literary_evidence: true
 - I used no recalled event or detail as evidence. Every claim below rests on the text windows listed above.
 - I searched the baseline for an import of that plea and found none (§7).
 
-**Model/effort.** The runtime reports the model as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort setting: UNKNOWN.
+**Model/effort.** The runtime reports the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort setting: UNKNOWN.
 
 ## 2. Selection method
 

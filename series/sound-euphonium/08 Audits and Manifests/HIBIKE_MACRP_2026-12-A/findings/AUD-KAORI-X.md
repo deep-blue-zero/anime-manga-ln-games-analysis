@@ -78,7 +78,7 @@ v0.1, active_provisional, Tier B. **Target SHA-256 at start of work:** `faba364f
   - I noticed that the novel differs: Taki asks Kaori directly (V01 S05 P0681). I recorded only what the text shows.
   - I had no specific recall of the V10 S03, V10 S07, V12 S04 or V13 S02 content before reading it.
   - I used no recalled detail as evidence. Every claim below rests on locators I opened.
-- **Model / effort:** the runtime identifies the model as [model identifier withheld from repository] Effort is `UNKNOWN`.
+- **Model / effort:** the runtime identifies the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] Effort is `UNKNOWN`.
 
 ## 2. Selection method
 

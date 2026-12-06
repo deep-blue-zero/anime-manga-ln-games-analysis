@@ -103,7 +103,7 @@ Every pass was a mention-window extract, not a continuous reading:
   - I recognize the work, and from general knowledge of adaptations I hold a generic picture of the character: Kaori devotion, a quarrelsome bond with Natsuki, a ribbon and a loud president.
   - I used none of that recall as evidence. Every claim below is checked against the source copies, and adaptation-only material is excluded.
   - Where my prior expectation and the text diverge, I report the text. One example: the "loud and transparent" expectation is qualified in §5.
-- **Model and effort.** The runtime exposes the model as [model identifier withheld from repository] ([model identifier withheld from repository]). Effort: UNKNOWN, not exposed.
+- **Model and effort.** The runtime exposes the model as [model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes] ([model identifier withheld: operator rule, no model identifiers in repository artifacts; as recorded by the participant; matches the owner-specified model: yes]). Effort: UNKNOWN, not exposed.
 
 ## 2. Selection method
 
