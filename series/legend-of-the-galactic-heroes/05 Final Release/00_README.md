@@ -9,6 +9,20 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 primary_corpus: 田中芳樹『銀河英雄伝説』本伝1–10・外伝1–5
+character_reconstruction_runs:
+- run_id: LOGH-MACRP-01
+  protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
+  modes: MACRP-T with MACRP-R components; MACRP-F not authorized
+  pass_state: blocked
+  run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
+  held_artifacts: []
+  outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
+  next_authorized_action: >-
+    None for the run's principal: the fresh sealed probe set (U3) and the review
+    of 17 compacts (U4) are complete. Awaiting owner decisions on hold H2, the
+    promotion route, and on U5, a targeted review of the rules behind the
+    regressions (run record Sections 1 and 13)
+  registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
 # 銀河英雄伝説 / *Legend of the Galactic Heroes*

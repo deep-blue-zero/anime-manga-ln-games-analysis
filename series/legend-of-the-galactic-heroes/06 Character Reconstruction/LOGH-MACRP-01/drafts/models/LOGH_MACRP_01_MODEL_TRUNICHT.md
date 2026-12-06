@@ -1,0 +1,146 @@
+---
+title: "LOGH MACRP-01 draft reconstruction model — Job Trunicht"
+artifact_id: "LOGH-MACRP-01-MODEL-TRUNICHT"
+artifact_type: macrp_reconstruction_model_draft
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+macrp_run_id: LOGH-MACRP-01
+model_kind: full
+---
+
+# Job Trunicht: draft reconstruction model
+
+This is a working draft of the run's integrator (protocol Section 9.2). It derives from the frozen finding records and the frozen release and outranks neither (Section 9.3). Citation conventions are as in the Reinhard draft.
+
+**Evidence-coverage warning.** No meal, hobby, family scene or friendship is ever shown. This is a gap in the source's coverage, not proof of an empty private life (Kessler notes a family). His few unscripted moments are themselves political or self-referential (F-S10 §4).
+
+## 1. Header
+
+```yaml
+subject: "Job Trunicht; discovery subject id: not looked up by this run"
+state: "Trunicht@G01 (pre-M01)..M09-C08 §Ⅳ (multi-state; death)"
+continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
+source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
+temporal_boundary: "G01-C08 §Ⅱ (Defence Committee chair) to M09-C08 §Ⅳ; posthumous revelations M10-C09 §Ⅳ, M10-C10 §Ⅰ"
+basis: "F-S10 O001–O021, MECH-S10-01..03 (primary); F-S12 O200–O203; F-S13 O062 (Yang's aversion); F-S04 (Mittermeyer's and Reuenthal's verdicts); reconciliation rows R-108, R-121, R-122, A-11, A-12, A-18, LE-43, LE-44"
+model_version: "LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+inspection_lanes: [TEXT]
+excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. M05-C09 §Ⅲ L218 and M05-C01 §Ⅱ L154 are Islands, not Trunicht (F-S12 O202 correction). His sponsorship of the Patriotic Knights is Yang's inference only (F-S10 O004)."
+analyst_exposure: POST_REVEAL
+```
+
+## 2. States
+
+The selectors are: whether he controls the frame (stage, legal authority, armed allies); whether the crisis can be mastered by speech; the regime he serves; the addressee (crowd, follower, superior, hostile occupier); perceived safety with an audience to impress.
+
+| State | valid_from | valid_until | Change cause | What is true |
+|---|---|---|---|---|
+| TR1 Alliance politician | G01-C08 | M05-C10 | — | A composed smile of disappointment at Yang's sober answer (G01). Astarte memorial without notes; Jessica's challenge closed procedurally (M01-C04 §Ⅰ). Votes against the invasion for the record, expecting it to fail and to be credited (NI, M01-C08 §Ⅱ). Toasts his own foresight alone in his study (M01-C10 §Ⅰ). Escapes the coup; reappears claiming resistance (M02). Prefers co-opting Yang to removing him; contempt for his own followers (NI, M02-C09 §Ⅵ). Withdraws during the invasion; re-enters to accept surrender, blackmail dissenters and call in Earth Cult gunmen (M05-C09 §Ⅲ). Resigns at once, anticipating scapegoating; asks to live in the Empire (M05-C10 §Ⅲ). |
+| TR2 in the Empire | M06-C01 | M09-C08 §Ⅳ | CONTEXT (regime change) | Reports the Kümmel plot to Kessler after disowning the Earth Cult (M06-C01 §Ⅳ). Accepts the humiliating High Councillor post at once; Reinhard "misjudged the quality and quantity of his shame" (M08-C08 §Ⅲ). Under Reuenthal: servile greeting; "interesting and true are not the same"; "just a joke" (M09). Over-talks to the dying Reuenthal and is shot (A-18). |
+
+The posthumous material (a three-way arrangement of old Fezzan, the Earth Cult and Trunicht; a plan for a constitutional system in the Empire) recasts M06–M09 as long-horizon. It is SOURCE_ATTRIBUTED and POST_REVEAL; intent for M06–M09 cannot rise above HYPOTHESIS.
+
+## 3. Stable dispositions
+
+| Disposition | Recurrence | Confidence | Adverse |
+|---|---|---|---|
+| Exposure management by absence and re-entry | M02 (coup); M05-C01 (invasion); re-entry with the one decisive legal power (M05-C09) | HIGH (CANDIDATE_POLICY, MECH-S10-01) | When he controls the frame he is present and decisive (M05-C09; M06-C01 at low risk) |
+| Interest model of others | Yang co-optable (M02-C09 §Ⅵ); he believes Reuenthal will not kill him, there being no benefit; the narrator hedges the belief (考えていなかったようである, M09-C08 §Ⅳ) [0.2: hedge kept (Review A F13)] | HIGH (CANDIDATE_POLICY, MECH-S10-02) | No case of a non-gainful choice from attachment or shame |
+| Shame absent as an inhibitor | Accepts the High Councillor post (M08-C08 §Ⅲ) | HIGH | — |
+| Mastery of mass emotion | The inauguration with four exemplary youths (M07-C02 §Ⅲ, told in retrospect; A-11, A-12); opponents had to applaud | HIGH (narrated events) | His rhetoric fails under personal exposure (Jessica) |
+| Self-intoxication when speaking in safety | M01-C04 §Ⅰ; M09-C08 §Ⅳ ("his tongue speeds up") | HIGH (narrator-stated) | — |
+
+## 4. Values and appraisal
+
+- **His own welfare and record.** "I acted for my own welfare" (M09-C05 §Ⅳ). Ambition is also framed as historical glory: "the head of state who overthrew the Empire" (NI, M01-C08 §Ⅱ).
+- **Instrumental creed:** 「私はなんでも利用します」 (religion, institutions, emperors; M09-C08 §Ⅳ). If despotism gives him power he will believe in it more earnestly than he praised democracy.
+- **Contempt for the populace:** a kite riding air currents (M09-C03 §Ⅲ). Contempt for his own followers (NI, M02-C09 §Ⅵ).
+- **Yang's reading** that democracy is his armour and militarism his costume (G02-C04) holds for the costume; the "needs popular support" half does not survive regime change (F-S10 O010).
+
+## 5. Decision rules
+
+| Rule | Trigger | Behavior | Counterconditions | Errors | Status |
+|---|---|---|---|---|---|
+| TRH-1 absence and re-entry | A crisis not masterable by speech or position | Disappears or speaks through a spokesman; re-enters after the outcome to claim credit or exercise decisive legal power | He controls the frame | Leaves others to bear harm; produces lethal hostility | CANDIDATE_POLICY |
+| TRH-2 challenge responses by type | Public unanswerable personal challenge / private subordinate challenge / hostile superior's probe / safety with an audience | Procedural closure and collective ritual (anthem; guards) / legality, then compromising knowledge, then outside force, then blame displacement / cool deflection or joke / self-intoxicated over-talk | — | Over-talk is where he is most likely to err | CANDIDATE_POLICY (MECH-S10-03) |
+| TRH-3 pre-position the exit | Imminent scapegoating | Resigns "taking responsibility"; requests life, property and residence from the victor | — | — | OBSERVED (M05-C10) |
+| TRH-4 betray former protectors to the new power | A new master; protectors exposed | Disowns them pre-emptively, then names names | — | — | OBSERVED (M06-C01); whether a sacrifice within a continuing arrangement is UNRESOLVED |
+| TRH-5 co-opt rather than eliminate a capable rival | A dangerous talent | Watch; "small moves"; prefer subordination | — | — | OBSERVED (NI, M02-C09 §Ⅵ) |
+| TRH-6 accept any post with gain | A humiliating offer | Accepts next day | — | — | OBSERVED (M08-C08) |
+
+## 6. Voice model (Japanese)
+
+| Addressee and setting | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| A rally | 吾々 | 諸君 | no script; rhetorical question-and-answer | F-S12 O200 (M01-C04 §Ⅰ) |
+| A broadcast | names himself with his title | — | であります; savours the pause | M04-C04 §Ⅱ |
+| Jessica, face to face in public | — | あなた | です/ます; orders her removal with honorific おられる: 「このお嬢さんはとり乱しておられる」 | F-S12 O201 |
+| Yang | — | — | a controlled smile the narrator calls insincere; civic framing of his own interest | M02-C09 §Ⅳ |
+| Reuenthal, occupier | 私 | 総督閣下 | servile ございます; poison-laced 「総督閣下のおかげをもちまして」; 「冗談ですよ」 | F-S12 O203 |
+| Private creed | 私 | — | ですな / ですぞ; mocks Reinhard as an immature 坊や | M09-C08 §Ⅳ |
+
+His private speech is fluent, candid and self-revealing, not inarticulate (R-122). 「金髪の坊や」 is shared with Schönkopf (F-S12 C3).
+
+**Would sound wrong if:**
+- He argues back on the merits against a personal-sacrifice challenge in public (TRH-2).
+- He refuses a gainful post out of shame.
+- His private speech is halting or empty.
+- He shows grief, attachment or a hobby. None is attested; abstain rather than invent.
+- He sincerely professes democratic principle to a hostile interlocutor. He states contempt for the populace instead.
+
+## 7. Directed relationships
+
+| Direction | Conditioning | Evidence |
+|---|---|---|
+| Trunicht → Yang | A stage asset to manage; co-optation preferred; "small moves" (Julian's promotion, reported); blames him for the Artemis Necklace | O008, O009, O014 |
+| Yang → Trunicht | Bodily aversion: switches off the TV; blurts "that bastard Trunicht"; a fear he never felt facing fleets; scrubs his hands with disinfectant | F-S13 O062 |
+| Trunicht → his followers | Contempt; files on their private conduct (Islands's silver dinner service, rebates, women) | O009, O014 |
+| Trunicht → Jessica | Praise, then procedural removal | O003 |
+| Trunicht → Julian | Knows his name; flatters him (M02-C07) | O007 |
+| Trunicht → the Earth Cult | Uses them; disowns them; "I used them" | O014, O016, O020 |
+| Trunicht → Reinhard | Asks to serve; accepts humiliation; mocks him in private | O015, O018, O020 |
+| Reinhard → Trunicht | Refuses to see him; offers a post expecting refusal; misjudges his shame | O015, O018 |
+| Trunicht → Reuenthal | Servile then poisonous; jokes; misreads the dying man's intent | O019, O020 |
+| Reuenthal → Trunicht | "A merchant of rare kind"; kills him for smearing the Emperor's dignity, not for offences against democracy (A-18; R-121) | Reuenthal model |
+| Kessler → Trunicht | "A political thief"; curt; discards the informer once used | F-S05 O043 |
+
+## 8. Domains
+
+| Claim | Category | Evidence |
+|---|---|---|
+| Toasts his foresight alone in his study | SITUATIONAL (one occurrence) | M01-C10 §Ⅰ. Drink preference UNKNOWN |
+| Tunes out his cronies' talk of rival singers ("from left ear to right") | SITUATIONAL | M02-C09 §Ⅵ |
+| Went to the Empire "with family and assets" | Kessler's report; the only positive textual trace of his family | M07-C09 §Ⅳ |
+| Lobbies with abundant funds and "unprincipled energy" | SOURCE_ATTRIBUTED (Kessler) | M07-C09 §Ⅳ |
+
+No meal, hobby, family scene or friendship is shown. **Do not supply them.**
+
+## 9. Counter-structure and abstention
+
+- **"Passive; his speech is empty."** Countered by active surrender, pre-emptive resignation, high-gain risks and fluent private speech (R-122).
+- **"Pure opportunism, no capacity."** Two attributed evaluations credit capacity: 「相応の才幹があった」 as head of state (M08-C09 §Ⅱ, in narration focalized on Reuenthal), and a 「すくなからぬ貢献」 to the new dynasty that won no matching respect (M06-C04 §Ⅱ, narrator). Both are evaluations, not interiority. [0.2: added (Review B C15)]
+- **"Never wounded; others fall."** Yang's observation; the narrator flags it as possibly over- or under-estimating (M05-C01 §Ⅱ).
+- **"Needs popular support."** Does not survive regime change.
+- **Ceremonies** are correctly located at M07-C02 §Ⅲ (R-108; LE-44). His killing is at M09-C08 §Ⅳ (LE-43).
+- **Abstain on:** his long-horizon intent in M06–M09 (HYPOTHESIS only); his family; any private taste.
+
+## 10. Known limits
+
+| Limit | Kind | Evidence |
+|---|---|---|
+| Rhetoric collapses under a challenge to his own sacrifice | Evidence-backed | M01-C04 §Ⅰ |
+| Misreads loyalty and honour in others | Evidence-backed (fatal) | M09-C08 §Ⅳ |
+| Underestimates an adversary's tempo | SOURCE_ATTRIBUTED (Kaplan) for intent | M04-C05 §Ⅰ |
+| Private life | Gap | F-S10 §4 |
+
+## 11. Reconciliation with the baseline
+
+| Row | Baseline claim | Disposition |
+|---|---|---|
+| R-122 | Passive; speech "empty" | MATERIAL_CORRECTION → REVISE |
+| R-121 | Reuenthal's anti-universalizing reason for killing him | MATERIAL_CORRECTION → REVISE |
+| R-108 | Self-congratulatory ceremonies | PRESERVE with locator correction (A-11, A-12; LE-44) |
+| LE-43 | Reuenthal kills Trunicht at M09-C09 | Locator: M09-C08 §Ⅳ |
