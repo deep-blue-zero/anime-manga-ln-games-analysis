@@ -16,9 +16,9 @@ This is operational provenance only. It is never character evidence, never a sec
 
 ## 1. Start here
 
-**Current stage and state:** Stage 1 (configuration and baseline) published and audited (Section 14). Stage 2 (independent findings) IN_PROGRESS: all thirteen specialist records are frozen and committed under `findings/` (tranche 2a: S01–S10, S13; tranche 2b: S11, S12). The probe designer has returned the sealed probe set; its digest, counts and scenario-free index are recorded in Section 10 (tranche 2c). A sealed supplement of E and G probes for 20 further subjects (Amendment 2, Section 10) is being written by the same designer.
+**Current stage and state:** Stage 1 (configuration and baseline) published and audited (Section 14). Stage 2 (independent findings) IN_PROGRESS: all thirteen specialist records are frozen and committed under `findings/` (tranche 2a: S01–S10, S13; tranche 2b: S11, S12). The probe designer has returned the sealed probe set; its digest, counts and scenario-free index are recorded in Section 10 (tranche 2c). The same designer has returned the sealed Supplement 1 of E and G probes for 20 further subjects (Amendment 2); its digest, counts and index are recorded in Section 10 (tranche 2d). No revised artifact has been committed before either digest.
 
-**Next authorized action:** record the Amendment 2 supplement digest when the probe designer returns it (tranche 2d), before any revised model is committed. Then commit the reconciliation material and drafts (tranche 3). The sealed probe set is not to be opened by any reviser before the revised artifacts are frozen.
+**Next authorized action:** commit the reconciliation material and drafts (tranche 3). Neither the sealed probe set nor Supplement 1 is to be opened by any reviser before the revised artifacts are frozen.
 
 **Open blockers and holds:**
 
@@ -37,7 +37,7 @@ macrp_run:
     targets: see Section 2 (52 subjects)
   pass_state: active
   accepted_subjects: []
-  next_stage: "Stage 2: freeze independent findings (tranche 2)"
+  next_stage: "Stage 3: commit reconciliation material and drafts (tranche 3)"
   project_root: series/legend-of-the-galactic-heroes
   canonical_entrypoint: "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md"
   run_record_path: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md"
@@ -356,7 +356,7 @@ The reasoning settings are what the principal requested through the runtime's ef
 | S11 (Imperial and third-force linguistics) | Separate subagent context; compacted once mid-task (worked from its own summary and re-read the packet) | Packet; regex and keyword-in-context retrieval over all non-CAST chapters, about 720 lines or windows (§2.2); 11 single-scene windows read in full; concordance heads for retrieval only | Baseline: 15, 11, 02, 04, 05 (passages listed in its §8), after §§1–7. Draft: no. Probe: no. Saw F-S01…F-S10 names in a listing; opened none | Same AGENTS.md and a git attribution reminder (no influence) | Recognized. The Rubinsky illness reading was suggested by plot knowledge and then verified in the text (marked POST_REVEAL). Two gap items were framed from plot memory and not inspected | `findings/…F_S11.md` | Opus 5.5; effort not exposed |
 | S12 (Alliance and republican linguistics) | Separate subagent context; compacted once mid-task (uncertain locators re-verified afterwards) | Packet; about 900 deduplicated windows plus whole-text regex statistics (§2); whole scenes listed in §2; G05-INTERVIEW loaded by its script, two incidental hits discarded and nothing used | Baseline: headings of 15, 11, 03, 04, 06 and listed sections, after its observations; later finds tagged [PB]. Draft: no. Probe: no | Same AGENTS.md and git reminders (no influence) | Recognized; used only to choose search terms | `findings/…F_S12.md` | Opus 5.5; "reasoning effort: shown in my context as max" |
 | S13 (directed relationships) | Separate subagent context; compacted once mid-task | Packet; windows listed in §2; concordance heads and greps for retrieval only | Baseline: 04 in full; parts of 02, 03, 05, 06, 13, after §§1–7; O068–O076 afterwards. Draft: no. Probe: no | Same AGENTS.md (no influence) | Recognized | `findings/…F_S13.md` | Opus 5.5; effort not exposed |
-| Probe designer | Separate subagent context; one amendment message during the task (Amendment 1) and one resumption after hand-back (Amendment 2) | Packet only; baseline documents 00 (first part), 02 and 03 (headings, section reads, greps), 05 and 06 (grep hits and small windows); the text manifest; chapter files of M01–M10 and G01–G04 by targeted grep and local windows, not read in sequence; no cast, interview or concordance files; nothing in `findings/`, no repository, no git history, no web | Baseline: yes, for Test F design, as permitted. Draft: no. Findings: no | Workspace-level `AGENTS.md` (routing note; no influence) | Recognized; used only to choose candidate episodes and search terms. Every judging basis was located in the Japanese text; recalled details found wrong were corrected from the text before sealing | Sealed set and scenario-free index (`probes/LOGH_MACRP_01_PROBE_INDEX.md`); custodian: the designer's sealed file on the working plane | Opus 5.5; no other settings exposed |
+| Probe designer | Separate subagent context; one amendment message during the task (Amendment 1) and one resumption after hand-back (Amendment 2) | Packet only; baseline documents 00 (first part), 02 and 03 (headings, section reads, greps), 05 and 06 (grep hits and small windows); the text manifest; chapter files of M01–M10 and G01–G04 by targeted grep and local windows, not read in sequence; no cast, interview or concordance files; nothing in `findings/`, no repository, no git history, no web | Baseline: yes, for Test F design, as permitted. Draft: no. Findings: no | Workspace-level `AGENTS.md` (routing note; no influence) | Recognized; used only to choose candidate episodes and search terms. Every judging basis was located in the Japanese text; recalled details found wrong were corrected from the text before sealing | Sealed set and scenario-free index (`probes/LOGH_MACRP_01_PROBE_INDEX.md`); sealed Supplement 1 and its index (`probes/LOGH_MACRP_01_PROBE_INDEX_SUPPLEMENT_1.md`); custodian: the designer's sealed files on the working plane | Opus 5.5; no other settings exposed |
 
 **Exposure incidents:**
 - **BL4 write-rule breach:** BL4 reported creating temporary helper scripts and count files in a scratch folder against its "write nothing except the output file" rule, and deleted them before finishing. No exposure resulted: the files held only counts over the source text.
@@ -371,6 +371,25 @@ The reasoning settings are what the principal requested through the runtime's ef
 - **Sealed-set check:** the principal re-computed the sealed file's SHA-256 with a hashing command, without reading the file. It matches the designer's report. The sealed folder holds only the probe set and its index; the designer's temporary folder was deleted.
 - **S12 line numbers:** S12's line numbers are 0-based file indices; an editor shows L+1. Its section locators are unaffected.
 - **S11 prior knowledge:** S11 discloses one reading suggested by plot knowledge (Rubinsky's illness), then verified in the text and marked POST_REVEAL.
+- **Amendment 2 receipt (probe designer, resumed).** Same separate context; no access to any deficiency list, diagnosis, draft or revised model. Opened: chapter files of M01–M10, G01 and G04 by targeted grep and local windows (its receipt lists them chapter by chapter), name-count greps across all chapter files, and its own sealed set and index by grep only, to match the format and find exclusion overlaps. Nothing written to either original file. No baseline, findings, concordance, repository, git history or web. Its scratch helpers were deleted. Prior knowledge was used only to choose candidate episodes and names; every judging basis cites a locator checked in the Japanese text, and where memory and the text disagreed the text won (four cases named in the receipt). It adds exclusion groups S-01 to S-18, each constraining only pairs that include a supplement probe. It reports the original files unchanged (167,563 and 5,904 bytes) with the sealed digests re-computed after all work.
+- **Principal's exposure through the Supplement 1 hand-back.** The hand-back contained the scenario-free supplement index, as required, so the principal knows which subject and state each supplement probe samples. It also contained four sentences on how prior knowledge was corrected. Those sentences disclose a topic inside two live probes' judging bases: item 2 of P-120 (Lutz) concerns his fiancée, and item 2 of P-130 (Littenheim) concerns his daughter; they also say P-141's (Fischer) scenario was corrected and that a recalled Lebello detail proved false and was dropped. Treatment:
+  - P-120 and P-130 are marked EXPOSED_TO_PRINCIPAL. Their results are scored and reported, but counted as retrospective, never as unseen gains.
+  - The models already written are frozen on the points disclosed. Every model for a Supplement 1 subject that existed before the hand-back is listed below with its working-plane SHA-256 at that time, so that any later change can be detected at tranche 3. None will be revised on the fiancée, the daughter or a marriage before the probes run.
+
+    | Model | SHA-256 before the hand-back |
+    |---|---|
+    | MODEL_KESSLER | `3390e2caf22c533d66efd906ef0c7e54a3ef0eb52b598f9395619fbd490028fa` |
+    | COMPACT_KEMPF | `8da1c76514a4bed8fb3ceb42e21ebff691a47446fc9bf75485717892dabab3a1` |
+    | COMPACT_LUTZ | `b772708e06537184a6d7066e7ab5a8a4aff415623b6d1747f87edb36bd3ac1f2` |
+    | COMPACT_FAHRENHEIT | `27ec2c0aa3bf7cde108cc4a0af77bcbe38ebdb85a726ceefd74a5bc22c9f7c3b` |
+    | COMPACT_LICHTENLADE | `4f691fa69f3016c1bf5be09d8be7a5c413332dcea34fc5810c9611b347f71dc7` |
+    | COMPACT_FRANZ_MARIENDORF | `d28271f8bd2fff6d8e2487330c297077883afca01cb86fb02ce033be2d427443` |
+    | COMPACT_EVANGELINE | `63f4ef7aadd1864dacccd7184b41bf17195b73db1b708eae899ccf63034171bd` |
+    | COMPACT_LITTENHEIM | `782426b33c9e46fb5f64bc6d4f5f416871d69bb7e81b366d6dadfaba4236d92b` |
+    | COMPACT_ERWIN_JOSEF | `66e017220b7b7e5a1a01699c65fcf8e8ed33d9bc20133f3fb46855eaf3416df3` |
+
+  - The compact models of the other eleven Supplement 1 subjects (Bagdash, Fork, Murai, Patrichev, Fischer, Mashengo, Jessica Edwards, Lebello, Kesselring, Boltik, Kümmel) are written after the hand-back. They are compiled only from the frozen finding records, with no new source reading. Their E and G results are reported as a separate post-index stratum, and Reviewers A and B are told.
+  - The principal did not open the designer's output transcript. It verified both supplement files by hashing commands only and did not open the sealed supplement.
 
 ## 7. Observations, occurrences and frozen findings
 
@@ -439,8 +458,14 @@ Pending (tranche 3).
 - **Counts:** A 20, B 1, C 8, D 3, E 32, F 6, F-reserve 12, G 32; total 114. Untargeted: 11 (the packet asked for at least six). Control-eligible: 31.
 - **Scenario-free index:** `probes/LOGH_MACRP_01_PROBE_INDEX.md` (the designer's index, SHA-256 `1add7c4eda5e2e6b1f0f41896ae0bb2f983cb470b3f73bc2d63bc816db0fe0ea`, with front matter prepended).
 - **Coverage against the packet:** each of the 21 full-battery subjects has an A probe (20) or the B probe (Reinhard), appears in at least one C probe, and has E and G. The 11 E-and-G-only subjects each have E and G. Of the eight C probes, two cover CG1 between them and one each covers CG2–CG6. The eighth is an added pairing, Lennenkamp with Bucock. There are three D probes. F covers Reinhard and Yang with three questions each, and the reserve with two each.
-- **Supplement 1 (Amendment 2):** digest pending; to be recorded in a commit before any revised model is committed.
-- Full set: to be committed after the revised artifacts are frozen.
+- **Supplement 1 (Amendment 2):**
+  - **Sealed digest** (SHA-256 of `LOGH-MACRP-01_PROBE_SET_SUPPLEMENT_1.md`, 67,323 bytes, LF line endings): `dd1a9984778c28f0afaa97a655d75e80758fd7fd36d092eb52560685e6d8eac9`. Reported by the designer and re-computed by the principal with a hashing command, without opening the file.
+  - **Counts:** E 20, G 20, E-notes 0; total 40, numbered P-115 to P-154. Untargeted: 0. Control-eligible: 0.
+  - **Scenario-free index:** `probes/LOGH_MACRP_01_PROBE_INDEX_SUPPLEMENT_1.md` (the designer's index, SHA-256 `05a74b8cf085f34ef2fed9868ed181c64595bae9ccaf1cbd29fdf22e5f5e56f1`, with front matter prepended).
+  - **Coverage:** each of the 20 Amendment 2 subjects has one E probe and one G probe. No subject needed a sealed note in place of E.
+  - **Original set unchanged:** the principal re-computed both original digests after the hand-back. They match: `c27de5d6…` for the probe set and `1add7c4e…` for its index.
+  - **Exposure:** P-120 and P-130 are EXPOSED_TO_PRINCIPAL (Section 6); eleven subjects are drafted after the index (Section 6).
+- Full set and Supplement 1: to be committed after the revised artifacts are frozen.
 - Probe exposure: SEALED_FROM_REVISERS by procedure. Note: the principal has technical file-system access; sealing is procedural and is recorded as such.
 
 ## 11. Baseline comparison
@@ -462,7 +487,8 @@ Pending.
 | 1 Configuration and baseline | COMPLETE (tranche 1) | 033d10388cd52f202817541467f6e5fd8cb5d18b | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47599122177) | principal | Stage 2 |
 | 2 Independent findings frozen | Tranche 2a: 11 records committed | 5c7fcc2d8f8b30eccd341e7ba2b84f7105f4f7ef | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47601288797) | principal | Tranche 2b |
 | 2 (continued) | Tranche 2b: S11 and S12 committed; all 13 records frozen | 5f5d800be07f7449c216ffb909794e10c558ae15 | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47602769022) | principal | Tranche 2c |
-| 2 (continued) | Tranche 2c: sealed probe-set digest, counts and scenario-free index recorded (Section 10); probe-designer receipt (Section 6); Amendment 2 issued (this commit). No revised artifact committed | recorded after push | pending | principal | Tranche 2d: supplement digest |
+| 2 (continued) | Tranche 2c: sealed probe-set digest, counts and scenario-free index recorded (Section 10); probe-designer receipt (Section 6); Amendment 2 issued. No revised artifact committed | 75115375ae4278e67374795d6db5f072e09c1d73 | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47604001955) | principal | Tranche 2d |
+| 2 (continued) | Tranche 2d: Supplement 1 digest, counts and scenario-free index recorded (Section 10); Amendment 2 receipt and the principal's exposure through the hand-back (Section 6), with pre-hand-back hashes of nine models (this commit). No revised artifact committed | recorded after push | pending | principal | Tranche 3 |
 | 3 Drafts | PLANNED | — | — | — | — |
 | 4 Acceptance and completion | PLANNED | — | — | — | — |
 
