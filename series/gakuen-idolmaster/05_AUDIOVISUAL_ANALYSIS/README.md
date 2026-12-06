@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
@@ -21,6 +21,12 @@ Start with the character's home for current findings and the original analytical
 - [Voice acting and dialogue](GKM_VOICE_ACTING_INDEX.md)
 - [Music, MVs and visual performance](GKM_MUSIC_AND_PERFORMANCE_INDEX.md)
 - [Complete audiovisual file index](GKM_AUDIOVISUAL_FILE_INDEX.md)
+
+## Complete supplementary lyric TEXT readings — 2026-12-06
+
+Two source-facing literary readings now have current homes: [Unbalance — Mao and Tsubame](GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Metamorphose — Kanae](14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md). The joint Unbalance text has one analytical home linked from both individual character directories; Kanae's reading is linked from her supplementary home. These are complete printed-text readings, separate from their performed editions and from the thirteen historical Phase3 packages.
+
+Unbalance strengthens partnership as shared direction without complete knowledge while retaining fragile intimacy and avoidance as counterreadings. Metamorphose adds iterative readiness and first-person purpose compatible with received support and continued service. Exact wording is descriptive supplementary TEXT; character interpretation is E, with admitted S1 narrative tests. Official S2/B metadata concerns independently established carrier/title/association only. [Source identities, acceptance and all twenty dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). Two of twenty lyric texts are accepted, eighteen not read here, and all 54 newly retained recordings remain uninspected; no recorded answer, hearing, guard or Gate E/F/G is added.
 
 | Character | Character home |
 | --- | --- |

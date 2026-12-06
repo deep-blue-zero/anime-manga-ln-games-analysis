@@ -17,6 +17,10 @@ last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
+**Official lyric TEXT — 2026-12-06.**
+
+The shared [Unbalance whole-text reading](../GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a literary account of shared direction without complete understanding (L5–8/L15–17/L50–57), with fragile trust and avoidant noncommunication retained as counterreadings (L27–34). Its single joint home serves both Mao and Tsubame. This is an E interpretation of an exact supplementary TEXT witness, with a separate official character–work credit; it adds no listening, individual line allocation, staged back-to-back realization or performed-edition equivalence. The [current reconciliation](GKM_MAO_CARBON_AV_UPDATE_20261125.md) carries its consequence beside the existing musical studies. [Receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
 Q556 tests Mao in Event 022 part 02, parent [300, 597). Japanese mixed hearing distinguishes Mao's drowsy address and idol wish from Kotone's echo, and joins the remembered wallet search to a separate scene of care. Dense frames and a measured early return of backing bound the claim. The wallet deliverer and addressee Mao imagines remain open. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#mao-in-illness-and-memory)
 
 The [December 3 guarded dialogue and sonic scope](GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [recording index](GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json) file the later scene observations and their limits. The [claim addendum and evidence matrix](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO_SCOPED_AV_ADDENDUM_20261203.md) connects them to the living core. The [November Carbon update](GKM_MAO_CARBON_AV_UPDATE_20261125.md), the original dialogue and music studies, and the controls below retain their dated evidence boundaries.

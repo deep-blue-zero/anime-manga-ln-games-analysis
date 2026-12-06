@@ -26,6 +26,14 @@ Times are seconds from the start of the identified recording. Script line number
 | AV-HKNE-R88-04, assigned P1, PROP-0041 | Retain the stand-in, mirror and run observations within their named windows. Correct the attribution of the sung sound-check fragment. | *Wonder Scale* is requested for the walk. The sound check uses 「ひとつの夢」. The run supplies action and interior wording. |
 | AV-HKNE-R88-05 and RES-01, PROP-0042 | Retain verified voice takes, grade-specific script mappings and the natural A/C/True narrative results. Refine the other story/dialogue and caption claims. | Native B/D banners, a native live-grade or wrapper text for unverified cases, the full endings of two partial takes and replicated dispatch remain open. |
 
+## Supplementary official lyric TEXT witness — 2026-12-06
+
+| Exact witness and receiving | Claim consequence and limit |
+| --- | --- |
+| `GKM-LYR13-f2917488a23d`, Metamorphose; 1,523 bytes; SHA-256 `f2917488a23dae2c7e13d8717dbb3ec3b09c04237d63faa59a9169930720fa05`; original physical L1–53, including blanks. [Whole-text reading](GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). | Supplementary TEXT wording observations and E literary interpretations extend `KANAE-R88-C04`/`C06`: iterative readiness L1–4/L14–17/L38–46, first-person purpose L4/L17/L41/L46, chosen visibility L6–12/L52–53, received resources and retained feeling L23–36. The flower identity and dream-address remain unassigned. No S1/A lyric remap, new audio observation, literal authorship, exclusive ownership or abandoned service follows. |
+
+**PRESERVE the performed and narrative controls.** Communication000 part03 L183–196 ends at the intention to perform; standalone recordings cannot fill that event. Dear010 L212–312/L331–378 retains service and an open idol identity. Five decisive commu000/Dear008/010 objects are byte-identical in the revision88 and revision93 custody routes, preserving their Source Lock1.2 narrative attribution. The new wording witness is not certified as the exact SRC-0125/SRC-0131 cut, so the edition table, assigned P1 dispositions, existing early-person Gate E and native-interface residuals remain unchanged. It creates no new hearing or source/answer count.
+
 ## Dear and performance editions
 
 | Source, edition and prior inspection | Observations and source locators |

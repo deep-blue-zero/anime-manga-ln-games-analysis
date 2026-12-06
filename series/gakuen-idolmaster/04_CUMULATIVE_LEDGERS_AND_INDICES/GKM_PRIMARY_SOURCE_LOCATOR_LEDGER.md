@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.19"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-06 — exact two complete lyric TEXT locators and admitted narrative tests; 2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
@@ -1864,3 +1864,33 @@ These coordinates do not retarget an old recording to a newer script. In the Mis
 Actual native delivery comprises mixed audio and finite JPEG-delivered pictures (51 source points; compression parameters unknown). RB pictures are 1080×1920 portrait, RA/RC 1920×1080 landscape. Nominal preview cadence has unexposed exact PTS; specified finite points do not establish a continuous pan, nod or shake, unseen contact or between-point absence. Operative testimony uses the separately recovered initial version from recovery 17 and later supplements; altered original-path counterversions and the historical post-freeze immutability failure remain preserved, not silently recertified.
 
 LOC-HSCA-006E above retains its proposed E001-dub connection as inference only. This guard confirms the local imputation/denial sequence and supplies no new direct E001 connection. Source Lock 1.3 locator groups and old edition-qualified sources remain unchanged.
+
+## Two complete official lyric TEXTs — 2026-12-06
+
+These are supplementary TEXT locator rows, outside A1 ADV and outside the historical narrative/performed-source counts. Original blank lines count. The [two-object receiving record](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md) binds exact source URLs, hashes, full-read acceptance and all twenty bounded dispositions. Exact wording observations remain descriptive TEXT; character-associated interpretations are E. Metadata alone does not establish a literal lyrical persona.
+
+| Locator | Exact object / physical lines | Retrieval and bounded use |
+| --- | --- | --- |
+| `LOC-LYR13-ULT` | `GKM-LYR13-3a87805045f1`; 1,811 bytes; SHA-256 `3a87805045f116bb7868cbd1ed137629864537edcdd327ae92a40588b53394f0`; L1–72 | [Whole Unbalance reading](../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md); unchanged returns L13–25/36–48/59–71, boundary L27–34, feigned understanding L50–57. [Official label download page](https://gakuen-label.idolmaster-official.jp/download) · [typed object register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv). |
+| `LOC-LYR13-MLT` | `GKM-LYR13-f2917488a23d`; 1,523 bytes; SHA-256 `f2917488a23dae2c7e13d8717dbb3ec3b09c04237d63faa59a9169930720fa05`; L1–53 | [Whole Metamorphose reading](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md); readiness L1–4/14–17/38–46, flower/light syntax L6–12, dream-address L20–21/49–50, chosen spotlight L52–53. [Official label download page](https://gakuen-label.idolmaster-official.jp/download) · [typed object register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv). |
+
+The following admitted Japanese sources test literary association rather than authorizing lyric autobiography. Source Lock1.3 uses revision93; the five Kanae sources retain their admitted Source Lock1.2 revision88 authority and are byte-identical in the retained revision93 custody route.
+
+| Narrative test / continuity | Exact public source / physical lines | Bounded comparison or counterevidence |
+| --- | --- | --- |
+| C-MAO023 · revision93 | [adv_cidol-amao-3-023_01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt), L88–138 | Film-noir/villain-role brief; crafted persona |
+| C-MAO023 earlier memory · revision93 | [adv_cidol-amao-3-023_02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt), L117; L187–286 | Two-years-earlier marker; different methods in shared defense; unrepeatable live L214–227 |
+| C-MAO023 · revision93 | [adv_cidol-amao-3-023_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_03.txt), L7–45 | Proposed back-to-back figure; no realized stage credit |
+| C-TSUBAME020 · revision93 | [adv_cidol-atbm-3-020_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-atbm-3-020_03.txt), L49–89; L194–280 | Fallible acting judgment, fatigue, apology and explicitly reciprocal coaching |
+| E031-MAO · revision93 | [adv_event_031_main-01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-01.txt), L85–120 | Short-act→song plan; proposed production |
+| E031-MAO · revision93 | [adv_event_031_main-02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-02.txt), L99–138; L415–456 | Privacy/partition and rehearsal disagreements |
+| E031-MAO · revision93 | [adv_event_031_main-03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt), L480–585; L607–695 | Explicit ideals disclosure; quoted role dialogue; rejected name |
+| E031-TSUBAME · revision93 | [adv_event_031_main-04.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-04.txt), L189; L199–344 | Different Producer/household premise; consultation objection |
+| E031-TSUBAME · revision93 | [adv_event_031_main-06.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-06.txt), L241–342; L509–560 | Distinct naming proposals and adopted combined name |
+| C-KANAE000 · revision88 | [adv_cidol-hkne-3-000_01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-hkne-3-000_01.txt), L15–95; L133–172 | Named first solo, collaborative gift and self-imposed limits |
+| C-KANAE000 · revision88 | [adv_cidol-hkne-3-000_02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-hkne-3-000_02.txt), L145–209 | Rejected outfit slogan; capacity to choose |
+| C-KANAE000 · revision88 | [adv_cidol-hkne-3-000_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-hkne-3-000_03.txt), L125–196 | Sun/shade, own purpose and acknowledgement; ends before live |
+| D-KANAE · revision88 | [adv_dear_hkne_008.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_008.txt), L433–541 | Fear of observation coexists with desire for idolhood |
+| D-KANAE · revision88 | [adv_dear_hkne_010.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_010.txt), L212–312; L331–378 | Continued service, shared labor and China-referenced future; identity unfinished |
+
+The two Event031 constructions remain separate; no technical dispatch/interleaving or concatenated household history is certified. [Current story reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) retain the broader tests. The [official paratext register](GKM_OFFICIAL_PARATEXT_AND_CREATOR_COMMENTARY_REGISTER.md#two-complete-lyric-texts-current-metadata-receiving--2026-12-06) separately identifies the retained Unbalance character-credit witness. No new native listening, visual observation, A1/source-count retrofit or gate closure follows from these locator additions.
