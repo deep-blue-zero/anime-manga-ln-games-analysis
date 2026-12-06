@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-version: "1.2"
+version: "1.3"
 source_boundary: GAKUMAS V2 Source Lock 1.3, revision 93, twelve added A1 objects
 source_commit: 38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md, v2.3
@@ -14,7 +14,7 @@ created: 2026-12-05
 author: /root/source13_event031_support_author
 publication_state: "Reviewed continuing-branch projection; main authority effective only after merge"
 projection_scope: "Earlier v1.1 metadata/public-navigation projection retained; v1.2 adds the visible L422 recipient-certainty qualification below, without changing the admitted source boundary"
-revision_note: "2026-12-06 — REVISE the former definite Producer-posture attribution and its dependent effortless-mastery inference. L422 names no recipient; Producer remains a contextual possibility. The technical correction, requested practice and broader craft/research findings are preserved. Earlier private candidates, review receipts and public Git history remain historical, not rewritten."
+revision_note: "2026-12-06 — REVISE the family-home permission and dorm-duty status from the Producer’s reports. Earlier 2026-12-06 — REVISE the former definite Producer-posture attribution and its dependent effortless-mastery inference. L422 names no recipient; Producer remains a contextual possibility. The technical correction, requested practice and broader craft/research findings are preserved. Earlier private candidates, review receipts and public Git history remain historical, not rewritten."
 ---
 
 # Event 031 and revision-93 supports: collaboration without interchangeability
@@ -91,7 +91,7 @@ The explicit musical dramaturgy is prospective within the story. Short acting fl
 
 ## The Producer's effective design does not settle its ethics
 
-Both constructions make the Producer a capable arranger of complementary skills, but they retain objections to the process. In the family version he has secured the mother's permission before Tsubame hears the plan. Tsubame protests the order of consultation and his acting without her agreement. Mao asks about her dorm responsibilities; the Producer has already arranged cover (E31.04 L203–213, L275–344). In the dorm version, Mao asks whether the Producer is enjoying the situation (E31.02 L138). These are character statements that belong in the ethical account even if the arrangement produces useful collaboration.
+Both constructions make the Producer a capable arranger of complementary skills, but they retain objections to the process. In the family version the Producer says he already has Tsubame’s mother’s permission for Mao to stay. Tsubame protests the order of consultation and his acting without her agreement. Mao raises her dorm responsibilities, and the Producer says he has asked someone else to handle them. The script leaves acceptance of the request and completion of the work unconfirmed (E31.04 L203–213, L275–344, especially L292/L296/L302/L322/L333). Tsubame’s mother later welcomes Mao directly (E31.05 L19–56). In the dorm version, Mao asks whether the Producer is enjoying the situation (E31.02 L138). These are character statements that belong in the ethical account even if the arrangement produces useful collaboration.
 
 The comic method can be read in two ways. One reading emphasizes a Producer who understands that the pair's quarrel conceals compatible craft and shared aspirations. Another emphasizes his willingness to use private life as an instrument of production before fully consulting its participants. The successful result supports the first reading but does not refute the second. Conversely, visible objections do not prove that every later act lacks consent or that all such pedagogical intervention is abusive. The analysis should retain the specific process dispute rather than settle a universal verdict from one comic scenario.
 

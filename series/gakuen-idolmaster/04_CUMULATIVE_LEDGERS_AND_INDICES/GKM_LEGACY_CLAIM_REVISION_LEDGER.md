@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Legacy Claim Revision Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.13"
+version: "2.14"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.3; audiovisual editions remain separate"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Event031 L422 recipient-certainty correction; Source Lock1.3 bounded written receiving; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-06 — Event031 household permission and dorm-duty request; 2026-12-06 — Event031 L422 recipient-certainty correction; Source Lock1.3 bounded written receiving; 2026-12-02 — bounded Shuka portrait and source routing"
 status: "active; cumulative; historical source, phase and recording scopes preserved"
 ---
 
@@ -969,3 +969,9 @@ Earlier seed, provisional, audit and Source Lock1.2 rows stay as issued and gove
 | Inherited revision93 editions | Ten-object source revision readback and existing register/entrustment claims | Current orthography/address and recipient identity need correct citations without invented new psychology. | REVISE edition-level transcription/recipient binding; PRESERVE interpretation unless separately qualified | GKM-R93-08: two Sena address removals, six watashi spelling corrections, D-TSUBAME002 M4/L30, Rinha communication018_01 L3 | Identical heard pronunciation is not established by orthography. Misuzu’s statement that submissions were entrusted to Ume is not an observed delivery. | Use exact original-name/commit/blob/raw-hash/A1 bindings in the31-row delta. No new intimacy stage, persona, performed voice, rival-school relocation, rendering or gate credit follows from these replacements. |
 
 The dated source-facing, character, relationship and cumulative-ledger homes carry these material consequences. New sources provide no warrant to close the separate consent, autonomy, romance, clinical, final-live, actual-recovery or native-selector questions. Existing accepted person-level portraits retain their own scopes until separately reviewed amendments are accepted.
+
+## Event031 household permission and dorm-duty request — 2026-12-06
+
+| legacy_claim_id | legacy_artifact | claim_summary | V2_status | supporting_source_ids | counterevidence_source_ids | revision_note |
+| --- | --- | --- | --- | --- | --- | --- |
+| Event031 main04 L292/L322 reported permission and dorm-duty request · SYS-R93-P-CONSULT · R93-T6 | [Event031 source reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md#the-producers-effective-design-does-not-settle-its-ethics), [Systems II §9.2.4](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_RELATIONSHIP_SYSTEMS_II_RIVALRY_FRIENDSHIP_CLASS_AND_SUCCESSION.md#924-event031-one-shared-project-two-producer-affiliations-source-lock-13-2026-12-06), [Tsubame’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md#the-producer-whom-she-would-save) and [institution ledger](GKM_INSTITUTION_AND_IDOL_SYSTEM_LEDGER.md#source-lock-13--bounded-state-and-institutional-additions-admitted-2026-12-05-integration-2026-12-06) | Earlier prose presented dorm cover as already arranged or learned as a settled fact. The household permission at the lodging announcement was also paraphrased without its speaker. | REVISE request and report status. PRESERVE direct hospitality, the idols’ objections and the documented collaboration. | GKM-R93-06 · [Family-home consultation and reported requests](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-04.txt#L275-L344). Main04 L292 reports permission, L296 protests unilateral action, L302 raises the dorm duties, L322 reports asking another person, and L333 questions the Producer’s practice. | [Mother’s direct welcome](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-05.txt#L19-L56). Main05 L31 is directly attributed hospitality, distinct from the earlier report. No acceptance of the request or completed replacement labor is shown. Shared name approval in main06 L509–560 concerns the name. | The narrower claim preserves the existing distinction between useful work and authorization. Keep the E031-MAO and E031-TSUBAME states separate. Previous reviews and frozen bodies retain their dated scope. This correction resolves no performance, guard, answer or gate obligation. |
