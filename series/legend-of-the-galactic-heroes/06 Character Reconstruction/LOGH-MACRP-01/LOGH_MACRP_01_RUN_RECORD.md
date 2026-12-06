@@ -16,16 +16,16 @@ This is operational provenance only. It is never character evidence, never a sec
 
 ## 1. Start here
 
-**Current stage and state:** Stage 1 (configuration and baseline) published and audited (Section 14). Stage 2 (independent findings) IN_PROGRESS: all thirteen specialist records are frozen and committed under `findings/` (tranche 2a: S01–S10, S13; tranche 2b: S11, S12). The probe designer has returned the sealed probe set; its digest, counts and scenario-free index are recorded in Section 10 (tranche 2c). The same designer has returned the sealed Supplement 1 of E and G probes for 20 further subjects (Amendment 2); its digest, counts and index are recorded in Section 10 (tranche 2d). No revised artifact has been committed before either digest.
+**Current stage and state:** Stage 1 (configuration and baseline) published and audited. Stage 2 (independent findings) COMPLETE: thirteen frozen specialist records (tranches 2a, 2b), and the sealed probe set and its Supplement 1 recorded by digest before any revised artifact (tranches 2c, 2d); all four tranches audited (Section 14). Stage 3 (reconciliation and drafts) COMPLETE in tranche 3: the occurrence register (Section 7), the reconciliation register (Section 8), 52 draft models, three cross-character drafts, the erratum register, the monograph qualification record and two governance proposals (Section 9). Every output stays `draft_noncurrent`. The nine models hashed before the Supplement 1 hand-back are byte-identical to their recorded hashes (Section 6).
 
-**Next authorized action:** commit the reconciliation material and drafts (tranche 3). Neither the sealed probe set nor Supplement 1 is to be opened by any reviser before the revised artifacts are frozen.
+**Next authorized action:** Stage 4 (tranche 4): independent review by Reviewers A and B; probe release by the designer with digest verification; blind respondents and judges; the baseline comparison; per-subject acceptance; the completion record. Tranche 3 freezes the revised artifacts, so neither the sealed probe set nor Supplement 1 is released until the tranche 3 head has passed its audit.
 
 **Open blockers and holds:**
 
 | Hold | Why | Next owner |
 |---|---|---|
-| H1. Entrypoint registration of this run | Protocol Section 13.2 requires the canonical entrypoint to record the run. The entrypoint belongs to the final release, which is analytically immutable (not byte-locked). Recording the run there is administrative maintenance through a reviewed governance change (AGENT_ROUTING Section 8.2). This run prepares the exact proposed patch as a draft and does not apply it. | Owner / CI agent |
-| H2. Promotion route for new or successor homes | Promotion would add homes to a frozen architecture and corpus map, and would introduce successors to frozen documents 02/03 and others. That needs the owner-reviewed governance route. All outputs of this run stay `draft_noncurrent` until then. | Owner |
+| H1. Entrypoint registration of this run | Protocol Section 13.2 requires the canonical entrypoint to record the run. The entrypoint belongs to the final release, which is analytically immutable (not byte-locked). Recording the run there is administrative maintenance through a reviewed governance change (AGENT_ROUTING Section 8.2). This run has prepared the exact proposed patch as a draft (`drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ENTRYPOINT_RUN_REGISTRATION.md`) and does not apply it. | Owner / CI agent |
+| H2. Promotion route for new or successor homes | Promotion would add homes to a frozen architecture and corpus map, and would introduce successors to frozen documents 02/03 and others. That needs the owner-reviewed governance route. All outputs of this run stay `draft_noncurrent` until then. Options, a proposed routing record and a promotion sequence: `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ARCHITECTURE_AND_CORPUS_MAP_EXTENSION.md`. | Owner |
 
 Neither hold blocks independent analytical work, which continues as noncurrent drafts (protocol Section 15, "Stops").
 
@@ -37,7 +37,7 @@ macrp_run:
     targets: see Section 2 (52 subjects)
   pass_state: active
   accepted_subjects: []
-  next_stage: "Stage 3: commit reconciliation material and drafts (tranche 3)"
+  next_stage: "Stage 4: review, probe release, blind testing, comparison, acceptance and completion (tranche 4)"
   project_root: series/legend-of-the-galactic-heroes
   canonical_entrypoint: "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md"
   run_record_path: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md"
@@ -48,8 +48,8 @@ macrp_run:
   baseline_commit: 247ccac4c19ccb38e81359bfd8c22e8809a06a3b
   publication_branch: series/legend-of-the-galactic-heroes
   pull_request: "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/815"
-  last_audited_head: 033d10388cd52f202817541467f6e5fd8cb5d18b   # tranche 1; later heads are recorded in Section 14
-  last_verified_checkpoint: "Stage 1 (tranche 1): Repository integration audit success on the exact head"
+  last_audited_head: 669fc2d0bbfd5e9967ec1203bdea43d9e47a7e67   # tranche 2d; later heads are recorded in Section 14
+  last_verified_checkpoint: "Stage 2 (tranche 2d): Repository integration audit success on the exact head"
 ```
 
 ## 2. Authorization and scope
@@ -420,25 +420,29 @@ Both digests are SHA-256. Observation IDs are the distinct specialist-local IDs 
 
 **Status of the records.** The records are participant output, not models. Their locators, attributions and labels are each specialist's own and are adjudicated at reconciliation (tranche 3). They conflict with one another in places. For example, S06 places "worth more than a fleet" at M05-C09 §Ⅲ and S01 places it at M06-C01 §Ⅰ. S10 and the BL5 inventory differ on the site of Trunicht's ceremony speech. None of these conflicts is resolved here.
 
-Occurrence register: pending (tranche 3).
+**Occurrence register:** `registers/LOGH_MACRP_01_OCCURRENCE_REGISTER.md` (Appendix B, tranche 3). Section A holds 22 principal-adjudicated occurrences (A-01 to A-22), each checked against the Japanese chapter text: the happenings that resolve a conflict between records, carry a baseline erratum or support a mechanism in a draft model. Sections B–D are a deterministic locator-grouped index of the 884 specialist-local observation IDs. A group in that index can merge distinct happenings, and a count of specialists is not independent support (protocol Section 7.1).
 
 ## 8. Reconciliation register
 
-Pending (tranche 3).
+`registers/LOGH_MACRP_01_RECONCILIATION_REGISTER.md` (Appendix C, tranche 3). It holds 95 rows, numbered R-001 to R-128 in per-section blocks: A (Reinhard, Kircheis, Annerose, Hilda), B (Yang, Julian, Frederica), C (Imperial admirals and officials), D (Alliance officers and republicans), E (Fezzan, Earth Cult and Goldenbaum figures), and F, the open conflicts between records with their resolution. Proposed archive transitions: REVISE 77, DOWNGRADE 6, OPEN 5, PRESERVE 4, STRENGTHEN 2, REJECT 1. No transition takes effect until the owner route applies it (hold H2). PRESERVE and STRENGTHEN are under-recorded, because specialists reported deviations from the baseline more fully than agreement; Reviewers A and B sample confirmations separately. Locator-only errors are in the erratum register draft, not here.
 
 ## 9. Planned and delivered outputs
 
-| Output | Subject and state | Home | Draft path (tranche 3) | Kind | Authority at acceptance |
+All outputs below were committed in tranche 3. Every one is `draft_noncurrent` and outranks neither the source text nor the frozen release (protocol Section 9.3).
+
+| Output | Subjects and scope | Home | Draft path | Kind | Authority at acceptance |
 |---|---|---|---|---|---|
-| Per-subject reconstruction models | each target, all states | New home in this run folder, pending holds H1/H2 | `drafts/models/` | new (no baseline model exists) | `draft_noncurrent` until owner route |
-| Compact models | ELIGIBLE_WITH_LIMITS targets | Same | `drafts/models/` | new | Same |
-| Cross-character discrimination matrix | comparison groups | Same | `drafts/` | new | Same |
-| Directed relationship conditioning table | prioritized dyads | Same | `drafts/` | new | Same |
-| Japanese register matrices | targets with sufficient speech | Same | `drafts/` | new | Same |
-| Locator erratum register | baseline documents | Proposed erratum route for the frozen release | `drafts/` | erratum draft | Same |
-| Monograph qualification record | all targets | Same | `drafts/` | new | Same |
-| Successor-monograph decision for 02/03 | Reinhard, Yang | Successor route only if warranted | decided at Stage 3 | successor or none | Same |
-| Owner-route patch proposals | entrypoint run registration; architecture and corpus-map extension | Owner-reviewed governance change | `drafts/governance_proposals/` | proposal | Not applied by this run |
+| Per-subject reconstruction models | 21 subjects, all admitted states | New home, pending hold H2 | `drafts/models/LOGH_MACRP_01_MODEL_*.md` (21) | new (no baseline model exists) | `draft_noncurrent` until the owner route |
+| Compact models | 31 subjects | Same | `drafts/models/LOGH_MACRP_01_COMPACT_*.md` (31) | new | Same |
+| Cross-character discrimination matrix | Six comparison groups (CG1–CG6), supplementary pairs, the admirals missing from baseline document 13 | Same | `drafts/LOGH_MACRP_01_DISCRIMINATION_MATRIX.md` | new | Same |
+| Directed relationship conditioning table | 157 dyads, 238 directed rows, generated from the models | Same | `drafts/LOGH_MACRP_01_DIRECTED_RELATIONSHIP_TABLE.md` | new (derived, no new claims) | Same |
+| Japanese register matrices | 52 subjects, generated from the models | Same | `drafts/LOGH_MACRP_01_JAPANESE_REGISTER_MATRICES.md` | new (derived, no new claims) | Same |
+| Locator and attribution erratum register | Documents 00–15 at the baseline commit; 48 locator and 19 attribution or characterization errata | Claim-revision route, pending hold H2 | `drafts/LOGH_MACRP_01_LOCATOR_AND_ATTRIBUTION_ERRATUM_REGISTER.md` | erratum draft | Same |
+| Monograph qualification record | 52 subjects: 26 `QUALIFIED_PENDING`, 2 `REASSESS_AFTER_REVISION`, 24 `DEFERRED_EVIDENCE`; 8 leads not assessed | Project qualification home, pending hold H2 | `drafts/LOGH_MACRP_01_MONOGRAPH_QUALIFICATION_RECORD.md` | new | Same |
+| Successor-monograph decision for 02/03 | Reinhard, Yang | — | No successor monograph in this run (qualification record, Section 1) | decision | — |
+| Owner-route patch proposals | Entrypoint registration (H1); architecture and corpus-map extension (H2) | Owner-reviewed governance change | `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ENTRYPOINT_RUN_REGISTRATION.md`; `drafts/governance_proposals/LOGH_MACRP_01_PROPOSAL_ARCHITECTURE_AND_CORPUS_MAP_EXTENSION.md` | proposal | Not applied by this run |
+
+**Corrections made while drafting, before commit.** The erratum register's statement of its own route was corrected: an erratum cannot be applied in place as administrative maintenance, because AGENT_ROUTING Section 8.2 permits only routing metadata that changes no claim or evidence interpretation. The qualification record's citation of the protocol was corrected to Section 8.2 (errata, claim revisions or successors) with Section 9.5 for successors.
 
 ## 10. Test strategy and results
 
@@ -488,8 +492,8 @@ Pending.
 | 2 Independent findings frozen | Tranche 2a: 11 records committed | 5c7fcc2d8f8b30eccd341e7ba2b84f7105f4f7ef | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47601288797) | principal | Tranche 2b |
 | 2 (continued) | Tranche 2b: S11 and S12 committed; all 13 records frozen | 5f5d800be07f7449c216ffb909794e10c558ae15 | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47602769022) | principal | Tranche 2c |
 | 2 (continued) | Tranche 2c: sealed probe-set digest, counts and scenario-free index recorded (Section 10); probe-designer receipt (Section 6); Amendment 2 issued. No revised artifact committed | 75115375ae4278e67374795d6db5f072e09c1d73 | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47604001955) | principal | Tranche 2d |
-| 2 (continued) | Tranche 2d: Supplement 1 digest, counts and scenario-free index recorded (Section 10); Amendment 2 receipt and the principal's exposure through the hand-back (Section 6), with pre-hand-back hashes of nine models (this commit). No revised artifact committed | recorded after push | pending | principal | Tranche 3 |
-| 3 Drafts | PLANNED | — | — | — | — |
+| 2 (continued) | Tranche 2d: Supplement 1 digest, counts and scenario-free index recorded (Section 10); Amendment 2 receipt and the principal's exposure through the hand-back (Section 6), with pre-hand-back hashes of nine models (this commit). No revised artifact committed | 669fc2d0bbfd5e9967ec1203bdea43d9e47a7e67 | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47606446319) | principal | Tranche 3 |
+| 3 Reconciliation and drafts | COMPLETE (tranche 3): occurrence and reconciliation registers; 52 draft models; three cross-character drafts; erratum register; qualification record; two governance proposals. The nine pre-hand-back model hashes re-verified unchanged (this commit) | recorded after push | pending | principal | Stage 4 |
 | 4 Acceptance and completion | PLANNED | — | — | — | — |
 
 **Resumption.** Recover from this record, the branch and `main`. The working plane is outside Git and holds:

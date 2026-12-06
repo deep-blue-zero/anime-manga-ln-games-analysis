@@ -1,0 +1,133 @@
+---
+title: "LOGH MACRP-01 draft reconstruction model — Hildegard von Mariendorf (Hilda)"
+artifact_id: "LOGH-MACRP-01-MODEL-HILDA"
+artifact_type: macrp_reconstruction_model_draft
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+macrp_run_id: LOGH-MACRP-01
+model_kind: full
+---
+
+# Hildegard von Mariendorf (Hilda): draft reconstruction model
+
+This is a working draft of the run's integrator (protocol Section 9.2). It derives from the frozen finding records and the frozen release and outranks neither (Section 9.3). Citation conventions are as in the Reinhard draft.
+
+## 1. Header
+
+```yaml
+subject: "Hildegard von Mariendorf, later Empress Hildegard; discovery subject id: not looked up by this run"
+state: "Hilda@G03-C06 §Ⅱ (age 17)..M10-C10 (multi-state), with childhood background as narrated at M06-C01 §Ⅰ"
+continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
+source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
+temporal_boundary: "G03-C06 §Ⅱ (a street encounter with Westpfahle, two blocks from Reinhard, about 1,000 days before they meet) to M10-C10"
+basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation rows R-007, R-010, R-017, R-019, R-073"
+model_version: "LOGH-MACRP-01 draft 0.1"
+inspection_lanes: [TEXT]
+excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
+analyst_exposure: POST_REVEAL
+```
+
+## 2. States
+
+The selectors are: Reinhard's office; Hilda's relation to him (ally, adviser and chief of staff, fiancée and empress); whether Reinhard's life is at stake; kinship; privacy.
+
+| State | valid_from | valid_until | Change cause | What is true |
+|---|---|---|---|---|
+| H0 student (gaiden) | G03-C06 §Ⅱ | M02-C02 | — | Age 17, still at school. The narrator, hedging (らしかった), says she seems more interested in prosaic matters like politics and the military than in art. She meets teasing with counter-play: if Westpfahle were a grand marshal, 「わたし、参謀長になってさしあげます」. Polite です/ます with わ to an elder (principal-checked, G03-C06 lines 107–129). One scene only. |
+| H1 independent ally | M02-C02 §Ⅲ–Ⅳ | her entry into his service | — | Strategic, not trusting. She binds his word with a written guarantee for her house, having seen through his intention to purge most nobles (narrator; F-S13 O015). Her pleading look is narrated as about 30% acting (F-S01 O033). |
+| H2 adviser and, later, chief of staff | entry into his service (by M03-C04) | M09-C02 §Ⅳ | ROLE | Counsel calibrated to his needs (HL-1). Initiative beyond her authority when his life is at stake (HL-2). Politeness rises with his office (Section 6). |
+| H3 fiancée, then empress | M09-C02 §Ⅳ (proposal); M09-C09 §Ⅴ (acceptance scene with Annerose) | M10-C10 | RELATIONSHIP | Uncertain self-reading in intimacy (「わからないわ」, M09-C02 §Ⅳ). Intimate address arrives late and does not hold (M10-C01 §Ⅱ). Overrides Reinhard to summon Annerose (M10-C03 §Ⅱ). |
+
+The cause of H2 → H3 is RELATIONSHIP, following the night of M09-C02 §Ⅲ (A-20, A-21). Her professional judgment shows no change attested to be caused by the marriage.
+
+## 3. Stable dispositions
+
+| Disposition | Recurrence | Confidence | Adverse |
+|---|---|---|---|
+| Analytical, explicit reasoning; binds others by their own words | M02-C02 §Ⅳ (four reasons; the written guarantee); M08-C01 §Ⅱ (a reductio built on Reinhard's premise); M09-C02 §Ⅲ (sequence: crime, retribution, results) | HIGH | The narrator names her flaw as interpreting the irrational through reason (M06-C01 §Ⅰ) |
+| Indifference to aristocratic accomplishments (wine, jewels, horses, flowers, dresses) as a principle held since childhood | M06-C01 §Ⅰ (narrator; 「かわいくなくてもいいもん」); recurring presentation, with short hair and dress scarcely different from a man's (M03-C04 §Ⅱ; M04-C01 §Ⅰ; M05-C03 §Ⅱ; M05-C09 §Ⅰ; M08-C01 §Ⅰ) | HIGH (conduct); motive for dress UNKNOWN | The narrator says she was plainly forcing it in childhood, a cost to the stance (F-S03 O030) |
+| Self-irony in solitude that monitors and dismisses gender expectations | M06-C04 §Ⅰ (「負けるものですか」, then a fist to her own head); M07-C01 §Ⅲ (winks at herself in the mirror) | HIGH (two scenes); only when alone | — |
+| Frankness, calibrated | M03-C04 §Ⅱ–Ⅲ (past-tense, playful framing); M08-C05 §Ⅰ (does not press); M07-C09 §Ⅴ (oversteps on Annerose, apologizes) | HIGH | — |
+
+## 4. Values and appraisal
+
+- **Builder, not conqueror.** She wants Reinhard to be a builder; she is not a pacifist (M03-C04 §Ⅱ, NI). She joined him for the height of his gaze and the strength of his wings (M07-C06 §Ⅰ, NI).
+- **Posterity's judgment** matters to her, and she does not regard usurpation as shameful (M03-C04 §Ⅱ–Ⅲ).
+- **The Kircheis lever is not hers to use.** She holds back "what would Kircheis say?": only Annerose could say that (M03-C04 §Ⅱ, NI).
+- **Means.** When Reinhard's life is at stake she accepts base means knowingly, 「卑劣を承知で」 (M05-C09 §Ⅰ–Ⅱ), and owns the discomfort.
+- **Her model of Reinhard's needs** governs how hard she argues: she would not take from him the "spiritual nourishment" of a great enemy (M08-C05 §Ⅰ; F-S13 O017).
+
+## 5. Decision rules
+
+| Rule | Trigger | Behavior | Counterconditions | Errors | Status |
+|---|---|---|---|---|---|
+| HL-1 calibrated indirect correction | Reinhard on a course she judges wrong | Past-tense framing, playful deflection (「そんな目をなさるとこわいですわ」), a reductio from his own premise, guilt reframed as necessity (M03-C04 §Ⅲ; M08-C01 §Ⅱ; M09-C02 §Ⅲ; F-S01 MECH-H1) | Does not press when he is hurt or when she judges his psyche at stake (M08-C05 §Ⅰ) | Being right without moving him: he hears, often does not comply, and acknowledges her later (M07-C06 §Ⅰ; R-007) | CANDIDATE_POLICY |
+| HL-2 initiative beyond authority for his life | Reinhard's life in danger | Commandeers resources half by persuasion and half by consent after the fact; plans a strike that exploits Yang's character; picks Mittermeyer by intuition (M05-C09 §Ⅰ–Ⅱ) | — | Post-hoc self-reproach over second-order effects: fears she planted ambition in Reuenthal, 「愚行のきわみ」 (same) | CANDIDATE_POLICY (F-S01 MECH-H2) |
+| HL-3 method chosen for the recipient | Persuading someone whose reasons are not rational | Uses an emotional appeal although she dislikes them: asks Annerose whether the dead Kircheis would be glad if she were killed (M04-C01 §Ⅱ; F-S13 O047) | — | — | OBSERVED (one occurrence; narrated as unusual for her) |
+| HL-4 kinship lapse | A dying relative's request | Hesitates, unusually for her, to rebuke her cousin, and indulges him; the result is the Kümmel incident (M06-C01 §Ⅰ–Ⅳ) | Her father warns against mixing public and private | Private compassion overrides public judgment once, with serious consequences | OBSERVED |
+| HL-5 frame-matching in address | A conversation partner sets a frame of address | Adapts the name to the listener's frame, with self-repair: 「ローエングラム公、いえ、ラインハルトさま」 to Annerose (M04-C01 §Ⅱ) | With Reinhard she cannot hold his given name without さま and hesitation (M10-C01 §Ⅱ) | — | OBSERVED (F-S11 O027) |
+
+## 6. Voice model (Japanese)
+
+| Addressee and state | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard as marquis and prime minister (M02–M05) | わたし | 閣下, 宰相閣下, ローエングラム公 | です/ます with residual わ (「こわいですわ」) | F-S11 O025 |
+| Reinhard as Emperor (M06–M10) | わたし; わたくし once (M08-C07 §Ⅰ) | 陛下 | ございます, 存じます, くださいまし | F-S11 O026 |
+| Reinhard, renaming scene | — | 「はい、ラインハルト……さま」, then back to 陛下 (narrator) | — | M10-C01 §Ⅱ |
+| Her father | わたし | お父さま | plain feminine forms with わ; keeps honorifics for the Emperor even here | M02-C02 §Ⅲ; M09-C02 §Ⅳ; M09-C09 §Ⅱ (F-S11 O024) |
+| Her cousin Heinrich | — | — | plain + わ | M06-C01 §Ⅲ |
+| Annerose | わたし | アンネローゼさま (agreed) | です/ます | M04-C01 §Ⅱ |
+
+**Politeness rises with his office.** Sentence-final わ toward him survives in M06–M10 only where her guard drops: a relaxed aside (M07-C03 §Ⅰ) and a slip about Annerose that she regrets (M07-C09 §Ⅴ). All thirteen hits were classified (F-S11 O026). The baseline's "toward partnership" trajectory is not supported at the level of forms (R-019).
+
+**Would sound wrong if:**
+- Free sentence-final わ to the Emperor in formal exchanges (F-S11 W12; searched).
+- She holds ラインハルト without さま or hesitation (W13).
+- She uses keigo to her father (W14).
+- She makes an emotional appeal as her default method (HL-3 is narrated as unusual).
+- She shows self-irony in company. It is attested only in solitude.
+
+## 7. Directed relationships
+
+| Direction | Conditioning | Evidence |
+|---|---|---|
+| Hilda → Reinhard | H1: strategic binding. H2: calibrated counsel and initiative for his life. H3: uncertain about her feelings, 「わからないわ」; respects him; reads his proposal as duty (M09-C02 §Ⅳ; whether that reading is accurate is UNRESOLVED) | HL-1, HL-2 |
+| Reinhard → Hilda | Hears her, often does not comply, acknowledges her later (R-007). Sarcasm, then apology, without changing course (M07-C06 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model |
+| Hilda → Annerose | Envoy; recipient-specific method (HL-3); first-name agreement; is entrusted with Reinhard | M04-C01 §Ⅱ; M09-C09 §Ⅴ; M10-C03 §Ⅱ |
+| Hilda → her father | Persuaded him to side with Reinhard (M02-C02 §Ⅳ; R-073). Plain, frank register | — |
+| Hilda → Kümmel | Indulgence from pity; reads him exactly during the hostage crisis; at the end can say only "you're a fool" (M06-C01 §Ⅰ–Ⅳ) | F-S13 O046 |
+| Hilda → Mittermeyer | Picks him by intuition (M05-C09 §Ⅱ); brokers between him and Evangeline (F-S13 M12); teases him with わ (M09-C09 §Ⅳ) | — |
+
+## 8. Domains
+
+- **Ordinary life:** in childhood, reading and field walks (narrator; REPEATED_VOLUNTARY_CHOICE, MODERATE). Walking as exercise (M04-C01 §Ⅱ; SITUATIONAL). Coffee with plenty of cream and sugar once (M02-C02; SITUATIONAL_CHOICE, a single occurrence, not a preference). Politics and military affairs over art: narrator, hedged with らしかった (G03-C06 §Ⅱ; F-S01 records it as EXPLICIT_PREFERENCE, and the principal grades it SOURCE_ATTRIBUTED, MODERATE). Her adult food, drink, money and leisure beyond these are gaps (F-S01 §7; F-S03 §7). **Do not supply them.**
+- **Professional:** strategic analysis, staff work and diplomacy as envoy (M04-C01 §Ⅱ). Her administrative counsel is praised by Reinhard (M07-C03 §Ⅰ).
+
+## 9. Counter-structure and abstention
+
+- **"Purely rational" or "low self-deception."** Countered (R-010): the kinship lapse (HL-4), intuition (HL-2), the emotional appeal (HL-3), and not knowing her own feelings (M09-C02 §Ⅳ). Retain low self-deception for political judgment only.
+- **"Her influence changes his course."** She is heard more than she is obeyed. Only the dead Kircheis reliably changes his course (R-007).
+- **Abstain on:** whether her reading of his proposal was accurate; her inner life as empress beyond Annerose's and Reinhard's scenes; her governance after M10-C10 (outside the temporal boundary).
+
+## 10. Known limits
+
+| Limit | Kind | Evidence |
+|---|---|---|
+| Fails once to rebuke privately when the public interest required it | Evidence-backed | M06-C01 §Ⅰ |
+| Cannot answer Annerose's question | Evidence-backed (limited weight) | M04-C01 §Ⅱ |
+| Cannot hold Reinhard's given name | Evidence-backed | M10-C01 §Ⅱ |
+| Humor failing in company | Gap | F-S03 M-H1 |
+| Adult personal pleasures | Gap | Section 8 |
+
+## 11. Reconciliation with the baseline
+
+| Row | Baseline claim | Disposition |
+|---|---|---|
+| R-007 | Reinhard listens to Hilda | INCREASED_SPECIFICITY → REVISE |
+| R-010 | Low self-deception | NEW_COUNTEREXAMPLE → REVISE (domain-limited) |
+| R-017 | Reinhard's capacity to apologize (to Hilda) | INCREASED_SPECIFICITY → REVISE |
+| R-019 | Language moves toward partnership | MATERIAL_CORRECTION → REVISE |
+| R-073 | Franz von Mariendorf's alignment | MATERIAL_CORRECTION → REVISE: Hilda persuaded him |

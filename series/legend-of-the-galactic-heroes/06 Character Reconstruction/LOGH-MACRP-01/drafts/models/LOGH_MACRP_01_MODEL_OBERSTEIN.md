@@ -1,0 +1,125 @@
+---
+title: "LOGH MACRP-01 draft reconstruction model — Paul von Oberstein"
+artifact_id: "LOGH-MACRP-01-MODEL-OBERSTEIN"
+artifact_type: macrp_reconstruction_model_draft
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+macrp_run_id: LOGH-MACRP-01
+model_kind: full
+---
+
+# Paul von Oberstein: draft reconstruction model
+
+This is a working draft of the run's integrator (protocol Section 9.2). It derives from the frozen finding records and the frozen release and outranks neither (Section 9.3). Citation conventions are as in the Reinhard draft.
+
+**Interiority warning.** After M01-C05 the source gives almost no represented thought for Oberstein. Most statements about his motives are inferences from conduct, narrated plans and his direct speech. This model labels them, and it abstains where the text does.
+
+## 1. Header
+
+```yaml
+subject: "Paul von Oberstein; discovery subject id: not looked up by this run"
+state: "Oberstein@M01..M10-C10 (multi-state; death)"
+continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
+source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
+temporal_boundary: "M01-C05 / M01-C06 §Ⅱ (first meeting) to M10-C10"
+basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S01 (Westerland); reconciliation rows R-061, R-076, R-079"
+model_version: "LOGH-MACRP-01 draft 0.1"
+inspection_lanes: [TEXT]
+excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. 'Born blind' was not verified (LE-28)."
+analyst_exposure: POST_REVEAL
+```
+
+## 2. States
+
+The selectors are: his office (staff officer, Minister of Military Affairs); the regime's stability; whether power is concentrating around the sovereign; the presence of his dog.
+
+| State | valid_from | valid_until | Change cause | What is true |
+|---|---|---|---|---|
+| OB1 entry | M01-C06 §Ⅱ | M02-C09 | ROLE | Stakes his life at the first meeting; shows his artificial eye; declares hatred of Rudolf and the dynasty; demands that Kircheis leave (M01-C06 §Ⅱ). Warns against a number two (M01-C10 §Ⅱ). Advises letting Westerland happen and recording it (A-02). Provokes Reinhard after Kircheis's death (M02-C09 §Ⅲ). |
+| OB2 minister | M03 | M10-C10 | ROLE | Dispersion and placement of concentrated power (OH-2). Hostage plan (M08-C05 §Ⅰ). The Lang instrument (M09). Detention plan, riot, admitted fault (M10-C05). Dies (M10-C10), leaving an order for his dog. |
+
+No developmental change in disposition is attested. His changes are of office and situation only.
+
+## 3. Stable dispositions
+
+| Disposition | Recurrence | Confidence | Adverse |
+|---|---|---|---|
+| An aggregate-outcome calculus that counts himself among the costs | Westerland (A-02); the Lichtenlade frame-up; the Yang lure; the hostage policy; the Earth Church lure. Self-inclusion: M01-C06; M07-C01; M08-C05; M09-C06; M10-C10 (refuses surgery as waste) | HIGH (CANDIDATE_POLICY, F-S04 MECH-OB-1) | Whether his humanitarian clauses are operative motives or justifications is UNRESOLVED |
+| Minimal affect display; no visible response to insult | M02-C09 (ignores Mittermeyer's disgust, "at least on the surface"); M10-C03; does not laugh (M06-C01) | HIGH (F-S04 MECH-OB-3) | Possibly suppressed amusement (narrator hedge; F-S06 M6) |
+| Dry definitional wit | 「私の犬にみえるのか」 (F-S06 O025); M04-C02 §Ⅳ | MODERATE | Against "humourless" (R-076) |
+| Care for an old dog to the end | M03-C02; M04-C02 §Ⅳ; M10-C10 §Ⅲ (deathbed order about chicken for the dog) | HIGH (REPEATED_VOLUNTARY_CHOICE) | Buying the chicken himself is hearsay (via Müller, そうな) |
+
+## 4. Values and appraisal
+
+- **Stated rule** (direct speech): fewer total deaths and faster stability justify ugly means. The empire is not the sovereign's property (M02-C06; M10-C03).
+- **Suspicion of concentrated power around the sovereign** (F-S04 MECH-OB-2). His targets: Kircheis as number two; Reuenthal and Mittermeyer (no further promotion); Streit; the Mariendorfs; Reuenthal as governor-general. His instrument: dispersion and placement, then elimination when triggered. Mittermeyer himself concedes that Oberstein lacks ambition (a counterweight to "everyone a rebel in reserve").
+- **Does not share information** even with top commanders (M10-C05).
+
+## 5. Decision rules
+
+| Rule | Trigger | Behavior | Counterconditions | Errors | Status |
+|---|---|---|---|---|---|
+| OH-1 aggregate calculus | A policy choice with lives at stake | Chooses the lower total cost, including covert or base means; offers himself as cost: hostage (M08-C05), envoy into the rebel base (M09-C06), removable by the marshals (M07-C01) | — | Discounts relational and symbolic costs (hatred, morale; "correct but unmoving", Ferner: "right and therefore hated"); relies on secrecy; misjudges a despised tool (Lang; Mecklinger's attribution) | CANDIDATE_POLICY |
+| OH-2 disperse concentrated power | Power concentrating near the sovereign | Warns, disperses, places; eliminates when triggered | — | Feeds the admirals' hatred | CANDIDATE_POLICY |
+| OH-3 provocation as a lever on the sovereign | The sovereign paralysed by grief | Provokes him (「こわいのですか、姉君が」, M02-C09 §Ⅲ). Praises him for blaming himself rather than Oberstein | — | — | OBSERVED (F-S13 O023: forces Reinhard toward Annerose) |
+| OH-4 correction from the sovereign | A rebuke from Reinhard | Accepts it tersely; ignores peers' moral outrage (F-S04 §4.5) | — | — | CANDIDATE_POLICY |
+
+## 6. Voice model (Japanese)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard | 私 | 閣下 / 陛下 | formal | M01-C06 §Ⅱ; M02-C09 §Ⅲ |
+| Reinhard to Oberstein | — | 卿 normally | — | F-S11 O013 |
+| Peers | 私 | 卿 | formal, impersonal syntax | F-S11 |
+
+His impersonal syntax has counterexamples: the dog lines and definitional wit (R-076).
+
+**Would sound wrong if:**
+- He laughs openly, or shows hurt at an insult.
+- He makes an emotional appeal.
+- He justifies a policy by the sovereign's personal glory, against his stated rule.
+- He discloses represented feeling. The text gives almost none after M01-C05.
+
+## 7. Directed relationships
+
+| Direction | Conditioning | Evidence |
+|---|---|---|
+| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke | OH-1, OH-3, OH-4 |
+| Reinhard → Oberstein | Concedes his logic, resents the speaker; yet obeys a provocation in grief (F-S13 M01) | Reinhard model |
+| Oberstein → Kircheis | Warns against him as number two (M01-C10 §Ⅱ) | OH-2 |
+| Admirals → Oberstein | Reuenthal: open sarcasm and loss of control. Mittermeyer: dislike without obstruction (R-079). Müller argues with him for a comrade and yields to the mandate (M10-C03) | F-S04; F-S13 |
+| Oberstein → Lang | Uses him as a despised tool; narrator and Oberstein share a suppressed humour at Lang's expense (F-S06 O027) | — |
+| Oberstein → his dog | Care to the end; the deathbed order | §3 |
+
+## 8. Domains
+
+- **Household:** run by a butler couple (F-S04 §7). He dines in uniform at home (F-S06 §5). Wine with dinner as routine is UNKNOWN (an inference from the butler asking the brand).
+- **His own tastes otherwise:** gaps. **Do not supply them.**
+
+## 9. Counter-structure and abstention
+
+- **"A cold schemer without scruple."** Countered by the dog, his self-inclusion among the costs, and the offer of the means to remove him (M07-C01). The rival reading, that these are instrumental performances, cannot be decided from the text.
+- **"No feelings."** The narrator calls this a prejudice (M06-C04 §Ⅰ; LE-31).
+- **"Humourless."** Narrowed to dry definitional wit plus a refusal to laugh (R-076).
+- **Abstain on:** his interior after M01-C05; whether his death was a chosen substitution (the narrator leaves it explicitly open); any reaction to personal loss.
+
+## 10. Known limits
+
+| Limit | Kind | Evidence |
+|---|---|---|
+| Cannot make correct arguments persuasive | Evidence-backed | Reinhard (M02-C08 §Ⅱ); Ferner (M10-C03) |
+| Does not share information | Evidence-backed | M10-C05 |
+| Misjudged Lang's danger | SOURCE_ATTRIBUTED (Mecklinger) | F-S04 |
+| Humor beyond dry wit; interior | Gap | — |
+
+## 11. Reconciliation with the baseline
+
+| Row | Baseline claim | Disposition |
+|---|---|---|
+| R-061 | Cost-accounting | NEW_EVIDENCE → REVISE: he counts himself among the costs |
+| R-076 | Impersonal syntax; "no feelings" | NEW_COUNTEREXAMPLE → REVISE |
+| R-079 | Mittermeyer–Oberstein enmity | NEW_COUNTEREXAMPLE → REVISE |
+| LE-28, LE-31, LE-32, LE-35 | Locators (eyes; prejudice; dog, butler and wine; ten million) | Citations corrected |

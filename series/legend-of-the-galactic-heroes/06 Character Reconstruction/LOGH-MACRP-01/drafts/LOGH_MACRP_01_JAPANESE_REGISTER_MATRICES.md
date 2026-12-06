@@ -1,0 +1,709 @@
+---
+title: "LOGH MACRP-01 Japanese register matrices (draft)"
+artifact_id: "LOGH-MACRP-01-JAPANESE-REGISTER-MATRICES"
+artifact_type: macrp_reconstruction_model_draft
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+macrp_run_id: LOGH-MACRP-01
+model_kind: register_matrices
+---
+
+
+# LOGH MACRP-01: Japanese register matrices
+
+This is a working draft of the run's integrator (protocol Section 9.2). It collects, subject by subject, the Japanese voice models of the 52 draft models in `models/`: who the subject addresses, with which self-reference and address forms, in which register, and which forms would sound wrong. **It was assembled mechanically** from the voice sections of the models and adds no claim of its own. The linguistic evidence comes from the frozen records of the two linguistic specialists (S11 for the Imperial side and third forces, S12 for the Alliance and the republic), as adjudicated in the models. It outranks neither them nor the frozen release (Section 9.3).
+
+**Medium limit.** This is written register in a novel, not performed voice. Narrator descriptions of tone are reported as the narrator's. Japanese runs are kept short (brief anchors only).
+
+**"Would sound wrong if".** Each item is a negative constraint with the strength its source gives (searched and absent; attested contrast; moderate; one instance). An item marked "attested contrast" means the form does occur, but only under a stated condition.
+
+## Cross-cast register mechanisms
+
+| ID | Mechanism | Status in its record |
+|---|---|---|
+| MECH-S11-2 | Reinhard marks intimacy by renaming, not by relaxing register | CANDIDATE_POLICY |
+| MECH-S11-4 | Kircheis's audience-graded deference, with intimacy carried by the name | CANDIDATE_POLICY |
+| MECH-S11-5 | Hilda's politeness tracks Reinhard's office, not intimacy | CANDIDATE_POLICY |
+| MECH-S11-6 | The admiral-peer register (おれ + 卿) and its conditioned departures | CANDIDATE_POLICY |
+| MECH-S11-7 | Oberstein's register invariance | CANDIDATE_POLICY |
+| MECH-S11-8 | The third force's front-stage / backstage dual register (Boltik, Kesselring, Lang) | CANDIDATE_POLICY |
+| MECH-S11-9 | Kinship naming as a trigger (Kesselring's eruption at お前 + ルパート) | OBSERVED |
+| F-S12 M1, M2 | Yang's self-reference policy; prior seniority outranks command rank in his politeness | CANDIDATE_POLICY |
+| F-S12 M6 | Yang ↔ Frederica address development | OBSERVED |
+| F-S12 M7 | Julian's register stratification | CANDIDATE_POLICY |
+| F-S12 M8 | Licensed candour and grief transformation (Schönkopf, Poplin) | CANDIDATE_POLICY |
+| F-S12 M9 | Karin: politeness as distance | CANDIDATE_POLICY |
+| F-S12 M10–M14 | Trunicht's register portfolio; Bucock; Merkatz across the defection; Cazellnu; Jessica | as stated in F-S12 |
+| S13-M03 | Withdrawal into formal address as protest (Kircheis, Julian) | cross-cast pattern |
+
+## Subjects
+
+
+### Annerose von Grünewald (`MODEL_ANNEROSE`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard | わたし | ラインハルト | polite-intimate | M01-C03 §Ⅲ; M02-C09 §Ⅲ (F-S11 O023) |
+| Kircheis | わたし | ジーク, at every attested instance; unique to her | polite-intimate | M01-C01 §Ⅱ; M01-C03 §Ⅲ ×7; G01-C03 §Ⅴ; G01-C05 §Ⅱ; G05-GOLDEN |
+| Hilda | わたし | フロイライン(・マリーンドルフ), then by explicit agreement first names; 「フロイライン・マリーンドルフ、いえ、ヒルダさん」 (M09-C09 §Ⅴ); ヒルダさん (M10-C01 §Ⅱ; M10-C03 §Ⅱ); solemn 皇妃ヒルデガルド (M10-C03 §Ⅱ) | です/ます | F-S11 O023 |
+
+**Would sound wrong if:**
+- She uses 陛下 or keigo to Reinhard after the coronation (F-S11 W29).
+- She calls Kircheis anything but ジーク.
+- She delivers a long reproach or punishment, which is not her method (AN-1).
+- She explains her own motives at length. Her explanations are brief, and the narrator supplies the rest (Section 1, interiority note).
+- She gives gentle irony that deflates rank in front of an outsider. Attested only within the household: 「だめよ、からかっては」, then the errand for the "Imperial Marshal" (M01-C03 §Ⅲ).
+
+
+### Dusty Attenborough (`MODEL_ATTENBOROUGH`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Yang, his senior | おれ survives inside polite frames; 私 at the wedding (formal) | 先輩 | です/ます; teasing with おっしゃる | F-S12 O100 |
+| About Yang, third person | — | 「なまけ者の元帥どの」 | mock-honorific; おいでだ | M07-C04 §Ⅲ |
+| Julian | — | きみ | 来いよ | F-S12 O101 |
+| Poplin, drunk | — | — | stern | M09-C01 §Ⅱ |
+| Political talk | — | — | unexpectedly serious (narrator) | M08-C09 §Ⅲ |
+
+Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「それがどうした」 as "the strongest phrase in the world" (F-S12 M-list).
+
+**Would sound wrong if:**
+- He addresses Yang without 先輩 and without polite frames (F-S12; moderate).
+- His politeness to Yang is airtight. Unlike Yang toward Cazellnu, his おれ survives inside it (F-S12 C6).
+- He volunteers for apex command (A-M1 disconfirmer).
+- He provokes when defeat would endanger the cause.
+- Sentimental speech unwrapped by a joke at a farewell.
+
+
+### Fritz Josef Bittenfeld (`MODEL_BITTENFELD`)
+
+His register is the widest of the admirals inspected by S11: archaic humble to plain abusive.
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard, after a failure | — | わが皇帝 | archaic court contrition: 「宸襟をさわがせたてまつり」…許したまわんことを | F-S11 O039 (M07-C07 §Ⅱ; M08-C03 §Ⅴ) |
+| Reinhard, otherwise | — | 陛下 | forcefully polite; a defiant rhetorical question: 勝利か死か、ですか、わが皇帝 | M07-C01 §Ⅵ |
+| Peers | おれ | 卿; 提督 | plain; riddle banter with Wahlen | M09-C08 §Ⅲ; M10-C01 §Ⅲ |
+| Juniors | — | きさま | abusive: 「ばかか、きさまは」 | M05-C06 §Ⅳ; M08-C01 §Ⅲ |
+| A guard, detained | — | ironic 閣下 | jokes about poison: 「毒なんぞ、とうに免疫になっておるさ」 | M10-C04 §Ⅱ |
+
+**Would sound wrong if:**
+- Archaic humble court diction to peers. It is reserved for the Emperor after a failure (F-S11 W23).
+- Subtle, finished wit. His jokes are graded poor by the narrator (「うまくもない冗談」, F-S06 O030).
+- Showing pain after kicking the wall.
+- Cultivated talk about fine art (F-S06 O033).
+
+
+### Alexandre Bucock (`MODEL_BUCOCK`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Military talk, juniors, Yang | わし | 貴官 to Yang | plain; jokes about his age | F-S12 O120 |
+| Civilian leaders, adversarial | わし; わたし once (M05-C09 §Ⅲ) | — | polite with ぞ / な | F-S12 O121 |
+| Reinhard, final stand | わし | — | keeps his own register; no submission formulas | F-S12 O122 |
+| Fork | — | 参謀 | harsh rebuke: "don't push in uninvited" | M01-C08 §Ⅲ |
+
+**Would sound wrong if:**
+- 私 or わたし in relaxed military talk (F-S12 M11; moderate).
+- Submission formulas to Reinhard.
+- Silent acquiescence when dissent is called treason.
+- Swagger for its own sake. His bravado to Sur was consideration (narrator).
+
+
+### Alex Cazellnu (`MODEL_CAZELLNU`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Yang | おれ | お前さん | plain, persisting after Yang outranks him | F-S12 O110 |
+| Julian | — | お前さん | plain; constitutional instruction; a talk on how couples address each other | F-S12 O111 |
+| His wife | — | お前 | plain | F-S12 O112 |
+| Frederica as widow | — | ヤン夫人 | polite | F-S12 O111 |
+| Fork | — | — | maximally sarcastic (narrator) | M01-C08 |
+
+Hortense to him: あなた with polite teasing; to Yang: ヤンさん (F-S12 O232).
+
+**Would sound wrong if:**
+- Polite style or 閣下 to Yang in private (F-S12 M13).
+- A successful gallant flattery at home.
+- Decisive combat command without delegation.
+- Moving a superior by sarcasm alone.
+
+
+### Frederica Greenhill Yang (`MODEL_FREDERICA`)
+
+| Addressee and state | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Yang as aide (F1) | わたし | 閣下 | polite | F-S12 M6 |
+| Yang, from the engagement, in private | わたし | あなた | intimate | F-S12 O062–O063 |
+| Yang at work after marriage | — | 閣下 (teasing) | polite | F-S12 O064 |
+| Others, about the dead Yang (F3) | — | あの人; inner あなた | — | F-S12 O066 |
+| A formal founding declaration | わたくし (once) | — | formal | M08-C09 §Ⅲ (F-S12 O067; R-048) |
+| An outsider, intercepting | — | — | high keigo | M05-C05 §Ⅰ |
+
+**Would sound wrong if:**
+- あなた to Yang on duty before the engagement (F-S12 Frederica W1).
+- Plain style or わたし in a formal founding declaration (W2; one instance, moderate).
+- Habitual わたくし. It occurs once, on a formal public occasion (R-048).
+- A public breakdown that interrupts duty (FR-1).
+
+Not a constraint: 閣下 to her husband at work after marriage.
+
+
+### Hildegard von Mariendorf (Hilda) (`MODEL_HILDA`)
+
+| Addressee and state | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard as marquis and prime minister (M02–M05) | わたし | 閣下, 宰相閣下, ローエングラム公 | です/ます with residual わ (「こわいですわ」) | F-S11 O025 |
+| Reinhard as Emperor (M06–M10) | わたし; わたくし once (M08-C07 §Ⅰ) | 陛下 | ございます, 存じます, くださいまし | F-S11 O026 |
+| Reinhard, renaming scene | — | 「はい、ラインハルト……さま」, then back to 陛下 (narrator) | — | M10-C01 §Ⅱ |
+| Her father | わたし | お父さま | plain feminine forms with わ; keeps honorifics for the Emperor even here | M02-C02 §Ⅲ; M09-C02 §Ⅳ; M09-C09 §Ⅱ (F-S11 O024) |
+| Her cousin Heinrich | — | — | plain + わ | M06-C01 §Ⅲ |
+| Annerose | わたし | アンネローゼさま (agreed) | です/ます | M04-C01 §Ⅱ |
+
+**Politeness rises with his office.** Sentence-final わ toward him survives in M06–M10 only where her guard drops: a relaxed aside (M07-C03 §Ⅰ) and a slip about Annerose that she regrets (M07-C09 §Ⅴ). All thirteen hits were classified (F-S11 O026). The baseline's "toward partnership" trajectory is not supported at the level of forms (R-019).
+
+**Would sound wrong if:**
+- Free sentence-final わ to the Emperor in formal exchanges (F-S11 W12; searched).
+- She holds ラインハルト without さま or hesitation (W13).
+- She uses keigo to her father (W14).
+- She makes an emotional appeal as her default method (HL-3 is narrated as unusual).
+- She shows self-irony in company. It is attested only in solitude.
+
+
+### Julian Mintz (`MODEL_JULIAN`)
+
+| Stratum | First person | Naming of Yang | Register | Evidence |
+|---|---|---|---|---|
+| Diary narration (G02) | ぼく | ヤン提督 | plain written style, no keigo about Yang | F-S12 M7 |
+| In-group elders | ぼく | honorific forms for Yang | polite | F-S12 M7 |
+| Representative or ceremonial capacity | 私, 私たち | ヤン・ウェンリー | 陛下, ございます, humble おる | F-S12 M7 (to Reinhard) |
+| As himself to hostile elders | ぼく | — | ぼく inside high keigo | F-S12 M7 |
+| Intimate peer (Karin) | — | — | きみ with plain style | F-S12 M7 |
+| Frederica | — | フレデリカさん in private | polite | F-S12 O049; F-S02 O070 |
+
+**Would sound wrong if:**
+- Keigo or 私 about Yang in diary narration (F-S12 Julian W1).
+- Bare ヤン or ヤン・ウェンリー for Yang inside the in-group (W2; attested contrast with out-group speech).
+- おれ in any state, even in rage (W3).
+- Speaking to Reinhard without 陛下 and humble forms (W4).
+- Gracefully absorbing a peer's provocation in early states (JH, Section 3).
+
+
+### Ulrich Kessler (`MODEL_KESSLER`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Quarrelling superiors (as colonel) | — | 両閣下 | polite fiction: 「両閣下とも、酔っておられる」 | G03-C06 §Ⅲ |
+| Reinhard | 私 | 閣下; あなた | polite | G03-C08 §Ⅰ; M04-C01 §Ⅰ |
+| Mittermeyer in crisis | 小官 | 卿; 元帥 | archaic imperatives: 「おちつかれよ、元帥」; あられよ | M09-C06 §Ⅱ |
+| Mecklinger, teasing | おれ | 提督 | plain irony; Mecklinger answers earnestly | M07-C09 §Ⅳ |
+| Marika | おれ | きみ; フロイライン・フォイエルバッハ | plain: 「では、つづけていてくれ」. She calls him 大佐さん | M10-C06 §Ⅱ–Ⅲ |
+| The Empress and Annerose | 小官 | highest honorifics | formal | M10-C06 §Ⅳ |
+
+**Would sound wrong if:**
+- Blunt confrontation where a face-saving fiction is available.
+- Bending procedure for a friend or for utility (KEH-3).
+- Sentimental talk about his own career prospects.
+- Moral squeamishness about coercion of fanatics. He tolerates it (KEH-4).
+
+
+### Siegfried Kircheis (`MODEL_KIRCHEIS`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard, private | 私 | ラインハルトさま | keigo, invariant | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard |
+| Reinhard, formal audience with a ranked third party | わたくし | 元帥閣下 | formal | M01-C06 §Ⅱ (one instance; LOW frequency) |
+| Reinhard, after the rupture | 私 | 閣下; ローエングラム侯 | formal | M02-C08 §Ⅰ (F-S11 O020) |
+| Annerose | 私 | アンネローゼさま | keigo | M01-C03 §Ⅲ; G03-C05 §Ⅰ; G05-MORNING §Ⅳ (F-S11 O022) |
+| Schoolmate, parents (recollected) | ぼく | — | plain | G03-C05 §Ⅴ, §Ⅳ (F-S11 O021) |
+| A stranger, on introduction | 自分 | — | — | G05-DISHONOR (F-S11 O021) |
+
+**Intimacy is carried by name and candour, not by register.** He teases inside keigo (「私を赦してくださる気がおありなら」, G03-C05 §Ⅴ).
+
+**The private-name boundary is formality, not mere presence.** He uses ラインハルトさま in front of the prisoner Lynch (M02-C02 §Ⅰ), but 元帥閣下 at a formal audience (M01-C06 §Ⅱ).
+
+**Would sound wrong if:**
+- おれ, お前 or sustained plain forms to Reinhard (F-S11 W9; searched).
+- ラインハルトさま at a formal audience before a third party of rank (W10; attested contrast).
+- Annerose without さま (W11).
+- He opens with a joke that costs someone face. No instance; his humor answers and repairs (Section 3).
+- Raised voice or dropped keigo as the vehicle of hurt toward Reinhard (KH-4).
+
+Annerose alone calls him ジーク, at every attested instance (F-S11 O023). No one else does, and Reinhard always uses his surname.
+
+
+### Heydrich Lang (`MODEL_LANG`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Oberstein | 私 | 総参謀長どの | servile polite | F-S11 O052 (M04-C06 §Ⅳ) |
+| Under insult | 私 | — | stammering: 「わ、私はこれほど侮辱をうけた」… | M06-C08 §Ⅱ |
+| Rubinsky, a supplicant | おれ; 「このハイドリッヒ・ラング」 (third-person self-naming) | きさま | threatening | M08-C08 §Ⅰ |
+| Rivals, in private | — | -め (ロイエンタールめ) | contemptuous | M08-C08 §Ⅰ; M09-C04 §Ⅱ |
+
+Others to him: Oberstein uses 卿 and plain style; Reuenthal uses きさま (M06-C08 §Ⅱ).
+
+**Would sound wrong if:**
+- One register both up and down (F-S11 W28: attested contrast).
+- Composure under public insult. He stammers (F-S11 §7).
+- Weeping or begging at execution.
+- Boasting of his charity. It was anonymous and revealed after his death.
+
+
+### Willibald Joachim von Merkatz (`MODEL_MERKATZ`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Schneider, private | わし (also 私 in a wry aside, M04-C04 §Ⅴ) | 卿 | plain; 「卿にわしの身柄をあずける」 | F-S11 O045; still わし at M08-C06 §Ⅵ |
+| The noble coalition | 私 | — | formal conditions | M02-C02 §Ⅵ |
+| Yang | 私; 小官 | 閣下 | polite | M02-C09 §Ⅵ; M03-C01 §Ⅲ |
+| Julian | — | — | plain, with a rare wry smile | M06-C08 §Ⅳ |
+| Dying | — | — | borrows Attenborough's 伊達と酔狂 with なんと言ったかな | M10-C08 §Ⅲ |
+
+Across the defection the change in register tracks the addressee, not ideology (F-S12 M12).
+
+**Would sound wrong if:**
+- わし in formal or public address, or to Yang (F-S11 W25; F-S12; moderate).
+- Easy banter with the jokers. They neither tease nor banter with him (M10-C02 §Ⅲ).
+- Talk about his wife and children. The narrator says he never mentions them (M08-C02 §Ⅳ).
+- An ideological speech for democracy. He concedes he has no title to carry its banner (M06-C08 §Ⅳ).
+- 伊達と酔狂 as native idiom. It is a loan.
+
+
+### Wolfgang Mittermeyer (`MODEL_MITTERMEYER`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reuenthal, sober, private | おれ | 卿; bare surname | plain | F-S11 O028: the general register among Imperial admirals of comparable rank, not a mark of this friendship |
+| Reuenthal, drinking and bantering about women | おれ | お前 | plain | M03-C02 §Ⅳ; M04-C06 §Ⅰ (F-S11 O029; the narrator marks it as undignified) |
+| Müller and peers | おれ | 卿 | plain | M02-C09 §Ⅱ |
+| Reinhard | 小官 or 私 | 閣下, 陛下, わが皇帝 | ございます | F-S11 O032 |
+| Evangeline | — | — | domestic | M10-C01 §Ⅰ |
+
+No given-name vocatives pass between him and Reuenthal in either direction (F-S11 O030). He keeps the bare surname even at the death (F-S13 O039).
+
+**Would sound wrong if:**
+- He calls Reuenthal by his given name.
+- お前 to Reuenthal when sober.
+- Venomous wit toward a peer other than Oberstein, Lang or Flegel (F-S04 §4.5).
+- A smooth lie protecting the friend (MH-4).
+- A confident political programme (M10-C01 §Ⅰ).
+
+
+### Neidhardt Müller (`MODEL_MULLER`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard | 小官; 吾ら; 私 | 陛下 / 閣下 | formal; self-accusing formula 「小官こと…この罪、万死に値します」 | F-S11 O038 (M03-C09 §Ⅲ; M05-C04 §Ⅰ; M05-C06 §Ⅴ) |
+| Peers | — | titles | です/ます, even in jest | F-S11 O038 (M04-C06 §Ⅰ) |
+| Yang | 小官 in self-introduction, then 私 | 貴官; あなた | polite | M05-C10 §Ⅱ |
+| Julian | — | ヘル・ミンツ | honorific despite age | F-S13 O063 |
+| Private vow | おれ | — | plain | M03-C08 §Ⅵ |
+
+The narrator marks irony in his voice as uncharacteristic (M05-C01 §Ⅰ). He is the most consistently polite of the admirals toward peers (F-S11).
+
+**Would sound wrong if:**
+- He drops titles and polite forms to peers, even in jest (F-S11 W22).
+- He keeps a poker face over bad news (MUH; M07-C09).
+- He persists in his own plan against a superior's order.
+- Venomous wit. His jokes are gentle, and clumsy under fire.
+
+
+### Paul von Oberstein (`MODEL_OBERSTEIN`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Reinhard | 私 | 閣下 / 陛下 | formal | M01-C06 §Ⅱ; M02-C09 §Ⅲ |
+| Reinhard to Oberstein | — | 卿 normally | — | F-S11 O013 |
+| Peers | 私 | 卿 | formal, impersonal syntax | F-S11 |
+
+His impersonal syntax has counterexamples: the dog lines and definitional wit (R-076).
+
+**Would sound wrong if:**
+- He laughs openly, or shows hurt at an insult.
+- He makes an emotional appeal.
+- He justifies a policy by the sovereign's personal glory, against his stated rule.
+- He discloses represented feeling. The text gives almost none after M01-C05.
+
+
+### Reinhard von Lohengramm (`MODEL_REINHARD`)
+
+The register matrix integrates F-S11 §4.1, F-S01 §5 and F-S13 S13-M02. The evidence is direct observation unless marked.
+
+| Addressee or situation | First person | Address | Politeness | Notes |
+|---|---|---|---|---|
+| Kircheis, childhood | ぼく | きみ; surname | plain | He chose the surname himself (F-S11 O001) |
+| Kircheis, private (R1–R2) | おれ | お前; キルヒアイス | plain | Teases, sometimes referring to him in the third person |
+| Kircheis, dead (R3–R5) | おれ (once 私, in the M05-C05 §Ⅳ fever dream) | お前 | plain | Wishes and grumbles |
+| Annerose (all states) | 私 | 姉上 (childhood: 姉さん) | です/ます, with plain teasing inserts | Still 私 as emperor (M10-C10 §Ⅱ) |
+| Officers and officials, M01–M05 | 私; 吾々 for his camp | 卿/卿ら + surname | plain, imperative | 卿 is the ordinary officer register, not a mark of sovereignty |
+| The same, M06–M10 | 予 | 卿/卿ら | plain | The first 予 is at M06-C01 §Ⅱ. None of 220 予 hits is his before that. |
+| Hilda, M02–M05 | 私 | 伯爵令嬢 → フロイライン (from M04-C01 §Ⅰ); あなた | plain | |
+| Hilda, M06–M10 | 予 | フロイライン → ヒルダ (does not last) → 皇妃 | plain, **never relaxed** (narrator, M10-C01 §Ⅴ) | He marks intimacy by renaming her, not by loosening his speech |
+| Despised adversary under provocation | 私 | 卿 → きさま | plain | The downgrade is explicit (Lüneburg, G03-C06 §Ⅲ; Oberstein once) |
+| Yang, face to face | 私 | 卿; ヤン提督 | plain | Ironic. The forms between the two are asymmetric (F-S11 §8). |
+| Emil | 私 / 予 | お前 | plain | Jokes |
+| Soliloquy | おれ | — | plain | Questions himself |
+
+**It would sound wrong if:**
+- he used 予 before M06, or 私/おれ in public address after his accession;
+- he used 卿, ジーク, or a rank vocative to Kircheis in private (every ジーク in the text is Annerose's);
+- he chose おれ toward Hilda (the one instance is narrated as an unnoticed lapse while he answers the dead Kircheis);
+- he relaxed to お前 with Hilda after their marriage;
+- he used 余 (never his);
+- as an adult he dropped 姉上 or polite verb forms with Annerose;
+- he used きさま to an admiral without both contempt and provocation.
+
+All of these are attested contrasts or were searched for (F-S11 §4.2, W1–W8).
+
+**Speech as downstream of decision.**
+- With intimates he uses short imperatives and rhetorical questions.
+- When challenged under guilt he turns to a rank question: 「お前はいったい、おれのなんだ？」 (M02-C08 §Ⅰ). The baseline paraphrase drops this line.
+- His apologies are minimal and gruff.
+
+
+### Oskar von Reuenthal (`MODEL_REUENTHAL`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Mittermeyer, sober, private | おれ | 卿; surname; the ironic epithet 疾風ウォルフ (his only ウォルフ) | plain | F-S11 O028, O030; also his dying words |
+| Mittermeyer, drunk | おれ | お前 | plain | M03-C02 §Ⅳ (F-S11 O029) |
+| Reinhard | 小官 or 私 | 閣下 / 陛下 | formal | M07-C09 |
+| Oberstein | — | — | open sarcasm | M07-C01; M08-C01 |
+
+**Would sound wrong if:**
+- He gives a careful, complete exculpation under hostile accusation (RVH-1).
+- He calls Mittermeyer by his given name, or uses お前 to him when sober.
+- He apologizes to Mittermeyer's face. His amends are indirect (F-S06 M2).
+- He jokes warmly with Oberstein.
+
+
+### Adrian Rubinsky (`MODEL_RUBINSKY`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Others through M08 (Boltik, Kesselring, Dominique; at gunpoint) | 私 | きみ to Kesselring and Boris; お前 to Dominique | — | F-S11 O047 |
+| Kesselring, invoking kinship | 私 | お前; ルパート: 「私はお前の父親だ」 | — | M04-C09 §Ⅱ |
+| Soliloquy | おれ: 「それともおれか……」 | — | — | M01-C10 §Ⅲ; M03-C09 §Ⅱ |
+| Dominique, late | おれ (first time to an interlocutor in the windows): 「ルパートを売ったように、おれも売るつもりか」 | — | — | M10-C03 §Ⅲ. Cause UNRESOLVED |
+| Remscheid | — | — | さよう…ますな | M01-C07 §Ⅰ |
+| The Grand Bishop | — | — | ご機嫌うるわしくあられましょうか (narrator: humility unlike him) | M01-C10 §Ⅲ |
+| Degsby | — | 主教猊下 | ますな / ませんかな | M03-C03 §Ⅲ |
+| Lang | — | 「局長、ではない、次官閣下」 (calculated title repair); ラング閣下 | ですぞ; flattery | M08-C08 §Ⅰ |
+
+**Would sound wrong if:**
+- おれ to an interlocutor before M10.
+- Visible fear or anger at an inferior's insolence (RUH-2).
+- Open, unhedged grief for Kesselring.
+- A plain statement of his full plan to his son (RUH; calibrated disclosure).
+- Crude force framed as his preferred instrument before the illness.
+
+
+### Walter von Schönkopf (`MODEL_SCHONKOPF`)
+
+| Addressee and state | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Yang | 私 | あなた; 提督; 閣下 | ですな / でしょうな; rebuke in honorific form 「いけませんな」; honorific imperatives 命令なさい, 決心なさい; archaic 「安んじておまかせあれ」 | F-S12 O070 |
+| Peers, the regiment, Poplin, Attenborough | おれ | mock-formal 貴官 as a jab | plain | F-S12 O071; F-S09 O018 |
+| Julian | おれ | 坊や (G02) → ユリアン with お前さん | plain | F-S12 O073 |
+| Karin, first meeting (M07) | 私 | クロイツェル伍長 | operational | F-S09 O013 |
+| Karin, later (M09–M10) | おれ | rank and surname → 「カリン」 first at M10-C07 §Ⅴ | teasing: 「むりしなさんな、おれに会えてうれしいくせに」 | F-S09 O015, O016 |
+| Superiors in G03 | おれ and 私 mixed in one reply | — | — | F-S09 O006 |
+
+Register tracks relational positioning, not mood (F-S09 O018). 「金髪の坊や」 for Reinhard is not his signature; Trunicht uses it too (F-S12 C3).
+
+**Would sound wrong if:**
+- おれ or plain style to Yang (F-S12 M8 disconfirmer).
+- An unframed, earnest declaration of attachment, outside the two NI passages.
+- 「カリン」 before M10-C07.
+- Clumsiness in the coffee spill. It was a device (F-S09 O009).
+- Persisting in the power seizure against Yang's refusal (S-M1 disconfirmer).
+
+
+### Job Trunicht (`MODEL_TRUNICHT`)
+
+| Addressee and setting | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| A rally | 吾々 | 諸君 | no script; rhetorical question-and-answer | F-S12 O200 (M01-C04 §Ⅰ) |
+| A broadcast | names himself with his title | — | であります; savours the pause | M04-C04 §Ⅱ |
+| Jessica, face to face in public | — | あなた | です/ます; orders her removal with honorific おられる: 「このお嬢さんはとり乱しておられる」 | F-S12 O201 |
+| Yang | — | — | a controlled smile the narrator calls insincere; civic framing of his own interest | M02-C09 §Ⅳ |
+| Reuenthal, occupier | 私 | 総督閣下 | servile ございます; poison-laced 「総督閣下のおかげをもちまして」; 「冗談ですよ」 | F-S12 O203 |
+| Private creed | 私 | — | ですな / ですぞ; mocks Reinhard as an immature 坊や | M09-C08 §Ⅳ |
+
+His private speech is fluent, candid and self-revealing, not inarticulate (R-122). 「金髪の坊や」 is shared with Schönkopf (F-S12 C3).
+
+**Would sound wrong if:**
+- He argues back on the merits against a personal-sacrifice challenge in public (TRH-2).
+- He refuses a gainful post out of shame.
+- His private speech is halting or empty.
+- He shows grief, attachment or a hobby. None is attested; abstain rather than invent.
+- He sincerely professes democratic principle to a hostile interlocutor. He states contempt for the populace instead.
+
+
+### Yang Wen-li (`MODEL_YANG`)
+
+| Addressee | First person | Address | Register | Evidence |
+|---|---|---|---|---|
+| Everyone attested, G04–M08, including when vulgar | 私 | — | — | F-S12 M1: about 123 ぼく and about 80 おれ windows checked; none is Yang's |
+| Julian | 私 | ユリアン; お前 | plain; parental imperatives (「なりたいものになりなさい」) | F-S12 O008; no きみ to Julian found |
+| Frederica, M01–M05 | 私 | rank or surname; きみ | — | F-S12 M6 |
+| Frederica, from the proposal | 私 | フレデリカ; きみ; rank returns as play after marriage | — | M05-C07 §Ⅱ (an epoch, and the first since El Facil) |
+| Cazellnu (former senior) | 私 | 先輩 | です/ます in private | F-S12 M2; narrator M03-C03 §Ⅱ |
+| Merkatz | 私 | 提督 | humble forms | F-S12 M2 |
+| Reinhard | 私 | 閣下; あなた at sincere turns | formal; apologies; 「おそれいります」; 「はあ、まあ」 | M05-C10 §Ⅱ (F-S12 O020) |
+| Hostile formal authority, on record | 小官, possibly mixed with 私 | — | honorific-framed sarcasm | M03-C06 (F-S12 O006) |
+
+**Understatement is structural**: あまり with a negative, fillers, self-interruption. The hedges と思う, かな and どうだろう are not distinctive for him; their heuristic rates are near the corpus average (R-043; F-S12 §8, B8). Refusals come as a humble formula, a self-deprecating reason, a metaphor and a delay (F-S12 M4).
+
+**Would sound wrong if:**
+- ぼく or おれ in any state (F-S12 W1, strong).
+- きみ to Julian in household talk (W2).
+- Plain style to Cazellnu in private (W3).
+- Frederica's given name before M05-C07 §Ⅱ (W4; attested contrast).
+- Plain style or 卿 to Reinhard, or 小官 to him (W5).
+- A fluent, filler-free declaration of feeling to Frederica (W7).
+- A flat "no" to a superior's offer, with no hedge, metaphor or self-deprecation (W8).
+- A shout at Julian (narrator: he never does; F-S13 §6).
+
+
+### Bagdash (`COMPACT_BAGDASH`)
+
+- Frank to the man he tried to kill: "everything would have worked but for you" (M02-C05 §Ⅴ); Yang smiles wryly.
+- Reports "with irony" (M10-C02 §Ⅱ). A whisper to Schönkopf, checking his watch (M06-C07 §Ⅲ); the S12 lines there are leads only.
+- **Would sound wrong if:** professions of ideological conversion; moral outrage about propaganda.
+
+
+### Countess Benemünde (`COMPACT_BENEMUNDE`)
+
+- わたし + そなた + archaic おろう to Glaser: 「そなた、知っておろうな？」 (G01-C05 §Ⅳ).
+- Sarcastic hyper-honorifics about the Emperor's "busyness" to Lichtenlade (G01-C06 §Ⅰ).
+- Imperious plain speech to her escort (G01-C06 §Ⅲ).
+
+
+### Nicolas Boltik (`COMPACT_BOLTIK`)
+
+- To Reinhard: 私ども + 閣下 + ございます; compliant formulae: これは手きびしいおっしゃりようで, おどろきましたな (M04-C01 §Ⅲ).
+- Back in his office: 「金髪の孺子め、とほうもない恫喝を」 (M04-C02 §Ⅰ).
+- Ingratiating to Rubinsky (M01-C03 §Ⅰ).
+- **Would sound wrong if:** one register used both up and down (F-S11 W28, attested by the narrator); an open challenge to a superior.
+
+
+### Boris Konev (`COMPACT_BORIS_KONEV`)
+
+- To Yang: ヤン + あんた, no rank deference; the only adult who calls Yang あんた to his face in F-S12's retrieval. Yang answers ボリス + plain (F-S12 O091). Deadly serious at one point (narrator).
+- Cynical aphorisms to Julian.
+- **Would sound wrong if:** 閣下 or polite deference to Yang; reverence for any hierarchy; sentimental praise to its object.
+
+
+### Otto von Braunschweig (`COMPACT_BRAUNSCHWEIG`)
+
+- Plain and commanding; 金髪の孺子 in council (M02-C04 §Ⅰ).
+- Archaic わし + おった in rage: 「最後に馬脚をあらわしおった」 (M02-C04 §Ⅵ).
+- 提督 for Merkatz in the third person (M02-C06 §Ⅳ).
+- **Would sound wrong if:** he thanks a subordinate who rescued him; he accepts dissent as loyal.
+
+
+### Dominique Saint-Pierre (`COMPACT_DOMINIQUE`)
+
+- わたし + あなた + わ / かしら / のね to Rubinsky (F-S11 O053).
+- Rubinsky's late おれ to her (M10-C03 §Ⅲ): illness, suspicion or intimacy, UNRESOLVED (F-S11 §6).
+- **Would sound wrong if:** sentimental pity for Rubinsky voiced aloud; deference to him.
+
+
+### Dwight Greenhill (`COMPACT_DWIGHT_GREENHILL`)
+
+- 「ところで、ヤン、きみは」 with かね at a family dinner: senior and familiar (M01-C06 §Ⅷ).
+- 中将 with きみ in council (M01-C07 §Ⅲ).
+- Plain announcements in the coup; 吾々 to his comrades; a lowered tone after 「そんなことは問題外だ」 (narrator).
+- **Caution:** the coup declaration broadcast is read by an unnamed officer (M02-C03 §Ⅲ). Do not attribute its wording to him (F-S12 §8).
+- **Would sound wrong if:** shouting at a subordinate (the narrator: he does not shout); asking his daughter's forgiveness.
+
+
+### Ernst von Eisenach (`COMPACT_EISENACH`)
+
+- A rare full utterance at the vigil (M10-C10 §Ⅱ).
+- Tugs Mittermeyer's sleeve at the hearing (M07-C09).
+- **Would sound wrong if:** verbose ordinary talk (disconfirmer; none found).
+
+
+### Erwin Josef II (`COMPACT_ERWIN_JOSEF`)
+
+The model has no separate voice section: its few quoted lines are given in its episode or state table, and the sample is too small for a register matrix.
+
+
+### Evangeline Mittermeyer (`COMPACT_EVANGELINE`)
+
+The model has no separate voice section: its few quoted lines are given in its episode or state table, and the sample is too small for a register matrix.
+
+
+### Adalbert von Fahrenheit (`COMPACT_FAHRENHEIT`)
+
+- 私 to Reinhard on surrender (M02-C09 §Ⅰ); private おれ with あのお人 for Merkatz (M07-C01 §Ⅴ); おれ + 卿 to Bittenfeld (M08-C03 §Ⅱ); self-mocking おれ at the end.
+- **Would sound wrong if:** reverent dynastic piety; silent obedience to an unprofessional order.
+
+
+### Edwin Fischer (`COMPACT_FISCHER`)
+
+- 私 + plain がね (M07-C03 §Ⅱ); the narrator calls him unobtrusive. F-S12 rates the voice evidence LOW and notes one M10-C02 §Ⅳ line wrongly taken as his. The joke is reported speech.
+- **Would sound wrong if:** talkative; boastful about battle command.
+
+
+### Andrew Fork (`COMPACT_FORK`)
+
+- 高度の柔軟性を維持しつつ、臨機応変に (M01-C07 §Ⅲ): abstraction under questioning; liberation rhetoric.
+- **Would sound wrong if:** concedes a point under direct challenge; specifies a concrete objective.
+
+
+### Franz von Mariendorf (`COMPACT_FRANZ_MARIENDORF`)
+
+- To the Emperor: 私 + 陛下 + ございます (M10-C01 §Ⅲ).
+- Self-deprecation about Hilda under insinuation (M06-C01 §Ⅱ).
+- **Would sound wrong if:** he presses an argument for power or competes openly for influence.
+
+
+### Ivan Konev (`COMPACT_IVAN_KONEV`)
+
+- Plain, calm, literal; mock-polite ポプランさん (F-S12 O090).
+- **Would sound wrong if:** theatrical boasting; visible irritation at Poplin's irony.
+
+
+### Jessica Edwards (`COMPACT_JESSICA`)
+
+- Public: formal polite style; 申します; refuses Trunicht's sympathy addressing him by title (委員長); then a series of questions (F-S12 O190).
+- Private to Yang (G04): feminine plain わ, ね, よ, あなた and the vocative ヤン.
+- After bereavement (M01): 「あなたは出世なさったわね、ヤン」. Whether the honorific marks distance or plain courtesy to a famous admiral is UNRESOLVED (F-S12 R5).
+- **Would sound wrong if:** a public challenge in rough style (moderate strength, F-S12 §4); shouting instead of asking.
+
+
+### Karin (Katerose von Kreutzer) (`COMPACT_KARIN`)
+
+| Addressee | Forms | Evidence |
+|---|---|---|
+| Schönkopf, living | 小官, 閣下; third-person full name; あいつ; あの不良中年; 「たったいま、とても悪くなりました」 | F-S12 O180 |
+| Schönkopf, dead | 「お父さん、お父さん」 | M10-C09 §Ⅱ |
+| Julian | ironic keigo with self-repair (M08) → plain あんた + あたし → given name (M09-C09) → はっきりおっしゃい | F-S12 O181 |
+| Frederica | あたし | M10-C03 §Ⅲ |
+
+**Would sound wrong if:** お父さん to the living Schönkopf (moderate strength); warm plain speech to her father before M10-C07; demure acceptance of being stopped.
+
+
+### Karl Gustav Kempf (`COMPACT_KEMPF`)
+
+- Warm plain speech to his son: 「あたりまえだ、帰ってくるさ」 (M03-C04 §Ⅳ).
+- Under pressure, the coarse ミュラーの孺子, which startles his subordinates (M03-C07 §Ⅳ).
+- Courteous broadcast greeting to the enemy (M03-C07 §Ⅰ).
+- **Would sound wrong if:** he admits difficulty in a report to Odin while the status wound is open; coarse speech at M01, where he is consultative.
+
+
+### Rupert Kesselring (`COMPACT_KESSELRING`)
+
+| Addressee | Forms | Evidence |
+|---|---|---|
+| Remscheid | 失礼ながら…そうですな; presents himself as the Landesherr's instrument | M03-C03 §Ⅳ |
+| Henslow | 閣下/どの + あなた + polished irony; inward cursing (NI) | M03-C03; M03-C07 |
+| Schumacher | 私 + あなた + ですがね; the loser's-contempt aphorism | M03-C04 §Ⅰ |
+| Flattery as pressure | 「聡明なあなたにはおわかりでしょうが」; 「賢明なあなたにはおわかりでしょう」 | M03-C04; M03-C07 |
+| Julian | ですな + ミンツ少尉, repeated pointedly (narrator: ことさらに名を呼ぶ) | M04-C07 §Ⅳ |
+| Rubinsky, front stage | 私 + 閣下 / 自治領主閣下 + ironic polish | M03-C03; M03-C09 |
+| Degsby, backstage | どうですかな → あんた + plain + 私 | M04-C07 §Ⅴ |
+| Rubinsky, revolt | おれ + あんた (narrator: 声と言葉が、粗野なものに一変した) | M04-C09 §Ⅱ |
+
+**Would sound wrong if:** あんた or おれ to Rubinsky's face before M04-C09 (F-S11 W26, attested contrast); plain warmth to anyone; an unpolished threat in front-stage settings. "あんた only in revolt" is false: it appears earlier backstage (F-S11 §6).
+
+
+### Heinrich von Kümmel (`COMPACT_KUMMEL`)
+
+The model has no separate voice section: its few quoted lines are given in its episode or state table, and the sample is too small for a register matrix.
+
+
+### João Lebello (`COMPACT_LEBELLO`)
+
+- To Yang: 私 + きみ; a warning about the road to Rudolf (M03-C06 §Ⅴ).
+- As head of government, over-formal speech (narrator, M06-C05).
+- **Would sound wrong if:** humour, or taking up a joke; inventing a cover story; pleading for his life.
+
+
+### Helmut Lennenkamp (`COMPACT_LENNENKAMP`)
+
+- A test question to Ratzel: 吾々 + どちらかね (M06-C02 §Ⅱ).
+- Polite capitulation to Oberstein after a narrated inner struggle: 「ぜひご教示いただきたい」 (M06-C05 §Ⅱ).
+- 私 + きさまら to his captors (M06-C07 §Ⅲ).
+- **Would sound wrong if:** he admits a personal grudge aloud (he suppresses even the smile); easy humour; deference to a subordinate's remonstrance in LE2.
+
+
+### Klaus von Lichtenlade (`COMPACT_LICHTENLADE`)
+
+- あなた + ますぞ to Benemünde (G01-C06 §Ⅰ).
+- A reported reply to the Emperor with 臣 (M01-C06 §Ⅰ, 伝えられた).
+- 下賤の者 to Reuenthal (M02-C09).
+
+
+### Wilhelm von Littenheim (`COMPACT_LITTENHEIM`)
+
+The model has no separate voice section: its few quoted lines are given in its episode or state table, and the sample is too small for a register matrix.
+
+
+### Cornelius Lutz (`COMPACT_LUTZ`)
+
+- おれ to subordinates: 「おれは来年にでも結婚することにした」 (M08-C08 §Ⅰ).
+- To Reinhard: 私 + 陛下, citing a private reason, 私事ながら…妹の夫 (M09-C04 §Ⅲ; the narrator: a successful flank attack).
+- Dry humour, mostly reported: Eisenach uses his mouth only for eating and drinking, though he presumably kisses his wife; a black-humour remark about addressing Oberstein's funeral (M08-C01 §Ⅱ).
+- His eyes turn violet when excited (narrator, repeated); Bittenfeld: he needs sunglasses at poker.
+- **Would sound wrong if:** he takes advice with offence; he claims competence in intrigue.
+
+
+### Louis Mashengo (`COMPACT_MASHENGO`)
+
+- Terse polite style (F-S12 O170). Remarks the narrator twice calls unoriginal (それほど独創的でもない; 陳腐ながら説得力のある). A logical objection, laughing, to Poplin's romance cliché.
+- **Would sound wrong if:** ornate or original rhetoric; abstract argument instead of a concrete duty.
+
+
+### Ernest Mecklinger (`COMPACT_MECKLINGER`)
+
+- Apology after the breach: 「失礼、軍医どの、すこし興奮してしまったようだ」; the narrator calls him 紳士のメックリンガー (M10-C07 §Ⅳ).
+- Rebukes Grillparzer with 卿 and an aphorism ("a mouse cannot measure the lion"); the voice is 沈痛 (M09-C08 §Ⅲ).
+- Memoir voice: formal である style (M06–M09).
+- Private aesthetic irony: titles Lang's frozen pose 屈辱 and finds it lacking elegance (NI, M06-C08).
+- **Would sound wrong if:** he litigates his own record loudly in public; he refuses to repair after a breach.
+
+
+### Murai (`COMPACT_MURAI`)
+
+- To Yang: 私 + polite style (F-S12 O130). 小官 to Chung (M07-C03 §Ⅱ). A scolding plain question to an officer (M02-C03).
+- A rare grin (G04) and a quiet laugh (M09-C07); humour is rare and narrator-flagged.
+- **Would sound wrong if:** banter or teasing; running in a crisis; claiming more talent than his rank.
+
+
+### Fyodor Patrichev (`COMPACT_PATRICHEV`)
+
+- To Yang: 私 + polite; endings 〜ですて / 〜ですぞ / 〜ますて (G04-C05, G04-C07). Mock courtesy to a commandant (G04-C07).
+- Voices Yang's thoughts aloud (narrator, G04-C09). Yang → Patrichev: plain with 貴官 (G04-C08 §Ⅱ).
+- Irony with little venom "perhaps from his character" (narrator, G04-C06).
+- **Would sound wrong if:** sharp or venomous sarcasm; contempt for official principle.
+
+
+### Olivier Poplin (`COMPACT_POPLIN`)
+
+- おれ + plain; お前さん to Konev; mock さん (F-S12 O080). Aphorism: 「ジョークなしでは生きたくないね」 (M05-C07 §Ⅱ).
+- Mock-formal 小官 to Schönkopf with child-support jibes; 「シェーンコップの不良中年」 (M07-C08; M10-C09).
+- To Julian: 「レッスン・ワンだ、不肖の弟子よ」; after M09, 司令官 / 司令官どの.
+- Third-person self-mockery (M08-C03); epithet lists; incredulity split into syllables.
+- **Would sound wrong if:** an unframed earnest eulogy; a spoken apology; banter that works on Murai; deference to anyone but Yang (and, chosen, to Julian as commander).
+
+
+### August Samuel Wahlen (`COMPACT_WAHLEN`)
+
+- 私 + 卿 even to a captured assassin (M06-C06 §Ⅱ); 卿 + plain to Julian: 「卿とは、たしか地球で会ったことがあるな」 (M10-C09 §Ⅲ).
+- Deadpan: 「問題が悪い。出題者に反省をもとめたい」 (M09-C08 §Ⅲ). Pun 義手も足も出ない (M10-C04). Jokes after losing his artificial arm; the narrator marks it as rare (M09-C07 §Ⅴ).
+- きさま + おれたち only when patience with Bittenfeld runs out (M10-C10 §Ⅱ).
+- **Would sound wrong if:** きさま used lightly (F-S11 W24); frequent joking (narrator-marked rarity); self-pity about the arm.
+
+
+## Limits
+
+- Small samples make several matrices partial (F-S11 §7: Fahrenheit, Kempf, Lennenkamp, Braunschweig, Benemünde; F-S12 §7: Fischer, Ivan Konev).
+- Where a model gives no register table, its bullet list is reproduced as written.

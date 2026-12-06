@@ -1,0 +1,138 @@
+---
+title: "LOGH MACRP-01 cross-character discrimination matrix (draft)"
+artifact_id: "LOGH-MACRP-01-DISCRIMINATION-MATRIX"
+artifact_type: macrp_reconstruction_model_draft
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+do_not_use_as_literary_evidence: true
+macrp_run_id: LOGH-MACRP-01
+model_kind: discrimination_matrix
+---
+
+# LOGH MACRP-01: cross-character discrimination matrix
+
+This is a working draft of the run's integrator (protocol Section 9.2). It compares the draft models of characters who are easily confused, by stating what each does differently under the same kind of pressure. It derives from the frozen finding records and the draft models in `models/`, and outranks neither them nor the frozen release (Section 9.3). Every cell is a summary; the model or finding named in the row carries the evidence and locators.
+
+**How to read it.**
+- A row is a *discriminator*: a situation type that separates the subjects. "—" means the source does not test that subject under that pressure (an evidence gap, not an absence).
+- Rule IDs (for example `RH-1`, `YH-3`) are the decision rules in the subjects' draft models; `F-Sxx §n` points to a frozen finding record.
+- **Genuine similarities** are listed under each group. A reconstruction that differentiates subjects by exaggerating differences fails as surely as one that blends them.
+- Comparison groups CG1–CG6 are those of the probe-designer packet. Supplementary pairs come from the specialists' own pair tests. Section 8 adds the admirals that baseline document 13 omits (R-067).
+
+## 1. CG1 Imperial high command
+
+Columns MM, RV, OB and MU adopt the frozen table of F-S04 §4.5 (specialist S04). The Bittenfeld column is the principal's, from his draft model and F-S06.
+
+| Discriminator | Mittermeyer | Reuenthal | Oberstein | Müller | Bittenfeld |
+|---|---|---|---|---|---|
+| Trigger of strongest reaction | Abuse of the weak shielded by privilege | Hatred or accusation; Oberstein's ascendancy; a challenge from Reinhard | Threats to the regime's stability | Danger to the Emperor; a wrong to a comrade | An insult to the collective record (lunges at Oberstein, BIH-2) |
+| Means he accepts | Open force; coercion of states; conspiracy only under coalition necessity, with disgust | Covert means for a friend (G01); contest in the open (M09) | Any means if the aggregate outcome favours it, himself included as cost (OH-1) | Conventional, within mandate | The direct route; the charge (BIH-1) |
+| Response to correction | Instant from sovereign or peer; atones | Accepts from Mittermeyer; owns tactical errors; resists moral correction from enemies | Accepts the sovereign's rebuke tersely; ignores peers' outrage (OH-4) | Instant and apologetic, even when right | 「おれが軽率だった」 at once to Mittermeyer (BIH-5); escalates over a peer who blocks him (BIH-3) |
+| Risk tolerance | High personal; low for subordinates' honour | High when a prize appears | High with his own life; low with the regime | Moderate; protective | High; timing errors under eagerness |
+| Humour | Teasing peers; venom only for Oberstein, Lang, Flegel | Self-mocking, cynical aphorism | None shown | Self-deprecating, clumsy | Jokes the narrator grades poor |
+| Interiority access | Substantial NI | Substantial NI, including ambition | Almost none after M01 | Some NI (M03-C07) | Little; conduct and speech |
+| Self-reference to peers | おれ + 卿; お前 with Reuenthal when drinking | (model §6) | (model §6) | (model §6) | おれ; archaic humble diction reserved for the Emperor |
+
+**Genuine similarities** (F-S04 §4.5): Mittermeyer and Reuenthal share the honour axis "abuse of the defenceless is the worst shame" and both despise inherited privilege. Mittermeyer and Müller both refuse hindsight blame and protect comrades. Oberstein and Reuenthal both claim to see Reinhard's needs better than others ("the same jewel", Mittermeyer's diagnosis). **The restrainer role is relational, not fixed:** Reuenthal restrains Mittermeyer in G01; Mittermeyer restrains Reuenthal in M07; Mittermeyer restrains Müller in M10 because Müller erupted first. Do not encode "Mittermeyer is the hothead" or "Müller is mild" without the condition.
+
+## 2. CG2 Iserlohn senior officers
+
+The first five rows adopt the frozen table of F-S07 (specialist S07, "under identical pressure"). The voice row is the principal's, from the draft models and F-S12.
+
+| Discriminator | Schönkopf | Attenborough | Poplin | Cazellnu | Merkatz |
+|---|---|---|---|---|---|
+| Ceasefire at Vermilion (M05-C09) | Urges defying the government and seizing the future; later concedes the argument to Julian and keeps a limit | Throws his beret, rails at the government; no disobedience proposal recorded | First to volunteer to leave with Merkatz: no attachment to a vassal Alliance | Stays; jokes "warlordism"; reasons from group safety | Refuses to flee while Yang stays; accepts the mission frame (MEH-3) |
+| Yang arrested (M06) | Infers the plot, initiates the rescue, enjoys the role | Deduces in parallel, joins, laughs at Lebello | Absent (Earth) | Joins later at the cost of his career: 「ふん！」 | Absent |
+| Yang's death (M08–M09) | Rage, then an immediate organizational pivot; avoids telling the widow | Enforces Julian's authority; prefers to be the wire-puller | Withdraws and drinks; "right to choose whom to obey"; restored by Attenborough's ultimatum (P-M1, M-03) | "Order reversed" lament; avoids telling the widow; accepts attrition | Unmoved; keeps planning; a life-lesson reflection to Schneider |
+| Risk appetite | High, personal and political | Conditional on the stakes | High personally; exits structures | Low; procedural (CZH-2: delegates combat decision) | Measured; tolerates provocation late |
+| Response to correction | Intellectual assent, affective dissent | Quick apology for tactlessness | Enacted, not spoken | Prompt apology; submits to procedure | Rarely corrected in the sample |
+| Register to Yang | 私 + あなた / 提督 / 閣下; rebuke inside honorifics | おれ surviving inside polite frames; 先輩 + です/ます | No direct line to Yang found (F-S12 §7) | おれ + お前さん, plain, persisting after Yang outranks him | 私 / 小官 + 閣下 (わし only to Schneider) |
+
+**Genuine similarities** (F-S07): Schönkopf and Poplin both answer grief with professional bravado. Cazellnu and Schönkopf both avoid delivering grief news. Attenborough and Poplin both perform festivity; Attenborough notices it in Poplin because he shares it. All four Iserlohn men keep loyalty personal rather than institutional; Cazellnu names the danger ("warlordism") while sharing it.
+
+## 3. CG3 supreme commanders: Reinhard, Yang, late Julian
+
+| Discriminator | Reinhard | Yang | Julian (M09–M10) |
+|---|---|---|---|
+| Who can correct him | After M02, only the dead Kircheis reliably changes his course (RH-6); correction on strategy or ethics is accepted or met with silence (RH-1) | Self-checks against authoritarian reasoning (YH-1); finds sincere personal requests hard to refuse (YH-8) | States the reasoned position aloud, acts on it after an elder's input (JH-2) |
+| Lawful order versus advantage | Strength over prudence when his person or legitimacy is threatened (RH-4) | Lawful civilian order beats military advantage (YH-2) | Grounds obedience in the person (Yang), not the institution (JH-3) |
+| Insult or sanctimony from an equal or superior | Sharp remark, regret, repair blocked by fresh guilt (RH-2) | A single needle, then compliance (YH-3) | Sharpness or violence when Yang is disrespected; elders regulate (JH-4) |
+| Talk about himself | Dependence concealed until collapse; blushes, changes the subject (RH-7) | Joke, deflection, scratching his head (YH-6) | Self-diminution: "an ornament" (JH-6) |
+| A loss under his care | Grief as anger at the closest person (F-S13 M06) | Read as failed foresight; self-reproach (YH-9) | Over-functioning; violence redirected by Mashengo (JH-1; Mashengo M-08) |
+| Tainted but effective option | Consents, usually at Oberstein's urging, then guilt (RH-5) | Authorizes and owns the most fraught deception himself (F-S02 §8: Bagdash testimony; Lennenkamp's corpse) | — |
+| Leisure | Coffee, dull books, chess, riding; hates being lectured | Tea, brandy in tea, naps; preferences held in private, yielded when hosted (YH-7) | (model §8) |
+
+**Genuine similarities:** Reinhard and Yang both model each other's honour correctly (F-S02 §4: Yang's assumption of Reinhard's honour is borne out). Both fail at personal declaration while fluent in command (Reinhard's proposal; Yang's four-attempt address to Frederica, F-S13 O052).
+
+## 4. CG4 persons closest to a commander: Kircheis, Hilda, Frederica, Julian
+
+| Discriminator | Kircheis → Reinhard | Hilda → Reinhard | Frederica → Yang | Julian → Yang |
+|---|---|---|---|---|
+| How they correct him | Graduated braking within keigo: a look, a face-saving rationale, a principle turned back (KH-1) | Calibrated indirect correction: past tense, playful deflection, reductio from his premises (HL-1) | Intercepts his verbal attacks on outsiders in high keigo (FR-4); teasing in private (FR-5) | Rarely corrects; defends Yang's dignity against others (JH-4) |
+| Response to a relational injury from him | Formality: 「私は閣下の忠実な部下です」 (KH-4) | — (her self-reproach is about second-order effects, HL-2) | Bounded solitude, then high efficiency (FR-1, after loss) | Formality: 閣下 and a perfect salute (JH-5) |
+| Initiative beyond authority | Resignation without demand when privilege is removed (KH-5) | Commandeers resources for his life (HL-2) | Escalation ladder: law → publicity → personal connection → force (FR-2) | Over-functions to stay needed (JH-1) |
+| Brokerage between the commander and others | — | Brokers Reinhard ↔ Annerose and Mittermeyer ↔ Evangeline (F-S13 M12) | Brokers Yang ↔ Julian (FR-6) | Is brokered (by Frederica) |
+| Address forms | ラインハルトさま in private; 閣下 in public; never おれ / お前 to him (Kircheis W9) | Frame-matching with self-repair (HL-5) | 閣下 on duty; あなた from the engagement | Never おれ in any state (Julian W3) |
+
+**Genuine similarity:** Kircheis and Julian both encode hurt as formality (KH-4, JH-5). The difference is the commander's repair: Reinhard cannot make it (A-04); Yang eventually does.
+
+## 5. CG5 political operators: Trunicht, Rubinsky, Oberstein
+
+| Discriminator | Trunicht | Rubinsky | Oberstein |
+|---|---|---|---|
+| Toward a stronger power | Betrays former protectors to the new master, pre-emptively (TRH-4); accepts any post with gain (TRH-6) | Performs humility, titles and flattery; contempt in private (RUH-1) | No flattery; accepts the sovereign's rebuke tersely (OH-4) |
+| A crisis he cannot master | Absence and re-entry after the outcome (TRH-1) | Deadline escalation under terminal illness; terrorist means (RUH-6) | Stays and offers himself as cost (OH-1: hostage offer) |
+| A capable rival or inferior | Co-opts rather than eliminates (TRH-5) | Tolerates and drafts an insolent inferior (RUH-2); pre-empts the betrayer (RUH-3) | Disperses concentrated power near the sovereign (OH-2) |
+| Binding others | Compromising knowledge (TRH-2) | Complicity: makes an accomplice kill an innocent (RUH-4) | Provocation as a lever on the sovereign (OH-3) |
+| Self-interest | Survival and gain | Old Fezzan's power; under terminal illness, plays without trump cards (RUH-6) | None shown; himself counted as cost |
+| Speech | Public over-talk is where he errs; private speech fluent (R-122) | 私 until M10; おれ late to Dominique (UNRESOLVED cause) | No laughter, no emotional appeal (Oberstein W) |
+| Humour | None attested | Restores face with a quip under stress (RUH-7) | None shown |
+
+**Genuine similarity:** all three treat persons as instruments of a larger calculus, and all three are hated by those they use. The difference lies in whose interest the calculus serves.
+
+## 6. CG6 domestic life and hospitality
+
+| Discriminator | Annerose | Mittermeyer | Cazellnu | Frederica | Yang |
+|---|---|---|---|---|---|
+| Household role | Corrects indirectly; a brief admonition or reproving smile (AN-1) | Household managed by Evangeline (F-S04 §7) | Home deflation loop: his humour and gallantry deflated by Hortense (CZH-5) | Cooking "not her forte" (self-report) | Never complains about his wife's cooking (motive UNKNOWN) |
+| Hospitality | (model) | Hosts Reuenthal; wife serves homemade dishes | A regular host of the Yangs; teases guests for not bringing cognac | Trousers and holster as aide (REPEATED) | Preferences held in private, yielded when hosted (YH-7) |
+| Stable tastes (category) | Her cooking ranks above court food for Reinhard (his preference, not hers) | Likes his wife's cooking (EXPLICIT); bouillon fondue | Brandy and 3D chess with Yang (REPEATED) | Alcohol UNKNOWN | Tea over coffee (EXPLICIT); brandy in tea (REPEATED); naps |
+| Intimate declaration | — | Seven years of hesitation; yellow roses (F-S04 O006) | Introduces Hortense in a voice straining to hide embarrassment (G04) | Forgets to say yes (F-S13 O052) | Four attempts at her name; a list of disqualifications |
+
+**Caution:** CG6 is where invented detail is most tempting. Every taste above carries a category in its model; the rest are gaps.
+
+## 7. Supplementary pairs (specialists' explicit tests)
+
+| Pair | Similar | Different | Source |
+|---|---|---|---|
+| Wahlen / Lutz | Orthodox professionals beaten by being reasonable | Wahlen initiates offensives, rebukes and interposes physically; Lutz authenticates orders by coherence and mediates verbally | F-S05 §4 |
+| Kessler / Lang | Security officials who coerce; both disliked by the high command at times | Kessler subordinates feeling to legal consistency and opens his corps to complaint; Lang turns humiliation into vendetta and uses private lives as weapons | F-S05 §4 |
+| Mecklinger / Bittenfeld | Both lose composure in the crisis of the Emperor's illness | Opposite sides of risk-now versus preserving the force; Mecklinger silent about his justification, Bittenfeld loud | F-S05 §4 |
+| Lennenkamp / Kempf | Rashness driven by competition with a superior or peer | Kempf: tactical, one campaign, takes correction and apologizes; Lennenkamp: ideological, fixed on Yang, moves into governance, ends in suicide | F-S05 §4 |
+| Lichtenlade / Franz von Mariendorf | Senior civil nobles against in-law domination | Lichtenlade blocks others' in-law power to keep his own; Franz steps away from it | F-S05 §4 |
+| Fahrenheit / Merkatz | The same order (Braunschweig's sortie) | Fahrenheit refuses openly; Merkatz silently obeys, under family coercion | F-S05 §4 |
+| Fischer / Murai / Patrichev | Yang's staff; procedural stabilizers | Fischer decides rarely and decisively; Murai questions, then executes; Patrichev speaks impulsively | F-S08 O031 |
+| Braunschweig / Littenheim | Rivalry drives both | Braunschweig errs by status and face; Littenheim by panic | F-S10 §4 |
+| Poplin / Ivan Konev | A running gag | Poplin's irony needs uptake; Konev's literalness defeats it and usually wins | F-S12 O081; F-S09 §8 |
+| Kesselring / Boltik / Lang | Front-stage / backstage dual register (MECH-S11-8) | Kesselring cannot hold the front stage once kinship is invoked; Boltik's masks are narrator-marked; Lang's contrast is attested by others | F-S11 §4 |
+
+## 8. Admirals missing from baseline document 13 (R-067)
+
+| Subject | Distinguishing trigger and response | Characteristic error | Voice marker | Model |
+|---|---|---|---|---|
+| Kessler | Legality applied selectively by target (R-070); draws the public/private line explicitly | Tolerates subordinates' harshness toward fanatics | (model §6) | MODEL_KESSLER |
+| Lang | A narrator-marked hinge at M06-C08 (R-072); humiliation becomes vendetta | Invokes the sovereign to silence argument | Front-stage/backstage contrast | MODEL_LANG |
+| Mecklinger | Withdraws under responsibility; fact-finding before force | — | Historian's measured blame; aesthetic irony | COMPACT_MECKLINGER |
+| Wahlen | Goal discipline; rescue over self-protection | Baited through his objective | 私 + 卿; rare narrator-marked joke | COMPACT_WAHLEN |
+| Lutz | Coherence-based authentication; delegates outside his domain | Beaten by deliberate incoherence | おれ to subordinates; 私事ながら to the Emperor | COMPACT_LUTZ |
+| Eisenach | Speech held in reserve; decisive intervention | — | Gesture code; rare full utterance | COMPACT_EISENACH |
+| Fahrenheit | Loyalty to the institution; open refusal of an unprofessional order | — | 私 to Reinhard; おれ privately | COMPACT_FAHRENHEIT |
+| Kempf | Competition-driven rashness; takes correction | Tactical haste in one campaign | Warm plain speech to his son; coarse ミュラーの孺子 under pressure | COMPACT_KEMPF |
+
+## 9. Limits
+
+- The matrix compares models; it does not test them. Test C probes (sealed) test whether a reader can tell the subjects apart.
+- Cells marked "(model §6)" or "(model)" were not condensed here to avoid unsupported compression; the model holds the evidence.
+- Several dimensions are untested for Oberstein (interiority after M01), Eisenach (speech) and Evangeline (her own tastes). Those are gaps, not traits.
