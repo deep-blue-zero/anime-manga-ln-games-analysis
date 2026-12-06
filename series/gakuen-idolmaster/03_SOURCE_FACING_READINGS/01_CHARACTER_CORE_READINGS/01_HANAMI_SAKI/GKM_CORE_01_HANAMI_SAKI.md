@@ -19,6 +19,14 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 audiovisual_status: "textual and scripted-dramaturgy analysis complete; selected music/MV and dialogue-performance evidence requested but not yet inspected"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
+source_lock_13_further_receiving_date: "2026-12-06"
+source_lock_13_further_receiving_scope: "Additional bounded written ordinary-conduct/history witnesses; existing source13 metadata and all earlier recorded/portrait/readiness scopes preserved"
 ---
 
 # GKM CORE 01 — HANAMI SAKI / 花海咲季
@@ -517,6 +525,10 @@ This subsection collects ordinary facts from several source families. Each item 
 
 The family items answer part of §22 target 13: parental absence and grandparental care are attested, not inferred. The SL1.1 items in support 3-0112 also execute the revision-86 routing of that family to the Saki core (Saki side only; the Temari side belongs to the Temari core). Further items in the audit proposal (an untidy room, mountains preferred to the sea, time-boxed joy, loss-chasing in games of chance) were not re-read in A1 for this revision and are not recorded here.
 
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** Support3-0117 adds Saki's own childhood play inventory: running, climbing, stone games, hopscotch and pretend meals from mud, leaves and acorns. She recalls arguments over mud-dumpling size becoming mud fights, and says present arguments quickly become contests (`adv_csprt-3-0117_03.txt` L6–53). A subsequent sister-specific dropkick/wrestling scene makes that classification concrete; Mao first questions it, then joins (L68–164). It establishes this comic play state, not an absence of all disagreement or universal permission for bodily intrusion. A separate Event031 dawn scene has an unnamed running announcement whose adjacent script voice/actor command identifies Saki (`adv_event_031_main-02.txt` L49–50); that is textual attribution, not recognized playback or a universal 4 a.m. schedule. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
+
+**Reported game proficiency — Source Lock 1.3, 2026-12-06 (STRENGTHEN, source-attributed).** In support3-0116 part03 Mao tells Tsubame that Saki is good at the game they are discussing and reports `ぞうさんランク`; Tsubame says she cannot tell how impressive that is (L122–131). Saki does not appear or perform a match in this witness. It adds a reported ordinary competence, not a verified rank, a general hierarchy among the idols, or proof that Saki is the separately mentioned unidentified expert. [Exact part03](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0116_03.txt#L122-L131) · [Accepted communication/arcade reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) · [Source identities](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv). Keep the report distinct from her directly witnessed leisure and from any game-derived psychological extrapolation.
+
 ## 3.5 Live, growth, and startup material
 
 These small sources are compact but consistent.
@@ -939,6 +951,8 @@ The governing movement is:
 > prescribe from one ideal → learn the person → co-design the support
 
 *(2026-11-15, GKM-SAA-108; STRENGTHEN; SL1.1 support 2-0082, C4.)* Observation also governs Saki's aesthetic care. For a Halloween event she chooses a zombie costume for Ume because Ume's performance moves hard, so the costume must allow movement and hide any rips (`体を動かしやすくて、破けても誤魔化しやすい、ゾンビにしました。`, `adv_csprt-2-0082_01.txt` L55–L63). This executes the revision-86 routing of that family to the Saki core (Saki side only).
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** As a council nutrition adviser Saki admits difficulty knowing menus others will enjoy. Mao suggests imagining one specific idol and connects this with imagining an audience member in theatre; Saki says she can picture the person but leaves them unnamed (`adv_csprt-3-0117_02.txt` L31–144). Independently, Saki says she improved flavor in response to a survey, and Rinami praises the rice texture (`adv_csprt-3-0117_01.txt` L12–33). This strengthens SAKI-C11 through acknowledged uncertainty, advice and recipient feedback, without proving that Mao's advice caused the tasting result or dating these C4 sources against every Dear state. Ume praises both dishes and the competition continues to noodles (`adv_csprt-3-0117_01.txt` L43–174). SAKI-C10's risk and §9.5's snake/consent counterexample remain: nutritional success and affectionate praise do not settle unasked preferences. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
 
 ## 9.4 Competitive care is not a contradiction for Saki
 
@@ -1679,6 +1693,15 @@ Abbreviations. Event readings: E001–005, E006–012, E013–020, E021+ and E02
 **Verification targets (§22) after this integration.** Answered in part by the items above: 1, 3, 4, 7, 9, 13, 15, 17 and 18. Still open: 2, 5, 6, 8, 10, 11, 12, 14 and 16. Full SL1.0 integration remains a Phase-7 monograph task.
 
 ---
+
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Support3-0117 parts01–03; Event031 part02 | Recipient-model learning (§9.3), consent counterpressure (§9.5 retained), childhood/sibling play and script-only dawn attribution (§3.4.6) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
+| Support3-0116 part03 | Mao-attributed game proficiency and rank, not an observed match (§3.4.6) | [Communication/arcade reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) |
 
 ## Phase-4/5 recorded-evidence pointers — 2026-12-02
 

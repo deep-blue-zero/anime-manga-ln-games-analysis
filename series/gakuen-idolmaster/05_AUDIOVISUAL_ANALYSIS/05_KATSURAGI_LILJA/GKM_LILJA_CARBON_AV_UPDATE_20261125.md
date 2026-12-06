@@ -9,6 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: '2026-11-25'
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Katsuragi Lilja audiovisual reconciliation
@@ -36,3 +37,20 @@ The later native excerpts record Lilja’s animated recommendation to Tsubame wi
 ## Guarded coaching and support dialogue — 2026-11-26
 
 Lilja’s quieter inward account makes continuing to run a condition she uses to justify standing beside Sumika. In the later exchange she says aloud that she wants to become an idol and asks Saki to teach her. The spoken choice supplies initiative where the quieter self-account laid out a constraint. Her final reflective delivery has its own presentation, with no demonstrated in-story audience. Lilja proposes leaving the larger-stage promise open, then asks Sumika to support and guide her. The listeners report a measured request with its own rising end. This gives her an initiative of her own in the agreement. Her next spoken answer and individual inward line before the show have separate roles. The picture and dialogue leave actual hand contact and the stage result open. [Guarded Event 012 adjudication](../GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+
+## Felt leisure and a qualified effort pledge — Manifest50, 2026-12-06
+
+Lilja's Q739 answer gives ordinary shared leisure its own differentiated texture: pleasure, a tentative preference, regret, a lexical check and an explicitly tentative analogy between transient beauty and idol life. Her firmer practical pledge follows Temari's conditional reluctance, rather than completing a universal philosophy of loss. **STRENGTHEN LILJA-C26; PRESERVE C01/C30's broader tests.** The pleasure turns toward sustained effort, so stable nonachievement worth and rest remain open.
+
+The qualified pictures reject clasped prayer or a continuous nod: RIGHT fist down at90.000, single RIGHT fist at chest/ribbon at91.000, left arm down. Later bounded hearing rejects the initial shared15-second crackle placement; exact extinction stays OPEN-RB-01. The shared guard also keeps Temari's breath interpretation disputed. [Current local dialogue/evidence successor](GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Source and observations](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). RB supplies one own-person answer for Lilja; RC supplies zero. Her remaining P0Q735/Q769 and P1Q523/Q658 and GateE stay open. The frozen R1 specialists and release records preserve their evidence boundaries.
+
+## Manifest 51 recorded responses — 2026-12-06
+
+**Q735 · 51/LA.** Lilja softly recalls the study calls and remembers Sumika’s words as enduring. Her ready assurance about Sumika gives way to startled hesitation about her own desire, which she voices before the invitation. At the café she firmly but gently refuses the regret and gives her own counterfactual appraisal of what the promise enabled. Lilja’s wish and her hesitation coexist. The appraisal does not make her prior ambition absent or make Sumika its sole cause.
+
+**Q769 · 51/LC.** Native hearing supplies Lilja’s opening sigh. The written punctuation would not establish it. She politely reports photographs from her parents. A focused later replay supplies the soft phone tap that neutral hearing missed, while W25 shows the prop from behind and leaves the photograph unseen. Her narrated lake, skating and gratin memories sound warm, and her expressed longing quieter. Parents’ busyness is her conjecture. Her brighter willingness to ask and her older-sister simile show one local response, without an actual call, increased frequency, durable recovery or literal kinship.
+
+W13 and W02 show her left-hand pose for LA, and W27 and W28 a left and a right chest pose in LC. Nine central views sustain shared observed uniform features and withdraw the previous different-outfit comparison. The samples do not establish intervening movements, pixel identity or complete wardrobe continuity. In LA the final authored hide flag remains true despite W02’s visible dialogue box. In LC the opening sigh is heard. The later replay phone tap does not show the photograph.
+
+No applicable own P0 remains in the current matched ledger. Central P1 Q523 and Q658 remain open. Individual Gate E remains open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)

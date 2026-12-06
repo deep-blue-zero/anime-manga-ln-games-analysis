@@ -7,7 +7,8 @@ phase: "3 — Character-Core Readings / Audiovisual Baseline"
 character: "Tsukimura Temari / 月村手毬"
 created: "2026-08-15"
 status: "canonical Phase-3 evidence apparatus"
-guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 50. Historical evidence and measurement boundaries retain their own scope."
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — AV EVIDENCE AND METRICS MATRIX
@@ -164,3 +165,12 @@ These rows preserve accepted narrative/performance scopes; they add no fresh mea
 | P0 Q707 / 47/TT3 | Temari’s own embedded earlier rebuke warns Kotone against pushing away her dream, then her present interruption and stumbling passing-by explanation answer Kotone’s workplace account. Kotone reports her injury, the decision to miss the shift, and the later call and visit. Saki reacts to Kotone’s report. L59/L66 are Temari’s assigned earlier voiced speech; Contrasting embarrassment and concern are supported readings; Temari denies worry and claims she was passing by; No witnessed visit, injury, caller or confession; Saki’s later judgment remains open; L74 authored restoration precedes L73, and L82 comes after onset L83. Describe backing return around the return to the cafeteria; the reported BGM gap is distinct from silence of the full mix [Guarded disposition](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). | [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0002_03.txt#L40-L148) |
 
 [Complete adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E remains open.
+
+
+## Manifest50 current receiving — 2026-12-06
+
+Q677/RA joins L72–171 ofsupport2-0061 part01 to outward/inward contrast; Q739/RB joins support3-0031 part03 to receptive contemplation and qualified resolve; Q740/RC joins support3-0049 part02 to novice success and conditional aid. Child caps are respectively[9.001,78.094),[0.018,99.966),[8.401,107.727). RinamiRA/LiljaRC have zero own-person credit.
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN C05/C06 only within those local predicates.** The six factual errata correct RA's cue/intact edge box, RB's upright76 posture, right-chest hand and distinct96.517 left-hip/99.934 right-chest endpoints, and Lilja's single-right-fist states. False bow/dissolve/clasped-hands/continuous-gesture readings are rejected where dependent on them. Withdraw the caption/typewriter-derived101.75–102.05 shake-onset/peak band; actual shake/release and exact crackle extinction remain OPEN. All historical measurements, release manifests and native clause states retain their identity.
+
+[Current detailed character scope](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Exact guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The earlier Q677/Q739/Q740 pending lists are historical checkpoints. Current Temari pending is P0Q794/P1Q747. GateE and corpus GatesF/G remain OPEN; this adds no song rendition, source1.3 or private-body acceptance.

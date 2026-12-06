@@ -13,6 +13,12 @@ last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE UME-C19 wording and UME-C25 speaker and quotation; STRENGTHEN UME-C06, C07, C13, C29, C34 and C35 with OPEN kept; new rows UME-C41–C44; event and support integration markers on thirteen claims), paired with parent core v2.1"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 10 — HANAMI UME EVIDENCE / FALSIFICATION MATRIX
@@ -130,3 +136,12 @@ Ume says an idol should answer her own expectations and addresses herself by her
 ## Ume’s proposals, relationship labels and terms of approach
 
 **UME-C03 and UME-C16, STRENGTHEN within the guarded evidence.** Support 2-0000 part 01 L30–118 tests one change of terms. Event 006 part 03 L322–423 tests retaining one’s work under agreed checking. Support 2-0047 part 02 L93–164 distinguishes an explicit wish for friendship, Saki’s distinct answer and a request to compete. Motive and contact remain open. [Guarded Ume adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+
+## Source Lock 1.3 textual tests — analyzed December 5; integrated December 6, 2026
+
+These are dated tests of retained claims, based on independently reviewed, principal-adopted Japanese scripts at revision93. All earlier rows, IDs, evidence and inspection boundaries remain intact. No new listening, video inspection or Gate E/F/G acceptance is claimed. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md). [Exact source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Acceptance and integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| ID | provisional claim | principal evidence / exact locator | counterpressure | falsification / narrowing condition | status |
+| --- | --- | --- | --- | --- | --- |
+| UME-C36 | Bodily directness coexists with perception and errors of force/pace; this is a new test of the retained claim, not a replacement for either historical C36 row. | Competitive hero practice, Tsubame's child-audience diagnosis and Ume's agreement (`adv_csprt-2-0085_01.txt` L141–193); near-instant public ending and admission of overdoing (`adv_csprt-2-0085_02.txt` L121–156). | Ume reports excitement; Tsubame questions whether the adult comment was praise (`adv_csprt-2-0085_02.txt` L95–115). Sena explains the costume constraint. | No quantified combat hierarchy, onset date for audience learning, measured general inability to adapt, or actual delivery finding. C03/C05/C16 are preserved without new status change. | **STRENGTHEN** (COMPLICATES), Source Lock 1.3 textual scope. |

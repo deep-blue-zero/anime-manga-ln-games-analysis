@@ -5,7 +5,7 @@ scope: CHARACTER_JUO_SENA_PHASE3_CORE
 character: Juo Sena / 十王星南
 generation: V2
 status: canonical
-source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including eleven further own-person answers Q798 part01, Q596, Q652, Q516, Q517, Q793, Q750, Q474, Q723, Q746 and Q775 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including eleven further own-person answers Q798 part01, Q596, Q652, Q516, Q517, Q793, Q750, Q474, Q723, Q746 and Q775 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion. Current textual scope additionally includes the bounded, independently reviewed Source Lock 1.3 revision 93 additions analyzed on 2026-12-05 and integrated on 2026-12-06; the preceding revision 88 recorded scopes and OPEN Gate E remain unchanged."
 historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Sena complete character bundle (184 unique source objects / 4,515 dialogue messages), with eight high-load Dear scenes verified against A1 raw ADV scripts; legacy Gakumas analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 individual_gate_e: OPEN
 source_revision: 88
@@ -26,6 +26,14 @@ continuity_tracks:
 - M-SENA
 reasoning_route: GPT-5.6 Sol — Extra High
 last_updated: "2026-11-15 — source-to-analysis audit corrections; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
+source_lock_13_further_receiving_date: "2026-12-06"
+source_lock_13_further_receiving_scope: "Additional bounded written ordinary-conduct/history witnesses; existing source13 metadata and all earlier recorded/portrait/readiness scopes preserved"
 ---
 
 # GKM CORE 12 — JUO SENA / 十王星南
@@ -236,6 +244,8 @@ Her broad competence is therefore both achievement and evidence of deprivation.
 **Q680.** At the park Sena gives Temari a formal welcome and tells her she need not eat too much. Temari’s voiced thought at L24 describes feeling pressed into coming. Her outward compliment at L165 follows a separate stretch in which Sena reacts to the sauce report, thanks Temari for the mirror offer and regains her measured register. The personal compliment brings the sharper stammer and a request for privacy. Shared professional restraint and teasing can coexist. The request establishes neither Temari’s compliance nor a mutual romantic understanding. The formal register returns before the larger interruption. This makes recovery and social exposure separate parts of her ordinary behavior. Compare the separate SSR arcade and the Event 017 counter scene on their own editions. [Guarded Manifest 49 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md#the-park-meal-and-the-privacy-request)
 
 ---
+
+**Reported arcade visits — Source Lock 1.3, 2026-12-06 (STRENGTHEN, bounded).** Tsubame tells Mao that she sometimes comes to the arcade when Sena brings her, while her own activity there has mostly been photo-booth use rather than games (`adv_csprt-3-0116_01.txt` L39–44). This supplies an ordinary peer outing in Tsubame's report. It does not establish which games Sena played, her preferred machine or rank, a pictured photo, the frequency of every outing, or a life without leisure. [Exact part01](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0116_01.txt#L39-L44) · [Accepted arcade reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) · [Source identities](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv). The account of Sena's restricted earlier childhood and the branch-specific judgments about the Producer's leisure remain separately evidenced.
 
 # 6. Retirement as displaced desire
 
@@ -769,6 +779,8 @@ Phase 3 cannot answer fully without Tsubame's own core pass and later relationsh
 
 ---
 
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** In Event031's family-home/Tsubame-Producer construction Tsubame recounts Sena trying the Amaya school at her parents' suggestion. Tsubame says she overwhelmingly beat Sena in calligraphy and kendo and was then rebuked by her own grandfather for deficient spirit (`adv_event_031_main-05.txt` L205–246). This is Tsubame's memory, not an enacted childhood scene, Sena's self-report or a current ability ranking. The school combines calligraphy and kendo; Tsubame traces Juo-family contact to an unnamed family member's enrollment (L115–126, L173–191). Neither that pupil nor the Amaya grandfather is identified as Juo Kunio by these lines. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
+
 # 27. H.I.F. reform: institution as performance argument
 
 Dear 021–027 transforms Sena's development into institutional design.
@@ -905,6 +917,8 @@ She may:
 Her humanization does not make her less professional. It prevents professionalism from consuming every category of life.
 
 ---
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** In the hero show the figure initially labeled `怪人` is identified later as Sena performing the monster. Tsubame says she was too weak, while Sena explains that the costume prevented normal movement and objects to the pair's coordination (`adv_csprt-2-0085_02.txt` L27–66, L121–146). Her final question about whose event it was (L191) supplies a limit on performer pleasure without proving audience dissatisfaction. The acted villain speech is not her personal intent toward children; the constrained act does not establish a new idol defeat or general combat incapacity. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
 
 # 32. Fans: support, discipline and the charisma-control boundary
 
@@ -1274,6 +1288,15 @@ This table began with the numbered-event and support-story evidence integrated o
 Support and event evidence partially answers three open questions; see the dated notes under OPEN-SENA-02, OPEN-SENA-04 and OPEN-SENA-07. The same date's cross-track Dear, communication and U1 additions are in §21, §25, §26, §33, §36.12–§36.13 and the cross-route defeat counter-track. The dated rows above account for 2-0025 part 02, 2-0071 part 02 and 3-0024 part 03. Other Juo Sena rows in the Phase-5 ledger sections for Support Series 1, Series 2 Parts 026–050 and 051–074, and Series 3 Parts 001–025 and 076–102 still require item-by-item integration where the core has no entry. GKM-SAA-108 leaves that remaining full SL1.0 support work to the Phase-7 monograph.
 
 ---
+
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Support2-0085 part02; Event031 part05 | Costume-constrained professional acting (§31); Tsubame-attributed childhood/family report (§26) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
+| Support3-0116 part01 | Tsubame-attributed occasional Sena-led arcade visits, with Tsubame's own photo-booth activity separately reported (§5) | [Arcade reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) |
 
 # 40. Counterevidence and open questions
 

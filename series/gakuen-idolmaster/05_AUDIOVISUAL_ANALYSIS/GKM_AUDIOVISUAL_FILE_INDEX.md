@@ -10,7 +10,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded report and source routes for Mao, Lilja and Sumika; 2026-12-03 — Kotone guarded report and recording index; 2026-12-03 — Events 017 and 018 reconciliation record; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-06 — two source-facing lyric TEXT reading files; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded report and source routes for Mao, Lilja and Sumika; 2026-12-03 — Kotone guarded report and recording index; 2026-12-03 — Events 017 and 018 reconciliation record; 2026-12-03 — Manifest 41 scoped support receiving"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Audiovisual file index
@@ -44,6 +45,12 @@ Two Event 026 dialogue windows and one support window compare the sisters’ own
 [Hiro’s collaboration and inward dedication](GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#hiro-changes-the-criterion-for-finishing) · [Rinami’s separate follow-up](GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#rinami-keeps-help-available-and-responds-when-asked) · [Hiro’s support story question](GKM_PHASE7_HIRO_RINAMI_COLLABORATION_AND_ADVICE_PERCEPTUAL_ADJUDICATION_20261126.md#hiro-asks-temari-for-sharper-advice)
 
 Two guarded windows supply four individual P0 answers. Q733 concerns Temari and Misuzu in part 01. Q734 concerns each in part 02. The total reaches 57 accepted recording windows and 68 person-specific answers. Both characters still require individual Gate E decisions. [Guarded moon-viewing adjudication](GKM_PHASE7_TEMARI_MISUZU_MOON_VIEWING_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## Complete supplementary lyric TEXT reading files — 2026-12-06
+
+Two source-facing literary readings now have current homes: [Unbalance — Mao and Tsubame](GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Metamorphose — Kanae](14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md). The joint Unbalance text has one analytical home linked from both individual character directories; Kanae's reading is linked from her supplementary home. These are complete printed-text readings, separate from their performed editions and from the thirteen historical Phase3 packages.
+
+Unbalance strengthens partnership as shared direction without complete knowledge while retaining fragile intimacy and avoidance as counterreadings. Metamorphose adds iterative readiness and first-person purpose compatible with received support and continued service. Exact wording is descriptive supplementary TEXT; character interpretation is E, with admitted S1 narrative tests. Official S2/B metadata concerns independently established carrier/title/association only. [Source identities, acceptance and all twenty dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). Two of twenty lyric texts are accepted, eighteen not read here, and all 54 newly retained recordings remain uninspected; no recorded answer, hearing, guard or Gate E/F/G is added.
 
 ## Character routes
 
@@ -163,3 +170,20 @@ Manifest 49 files three distinct physical guards and four own-person P0 answers.
 ## Temari and Misuzu guarded write-through — 2026-12-05
 
 The maintained [Temari scope](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [recording index](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) now carry sixteen additional own-person answers, with Q489 preserved. [Misuzu’s guarded scope](11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md) and [recording index](11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json) carry three shared-support own answers and Q764’s reported-only retirement. Read each alongside the current baseline, dialogue reading and core addendum. Ten physical guards are first filed once across the pair; eight are reused. Historical request packets, release/checksum tables, source manifests and September measurement accounts retain their dates and bytes. Individual Gate E and Gates F/G remain open.
+
+
+## Manifest50 exact sources and current receivers — 2026-12-06
+
+[Substantive two-character adjudication](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard/source/observation index](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Three physical guards correspond to four own-person answers: TemariQ677/RA,Q739/RB,Q740/RC and LiljaQ739/RB. SharedRB is counted once; RinamiRA/LiljaRC receive zero own credit. The child hashes, separate parent/child clocks,52 joins,26 states, six factual errata, five disagreements and both OPENs are retained with qualified recovered-initial/counterversion history. Current [Temari](02_TSUKIMURA_TEMARI/README.md) and [Lilja](05_KATSURAGI_LILJA/README.md) homes route dialogue, core/matrix and current evidence successors; frozen releases preserve their own bytes. Public and adopted local totals now161guards/207answers, with17P0/13P1 pending, no duplicate receiving or gate/portrait credit.
+
+## Three-solo TEXT files — 2026-12-06
+
+[L’Espoir — unfinished guiding](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [濡羽色の薄明 — recognition and carried wounds](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Be proud — earned distinction and exclusion](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+The complete readings and current individual-package wrappers carry substantive E interpretations with actual story countercases. These are TEXT files, not new AV inspections. [Three-unit receiving /27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) distinguishes five locally accepted texts, the prior two-text publication and this three-text placement. Fifteen remain undispatched and54 recordings uninspected in this intake; no voice, motion, edition or gate expansion follows.
+
+## Manifest 51 — current package and recording routes, 2026-12-06
+
+Three exact physical guards file six separately attributed support answers. The individual current packages preserve actor, voice and relationship constraints alongside the frozen Phase 3 evidence. None extends source admission or individual Gate E.
+
+[Katsuragi Lilja](05_KATSURAGI_LILJA/README.md) · [Himesaki Rinami](08_HIMESAKI_RINAMI/README.md) · [Shiun Sumika](09_SHIUN_SUMIKA/README.md) · [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)

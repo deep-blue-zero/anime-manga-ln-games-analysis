@@ -10,7 +10,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Audiovisual analysis
@@ -20,6 +21,12 @@ Start with the character's home for current findings and the original analytical
 - [Voice acting and dialogue](GKM_VOICE_ACTING_INDEX.md)
 - [Music, MVs and visual performance](GKM_MUSIC_AND_PERFORMANCE_INDEX.md)
 - [Complete audiovisual file index](GKM_AUDIOVISUAL_FILE_INDEX.md)
+
+## Complete supplementary lyric TEXT readings — 2026-12-06
+
+Two source-facing literary readings now have current homes: [Unbalance — Mao and Tsubame](GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Metamorphose — Kanae](14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md). The joint Unbalance text has one analytical home linked from both individual character directories; Kanae's reading is linked from her supplementary home. These are complete printed-text readings, separate from their performed editions and from the thirteen historical Phase3 packages.
+
+Unbalance strengthens partnership as shared direction without complete knowledge while retaining fragile intimacy and avoidance as counterreadings. Metamorphose adds iterative readiness and first-person purpose compatible with received support and continued service. Exact wording is descriptive supplementary TEXT; character interpretation is E, with admitted S1 narrative tests. Official S2/B metadata concerns independently established carrier/title/association only. [Source identities, acceptance and all twenty dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). Two of twenty lyric texts are accepted, eighteen not read here, and all 54 newly retained recordings remain uninspected; no recorded answer, hearing, guard or Gate E/F/G is added.
 
 | Character | Character home |
 | --- | --- |
@@ -144,3 +151,20 @@ Eight public Hiro answers use five new recording guards and three previously fil
 ## Manifest 49 support dialogue — 2026-12-03
 
 Manifest 49 files three distinct physical guards and four own-person P0 answers. Sena receives Q622, Q680 and Q715. Rinami receives a separate Q715 on the shared corridor guard. The public subtotal moves from 139 guards and 166 answers to 142 guards and 170 answers. Local receiving already includes all four answers at 158 guards and 203 answers. Read the festival, SR park and shared corridor on their actual editions. The character entries describe the individual dialogue and scope. [Sena’s current findings](12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#three-distinct-sena-turns-in-the-guarded-supports--2026-12-03) · [Rinami’s current findings](08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#an-optional-next-step-and-a-distinct-surprised-reply--2026-12-03) · [Guarded Manifest 49 adjudication](GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+
+## Manifest50: Temari and Lilja's ordinary care and shared leisure — 2026-12-06
+
+Three guarded support recordings now file four already received own-person answers: TemariQ677/Q739/Q740 and LiljaQ739. The public predecessor158guards/203answers becomes161/207, matching the adopted local total; no new listening credit is created by publication. Current own pending totals are17P0 and13centralP1. Six individual passes/sevenOPEN and GatesF/G retain their decisions. Source1.3 textual/performance referrals remain separate. [Substantive adjudication](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact source/guard/observation index](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [Temari current home](02_TSUKIMURA_TEMARI/README.md) · [Lilja current home](05_KATSURAGI_LILJA/README.md). Six corrected cue/picture facts, five disagreements, both media OPENs and the withdrawn caption-derived shake onset remain operative. Earlier subtotal paragraphs are historical transaction checkpoints.
+
+## Three further complete lyric TEXT readings — 2026-12-06
+
+[L’Espoir — unfinished guiding](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [濡羽色の薄明 — recognition and carried wounds](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Be proud — earned distinction and exclusion](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+The complete readings and current individual-package wrappers carry substantive E interpretations with actual story countercases. These are TEXT files, not new AV inspections. [Three-unit receiving /27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) distinguishes five locally accepted texts, the prior two-text publication and this three-text placement. Fifteen remain undispatched and54 recordings uninspected in this intake; no voice, motion, edition or gate expansion follows.
+
+## Manifest 51 — three guards and six individual responses, 2026-12-06
+
+The received support dialogue gives distinct responses for Lilja, Rinami and Sumika and files three exact recording guards. Use the three current character packages for active voice claims and the registered historical releases for their original scopes.
+
+[Katsuragi Lilja](05_KATSURAGI_LILJA/README.md) · [Himesaki Rinami](08_HIMESAKI_RINAMI/README.md) · [Shiun Sumika](09_SHIUN_SUMIKA/README.md) · [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)

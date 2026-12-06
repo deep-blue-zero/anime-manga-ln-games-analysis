@@ -9,6 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-11-25"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Tsukimura Temari — current audiovisual findings
@@ -48,3 +49,12 @@ Temari thanks Misuzu for the blanket and tea offer, admits embarrassment and lat
 ## Five guarded SyngUp support scenes
 
 The recordings preserve Temari’s outward invitation and competitive answer, the inward statements explicit in the source, her changed delivery over thunder, and her voice as represented inside Misuzu’s dream. The matched scope is Q766/A, Q788/B, Q789/C, Q713/D and Q714/E. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+
+## Ordinary appreciation and finite shared time — Manifest50, 2026-12-06
+
+RA's distinct praises elicit distinct Temari replies: knowledge recognition leads to modesty and thanks, body-balance praise to inward alarm, and stage/dance clarification to private delight. This is neither measured weight loss nor proof that every courteous answer is a false mask. RB adds receptive contemplation and qualified renewed resolve beside Lilja's tentative finite-time analogy. RC's first-standing pleasure and subsequent gliding difficulty distinguish novice success from the aid she accepts. Ordinary help broadens the local care network without proving a durable redistribution of crisis labor or resolved Producer dependence.
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN the qualified local support for TMR-C05/C06.** The received picture at76.000 is upright/right-hip/lowered-gaze, the late chest hand is RIGHT, and96.517 LEFT-hip/99.934 RIGHT-chest are separate points. RA's intact thoughtbox remains at the edge and its running authored cue is daily-001 fromL57. A bow/dissolve/continuous-hand interpretation is rejected where it needs those false facts. RC's caption-derived101.75–102.05 shake band is withdrawn; exact crackle extinction, actual shake/release and excluded aftermath remain open.
+
+[Current character-local argument and all qualifications](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Source and observation identity](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Three Temari own answers leave P0Q794/P1Q747 pending. The two characters' four received answers do not close individual GateE or promote a portrait. All earlier Carbon/replay and measurement accounting remains historical.

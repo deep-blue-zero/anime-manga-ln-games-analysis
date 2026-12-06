@@ -2,13 +2,13 @@
 title: "Gakuen Idolmaster V2 - Voice Performance State Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.9"
-source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
+version: "2.11"
+source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
-revised: "2026-11-25"
-revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
-status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
+last_updated: "2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock1.3 typed availability, not perceptual coverage; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
+revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
+revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
+status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13);1.3 retained availability only"
 ---
 
 # VOICE PERFORMANCE STATE LEDGER
@@ -636,3 +636,39 @@ Sena’s interview remains public speech; Q516 distinguishes the answered childh
 [Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
 
 M44 operative precision retains A-C2’s heard sigh followed by the question without proving causal embarrassment. C-C8’s 49.233 child timestamp locates an excluded empty-box picture; actual L154 voice onset is unmeasured. Historical native labels/literals remain recoverable, with normalized accepted receiving governing current use.
+
+## Source Lock 1.3 availability referral; no new performed-state evidence — 2026-12-06
+
+The newly retained sources are **AVAILABLE_UNINSPECTED**. [Typed availability and edition record](GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) · [scoped request overlay](GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md#source-lock-13-availability-and-scoped-request-overlay--2026-12-06). This filing adds no actual listening, picture or continuous-motion observation and therefore adds **no new voice-state row or revision of an accepted performed-state finding**.
+
+Mao’s written villain/dialect play, Tsubame’s quoted acted lines, Event031 rehearsal roles and the authored short-act→song plan identify questions for source-directed sonic reassessment before a1.3 monograph claims integration. They do not establish timbre, prosody, emotional delivery, a performer identity or song-part allocation. The six わたし/私 orthographic revisions do not establish a new spoken word, and a `hski` voice-asset stem under an unknown display supplies script attribution rather than heard recognition. The authored `sud_bgm_adv_inst-unit-006` commands remain script evidence, not a heard composition or onset.
+
+Preserve every old recording’s admitted edition and guard. Accepted1.2 Tsubame Gate E and other individual decisions keep their original boundaries; no new or reopened Gate E follows merely from retained availability. Rinha selected-scene evidence, Kanae accepted early scopes and the exact-CD/native-UI/C073 residuals retain their separate routes. No performer acoustic metric or readiness promotion is added.
+
+## Manifest 50 — four received local delivery predicates, 2026-12-06
+
+These entries receive qualified native witness reports at **Source Lock 1.2 / revision 88**. The ledger author performed no hearing or native picture inspection. [M50 source-aware adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [exact guard, source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Each row is a support-local contrast, not a universal voice class or chronological development claim.
+
+| character | AV_source_id | text_source_id | voice_state_class | interlocutor | delivery_feature | story_state | confidence | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tsukimura Temari — P0 Q677 | M50/RA; lOOEOJXCjH4 | adv_csprt-2-0061_01 L79–108/L126–171 | local outward/private variation | Rinami; private thoughts presented to the player | Native-reported brief flustered modesty→composed polite gratitude/ready agreement; guarded reply→private weight alarm; subdued thanks→private delight | C4; child [9.001,78.094) | SUPPORTED contrasts; RA-C5 inner spatial sheen MIXED | STRENGTHEN source-local peer/care variation. A1 L132/L162 are inner; omitted actorId on their voice commands does not reassign the ttmr stems. Native edge points 78.033/78.067 retain intact thought box and cheek-cupping, correcting the inherited dissolve. No objective body result, clinical diagnosis, Rinami mind-reading or isolated DSP mechanism. Rinami earns zero own-person credit. |
+| Tsukimura Temari — P0 Q739 | M50/RB; J3XyJmzENKs | adv_csprt-3-0031_03 L18/L39/L59/L91–110/L134–148 | local wistfulness, contemplation and qualified resolve | Lilja | Native-reported warm introduction, wistfulness, nonlexical contemplation during printed ellipsis, conditional reluctance and warm competitive reply | C4; child [0.018,99.966) | SUPPORTED through RB-TM-C3; RB-TM-C4 MIXED | STRENGTHEN qualified peer-rival possibility; closing soft exhale/half-chuckle versus inhale-sigh and camaraderie/pride weighting remain unaveraged. REJECT a physical bow at 76.000: sampled state is upright, right hand on hip, gaze lowered. Distinguish left hand at hip 96.517 from right hand at chest 99.934/99.950. These points establish no continuous gesture path or unique motive. |
+| Katsuragi Lilja — P0 Q739 | Same M50/RB; no second physical guard | adv_csprt-3-0031_03 L7/L23/L34/L48/L69–86/L103/L118–133 | local tender preference and practical effort pledge | Temari | Native-reported breathy awe/preference, soft regret and tentative lexical check; hedged analogy gives way to firmer practical commitment | C4; same child [0.018,99.966) | RB-LJ-C1–C3 SUPPORTED within exact guard | STRENGTHEN shared-leisure evidence, PRESERVE wider fear/rest/autonomy claims. Corrected samples have right fist down at 90.000 and single right fist at chest at 91.000; the left arm is down at 91.000. REJECT clasped/prayer/two-hand lift and continuous-nod readings. Luminous eyes at selected points do not prove falling tears or their frame-complete absence. |
+| Tsukimura Temari — P0 Q740 | M50/RC; a53EFEyqIbo | adv_csprt-3-0049_02 L14–40/L60–124/L169–199 | local defensive imputation, success, aid and alarm | Lilja; Lilja contextual with zero own credit | Native-reported fearful imputation denied by Lilja; distinct first-standing delight/bravado; later gliding refusal, conditional aid, wonder/enjoyment, boast and alarm | C4; child [8.401,107.727) | RC-C1–C4 SUPPORTED; effect seam MIXED; RC-C6 OPEN | PRESERVE broader dependence questions; no persistent dependency or resolved autonomy follows. REVISE by withdrawing 03c’s caption/typewriter-derived shake onset/peak and 101.75–102.05 band; the 102.200 displayed beat does not locate a shake. Discrete background/gesture states do not prove continuous pan, joined hands, release or fall. Outcome after 107.727 is excluded. |
+
+RA score attribution is corrected to authored L57 daily-001 after L46 stop. The two media OPENs and all five disagreements remain as specified in the adjudication/index; neither script cue timing nor a majority of same-recording reports closes them. Factual pose corrections above can change an interpretation built on the false pose, even where the narrower delivery predicate survives.
+
+These four own answers use three physical guards; the shared RB guard is counted once. They do not modify the 1.3 availability-only referral, add lyric/duet inspection, reopen a whole corpus, revise any private monograph or grant an individual Gate E/F/G. Temari and Lilja’s individual gates remain OPEN at this receiving boundary.
+
+## Manifest 51 — six qualified speaking responses, 2026-12-06
+
+| Speaker / person-specific answer | Qualified audible contrast | Scope |
+| --- | --- | --- |
+| Sumika Q735, LA | Lively café recall, hesitant personal wish, tender question, emphatic reassurance and spoken invitation, returning to wry self-critique. | Her reassurance and invitation follow Lilja’s stated wish. The focused unaccompanied-tail report retains contrary neutral and blind hearings. No hidden guilt or singing. |
+| Lilja Q735, LA | Warm assurance about Sumika, startled hesitation and quieter own wish, then firm gentle refusal of regret. | No certainty about private feelings or absent prior desire. LA142 has hide=true without measured rendered clearance. |
+| Sumika Q763, LB | Bright greeting, quick denial, weaker second denial, vulnerable disclosure and trailing weak laugh, then surprise, comfort and flustered retraction. | Her exact retraction referent is implicit. Her fear remains stated and no recovery or clinical state follows. |
+| Rinami Q763, LB | Quiet inquiry and conditional invitation, warm thanks and careful qualification, then reported past fear and distinctly startled/warm closing responses. | This is her judgment and history. No stated injury or persona adoption. |
+| Lilja Q769, LC | Heard sigh, warmer account of ordinary home memories, quieter longing and brighter willingness to ask. | Punctuation cannot establish a sigh. The softly heard tap is a later focused correction. No actual call. |
+| Rinami Q769, LC | Warm photo appraisal and careful support, quieter personal parallel, later chuckle and playful hypothetical. | Parents’ feelings are her inference. The past daily calls are narrated. No exact seam continuity or new kinship. |
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)

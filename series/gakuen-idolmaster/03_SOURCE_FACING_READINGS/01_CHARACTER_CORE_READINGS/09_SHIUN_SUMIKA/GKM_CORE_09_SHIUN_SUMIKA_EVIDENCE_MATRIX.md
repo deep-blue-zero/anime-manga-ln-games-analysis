@@ -13,6 +13,12 @@ last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN; no claim rejected, no claim ID changed): scopes SUMIKA-C10 and C28, corrects the C16 counterpressure, and adds evidence or counterpressure to C02, C03, C04, C05, C09, C14, C15, C17, C19, C22, C23 and C28"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 09 — SHIUN SUMIKA EVIDENCE / FALSIFICATION MATRIX
@@ -108,3 +114,23 @@ The Event 003 part 05 clip separately presents the shutter, Sumika’s account o
 ## Shiun Sumika in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN within the accepted intervals.** Q531 and Q533 strengthen Sumika’s voiced self-assessment and qualified account of avoidance. Q532’s sampled carryover image is contextual to Hiro’s scope and gives Sumika no separate answer. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences)
+
+
+## Source Lock 1.3 — Sumika requests ordinary practical help (2026-12-06)
+
+| Existing claim | Bounded transition and witness | Counterpressure / surviving test |
+| --- | --- | --- |
+| SUMIKA-C04 | **STRENGTHEN** the bounded ordinary-conduct evidence received under this claim. In Event031 main-03 Sumika asks Mao for help (L167), says she cannot handle the unusually large spider (L205), and later expresses relief (L266). Lilja separately supplies the room report, appraisal and fictional comparison. [Exact written sequence](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311). | A local openly expressed need is not permanent helplessness or proof that all concealment is resolved. Mao's tentative species/Hokkaido explanation is hers; the removal method is elided. No diagnosis, heard affect, clinical recovery or generic false-gyaru reading follows. |
+| SUMIKA-C13 | **PRESERVE** the causal relational claim about hiding weakness damaging Sumika/Lilja equality. The local request to Mao remains ordinary evidence. | Asking a senior for spider assistance does not test whether concealment damages the two friends' equality more than weakness itself. No new causal finding or resolution follows. |
+| OPEN-SUMIKA-06 | **PRESERVE OPEN**, with a bounded additional counterexample to always serving as protector. Here she openly receives senior assistance with her roommate. | This low-stakes event does not decide whether she over-functions as Lilja's technical regulator in the Dear/support cases or whether their larger role balance remains sustainable. |
+
+Use the [source-facing Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) for original-name/commit/blob/raw-hash/A1 provenance. Historical claim wording, source counts and prior portrait/readiness and AV decisions retain their stated boundaries.
+
+## Manifest 51 claim receiving — 2026-12-06
+
+| Existing claim | Current transition | Guarded evidence and remaining test |
+| --- | --- | --- |
+| SUMIKA-C02/C04/C08 | REVISE the scope of the fear evidence | Q763’s second denial, own current dance-fear account and waning laugh contrast speech and delivery. The omitted explanation, injury cause, clinical condition and sincerity remain open. The later retraction has an implicit referent; it does not explicitly withdraw the fear account or establish recovery. |
+| SUMIKA-C06/C13 | STRENGTHEN bounded shared promise initiation | Q735 supplies Sumika’s reassurance and invitation after Lilja has stated her own wish. The self-critique and delivery leave private guilt open. This earlier conversation does not settle the later route’s causal concealment claim. |
+
+[Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)

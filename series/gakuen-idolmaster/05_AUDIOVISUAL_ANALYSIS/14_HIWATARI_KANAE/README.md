@@ -16,6 +16,10 @@ last_updated: "2026-11-25"
 
 Kanae can speak with impeccable courtesy while refusing an assignment, asking for help or inviting a crowd to run with her. The change that links these scenes is whom she is prepared to address on her own behalf. Her first original gives that change a musical form. This supplement adds Kanae as the fourteenth playable character with a local audiovisual home. The historical Phase 3 release covered thirteen.
 
+**Official lyric TEXT — 2026-12-06.**
+
+The [Metamorphose whole-text reading](GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds the printed lyric's repeated readiness and first-person purpose to the early ownership-and-visibility argument. Readiness changes from question to exclamation while yesterday becomes a wish to change today and keep singing tomorrow (L1–4/L14–17/L38–46); received light and retained feeling (L23–36) resist treating change as total erasure. This is a supplementary TEXT and E literary extension. The [integrated reading](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md) separates it from existing performed observations, and the [evidence register](GKM_KANAE_EVIDENCE_AND_INSPECTION.md) identifies the new witness. No fresh hearing or expanded early-person Gate E scope follows. [Receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
 | To follow | Read |
 | --- | --- |
 | Kanae’s early story, dialogue and emotional delivery | [Integrated reading, from requested imitation to public address](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#what-kanae-agrees-to-perform) |

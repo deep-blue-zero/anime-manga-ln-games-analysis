@@ -16,6 +16,12 @@ source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 records the source-to-analysis audit 2026-11-15 claim dispositions (STRENGTHEN / REVISE / PRESERVE; no claim rejected) for MAO-C01, C06, C08, C09, C13, C15, C17, C18, C20, C23, C24, C25 and C27, adds MAO-C31, and marks falsification targets 1–3 as partly answered; the Source Lock 1.0 rows are unchanged"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # ARIMURA MAO — EVIDENCE AND FALSIFICATION MATRIX
@@ -145,3 +151,35 @@ Mao’s polite replies to the trainer sit between her inward last-chance thought
 ## Arimura Mao in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN within the accepted intervals.** Q528 and Q531 support the contrast between inward comparison, outward performance advice and responsive rehearsal planning. No new H.I.F. result, medical status or enacted choreography follows. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+
+## Source Lock 1.3 textual tests — analyzed December 5; integrated December 6, 2026
+
+These are dated tests of retained claims, based on independently reviewed, principal-adopted Japanese scripts at revision93. All earlier rows, IDs, evidence and inspection boundaries remain intact. No new listening, video inspection or Gate E/F/G acceptance is claimed. [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md); [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md). [Exact source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Acceptance and integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
+| --- | --- | --- | --- | --- |
+| MAO-C08 | **STRENGTHEN** the historical protection claim. | Mao insists reserved room rights and seriousness do not depend on year; Tsubame reinforces the rule (`adv_cidol-amao-3-023_02.txt` L117–286). | Explicit two-years-earlier insertion, returning to present at L316–321. | Different peers supply different means; no universal refuge, formal remedy or current office inferred. |
+| MAO-C10 | **STRENGTHEN** real acting craft. | Villain repertoire remains limited; the Producer corrects an explanation and Mao seeks qualified criticism (`adv_cidol-amao-3-023_01.txt` L107–138,L177–256,L306–333; `adv_cidol-atbm-3-020_03.txt` L31–89). Event031 adds mafia-role history, theatrical advice and willingness to learn dojo action (`adv_event_031_main-01.txt` L37–96; `adv_event_031_main-03.txt` L36–80; `adv_event_031_main-05.txt` L366–396). | Ordered communications; separate dorm/Mao-Producer and family-home/Tsubame-Producer event constructions. | Stage craft, combat skill and observed performance are distinct; no new rendered-performance finding. |
+| MAO-C11 | **PRESERVE**, with new counterpressure against an exhaustive defense-only model. | Mao's technical acting has limits; she receives qualified criticism and proposes further practice at the same communication locators as C10. | Current communication023/020 states. | Tsubame qualifies her criticism by familiarity; this does not reject every defensive use of role or convert her perception into objective failure. |
+| MAO-C16 | **STRENGTHEN** through fallibility. | Kotone finds the offered service too precious to redeem; Mao helps with the spider, then acknowledges junior-guidance failures (`adv_event_031_main-03.txt` L94–160,L167–311,L327–396). | Dorm/Mao-Producer event construction. | Recipient response is distinct from actual redemption; species tentative and removal elided; care is not effortless refuge. |
+| MAO-C17 | **PRESERVE with counterevidence** to an unrestricted inability-to-ask reading. | Mao asks Tsubame for frank criticism and song/dance guidance (`adv_cidol-atbm-3-020_03.txt` L49–89,L243–280). | Local peer exchange. | Requests in this scene do not settle disclosure of every need; MAO-C18's unrelated junior-overreach claim is unchanged. |
+| MAO-R93-C01 | **STRENGTHEN**, new bounded ordinary-life/current-profession proposition. | Mao practices arcade racing for future cool driving, remains a fighting-game beginner and affirms idol work amid child-actor comparison (`adv_csprt-3-0116_02.txt` L55–72; `adv_csprt-3-0116_03.txt` L38–61; `adv_cidol-amao-3-023_03.txt` L58–91,L267–305). Dorm partition/privacy, breakfast/night-light and sister-play witnesses extend ordinary texture (`adv_event_031_main-02.txt` L80–138,L242–318; `adv_event_031_main-03.txt` L472; `adv_csprt-3-0117_03.txt` L6–40,L103–164). | Distinct communication, C4 support and dorm event states. | No driving credential, verified hidden gamer, nutrition diagnosis, psychological diagnosis, explicit sibling wish or ban on future acting. |
+
+## Official lyric TEXT tests — 2026-12-06
+
+This dated layer tests the associated work rather than adding biography to Mao's historical Phase 3 corpus. Exact wording observations belong to supplementary TEXT; the literary consequences below are E interpretations. Independently established official character–work metadata is S2/B; lyric speakers, authorship, line allocation and performed-edition equality remain open. [Whole-text reading](../../../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Receiving and source roles](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
+| Retained claim or accepted lyric row | Dated disposition and exact test | Counterevidence and boundary |
+| --- | --- | --- |
+| `MAO-C12`, `MAO-C13`; `ULT-02`, `ULT-03`, `ULT-07` | **STRENGTHEN associated-project representation.** `GKM-LYR13-3a87805045f1` L5–8/L15–17/L50–57 makes shared direction compatible with different rules and incomplete understanding; the repeated block L13–25/L36–48/L59–71 is qualified by the felt answer at L32–34. Mao's back-to-back proposal (`adv_cidol-amao-3-023_03.txt` L7–45) supplies written production correspondence. | The lyric is no new self-report by Mao. L27–34 allows fragile trust, avoidance or role fiction; neither repetition nor a proposed pose demonstrates performed agreement or choreography. |
+| `ULT-04`–`ULT-09`; existing institutional and care qualifications | **PRESERVE** unassigned lines and referents, separate Event031 host tracks and the need for explicit labor/consultation repair. Tsubame020 part03 L194–280 gives inquiry, apology and revised collaboration; Event031 part04 L199–344 gives actual objections. | The [retained official description](https://www.youtube.com/watch?v=kMGWOyHvOi0), logical L25/L28, credits the character pair without allocating lyrics. A last-encounter figure at L14/L37/L60 can intensify attention, with anticipated separation still a persona counterreading. No romance, new conduct, rendered-performance or Gate E/F/G promotion follows. |
+| `MAO-AV-H01`–`MAO-AV-H07` | **NO CHANGE.** The new receiving is TEXT only. | Existing later AV adjudications retain their exact source and interval authority; this supplement supplies no new auditory, visual or musical observation. |
+
+## Solo lyric TEXT evidence and falsification — 2026-12-06
+
+| Claim | Bounded E proposition | Original physical lines | Counterreading/falsification constraint | Direct admitted S1 controls | Complete reading |
+| --- | --- | --- | --- | --- | --- |
+| `MAO-LYR13-L01` | Guide remains a fellow traveler | L35/L43; whole L1–44 | Unanswered comfort/charismatic management; failed concrete teaching and needed accompaniment | communication000 part03 L77–146;007 part02 L285–397;Event022 part05 L277–289/L404–460 | [Whole source-facing reading](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.

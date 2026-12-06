@@ -1,0 +1,2601 @@
+{
+  "series": "GKM",
+  "manifest": 51,
+  "source_lock": "1.2 revision 88",
+  "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "adjudication": "GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md",
+  "guard_count": 3,
+  "own_answer_count": 6,
+  "guards": [
+    {
+      "guard": "51/LA",
+      "Q": 735,
+      "part": "adv_csprt-3-0042_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0042_03.txt",
+        "blob": "e9c7bfb3b77adf4c820c06d9e02e19f02e621183",
+        "bytes": 83500,
+        "sha256": "97bd7eafc9f7fd5c99e2ebab7365a24d9874c8c20afc76a5b8a034f06a1a0874",
+        "physical_lines": 147
+      },
+      "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+      "child_half_open_exact_s": [
+        "2809/500",
+        "16247/125"
+      ],
+      "child_half_open_seconds": [
+        5.618,
+        129.976
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "225601/1000",
+        "349959/1000"
+      ],
+      "audio_parent_minus_child_modal_exact_s": "16168751/73500",
+      "audio_parent_residual_bound_exact_s": "113/220500",
+      "parent_video_minus_child_exact_s": "219983/1000",
+      "original_child": {
+        "bytes": 9924842,
+        "sha256": "445dd1700060c7afc6f04aad32bf31bc62f4b4f7d38d8dc5f66879587ebf84a7"
+      },
+      "parts": [
+        {
+          "part": "A1",
+          "supplied_bytes": 74296349,
+          "supplied_sha256": "9034ba3badc971b5cafbda0e1bb0ba3d5e1115119b18df304a77b48b8e304d0c",
+          "part_to_group_plus_exact_s": "0",
+          "part_to_original_child_plus_exact_s": "123877/22050",
+          "exact_video_parent_minus_part_s": "99490043/441000",
+          "audio_parent_minus_part_modal_exact_s": "49745023/220500",
+          "audio_parent_residual_bound_exact_s": "113/220500",
+          "actual_part_video_end_exact_s": "1827151/44100",
+          "actual_part_audio_end_exact_s": "1827151/44100",
+          "part_leading_video_empty_interval_s": [
+            "0",
+            "3527/220500"
+          ],
+          "part_trailing_audio_gap_s": [
+            "1827151/44100",
+            "1827151/44100"
+          ]
+        },
+        {
+          "part": "A2",
+          "supplied_bytes": 75309306,
+          "supplied_sha256": "62a5b9c8d5ed95309a41e22f13f355423de252f0564983fe29320b1bf35e29ce",
+          "part_to_group_plus_exact_s": "1827151/44100",
+          "part_to_original_child_plus_exact_s": "941/20",
+          "exact_video_parent_minus_part_s": "267033/1000",
+          "audio_parent_minus_part_modal_exact_s": "9813463/36750",
+          "audio_parent_residual_bound_exact_s": "113/220500",
+          "actual_part_video_end_exact_s": "41463/500",
+          "actual_part_audio_end_exact_s": "304753/3675",
+          "part_leading_video_empty_interval_s": [
+            "0",
+            "0"
+          ],
+          "part_trailing_audio_gap_s": [
+            "304753/3675",
+            "41463/500"
+          ]
+        }
+      ],
+      "own_answers": [
+        {
+          "person": "Katsuragi Lilja",
+          "priority": "P0",
+          "Q": 735,
+          "part": "adv_csprt-3-0042_03",
+          "recommended_scope": "Lilja warmly recalls the shared study calls and marks Sumika’s words as unforgettable. Her ready assurance about Sumika differs from her startled, hesitant admission of her own desire and immediate self-doubt. That desire precedes the invitation. In the cafe present she refuses Sumika’s regret and credits what the promise enabled through her own counterfactual appraisal.",
+          "specific_qualifications": [
+            "Prior independent desire and self-doubt coexist;142 does not prove absent prior interest, total passivity or a complete causal account.",
+            "LA90 and142 hide=true; no inner field. CompoundAUD04 false flag does not override142. W02 still shows box; authored hide does not prove disappearance.",
+            "W13/W02 show sampled LEFT chest pose; no trajectory. Source ikari1 tag does not establish anger.",
+            "Same uniform features on nine specified LA/LC central views replace old outfit contrast; no pixel identity or whole-file invariant. Calls/parents/live are not witnessed; home locations remain unnamed in these guards."
+          ],
+          "source_message_voice_pairs": [
+            [
+              22,
+              26
+            ],
+            [
+              36,
+              43
+            ],
+            [
+              58,
+              62
+            ],
+            [
+              75,
+              79
+            ],
+            [
+              90,
+              95
+            ],
+            [
+              107,
+              108
+            ],
+            [
+              111,
+              112
+            ],
+            [
+              113,
+              114
+            ],
+            [
+              136,
+              140
+            ],
+            [
+              142,
+              146
+            ]
+          ],
+          "clauses": [
+            "CL-LA-LIL-01",
+            "CL-LA-LIL-02",
+            "CL-LA-LIL-03"
+          ],
+          "native_witnesses": [
+            "05P0 A1/A2",
+            "W08",
+            "W11",
+            "W13",
+            "W02"
+          ],
+          "OPEN": [
+            "05P-OPEN-01",
+            "05P-OPEN-02",
+            "05P-OPEN-03",
+            "05P-OPEN-04",
+            "05P-OPEN-07",
+            "05P-OPEN-08"
+          ],
+          "component_operations": [
+            "PRESERVE",
+            "STRENGTHEN",
+            "REVISE",
+            "DOWNGRADE",
+            "REJECT",
+            "OPEN"
+          ]
+        },
+        {
+          "person": "Shiun Sumika",
+          "priority": "P0",
+          "Q": 735,
+          "part": "adv_csprt-3-0042_03",
+          "recommended_scope": "Sumika recalls studying and the live, states her own idol ambition in the represented post-live exchange, asks Lilja about hers, reassures her after Lilja has already expressed a wish, and gives a passionate spoken shared-stage invitation. At the cafe return Sumika herself calls her earlier approach forceful. Retained native delivery distinguishes lively recall, hesitant own admission, gentler inquiry, emphatic encouragement and wry present self-critique.",
+          "specific_qualifications": [
+            "LA117 hide=true; no inner field. Lilja113/V114 precedes Sumika115/117.",
+            "Focused source-aware replay reports piano fade A2~57-59 and unaccompanied spoken tail~60-63; preserve contrary blind01a/01b/03a and05P0 reports and priming limitation. No singing or acoustic-zero measurement.",
+            "W12 supports dots matching source124; reject prior dash divergence. Neither wry delivery nor upbeat backing certifies absence or presence of hidden guilt.",
+            "Live, study and calls are reported past events; the remembered post-live conversation is represented, not the live itself. W09 completed text at one exact PTS is not completion onset; W09/W10 poses are not a measured trajectory."
+          ],
+          "source_message_voice_pairs": [
+            [
+              8,
+              14
+            ],
+            [
+              29,
+              33
+            ],
+            [
+              49,
+              53
+            ],
+            [
+              65,
+              69
+            ],
+            [
+              83,
+              87
+            ],
+            [
+              96,
+              106
+            ],
+            [
+              109,
+              110
+            ],
+            [
+              115,
+              116
+            ],
+            [
+              117,
+              121
+            ],
+            [
+              124,
+              130
+            ]
+          ],
+          "clauses": [
+            "CL-LA-SMK-01",
+            "CL-LA-SMK-02",
+            "CL-LA-SMK-03"
+          ],
+          "native_witnesses": [
+            "05P0 A1/A2",
+            "05P REPLAY-01",
+            "W09",
+            "W10",
+            "W12"
+          ],
+          "OPEN": [
+            "05P-OPEN-01",
+            "05P-OPEN-02",
+            "05P-OPEN-03",
+            "05P-OPEN-04",
+            "05P-OPEN-08"
+          ],
+          "component_operations": [
+            "PRESERVE",
+            "STRENGTHEN",
+            "REVISE",
+            "DOWNGRADE",
+            "REJECT",
+            "OPEN"
+          ]
+        }
+      ]
+    },
+    {
+      "guard": "51/LB",
+      "Q": 763,
+      "part": "adv_csprt-3-0064_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0064_03.txt",
+        "blob": "35e9376d47898040c0eefd21cbdd865d2648a0be",
+        "bytes": 91807,
+        "sha256": "ec4fb1bf2c42cb534ffb12d1385e933c02d13298fa259eac801b7e2817006ded",
+        "physical_lines": 160
+      },
+      "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+      "child_half_open_exact_s": [
+        "1469/250",
+        "54247/500"
+      ],
+      "child_half_open_seconds": [
+        5.876,
+        108.494
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "47969/250",
+        "147247/500"
+      ],
+      "audio_parent_minus_child_modal_exact_s": "1139253/6125",
+      "audio_parent_residual_bound_exact_s": "109/110250",
+      "parent_video_minus_child_exact_s": "186",
+      "original_child": {
+        "bytes": 14143319,
+        "sha256": "d1b26f6ecf04abbc109e812a6af3cf98455f6ab827af64972a5947423f9ae4c6"
+      },
+      "parts": [
+        {
+          "part": "B1",
+          "supplied_bytes": 92859692,
+          "supplied_sha256": "566f6af0ecdeca02342b03d158aaf43a23c684f0de53a84dc47c1ba8c39c4e38",
+          "part_to_group_plus_exact_s": "0",
+          "part_to_original_child_plus_exact_s": "64783/11025",
+          "exact_video_parent_minus_part_s": "2115433/11025",
+          "audio_parent_minus_part_modal_exact_s": "10577192/55125",
+          "audio_parent_residual_bound_exact_s": "109/110250",
+          "actual_part_video_end_exact_s": "1235329/22050",
+          "actual_part_audio_end_exact_s": "1235329/22050",
+          "part_leading_video_empty_interval_s": [
+            "0",
+            "529/22050"
+          ],
+          "part_trailing_audio_gap_s": [
+            "1235329/22050",
+            "1235329/22050"
+          ]
+        },
+        {
+          "part": "B2",
+          "supplied_bytes": 87940840,
+          "supplied_sha256": "6d61c00e120685cda443bc519a9938c3ffa715d92fe953fc7b7146f5a566680f",
+          "part_to_group_plus_exact_s": "1235329/22050",
+          "part_to_original_child_plus_exact_s": "619/10",
+          "exact_video_parent_minus_part_s": "2479/10",
+          "audio_parent_minus_part_modal_exact_s": "3036781/12250",
+          "audio_parent_residual_bound_exact_s": "109/110250",
+          "actual_part_video_end_exact_s": "23297/500",
+          "actual_part_audio_end_exact_s": "410959/8820",
+          "part_leading_video_empty_interval_s": [
+            "0",
+            "0"
+          ],
+          "part_trailing_audio_gap_s": [
+            "410959/8820",
+            "23297/500"
+          ]
+        }
+      ],
+      "own_answers": [
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "Q": 763,
+          "part": "adv_csprt-3-0064_03",
+          "recommended_scope": "Rinami notices and asks about Sumika, describes her own impression and offers a conditional invitation. She thanks Sumika and explicitly refuses easy equivalence before reporting her own unit removal and later stage fear, specifying first year and Love☆しすたぁず around an elision. Her startled blushing role question differs from her warm choice to remember and thank Sumika.",
+          "specific_qualifications": [
+            "Conditional phrasing and soft delivery support a considerate-conduct interpretation; they do not certify motive or eliminate every possible pressure.",
+            "LB54/99 hide=true, no inner field; source flags do not prove box clearance.",
+            "Her personal history is reported and partly elided, not performed first-year history. Source does not state Rinami had an injury. Her83 explicitly limits equivalence.",
+            "Remembering the image at158 is not formal persona adoption or rebranding; blush and teasing do not decide a relationship category or LB/LC chronology."
+          ],
+          "source_message_voice_pairs": [
+            [
+              22,
+              23
+            ],
+            [
+              37,
+              38
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              77,
+              78
+            ],
+            [
+              83,
+              84
+            ],
+            [
+              91,
+              92
+            ],
+            [
+              99,
+              106
+            ],
+            [
+              115,
+              116
+            ],
+            [
+              136,
+              137
+            ],
+            [
+              158,
+              159
+            ]
+          ],
+          "clauses": [
+            "CL-LB-RNM-01",
+            "CL-LB-RNM-02",
+            "CL-LB-RNM-03"
+          ],
+          "native_witnesses": [
+            "05P0 B1/B2",
+            "05P REPLAY-03",
+            "W21",
+            "W23",
+            "W04",
+            "W19",
+            "W20"
+          ],
+          "OPEN": [
+            "05P-OPEN-02",
+            "05P-OPEN-03",
+            "05P-OPEN-05",
+            "05P-OPEN-06",
+            "05P-OPEN-08"
+          ],
+          "component_operations": [
+            "PRESERVE",
+            "STRENGTHEN",
+            "REVISE",
+            "DOWNGRADE",
+            "REJECT",
+            "OPEN"
+          ]
+        },
+        {
+          "person": "Shiun Sumika",
+          "priority": "P0",
+          "Q": 763,
+          "part": "adv_csprt-3-0064_03",
+          "recommended_scope": "Sumika’s greeting and two denials differ from the audible drop in the second denial and her later disclosure of current dance fear, anticipated burden and weak trailing laugh. After Rinami’s report she reacts with surprise, proposes the older-sister image, says she is being comforted and retracts her candid remarks in fluster. Retained native audition and sampled states support these local contrasts.",
+          "specific_qualifications": [
+            "Rinami37 is Rinami’s perception, not a verified tear or Sumika inner speech. No visible tears at W15 proves only that sampled instant.",
+            "Collapse/unmasked/facade/genuine are not certified interior states. Weak laughter does not diagnose insincerity or illness.",
+            "Retraction149 most naturally concerns nearby role/comfort remarks; its precise referent is implicit. No categorical withdrawal of fear or proved cure/recovery.",
+            "Both presentation elisions omit contents and unknown fictional duration; no invented injury cause or first-year enactment. No clap, fidget trajectory or continuous movement is credited."
+          ],
+          "source_message_voice_pairs": [
+            [
+              14,
+              15
+            ],
+            [
+              29,
+              30
+            ],
+            [
+              46,
+              47
+            ],
+            [
+              62,
+              63
+            ],
+            [
+              67,
+              68
+            ],
+            [
+              97,
+              98
+            ],
+            [
+              123,
+              124
+            ],
+            [
+              130,
+              131
+            ],
+            [
+              142,
+              143
+            ],
+            [
+              149,
+              150
+            ]
+          ],
+          "clauses": [
+            "CL-LB-SMK-01",
+            "CL-LB-SMK-02",
+            "CL-LB-SMK-03"
+          ],
+          "native_witnesses": [
+            "05P0 B1/B2",
+            "05P REPLAY-03",
+            "W03",
+            "W14",
+            "W15",
+            "W17",
+            "W18",
+            "W22"
+          ],
+          "OPEN": [
+            "05P-OPEN-02",
+            "05P-OPEN-03",
+            "05P-OPEN-05",
+            "05P-OPEN-06",
+            "05P-OPEN-08"
+          ],
+          "component_operations": [
+            "PRESERVE",
+            "STRENGTHEN",
+            "REVISE",
+            "DOWNGRADE",
+            "REJECT",
+            "OPEN"
+          ]
+        }
+      ]
+    },
+    {
+      "guard": "51/LC",
+      "Q": 769,
+      "part": "adv_csprt-3-0074_03",
+      "source": {
+        "path": "Resource/adv_csprt-3-0074_03.txt",
+        "blob": "3b3dca156d1f21086dfa3b9895c9f6c82034c9fe",
+        "bytes": 85476,
+        "sha256": "94028f68dda2df2e276bff721ddcf9d9f6b2f0cbf12a2f9a722f53f7cd4fc80c",
+        "physical_lines": 148
+      },
+      "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+      "child_half_open_exact_s": [
+        "3393/500",
+        "53747/500"
+      ],
+      "child_half_open_seconds": [
+        6.786,
+        107.494
+      ],
+      "video_parent_half_open_rational_seconds": [
+        "93393/500",
+        "143747/500"
+      ],
+      "audio_parent_minus_child_modal_exact_s": "79380001/441000",
+      "audio_parent_residual_bound_exact_s": "229/441000",
+      "parent_video_minus_child_exact_s": "180",
+      "original_child": {
+        "bytes": 11604133,
+        "sha256": "5941688b22f877b6307d167ddf620dd40996ed88ed00ccc3b2bb1033509cff9c"
+      },
+      "parts": [
+        {
+          "part": "C1",
+          "supplied_bytes": 73340987,
+          "supplied_sha256": "8664b4f627e65edefa6c41dc044fbbade124381f5bd98be93512dd4d932686f0",
+          "part_to_group_plus_exact_s": "0",
+          "part_to_original_child_plus_exact_s": "299263/44100",
+          "exact_video_parent_minus_part_s": "8237263/44100",
+          "audio_parent_minus_part_modal_exact_s": "82372631/441000",
+          "audio_parent_residual_bound_exact_s": "229/441000",
+          "actual_part_video_end_exact_s": "2293817/44100",
+          "actual_part_audio_end_exact_s": "2293817/44100",
+          "part_leading_video_empty_interval_s": [
+            "0",
+            "617/44100"
+          ],
+          "part_trailing_audio_gap_s": [
+            "2293817/44100",
+            "2293817/44100"
+          ]
+        },
+        {
+          "part": "C2",
+          "supplied_bytes": 76105078,
+          "supplied_sha256": "8de0cd70029ec943aa5c6433d8399363ea95bfeeed90b997eb38eebec190458a",
+          "part_to_group_plus_exact_s": "2293817/44100",
+          "part_to_original_child_plus_exact_s": "294/5",
+          "exact_video_parent_minus_part_s": "1194/5",
+          "audio_parent_minus_part_modal_exact_s": "105310801/441000",
+          "audio_parent_residual_bound_exact_s": "229/441000",
+          "actual_part_video_end_exact_s": "24347/500",
+          "actual_part_audio_end_exact_s": "429481/8820",
+          "part_leading_video_empty_interval_s": [
+            "0",
+            "0"
+          ],
+          "part_trailing_audio_gap_s": [
+            "429481/8820",
+            "24347/500"
+          ]
+        }
+      ],
+      "own_answers": [
+        {
+          "person": "Katsuragi Lilja",
+          "priority": "P0",
+          "Q": 769,
+          "part": "adv_csprt-3-0074_03",
+          "recommended_scope": "Lilja’s punctuation-only opening is accompanied by an actually reported heard sigh, followed by her polite report of photos from her parents. Her warm home recollection contrasts with quiet longing to see them. Hesitant occasional contact and a conjecture that they are busy give way to a more energized willingness to ask and a giggling older-sister simile.",
+          "specific_qualifications": [
+            "Sigh is native hearing, not punctuation entailment; replay phone tap is a source-aware correction of a neutral miss. Footsteps remain unconfirmed.",
+            "Phone back/prop does not show photograph pixels. Lake/skating/gratin are narrated memories, not enacted home footage; location unnamed.",
+            "Busy parents are Lilja’s conjecture.132 is willingness/intention to ask, not an actual call, increased contact frequency or lasting cure for homesickness.",
+            "W27 LEFT andW28 RIGHT are sampled poses, not measured raising/switching. Same sampled central uniform features reject old outfit contrast without pixel/full-file identity. Simile is not kinship."
+          ],
+          "source_message_voice_pairs": [
+            [
+              4,
+              5
+            ],
+            [
+              32,
+              33
+            ],
+            [
+              55,
+              56
+            ],
+            [
+              62,
+              63
+            ],
+            [
+              66,
+              67
+            ],
+            [
+              71,
+              72
+            ],
+            [
+              87,
+              88
+            ],
+            [
+              99,
+              102
+            ],
+            [
+              132,
+              133
+            ],
+            [
+              139,
+              140
+            ]
+          ],
+          "clauses": [
+            "CL-LC-LIL-01",
+            "CL-LC-LIL-02",
+            "CL-LC-LIL-03"
+          ],
+          "native_witnesses": [
+            "05P0 C1/C2",
+            "05P REPLAY-02",
+            "W24",
+            "W25",
+            "W26",
+            "W27",
+            "W28"
+          ],
+          "OPEN": [
+            "05P-OPEN-02",
+            "05P-OPEN-03",
+            "05P-OPEN-06",
+            "05P-OPEN-07",
+            "05P-OPEN-08"
+          ],
+          "component_operations": [
+            "PRESERVE",
+            "STRENGTHEN",
+            "REVISE",
+            "DOWNGRADE",
+            "REJECT",
+            "OPEN"
+          ]
+        },
+        {
+          "person": "Himesaki Rinami",
+          "priority": "P0",
+          "Q": 769,
+          "part": "adv_csprt-3-0074_03",
+          "recommended_scope": "Rinami’s warm inquiry, photo praise and response to Lilja’s recollection lead to a calling question and a supportive inference about the parents’ feelings. She supplies her own narrated parallel of early anxiety, loneliness and daily calls to her younger sister, then answers Lilja’s simile with a warm chuckle and playful sister hypothetical.",
+          "specific_qualifications": [
+            "Parents sharing Lilja’s feelings is Rinami’s qualified inference based on photo sending, not unobserved parental fact. Photo contents remain unseen.",
+            "Her early loneliness and daily calls are reported history; no call is enacted, prior home unnamed.",
+            "144 is hypothetical response to Lilja’s simile, not literal kinship, role adoption or cross-scene chronology. W06 is a sampled smiling palms-together state, not continuous motion.",
+            "Steady backing is attributable hearing in inspected segments; script track name does not prove musical identity, uniform affect or subsecond seam continuity."
+          ],
+          "source_message_voice_pairs": [
+            [
+              18,
+              19
+            ],
+            [
+              38,
+              39
+            ],
+            [
+              45,
+              46
+            ],
+            [
+              77,
+              78
+            ],
+            [
+              93,
+              94
+            ],
+            [
+              107,
+              108
+            ],
+            [
+              113,
+              114
+            ],
+            [
+              119,
+              120
+            ],
+            [
+              124,
+              127
+            ],
+            [
+              144,
+              145
+            ]
+          ],
+          "clauses": [
+            "CL-LC-RNM-01",
+            "CL-LC-RNM-02",
+            "CL-LC-RNM-03"
+          ],
+          "native_witnesses": [
+            "05P0 C1/C2",
+            "05P REPLAY-02 relevant C1",
+            "W06"
+          ],
+          "OPEN": [
+            "05P-OPEN-02",
+            "05P-OPEN-03",
+            "05P-OPEN-06",
+            "05P-OPEN-07",
+            "05P-OPEN-08"
+          ],
+          "component_operations": [
+            "PRESERVE",
+            "STRENGTHEN",
+            "REVISE",
+            "DOWNGRADE",
+            "REJECT",
+            "OPEN"
+          ]
+        }
+      ]
+    }
+  ],
+  "exact_message_voice_flag_clock_semantics": {
+    "fields": [
+      "message_start_s",
+      "message_duration_s",
+      "voice_start_s",
+      "voice_duration_s"
+    ],
+    "evidence_mode": "Raw revision88 Japanese ADV clip _startTime and _duration values on each authored script scene timeline; not captured or perceived onset/duration measurements.",
+    "part_field": "Packaging-part join label for the source turn; it does not reset or calibrate the numeric script clock.",
+    "alignment_limit": "No calibrated script-to-capture offset or rendered caption/voice onset is established by these fields. Do not compare these script values directly with packaging-part endpoints. Actual file clocks and approximate native locators have separate owners."
+  },
+  "exact_message_voice_flag_index": [
+    {
+      "scene_label": "LA",
+      "message_line": 8,
+      "voice_line": 14,
+      "part": "A1",
+      "message_start_s": 0.8,
+      "message_duration_s": 5.610333683,
+      "voice_start_s": 0.9,
+      "voice_duration_s": 5.477,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-01",
+        "CL-OPEN-01"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 22,
+      "voice_line": 26,
+      "part": "A1",
+      "message_start_s": 6.5836670735,
+      "message_duration_s": 7.9393332062,
+      "voice_start_s": 6.6836670735,
+      "voice_duration_s": 7.806,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-01",
+        "CL-AUD-02"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 29,
+      "voice_line": 33,
+      "part": "A1",
+      "message_start_s": 14.7163334605,
+      "message_duration_s": 5.1283332062,
+      "voice_start_s": 14.8163334605,
+      "voice_duration_s": 4.995,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-01",
+        "CL-AUD-04"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 36,
+      "voice_line": 43,
+      "part": "A1",
+      "message_start_s": 20.0180000572,
+      "message_duration_s": 6.9433332062,
+      "voice_start_s": 20.1180000572,
+      "voice_duration_s": 6.81,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-01",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 49,
+      "voice_line": 53,
+      "part": "A1",
+      "message_start_s": 27.1413333778,
+      "message_duration_s": 5.6313332062,
+      "voice_start_s": 27.2413333778,
+      "voice_duration_s": 5.498,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-01",
+        "CL-AUD-05"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 58,
+      "voice_line": 62,
+      "part": "A1",
+      "message_start_s": 32.9593332793,
+      "message_duration_s": 6.4773332062,
+      "voice_start_s": 33.0593332793,
+      "voice_duration_s": 6.344,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-01"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 65,
+      "voice_line": 69,
+      "part": "A1 (seam to A2)",
+      "message_start_s": 39.6166664092,
+      "message_duration_s": 2.2733332062,
+      "voice_start_s": 39.7166664092,
+      "voice_duration_s": 2.14,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-01",
+        "CL-AUD-03",
+        "CL-OPEN-02"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 75,
+      "voice_line": 79,
+      "part": "A2",
+      "message_start_s": 42.0766661676,
+      "message_duration_s": 5.9233351135,
+      "voice_start_s": 42.1766661676,
+      "voice_duration_s": 5.79,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-01",
+        "CL-OPEN-02"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 83,
+      "voice_line": 87,
+      "part": "A2",
+      "message_start_s": 48.1733346717,
+      "message_duration_s": 3.8963351135,
+      "voice_start_s": 48.2733346717,
+      "voice_duration_s": 3.763,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-01",
+        "CL-OPEN-09"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 90,
+      "voice_line": 95,
+      "part": "A2",
+      "message_start_s": 52.2696697852,
+      "message_duration_s": 5.3153312988,
+      "voice_start_s": 52.3696697852,
+      "voice_duration_s": 5.182,
+      "inner_flag": false,
+      "hide_flag": true,
+      "mapped_clauses": [
+        "CL-LA-LIL-01",
+        "CL-OPEN-01"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 96,
+      "voice_line": 106,
+      "part": "A2",
+      "message_start_s": 59.0849944718,
+      "message_duration_s": 7.2403312988,
+      "voice_start_s": 59.1849944718,
+      "voice_duration_s": 7.107,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-02",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 107,
+      "voice_line": 108,
+      "part": "A2",
+      "message_start_s": 66.5186622574,
+      "message_duration_s": 7.3283312988,
+      "voice_start_s": 66.6186622574,
+      "voice_duration_s": 7.195,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-01",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 109,
+      "voice_line": 110,
+      "part": "A2",
+      "message_start_s": 74.0403267847,
+      "message_duration_s": 6.2643312988,
+      "voice_start_s": 74.1403267847,
+      "voice_duration_s": 6.131,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-02",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 111,
+      "voice_line": 112,
+      "part": "A2",
+      "message_start_s": 80.4979912642,
+      "message_duration_s": 4.1953351135,
+      "voice_start_s": 80.5979912642,
+      "voice_duration_s": 4.062,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-02",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 113,
+      "voice_line": 114,
+      "part": "A2",
+      "message_start_s": 84.8733263252,
+      "message_duration_s": 6.3403351135,
+      "voice_start_s": 84.9733263252,
+      "voice_duration_s": 6.207,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-02",
+        "CL-AUD-04",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 115,
+      "voice_line": 116,
+      "part": "A2",
+      "message_start_s": 91.4136614387,
+      "message_duration_s": 5.9563312988,
+      "voice_start_s": 91.5136614387,
+      "voice_duration_s": 5.823,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-02",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 117,
+      "voice_line": 121,
+      "part": "A2",
+      "message_start_s": 97.5566593851,
+      "message_duration_s": 6.8100042298,
+      "voice_start_s": 97.6566593851,
+      "voice_duration_s": 6.66,
+      "inner_flag": false,
+      "hide_flag": true,
+      "mapped_clauses": [
+        "CL-LA-SMK-02",
+        "CL-AUD-01",
+        "CL-OPEN-04"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 124,
+      "voice_line": 130,
+      "part": "A2",
+      "message_start_s": 105.7633282006,
+      "message_duration_s": 5.4263312988,
+      "voice_start_s": 105.8633282006,
+      "voice_duration_s": 5.293,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-SMK-03",
+        "CL-AUD-03"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 136,
+      "voice_line": 140,
+      "part": "A2",
+      "message_start_s": 111.3763261946,
+      "message_duration_s": 5.3793312988,
+      "voice_start_s": 111.4763261946,
+      "voice_duration_s": 5.246,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LA-LIL-03"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LA",
+      "message_line": 142,
+      "voice_line": 146,
+      "part": "A2",
+      "message_start_s": 116.928990741,
+      "message_duration_s": 6.7376759257,
+      "voice_start_s": 117.028990741,
+      "voice_duration_s": 6.397,
+      "inner_flag": false,
+      "hide_flag": true,
+      "mapped_clauses": [
+        "CL-LA-LIL-03",
+        "CL-AUD-04",
+        "CL-OPEN-09"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 14,
+      "voice_line": 15,
+      "part": "B1",
+      "message_start_s": 0.8,
+      "message_duration_s": 4.695,
+      "voice_start_s": 0.9,
+      "voice_duration_s": 4.595,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-01",
+        "CL-AUD-02",
+        "CL-OPEN-06"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 22,
+      "voice_line": 23,
+      "part": "B1",
+      "message_start_s": 5.7083333047,
+      "message_duration_s": 3.3959820022,
+      "voice_start_s": 5.8083333047,
+      "voice_duration_s": 3.199,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-01"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 29,
+      "voice_line": 30,
+      "part": "B1",
+      "message_start_s": 9.3109819355,
+      "message_duration_s": 3.6591032181,
+      "voice_start_s": 9.4109819355,
+      "voice_duration_s": 3.516,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-01"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 37,
+      "voice_line": 38,
+      "part": "B1",
+      "message_start_s": 13.1767517822,
+      "message_duration_s": 5.95,
+      "voice_start_s": 13.2767517822,
+      "voice_duration_s": 5.85,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-01",
+        "CL-LB-SMK-01"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 46,
+      "voice_line": 47,
+      "part": "B1",
+      "message_start_s": 19.333418506,
+      "message_duration_s": 5.0148554915,
+      "voice_start_s": 19.433418506,
+      "voice_duration_s": 4.862,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-01"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 54,
+      "voice_line": 55,
+      "part": "B1",
+      "message_start_s": 24.5416072737,
+      "message_duration_s": 3.316,
+      "voice_start_s": 24.6416072737,
+      "voice_duration_s": 3.216,
+      "inner_flag": false,
+      "hide_flag": true,
+      "mapped_clauses": [
+        "CL-LB-RNM-01"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 62,
+      "voice_line": 63,
+      "part": "B1",
+      "message_start_s": 30.0442719185,
+      "message_duration_s": 5.4612045288,
+      "voice_start_s": 30.1442719185,
+      "voice_duration_s": 5.275,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-02",
+        "CL-OPEN-05"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 67,
+      "voice_line": 68,
+      "part": "B1",
+      "message_start_s": 35.705476638,
+      "message_duration_s": 5.5304318237,
+      "voice_start_s": 35.805476638,
+      "voice_duration_s": 5.355,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-02",
+        "CL-AUD-04"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 77,
+      "voice_line": 78,
+      "part": "B1",
+      "message_start_s": 41.4492419095,
+      "message_duration_s": 4.9705530395,
+      "voice_start_s": 41.5492419095,
+      "voice_duration_s": 4.849,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-02"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 83,
+      "voice_line": 84,
+      "part": "B1",
+      "message_start_s": 46.6197949967,
+      "message_duration_s": 7.5997272949,
+      "voice_start_s": 46.7197949967,
+      "voice_duration_s": 7.198,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-02"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 91,
+      "voice_line": 92,
+      "part": "B1 -> B2 (SEAM-B1-B2)",
+      "message_start_s": 54.4328555486,
+      "message_duration_s": 6.706,
+      "voice_start_s": 54.5328555486,
+      "voice_duration_s": 6.606,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-02",
+        "CL-AUD-04",
+        "CL-OPEN-02"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 97,
+      "voice_line": 98,
+      "part": "B2",
+      "message_start_s": 61.3455219864,
+      "message_duration_s": 2.6498636475,
+      "voice_start_s": 61.4455219864,
+      "voice_duration_s": 2.399,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-03"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 99,
+      "voice_line": 106,
+      "part": "B2",
+      "message_start_s": 64.1887190053,
+      "message_duration_s": 3.1589159241,
+      "voice_start_s": 64.2887190053,
+      "voice_duration_s": 3.024,
+      "inner_flag": false,
+      "hide_flag": true,
+      "mapped_clauses": [
+        "CL-LB-RNM-02",
+        "CL-OPEN-05"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 115,
+      "voice_line": 116,
+      "part": "B2",
+      "message_start_s": 69.594301035,
+      "message_duration_s": 5.3528787842,
+      "voice_start_s": 69.694301035,
+      "voice_duration_s": 5.199,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-02",
+        "CL-AUD-03",
+        "CL-OPEN-05"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 123,
+      "voice_line": 124,
+      "part": "B2",
+      "message_start_s": 75.1538465431,
+      "message_duration_s": 5.7,
+      "voice_start_s": 75.2538465431,
+      "voice_duration_s": 5.6,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-03"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 130,
+      "voice_line": 131,
+      "part": "B2",
+      "message_start_s": 81.0538467338,
+      "message_duration_s": 2.691,
+      "voice_start_s": 81.1538467338,
+      "voice_duration_s": 2.591,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-03",
+        "CL-AUD-05"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 136,
+      "voice_line": 137,
+      "part": "B2",
+      "message_start_s": 83.9581800862,
+      "message_duration_s": 2.0646097717,
+      "voice_start_s": 84.0581800862,
+      "voice_duration_s": 1.956,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-03",
+        "CL-OPEN-08"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 142,
+      "voice_line": 143,
+      "part": "B2",
+      "message_start_s": 86.2161232294,
+      "message_duration_s": 5.3590909424,
+      "voice_start_s": 86.3161232294,
+      "voice_duration_s": 5.119,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-03"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 149,
+      "voice_line": 150,
+      "part": "B2",
+      "message_start_s": 91.7752143625,
+      "message_duration_s": 4.733,
+      "voice_start_s": 91.8752143625,
+      "voice_duration_s": 4.633,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-SMK-03",
+        "CL-AUD-02"
+      ],
+      "speaker": "Shiun Sumika"
+    },
+    {
+      "scene_label": "LB",
+      "message_line": 158,
+      "voice_line": 159,
+      "part": "B2",
+      "message_start_s": 96.7148808956,
+      "message_duration_s": 6.324,
+      "voice_start_s": 96.8148808956,
+      "voice_duration_s": 6.224,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LB-RNM-03"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 4,
+      "voice_line": 5,
+      "part": "C1",
+      "message_start_s": 0.8,
+      "message_duration_s": 1.3230000477,
+      "voice_start_s": 0.9,
+      "voice_duration_s": 1.023,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-01",
+        "CL-AUD-03"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 18,
+      "voice_line": 19,
+      "part": "C1",
+      "message_start_s": 2.329666712,
+      "message_duration_s": 2.6173335877,
+      "voice_start_s": 2.429666712,
+      "voice_duration_s": 2.284,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-01",
+        "CL-OPEN-03",
+        "CL-OPEN-06"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 32,
+      "voice_line": 33,
+      "part": "C1",
+      "message_start_s": 5.1536669282,
+      "message_duration_s": 5.1700007629,
+      "voice_start_s": 5.2536669282,
+      "voice_duration_s": 3.87,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-01",
+        "CL-AUD-02",
+        "CL-AUD-03",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 38,
+      "voice_line": 39,
+      "part": "C1",
+      "message_start_s": 10.5236677865,
+      "message_duration_s": 4.721,
+      "voice_start_s": 10.6236677865,
+      "voice_duration_s": 4.621,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-01",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 45,
+      "voice_line": 46,
+      "part": "C1",
+      "message_start_s": 15.4446678342,
+      "message_duration_s": 3.143,
+      "voice_start_s": 15.5446678342,
+      "voice_duration_s": 3.043,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-01",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 55,
+      "voice_line": 56,
+      "part": "C1",
+      "message_start_s": 18.7876679296,
+      "message_duration_s": 2.3516675567,
+      "voice_start_s": 18.8876679296,
+      "voice_duration_s": 2.185,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-02"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 62,
+      "voice_line": 63,
+      "part": "C1",
+      "message_start_s": 21.3260021339,
+      "message_duration_s": 4.691,
+      "voice_start_s": 21.4260021339,
+      "voice_duration_s": 4.591,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-02",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 66,
+      "voice_line": 67,
+      "part": "C1",
+      "message_start_s": 26.2036688769,
+      "message_duration_s": 5.58,
+      "voice_start_s": 26.3036688769,
+      "voice_duration_s": 5.48,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-02",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 71,
+      "voice_line": 72,
+      "part": "C1",
+      "message_start_s": 31.9836688769,
+      "message_duration_s": 7.297,
+      "voice_start_s": 32.0836688769,
+      "voice_duration_s": 7.197,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-02",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 77,
+      "voice_line": 78,
+      "part": "C1",
+      "message_start_s": 39.4940020385,
+      "message_duration_s": 4.773,
+      "voice_start_s": 39.5940020385,
+      "voice_duration_s": 4.673,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-01"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 87,
+      "voice_line": 88,
+      "part": "C1",
+      "message_start_s": 44.4736686671,
+      "message_duration_s": 5.772,
+      "voice_start_s": 44.5736686671,
+      "voice_duration_s": 5.672,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-02",
+        "CL-AUD-03"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 93,
+      "voice_line": 94,
+      "part": "C1 -> C2 (SEAM-C1-C2)",
+      "message_start_s": 50.4523352479,
+      "message_duration_s": 3.683,
+      "voice_start_s": 50.5523352479,
+      "voice_duration_s": 3.583,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-01",
+        "CL-OPEN-02"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 99,
+      "voice_line": 102,
+      "part": "C2",
+      "message_start_s": 54.3353352956,
+      "message_duration_s": 7.005,
+      "voice_start_s": 54.4353352956,
+      "voice_duration_s": 6.905,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-03"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 107,
+      "voice_line": 108,
+      "part": "C2",
+      "message_start_s": 61.5470018288,
+      "message_duration_s": 5.658,
+      "voice_start_s": 61.6470018288,
+      "voice_duration_s": 5.558,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-02",
+        "CL-AUD-04",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 113,
+      "voice_line": 114,
+      "part": "C2",
+      "message_start_s": 67.3983350095,
+      "message_duration_s": 4.505,
+      "voice_start_s": 67.4983350095,
+      "voice_duration_s": 4.405,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-02",
+        "CL-AUD-04",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 119,
+      "voice_line": 120,
+      "part": "C2",
+      "message_start_s": 72.1166682666,
+      "message_duration_s": 6.4723389282,
+      "voice_start_s": 72.2166682666,
+      "voice_duration_s": 6.239,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-02",
+        "CL-OPEN-07"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 124,
+      "voice_line": 127,
+      "part": "C2",
+      "message_start_s": 78.8023404518,
+      "message_duration_s": 2.948,
+      "voice_start_s": 78.9023404518,
+      "voice_duration_s": 2.848,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-02",
+        "CL-AUD-04"
+      ],
+      "speaker": "Himesaki Rinami"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 132,
+      "voice_line": 133,
+      "part": "C2",
+      "message_start_s": 81.9636737326,
+      "message_duration_s": 7.8360015258,
+      "voice_start_s": 82.0636737326,
+      "voice_duration_s": 7.336,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-03",
+        "CL-AUD-04"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 139,
+      "voice_line": 140,
+      "part": "C2",
+      "message_start_s": 89.9863420014,
+      "message_duration_s": 4.7329984741,
+      "voice_start_s": 90.0863420014,
+      "voice_duration_s": 4.533,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-LIL-03",
+        "CL-AUD-04"
+      ],
+      "speaker": "Katsuragi Lilja"
+    },
+    {
+      "scene_label": "LC",
+      "message_line": 144,
+      "voice_line": 145,
+      "part": "C2",
+      "message_start_s": 94.9126737516,
+      "message_duration_s": 5.9786625976,
+      "voice_start_s": 95.0126737516,
+      "voice_duration_s": 5.612,
+      "inner_flag": false,
+      "hide_flag": false,
+      "mapped_clauses": [
+        "CL-LC-RNM-03",
+        "CL-AUD-04",
+        "CL-OPEN-08"
+      ],
+      "speaker": "Himesaki Rinami"
+    }
+  ],
+  "qualified_clauses": [
+    {
+      "clause_id": "CL-LA-SMK-01",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "Sumika recalls the live day in lively cafe dialogue. W09 already shows the complete printed sentence at its exact PTS; W09 and W10 show different sampled anatomical hands. No gesture trajectory, text-completion onset or witnessed concert is established. The no-clap account is attributable inspected evidence, not a universal acoustic absence proof.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LA-SMK-02",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "The spoken ordering preserves Sumika's wish, question, Lilja's own stated wish, reassurance and shared-stage invitation. Current focused native replay reports a fading piano and unaccompanied SPOKEN tail at approximate precision. All three contrary initial blind accounts and the same final observer's contrary neutral first impression remain explicit; neither source command nor vote resolves sound. Authored hide does not prove completed UI clearance.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LA-SMK-03",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Sumika owns the retrospective self-critique; light delivery and accompaniment do not rule out heavy guilt. W12 resolves the displayed ending to six dots rather than a dash. The qualification concerns separate components and rejects no entire person.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LA-LIL-01",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "The native reports soft breaths and warm reminiscence. Sampled non-angry expression qualifies the rig-tag reading; unprinted breaths remain hearing reports. Countries and flashback character visuals remain unresolved. Source hide is a UI flag, not an inner-thought marker or measured disappearance.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LA-LIL-02",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Lilja states both her own idol desire before the invitation and hesitation/self-disqualification. These spoken components remain distinct. W11 supplies a sprite-less sampled flashback view; continuous absence is not established.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LA-LIL-03",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Lilja refuses regret and offers a present counterfactual appraisal; that appraisal does not prove absent prior desire. W13/W02 support anatomical LEFT hand at the sampled instants. W02 still displays the dialogue box and a CONNECTING overlay despite the authored hide flag.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LB-SMK-01",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Sampled subdued, waving and distressed states and a reported audible drop qualify the denials. No visible tears in W15 applies only to that instant. Rinami's impression of crying remains Rinami's perception, not a diagnosis or demonstrated hidden state.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LB-SMK-02",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Sumika discloses current dance fear and follows it with the reported trailing laugh and sampled folded-arm grin. The audiovisual contrast does not certify sincerity or a clinical condition. The cause, elided conversation and actual elapsed fictional duration remain OPEN.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LB-SMK-03",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "The reactions and closing statements belong to Sumika, including surprise, sister-image proposal, comfort and fluster. Sampled blush and a rig label do not prove hostile anger, sincerity or inner motive. No-clap wording retains the inspected-observation limit.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LB-RNM-01",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "Rinami checks on Sumika and gives a conditional quiet invitation. The focused replay reports accompaniment fading at approximate precision. Supportive/gentle describes an interpretation of wording and delivery, not certified motive or proof of noncoercion in every sense.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LB-RNM-02",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "Rinami refuses facile equivalence and reports past unit removal and stage fear. The past event is reported rather than reenacted. W19 is a sampled transition and W20 resolves the small kana. Elided details, elapsed fictional duration and seam microcontinuity remain OPEN.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LB-RNM-03",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Sampled blush/cheek-line details and later smiling response support the bounded contrast. These findings do not establish the chronological relation to LC or every intervening movement.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LC-LIL-01",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "The native reports a sigh and, on focused replay, the phone tap previously missed. W24 supports punctuation and W25 supports a phone prop with screen hidden and a sampled gentle face. The photograph and footsteps remain unresolved; rig names do not settle affect.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LC-LIL-02",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Lilja reports warm home memories and expresses longing for her parents. W27 supports anatomical LEFT hand in that sampled state. The setting's proper location and the parents' actual feelings remain unresolved; no present home scene is witnessed.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LC-LIL-03",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "Lilja voices future intent to ask and uses an affectionate sister simile. Native breaths/giggle remain attributable hearing observations. W28 supports a RIGHT-hand chest pose at that instant, not a measured raising trajectory. No completed call, literal kinship or certified sincerity follows.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LC-RNM-01",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "Rinami listens, praises the photo/home account and asks about calls. The photo's pixels stay unseen. Reported accompaniment continuity does not establish unresolved seam phonemes, footsteps or unsampled motion.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LC-RNM-02",
+      "historical_candidate_state": "MIXED / NUANCED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Rinami's statements about the parents are hedged supportive inference. Her own early calls are reported past habit. Neither establishes unobserved parental affect or witnessed historical calls; her prior home remains unnamed.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-LC-RNM-03",
+      "historical_candidate_state": "SUPPORTED",
+      "final_attributable_native_state": "SUPPORTED",
+      "operative_qualified_state": "SUPPORTED",
+      "operative_scope": "The native reports a warm chuckle and a smiling palm-to-palm sampled pose; W06 resolves the small kana. The older-sister hypothetical establishes neither kinship nor cross-scene order.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-AUD-01",
+      "historical_candidate_state": "CONTRADICTED",
+      "final_attributable_native_state": "CONTRADICTED",
+      "operative_qualified_state": "CONTRADICTED",
+      "operative_scope": "The final native focused source-aware replay contradicts the continuous-piano claim at its stated approximate precision and identifies SPOKEN dialogue, never singing. Three original blind reports and the fresh neutral05P0 contrary piano impression remain separately attributable beside C's source-aware replay and final05P replay. This technical report adopts the current native perceptual finding within that scope, without asserting an acoustic-zero measurement, independent new blind vote or principal adjudication.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-AUD-02",
+      "historical_candidate_state": "CONTRADICTED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Rig tags and reused accompaniment do not certify affect. Nine sampled central-viewport wardrobe views show the same visible white-jacket uniform features and contradict the claimed distinct visible outfits in those views. They do not prove pixel identity, whole-file invariance or every intervening sleeve state. Outer uploader artwork is editorial, outside narrative wardrobe evidence.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-AUD-03",
+      "historical_candidate_state": "CONTRADICTED",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "Finite static witnesses resolve the specified glyph/punctuation and sampled hand disputes; the focused replay supplies the attributable phone-tap finding. Earlier errors and unchanged originals remain history. JPEG legibility supports those actual details only, without blanket approval of finer claims.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-AUD-04",
+      "historical_candidate_state": "UNSUPPORTED",
+      "final_attributable_native_state": "UNSUPPORTED",
+      "operative_qualified_state": "UNSUPPORTED",
+      "operative_scope": "Extrapolations from counterfactuals to absent prior desire, reports to witnessed history, inference to actual parental feelings, intention to a completed call, or simile to kinship remain unsupported. Exact per-turn flags govern: LA L142 is hide=true despite the native grouped component hide=false; all60 source messages are inner=false.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-AUD-05",
+      "historical_candidate_state": "UNSUPPORTED",
+      "final_attributable_native_state": "UNSUPPORTED",
+      "operative_qualified_state": "UNSUPPORTED",
+      "operative_scope": "Uncomputed native hashes, native pixel identity, continuous motion, unknown provider timing and asserted clap effects remain unsupported as broader claims. Technical container/decoder facts are separately established by this role and do not become native perception. Sampled no-clap evidence and absent authored clap cues do not prove universal acoustic absence.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-AUD-06",
+      "historical_candidate_state": "OUT_OF_SCOPE",
+      "final_attributable_native_state": "OUT_OF_SCOPE",
+      "operative_qualified_state": "OUT_OF_SCOPE",
+      "operative_scope": "Policy/credit limits are OUT_OF_SCOPE for physical source/cue matching. No physical event is invented for this clause; no source expansion, performer attribution, answer, gate or seal is granted.",
+      "final_OPEN_key": null
+    },
+    {
+      "clause_id": "CL-OPEN-01",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "MIXED / NUANCED",
+      "operative_qualified_state": "MIXED / NUANCED",
+      "operative_scope": "The sampled badge reads あったかいね / 忘れられない言葉. The conflicting text readings are resolved at those views. External card/menu provenance and tiny badge-thumbnail identity remain the distinct component CL-OPEN-01b /05P-OPEN-01.",
+      "final_OPEN_key": "05P-OPEN-01 (narrowed strictly to subcomponent CL-OPEN-01b)"
+    },
+    {
+      "clause_id": "CL-OPEN-02",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "All three packaging-seam acoustic/phonemic microcontinuities remain OPEN. W09 already shows complete printed text at an exact frame PTS33/1000s before the seam; that arithmetic is not a measured text-completion onset, voiced boundary or bridged seam.",
+      "final_OPEN_key": "05P-OPEN-02"
+    },
+    {
+      "clause_id": "CL-OPEN-03",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "Provider sampling phase, unsampled tails, inter-frame motion/lip-sync, script-to-capture offset and model-internal effective image/audio handling remain OPEN. Actual stored returned object headers are known1280x720, W01PNG and27JPEG; they are not unknown all-PNG dimensions. Finite/preview differences do not measure capture phase.",
+      "final_OPEN_key": "05P-OPEN-03"
+    },
+    {
+      "clause_id": "CL-OPEN-04",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "Unshown flashback character expressions, gazes, proximity and posture remain OPEN. Sampled sprite-less backgrounds and an authored empty layout do not certify continuous absence throughout the interval.",
+      "final_OPEN_key": "05P-OPEN-04"
+    },
+    {
+      "clause_id": "CL-OPEN-05",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "Both elided conversation contents and the actual elapsed fictional duration remain OPEN. Recognizing green/pink transition images or knowing media/source clock lengths supplies neither the omitted causal details nor story-time duration.",
+      "final_OPEN_key": "05P-OPEN-05"
+    },
+    {
+      "clause_id": "CL-OPEN-06",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "The authored footsteps are not distinctly confirmed in the native neutral or focused replay accounts. Their rendered audibility stays OPEN; the script effect label does not settle the mixed sound.",
+      "final_OPEN_key": "05P-OPEN-06"
+    },
+    {
+      "clause_id": "CL-OPEN-07",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "The hidden photograph, unnamed countries/towns/prior home and parents' unobserved actual feelings remain OPEN within the admitted inputs. A phone back, recollection or supportive inference supplies none of those facts.",
+      "final_OPEN_key": "05P-OPEN-07"
+    },
+    {
+      "clause_id": "CL-OPEN-08",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "INSUFFICIENT / OPEN",
+      "operative_qualified_state": "INSUFFICIENT / OPEN",
+      "operative_scope": "No in-story chronological ordering among LA, LB and LC is established within the admitted three guards. Packaging, title or emotional contrast supplies no order.",
+      "final_OPEN_key": "05P-OPEN-08"
+    },
+    {
+      "clause_id": "CL-OPEN-09",
+      "historical_candidate_state": "INSUFFICIENT / OPEN",
+      "final_attributable_native_state": "CONTRADICTED",
+      "operative_qualified_state": "CONTRADICTED",
+      "operative_scope": "The specified sampled states resolve Sumika and Lilja anatomical LEFT hands and contradict the earlier right-hand readings. The earlier honest uncertainty remains historical; closure applies to those instants, while generic unsampled movement remains05P-OPEN-03.",
+      "final_OPEN_key": null
+    }
+  ],
+  "qualified_state_counts": {
+    "SUPPORTED": 10,
+    "MIXED / NUANCED": 11,
+    "CONTRADICTED": 2,
+    "UNSUPPORTED": 2,
+    "OUT_OF_SCOPE": 1,
+    "INSUFFICIENT / OPEN": 7
+  },
+  "current_OPEN_targets": [
+    {
+      "open_key": "05P-OPEN-01",
+      "mapped_target": "CL-OPEN-01b",
+      "scene_scope": "LA (A1, A2)",
+      "operative_unresolved_component": "External card/menu provenance of the sampled badge text and tiny circular badge-thumbnail identity.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-02",
+      "mapped_target": "CL-OPEN-02",
+      "scene_scope": "LA / LB / LC (3 seams)",
+      "operative_unresolved_component": "Subsecond acoustic/phonemic continuity across all three packaging seams; no measured printed-text onset or voiced boundary.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-03",
+      "mapped_target": "CL-OPEN-03",
+      "scene_scope": "LA / LB / LC (all 6 MP4s & 28 PNGs)",
+      "operative_unresolved_component": "Unknown provider sampling phase, true unsampled tails, inter-frame motion/lip-sync, script-to-capture offset and model-internal effective media handling. Actual returned stored object headers are known1280x720, onePNG and27JPEG.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-04",
+      "mapped_target": "CL-OPEN-04",
+      "scene_scope": "LA (A2 ~00:18-01:03)",
+      "operative_unresolved_component": "Unshown character expressions, gaze, proximity and posture in the LA flashback; sampled sprite-less views do not certify continuous absence.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-05",
+      "mapped_target": "CL-OPEN-05",
+      "scene_scope": "LB (B1 ~00:28, B2 ~00:12)",
+      "operative_unresolved_component": "Both omitted LB conversation contents and the actual elapsed fictional duration across the green and pink transitions.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-06",
+      "mapped_target": "CL-OPEN-06",
+      "scene_scope": "LB / LC (B1 ~00:00-00:02, C1 ~00:02-00:04)",
+      "operative_unresolved_component": "Rendered audibility of the authored LB/LC footsteps remains unconfirmed in the inspected mix.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-07",
+      "mapped_target": "CL-OPEN-07",
+      "scene_scope": "LA / LC (A1, C1, C2)",
+      "operative_unresolved_component": "Unseen photograph pixels, unnamed home locations and the parents' unobserved actual feelings.",
+      "dispositive_for_six_P0_predicates": false
+    },
+    {
+      "open_key": "05P-OPEN-08",
+      "mapped_target": "CL-OPEN-08",
+      "scene_scope": "LA vs LB vs LC",
+      "operative_unresolved_component": "In-story chronology among LA, LB and LC.",
+      "dispositive_for_six_P0_predicates": false
+    }
+  ],
+  "historical_claim_count": 33,
+  "historical_OPEN_count": 9,
+  "historical_roles": "Retained claims and original wording are custody history. The historical state field above is separate from the operative state.",
+  "operative_qualifications": [
+    {
+      "id": "FT-MIME",
+      "scope": "All28 final image deliveries and native format fields",
+      "finding": "Actual W01 PNG and W02-W28 JPEG; text headers/native fields describing allPNG are superseded as transport metadata. All stored object headers are 1280x720; model-internal effective resolution/cadence remainsUNKNOWN. No original edit or pixel-identity claim."
+    },
+    {
+      "id": "FT-STATIC",
+      "scope": "Wardrobe/gestures/absence and SUPP02/SUPP05",
+      "finding": "Same visible uniform features in nine inspected native central-viewport states; not 100% pixel identity or proof about every intervening frame. Hand claims are sampled poses, not a verified trajectory. Fidgeting/raising/switching wording is limited to posture contrast unless actual temporal coverage supports more."
+    },
+    {
+      "id": "FT-TIME",
+      "scope": "W09/~33ms and SUPP07",
+      "finding": "W09 already displays complete text at its exact PTS 33/1000s before the packaging seam. This is not measured completion onset or a phoneme split. Finite-versus-preview state differences do not measure provider capture phase."
+    },
+    {
+      "id": "FT-MIX",
+      "scope": "CL-AUD01 and dependent SumikaQ735 component",
+      "finding": "Accept only the attributable current native focused-replay report of an unaccompanied SPOKEN tail at approximate precision. Preserve three initial blind accounts plus fresh05P0 contrary first impression and both source-aware replays. No new blind vote, script proof, acoustic-zero measurement, singing performance or technical hearing claim."
+    },
+    {
+      "id": "FT-FLAGS",
+      "scope": "Aggregate component hide booleans",
+      "finding": "Use the exact per-message source flags below. In particular CL-AUD04 LA aggregatehide:false includes L142 whose actualhide istrue. Other compound true/false fields also cannot be distributed uniformly across grouped turns. These authored UI flags are not inner thought or proof of rendered disappearance time."
+    },
+    {
+      "id": "FT-ELISION",
+      "scope": "CL-OPEN05 /05P-OPEN05",
+      "finding": "Explicitly preserve the original unresolved actual elapsed fictional duration as well as both elided contents. The native condensed wording does not supply or assert that duration; source/packaging clock lengths do not establish it."
+    },
+    {
+      "id": "FT-HISTORY",
+      "scope": "Historical status and OPEN09 resolution",
+      "finding": "All33 earlier states remain candidates at their historical boundary. Native accepted-contrast phrasing denotes an earlier authors premise, not principal acceptance. FinalCONTRADICTED onOPEN09 targets the right-hand readings; it does not invalidate the earlier honest uncertainty or prove every intervening gesture."
+    },
+    {
+      "id": "FT-ABSENCE",
+      "scope": "Flashback and other negative claims",
+      "finding": "No sprites in inspected flashback views and an authored empty layout do not turn sampled observation into verified continuous absence. Hidden character visuals remainOPEN04; unobserved motion remainsOPEN03."
+    }
+  ],
+  "finite_witnesses": [
+    {
+      "witness_id": "W01",
+      "part": "A1",
+      "kind": "OPENING",
+      "exact_part_PTS_s": "3527/220500",
+      "exact_group_PTS_s": "3527/220500",
+      "exact_original_child_PTS_s": "2817/500",
+      "exact_video_parent_PTS_s": "225617/1000",
+      "actual_object_format": "PNG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W02",
+      "part": "A2",
+      "kind": "CLOSING",
+      "exact_part_PTS_s": "82917/1000",
+      "exact_group_PTS_s": "54837907/441000",
+      "exact_original_child_PTS_s": "129967/1000",
+      "exact_video_parent_PTS_s": "6999/20",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W03",
+      "part": "B1",
+      "kind": "OPENING",
+      "exact_part_PTS_s": "529/22050",
+      "exact_group_PTS_s": "529/22050",
+      "exact_original_child_PTS_s": "59/10",
+      "exact_video_parent_PTS_s": "1919/10",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W04",
+      "part": "B2",
+      "kind": "CLOSING",
+      "exact_part_PTS_s": "46567/1000",
+      "exact_group_PTS_s": "45242627/441000",
+      "exact_original_child_PTS_s": "108467/1000",
+      "exact_video_parent_PTS_s": "294467/1000",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W05",
+      "part": "C1",
+      "kind": "OPENING",
+      "exact_part_PTS_s": "617/44100",
+      "exact_group_PTS_s": "617/44100",
+      "exact_original_child_PTS_s": "34/5",
+      "exact_video_parent_PTS_s": "934/5",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W06",
+      "part": "C2",
+      "kind": "CLOSING",
+      "exact_part_PTS_s": "48667/1000",
+      "exact_group_PTS_s": "44400317/441000",
+      "exact_original_child_PTS_s": "107467/1000",
+      "exact_video_parent_PTS_s": "287467/1000",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W07",
+      "part": "A1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "616957/441000",
+      "exact_group_PTS_s": "616957/441000",
+      "exact_original_child_PTS_s": "7017/1000",
+      "exact_video_parent_PTS_s": "227",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W08",
+      "part": "A1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "4144957/441000",
+      "exact_group_PTS_s": "4144957/441000",
+      "exact_original_child_PTS_s": "15017/1000",
+      "exact_video_parent_PTS_s": "235",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W09",
+      "part": "A1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "18256957/441000",
+      "exact_group_PTS_s": "18256957/441000",
+      "exact_original_child_PTS_s": "47017/1000",
+      "exact_video_parent_PTS_s": "267",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W10",
+      "part": "A2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "7967/1000",
+      "exact_group_PTS_s": "21784957/441000",
+      "exact_original_child_PTS_s": "55017/1000",
+      "exact_video_parent_PTS_s": "275",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W11",
+      "part": "A2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "44967/1000",
+      "exact_group_PTS_s": "38101957/441000",
+      "exact_original_child_PTS_s": "92017/1000",
+      "exact_video_parent_PTS_s": "312",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W12",
+      "part": "A2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "68967/1000",
+      "exact_group_PTS_s": "48685957/441000",
+      "exact_original_child_PTS_s": "116017/1000",
+      "exact_video_parent_PTS_s": "336",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W13",
+      "part": "A2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "81967/1000",
+      "exact_group_PTS_s": "54418957/441000",
+      "exact_original_child_PTS_s": "129017/1000",
+      "exact_video_parent_PTS_s": "349",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W14",
+      "part": "B1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "34442/11025",
+      "exact_group_PTS_s": "34442/11025",
+      "exact_original_child_PTS_s": "9",
+      "exact_video_parent_PTS_s": "195",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W15",
+      "part": "B1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "254942/11025",
+      "exact_group_PTS_s": "254942/11025",
+      "exact_original_child_PTS_s": "29",
+      "exact_video_parent_PTS_s": "215",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W16",
+      "part": "B1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "310067/11025",
+      "exact_group_PTS_s": "310067/11025",
+      "exact_original_child_PTS_s": "34",
+      "exact_video_parent_PTS_s": "220",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W17",
+      "part": "B1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "420317/11025",
+      "exact_group_PTS_s": "420317/11025",
+      "exact_original_child_PTS_s": "44",
+      "exact_video_parent_PTS_s": "230",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W18",
+      "part": "B2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "61/10",
+      "exact_group_PTS_s": "684917/11025",
+      "exact_original_child_PTS_s": "68",
+      "exact_video_parent_PTS_s": "254",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W19",
+      "part": "B2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "121/10",
+      "exact_group_PTS_s": "751067/11025",
+      "exact_original_child_PTS_s": "74",
+      "exact_video_parent_PTS_s": "260",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W20",
+      "part": "B2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "141/10",
+      "exact_group_PTS_s": "773117/11025",
+      "exact_original_child_PTS_s": "76",
+      "exact_video_parent_PTS_s": "262",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W21",
+      "part": "B2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "281/10",
+      "exact_group_PTS_s": "927467/11025",
+      "exact_original_child_PTS_s": "90",
+      "exact_video_parent_PTS_s": "276",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W22",
+      "part": "B2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "371/10",
+      "exact_group_PTS_s": "1026692/11025",
+      "exact_original_child_PTS_s": "99",
+      "exact_video_parent_PTS_s": "285",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W23",
+      "part": "B2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "451/10",
+      "exact_group_PTS_s": "1114892/11025",
+      "exact_original_child_PTS_s": "107",
+      "exact_video_parent_PTS_s": "293",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W24",
+      "part": "C1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "53537/44100",
+      "exact_group_PTS_s": "53537/44100",
+      "exact_original_child_PTS_s": "8",
+      "exact_video_parent_PTS_s": "188",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W25",
+      "part": "C1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "406337/44100",
+      "exact_group_PTS_s": "406337/44100",
+      "exact_original_child_PTS_s": "16",
+      "exact_video_parent_PTS_s": "196",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W26",
+      "part": "C1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "1156037/44100",
+      "exact_group_PTS_s": "1156037/44100",
+      "exact_original_child_PTS_s": "33",
+      "exact_video_parent_PTS_s": "213",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W27",
+      "part": "C1",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "2117417/44100",
+      "exact_group_PTS_s": "2117417/44100",
+      "exact_original_child_PTS_s": "274/5",
+      "exact_video_parent_PTS_s": "1174/5",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "witness_id": "W28",
+      "part": "C2",
+      "kind": "INTERIOR",
+      "exact_part_PTS_s": "176/5",
+      "exact_group_PTS_s": "3846137/44100",
+      "exact_original_child_PTS_s": "94",
+      "exact_video_parent_PTS_s": "274",
+      "actual_object_format": "JPEG",
+      "actual_object_dimensions": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "packaging_seams": [
+    {
+      "seam_id": "SEAM-A1-A2",
+      "scene_label": "LA",
+      "exact_group_boundary_s": "1827151/44100",
+      "exact_original_child_boundary_s": "941/20",
+      "exact_video_parent_boundary_s": "267033/1000",
+      "audio_parent_modal_boundary_s": "9813463/36750",
+      "audio_parent_residual_bound_s": "113/220500",
+      "packaging_boundary_not_narrative_edit": true
+    },
+    {
+      "seam_id": "SEAM-B1-B2",
+      "scene_label": "LB",
+      "exact_group_boundary_s": "1235329/22050",
+      "exact_original_child_boundary_s": "619/10",
+      "exact_video_parent_boundary_s": "2479/10",
+      "audio_parent_modal_boundary_s": "3036781/12250",
+      "audio_parent_residual_bound_s": "109/110250",
+      "packaging_boundary_not_narrative_edit": true
+    },
+    {
+      "seam_id": "SEAM-C1-C2",
+      "scene_label": "LC",
+      "exact_group_boundary_s": "2293817/44100",
+      "exact_original_child_boundary_s": "294/5",
+      "exact_video_parent_boundary_s": "1194/5",
+      "audio_parent_modal_boundary_s": "105310801/441000",
+      "audio_parent_residual_bound_s": "229/441000",
+      "packaging_boundary_not_narrative_edit": true
+    }
+  ],
+  "piano_disagreement": {
+    "initial_blind_accounts": [
+      "01a OBS-A2-011",
+      "01b OBS-A2-08",
+      "03a OBS-A2-009"
+    ],
+    "fresh_final_neutral_first_impression": "05P0 A2-09/A2-10 also initially reported piano under the invitation",
+    "source_aware_counterevidence": [
+      "C03b STAGE2-REPLAY-A2",
+      "same7ffd final05P REPLAY-01 A2"
+    ],
+    "operative_decision": "Attributable focused-replay finding of fading piano/unaccompanied SPOKEN tail at approximate precision. All contrary accounts remain; majority, script and technical decoding do not substitute for hearing. No singing or acoustic-zero measurement."
+  },
+  "counts_before": {
+    "guards": 161,
+    "own_answers": 207,
+    "P0_answered": 152,
+    "P0_pending": 17,
+    "P1_answered": 55,
+    "P1_pending": 13
+  },
+  "counts_after": {
+    "guards": 164,
+    "own_answers": 213,
+    "P0_answered": 158,
+    "P0_pending": 11,
+    "P1_answered": 55,
+    "P1_pending": 13
+  },
+  "no_gate_or_narrative_admission": true
+}

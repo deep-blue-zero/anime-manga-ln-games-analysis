@@ -1389,5 +1389,217 @@
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
-  "adjudication": "GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md"
+  "adjudication": "GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md",
+  "write_through_20261206_manifest51": {
+    "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+    "adjudication": "../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md",
+    "exact_guard_index": "../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json",
+    "own_answer_delta": 2,
+    "logical_guard_count_in_this_supplement": 2,
+    "physical_guards_not_additive_across_person_indexes": true,
+    "current_requirement": "Own P0 Q674 and central P1 Q471/Q747 remain open.",
+    "gate_E": "OPEN",
+    "own_person_answers": [
+      {
+        "guard": "51/LA",
+        "source": {
+          "path": "Resource/adv_csprt-3-0042_03.txt",
+          "blob": "e9c7bfb3b77adf4c820c06d9e02e19f02e621183",
+          "bytes": 83500,
+          "sha256": "97bd7eafc9f7fd5c99e2ebab7365a24d9874c8c20afc76a5b8a034f06a1a0874",
+          "physical_lines": 147
+        },
+        "child_cap_s": [
+          "2809/500",
+          "16247/125"
+        ],
+        "parent_video_cap_s": [
+          "225601/1000",
+          "349959/1000"
+        ],
+        "person": "Shiun Sumika",
+        "priority": "P0",
+        "Q": 735,
+        "part": "adv_csprt-3-0042_03",
+        "recommended_scope": "Sumika recalls studying and the live, states her own idol ambition in the represented post-live exchange, asks Lilja about hers, reassures her after Lilja has already expressed a wish, and gives a passionate spoken shared-stage invitation. At the cafe return Sumika herself calls her earlier approach forceful. Retained native delivery distinguishes lively recall, hesitant own admission, gentler inquiry, emphatic encouragement and wry present self-critique.",
+        "specific_qualifications": [
+          "LA117 hide=true; no inner field. Lilja113/V114 precedes Sumika115/117.",
+          "Focused source-aware replay reports piano fade A2~57-59 and unaccompanied spoken tail~60-63; preserve contrary blind01a/01b/03a and05P0 reports and priming limitation. No singing or acoustic-zero measurement.",
+          "W12 supports dots matching source124; reject prior dash divergence. Neither wry delivery nor upbeat backing certifies absence or presence of hidden guilt.",
+          "Live, study and calls are reported past events; the remembered post-live conversation is represented, not the live itself. W09 completed text at one exact PTS is not completion onset; W09/W10 poses are not a measured trajectory."
+        ],
+        "source_message_voice_pairs": [
+          [
+            8,
+            14
+          ],
+          [
+            29,
+            33
+          ],
+          [
+            49,
+            53
+          ],
+          [
+            65,
+            69
+          ],
+          [
+            83,
+            87
+          ],
+          [
+            96,
+            106
+          ],
+          [
+            109,
+            110
+          ],
+          [
+            115,
+            116
+          ],
+          [
+            117,
+            121
+          ],
+          [
+            124,
+            130
+          ]
+        ],
+        "clauses": [
+          "CL-LA-SMK-01",
+          "CL-LA-SMK-02",
+          "CL-LA-SMK-03"
+        ],
+        "native_witnesses": [
+          "05P0 A1/A2",
+          "05P REPLAY-01",
+          "W09",
+          "W10",
+          "W12"
+        ],
+        "OPEN": [
+          "05P-OPEN-01",
+          "05P-OPEN-02",
+          "05P-OPEN-03",
+          "05P-OPEN-04",
+          "05P-OPEN-08"
+        ],
+        "component_operations": [
+          "PRESERVE",
+          "STRENGTHEN",
+          "REVISE",
+          "DOWNGRADE",
+          "REJECT",
+          "OPEN"
+        ]
+      },
+      {
+        "guard": "51/LB",
+        "source": {
+          "path": "Resource/adv_csprt-3-0064_03.txt",
+          "blob": "35e9376d47898040c0eefd21cbdd865d2648a0be",
+          "bytes": 91807,
+          "sha256": "ec4fb1bf2c42cb534ffb12d1385e933c02d13298fa259eac801b7e2817006ded",
+          "physical_lines": 160
+        },
+        "child_cap_s": [
+          "1469/250",
+          "54247/500"
+        ],
+        "parent_video_cap_s": [
+          "47969/250",
+          "147247/500"
+        ],
+        "person": "Shiun Sumika",
+        "priority": "P0",
+        "Q": 763,
+        "part": "adv_csprt-3-0064_03",
+        "recommended_scope": "Sumika’s greeting and two denials differ from the audible drop in the second denial and her later disclosure of current dance fear, anticipated burden and weak trailing laugh. After Rinami’s report she reacts with surprise, proposes the older-sister image, says she is being comforted and retracts her candid remarks in fluster. Retained native audition and sampled states support these local contrasts.",
+        "specific_qualifications": [
+          "Rinami37 is Rinami’s perception, not a verified tear or Sumika inner speech. No visible tears at W15 proves only that sampled instant.",
+          "Collapse/unmasked/facade/genuine are not certified interior states. Weak laughter does not diagnose insincerity or illness.",
+          "Retraction149 most naturally concerns nearby role/comfort remarks; its precise referent is implicit. No categorical withdrawal of fear or proved cure/recovery.",
+          "Both presentation elisions omit contents and unknown fictional duration; no invented injury cause or first-year enactment. No clap, fidget trajectory or continuous movement is credited."
+        ],
+        "source_message_voice_pairs": [
+          [
+            14,
+            15
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            62,
+            63
+          ],
+          [
+            67,
+            68
+          ],
+          [
+            97,
+            98
+          ],
+          [
+            123,
+            124
+          ],
+          [
+            130,
+            131
+          ],
+          [
+            142,
+            143
+          ],
+          [
+            149,
+            150
+          ]
+        ],
+        "clauses": [
+          "CL-LB-SMK-01",
+          "CL-LB-SMK-02",
+          "CL-LB-SMK-03"
+        ],
+        "native_witnesses": [
+          "05P0 B1/B2",
+          "05P REPLAY-03",
+          "W03",
+          "W14",
+          "W15",
+          "W17",
+          "W18",
+          "W22"
+        ],
+        "OPEN": [
+          "05P-OPEN-02",
+          "05P-OPEN-03",
+          "05P-OPEN-05",
+          "05P-OPEN-06",
+          "05P-OPEN-08"
+        ],
+        "component_operations": [
+          "PRESERVE",
+          "STRENGTHEN",
+          "REVISE",
+          "DOWNGRADE",
+          "REJECT",
+          "OPEN"
+        ]
+      }
+    ],
+    "historical_index_fields_retain_previous_scope": true
+  }
 }

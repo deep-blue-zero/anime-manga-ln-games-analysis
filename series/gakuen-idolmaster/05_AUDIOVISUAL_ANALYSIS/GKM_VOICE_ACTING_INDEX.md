@@ -11,6 +11,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Voice acting and dialogue
@@ -128,3 +129,14 @@ Manifest 49 files three distinct physical guards and four own-person P0 answers.
 Temari’s newly filed local comparisons distinguish nostalgia and conditional invitation, gratitude through Kotone, competitive projection, private anticipation, a brief practical acknowledgment and food enjoyed privately. The softer response to Hiro’s thanks does not agree to Hiro’s relationship label. Complaint and defense in TT1 and denial and plausible concern in TT3 retain both sides of what Temari says. H04’s brief English solo is the one sung instance; H05’s group cue is spoken. Misuzu’s three scopes retain polite self-talk, reciprocal nostalgia, an independent competitive method and private resolve to do more. Current-room speech, inner speech, remembered or projected address, and reported conduct stay distinct.
 
 [Temari dialogue reading](02_TSUKIMURA_TEMARI/GKM_TEMARI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Misuzu dialogue reading](11_HATAYA_MISUZU/GKM_MISUZU_DIALOGUE_VOICE_ACTING_CLOSE_READING.md). Their exact guarded indexes preserve all clause dispositions, narrower caps, original disagreements and required edge qualifications. No blanket verification or new audition is implied.
+
+
+## Manifest50: outward thanks, private alarm and a practical pledge — 2026-12-06
+
+Temari's Q677 separates differently prompted modesty, courteous replies and inward alarm/delight. Her Q739 nonlexical contemplation and conditional career reluctance differ from renewed competitive resolve; her closing breath stays disputed. Q740 includes novice standing joy and later conditional help as distinct from defensive imputation. Lilja's Q739 moves from tender tentative reflection to firmer practical pledge, preserving her hedges and the unchanged backing. [Temari current dialogue](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Lilja current dialogue/evidence successor](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Exact sources, observation IDs and disagreements](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Retained native testimony, finite JPEG states and written roles have different warrant. Corrected poses and the withdrawn caption-to-shake onset inference govern the current readings. No isolated physiology, continuous gesture, new source1.3 or individual GateE credit is granted.
+
+## Manifest 51 — own dialogue and attributed support, 2026-12-06
+
+The guarded performance readings distinguish Lilja’s ready assurance from self-doubt, Sumika’s changing denials from her own disclosure, and Rinami’s conditional invitation and later assessment from the other speakers’ states. The heard sigh, weak laugh and later tap correction keep their own channels. No group-wide inner flags, hidden-motive resolution or unguarded recovery follows.
+
+[Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)

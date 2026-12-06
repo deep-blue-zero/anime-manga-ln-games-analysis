@@ -17,6 +17,10 @@ last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
+**Official lyric TEXT — 2026-12-06.**
+
+The shared [Unbalance whole-text reading](../GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a literary account of shared direction without complete understanding (L5–8/L15–17/L50–57), with fragile trust and avoidant noncommunication retained as counterreadings (L27–34). Its single joint home serves both Mao and Tsubame. This is an E interpretation of an exact supplementary TEXT witness, with a separate official character–work credit; it adds no listening, individual line allocation, staged back-to-back realization or performed-edition equivalence. The [current reconciliation](GKM_MAO_CARBON_AV_UPDATE_20261125.md) carries its consequence beside the existing musical studies. [Receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
 Q556 tests Mao in Event 022 part 02, parent [300, 597). Japanese mixed hearing distinguishes Mao's drowsy address and idol wish from Kotone's echo, and joins the remembered wallet search to a separate scene of care. Dense frames and a measured early return of backing bound the claim. The wallet deliverer and addressee Mao imagines remain open. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#mao-in-illness-and-memory)
 
 The [December 3 guarded dialogue and sonic scope](GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [recording index](GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json) file the later scene observations and their limits. The [claim addendum and evidence matrix](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO_SCOPED_AV_ADDENDUM_20261203.md) connects them to the living core. The [November Carbon update](GKM_MAO_CARBON_AV_UPDATE_20261125.md), the original dialogue and music studies, and the controls below retain their dated evidence boundaries.
@@ -46,3 +50,11 @@ Mao’s polite replies to the trainer sit between her inward last-chance thought
 ## Arimura Mao in the guarded event recordings — 2026-11-30
 
 Event 017 and 018 guards compare Mao’s inward and spoken registers and her rehearsal proposal. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+## Complete solo lyric TEXT receiving — 2026-12-06
+
+The complete *L’Espoir* text extends Mao’s represented repertoire by putting the inviting guide within the unfinished trip. The singular first person is also still crossing at L35; the last return makes the road collective at L43. The unanswered comfort questions at L17/L33/L41 permit care and confident presentation without proving assent. This E comparison fits Mao’s relational self-account in Fluorite communication000 part03 L77–146, but its production history is not L’Espoir’s origin. Concrete counterpressure matters: her bird image confuses Kotone until she gives usable instructions (communication007 part02 L285–397), and she admits needing Kotone’s company to face Sena’s live (Event022 part05 L277–289/L404–460). The represented guide can need correction and accompaniment. Plural membership, remembered light and lyric biography remain open; no new voice, movement, sung role or edition equality is supplied.
+
+[L’Espoir](GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Exact receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.

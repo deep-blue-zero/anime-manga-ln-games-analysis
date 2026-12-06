@@ -62,7 +62,7 @@
     "43-RB-source-aware-challenger": "9080d6da836523507bef3538592d612a66527a43b5f166a4813d368b6371ccaf",
     "43-verifier": "0d1190d01e2bf6a9ad4ebaa7ddb957b04157f6b29e8e60f01a2c14fd7262c1a6"
   },
-  "readiness": "P0 Q677, Q739, Q740 and Q794 and P1 Q747 remain open.",
+  "readiness": "P0 Q794 and P1 Q747 remain open after Manifest50.",
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "One previously received local guard and one local answer are projected publicly. No earlier part-02, part-04 or part-05 recording or answer is credited again.",
@@ -2179,5 +2179,291 @@
       "Misuzu": 3
     },
     "scope_note": "Misuzu shares three first-filed guards and has three own answers; shared guards are credited once by the principal, not again by each character index."
+  },
+  "write_through_20261206_manifest50": {
+    "source_lock": "1.2 revision88",
+    "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+    "previous_dated_readiness": "P0 Q677, Q739, Q740 and Q794 and P1 Q747 remain open.",
+    "adjudication": "../GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md",
+    "shared_guard_and_observation_index": "../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json",
+    "own_person_answers": [
+      {
+        "person": "Tsukimura Temari",
+        "priority": "P0",
+        "Q": 677,
+        "part": "adv_csprt-2-0061_01",
+        "guards": [
+          "50/RA"
+        ],
+        "accepted_scope": "Native-reported Japanese delivery, distinct outward modesty/gratitude/ready agreement and inner weight alarm/private delight; actual source inner flags and corrected finite pictures. Rinami contextual zero own credit.",
+        "limits": [
+          "objective weight change",
+          "clinical diagnosis",
+          "Rinami hears inner speech",
+          "isolated DSP cause",
+          "edge dissolve/cleared box",
+          "post-cap outcome",
+          "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+          "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+          "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+        ],
+        "clause_ids": [
+          "RA-C1",
+          "RA-C2",
+          "RA-C3",
+          "RA-C4",
+          "RA-C5",
+          "RA-C6",
+          "RA-C7"
+        ]
+      },
+      {
+        "person": "Tsukimura Temari",
+        "priority": "P0",
+        "Q": 739,
+        "part": "adv_csprt-3-0031_03",
+        "guards": [
+          "50/RB"
+        ],
+        "accepted_scope": "Native-reported warmth/wistfulness, nonlexical contemplation, conditional career-loss reluctance and qualified renewed resolve. Corrected upright76.000 and discrete hand endpoints; shared physical RB guard.",
+        "limits": [
+          "physical bow at76.000",
+          "off-clip career setback",
+          "unambiguous breath identity",
+          "exclusive camaraderie or pride motive",
+          "continuous closing hand trajectory",
+          "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+          "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+          "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+        ],
+        "clause_ids": [
+          "RB-TM-C1",
+          "RB-TM-C2",
+          "RB-TM-C3",
+          "RB-TM-C4"
+        ]
+      },
+      {
+        "person": "Tsukimura Temari",
+        "priority": "P0",
+        "Q": 740,
+        "part": "adv_csprt-3-0049_02",
+        "guards": [
+          "50/RC"
+        ],
+        "accepted_scope": "Native-reported defensive imputation explicitly denied, separate first-standing delight/bravado and subsequent gliding refusal/conditional aid, wonder/enjoyment/boast/closing alarm. Corrected finite states. Lilja contextual zero own credit.",
+        "limits": [
+          "visible hand contact/release",
+          "actual fall",
+          "persistent psychological dependence",
+          "continuous pan/shake",
+          "exact rendered shake onset/peak from typewriter progress",
+          "post-cap balance outcome",
+          "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+          "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+          "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+        ],
+        "clause_ids": [
+          "RC-C1",
+          "RC-C2",
+          "RC-C3",
+          "RC-C4",
+          "RC-C5",
+          "RC-C6",
+          "RC-C7",
+          "RC-C8"
+        ]
+      }
+    ],
+    "physical_guards": [
+      {
+        "guard": "50/RA",
+        "physical_guard_key": "M50/RA",
+        "provider_id": "lOOEOJXCjH4",
+        "provider_url": "https://www.youtube.com/watch?v=lOOEOJXCjH4",
+        "selected_format_supplied_metadata": "137+140-1",
+        "source": {
+          "script": "Resource/adv_csprt-2-0061_01.txt",
+          "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "git_blob": "aad6553a452fe57821879190b2b568c1823165c7",
+          "sha256": "5fb50ecc46441440c744d3dcb8d8b2cfb7b1ac8368abd7317c40fc0710542420",
+          "bytes": 98165,
+          "pinned_source_physical_line_count": 172
+        },
+        "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0061_01.txt",
+        "child_half_open_seconds": [
+          9.001,
+          78.094
+        ],
+        "child_bytes": 11902156,
+        "child_sha256": "c2fbe79d012e9c0f3ac63bf2d22f107e3c016ab41eceb5c678aacfce257bc7b0",
+        "parent_video_projection_half_open_seconds_exact": "[39001/1000, 54047/500)",
+        "parent_video_minus_child_seconds_exact": "30",
+        "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+        "first_last_attended_child_video_pts_seconds": [
+          9.033,
+          78.067
+        ],
+        "own_person_answers": [
+          {
+            "person": "Tsukimura Temari",
+            "Q": 677,
+            "priority": "P0",
+            "part": "adv_csprt-2-0061_01"
+          }
+        ],
+        "contextual_zero_credit": [
+          "Himesaki Rinami: zero own-person credit"
+        ],
+        "parent_identity_receipted_by_technical_verifier": {
+          "parent_bytes": 31462322,
+          "parent_sha256": "714b36a73f49fcb167df1158c8459f60e0a8570976833bf769072b65cb0d372b",
+          "parent_duration_s": 209.258
+        },
+        "original_requested_parent_half_open_seconds": [
+          39.0,
+          108.095
+        ],
+        "source_clock_receipt_sha256": "04bbc6a65a46fab9c64f6e520dd969ba9fc415115f3319d8ffb0f5a9ae540760",
+        "parent_audio_projection_half_open_seconds_exact": "[819011/21000, 11917421/110250)",
+        "audio_parent_minus_child_modal_seconds_exact": "30",
+        "audio_max_absolute_packet_pts_residual_seconds": 0.0005215419501133786
+      },
+      {
+        "guard": "50/RB",
+        "physical_guard_key": "M50/RB",
+        "provider_id": "J3XyJmzENKs",
+        "provider_url": "https://www.youtube.com/watch?v=J3XyJmzENKs",
+        "selected_format_supplied_metadata": "299+140",
+        "source": {
+          "script": "Resource/adv_csprt-3-0031_03.txt",
+          "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "git_blob": "f858cd19829d648fc39b9076553e59468fef7b26",
+          "sha256": "bc9b58da3c1dde814e2ebdd6b3a3effe78dc395d77f6058691d1102f80f53b13",
+          "bytes": 84190,
+          "pinned_source_physical_line_count": 149
+        },
+        "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0031_03.txt",
+        "child_half_open_seconds": [
+          0.018,
+          99.966
+        ],
+        "child_bytes": 26020940,
+        "child_sha256": "6205bf1b126e684cb226a305317aaed571f82984780606393651893b75c28d4f",
+        "parent_video_projection_half_open_seconds_exact": "[1/1000, 99949/1000)",
+        "parent_video_minus_child_seconds_exact": "-17/1000",
+        "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+        "first_last_attended_child_video_pts_seconds": [
+          0.034,
+          99.95
+        ],
+        "own_person_answers": [
+          {
+            "person": "Tsukimura Temari",
+            "Q": 739,
+            "priority": "P0",
+            "part": "adv_csprt-3-0031_03"
+          },
+          {
+            "person": "Katsuragi Lilja",
+            "Q": 739,
+            "priority": "P0",
+            "part": "adv_csprt-3-0031_03"
+          }
+        ],
+        "contextual_zero_credit": [],
+        "parent_identity_receipted_by_technical_verifier": {
+          "parent_bytes": 25924007,
+          "parent_sha256": "260e5fd16b87d20622ae60b5f77b718886dda5e08181fa3c813a3e3c6be1f8c4",
+          "parent_duration_s": 100.496
+        },
+        "original_requested_parent_half_open_seconds": [
+          0.0,
+          99.95
+        ],
+        "source_clock_receipt_sha256": "0ba4cdc5e1c99cf73d9be1e2c2ca6adfcc5c5a6afd0f65a71dbbe1d654360d82",
+        "parent_audio_projection_half_open_seconds_exact": "[109/220500, 3148409/31500)",
+        "audio_parent_minus_child_modal_seconds_exact": "-5/294",
+        "audio_max_absolute_packet_pts_residual_seconds": 0.0004988662131519275
+      },
+      {
+        "guard": "50/RC",
+        "physical_guard_key": "M50/RC",
+        "provider_id": "a53EFEyqIbo",
+        "provider_url": "https://www.youtube.com/watch?v=a53EFEyqIbo",
+        "selected_format_supplied_metadata": "137+140",
+        "source": {
+          "script": "Resource/adv_csprt-3-0049_02.txt",
+          "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+          "git_blob": "30d616e82ad965458018c447cad84358900874a9",
+          "sha256": "5b1de8d9ba1aa779bd40c4fc66e4383e23f5a28573e072d8cca6ef48f50c24d7",
+          "bytes": 114942,
+          "pinned_source_physical_line_count": 200
+        },
+        "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0049_02.txt",
+        "child_half_open_seconds": [
+          8.401,
+          107.727
+        ],
+        "child_bytes": 17360172,
+        "child_sha256": "1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f7",
+        "parent_video_projection_half_open_seconds_exact": "[92401/1000, 191727/1000)",
+        "parent_video_minus_child_seconds_exact": "84",
+        "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+        "first_last_attended_child_video_pts_seconds": [
+          8.433,
+          107.7
+        ],
+        "own_person_answers": [
+          {
+            "person": "Tsukimura Temari",
+            "Q": 740,
+            "priority": "P0",
+            "part": "adv_csprt-3-0049_02"
+          }
+        ],
+        "contextual_zero_credit": [
+          "Katsuragi Lilja: zero own-person credit"
+        ],
+        "parent_identity_receipted_by_technical_verifier": {
+          "parent_bytes": 41175616,
+          "parent_sha256": "76b26f233a7beab0264f513aaf8d57d655415e9ff5e38ad04bb841588901f61a",
+          "parent_duration_s": 291.526
+        },
+        "original_requested_parent_half_open_seconds": [
+          92.4,
+          191.728
+        ],
+        "source_clock_receipt_sha256": "4620bc143e9215cbadfe723e7b846698f58f11017c6a1967fb9d24737353ee32",
+        "parent_audio_projection_half_open_seconds_exact": "[40748611/441000, 4026277/21000)",
+        "audio_parent_minus_child_modal_seconds_exact": "84",
+        "audio_max_absolute_packet_pts_residual_seconds": 0.0005215419501133786
+      }
+    ],
+    "own_credit_exclusions": [
+      "Rinami in50/RA has0 own credit",
+      "Lilja in50/RC has0 own credit"
+    ],
+    "effective_clause_states": "The linked shared index preserves26 native states, five disagreements, six factual errata, both OPENs and the extra caption-to-shake inference withdrawal.",
+    "historical_reports": "Original-path05P immutability failed. Recovered initial17 and altered original-path counterversions remain distinct; no blanket immutable-history claim.",
+    "local_receiving": {
+      "before": [
+        158,
+        203
+      ],
+      "after": [
+        161,
+        207
+      ],
+      "delta": [
+        3,
+        4
+      ],
+      "own_P0_pending": 17,
+      "central_P1_pending": 13
+    },
+    "gate_E": "OPEN",
+    "new_inspection_credit": 0,
+    "private_body_receiving": "Separate; not granted here"
   }
 }

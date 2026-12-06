@@ -150,3 +150,12 @@ The new performance predicates are inherited from three frozen media-first accou
 | DEC05-RINAMI-P0-Q681 | STRENGTHEN / REVISE edge | Earlier-lesson inward admiration, joint-practice proposal and warm acceptance. | Attempt omitted; no objective failure/gain; first in-cap end-card blend non-diegetic. |
 
 [Source-aware character findings](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
+
+## Manifest 51 claim receiving — 2026-12-06
+
+| Existing claim | Current transition | Guarded evidence and remaining test |
+| --- | --- | --- |
+| RINAMI-C01/C02 | STRENGTHEN remembered status and preserve unresolved end accounts | Q763 has her spoken report of removal and stage fear, with no injury or staged first-year reenactment. The report does not decide all route-specific accounts. |
+| RINAMI-C04/C05/C06 | REVISE care and role scope | Q763’s conditional invitation, limited equivalence and remembered compliment and Q769’s hedged inference and playful hypothetical warrant local reciprocity. Neither establishes hidden motive, literal kinship, or a formal persona adoption. |
+
+[Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
