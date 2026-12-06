@@ -9,7 +9,7 @@ version: "1.23"
 last_updated: "2026-10-14"
 status: canonical
 scope: "Public-safe collection inventory, V01 technical lock, local-collection fingerprint verification, witness lanes, exclusions and recovery"
-source_boundary: "Accepted foundation; Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes read and closed; V13 locked and admitted 2026-12-05 as a single operation; no other unit in any lane analyzed."
+source_boundary: "Accepted foundation; Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes read and closed; V13 locked, admitted 2026-12-05 as a single operation, read and closed 2026-12-06; no other unit in any lane analyzed."
 created: "2026-10-12"
 canonical_home: "series/silent-witch/01 Source Lock and Inventory/SW_SOURCE_AND_CONTINUITY_MAP.md"
 supersedes: []
@@ -79,7 +79,7 @@ Disclosure-order note for future admission decisions: this edition’s colour fr
 
 A thirteenth numbered volume, サイレント・ウィッチ XIII　沈黙の魔女の隠しごと, joined the local collection through the owner's Calibre import of 2026-11-11, recorded in the collection's `CALIBRE_IMPORT_2026-11-11.md` and `calibre_import_manifest_2026-11-11.json`. The Drive propagation manifest of the same date records the replicated object `1INeAbiFTxXLSA-ki2GdgqyeXRJIYTwV6` at 20,623,089 bytes; the Drive object was not re-fetched for this record. The older retained audit manifest has no V13 row. At admission all sixteen previously locked witnesses were rehashed in the collection and still equal their locked evidence copies byte for byte.
 
-The owner authorized V13 alone on 2026-12-05 as a single operation, with downstream revision of the analytical products. The witness is locked as `SW-LNJP-V13` in the [source lock register](SW_LNJP_SOURCE_LOCK_REGISTER.md): colophon electronic edition 2026-11-10 ver.001, publisher layout `item/standard.opf`, delivered through Kobo store processing that wraps text in span elements, so V13 element ordinals are not comparable with V01–V12, while base text and block boundaries are unaffected. Its identity rests on the Calibre import record rather than the retained audit. No companion, web or adaptation witness is admitted.
+The owner authorized V13 alone on 2026-12-05 as a single operation, with downstream revision of the analytical products. The witness is locked as `SW-LNJP-V13` in the [source lock register](SW_LNJP_SOURCE_LOCK_REGISTER.md): colophon electronic edition 2026-11-10 ver.001, publisher layout `item/standard.opf`, delivered through Kobo store processing that wraps text in span elements, so V13 element ordinals are not comparable with V01–V12, while base text and block boundaries are unaffected. Its identity rests on the Calibre import record rather than the retained audit. No companion, web or adaptation witness is admitted. V13 was read in full and closed on 2026-12-06; numbered-lane high-water mark V13.
 
 ## Verified bootstrap reconnaissance boundary and its limits
 

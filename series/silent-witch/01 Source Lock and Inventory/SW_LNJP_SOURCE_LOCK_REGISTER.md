@@ -5,7 +5,7 @@ artifact_type: technical_source_lock
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.30"
+version: "1.31"
 last_updated: "2026-12-05"
 status: canonical
 scope: "Exact supplied witness, usable resources, admission classes and local derivative seals for each Japanese LN unit locked after V01"
@@ -1098,4 +1098,4 @@ No locator, base-text, fidelity-tree, block or projection rule changed. The diff
 
 **Entry record.** The V13 entering record is the principal's sections 2 and 4, joined by one blank line, in a scratch file of 56,835 bytes with SHA-256 `d018cd4ddabfe397c591784a11ce8100672fbf35d27a96d3e57ca84349c92681`. That hash is written into the message of the lock commit. Before hashing, the integrator made only mechanical changes to the principal's work files: line endings normalized to LF, section headings set to the reading's levels, and the draft notices removed.
 
-**Use in the V13 reading.** Recorded at closure.
+**Use in the V13 reading.** The principal viewed 25 of the 32 image resources: the three frontispieces, all thirteen narrative illustrations, the seven character-list pages and the contents and jacket images. With the visual-channel specialist's viewing, only the store image, two gaiji and the excluded preview images remain unviewed. `p332.jpg` is a narrow tail vignette after the line where Monica bites her tongue, a comic counterpoint to the preceding full image. No member was reclassified. The [V13 reading](../02%20Sequential%20Readings/SW_V13_DEEP_READING.md) cites 578 distinct block locators outside its entering-record sections, all present in the element map, and quotes 229 short fragments, each verified in the base text of a cited block; sections 2 and 4 are the hashed entering record and cite earlier units.
