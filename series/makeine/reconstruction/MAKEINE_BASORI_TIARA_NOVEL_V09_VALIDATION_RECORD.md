@@ -9,10 +9,10 @@ continuity: NOVEL
 boundary: BW_V09
 modeled_state: "Basori Tiara@BW_V09"
 version: "1.0"
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/makeine/reconstruction/MAKEINE_BASORI_TIARA_NOVEL_V09_VALIDATION_RECORD_V2.md]
+do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01
