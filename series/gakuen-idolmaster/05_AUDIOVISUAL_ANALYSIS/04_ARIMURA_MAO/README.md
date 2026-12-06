@@ -50,3 +50,11 @@ Mao’s polite replies to the trainer sit between her inward last-chance thought
 ## Arimura Mao in the guarded event recordings — 2026-11-30
 
 Event 017 and 018 guards compare Mao’s inward and spoken registers and her rehearsal proposal. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+## Complete solo lyric TEXT receiving — 2026-12-06
+
+The complete *L’Espoir* text extends Mao’s represented repertoire by putting the inviting guide within the unfinished trip. The singular first person is also still crossing at L35; the last return makes the road collective at L43. The unanswered comfort questions at L17/L33/L41 permit care and confident presentation without proving assent. This E comparison fits Mao’s relational self-account in Fluorite communication000 part03 L77–146, but its production history is not L’Espoir’s origin. Concrete counterpressure matters: her bird image confuses Kotone until she gives usable instructions (communication007 part02 L285–397), and she admits needing Kotone’s company to face Sena’s live (Event022 part05 L277–289/L404–460). The represented guide can need correction and accompaniment. Plural membership, remembered light and lyric biography remain open; no new voice, movement, sung role or edition equality is supplied.
+
+[L’Espoir](GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Exact receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.
