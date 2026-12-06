@@ -16,9 +16,9 @@ This is operational provenance only. It is never character evidence, never a sec
 
 ## 1. Start here
 
-**Current stage and state:** Stage 1 (configuration and baseline) published and audited (Section 14). Stage 2 (independent findings) IN_PROGRESS: eleven of thirteen specialist records (S01–S10, S13) are frozen and committed under `findings/` (tranche 2a); S11, S12 and the probe designer are still working in their separate contexts.
+**Current stage and state:** Stage 1 (configuration and baseline) published and audited (Section 14). Stage 2 (independent findings) IN_PROGRESS: all thirteen specialist records are frozen and committed under `findings/` (tranche 2a: S01–S10, S13; tranche 2b: S11, S12). The probe designer is still working in its separate context.
 
-**Next authorized action:** collect S11 and S12, check their inspection logs against the reread test, and commit them unaltered except for sanitization, together with the sealed probe-set digest (tranche 2b). Then reconcile and draft (tranche 3). The sealed probe set is not to be opened by any reviser before the revised artifacts are frozen.
+**Next authorized action:** record the sealed probe-set digest when the probe designer returns (tranche 2c), before any revised model is committed. Then reconcile and draft (tranche 3). The sealed probe set is not to be opened by any reviser before the revised artifacts are frozen.
 
 **Open blockers and holds:**
 
@@ -334,7 +334,7 @@ The reasoning settings are what the principal requested through the runtime's ef
 | S13 | 885264e6468d609c83f4ad22010f828b406c595a1d56a6a3dfa8464887aa3e22 |
 | PROBE_DESIGNER_PACKET.md (with Amendment 1) | 3cb6d79ea003140557392b3dad6f0e000a68e43b7a0f51efcbded3178d92f2fa |
 
-**Receipts** (observed facts only, taken from each record's Section 9 and its hand-back; S11 and S12 are added at tranche 2b):
+**Receipts** (observed facts only, taken from each record's Section 9 and its hand-back):
 
 | Participant | Context separation | Material actually inspected | Saw baseline, draft or probe material? | Auto-loaded instructions | Latent knowledge | Frozen findings | Observed model or settings |
 |---|---|---|---|---|---|---|---|
@@ -353,6 +353,8 @@ The reasoning settings are what the principal requested through the runtime's ef
 | S08 (Republican wider targets) | Separate subagent context | Packet; about 230–260 windows (§2) | Baseline: 06, 10, 09, 08 (two lines), 13 (three rows), after §§3–7 were drafted. Draft: no. Probe: no | Same AGENTS.md (irrelevant) | Recognized; chose searches only | `findings/…F_S08.md` | Opus 5.5; effort not exposed |
 | S09 (Republican ensemble, G02) | Separate subagent context | Packet; windows listed in §2; concordance pronoun rows for retrieval only | Baseline: 06, 04, 11, 12 (grep and sections), after observations, mechanisms and preferences were drafted. Draft: no. Probe: no | Same AGENTS.md (no bearing) | Recognized | `findings/…F_S09.md` | Opus 5.5; effort not exposed |
 | S10 (political actors and antagonists) | Separate subagent context | Packet; about 450 windows (§2); one G04-C04 hit not inspected | Baseline: read after §§1–7 were saved; a few source windows opened afterwards to check its claims (listed in §8). Draft: no. Probe: no | Same AGENTS.md (no influence) | Recognized | `findings/…F_S10.md` | Opus 5.5; effort not exposed |
+| S11 (Imperial and third-force linguistics) | Separate subagent context; compacted once mid-task (worked from its own summary and re-read the packet) | Packet; regex and keyword-in-context retrieval over all non-CAST chapters, about 720 lines or windows (§2.2); 11 single-scene windows read in full; concordance heads for retrieval only | Baseline: 15, 11, 02, 04, 05 (passages listed in its §8), after §§1–7. Draft: no. Probe: no. Saw F-S01…F-S10 names in a listing; opened none | Same AGENTS.md and a git attribution reminder (no influence) | Recognized. The Rubinsky illness reading was suggested by plot knowledge and then verified in the text (marked POST_REVEAL). Two gap items were framed from plot memory and not inspected | `findings/…F_S11.md` | Opus 5.5; effort not exposed |
+| S12 (Alliance and republican linguistics) | Separate subagent context; compacted once mid-task (uncertain locators re-verified afterwards) | Packet; about 900 deduplicated windows plus whole-text regex statistics (§2); whole scenes listed in §2; G05-INTERVIEW loaded by its script, two incidental hits discarded and nothing used | Baseline: headings of 15, 11, 03, 04, 06 and listed sections, after its observations; later finds tagged [PB]. Draft: no. Probe: no | Same AGENTS.md and git reminders (no influence) | Recognized; used only to choose search terms | `findings/…F_S12.md` | Opus 5.5; "reasoning effort: shown in my context as max" |
 | S13 (directed relationships) | Separate subagent context; compacted once mid-task | Packet; windows listed in §2; concordance heads and greps for retrieval only | Baseline: 04 in full; parts of 02, 03, 05, 06, 13, after §§1–7; O068–O076 afterwards. Draft: no. Probe: no | Same AGENTS.md (no influence) | Recognized | `findings/…F_S13.md` | Opus 5.5; effort not exposed |
 | Probe designer | Separate subagent context | Pending (its receipt is returned with the digest) | Baseline: permitted, for Test F design. Draft: no | Pending | Pending | Sealed set (custodian: probe designer's output file) | Pending |
 
@@ -361,9 +363,12 @@ The reasoning settings are what the principal requested through the runtime's ef
 - **Probe-designer amendment:** after launch, the probe designer received one message correcting the E/G-only sample. It contained subject names only and no diagnosis.
 - **S03 post-exposure writing:** S03 opened the baseline after the bulk of its source reading but before writing its record, then read about 14 more windows, 3 of them prompted by the baseline. Observations drawn only from those 3 windows get no independent credit at reconciliation. Its other observations formed before exposure but were written down after it, so they count as independent with this disclosure.
 - **Post-baseline observations:** S01 (8, its §8.5), S02 (O071–O076), S04 (O048), S07 (O050–O053) and S13 (O068–O076) found observations while checking baseline claims. Each is labelled in place and counts as baseline-prompted at reconciliation. S01 also amended one pre-baseline row (fever onset, its §8.4) after re-reading the source, and S02 made one flagged clarification (O067) from the source. Both changes are marked in place.
-- **Context compaction:** the runtime compacted S01, S02 and S13 once each. Each says its source observations were carried in its own notes and that no other participant's material entered.
+- **Context compaction:** the runtime compacted S01, S02, S11, S12 and S13 once each. Each says its source observations were carried in its own notes and that no other participant's material entered.
 - **Folder listings:** S01, S06 and S07 saw other specialists' file or temp-folder names in directory listings of the shared findings folder. None opened another participant's file. Names alone carry no finding content.
-- **Effort visibility:** S06 and S07 report that a reasoning-effort value was visible in their runtime context. S07 recorded it as 15. The run treats it as an observed runtime string and does not interpret it. No other specialist observed an effort setting.
+- **Effort visibility:** S06 and S07 report that a reasoning-effort value was visible in their runtime context. S07 recorded it as 15. The run treats it as an observed runtime string and does not interpret it. S12 reports its effort shown as `max`, which matches the setting requested for it. No other specialist observed an effort setting.
+- **Drafting order:** working-plane drafting of one model (Reinhard) began while the probe designer was still working. No revised artifact is committed before the sealed digest. The designer's packet excludes all drafts, and the principal has not opened the sealed folder; a directory listing showed only the designer's temporary folder name. The order is recorded here so that the commit sequence can be checked: digest commit first, then the drafts.
+- **S12 line numbers:** S12's line numbers are 0-based file indices; an editor shows L+1. Its section locators are unaffected.
+- **S11 prior knowledge:** S11 discloses one reading suggested by plot knowledge (Rubinsky's illness), then verified in the text and marked POST_REVEAL.
 
 ## 7. Observations, occurrences and frozen findings
 
@@ -386,8 +391,8 @@ Both digests are SHA-256. Observation IDs are the distinct specialist-local IDs 
 | S08 | 60 | After §§3–7 drafted | PASS | c502c583615b4daba1d300b9ea6b74e276936002935597e853d04e8d92bf1907 | c0b89577575d0457941257e5d4f709f2f64bd73071e0f6a52f5e49d6b67f71cd | workspace root path ×1 |
 | S09 | 78 | After observations, mechanisms and preferences drafted | PASS | dce0ae0b76f5439affcd8c82a8d626682ea0e0be7e2cbd20b506f348d517f034 | c3e1088166583d176b3287d69c2eba3729c8627b9dc66217b9b8e9c8b1bc85c7 | AGENTS path ×1 |
 | S10 | 64 | After §§1–7; source windows opened afterwards only to check baseline claims | PASS | 121f4135850e6ca3bf6e481f9a1be1162d9c2dd1fd63bf8593abd0848d93392a | 3653dea3704aeef3691f0841f167fbf87a1bb7020cb6de66f57aa17382732bcd | AGENTS path ×1 |
-| S11 | pending (tranche 2b) | | | | | |
-| S12 | pending (tranche 2b) | | | | | |
+| S11 | 53 named observation IDs (§3), with register matrices and mechanisms in §4 | After §§1–7. Two flagged source-verified additions afterwards, not from the baseline. Eleven single-scene windows; no whole chapter | PASS | cd3834a45914c95e1d19d0699c381e612aaf774d2951a0377dfa7f230c6aa4fd | b8fd0483e8d0f8886e737753ff45e0b5be2ac7695cd34c5e50859455852cfc8e | one Japanese run 26→24; AGENTS path ×1 |
+| S12 | 96 | After its observations; later finds tagged [PB]. Whole scenes only; no whole chapter; whole-text statistics are counts, not reading | PASS | 41b018ceb57babc131afa36f2be4fb2ced38de162e4dfab3ce0b831f5444e24b (the original has CRLF line endings) | 181daf6b16654b89658dc4083e92f878c5e17a69fb8d353f2d24db6922254df3 | one Japanese run 27→24; AGENTS path ×1; CRLF→LF line endings (1,340 lines; repository text rule; no other byte changed) |
 | S13 | 76 (O068–O076 after) | After §§1–7. Windows span all seven sections of M02-C09; the specialist states no whole chapter was read. Even a full read of one chapter would fall far short of the test's threshold | PASS (disclosed) | 42cf11dfd817eb9c9b1ec9731088852819c437da4bb5bd25ce9340849814bb6a | 94acf886e8126115bfc540bdf6a26c675007257123e5408b0852b0934705fb3b | AGENTS path ×1 |
 
 **Reread test** (protocol Section 4.4). Every specialist used query-driven windows. None read sequentially, and none produced a per-unit record sequence. The only whole chapter read was G01-C04 by S04, declared in advance as a single incident spanning the chapter. Most windows are chapter sections or single scenes.
@@ -448,7 +453,8 @@ Pending.
 | Stage | Stage state | Commit | Audit (head and result) | Verified by | Next authorized action |
 |---|---|---|---|---|---|
 | 1 Configuration and baseline | COMPLETE (tranche 1) | 033d10388cd52f202817541467f6e5fd8cb5d18b | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47599122177) | principal | Stage 2 |
-| 2 Independent findings frozen | IN_PROGRESS. Tranche 2a: 11 of 13 records committed (this commit). S11, S12 and the probe designer still running | tranche 2a: recorded after push | pending | principal | Tranche 2b: S11, S12, probe digest |
+| 2 Independent findings frozen | Tranche 2a: 11 records committed | 5c7fcc2d8f8b30eccd341e7ba2b84f7105f4f7ef | Repository integration audit success on that exact head: 527 tests, 0 failed, 0 errors, 0 skipped (workflow run 47601288797) | principal | Tranche 2b |
+| 2 (continued) | Tranche 2b: S11 and S12 committed (this commit); all 13 records frozen. Probe designer still running | recorded after push | pending | principal | Tranche 2c: probe digest |
 | 3 Drafts | PLANNED | — | — | — | — |
 | 4 Acceptance and completion | PLANNED | — | — | — | — |
 
