@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 311; `STALE` 4; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 309; `STALE` 7; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -24,7 +24,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 16 |
 | [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 1 | 1 |
-| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 2 | 3 |
+| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 4 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 4 | 5 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 4 | 4 |
@@ -95,6 +95,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `ascendance-of-a-bookworm:benno@light-novel` | [`ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01) | `CANDIDATE` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `SUPERSEDED` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
+| `attack-on-titan:hange-zoe@manga` | [`attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01) | `CANDIDATE` | `B` | `8e753e6f45c1bf86b78945f6e3bfff008851f762` |
 | `attack-on-titan:levi-ackerman@manga` | [`attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-register-20261206-01) | `CANDIDATE` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
 | `azur-lane:baltimore@mobile-game` | [`azur-lane-baltimore-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-baltimore-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `B` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
 | `azur-lane:bremerton@mobile-game` | [`azur-lane-bremerton-mobile-game-character-monograph-20261115-01`](reconstruction_index/azur-lane.md#azur-lane-bremerton-mobile-game-character-monograph-20261115-01) | `CANDIDATE` | `C` | `2fb9e0d724982f17dadd3071d97fe332920caaf7` |
@@ -364,10 +365,10 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `shuukura:mio-komatsu@original-light-novel` | [`shuukura-mio-komatsu-ln-kss12-ln10-20261124-01`](reconstruction_index/shuukura.md#shuukura-mio-komatsu-ln-kss12-ln10-20261124-01) | `CANDIDATE` | `E` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |
 | `shuukura:mio-komatsu@original-light-novel` | [`shuukura-mio-komatsu-ln-kss12-20261021-01`](reconstruction_index/shuukura.md#shuukura-mio-komatsu-ln-kss12-20261021-01) | `SUPERSEDED` | `E` | `036ed43f1d2a974b5351429792bae2c733e577db` |
 | `shuukura:mio-komatsu@original-light-novel` | [`shuukura-mio-komatsu-ln-kss12-ln10-20261031-01`](reconstruction_index/shuukura.md#shuukura-mio-komatsu-ln-kss12-ln10-20261031-01) | `SUPERSEDED` | `E` | `ebf7e7df5a673ffdad79f7c60ae0d735ead2bb8b` |
-| `silent-witch:cyril-ashley@light-novel` | [`silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01) | `CANDIDATE` | `B` | `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e` |
-| `silent-witch:isaac-walker@light-novel` | [`silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01) | `CANDIDATE` | `B` | `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e` |
+| `silent-witch:cyril-ashley@light-novel` | [`silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e` |
+| `silent-witch:isaac-walker@light-novel` | [`silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e` |
 | `silent-witch:louis-miller@light-novel` | [`silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01) | `CANDIDATE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
-| `silent-witch:monica-everett@light-novel` | [`silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01) | `CANDIDATE` | `B` | `2737dd7629ad709ad10b117715984f84b2cc0aa7` |
+| `silent-witch:monica-everett@light-novel` | [`silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `2737dd7629ad709ad10b117715984f84b2cc0aa7` |
 | `solo-leveling:cha-hae-in@original-korean-novel` | [`solo-leveling-cha-hae-in-original-korean-novel-reconstruction-model-20261107-01`](reconstruction_index/solo-leveling.md#solo-leveling-cha-hae-in-original-korean-novel-reconstruction-model-20261107-01) | `CANDIDATE` | `C` | `7da71cb9be614645641dc5c0038b1df3acf07063` |
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01) | `CANDIDATE` | `B` | `d843511dce905de8764d8494487417f7d355fa91` |
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01) | `SUPERSEDED` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
