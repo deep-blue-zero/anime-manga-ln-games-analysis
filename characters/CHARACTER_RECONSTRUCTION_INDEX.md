@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 310; `STALE` 4; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 311; `STALE` 4; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -39,7 +39,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 45 | 45 |
-| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 1 | 2 |
+| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 2 | 3 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -183,6 +183,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:yorimichi04-retired-dark-stalker@original-light-novel` | [`konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:yunyun@original-light-novel` | [`konosuba-yunyun-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-yunyun-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `B` | `0b5993ec76a6019104a109cf09ea8b0d385e57ef` |
 | `konosuba:zesta@original-light-novel` | [`konosuba-zesta-original-light-novel-monograph-20261129-01`](reconstruction_index/konosuba.md#konosuba-zesta-original-light-novel-monograph-20261129-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01) | `CANDIDATE` | `B` | `b477642a04756102962cbef6cefd2857f8ccb79b` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01) | `CANDIDATE` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `SUPERSEDED` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
 | `lycoris-recoil:abe@television-anime` | [`lycoris-recoil-abe-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-abe-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
