@@ -80,7 +80,7 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
-  - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-ledgers-eiko-episodes`: ANIME EPISODE MAEBASHI-E01, MAEBASHI-E08, MAEBASHI-E09, MAEBASHI-E10, MAEBASHI-E11, MAEBASHI-E12; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`eiko-oikura-comparison` — Eiko × Oikura Sodachi — Monogatari](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`eiko-v2-behavior-decision-ledger` — Zen Eiko E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0017–0018 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
