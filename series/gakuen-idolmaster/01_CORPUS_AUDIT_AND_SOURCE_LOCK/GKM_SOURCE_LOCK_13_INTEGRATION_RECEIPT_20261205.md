@@ -9,8 +9,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 publication_state: "Reviewed continuing-branch projection; main authority effective only after merge"
-version: "1.1"
-last_updated: "2026-12-06 — actual distributed receiving and explicit remaining manuscript/AV/publication duties"
+version: "1.2"
+last_updated: "2026-12-06 — Producer complete written portrait receiving and maternal undertaking precision; earlier distributed source filing preserved"
 created: "2026-12-05"
 ---
 
@@ -88,6 +88,16 @@ The current transaction updates eleven historical living cores and eight charact
 Receiver context is attributed to the actual readers. Separate complete-current audits covered the initial Mao/Tsubame receivers, the six event-affected receivers, the register/music/locator ledgers, relationship/continuity, state/institution, AV intake and the seven thematic/side/legacy homes. The later Kotone/Lilja/Sumika six receivers were read in full; the same author's Saki/Rinami/Sena receiving reused her earlier complete contexts plus every actual current delta. Hiro's core and matrix received complete context acquisition; a distinct child author completely read Temari's core and matrix. Independent reviewers checked decisive source evidence and the actual proposed additions without claiming to repeat every old receiver byte. The principal read all new accepted prose, adjudicated claim-fit differences and preserved unaffected spans through exact forward/inverse operations.
 
 The correction history remains attributable. Mother speech and prior maternal permission now have the actual decisive ranges, distinct from the consultation objection. Kotone and Sumika matrix compounds were narrowed rather than promoting unrelated causal claims. The legacy ledger explicitly preserves MAO-C18 and OPEN TSB-062 beside useful local craft/time findings. Participant routing separates Sena-led visits from Tsubame's photo-booth activity. Intermediate proposals remain retained process records; current retrieval uses the maintained files, not inaccessible private dependencies.
+
+<a id="producer-source-lock13-written-acceptance"></a>
+
+## Producer portrait — later written receiving, 2026-12-06
+
+The [existing Producer portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_HATSUBOSHI_PRODUCER.md) now receives the focused revision93 Tsubame020 parts01–03, Mao023 part01 and Event031 parts01–06 as one complete person-level revision. The source-reading acceptance above remains the earlier transaction; this later portrait acceptance was separately earned. Independent review tested the complete body alone, then its companion, against the ten current originals and representative older contrary controls. Self-containment passed independently. Fidelity passed after the exact PRODUCER-RELAY-01 remedy was applied to separate files and the actual repaired pair was independently checked, followed by principal adoption. The [source/scope companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_HATSUBOSHI_PRODUCER_SOURCE_AND_SCOPE.md#acceptance-at-this-boundary) records both property results, the actual reviewed identities, competing interpretations and audiovisual sufficiency limits.
+
+The revision strengthens his correctable diagnosis, serious provisional preparation, limited acting execution, outward apology, costly availability, dual-cause fatigue and planned rest, specific peer repair, literal humor, self-requested learning and successful creative combination. It preserves ordinary care and privacy, route-specific history and relationship differences. It does not collapse two Event031 constructions, assign him Mao's private thought, infer completed duty coverage/recovery, or turn a character's written appraisal into new listening. The narrower relay correction is also carried into the current-state map, living side-character synthesis and NPC ledger: main05 L52 is Tsubame's request, L56 the mother's agreement, and completed transmission is not shown. Her qualification remains `DEFERRED_EVIDENCE`.
+
+The [dated qualification receiving](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md#producer-source-lock13-written-acceptance) records `COMPLETE_AT_BOUNDARY` for this existing portrait and Gate E sufficiency for the actual written propositions. No new source admission, recording inspection, guard, own-person answer, numbered Gate E pass or Gate F/G closure is supplied. The historical49-person/31-portrait cohort and thirteen-idol Phase3 accounting remain intact. Current164 guards/213 answers and11 own P0/13 central P1 pending remain unchanged. The earlier distributed-status table retains its dated filing boundary; this section supersedes its pending-manuscript implication for the Producer alone. Other expanded manuscripts and performance questions keep their individual dispositions. This is a reviewed continuing-branch receiving candidate; actual publication, exact-head audit and main integration are separately verifiable transactions, not certified in advance by this receipt.
 
 ## Continuing uncertainty and audiovisual limits
 
