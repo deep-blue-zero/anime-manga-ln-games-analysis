@@ -906,7 +906,8 @@ None invalidates completion of the initial V01-V14 lock. Any later admission req
 - **Scope:** priority expansion subjects Kanade, Mizore, Nozomi, Yuuko, Natsuki and Mayu; Kaori independent audit and Asuka-Kaori reciprocal investigation; whole-cast qualification audit including Rikka/Tachibana, teachers, family and adults; reciprocal configurations Mizore-Nozomi, Yuuko-Natsuki, Kumiko-Kanade and others the evidence supports.
 - **Held artifacts:** the run folder; the Kaori monograph; the planned `04 Character Modeling/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md`; the six mutable cumulative ledgers (character state, relationship state, voice/register, behavior/gesture, music/pedagogy/performance, institutional state); and a revision note in `HIBIKE_CHARACTER_MODELING_METHOD.md`. Any other writer that would update one of these coordinates through the run record. Frozen readings, checkpoints, locator indexes, the source lock, existing audits and the immutable blind prediction are untouched.
 - **Authority treatment:** every output stays `draft_noncurrent` until the run's acceptance tranche; nothing in the run is current authority before then.
-- **Next authorized action:** freeze and publish the independent finding records (tranche 2).
+- **Stage (tranche 2):** stage 2 is complete. The 24 independent finding records are frozen and committed in the run folder, together with a targeted-evidence record. The reread test was met at run level by the union of participants' reading (no per-unit records). The owner waived it on 2026-12-06 as a recorded deviation: no MACRP-F, and no change to any sequential reading or high-water mark. Stage 3 (drafts and independent reviews) is in progress in the working plane.
+- **Next authorized action:** finish the reviews and revision rounds, run the reciprocal audits and the sealed tests, then publish tranche 3 (drafts, reviews, qualification register and ledger change sets).
 
 ---
 
