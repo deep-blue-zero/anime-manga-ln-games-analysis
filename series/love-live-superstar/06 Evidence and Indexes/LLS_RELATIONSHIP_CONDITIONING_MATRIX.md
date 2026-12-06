@@ -1192,104 +1192,106 @@ S1E12 should test whether these revised relations survive final Season-1 competi
 
 ## S2E01 directional updates — founding five meet the next cohort
 
+**S2E01 reconciliation authority:** [accepted episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E01_GPT_AUDIT_RECONCILIATION_V2_4.md) and [72 attributable revisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s2e01-accepted-source-specific-records), at S1E01–S2E01 only.
+
 ### Kanon → Kinako @ S2E01
 
 - **State:** first-time senior / practical guide → prospective recruiter/mentor.
 - **Authority asymmetry:** Kanon possesses one year of experience, public Liella! status and school familiarity; she is nevertheless new to being called `先輩` and does not present herself as finished authority.
-- **What Kinako activates:** delight at senior identity; desire to include first-years; later recognition that Liella!'s current level is intimidating novices.
-- **Characteristic behavior:** first solves Kinako's practical lostness; later explains school idols autobiographically; after diagnosing the prestige gap, names the asymmetry, says she personally wants to do school idols with Kinako, reveals her own growth/dependence history, and leaves an open invitation.
-- **Conflict/repair:** no direct interpersonal conflict; the problem is status distance. Repair works by making Kanon's developmental past visible rather than denying current asymmetry.
+- **What Kinako activates:** delight at being addressed as a senior. Kanon tells the others that talking with Kinako made her want to work with first-years. The later report about recruitment reaches the seniors through school friends.
+- **Characteristic behavior:** volunteers to guide Kinako home. They talk about snow and city life, Kanon enjoys hearing the senior address again, and Aria serves their guest. Kinako asks about school idols. Kanon describes her first year and offers a visit. Later Aria tells Kanon how a live moved her. Kanon echoes her sister's words and considers showing footage. Finding Kinako already watching the street display, Kanon tells her she wants to work with her, describes the help she received, and offers a weekend rehearsal to watch.
+- **Conflict/repair:** Kinako's first `はい` answers whether she is a new student. Kanon joins the premature welcome. Kinako contradicts it, Kanon asks whether she is lost, Chisato apologizes and suggests an escort, and Kanon volunteers. Ren later asks whether she arrived safely.
 - **Limitation:** mentorship beyond invitation is not yet established.
 - **Confidence:** high.
 
 ### Kinako → Kanon @ S2E01
 
 - **State:** lost new student → admiring junior / prospective participant.
-- **What Kanon activates:** practical trust, strong `すごい` appraisal, senior address, curiosity about school idols, and eventually willingness to approach the live invitation.
+- **What Kanon activates:** senior address, curiosity, a frank `変わった人っすね…` and admiration for Kanon's night practice. Kinako tells Mei that Kanon took her home and invited her to the club.
 - **Speech conditioning:** `かのん先輩` establishes hierarchy while ordinary conversation remains possible.
-- **Tension:** admiration can motivate approach while simultaneously increasing perceived ineligibility.
-- **Endpoint:** prestige distance is reduced but not erased; Kinako remains at an invitation/recruitment threshold.
+- **Tension:** Kinako admires Kanon's practice and later asks about an activity that interests her but seems a poor fit. How far the admiration motivates or inhibits her remains interpretive.
+- **Endpoint:** after the linked run with Shiki, Kinako continues separately up the last stairs and says she cannot stop. She watches, voices surprise within the song and addresses Kanon again, `かのん先輩…`. Her judgment of her own capacity and her membership decision remain open.
 - **Confidence:** high.
 
 ### Founding five → Kinako / first-years @ S2E01
 
 - **State:** established successful second-years confronting a new cohort for the first time.
-- **Intent:** strongly inclusionary; quickly excited by the possibility of juniors and later explicitly chooses recruitment.
-- **Behavioral risk:** rapid group attention and accomplished public status can overwhelm or intimidate newcomers despite welcoming intent.
-- **Conditioning:** once the prestige problem is diagnosed, the group preserves high standards but shifts toward explaining/showing developmental possibility.
+- **Intent:** Keke imagines a sixth member and Chisato says she has been waiting for this day. Kanon and Ren recall a five-person expectation. All five subsequently respond to Kanon's recruiting proposal on the call.
+- **Behavioral risk:** the first welcome crowds Kinako. The seniors scout for `逸材`. Keke compares pupils by course and Sumire challenges the comparison. Two pupils recognize the quarreling pair as members of Liella!. Another group excuses itself when Keke approaches. These encounters supply plausible sources of friction. Their effect on any particular application remains open.
+- **Conditioning:** the notice offers a rooftop practice visit to interested observers, `興味ある人は見学歓迎!!`. Kanon invites Kinako to a weekend rehearsal. On the roof Kinako faces the five costumed founders, and Kanon asks her to watch the current Liella!. At the close Kanon begins `ようこそ！` and the five finish `｢Liella！｣へ！`. The invitation gives one visitor a performance addressed to her.
 - **Relationship implication:** **inclusionary intention ≠ accessible entry condition**; accessibility must be actively produced.
 - **Confidence:** high episode-locally.
 
 ### First-years → Liella! @ S2E01
 
 - **State:** newcomers encountering an already famous/competent school group.
-- **What Liella! activates:** admiration, star/championship-candidate perception, and fear of not keeping up.
-- **Mechanism:** current achievement is visible while the year-long history of failure/training/revision is not.
-- **Result:** reputation attracts attention but suppresses club-entry behavior.
+- **What Liella! activates:** responses include fan support, interest in an invitation and reported worry about keeping up. Mei tells Kinako that reaching the finals is predicted and reports the worry about keeping up. Separately, Yae, Kokono and Nanami report to the founders after a first-year speaks to them. The edit lets the viewer hear both conversations. The prediction of championship contention on some sites comes earlier from Keke.
+- **Mechanism:** current accomplishment is conspicuous. Some beginners may read it as an entry requirement. The actual demands of practice, other interests and a preference to remain a spectator also fit the evidence.
+- **Result:** pupils request signatures and a photo, some leave Keke's approach, and pupil K encourages pupil L to try. L answers `いやいや 私なんて…` as the two pass the notice where Kinako is standing. The recruitment box has zero submissions when checked. These responses do not establish a common reason.
 - **Counterpressure:** direct senior contact and invitation/performance that emphasize first steps and development.
-- **Confidence:** high.
+- **Confidence:** high for the individual encounters, box check and reported worry. A common cause across newcomers remains open.
 
 ### Keke → Sumire @ S2E01
 
 - **State:** antagonistically intimate founding teammate + confidential burden relation.
-- **What Sumire activates:** the one established context in which Keke's hidden Shanghai/results pressure is discussable.
+- **What Sumire activates:** a direct question about returning to Shanghai and an occasion for a limited disclosure.
 - **Behavior:** discloses `次の大会まで` reprieve; cuts off Sumire's worry; reiterates secrecy from `かのんたち`; uses rough/comic threat language.
-- **Relationship meaning:** confidential trust persists without surface softness. Sumire is allowed to know but discouraged from taking responsibility.
+- **Relationship meaning:** Keke tells Sumire she has received a temporary reprieve because of recognition. When Sumire starts to infer that they must win, Keke interrupts and sets a disclosure boundary. Concern for teammates and control of her own information are compatible motives.
 - **OPEN:** whether that asymmetry remains sustainable if the information becomes group-relevant.
 - **Confidence:** high.
 
 ### Sumire → Keke @ S2E01
 
-- **State:** sole established private carrier of Keke's results/Shanghai burden.
-- **Behavior:** checks the status, immediately infers the likely competition consequence, accepts the continued confidentiality boundary.
-- **Relational function:** concern is active even when Keke tries to define it as not Sumire's problem.
+- **State:** the peer shown receiving Keke's private update about Shanghai.
+- **Behavior:** asks about returning to Shanghai. Keke initially rebuffs her. Sumire disclaims concern, then begins a conditional about Keke actually having to return. After Keke reports the reprieve, Sumire starts `今回 優勝するしか…！`. Keke cuts her off and requests secrecy. Sumire gives no explicit promise. Who else knows and what result is required remain open.
+- **Relational function:** Sumire's follow-up after the rebuff gives her disclaimer a caring reading. How she understands her responsibility remains open.
 - **OPEN:** secret-bearing cost and future conflict if collective decisions depend on missing information.
 - **Confidence:** high.
 
 ### Ren → new cohort / Yuigaoka @ S2E01
 
 - **State:** student-council president and founding Liella! member after S1 co-bearing revision.
-- **Behavior:** supports adding first-years and frames new links through `結ぶ`; does not protect the founding five by invoking their superior competence.
-- **Institutional conditioning:** stable/growing school conditions permit formal authority to function as connection-building rather than emergency prestige gatekeeping.
+- **Behavior:** supports adding first-years and describes strands connecting, qualifying her reading of her mother's wish with `と思います`. She invites pupils to help build the school in her entrance address and later reports the decision to open music-course facilities as the ordinary course grows to three classes.
+- **Institutional conditioning:** in this non-crisis episode Ren uses her student office to invite participation and reports a concrete widening of facility access. The school's growth gives those actions their context.
 - **Countercondition:** severe future institutional threat remains untested.
 - **Confidence:** high.
 
 ### Chisato → founding five / prospective juniors @ S2E01
 
 - **State:** established dance specialist now socially a senior.
-- **Behavior with founders:** continues direct choreography-position authority.
-- **Prospective junior relation:** no sustained coaching sample yet; the episode raises the question of whether advanced specialist standards can become teachable rather than intimidating.
+- **Behavior with founders:** urges the founders on during conditioning, then assigns positions and restarts a separate formation check. Later she notices Kanon's strained expression and encourages her. In the rooftop discussion she recalls the victory goal. After Keke raises recruitment, Chisato floats continuing as five. Ren asks what that means, and Chisato qualifies the option with `寂しいけど` and `そういう考え方も…`.
+- **Prospective junior relation:** apologizes to Kinako for the misunderstanding and suggests helping her home. Whether Chisato can adapt advanced practice for beginners remains open.
 - **Frozen-risk status:** paternalistic autonomy-testing neither strengthened nor rejected.
 - **Confidence:** high for founder coaching; OPEN for junior conditioning.
 
 ### Sumire → incoming students @ S2E01
 
 - **State:** publicly recognized senior with real show-business history and now demonstrated Liella! center competence.
-- **Behavior:** receives requests for photos/autographs with ordinary gratitude rather than defensive status escalation.
+- **Behavior:** pupil B recognizes Sumire by name, and fan A asks for her autograph. Sumire appears flustered. The montage moves among recipients as other pupils ask for a photograph or signature and offer support. Kanon gives the later thanks.
 - **Relationship implication:** junior admiration supplies credible recognition without automatically producing hierarchy-seeking behavior from Sumire.
 - **Confidence:** high locally.
 
 ### Mei ↔ Shiki @ S2E01
 
 - **State:** pre-existing familiar first-year relation is evident.
-- **Evidence:** Mei addresses Shiki familiarly; Shiki responds in an idiosyncratic analytical register.
-- **Do not infer:** deeper intimacy category, history, or later group function from S2E01 alone.
+- **Evidence:** Mei addresses Shiki by name and as `お前`, and compares the situation to middle school. Shiki greets Mei by name and explains the seating as chance. The rear-board views place them beside each other in the back row, Shiki on the corridor side. Mei notices the commotion as Shiki and Kinako pass the classroom. Later Mei delights in seeing the performers at close range, and Shiki replies `必然`. Set beside the seating explanation `偶然`, the reply allows a practical reading of the intervention, a relational reading involving Mei, and dry humor.
+- **Do not infer:** a deeper intimacy category, history beyond the middle-school reference, or a plan by Shiki to bring Mei to the performance.
 - **Confidence:** medium for familiarity only.
 
 ### Natsumi → Kinako @ S2E01
 
 - **State:** first-year peer advisory interaction.
-- **Behavior:** answers Kinako's hypothetical with an efficiency/cut-loss view of unsuitability.
-- **Effect on Kinako:** prompts direct anti-fatalistic counterargument that suitability cannot be known before trying.
+- **Behavior:** notices Kinako looks troubled and twice invites her to use her given name. She distinguishes a genuine mismatch from what one can know before trying.
+- **Kinako's part:** calls her `CEO` and asks about her own uncertainty. The earlier full-scene accounts identify Natsumi as continuing her answer through `分からないでしょ？`. Shiki then tells Kinako `自分に 正直に` in an even voice. Their subsequent linked run and separate final positions give Shiki a bodily role in Kinako's arrival. The means of release and Kinako's consent remain open. The effect of the advice on Kinako's decision remains open.
 - **Confidence:** medium locally; broader relationship OPEN.
 
 ### Liella! founding five → succession itself @ S2E01
 
 - **Frozen prior:** coherent differentiated five-person group, explicitly not immutable.
 - **S2E01 shift:** founders decide that connection to first-years belongs inside Liella!'s future even while they remain committed to championship standards.
-- **New relationship problem:** newcomers initially relate to the five as stars/experts rather than reachable peers, creating status distance.
-- **Current solution:** developmental disclosure + performative invitation.
-- **Transition:** non-immutability **STRENGTHEN**; founder competence becomes an access problem **REVISE/EXPAND**; equal junior authorship remains OPEN.
+- **New relationship problem:** some juniors speak of stars or difficult practice. Kinako also knows Kanon as the senior who helped her home. Both relationships are available before the rooftop performance.
+- **Achieved here:** the five enact a welcome for Kinako. At `くれるのはね そう！ 君さ！` the hosts sing that she gives them excitement. The sung address opens for her spoken `え！ うそ`, and the edit returns to a smiling performer before the refrain. Afterward Keke catches Kinako. Kanon reaches out with `ようこそ！`, and several voices finish `｢Liella！｣へ！` over the flag. The caption names the five for that completion. They hold the rehearsed performing parts. First-years already ask questions, advise, intervene and respond outside the club's governance. A novice's training, sustained participation and share in decisions remain open.
+- **Transition:** non-immutability **STRENGTHEN**; **REVISE/EXPAND** the model to include the possibility that the founders’ visible competence contributes to some first-years’ reported worry about keeping up; equal junior authorship remains OPEN.
 - **Confidence:** high.
 
 ## Next step

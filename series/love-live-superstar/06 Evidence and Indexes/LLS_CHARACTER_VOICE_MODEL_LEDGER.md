@@ -1335,27 +1335,29 @@ S1E12 should test whether Kanon's fear-inclusive `大丈夫`, Keke's bare `す�
 
 ## S2E01 voice updates — first senior/junior boundary
 
+**S2E01 reconciliation authority:** [accepted episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E01_GPT_AUDIT_RECONCILIATION_V2_4.md) and [72 attributable revisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s2e01-accepted-source-specific-records), at S1E01–S2E01 only.
+
 ### Shibuya Kanon
 
 #### Seniority-surprise mode
 
-- Kinako's `かのん先輩` produces `かのん…せん…ぱい？` and a request to hear the address again.
+- Kinako's `かのん先輩` draws `えっ！ かのん… せん… ぱい？` and a request to hear the address again. The existing voice account describes the broken-up echo giving way to laughter and a quieter request. Kinako obliges, then closes the exchange with a dry `変わった人っすね…`.
 - **Pragmatic function:** delighted/awkward recognition that Kanon's social position has changed.
 - **Model caution:** seniority is institutionally real before it is fully naturalized in Kanon's self-presentation. Do not make her automatically mentor-like in every interaction from this boundary.
 
 #### Autobiographical mentor/recruiter mode
 
-- Acknowledges likely status discomfort directly: `先輩しかいなくて 気後れしちゃうかもしれないけど`.
+- Raises a possible discomfort in `先輩しかいなくて / 気後れしちゃうかもしれないけど`. Her drawn-out `き～な～子ちゃん` and apology for startling Kinako precede the personal invitation.
 - Uses explicit person-specific desire: `私 きな子ちゃんと一緒に スクールアイドルがしたいんだ`.
 - Uses developmental self-disclosure rather than only praise/advice: `私だって 最初は 何もできなかった / でも みんなが いてくれたから…`.
 - Ends with future/open invitation: `待ってるから`.
-- **Model rule:** in a prestige-gap recruitment context, Kanon can lower relational distance by exposing her own developmental history rather than presenting herself as finished authority.
+- **Model rule:** in a prestige-gap recruitment context, Kanon can offer her own developmental history to an interested junior. At the café Kinako asks the question, and later tells Mei she understood Kanon to have invited her. At night Kanon names the person she wants beside her.
 - `最初は何もできなかった` is rhetorical compression; do not overwrite S1's directly attested early capacities.
 
-#### Competition/inclusion deliberative mode
+#### Stating a wish for new companions
 
-- `でも それって 自己満足になっちゃうんじゃないの？` appears when five-only competitive efficiency is proposed.
-- This is values-based group-purpose language, not a rejection of winning or demanding practice.
+- `私 きな子ちゃんと話しているうちに / 思ったんだ / 新入生と一緒に頑張りたいって` gives Kanon's own account on the call. At the later debate her captioned reflection is `レベルが高そう… か`.
+- Sumire asks the self-satisfaction question, then finishes her following remark about what she had heard of school idols over Kanon’s listening shot. In a different scene it is Kanon's soft `うまく 伝わらない…` that carries across the image of Kinako on the balcony into Kanon's own suggestion of showing live footage.
 
 ### Sakurakoji Kinako
 
@@ -1372,22 +1374,21 @@ S1E12 should test whether Kanon's fear-inclusive `大丈夫`, Keke's bare `す�
 #### Senior address
 
 - `かのん先輩` is established immediately after identity/status clarification.
-- The address preserves real seniority/admiration asymmetry even after Kanon reduces interpersonal distance.
+- Kinako directly addresses Kanon on the walk, at night and after the performance. Talking to Mei, she refers to Kanon as `かのん先輩`. The same form serves two different conversational purposes. On the roof her short spoken `え！ うそ` breaks into the sung address after `君さ！`. After the number she gives a cheek-pressed exclamation and a separate wavering cry. Her later `かのん先輩…` is quiet and breathy.
 
 #### First-name self-reference
 
 - `きな子` self-reference appears in ordinary speech (e.g. home/origin context).
-- Preserve as an attested candidate pattern rather than forcing it universally.
+- It also occurs when she is alone (`きな子の家は… どこっすか…`). At the album she says `私が… / アイドル…`. The later `練習についていけない… か` has no overt first-person pronoun.
 
 #### Face-saving urban-confidence mode
 
 - Comic claims of Tokyo familiarity contrast with observable lostness.
 - Function appears to be face-saving/self-presentation under unfamiliarity rather than a stable lying disposition.
 
-#### Anti-fatalistic challenge mode
+#### Asking a peer for advice
 
-- `でも やってもないのに / 向いているかどうかなんて / 分からないでしょ？`
-- Direct challenge becomes available when another person states suitability fatalism, even while Kinako herself remains uncertain about school idols.
+- `興味はあるけど / 自分には向いてなさそうな時 CEOなら…` frames a question about apparent fit. Kinako addresses Natsumi by the title on her card. The ensuing `分からないでしょ？` belongs to Natsumi on the existing turn-specific accounts.
 
 ### Tang Keke
 
@@ -1396,34 +1397,35 @@ S1E12 should test whether Kanon's fear-inclusive `大丈夫`, Keke's bare `す�
 - `すみれが気にすることではないのデス！`
 - `かのんたちには ないしょデスよ`
 - Direct boundary language and stylized `デス` coexist with a confidential relationship; rough/comic threat language does not imply low intimacy.
-- The hidden-pressure speech remains markedly more restrictive than Keke's ordinary tendency to externalize group goals.
+- The existing voice account describes a shift from the restrained `関係ありません` and the report `猶予はもらえました` to a quick interruption and `ないしょデスよ`. Keke speaks to Sumire. `かのんたちには` identifies the people from whom she wants the information kept.
 
 #### Recruitment acceleration
 
 - Rapid junior/member assumptions persist when Kinako first reaches the group.
-- This mode is enthusiastic but can be socially overwhelming from the junior side.
+- Kinako contradicts the group's welcome. R02 reports `大家快看啊` as Keke raises the phone at D0093. Earlier Japanese and voice reports hear her introduce herself with `我叫唐可可` at D0209. Both rows, and D0690, print only `(中国語)`. R09 reports a rapid, indistinct turn near Kinako's quieter address. Earlier readings disagree on its meaning, so D0690 has no settled translation.
 
 ### Heanna Sumire
 
-#### Reputation-realism mode
+#### Disputing a comparison during scouting
 
-- `名前だけ 一人歩きしてもね…` distinguishes public image from demonstrated current result.
-- This is consistent with entertainment/show-business literacy and should be available in publicity/status contexts.
+- `音楽科だからって / 上とは限らないでしょ` answers Keke's comparison. Sumire begins `私は / ショウビジネスで…` before Keke interjects.
+- Their blame routine varies its replies. Sumire answers `あんたもでしょ！`, then `どうしてそうなる`, then `だから なんで！`. The existing voice report describes the middle reply as dry.
+- On the roof Sumire asks `自己満足になっちゃうんじゃないの？` and continues `そういうんじゃないって聞いてたけど`. R05 hears the same measured turn finish over the image of Kanon. The question concerns this proposal to continue as five.
 
 #### Recognition receipt
 
-- Under direct fan attention, simple `あ…ありがとう` is attested without immediate compensatory boast or grievance.
-- Do not erase theatrical bravado from the broader model; this adds a lower-intensity response when recognition is already credible.
+- When a pupil recognizes Sumire and a fan asks for her autograph, she appears flustered (`え？`, `うわわ`). Kanon speaks `あ… ありがとう` to pupils later in the montage on the caption-color and turn-specific evidence.
+- Do not erase theatrical bravado from the broader model; this adds a surprised response to a fan in a scene with no role loss.
 
 ### Arashi Chisato
 
 - Specialist coaching/position language persists: `かのんちゃんは ０の位置 / すみれちゃんは ２の位置`.
-- Concise numerical/positional instruction remains an attested domain register.
+- Concise numerical/positional instruction remains an attested domain register. During conditioning her repeated `まだまだ～！` carries over the trainees' exertion. In conversation she voices the reputation caution `名前だけ 一人歩きしてもね…`. Her `ま～ゆっ` and `あんまり 根詰めない方がいいよ` address Kanon's expression and workload.
 - No new S2E01 evidence changes the frozen anti-isolation/paternalism voice distinction.
 
 ### Hazuki Ren
 
-- Formal register now carries inclusionary succession language: `一つの紐と紐が結ばれて つながっていく`.
+- Ren uses formal speech in the entrance address and on the call. R04 describes her closing address with hall reverberation, followed by applause and drier classroom voices. Her incoming facilities explanation begins before the picture changes to the clubroom. After `一つの紐と紐が結ばれて / つながっていく`, she qualifies her reading of her mother's wish with `でもあると思いますから`.
 - This strengthens the rule that Ren's politeness/formality does not fix pragmatic direction: the same broad register family can support gatekeeping, inquiry, affiliation, administration, or connection depending on state/context.
 
 ### Onitsuka Natsumi
@@ -1431,14 +1433,14 @@ S1E12 should test whether Kanon's fear-inclusive `大丈夫`, Keke's bare `す�
 #### Self-brand / commercial mode
 
 - `オニナッツ！` self-branding is directly attested.
-- Self-described CEO framing; subscriptions, streaming, superchats, private-life content and monetization vocabulary.
-- `ですの` is a recurrent stylized marker in this episode.
-- `時は マニーなり！` combines comic code-switching/loanword play with explicit money/time framing.
+- Her card gives `鬼塚 夏美 / onitsuka natsumi` and `CEO`. D0367 gives the reading `おにつか　なつみ`. D0368 and D0591 print `鬼夏美` in the branded introduction. She asks for subscriptions, announces tomorrow's video and a recurring Sunday livestream, and solicits `投げ銭 追い銭 プレゼント`.
+- `ですの` is a recurrent stylized marker in this episode. Existing voice reports distinguish her projected introduction, plainer `ん？ 何か？` to Kinako and renewed promotion. Stylization also occurs in peer-directed speech and the retake complaint.
+- D0614 prints `時は マニーなり！` after Natsumi's complaint about five minutes lost. R07 renders the heard money word as `マネー`. The joke equates time with money.
 - Do not treat every future utterance as monetization talk or append `ですの` mechanically; broader register remains underdetermined.
 
-#### Suitability-efficiency judgment
+#### Qualifying advice to a peer
 
-- `向いてないことを いくら頑張ったって / ダメなものは ダメですの` is an attested direct advisory formulation.
+- `向いてないことを いくら頑張ったって / ダメなものは ダメですの` is the first part of Natsumi's answer. Existing AV reports identify her continuing through `分からないでしょ？` in a plainer register. She also twice invites Kinako to call her `夏美`.
 - One sample only; voice function is clearer than stable worldview.
 
 ### Yoneme Mei
@@ -1446,20 +1448,19 @@ S1E12 should test whether Kanon's fear-inclusive `大丈夫`, Keke's bare `す�
 #### Exposed-interest roughness
 
 - `な～に見てんだ！` is attested when her attention toward Liella! is noticed.
-- Current evidence supports rough defensive speech under exposure; ordinary/private baseline remains OPEN.
+- The existing voice account contrasts `しゅごい～！` with the sharp reply and describes a switch to rough speech when Kinako notices her. R09 reports breathless delight at `こんな近くで～！` beside the rooftop door. Mei refers to Kanon as `澁谷さん` while speaking to Kinako. When explaining the club's standing she uses hearsay and then `私は よく知らね～けど`. Her ordinary baseline remains OPEN.
 
 ### Wakana Shiki
 
 #### Terse analytical/literal mode
 
-- `平等なランダム配置によってここに導かれた` is unusually literal/analytical phrasing for an ordinary seating question.
-- Technical vocabulary appears around her device/experiment (`足関節神経ブロック…`).
+- `平等なランダム配置によって / 導き出されたもの つまり偶然` is her explanation of the seats. `おはよう メイ`, `ファイトー` and the later `必然` give this sparse dialogue several functions.
+- She reports `足関節神経ブロック 一部シンクロ完了`. During travel Kinako calls `若菜さ～ん` to Shiki by surname. Shiki gives the brief encouragement `ファイトー`.
 - Current voice evidence supports concise analytical/technical availability.
 
-#### Attribution caution
+#### Local advice
 
-- `自分に正直に` occurs in the Kinako/Natsumi/Shiki sequence, but S2E01 source inspection here does not establish speaker identity securely enough to make it a Shiki signature.
-- **Do not simulate this line as a Shiki voice marker from S2E01 authority.**
+- Shiki delivers `自分に 正直に` calmly and evenly after Natsumi's answer. Kinako gives a short startled response. This establishes one turn. Its generality as a voice marker remains OPEN.
 
 ### Founding-five ↔ first-year register transition
 
