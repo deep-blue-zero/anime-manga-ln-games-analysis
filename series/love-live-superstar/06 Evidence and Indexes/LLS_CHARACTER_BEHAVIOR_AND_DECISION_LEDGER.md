@@ -1471,15 +1471,17 @@ Update against `LLS_S2E02_DEEP_READING_V2.md` under the **S1E01-S2E02 only** bou
 
 ## S2E02 rules and two-boundary transitions
 
-### LLS-BHV-KANON-S2-001 — STRENGTHEN / REVISE: prestige-gap recruitment becomes practical, consent-seeking mentorship
+**Accepted S2E02 reconciliation:** [episode audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E02_GPT_AUDIT_RECONCILIATION_V2_4.md); LLS-CR-1066–1119. Japanese text/stills and attributed AV reports keep their channel and coverage limits.
 
-S2E01 established that Kanon reduces prestige distance by disclosing acquired competence and making a person-specific invitation. S2E02 adds the operational layer:
+### LLS-BHV-KANON-S2-001 — STRENGTHEN / REVISE: person-specific invitation develops into practical, consent-seeking mentorship
+
+S2E01 showed disclosure of acquired competence and a person-specific invitation, without showing Kinako's enrollment reply. S2E02 establishes actual participation and adds the operational layer:
 
 - **Trigger:** recruited novice struggles, overpaces, or interprets lag as burden on championship goal.
 - **Perceived stakes:** novice flourishing, group competitive goal, and wider first-year access.
-- **Observed response:** normalize first-day weakness; join effort; regulate pace (`自分のペースで`); reject novice self-blame; accept senior responsibility for burden.
-- **Policy condition:** if the group changes practice to protect access but the intended beneficiary rejects the change, Kanon reopens the decision and asks directly whether the junior accepts the real costs.
-- **Current rule:** **novice difficulty + burden risk → practical support and structural accommodation, but accommodation remains revisable by the novice's informed choice.**
+- **Observed response:** normalize first-day struggle; join effort; advise pacing (`自分のペースで`); reject novice self-blame; accept responsibility for burden. Advice is not proof of measured safe regulation or successful de-escalation.
+- **Policy response:** Kinako reopens the matter with `やっぱり 戻しませんか？` (D0556/L574). Kanon takes up her request, acknowledges her own doubt, and tests the proposed change with Kinako and the group through cost disclosure, two questions and consultation (D0576–0589/L594–607).
+- **Current rule:** practical support and an intelligible accommodation remain revisable: Kanon takes up Kinako's request and tests the proposed change with her and the group. This episode supplies that response, not Kanon's initiation of the junior's reconsideration.
 - **Counterexample/limit:** Kanon initially accepts the reduced menu before Kinako's preference is fully integrated; over-accommodation remains possible.
 - **Confidence:** high through S2E02.
 
@@ -1488,74 +1490,86 @@ S2E01 established that Kanon reduces prestige distance by disclosing acquired co
 - **Character/state:** Kinako @ S2E02.
 - **Trigger:** real physical lag inside a valued group pursuing a consequential championship goal.
 - **Perceived stakes:** harming seniors' chance / becoming `足を引っ張る`.
-- **Observed response:** self-initiated early running and additional effort; pushes above sustainable pace; later assigns herself causal blame for intimidating recruits.
-- **De-escalation:** Kanon's pacing and explicit rejection of personal blame.
-- **Counterexample:** does not withdraw from the club; burden fear currently drives more effort rather than self-removal.
-- **Evidence:** `493.690–538.870`; `783.740–837.900`.
+- **Observed response:** welcomes Keke's former-beginner guide and says she will start tomorrow; fear of hindering the seniors plausibly contributes to pushing hard during exercise. Later assigns herself blame for hesitant recruitment, without proving a single cause, completed 3 km or sustainable threshold.
+- **Care offered:** Kanon's pacing advice and explicit rejection of personal blame; the degree of de-escalation remains open.
+- **Counterexample:** does not withdraw from the club. Welcomed practical guidance and burden concern both accompany further effort; their contributions cannot be isolated.
+- **Historical comparison:** O2 §5.2 retains a limited analogy with earlier Kanon: both voice concern about a perceived cost to valued people. Earlier Kanon considered removing herself; Kinako continues exerting herself. Their responses differ, and recurrence remains open.
+- **Evidence:** welcomed guide and intended start D0162–0170/L180–188; pacing/tensing exchange D0237–0245/L255–263; burden exchange `493.690–538.870`; later self-attribution `783.740–837.900`.
 - **Confidence:** high locally.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
-### LLS-BHV-KINAKO-S2-002 — Anti-fatalism becomes self-directed when desire is separated from social judgment
+### LLS-BHV-KINAKO-S2-002 — Earlier dissent develops into a later restoration proposal
 
-- **Prior state:** S2E01 Kinako can say suitability cannot be known before trying, but remains personally intimidated.
+- **Prior state:** the earlier qualified suitability advice belongs to Natsumi; do not attribute it as Kinako's established prior cognition. E2 shows Kinako trying the practice and, before Mei's advice, telling Shiki that the seniors are kind, the work somewhat hard, and that understandable given the Love Live aim (D0202–0207/L220–225).
 - **Trigger:** after trying, real difficulty and others' interpretations create pressure to accept an easier route.
-- **Corrective input:** Mei asks whether Kinako knowingly chose the difficult goal and tells her to trust what she wants rather than surrounding voices.
-- **Observed response:** asks seniors to restore prior practice; accepts potential same-year isolation; recommits to championship goal.
-- **Current rule:** **actual difficulty + social disqualification pressure + reminder of self-authored desire → Kinako can treat difficulty as a chosen developmental cost rather than proof she has no right to choose.**
-- **Limitation:** relational prompting is important; stable unaided self-confidence is not yet established.
+- **Corrective input:** Mei asks whether Kinako knowingly chose the difficult goal, receives her qualified confirmation, and tells her to trust what she wants rather than surrounding voices (D0519–0528/L537–546).
+- **Observed response:** objects to simplification BEFORE Mei's advice; AFTER trying the changed practice and receiving the advice, asks for restoration BEFORE qualifying her standing. Answers Kanon's later risk/goal questions and develops her own account of effort and enjoyment.
+- **Observed sequence:** actual difficulty and a positive account to Shiki precede early dissent; a changed practice and later peer encouragement precede Kinako's restoration proposal. Her fuller enjoyment/recruitment argument is a further contribution of her own. This empirical sequence does not predict that those conditions cause another proposal, prove a cognitive conversion, or establish entitlement or exclusion.
+- **Limitation:** the advice is plausibly supportive, but neither necessary causation nor zero influence is established; stable unaided self-confidence remains open.
 - **Confidence:** high episode-locally.
-- **Revision state:** STRENGTHEN / REVISE from S2E01 candidate.
+- **Revision state:** REVISE the misassigned S2E01 cognitive precursor; preserve new E2 evidence of local initiative.
 
 ### LLS-BHV-KINAKO-S2-003 — Junior deference can coexist with consequential dissent
 
 - **Trigger:** senior group adopts a policy Kinako believes misrepresents what she wants from the activity.
-- **Observed response:** marks status risk (`失礼かもしれないっすけど`) but still asks `戻しませんか？`, sustains her argument, and then repairs hierarchy with `出過ぎたまねを` after speaking.
+- **Observed response:** asks `戻しませんか？` before marking status risk (`失礼かもしれないっすけど`), sustains her argument, and apologizes with `出過ぎたまねを` afterward. Her repeated objection/sobbing precede Kanon's explicit isolation warning; `分かってます` has an unstated object.
 - **Model implication:** do not equate deferential markers with passivity or agreement.
 - **Confidence:** high locally.
 
 ### LLS-BHV-REN-S2-001 — Institutional access problems trigger structural accommodation, but junior evidence can revise policy
 
-- **Trigger:** zero first-year recruitment + evidence current practice is interpreted as inaccessible.
-- **Perceived stakes:** rooting school-idol activity in Yuigaoka and carrying maternal institutional purpose forward.
-- **Observed response:** favors simplifying practice even while wanting Love Live victory.
+- **Trigger:** no apparent further prospective entrant in the reported inquiry, alongside particular pupils' reluctance; Kinako has already joined.
+- **Perceived stakes:** rooting school-idol activity in Yuigaoka, carrying maternal purpose forward and the lone first-year's possible feeling of lag. A beginner may improve over time while the club-choice window closes sooner; Sumire's timing objection is a practical contribution, not a rejection of learning.
+- **Observed response:** argues for a change to common practice by tentatively supporting Chisato's simplification proposal and giving an access/continuity rationale while still valuing victory. No formal office is invoked (D0412–0426/L430–444).
 - **Revision condition:** affected junior explains that difficult championship striving is itself part of what she chose/admired.
-- **Observed revision:** accepts `そのとおりだと思います` and changes course without rank defense.
-- **Current rule:** **institutional access concern → formal structural adjustment; credible affected-person evidence can override the initial design.**
+- **Observed revision:** endorses Kinako's group-directed argument with `そのとおりだと思います` and supports a different means without rank defense (D0600–0604/L618–622).
+- **Current rule:** Ren argues for a common-practice change and later endorses a different means after the affected junior's testimony. This is demonstrated influence within shared deliberation, not an office-based adjustment.
+- **Trial follow-through:** historical reports and R06 identify Ren as the speaker of the quiet address to Sumire at D0478/L496 and of the suggestion that those wanting more practice do it individually at home at D0483–0484/L501–502. No instructor, completed homework or compulsory extra dose is established. Kanon then asks Kinako to give the group's trial a little longer (D0488–0491/L506–509); published group hours therefore do not settle the full cost of keeping up.
 - **Confidence:** high locally.
 
-### LLS-BHV-KEKE-016 — STRENGTHEN: protective nondisclosure remains compartmentalized during relevant policy debate
+### LLS-BHV-KEKE-016 — Preserve the Shanghai boundary and qualify its inferred purpose
 
-- **New trigger:** reduced practice may affect Love Live victory; Sumire privately invokes Shanghai consequence.
-- **Observed response:** `すみれが気にすることではないデス` and no whole-group disclosure.
-- **Update:** Keke actively prevents her hidden stake from becoming either Sumire's burden or a public reason for policy.
-- **Strategic/moral status:** OPEN. S2E02 proves persistence, not harmlessness.
+- **New trigger:** reduced practice may affect Love Live victory; Sumire privately raises the unfinished Shanghai conditional.
+- **Observed response:** `すみれが気にすることではないデス`; the unfinished Shanghai conditional is not offered as an explicit reason in the represented group discussion.
+- **Update:** preserve Sumire's stated concern and Keke's rebuff, without completing the condition or certifying protective intent, a knowledge/listener census, or successful relief of Sumire's worry.
+- **Strategic/moral status:** OPEN. The exchange is observed; full stakes, inferred intention and later effects remain open.
 - **Confidence:** high.
 
-### LLS-BHV-MEI-S2-001 — Rough imperative speech can redirect a peer toward self-authored desire
+### LLS-BHV-MEI-S2-001 — Rough speech can carry peer encouragement alongside boundaries
 
 - **Character/state:** Mei @ S2E02.
 - **Trigger:** Kinako's chosen activity is being reframed by surrounding judgments and access policy.
-- **Observed response:** asks whether Kinako knowingly chose the goal/difficulty, then says `突き進んでくれよ`, `信じてみろよ`, `気にするな`.
-- **Relationship effect:** bluntness functions as autonomy support rather than comfort.
+- **Observed response:** asks whether Kinako knowingly chose the goal/difficulty, receives her qualified `それは… そうっすけど…` (D0519–0525/L537–543), then says `突き進んでくれよ`, `信じてみろよ`, `気にするな`.
+- **Relationship effect:** the advice supports a preference already expressed by Kinako; ordinary peer concern remains a sufficient rival to proxy ambition, and a necessary effect is unproved.
 - **Contradiction:** Mei simultaneously guards public association with school-idol interest; her own domain motive remains OPEN.
 - **Confidence:** medium-high.
 
-### LLS-BHV-SHIKI-S2-001 — Indirect facilitation can substitute for direct approach
+### LLS-BHV-SHIKI-S2-001 — Mediated contact also includes direct intervention
 
 - **Trigger:** Shiki wants Mei connected to the school-idol recruitment conversation.
-- **Observed response:** asks Kinako to invite Mei; later remains present and permits the topic to continue rather than taking over.
-- **Limitation:** motive and whether this is a stable Mei-specific strategy remain underdetermined.
+- **Observed response:** asks Kinako to invite Mei and also directly calls/prompts Mei. Contact can facilitate conversation while exposing Mei to attention she resists; her `偶然` is a claim, and prompting is not permission authority.
+- **Limitation:** use of an intermediary is observable; general efficacy or prior calculation is inferred. Motive and whether this is a stable Mei-specific strategy remain underdetermined.
 - **Confidence:** medium.
 
 ### LLS-BHV-LIELLA-S2-002 — Accessibility cannot be reduced to lower nominal difficulty
 
-- **System trigger:** current training image deters prospective juniors.
+- **System trigger:** particular pupils express hesitation about keeping up, while members are concerned about wider access.
 - **First response:** simplify official group practice.
-- **Observed mismatch:** seniors independently seek extra practice; Kinako rejects the simplification because difficult championship striving is part of the Liella! she chose.
-- **Correction:** restore honest shared standards while retaining novice pacing and asking Kinako to consent to the likely costs.
+- **Observed mismatch:** the changed common work ends under the agreed menu, while Kinako remains visibly exerted and Sumire finds it insufficient. The bounded R06 report attributes countdown, drill stop and session end to Chisato through vocal continuity/staging, not direct lip-sync during the count. Stretching is announced/acknowledged, with execution off-screen; later park arrivals establish no completed-workout census.
+- **Correction:** renew the shared championship aim after Kinako's request, two answers, consultation and later argument. Senior responses about nearly losing sight of the goal and over-attending to the immediate problem support a local mismatch (D0605–0612/L623–630). Five inward V hands then become six, with Kinako's attributed middle call before the explicitly collective victory word (D0615–0618/L633–636). This enacts her contribution without first membership or permanent equal authority. A full restored schedule and sustainably implemented pacing are unshown; affirmative choice and felt obligation can coexist.
 - **Current rule:** **access problem → do not assume either unchanged standards or reduced standards is sufficient; expose the real developmental path and let affected newcomers author whether the stakes are worth choosing.**
 - **External validation:** OPEN; no additional first-year recruitment is demonstrated within S2E02.
 - **Confidence:** high for internal mechanism.
+
+### Distinct ordinary contributions and evidence limits
+
+Sumire's recruitment-window objection is attributed in historical AV reports and supported by the new R04 exchange; her reassurance/blame redirection and Shanghai concern remain separate acts. Keke gives guest precedence and a valued former-beginner guide, without credited authorship of every drawing/exercise or proof of full execution. Chisato instructs, proposes, consults, implements the agreed stopping point and later assents.
+
+D asks after Kinako and reports seeing the run; E reports late roof practice; Kinako actively defends the club and supplies her voluntary-work/step-lesson explanation, interrupted by the whistle. Whether her explanation increases reluctance remains open (D0345–0357/L363–375; D0364–0373/L382–391). F's wind-ensemble preference/doubt/admiration differs from G's victory observation. The teacher, Kanon's working mother, food recipients and poster viewers have ordinary purposes. Busy turnout and attention do not establish applications. Kinako's cash/remittance/bread reply specifies no remitter or nutritional cause of fatigue.
+
+The personal 3 km guide and public 1 km / 16:00 meeting flyer have different recipients; the latter includes voice/dance work, stretching and an observation invitation. One-hour duration is spoken, not a printed finish time or measured 2 km reduction of one compulsory run. The restored victory poster still recruits.
+
+Reported music phases at the bench and park frame statements and pauses without identifying sincerity or causing a mental conversion. R05's melodic-alarm-versus-underscore distinction remains unused OPEN. No new numerical voice rule is inferred.
 
 ### Frozen competition model — PRESERVE / REVISE-EXPAND
 
@@ -1563,7 +1577,7 @@ S2E02 keeps victory non-sovereign: Ren explicitly prioritizes institutional prop
 
 ### Frozen task-contingent authority — STRENGTHEN / EXPAND ACROSS COHORT
 
-S1 froze authority as problem-fit among the founding five. S2E02 adds a new basis of authority: the junior possesses privileged evidence about what she herself values and is willing to bear. Kinako's performance skill remains below senior level, yet her testimony properly revises senior policy. This is not equality of expertise; it is **epistemic authority by relevance**.
+S1 froze authority as problem-fit among the founding five. S2E02 adds a new basis of authority: the junior possesses privileged evidence about what she herself values and is willing to bear. Kinako struggles with sampled tasks yet contributes reasons the others take seriously. This is a local instance of **epistemic authority by relevance**, not equality of all expertise, a formal vote or permanent governance equality.
 ---
 
 ## S2E03 rules and three-boundary claim transitions
