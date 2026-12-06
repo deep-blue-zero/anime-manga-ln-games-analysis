@@ -121,7 +121,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 
 #### Assessment `silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `silent-witch:louis-miller`
 - Scope: continuity `silent-witch-japanese-light-novels`
 - Source boundary: Only silent-witch:louis-miller@light-novel\#v1-character-monograph \(the canonical V1 character monograph SW\_CHARACTER\_LOUIS\_MILLER.md, version 1.0\) at basis\_commit, read in full as reviewed repository analysis of the Japanese light novels V01-V12 with the companions IV -after- \(AFTER04\) and IX -extra- \(EXTRA09\) and the two -another- prequel volumes, as closed at snapshot 60b21a7 \(sixteen units\). Louis is seen mostly from outside in the numbered track, through short strategic secret episodes, and from inside in the prequels, which were admitted and read last; the monograph marks prequel evidence as retrospective and does not use it to revise a frozen numbered reading. Paratext is cited only as paratext. The monograph was written by a fresh-context analyst from name-filtered retrieval \(V05-V08 and V10 read only in part\) and checked mechanically and for knowledge boundaries by the integrator; neither reread the Japanese source, and owner semantic acceptance is not claimed. The master ledger, the readings, the relationship arguments, the project's reconstruction-readiness assessment and the Codex G2 material are not curated on this subject and nothing is borrowed from them. No web serial, adaptation or translation is used, and the evaluator inspected no primary source.
@@ -129,7 +129,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 - Basis commit: `bd3cf48ffe9720fd54551166a5321439c937e62b`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `80bbad8717d88c518e8e94ddf0b6d93924aad10c4e1bc6d5b5f88340fcf67756`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Output is illustrative and labelled noncanonical, never presented as a quotation.
   - `DIALOGUE` condition: Output is in English or another rendering that describes register; no Japanese pronoun, ending or lexical claim is made.
@@ -167,6 +167,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
   - `written-speech-only` (evidence-backed limitation): Accent, register and address rest on written prose; nothing about voice or delivery is claimed.
 - Evidence at basis commit:
   - [`silent-witch:louis-miller@light-novel#v1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/bd3cf48ffe9720fd54551166a5321439c937e62b/series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_LOUIS_MILLER.md)
+- Stale reason: reconstruction\_status.py currentness at main 187888be19066e5ddb410ba432364d65520603e9 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#824 \(character discovery\) added three reviewed evidence items to this subject's row \(the master longitudinal ledger's SW-S and SW-R sections and the claims-and-revisions ledger's section 5\) with a new longitudinal-ledgers coverage entry through V13. The record's claims, basis and digest are unchanged.
 
 ### Subject `silent-witch:monica-everett@light-novel`
 

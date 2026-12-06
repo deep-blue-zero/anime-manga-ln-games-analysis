@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 309; `STALE` 7; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 309; `STALE` 8; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -27,7 +27,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 4 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 4 | 5 |
-| [`chiramune`](reconstruction_index/chiramune.md) | 4 | 4 |
+| [`chiramune`](reconstruction_index/chiramune.md) | 5 | 5 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
@@ -109,6 +109,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `blue-archive:prenapates@game` | [`blue-archive-prenapates-game-character-monograph-20261106-01`](reconstruction_index/blue-archive.md#blue-archive-prenapates-game-character-monograph-20261106-01) | `SUPERSEDED` | `E` | `1ec6a88d6120d2e28a07c5e99a809ab985f67302` |
 | `chiramune:asuka-nishino@light-novel` | [`chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:haru-aomi@light-novel` | [`chiramune-haru-aomi-light-novel-haru-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-haru-aomi-light-novel-haru-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
+| `chiramune:saku-chitose@light-novel` | [`chiramune-saku-chitose-light-novel-saku-monograph-20261206-01`](reconstruction_index/chiramune.md#chiramune-saku-chitose-light-novel-saku-monograph-20261206-01) | `CANDIDATE` | `B` | `187888be19066e5ddb410ba432364d65520603e9` |
 | `chiramune:yua-uchida@light-novel` | [`chiramune-yua-uchida-light-novel-yua-monograph-20261115-01`](reconstruction_index/chiramune.md#chiramune-yua-uchida-light-novel-yua-monograph-20261115-01) | `CANDIDATE` | `C` | `7d8ece76cbefeea3eb1d7cd02d4ca99e41966d4a` |
 | `chiramune:yuzuki-nanase@light-novel` | [`chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01`](reconstruction_index/chiramune.md#chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01) | `CANDIDATE` | `B` | `2c737335c530e592df242ed5a376a57c59efd45d` |
 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2` | [`classroom-of-the-elite-ayanokoji-kiyotaka-y2-specialist-20261122-01`](reconstruction_index/classroom-of-the-elite.md#classroom-of-the-elite-ayanokoji-kiyotaka-y2-specialist-20261122-01) | `CANDIDATE` | `B` | `e3571eb717f06a2fbe17b02c4a3f508a79573ede` |
@@ -367,7 +368,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `shuukura:mio-komatsu@original-light-novel` | [`shuukura-mio-komatsu-ln-kss12-ln10-20261031-01`](reconstruction_index/shuukura.md#shuukura-mio-komatsu-ln-kss12-ln10-20261031-01) | `SUPERSEDED` | `E` | `ebf7e7df5a673ffdad79f7c60ae0d735ead2bb8b` |
 | `silent-witch:cyril-ashley@light-novel` | [`silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e` |
 | `silent-witch:isaac-walker@light-novel` | [`silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e` |
-| `silent-witch:louis-miller@light-novel` | [`silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01) | `CANDIDATE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
+| `silent-witch:louis-miller@light-novel` | [`silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `silent-witch:monica-everett@light-novel` | [`silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01`](reconstruction_index/silent-witch.md#silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01) | `STALE` | `B` | `2737dd7629ad709ad10b117715984f84b2cc0aa7` |
 | `solo-leveling:cha-hae-in@original-korean-novel` | [`solo-leveling-cha-hae-in-original-korean-novel-reconstruction-model-20261107-01`](reconstruction_index/solo-leveling.md#solo-leveling-cha-hae-in-original-korean-novel-reconstruction-model-20261107-01) | `CANDIDATE` | `C` | `7da71cb9be614645641dc5c0038b1df3acf07063` |
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01) | `CANDIDATE` | `B` | `d843511dce905de8764d8494487417f7d355fa91` |
