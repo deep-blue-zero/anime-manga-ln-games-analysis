@@ -303,7 +303,7 @@ Paths are relative to the run folder. The working plane is shown as `<scratchpad
 | `tests/judging/JUDGMENTS_J3.jsonl` | judge output | `e33dbce9e6bb53075fb9e04b36738372a2852dfd7ea3bdd72bfc2ecc9d21772e` | 27137 |
 | `tests/judging/JUDGMENTS_J4.jsonl` | judge output | `8df0a6fb12057eb1828467409b8a4f46fbeae693d7ddbcc5fa779342c0d6903e` | 39131 |
 | `tests/judging/blinding_normalization.jsonl` | blinding record | `936e7e4aa983338b2362fe28a4c57c7b185d3749c4205138d6d634e5276c3867` | 44480 |
-| `tests/judging/blinding_report.txt` | blinding record | `ae138810fc0d63e48b401a58805ccdf0fa7112778f4200e2047ca7dd84ba6954` | 430 |
+| `tests/judging/blinding_report.txt` | blinding record; one trailing space removed from line 8 in tranche 4a (the audit's whitespace check); working-plane SHA-256 `ae138810fc0d63e48b401a58805ccdf0fa7112778f4200e2047ca7dd84ba6954` | `0ada33cc99b5e2468bb0ecdf9da11a58f2bccf9d72579cc5aef42cb39e86d4ff` | 429 |
 | `tests/judging/judge_batches.json` | blinding record | `b5322b03be0c70c0278aace31f3c26cabac72504f004d5258d2f593a73d900a6` | 1612 |
 | `tests/receipts/batch_manifest.json` | receipt | `81f8f480d159af9eaec241acce04a8305aa56aa17a997ca8f4a590d88f425c18` | 18286 |
 | `tests/receipts/judge_receipts.jsonl` | receipt | `2b771437fce44d346e377cfd74463c68809c00b190e14af0d7c0886b180baf88` | 2487 |
