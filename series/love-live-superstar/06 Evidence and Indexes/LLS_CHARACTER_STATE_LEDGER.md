@@ -1114,94 +1114,128 @@ Analyze `LLS_S2E02_DEEP_READING_V2.md` under the **S1E01-S2E02 only** seal. Pres
 - **Confidence:** high for internal governance transition.
 ---
 
-## S2E03 boundary — first competitive failure with junior inside the system
+## S2E03 boundary — first competitive disappointment with junior inside the system
+
+**Evidence boundary:** Corrected Japanese text, legible on-screen evidence and attributed audiovisual observations are kept distinct. The new bounded source reports support qualitative hearing and coarse sampled staging; they do not certify native-rate motion, fine synchronization, exclusive sung-line ownership, private mental completion or population counts. Written speaker tags below mean inline Text labels, not populated witness Name fields.
 
 ### Shibuya Kanon @ S2E03
 
 - **Prior state:** S2E02 Kanon can combine serious championship standards with individualized junior pacing and can revise senior policy after hearing the affected junior's chosen stakes.
 - **Stated/enacted desire:** wants a meaningful competitive result, wants to answer Yuigaoka's expectations, and explicitly describes mutually elevating competition as `楽しい` / `すごく わくわくする`.
-- **New pressure:** Sunny Passion tells her Liella! was the group that most moved/excited them despite lacking results; after another non-winning result and Wien's challenge, Kanon nevertheless describes that recognition as `たまたま` and says Liella! has `何も結果は残してない`.
-- **Revision:** S1E12 defeat integration is **PRESERVED**, but narrowed: Kanon does not globally negate herself or leave the group, yet scarcity of ranked results can reactivate **positive-evidence discounting** around the legitimacy of Liella!'s competitive aspiration.
-- **Post-failure question:** `そんな私たちが「優勝」を目指す… 本当に それでいいの…` concerns permission/legitimacy to aspire, not whether she has any human or artistic worth.
-- **Corrective evidence accepted:** Yuigaoka classmates identify Liella! as school pride / `スーパースター` before victory and then explicitly ask them to keep aiming for first place.
-- **Center/leadership state:** for the school-reciprocity live, chooses `今日は センターは なし` and defines symbolic center as everyone present plus Yuigaoka as a whole; this **strengthens task-contingent centrality**, not permanent self-decentering.
-- **OPEN:** whether result-discounting recurs under stronger loss/talent comparison; whether she can accept non-result praise without translating it into luck; how Wien's individualized attention affects group-centered leadership.
+- **Place and preparation:** Kanon remembers that a year has passed at the founders’ earlier stage; Kinako is seeing it for the first time, Sumire introduces its history and Keke specifies that she and Kanon sang there. This is a junior learning a site the seniors remember differently. Existing G3 MAJOR-01 reports an OFF-to-ON action at04:50; R02 shows settings, scrolling and a thumb but no resolved toggle end state. Settings and an already-dressed departure precede her encounter with the already-running junior. Waking, habitual timing and a training payoff caused by the call are not established. [D/E0034–0047;0217–0225; G3 MAJOR-01; R02. ]
+- **Remembered shared stage:** she recalls making a wonderful Love Live! stage together, then near-miss and resignation dominating afterward; `みんなで喜ぶには` / `勝つしかないんだって｡` are her stated conclusion. Her later reading of the chat as consideration illuminates that earlier account without proving that nobody rejoiced then or that preventing others’ care was her express reason. Chisato asks about anxiety, acknowledges the concern and recognizes Kanon’s excitement. [D/E0284–0312;0447–0450. ]
+- **Reception of the school title:** the written two-part echo `私たちが…｡` / `スーパースター…｡` is retained. R05 local01:08–01:11 reports Kanon then Kinako in separate shots; the owners are attributed audiovisual support, not two explicit written name tags. [D/E0528–0529 / L00548–00549. ]
+
+- **Evidence and knowledge sequence:** Kanon says the group has yet to win and questions the champions’ praise before Wien’s challenge or this year’s loss. After the loss and classmates’ messages, she disputes favorite standing: `たまたま` concerns catching the champion’s attention and `褒められただけ` minimizes praise as warrant. Wien’s qualified individual singing appraisal follows those words. The chat, cabinet display and later live supply different evidence at different times; the plaque’s existence does not prove it was already in her mind at night.
+- **Revision:** S1E12 defeat integration is **PRESERVED**, with a bounded vulnerability: Kanon does not globally negate herself or leave the group, yet her demanding result criterion can contract what she counts as positive evidence for competitive aspiration. Defending Love Live! against Wien’s premise is a serious pragmatic alternative to treating every minimizing phrase as a general psychological relapse.
+- **Post-failure question:** joined, punctuation-normalized excerpts from D/E0494–0496 — `そんな私たちが「優勝」を目指す… 本当に それでいいの…` — question the warrant for aiming at victory, not her human or artistic worth. They do not announce withdrawal.
+- **Public evidence and response:** Classmates congratulate the current special award, show the prior Tokyo second-place achievement, articulate school pride / `スーパースター`, and ask the group to keep aiming. Ren proposes a live and, on the bounded source account, voices its venue-concurrence question; Kanon assents. Tears, assent and the resulting event are observable responses, not proof of a permanent inner cure or a formal grant of permission.
+- **Center/leadership state:** tells the members `今日は センターは なしでいきたい｡` and wants this performance to express everyone present, the students and the whole school as its center. Her closing rows are `そういう気持ちを` / `込めたいの｡` (D/E0564–0565). This is her occasion-specific expressive purpose, not a census of audience feeling, equal vocal shares, universal decision rights, sole staging control or permanent abolition of a center. The pupils need not have heard the backstage explanation.
+- **OPEN:** whether result-discounting recurs under stronger loss/talent comparison; how she counts positive testimony as warrant; and the durable effect of Wien’s individualized attention or the school’s support. Her excitement about competing and mutual improvement remains positive evidence alongside the doubt.
 - **Confidence:** high.
 
 ### Sakurakoji Kinako @ S2E03
 
-- **Prior state:** self-authored choice of the hard championship route; junior authority over the difficulty she is willing to choose; physical novice status remains real.
-- **Training state:** continues Keke's inherited conditioning program; Chisato says dance improvement is visible and `基礎はバッチリ`; extra practice is also visible.
-- **Safety relation:** accepts Chisato's explicit rule that avoiding injury is part of training and that she should rest rather than maximize load continuously.
-- **Access/social effect:** reports a classmate positively recognizing her attempt to aim at something large; later all first-years attend the school live. Her effort is no longer evidenced only as deterrent.
-- **Failure response:** after Liella! does not win Yoyogi, immediately says `きな子が うまくなかったせいですよね` and imagines `先輩たちだけで歌っていれば` as the better counterfactual.
-- **Important distinction:** she does **not** repudiate the difficult path or championship aim. The vulnerability is causal self-removal under disappointing group outcome.
-- **Correction received:** Sumire rejects single-person blame/credit and defines the performance as collectively made; Keke reframes failure as preparation for the next attempt. Kinako accepts the correction rather than escalating toward withdrawal.
-- **Revision from S2E02:** self-authorship **STRENGTHENED as choice but REVISED as resilience**; autonomy does not immunize her against burden logic.
-- **OPEN:** whether she can later narrate failure first as `we lost` rather than `I caused it`; whether repeated comparison widens or narrows the self-blame tendency; whether she becomes capable of offering the same anti-fatalistic support to another newcomer.
+- **Prior state:** self-authored choice of the hard championship route; junior authority over the difficulty she is willing to choose; physical novice status remains real. The recap now gives retrospective testimony: its narrator credits being encouraged, says she joined and decided to aim toward Kanon and the others. That credit is her account of the earlier choice, not independent proof of its sole cause. [D/E0016–0024 / L00036–00044. ]
+- **Site learning and title response:** Kinako confirms this is her first view of the stage; Sumire supplies last year’s history and Keke identifies the two performers. Later the written two-part superstar echo has R05’s reported Kanon→Kinako allocation. Receiving these histories and a school title is positive evidence of participation, not completed private belief change. [D/E0034–0047;0528–0529; R05 local01:08–01:11. ]
+- **Training state:** continues Keke’s menu and is already running when Kanon asks to join. Kanon counts/claps, praises her dance and conjectures night practice; R02 also describes her crouching toward the junior in conversation; the new early source report distinguishes running, counted movement, stretching and conversation across cuts. Chisato later judges `基礎はバッチリ`. These are distinct local assessments and novice participation, not a measured adaptation, isolated menu effect, senior parity or a completed extra-workout census.
+- **Safety relation:** Kanon cautions against overdoing it; Chisato later directs rest today and defines avoiding injury as part of training. Kinako acknowledges the directive. Neither detected overload, enforcement nor subsequent rest compliance is established.
+- **Access/social effect:** reports a classmate appreciating a substantial high-school aim; Kanon expressly credits Kinako’s earlier insight that effort communicates. The junior therefore gives her senior evidence as well as receiving instruction. Later broad first-year turnout is Chisato’s `みたい` impression, not a census or proof that changed training policy caused attendance or recruitment.
+- **Failure response:** after Liella! does not win Yoyogi, apologizes and seeks confirmation with `きな子が うまくなかったせいですよね`, then leaves `先輩たちだけで歌っていれば きっと…` unfinished. A fear that the seniors might have done better without her is supported; the counterfactual’s result is not known.
+- **Important distinction:** no repudiation of the difficult path, request to quit or seniors’ removal plan is observed. The vulnerability is confirmation-seeking self-blame and an unfinished seniors-only alternative under a disappointing group result.
+- **Correction received:** Kanon objects first; Sumire rejects both sole blame and sole credit through shared stage-making; Keke teases Sumire, endorses the proposition and looks toward another attempt. Kinako addresses Keke, acknowledges, and later performs with the six. This observable endpoint does not certify complete private acceptance or a necessary rescue of her ambition.
+- **Revision from S2E02:** self-authored choice persists alongside susceptibility to burden logic. Choice of stakes does not make her causal account of a shared result infallible; the episode does not establish a durable level of resilience.
+- **OPEN:** whether she can later narrate failure first as `we lost` rather than `I caused it`; whether repeated comparison changes the self-blame tendency; and whether she later offers another newcomer similarly bounded shared-responsibility support.
 - **Confidence:** high.
 
 ### Wien Margarete @ S2E03
 
-- **Identification established:** `ウィーン・マルガレーテ`; third-year middle-school student; permitted to participate because her ability was recognized; winner of the Yoyogi event.
-- **Relation to Kanon:** knows `澁谷かのん` before Kanon knows her; twice initiates individualized contact/evaluation.
-- **Observed evaluative grammar:** external `優勝候補` reputation prompts an immediate request that Kanon sing; later Wien uses Liella!'s standing to judge Love Live! and identifies Kanon's individual `歌` talent after Kanon denies Liella!'s result legitimacy.
-- **Performance state:** solo `Butterfly Wing` is staged around an individual performer and selection/struggle language; treat lyrics as dramaturgy, not automatic autobiography.
+- **Identification established:** the article names `ウィーン・マルガレーテ` as Yoyogi’s winner and a third-year middle-school student participating with recognized ability. It establishes no formal age-exemption rule or judges’ rationale.
+- **Relation to Kanon:** addresses her by full name at the playground before reciprocal identification. The festival sequence is now supported as staged like a local corridor address probably from Wien: close hallway voice, Kanon’s reaction, the costumed girl’s stare/retreat, Ren’s call and Kanon’s pursuit give a spatial/sequence basis. The name-call’s mouth is off-screen in the sampled account. A later direct appraisal addresses Kanon about her group; do not convert these into an absolute count of proven initiated physical contacts. Sources for knowing her name and invoking favorite standing remain unknown.
+- **Observed evaluative grammar:** at the playground `優勝候補なんでしょう？ 歌ってみてよ｡` invokes purported standing after Kanon’s identity question; `できないの？` frames the absent immediate demonstration as possible inability. In the later exchange `聞いていたけど`, `みたいね` and `勝てそう` qualify her contest inference. Wien invokes the favorite premise to disparage Love Live!; Kanon, not Wien, denies it with `優勝候補じゃない｡`. Wien’s subsequent appraisal is restricted by `少なくとも`, `今日 聴いた中では` and `歌のね｡`. Its possible effect afterward remains open; it cannot cause Kanon’s preceding discounting. No complete member census, innate-talent doctrine or demonstrated plan to divide the group follows. [D/E0321–0323;0461–0481. ]
+- **Performance state:** `Butterfly Wing` prominently features one performer and selection/struggle language, including an opponent who polishes the heart. The new report describes a prominent lead over a harmonic wash with changing density; it cannot assign that wash to additional singers. Venue arch/screens and audience anchor a public act; gears, swing and glowing motifs remain uncertain between physical staging and heightened visualization. Lyrics are dramaturgy, not autobiography; featured presence does not prove sole vocal production, engineering or creative authority.
+- **Spatial presentation:** existing G3 describes elevated playground and later exterior positions, a contrast with R02’s crouched coaching exchange. These are positive differences in presented height and relation, not proof that Wien devised a domination strategy. [G3 §§2.6,2.8,4.3; R02 observation5. ]
+
 - **Not established:** why she knows Kanon, why Kanon specifically matters, stable motive toward Love Live!, stable moral philosophy of talent, or any later relationship outcome.
 - **Current model:** highly successful young competitor whose first evidenced interaction style is direct, rank/talent-sensitive, and individually evaluative.
 - **Confidence:** high for established facts/interaction; low for deeper motive.
 
 ### Heanna Sumire @ S2E03
 
-- **Failure response:** immediately rejects Kinako's claim that the junior caused the result and says school-idol performance is made by everyone: `誰のせいとか 誰のおかげとかじゃない`.
-- **Developmental significance:** this **STRENGTHENS** the S1 downgrade of replacement/recognition fatalism. Under an actual disappointing result, Sumire does not seek a founders-only or center-self counterfactual; she protects collective authorship.
-- **Voice/action state:** can move from theatrical/abrasive baseline into plain causal correction when another member is turning performance hierarchy into guilt.
+- **Failure response:** follows Kanon’s first denial with the shared-stage explanation (joined row excerpts `誰のせいとか` / `誰のおかげとかじゃない｡`). Her contribution rejects sole credit as well as sole blame; it is not the first reply and supplies no founders-only outcome.
+- **Developmental significance:** her earlier selection/recognition history remains a useful longitudinal comparison for refusing sole credit under defeat. In this exchange she argues for shared stage-making rather than a founders-only or center-self alternative. The comparison does not prove her private motive or equal composition/choreography/veto rights.
+- **Voice/action state:** moves from theatrical self-presentation into a plain shared-stage explanation while retaining familiar friction with Keke. No deliberate persona suppression or sincerity test is required to describe that local contrast.
 - **Confidence:** high.
 
 ### Tang Keke @ S2E03
 
 - **Competition state:** preserves serious future orientation after loss: `失敗は 成功の準備運動！` / `次は きっと うまくいきます！`.
-- **Relational function:** agrees with Sumire's collective-authorship correction despite immediately restoring their familiar abrasive/comic register.
-- **Historical continuity:** her own former zero-stamina state remains active group memory through Kinako's training infrastructure.
-- **Hidden pressure:** no S2E03 evidence resolves the concealed Shanghai/results condition; it remains compartmentalized from group-level causal reasoning.
+- **Relational function:** qualifies Sumire’s persuasiveness and explicitly agrees through their familiar abrasive/comic banter. The refusal of sole blame or sole credit is endorsed through that register; encouragement about next time is not a verified result forecast. [D/E0442–0445. ]
+- **Historical continuity:** Kinako is using Keke’s menu. Keke’s earlier novice/stamina history is a longitudinal comparison, not proof that every member is actively recalling it here. She refers to Sunny Passion様 while explaining their absence to her club, not while addressing the champions. Her booked fan travel concerns their final school-festival live; this is separate from their repeat Love Live! title aim. The promised video and intended later upload remain plans; completed travel/transmission/publication are not shown. After the race with Sumire, the anonymous drinks also serve the two exhausted runners as practical refreshment. [D/E0110–0130;0253–0266;0347–0363. ]
+- **Prior unresolved context:** the accepted Shanghai/results uncertainty is carried forward; S2E03 supplies no resolution or necessary causal explanation of her support. Do not import a stronger prior condition or use performed brightness to prove concealment.
 - **Confidence:** high.
 
 ### Arashi Chisato @ S2E03
 
-- **Specialist authority:** recognizes Kinako's real improvement and the secure basics rather than defining her only by deficit.
-- **Load governance:** identifies extra practice and states `ケガしないのも 練習のうちだよ？`, then requires rest.
-- **Transition:** S1/S2 specialist authority **STRENGTHENED**: serious standards and individualized pacing coexist because expertise includes stopping excess load, not merely increasing it.
+- **Specialist authority:** gives the later satisfactory fundamentals assessment; Kanon owns the earlier dance praise and night-practice conjecture. Positive local judgments coexist with novice status.
+- **Load governance:** states `ケガしないのも 練習のうちだよ？` and directs rest today after a satisfactory check. Preventive care is established; detected accumulated night load, coercive enforcement and compliance are not.
+- **Transition:** serious standards and individualized pacing coexist locally; expertise includes preventive stopping/rest advice rather than treating additional effort as automatically better. No isolated physiological efficacy or long-run sustainability is established.
+- **Result-scene participation:** the GPT integrator’s retained-frame review and earlier Music reading at F000801 and R04’s white-haired twin-bun description identify Chisato holding the cropped crown/laurel plaque beside Ren. The current special-award designation comes from speech; a full lower inscription or an ordinal festival placing is not made legible by the crop.
+
 - **Relation to Kanon:** remains a trusted competition interpreter; Kanon can disclose desire for results and excitement about mutual elevation to her.
 - **Confidence:** high.
 
 ### Hazuki Ren @ S2E03
 
-- **Institutional state:** school pride remains reciprocal rather than exclusionary; after classmates articulate Liella! as Yuigaoka's pride before victory, Ren proposes a live that returns that recognition through performance.
+- **Invitation and interpretation:** Ren announces the special invitation before the OP and relays the closing-slot request afterward. Sumire interprets star billing, while Chisato draws the favorite inference; those interpretations are not official judging criteria or an achieved rank. [D/E0058–0059;0100–0106;0131–0132. ]
+
+- **Institutional state:** after classmates articulate pride and request continued striving, Ren proposes a live. The new bounded report supports Ren also asking the venue-concurrence question through voice continuity and sampled mouth position; Kanon assents. This is an initiative in reciprocal school activity, not an office act, formal permission grant or proof that Ren alone organizes the event.
 - **Competition relation:** no evidence that the disappointing result reactivates S1 prestige gatekeeping.
-- **Center/representation:** participates in a performance where symbolic center is explicitly widened to performers, audience, and school.
+- **Center/representation:** participates in the live Kanon wants to express performers, everyone present and the school as its center. That stated purpose is not proof of every audience member’s experienced symbolism.
 - **Transition:** inclusive/co-bearing institutionalism **PRESERVED / STRENGTHENED** under a disappointing result.
 - **Confidence:** high.
 
 ### Yoneme Mei @ S2E03
 
-- **Affiliation evidence:** covertly supports Liella! with drinks/note and celebrates when the support reaches them; later seeks the very front of the school live (`最前`).
-- **Public/private split:** these behaviors materially strengthen private/high-investment school-idol affiliation while no formal membership or explanation for guarded public stance is established.
+- **Affiliation evidence:** her celebration of the gift’s arrival and observation context strongly associate her with it for viewers, without showing purchase/writing/deposit or giving recipients named confirmation. Later she wants the front-row place Shiki saved and answers `必要！`. She holds several multicolored lights; competing five/six counts do not establish a six-color emotional alignment.
+- **Public/private split:** visible fan excitement and a tearful post-song reaction coexist with her prior guarded stance; the foreground impressed response is contextually associated with her, not certified by continuous lip-sync. Formal membership, private identity management and durable collapse of a defense remain unestablished.
 - **Confidence:** high for affiliation; OPEN for motive/identity management.
 
 ### Wakana Shiki @ S2E03
 
-- **Affiliation/support:** facilitates the covert support episode and reserves/holds a favorable live-viewing position for Mei.
-- **Relational function:** continues indirect facilitation around Mei rather than demanding overt self-disclosure from her.
+- **Affiliation/support:** suggests that Mei hand over the gift directly and later reserves a front viewing place specifically for Mei. Joint gift logistics, giving permission to use the room and covert deposit by Shiki are not established.
+- **Relational function:** the handoff suggestion, saved place and Mei’s acceptance show distinct practical care and response. They do not prove a forfeiture threat, high dependence, total knowledge of Mei’s motives or a permanent relational cure.
 - **Confidence:** medium-high.
+
+### Hiiragi Mao and Hijirisawa Yuna / Sunny Passion @ S2E03
+
+- **Independent stakes:** the pair pursue another Love Live! title. Mao is explicitly named when saying that success would leave Sunny Passion’s name deep in Love Live! history; the school/island continuations at D/E0195–0196 are untagged, so the extended legacy aim belongs here to the pair unless separately AV-attributed. Their claim that no school has repeated is their historical account. Mao also names the incompatibility of both groups winning. Their final school-festival live is a different immediate project. They have their own place and future, beyond appraising Kanon. [D/E0186–0211. ]
+- **Different contributions:** Yuna distinguishes aesthetic appraisal from competitive results. Mao singles out the Christmas performance and explains the stakes. Kanon offers support; Yuna asks whether that is all right given the competing ambitions. Keke's tickets, fan travel and offered video are separate practical initiatives.
+- **Boundary:** the call establishes expressed appraisal and aims, not a single private priority, generalized sincerity or a future contest outcome. Their previous Yoyogi win and prior Love Live! title remain separate records.
+
+### Onitsuka Natsumi @ S2E03
+
+- **Practical activity:** carries delivery equipment, complains that being one minute late led to a low rating, and notices the festival bustle. The lateness explanation is her account, not an independently audited delivery record.
+- **Register/context:** the work complaint and later `ですの` line give a local contrast; raw caption/ruby spelling is kept separate from normalized character identification. No money/recruitment scheme, fake-persona diagnosis or stable private priority follows.
+- **Confidence:** high for the presented complaint/notice; motive remains OPEN.
+
+### Yuigaoka classmates and student participants @ S2E03
+
+- **Three judgments:** Yae’s two enlarged chat messages express enjoyment/excitement; Nanami compares audience excitement; Kokono expresses confidence about a future first place. Kanon’s consideration reading does not erase those different expressed judgments.
+- **Different actions:** Yae’s award question and superstar claim are written with her name; Nanami is tagged calling `来て！`; Kokono locates the prior school-year achievements and voices pride. The final `これからも優勝を目指してほしい！` has no individual written tag. G3 §2.9 and R05 support attributing it to Nanami at reported AV scope through classmate-B voice/close-ups and mapping from tagged turns. Yae owns the first tagged reassurance; the second/third fine owners remain disputed. [D/E0504–0516;0524–0537. ]
+- **Practical participation:** classmates congratulate this year’s special award and show a prior ranked achievement, second at the Tokyo Love Live! competition; they do not confer the award, and the special award supplies no ordinal rank. Kokono announces the school live and invites people with time; Nanami cues readiness. Earlier Nanami reports that many pupils apparently could not enter the popular festival, while Kokono relays what others said about online support, not a verified stream. These are distinct access and practical roles, not universal labor, consent or attendance. [D/E0364–0373;0504–0520;0540–0554; F000969. ]
+- **Knowledge/result limit:** Sunny Passion’s prior Yoyogi win, the two current/prior special-award contexts, the prior Love Live! title and the Tokyo placing stay distinct. Displayed recognition is available in this scene, not proof of Kanon’s earlier thoughts.
 
 ### Liella! / succession system @ S2E03
 
-- **Training:** S2E02's restored serious practice can coexist locally with novice improvement and explicit rest/injury limits.
-- **First failure test:** when the junior attributes the loss to herself and imagines a founders-only formation, seniors reject that decomposition. **Inclusion therefore survives competitive shortfall.**
+- **Training:** reuse of the routine, differentiated local assessments and explicit preventive rest/injury limits coexist. This is not a causal test proving the restored policy produced improvement.
+- **First failure test:** Kinako proposes self-blame and an unfinished seniors-only alternative; Kanon, Sumire and Keke make three distinct replies. Her subsequent six-person school performance gives an observable continued-inclusion endpoint. No necessary rescue, completed inner correction or better founders-only result follows.
 - **Authority refinement:** Kinako remains authoritative about what stakes she chooses, but not infallible about causal diagnosis of a group result; reciprocal governance includes seniors contradicting harmful self-blame.
-- **Access evidence:** classmate approval, Mei/Shiki support, and broad first-year attendance now provide affiliation evidence beyond Kinako. Formal recruitment beyond Kinako remains OPEN.
-- **Community relation:** Yuigaoka validates Liella! before victory and asks them to continue aiming; the resulting live distributes symbolic center across the school/community.
-- **Competition:** failure remains painful and motivating without becoming the sovereign measure of artistic/institutional legitimacy.
+- **Access evidence:** classmate appreciation, Mei’s viewer-inferred gift association, Shiki’s explicit care for Mei, friendship/fandom and Chisato’s broad-turnout impression provide different affiliation/access evidence. None is a whole-first-year census, tracked policy effect or formal recruitment beyond Kinako.
+- **Community relation:** prior ranked history and current pride/request supply grounds for continuing to aim. Ren proposes/asks concurrence, Kanon assents/states today’s purpose, students invite/prepare, and six perform. The event affords direct school access and shared joy after defeat; individual audience praise for Kanon, Chisato and Kinako coexists with symbolic shared center. Exact during-song crowd-call sources remain uncertain.
+- **Presented occasions:** six participate in the festival act whose execution is elided, then six perform publicly at school. The school costume’s lighter sleeveless fronts/dark waist garments contrast with the festival’s dark upper jackets in existing G3’s visual comparison; no onstage removal of clothes or psychological liberation is established. Kinako’s discovery of many idols, Keke’s enjoyment and two other girls’ backstage worry/encouragement preserve other participants’ stakes. [D/E0343–0347;0386–0387; G3 visual comparison; R03/R07. ]
+
+- **Competition:** disappointment, serious future competition, aesthetic appraisal, audience excitement and school pride coexist in this sequence. The school live changes no Yoyogi result and proves no durable mental or institutional policy change.
 - **Confidence:** high for episode-local system transition.
 
 
