@@ -304,6 +304,8 @@ Support stories (C4) add the receiving side and ordinary teaching:
 - she mentors Temari's beauty care (`adv_csprt-2-0061_02.txt` L68–L103);
 - she draws on her own loneliness after moving away from home to support Lilja (`adv_csprt-3-0074_03.txt` L119).
 
+**Manifest 51, qualified support scenes — 2026-12-06.** Rinami can ask tentatively, disclose an analogous experience and accept another person’s description of her without turning it into a duty. With Sumika she explicitly refuses an easy claim of understanding before reporting her own removal and stage fear. Reported unit history neither supplies injury nor settles the administrative end of the unit. The later fluster and warm decision to remember a compliment qualify a uniformly composed caregiver model. With Lilja, Rinami’s reassurance makes room for the junior to decide whether to ask her parents and uses her own reported early loneliness rather than claiming knowledge of the parents. The sister hypothetical answers Lilja’s simile. These support scenes set no global chronology or durable persona outcome. [Guarded Manifest 51 evidence](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#manifest-51-recorded-responses--2026-12-06) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
 Limit: these are event-bound or modular states. They corroborate the mechanism but do not place D-RINAMI scenes in sequence.
 
 ### Ordinary-life inventory (2026-11-15, GKM-SAA-222)

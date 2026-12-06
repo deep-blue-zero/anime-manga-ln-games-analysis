@@ -486,6 +486,9 @@ A character's strongest relationship can appear in scenes where the other person
 
 # 18. `story_0042` — Sumika and Lilja: the joint idol future begins as an interpersonal invitation
 
+**Manifest 51, guarded part 03.** Sumika recalls study and states her own ambition. Lilja’s stated wish and immediate hesitation precede Sumika’s reassurance and spoken invitation. The café counterfactual credits the promise as an enabling condition. It does not eliminate Lilja’s earlier desire. The later wry self-appraisal leaves private guilt open. The guarded memory presents the post-live conversation rather than the earlier concert. [Full adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147)
+
+
 Snow prompts memories of the pair's earlier life. Sumika contrasts the local climate with Hokkaido and Sweden, while Lilja remembers Sumika being cold in Swedish winters. The two have enough shared pre-Hatsuboshi history that these comparisons are ordinary banter rather than exposition.
 
 Part 2 shows reciprocal academic dependence. Sumika helps Lilja with Japanese reading; Lilja helps Sumika with mathematics. Sumika tires quickly, while Lilja points out the pattern. They reflect on how implausible their current situation would have seemed when they first met abroad, when Lilja had become separated from her mother and was crying.

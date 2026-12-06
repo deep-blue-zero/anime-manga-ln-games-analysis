@@ -426,5 +426,214 @@
   "source_aware_receiving_precision": {
     "Q644": "Gentle address is supported by native hearing, distinct from Sena’s expression report; taste and private rescue intention remain open.",
     "Q681": "First faint uploader end-card blend at child103.767 is inside the103.798cap; last fully opaque checked picture103.733. The blend has no diegetic or motion credit."
+  },
+  "write_through_20261206_manifest51": {
+    "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+    "adjudication": "../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md",
+    "exact_guard_index": "../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json",
+    "own_answer_delta": 2,
+    "logical_guard_count_in_this_supplement": 2,
+    "physical_guards_not_additive_across_person_indexes": true,
+    "current_requirement": "Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 remain open.",
+    "gate_E": "OPEN",
+    "own_person_answers": [
+      {
+        "guard": "51/LB",
+        "source": {
+          "path": "Resource/adv_csprt-3-0064_03.txt",
+          "blob": "35e9376d47898040c0eefd21cbdd865d2648a0be",
+          "bytes": 91807,
+          "sha256": "ec4fb1bf2c42cb534ffb12d1385e933c02d13298fa259eac801b7e2817006ded",
+          "physical_lines": 160
+        },
+        "child_cap_s": [
+          "1469/250",
+          "54247/500"
+        ],
+        "parent_video_cap_s": [
+          "47969/250",
+          "147247/500"
+        ],
+        "person": "Himesaki Rinami",
+        "priority": "P0",
+        "Q": 763,
+        "part": "adv_csprt-3-0064_03",
+        "recommended_scope": "Rinami notices and asks about Sumika, describes her own impression and offers a conditional invitation. She thanks Sumika and explicitly refuses easy equivalence before reporting her own unit removal and later stage fear, specifying first year and Love☆しすたぁず around an elision. Her startled blushing role question differs from her warm choice to remember and thank Sumika.",
+        "specific_qualifications": [
+          "Conditional phrasing and soft delivery support a considerate-conduct interpretation; they do not certify motive or eliminate every possible pressure.",
+          "LB54/99 hide=true, no inner field; source flags do not prove box clearance.",
+          "Her personal history is reported and partly elided, not performed first-year history. Source does not state Rinami had an injury. Her83 explicitly limits equivalence.",
+          "Remembering the image at158 is not formal persona adoption or rebranding; blush and teasing do not decide a relationship category or LB/LC chronology."
+        ],
+        "source_message_voice_pairs": [
+          [
+            22,
+            23
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            83,
+            84
+          ],
+          [
+            91,
+            92
+          ],
+          [
+            99,
+            106
+          ],
+          [
+            115,
+            116
+          ],
+          [
+            136,
+            137
+          ],
+          [
+            158,
+            159
+          ]
+        ],
+        "clauses": [
+          "CL-LB-RNM-01",
+          "CL-LB-RNM-02",
+          "CL-LB-RNM-03"
+        ],
+        "native_witnesses": [
+          "05P0 B1/B2",
+          "05P REPLAY-03",
+          "W21",
+          "W23",
+          "W04",
+          "W19",
+          "W20"
+        ],
+        "OPEN": [
+          "05P-OPEN-02",
+          "05P-OPEN-03",
+          "05P-OPEN-05",
+          "05P-OPEN-06",
+          "05P-OPEN-08"
+        ],
+        "component_operations": [
+          "PRESERVE",
+          "STRENGTHEN",
+          "REVISE",
+          "DOWNGRADE",
+          "REJECT",
+          "OPEN"
+        ]
+      },
+      {
+        "guard": "51/LC",
+        "source": {
+          "path": "Resource/adv_csprt-3-0074_03.txt",
+          "blob": "3b3dca156d1f21086dfa3b9895c9f6c82034c9fe",
+          "bytes": 85476,
+          "sha256": "94028f68dda2df2e276bff721ddcf9d9f6b2f0cbf12a2f9a722f53f7cd4fc80c",
+          "physical_lines": 148
+        },
+        "child_cap_s": [
+          "3393/500",
+          "53747/500"
+        ],
+        "parent_video_cap_s": [
+          "93393/500",
+          "143747/500"
+        ],
+        "person": "Himesaki Rinami",
+        "priority": "P0",
+        "Q": 769,
+        "part": "adv_csprt-3-0074_03",
+        "recommended_scope": "Rinami’s warm inquiry, photo praise and response to Lilja’s recollection lead to a calling question and a supportive inference about the parents’ feelings. She supplies her own narrated parallel of early anxiety, loneliness and daily calls to her younger sister, then answers Lilja’s simile with a warm chuckle and playful sister hypothetical.",
+        "specific_qualifications": [
+          "Parents sharing Lilja’s feelings is Rinami’s qualified inference based on photo sending, not unobserved parental fact. Photo contents remain unseen.",
+          "Her early loneliness and daily calls are reported history; no call is enacted, prior home unnamed.",
+          "144 is hypothetical response to Lilja’s simile, not literal kinship, role adoption or cross-scene chronology. W06 is a sampled smiling palms-together state, not continuous motion.",
+          "Steady backing is attributable hearing in inspected segments; script track name does not prove musical identity, uniform affect or subsecond seam continuity."
+        ],
+        "source_message_voice_pairs": [
+          [
+            18,
+            19
+          ],
+          [
+            38,
+            39
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            93,
+            94
+          ],
+          [
+            107,
+            108
+          ],
+          [
+            113,
+            114
+          ],
+          [
+            119,
+            120
+          ],
+          [
+            124,
+            127
+          ],
+          [
+            144,
+            145
+          ]
+        ],
+        "clauses": [
+          "CL-LC-RNM-01",
+          "CL-LC-RNM-02",
+          "CL-LC-RNM-03"
+        ],
+        "native_witnesses": [
+          "05P0 C1/C2",
+          "05P REPLAY-02 relevant C1",
+          "W06"
+        ],
+        "OPEN": [
+          "05P-OPEN-02",
+          "05P-OPEN-03",
+          "05P-OPEN-06",
+          "05P-OPEN-07",
+          "05P-OPEN-08"
+        ],
+        "component_operations": [
+          "PRESERVE",
+          "STRENGTHEN",
+          "REVISE",
+          "DOWNGRADE",
+          "REJECT",
+          "OPEN"
+        ]
+      }
+    ],
+    "historical_index_fields_retain_previous_scope": true
   }
 }

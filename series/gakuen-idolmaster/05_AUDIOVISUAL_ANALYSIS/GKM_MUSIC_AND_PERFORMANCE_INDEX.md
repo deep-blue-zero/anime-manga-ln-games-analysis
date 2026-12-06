@@ -119,3 +119,9 @@ RA's current authored backing is daily-001 atL57 after theL46stop, correcting da
 [L’Espoir — unfinished guiding](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [濡羽色の薄明 — recognition and carried wounds](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Be proud — earned distinction and exclusion](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
 
 The complete readings and current individual-package wrappers carry substantive E interpretations with actual story countercases. These are TEXT files, not new AV inspections. [Three-unit receiving /27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) distinguishes five locally accepted texts, the prior two-text publication and this three-text placement. Fifteen remain undispatched and54 recordings uninspected in this intake; no voice, motion, edition or gate expansion follows.
+
+## Manifest 51 — spoken invitation over disputed accompaniment, 2026-12-06
+
+The focused native replay reports a fade and approximately unaccompanied spoken tail in 51/LA. Three blind reports and the final observer’s neutral impression hear continuing piano. The accounts are retained with their respective exposure. No song identity, acoustic zero or performance of the recalled live follows. Other support cue IDs and guards preserve their scope.
+
+[Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)

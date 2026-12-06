@@ -970,6 +970,18 @@ Earlier seed, provisional, audit and Source Lock1.2 rows stay as issued and gove
 
 The dated source-facing, character, relationship and cumulative-ledger homes carry these material consequences. New sources provide no warrant to close the separate consent, autonomy, romance, clinical, final-live, actual-recovery or native-selector questions. Existing accepted person-level portraits retain their own scopes until separately reviewed amendments are accepted.
 
+## Manifest 51 — controlled revisions at the revision 88 guard boundary, 2026-12-06
+
+| Earlier reading or comparison | Transition | Qualified current scope |
+| --- | --- | --- |
+| HSCA-168, 3-0064 off-page cause | REVISE the lead wording while preserving the earlier injury inference as an alternative | Sumika says dancing now frightens her. The conversation that explains why is elided. Rinami reports different stage fear and unit removal. No injury cause for either is established here. |
+| Invitation as if it supplies Lilja’s prior desire | REVISE | Lilja voices desire and self-doubt first. Preserve the invitation’s role as a catalyst and her later retrospective counterfactual. |
+| Different LA/LC wardrobes, specified right hands and dash at LA124 | REJECT the named components | Nine central views share visible uniform features. Correct the sampled hands and dots at their exact points. Continuous movement and all-frame costume remain open. |
+| LA invitation piano, clinical unmasking, actual call and private-parent-reading | REVISE or DOWNGRADE at the affected edges | Preserve the opposed piano observations, current focused spoken-tail report, weak laugh and later role responses. LC parents’ feelings are an inference and call contact stays prospective. |
+| Historical OPEN-09 | PRESERVE the original question and record its bounded closure | Only the specified finite hand states are resolved. The eight operative OPEN targets preserve the separate seam, chronology, unseen, duration and other limits. |
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
 ## Event031 household permission and dorm-duty request — 2026-12-06
 
 | legacy_claim_id | legacy_artifact | claim_summary | V2_status | supporting_source_ids | counterevidence_source_ids | revision_note |

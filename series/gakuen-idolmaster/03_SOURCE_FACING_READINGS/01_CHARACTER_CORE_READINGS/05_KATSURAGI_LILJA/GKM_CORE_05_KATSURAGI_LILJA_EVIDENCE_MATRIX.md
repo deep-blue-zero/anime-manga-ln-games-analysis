@@ -117,3 +117,12 @@ The rows below receive revision88 recordings without replacing historical claim 
 | LILJA-C01 / LILJA-C30 | **PRESERVE** | The firmer practical pledge is a neighboring resolve witness. | No fear trial, sustainable rest, resolved autonomy or closed arc; original confidence/falsifiers preserved. |
 
 [Exact scene argument](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [26 states, five disagreements, six factual errata and both OPENs](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The false bow/clasped-hands/continuous-gesture and caption-derived shake-onset interpretations receive no support. This is no fresh author perception, new source1.3 answer, GateE or private-body acceptance.
+
+## Manifest 51 claim receiving — 2026-12-06
+
+| Existing claim | Current transition | Guarded evidence and remaining test |
+| --- | --- | --- |
+| LILJA-C01 | REVISE the asymmetry of confidence | Q735 shows ready assurance about Sumika, then Lilja’s own wish alongside self-doubt before the invitation. Her later counterfactual does not establish absent desire or exclusive causation. |
+| LILJA-C30 | PRESERVE unfinished authorship and STRENGTHEN scene-local agency | Q735 preserves peer catalysis without abolishing Lilja’s initiative. Q769 adds willingness to ask about contact while homesickness remains; no completed call or recovery. |
+
+[Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)

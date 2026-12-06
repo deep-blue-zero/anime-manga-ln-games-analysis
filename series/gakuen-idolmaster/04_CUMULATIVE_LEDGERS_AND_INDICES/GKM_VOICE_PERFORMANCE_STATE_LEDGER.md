@@ -659,3 +659,16 @@ These entries receive qualified native witness reports at **Source Lock 1.2 / re
 RA score attribution is corrected to authored L57 daily-001 after L46 stop. The two media OPENs and all five disagreements remain as specified in the adjudication/index; neither script cue timing nor a majority of same-recording reports closes them. Factual pose corrections above can change an interpretation built on the false pose, even where the narrower delivery predicate survives.
 
 These four own answers use three physical guards; the shared RB guard is counted once. They do not modify the 1.3 availability-only referral, add lyric/duet inspection, reopen a whole corpus, revise any private monograph or grant an individual Gate E/F/G. Temari and Lilja’s individual gates remain OPEN at this receiving boundary.
+
+## Manifest 51 — six qualified speaking responses, 2026-12-06
+
+| Speaker / person-specific answer | Qualified audible contrast | Scope |
+| --- | --- | --- |
+| Sumika Q735, LA | Lively café recall, hesitant personal wish, tender question, emphatic reassurance and spoken invitation, returning to wry self-critique. | Her reassurance and invitation follow Lilja’s stated wish. The focused unaccompanied-tail report retains contrary neutral and blind hearings. No hidden guilt or singing. |
+| Lilja Q735, LA | Warm assurance about Sumika, startled hesitation and quieter own wish, then firm gentle refusal of regret. | No certainty about private feelings or absent prior desire. LA142 has hide=true without measured rendered clearance. |
+| Sumika Q763, LB | Bright greeting, quick denial, weaker second denial, vulnerable disclosure and trailing weak laugh, then surprise, comfort and flustered retraction. | Her exact retraction referent is implicit. Her fear remains stated and no recovery or clinical state follows. |
+| Rinami Q763, LB | Quiet inquiry and conditional invitation, warm thanks and careful qualification, then reported past fear and distinctly startled/warm closing responses. | This is her judgment and history. No stated injury or persona adoption. |
+| Lilja Q769, LC | Heard sigh, warmer account of ordinary home memories, quieter longing and brighter willingness to ask. | Punctuation cannot establish a sigh. The softly heard tap is a later focused correction. No actual call. |
+| Rinami Q769, LC | Warm photo appraisal and careful support, quieter personal parallel, later chuckle and playful hypothetical. | Parents’ feelings are her inference. The past daily calls are narrated. No exact seam continuity or new kinship. |
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)

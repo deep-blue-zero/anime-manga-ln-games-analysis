@@ -181,3 +181,9 @@ The maintained [Temari scope](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AN
 [L’Espoir — unfinished guiding](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [濡羽色の薄明 — recognition and carried wounds](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Be proud — earned distinction and exclusion](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
 
 The complete readings and current individual-package wrappers carry substantive E interpretations with actual story countercases. These are TEXT files, not new AV inspections. [Three-unit receiving /27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) distinguishes five locally accepted texts, the prior two-text publication and this three-text placement. Fifteen remain undispatched and54 recordings uninspected in this intake; no voice, motion, edition or gate expansion follows.
+
+## Manifest 51 — current package and recording routes, 2026-12-06
+
+Three exact physical guards file six separately attributed support answers. The individual current packages preserve actor, voice and relationship constraints alongside the frozen Phase 3 evidence. None extends source admission or individual Gate E.
+
+[Katsuragi Lilja](05_KATSURAGI_LILJA/README.md) · [Himesaki Rinami](08_HIMESAKI_RINAMI/README.md) · [Shiun Sumika](09_SHIUN_SUMIKA/README.md) · [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)

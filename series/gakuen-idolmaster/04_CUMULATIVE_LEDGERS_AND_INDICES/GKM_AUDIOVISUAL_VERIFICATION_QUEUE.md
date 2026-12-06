@@ -1477,3 +1477,15 @@ The original Phase5 commissioning rows retain their historical priorities and qu
 Three physical guards add four own-person P0 answers once: adopted local and public158/203→161/207. Current remaining Temari requests are P0Q794/P1Q747; Lilja's are P0Q735/Q769 and P1Q523/Q658. The full1.2 ledger has152P0 and55P1 answers,17ownP0 and13centralP1 pending; Source1.3 availability targets add none. Both individual GateE and GatesF/G remain OPEN, with no private-body or portrait acceptance.
 
 **OPEN-RB-01↔RB-MED-C2** retains exact sparkler crackle extinction under mixed sound. Later bounded hearing rejects the shared initial near15-second placement. **OPEN-RC-01↔RC-C6** retains shake existence/continuity/onset/peak, release and excluded aftermath. Withdraw the frozen03c caption/typewriter-derived101.75–102.05 onset band: the displayed beat underway at102.200 cannot measure a shake. All26 clause states, five disagreements, six factual errata and qualified05P recovery/counterversion history remain effective. [Substantive receiving](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact guards, identities and observations](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). No redundant replay is commissioned by this filing.
+
+## Manifest 51 — six own P0 answers on three support guards, 2026-12-06
+
+| Person | Separate own P0 answer(s) filed | Still pending |
+| --- | --- | --- |
+| Katsuragi Lilja | Q735 (51/LA) and Q769 (51/LC) | Central P1 Q523/Q658, zero own P0 remaining |
+| Himesaki Rinami | Q763 (51/LB) and Q769 (51/LC) | Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 |
+| Shiun Sumika | Q735 (51/LA) and Q763 (51/LB) | Own P0 Q674 and central P1 Q471/Q747 |
+
+Current received totals are **164 physical guards and 213 own answers** following 161/207. The project has 158 P0 and 55 P1 answers, 11 own P0 and 13 central P1 still pending. Three prior applicability retirements remain distinct. The three guards named here count once across the six rows. The earlier Manifest 50 pending lists retain their date-specific scope. The Source Lock 1.3 availability overlay grants no additional inspection. No individual Gate E or corpus Gate F/G changes.
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)

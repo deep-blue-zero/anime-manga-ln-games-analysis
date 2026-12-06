@@ -402,3 +402,15 @@ The historical **49-person cohort, 31 accepted person-level portraits, six accep
 [The three-unit whole-text receiving](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) brings the local accepted supplementary TEXT total to five: two previously published and three newly accepted for placement; fifteen remain undispatched and54 recordings uninspected in this intake. This changes the TEXT receiving count only.31 changed ADV objects remain complete;161 guards,207 person answers,17 own P0 and13 central P1 remain unchanged.
 
 The bounded Tsubame portrait additions compare recognition without guaranteed rescue and labor as a contested credential, preserving its whole prior body and Source Lock1.2 individual GateE/edition limits. They create no new portrait qualification or expanded sonic sufficiency. Mao remains pending with no public16 promotion; the accepted MaoR4 and Music11R5 require separate whole-body receiving. All historical49-person/31-person/six-numbered and seven-pending records, the historical13-idol accounting, individual gates and GatesF/G retain their dated boundaries.
+
+## Manifest 51 — individual qualification and remaining scope, 2026-12-06
+
+| Person | Separate own P0 answer(s) filed | Still pending |
+| --- | --- | --- |
+| Katsuragi Lilja | Q735 (51/LA) and Q769 (51/LC) | Central P1 Q523/Q658, zero own P0 remaining |
+| Himesaki Rinami | Q763 (51/LB) and Q769 (51/LC) | Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 |
+| Shiun Sumika | Q735 (51/LA) and Q763 (51/LB) | Own P0 Q674 and central P1 Q471/Q747 |
+
+Current received totals are **164 physical guards and 213 own answers** following 161/207. The project has 158 P0 and 55 P1 answers, 11 own P0 and 13 central P1 still pending. Three prior applicability retirements remain distinct. The three guards named here count once across the six rows. The earlier Manifest 50 pending lists retain their date-specific scope. The Source Lock 1.3 availability overlay grants no additional inspection. Lilja, Rinami and Sumika retain individual Gate E OPEN. Six prior numbered acceptances and seven pending numbered obligations retain their boundaries. Private full-body receiving and corpus Gates F/G remain separate.
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)

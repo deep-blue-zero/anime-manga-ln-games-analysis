@@ -125,3 +125,12 @@ The Event 003 part 05 clip separately presents the shutter, Sumika’s account o
 | OPEN-SUMIKA-06 | **PRESERVE OPEN**, with a bounded additional counterexample to always serving as protector. Here she openly receives senior assistance with her roommate. | This low-stakes event does not decide whether she over-functions as Lilja's technical regulator in the Dear/support cases or whether their larger role balance remains sustainable. |
 
 Use the [source-facing Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) for original-name/commit/blob/raw-hash/A1 provenance. Historical claim wording, source counts and prior portrait/readiness and AV decisions retain their stated boundaries.
+
+## Manifest 51 claim receiving — 2026-12-06
+
+| Existing claim | Current transition | Guarded evidence and remaining test |
+| --- | --- | --- |
+| SUMIKA-C02/C04/C08 | REVISE the scope of the fear evidence | Q763’s second denial, own current dance-fear account and waning laugh contrast speech and delivery. The omitted explanation, injury cause, clinical condition and sincerity remain open. The later retraction has an implicit referent; it does not explicitly withdraw the fear account or establish recovery. |
+| SUMIKA-C06/C13 | STRENGTHEN bounded shared promise initiation | Q735 supplies Sumika’s reassurance and invitation after Lilja has stated her own wish. The self-critique and delivery leave private guilt open. This earlier conversation does not settle the later route’s causal concealment claim. |
+
+[Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)

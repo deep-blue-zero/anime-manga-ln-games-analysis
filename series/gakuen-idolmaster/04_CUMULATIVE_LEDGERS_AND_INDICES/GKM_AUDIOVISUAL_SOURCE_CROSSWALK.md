@@ -837,3 +837,15 @@ The three exact revision88 recordings below supply four own-person predicates. P
 The [curated index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) supplies complete object bytes, script blobs/raw hashes, exact rational audio projections/residual limits,52 source-observation joins, all26 clause states and observation IDs. Parent audio is millisecond-quantized and child audio uses1/44100; one sample-exact universal offset is not asserted. The corrected64-character RC digest governs; the historical63-character string and its disqualified verification label remain preserved history. RB's portrait JPEG delivery differs from RA/RC landscape. Finite JPEG states and approximate preview cadence establish no continuous gesture/pan/shake or off-frame contact. The initial05P original-path integrity failure remains recorded, with recovered initial17 and altered counterversions separate.
 
 SharedRB is counted once physically. RinamiRA and LiljaRC receive zero own-person credit. Current receiving161guards/207answers is an adopted local count and this public filing, not new media inspection. Source1.3's retained availability and historical Phase3 source manifests are separate. [Actual findings, six factual errata and shake-inference withdrawal](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md).
+
+## Manifest 51 — guarded support recording lineage, 2026-12-06
+
+| Guard | Child cap, seconds | Parent video projection, seconds | Audio parent modal offset and residual |
+| --- | --- | --- | --- |
+| 51/LA | [5.618, 129.976) | [225601/1000, 349959/1000) | 16168751/73500 with residual bound 113/220500 |
+| 51/LB | [5.876, 108.494) | [47969/250, 147247/500) | 1139253/6125 with residual bound 109/110250 |
+| 51/LC | [6.786, 107.494) | [93393/500, 143747/500) | 79380001/441000 with residual bound 229/441000 |
+
+Six packaging assets remain derivatives of these three child guards. Child and parent-video coordinates are exact scoped clocks. Approximate speech observations are not promoted by a rational transform. The separate exact parts, source/child identity, witness header and audio bounds are in the index. Native delivery returned one PNG and 27 JPEGs, all with stored 1280 × 720 headers. Model-internal resolution, cadence and inter-frame motion remain open.
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
