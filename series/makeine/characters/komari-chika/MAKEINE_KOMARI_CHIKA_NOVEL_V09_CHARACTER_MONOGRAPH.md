@@ -4,359 +4,639 @@ artifact_id: MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH
 artifact_type: character_monograph
 subject_id: MK-SUBJ-KOMARI-CHIKA
 series: makeine
-version: "1.0"
+version: "2.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
-authority_generation: MAKEINE-NOVEL-RUN-01
+authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
 run_id: MK-NOVEL-RUN-01
 source_stream: NOVEL
-source_boundary: "MK-NOVEL-RUN-01 Novel Boundary Complete (V01-V09, V08.5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09; 16/16 sequential units)"
+source_boundary: "MK-NOVEL-RUN-01 Novel Boundary Complete (V01-V09, V08_5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09; 16/16 sequential units)"
 canonical_home: series/makeine/characters/komari-chika/MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md
 created: 2026-12-03
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
-# Komari Chika (`小鞠 知花`) — Canonical Novel-Boundary Character Monograph (`V01`–`BW_V09`)
+# Komari Chika (`小鞠知花`) — Canonical Novel-Boundary Character Monograph (`V01`–`BW_V09`)
 
-> **Authority & Epistemic Scope:**
-> - **Subject:** `MK-SUBJ-KOMARI-CHIKA` — **Komari Chika (`小鞠 知花`)**
-> - **Frozen Source Boundary:** Strictly the Japanese light-novel corpus sealed under `MK-NOVEL-RUN-01` (`V01`, `V02`, `V03`, `V04`, `V05`, `V06`, `SSS`, `V07`, `BW_V07`, `V08`, `BW_V08`, `V08_5`, `BW_V08_5`, `BW_ARTWORKS`, `V09`, and `BW_V09`; `16 / 16` sequential units, `26 / 26` source packages accounted for). Zero non-novel adaptations, external guidebooks, or post-`V09`/`BW_V09` material are imported.
-> - **Epistemic Discipline:** Claims below explicitly distinguish `OBSERVATION`, `SELF_REPORT`, `NARRATOR_PRESENTATION`, `OTHER_REPORT`, `INFERENCE`, `HYPOTHESIS`, `EVALUATION`, `REVEALED_NOT_NEW`, and `UNRESOLVED`, preserve canonical `H1` (platonic / non-romantic) vs. `H2` (romantic / possessive / intimate) polarity, segregate paratextual cards and illustrations (`PARATEXT` / `STILL_IMAGE`) from diegetic prose canon, and respect the written-register vs. performed-voice medium boundary.
+> **Scope and authority**
+> - **Subject:** `MK-SUBJ-KOMARI-CHIKA`, Komari Chika (`小鞠知花`). Full scope: every unit of the sealed Japanese light-novel boundary `MK-NOVEL-RUN-01` (`V01`–`V09`, `V08_5`, `SSS`, `BW_V07`, `BW_V08`, `BW_V08_5`, `BW_ARTWORKS`, `BW_V09`). No adaptation, guidebook or post-boundary material is used. Bonus stories date from their own co-publication; where `SSS` reprints a store bonus, the bonus witness is named beside the `SSS` locator. Those witnesses (`BW_V02`, `BW_V06`) are registered BOOKWALKER witness variants of stories collected in `SSS` (source register MK-BW-V01–V06), not separate units of the boundary.
+> - **Revision:** version 2.0, revised in place under `MAKEINE-NOVEL-RECONCILIATION-01`. Every changed claim was checked against the Japanese text, and the FI-03 fidelity and SC-E self-containment acceptance corrections are applied. The changes and their bases are listed in the reconciliation revision record at the end.
+> - **Qualification scope:** a full-scope portrait. Komari's attachment to Nukumizu Kazuhiko is presented as a plausible inference with a co-equal non-romantic rival. No focal section renders a feeling of hers toward him; the only rendered interior with him as object is a shared, comic puzzle over his password (`BW_V07 [s002:p0094]`–`p0095`; RC-ADJ-B21-01).
+> - **Epistemic labels:** `OBSERVATION` (narrated event or act), `SELF_REPORT` (her own statement), `NARRATOR_PRESENTATION` (Nukumizu's or another narrator's belief or inference), `OTHER_REPORT` (another character's report or belief), `INFERENCE` (analytical inference from the text), `HYPOTHESIS` (plausible but unestablished), `UNRESOLVED`. Channels are named where they matter: speech, written text (phone, chat, manuscript), thought, narration, illustration, paratext. `OPEN` marks a question with competing supported readings held without preference; `UNRESOLVED` marks a gap the text does not settle. `PARATEXT` / `STILL_IMAGE` mark profile-card or illustration evidence.
+> - **`H1` / `H2`:** `H1` is a non-romantic reading of an attachment (club-partner loyalty, dependence, friendship); `H2` is a romantic reading.
+> - **Focal passages:** "Kaju-focal", "Tiara-focal" and similar labels mark a passage narrated from that character's perspective; otherwise the narration is Nukumizu's first person.
+> - **Content boundary (coordinator decision D-04/D-04a):** Komari and her peers are minors. Embarrassment and comedy beats are recorded only at a functional level; no sexualised reading is attributed to or about them.
+> - **Citation form:** repository locators, for example `V03 [s022:p0211]`. Reconciliation decisions are cited as `RC-ADJ-…`, quote-fidelity rows as `QT-n`, the independent audit as `Crew B CB-NNN`. "As amended" or "(amended)" after an `RC-ADJ` ID means the adjudication's final wording after the reconciliation's review amendments. `MK-PRED-NNNN` is a forecast and `ERR-…` an erratum, both recorded in the ledgers listed in §14.1. FI-03 and SC-E are the reconciliation's fidelity and self-containment acceptance reviews of this monograph.
 
 ---
 
 ## Executive Portrait
 
-Across the sixteen units of `MK-NOVEL-RUN-01`, **Komari Chika (`小鞠 知花`)** emerges as one of *Makeine*'s most structurally complex portraits of resilience under constraint (`EVALUATION`). Introduced in `V01` as a frail, stuttering first-year girl who hides behind a smartphone screen, wears unplugged earphones to deter conversation, and eats discount butter rolls inside school restroom stalls, Komari quickly proves that social fragility is neither weakness of will nor poverty of feeling (`MK-CL-000008`). She delivers `V01`'s only direct romantic confession, refuses to alter a single word of her rejected manuscript the very next morning without stuttering once, drives `V03`'s emotional centerpiece through an exhaustion-induced leadership collapse into a lasting sanctuary bond with Nukumizu Kazuhiko, and by Year Two (`V07`–`V09`) operates as Tsuwabuki High's Literature Club Vice President — capable of scouting five weddings alone across Golden Week, staging a decisive public lobby distraction to save a junior, defending peers across former social walls (`Ayano Mitsuki`, `Basori Tiara`, `Himemiya Karen`), and quietly researching scholarships and dormitories to leave Toyohashi for a Tokyo university after graduation (`V08_5 [s034:p0173]`–`p0185`, `MK-PRED-0041` `OPEN`).
+Komari Chika enters `V01` as a first-year member of the Tsuwabuki High literature club who can barely speak to people she does not know. She types on her phone instead of talking `V01 [s014:p0321–p0322]`, and she eats lunch in a toilet cubicle because the clubroom is closed at lunchtime `V01 [s024:p0302–p0306]`. The same girl confesses to the club president, Tamaki Shintarou, at the club's weekend camp before the summer holidays `V01 [s030:p0561]`. The next morning she declines to change the title or structure of her club piece, without a stammer (`「はい。タイトル、そのままで」` `V01 [s032:p0040]`). In `V03`, chosen as Tamaki's successor, she carries the festival exhibition alone until she collapses, fails in front of the club presidents' meeting, and turns the presidency over to Nukumizu Kazuhiko after he promises to stay `V03 [s036:p0787]`, `V03 [s036:p0807]`. From `V04` she is the club's vice-president (`副部長`).
 
-Her defining tension is encapsulated in her own Year-Two remark to Basori Tiara: **`「大きくなれても、小さくは、なれない」`** ("Even if you can grow bigger, you can't grow smaller," `V08_5 [s019:p0119]`). Komari's growth is neither a neat "cure" for social anxiety nor a shedding of old fears — her baseline spoken stutter remains active through `BW_V09` (`0 / 5` stutter-free spoken lines), and her fear of abandonment still anchors her reliance on Kazuhiko (`V08 [s025:p0038]`–`p0040`). Rather, she expands the territory she can endure and protect without ceasing to be the eldest sister from a tight-budget single-story house who writes to survive, fiercely guards her few sanctuaries, and quietly builds a future bigger than the clubroom that first saved her (`INFERENCE` / `EVALUATION`).
+Three things recur across the corpus. The first is a protective attachment to the few places and people where she belongs. Her written outburst in `V03`, `私には文芸部しかないの！` `V03 [s036:p0690]`, is the clearest statement of it. The second is a stubborn authorial will. The third is a domestic life as the eldest sibling in a household with little money. Her stammer remains her ordinary spoken register to the end of the boundary. Her written channel is fluent.
+
+In Year Two she acts beyond the club more often. She sits with classmates she once avoided `V09 [s027:p0046]`. She asks Ayano Mitsuki for help for Yakishio Lemon's sake `V08_5 [s013:p0034]`. She exonerates Basori Tiara, then student-council vice-president, over the `V03` presidents' meeting `V08_5 [s019:p0105]`. Most strikingly, she tells Tamaki alone that she is thinking of leaving for Tokyo after graduation `V08_5 [s034:p0173–p0178]`. Her feeling toward Nukumizu is the corpus's most discussed open question. Her acts and words toward him, and several third-party readings, strongly imply an attachment that she does not acknowledge. That it is romantic is a plausible inference, not established: the text never renders a feeling of hers toward him (RC-ADJ-B07-07, RC-ADJ-B21-01).
 
 ---
 
-## 1. Identity, Circumstances, Institutional Roles, and Boundary Record
+## 1. Identity, Circumstances, Roles and Boundary
 
-### 1.1 Names, Pen Name, Birthday, and Paratextual Profile Boundary
-- **Legal Name (`OBSERVATION`):** `小鞠 知花` (Komari Chika).
-- **Web-Fiction Pen Name (`OBSERVATION`):** **`久遠ウサギ`** (Kuon Usagi), explicitly attested when Tsukinoki Koto spoofs her online byline on April 1 (`SSS [s089:p0147]` `『ぬるま湯が沸き立つ夜　～久遠ウサギ』`; `MK-EV-000198`). Her web-serialized villainess novel `婚約破棄は高らかに！` reaches **#8 Daily Overall** (`日間総合８位`) with over `3,000` points on the web-novel portal (`なろう`) during Year-1 summer (`V02 [s016:p0073]`, `[s018:p0014]`–`p0051`; `MK-EV-000037`).
-- **Diegetically Verified Birthday (`OBSERVATION`):** **March 29**, confirmed directly in diegetic prose on Sunday, March 28, 2021, when Kazuhiko remembers `「明日が小鞠の誕生日だろ」` and gives her a star-sand keychain from Takeshima (`V06 [s037:p0068, p0192]`; `MK-EV-000173`, `MK-CL-000082`).
-- **Segregated Paratextual Data Sheet (`PARATEXT` / `STILL_IMAGE` — `SSS s053`):** The official illustrated profile card in `SSS s053` (`MK-EV-000182`, `MK-CL-000093`) corroborates her March 29 birthday (`3月29日`) and lists supplementary paratextual statistics: height `148cm`, weight `41kg`, hobby `妹と絵本を作る` ("making picture books with her little sister"), favorite food `うずらの玉子（茹でたやつ）` ("quail eggs [boiled]"), and dream `本を書く人になりたい` ("wants to become someone who writes books"). Because these figures come from a paratextual graphic rather than diegetic prose, they are retained strictly as `PARATEXT/STILL_IMAGE` metadata and never conflated with in-narrative prose assertions.
+### 1.1 Names, pen name, birthday and profile card
+- **Name (`OBSERVATION`):** `小鞠知花`, printed in her club-report bylines (e.g. `V01 [s030:p0225]`).
+- **Pen name and web serial (`OBSERVATION`):** In `V02`, Komari stammers that her work is on the site's daily ranking (`日間ランキング`, `V02 [s016:p0068]`). Nukumizu finds the pen name `久遠ウサギ` on the ranking `V02 [s016:p0072]` and reacts to the position `総合８位` `V02 [s016:p0073]`. Over 3,000 points are noted `V02 [s018:p0002]`. Her serial `婚約破棄は高らかに！` also runs in the club reports (`V02 [s018:p0014]`; episode 4 `V03 [s014:p0853]`; episode 6 `V04 [s016:p0035]`). The pen name reappears on a booklet in the April Fool story (`SSS [s089:p0147]`; store-bonus witness `BW_V06 [s002:p0146]`, a BOOKWALKER witness of a story collected in SSS; §7.3).
+- **Birthday (`OBSERVATION`):** The prose fixes the day without a date. On a day the narration places on 「３月最後の日曜日」 `V06 [s037:p0068]`, Nukumizu says 「明日が小鞠の誕生日だろ」 `V06 [s037:p0192]`. He gives her a keychain containing star sand (`星の砂`, `V06 [s037:p0195]`), a souvenir from his outing with Yakishio `V06 [s037:p0202]`. The calendar date 3月29日 appears only on the profile card. No year is stated anywhere in the boundary.
+- **Profile card (`PARATEXT` / `STILL_IMAGE`, `SSS [s053]`, image `images__00034.jpeg`):** The labels read: 誕生日 3月29日; マイブーム 妹と絵本を作る; 好きな豊橋グルメ うずらの玉子（茹でたやつ）; 子どもの頃の夢 本を書く人になりたい. These are paratext and are kept apart from the prose. The card's physical statistics are not used here (D-07).
 
-### 1.2 Academic Placement, Institutional Progression, and Transparent `ERR-V01-01` Record
-- **School & Grade Progression (`OBSERVATION`):** Student at **Tsuwabuki High School (`ツワブキ高校`)**, an academically competitive local prep school in Toyohashi (`228` students in her year cohort, `V01 [s022:p0371]`).
-  - **Year One (April 2020 – March 2021): Class `1-A`.** Explicitly verified in `V03` prose (`１‐Ａの教室` `[s014:p0783]`, `[s014:p0845]`, `[s017:p0012]`; `MK-EV-000066`, `MK-EV-000068`) and independently corroborated in Year-1 summer flashback prose via her gym-shirt name tag `１─Ａ　小鞠` (`SSS [s038:p0007]`; `MK-EV-000186`).
-  - **Transparent Record of Ledger Erratum `ERR-V01-01` (`OBSERVATION`):** `V01` prose never named Komari's homeroom. During initial `V01` freezing, the Character State Ledger inadvertently drafted `1-C` (`MK-SUBJ-KOMARI-CHIKA`). When `V03 [s014:p0783]` directly attested `1-A`, the corpus formally logged **`ERR-V01-01`** — the sole post-freeze analytical ledger erratum across all `16` accepted units of `MK-NOVEL-RUN-01` — transparently preserving the correction without retroactively rewriting frozen `V01` history (`MK-CL-000034`).
-  - **Year Two (April 2021 – `BW_V09`): Class `2-C`.** Reassigned to **`2-C`** under homeroom teacher **Amanatsu Konami**, alongside Nukumizu Kazuhiko, Yanami Anna, Himemiya Karen, Ayano Mitsuki, and Sakurai Hiroto (`V07 [s013:p0025]`–`p0027, p0033`; `MK-EV-000202`, `MK-CL-000104`).
-- **Literature Club Role Trajectory (`OBSERVATION`):**
-  1. *Year-1 Member (`V01`–`V02`):* Active writer alongside third-years Tamaki Shintarou (President) and Tsukinoki Koto (Vice President); absorbs library duty alongside Kazuhiko when the seniors pull back for exam prep (`V02 [s014:p0143]`–`p0150`).
-  2. *Designated Incoming President (`V03`, Oct 13 – Nov 6, 2020):* Named successor by retiring President Tamaki (`V03 [s014:p0090]`–`p0105`; `MK-EV-000063`). She shoulders the cultural festival exhibition almost single-handedly until collapsing from exhaustion (`[s022:p0150]`–`p0180`) and freezing at the inter-club Presidents' Council (`部長会`, `[s036:p0539]`–`p0558`).
-  3. *Vice President (`副部長`, `V04`–`BW_V09`):* On the night of Friday, November 6, after Kazuhiko steps in at `部長会` and sends his group-LINE promise (`『俺、ずっと一緒にいるから』` `[s036:p0787]`), Komari formally vests the Presidency in him (`「逃げられない、からな。頼むぞ──部長」` `[s036:p0807]`; `MK-EV-000084`). From `V04 [s012:p0094]` onward (`MK-EV-000092`, `MK-CL-000053`), she holds the confirmed title of **Literature Club Vice President (`副部長`)**, functioning as the club's steady operational deputy through the Year-2 `仮廃部` (two-week provisional suspension, `V07 [s040:p0006]`) and summer `V09`/`BW_V09`.
+### 1.2 School, class and calendar
+- **School (`OBSERVATION`):** Tsuwabuki High School in Toyohashi. Nukumizu calculates a year group of 228 (six classes of 38, `V01 [s022:p0381]`).
+- **Year One class (`OBSERVATION` / `INFERENCE`):** `V01` names no class for Komari. It implies that she is not in Nukumizu's class: once with moderate weight `V01 [s028:p0017]`, twice weakly `V01 [s014:p0310]`, `V01 [s018:p0148–p0150]`. Class 1-A is first stated by her gym shirt, `『１─Ａ　小鞠』`, in the `V02` store bonus (`SSS [s038:p0007]`; witness `BW_V02 [s002:p0007]`, a BOOKWALKER witness of a story collected in SSS). In the main volumes it first appears at `V03 [s014:p0783]` (RC-ADJ-B19-02). An earlier character-state ledger entry that placed her in class 1-C is recorded there as erratum `ERR-V01-01`.
+- **Year Two class (`OBSERVATION`):** 2-C under Amanatsu Konami, with Nukumizu, Yanami Anna, Himemiya Karen and Ayano Mitsuki. Yakishio is in another class `V07 [s013:p0024–p0033]`.
+- **Calendar (`OBSERVATION`):** The text gives school-year structure but no calendar year. Dates in v1.0 such as "April 2020", "2021" and "October 13 – November 6" are not textual and are removed (RC-ADJ-B19-10). Anchors that are textual: the festival is on 10月31日 `V03 [s014:p0058]`; the club handover scene is in November `V03 [s036:p0133]`.
 
-### 1.3 Household and Material Circumstances
-- **Family Composition & Housing (`OBSERVATION` — `REVEALED_NOT_NEW` in `V03`, expanded in `V08`/`V08_5`):** Komari lives with dual-working parents who are unreachable by phone during afternoon shifts (`V03 [s022:p0211]`) in an older **single-story house (`平屋`)** (`V03 [s022:p0224]`; `MK-EV-000072`). She shares a **six-tatami bedroom** (`[s022:p0257]`) with her younger elementary-school brother **Komari Susumu (`小鞠 進`, Grade 4 in Year 2 `V08`)** and cares daily after school for her preschool-age younger sister **Komari Hina (`小鞠 陽菜`, daycare age in `V03`, age 4 in `V08`/`V08_5 [s019:p0019, p0078]`)** (`MK-EV-000072`, `MK-EV-000236`, `MK-EV-000256`). Extended relatives include a wagashi-loving visiting grandmother (`婆ちゃん`, `SSS [s012:p0035]`) and an uncle who gifted her a ¥3,000 Tosho Card (`SSS [s020:p0013]`); the household keeps goldfish in an earthen brazier under the eaves (`SSS [s038:p0029]`).
-- **Economic Reality (`OBSERVATION` + `INFERENCE`):** Komari exhibits the **sharpest, most concretely verified household austerity** among the core cast (`MK-CL-000015`, `MK-CL-000034`, `MK-CL-000044`, `MK-CL-000059`): eating discount 6-pack butter rolls (`V01 [s034:p0286]`), revering unadjusted/`特濃` milk (`V01 [s034:p0299]`, `[s036:p0115]`), marveling at BBQ beef (`V01 [s030:p0457]`) and first-ever ikura/uni/abalone (`V02 [s031:p0327]`–`p0337`), counting coins in her purse to refuse dorayaki and parfaits (`V03 [s014:p0347, p0400]`–`p0402`), hauling heavy public-library reference books to school to use cheaper copiers (`V03 [s020:p0082]`), requiring special festival pocket money to buy kitsune udon (`V03 [s030:p0333]`), eating her siblings' leftover hero-branded stick bread (`V04 [s025:p0285]`), living by the lunch maxim `安いか、否か──そ、それだけだ` ("Cheap or not — th-that's all," `SSS [s035:p0021]`), and openly acknowledging in `V08_5` that private university tuition is financially out of reach (`「う、うちは私立は無理、だから、奨学金とか寮とか、調べてて」` `[s034:p0173]`–`p0177`).
+### 1.3 Club roles
+1. **Year-One member (`V01`–`V02`):** Komari is a club member under Tamaki (president) and Tsukinoki Koto (vice-president, `V01 [s016:p0006]`). In `V02` she volunteers to replace Koto at the library stock-taking, and Nukumizu volunteers after her `V02 [s014:p0143–p0150]`.
+2. **Designated successor (`V03`):** Tamaki asked her the previous week to take over as president, and she accepted. Nukumizu is asked to be vice-president `V03 [s014:p0090–p0105]`. She prepares the festival exhibition largely alone. She collapses in her classroom `V03 [s022:p0150]` (the nurse: 「過労と寝不足よ」, `V03 [s022:p0180]`). At the presidents' meeting she cannot deliver the report and drops her pages `V03 [s036:p0537–p0560]`. Nukumizu walks in and introduces himself as club president `V03 [s036:p0578]`. She throws her manuscript and an open water bottle at him and runs out `V03 [s036:p0591–p0595]`. After the repair (§7.1) she confirms him as president: 「逃げられない、からな。頼むぞ──部長」 `V03 [s036:p0807]`.
+3. **Vice-president (`V04`–`BW_V09`):** Her title is confirmed at `V04 [s012:p0094]`. In `V07` the club receives a two-week provisional suspension (`仮廃部`). The sanction is certain. That Komari's intrusion triggered it is Nukumizu's unhedged belief `V07 [s040:p0008]`. The mitigation attributed to Konuki Sayo, the school nurse and club adviser, is hearsay, and abolition was only a possibility (RC-ADJ-B08-06).
+
+### 1.4 Household
+- **Composition (`OBSERVATION`):**
+  - Her parents work. When she collapses, the nurse cannot reach them: 「仕事中で連絡が取れない」 `V03 [s022:p0211]`. Later the nurse reports that her mother has been reached and is leaving work early to come `V03 [s022:p0307]` (`OTHER_REPORT`). In `V08` her father's sudden work cancels a family outing (「と、父さんが急な仕事で」, `V08 [s023:p0392]`). No parent speaks on the page. "Dual-working" (v1.0) is not stated.
+  - She has a younger sister, Hina (`陽奈`), in day care, and an elementary-school brother, Susumu, who is named only as `進くん` or `進`. Hina is four in `V08_5` `V08_5 [s019:p0019]`, `V08_5 [s019:p0033]`. Susumu is in fourth grade in `V08` `V08 [s023:p0169]`. The form `小鞠進` is unattested.
+  - The family lives in a single-storey house (`平屋`, `V03 [s022:p0224]`). Komari's room is six mats with two desks `V03 [s022:p0257]`. In her first focal section her brother sleeps beside her `V03 [s029:p0003]`.
+  - A grandmother visits `SSS [s012:p0035]`. An uncle gave her a ¥3,000 book voucher `SSS [s020:p0013]`. Goldfish are kept in a brazier under the eaves (`SSS [s038:p0029]`, `V02` store bonus).
+- **Caregiving (`OBSERVATION`):** Even after collapsing, she insists on fetching her sister from day care: 「い、妹、保育園に迎えに行かないと」 `V03 [s022:p0205]`. Because her brother is home alone, she says 「お、弟も家で一人だから。や、やっぱり、帰ります」 `V03 [s022:p0214]`. In `V08` she takes both siblings on an outing with Nukumizu `V08 [s023:p0391–p0393]`.
+- **Economy (`OBSERVATION` + `INFERENCE`):** The text shows a tight budget repeatedly.
+  - She lunches on butter rolls `V01 [s034:p0286]` and is delighted by the milk Nukumizu gives her (「成分、無調整……」, `V01 [s034:p0299]`; 「きょ、今日は特濃……１０円、高いやつ……」, `V01 [s036:p0115]`).
+  - She is amazed by barbecue beef `V01 [s030:p0457]` and by salmon roe, sea urchin and abalone `V02 [s031:p0327–p0337]`.
+  - At a café she says 「お金、ない」 `V03 [s014:p0347]` and counts her coins `V03 [s014:p0401]`. She copies material on the cheaper school copier `V03 [s020:p0082]` and mentions a festival allowance `V03 [s030:p0333]`.
+  - Her lunch rule is 「安いか、否か──そ、それだけだ」 `SSS [s035:p0021]`.
+  - In `V08_5` she says 「う、うちは私立は無理、だから、奨学金とか寮とか、調べてて」 `V08_5 [s034:p0176]`.
+  - That her stick bread is her siblings' leftovers is Nukumizu's guess `V04 [s025:p0285]`.
 
 ---
 
 ## 2. Personal History and Disclosure Timeline
 
-Because *Makeine* is narrated overwhelmingly from Nukumizu Kazuhiko's first-person (`俺`) viewpoint — with only rare Komari third-person limited scenes (`V03 s029`, `V05` Intermission 2, `SSS s074`, and dual-limited segments of `V08_5 [s034:p0131]`–`p0187`) — major facts about Komari's life emerge long after they were already shaping her conduct. Distinguishing **pre-existing reality disclosed late (`REVEALED_NOT_NEW`)** from **new chronological events** is essential to avoid misreading revelation as sudden character change.
+Komari is presented mainly through Nukumizu's first-person narration. The sections that render her own perspective are few: `V03 [s029]`; parts of the `V05` intermission (`V05 [s001:p2721]`, `V05 [s001:p2756]`); `V08_5 [s034:p0131–p0187]`, which includes a Tamaki fragment; `SSS [s074]`; the weak, mainly Himemiya-focal opening of `V08_5 [s025]`; and collective lines shared with Yanami at `BW_V07 [s002:p0094–p0095]` and `BW_V07 [s002:p0119]` (RC-ADJ-B21-01). Many facts about her therefore come to light after they have shaped her conduct.
 
-| Formative Fact / Life Event | Diegetic Timeline (When It Existed / Occurred) | Disclosure Locator (When First Disclosed to Reader) | Epistemic Classification | Who Knows In-World by `BW_V09` |
+| Fact or event | When it exists or occurs | First disclosed | Status | Who knows by `BW_V09` |
 | :--- | :--- | :--- | :--- | :--- |
-| **Domestic caregiver role (`平屋`, dual-working parents, Susumu & Hina, austerity)** | Longstanding pre-`V01` domestic baseline | Hints `V01 [s030:p0457]`, `[s034:p0286]`; full disclosure `V03 [s022:p0211]`–`p0315` (`MK-EV-000072`) | `OBSERVATION` / **`REVEALED_NOT_NEW`** | Kazuhiko (`V03`), Anna/club broadly, Tiara (`V08_5 s019` meets Hina) |
-| **Class `1-A` enrollment & April–July 3-person Literature Club sanctuary** | April – July 2020 (`pre-V01` through `V01` camp) | Grief voiced `V03 [s020:p0235]`–`p0256`; Class `1-A` verified `V03 [s014:p0783]` (`ERR-V01-01`) | `OBSERVATION` / **`REVEALED_NOT_NEW`** | Kazuhiko (`V03`), Tamaki, Koto, `1-A` classmates |
-| **Restroom-stall solitary lunches & warm 4F tap-water coping** | Year-1 Term 1 (`V01`, after clubroom lunch ban `[s024:p0306]`) | Disclosed `V01 [s024:p0302]`–`p0313` (`MK-EV-000013`) | `OBSERVATION` / `SELF_REPORT` | Kazuhiko (who shares emergency stairwell refuge) |
-| **First love, confession & formal rejection by Tamaki Shintarou** | July 2020 club summer camp (`V01`) | Depicted live `V01 [s030:p0540]`–`p0917` (`MK-EV-000018`–`000019`) | `OBSERVATION` | Kazuhiko, Tamaki, Koto (and club circle) |
-| **Web-novel career (`婚約破棄は高らかに！`, pen name `久遠ウサギ`)** | Active by Year-1 summer (`V02`); pen name pre-existing | #8 Daily Overall `V02 [s016:p0073]`; pen name `SSS [s089:p0147]` (`MK-EV-000198`) | `OBSERVATION` / **`REVEALED_NOT_NEW`** (pen name) | Literature Club core & Koto |
-| **Cultural Festival exhaustion collapse, `部長会` freeze & VP handover** | Oct 29 – Nov 6, 2020 (`V03`) | Depicted live `V03 [s022:p0150]`–`[s036:p0807]` (`MK-EV-000072`, `000083`–`000084`) | `OBSERVATION` | Kazuhiko, Lit Club, Tiara (at `部長会`), Tamaki & Koto |
-| **March 29 birthday** | Lifelong | Disclosed `V06 [s037:p0068, p0192]` (`MK-EV-000173`; card `SSS s053`) | `OBSERVATION` / **`REVEALED_NOT_NEW`** | Kazuhiko (who remembers & gifts star-sand keychain) |
-| **Quiet academic strength (outranking Kazuhiko)** | Continuous academic base; explicitly attested Year 2 | Disclosed `V08_5 [s011:p0050]`, `V09 [s027:p0056]` | `OBSERVATION` / **`REVEALED_NOT_NEW`** | Kazuhiko, `2-C` peers/teachers |
-| **Secret post-graduation plan: Tokyo university via scholarship & dorm** | Actively researched during Year-2 Term 1 (`V08_5`) | Disclosed solely in Nagoya `V08_5 [s034:p0173]`–`p0185` (`MK-EV-000263`, `MK-PRED-0041`) | `OBSERVATION` / `SELF_REPORT` | **Solely Tamaki Shintarou** (Kazuhiko & club unaware; Anna suspects `抜け駆け` `V09 [s029:p0008]`) |
+| Household: working parents, two younger siblings, `平屋`, tight budget | Before `V01` | Hints `V01 [s030:p0457]`, `V01 [s034:p0286]`; disclosed `V03 [s022:p0205–p0315]` | `OBSERVATION`; revealed, not new | Nukumizu (`V03` home visit), Tiara (`V08_5`, meets Hina) |
+| Restroom lunches after the clubroom lunch ban | Year-One first term | `V01 [s024:p0302–p0306]` | `SELF_REPORT` | Nukumizu, who offers his own refuge on the old-building stairs `V01 [s024:p0311]` |
+| Love for Tamaki: confession and rejection | `V01` weekend club camp, held before the summer holidays `V03 [s020:p0239]` | Depicted `V01 [s030:p0561–p0917]` | `OBSERVATION` | Nukumizu, Tamaki, Koto |
+| The three-person club she misses | April to the camp | `V03 [s020:p0237]`, `V03 [s034:p0099]` | `SELF_REPORT`; revealed, not new | Nukumizu |
+| Web serial and pen name `久遠ウサギ` | Active by `V02` | `V02 [s016:p0072]` (RC-ADJ-B19-01) | `OBSERVATION` | Club members |
+| Festival overwork, collapse, meeting failure, handover | `V03`, October–November | `V03 [s022:p0150]` to `V03 [s036:p0807]` | `OBSERVATION` | Club, Tiara (present at the meeting) |
+| Birthday the day after the last Sunday of March | Lifelong | `V06 [s037:p0192]`; date only on the card `SSS [s053]` | `OBSERVATION`; revealed, not new | Nukumizu |
+| Academic standing above Nukumizu | Year Two | `V08_5 [s011:p0050]`, `V09 [s027:p0057]` | `NARRATOR_PRESENTATION` | Nukumizu |
+| Thinking of leaving for Tokyo after graduation; researching scholarships and dormitories | Year Two, first term | `V08_5 [s034:p0173–p0178]` | `SELF_REPORT` | Tamaki only (RC-ADJ-B08-07) |
 
-**Unshown Historical Boundaries (`UNRESOLVED`):** The novel boundary never discloses Komari's middle-school history, when her spoken stutter began, her parents' given names, occupations, or emotional relationship with her, or whether she had any friendships prior to joining Tsuwabuki's Literature Club in April 2020. No pre-high-school trauma or parental neglect beyond dual-working shift unavailability (`V03 [s022:p0211]`) may be invented.
-
----
-
-## 3. Personality, Core Values, Psychology, and Internal Contradictions
-
-### 3.1 Core Values and Motives
-1. **Sanctuary Preservation Above Pride (`OBSERVATION` / `INFERENCE`):** Komari's deepest recurring drive is protecting the few spaces where she belongs without having to perform extroversion. In `V03`, her panic over the Literature Club's survival is explicitly existential rather than bureaucratic: **`「私には文芸部しかないの！」`** ("All I have is the Literature Club!" `[s036:p0690]`). That same instinct governs her refusal of Tiara's well-meaning invitation to visit the clubroom (`「そ、それは、やめとく」` `V08_5 [s019:p0133]`): kindness does not automatically grant access to her sanctuary.
-2. **Uncompromising Artistic Integrity (`OBSERVATION`):** Whenever her fiction is at stake, Komari's timidity evaporates. Hours after crying over Tamaki's rejection, she refuses to alter her manuscript's title or split its text, speaking with **zero stutter** (`「はい。タイトル、そのままで」` / `「中身も、分けない」` `V01 [s032:p0040]`–`p0042`; `MK-EV-000019`, `MK-CL-000008`). She likewise insists on finishing her own festival manuscript even after physically collapsing (`V03 [s024:p0029]`, delivering `50,000+` characters by dawn `[s024:p0145]`) and fiercely guards her authorial reputation when Koto tries to publish a spoof under `久遠ウサギ` (`SSS [s089:p0147]`–`p0175`).
-3. **Eldest-Sister Responsibility and Dignity (`OBSERVATION` / `INFERENCE`):** At home she is neither pampered nor passive; she manages meals, laundry/childcare rhythms, sibling errands, and emotional steadiness for Susumu and Hina (`V03 [s022:p0211]`–`p0315`, `V08 [s023:p0148]`–`[s025:p0075]`). She refuses casual charity or pity — counting coins quietly (`V03 [s014:p0347]`), declining needless treats, and framing favors as reciprocal debts (`「……か、貸し、だぞ」` `V01 [s036:p0189]`).
-4. **Principle-First Loyalty (`OBSERVATION`):** Komari repeatedly subordinates personal comfort and even suspected romantic jealousy to loyalty toward friends: dragging Lemon out of Kazuhiko's path at the closing ceremony (`V01 [s036:p0175]`–`p0189`), embracing a weeping Lemon at dawn while vowing **`「手伝う、だろ！　友達、だから！」`** even while mistakenly believing Lemon loves Kazuhiko (`V06 [s024:p0594]`–`p0622`; `MK-EV-000165`, `MK-CL-000082`), defending newcomer Shiratama Riko's right to belong (`V07 [s021:p0035]`–`p0039`), and initiating her first-ever conversation with Ayano Mitsuki to preserve Lemon's Inter-High eligibility (`V08_5 [s013:p0030]`–`p0055`).
-
-### 3.2 Core Fears, Vulnerabilities, and Coping Mechanisms
-- **Abandonment Terror & Preemptive Hyper-Independence (`OBSERVATION` / `INFERENCE`):** Beneath her `V01` heartbreak lies a deeper bereavement — mourning the lost April–July three-person clubroom when Tamaki and Koto become a couple (`「わ、私がそこにいなくなったのが……寂しい」` / `「こ、告白しなかったら、もう少し、さ、三人一緒にいられたのかな、って」` `V03 [s020:p0235]`–`p0256`; `MK-EV-000070`, `MK-CL-000034`). Her survival script turns abandonment expectation into punishing self-sufficiency: **`「一人になってもいいように、全部できるようにならなきゃいけないじゃない！」`** ("I have to become able to do everything myself so it'll be okay when I end up alone!" `V03 [s036:p0697]`) and **`「ど、どうせいなくなるくせに……こ、これ以上、優しくしないで」`** ("You're going to disappear anyway... d-don't be any kinder to me," `[s036:p0700]`). Even in `V08`, her trust in Kazuhiko remains explicitly anchored to that wound (`「信用してないけど、信じてる」` / `「一緒にいてくれるって言った、から」` `[s025:p0038]`–`p0040`).
-- **Low Early Physical/Social Self-Evaluation (`OBSERVATION` / `SELF_REPORT`):** In `V01`, she visibly shrinks at compliments (`[s022:p0466]`–`p0470`, plate `V01 s023`), is stunned that Tamaki would burn his bare hand to protect her face (`[s030:p0552]`), and internalizes social invisibility to the point of adapting to restroom odor via warm chlorinated water (`[s024:p0302]`). Across `V04`–`V08_5`, she consciously invests in grooming and feminine presentation — reading a 60-day makeup guide on the commute (`SSS [s061:p0031]`), trying braids and a gothic-lolita dress (`V05 [s001:p3372]`–`p3487`), picking her MEGA Donki outfit the night before (`V08 [s023:p0259]`), upgrading her nightgown and hair care (`V08_5 [s045:p0064]`–`p0069, p0309`) — yet remains easily flustered whenever attention turns directly onto her (`V07 [s025:p0462]`–`p0469`, `BW_V08_5 [s002:p0119]`–`p0144`).
-- **Defensive Abrasion and Micro-Retreats (`OBSERVATION`):** When embarrassed, cornered, or moved, Komari deploys sharp, gruff retorts (`「し、死ねっ！」`, `「う、浮気者」`, `「ぬ、温水、そういうとこだぞ」`, literal cat hisses `「フーッ！」` `V05 [s002:p1212]`) and physical micro-retreats (diving behind Kazuhiko, wedging into room corners or under tables `BW_V07 [s002:p0136]`, nesting beside winter inspection hatches `V04 [s025:p0278]`).
-
-### 3.3 Internal Contradictions and Mature Self-Conception
-Komari's sharpest internal tension by `V08_5`–`V09` is the **collision between her emotional anchor and her life trajectory (`INFERENCE`)**: she clings to Kazuhiko's promise to stay together (`V03 [s036:p0787]`, `V08 [s025:p0040]`), yet she is simultaneously planning an independent departure to Tokyo after graduation — and has confided that plan solely to Tamaki rather than to Kazuhiko (`V08_5 [s034:p0173]`–`p0185`, `MK-PRED-0041` `OPEN`). Her self-conception reflects hard-won realism rather than fantasy transformation: in her first focalized scene (`V03 [s029:p0006]`), she honestly registers mixed relief and bitterness (`安心したのと同じくらい悔しかった`), and by `V08_5 [s019:p0119]` she accepts that growth is cumulative and irreversible (`大きくなれても、小さくは、なれない`) — she can outgrow paralysis, yet she cannot pretend away who she was or shrink back into effortless childhood innocence.
+**Unshown history (`UNRESOLVED`):** The boundary does not disclose her middle-school life, when her stammer began, her parents' names or occupations, or any friendship before the club. None of these may be supplied.
 
 ---
 
-## 4. Cognition, Perception, and Decision-Making
+## 3. Personality, Values and Psychology
 
-### 4.1 What She Notices
-- **Micro-Cues of Dishonesty and Vulnerability (`OBSERVATION`):** Komari possesses keen observational acuity toward people she knows well. She spots Kazuhiko's tell when he lies (`V05 [s002:p1510]`, catching his sparkling eyes), notices when Kazuhiko's soft passivity threatens to let someone slip away (`V08 [s015:p0077]` `「そんなことない、って言いきれるか？」`), immediately recognizes Riko's loneliness behind her polished façade (`V07 [s021:p0035]`–`p0039`), and reads Lemon's academic emergency quickly enough to map out the one peer who can reach her (`V08_5 [s013:p0030]`–`p0055`).
-- **Logistical, Domestic, and Financial Detail (`OBSERVATION`):** Beneath her dreamy fiction habit, Komari tracks real-world constraints sharply: exact pocket change (`V03 [s014:p0347]`), cheaper school copier economics (`V03 [s020:p0082]`), wedding-venue layouts, schedules, and security rhythms across **five separate ceremonies** during Golden Week (`V07 [s029:p0041]`–`p0055`), feline body language and safety (`SSS s043`), and scholarship/dormitory prerequisites for Tokyo universities (`V08_5 [s034:p0173]`–`p0177`).
+### 3.1 Values and motives
+1. **Holding on to a place of belonging (`SELF_REPORT` / `INFERENCE`):** Her `V03` crisis is framed as the club's survival and her own solitude. Her phone messages to Nukumizu say that she had been the only first-year since joining in April (`『４月に文芸部に入ってから、ずっと１年生は私一人で』`, `V03 [s036:p0682]`) and that 「私には文芸部しかないの！」 `V03 [s036:p0690]`. In `V08_5` she declines Tiara's offer to visit the clubroom: 「そ、それは、やめとく」 `V08_5 [s019:p0133]`. The reason is not stated.
+2. **Authorial will (`OBSERVATION`):** The morning after her rejection, Tamaki asks whether her piece should stay as it is. She keeps the title and refuses to split the text: 「はい。タイトル、そのままで」 and `中身も、分けない` `V01 [s032:p0040–p0042]`. This is a decision about her own manuscript, not a rejected one. In `V03`, from her sickbed, she asks to finish the festival text herself (「さ、最後まで、わ、私に書かせて、欲しい」, `V03 [s024:p0029]`). A manuscript of over 50,000 characters reaches everyone at dawn `V03 [s024:p0145]`.
+3. **The eldest sibling's responsibility (`OBSERVATION`):** Her sense of duty to her siblings overrides her own condition after the `V03` collapse `V03 [s022:p0205–p0214]`. Favours are booked as debts: 「……か、貸し、だぞ」 `V01 [s036:p0189]`.
+4. **Loyalty to friends (`OBSERVATION`):**
+   - In `V01` she draws Yakishio away by asking her for running lessons, leaving Nukumizu and Yanami alone, and tells Nukumizu it is a favour he owes `V01 [s036:p0170–p0189]`.
+   - In `V06` she believes Yakishio loves Nukumizu, and still vows 「手伝う、だろ！　友達、だから！」 `V06 [s024:p0594]`.
+   - In `V07` she argues for Shiratama Riko, a first-year candidate for membership: 「て、停学は終わったし、そこにこだわるのはあんまりよくない──かも」 `V07 [s021:p0038]`.
+   - In `V08_5` she speaks to Ayano Mitsuki for the first time to get study material for Yakishio `V08_5 [s013:p0034]`.
 
-### 4.2 Reasoning Under Uncertainty and Conflicting Obligations
-Komari's decision-making model undergoes a measurable shift between Year One and Year Two (`INFERENCE`):
-1. **Year-1 Default — Silent Solo Absorption (`V01`–`V03`):** Faced with institutional threat (`V03`), Komari defaults to absorbing all labor alone rather than risking rejection or burdening others (`[s020:p0266]` `一人で、しないと`). Even after collapsing, she initially begs to complete the display solo (`[s024:p0029]`). This pattern fails catastrophically at `部長会` (`[s036:p0539]`–`p0558`), where institutional performance demands outward vocal command rather than solitary endurance.
-2. **Year-2 Adaptation — Covert Preparation Integrated Into Collective Action (`V07`–`V08_5`):** Komari does not lose her instinct to scout independently — she still visits five weddings in secret (`V07 [s029:p0041]`–`p0055`) and researches Tokyo universities quietly (`V08_5 [s034:p0173]`–`p0185`) — but she now feeds her reconnaissance into team operations (`V07` lobby cat raid `[s035:p0138]`–`[s037:p0013]`), delegates public-facing club presidency to Kazuhiko without shame, and deliberately breaks her own social-avoidance rule when a friend's concrete goal is on the line (`V08_5 s013` Ayano alliance).
-3. **Boundary Discrimination Under Conflicting Obligations (`OBSERVATION`):** When Tiara rescues lost Hina in `V08_5 s019`, Komari carefully separates two obligations instead of collapsing them: she resolves her `V03` resentment and expresses genuine gratitude, yet calmly refuses Tiara's bid to enter the clubroom (`[s019:p0133]`). Likewise, in `V06 [s024:p0594]`, when suspected romantic rivalry collides with friendship, she chooses friendship instantaneously.
+### 3.2 Fears, vulnerabilities and coping
+- **Loneliness and the expectation of being left (`SELF_REPORT`):**
+  - In `V03` she says that what hurts is no longer being part of the three of them: 「わ、私がそこにいなくなったのが……寂しい」 `V03 [s020:p0237]`. Her rule is 「一人で、しないと」 `V03 [s020:p0266]`.
+  - Her phone message `『一人になってもいいように、全部できるようにならなきゃいけないじゃない！』` `V03 [s036:p0694]` is written. Her plea 「ど、どうせいなくなるくせに……こ、これ以上、優しくしないで」 `V03 [s036:p0700]` is spoken (RC-ADJ-B08-04).
+  - In `V08` her trust in Nukumizu is tied to his `V03` promise: 「し、信用してないけど、信じてる」 and 「い、一緒にいてくれるって言った、から」 `V08 [s025:p0038–p0040]`.
+- **Self-evaluation (`SELF_REPORT` / `OBSERVATION`):**
+  - In `V01`, when Nukumizu cites Koto to answer her worry about who joins the club, she sets herself apart: 「あ、あの人は、別。わ、わたしとか、こんなんだから……」 `V01 [s022:p0466]`. At the camp she is moved that Tamaki shields her face with his hand from a firework `V01 [s030:p0552–p0555]`.
+  - Later she gives some attention to appearance, though how much is unclear. Nukumizu glimpses a makeup book on her commute and doubts it is research for a novel `SSS [s061:p0031–p0032]`. Susumu reports that she spent the previous day choosing clothes `V08 [s023:p0259]`. She tells Yakishio she has been caring for her hair `V08_5 [s045:p0309]`, in a passage focal on Nukumizu's younger sister Kaju.
+  - What the grooming is for is not stated.
+- **Defensive abrasion and retreat (`OBSERVATION`):** Embarrassment and pressure produce `し、死ね` in its variants, `浮気者`, `そういうとこだぞ` (§6.1) and physical withdrawal: she hides in corners (`V04 [s012:p0125]`; `BW_V07 [s002:p0133]`; `SSS [s089:p0160]`), runs off (`V01 [s024:p0022]`; `V07 [s025:p0470]`), or crouches behind a chair when Konuki teases her with a cat toy `V05 [s002:p1209–p1212]`.
 
-### 4.3 Cognitive Blind Spots and Recurring Misreads
-- **Catastrophic Abandonment Projection (`INFERENCE`):** Under high emotional stress, Komari projects past losses onto present allies — assuming Kazuhiko's kindness is temporary and that he will inevitably leave just as the seniors graduated (`V03 [s036:p0690]`–`p0700`).
-- **Context-Starved Social Misreads (`OBSERVATION`):** Because she often observes from the margins, Komari can misinterpret ambiguous scenes: assuming Sousuke is extorting Kazuhiko in the old building and summoning Anna (`V01 [s034:p0378]`), projecting BL subtext onto real boys (`V02 [s037:p0145]`–`p0149`), and assuming Lemon's `V06` dawn tears mean Lemon is romantically in love with Kazuhiko (`V06 [s024:p0594]`–`p0622`).
-
----
-
-## 5. Behavioral Patterns, Stress Responses, Mistakes, and Counterexamples
-
-### 5.1 Ordinary Conduct, Cooperation, and Caregiving
-- **Quiet Spatial Anchoring (`OBSERVATION`):** In low-stakes settings, Komari claims sheltered micro-spaces: sitting near winter floor inspection hatches for warmth (`V04 [s025:p0278]`–`p0285`), curling up on Kazuhiko's floor reading his hidden manga (`BW_V07 [s002:p0035]`–`p0037` `「ま、漫画に罪はない」`), reading a paperback (`文庫本`) with dry `塩対応` in the clubroom (`BW_V09 [s002:p0217]`–`p0218`), and sitting mostly silently beside the high-wattage `１２Ｋコンビ` (Yanami Anna ["4K"] and Himemiya Karen ["8K"], `V09 [s027:p0046]` `だいたい黙って座っているだけだが、それでも大きな進歩だ`).
-- **Active Practical Care (`OBSERVATION`):** She bakes tea cookies effortlessly for club needs (`V03 [s014:p0562]`–`p0592`), prepares homemade Valentine chocolates (`V05 [s001:p3300]`–`[s002:p0167]`), searches for Jizou statues to pray for Tamaki's university exam (`V06 [s021:p0390]`–`p0392`), bandages Kazuhiko's injured finger (`V06 [s021:p0415]`), accompanies Susumu and Hina to MEGA Donki for pajamas while actively censoring her own habit of snapping `し、死──` into `ぬ、温水、そういうとこだぞ` so Hina won't hear profanity (`V08 [s023:p0212]`), and crushes air hockey **`870–120`** with joyful intensity (`V08 [s023:p0429]`, plate `V08 s024`).
-
-### 5.2 Stress Responses and Breakdown Modes
-1. *Digital/Sensory Shielding:* Typing on her smartphone instead of speaking (`V01 [s014:p0321]`) and wearing unplugged earphones (`V01 [s018:p0233]`).
-2. *Silent Overwork Collapse:* Working through the night without asking for aid until physically fainting in Class `1-A` (`V03 [s022:p0150]`–`p0180`).
-3. *Public-Forum Paralysis:* Freezing speechless before hostile/scrutinizing institutional authority at `部長会` (`V03 [s036:p0539]`–`p0558`).
-4. *Defensive Feline/Flight Reflexes:* Literal hissing at Konuki (`「フーッ！」` `V05 [s002:p1212]`), fleeing down corridors when patted on the head (`V07 [s025:p0462]`–`p0469`), panicking and scattering printed sheets when Kazuhiko asks `「お前は──恋をしたことあるか？」` (`V08 [s040:p0020]`–`p0023`), and hiding behind Kazuhiko during `BW_V08_5`'s ambush interview (`[s002:p0119]`–`p0144`).
-
-### 5.3 Mistakes, Corrections, and Meaningful Counterexamples
-- **Mistake → Correction 1 (`V01` Camp):** Confessing to Tamaki without grasping the ten-year mutual bond between Tamaki and Koto (`[s030:p0561]`–`p0596`), briefly feeling guilty over fracturing the trio → immediately repairing her bond with Koto the next morning (`「先輩いないと、寂しい」` `[s032:p0062]`) and refusing self-pity.
-- **Mistake → Correction 2 (`V03` Festival):** Shutting Kazuhiko out during festival prep and snapping at him at Nonhoi Park (`「ぶ、部長なんて、やりたくなかったよ！」` `[s036:p0195]`–`p0206`) → accepting his rescue after splashing him post-`部長会`, pouring out her real fear via LINE (`[s036:p0682]`–`p0697`), and transferring the presidency cleanly (`[s036:p0807]`).
-- **Mistake → Correction 3 (`V05` Unauthorized Fanfic):** Writing an unauthorized Mishima-seme sequel to Koto's canon (`汚れつちまつた異世界で`, `[s001:p3046]`–`p3237`) → openly confessing her authorship to Kazuhiko rather than hiding it (`[s001:p2874]`–`p2880`).
-- **Mistake → Correction 4 (`V08_5` Lingering Resentment):** Carrying unhealed fear and grudge toward Basori Tiara from `V03`'s `部長会` confrontation (`V03 [s036:p0539]`–`p0558`) → acknowledging Tiara's conscientious rescue of lost Hina and closing the grudge with sober grace (`「大きくなれても、小さくは、なれない」`, `V08_5 [s019:p0119]`) while calmly keeping her clubroom boundary (`[s019:p0133]`).
-- **Counterexamples to "Timid Introvert" Stereotype (`OBSERVATION`):** Komari's shyness never predicts cowardice when stakes become concrete. She runs 6 AM training with Lemon (`V02 [s018:p0060]`–`p0077`, `SSS s038`), stalks a wedding venue across five ceremonies alone (`V07 [s029:p0041]`–`p0055`), charges publicly into a wedding lobby with cats to create a diversion (`V07 [s035:p0138]`–`[s037:p0013]`), volunteers as `2-C`'s airborne cheer flyer when classmate Takanashi (`小鳥遊さん`) is injured and faints to applause (`V08 [s037:p0162]`–`p0203`), and confronts Kazuhiko without a single stutter when his passive evasion frustrates her (`V08 [s015:p0077]`).
+### 3.3 Contradictions and self-conception
+- **Promise and plan (`INFERENCE`):** In `V08` she rests her trust on Nukumizu's promise to stay `V08 [s025:p0040]`. Weeks later, in `V08_5`, she tells Tamaki alone that she is thinking of leaving Toyohashi after graduation `V08_5 [s034:p0173–p0178]`. The text does not connect the two and gives no motive for Tokyo (RC-ADJ-B08-07). The tension is an analytical observation, not a conflict she voices.
+- **Self-conception (`NARRATOR_PRESENTATION`):** In her first focal section, told that the exhibition is ready, she feels relieved and frustrated in equal measure (`安心したのと同じくらい悔しかった`, `V03 [s029:p0006]`). She is frustrated at having been absent and at not having lasted to the end `V03 [s029:p0007]`.
+- **Correction from v1.0:** The line 「ひ、陽奈はまだ子供だけど──大きくなれても、小さくは、なれない」 `V08_5 [s019:p0119]` was read in v1.0 as Komari's self-description. In context it is about Hina outgrowing the under-threes 子育てプラザ (`V08_5 [s019:p0078]`, `V08_5 [s019:p0084]`, `V08_5 [s019:p0117]`), in a Tiara-focal scene. A figurative self-reference is possible, but only as interpretation.
 
 ---
 
-## 6. Japanese Written Speech, Tri-Channel Communication, and Complete `MK-NL-0034` Fluency Profile
+## 4. Cognition and Decision-Making
 
-> **Explicit Medium-Boundary Notice (`OBSERVATION`):** All linguistic analysis below describes **Japanese written prose register, orthographic stutter notation (`、`, `……`, `──`, repeated initial morae), lexical choices, and channel structure** strictly within the Japanese light-novel text (`MK-NOVEL-RUN-01`). Written dialogue cannot establish performed voice timbre, pitch, breathiness, speaking cadence, or vocal volume; no anime voice performance is referenced or extrapolated.
+### 4.1 What she notices
+- **People she knows (`OBSERVATION`):**
+  - She reads a tell when Nukumizu lies `V05 [s002:p1510–p1511]`.
+  - In `V08` she predicts that he will not be able to refuse Tiara's request to back her council campaign: 「お、お前のことだから、どうせ最後には断りきれない、だろ」 and 「そんなことない、って言いきれるか？」 `V08 [s015:p0075–p0077]`.
+  - She notices that he is not himself after Tiara's confession: 「や、やっぱり今日のお前、おかしいぞ。ほ、本当に大丈夫か？」 `V08 [s040:p0044]`.
+- **Practical detail (`OBSERVATION` / `OTHER_REPORT`):**
+  - She tracks money `V03 [s014:p0401]` and copying costs `V03 [s020:p0082]`.
+  - In `V07`, Asagumo Chihaya, Ayano's girlfriend, reports that five ceremonies were observed over the holidays, with Komari gathering information in secret. Komari logged comings and goings while sketching the scenery from the car park in front of the venue `V07 [s029:p0046–p0048]`, and on the day before, Komari watched the chapel from the roof of Kirinoki High `V07 [s029:p0049]`. Komari had asked Asagumo not to tell `V07 [s029:p0055]`. This is an `OTHER_REPORT`.
+  - She knows cat play `SSS [s043:p0035]`.
 
-### 6.1 Pronouns, Forms of Address, and Signature Written Lexicon
-- **First-Person Pronoun (`OBSERVATION`):** Consistently **`私`** (often stuttered aloud as `わ、わっ、わたし`, `わ、私`; fluent `私` in phone text, interior monologue, and formal writing).
-- **Forms of Address (`OBSERVATION`):**
-  - *Nukumizu Kazuhiko:* Bare surname **`温水`** (`ぬ、温水`) + blunt `お前` in heightened intimacy/exasperation (`V06 [s021:p0415]` `お前のことは──私に心配、させろ`), and **`部長`** at formal handover (`V03 [s036:p0807]`).
-  - *Seniors:* **`月之木先輩`** (Koto), **`部長`** / **`玉木部長`** (Tamaki — retaining `部長` even post-retirement in Nagoya `V08_5 [s034:p0169]`–`p0185`).
-  - *Peers & Juniors:* Bare surnames for close clubmates (`八奈見`, `焼塩`, `白玉` — adopting plain familiarity once belonging is secure), formal/reserved surname for outside peers (`馬剃`, `姫宮`, `綾野`), bare given names for siblings (`進`, `陽菜`).
-- **Signature Spoken Lexicon & Non-Lexical Markers (`OBSERVATION`):**
-  - Defensive exclamations: **`「し、死ねっ！」`** (`V01`–`BW_V08_5`, `SSS [s089:p0104]`, `BW_V08_5 [s002:p0144]`), **`「う、浮気者」`** (`V06 [s024:p0498]`, `V08 [s023:p0003]`), **`「女の敵め」`** (`V07`), and Anna's contagious catchphrase adopted from `V04 [s027:p0021]` onward (**`「だっ、だから……そういうとこだ、ぞ！」`**, `V08 [s023:p0212]` `「ぬ、温水、そういうとこだぞ」`; `MK-NL-0051`).
-  - Hesitation & recoil particles: **`うぇ……`** (recurring baffled/overwhelmed prefix), **`ふぇっ!?`** (`V03 [s036:p0715]`), **`うなっ?!`** (`BW_V08_5 [s002:p0122]`), and literal feline **`「フーッ！」`** (`V05 [s002:p1212]`).
+### 4.2 Reasoning under pressure
+1. **Year One: absorbing everything alone (`SELF_REPORT` / `OBSERVATION`):** In `V03` she takes the exhibition on alone (「一人で、しないと」, `V03 [s020:p0266]`), works until she collapses, and fails at the meeting `V03 [s036:p0537–p0560]`.
+2. **Year Two: covert preparation inside a group plan (`OTHER_REPORT` / `OBSERVATION`):** She still prepares out of sight: the wedding-venue scouting `V07 [s029:p0041–p0055]`, the Tokyo research `V08_5 [s034:p0176]`. In `V07` the club's plan concerns the wedding of Riko's older sister to Tanaka, a teacher at their school `V07 [s013:p0316]`. Riko, who had earlier sneaked into the venue at night and become a police matter `V07 [s019:p0116–p0122]`, wants to be photographed as a bride beside the groom in the chapel on the day, and Nukumizu agrees to help `V07 [s025:p0099–p0121]`. Komari also acts in the open within that plan. She bursts in through the wedding venue's entrance claiming that a cat has escaped, though there is none (`V07 [s035:p0138]`; `V07 [s037:p0003]`). She cries that it ran toward the kitchen and pushes Riko's father away from the others while the staff head for the kitchen (`V07 [s037:p0010–p0013]`).
+3. **Separating obligations (`OBSERVATION`):** In `V08_5`, searching for her lost sister, she first freezes on meeting Tiara, then grabs Tiara's clothes: 「てっ、手伝ってくだ、さい！」 `V08_5 [s019:p0036]`. When Tiara apologises for the `V03` meeting, Komari takes the blame herself: 「あ、あれは私が周りが、見えてなくて。だから、馬剃さんは、悪くない」 `V08_5 [s019:p0105]`. She declines the clubroom invitation at once `V08_5 [s019:p0133]` and thanks her `V08_5 [s019:p0136]`. Tiara's narration reads her as afraid `V08_5 [s019:p0029]`. Resentment toward Tiara is not attested in this scene.
 
-### 6.2 Tri-Channel Expression Architecture (`MK-NL-0009`)
-Komari's written characterization hinges on a sharp **three-channel split** proving that her speech impediment is **strictly expressive/situational, never cognitive** (`OBSERVATION` + `INFERENCE`):
-1. **Direct Spoken Channel:** Predominantly mora-stuttered and comma-segmented (`わ、わっ、わたし`, `ト、トイレの匂いが、気に、ならなくなる……`), persisting even in affectionate baby-talk to a cat (`「にゃ、にゃーにゃ」` `SSS [s043:p0015]`) and when speaking to her own siblings in Kazuhiko's presence (`V08` `s023`–`s025`).
-2. **Digital Text Channel (Phone Screen & LINE):** **`100%` stutter-free**, direct, often wry or emotionally unguarded — from early blunt prompts (`『明日だけでなくて、ずっと』` `V01 [s024:p0019]`) and the `V02` summer-reset curt messages (`[s014:p0040]`–`p0055`) to the devastating 2F stairwell emotional torrent (`V03 [s036:p0682]`–`p0697`), 5-channel spam summoning Koto (`V04 [s022:p0039, p0070]`), and rapid LINE dialogue with Karen (`V08_5 [s025:p0016]`–`p0036`).
-3. **Literary, Interior, and Institutional Written Channel:** **`100%` fluent** across every focalized interior passage (`V03 s029`, `V05` Int. 2, `SSS s074`, `V08_5 s034`) and across four distinct literary registers: gentle *ayakashi* slice-of-life (`あやかし喫茶のほっこり事件帳`, `V01`), brisk web-novel villainess melodrama (`婚約破棄は高らかに！`, `V02`–`V04`), literary *bungou* BL/crossover parody (`汚れつちまつた異世界で` deploying `技倆《スキル》` ×3 in `V05 [s001:p3046]`–`p3237`; reverse-OTP `或る面白い女` in `V06 [s021:p0422]`–`p0519`), and elevated formal `だ/である` institutional prose (`白玉リコ面談記録` invoking `言葉の無謬性`, `V07 [s021:p0129]`–`p0145`).
-
-### 6.3 Complete `MK-NL-0034` Longitudinal Spoken Fluency Profile (`V01`–`BW_V09`)
-Tracking every spoken line across all sixteen units confirms the core finding of `MK-NL-0034`: **Komari's zero-stutter spoken lines do NOT follow a linear "anxiety gets cured" curve.** Instead, zero-stutter occurs at two distinct functional poles — **(a) acute volitional/emotional focus** (artistic defiance, grief, confrontational truth, or brittle over-bracing) and **(b) rare, low-arousal one-on-one comfort** — while her everyday baseline stutter remains overwhelmingly intact through Year Two (`OBSERVATION` + `INFERENCE`).
-
-| Unit | Spoken Zero-Stutter Record (`MK-NL-0034`) | Exact Verified Locators & Verbatim Japanese Anchors | Analytical Meaning (`OBSERVATION` / `INFERENCE`) |
-| :--- | :--- | :--- | :--- |
-| **`V01`** | **`2`** landmark post-rejection lines | `[s032:p0040]` `「はい。タイトル、そのままで」`; `[s032:p0042]` `「中身も、分けない」` | Establishes `MK-NL-0009`: artistic conviction momentarily overrides severe social anxiety the morning after heartbreak. |
-| **`V02`** | Reduced stutter bursts | `[s018:p0007]`–`p0009` (Narou #8 bragging); `[s031:p0015]`–`p0028` (BL debates) | Passion and familiar creative topics temporarily lower spoken friction. |
-| **`V03`** | **`11`** verified non-exclamation zero-stutter lines | `[s014:p0413]` `「でも、いい、のか？」`; `[s020:p0254]` `「分かってる、けど」`; `[s020:p0266]` `「一人で、しないと」`; `[s022:p0273]` `「温…水……」`; `[s024:p0002]` `「トイ…レ……」`; `[s024:p0038]` `「約…束……？」`; `[s024:p0042]` `「うん」`; `[s034:p0103]` `「──部長のこと、好きになってよかった」`; **`[s034:p0128]` `「私は、大丈夫」`**; `[s036:p0673]` `「余計なお世話、だっ！」`; `[s036:p0807]` `「逃げられない、からな。頼むぞ──部長」` | Centerpiece proof of `MK-NL-0034`: **`[s034:p0128]` `「私は、大丈夫」`** is a **brittle, over-braced counterexample** spoken right before her Ch. 4 breakdown, refuting any naive "fluent = healed" reading. |
-| **`V04`** | Baseline stutter persists | `[s027:p0021]` `「だっ、だから……そういうとこだ、ぞ！」` (adopts catchphrase) | Active `H2` self-consciousness increases flustered speech rather than smoothing it. |
-| **`V05`** | Rare emotional spikes | `[s001:p2724]` `「してた、っけ？」`; `[s002:p1529]` `「誰も、いない、って！」` (vs. stranger collapse `[s001:p3428]`–`p3429` & hiss `「フーッ！」` `[s002:p1212]`) | Sharp oscillation between clubroom ease and acute stranger/social-threat breakdown. |
-| **`V06`** | **`2`** non-exclamation zero-stutter lines | `[s021:p0378]`, `[s024:p0056]` | Strict sparsity persists even across major moral/relational courage (`[s024:p0594]` stutters). |
-| **`SSS`** | **`1`** non-exclamation zero-stutter line across `16` stories | `[s038:p0085]` `「スズメが飛び立つとこに……焼塩がいる」` (vs. stuttered cat baby-talk `[s043:p0015]`) | Pure hushed wonder overrides stutter once; even non-human intimacy stays stuttered. |
-| **`V07`** | **`0 / 68`** lexical spoken lines (`0.0%`) | Zero clean direct-quote lines (even moral defense `[s021:p0035]`–`p0039` & heroic lobby cat raid `[s035:p0138]` stutter); **counter-cue:** off-quote smooth conversation with 3rd-year male librarian narrated at `[s025:p0433]`–`p0438` | Proves spoken stutter persists even during peak Year-2 heroism, while off-quote narration confirms rising functional conversational competence. |
-| **`BW_V07`** | **`0 / 16`** solo lexical lines (`0.0%`) | `[s002:p0010]`–`p0152` (all clubroom/bedroom lines stutter) | Stutter remains baseline even in Kazuhiko's absence (`温水不在`) among close clubmates. |
-| **`V08`** | **`3 / 119`** (`2.52%`) — **`1 / 119`** strictly clean full-clause | **Strictly clean:** **`[s015:p0077]` `「そんなことない、って言いきれるか？」`**; **`うぇ……`-prefaced:** `[s012:p0019]` `「うぇ……ホントだ」`, `[s013:p0119]` `「うぇ……ドレ……？」` (100% stutter with Susumu/Hina in Kazuhiko's presence) | Breaks the two-unit zero streak at the exact moment Komari pierces Kazuhiko's passive self-excuse (`MK-CL-000119`). |
-| **`BW_V08`** | `N/A` (off-page) | `0` appearances (`Kazuhiko ↔ Tiara` standalone bonus) | Non-appearance (not negative evidence). |
-| **`V08_5`** | **`1 / 99`** (`1.01%`; `1 / 98 = 1.02%` excl. `[s019:p0023]` `「う、うぇ……」`) — **`0 / 99`** strictly clean | **`[s034:p0169]` `「うぇ……授業の進みかた早くて大変、です」`** (to Tamaki in Nagoya; visual plate `V08_5 s020` drops prose stutter from `[s019:p0133]` `「そ、それは、やめとく」`) | Even landmark speeches (`[s019:p0119]`, `[s034:p0173]`–`p0185`) retain stuttered cadences; relaxed mentor conversation yields the sole zero-mora-stutter line (`MK-CL-000138`). |
-| **`BW_V08_5`** | **`0 / 5`** (`0 / 4` lexical excl. `[s002:p0122]` `「うなっ?!」`) | `[s002:p0122, p0125, p0127, p0140, p0144]` | Acute ambush stress restores dense stutter; Kazuhiko translates her seamlessly (`[s002:p0128]`–`p0134`). |
-| **`BW_ARTWORKS`** | `N/A` (off-page mention only) | Mentioned once off-page at `[s002:p0003]` (BL clubroom chatter) | Non-speaking mention. |
-| **`V09`** | **`1 / 22`** (`4.55%`) | **`[s040:p0109]` `「もう一本、いくぞ」`** during quiet backyard sparklers (`s013` `0/6`, `s027` `0/11`, `s040` `1/5`) | **Milestone low-arousal pole:** unlike `V01`/`V03`/`V08`'s crisis-driven fluency, `[s040:p0109]` achieves effortless zero-stutter in peaceful one-on-one companionship (`MK-CL-000156`). |
-| **`BW_V09`** | **`0 / 5`** (`0.0%`) | `[s002:p0216, p0220, p0267, p0272, p0277]` | Terminal unit seals the corpus rule: dry clubroom retorts retain her signature baseline stutter (`MK-CL-000165`). |
+### 4.3 Misreadings
+- **Expecting to be left (`SELF_REPORT`):** In `V03` she expects Nukumizu to leave as the seniors will: 「ど、どうせいなくなるくせに……」 `V03 [s036:p0700]`.
+- **Misreading scenes (`OBSERVATION`):**
+  - In `V01`, by Yanami's report, she messaged Yanami that Nukumizu was being harassed by a delinquent, in her fan register (the BL-fan enthusiasm recorded in §8) `V01 [s034:p0378]`; the boy is Yanami's childhood friend Hakamada Sousuke `V01 [s034:p0371]` (`OTHER_REPORT`).
+  - In `V06` she believes Yakishio loves Nukumizu and is corrected `V06 [s024:p0615–p0621]`.
+  - In `V02` she indulges in BL-fan imaginings about a male classmate, a comic beat `V02 [s037:p0144–p0150]`.
 
 ---
 
-## 7. Directed Relationships (`A → B ≠ B → A`)
+## 5. Behavioural Patterns
 
-Every relationship below separates **`Komari → Other`** from **`Other → Komari`** and preserves canonical **`H1` (platonic / non-romantic)** vs. **`H2` (romantic / possessive / intimate)** polarity.
+### 5.1 Ordinary conduct and care
+- **Club routine (`OBSERVATION`):**
+  - She reads paperbacks in the clubroom, for example at `V02 [s014:p0042]` and `BW_V09 [s002:p0217]`.
+  - She talks by phone text when cornered (`V01 [s014:p0321]`; `V02 [s014:p0038–p0040]`).
+  - In Year Two she sits with Yanami and Himemiya in class. Nukumizu notes that she mostly sits silently, 「それでも大きな進歩だ」 `V09 [s027:p0046]`.
+- **Practical care (`OBSERVATION`):**
+  - She bakes biscuits for the club `V03 [s014:p0562]`.
+  - She visits shrines for Tamaki's exam success `V06 [s021:p0390–p0392]` and dresses Nukumizu's cut finger `V06 [s021:p0407]` and then, still holding his hand, tells him 「だ、だから、お前のことは──私に心配、させろ」 `V06 [s021:p0415]`.
+  - On the `V08` outing with her siblings she starts to snap at Nukumizu, notices Hina watching, and changes 「うなっ?!　し、死──」 to 「ぬ、温水、そういうとこだぞ」 `V08 [s023:p0210–p0212]`.
+  - The sisters beat Nukumizu 870 to 120 at air hockey `V08 [s023:p0429–p0430]`.
 
-### 7.1 Komari Chika ↔ Nukumizu Kazuhiko (`MK-REL-005`, `006`, `029`, `030`, `048`, `060`, `069`, `070`, `080`, `089`, `097`, `103`, `118`, `125`, `139`, `143`)
-- **`Komari → Kazuhiko` (`H1` Sanctuary Anchor + Sustained `H2` Romantic Initiative + Unshared Future Secret):**
-  - *From phone-shield classmate to bedrock trust (`V01`–`V03`):* Moves from smacking him and typing `『明日だけでなくて、ずっと』` (`V01 [s024:p0019]`) and speaking phoneless on the emergency stairs (`[s024:p0313]`) to leaning her weight onto his back in grief (`──トン。` `V03 [s020:p0283]`–`p0295`), mumbling `「温…水……」` in fevered sleep (`[s022:p0273]`), squeaking `「ふぇっ!?」` at his `わりと好き` (`[s036:p0714]`–`p0715`), clutching her phone after his group-chat vow (`[s036:p0724]`–`p0725`, `[s036:p0787]`, beaming plate `V03 s037`), and crowning him President (`[s036:p0807]`).
-  - *Conscious `H2` effort (`V04`–`V08_5`):* Studies a heavily annotated `『友達どまりの彼に、あなたを死ぬほど意識させる本』` (`V04 [s012:p0121, p0141]`), probes `「付き合ってる、のか？」` and takes a crepe bite (`[s014:p0577]`–`p0585`), drafts her villainess-novel protagonist Sylvia's `友達以上、恋人未満` scene (`[s016:p0035]`–`p0133`), gifts an exclusive river/maple/*temari* (`手鞠` = `小鞠`) metal birthday bookmark (`「それ温水、だけ」` `[s027:p0008]`–`p0021`), arranges a Feb 11 home visit (`V05 [s001:p2958]`), asks forehead-close in gothic-lolita dress `「ど、どっちが、に、似合う……？」` (`[s001:p3481]`–`p3487`), lets him carry her bag (`[s002:p0077]`), and gives him a **1-only red heart cassis chocolate** (`[s002:p0167]`, `「あ、あれ、１個だけ！」` `[s002:p0823]`). In `V06`–`V08_5`, she whispers `「お前のことは──私に心配、させろ」` (`V06 [s021:p0415]`), murmurs `「……う、浮気者」` (`[s024:p0498]`, `V08 [s023:p0003]`), clutches his hem over her March 29 star-sand keychain (`「う、浮気は今回だけ、だぞ」` `V06 [s037:p0209]`), tests him with an April 1 boyfriend prank and snaps `「……し、死ね！」` at his earnest congratulations (`SSS [s089:p0088]`–`p0107`), asks for head-pats (`V07 [s015:p0111]`, blushing flight `[s025:p0462]`–`p0469`), sneaks **`KOMARI`** into his USB password field (`BW_V07 [s002:p0130]`–`p0136`), interrogates Riko's home visits (`V08 [s012:p0032]`–`p0037`), blushes at `今日は俺がお父さん` (`[s023:p0393]`–`p0397`), aborts a Nagoya hug (`[s029:p0072]`), scatters papers at `「お前は──恋をしたことあるか？」` (`[s040:p0020]`–`p0023`), steps on his foot over Lemon's showers (`V08_5 [s045:p0038]`–`p0040`), and offers to show him her new nightgown (`[s045:p0064]`–`p0069`).
-  - *`H1` / Counterweight & Concealment:* Grounds her deepest bus vulnerability in his `V03` permanence vow (`「信用してないけど、信じてる」` / `「一緒にいてくれるって言った、から」` `V08 [s025:p0038]`–`p0040`), speaks an `OPEN` spoken denial to Lemon (`V06 [s024:p0628]`–`p0636`), relaxes into fluent quiet sparklers (`V09 [s040:p0109]`), and **withholds her Tokyo university plan from him completely (`V08_5 [s034:p0173]`–`p0185`)**.
-- **`Kazuhiko → Komari` (Predominant `H1` Protective Stewardship + Unintegrated Somatic/Aesthetic Catches):**
-  - *Dominant `H1` Frame:* Explicitly classifies her early in a protective little-sister register (`妹枠`, `V03 [s030:p0365]`), declares `友達です` to her siblings (`V03 [s022:p0298]`), frames `ずっと一緒にいるから` as non-romantic club permanence (`[s036:p0789]`), cites her bus words directly to justify refusing the Student Council (`V08 [s029:p0488]`–`p0490`), remembers her March 29 birthday (`V06 [s037:p0192]`), translates her terrified stutter effortlessly during `BW_V08_5` (`[s002:p0128]`–`p0134`), and celebrates her quiet `2-C` growth (`V09 [s027:p0046]`).
-  - *`H2`-Adjacent Micro-Signals & Blind Spots:* Experiences discrete, unexamined catches — a brief aesthetic pause at her sunset closure (`V03 [s034:p0104]`), crepe-bite hesitation (`V04 [s016:p0033]`), sharpest `V05` somatic awareness (coffee-grinding `[s001:p3335]`–`p3362`, half-thought `可愛──` `[s001:p3392]`, next-day lingering memory of cacao and cassis `[s002:p0209]`–`p0217`), a genuine internal jolt at her April 1 boyfriend prank (`SSS [s089:p0100]`), and alarming sudden intensity over `粘着質` anonymous voters targeting her (`BW_V08_5 [s002:p0135]`–`p0139`, balanced cleanly between `H1` anti-stalker guardianship and `H2` unconscious possessiveness; `MK-CL-000151`). Yet he misses virtually every explicit romantic cue (`V04 [s027:p0014]`–`p0023`, `V05 [s002:p0825]`), keeping his conscious stance squarely `H1`.
+### 5.2 Stress responses
+1. **Phone shield:** she types rather than speaks `V01 [s014:p0321]`. In `V01`, Nukumizu conjectures aloud, against Yanami's objections, that her earphones are a pretext for not hearing `V01 [s018:p0232–p0236]`; she sweats and soon hurries out `V01 [s018:p0237–p0242]` (his conjecture, `NARRATOR_PRESENTATION`).
+2. **Overwork to collapse:** `V03 [s022:p0150]`, `V03 [s022:p0180]`.
+3. **Freezing in a formal forum:** `V03 [s036:p0537–p0560]`.
+4. **Flight and abrasion:** When Nukumizu pats her head out of habit, she jumps back, says 「ば、馬鹿……」 and runs `V07 [s025:p0462–p0470]`. Earlier, in a club role-play game, she had demanded 「あ、頭……なでろ」 `V07 [s015:p0111]`. When he abruptly asks 「お前は──恋をしたことあるか？」 she drops her pages and snaps 「しっ、死ね！　いま、ここで！」 `V08 [s040:p0020–p0023]`. In the `BW_V08_5` interview by the newspaper club's Koikawa Tsukushi she cannot type for trembling, and Nukumizu translates for her `BW_V08_5 [s002:p0127–p0134]`.
 
-### 7.2 Komari Chika ↔ Tamaki Shintarou (`MK-REL-014`, `035`, `124`)
-- **`Komari → Tamaki`:** Progresses through three clean phases: (1) idealized first love ignited by his bare-hand firework shield and dignified gentleness (`V01 [s030:p0540]`–`p0569`); (2) full romantic closure via her sunset counterfactual (`「もし月之木先輩がいなかったら、私のこと好きになってたか」` → `「──部長のこと、好きになってよかった」` `V03 [s034:p0082]`–`p0103`; `MK-EV-000078`); and (3) enduring mentor devotion (`V06 [s021:p0390]`–`p0392` Jizou prayers, joyful tears when he passes national university exams `[s024:p0306]`–`p0333`) culminating in choosing him as the **sole confidant of her secret Tokyo university scholarship/dorm plan (`V08_5 [s034:p0173]`–`p0185`)** — a trust rooted in the fact that Tamaki already left Toyohashi for university and understands outgrowing home (`INFERENCE`).
-- **`Tamaki → Komari`:** Consistently honorable, warm, and non-condescending (`H1`). He rejects her cleanly without stringing her along (`V01 [s030:p0900]`), treats her writing seriously, anchors her at `V03` dusk, endorses Kazuhiko as her club partner (`V03 [s038:p0021, p0035]`–`p0039`), and receives her Nagoya Tokyo confession with serious, supportive respect (`V08_5 [s034:p0173]`–`p0187`).
-
-### 7.3 Komari Chika ↔ Tsukinoki Koto (`MK-REL-016`, `035`, `040`, `078`)
-- **`Komari → Koto`:** Despite bitter BL OTP disputes (`三島×太宰` vs. `太宰×三島` `V01 [s014:p0307]`–`[s016:p0019]`) and rival heartbreak (`V01 [s030:p0912]` `ちょっとの間だけ、月之木先輩に、勝った`), Komari immediately heals the rift (`「先輩いないと、寂しい」` `V01 [s032:p0062]`), rallies 5-channel spam and chases Koto loyally through `V04`'s storm (`[s022:p0039, p0070, p0128]`), writes a deliberate reverse-OTP farewell crossover `或る面白い女` (`V06 [s021:p0422]`–`p0519`), and dive-tackles Koto's April 1 spoof manuscript (`SSS [s089:p0147]`–`p0175`).
-- **`Koto → Komari`:** Transitions from guilt-ridden parental overprotection (`V03 [s030:p0634]`, `[s032:p0011]`) into proud, hands-off release (`V03 [s038:p0015]`) paired with affectionate, mischievous teasing (`V02 [s031:p0223]`–`p0225`, `SSS s089`). Strictly `H1` senior-junior kinship.
-
-### 7.4 Komari Chika ↔ Komari Susumu & Komari Hina (`MK-REL-035`, `111`)
-- **`Komari → Siblings`:** Steadfast daily protector and surrogate caregiver (`V03 [s022:p0211]`–`p0315`, `V08 [s023:p0148]`–`[s025:p0075]`), sacrificing treats/leftovers, consciously moderating her speech in front of Hina (`V08 [s023:p0212]`), guiding pajama shopping, and playing full-throttle air hockey (`[s023:p0429]`).
-- **`Siblings → Komari`:** **Hina** adores and mirrors her big sister down to copying her side-tied hairstyle (`「ねーちゃと一緒」` `V03 [s022:p0315]`). **Susumu** acts as a protective, surprisingly discerning younger brother who watches over Hina, spends his own game savings toward Hina's three-tier bed (`V08 [s023:p0338]`–`p0356`), greets Kazuhiko cautiously (`V03 [s022:p0298]`), and—after waking on the bus (`[s025:p0070]`) and overhearing Kazuhiko's tactless bathtub blunder (`[s025:p0058]`)—defends his sister by slapping Kazuhiko's hip (`平手打ち`, `V08 [s025:p0075]`) and yelling `「とーへんぼく！」` (`[s025:p0082]`).
-
-### 7.5 Komari Chika ↔ Yanami Anna (`MK-REL-017`, `028`, `040`, `078`, `095`, `098`, `143`)
-- **`Komari → Anna`:** Trusts Anna as a core clubmate — running straight to her when fearing Kazuhiko is being shaken down (`V01 [s034:p0378]`), physically dragging Anna off the `V06` race start line (`[s033:p0257]`–`p0261`), halting Anna's snooping in Kazuhiko's room (`BW_V07 [s002:p0102]`–`p0103`), and enduring Anna's Pocky force-feeding with dry clubroom irritation (`BW_V09 [s002:p0222, p0275]`–`p0277`).
-- **`Anna → Komari`:** Warmly protective and actively orchestrates Kazuhiko–Komari reconciliations in `V03` (`[s030:p0315]`, `[s036:p0371, p0625]`), yet displays mild `H2`-adjacent competitive alertness once Year Two intensifies — flagging Komari's unexplained secrecy as suspected romantic `抜け駆け` (`V09 [s029:p0008]` `小鞠はなんか最近コソコソしてるから、抜け駆けしてるに違いない`, misreading Komari's Tokyo prep).
-
-### 7.6 Komari Chika ↔ Yakishio Lemon (`MK-REL-017`, `028`, `040`, `078`, `098`, `124`)
-- **`Komari → Lemon`:** One of *Makeine*'s richest horizontal friendships (`H1`). Komari wakes at 6 AM to run with Lemon (`V02 [s018:p0060]`–`p0077`, `SSS s038`), regards Lemon's athletic vitality with hushed, fluent wonder (`「スズメが飛び立つとこに……焼塩がいる」` `SSS [s038:p0085]`), embraces weeping Lemon on the dawn Toyokawa riverbank vowing **`「手伝う、だろ！　友達、だから！」`** even while mistakenly fearing Lemon is her rival (`V06 [s024:p0594]`–`p0622`), breaks her stranger barrier with Ayano solely to save Lemon's Inter-High eligibility (`V08_5 [s013:p0030]`–`p0055`), and reacts with flashes of `H2` jealousy only when Lemon's casual domestic proximity to Kazuhiko surfaces (`BW_V07 [s002:p0116]` vetoing `YAKISHIO`; `V08_5 [s045:p0038]`–`p0040` stomping Kazuhiko's foot over showers). Unwittingly exposes Lemon's fabricated Nagoya toothbrush excuse by returning Lemon's forgotten `歯磨きセット` (`V08_5 [s049:p0021]`–`p0022`).
-- **`Lemon → Komari`:** Unreservedly affectionate, protective, and attuned to Komari's feelings — matching pace on dawn runs, confiding openly at the riverbank (`V06 [s024:p0618]`), centering Komari's anxiety when chatting with Kazuhiko (`V08 [s015:p0020]`), and treating her as a treasured equal.
-
-### 7.7 Komari Chika ↔ Basori Tiara (`MK-REL-124`, `V03` institutional context `MK-REL-038`)
-- **`Komari → Tiara`:** Carries genuine fear and resentment from `V03`'s `部長会` confrontation (`[s036:p0539]`–`p0558`) through Year One. When Tiara rescues lost Hina in `V08_5 s019`, Komari closes the grudge maturely (`「大きくなれても、小さくは、なれない」` `[s019:p0119]`), yet calmly declines Tiara's bid to visit the clubroom (`「そ、それは、やめとく」` `[s019:p0133]`) — combining moral grace with unsentimental boundary defense (plus potential `H2` alertness post-`V08`, `INFERENCE`).
-- **`Tiara → Komari`:** Carries lingering guilt over `V03`, treats Hina with immediate conscientious care (`V08_5 s019`), and earnestly attempts to bridge the rift into friendship, accepting Komari's refusal gracefully.
-
-### 7.8 Komari Chika ↔ Shiratama Riko (`MK-REL-095`, `098`)
-- **`Komari → Riko`:** Fiercely defends Riko's right to belong in the club (`V07 [s021:p0035]`–`p0039`), documents her with deadpan literary formality (`白玉リコ面談記録` `[s021:p0129]`–`p0145`), executes the 5-wedding recon and lobby cat raid to rescue her (`V07 [s029:p0041]`–`[s037:p0013]`), and separately probes Riko's private visits to Kazuhiko's house with pointed `H2` alertness (`V08 [s012:p0032]`–`p0037`).
-- **`Riko → Komari`:** Respects Komari's protective loyalty as club VP while playfully outmaneuvering all three seniors during the absent-room USB episode (`BW_V07 [s002:p0105]`–`p0178`).
-
-### 7.9 Komari Chika ↔ Himemiya Karen (`MK-REL-124`)
-- **`Komari → Karen`:** Initially dazzled and overwhelmed at their first meeting (`V06 [s021:p0030]`–`p0044`), then gradually adapts in Class `2-C` (`V07`–`V09`), thanking Karen aloud when Karen thoughtfully tones down her blinding `8K` aura (`V08_5 [s025:p0047]`) and sitting calmly beside the `１２Ｋコンビ` (`V09 [s027:p0046]`).
-- **`Karen → Komari`:** Warm, socially attentive, and surprisingly perceptive — adjusting her own intensity so Komari feels comfortable rather than overwhelmed (`V08_5 s025`).
-
-### 7.10 Secondary Horizontal Ties: Ayano Mitsuki, Nukumizu Kaju, Konuki Sayo, and Shikiya Yumeko
-- **Ayano Mitsuki (`MK-REL-124`):** Komari initiates her **first-ever direct conversation with Ayano** in `V08_5 [s013:p0030]`–`p0055` to recruit help for Lemon's pre-finals study rescue; Ayano responds with immediate seriousness and zero condescension (`H1`).
-- **Nukumizu Kaju (`MK-REL-084`, `092`):** Kaju braids Komari's bangs, installs LINE stealthily (`SSS s074`), dresses her in gothic-lolita (`V05 [s001:p3372]`–`p3415`), and explicitly lists Komari among the three club girls she endorses (`V07 [s042:p0026]`). Komari deadpans `「……じ、自首しろ」` at Kaju's uncanny fiction (`V05 [s002:p1378]`), panics over Kaju's playful "new bath-salt" (`新しい入浴剤`) teasing during Komari's bath visit (`V05 [s003:p1491]`–`p1531`), and shrinks in quiet alarm at Kaju's `恋の予感` remark during the sleepover (`V08_5 [s045:p0343, p0350]`).
-- **Konuki Sayo (`MK-EV-000092`, `V04 [s012:p0121, p0141]`, `V05 [s002:p1212]`):** Komari treats the mischievous school nurse with guarded dread after Konuki confiscates her annotated romance manual (`V04 [s012:p0121, p0141]`) and literally hisses (`「フーッ！」` `V05 [s002:p1212]`) when Konuki crowds her.
-- **Shikiya Yumeko:** Moves from `V01`–`V03` abolition/audit threat (`V01 [s022:p0356]`) into benign institutional coexistence by Year Two.
+### 5.3 Mistakes, corrections and counterexamples
+- **`V01`:** After the rejection she asks Nukumizu, alone with her at the sparklers, to go so she can cry `V01 [s030:p0915]`. Next morning she asks Koto to keep coming to the club: 「せ、先輩いないと、寂しい」 `V01 [s032:p0062]`.
+- **`V03`:**
+  - She shuts Nukumizu out and shouts 「ぶ、部長なんて、やりたくなかったよ！」 `V03 [s036:p0195]`.
+  - After the meeting she throws things at him `V03 [s036:p0591–p0595]`.
+  - In the stairwell she types out her fears `V03 [s036:p0682–p0694]` and confirms him as president `V03 [s036:p0807]`.
+  - The takeover at the meeting made the stairwell talk possible; the talk itself is the immediate repair (RC-ADJ-B08-03).
+- **`V05`:** She tells Nukumizu she has written a continuation of Koto's Mishima–Dazai isekai story (「み、三島と太宰の異世界物、続き書いた」, `V05 [s001:p2874]`). She has not asked Koto's permission, and it reverses Koto's order of the pair `V05 [s001:p2879]`. It follows the order Komari herself insisted on in `V01`: right after Koto states her rule (`V01 [s016:p0014]`), Komari shows Nukumizu her phone, 『ぜーったい違う。三島が先。三島、太宰の順が正しい』 `V01 [s016:p0019]`, and she repeats it once Koto has left `V01 [s016:p0047]`. The piece is printed as a club supplement (`『汚れつちまつた異世界で』`, `V05 [s001:p3046–p3047]`).
+- **`V08_5`:** She exonerates Tiara over the `V03` meeting `V08_5 [s019:p0105]`.
+- **Counterexamples to "timid introvert" (`OBSERVATION` / `OTHER_REPORT`):**
+  - She starts running with Yakishio (「さ、最近たまに、焼塩と一緒に、走ってる」, `V02 [s018:p0060]`; dawn run in the `V02` store bonus, `SSS [s038:p0004–p0007]`).
+  - She covertly scouts the wedding venue from outside (`OTHER_REPORT`, `V07 [s029:p0041–p0055]`) and stages the diversion at the venue entrance `V07 [s035:p0138]`.
+  - She drags Yanami off so that Nukumizu can face Yakishio. Nukumizu narrates 「小鞠、強くなったな」 `V06 [s033:p0256–p0261]`.
+- **Not a counterexample:** In the `V08` cheer event she did not volunteer. Himemiya asks her to replace a classmate who has twisted her ankle in the lifted role (`V08 [s037:p0162]`, `V08 [s037:p0165]`), presses her, and takes her drooping head as consent `V08 [s037:p0172–p0173]`. She is lifted and tossed, to loud applause `V08 [s037:p0196–p0201]`, and Nukumizu thinks she has passed out `V08 [s037:p0203]`.
 
 ---
 
-## 8. Preferences, Material Reality, and Ordinary Life
+## 6. Speech and Communication
 
-To avoid misattributing poverty-driven habits or social compromises to core personality, Komari's everyday life must be divided into **intrinsic preferences**, **situational accommodations**, and **economic/environmental constraints** (`OBSERVATION` + `INFERENCE`):
+> **Medium limit:** Everything below describes written Japanese: stammer notation (commas, repeated morae, `……`, `──`), word choice and channel. It establishes textual register only, not performed voice, pitch or volume.
 
-| Category | Verified Ordinary-Life Evidence (`V01`–`BW_V09`) | Source Anchors |
+### 6.1 Self-reference, address and lexicon
+- **Self-reference (`OBSERVATION`):** Spoken self-reference alternates between `私` and `わたし`, often stammered (`わ、わっ、わたし`, `V01 [s014:p0307]`; `わ、私`). Written text uses `私` (`V03 [s036:p0690]`; `V07 [s021:p0130]`). This is a tendency, not an invariant (RC-ADJ-B08-04).
+- **Address (`OBSERVATION`):**
+  - Nukumizu: bare `温水`, often stammered (`ぬ、温水`), and `お前` (`V06 [s021:p0415]`; `V08 [s025:p0046]`). `部長` is used for his role (`V03 [s036:p0807]`; to Yanami, `V05 [s001:p2738]`).
+  - Tamaki: `部長` until the `V03` handover crisis (`V03 [s034:p0086]`, `V03 [s034:p0103]`); `玉木先輩` from the `V03` handover crisis on. There she explains that she had always called him `部長` and was about to make it a memory when she was called `部長` herself (「た、玉木先輩のこと、ずっと部長って呼んでて」, `V03 [s036:p0197]`). It recurs in `V06` while he is still taking or awaiting his exams (`V06 [s013:p0081]`; `V06 [s021:p0383]`; `V06 [s024:p0631]`) and after his graduation (`V08_5 [s034:p0142]`, `V08_5 [s034:p0154]`).
+  - Koto: `月之木先輩` (`V01 [s030:p0912]`; `V04 [s022:p0128]`).
+  - Clubmates: bare `八奈見`, `焼塩` (`V06 [s033:p0257]`; `V06 [s021:p0378]`).
+  - Tiara: `馬剃` when speaking of her to Nukumizu `V08 [s025:p0050]`; `馬剃さん` to her face `V08_5 [s019:p0105]`.
+  - Siblings: `進` `V08 [s025:p0068]`, `陽奈` `V08_5 [s019:p0119]`.
+  - In `V02` she speaks to Yanami once `V02 [s031:p0176]` and answers her once in writing `V02 [s014:p0130–p0132]`, both without an address form (RC-ADJ-B08-01).
+- **Recurring lexicon (`OBSERVATION`):**
+  - Rebukes: `し、死ね` in many variants (e.g. `V04 [s012:p0146]`; `V08 [s025:p0059]`; `SSS [s089:p0104]`; `BW_V08_5 [s002:p0143]`; `BW_V09 [s002:p0267]`).
+  - `浮気者` (`V06 [s024:p0498]`; `V08 [s023:p0003]`; see §9.2 for its sense).
+  - 「お、女の敵め」 (`V07 [s019:p0213]`, `V07 [s021:p0176]`). Tiara applied `女の敵` to Nukumizu first `V04 [s024:p0049]`; Komari is the first to address him with it (RC-ADJ-B22-06, RC-ADJ-B15-08).
+- **`そういうとこ` (`OBSERVATION`):** Komari uses it three times: `V04 [s027:p0021]` (「だっ、だから……そういうとこだ、ぞ！」), `V05 [s002:p1550]` and `V08 [s023:p0212]`. The phrase belongs to a wide shared idiom of eleven speakers. Yanami is its heaviest user, and four speakers already use it in `V01`. "Adopted from Yanami" is therefore not established (RC-ADJ-B18-06).
+- **Interjections:** `うぇ`, `うなっ`, `ふぇっ`, `ふへっ` (e.g. `V08_5 [s034:p0165]`).
+
+### 6.2 Channels
+- **Speech:** Her ordinary spoken register is stammered and comma-segmented through the boundary, including with cats (`にゃ、にゃーにゃ、ほらどうした`, `SSS [s043:p0015]`) and with her siblings `V08 [s025:p0063]`, `V08 [s025:p0068]`.
+- **Written text (`OBSERVATION`; RC-ADJ-B08-04):** Phone text and chat are stutter-free in every cited instance, a tendency rather than a verified invariant (`V01 [s024:p0019]`; `V02 [s014:p0040]`; `V03 [s036:p0682–p0694]`; `V08_5 [s025:p0016]`; `SSS [s074:p0012]`). In `V03` the switch to writing is causal: she cannot say it, so she types it `V03 [s036:p0678–p0683]`.
+- **Interior (`NARRATOR_PRESENTATION`; the focal windows listed in §2):** Her thoughts are rendered in fluent third-person narration without stammer notation: her relief and frustration on the festival morning `V03 [s029:p0006–p0007]`, her worry that leaving so early will alarm her family `V03 [s029:p0011]`, and not knowing why she told Tamaki about Tokyo `V08_5 [s034:p0180–p0182]`. Her speech in the same scenes stays stammered (「うぇ?!　せ、先輩、なんでここに……？」 `V03 [s029:p0015]`; 「だ、誰かに言いたくて。でも、まだハッキリとしてないから。ここだけの、話」 `V08_5 [s034:p0178]`). The fluency belongs to the narration that renders her thought, so it reflects a narrative convention, not evidence of a fluent inner voice. This is a tendency within a few windows; v1.0's claim that her interior is always fluent is not carried forward.
+- **Literary registers (`OBSERVATION`):** Her printed works span distinct registers:
+  - `『あやかし喫茶のほっこり事件帳』` `V01 [s030:p0225]`;
+  - the villainess serial `婚約破棄は高らかに！`, written in a heroine's first person `V04 [s016:p0092–p0099]`;
+  - the supplement `『汚れつちまつた異世界で』` `V05 [s001:p3046–p3047]`, which reuses the `技倆` vocabulary of Koto's story `V05 [s001:p3052]`;
+  - the special issue `『或る面白い女』` `V06 [s021:p0422]`.
+- **The `V07` interview record:** `白玉リコ面談記録　面談者：小鞠知花` `V07 [s021:p0129–p0145]` is an embedded written document in formal first-person past narration, read by Nukumizu (RC-ADJ-B21-06). It turns her failed interview into comedy: she chooses phone communication for the sake of `言葉の無謬性` `V07 [s021:p0142]`, and then her battery dies.
+
+### 6.3 Stutter-free spoken lines
+Seventeen spoken lines with no stammer marking can be located (RC-ADJ-B08-05). They are not a curve of "recovery":
+
+| Unit | Lines (repository locators) | Addressee |
 | :--- | :--- | :--- |
-| **Stable Intrinsic Preferences (`OBSERVATION`)** | Writing cozy *ayakashi*, villainess web-novels, and literary parodies; Mishima-seme BL (`三島×太宰`); lingering unspent window-shopping joy with her ¥3,000 Tosho Card (`本屋をうろうろする時間`); classic `文庫本` reading; cats and feline lore; watching aquarium loaches; baking tea cookies and chocolates; playing air hockey fiercely; star-patterned pajamas, upgraded nightgown, and modest grooming experiments; making picture books with Hina *(diegetically consistent with `PARATEXT` `SSS s053`)*. | `V01 [s014:p0307]`, `[s030:p0225]`; `V02 [s016:p0073]`; `V03 [s014:p0562]`, `[s024:p0115]`; `V08 [s023:p0429]`; `V08_5 [s045:p0064, p0309]`; `SSS s020`, `s043`, `s061`, `s069`; `BW_V09 [s002:p0217]` |
-| **Situational Accommodations (`OBSERVATION`)** | Reading Greg Egan hard SF to match Tamaki's tastes (`V01`); waking at 6 AM to run with Lemon (`V02`/`SSS s038`); stepping in as `2-C` cheer flyer for injured classmate Takanashi (`V08`); using Kazuhiko's bike/ride logistics or wearing a bicycle helmet (`V02 [s037:p0140]`). | `V01 [s018:p0185]` (`MK-EV-000027`); `V02 [s018:p0060]`, `[s037:p0140]`; `SSS s038`; `V08 [s037:p0162]`–`p0203` |
-| **Economic & Environmental Constraints (`OBSERVATION`)** | Drinking warm 4F chlorinated tap water to dull restroom-stall odors after the lunchtime clubroom ban (`V01`); discount 6-pack butter rolls (`V01`), awe at beef/seafood (`V01`–`V02`), siblings' leftover hero stick-bread (`V04`), `安いか、否か` lunch rule (`SSS s035`), counting coins to refuse café treats (`V03`), hauling library books for cheaper school copiers (`V03`), special festival allowance for kitsune udon (`V03`), and excluding private universities in favor of scholarships/dorms (`V08_5`). | `V01 [s024:p0302, p0306]`, `[s030:p0457]`, `[s034:p0286]`; `V02 [s031:p0327]`–`p0337`; `V03 [s014:p0347, p0400]`, `[s020:p0082]`, `[s030:p0333]`; `V04 [s025:p0285]`; `SSS [s035:p0021]`; `V08_5 [s034:p0173]`–`p0177` |
-| **Segregated Paratext (`PARATEXT/STILL_IMAGE`)** | Boiled quail eggs (`うずらの玉子（茹でたやつ）`), `148cm / 41kg`, `妹と絵本を作る`, `本を書く人になりたい`. | `SSS s053` (`MK-EV-000182`) — explicitly segregated from diegetic prose. |
+| `V01` (4) | `V01 [s030:p0912]` 「えへへ……ちょっとの間だけ、月之木先輩に、勝った」; `V01 [s032:p0040]` 「はい。タイトル、そのままで」; `V01 [s032:p0042]`; `V01 [s034:p0285]` 「往生際、悪い奴、だな」 | Nukumizu (`V01 [s030:p0912]`, `V01 [s034:p0285]`); Tamaki (`V01 [s032:p0040]`, `V01 [s032:p0042]`) |
+| `V03` (8) | `V03 [s014:p0413]` 「でも、いい、のか？」; `V03 [s020:p0254]` 「分かってる、けど」; `V03 [s020:p0266]` 「一人で、しないと」; `V03 [s034:p0030]`; `V03 [s034:p0103]` 「──部長のこと、好きになってよかった」; `V03 [s034:p0128]` 「私は、大丈夫」; `V03 [s036:p0673]` 「余計なお世話、だっ！」; `V03 [s036:p0807]` | Nukumizu |
+| `V06` (2) | `V06 [s021:p0378]` 「焼塩にも、なにか書かせたい、から」; `V06 [s024:p0056]` 「死ぬほど、走れ。むしろ、死ね」 | Nukumizu |
+| `V08` (1) | `V08 [s015:p0077]` 「そんなことない、って言いきれるか？」 | Nukumizu |
+| `V09` (1) | `V09 [s040:p0109]` 「もう一本、いくぞ」 | Nukumizu |
+| `SSS` (1) | `SSS [s038:p0085]` 「スズメが飛び立つとこに……焼塩がいる」 (`V02` store bonus) | Nukumizu |
+
+- None occurs in `V02`, `V04`, `V05`, `V07`, `V08_5` or the `BW_` units (the `SSS` line above reprints a `V02` store bonus). `V08_5` has one line that is fluent after an opening `うぇ……`: 「うぇ……授業の進みかた早くて大変、です」 `V08_5 [s034:p0169]`, to Tamaki.
+- Fifteen of the seventeen are addressed to Nukumizu and two to Tamaki.
+- The lines occur at artistic decision, grief and confrontation, and in calm talk. The `V03` 「私は、大丈夫」 `V03 [s034:p0128]` comes as she resolves to manage the club alone next time `V03 [s034:p0120–p0122]`, before the crisis at the presidents' meeting. Fluency is therefore not a sign of recovery.
+- Lines of impaired speech while she is feverish (e.g. 「温…水……」 `V03 [s022:p0273]`) are not stutter-free lines. 「悲しいほどに澄んでいて」 is narration `V03 [s034:p0129]`.
+- v1.0's per-unit counts are unverified and withdrawn. Its explanation that her stutter-free lines track moments of volitional or emotional focus survives only as a weak interpretation, since some of the lines are hesitant, wondering or teasing (`V03 [s014:p0413]`; `SSS [s038:p0085]`; `V01 [s034:p0285]`) (RC-ADJ-B08-05).
 
 ---
 
-## 9. Source-Evidenced Romantic and Intimate Psychology
+## 7. Directed Relationships
 
-> **Minor-Appropriate Scope Boundary:** All observations below remain strictly bounded to the adolescent emotional and romantic depictions present in `V01`–`BW_V09`, without extrapolation beyond source evidence.
+Each relationship separates her conduct toward the other person from the other person's conduct toward her.
 
-### 9.1 First Love and Clean Closure: Tamaki Shintarou (`V01`–`V03`)
-Komari's love for Tamaki is **idealized, shelter-centered, and remarkably brave (`OBSERVATION` / `INFERENCE`)**. Sparked by his steady respect and crystallized when he shields her face from rogue fireworks bare-handed (`V01 [s030:p0540]`–`p0555`), her confession (`「す、好き、です！」` / `「付き合って、ください！」` `[s030:p0561, p0569]`) is the sole direct confession of `V01`. After formal rejection (`[s030:p0900]`), she claims a tiny, dignified victory (`「えへへ……ちょっとの間だけ、月之木先輩に、勝った」` `[s030:p0912]`), asks for privacy to cry under sparklers (`[s030:p0915]`–`p0917`), and reaches complete emotional closure in `V03`'s sunset classroom (`[s034:p0082]`–`p0103` `「──部長のこと、好きになってよかった」`). Crucially, her `V01`–`V03` closure is **genuine and non-regressive**: by `V06`–`V08_5`, she prays for Tamaki's exam success and confides her Tokyo dream without any lingering romantic rivalry toward Koto (`OBSERVATION`).
+### 7.1 Komari and Nukumizu Kazuhiko
+**Komari toward Nukumizu (`OBSERVATION` / `SELF_REPORT`; interior not rendered):**
+- **`V01`:**
+  - She scolds him into attending the club and writes `『明日だけでなくて、ずっと』` `V01 [s024:p0019]`.
+  - She tells him about her restroom lunches `V01 [s024:p0302]`, and he offers his own refuge on the old-building stairs `V01 [s024:p0311]`.
+  - She sends him off with Yanami: 「……か、貸し、だぞ」 `V01 [s036:p0189]`.
+- **`V03`:**
+  - She chokes when he suggests she call him `お兄ちゃん`, and again at his phrase 学園祭デート `V03 [s030:p0368–p0378]`. The `妹枠` framing is his thought `V03 [s030:p0365]`.
+  - On the way home before the festival she bumps against his back and says 「ご、ごめん。ちょ、ちょっと寝不足で、フラついた」 `V03 [s020:p0283–p0286]`. Her account is true: the nurse later diagnoses overwork and lack of sleep `V03 [s022:p0180]`. The comparison with Kaju leaning on him when Kaju is low is Nukumizu's `V03 [s020:p0292–p0294]`. Earlier she says that it was not because the two seniors were together that she hid at the library, implicitly conceding that she hid `V03 [s020:p0233]` (RC-ADJ-B08-02).
+  - At sunset she tells him she asked Tamaki a counterfactual question, withholds the answer, and says she is glad she loved Tamaki `V03 [s034:p0082–p0103]`. Nukumizu's attention to her (`目を奪われた`, `V03 [s034:p0095]`) and his breath stopping for a moment (`V03 [s034:p0104]`) are his reactions.
+  - In the stairwell scene, his typed reply comes first (`V03 [s036:p0707–p0709]`); her 「あ、あの、これ、どういう……」 `V03 [s036:p0711]` answers it and leads into the spoken exchange. Her `ふぇっ` `V03 [s036:p0715]` answers his spoken 「つまり、あの……俺はわりと好きっていうか」 `V03 [s036:p0714]`, which he then clarifies as being about her novel `V03 [s036:p0717]`. After 「一人になるとか言うな」 `V03 [s036:p0722]` she hugs her phone close `V03 [s036:p0724]`. The typed reply's wording, `『俺、ずっと一緒にいるから』`, and the fact that both had been typing in the club group chat come out only when Yakishio and Yanami arrive (`V03 [s036:p0751]`, `V03 [s036:p0787]`). He glosses it as staying in the club `V03 [s036:p0789]` (RC-ADJ-B17-02).
+  - The promise is club-framed with an explicit personal element (`V03 [s036:p0720–p0722]`), so "strictly `H1`" is contradicted. Her 「ぬ、温水。言ったからには、せ、責任とれ」 `V03 [s036:p0804]` mainly binds him to his self-appointment and promise (RC-ADJ-B08-03).
+- **`V04`:**
+  - She asks whether he is dating Tiara, the council vice-president: 「せ、生徒会の副会長、一緒にいただろ。付き合ってる、のか？」 `V04 [s014:p0577]`.
+  - She asks 「……い、いいのか？」, gets an ambiguous 「？　別にいいんじゃないのか」, and bites his crepe `V04 [s014:p0582–p0585]`. Then she says 「うぇ!?　あ……ま、間違……っ！」 `V04 [s016:p0007]`. Alone later, he sees her tooth mark and eats the crepe only after long hesitation `V04 [s016:p0032–p0033]`; the hesitation is his.
+  - The romance manual `『友達どまりの彼に、あなたを死ぬほど意識させる本』` `V04 [s012:p0121]` was confiscated by Tiara at a council bag check and returned through Konuki `V04 [s012:p0117–p0119]`. Komari snatches it back and refuses to show it because of 「か、書きこみが──」 `V04 [s012:p0141]`: it is annotated, to an unstated extent. A romantic reading of these beats is coherent but not established (RC-ADJ-B07-01).
+  - She gives him a cut-metal bookmark: 「ちっ、ちが──あの、それ温水、だけ」 `V04 [s027:p0011]`. When he asks whether the round motif is a 手鞠 she says 「…………だ、黙れ」 `V04 [s027:p0017–p0018]`. The 手鞠/小鞠 echo is an analytic observation; the text does not state it.
+- **`V05`:**
+  - She proposes learning chocolate-making from Kaju at Nukumizu's house `V05 [s001:p2974–p2992]`. By her own account the visit is a way to draw out Kaju about a boy: she brings a self-help book (`『気になる相手の本音を引き出すための攻略術』`, `V05 [s001:p2958]`) and announces 「わ、私のトークスキルで、その男のこと聞き出して、やる」 `V05 [s001:p2961]`. The chocolate lesson is how she proposes to meet Kaju `V05 [s001:p2974–p2975]`. It is not a "psychology-book home visit" for its own sake.
+  - When he remarks on her look that day, she asks 「ど、どっちが、に、似合う……？」 `V05 [s001:p3481–p3487]`.
+  - She lets him carry her bag and thanks him: 「あ、ありが、と」 `V05 [s002:p0078]`.
+  - Among her chocolates there is a single red heart `V05 [s002:p0166–p0167]`. Asked about it, she says 「あ、あれ、１個だけ！　その、材料が足りなく、て！」 `V05 [s002:p0823]`. That she made it is strongly implied, and only Nukumizu receives it. The text never calls it 本命. Three rivals remain (RC-ADJ-B07-02, RC-ADJ-B17-04, RC-ADJ-B17-05):
+    - (a) a concealed personal gift;
+    - (b) a leftover made from Kaju's sauce (Nukumizu's own uptake, `V05 [s002:p0824]`);
+    - (c) a gesture of club reconciliation (his reading, `V05 [s002:p0215]`).
+- **`V06`:**
+  - She turns up, unannounced and in unfamiliar clothes, at the Gamagori aquarium during his outing with Yakishio `V06 [s013:p0377–p0387]`. Asked whether anyone else came, she evades (「え、えと、他、には」, `V06 [s015:p0011]`), and he wonders whether she tailed them `V06 [s015:p0027]`. A Kaju-focal intermission supplies the frame: at Gamagori station Komari, in clothes she calls a relative's hand-me-downs `V06 [s018:p0025]`, is with Yanami. Yanami says they have come to keep watch on his date (「ちゃんと監視しないと」, `V06 [s018:p0045]`) and that the club forbids romance between members, which draws a 「うなっ?!」 `V06 [s018:p0054–p0055]`. Komari's own motive is not voiced (`OTHER_REPORT` / `NARRATOR_PRESENTATION`).
+  - 「だ、だから、お前のことは──私に心配、させろ」 `V06 [s021:p0415]`.
+  - The `浮気者` exchanges (§9.2).
+  - On her birthday she rebukes him for staking his membership on a race (`V06 [s037:p0204]`; 「う、浮気は今回だけ、だぞ」, `V06 [s037:p0209]`).
+- **April Fool store bonus (`SSS` / `BW_V06`):** She announces 「え、えと、彼氏、できた」 `SSS [s089:p0088]`. Nukumizu is more shaken than he expects `SSS [s089:p0100]`. His congratulations draw 「……し、死ね！」 `SSS [s089:p0104]`, then 「エ、エイプリルフール！　だから！」 `SSS [s089:p0107]`.
+- **`V07`:**
+  - The head-pat demand `V07 [s015:p0111]` and her flight `V07 [s025:p0470]`.
+  - 「お、女の敵め」 `V07 [s019:p0213]`.
+- **`BW_V07`:** In his absence Komari, Yanami and the new member Riko `BW_V07 [s002:p0004–p0006]` occupy his room as a "second clubroom" (「い、いまからここを、文芸部の第二部室とする！」, `BW_V07 [s002:p0010]`).
+  - Facing a password whose hint is "surname", she stops Yanami's guess (「ま、待て。残り２回、だぞ」, `BW_V07 [s002:p0103]`).
+  - Yanami proposes one try each with their own names `BW_V07 [s002:p0104]`, `BW_V07 [s002:p0110]`. Komari types `ＫＯ ＭＡ ＲＩ` when the others are not looking `BW_V07 [s002:p0130–p0131]` and hides in the corner `BW_V07 [s002:p0133]`: 「え、えと、試しに入れて、みた」 `BW_V07 [s002:p0135]`.
+  - The decision not to try Yakishio's name was started by Yanami and shared by Komari (「な、なんか、キモイ」, `BW_V07 [s002:p0113–p0116]`; RC-ADJ-B07-02).
+- **`V08`:**
+  - She presses him about Riko `V08 [s012:p0032–p0039]` and about Tiara, asking 「ば、馬剃の……い、家に行ったりしてるのか？」 and 「ぬ、温水の家には、くるのか」 `V08 [s025:p0050–p0054]`.
+  - His phrase 「じゃあ今日は俺がお父さん」 leaves her red and silent, then 「……ば、馬鹿」 `V08 [s023:p0393–p0397]`.
+  - When Yakishio wins, she starts to hug Nukumizu, changes target and hugs Yanami `V08 [s029:p0072]`.
+  - On the bus she states her trust `V08 [s025:p0038–p0040]`. Nukumizu later recalls those words when deciding to refuse the council vice-presidency `V08 [s029:p0488–p0490]`.
+- **`V08_5`:**
+  - To Tamaki she complains that Nukumizu is 「女にだらしない」 `V08_5 [s034:p0161]`. Tamaki's 「小鞠ちゃん、苦労するな」 draws 「ふへっ?!　わ、私は別に……副部長、だし」 and a blush `V08_5 [s034:p0164–p0166]`.
+  - At the sleepover his small-talk question draws a flustered counter-question from her `V08_5 [s045:p0055–p0069]`. Her motive is unstated (RC-ADJ-B07-08). This is a comic embarrassment beat.
+- **`V09`:**
+  - She teases him about his entanglements with girls `V09 [s040:p0097]`.
+  - She shares sparklers with him `V09 [s040:p0094–p0109]`. The sparkler scene echoes `V01` and closes on her love for Tamaki (§9.1). It is not evidence about her feeling toward Nukumizu (RC-ADJ-B07-06).
+- **Concealment:** She does not tell him about Tokyo `V08_5 [s034:p0178]`. Through `BW_V09` he does not learn of it (RC-ADJ-B08-07).
 
-### 9.2 Canonical `H1` / `H2` Adjudication: Komari Chika ↔ Nukumizu Kazuhiko (`V03`–`BW_V09`)
-Komari's evolving feelings toward Kazuhiko require holding **both** canonical hypotheses cleanly in view rather than collapsing them:
+**Nukumizu toward Komari (`NARRATOR_PRESENTATION` / `OBSERVATION`):**
+- He frames her in a protective, younger-sister register (`妹枠`, `V03 [s030:p0365]`).
+- On a visit to her home he first calls her a friend only when her brother asks, after hedging: 「……あ、はい。友達です」 `V03 [s022:p0298]`. He then volunteers the label to Hina `V03 [s022:p0311]` (RC-ADJ-B22-05).
+- He makes the stairwell promise `V03 [s036:p0787]`, remembers her birthday `V06 [s037:p0192]`, and translates for her in the `BW_V08_5` interview `BW_V08_5 [s002:p0129]`, `BW_V08_5 [s002:p0133]`.
+- He reacts sharply when the interviewer, Koikawa Tsukushi, mentions clingy (`粘着質`) anonymous messages attached to votes for her `BW_V08_5 [s002:p0135–p0139]`.
+- He records her `V09` progress in class `V09 [s027:p0046]`.
+- His narration and speech have moments of noticing her (`V03 [s034:p0095]`, `V03 [s034:p0104]`; his cut-off spoken compliment, `V05 [s001:p3392]`; the April Fool shock `SSS [s089:p0100]`). He does not interpret them.
+- He usually takes her charged reactions at face value or misreads their cause (e.g. `V04 [s027:p0019]`; `V06 [s037:p0205]`). Whether they are romantic cues that he misses depends on the open question in §9.2; describing him as oblivious to them would presuppose `H2`. (Compare RC-ADJ-B01-02, which treats Yanami's possessive claim on Nukumizu in `V09` as plausibly romantic but unestablished; it did not rule on Komari's conduct toward him.)
+- Recalling Tiara's confession the next day, Nukumizu says that a figure (人影) flickered before him at the moment he was about to answer `はい` `V08 [s040:p0280–p0282]`. The figure is withheld twice: the narration and illustration of the confession scene do not show it, and the recollection does not say whose it was. It is identified nowhere through `BW_V09`. Structural cues point to Yanami and to Shikiya Yumeko, a student-council senior from Year One `V04 [s012:p0272]`, and none is evidence of identity. Komari is not identified or eliminated (RC-ADJ-B03-04, RC-ADJ-B20-06).
 
-- **Evidence Supporting `H2` (Conscious Romantic / Possessive Effort — Cumulative `V03`–`V08_5`, `INFERENCE`):**
-  1. *Seed (`V03`):* Choking twice over `お兄ちゃん`/`学園祭デート` (`[s030:p0368]`–`p0378`), squeaking `「ふぇっ!?」` at `わりと好き` (`[s036:p0714]`–`p0715`), and beaming while clutching her phone after `ずっと一緒にいるから` (`[s036:p0724]`–`p0725`, `V03 s037`; `MK-CL-000035`).
-  2. *Transition to Active Pursuit (`V04`–`V05`, `MK-CL-000053`, `MK-CL-000068`):* Heavily annotating `『友達どまりの彼に、あなたを死ぬほど意識させる本』` (`V04 [s012:p0121, p0141]`), asking `「付き合ってる、のか？」` and biting his crepe (`[s014:p0577]`–`p0585`), writing Sylvia's Dec 25 `友達以上、恋人未満` scene (`[s016:p0097]`), giving an exclusive *temari* (`手鞠` = `小鞠`) bookmark (`「それ温水、だけ」` `[s027:p0008]`–`p0021`), orchestrating a Feb 11 home visit (`V05 [s001:p2958]`), asking forehead-close in a gothic-lolita dress which look suits her (`[s001:p3481]`–`p3487`), and gifting a **single red heart cassis chocolate** (`[s002:p0167]`, `「あ、あれ、１個だけ！」` `[s002:p0823]`).
-  3. *Sustained Year-1 Exit & Year-2 Sensitivity (`V06`–`V08_5`):* Whispering `「お前のことは──私に心配、させろ」` (`V06 [s021:p0415]`), calling him `浮気者` (`V06 [s024:p0498]`, `V08 [s023:p0003]`), clutching his hem (`「う、浮気は今回だけ、だぞ」` `V06 [s037:p0209]`), running an April 1 boyfriend prank and snapping `「……し、死ね！」` when he warmly congratulates her (`SSS [s089:p0088]`–`p0107`), studying a 60-day makeup guide (`SSS [s061:p0031]`), asking for head-pats and fleeing flushed (`V07 [s015:p0111]`, `[s025:p0462]`–`p0469`), typing **`KOMARI`** into his USB password box and scurrying into a corner (`BW_V07 [s002:p0130]`–`p0136`), interrogating Riko's house visits (`V08 [s012:p0032]`–`p0037`), choosing her MEGA Donki outfit the night before (`[s023:p0259]`), blushing at `今日は俺がお父さん` (`[s023:p0393]`–`p0397`), asking `「ぬ、温水の家には、くるのか」` (`[s025:p0054]`), aborting a Nagoya hug (`[s029:p0072]`), panicking at `「お前は──恋をしたことあるか？」` (`[s040:p0020]`–`p0023`), stomping his foot over Lemon's showers (`V08_5 [s045:p0038]`–`p0040`), upgrading her nightgown (`「見たい、のか……？」` `[s045:p0064]`–`p0069`) and hair care (`[s045:p0309]`), and shrinking quietly at Kaju's `恋の予感` (`[s045:p0343, p0350]`).
-- **Evidence Supporting `H1` (Platonic Sanctuary / Non-Romantic Weight — Co-Present Counterweights):**
-  1. *Existential Sanctuary Root:* Her deepest emotional crisis (`V03 [s036:p0682]`–`p0700`) and her most vulnerable Year-2 bus confession (`V08 [s025:p0038]`–`p0040` `「一緒にいてくれるって言った、から」`) are anchored explicitly in club permanence and fear of ending up alone, not exclusively in romantic courtship.
-  2. *Spoken `V06` Riverbank Denial (`SELF_REPORT`, `OPEN` — `MK-CL-000082`):* At dawn on the Toyokawa riverbank (`V06 [s024:p0628]`–`p0636`), Komari explicitly tells Lemon that her feelings for Kazuhiko are unlike her glowing crush on Tamaki — contrasting Tamaki's radiance with how irritating Kazuhiko is. Because this scene is filtered **strictly through Lemon's POV with zero Komari interiority**, two explanations remain legitimately `OPEN` alongside `V04`–`V05`'s `H2` behavior: **(i)** genuine self-labeling confusion (failing to recognize gritty, exasperated daily attachment as "love" because her sole template was idealized Tamaki), OR **(ii)** mortified face-saving deflection after believing Lemon loved Kazuhiko.
-  3. *Peaceful Companionable Baseline (`V09`–`BW_V09`):* Backyard sparklers (`V09 [s040:p0092]`–`p0109`) and dry clubroom paperback banter (`BW_V09 [s002:p0214]`–`p0277`) prove their everyday bond functions warmly without romantic melodrama.
-- **Synthesis Verdict (`INFERENCE`):** For **`Komari → Kazuhiko`**, `H2` is **strongly and cumulatively supported** across `V04`–`V08_5` as conscious yet shy, unevenly self-labeled romantic attachment layered directly atop an enduring `H1` sanctuary/abandonment bond — while **`Kazuhiko → Komari`** remains **predominantly `H1`**, punctuated by discrete unintegrated somatic/aesthetic catches (`V05`, `SSS s089`, `V08`, `BW_V08_5`).
+### 7.2 Komari and Tamaki Shintarou
+- **Komari toward Tamaki:**
+  - Love at the `V01` camp, after he shields her face `V01 [s030:p0552–p0555]`.
+  - The confession `V01 [s030:p0561–p0569]` and rejection.
+  - In `V03` she reports asking him whether he would have loved her without Koto `V03 [s034:p0082]`. His answer is withheld: 「……ぶ、部長は優しいから」 `V03 [s034:p0086]`. She ends: 「──部長のこと、好きになってよかった」 `V03 [s034:p0103]`.
+  - Later she visits shrines for his exams `V06 [s021:p0390–p0392]` and weeps with happiness when he passes `V06 [s024:p0304–p0334]`.
+  - In `V08_5`, lost in Nagoya, she meets him by chance (`V08_5 [s034:p0131–p0142]`, Komari-focal) and tells him alone about Tokyo, as 「ここだけの、話」 `V08_5 [s034:p0178]`. The narration says that she does not know why she spoke, and that she wanted the one she 「かつて好きだった」 to hear it `V08_5 [s034:p0180–p0182]`. Third-person narration, RC-ADJ-B08-07.
+  - v1.0's explanation that she chose him because he "understands outgrowing home" is unsupported and withdrawn.
+- **Tamaki toward Komari:**
+  - He rejects her honestly. In `V03` he tells Koto that Komari is strong and that he trusts Nukumizu with her `V03 [s038:p0018]`, `V03 [s038:p0033–p0035]`.
+  - In `V08_5` his focal fragment sees her as a 可愛い後輩 `V08_5 [s034:p0187]`. He thinks he teased her too much `V08_5 [s034:p0167]`. He promises secrecy: 「分かった。俺と小鞠ちゃんだけの秘密だな」 `V08_5 [s034:p0184]` (RC-ADJ-B12-05).
+
+### 7.3 Komari and Tsukinoki Koto
+- **Komari toward Koto:**
+  - The love rivalry ends in the claim 「えへへ……ちょっとの間だけ、月之木先輩に、勝った」 `V01 [s030:p0912]`. The next morning she asks Koto to keep coming `V01 [s032:p0062]`.
+  - In `V04` she apologises for revealing a meeting place to Koto `V04 [s022:p0070]` and then goes after Koto herself: 「わ、私、月之木先輩、追いかける」 `V04 [s022:p0128]`.
+  - In `V05` she continues Koto's story without permission, in the order she had insisted on in `V01` (`V05 [s001:p2874–p2879]`; `V01 [s016:p0019]`).
+- **Koto toward Komari:**
+  - Koto feels she became happy at Komari's expense `V03 [s032:p0011]`. On the festival morning she drives Komari to school unasked `V03 [s029:p0012–p0021]`.
+  - Later she admits that she had imposed her own idea of what Komari needed and finds that Komari has grown stronger `V03 [s038:p0013–p0017]`.
+  - After graduation she makes a booklet from a story Komari wrote about Nukumizu, under Komari's pen name. Komari dives for it and hides in a corner (`SSS [s089:p0147–p0160]`, `SSS [s089:p0175]`; witness `BW_V06`). This is Koto compiling Komari's own writing, not spoofing her byline.
+
+### 7.4 Komari and her siblings
+- **Komari toward Susumu and Hina:** She cares for them when her parents work (`V03 [s022:p0205–p0214]`; `V08 [s023:p0391–p0393]`) and moderates her language in front of Hina `V08 [s023:p0211–p0212]`.
+- **Siblings toward Komari:**
+  - Hina shows Nukumizu that she matches her big sister (「ねーちゃと一緒」, `V03 [s022:p0315]`) and wants her sister when she wakes on the bus `V08 [s025:p0062–p0065]`.
+  - Susumu says he woke partway through the bus ride `V08 [s025:p0070]`. On getting off he slaps Nukumizu's side and calls him 「ぬくみずのばーか！　とーへんぼく！」 `V08 [s025:p0075–p0082]`. Nukumizu is baffled `V08 [s025:p0084]`, and the cause is left to inference.
+  - Susumu also reports her clothes-choosing `V08 [s023:p0259]`.
+  - Susumu, who says he has been saving his allowance for a game `V08 [s023:p0241–p0243]`, buys Hina the miniature three-tier bed that Komari had refused to buy, and tells Hina to hide it from Komari `V08 [s023:p0337–p0345]`. That he spent his savings is strongly implied.
+
+### 7.5 Komari and Yanami Anna
+- **Komari toward Yanami:**
+  - A core clubmate. In `V01`, by Yanami's report, she alerts Yanami by message `V01 [s034:p0378]` (§4.3). In `V05` she mentions to Yanami that Nukumizu has gone out with Yakishio, which Yanami did not know `V05 [s001:p2747–p2752]`.
+  - In `V06` she pulls Yanami away at the race (「や、八奈見、邪魔」, `V06 [s033:p0257]`).
+  - She endures Yanami's teasing and feeding in `BW_V09` `BW_V09 [s002:p0215–p0222]`, `BW_V09 [s002:p0275–p0277]`. She joins Yanami in teasing Nukumizu there (「あ、あの男は昔からそうだ」, `BW_V09 [s002:p0272]`).
+- **Yanami toward Komari:**
+  - In `V03` Yanami asks Nukumizu to escort Komari `V03 [s030:p0315]` and presses him to think through Komari's feelings and to go after Komari alone `V03 [s036:p0371]`, `V03 [s036:p0625–p0627]`.
+  - The `V09` thought that Komari 「コソコソしてる」 and must be 抜け駆け is Nukumizu's unspoken thought, not Yanami's `V09 [s029:p0008]`. 抜け駆け there means getting ahead in exam preparation (cf. `V08_5 [s011:p0199]`, also his narration). What Komari's secrecy concerns is unestablished (RC-ADJ-B08-08, RC-ADJ-B18-09).
+
+### 7.6 Komari and Yakishio Lemon
+- **Komari toward Yakishio:**
+  - She runs with her (`V02 [s018:p0060]`; `SSS [s038:p0004–p0007]`) and spots her by watching sparrows take off (「スズメが飛び立つとこに……焼塩がいる」, `SSS [s038:p0085]`).
+  - In `V06` she finds Yakishio crying on the riverbank and vows help `V06 [s024:p0594]`. Yakishio hugs her `V06 [s024:p0600]`, `V06 [s024:p0638]`. The section is Yakishio-focal (RC-ADJ-B07-04). Her later comparative denial is in §9.2.
+  - Her line 「焼塩にも、なにか書かせたい、から」 concerns the club `V06 [s021:p0378]`.
+  - In `V08_5` she asks Ayano for help for Yakishio and tells Yakishio 「お前がインターハイ走るの、私も楽しみにしてるから」 `V08_5 [s013:p0055]` (Yakishio-focal).
+  - She objects to Yakishio's showers at Nukumizu's house and steps on his foot when he deflects `V08_5 [s045:p0037–p0041]`, a comic beat.
+  - She returns the toothbrush set Yakishio left at Koto's `V08_5 [s049:p0021–p0022]`.
+- **Yakishio toward Komari:** Affectionate and physical: she hugs Komari `V06 [s024:p0638–p0639]` and asks Nukumizu to look after her `V08 [s015:p0020]`. Her question 「小鞠ちゃんこそ、ぬっくんのことが好きなんでしょ？」 `V06 [s024:p0625]` is one of the third-party romantic readings (§9.2).
+
+### 7.7 Komari and Basori Tiara
+- **Komari toward Tiara:**
+  - In `V08` Komari asks whether Nukumizu visits Tiara's house `V08 [s025:p0050]`.
+  - In `V08_5` (Tiara-focal) she asks Tiara for help finding Hina `V08_5 [s019:p0036]`. She clears Tiara of blame for the meeting `V08_5 [s019:p0105]`, declines the clubroom visit `V08_5 [s019:p0133]` and thanks her `V08_5 [s019:p0136]`.
+  - When Tiara asks 「……温水さん、ですか？」 Komari stays silent `V08_5 [s019:p0110]`.
+- **Tiara toward Komari:**
+  - At the `V03` meeting Tiara, as council vice-president, moves the agenda on when Komari cannot report `V03 [s036:p0553–p0558]`.
+  - In `V08_5` she is apologetic and helpful. Her free indirect thought takes them to be alike and concludes that they are 「同じ人を見つめている」 `V08_5 [s019:p0130]`. That is Tiara's reading.
+
+### 7.8 Komari and Shiratama Riko
+- **Komari toward Riko:** She argues for Riko's place `V07 [s021:p0038]`. She conducts the comic interview recorded in `白玉リコ面談記録` `V07 [s021:p0129–p0145]` and stages the diversion at the venue entrance `V07 [s035:p0138]`. In `V08` she presses Nukumizu about Riko's visits `V08 [s012:p0032–p0039]`.
+- **Riko toward Komari:** In `BW_V07` Riko tries her own surname as the password first `BW_V07 [s002:p0097–p0100]` and nudges the seniors with innocent-seeming questions `BW_V07 [s002:p0106]`, `BW_V07 [s002:p0111]`.
+
+### 7.9 Komari and Himemiya Karen
+- **Komari toward Himemiya:** At their first meeting she freezes and uses her phone `V06 [s021:p0033–p0044]`. In `V08_5` she answers in writing `V08_5 [s025:p0016]`, then says aloud 「わ、私もお話しするの……イヤじゃ、ない」 `V08_5 [s025:p0047]`. This is not a thank-you.
+- **Himemiya toward Komari:** Persistent and friendly `V08_5 [s025:p0014–p0019]`. She is the one who presses Komari into the cheer `V08 [s037:p0172–p0173]`.
+
+### 7.10 Other ties
+- **Ayano Mitsuki:** In `V08_5` Komari approaches him for the first time to get study material for Yakishio `V08_5 [s013:p0034]`.
+- **Nukumizu Kaju:**
+  - In a makeover gag, Kaju teases that her brother will be smitten (`SSS [s074:p0017–p0019]`); Komari freezes: 「めっ、めろっ……?!」 `SSS [s074:p0020]`. Earlier, in writing, she had asked for ordinary clothes `SSS [s074:p0012]`.
+  - In `V05` Kaju dresses her up (a costume-change gag), and Kaju's explanation trails off into an untranscribed mumble (`ごにょごにょ`, `V05 [s001:p3401–p3403]`). Kaju's offer of new bath salts for her next visit `V05 [s003:p1491–p1492]` prompts Yanami's question and Komari's flustered denial `V05 [s003:p1497–p1498]`, a comic misunderstanding beat.
+  - Having read Kaju's manuscript, Komari deadpans 「……じ、自首しろ」 at Nukumizu, and he protests that the story has no basis in reality `V05 [s002:p1376–p1379]`. A comic beat.
+  - Kaju later says she would bless a match between her brother and any of Yakishio, Komari or Yanami, unlike Riko `V07 [s042:p0026]`. At the sleepover, Kaju's 恋の予感 remark `V08_5 [s045:p0343]` makes Komari lower her face `V08_5 [s045:p0350]`.
+- **Konuki Sayo:** Komari hides from the nurse, then leaps out to snatch the returned manual `V04 [s012:p0123–p0136]`. In `V05` Konuki teases her with a cat toy `V05 [s002:p1209–p1212]`.
+- **Koikawa Tsukushi (`BW_V08_5`):** She interviews Komari for the paper's student popularity poll. She treats Komari as a monetisable novelty `BW_V08_5 [s002:p0145–p0147]`, in a Koikawa-focal passage whose narrator has her own stake in the poll (RC-ADJ-B15-08).
 
 ---
 
-## 10. Capabilities, Skills, and Limitations (Capacity vs. Willingness)
+## 8. Preferences and Ordinary Life
 
-Separating **underlying capacity** from **situational willingness** prevents mistaking Komari's social avoidance for incompetence (`OBSERVATION` + `INFERENCE`):
+| Category | Evidence | Anchors |
+| :--- | :--- | :--- |
+| **Stable preferences (`OBSERVATION`)** | Writing in several genres (§6.2). Fan-register enthusiasm for male–male pairings, shared with Koto, recorded here only as a recurring comic trait. Paperbacks. Cats. Browsing a bookshop with her uncle's voucher: 「い、いつでも買える……そ、その上で店を回るのが……た、楽しい」. Watching loaches at an aquarium (「ま、待て、いまドジョウ見てる」). Baking. Making picture books with her sister (profile card only). | `V01 [s016:p0019]`, `V05 [s001:p2874]`; `V02 [s014:p0042]`; `SSS [s043:p0015]`; `SSS [s020:p0018]` (QT-549); `SSS [s069:p0031]`; `V03 [s014:p0562]`; `SSS [s053]` |
+| **Situational choices and accommodations (`OBSERVATION`)** | Declaring she likes Greg Egan to join Tamaki's conversation, while admitting she does not quite follow it (`私、イーガン、好き、です！`). Taking up running after the `V01` diversion. Cycling with a helmet. The `V08` cheer, which was not volunteered. | `V01 [s018:p0185]`; `V02 [s018:p0060–p0063]`; `V02 [s037:p0140]`; `V08 [s037:p0172–p0173]` |
+| **Economic and environmental constraints (`OBSERVATION`)** | Restroom lunches after the lunchtime clubroom ban. Butter rolls and milk. Coins counted at the café. The cheaper school copier. Her lunch rule. Private universities ruled out. | `V01 [s024:p0302–p0306]`; `V01 [s034:p0286]`, `V01 [s034:p0299]`; `V03 [s014:p0347]`, `V03 [s014:p0401]`; `V03 [s020:p0082]`; `SSS [s035:p0021]`; `V08_5 [s034:p0176]` |
+| **Paratext (`PARATEXT` / `STILL_IMAGE`)** | Boiled quail eggs, 妹と絵本を作る, 本を書く人になりたい | `SSS [s053]` |
 
-| Domain | Demonstrated Capacity | Willingness / Activation Threshold | Verified Limitations & Counterevidence |
+Unknown: favourite authors beyond the Egan line, food preferences beyond the card, and any hobby outside writing, reading and cats.
+
+---
+
+## 9. Romantic and Intimate Psychology
+
+> Komari is a high-school student. This section records only what the text depicts.
+
+### 9.1 Tamaki Shintarou: love, rejection and closure
+- **The love (`OBSERVATION` / `SELF_REPORT`):** Her love for Tamaki is stated directly. She confesses (「す、好き、です！」, `V01 [s030:p0561]`; `V01 [s030:p0567–p0569]`) and is turned down. She takes comfort that he thought about it seriously `V01 [s030:p0910]` and claims a moment's win over Koto `V01 [s030:p0912]`.
+- **`V03` closure:** She does not report his answer to her counterfactual question `V03 [s034:p0086]`. She wonders whether there was another future `V03 [s034:p0093]` and concludes that she is glad she loved him `V03 [s034:p0103]`.
+- **`V09` callback (`NARRATOR_PRESENTATION`):** Nukumizu's narration says `──前回の合宿で、小鞠の恋は終わった` `V09 [s040:p0103]`. The passage names no object. By the corpus it is her love for Tamaki, which ended at the `V01` weekend club camp, held before the summer holidays `V03 [s020:p0239]`, through confession and rejection. The other two uses of `小鞠の恋` concern Tamaki (`V03 [s020:p0242]`; `V03 [s024:p0123]`).
+  - The narration hedges that she may be the one who changed most in the year `V09 [s040:p0104]`.
+  - The `V09` sparklers rhyme in detail with the `V01` camp scene (`V01 [s030:p0877–p0913]` / `V09 [s040:p0095–p0108]`). The `V01` scene contains the キープ exchange `V01 [s030:p0903–p0906]`, and Nukumizu later applies キープ to his own position with Tiara `V08_5 [s011:p0005]`. The `V09` scene ends with him picturing Tiara `V09 [s040:p0124–p0126]`.
+  - The echo can be read as closing her Tamaki arc and turning the open question to Nukumizu's deferred answer (plausible inference). It is not evidence about her feeling toward Nukumizu (RC-ADJ-B07-06).
+- **Afterwards:** In `V08_5` the Komari-focal narration calls Tamaki the one she once loved (`V08_5 [s034:p0182]`), and she confides in him. Tamaki sees her only as a junior `V08_5 [s034:p0187]`.
+
+### 9.2 Nukumizu Kazuhiko: an attachment of unestablished nature
+**What the text does and does not give (`OBSERVATION`):**
+- Komari's acts and words toward Nukumizu are presented through his first person, Yakishio's or Tiara's focal sections, or a third-person narrator. The acts include the manual, the bookmark, the single heart, the comparative denial, the `ＫＯ ＭＡ ＲＩ` entry, her stated trust and her Tamaki confidence.
+- The Komari-focal windows (`V03 [s029]`; the `V05` intermission; `SSS [s074]`; `V08_5 [s034:p0131–p0187]`; the opening of `V08_5 [s025]`) say nothing about feeling toward him.
+- No passage states a romantic feeling of hers for him. Her love for Tamaki is stated directly (RC-ADJ-B07-07, RC-ADJ-B21-01).
+
+**Third-party readings (`OTHER_REPORT`):**
+- **Yakishio:** asks 「小鞠ちゃんこそ、ぬっくんのことが好きなんでしょ？」 `V06 [s024:p0625]`.
+- **Yakishio (`V08_5`):** murmurs to Nukumizu 「ぬっくんには、小鞠ちゃんと八奈ちゃんがいるもんなー」, which baffles him `V08_5 [s036:p0119]`; what she means is unstated (RC-ADJ-B09-10).
+- **Kaju:** promotes her as a match (`SSS [s074:p0019]`; her explanation of the makeover trails off, `V05 [s001:p3401–p3402]`). In `V07` she would bless a match with any of Yakishio, Komari or Yanami `V07 [s042:p0026]`.
+- **Tiara:** concludes that they look at the same person `V08_5 [s019:p0130]`.
+- **Tamaki:** teases her 「苦労するな」 `V08_5 [s034:p0164]`. In `V03` he says only that the pair would manage, and does not know whether they will date `V03 [s038:p0033–p0035]`.
+
+**Her own words (`SELF_REPORT`, Yakishio-focal):** On the riverbank she first concedes, sadly, that she would accept Yakishio and Nukumizu if Yakishio loves him `V06 [s024:p0614–p0615]`. Asked about herself, she denies it `V06 [s024:p0628]`. She contrasts the pounding heart she felt for Tamaki with irritation at Nukumizu `V06 [s024:p0631–p0633]` and insists 「ち、違うし！　玉木先輩の時とは、ち、違う！」 `V06 [s024:p0636]` (全力で断言, `V06 [s024:p0637]`). Yakishio hugs her `V06 [s024:p0638]`. The denial is speech; nothing in the section renders her interior (RC-ADJ-B07-04, RC-ADJ-B07-05).
+
+**`浮気者` (`OBSERVATION`; RC-ADJ-B07-03):** The anchored sense is disloyalty to her side or the club:
+- In `V06`, after he confirms that the student council will coach him daily for his race against Yakishio (`V06 [s024:p0483–p0484]`), she gives the drink she made to Yanami instead of him and calls him 「……う、浮気者」 `V06 [s024:p0491–p0498]`.
+- In `V08` she asks 「き、帰宅部を忘れたか」 `V08 [s023:p0138]`.
+- On her birthday 「う、浮気は今回だけ、だぞ」 is tied to his staking his membership on the race `V06 [s037:p0204–p0209]`. The narration stages the romantic reading and corrects it (「あ、そっちか」, `V06 [s037:p0205]`). Her 「ひ、人に言うようなことじゃない、から……」 to Yanami reopens it `V06 [s037:p0216–p0217]`.
+- The word is not by itself romantic evidence.
+
+**`V08_5` (`OBSERVATION` / `NARRATOR_PRESENTATION`):**
+- She is silent at Tiara's 「……温水さん、ですか？」 `V08_5 [s019:p0110]` and refuses the visit at once `V08_5 [s019:p0133]`.
+- With Tamaki: 「女にだらしない」 `V08_5 [s034:p0161]`; her reaction to 「苦労するな」 `V08_5 [s034:p0164–p0166]`; Tamaki's sense that he teased too much `V08_5 [s034:p0167]`.
+- The Tokyo plan is told only to Tamaki `V08_5 [s034:p0178]`.
+
+**Status (RC-ADJ-B07-05, RC-ADJ-B07-07 as amended):**
+- Her acts, her words, the perspectives they are given through and the absence of direct statement are explicit in the text.
+- An unacknowledged attachment to Nukumizu is strongly implied by accumulation and by third-party readings, several of them romantic.
+- Its romantic nature is not stated and remains unestablished. v1.0's "strongly and cumulatively supported" `H2` verdict is withdrawn.
+- Conscious romantic pursuit is unestablished. Deliberate exclusion of Nukumizu from the Tokyo plan is unestablished.
+
+**Readings held open (co-equal):**
+1. **`H2`, romantic attachment:** plausible inference from conduct (the heart, the bookmark, her reactions to romantic framings, the denial against her Tamaki template).
+2. **`H1`, club-partner loyalty and dependence:** her own framing of trust (`V08 [s025:p0040]`), the club-framed promise, the side-loyalty sense of `浮気者`, and the riverbank denial taken at face value.
+
+**Further rivals:** an attachment she has not named to herself; and a comic genre register in which flustered abuse marks closeness without settling its kind. Whether the riverbank denial is self-misrecognition (her only template being Tamaki) or face-saving is `OPEN`.
+
+**Physical acts as narrated (D-04a):** she bumps against his back when unsteady from lack of sleep `V03 [s020:p0283–p0286]`; a crepe bite `V04 [s014:p0585]`; she dresses his cut finger and keeps hold of his hand as she speaks `V06 [s021:p0407–p0415]`; a head pat she fled `V07 [s025:p0462–p0470]`; an aborted hug, turned toward Yanami `V08 [s029:p0072]`; foot stamps and kicks (`V08_5 [s045:p0040]`; `BW_V08_5 [s002:p0140]`). These are the acts between them cited in this monograph; nothing beyond them is inferred.
+
+---
+
+## 10. Capabilities and Limitations
+
+| Domain | Capacity shown | Willingness and activation | Limits and counterevidence |
 | :--- | :--- | :--- | :--- |
-| **Literary Craft & Genre Range** | **High:** #8 Daily Overall (>3,000 pts `V02 [s016:p0073]`); `50,000+` char rapid festival sprint (`V03 [s024:p0145]`); fluent multi-register mastery (cozy *ayakashi*, villainess web-novel, *bungou* parody, formal `だ/である` `白玉リコ面談記録` `V07 [s021:p0129]`–`p0145`). | Writes freely when inspired or protecting club deadlines; refuses editorial compromise (`V01 [s032:p0040]`–`p0042`). | **Active Year-2 Stalled Draft (`V08 [s029:p0396]`, `[s040:p0033]`; `V08_5 [s033:p0046]`):** Cause strictly **`UNRESOLVED`**; output is visibly blocked across late Term 1. |
-| **Domestic Care, Baking & Budgeting** | **High:** Effortless tea cookies (`V03 [s014:p0562]`–`p0592`), homemade cassis chocolates (`V05`), daily caregiving for Susumu & Hina (`V03`, `V08`), sharp coin-level thrift (`V03`, `SSS s035`). | High willingness for family and club; resists accepting unreciprocated charity. | Household financial ceiling explicitly precludes private university tuition (`V08_5 [s034:p0173]`–`p0177`). |
-| **Covert Recon, Animal Handling & Crisis Action** | **High (under concrete stakes):** Secretly scouts **5 weddings solo** across Golden Week (`V07 [s029:p0041]`–`p0055`); executes decisive public lobby cat raid (`V07 [s035:p0138]`–`[s037:p0013]`); Gamagori stalking (`V06 [s013:p0383]`); informed cat care (`SSS s043`); `870–120` air hockey (`V08 [s023:p0429]`). | Low willingness in idle social settings; **maximal activation** when shielding a friend or the club. | High-risk improvisation carries institutional fallout (2-week `仮廃部`, `V07 [s040:p0006]`). |
-| **Academics & Long-Range Planning** | **Above-Average / Quietly Strong:** Outranks Kazuhiko on Year-2 placement test (`V08_5 [s011:p0050]`) and Term-1 exams (`V09 [s027:p0056]`); independently researches national/scholarship/dorm Tokyo university pathways (`V08_5 [s034:p0173]`–`p0185`). | Quietly disciplined and private; does not boast of grades. | Exact class rank and `文理` track choice remain unstated (`UNTESTED` / `UNRESOLVED`). |
-| **Public Speaking, Stranger Contact & Physical Stamina** | **Constrained but Improvable:** Smooth off-quote talk with 3rd-year librarian (`V07 [s025:p0433]`–`p0438`), voluntary Ayano approach (`V08_5 [s013:p0030]`–`p0055`), 6 AM running stamina with Lemon (`V02`, `SSS s038`). | Avoids strangers and large crowds by default unless compelled by loyalty or necessity. | Severe public-forum freeze (`V03` `部長会`); faints from sleep deprivation (`V03 [s022:p0150]`) and aerial cheer tossing (`V08 [s037:p0192]`–`p0203`); persistent baseline spoken stutter (`MK-NL-0034`). |
+| **Writing** | A web serial ranked `総合８位` with 3,000+ points `V02 [s016:p0073]`, `V02 [s018:p0002]`. 50,000+ characters overnight `V03 [s024:p0145]`. Several registers (§6.2). Fast drafts: 「も、もう書いた。後で、送る」 `V04 [s014:p0573]`. | Writes readily and defends her choices `V01 [s032:p0040–p0042]` | In Year Two her output slows. Nukumizu notes that her pace has dropped `V08 [s029:p0396]` and that her pen has stopped `V08_5 [s033:p0046]`. He remarks that she has again written nothing for the club magazine `V08 [s040:p0033]`. His slump question flusters her `V08 [s040:p0033–p0035]`, and his guess, that she is secretly writing BL, is his own (`NARRATOR_PRESENTATION`, `V08 [s040:p0036]`). Cause `UNRESOLVED`. |
+| **Domestic care and budgeting** | Childcare `V03 [s022:p0205–p0214]`; baking `V03 [s014:p0562]`; thrift `SSS [s035:p0021]` | High for family and club | Private universities ruled out `V08_5 [s034:p0176]` |
+| **Covert preparation and crisis action** | Wedding-venue scouting from outside (`OTHER_REPORT`, `V07 [s029:p0041–p0055]`); the diversion at the venue entrance `V07 [s035:p0138]` | Activated when a club member is at stake | The club's `V07` suspension, whose link to her intrusion is Nukumizu's belief `V07 [s040:p0008]` |
+| **Academics** | Overtakes Nukumizu's rank in a proficiency test `V08_5 [s011:p0050]`; beats him in consecutive tests `V09 [s027:p0057]` | Private; she does not boast | Exact rank and course track unknown |
+| **Public speech and strangers** | Thanks a third-year library-committee boy who hands her a book, to Nukumizu's surprise `V07 [s025:p0434–p0439]`. First approach to Ayano `V08_5 [s013:p0034]` | Avoids strangers unless a friend's need compels her | Fails at the presidents' meeting `V03 [s036:p0537–p0560]`. Collapses from overwork `V03 [s022:p0180]`. Pressed into the cheer and thought to have passed out `V08 [s037:p0203]`. Stammer persists (§6.3). |
 
 ---
 
-## 11. Longitudinal Development Across `V01`–`BW_V09` (Growth vs. `REVEALED_NOT_NEW`)
+## 11. Longitudinal Development
 
-### 11.1 Genuine Chronological Development (`V01` → `BW_V09`)
-1. **From Restroom-Stall Isolation to Functional Social Integration (`OBSERVATION`):** In `V01`, Komari eats alone inside a toilet stall and relies on smartphone text to speak across a clubroom table (`[s014:p0321]`, `[s024:p0302]`). By `V07`–`V09`, she moves stably into Class `2-C`, converses smoothly with an upperclassman male librarian (`V07 [s025:p0438]`), sits quietly alongside the dazzling `１２Ｋコンビ` (`V09 [s027:p0046]`, explicitly marked by Kazuhiko as `大きな進歩`), and shares effortless zero-stutter sparklers (`V09 [s040:p0109]`).
-2. **From Punishing Solo Martyrdom to Effective Institutional Stewardship (`OBSERVATION` / `INFERENCE`):** `V03` breaks her destructive `一人で、しないと` script (`[s020:p0266]`, `[s036:p0697]`). As Year-2 Vice President (`V04`–`BW_V09`), she contributes high-value covert labor (`V07` 5-wedding recon) *within* a shared team plan rather than hiding exhaustion until collapse.
-3. **Horizontal Expansion Beyond the Core Trio (`OBSERVATION`):** Across `V06`–`V08_5`, Komari builds autonomous relationships entirely independent of Kazuhiko's mediation — rescuing Lemon on the dawn riverbank (`V06 s024`), initiating her **first-ever conversation with Ayano Mitsuki** (`V08_5 s013`), achieving explicit `V03` closure with **Basori Tiara** (`V08_5 s019`), and thanking **Himemiya Karen** aloud (`V08_5 s025`; `MK-CL-000146`).
-4. **From Sanctuary Defense to Post-Graduation Horizon (`OBSERVATION` / `INFERENCE`):** In `V03`, Komari cannot imagine life beyond the Literature Club (`私には文芸部しかないの！`). By `V08_5`, she is already quietly planning life *after* Tsuwabuki — researching scholarships and dormitories to move to Tokyo (`[s034:p0173]`–`p0185`, `MK-PRED-0041`).
+### 11.1 What changes
+1. **From isolation to a place in class (`OBSERVATION` / `NARRATOR_PRESENTATION`):** In `V01` she lunches in a cubicle and speaks through her phone `V01 [s024:p0302]`, `V01 [s014:p0321]`. By `V07` she has settled into 2-C, by Nukumizu's account `V07 [s013:p0026–p0027]`. In `V09` she sits with Yanami and Himemiya, which he calls 大きな進歩 `V09 [s027:p0046]`.
+2. **From doing everything alone to a shared plan (`OBSERVATION`):** `V03` breaks her rule (`V03 [s020:p0266]`; `V03 [s036:p0694]`). In Year Two her covert preparation feeds a club plan `V07 [s035:p0138]`.
+3. **Wider ties without Nukumizu as go-between (`OBSERVATION`):**
+   - She supports Yakishio `V06 [s024:p0594]` and approaches Ayano `V08_5 [s013:p0034]`.
+   - She exonerates Tiara `V08_5 [s019:p0105]` and tells Himemiya she does not mind talking `V08_5 [s025:p0047]`.
+   - Nukumizu notes that she has grown stronger `V06 [s033:p0261]`.
+4. **A horizon beyond the club (`SELF_REPORT`):** In `V03` the club is everything to her `V03 [s036:p0690]`. In `V08_5` she is thinking of Tokyo after graduation `V08_5 [s034:p0173]`. The motive is unstated. `MK-PRED-0041`, the claim ledger's forecast that a post-graduation divergence (her Tokyo plan, Yakishio's ekiden offers or Nukumizu leaving home) will resurface as an explicit interpersonal or club-future conflict in later Year-Two volumes, remains open; nothing in `V09` advances it (RC-ADJ-B08-07).
+5. **Closure of the Tamaki love (`NARRATOR_PRESENTATION`):** From the `V01` rejection through the `V03` closure to the `V09` narration (§9.1).
 
-### 11.2 Strictly Segregated `REVEALED_NOT_NEW` Facts vs. Persistent Baselines
-- **`REVEALED_NOT_NEW` (Pre-Existing Traits, Not Late Changes):** Her domestic caregiving load, `平屋` home, and household austerity (`V03`), her April–July clubroom grief (`V03`), Class `1-A` enrollment (`V03` / `ERR-V01-01`), March 29 birthday (`V06`), `久遠ウサギ` pen name (`SSS`), strong academic standing (`V08_5`–`V09`), and financial inability to attend private university (`V08_5`) were enduring conditions disclosed progressively rather than newly developed traits.
-- **Persistent Baselines (What Does Not Vanish):** Her baseline spoken mora-stutter (`0/68` `V07`, `0/5` `BW_V09`), defensive verbal thorns (`死ね！`, `浮気者`), abandonment sensitivity (`信用してないけど、信じてる`), and reluctance to let outsiders breach her sanctuary (`そ、それは、やめとく`) persist cleanly alongside her maturation (`大きくなれても、小さくは、なれない`).
+### 11.2 What was disclosed late, and what persists
+- **Revealed, not new:** her household and its budget (`V03`); her grief for the three-person club (`V03`); class 1-A (`V02` store bonus, `V03`); her birthday (`V06`); her pen name (`V02`, not `SSS`); her academic standing (`V08_5`–`V09`); the closed door to private universities (`V08_5`).
+- **Persistent:** her spoken stammer (§6.3), her rebukes and her sensitivity to being left `V08 [s025:p0038]`. Separately, she refuses Tiara's clubroom visit at once, reason unstated `V08_5 [s019:p0133]` (a single instance).
 
 ---
 
-## 12. Compact Conditional Operational Behavioral Profile
+## 12. Compact Conditional Operational Profile
 
-> **Mandatory Non-Model Disclaimer:** This section is a **compact, descriptive behavioral summary** synthesized strictly from `V01`–`BW_V09` prose evidence to support literary clarity. It is **NOT** a validated character reconstruction model, contains **NO** `PROMOTED_POLICY` rules, and **confers NO global reconstruction capability tier (`A`–`E`) or scenario grade**.
+> This is a descriptive summary of observed conduct within the boundary. It is not a reconstruction model, has not been tested or validated as one, and confers no capability grade.
 
-| Context / Trigger | Typical Observed Conduct | Counterconditions & Modifiers | Evidence Support Level | Abstention / Out-of-Scope Boundary |
+| Context or trigger | Typical observed conduct | Counterconditions | Support | Abstain on |
 | :--- | :--- | :--- | :--- | :--- |
-| **Safe 1-on-1 or Core Clubroom Routine** | Quiet reading (`文庫本`), writing, dry stuttered retorts (`死ねっ！`, `そういうとこだぞ`), subtle companionship (`V09` sparklers). | Deep low-arousal trust can yield rare zero-stutter (`V09 [s040:p0109]`); phone/LINE removes stutter completely (`MK-NL-0009`). | **High** (`V01`–`BW_V09`, dense repeated observation) | Do not extrapolate performed vocal cadence, volume, or tone from written stutter marks. |
-| **Threat to a Friend's Belonging or Club Survival** | Overrides social anxiety; performs covert solo recon (`V07`), approaches strangers (`V08_5 s013` Ayano), or executes high-risk public diversions (`V07` cat raid). | In Year 1 (`V03`) she hid stress until collapse; by Year 2 (`V07`–`V08_5`) she integrates covert prep into team action. | **High** (`V01`, `V03`, `V06`, `V07`, `V08_5`) | Do not predict institutional rule-breaking when no friend/club sanctuary is endangered. |
-| **Sudden Public Scrutiny / Institutional Forum** | Severe freeze (`V03` `部長会`), hiding behind Kazuhiko (`BW_V08_5`), or frantic non-lexical squeaks (`うなっ?!`). | Concrete emergency purpose (saving Riko `V07`, covering injured cheer flyer `V08`) overrides freeze temporarily. | **High** (`V03`, `V07`, `V08`, `BW_V08_5`) | No evidence for formal public debate or sustained stage leadership. |
-| **Romantic Jealousy or Direct Intimacy With Kazuhiko** | Pointed stuttered probes (`付き合ってる、のか？`, `温水の家には、くるのか`), `浮気者` murmurs, foot-stomps/kicks, blushing flight, or covert subtle signals (*temari* bookmark, 1-only heart chocolate, `KOMARI` password). | Direct blunt confrontation (`恋をしたことあるか？` `V08`) triggers panic/paper-scattering; suspected rival distress (`V06` Lemon) triggers friendship-first override. | **High** (`V04`–`V08_5`) | **Abstain** on explicit romantic confession to Kazuhiko or reaction to a hypothetical Kazuhiko–Tiara outcome (never depicted). |
-| **Domestic Sibling Care & Financial Pressure** | Competent, protective eldest-sister management; self-censors harsh words around Hina (`V08 [s023:p0212]`); declines unaffordable treats quietly; researches scholarships/dorms (`V08_5`). | Accepts Kazuhiko's presence warmly with siblings once trust is earned (`V03`, `V08`), yet rejects pity. | **Moderate–High** (`V03`, `V08`, `V08_5`) | **Abstain** on private interactions with her parents (zero on-page dialogue across `V01`–`BW_V09`). |
-| **Artistic Critique or Creative Autonomy Challenge** | Immediate steely defense (zero-stutter `V01 [s032:p0040]`–`p0042`), candid ownership of fanfic (`V05`), physical interception of pen-name spoofs (`SSS s089`). | Currently blocked on Year-2 club anthology draft (`V08`–`V08_5`) with unverified internal cause. | **High** (`V01`–`V07`, `SSS`) / **Low** on Year-2 block | **Abstain** on diagnosing the exact psychological cause of her Year-2 writer's block (`UNRESOLVED`). |
+| **Routine club time with familiar people** | Reading; short stammered retorts (`死ね`, `そういうとこだぞ`); phone text when she cannot say something | Calm one-on-one moments can produce a fluent line `V09 [s040:p0109]`. Writing is fluent. | Dense and repeated, `V01`–`BW_V09` | Performed voice, tone or volume |
+| **A club member's place or goal at risk** | Acts beyond her comfort: covert preparation, approaching strangers, staged diversions | In Year One she hid strain until collapse (`V03`). In Year Two she works within a group plan. | Repeated (`V01`, `V03`, `V06`, `V07`, `V08_5`) | Rule-breaking where no club member is at stake |
+| **Sudden public scrutiny or a formal forum** | Freezes; hides; non-lexical cries (`うなっ`) | A concrete task can carry her through (`V07` venue entrance). The `V08` cheer was imposed, not volunteered. | Repeated (`V03`, `V07`, `V08`, `BW_V08_5`) | Sustained public leadership (untested) |
+| **Romantic framings, or other girls near Nukumizu** | Flustered denial, rebukes, pointed questions (`V04 [s014:p0577]`; `V08 [s025:p0050–p0054]`), retreat. Disloyalty to the side named as `浮気` | Her riverbank denial (`V06`) and her framing of trust as the club promise (`V08`) | Repeated conduct; its meaning unestablished | Whether the attachment is romantic. A confession to Nukumizu, or her reaction to a Nukumizu–Tiara outcome (never depicted). |
+| **Siblings and money** | Competent eldest-sister care; moderates her language before Hina; declines treats; plans around cost | Accepts Nukumizu's company with her siblings (`V03`, `V08`) | Repeated (`V03`, `V08`, `V08_5`) | Conversations with her parents (none on the page) |
+| **Her writing challenged** | Holds her ground (`V01 [s032:p0040–p0042]`); asks to finish herself (`V03 [s024:p0029]`) | Year-Two slowdown with unstated cause | Repeated (`V01`, `V03`, `V05`); weak for Year Two | The cause of the slowdown |
+| **Her future plans** | Keeps them close; tells one trusted former senior | None observed; one scene only | One scene (`V08_5`) | Motive for Tokyo; whether or when she tells Nukumizu or the club |
 
 ---
 
-## 13. Interpretive Uncertainty, Counterexamples, and Evidence Gaps
+## 13. Interpretive Uncertainty and Evidence Gaps
 
-Strict source fidelity within `MK-NOVEL-RUN-01` requires leaving **seven genuine uncertainties openly unresolved** rather than smoothing them over with speculation:
-
-1. **Cause of the Stalled Year-2 Draft / Writer's Block (`UNRESOLVED`):** Komari's writing pace stalls across `V08` (`[s029:p0396]`, `[s040:p0033]`–`p0036`) and remains blocked in `V08_5` (`[s033:p0046]`; `MK-CL-000126`, `MK-CL-000148`). Kazuhiko's casual guess that she is distracted by BL is unverified; competing `HYPOTHESIS` links to Tokyo scholarship/exam preparation, emotional distraction over Kazuhiko, or shifting creative ambitions lack direct confirmation.
-2. **Disclosure Trajectory of Her Secret Tokyo University Plan (`MK-PRED-0041` `OPEN`):** Confided solely to Tamaki (`V08_5 [s034:p0173]`–`p0185`) and echoed only obliquely when Anna suspects Komari is `コソコソしてる` / `抜け駆け` (`V09 [s029:p0008]`), the question of when Kazuhiko and the Literature Club learn — and how Komari reconciles departing Toyohashi with `一緒にいてくれるって言った、から` (`V08 [s025:p0040]`) — remains strictly `OPEN` at `BW_V09`.
-3. **Dual Reading of Her `V06` Dawn Riverbank Denial (`OPEN` — `MK-CL-000082`):** Because `V06 [s024:p0628]`–`p0636` is spoken `SELF_REPORT` filtered strictly through Lemon's POV with zero Komari interiority, the tension between her verbal disavowal and her `V04`–`V05` `H2` behavior (`MK-CL-000053`, `MK-CL-000068`) cannot be forced into a single certainty; both genuine self-labeling confusion (idealized Tamaki vs. exasperating Kazuhiko) and mortified face-saving deflection remain live.
-4. **Non-Elimination in `V08 [s040:p0282]` Unnamed `人影` (`MK-PRED-0036` `OPEN`):** While the `V08` Epilogue montage structurally foregrounds Anna as a `HYPOTHESIS`, Kazuhiko's own explicit uncertainty (`その意味だとか自分の気持ちとか。たった一晩では、まだなにも分からない。` `[s040:p0283]`) leaves **Komari strictly uneliminated** alongside Lemon, Shikiya, collective club equilibrium, and a non-romantic `H1` freeze (`MK-CL-000123`).
-5. **Unresolved Vignette Threads (`UNRESOLVED`):**
-   - Her undisclosed secret messaging target at `V08_5 [s011:p0004]` (`MK-CL-000148`).
-   - The identity and motives of her `粘着質` anonymous poll voters (`BW_V08_5 [s002:p0135]`–`p0139`; `MK-CL-000152`), as well as her exact undisclosed final rank (`#3`–`#13`) in `BW_V09` (`MK-CL-000166`).
-   - Tamaki's exact unheard reply to her `V03 [s034:p0082]`–`p0086` counterfactual (`MK-CL-000045`).
-   - The full content of Kaju's whisper to Komari (`V05 [s001:p3401]`–`p3402`; partially contextualized by `SSS s074`'s stealth LINE exchange, yet never fully transcribed) and the continuity of her `久遠ウサギ` web-novel alias (`SSS [s089:p0147]`).
-6. **POV & Parental Coverage Gaps (`OBSERVATION`):** Komari's parents never speak a single line on-page across all `16` units, and ~95% of Komari's narrative presence is filtered through Kazuhiko's self-effacing `俺` narration rather than her own direct interiority (`V03 s029`, `V05` Int. 2, `SSS s074`, partial `V08_5 s034`). Absence of private narration must never be mistaken for absence of inner life.
-7. **Medium Limit (Written Register ≠ Performed Voice):** Written stutter notation and dialogue punctuation establish textual register only and cannot support claims about performed vocal acoustics.
+1. **The nature of her attachment to Nukumizu (`OPEN`):** The co-equal readings and further rivals are set out in §9.2. Nothing through `BW_V09` renders her feeling toward him.
+2. **The riverbank denial (`OPEN`):** Self-misrecognition and face-saving are both live. The section is Yakishio-focal `V06 [s024:p0625–p0637]`.
+3. **The Tokyo plan (forecast `MK-PRED-0041`, glossed in §11.1, remains open):** Its motive is unstated. When Nukumizu and the club will learn of it is unknown. How it sits with her trust in his promise to stay `V08 [s025:p0040]` is never addressed in the text.
+4. **Her secrecy (`UNRESOLVED`):** In `V08_5`, Nukumizu lists among his worries that she is secretly in contact with someone `V08_5 [s011:p0004]`. In `V09` he thinks she is getting ahead in exam preparation `V09 [s029:p0008]`. What either concerns is not stated (RC-ADJ-B08-08).
+5. **The Year-Two writing slowdown (`UNRESOLVED`):** See §10. Nukumizu's guess at the reason `V08 [s040:p0036]` is unverified.
+6. **The `V08` 人影 (`UNRESOLVED`):** The figure Nukumizu recalls seeing when about to answer Tiara `V08 [s040:p0282]` is never identified or revisited. Komari is neither identified nor eliminated. The claim ledger's forecast `MK-PRED-0036` is worded as a disjunction (within one or two main volumes, Nukumizu either answers Tiara's confession explicitly or identifies the figure), and this monograph follows that wording rather than naming a candidate (RC-ADJ-B03-04, RC-ADJ-B20-06).
+7. **Smaller gaps (`UNRESOLVED`):** Tamaki's reply to her `V03` question `V03 [s034:p0086]`. Kaju's whisper `V05 [s001:p3401–p3403]`. The anonymous voters' messages `BW_V08_5 [s002:p0135]`. Her grooming motive `V08_5 [s045:p0309]`. Her own motive for joining Yanami's watch on Nukumizu's Gamagori outing (`V06 [s018:p0020–p0055]`; §7.1).
+8. **Perspective and parental gaps:** No parent speaks on the page. Her interior is rendered only in the few windows listed in §2. The absence of narration about her inner life is not evidence of its absence.
+9. **Medium limit:** Written stammer notation establishes textual register only.
 
 ---
 
 ## 14. Source Traceability and Authority Links
 
-### 14.1 Cumulative Authority Ledgers (`MK-NOVEL-RUN-01`)
+### 14.1 Cumulative ledgers (`MK-NOVEL-RUN-01`; statuses as reconciled in those ledgers)
 - [Character State Ledger (`MK-SUBJ-KOMARI-CHIKA`, `ERR-V01-01`)](../../ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
 - [Directed Relationship Ledger (`MK-REL-005`, `006`, `014`, `016`, `017`, `028`, `029`, `030`, `035`, `040`, `048`, `060`, `069`, `070`, `078`, `080`, `084`, `089`, `092`, `095`, `097`, `098`, `103`, `111`, `118`, `124`, `125`, `139`, `143`)](../../ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 - [Narrative & Language Ledger (`MK-NL-0009`, `0034`, `0051`, `0073`, `0076`, `0091`, `0102`, `0110`, `0116`, `0120`, `0128`, `0129`, `0132`, `0134`, `0142`, `0148`)](../../ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md)
 - [Claim, Prediction & Disclosure Ledger (`MK-CL-000008`, `000015`, `000027`, `000034`, `000035`, `000053`, `000068`, `000082`, `000092`, `000093`, `000098`, `000108`, `000116`, `000117`, `000119`, `000123`, `000126`, `000138`, `000141`, `000146`, `000147`, `000149`, `000151`, `000156`, `000161`, `000165`; `MK-PRED-0003`, `0007`, `0013`, `0017`, `0023`, `0029`, `0036`, `0041`; `ERR-V01-01`)](../../ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md)
-- [Evidence Locator Index (`MK-EV-*` Primary Mapping)](../../ledgers/MAKEINE_EVIDENCE_LOCATOR_INDEX.md)
+- [Evidence Locator Index](../../ledgers/MAKEINE_EVIDENCE_LOCATOR_INDEX.md)
 
-### 14.2 Complete `16 / 16` Canonical Novel Deep Readings (`V01`–`BW_V09`)
+### 14.2 Reconciliation and audit records
+- Reconciliation record: `audits/MAKEINE_PR777_RECONCILIATION/` (adjudications cited here as `RC-ADJ-…`; quote-fidelity rows `QT-544`, `QT-549`).
+- Independent Crew A reading: `audits/MAKEINE_PR777_CREW_A_INDEPENDENT_READING/`.
+- Independent adversarial audit: Crew B CB-008 (the Hina name defect), Crew B CB-049 (qualification not challenged).
+- Main adjudications applied: RC-ADJ-B03-04, B07-01 to B07-08, B08-01 to B08-08, B09-10, B12-05, B15-08, B17-02, B17-04, B17-05, B18-06, B18-09, B19-01, B19-02, B19-10, B20-06, B21-01, B21-06, B22-05, B22-06. RC-ADJ-B01-02, which treats Yanami's possessive claim on Nukumizu in `V09` as plausibly romantic but unestablished, is cited by analogy only; it left the Komari-to-Nukumizu items unadjudicated.
+- Fidelity acceptance: FI-03 (`ACCEPT_WITH_CORRECTIONS`); its corrections are applied in this version.
 
-| Unit | Canonical Deep Reading Link | Key Komari `MK-EV-*` Anchors | Core Role in Komari's Portrait |
-| :--- | :--- | :--- | :--- |
-| **`V01`** | [V01 Deep Reading](../../readings/novel/MAKEINE_V01_DEEP_READING.md) | `MK-EV-000005`, `000010`, `000013`, `000017`–`000019`, `000022`–`000023`, `000027` | Restroom lunch (`[s024:p0302]`), phone shield (`MK-NL-0009`), Tamaki confession & rejection (`[s030:p0561]`–`p0917`), zero-stutter manuscript defense (`[s032:p0040]`–`p0042`), Koto repair (`[s032:p0062]`), Lemon wingman (`[s036:p0189]`). |
-| **`V02`** | [V02 Deep Reading](../../readings/novel/MAKEINE_V02_DEEP_READING.md) | `MK-EV-000035`, `000037`, `000046`, `000052` | Summer text reset, library duty, Narou #8 (`[s016:p0073]`), 6 AM Lemon runs (`[s018:p0060]`), first-ever seafood (`[s031:p0327]`–`p0337`), bike helmet & BL callback. |
-| **`V03`** | [V03 Deep Reading](../../readings/novel/MAKEINE_V03_DEEP_READING.md) | `MK-EV-000061`–`000063`, `000065`–`000066`, `000068`, `000070`, `000072`–`000075`, `000077`–`000078`, `000080`, `000083`–`000084`, `000088` | **Centerpiece:** Class `1-A` (`ERR-V01-01`), domestic `平屋`/siblings reveal (`REVEALED_NOT_NEW`), 3-person grief (`[s020:p0235]`–`p0295`), exhaustion collapse & 50k draft, 1st POV (`s029`), Tamaki sunset closure (`[s034:p0103]`), `部長会` freeze, 2F stairwell LINE catharsis & VP transfer (`[s036:p0682]`–`p0807`), `11` zero-stutter lines (`MK-NL-0034`). |
-| **`V04`** | [V04 Deep Reading](../../readings/novel/MAKEINE_V04_DEEP_READING.md) | `MK-EV-000092`, `000095`–`000096`, `000101`, `000103` | Confirmed VP (`[s012:p0094]`), annotated `友達どまりの彼` manual (`[s012:p0121, p0141]`), crepe bite, Sylvia `友達以上、恋人未満` draft, 5-channel Koto rescue, exclusive *temari* bookmark (`[s027:p0008]`–`p0021`), `そういうとこだぞ`. |
-| **`V05`** | [V05 Deep Reading](../../readings/novel/MAKEINE_V05_DEEP_READING.md) | `MK-EV-000123`, `000128`–`000130`, `000133`–`000134`, `000141` | 2nd POV (`Int. 2`), unauthorized `汚れつちまつた異世界で`, Feb 11 Nukumizu baking/gothic-lolita reveal (`[s001:p3372]`–`p3487`), **1-only heart cassis chocolate** (`[s002:p0167, p0823]`), Konuki hiss (`[s002:p1212]`), lying-eyes catch (`[s002:p1510]`). |
-| **`V06`** | [V06 Deep Reading](../../readings/novel/MAKEINE_V06_DEEP_READING.md) | `MK-EV-000154`, `000157`, `000159`, `000163`–`000166`, `000173`, `000176` | March 29 birthday (`[s037:p0192]`), `私に心配、させろ` (`[s021:p0415]`), reverse-OTP farewell `或る面白い女`, Tamaki pass tears, dawn riverbank loyalty & `OPEN` denial (`[s024:p0594]`–`p0636`), `浮気は今回だけ、だぞ` (`[s037:p0209]`), `2` zero-stutter lines. |
-| **`SSS`** | [SSS Deep Reading](../../readings/novel/MAKEINE_SSS_DEEP_READING.md) | `MK-EV-000182`–`000187`, `000190`, `000192`–`000193`, `000198` | Segregated `s053` data sheet (`PARATEXT`), `s020` Tosho Card, `s035` lunch maxim, `s038` `１─Ａ` shirt & sole zero-stutter (`[s038:p0085]`), `s043` cat expertise, `s061` makeup guide, `s074` Kaju braiding/LINE prequel, `s089` April 1 boyfriend prank & `久遠ウサギ` dive-tackle. |
-| **`V07`** | [V07 Deep Reading](../../readings/novel/MAKEINE_V07_DEEP_READING.md) | `MK-EV-000202`–`000203`, `000206`–`000207`, `000210`, `000214`–`000215`, `000219`, `000223` | Class `2-C` (`[s013:p0025]`), off-quote smooth librarian talk (`[s025:p0438]`), Riko defense & `白玉リコ面談記録`, head-pat blush (`[s015:p0111]`, `[s025:p0462]`–`p0469`), **5-wedding solo recon** (`[s029:p0041]`–`p0055`), **lobby cat raid** (`[s035:p0138]`–`[s037:p0013]`), `0 / 68` fluency. |
-| **`BW_V07`** | [BW_V07 Deep Reading](../../readings/novel/MAKEINE_BW_V07_DEEP_READING.md) | `MK-EV-000227`–`000229` | `温水不在` bedroom raid (`第二部室`), manga-in-corner comfort, `YAKISHIO` veto, sneaking **`KOMARI`** into USB password box (`[s002:p0130]`–`p0136`), `0 / 16` fluency. |
-| **`V08`** | [V08 Deep Reading](../../readings/novel/MAKEINE_V08_DEEP_READING.md) | `MK-EV-000231`, `000233`, `000236`, `000238`, `000242`, `000244`, `000246` | Riko house probe (`[s012:p0032]`–`p0037`), fluency break **`3 / 119`** (`[s015:p0077]` `「そんなことない、って言いきれるか？」`), MEGA Donki w/ Susumu & Hina (`870–120` air hockey, Hina self-censoring, bus vow `信用してないけど、信じてる` / `一緒にいてくれるって言った、から` `[s025:p0038]`–`p0040`), cheer flyer faint, printing-room panic, stalled draft (`UNRESOLVED`), `人影` non-elimination (`[s040:p0282]`). |
-| **`BW_V08`** | [BW_V08 Deep Reading](../../readings/novel/MAKEINE_BW_V08_DEEP_READING.md) | *(Off-page)* | Zero appearances (`Kazuhiko ↔ Tiara` standalone bonus; audited for complete `16 / 16` boundary coverage). |
-| **`V08_5`** | [V08_5 Deep Reading](../../readings/novel/MAKEINE_V08_5_DEEP_READING.md) | `MK-EV-000253`, `000256`, `000260`, `000262`–`000263`, `000266`–`000268` | Outranks Kazuhiko (`[s011:p0050]`), first-ever Ayano initiative (`s013`), Tiara `V03` closure & **`大きくなれても、小さくは、なれない`** (`s019`), Karen `8K` thanks (`s025`), **secret Tokyo university scholarship/dorm goal confided solely to Tamaki (`[s034:p0173]`–`p0185`, `MK-PRED-0041` `OPEN`)**, `1 / 99` fluency (`[s034:p0169]`), sleepover nightgown/shower stomp (`s045`), unwitting toothbrush return (`s049`). |
-| **`BW_V08_5`** | [BW_V08_5 Deep Reading](../../readings/novel/MAKEINE_BW_V08_5_DEEP_READING.md) | `MK-EV-000270`–`000271`, `000274` | `候補者No.３`, Kazuhiko live-translation (`[s002:p0128]`–`p0134`), `粘着質` anonymous-voter alarm (`[s002:p0135]`–`p0139`), `マニア受け` kick & `し、死ねっ！` (`[s002:p0140]`–`p0144`), `0 / 5` fluency. |
-| **`BW_ARTWORKS`** | [BW_ARTWORKS Deep Reading](../../readings/novel/MAKEINE_BW_ARTWORKS_DEEP_READING.md) | `MK-EV-000277` | Passing off-page mention of routine clubroom BL chatter (`[s002:p0003]`). |
-| **`V09`** | [V09 Deep Reading](../../readings/novel/MAKEINE_V09_DEEP_READING.md) | `MK-EV-000282`, `000284`, `000286` | Quiet integration beside `１２Ｋコンビ` (`[s027:p0046]`), outranks Kazuhiko on exams (`[s027:p0056]`), indirect `MK-PRED-0041` echo (`[s029:p0008]` `コソコソしてる`), **`1 / 22` low-arousal fluent sparkler line `「もう一本、いくぞ」` (`[s040:p0109]`)**. |
-| **`BW_V09`** | [BW_V09 Deep Reading](../../readings/novel/MAKEINE_BW_V09_DEEP_READING.md) | `MK-EV-000292`–`000293` | Terminal unit (`16 / 16`): clubroom `文庫本` reading & `塩対応` (`[s002:p0217]`–`p0218`), Anna's `栄光の１` Pocky force-feeding (`[s002:p0222, p0275]`–`p0277`), `0 / 5` baseline stutter seal. |
+### 14.3 The sixteen deep readings (byte-frozen; corrections go to the reconciliation errata)
+
+| Unit | Reading | Komari's role in the unit |
+| :--- | :--- | :--- |
+| `V01` | [V01 Deep Reading](../../readings/novel/MAKEINE_V01_DEEP_READING.md) | Phone shield; restroom lunch `V01 [s024:p0302]`; confession and rejection `V01 [s030:p0561–p0917]`; keeps her title `V01 [s032:p0040]`; repair with Koto `V01 [s032:p0062]`; the running diversion `V01 [s036:p0170–p0189]` |
+| `V02` | [V02 Deep Reading](../../readings/novel/MAKEINE_V02_DEEP_READING.md) | Written replies; library stand-in; pen name and ranking `V02 [s016:p0072–p0073]`; running with Yakishio `V02 [s018:p0060]`; first seafood `V02 [s031:p0327–p0337]` |
+| `V03` | [V03 Deep Reading](../../readings/novel/MAKEINE_V03_DEEP_READING.md) | Central unit: class 1-A; household disclosed; three-person grief `V03 [s020:p0237]`; collapse; first focal section `V03 [s029]`; Tamaki closure `V03 [s034:p0103]`; meeting failure; stairwell messages and handover `V03 [s036:p0682–p0807]` |
+| `V04` | [V04 Deep Reading](../../readings/novel/MAKEINE_V04_DEEP_READING.md) | Vice-president `V04 [s012:p0094]`; the manual `V04 [s012:p0121–p0142]`; crepe; chasing Koto `V04 [s022:p0128]`; bookmark `V04 [s027:p0011]` |
+| `V05` | [V05 Deep Reading](../../readings/novel/MAKEINE_V05_DEEP_READING.md) | Intermission window; unauthorised continuation; chocolate visit; single red heart `V05 [s002:p0166–p0167]`, `V05 [s002:p0823]`; lie tell |
+| `V06` | [V06 Deep Reading](../../readings/novel/MAKEINE_V06_DEEP_READING.md) | 「私に心配、させろ」 `V06 [s021:p0415]`; 『或る面白い女』; Tamaki's pass; riverbank support and denial `V06 [s024:p0594–p0637]`; birthday and 「浮気は今回だけ」 `V06 [s037:p0192–p0217]` |
+| `SSS` | [SSS Deep Reading](../../readings/novel/MAKEINE_SSS_DEEP_READING.md) | Profile card `SSS [s053]`; voucher browsing `SSS [s020:p0018]`; lunch rule; dawn run and 1-A class label `SSS [s038:p0007]`; cats; makeup book; Kaju's makeover `SSS [s074]`; April Fool and Koto's booklet `SSS [s089:p0088–p0175]` |
+| `V07` | [V07 Deep Reading](../../readings/novel/MAKEINE_V07_DEEP_READING.md) | Class 2-C; library-committee senior; Riko defence and interview record; head pat; wedding-venue scouting (`OTHER_REPORT`); diversion at the venue entrance; suspension belief `V07 [s040:p0008]` |
+| `BW_V07` | [BW_V07 Deep Reading](../../readings/novel/MAKEINE_BW_V07_DEEP_READING.md) | "Second clubroom" in his absence; the password `ＫＯ ＭＡ ＲＩ` `BW_V07 [s002:p0130–p0135]` |
+| `V08` | [V08 Deep Reading](../../readings/novel/MAKEINE_V08_DEEP_READING.md) | Riko and Tiara questions; fluent challenge `V08 [s015:p0077]`; outing with siblings; bus trust `V08 [s025:p0038–p0040]`; cheer; love question `V08 [s040:p0020]`; writing slowdown |
+| `BW_V08` | [BW_V08 Deep Reading](../../readings/novel/MAKEINE_BW_V08_DEEP_READING.md) | No appearance. This is not negative evidence. |
+| `V08_5` | [V08_5 Deep Reading](../../readings/novel/MAKEINE_V08_5_DEEP_READING.md) | Rank above Nukumizu; Ayano approach; Hina and Tiara `V08_5 [s019]`; Himemiya; Tamaki and Tokyo `V08_5 [s034:p0131–p0187]`; sleepover |
+| `BW_V08_5` | [BW_V08_5 Deep Reading](../../readings/novel/MAKEINE_BW_V08_5_DEEP_READING.md) | Poll interview, his translation, the anonymous-vote reaction `BW_V08_5 [s002:p0119–p0147]` |
+| `BW_ARTWORKS` | [BW_ARTWORKS Deep Reading](../../readings/novel/MAKEINE_BW_ARTWORKS_DEEP_READING.md) | One passing mention: in Nukumizu's summary of club routine he is the listener for her BL-fan chatter `BW_ARTWORKS [s002:p0003]` |
+| `V09` | [V09 Deep Reading](../../readings/novel/MAKEINE_V09_DEEP_READING.md) | Progress in class `V09 [s027:p0046]`; test results `V09 [s027:p0057]`; his thought about her secrecy `V09 [s029:p0008]`; sparklers and the closed love `V09 [s040:p0094–p0109]` |
+| `BW_V09` | [BW_V09 Deep Reading](../../readings/novel/MAKEINE_BW_V09_DEEP_READING.md) | Clubroom reading, Yanami's feeding and teasing `BW_V09 [s002:p0214–p0277]` |
+
+---
+
+## Reconciliation revision record (MAKEINE-NOVEL-RECONCILIATION-01)
+
+**Scope.** This revision replaces version 1.0 in place, following coordinator decision D-02.
+- The section structure and the valid analysis of v1.0 are kept. Each retained load-bearing claim was re-verified against the Japanese source, and locators were converted from Crew A form with the reconciliation's locator-conversion tool.
+- The two listed quote-fidelity defects are fixed (QT-544, QT-549).
+- The frozen adjudications that bear on Komari are integrated, using the amended formulations where amendments exist.
+- The qualification scope note is applied: full scope, with the romantic reading of her attachment to Nukumizu presented as plausible inference beside a co-equal non-romantic rival (RC-ADJ-B21-01).
+- Formulations that went beyond the D-04/D-04a content boundary are neutralised.
+- Many v1.0 errors were not covered by an adjudication: misattributed speakers and channels, invented dates, wrong referents and misdescribed scenes. They are corrected here and logged as "source check at authorship".
+- The FI-03 fidelity-acceptance corrections are applied in place. Rows they changed are marked "corrected at FI-03". The remaining "source check at authorship" rows were re-verified one scene beyond their cited passages; rows that check refined are marked "re-verified at FI-03".
+- The SC-E self-containment corrections are applied in place. Revision rows they changed are marked "corrected at SC-E". Every row was re-checked under D-07 §3, and no withdrawn framing is restated.
+- Transition codes: `PRESERVE`, `STRENGTHEN`, `REVISE`, `DOWNGRADE`, `REJECT`, `OPEN`. `NEUTRALISED (D-04a)` marks a content-boundary change, not an evidentiary finding.
+
+| # | Section | Prior formulation (brief) | Transition | Revised formulation (brief) | Basis |
+|---|---|---|---|---|---|
+| 1 | §1.4 | Sister written `小鞠 陽菜` | REVISE | `陽奈` | QT-544; Crew B CB-008; `V08_5 [s019:p0086]` |
+| 2 | §8 | `本屋をうろうろする時間` given as a quotation | REVISE | Exact anchor 「い、いつでも買える……そ、その上で店を回るのが……た、楽しい」 | QT-549; `SSS [s020:p0018]` |
+| 3 | Portrait, §3.3, §4.2, §5.3, §7.7, §11 | 「大きくなれても、小さくは、なれない」 as Komari's self-conception and grudge-closure | REJECT | About Hina outgrowing the under-threes plaza; Tiara-focal; figurative reading interpretation only | Source check at authorship; `V08_5 [s019:p0078]`, `V08_5 [s019:p0117–p0119]` |
+| 4 | §4.2, §7.7 | Komari "resolves her V03 resentment", "fear and resentment" toward Tiara | REVISE | Freezes, then asks for help; exonerates Tiara; fear is Tiara's reading; resentment unattested | Source check at authorship; `V08_5 [s019:p0029]`, `V08_5 [s019:p0036]`, `V08_5 [s019:p0105]` |
+| 5 | §1.1, §2, §11.2 | Pen name first attested in `SSS` when Koto "spoofs" her byline | REVISE | First at `V02`; Koto compiled a story Komari wrote | RC-ADJ-B19-01; `V02 [s016:p0072]`; `SSS [s089:p0175]` |
+| 6 | §1.1 | "#8 Daily Overall (日間総合８位)" as a quotation | REVISE | 日間ランキング plus 総合８位, kept as separate anchors | Source check at authorship; `V02 [s016:p0068]`, `V02 [s016:p0073]` |
+| 7 | §1.1, §1.2, §2 | Birthday "confirmed on Sunday, March 28, 2021"; April 2020 – March 2021 school years | REJECT | Day fixed relative to the last Sunday of March; date only on the card; no year in text | RC-ADJ-B19-10; `V06 [s037:p0068]`, `V06 [s037:p0192]` |
+| 8 | §1.1 | Card fields "hobby / favourite food / dream" | REVISE | The card's own labels (マイブーム, 好きな豊橋グルメ, 子どもの頃の夢) | Source check at authorship; `SSS [s053]` |
+| 9 | §1.2 | 1-A "verified" by v1.0's citations `V03 [s014:p0845]` and `[s017:p0012]`; V01 silent | REVISE | V01 implies a different class from Nukumizu's (graded); 1-A first in the `V02` store bonus, then `V03 [s014:p0783]`; the over-citations dropped | RC-ADJ-B19-02 |
+| 10 | §1.2 | Cohort locator `V01 [s022:p0371]` | REVISE | `V01 [s022:p0381]` (Nukumizu's calculation) | Source check at authorship |
+| 11 | §1.3 | `V03` "Oct 13 – Nov 6, 2020"; handover "night of Friday, November 6" | REJECT | Festival 10月31日; handover scene in November; no other dates | RC-ADJ-B19-10; `V03 [s014:p0058]`, `V03 [s036:p0133]` |
+| 12 | §1.3 | Library duty "alongside Kazuhiko when the seniors pull back" | REVISE | Volunteers to replace Koto at stock-taking; Nukumizu volunteers after her | Source check at authorship, re-verified at FI-03; `V02 [s014:p0143–p0150]` |
+| 13 | §1.3, §10 | `仮廃部` presented as following from her raid | REVISE | Sanction certain; her intrusion as trigger is Nukumizu's belief; Konuki's mitigation hearsay | RC-ADJ-B08-06; `V07 [s040:p0008]` |
+| 14 | §1.4 | "Dual-working parents"; shared six-mat bedroom; `小鞠 進` | REVISE | Parents unreachable at work, the mother reached later and leaving work early (nurse's report); father's sudden work; six mats with two desks; brother sleeps beside her (`V03` focal); `小鞠進` unattested | Source check at authorship, re-verified at FI-03; `V03 [s022:p0211]`, `V03 [s022:p0307]`, `V03 [s022:p0257]`, `V03 [s029:p0003]`, `V08 [s023:p0392]` |
+| 15 | §1.4, §3.2, §5.1 | Eating siblings' leftover bread; "nesting beside winter inspection hatches for warmth" | DOWNGRADE | Leftovers are Nukumizu's guess (§1.4); the inspection-hatch item is removed ('for warmth' unattested; the text shows only bags kept on a hook inside the hatch, `V04 [s025:p0281]`) | Source check at authorship, corrected at FI-03 and SC-E; `V04 [s025:p0281–p0285]` |
+| 16 | §2 | Komari-focal sections `V03 s029`, `V05 Int. 2`, `SSS s074`, `V08_5 s034` | REVISE | Window inventory per adjudication, including the collective `BW_V07` lines | RC-ADJ-B21-01; RC-ADJ-B07-07 |
+| 17 | §2, §7.5, §13 | Yanami suspects Komari's `抜け駆け` | REJECT | Nukumizu's unspoken thought; exam sense; content unestablished | RC-ADJ-B08-08; RC-ADJ-B18-09; `V09 [s029:p0008]` |
+| 18 | §2, §3.3, §7.2, §10, §11, §13 | Tokyo plan: ambition, "not burden her parents", "Tokyo university" research as motive, trust "rooted" in Tamaki having left home | REVISE | Told to Tamaki alone; the only reason stated is financial and concerns the means; no motive for Tokyo; "why" is third-person narration; `MK-PRED-0041` open, not advanced by V09 | RC-ADJ-B08-07 (amended); `V08_5 [s034:p0173–p0182]` |
+| 19 | §3.1, §6.2, §7.1 | `私には文芸部しかないの！` and the `一人になってもいいように` message treated as spoken; locator `V03 [s036:p0697]` | REVISE | Phone messages (written channel); `V03 [s036:p0694]`; the plea 「ど、どうせいなくなるくせに……」 is spoken | RC-ADJ-B08-04; source check at authorship |
+| 20 | §3.1 | "Rejected manuscript"; refuses to alter "a single word" | REVISE | Keeps title and structure when Tamaki asks; not a rejected manuscript | Source check at authorship; `V01 [s032:p0013]`, `V01 [s032:p0040–p0042]` |
+| 21 | §3.1, §7.6 | Drags Lemon "out of Kazuhiko's path" | REVISE | Draws Yakishio away so Nukumizu and Yanami are alone | Source check at authorship; `V01 [s036:p0170–p0189]` |
+| 22 | §3.1, §7.6 | "Embracing a weeping Lemon" | REVISE | Yakishio hugs Komari | Source check at authorship; `V06 [s024:p0600]`, `V06 [s024:p0638]` |
+| 23 | §3.2, §5.2 | "Unplugged earphones" as fact | DOWNGRADE | Nukumizu's spoken conjecture, against Yanami's objections | Source check at authorship, re-verified at FI-03; `V01 [s018:p0232–p0242]` |
+| 24 | §3.2, §7.1, §9.2 | A v1.0 framing of the V08_5 sleepover exchange | REVISE; NEUTRALISED (D-04a) | Not carried forward under D-04a; recorded as a functional comic embarrassment beat; her motive is unstated | RC-ADJ-B07-08; D-04a; corrected at SC-E; `V08_5 [s045:p0055–p0069]` |
+| 25 | §3.2, §4.3, §5.3, §7.3, §8 | Komari's stable preference "三島×太宰"; V01 "OTP disputes" with Koto | REVISE | Komari's opposed order is stated in writing to Nukumizu in V01, not argued with Koto; her V05 continuation follows her own order and reverses Koto's without permission | Source check at authorship, corrected at FI-03; `V01 [s016:p0014]`, `V01 [s016:p0019]`, `V01 [s016:p0047]`; `V05 [s001:p2874–p2880]` |
+| 26 | §4.1, §4.2, §5.3, §10 | Five weddings as narrated fact | DOWNGRADE | Asagumo's report: five ceremonies observed, Komari gathering information in secret from outside (scenery sketches with notes from the car park; the chapel watched from a rooftop); attendance not stated | Source check at authorship, corrected at FI-03; `V07 [s029:p0041]`, `V07 [s029:p0046–p0049]`, `V07 [s029:p0055]` |
+| 27 | §4.2, §5.3, §7.8, §10, §12, §14.3 | "Lobby cat raid", "charges into a wedding lobby with cats" | REVISE | Bursts in through the wedding venue's entrance claiming a non-existent cat escaped; cries that it ran toward the kitchen and pushes Riko's father away from the others; no lobby in the text | Source check at authorship, corrected at FI-03; `V07 [s035:p0138]`; `V07 [s037:p0003]`, `V07 [s037:p0010–p0013]` |
+| 28 | §5.3, §10 | Volunteered as cheer flyer for an injured classmate, faints "to applause" | REVISE | Substitute for an injured classmate (textual); not volunteered: pressed by Himemiya, drooping head taken as consent; applause textual; fainting is Nukumizu's impression | Source check at authorship, corrected at FI-03; `V08 [s037:p0162]`, `V08 [s037:p0165]`, `V08 [s037:p0172–p0203]` |
+| 29 | §5.3, §7.3, §7.10 | V04: "5-channel spam summoning Koto"; Konuki confiscated the manual | REVISE | Floods Nukumizu with messages, apologises, chases Koto; Tiara confiscated, Konuki returned | Source check at authorship; `V04 [s022:p0039–p0041]`, `V04 [s022:p0070]`, `V04 [s022:p0128]`; `V04 [s012:p0117–p0119]` |
+| 30 | §6.1 | Calls Tamaki `部長` "even post-retirement in Nagoya" | REJECT | `玉木先輩` from the V03 handover on | Source check at authorship, corrected at FI-03; `V03 [s036:p0197]`; `V06 [s013:p0081]`; `V08_5 [s034:p0142]`, `V08_5 [s034:p0154]` |
+| 31 | §6.1 | Pronoun "consistently `私`" | REVISE | Spoken `私` / `わたし` alternate; written `私`; a tendency | RC-ADJ-B08-04 |
+| 32 | §6.1 | `そういうとこだぞ` adopted from Yanami from `V04` | DOWNGRADE | Three Komari tokens (V05 token added); shared idiom of 11 speakers; adoption unestablished | RC-ADJ-B18-06 |
+| 33 | §6.1 | `女の敵め` unlocated | STRENGTHEN | First applied to Nukumizu by Tiara; first addressed to him by Komari | RC-ADJ-B22-06; RC-ADJ-B15-08 (amended) |
+| 34 | §6.1 | In V02 forms of address to Yanami assumed | REVISE | One spoken line and one written answer, no address form | RC-ADJ-B08-01 |
+| 35 | §6.2 | "100% stutter-free" text channel and "100% fluent" interiors as universal claims; `技倆《スキル》` quotation | REVISE | Written channel stutter-free (tendency); V03 switch causal; ruby-free `技倆`; within the few focal windows her thought is rendered in fluent narration while her speech stays stammered, and 'always fluent' is not carried forward | RC-ADJ-B08-04; source check at authorship; corrected at SC-E; `V03 [s029:p0006–p0015]`, `V08_5 [s034:p0178–p0182]` |
+| 36 | §6.2, §7.8 | `白玉リコ面談記録` as Komari's "institutional prose" | REVISE | Embedded written document read by Nukumizu; comic interview record | RC-ADJ-B21-06; `V07 [s021:p0129–p0145]` |
+| 37 | §6.3 | Per-unit fluency table with denominators; V03 impaired lines counted; "volitional focus" pole | REVISE | 17 located stutter-free lines; denominators withdrawn; impaired lines and a narration line excluded; "volitional focus" a weak interpretation | RC-ADJ-B08-05 |
+| 38 | §7.1 | "Leaning her weight onto his back in grief" as act of trust; she hid because the seniors were together | REVISE | Her sleep account is true; the grief analogy is Nukumizu's; she denies that the couple was why she hid, implicitly conceding that she hid | RC-ADJ-B08-02; corrected at FI-03; `V03 [s022:p0180]`; `V03 [s020:p0233]`, `V03 [s020:p0292–p0294]` |
+| 39 | §7.1 | Group-chat vow "strictly H1"; `ふぇっ` at the vow; phone clutched after the vow | REVISE | Club-framed with explicit personal element; `ふぇっ` answers his spoken line about her novel; she hugs her phone after 「一人になるとか言うな」; takeover enabled, stairwell repaired; his typed promise preceded the spoken exchange (`V03 [s036:p0709]`) and is disclosed at `V03 [s036:p0787]` | RC-ADJ-B08-03; RC-ADJ-B17-02; corrected at FI-03; `V03 [s036:p0707–p0724]`, `V03 [s036:p0751]`, `V03 [s036:p0787–p0789]` |
+| 40 | §7.1, §9.2 | "Conscious H2 effort": heavily annotated manual, crepe bite as pursuit, Sylvia's scene as self-projection | DOWNGRADE | Annotated, extent unstated; crepe sequence ambiguous; romantic reading coherent, not established; the line v1.0 read as self-projection belongs to the serial's heroine, Sylvia | RC-ADJ-B07-01; corrected at SC-E; `V04 [s012:p0141]`, `V04 [s014:p0582–p0585]`, `V04 [s016:p0007]` |
+| 41 | §7.1, §9.2 | Red heart cassis chocolate as a romantic gift; "psychology-book home visit"; "forehead-close" question | DOWNGRADE | Maker strongly implied, recipient Nukumizu only; never 本命; three rivals; visit was a pretext to question Kaju | RC-ADJ-B07-02; RC-ADJ-B17-04; RC-ADJ-B17-05; `V05 [s002:p0823]`, `V05 [s001:p2957–p2992]`, `V05 [s001:p3481–p3487]` |
+| 42 | §7.1, §9.2 | `KOMARI` "sneaked" as a solo romantic act; `YAKISHIO` vetoed by Komari | REVISE | Followed Yanami's one-try-each scheme, typed while unobserved; the veto begun by Yanami, shared by Komari | RC-ADJ-B07-02; `BW_V07 [s002:p0104–p0135]` |
+| 43 | §7.1, §9.2 | `浮気者` as romantic jealousy | REVISE | Disloyalty to the side anchored (in V06, after he accepts the council's daily coaching for his race against Yakishio); romantic reading staged, corrected, reopened; not by itself romantic evidence | RC-ADJ-B07-03; corrected at FI-03; `V06 [s024:p0483–p0498]`; `V06 [s037:p0204–p0217]`; `V08 [s023:p0138]` |
+| 44 | §9.2 | V06 riverbank: "Lemon's POV", Komari's denial | PRESERVE | Yakishio-focal; denial is speech; concession and hug added | RC-ADJ-B07-04; RC-ADJ-B07-05 |
+| 45 | §9.2 | Synthesis verdict: H2 "strongly and cumulatively supported" | REVISE | Unacknowledged attachment strongly implied; romantic nature unestablished; H1 co-equal | RC-ADJ-B07-07 (amended); RC-ADJ-B07-05; RC-ADJ-B21-01; qualification scope note |
+| 46 | §9.1, §9.2, §11 | V09 sparklers as Komari–Nukumizu evidence; "unmistakable" | REJECT | `V09 [s040:p0103]` refers to her ended love for Tamaki; the echo is not evidence about Nukumizu | RC-ADJ-B07-06 (amended) |
+| 47 | §7.1 | Nukumizu "declares 友達です" | REVISE | Elicited by Susumu after a hedge; volunteered to Hina afterward | RC-ADJ-B22-05; `V03 [s022:p0296–p0311]` |
+| 48 | §7.1, §13 | Komari "uneliminated" for the 人影 within a candidate list | REVISE | Two-layer withholding; disclosed in recollection; never identified; cues structural only | RC-ADJ-B03-04 (amended); RC-ADJ-B20-06 (amended) |
+| 49 | §7.1 | A v1.0 framing of Nukumizu's reactions during the V05 home visit | NEUTRALISED (D-04a) | Not carried forward under D-04; only his non-sexualised, cut-off spoken compliment kept | D-04a; corrected at FI-03; `V05 [s001:p3392]` |
+| 50 | §7.4 | Susumu "defends his sister" after overhearing; spends savings on Hina's bed | DOWNGRADE | Cause left to inference; the bed purchase kept as narrated (`V08 [s023:p0337–p0345]`); that it used his saved allowance is strongly implied (`V08 [s023:p0241–p0243]`) | Source check at authorship, corrected at FI-03; `V08 [s025:p0070–p0084]`; `V08 [s023:p0241–p0243]`, `V08 [s023:p0337–p0345]` |
+| 51 | §7.6 | "Stomping his foot over Lemon's showers" as jealousy | REVISE | Questions the habit; steps on his foot when he deflects; comic beat; motive unstated | Source check at authorship; `V08_5 [s045:p0037–p0041]` |
+| 52 | §7.9 | "Thanking Karen aloud" | REVISE | 「わ、私もお話しするの……イヤじゃ、ない」 | Source check at authorship; `V08_5 [s025:p0047]` |
+| 53 | §7.10, §10, §14.3 | "Smooth conversation" with a library-committee senior | DOWNGRADE | Receives a book and thanks him | Source check at authorship, corrected at FI-03; `V07 [s025:p0434–p0439]` |
+| 54 | §7.3 | Koto "spoofing" a byline; Komari "dive-tackles a spoof" | REVISE | Koto compiled Komari's story; Komari snatches it and hides | Source check at authorship; `SSS [s089:p0147–p0175]` |
+| 55 | §7.1, §10, §11, §13 | "Gamagori stalking" | REVISE | One of a group (Yanami, then Koto and Kaju) that came to watch the outing, per the Kaju-focal intermission; Nukumizu suspects tailing; her own motive is unvoiced; 'stalking' not carried forward | Source check at authorship, corrected at FI-03; `V06 [s013:p0377–p0387]`, `V06 [s015:p0005–p0027]`, `V06 [s018:p0020–p0055]` |
+| 56 | §12 | Support levels "High / Moderate–High / Low" | REVISE | Support described by distribution; abstention added on attachment's nature and Tokyo motive | Reconciliation drafting rule (no grades); qualification scope note |
+| 57 | §13 | Seven uncertainties | REVISE | Nine items; attachment nature and riverbank as `OPEN`; secrecy and 人影 reframed | RC-ADJ-B07-05; RC-ADJ-B08-08; RC-ADJ-B20-06 |
+| 58 | Throughout | Gemini locators carried over without conversion | REVISE | All locators re-derived from Crew A form with the reconciliation's locator-conversion tool | Reconciliation citation rule; corrected at SC-E |
+| 59 | §7.1 | Kazuhiko "misses virtually every explicit romantic cue" | REVISE | Takes her reactions at face value; whether they are missed romantic cues depends on §9.2 | Source check at authorship, corrected at FI-03; RC-ADJ-B01-02 by analogy (it left Komari→Nukumizu items unadjudicated) |
+| 60 | §14.3 | `BW_ARTWORKS` mention located at `[s002:p0003]` (BL chatter) | PRESERVE | Content confirmed; wording aligned with §8 | Source check at authorship, corrected at FI-03; `BW_ARTWORKS [s002:p0003]` |
+| 61 | Throughout | v2.0 as first issued | REVISE | FI-03 acceptance corrections applied 2026-12-06: 2 HIGH, 7 MED and 17 LOW. Rows 15, 25–28, 30, 38, 39, 43, 49, 50, 53, 55, 59 and 60 are updated to match. The other "source check at authorship" rows were re-verified one scene beyond, which refined rows 12, 14 and 23. | FI-03 (`ACCEPT_WITH_CORRECTIONS`); RC-ADJ-B09-10 and RC-ADJ-B17-02 newly cited |
+| 62 | Throughout | v2.0 after the FI-03 corrections | REVISE | SC-E acceptance corrections applied 2026-12-06: 1 HIGH, 11 MED and 26 LOW (D-07 wording, inline glosses, named referents, the V07 plan's premise, an interior-versus-speech note). Rows 15, 24, 35, 40, 49, 58 and 59 are updated to match. | SC-E (`ACCEPT_WITH_CORRECTIONS`); D-07 |
+| 63 | Throughout | v2.0 after the SC-E corrections | REVISE | Content-boundary sweep (D-07/D-08) applied 2026-12-06: 8 edits | D-04a; D-07 |
+| 64 | Notice; §7.1; §7.10 | v2.0 after the content-boundary sweep | REVISE | Phase VI audit corrections (VI-A1) applied 2026-12-06: 3 applied, 0 adapted, 1 dissent. Two content-boundary items restated by function (D-07 §1); the scope note narrowed to the published finding; the poll named in the standard form. See AUDIT-DISSENT below | VI-A1 K1–K4; RC-ADJ-B21-01; `V03 [s034:p0095]`, `V03 [s034:p0104]`; `SSS [s074:p0017–p0020]`; `BW_V07 [s002:p0094]`–`p0095` |
+| 65 | §4.2; §7.1; §7.4; §7.10; §9.2; §14.3 | v2.0 after the Phase VI audit corrections | REVISE | Content-boundary wording pass (D-07; Phase VI rulings on garments, identification descriptors and illustration items) applied 2026-12-06: 6 edits | D-04a; D-07 |
+
+REVIEWER-DISSENT (FI-03 #9, quote form only): the fragment at issue runs across two paragraphs, `V05 [s001:p3401]` and `V05 [s001:p3402]`. §9.2 therefore cites `V05 [s001:p3401–p3402]`; since the content-boundary sweep it describes the fragment by function and does not quote it (D-07 §5). The substance of the correction is applied as written.
+
+AUDIT-DISSENT (VI-A1 K2): the correction adds a fourth Komari voicing, in unison with Yanami at `V04 [s025:p0187]`, following the post-freeze count of RC-ADJ-B18-06. In the source the two girls speak two lines in turn, one each (`口々に言い捨てて`, `V04 [s025:p0189]`); Komari's is the second line (`[s025:p0188]`), in her stammer, which is not the phrase. The same section marks a true unison of the two with double brackets and `ハモる` (`[s025:p0157]`–`p0158`). §6.1 and row 32 keep three Komari voicings, the first at `V04 [s027:p0021]`.
+
+Version 1.0 is preserved in Git history (PR #777 head `68ec7f02`).

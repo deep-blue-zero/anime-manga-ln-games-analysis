@@ -3,17 +3,17 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "3.5"
+version: "4.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-authority_generation: MAKEINE-NOVEL-RUN-01
+authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
 source_boundary: "LOCKED FINITE PROSE BOUNDARY: Japanese V01-V09, V08.5, SSS, and unique held BOOKWALKER prose bonuses (16 sequential units covering all 26 verified EPUB packages; ARTWORKS classified non-narrative paratext; Official Anime Guide withheld; manga excluded)"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
 
@@ -27,9 +27,9 @@ Direct verification of `MAKEINE_SOURCE_COLLECTION_01` on 2026-12-03 independentl
 
 The package count (26 EPUBs) does not equal the narrative work count:
 
-- **10 numbered prose volumes** (`MK-LN-V01` through `MK-LN-V09`, including the separately identified `MK-LN-V08_5`), of which 9 (`V02`–`V09` and `V08.5`) contain a **unique post-afterword short story** verified to have zero overlap with `SSS` or `V08.5` main stories (`V02`–`V06` and illustrated `V08_5` verified print-included base-edition works via their Afterwords; `V07`–`V09` classified `print_vs_ebook_exclusivity: UNRESOLVED` per table below).
+- **10 numbered prose volumes** (`MK-LN-V01` through `MK-LN-V09`, including the separately identified `MK-LN-V08_5`), of which 9 (`V02`–`V09` and `V08.5`) contain a **unique post-afterword short story** verified to have zero overlap with `SSS` or `V08.5` main stories (`V02`–`V06` and illustrated `V08_5` verified print-included base-edition works via their Afterwords; `V07`–`V09` classified `print_vs_ebook_exclusivity: UNRESOLVED` per table below). *[Reconciliation 2026-12-06: a TOC's omission of the afterword and post-afterword story is the house pattern from V04 on (V04 and V06–V09 omit both; V01–V03 list them), so TOC omission is not a distinctive signal and is no evidence for eBook exclusivity; the `UNRESOLVED` classification stands (`RC-ADJ-B15-06`). See* Reconciliation witness and calendar notes *below.]*
 - **1 short-story collection** (`MK-SS-SSS`, 2024-07-18), collecting 1st-year-arc (V01–V06) retailer short stories, Nonhoi Park collaborations (1st and 2nd), and two summer-fair stories.
-- **7 standalone/archived BOOKWALKER packages reconciled as same-work witness variants of stories collected in `MK-SS-SSS`:** `MK-BW-V01` through `MK-BW-V06` plus archived duplicate `MK-BW-V05-ALT`. All seven share work identity with their corresponding `MK-SS-SSS` reprints; minor orthographic, ruby, and lexical editorial revisions are preserved for variant tracking without double-counting the narrative as independent corroboration.
+- **7 standalone/archived BOOKWALKER packages reconciled as same-work witness variants of stories collected in `MK-SS-SSS`:** `MK-BW-V01` through `MK-BW-V06` plus archived duplicate `MK-BW-V05-ALT`. All seven share work identity with their corresponding `MK-SS-SSS` reprints; minor orthographic, ruby, and lexical editorial revisions are preserved for variant tracking without double-counting the narrative as independent corroboration. *[Reconciliation 2026-12-06: reconciliation in `SSS` does not move disclosure dates. Facts first published in a BOOKWALKER bonus are disclosed at that bonus's co-publication date, not at `SSS` (2024-07-18); among disclosed facts, the `SSS` revision changes only one clothing detail in `MK-BW-V01`. Example: Komari's `１‐Ａ` is first explicit in `MK-BW-V02` (`BW_V02 [s002:p0007]`, 2021-11-18), five months before the first main-volume statement (`V03 [s014:p0783]`, 2022-04-19) (`RC-ADJ-B19-01`, `RC-ADJ-B19-02`).]*
 - **6 standalone BOOKWALKER packages representing 5 unique post-V06 narrative works** not collected in `SSS` or `V08.5`: `MK-BW-V07` (exact text-identical duplicate in `MK-BW-SSS`, differing only in cover banner and colophon title), `MK-BW-V08`, `MK-BW-V08_5`, `MK-BW-ARTWORKS` (standalone prose bonus narrative associated with ARTWORKS), and `MK-BW-V09`.
 - **2 companion books outside prose narrative admission:** `MK-REF-ARTWORKS` (126 fixed-layout image pages; directly verified via TOC and colophon/Special Talk inspection to contain **zero embedded prose fiction** — gallery, design sheets, and creator talk only, classified `PARATEXT_CLASSIFIED_NON_NARRATIVE`) and `MK-REF-ANIME-GUIDE` (131 fixed-layout image pages; content uninspected, classified `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`).
 - **Post-colophon publisher advertisements (`ガ報`):** Directly verified via visual inspection of `MK-LN-V01` spine 42 (`ガ報 No. 171`) and positional verification across all numbered volumes and `SSS`. Every post-colophon `ガ報` ad spine/image is excluded from admitted narrative bundles to prevent forward exposure.
@@ -83,7 +83,7 @@ All 13 packages consist of 3 spines: cover image (`spine:1`), Japanese prose bon
 ## Locked finite disclosure-safe admission manifest (`MK-NOVEL-RUN-01`)
 
 Admission order follows verified publication order and arc/disclosure boundaries. In particular:
-- `MK-SS-SSS` explicitly states in its afterword (`s094`) that it collects 1st-year-arc stories written up through Volume 6 (`１年生編にあたる６巻までに書かせてもらったＳＳ`); placing `SSS` immediately after `V06` and before `V07` guarantees zero V07 contamination while capturing all 6 Volume 1–6 BOOKWALKER variants cleanly in one deduplicated reconciliation.
+- `MK-SS-SSS` explicitly states in its afterword (`s094`) that it collects 1st-year-arc stories written up through Volume 6 (`１年生編にあたる６巻までに書かせてもらったＳＳ`); placing `SSS` immediately after `V06` and before `V07` guarantees zero V07 contamination while capturing all 6 Volume 1–6 BOOKWALKER variants cleanly in one deduplicated reconciliation. *[Reconciliation 2026-12-06: this is a disclosure-safe admission order, not a dating of first disclosure. BW-witnessed facts date from each bonus's colophon (`RC-ADJ-B19-01`); for `SSS` stories without a held BW witness the first-publication position relative to the numbered volumes is unestablished, so an `SSS` occurrence cannot anchor an earlier vocabulary boundary (`RC-ADJ-B20-07`).]*
 - `MK-LN-V08_5` (`2026-01-26`), `MK-BW-V08_5` (`2026-01-26`), and `MK-BW-ARTWORKS` (`2026-01-26`) all predate `MK-LN-V09` (`2026-07-17`) by six months and carry verified pre-V09 disclosure boundaries.
 
 | Seq | Unit ID | Primary Package | Reconciled Secondary Witness(es) | Release Date | Multi-Agent Topology | Reading Status |
@@ -116,3 +116,41 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 ## Later anime and companion preparation
 
 `MK-REF-ANIME-GUIDE` remains `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`. Anime preparation (`PREPARE_ANIME_RUN`) becomes eligible only after `checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md` is accepted and frozen, and is explicitly outside the authorization of `MK-NOVEL-RUN-01`.
+
+## Reconciliation witness and calendar notes (`MAKEINE-NOVEL-RECONCILIATION-01`, 2026-12-06)
+
+These notes record witness-level and calendar facts confirmed by the frozen reconciliation adjudications and re-verified in the Japanese source. Locators use the human-readable repository form (`<Unit> [sNNN:pPPPP]`). They change no package holding, digest, admission or reading status.
+
+### Disclosure dating across witnesses
+
+- **BW-first facts:** dated by each bonus's colophon, not by `SSS` reconciliation; `久遠ウサギ` is a V02 disclosure (`V02 [s016:p0072]`–`p0073`), not an `SSS` one (`RC-ADJ-B19-01`).
+- **Komari's homeroom `1-A`:** first explicit in `MK-BW-V02` (`BW_V02 [s002:p0007]`, gym-uniform label, 2021-11-18); first in a main volume at `V03 [s014:p0783]` (2022-04-19); V01 names no class (`RC-ADJ-B19-02`).
+- **`SSS` first-publication positions:** unestablished for stories without a held BW witness (`RC-ADJ-B20-07`).
+- **TOC pattern:** V04 and V06–V09 omit the afterword and post-afterword story from the TOC; V01–V03 list them. `追憶` occurs 5 times in the corpus; the explicit proleptic `後々` occurs once (`V02 [s014:p0024]`) (`RC-ADJ-B15-06`).
+
+### Cross-witness and cross-volume inconsistencies (author-side; cause unestablished unless stated)
+
+- **Club room:** the main volumes place it in the `西校舎` (`V01 [s014:p0331]`; `V03 [s012:p0002]`); one `SSS` line, set in the summer holidays of year 1, says `旧校舎の奥` (`SSS [s037:p0008]`; `[s037:p0003]`). The `旧校舎` is a different building (`V03 [s036:p0650]`–`p0651`; `V08_5 [s022:p0073]`). A local inconsistency; a move between years is unsupported (`RC-ADJ-B19-03`).
+- **Riko's homeroom:** `1-E` six times, `1-F` nine times across V07, V08 and V09, with no class change narrated; `1-F` is the majority and paratext working default; neither class is settled (`RC-ADJ-B11-01`).
+- **Amanatsu's age:** 26 at `V03 [s040:p0008]` (31 October, year 1) and 28 at `V07 [s028:p0023]` and `V08 [s021:p0015]`; impossible within one school year; cause unestablished (`RC-ADJ-B19-04`).
+- **Riko–Kaju contact exchange:** claimed as recent in V08 (`V08 [s017:p0186]`) but narrated as a first in V08.5 (`V08_5 [s039:p0013]`); a continuity inconsistency (`RC-ADJ-B11-07`).
+- **Riko's council membership:** presupposed before the election in V08.5 (`V08_5 [s021:p0056]`) but announced afterwards in V08 (`V08 [s040:p0196]`); a continuity inconsistency (`RC-ADJ-B11-08`).
+- **Speech-tag convention:** the verbless 'participial clause + name + 。' tag after dialogue is an established series convention (at least 21 main-volume instances); `BW_V08 [s002:p0123]` is an ordinary instance, not a slip (`RC-ADJ-B19-06`).
+- **`まだも`:** 11 adverbial occurrences across V01–V09 and `BW_V08_5`, never in dialogue; an authorial narrative habit, not a witness error (`RC-ADJ-B18-08`).
+- **Witness-slip rate:** a sampled main-volume rate (2 errors in 24,020 characters) does not establish under-logging (95% interval about 13–376 per 1.25M characters, containing the 31 logged); a structural late-bonus pattern is not established (`RC-ADJ-B19-05`).
+
+### Calendar
+
+- **No absolute year is stated for the story present.** `V01 [s019:p0014]` breaks off before computing a year; `V04 [s014:p0468]` entails a Reiwa-era present and `V09 [s021:p0159]` a present after the early 2010s. No Olympic Games is named or implied; V09's late fireworks have the diegetic reason `準備の都合` (`V09 [s033:p0023]`) (`RC-ADJ-B19-09`).
+- **Weekday-date passages** in V03–V08.5 are mutually consistent but fit a recurring set of years (year 1 beginning 2020 or 2026 within the Reiwa range; 2021 and 2027 share a calendar). '2020–21' is one admissible assignment, not a textual fact; V07's Mon 5 Apr–Thu 13 May span is 39 days and rests on no date-weekday pair stated in V07 (`RC-ADJ-B19-10`).
+- **Banknotes (`V08 [s025:p0004]`–`p0005`)** are named by portrait without denominations or issue dates; an anachronism is conditional on an unfixed year. The V08 store is a `大型ディスカウントストア` about ten minutes by bus from Toyohashi Station (`V08 [s023:p0149]`–`p0150`); any brand is extra-textual (`RC-ADJ-B19-09`).
+- **`V08_5` `s017` (New Year's Eve):** states only `大みそか` and the coldest night; year 1 is strongly implied (`V04 [s034:p0229]`; `V08_5 [s017:p0042]`); weekday and year are computed. `V08_5` `s037`–`s039` is internally a Sunday on or after 13 June of year 2, in conflict with V08 (`RC-ADJ-B19-11`).
+
+## Reconciliation Change Log (`MAKEINE-NOVEL-RECONCILIATION-01`, 2026-12-06)
+
+- **Transaction:** `MAKEINE-NOVEL-RECONCILIATION-01`, ledger package `L01`; frozen adjudications as published in `audits/MAKEINE_PR777_RECONCILIATION/MAKEINE_PR777_RECONCILIATION_ADJUDICATIONS.tsv`.
+- **Changes:** front matter (`version` 3.5 → 4.0; `last_updated`; `authority_generation`); dated notes added to the post-afterword, BOOKWALKER reconciliation and `SSS` placement paragraphs; new section *Reconciliation witness and calendar notes*. No package row, digest, count, disposition or admission status changed; earlier text is retained unaltered.
+- **Locator precision:** the speech tag cited for `RC-ADJ-B19-06` (Crew A `BW-V08:s001:p0121`) is the next paragraph, `BW_V08 [s002:p0123]`; the claim ledger's slip #14 locator was already correct.
+- **RC-ADJ IDs applied in this file:** `RC-ADJ-B11-01`, `RC-ADJ-B11-07`, `RC-ADJ-B11-08`, `RC-ADJ-B15-06`, `RC-ADJ-B18-08`, `RC-ADJ-B19-01`, `RC-ADJ-B19-02`, `RC-ADJ-B19-03`, `RC-ADJ-B19-04`, `RC-ADJ-B19-05`, `RC-ADJ-B19-06`, `RC-ADJ-B19-09`, `RC-ADJ-B19-10`, `RC-ADJ-B19-11`, `RC-ADJ-B20-07`.
+- **Content-boundary sweep (D-07/D-08) applied 2026-12-06:** 1 edit (D-07 content-boundary wording pass).
+- **Phase VI audit corrections (VI-A6; routed VI-A9 item) applied 2026-12-06:** 1 applied, 1 adapted, 0 dissents.
