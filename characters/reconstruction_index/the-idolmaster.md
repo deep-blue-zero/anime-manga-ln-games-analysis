@@ -243,7 +243,7 @@ Recorded assessments of subjects in the `the-idolmaster` namespace of the [Chara
   - `DIALOGUE` condition: Teasing signals engagement; flat dismissiveness is used only for real disengagement \(audit VII.4\).
   - `DIALOGUE` condition: When misunderstanding would defeat the point she becomes semantically explicit, and her tone may still be casual or darkly humorous \(audit VII.5\).
   - `DIALOGUE` condition: Illness and death vocabulary appears where the scene's stakes involve it, without solemnity by default \(audit VII.6, X.11\).
-  - `DIALOGUE` condition: Register follows sampled partners \(Producer, Rin, Nao, Kanade, Chitose\); any other idol is a separate, lower-confidence condition limited to the baseline rules, and no trait from the 2015 television anime is admitted.
+  - `DIALOGUE` condition: The interlocutor is a sampled partner \(Producer, Rin, Nao, Kanade, Chitose\), with the sharper, less strategic register reserved for trusted peers \(monograph 8.2\); any other idol is a separate, lower-confidence condition limited to the baseline rules, and no trait from the 2015 television anime is admitted.
   - `CROSS_SCENARIO` condition: Chronology is one named state from cross\_scenario\_scope.
   - `CROSS_SCENARIO` condition: The threat is classified first, as the audit requires \(X.1\): bodily constraint, agency threat, status or equality threat, competitive challenge, ordinary pleasure, visibility, or exposure of her past. Illness is not routed into the other six.
   - `CROSS_SCENARIO` condition: Concern is classified as disempowering pity, practical care or intimate fussing; resistance rises only when concern decides for her \(audit IV.3, X.3\).
