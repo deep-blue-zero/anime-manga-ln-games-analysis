@@ -91,8 +91,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Basori Tiara@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Basori Tiara novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/basori-tiara/MAKEINE_BASORI_TIARA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Basori Tiara novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_BASORI_TIARA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="gondou-asami"></a>
 
@@ -179,8 +181,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Houkobaru Hibari@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Houkobaru Hibari novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/houkobaru-hibari/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Houkobaru Hibari novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="koikawa-tsukushi"></a>
 
@@ -224,8 +228,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Komari Chika@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Komari Chika novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/komari-chika/MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Komari Chika novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="konuki-sayo"></a>
 
@@ -290,8 +296,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Nukumizu Kaju@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Nukumizu Kaju novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/nukumizu-kaju/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Nukumizu Kaju novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="nukumizu-kazuhiko"></a>
 
@@ -312,8 +320,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Nukumizu Kazuhiko@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Nukumizu Kazuhiko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/nukumizu-kazuhiko/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Nukumizu Kazuhiko novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="sakurai-hiroto"></a>
 
@@ -334,8 +344,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Sakurai Hiroto@BW_V09: V04–BW_V09 (from his first appearance), with retrospective disclosures, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Sakurai Hiroto novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/sakurai-hiroto/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Sakurai Hiroto novel-boundary character reconstruction model v2.0 (V04–BW_V09 (from his first appearance), with retrospective disclosures)](../../series/makeine/reconstruction/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="shikiya-yumeko"></a>
 
@@ -356,8 +368,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Shikiya Yumeko@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Shikiya Yumeko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/shikiya-yumeko/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Shikiya Yumeko novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="shiratama-riko"></a>
 
@@ -378,8 +392,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Shiratama Riko@V07-V09: V07–V09 (absent from BW_V09), with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Shiratama Riko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/shiratama-riko/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Shiratama Riko novel-boundary character reconstruction model v2.0 (V07–V09 (absent from BW_V09))](../../series/makeine/reconstruction/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="tamaki-shintarou"></a>
 
@@ -444,8 +460,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Yakishio Lemon@V08_5: V01–V08_5, with BW_V08_5–BW_V09 recorded separately as post-state observations, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Yakishio Lemon novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/yakishio-lemon/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Yakishio Lemon novel-boundary character reconstruction model v2.0 (V01–V08_5, with BW_V08_5–BW_V09 recorded separately as post-state observations)](../../series/makeine/reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
 
 <a id="yanami-anna"></a>
 
@@ -466,5 +484,7 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Yanami Anna@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
   - [`novel-boundary-monograph` — Yanami Anna novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/yanami-anna/MAKEINE_YANAMI_ANNA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Yanami Anna novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_YANAMI_ANNA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
