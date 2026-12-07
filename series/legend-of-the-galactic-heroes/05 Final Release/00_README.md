@@ -13,17 +13,16 @@ character_reconstruction_runs:
 - run_id: LOGH-MACRP-01
   protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
   modes: MACRP-T with MACRP-R components; MACRP-F not authorized
-  pass_state: active
+  pass_state: blocked
   run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    U6, authorized by the owner: a fresh sealed probe set, designed in two new
-    contexts and sealed in tranche 9, tests draft 0.4 of the 22 subjects not
-    accepted. Next, the principal freezes those drafts, releases the set, runs
-    the test and reassesses their acceptance. H2 is decided (route A, a successor
-    architecture v1.1, drafted in the run folder); its promotion change is the
-    owner's (run record Sections 1 and 13)
+    None for the run's principal: U6, the fresh sealed test of draft 0.4, is
+    complete, and 38 of the 52 subjects now meet the acceptance criteria.
+    Awaiting the owner: the route A promotion change for hold H2 (a successor
+    architecture v1.1, drafted in the run folder), and a decision on the 14
+    subjects not accepted (run record Sections 1 and 13)
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
