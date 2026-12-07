@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 310; `STALE` 8; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 311; `STALE` 8; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -63,7 +63,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
 | [`solo-leveling`](reconstruction_index/solo-leveling.md) | 3 | 4 |
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
-| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 8 | 9 |
+| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 9 | 10 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
 | [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 3 | 3 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
@@ -378,6 +378,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `solo-leveling:yoo-jinho@original-korean-novel` | [`solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01) | `CANDIDATE` | `C` | `923ee527a9f594b30e751e697c62a0b549eb77dc` |
 | `sound-euphonium:kaori-nakaseko@original-novels` | [`sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01`](reconstruction_index/sound-euphonium.md#sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
 | `the-idolmaster:hanami-saki@mobile-game` | [`the-idolmaster-hanami-saki-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-hanami-saki-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `B` | `00c4aa0ac283557ee56948ff2a71363562a2c345` |
+| `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | [`the-idolmaster-hayami-kanade-cinderella-girls-mobile-games-monograph-audit-20261207-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-hayami-kanade-cinderella-girls-mobile-games-monograph-audit-20261207-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
 | `the-idolmaster:hiwatari-kanae@mobile-game` | [`the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `B` | `af574ed67082fac0f1a5c3e2e7b88b067b8365a1` |
 | `the-idolmaster:hiwatari-kanae@mobile-game` | [`the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02`](reconstruction_index/the-idolmaster.md#the-idolmaster-hiwatari-kanae-mobile-game-v2-monograph-20261125-02) | `SUPERSEDED` | `B` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
 | `the-idolmaster:juo-kunio@mobile-game` | [`the-idolmaster-juo-kunio-mobile-game-v2-monograph-20261126-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-juo-kunio-mobile-game-v2-monograph-20261126-01) | `CANDIDATE` | `C` | `2c80597a054882dc1e6b0e9453c8a3eb24374ad8` |
