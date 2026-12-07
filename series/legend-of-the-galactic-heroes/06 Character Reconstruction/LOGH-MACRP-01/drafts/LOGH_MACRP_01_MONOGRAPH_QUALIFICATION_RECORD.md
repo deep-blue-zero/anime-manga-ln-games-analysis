@@ -14,7 +14,7 @@ macrp_run_id: LOGH-MACRP-01
 
 The frozen release has no qualification record (run record Section 3). This draft assesses every target of the run against the qualification test of the initiation policy, Section 5.5.1: a character qualifies when the admitted evidence supports a differentiated personal portrait, resting on convergent evidence, meaningful variation across contexts or interlocutors, and constraints or counterexamples that rule out a generic sketch. Prominence does not decide it, and antagonists and supporting characters can qualify.
 
-**Status.** This is a draft (`draft_noncurrent`). It becomes the project's qualification record only through the owner-reviewed route (hold H2). Until then the project has no current qualification record, and nothing here is a readiness claim.
+**Status.** This is a draft (`draft_noncurrent`). It becomes the project's qualification record only through the owner-reviewed route (hold H2). The owner decided on 2026-12-06 (H2 decision D5) that it becomes the project's qualification home once it is updated for the acceptance results, U6's included. Section 5 records that update (tranche 10). Adopting it is the last step of route A's promotion sequence. Until then the project has no current qualification record, and nothing here is a readiness claim.
 
 **Basis.** The thirteen frozen finding records and the run's draft models. A draft model is not a monograph: it is an operational model and does not satisfy the self-contained portrait standard. The record therefore lists no monograph path except the two frozen baseline monographs.
 
@@ -34,7 +34,7 @@ The frozen release has no qualification record (run record Section 3). This draf
 
 | Subject | State range | Outcome | Rationale | Largest gaps | Next review trigger | Monograph path |
 |---|---|---|---|---|---|---|
-| Reinhard von Lohengramm | G01–M10-C10 | `REASSESS_AFTER_REVISION` | A monograph exists (baseline 02, legacy, not reviewed under the current standard). Reconciliation section A records material corrections and counterexamples to claims about him (for example R-002, R-003, R-018) and the erratum register lists locator errors. These challenge specific claims, not eligibility. | Intimate interiority after M09; ordinary-life tastes beyond a few narrated items | Owner decision on the erratum route and this run's acceptance (holds H1/H2) | `05 Final Release`'s document 02 (frozen) |
+| Reinhard von Lohengramm | G01–M10-C10 | `REASSESS_AFTER_REVISION` | A monograph exists (baseline 02, legacy, not reviewed under the current standard). Reconciliation section A records material corrections and counterexamples to claims about him (for example R-002, R-003, R-018) and the erratum register lists locator errors. These challenge specific claims, not eligibility. | Intimate interiority after M09; ordinary-life tastes beyond a few narrated items | Route A's claim-revision ledger, which carries the corrections into documents 00–15 (hold H2: decided 2026-12-06, the promotion change pending). For Reinhard, also the acceptance of his model, which U6 did not give (Section 5) | `05 Final Release`'s document 02 (frozen) |
 | Yang Wen-li | G01–M08-C05 | `REASSESS_AFTER_REVISION` | A monograph exists (baseline 03, legacy). Reconciliation section B records material corrections (for example R-030, R-032, R-043) and errata. These challenge specific claims, not eligibility. | Yang's duty-context register toward some seniors; the inside of his marriage beyond a few scenes | Same | Document 03 (frozen) |
 | Siegfried Kircheis | G01–M02-C09 | `QUALIFIED_PENDING` | Convergent evidence across the gaiden and M01–M02; variation across Reinhard (private and public), Annerose and peers; counterexamples to the 'perfect conscience' reading (graded braking that underweights structural threat, KH-1). | Independent command decisions; his own tastes and leisure; public contradiction of Reinhard (never tested) | Production of a monograph in the project's character-synthesis stage | — |
 | Annerose von Grünewald | G01–M10 | `QUALIFIED_PENDING` | Concentrated but convergent evidence (G01, G03, M01–M02, M09–M10); variation across Reinhard, Kircheis, Hilda and the court; constraints that rule out a generic 'saintly sister' (withdrawal with terms; protective command under threat). | Interiority is brief and often attributed; physical courage before M10-C06 untested | Same | — |
@@ -109,3 +109,24 @@ These characters were not targets. Each is neither qualified nor rejected. The s
 - Qualification is an evidenced analytical judgment, not an approval gate. A reviewer may reach a different judgment on the borderline cases (Müller, Bittenfeld, Kessler, Braunschweig, Wahlen, Franz von Mariendorf, Kümmel). Each rationale names the evidence that decided it.
 - No row predicts or assigns a reconstruction capability grade.
 
+## 5. Acceptance results (tranche 10, owner decision D5)
+
+This section updates the record for the per-subject acceptance results of run record Section 12.2, as they stand after U6 (`tests/LOGH_MACRP_01_U6_RESULTS_RECORD.md`). Acceptance is read as the U6 plan fixed it (`packets/u6/U6_TEST_PLAN.md`, Section 6): 38 subjects meet the run's acceptance criteria, and 14 do not.
+
+| Qualification outcome | Model accepted | Model not accepted |
+|---|---|---|
+| `QUALIFIED_PENDING` (26) | 16: Julian, Reuenthal, Müller, Kessler, Lang, Attenborough, Cazellnu, Bucock, Merkatz, Poplin, Karin, Lennenkamp, Kesselring, Murai, Lebello, Braunschweig | 10: Kircheis, Annerose, Hilda, Frederica, Mittermeyer, Oberstein, Bittenfeld, Schönkopf, Trunicht, Rubinsky |
+| `REASSESS_AFTER_REVISION` (2) | 1: Yang | 1: Reinhard |
+| `DEFERRED_EVIDENCE` (24) | 21: Mecklinger, Wahlen, Lutz, Eisenach, Fahrenheit, Kempf, Lichtenlade, Franz von Mariendorf, Benemünde, Erwin Josef II, Dwight Greenhill, Bagdash, Andrew Fork, Patrichev, Fischer, Mashengo, Boris Konev, Jessica Edwards, Boltik, Dominique, Kümmel | 3: Evangeline Mittermeyer, Littenheim, Ivan Konev |
+
+**No qualification outcome changes.**
+- Qualification rests on the admitted evidence (initiation policy Section 5.5.1). Acceptance tests whether a draft model reconstructs that evidence faithfully on probes. U6 admitted no evidence and changed none, so it gives no ground to move a subject between outcomes.
+- The test results bear on the models, not on whether the text supports a self-contained portrait. A subject's portrait may be well supported while its draft model still loses on a probe.
+
+**What acceptance changes for the production obligation.**
+- **`QUALIFIED_PENDING`, model accepted (16).** At promotion, the subject's model is eligible for its home under owner decision D3. A monograph written later in the project's character-synthesis stage may use the promoted model, with the source, as a starting point.
+- **`QUALIFIED_PENDING`, model not accepted (10).** The production obligation stands. The draft model stays `draft_noncurrent` (protocol Sections 9.2 and 12.2), so a monograph must not rest on it. It must work from the frozen findings and the source. Where it draws on a draft rule, it must check that rule against the U6 losses recorded for the subject (U6 results record, Section 3).
+- **`REASSESS_AFTER_REVISION`.** Yang's model is accepted; Reinhard's is not. For both, the frozen monographs 02 and 03 remain the project's portraits until route A's claim-revision ledger carries the corrections (Section 1).
+- **`DEFERRED_EVIDENCE`.** No production obligation arises. Acceptance decides only whether the compact model is promoted. The three subjects not accepted keep their compacts as drafts.
+
+**If the owner chooses another reading of U6** (plan Section 6.5), this section is updated to the accepted set that reading gives. Under the outcome-only reading, Reinhard, Kircheis, Annerose, Bittenfeld, Frederica and Littenheim would move to "Model accepted". The qualification outcomes would still not change.

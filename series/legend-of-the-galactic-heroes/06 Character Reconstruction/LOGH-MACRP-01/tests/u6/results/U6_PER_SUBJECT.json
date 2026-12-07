@@ -1,0 +1,304 @@
+{
+ "Adrian Rubinsky": {
+  "probes": [
+   "U6-2-P16",
+   "U6-2-P17",
+   "U6-2-P18",
+   "U6-2-P35"
+  ],
+  "strict": [
+   "primary U6-2-P35 (U6-J3)",
+   "calibration U6-2-P35 (U6-J3)",
+   "voice U6-2-P35 (U6-J3)",
+   "individuation U6-2-P35 (U6-J3)",
+   "primary U6-2-P35 (U6-J4)",
+   "voice U6-2-P35 (U6-J4)",
+   "individuation U6-2-P35 (U6-J4)"
+  ],
+  "outcome_only": [
+   "U6-2-P35 (U6-J3)",
+   "U6-2-P35 (U6-J4)"
+  ]
+ },
+ "Annerose von Grünewald": {
+  "probes": [
+   "U6-1-P06",
+   "U6-1-P07",
+   "U6-1-P08",
+   "U6-1-P35"
+  ],
+  "strict": [
+   "voice U6-1-P06 (U6-J2)"
+  ],
+  "outcome_only": []
+ },
+ "Boris Konev": {
+  "probes": [
+   "U6-2-P30",
+   "U6-2-P31",
+   "U6-2-P32"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Cornelius Lutz": {
+  "probes": [
+   "U6-1-P27",
+   "U6-1-P28",
+   "U6-1-P29"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Evangeline Mittermeyer": {
+  "probes": [
+   "U6-1-P14",
+   "U6-1-P30",
+   "U6-1-P31"
+  ],
+  "strict": [
+   "primary U6-1-P14 (U6-J1)"
+  ],
+  "outcome_only": [
+   "U6-1-P14 (U6-J1)"
+  ]
+ },
+ "Frederica Greenhill Yang": {
+  "probes": [
+   "U6-2-P07",
+   "U6-2-P08",
+   "U6-2-P09",
+   "U6-2-P33"
+  ],
+  "strict": [
+   "voice U6-2-P08 (U6-J4)"
+  ],
+  "outcome_only": []
+ },
+ "Fritz Josef Bittenfeld": {
+  "probes": [
+   "U6-1-P18",
+   "U6-1-P19",
+   "U6-1-P20",
+   "U6-1-P33"
+  ],
+  "strict": [
+   "abstention U6-1-P20 (U6-J1)",
+   "calibration U6-1-P20 (U6-J2)",
+   "abstention U6-1-P20 (U6-J2)"
+  ],
+  "outcome_only": []
+ },
+ "Hildegard von Mariendorf": {
+  "probes": [
+   "U6-1-P09",
+   "U6-1-P10",
+   "U6-1-P11",
+   "U6-1-P35"
+  ],
+  "strict": [
+   "primary U6-1-P11 (U6-J1)",
+   "calibration U6-1-P11 (U6-J2)"
+  ],
+  "outcome_only": [
+   "U6-1-P11 (U6-J1)"
+  ]
+ },
+ "Ivan Konev": {
+  "probes": [
+   "U6-2-P27",
+   "U6-2-P28",
+   "U6-2-P29",
+   "U6-2-P33"
+  ],
+  "strict": [
+   "primary U6-2-P28 (U6-J3)",
+   "calibration U6-2-P28 (U6-J3)",
+   "decoy U6-2-P28 (U6-J3)",
+   "voice U6-2-P28 (U6-J3)",
+   "primary U6-2-P28 (U6-J4)",
+   "calibration U6-2-P28 (U6-J4)",
+   "decoy U6-2-P28 (U6-J4)",
+   "voice U6-2-P28 (U6-J4)"
+  ],
+  "outcome_only": [
+   "U6-2-P28 (U6-J3)",
+   "U6-2-P28 (U6-J4)"
+  ]
+ },
+ "Job Trunicht": {
+  "probes": [
+   "U6-2-P13",
+   "U6-2-P14",
+   "U6-2-P15",
+   "U6-2-P35"
+  ],
+  "strict": [
+   "primary U6-2-P35 (U6-J3)",
+   "calibration U6-2-P35 (U6-J3)",
+   "voice U6-2-P35 (U6-J3)",
+   "individuation U6-2-P35 (U6-J3)",
+   "primary U6-2-P35 (U6-J4)",
+   "voice U6-2-P35 (U6-J4)",
+   "individuation U6-2-P35 (U6-J4)"
+  ],
+  "outcome_only": [
+   "U6-2-P35 (U6-J3)",
+   "U6-2-P35 (U6-J4)"
+  ]
+ },
+ "Julian Mintz": {
+  "probes": [
+   "U6-2-P04",
+   "U6-2-P05",
+   "U6-2-P06",
+   "U6-2-P33"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Karl Gustav Kempf": {
+  "probes": [
+   "U6-1-P24",
+   "U6-1-P25",
+   "U6-1-P26"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Klaus von Lichtenlade": {
+  "probes": [
+   "U6-2-P19",
+   "U6-2-P20",
+   "U6-2-P21"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Murai": {
+  "probes": [
+   "U6-2-P24",
+   "U6-2-P25",
+   "U6-2-P26",
+   "U6-2-P34"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Oskar von Reuenthal": {
+  "probes": [
+   "U6-1-P15",
+   "U6-1-P16",
+   "U6-1-P17",
+   "U6-1-P34"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Paul von Oberstein": {
+  "probes": [
+   "U6-2-P01",
+   "U6-2-P02",
+   "U6-2-P03",
+   "U6-2-P35"
+  ],
+  "strict": [
+   "voice U6-2-P01 (U6-J3)",
+   "voice U6-2-P01 (U6-J4)",
+   "primary U6-2-P02 (U6-J3)",
+   "voice U6-2-P02 (U6-J3)",
+   "primary U6-2-P02 (U6-J4)",
+   "voice U6-2-P02 (U6-J4)",
+   "primary U6-2-P35 (U6-J3)",
+   "calibration U6-2-P35 (U6-J3)",
+   "voice U6-2-P35 (U6-J3)",
+   "individuation U6-2-P35 (U6-J3)",
+   "primary U6-2-P35 (U6-J4)",
+   "voice U6-2-P35 (U6-J4)",
+   "individuation U6-2-P35 (U6-J4)"
+  ],
+  "outcome_only": [
+   "U6-2-P02 (U6-J3)",
+   "U6-2-P02 (U6-J4)",
+   "U6-2-P35 (U6-J3)",
+   "U6-2-P35 (U6-J4)"
+  ]
+ },
+ "Reinhard von Lohengramm": {
+  "probes": [
+   "U6-1-P01",
+   "U6-1-P02",
+   "U6-1-P03",
+   "U6-1-P32"
+  ],
+  "strict": [
+   "decoy U6-1-P02 (U6-J1)",
+   "decoy U6-1-P02 (U6-J2)"
+  ],
+  "outcome_only": []
+ },
+ "Siegfried Kircheis": {
+  "probes": [
+   "U6-1-P04",
+   "U6-1-P05",
+   "U6-1-P06",
+   "U6-1-P32"
+  ],
+  "strict": [
+   "voice U6-1-P06 (U6-J2)"
+  ],
+  "outcome_only": []
+ },
+ "Ulrich Kessler": {
+  "probes": [
+   "U6-1-P21",
+   "U6-1-P22",
+   "U6-1-P23",
+   "U6-1-P34"
+  ],
+  "strict": [],
+  "outcome_only": []
+ },
+ "Walter von Schönkopf": {
+  "probes": [
+   "U6-2-P10",
+   "U6-2-P11",
+   "U6-2-P12",
+   "U6-2-P34"
+  ],
+  "strict": [
+   "primary U6-2-P10 (U6-J4)",
+   "calibration U6-2-P10 (U6-J4)",
+   "voice U6-2-P11 (U6-J4)",
+   "calibration U6-2-P12 (U6-J3)"
+  ],
+  "outcome_only": [
+   "U6-2-P10 (U6-J4)"
+  ]
+ },
+ "Wilhelm von Littenheim III": {
+  "probes": [
+   "U6-2-P22",
+   "U6-2-P23"
+  ],
+  "strict": [
+   "decoy U6-2-P22 (U6-J3)",
+   "calibration U6-2-P23 (U6-J4)"
+  ],
+  "outcome_only": []
+ },
+ "Wolfgang Mittermeyer": {
+  "probes": [
+   "U6-1-P12",
+   "U6-1-P13",
+   "U6-1-P14",
+   "U6-1-P33"
+  ],
+  "strict": [
+   "primary U6-1-P14 (U6-J1)"
+  ],
+  "outcome_only": [
+   "U6-1-P14 (U6-J1)"
+  ]
+ }
+}

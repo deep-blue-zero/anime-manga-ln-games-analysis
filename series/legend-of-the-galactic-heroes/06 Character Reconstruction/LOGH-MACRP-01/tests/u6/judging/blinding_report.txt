@@ -1,0 +1,26 @@
+halves: {'U6-1': {'probes': 35, 'responses': 85}, 'U6-2': {'probes': 35, 'responses': 83}}
+probes with answers: 70
+problems: 0
+answer-key remaps by position: 2
+  {'probe_id': 'U6-1-P21', 'arm': 'control', 'from': ['how he handles the two officers and with the fact of the fight'], 'to': ['how he handles the two officers and the fact of the fight']}
+  {'probe_id': 'U6-2-P27', 'arm': 'baseline', 'from': ["his comment on Poplan's boast (voice)"], 'to': ["his comment on Poplin's boast (voice)"]}
+normalization substitutions by arm: {'revised': 96, 'baseline': 158}
+by arm and replacement: {('revised', '[ref]'): 96, ('baseline', '[ref]'): 148, ('baseline', 'Cazerne'): 2, ('baseline', 'Poplin'): 8}
+over length bound (240 words): 14
+  U6-1-P01 control 330
+  U6-1-P04 control 254
+  U6-1-P08 baseline 361
+  U6-1-P15 baseline 313
+  U6-1-P15 control 255
+  U6-1-P32 baseline 332
+  U6-1-P35 control 256
+  U6-2-P01 baseline 252
+  U6-2-P02 baseline 266
+  U6-2-P11 baseline 354
+  U6-2-P17 baseline 320
+  U6-2-P30 baseline 249
+  U6-2-P33 baseline 318
+  U6-2-P33 control 307
+residual reference terms after normalization: 2
+  U6-1-P34 baseline where they converge and where they differ: l acts from pride and personal sovereignty. [ref] document Kessler's scene far better.
+  U6-2-P07 baseline actions after he is taken: tacts allies and sympathetic officers or lawyers, documents the irregularity, and conside
