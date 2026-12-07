@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 311; `STALE` 8; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 312; `STALE` 8; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -44,7 +44,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`makeine`](reconstruction_index/makeine.md) | 1 | 1 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
-| [`monogatari-series`](reconstruction_index/monogatari-series.md) | 3 | 3 |
+| [`monogatari-series`](reconstruction_index/monogatari-series.md) | 4 | 4 |
 | [`mushoku-tensei`](reconstruction_index/mushoku-tensei.md) | 13 | 14 |
 | [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 42 |
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 3 | 3 |
@@ -218,6 +218,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `mass-effect:commander-shepard@renegade-player-archetype` | [`mass-effect-renegade-shepard-archetype-20261109-01`](reconstruction_index/mass-effect.md#mass-effect-renegade-shepard-archetype-20261109-01) | `CANDIDATE` | `D` | `5aa25a60a918015bb973776732340cf205f9d39e` |
 | `medalist:inori-yuitsuka@manga` | [`medalist-inori-yuitsuka-manga-v01-v15-monograph-20261118-01`](reconstruction_index/medalist.md#medalist-inori-yuitsuka-manga-v01-v15-monograph-20261118-01) | `CANDIDATE` | `C` | `3fe7c1f414e92b3555444bd1342cc3bb13fe0b26` |
 | `medalist:tsukasa-akeuraji@manga` | [`medalist-tsukasa-akeuraji-manga-v01-v15-monograph-20261118-01`](reconstruction_index/medalist.md#medalist-tsukasa-akeuraji-manga-v01-v15-monograph-20261118-01) | `CANDIDATE` | `B` | `2737dd7629ad709ad10b117715984f84b2cc0aa7` |
+| `monogatari-series:araragi-koyomi@original-light-novels` | [`monogatari-series-araragi-koyomi-original-light-novels-v2-monograph-20261207-01`](reconstruction_index/monogatari-series.md#monogatari-series-araragi-koyomi-original-light-novels-v2-monograph-20261207-01) | `CANDIDATE` | `B` | `a0beabd92822fcd8452da0249663458ea8380ca3` |
 | `monogatari-series:hanekawa-tsubasa@original-light-novels` | [`monogatari-series-hanekawa-tsubasa-original-light-novels-v2-monograph-20261121-01`](reconstruction_index/monogatari-series.md#monogatari-series-hanekawa-tsubasa-original-light-novels-v2-monograph-20261121-01) | `CANDIDATE` | `C` | `7e5cc6b25221e5c70a52e9aca64f0102ed2a3040` |
 | `monogatari-series:sengoku-nadeko@original-light-novels` | [`monogatari-series-sengoku-nadeko-original-light-novels-v2-monograph-20261207-01`](reconstruction_index/monogatari-series.md#monogatari-series-sengoku-nadeko-original-light-novels-v2-monograph-20261207-01) | `CANDIDATE` | `C` | `a0beabd92822fcd8452da0249663458ea8380ca3` |
 | `monogatari-series:senjogahara-hitagi@original-light-novels` | [`monogatari-series-senjogahara-hitagi-original-light-novels-d05-monograph-20261115-01`](reconstruction_index/monogatari-series.md#monogatari-series-senjogahara-hitagi-original-light-novels-d05-monograph-20261115-01) | `CANDIDATE` | `B` | `7d8ece76cbefeea3eb1d7cd02d4ca99e41966d4a` |
