@@ -6,10 +6,10 @@ series: makeine
 source_stream: NOVEL
 source_boundary: "MK-NOVEL-RUN-01 COMPLETE (V01-BW_V09; 16/16 units; completion_commit 5da7b99d73862ca2bdaf82f9c06e22737b75cc45)"
 version: "1.0"
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/makeine/synthesis/MAKEINE_NOVEL_ORDINARY_LIFE_REGIONAL_ECOLOGY_AND_COMEDY_SYNTHESIS_V2.md]
+do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: false
 authority_generation: MAKEINE-NOVEL-RUN-01
 run_id: MK-NOVEL-RUN-01

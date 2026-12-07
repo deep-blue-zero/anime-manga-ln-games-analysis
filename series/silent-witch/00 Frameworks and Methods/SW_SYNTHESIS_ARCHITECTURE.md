@@ -5,11 +5,11 @@ artifact_type: synthesis_corpus_architecture
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.29"
-last_updated: "2026-11-17"
+version: "1.30"
+last_updated: "2026-12-06"
 status: canonical
-scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review and the V04 supplemental-admission review recorded"
-source_boundary: "Accepted foundation; Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes read and closed under it; first closed-volume review based on V01 only; V02 to V04 notes recorded; supplemental-admission review at the V04 boundary recorded before IV -after-."
+scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review, the V04 supplemental-admission review and the V13 admission and role-gap review recorded"
+source_boundary: "Accepted foundation; Japanese LN V01 to V13 and the companions IV -after-, IX -extra- and both -another- volumes read and closed under it; first closed-volume review based on V01 only; V02 to V04 notes recorded; supplemental-admission review at the V04 boundary recorded before IV -after-."
 created: "2026-10-12"
 canonical_home: "series/silent-witch/00 Frameworks and Methods/SW_SYNTHESIS_ARCHITECTURE.md"
 supersedes: []
@@ -65,6 +65,9 @@ Git holds interpretation, methods, public-safe routing, state, and provenance. G
 | Reconstruction-readiness assessment | `09 Reconstruction Readiness/`: the subject-, state- and domain-specific readiness assessment; no model. |
 | Master longitudinal ledger | Cumulative analytical state for character, relationships, knowledge, world, prospective questions, form, local readiness and unit closure. It was the sole pre-split home until 2026-10-14. |
 | Claims and revisions ledger | `03 Longitudinal Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md`: load-bearing claims SW-C and their append-only revision events SW-CR, with current-view boundaries, review receipts and the claim-review contract; split from the master ledger on 2026-10-14. |
+| Monograph qualification decisions | Master ledger section 1A (`SW-MQ`): one record per assessed person under initiation section 5.5.1 — outcome, rationale on the three tests, largest gaps with their cause, trigger, evidence locations, monograph path and separate acceptance references. It is not a readiness record. |
+| Reading errata register | `08 Audits and Manifests/SW_READING_ERRATA_REGISTER.md`: attributable errata to frozen readings, with source basis and dependent records; readings are never edited. |
+| Legacy and superseded products | `90 Legacy and Superseded/`: earlier-boundary states of products superseded by later work, kept for provenance with reciprocal supersession metadata. |
 | Bootstrap report | Historical design rationale, observed precedents, accesses, checks, limitations, and handoff gates. |
 | Bootstrap path manifest | Exact approved authored path set and bootstrap-generation identity. |
 | Series routing descriptor | Complete desired series row for designated housekeeping. |
@@ -355,6 +358,20 @@ The numbered collection is not proof that the published LN series has reached a 
 Entrypoint, source map and cumulative state are mutable through targeted verified patches. Frozen unit interpretations/checkpoints and release artifacts retain historical boundaries. Preserve superseded thinking with explicit reciprocal authority metadata when a genuine successor exists; do not create archival placeholders now. SEQUENTIAL_ANALYSIS_LOCK was held CLOSED by the owner’s explicit instruction after V01 technical preparation and was opened for V01 only by the owner’s later instruction recorded 2026-10-14; the entrypoint owns its live state. Source lock does not establish a deep reading.
 
 
+### V13 admission and architecture/role-gap review, 2026-12-06
+
+Performed under the owner's 2026-12-05 instruction, after the V13 unit closed and before downstream revision.
+
+*Reading configuration.* V13 was read under section 6.1: a principal analyst in a dedicated context, five independent source-facing specialists and an independent reviewer whose source-first sample was sealed before any candidate existed. One recorded departure: the principal did not integrate; a separate session integrated and wrote the repository, to keep a clean full-volume reading context under the owner's quality-first instruction. The configuration otherwise stands for future units.
+
+*Qualification home.* Section 7 named the master ledger's character/readiness section as the qualification home, but no record family existed. It is now section 1A of the master ledger, `SW-MQ`, kept apart from readiness. At V13: 19 subjects QUALIFIED_PENDING (Monica, Isaac, Cyril and Louis, whose monographs predate the section 5.5.1 standard and had not passed its acceptance review, and fifteen newly qualified) and 54 DEFERRED_EVIDENCE. The V12 checkpoint's target choice by prominence is preserved as history and no longer governs production. Until every QUALIFIED_PENDING subject has an accepted monograph, no gate, synthesis or release may describe the character layer as complete.
+
+*Domain decisions at V13.* Disclosure and withholding, numbers and magic, and masters and transmission stay WARRANTED and receive selective updates. Spirits, curses and the old era moves from DEFER to MONITOR: V13 supplies a candidate thesis (non-human attachment and consent), but its key identities are inferred or implied and the arc ends mid-fight. School and aristocratic institutions moves from MERGE_INTO_EXISTING to MONITOR, rescoped as institutions, commerce and agency, because the V10–V13 material on guilds, credit, gender and mediation no longer fits the disclosure home. Romantic or affiliative ambiguity, withdrawal and coping, voice/silence/humour and loyalty/deception stay MERGE_INTO_EXISTING. No new specialist is warranted at V13; ensemble arguments are MONITOR.
+
+*Relationship arguments.* Monica↔Lana and Monica↔Bernie are WARRANTED as new dyads; Lana↔Clifford, Bartholomeus↔Karina and Ray↔Frieda are MONITOR. The relationship document is generally revised as a V13-boundary successor.
+
+*Homes and lifecycle.* The legacy home, the errata register and the qualification home are added to section 3. The longitudinal reconciliation, the completion checkpoint, the relationship arguments, the integrated synthesis and the generally revised monographs receive V13-boundary successors at their canonical paths, with their earlier-boundary states preserved in the legacy home. The architecture remains STABILIZED; this review is the explicit review a material change requires. The authorized Multi-Agent Character Reconstruction Pass follows integration and reads the `SW-MQ` record at its baseline.
+
 ## 11. Prospective independent-generation protocol
 
 This is preparation for a possible independent generation, not its initiation or execution. No V2 artifact tree, ledger, character directory, parallel evidence index, or competing entrypoint is created. The completed V1 readings, claims/revisions, arguments, synthesis, readiness findings, checkpoints and receipts remain the historical first-generation baseline in their existing homes and retain their present authority states. The integrated pre-amendment baseline is recoverable at `14f077fa43012012f9eca72fd83fc0cadb971ac6`; it does not assert compliance with standards introduced afterward. Amending the normative framework does not supersede V1 analysis or retroactively rewrite its prospective freezes.
@@ -392,3 +409,7 @@ Added section 6.1 to assign source-reading participation and reconciliation for 
 ### Amendment record — 1.29, 2026-11-17
 
 Specified future individual portrait qualification and acceptance in section 7. The existing master ledger remains the decision home within the authorized generation. Historical targets and assessments remain at their recorded boundaries.
+
+### Amendment record — 1.30, 2026-12-06
+
+V13 admission and architecture/role-gap review recorded in section 10: qualification home `SW-MQ` instantiated in the master ledger; errata register and legacy home added to section 3; domain and dyad decisions at V13; successor-and-legacy route for generally revised products. Lifecycle remains STABILIZED. Earlier records keep their boundaries.
