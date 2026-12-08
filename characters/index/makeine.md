@@ -24,9 +24,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, V07, V08, V08_5 and BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V05, V07, V08_5, BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Amanatsu Konami's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Amanatsu Konami novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/amanatsu-konami/MAKEINE_AMANATSU_KONAMI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Amanatsu Konami's directed relationship records (V01–BW_V08_5)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="asagumo-chihaya"></a>
 
@@ -46,9 +50,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V07, V08, V08_5, BW_V08_5 and V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V05, V06, V07, V08, V08_5, BW_V08_5, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Asagumo Chihaya's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Asagumo Chihaya novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/asagumo-chihaya/MAKEINE_ASAGUMO_CHIHAYA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Asagumo Chihaya's directed relationship records (V01–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="ayano-mitsuki"></a>
 
@@ -68,9 +76,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V04, V06, SSS, V07, V08, V08_5 and V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope. Version 2.0 declares a narrow scope (QUALIFIED_NARROW_SCOPE): an external portrait of his conduct with Yakishio Lemon, Asagumo Chihaya and Nukumizu Kazuhiko, V01–V09.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V06, V07, V08, V08_5, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Ayano Mitsuki's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Ayano Mitsuki novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/ayano-mitsuki/MAKEINE_AYANO_MITSUKI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Ayano Mitsuki's directed relationship records (V01–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="basori-tiara"></a>
 
@@ -90,9 +102,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V03–V06, SSS, V07, V08, BW_V08, V08_5, BW_V08_5, BW_ARTWORKS, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Basori Tiara@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V03, V04, V05, V06, SSS, V07, V08, BW_V08, V08_5, BW_V08_5, BW_ARTWORKS, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Basori Tiara's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Basori Tiara novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/basori-tiara/MAKEINE_BASORI_TIARA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Basori Tiara novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_BASORI_TIARA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Basori Tiara's directed relationship records (V03–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="gondou-asami"></a>
 
@@ -112,9 +130,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V02–V06, SSS, V07, V08_5 and BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V02, V03, V04, V05, SSS, V08_5, BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Gondou Asami's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Gondou Asami novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/gondou-asami/MAKEINE_GONDOU_ASAMI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Gondou Asami's directed relationship records (V02–BW_V08_5)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="hakamada-sousuke"></a>
 
@@ -134,9 +156,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01, V03–V06, SSS, V08, V08_5, BW_V08_5, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed narrow-scope monograph over the locked Japanese prose boundary (V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09): the V01 rejection arc and peer role, short later main-line cameos, and the V08_5 year-one analepsis that holds all of his rendered interior thought. It abstains on his romantic interior with Himemiya Karen and on any regret about Yanami Anna. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V03, V08_5, BW_V08_5, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Hakamada Sousuke's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Hakamada Sousuke novel-boundary character monograph, narrow scope (V01–BW_V09)](../../series/makeine/characters/hakamada-sousuke/MAKEINE_HAKAMADA_SOUSUKE_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Hakamada Sousuke's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="himemiya-karen"></a>
 
@@ -156,9 +182,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01, V03–V06, SSS, V07, V08, V08_5, BW_V08_5 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V03, V05, SSS, V08, V08_5, BW_V08_5, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Himemiya Karen's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Himemiya Karen novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/himemiya-karen/MAKEINE_HIMEMIYA_KAREN_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Himemiya Karen's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="houkobaru-hibari"></a>
 
@@ -178,9 +208,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V03–V06, SSS, V07, V08, V08_5, BW_V08_5, BW_ARTWORKS and V09 (the BW_V09 section names her as cover-only, with no record). Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Houkobaru Hibari@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V03, V04, V06, SSS, V07, V08, V08_5, BW_V08_5, BW_ARTWORKS, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Houkobaru Hibari's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Houkobaru Hibari novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/houkobaru-hibari/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Houkobaru Hibari novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_HOUKOBARU_HIBARI_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Houkobaru Hibari's directed relationship records (V03–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="koikawa-tsukushi"></a>
 
@@ -201,9 +237,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V08, V08_5, BW_V08_5, V09 and BW_V09 (recorded under the retained ID MK-SUBJ-NEWSPAPER-CLUB-GIRL, resolved to 恋川ツクシ in V08_5). Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope. Version 2.0 declares a narrow scope (QUALIFIED_NARROW_SCOPE): the four passages in which she is named and acts (V08_5, the BW_V08_5 poll story, V09 and the BW_V09 poll sequel); the unnamed V08 newspaper girl is strongly implied, not stated, to be her.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V08_5, BW_V08_5, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Koikawa Tsukushi's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Koikawa Tsukushi novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/koikawa-tsukushi/MAKEINE_KOIKAWA_TSUKUSHI_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Koikawa Tsukushi's directed relationship records (V08_5–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="komari-chika"></a>
 
@@ -223,9 +263,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Komari Chika@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V05, V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Komari Chika's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Komari Chika novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/komari-chika/MAKEINE_KOMARI_CHIKA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Komari Chika novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Komari Chika's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="konuki-sayo"></a>
 
@@ -245,8 +291,10 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01, V03–V06, V07, V08, V08_5 and BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Konuki Sayo's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Konuki Sayo novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/konuki-sayo/MAKEINE_KONUKI_SAYO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
 
 <a id="mizushima-koharu"></a>
@@ -267,9 +315,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V08, V08_5 and V09 (recorded under the retained ID MK-SUBJ-KOHARU). Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V08_5, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Mizushima Koharu's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Mizushima Koharu novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/mizushima-koharu/MAKEINE_MIZUSHIMA_KOHARU_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Mizushima Koharu's directed relationship records (V08_5–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="nukumizu-kaju"></a>
 
@@ -289,9 +341,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5 and V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Nukumizu Kaju@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V05, V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Nukumizu Kaju's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Nukumizu Kaju novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/nukumizu-kaju/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Nukumizu Kaju novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAJU_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Nukumizu Kaju's directed relationship records (V01–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="nukumizu-kazuhiko"></a>
 
@@ -311,9 +369,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for every unit: V01–V06, SSS, V07, BW_V07, V08, BW_V08, V08_5, BW_V08_5, BW_ARTWORKS, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Nukumizu Kazuhiko@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V05, V06, SSS, V07, BW_V07, V08, BW_V08, V08_5, BW_V08_5, BW_ARTWORKS, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Nukumizu Kazuhiko's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Nukumizu Kazuhiko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/nukumizu-kazuhiko/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Nukumizu Kazuhiko novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Nukumizu Kazuhiko's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="sakurai-hiroto"></a>
 
@@ -333,9 +397,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V04–V06, V07, V08, V08_5, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Sakurai Hiroto@BW_V09: V04–BW_V09 (from his first appearance), with retrospective disclosures, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V04, V06, V07, V08, V08_5, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Sakurai Hiroto's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Sakurai Hiroto novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/sakurai-hiroto/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Sakurai Hiroto novel-boundary character reconstruction model v2.0 (V04–BW_V09 (from his first appearance), with retrospective disclosures)](../../series/makeine/reconstruction/MAKEINE_SAKURAI_HIROTO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Sakurai Hiroto's directed relationship records (V04–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="shikiya-yumeko"></a>
 
@@ -355,9 +425,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V07, V08, V08_5, BW_V08_5, BW_ARTWORKS, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Shikiya Yumeko@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V05, V06, SSS, V07, V08, V08_5, BW_V08_5, BW_ARTWORKS, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Shikiya Yumeko's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Shikiya Yumeko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/shikiya-yumeko/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Shikiya Yumeko novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_SHIKIYA_YUMEKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Shikiya Yumeko's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="shiratama-riko"></a>
 
@@ -377,9 +453,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V07, BW_V07, V08, V08_5, BW_V08_5 and V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Shiratama Riko@V07-V09: V07–V09 (absent from BW_V09), with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V07, BW_V07, V08, V08_5, BW_V08_5, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Shiratama Riko's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Shiratama Riko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/shiratama-riko/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Shiratama Riko novel-boundary character reconstruction model v2.0 (V07–V09 (absent from BW_V09))](../../series/makeine/reconstruction/MAKEINE_SHIRATAMA_RIKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Shiratama Riko's directed relationship records (V07–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="tamaki-shintarou"></a>
 
@@ -399,9 +481,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V08 and V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope. Version 2.0 declares a narrow scope (QUALIFIED_NARROW_SCOPE; its §1.4): the Literature Club, Tsukinoki Koto and Komari Chika system in V01–V06, plus his alumni appearances in V08 and V08_5.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V06, SSS, V08, V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Tamaki Shintarou's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Tamaki Shintarou novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/tamaki-shintarou/MAKEINE_TAMAKI_SHINTAROU_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Tamaki Shintarou's directed relationship records (V01–V08_5)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="tsukinoki-koto"></a>
 
@@ -421,9 +507,13 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V08, V08_5 and BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V06, SSS, V08, BW_V08_5. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Tsukinoki Koto's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Tsukinoki Koto novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/tsukinoki-koto/MAKEINE_TSUKINOKI_KOTO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Tsukinoki Koto's directed relationship records (V01–BW_V08_5)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="yakishio-lemon"></a>
 
@@ -443,9 +533,15 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5 and V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Yakishio Lemon@V08_5: V01–V08_5, with BW_V08_5–BW_V09 recorded separately as post-state observations, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V05, V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5, V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Yakishio Lemon's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Yakishio Lemon novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/yakishio-lemon/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Yakishio Lemon novel-boundary character reconstruction model v2.0 (V01–V08_5, with BW_V08_5–BW_V09 recorded separately as post-state observations)](../../series/makeine/reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Yakishio Lemon's directed relationship records (V01–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
 <a id="yanami-anna"></a>
 
@@ -465,6 +561,12 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `character-state-ledger`: LIGHT_NOVEL VOLUME: Reviewed per-boundary state records in the ledger's accepted sections for V01–V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5, V09 and BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
   - `novel-boundary-monograph`: LIGHT_NOVEL VOLUME: Reviewed monograph over the locked Japanese prose boundary: V01–V09, V08.5, the SSS collection and the held BOOKWALKER bonuses through BW_V09. The subject does not appear in every unit; the monograph records its own unit footprint. Anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `reconstruction-model-v2`: LIGHT_NOVEL VOLUME: Reviewed v2.0 companion reconstruction model of the Japanese prose at the state Yanami Anna@BW_V09: V01–BW_V09, with verified retrospective disclosures. Its stated abstentions and evidence gaps (§9–§10) bound it; anime and manga are outside its scope.; continuity `makeine-light-novel`
+  - `relationship-ledger`: LIGHT_NOVEL VOLUME: Reviewed directed relationship records in the ledger's accepted sections for V01, V02, V03, V04, V05, V06, SSS, V07, BW_V07, V08, V08_5, BW_V08_5, V09, BW_V09. Japanese prose only; anime and manga are outside its scope.; continuity `makeine-light-novel`
 - Reviewed current evidence:
+  - [`character-state-ledger` — Makeine character state and ordinary-life ledger: Yanami Anna's per-boundary state records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md)
   - [`novel-boundary-monograph` — Yanami Anna novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/yanami-anna/MAKEINE_YANAMI_ANNA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
+  - [`reconstruction-model-v2` — Yanami Anna novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_YANAMI_ANNA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
+  - [`relationship-ledger` — Makeine directed relationship ledger: Yanami Anna's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
