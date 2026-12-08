@@ -97,7 +97,7 @@ Every context was a fresh subagent context and saw only its own arm's material. 
   - Tranche 14 published the ten seal digests, and its audit passed, before any draft 0.6 change. Draft 0.6 was then made from the U11 dispositions and recorded in tranche 15.
   - U11 reviewers read no sealed file (U11 disposition record, Section 2). The principal opened no sealed file until the freeze was recorded. Sealing is procedural: the principal had technical file-system access.
 - **Version tested.** Draft 0.6 did not exist when the set was sealed, and no designer saw any draft. The U11 reviewers, working at the same time, swept source sections that draft 0.5 did not cite. The designers drew probes from the same kind of sections. As a result, 18 of the 31 probes fall in a section that draft 0.6 cites only through a U11 addition (T4).
-- **Outcome exposure:** as the designers labelled each probe or item: `MASKED`, with text-silent, hearsay and inference items marked, and three `NO_GROUND_TRUTH` items or arms (Section 1).
+- **Outcome exposure:** as the designers labelled each probe or item: `MASKED`, with abstention, named-variable and narrator-verified abstention items marked in the G probes, and three `NO_GROUND_TRUTH` items or arms (Section 1).
 - **Latent knowledge:** `CANNOT_BE_EXCLUDED`.
   - The respondents flagged recognition in 62 of 75 responses: revised 23 of 31, baseline 26 of 31, and all 13 control responses.
   - Every judge works from the Japanese text. Respondents may still bring knowledge of the novels.
@@ -262,7 +262,7 @@ No judge set `basis_issue` on any line. Each reports checking the basis locators
 | Over the length bound (whitespace count, all slots) | 31 responses exceed 240 words, the blinding script's bound: revised 13 of 31, baseline 13 of 31, control 5 of 13 | Not truncated; judged as written, as in tranche 4, U3, U6 and U9. Unlike U9, the excess is even between the revised and baseline arms |
 | An answer key remapped | U12-2-P08 control: one slot name differs slightly from the probe's | Mapped by position and logged (Section 1) |
 | A control flag not used | The U12-1 designer marked its B probe (U12-1-P01) control-eligible | The plan sends only A and C probes to the control arm; the manifest records the flag as not used |
-| Low-effort indications | Thirteen respondents, and one that said its instructions set effort low; judges U12-J1 and U12-J4 | Recorded. The principal cannot observe the effective setting |
+| Low-effort indications | Thirteen respondents, one of which said its instructions set effort low; judges U12-J1 and U12-J4 | Recorded. The principal cannot observe the effective setting |
 
 ## 6. Reading at its evidence level
 
@@ -273,7 +273,7 @@ No judge set `basis_issue` on any line. Each reports checking the basis locators
 - **Qualifications.**
   - **Coverage additions without loss.** 18 probes fall in sections that draft 0.6 cites only through U11. On them the revised arm is 2/16/0 for both judges: no loss, and few wins. The one primary loss (U12-2-P07, one judge) is on a probe the draft cited before U11. The U9 pattern, in which most losses fell on uncited probes, does not recur: on the 8 probes still uncited the revised arm is 1/7/0 and 0/8/0.
   - **Little gain over the no-model control.** On the 13 control-eligible probes the revised arm is 1/11/1 and 2/11/0 against the control; the baseline is 0/10/3 and 0/12/1. Every control response flagged recognition of the series, so latent knowledge cannot be excluded.
-  - **Losses on calibration and decoys, in both directions.** Every subject has at least one judgment where the revised response is worse (T5). One is on the primary judgment (U12-2-P07, U12-J4). The others are calibration, decoy and one abstention item. Some are overconfidence: an overreach stated at the response's own confidence (U12-1-P03, U12-2-P10, U12-2-P15). Others are underconfidence, or a decoy left open, where the passage is definite (U12-1-P12, U12-2-P06, U12-2-P11, and the decoy in U12-2-P10). In U9 no calibration loss was underconfidence. This test cannot separate a draft effect from respondent variation.
+  - **Losses on calibration and decoys, in both directions.** Every subject has at least one judgment where the revised response is worse (T5). One is on the primary judgment (U12-2-P07, U12-J4). The others are calibration, decoy and one abstention item. Some are overconfidence ratings for an overreach: U12-1-P03, where every response stated low confidence (Section 4), and U12-2-P10 and P15, where the revised response stated medium confidence. Others are underconfidence, or a decoy left open, where the passage is definite (U12-1-P12, U12-2-P06, U12-2-P11, and the decoy in U12-2-P10). In U9 no calibration loss was underconfidence. This test cannot separate a draft effect from respondent variation.
   - **Two administration defects, neither on a loss.** State labels survived blinding in two revised responses (U12-1-P06, P07), and one baseline respondent saw a line from a document outside its list (U12-2-P03, P12). All four probes tie on the primary judgment, and none carries a loss.
   - **Small sample.** One response per arm per probe; eight or nine probes per subject.
 - **Secondary results.**
