@@ -7,14 +7,14 @@ scope: PRE_KUMIKO_THROUGH_COLLEGE_V12_WITH_V13_RETROSPECTIVE
 media: Japanese prose
 generation: V2
 version: '0.2'
-status: historical_legacy
+status: active_provisional
 tier: A
 simulation_readiness: audited_provisional_pass
 validation_status: independent_pro_audit_A01_A04_patch_verified_japanese_realization_and_formal_reciprocal_tests_deferred
 source_boundary: Initial locked Japanese EPUB core HIBIKE-V01 through HIBIKE-V14, canonical V2 sequential readings, deterministic locator indexes, movement checkpoints, cumulative ledgers, and audited-provisional Kumiko/Reina/Shuuichi models used only for reciprocal context
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 canonical_home: 04 Character Modeling/HIBIKE_ASUKA_CHARACTER_MONOGRAPH.md
 created: '2026-08-23'
 updated: '2026-08-26'
