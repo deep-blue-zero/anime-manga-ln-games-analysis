@@ -24,6 +24,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It colle
 
 **Revision 0.5 (after the U8 targeted source review).** Regenerated mechanically, with the same generator, from the models after the U8 draft 0.5 fixes. The voice blocks of six subjects differ from 0.4: five full models (Bittenfeld, Frederica, Oberstein, Schönkopf, Trunicht) and one compact model (Ivan Konev). Changed items carry their model's `[0.5: ...]` note. See `LOGH_MACRP_01_U8_DISPOSITION_RECORD.md`.
 
+**Revision 0.6 (after the U11 coverage review).** Regenerated mechanically, with the same generator, from the models after the U11 draft 0.6 fixes. The voice blocks of the four U11 subjects differ from 0.5 (Hilda, Kircheis, Oberstein, Reinhard); no other block changes. Changed items carry their model's `[0.6 ...]` note. See `LOGH_MACRP_01_U11_DISPOSITION_RECORD.md`.
+
 **Medium limit.** This is written register in a novel, not performed voice. Narrator descriptions of tone are reported as the narrator's. Japanese runs are kept short (brief anchors only).
 
 **"Would sound wrong if".** Each item is a negative constraint with the strength its source gives (searched and absent; attested contrast; moderate; one instance). An item marked "attested contrast" means the form does occur, but only under a stated condition.
@@ -173,9 +175,10 @@ Not a constraint: 閣下 to her husband at work after marriage.
 | Reinhard, renaming scene | — | 「はい、ラインハルト……さま」, then back to 陛下 (narrator) | — | M10-C01 §Ⅱ |
 | Her father | わたし | お父さま | plain feminine forms with わ; keeps honorifics for the Emperor even here | M02-C02 §Ⅲ; M09-C02 §Ⅳ; M09-C09 §Ⅱ (F-S11 O024) |
 | Her cousin Heinrich | — | — | plain + わ | M06-C01 §Ⅲ |
+| Imperial admirals and officials (H2; H3) [0.6 (U11 R4-F09)] | わたし | 提督 (M05-C09 §Ⅲ L183); name with rank (ミッターマイヤー元帥, M10-C10 §Ⅱ L135) | H2: です/ます with わ and のね (「…お考えですのね」, 「…成功ですわ」, M05-C09 §Ⅲ L177, L261). H3: forms of an empress to subjects: くださいまし to Mittermeyer (M10-C10 §Ⅱ L135); plain です/ます, with teasing, to Kessler (M10-C06 §Ⅳ L277–287); 存じます to the assembled court (M10-C10 §Ⅳ L377) | M05-C09 §Ⅲ; M10-C06 §Ⅳ; M10-C10 §Ⅱ, §Ⅳ |
 | Annerose | わたし | Before their agreement, (グリューネワルト)伯爵夫人 to her face; アンネローゼさま only after it (M04-C01 §Ⅱ; M10-C06 §Ⅲ). To Reinhard she names Annerose by title (M08-C08 §Ⅲ) | です/ます | M04-C01 §Ⅱ; M08-C08 §Ⅲ; M10-C06 §Ⅲ [0.4: state condition added (U5 G1-F11)] |
 
-**Politeness rises with his office.** Sentence-final わ toward him survives in M06–M10 only where her guard drops: a relaxed aside (M07-C03 §Ⅰ) and a slip about Annerose that she regrets (M07-C09 §Ⅴ). All thirteen hits were classified (F-S11 O026). The baseline's "toward partnership" trajectory is not supported at the level of forms (R-019).
+**Politeness rises with his office.** Sentence-final わ toward him survives in M06–M10 only where her guard drops: a relaxed aside (M07-C03 §Ⅰ) and a slip about Annerose that she regrets (M07-C09 §Ⅴ). All thirteen hits were classified (F-S11 O026). [0.6 (U11 R4-F11): one instance outside that list: ございます with わ to the Emperor in a private political consultation in H3 (「まず陛下のお考えをうけたまわりとうございますわ」, M10-C04 §Ⅰ L17). Free わ in formal exchanges (W12) remains unattested.] The baseline's "toward partnership" trajectory is not supported at the level of forms (R-019).
 
 **Would sound wrong if:**
 - Free sentence-final わ to the Emperor in formal exchanges (F-S11 W12; searched).
@@ -228,25 +231,26 @@ Deferential forms follow the addressee's rank. Among peers he speaks plain お�
 
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
-| Reinhard, private | 私 | ラインハルトさま; 閣下 as a braking signal | keigo | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard. Bound (0.2): the address is not invariant. Before the rupture, in private, he opens a correction with 「閣下……」 and Reinhard answers 「閣下はよせ」 (M01-C09 §Ⅱ), consistent with KH-1 and with the Reinhard model's Kircheis row (Review B C19) |
+| Reinhard, private | 私 | ラインハルトさま; 閣下 as a braking signal | keigo | F-S11 O019: all 127 first-person lines checked; no おれ or お前 to Reinhard. Bound (0.2): the address is not invariant. Before the rupture, in private, he opens a correction with 「閣下……」 and Reinhard answers 「閣下はよせ」 (M01-C09 §Ⅱ), consistent with KH-1 and with the Reinhard model's Kircheis row (Review B C19). [0.6 (U11 R3-F03): 閣下 is mainly the duty-setting address, not a brake. He uses it on duty (M01-C01 §Ⅰ L21, L35, L61), and in K1, before a hostile senior officer, deliberately, so that familiarity cannot be used against Reinhard (narrator, G01-C01 §Ⅲ L329). In K1 his private brakes use ラインハルトさま (G03-C01 §Ⅲ L155, L217); the 閣下 opener of a private correction is attested in K2 (M01-C09 §Ⅱ).] |
 | Reinhard, formal audience with a ranked third party | わたくし | 元帥閣下 | formal | M01-C06 §Ⅱ (one instance; LOW frequency) |
 | Reinhard, after the rupture | 私 | 閣下; ローエングラム侯 | formal | M02-C08 §Ⅰ (F-S11 O020) |
 | Annerose | 私 | アンネローゼさま | keigo | M01-C03 §Ⅲ; G03-C05 §Ⅰ; G05-MORNING §Ⅳ (F-S11 O022) |
-| Schoolmate, parents (recollected) | ぼく | — | plain | G03-C05 §Ⅴ, §Ⅳ (F-S11 O021) |
-| A stranger, on introduction | 自分 | — | — | G05-DISHONOR (F-S11 O021) |
+| Schoolmate (recollected); his parents (K1, a present-time visit home) | ぼく | 父さん, 母さん | plain | G03-C05 §Ⅴ, §Ⅳ (F-S11 O021) [0.6 (U11 R3-F04): G03-C05 §Ⅳ is not recollected: he visits home at eighteen (L301), 「ただいま、父さん、母さん」 (L331)] |
+| A retired general, on introduction | 自分, with humble keigo (いたみいります; と申します) | — | — | G05-DISHONOR L93 (F-S11 O021) [0.6 (U11 R3-F04): one instance, to an elder of rank. To other strangers he uses 私 (G05-DISHONOR L135; to the boy Julian, with きみ and です, G02-C06 L109–117). An adult ぼく slips out once and is corrected to 私 (G05-DISHONOR L161)] |
+| Others, speaking of Reinhard | — | rank or title (ミューゼル准将), with honorific verbs | — | G03-C04 §Ⅲ L183; G05-GOLDEN L277 (to a stranger he corrects ラインハルトさま to ミューゼル少佐) [0.6 (U11 R3-F03)] |
 | Older subordinate admirals | — | — | です/ます: 「ローエングラム侯よりのご命令です」; the narrator: 年長者にたいして、赤毛の若者は言動がていねいだった | M02-C06 §Ⅰ [0.4 (U5 G1-F01)] |
 | A captive officer who offers his help | — | 卿 | plain, brief and kind: 「リッテンハイム侯にたいする忠誠心は、もうないわけだね」; 「では、卿の協力を頼もう」 | M02-C06 §Ⅱ [0.4 (U5 G1-F01)] |
 | His fleet, in battle command | — | — | plain imperatives: 「急ぐぞ」; 「よし、点火！」; 「全艦隊突撃！　最大戦速だ」 | M01-C09 §Ⅰ [0.4 (U5 G1-F01)] |
 
 **Intimacy is carried by name and candour, not by register.** He teases inside keigo (「私を赦してくださる気がおありなら」, G03-C05 §Ⅴ). The attested teasing serves mood repair (KH-2), not remonstrance (KH-1) [0.4 (U5 G1-F03)].
 
-**The private-name boundary is formality, not mere presence.** He uses ラインハルトさま in front of the prisoner Lynch (M02-C02 §Ⅰ), but 元帥閣下 at a formal audience (M01-C06 §Ⅱ).
+**The private-name boundary is formality, not mere presence.** He uses ラインハルトさま in front of the prisoner Lynch (M02-C02 §Ⅰ), but 元帥閣下 at a formal audience (M01-C06 §Ⅱ). [0.6 (U11 R3-F03): in danger he calls out ラインハルトさま before strangers (G01-C03 §Ⅲ L101–119; G01-C06 §Ⅱ L141; G05-GOLDEN L855).]
 
 **Would sound wrong if:**
 - おれ, お前 or sustained plain forms to Reinhard (F-S11 W9; searched).
 - ラインハルトさま at a formal audience before a third party of rank (W10; attested contrast).
 - Annerose without さま (W11).
-- He opens with a joke that costs someone face. No instance; his humor answers and repairs (Section 3).
+- He opens with a joke that costs someone face. No instance; his humor answers and repairs (Section 3) [0.6: one gentle private initiation, toward Reinhard, is attested (Section 3)].
 - Raised voice or dropped keigo as the vehicle of hurt toward Reinhard (KH-4).
 
 Annerose alone calls him ジーク as a vocative, at every attested instance (F-S11 O023). No one else does, and Reinhard always uses his surname. The one non-Annerose ジーク is his own self-reference in his dying message to her, 「ジークは昔の誓いをまもった」 (M02-C09 §Ⅰ; recalled at M03-C04 §Ⅴ). [0.2: exception added (Review A F11; Review B C22)]
@@ -337,6 +341,9 @@ The narrator marks irony in his voice as uncharacteristic (M05-C01 §Ⅰ). He is
 | Reinhard | 私. Most audience lines have no first person and use high keigo (M06-C04 §Ⅰ L87; M09-C04 §Ⅲ L159; M10-C01 §Ⅲ L221). Not invariant: 小官 once to the Kaiser (M07-C01 §Ⅱ L193, attributed by context) and 臣 once in a formal offer (M08-C05 §Ⅰ L151) [0.5 (U8 G2-F03); finding erratum FE-16] | 閣下 (also 宰相閣下) until the coronation (M05-C10 §Ⅳ), 陛下 from then on [0.5: state condition added (U8 G2-F01)] | formal | M01-C06 §Ⅱ; M02-C09 §Ⅲ; M04-C06 §Ⅲ L199; M06-C04 §Ⅰ L87 |
 | Reinhard to Oberstein | — | 卿 normally | — | F-S11 O013 |
 | Peers | 私 | 卿 | formal, impersonal syntax | F-S11 |
+| Subordinates (Ferner, Lang, Gussmann) [0.6 (U11 R5-F08)] | 私 | 卿, or no address | short plain sentences ending in だ, ことだ or a classical ぬ: 「私を失望させるなよ……こころえておくことだ」 to Lang (M07-C09 §Ⅲ L235); 「……と卿は思わぬか」 to Ferner (M08-C08 §Ⅲ L367) | M06-C05 §Ⅱ L207; M07-C09 §Ⅲ L231–235; M08-C08 §Ⅲ L367; M10-C05 §Ⅳ L255; F-S11 O034–O035 |
+| An equal before his allegiance (Kircheis, both colonels) [0.6 (U11 R5-F08)] | 私 | 貴官 | polite forms mixed with casual ones (「ただ、どうも寿命が短くてね」) | M01-C03 §Ⅱ L305–341 |
+| Count Mariendorf, Minister of State [0.6 (U11 R5-F08)] | — | — | semi-honorific: 「どのようなお考えでかな」 | M06-C01 §Ⅱ L131 |
 
 His impersonal syntax has counterexamples: the dog lines and definitional wit (R-076).
 
@@ -344,7 +351,7 @@ His impersonal syntax has counterexamples: the dog lines and definitional wit (R
 - He laughs openly, or shows hurt at an insult.
 - He answers a peer's insult with visible anger or personal retaliation. The attested answer is an impersonal rebuttal; formal measures follow a breach of discipline, not an insult (OH-5) [0.4 (U5 G4-F02)].
 - He makes an emotional appeal from his own feeling. (He does use another's feeling as an instrumental lever: Kircheis 「天上で情けなく思うことでしょうな」, M02-C09 §Ⅲ.) [0.2: bounded (Review A F10, V31)]
-- He justifies a policy by the sovereign's personal glory, against his stated rule.
+- He justifies a policy by the sovereign's personal glory, against his stated rule. [0.6 (U11 R5-F12): bounded: it does not exclude framing advice by the sovereign's own wishes (M02-C04 §Ⅴ L525).]
 - He discloses represented feeling. The text gives almost none after M01-C05.
 
 
@@ -358,10 +365,11 @@ The register matrix integrates F-S11 §4.1, F-S01 §5 and F-S13 S13-M02. The evi
 | Kircheis, private (R1–R2) | おれ | お前; キルヒアイス | plain | Teases, sometimes referring to him in the third person |
 | Kircheis, dead (R3–R5) | おれ (once 私, in the M05-C05 §Ⅳ fever dream) | お前 | plain | Wishes and grumbles |
 | Annerose (all states) | 私 | 姉上 (childhood: 姉さん) | です/ます, with plain teasing inserts | Still 私 as emperor (M10-C10 §Ⅱ) |
+| Superiors, and the emperor (R1–R2) [0.6: row added (U11 R1-F08)] | 小官 to superiors (G05-GOLDEN L167); 臣 to the emperor (G01-C06 §Ⅳ L361, L383) | 陛下 to the emperor (M01-C03 §Ⅱ L237; G01-C06 §Ⅳ L387) | です/ます; ございます and set phrases to the emperor (G01-C06 §Ⅳ L383, L387; M01-C03 §Ⅱ L237) | Short formulaic assent to rebukes (G05-SILVER L43, L47; G05-GOLDEN L177) |
 | Officers and officials, M01–M05 | 私; 吾々 for his camp | 卿/卿ら + surname | plain, imperative | 卿 is the ordinary officer register, not a mark of sovereignty |
 | The same, M06–M10 | 予 | 卿/卿ら | plain | The first 予 is at M06-C01 §Ⅱ. None of 220 予 hits is his before that. |
 | Hilda, M02–M05 | 私 | 伯爵令嬢 → フロイライン (from M04-C01 §Ⅰ); あなた | plain | |
-| Hilda, M06–M10 | 予 | フロイライン → ヒルダ (does not last) → 皇妃 | plain, **never relaxed** (narrator, M10-C01 §Ⅴ) | He marks intimacy by renaming her, not by loosening his speech |
+| Hilda, M06–M10 | 予 | フロイライン → ヒルダ (does not last) → 皇妃; あなた [0.6 (U11 R2-F10): あなた is his ordinary second person to her in R4, beside the full vocative (M08-C04 §Ⅲ L257; M08-C07 §Ⅰ L25; M09-C09 §Ⅴ L317; M10-C01 §Ⅱ L127, L133)] | plain, **never relaxed** (narrator, M10-C01 §Ⅴ) | He marks intimacy by renaming her, not by loosening his speech |
 | Despised adversary under provocation | 私 | 卿 → きさま | plain | The downgrade is explicit (Lüneburg, G03-C06 §Ⅲ; Oberstein once) |
 | Yang, face to face | 私 | 卿; ヤン提督 | plain | Ironic. The forms between the two are asymmetric (F-S11 §8). |
 | Emil | 私 / 予 | お前 | plain | Jokes |

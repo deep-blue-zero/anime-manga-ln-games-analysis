@@ -24,6 +24,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It gathe
 
 **Revision 0.5 (after the U8 targeted source review).** Regenerated mechanically, with the same generator, from the models after the U8 draft 0.5 fixes. No row differs from 0.4: none of the 0.5 fixes changes a row the generator draws from. See `LOGH_MACRP_01_U8_DISPOSITION_RECORD.md`.
 
+**Revision 0.6 (after the U11 coverage review).** Regenerated mechanically, with the same generator, from the models after the U11 draft 0.6 fixes. Twelve rows differ from 0.5 (Reinhard → Annerose; Hilda → Reinhard; Reinhard → Hilda; Kircheis → Reinhard; Reinhard → Kircheis, alive and dead; Oberstein → Lang; Oberstein → Reinhard; Reinhard → Oberstein; Kircheis → Oberstein; Reinhard → Yang; Kircheis → enemies). Eight rows are new: a Reinhard → Reuenthal row from the Reinhard model, beside the existing one from the Reuenthal model, and seven rows in new dyads (Oberstein → Annerose; Oberstein → Ferner; Hilda → Kircheis; Hilda → Oberstein; Hilda → Reuenthal; Reinhard → his father; Kircheis → Yang and Julian). No row is removed. Each changed or new row carries its model's `[0.6 ...]` note. See `LOGH_MACRP_01_U11_DISPOSITION_RECORD.md`.
+
 **How to read it.** Each block is one dyad. Rows are directed (A → B is how A behaves toward B; ↔ is a mutual pattern; A / B is a comparison the model draws). "Source" names the model the row comes from. Where two models describe the same direction, both rows are kept: agreement between them is not independent corroboration (both derive from the same frozen findings), and a difference between them is a review item.
 
 **Priority dyads.** Dyads are ordered by how many models describe them, so the most cross-referenced relationships come first. The prioritized dyads of the declared scope (Reinhard ↔ Kircheis, Reinhard ↔ Annerose, Reinhard ↔ Hilda, Reinhard ↔ Yang, Yang ↔ Julian, Yang ↔ Frederica, Mittermeyer ↔ Reuenthal, Schönkopf ↔ Karin) are all present; most appear in the first blocks, and Reinhard ↔ Yang, which only two models describe from each side, appears later.
@@ -68,7 +70,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 |---|---|---|---|
 | Annerose → Reinhard | A1: soft question or brief admonition, delegated watching [0.4 (U5 G1-F05)]. A2: distance with terms. A3: hands him to Hilda; nurses him at the end | AN-1 to AN-3; M10-C10 §Ⅱ | MODEL_ANNEROSE |
 | Reinhard → Annerose | Accepts a light correction (「はい、わかっています」, G01-C03 §Ⅴ). Where his course is at stake he argues or shifts the point rather than simply accepting (G01-C06 §Ⅱ; G01-C05 §Ⅴ; G05-GOLDEN) [0.4: corrected; the locator was G01-C03 §Ⅱ (U5 G1-F05)]. Honest toward her through evasion rather than falsehood (G01-C05 §Ⅴ). Never visits her himself when he wants something (F-S13 §7) | Reinhard model RH-7 | MODEL_ANNEROSE |
-| Reinhard → Annerose | 姉上 and polite forms. He will not lie to her, and evades instead. Her request or light admonition is accepted without argument (F-S01 O017); where his course is at stake he argues or shifts the point (G01-C06 §Ⅱ; G01-C05 §Ⅴ) [0.4: bounded for consistency with the Annerose model (U5 G1-F05)]. He does not visit her himself when he wants something from her, and cannot ask what she wrote to Kircheis (M02-C08 §Ⅱ). Her letter urging him to consult Kircheis produced jealousy, not compliance. | — | MODEL_REINHARD |
+| Reinhard → Annerose | 姉上 and polite forms. He will not lie to her, and evades instead (one exception: Section 3, disposition 3 [0.6 (U11 R1-F06)]). Her request or light admonition is accepted without argument (F-S01 O017); where his course is at stake he argues or shifts the point (G01-C06 §Ⅱ; G01-C05 §Ⅴ) [0.4: bounded for consistency with the Annerose model (U5 G1-F05)]. He does not visit her himself when he wants something from her, and cannot ask what she wrote to Kircheis (M02-C08 §Ⅱ). Her letter urging him to consult Kircheis produced jealousy, not compliance. | — | MODEL_REINHARD |
 
 ### Bittenfeld ↔ Müller
 
@@ -130,9 +132,9 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Hilda → Reinhard | H1: strategic binding. H2: calibrated counsel and initiative for his life. H3: uncertain about her feelings, 「わからないわ」; respects him; reads his proposal as duty (M09-C02 §Ⅳ; whether that reading is accurate is UNRESOLVED) | HL-1, HL-2 | MODEL_HILDA |
+| Hilda → Reinhard | H1: strategic binding. H2: calibrated counsel and initiative for his life. H3: uncertain about her feelings, 「わからないわ」; respects him; reads his proposal as duty (M09-C02 §Ⅳ) [0.6 (U11 R4-F04): the narrator gives his motive at the time as responsibility for the night, and refusal to become like the dissolute Goldenbaum emperors (M09-C02 §Ⅴ L451), which supports the duty-and-responsibility half of her reading (M09-C02 §Ⅳ L391); whether he loved her is UNRESOLVED] | HL-1, HL-2 | MODEL_HILDA |
 | Reinhard → Hilda | Hears her, often does not comply where his pride or Yang is engaged, acknowledges her later (R-007); adopts her concrete proposals on the Reuenthal child (「……わかった、フロイラインにまかせる」, M07-C09 §Ⅴ) and on negotiation (M10-C04 §Ⅰ) [0.4 (U5 G1-F09)]; but her concrete reasons stop his relief of Lennenkamp (M05-C06 §Ⅲ), and with Reuenthal and Mittermeyer she halts his campaign against Iserlohn, the narrator calling the halt temporary (M07-C07 §Ⅳ) [0.2: Review B C03]. Sarcasm, then apology, without changing course (M07-C06 §Ⅰ); at M07-C07 §Ⅳ barbs and a scornful laugh end instead in a concession with weakened tone (Review B C05). Rebuffs her on Annerose (M07-C09 §Ⅴ). Rounds on her in grief (M08-C07 §Ⅰ). Asks her not to leave him alone (M09-C02 §Ⅲ). Does not notice her reactions (M08-C07 §Ⅰ) | Reinhard model | MODEL_HILDA |
-| Reinhard → Hilda | Hears her and often does not comply on Yang or war (M05-C06 §Ⅴ; M07-C06 §Ⅰ), but complies in bounded form when her reasons are concrete or joined by others (M05-C06 §Ⅲ, Lennenkamp's relief stopped; M07-C07 §Ⅳ, the Iserlohn campaign halted with Reuenthal and Mittermeyer, the narrator calling the halt temporary) [0.2: Review B C03]. Praises her on administration (M07-C03 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Apologizes to her (M07-C06 §Ⅰ; M10-C01 §Ⅴ). Does not press her for an answer to his proposal, though as an autocrat he could (M09-C04 §Ⅰ, §Ⅲ). Even late he sees her more as an adviser than as "the one woman" (narrator, M09-C09 §Ⅱ). | — | MODEL_REINHARD |
+| Reinhard → Hilda | Hears her and often does not comply on Yang or war (M05-C06 §Ⅴ; M07-C06 §Ⅰ), but complies in bounded form when her reasons are concrete or joined by others (M05-C06 §Ⅲ, Lennenkamp's relief stopped; M07-C07 §Ⅳ, the Iserlohn campaign halted with Reuenthal and Mittermeyer, the narrator calling the halt temporary) [0.2: Review B C03] [0.6 (U11 R2-F01): or when her advice keeps his dignity or defers rather than renounces his aim (M07-C06 §Ⅴ L381–385; M07-C07 §Ⅰ L59–71); joint advice not to fight or not to lead in person failed (RH-6)]. Praises her on administration (M07-C03 §Ⅰ). Rebuffs her on Annerose (M07-C09 §Ⅴ). Apologizes to her (M07-C06 §Ⅰ; M10-C01 §Ⅴ). Does not press her for an answer to his proposal, though as an autocrat he could (M09-C04 §Ⅰ, §Ⅲ). Even late he sees her more as an adviser than as "the one woman" (narrator, M09-C09 §Ⅱ). | — | MODEL_REINHARD |
 
 ### Julian ↔ Yang
 
@@ -154,9 +156,9 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Kircheis → Reinhard | Loyal, candid in private, braking by graded steps; defers to rank under the new rule; trusts the bond beyond what the structure warrants | KH-1, KH-4, KH-5 | MODEL_KIRCHEIS |
-| Reinhard → Kircheis (alive) | **Accepts correction when it is about staff matters** (M01-C09 §Ⅱ: enforces 「閣下はよせ」, takes Kircheis's advice on Bittenfeld). **Fails when it concerns his own complicity**: he admits the fact, asserts rank, and cannot apologize. He knows an apology would suffice (M02-C08 §Ⅰ). The No. 2 question publicly withdraws Kircheis's privilege of carrying a weapon (M02-C08 §Ⅱ; M02-C09 §Ⅰ). | — | MODEL_REINHARD |
-| Reinhard → Kircheis (dead) | A regulator. The pendant is fingered at punitive impulses and doubts. He answers Kircheis in the おれ/お前 register (M08-C05 §Ⅰ). His son's name is given in gratitude, not atonement, per the narrator (M10-C06 §Ⅴ). | — | MODEL_REINHARD |
+| Kircheis → Reinhard | Loyal, candid in private, braking by graded steps [0.6 (U11 R3-F11): he sometimes only offers material for Reinhard's thinking where a firm assertion is not needed (G05-MORNING L291). His agreement is sometimes grounded in his own belief (G03-C07 §Ⅳ L329); elsewhere the text records assent without its ground (G05-MORNING L649–653)]; defers to rank under the new rule; trusts the bond beyond what the structure warrants | KH-1, KH-4, KH-5 | MODEL_KIRCHEIS |
+| Reinhard → Kircheis (alive) | **Accepts correction when it is about staff matters** (M01-C09 §Ⅱ: enforces 「閣下はよせ」, takes Kircheis's advice on Bittenfeld). **Fails when it concerns his own complicity**: he admits the fact, asserts rank, and cannot apologize. He knows an apology would suffice (M02-C08 §Ⅰ). The No. 2 question publicly withdraws Kircheis's privilege of carrying a weapon (M02-C08 §Ⅱ; M02-C09 §Ⅰ). [0.6 (U11 R1-F03): small slights from Kircheis in R1–R2 (teasing, being outgrown, an unsatisfying answer) bring a petulant complaint or mock protest, the narrator's わがまま (G03-C05 §Ⅱ L157–159; M01-C01 §Ⅰ L37–39).] | — | MODEL_REINHARD |
+| Reinhard → Kircheis (dead) | A regulator. The pendant is fingered at punitive impulses and doubts [0.6 (U11 R2-F11): and also before a protective decision (M06-C04 §Ⅰ L117), while restraining his urge to attack (M07-C01 §Ⅱ L225–229), at the thought of a fine death (M07-C06 §Ⅴ L417) and under a lethal threat (M06-C01 §Ⅲ L289). He will not show or give up the pendant, even at mortal risk and against his officers' pleas (M06-C01 §Ⅳ L349–371)]. He answers Kircheis in the おれ/お前 register (M08-C05 §Ⅰ). His son's name is given in gratitude, not atonement, per the narrator (M10-C06 §Ⅴ). | — | MODEL_REINHARD |
 
 ### Lang ↔ Oberstein
 
@@ -164,7 +166,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 |---|---|---|---|
 | Lang → Oberstein | Servility; seeks his help; refused | LAH-2 | MODEL_LANG |
 | Oberstein → Lang | Uses him as a tool he never respected, hence never suspected (Mecklinger, SOURCE_ATTRIBUTED); alone perceives him as Rubinsky's instrument (M09-C04 §Ⅱ); "I doubt you are hated more than I am" (M09-C06 §Ⅱ; narrator: no irony) | F-S04 O036 | MODEL_LANG |
-| Oberstein → Lang | Uses him as a despised tool; narrator and Oberstein share a suppressed humour at Lang's expense (F-S06 O027) | — | MODEL_OBERSTEIN |
+| Oberstein → Lang | Uses him as a despised tool; narrator and Oberstein share a suppressed humour at Lang's expense (F-S06 O027) [0.6 (U11 R5-F11): the humour is a narrator's litotes: it cannot be said that he was not suppressing a poor sense of humour (M04-C06 §Ⅳ L291). He warns Lang against false accusation out of private spite (M07-C09 §Ⅲ L235)] | M04-C06 §Ⅳ; M07-C09 §Ⅲ | MODEL_OBERSTEIN |
 
 ### Mittermeyer ↔ Reinhard
 
@@ -186,9 +188,17 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke. When Reinhard withholds a plan, his represented thought is trust in his lord's competence (M05-C06 §Ⅳ) [0.2: added (Review B, B5)] | OH-1, OH-3, OH-4; M05-C06 §Ⅳ | MODEL_OBERSTEIN |
+| Oberstein → Reinhard | Serves the regime over the person's comfort; provokes when useful; accepts rebuke. When Reinhard withholds a plan, his represented thought is trust in his lord's competence (M05-C06 §Ⅳ) [0.2: added (Review B, B5)]. [0.6 (U11 R5-F04): what he thought of Reinhard as a ruler he never says. Readings, each with its viewpoint: Hilda surmises that Reinhard is his instrument (M03-C09 §Ⅳ L327); the narrator asks whether he and Reuenthal entrust different ideals to Reinhard (ではないか, M08-C01 §Ⅲ L179)] | OH-1, OH-3, OH-4; M05-C06 §Ⅳ | MODEL_OBERSTEIN |
 | Reinhard → Oberstein | Concedes his logic, resents the speaker; yet obeys a provocation in grief (F-S13 M01) | Reinhard model | MODEL_OBERSTEIN |
-| Reinhard → Oberstein | Concedes his logic and resents the speaker (F-S13 S13-M01). Obeys a provocation in grief (F-S13 O023). | — | MODEL_REINHARD |
+| Reinhard → Oberstein | Concedes his logic and resents the speaker (F-S13 S13-M01). Obeys a provocation in grief (F-S13 O023). [0.6 (U11 R1-F09, R2-F13): one mode among several. He rejects flatly, by appeal to a decision already made, advice touching Kircheis's standing; the narrator says he values Oberstein's schemes but does not count him a friend, and dislikes slander of his 分身 (M01-C10 §Ⅱ L181–185). He overrides him on protecting the innocent (M06-C04 §Ⅰ L113–129) and on his own security (M09-C04 §Ⅲ L147–161), and sets aside his mild objection to leading in person (M10-C07 §Ⅰ L85). He concedes on an appointment (M06-C08 §Ⅲ L263) and shelves Yang's recruitment on his argument (M07-C01 §Ⅱ L179–211); resentment of the speaker is not shown in those windows.] | — | MODEL_REINHARD |
+
+### Reinhard ↔ Reuenthal
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Reinhard → Reuenthal | [0.6: row added (U11 R2-F06)] Trust and defence: he angrily rejects the rumour of Reuenthal's treason and refuses an escort for his visit (M09-C04 §Ⅲ L147–161), and meets a suggestion of betrayal with cold anger before reasoning it through (M09-C05 §Ⅱ L155–167). He is affronted by Reuenthal's charges against his rule (M09-C06 §Ⅳ L419–423). Mercy only if Reuenthal bows: he refuses Müller's plea (M09-C07 §Ⅰ L45–59, L71). The narrator calls his feelings complex, tangled with a sense of betrayal (L65); in soliloquy he doubts that killing him will bring peace (L67–69). Whether he himself wanted to fight Reuenthal the narrator raises and leaves as conjecture (M09-C09 §Ⅱ L73–77). | — | MODEL_REINHARD |
+| Reuenthal → Reinhard | Loyalty conditional on brilliance (F-S13 O028); the located seed; a recurring fear of his own opening | RVH-2 | MODEL_REUENTHAL |
+| Reinhard → Reuenthal | Leniency in M07-C09: shared history, or strategic need for his top commander? UNRESOLVED (F-S13 §6). Restores his marshal's rank on hearing of his death (M09-C09 §Ⅱ) | — | MODEL_REUENTHAL |
 
 ### Reuenthal ↔ Trunicht
 
@@ -372,7 +382,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Kircheis → Oberstein | Does not guard against him (M01-C10 §Ⅱ); antagonism is not staged as his initiative | F-S01 O032 | MODEL_KIRCHEIS |
+| Kircheis → Oberstein | Does not guard against him (M01-C10 §Ⅱ) [0.6 (U11 R3-F06): beyond what is necessary, by deliberate choice: aware of Oberstein's cold gaze, he judges that his ties to Reinhard and Annerose cannot be broken and that he has nothing to hide (M01-C10 §Ⅱ L203). At their first meeting he suspects a trap and calls Oberstein 「どうも得体の知れない人」 (M01-C03 §Ⅱ L331, L367)]; antagonism is not staged as his initiative | F-S01 O032 | MODEL_KIRCHEIS |
 | Oberstein → Kircheis | Warns against him as number two (M01-C10 §Ⅱ) | OH-2 | MODEL_OBERSTEIN |
 
 ### Lang ↔ Rubinsky
@@ -407,7 +417,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Reinhard → Yang | One private interview, with a one-sided disclosure: his fullest spoken self-accusation about Kircheis, which Yang deliberately leaves unanswered (M05-C10 §Ⅱ). Trusts Yang's word. Refuses Hilda's counsel on Yang. | — | MODEL_REINHARD |
+| Reinhard → Yang | One private interview, with a one-sided disclosure: his fullest spoken self-accusation about Kircheis, which Yang deliberately leaves unanswered (M05-C10 §Ⅱ). Trusts Yang's word. Refuses Hilda's counsel on Yang. [0.6 (U11 R2-F04): he wants Yang in his service and has not wholly given it up (narrator, M07-C01 §Ⅰ L73; §Ⅱ L179, L209–211). He wants Yang to kneel and suspects he would lose interest if Yang did (narrator, M07-C06 §Ⅴ L443–445), and he needs him as an enemy (M08-C07 §Ⅰ L33–37). **Abstain** on recruit-or-destroy: the narrator leaves it undecided (M07-C06 §Ⅴ L443). After Yang's death he speaks of him with respect (M09-C07 §Ⅰ L83; M10-C07 §Ⅰ L89).] | — | MODEL_REINHARD |
 | Yang → Reinhard | Respect; courtesy; guilt at refusing; silence before Reinhard's self-accusation over Kircheis (M05-C10 §Ⅱ; R-021) | F-S12 O020; F-S13 O032 | MODEL_YANG |
 
 ### Attenborough ↔ Yang
@@ -473,13 +483,6 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 | Müller → Yang / Julian / Frederica | Respect for the enemy; honorific to Julian; apology on Julian's counter-question | F-S13 O063 | MODEL_MULLER |
 | Yang → Müller | Wishes (sincerely, NI) Müller had been born on his side | F-S13 O063 | MODEL_MULLER |
 
-### Reinhard ↔ Reuenthal
-
-| Direction | Conditioning | Evidence | Source |
-|---|---|---|---|
-| Reuenthal → Reinhard | Loyalty conditional on brilliance (F-S13 O028); the located seed; a recurring fear of his own opening | RVH-2 | MODEL_REUENTHAL |
-| Reinhard → Reuenthal | Leniency in M07-C09: shared history, or strategic need for his top commander? UNRESOLVED (F-S13 §6). Restores his marshal's rank on hearing of his death (M09-C09 §Ⅱ) | — | MODEL_REUENTHAL |
-
 ### Reinhard ↔ Trunicht
 
 | Direction | Conditioning | Evidence | Source |
@@ -492,6 +495,12 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
 | Admirals → Oberstein | Reuenthal: open sarcasm and loss of control. Mittermeyer: dislike without obstruction (R-079). Müller argues with him for a comrade and yields to the mandate (M10-C03) | F-S04; F-S13 | MODEL_OBERSTEIN |
+
+### Annerose ↔ Oberstein
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Oberstein → Annerose | [0.6 (U11 R5-F09)] He takes on telling her of Kircheis's death, having proposed the appeal to her (M02-C09 §Ⅱ L243–249) | OB1 | MODEL_OBERSTEIN |
 
 ### Annerose ↔ enemies' kin
 
@@ -769,6 +778,12 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 |---|---|---|---|
 | Reuenthal → Evangeline | Flowers as his fixed gift, always (narrator; REPEATED) | F-S06 | MODEL_REUENTHAL |
 
+### Ferner ↔ Oberstein
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Oberstein → Ferner | [0.6 (U11 R5-F02)] His aide: in a ministry whose officials carry out his orders with little judgment of their own, the narrator calls Ferner the exception (M10-C05 §Ⅳ L257). Answers his questions and challenges briefly, with reasons, unangered (Section 4) | M06-C05 §Ⅱ; M08-C08 §Ⅲ; M09-C09 §Ⅲ | MODEL_OBERSTEIN |
+
 ### Franz ↔ Lichtenlade
 
 | Direction | Conditioning | Evidence | Source |
@@ -805,11 +820,35 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 |---|---|---|---|
 | Greenhill → Yang | values his intellect, does not trust him; disappointment held long and internally. | — | COMPACT_DWIGHT_GREENHILL |
 
+### Hilda ↔ Kircheis
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Hilda → Kircheis | [0.6 (U11 R4-F01)] Never met him while he lived; owes him a debt for her father's life (M04-C01 §Ⅱ L207; M02-C02 §Ⅳ L331). See Section 4 | M04-C01 §Ⅱ L207 | MODEL_HILDA |
+
+### Hilda ↔ Oberstein
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Hilda → Oberstein | [0.6 (U11 R4-F05)] From M03 she sees his influence as a danger to Reinhard's humanity and resolves to oppose it if she must (M03-C09 §Ⅳ L325–337). She discounts a report that comes from Oberstein and Lang alone (M07-C09 §Ⅰ L11). Joint counsel in negotiation: M10-C04 §Ⅰ | M03-C09 §Ⅳ; M07-C09 §Ⅰ | MODEL_HILDA |
+
+### Hilda ↔ Reuenthal
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Hilda → Reuenthal | [0.6 (U11 R4-F08)] Wary of him from Vermilion on. Her parting wish to the two admirals is aimed at him (M05-C09 §Ⅲ L261–263). Asked about him, she avoids a quick answer, unusually for her, from an unease she cannot dispel (M07-C09 §Ⅱ L175–177). Her self-reproach is in HL-2 | M05-C09 §Ⅲ; M07-C09 §Ⅱ | MODEL_HILDA |
+
 ### Hilda ↔ her father
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
 | Hilda → her father | Persuaded him to side with Reinhard (M02-C02 §Ⅳ; R-073). Plain, frank register | — | MODEL_HILDA |
+
+### His father ↔ Reinhard
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Reinhard → His father | [0.6: row added (U11 R2-F18)] The narrator: he never forgave his father for selling Annerose, refused reconciliation until the father's sudden death, and attended the funeral only to spare his sister grief (M05-C03 §Ⅱ L111); 「彼の憎悪する父」 (M07-C01 §Ⅱ L173). | — | MODEL_REINHARD |
 
 ### Huang ↔ Lebello
 
@@ -895,11 +934,17 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 |---|---|---|---|
 | Peers → Kessler | Call him 提督 though he is not formally one; he is glad of it (OS) | F-S06 O039 | MODEL_KESSLER |
 
+### Kircheis ↔ Yang and Julian
+
+| Direction | Conditioning | Evidence | Source |
+|---|---|---|---|
+| Kircheis → Yang and Julian | [0.6 (U11 R3-F09)] Met at the prisoner exchange, where he represents the Empire: a friendly remark to Yang that formality is needed but absurd, and a handshake that is not perfunctory (M02-C01 §Ⅲ L291–299); a kind word to the boy Julian (G02-C06 L107–117) | M02-C01 §Ⅲ; G02-C06 | MODEL_KIRCHEIS |
+
 ### Kircheis ↔ enemies
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Kircheis → enemies | Mercy conditional on Annerose (Section 4); easy victories preferred to admirable enemies (M01-C02 §Ⅶ) | — | MODEL_KIRCHEIS |
+| Kircheis → enemies | Mercy conditional on Annerose (Section 4) [0.6 (U11 R3-F10): as a general condition this is the model's synthesis (AI). Lethal force against armed attackers; not against the unarmed (Section 4)]; easy victories preferred to admirable enemies (M01-C02 §Ⅶ) | — | MODEL_KIRCHEIS |
 
 ### Kircheis ↔ subordinates and occupied populations
 
