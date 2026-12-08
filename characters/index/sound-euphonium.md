@@ -27,6 +27,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
   - `asuka-tanaka-reviewed-corpus`: LIGHT_NOVEL VOLUME: Active-provisional Tier-A monograph (v0.2, audited_provisional) from first- and second-year pre-Kumiko retrospective material (Volume 10 S03, Volume 13 S02) through Volumes 1-3 and graduation, the Volume 4 calibration layer, the Volume 7 alumni return and the Volume 12 college state; Volume 14 supplies no direct Asuka state. Canonical audits on main record the Asuka Japanese realization gate as passed and the Kumiko-Asuka reciprocal audit as passed with binding mentorship and jurisdiction bridge constraints; independent native-speaker validation and final simulation promotion remain outstanding.; continuity `sound-euphonium-original-novels`
 - Reviewed current evidence:
   - [`hibike-asuka-character-monograph` — HIBIKE ASUKA CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_ASUKA_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`hibike-asuka-character-monograph-audit` — HIBIKE ASUKA CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_ASUKA_CHARACTER_MONOGRAPH_AUDIT.md)
   - [`hibike-asuka-japanese-realization-audit` — HIBIKE ASUKA JAPANESE REALIZATION AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_ASUKA_JAPANESE_REALIZATION_AUDIT.md)
   - [`hibike-kumiko-asuka-reciprocal-model-audit` — HIBIKE KUMIKO ASUKA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_ASUKA_RECIPROCAL_MODEL_AUDIT.md)
 
@@ -74,6 +75,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
 - Reviewed current evidence:
   - [`hibike-kumiko-asuka-reciprocal-model-audit` — HIBIKE KUMIKO ASUKA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_ASUKA_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-kumiko-character-monograph` — HIBIKE KUMIKO CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_KUMIKO_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`hibike-kumiko-character-monograph-audit` — HIBIKE KUMIKO CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_CHARACTER_MONOGRAPH_AUDIT.md)
   - [`hibike-kumiko-reina-japanese-realization-audit` — HIBIKE KUMIKO REINA JAPANESE REALIZATION AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_REINA_JAPANESE_REALIZATION_AUDIT.md)
   - [`hibike-kumiko-reina-reciprocal-model-audit` — HIBIKE KUMIKO REINA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_REINA_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-kumiko-shuuichi-team-oumae-reciprocal-model-audit` — HIBIKE KUMIKO SHUUICHI TEAM OUMAE RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_SHUUICHI_TEAM_OUMAE_RECIPROCAL_MODEL_AUDIT.md)
@@ -101,6 +103,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
   - [`hibike-kumiko-reina-japanese-realization-audit` — HIBIKE KUMIKO REINA JAPANESE REALIZATION AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_REINA_JAPANESE_REALIZATION_AUDIT.md)
   - [`hibike-kumiko-reina-reciprocal-model-audit` — HIBIKE KUMIKO REINA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_REINA_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-reina-character-monograph` — HIBIKE REINA CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_REINA_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`hibike-reina-character-monograph-audit` — HIBIKE REINA CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_REINA_CHARACTER_MONOGRAPH_AUDIT.md)
 
 <a id="shuuichi-tsukamoto"></a>
 
@@ -124,4 +127,5 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
 - Reviewed current evidence:
   - [`hibike-kumiko-shuuichi-team-oumae-reciprocal-model-audit` — HIBIKE KUMIKO SHUUICHI TEAM OUMAE RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_SHUUICHI_TEAM_OUMAE_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-shuuichi-character-monograph` — HIBIKE SHUUICHI CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`hibike-shuuichi-character-monograph-audit` — HIBIKE SHUUICHI CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH_AUDIT.md)
   - [`hibike-shuuichi-japanese-realization-audit` — HIBIKE SHUUICHI JAPANESE REALIZATION AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_SHUUICHI_JAPANESE_REALIZATION_AUDIT.md)
