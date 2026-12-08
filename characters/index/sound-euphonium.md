@@ -29,6 +29,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
   - [`hibike-asuka-character-monograph` — HIBIKE ASUKA CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_ASUKA_CHARACTER_MONOGRAPH.md) — **active provisional authority**
   - [`hibike-asuka-character-monograph-audit` — HIBIKE ASUKA CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_ASUKA_CHARACTER_MONOGRAPH_AUDIT.md)
   - [`hibike-asuka-japanese-realization-audit` — HIBIKE ASUKA JAPANESE REALIZATION AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_ASUKA_JAPANESE_REALIZATION_AUDIT.md)
+  - [`hibike-character-state-ledger` — Sound! Euphonium V2 character state ledger: Tanaka Asuka's per-volume state records (ASUKA@V01 to ASUKA@V13_RETROSPECTIVE)](../../series/sound-euphonium/03%20Longitudinal%20Ledgers/HIBIKE_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`hibike-kumiko-asuka-reciprocal-model-audit` — HIBIKE KUMIKO ASUKA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_ASUKA_RECIPROCAL_MODEL_AUDIT.md)
 
 <a id="kaori-nakaseko"></a>
@@ -73,6 +74,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
 - Analytical coverage:
   - `kumiko-oumae-reviewed-corpus`: LIGHT_NOVEL VOLUME: Active-provisional Tier-A monograph (v0.3, audited_provisional) over the locked Japanese prose corpus Volumes 1-14 plus the adult epilogue, with state tags from Volume 1 entry through the post-graduation and adult assistant-adviser states. The monograph still lists Japanese realization and cross-model tests as pending, but canonical audits on main record the Japanese realization gate as passed (Kumiko-Reina realization audit) and the Kumiko-Reina, Kumiko-Asuka and Kumiko-Shuuichi/Team Oumae reciprocal audits as passed with binding bridge or interface constraints; reciprocal tests with Kanade and Mayu, independent native-speaker validation and final simulation promotion remain outstanding.; continuity `sound-euphonium-original-novels`
 - Reviewed current evidence:
+  - [`hibike-character-state-ledger` — Sound! Euphonium V2 character state ledger: Oumae Kumiko's per-volume state records (KUMIKO@V01 to KUMIKO@V14_POSTGRAD)](../../series/sound-euphonium/03%20Longitudinal%20Ledgers/HIBIKE_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`hibike-kumiko-asuka-reciprocal-model-audit` — HIBIKE KUMIKO ASUKA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_ASUKA_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-kumiko-character-monograph` — HIBIKE KUMIKO CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_KUMIKO_CHARACTER_MONOGRAPH.md) — **active provisional authority**
   - [`hibike-kumiko-character-monograph-audit` — HIBIKE KUMIKO CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_CHARACTER_MONOGRAPH_AUDIT.md)
@@ -100,6 +102,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
 - Analytical coverage:
   - `reina-kousaka-reviewed-corpus`: LIGHT_NOVEL VOLUME: Active-provisional Tier-A monograph (v0.3, audited_provisional) over the locked Japanese prose corpus Volumes 1-14 through post-graduation, with a Volume 4 childhood-retrospective calibration state. Canonical audits on main record the Kumiko-Reina Japanese realization gate as passed and the Kumiko-Reina reciprocal audit as passed with binding bridge constraints; later counterpart tests, independent native-speaker validation and final simulation promotion remain outstanding.; continuity `sound-euphonium-original-novels`
 - Reviewed current evidence:
+  - [`hibike-character-state-ledger` — Sound! Euphonium V2 character state ledger: Kousaka Reina's per-volume state records (REINA@V01 to REINA@V14_POSTGRAD)](../../series/sound-euphonium/03%20Longitudinal%20Ledgers/HIBIKE_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`hibike-kumiko-reina-japanese-realization-audit` — HIBIKE KUMIKO REINA JAPANESE REALIZATION AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_REINA_JAPANESE_REALIZATION_AUDIT.md)
   - [`hibike-kumiko-reina-reciprocal-model-audit` — HIBIKE KUMIKO REINA RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_REINA_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-reina-character-monograph` — HIBIKE REINA CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_REINA_CHARACTER_MONOGRAPH.md) — **active provisional authority**
@@ -125,6 +128,7 @@ Reviewed analysis subjects in the `sound-euphonium` namespace of the [Character 
 - Analytical coverage:
   - `shuuichi-tsukamoto-reviewed-corpus`: LIGHT_NOVEL VOLUME: Active-provisional Tier-A monograph (v0.2, audited_provisional) over the locked Japanese prose corpus Volumes 1-14 through post-graduation; Volumes 5-6 and 13 carry no independent Shuuichi state. Canonical audits on main record the Shuuichi Japanese realization gate as passed and the Kumiko-Shuuichi/Team Oumae reciprocal audit as passed with binding interface constraints; independent native-speaker validation and final simulation promotion remain outstanding.; continuity `sound-euphonium-original-novels`
 - Reviewed current evidence:
+  - [`hibike-character-state-ledger` — Sound! Euphonium V2 character state ledger: Tsukamoto Shuuichi's per-volume state records (SHUUICHI@V01 to SHUUICHI@V14_POSTGRAD)](../../series/sound-euphonium/03%20Longitudinal%20Ledgers/HIBIKE_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`hibike-kumiko-shuuichi-team-oumae-reciprocal-model-audit` — HIBIKE KUMIKO SHUUICHI TEAM OUMAE RECIPROCAL MODEL AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_KUMIKO_SHUUICHI_TEAM_OUMAE_RECIPROCAL_MODEL_AUDIT.md)
   - [`hibike-shuuichi-character-monograph` — HIBIKE SHUUICHI CHARACTER MONOGRAPH](../../series/sound-euphonium/04%20Character%20Modeling/HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH.md) — **active provisional authority**
   - [`hibike-shuuichi-character-monograph-audit` — HIBIKE SHUUICHI CHARACTER MONOGRAPH AUDIT](../../series/sound-euphonium/08%20Audits%20and%20Manifests/HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH_AUDIT.md)
