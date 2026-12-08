@@ -18,6 +18,23 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+<a id="five-received-queue"></a>
+
+## Dialogue receiving after Manifest 51 — four additional recordings, 2026-12-07
+
+The numbered Manifest 51 subtotal remains **164 guards and 213 person-specific answers** (158 P0 and 55 P1). A separate focused review admitted four further physical guards and five individual dialogue answers. At this checkpoint, combining only Manifest 51 and the four additional guards yields **168 guards and 218 answers**, comprising **161 P0 and 57 P1**. Temari received P0 Q794 and P1 Q747, Sumika received her own P1 Q747 on that same guard, and Sena received P0 Q711 and Q738. These receipts resolve the listed questions in the current dialogue queue. The corresponding M53 and M56 dispatches retain their own status. A later numbered seal for one of these questions would not count as another individual answer. Three earlier applicability retirements remain separately recorded.
+
+| Remaining character | Open own P0 | Open central P1 |
+| --- | --- | --- |
+| Arimura Mao | Q651, Q709 | Q530, Q571 |
+| Katsuragi Lilja | — | Q523, Q658 |
+| Himesaki Rinami | Q736, Q797 | Q629, Q631, Q633, Q745 |
+| Shiun Sumika | Q674 | Q471 |
+| Hataya Misuzu | Q595, Q650, Q795 | Q575, Q803 |
+| **Total** | **8** | **11** |
+
+The other eight historical assignments have no pending entry in this dialogue list. This accounting does not decide musical sufficiency, whole-file inspection, a different edition, a separate character’s response or a manuscript’s individual Gate E. [Five bounded decisions](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers) · [Readiness by character](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md#five-dialogue-readiness)
+
 ## Schema
 
 | field | meaning |
@@ -1478,7 +1495,7 @@ The original Phase5 commissioning rows retain their historical priorities and qu
 | Katsuragi Lilja P0Q739 | adv_csprt-3-0031_03 /same50/RB | **STRENGTHEN ordinary pleasure/tentative analogy; PRESERVE fear/rest/unfinishedness tests.** Tender reflection turns to practical effort pledge. Corrected single RIGHT-fist states reject clasped prayer or continuous nod. |
 | Tsukimura Temari P0Q740 | adv_csprt-3-0049_02 /50/RC | **STRENGTHEN ordinary aid, PRESERVE broad dependence tests.** Self-imputed taunt is denied; standing success/joy, caught boast, gliding refusal and conditional aid remain separate. No actual contact/release/fall or excluded outcome established. |
 
-Three physical guards add four own-person P0 answers once: adopted local and public158/203→161/207. Current remaining Temari requests are P0Q794/P1Q747; Lilja's are P0Q735/Q769 and P1Q523/Q658. The full1.2 ledger has152P0 and55P1 answers,17ownP0 and13centralP1 pending; Source1.3 availability targets add none. Both individual GateE and GatesF/G remain OPEN, with no private-body or portrait acceptance.
+Three physical guards add four own-person P0 answers once: adopted local and public158/203→161/207. The remaining Temari requests at the Manifest 50 checkpoint were P0Q794/P1Q747; Lilja's are P0Q735/Q769 and P1Q523/Q658. The full1.2 ledger has152P0 and55P1 answers,17ownP0 and13centralP1 pending; Source1.3 availability targets add none. Both individual GateE and GatesF/G remain OPEN, with no private-body or portrait acceptance.
 
 **OPEN-RB-01↔RB-MED-C2** retains exact sparkler crackle extinction under mixed sound. Later bounded hearing rejects the shared initial near15-second placement. **OPEN-RC-01↔RC-C6** retains shake existence/continuity/onset/peak, release and excluded aftermath. Withdraw the frozen03c caption/typewriter-derived101.75–102.05 onset band: the displayed beat underway at102.200 cannot measure a shake. All26 clause states, five disagreements, six factual errata and qualified05P recovery/counterversion history remain effective. [Substantive receiving](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact guards, identities and observations](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). No redundant replay is commissioned by this filing.
 
@@ -1490,6 +1507,6 @@ Three physical guards add four own-person P0 answers once: adopted local and pub
 | Himesaki Rinami | Q763 (51/LB) and Q769 (51/LC) | Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 |
 | Shiun Sumika | Q735 (51/LA) and Q763 (51/LB) | Own P0 Q674 and central P1 Q471/Q747 |
 
-Current received totals are **164 physical guards and 213 own answers** following 161/207. The project has 158 P0 and 55 P1 answers, 11 own P0 and 13 central P1 still pending. Three prior applicability retirements remain distinct. The three guards named here count once across the six rows. The earlier Manifest 50 pending lists retain their date-specific scope. The Source Lock 1.3 availability overlay grants no additional inspection. No individual Gate E or corpus Gate F/G changes.
+At the Manifest 51 checkpoint, received totals were **164 physical guards and 213 own answers** following 161/207. The project has 158 P0 and 55 P1 answers, 11 own P0 and 13 central P1 still pending. Three prior applicability retirements remain distinct. The three guards named here count once across the six rows. The earlier Manifest 50 pending lists retain their date-specific scope. The Source Lock 1.3 availability overlay grants no additional inspection. No individual Gate E or corpus Gate F/G changes.
 
 [Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)

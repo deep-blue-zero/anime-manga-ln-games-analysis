@@ -419,6 +419,10 @@ Do not infer from Sena's instant `友達` adoption that Kotone has consented to 
 
 ---
 
+### December recording of the second part
+
+Kotone’s first-name-plus-title address matters because it answers Sena’s earlier invitation to dispense with ceremony while retaining some of that distance. Sena’s measured account of Kotone as the first person she wanted to develop as a Producer gives way to a sharp question and broken reply when the recruit criticizes her pitch. The performance strengthens the difference between conviction and persuasion. The encounter supplies no mutual agreement that the two are partners. [The requested address](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L56) · [Proposal and response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L78-L146) · [Recording and remaining disputed details](../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)
+
 # 16. `story_0014` — respect, rivalry, recruitment, and borrowed belief
 
 After Sena's live, Kotone says the performance was extraordinary but adds that it does not change her overall impression because she already respected Sena as an idol. Respect and willingness to be produced remain separate.

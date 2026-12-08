@@ -729,6 +729,12 @@ The source does not present this as malicious. It does prevent a clean claim tha
 
 ---
 
+<a id="five-sena-model"></a>
+
+### When someone else gets to decide what Sena’s offer means
+
+In the scouting conversation, Sena has good reasons to distinguish Kotone from her other prospects. She wants to become a Producer, and Kotone was the first person she wanted to develop in that capacity. Yet Kotone finds the promises too grand to feel real. Sena’s startled and fragmented answer makes the gap between her belief and her practical persuasive skill audible. By contrast, Rinami’s small offer of tea requires no grand promise. Sena can accept it, explain that she feels safe with Rinami and still decline a shoulder massage. Her refusal qualifies a common assumption about her. Trust makes certain admissions and gestures possible, while leaving her able to choose which kinds of help suit this encounter. [Recruitment and tea, with edition-specific limits](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)
+
 # 25. Saki: “another me” and the rival Sena did not produce
 
 The Dear 025–026 reading of Hanami Saki is one of the most important late-route judgments.

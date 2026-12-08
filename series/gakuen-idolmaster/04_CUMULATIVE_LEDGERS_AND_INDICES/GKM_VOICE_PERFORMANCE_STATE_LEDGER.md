@@ -672,3 +672,16 @@ These four own answers use three physical guards; the shared RB guard is counted
 | Rinami Q769, LC | Warm photo appraisal and careful support, quieter personal parallel, later chuckle and playful hypothetical. | Parents’ feelings are her inference. The past daily calls are narrated. No exact seam continuity or new kinship. |
 
 [Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+<a id="five-voiced-exchanges"></a>
+
+## What the focused support recordings let a listener distinguish
+
+| Source and speaker | Performed finding | What remains open |
+| --- | --- | --- |
+| Q794, Temari | Excitement in the author-marked inner turns gives way to formal preparation and halting coaxing. She then says aloud, softly, how the animal feels. | Exact processing of the inner voice, breath sequence and final small sound. [Cat scene](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) |
+| Q747, Temari and Sumika | The native reviewer heard Sumika soften her invitation and answer the refusal lightly. Temari pauses, reconsiders her wording inwardly, explains herself aloud and later protests. | The printed ellipsis, audible nonlexical sound and marked private turn are distinct. Sumika’s awareness of the pause remains open. The cue onset has competing estimates of about 39 s and 43–44 s. [Two individual answers](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) |
+| Q711, Sena | The pauses in her explanation of why Kotone is special precede a sharp question, broken phrases and a louder cry after Kotone criticizes the approach. | The memory’s precise acoustic treatment and the last vowel’s endpoint. [Scouting scene](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) |
+| Q738, Sena | The focused reviewer distinguishes a short exhale during the unfinished to-do list and a fuller one after tea is accepted. The closing refusal hesitates audibly. | Duration and exact end of the refusal, treatment after the cap and the private motive for refusing. [Council room](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) |
+
+These are attributed hearings of the mixed program audio over the listed cue intervals. No stem, calibrated breath measurement or continuous facial track was examined for these answers. [Exact windows](GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings)

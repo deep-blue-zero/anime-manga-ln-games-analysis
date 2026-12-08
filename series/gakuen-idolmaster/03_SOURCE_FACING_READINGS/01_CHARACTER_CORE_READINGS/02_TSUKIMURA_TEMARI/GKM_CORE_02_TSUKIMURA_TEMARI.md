@@ -1146,6 +1146,12 @@ The skating support shows another aspect of their relationship. Temari herself i
 
 The two modular supports are not dated stages of one development. Neither the finite-time analogy nor skating as live preparation proves leisure wholly independent of work. [Q739/Q740 exact evidence and alternatives](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Source/edition/guard index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The RC shake-onset band inferred from caption/typewriter progress is withdrawn; exact crackle extinction and actual shake/release remain open. Lilja's comparative help inRC grants her zero own-person Q740 credit.
 
+<a id="five-temari-model"></a>
+
+### When Temari lets someone see what she wants
+
+The cat scene gives Temari an ordinary preference with a condition she states herself. She worries that being touched might trouble the animal. Once the girl who knows it gives permission and Temari has time to prepare, the excitement heard in her inward turns becomes a softer, audible expression of pleasure. A bystander could hear that change without access to her thoughts. With Sumika, what becomes audible is a limit. Temari explains that pursuing the top idol position meant giving things up, and she no longer knows how to have the kind of fun Sumika proposes. Her inward doubt concerns how harshly she spoke. She still objects when Sumika pulls her along. For a new situation, a change from refusal to personal explanation is evidence that Temari has chosen to tell someone more. Her consent to the proposed activity needs a separate sign. [Two recorded support scenes and their limits](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari)
+
 # 13. Songs and provisional musical identity
 
 ## 13.1 Textual status versus audiovisual status

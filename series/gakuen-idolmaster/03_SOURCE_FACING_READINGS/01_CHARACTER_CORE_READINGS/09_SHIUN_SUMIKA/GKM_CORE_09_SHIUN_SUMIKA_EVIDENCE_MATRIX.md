@@ -151,3 +151,11 @@ Use the [source-facing Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT
 | `META-SUMIKA-PG-B` | S2 / B; Official work and retained description L3 | ACCEPT bounded work association. Label work/credits and Sumika-named artwork plus retained naming support association; discrepant release dates remain unharmonized. |
 
 No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.
+
+## December focused test of Sumika’s invitation
+
+| Question | Decision | Falsifying pressure |
+| --- | --- | --- |
+| P1 Q747, support 3-0036 part 02 | **STRENGTHEN.** Sumika moves from a practical shopping need to an explicitly personal invitation, then offers to teach Temari how to enjoy the preparations. | A light outward response to the refusal cannot establish immunity to hurt. Temari’s final protest tests whether Sumika has recognized the limit of the invitation. |
+
+[Independent listening and exact source](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) · [Implications for Sumika’s ordinary conduct](GKM_CORE_09_SHIUN_SUMIKA.md#five-sumika-model)

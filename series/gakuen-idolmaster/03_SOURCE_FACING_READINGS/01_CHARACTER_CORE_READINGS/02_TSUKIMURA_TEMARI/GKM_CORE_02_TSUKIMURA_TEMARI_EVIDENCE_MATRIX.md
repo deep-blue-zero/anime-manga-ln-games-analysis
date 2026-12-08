@@ -279,3 +279,12 @@ The rows below receive revision88 recordings without replacing historical claim 
 | TMR-C03 / TMR-P04 / TMR-B02 | **PRESERVE** | Q740 pressures uninterrupted helplessness; Q677 supplies neighboring body-comment sensitivity. | No laziness/dependence resolution, eating-permission event, objective weight measure or diagnosis; original tests/confidence unchanged. |
 
 [Exact scene argument](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [26 states, five disagreements, six factual errata and both OPENs](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The false bow/clasped-hands/continuous-gesture and caption-derived shake-onset interpretations receive no support. This is no fresh author perception, new source1.3 answer, GateE or private-body acceptance.
+
+## December focused support questions
+
+| Question | Decision | Counterexample or limit |
+| --- | --- | --- |
+| Temari Q794, P0 | **STRENGTHEN** conditional openness. After permission and preparation, delight that began inwardly becomes audible in the outward fur comment. | Temari initially deflects, then explicitly raises the animal’s welfare after Hiro asks the girl. Strong inner affect does not entail purely reserved outward conduct. No visible contact or definite addressee of the thanks. |
+| Temari Q747, P1 | **STRENGTHEN** the distinction between revising a manner of delivery and revoking a decision. Temari discloses what aiming for the top cost her. | The private qualification is followed by explanation and a later objection. Sumika cannot be assumed to know the private thought. |
+
+[Audible and sampled evidence](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Consequence for reconstruction](GKM_CORE_02_TSUKIMURA_TEMARI.md#five-temari-model)

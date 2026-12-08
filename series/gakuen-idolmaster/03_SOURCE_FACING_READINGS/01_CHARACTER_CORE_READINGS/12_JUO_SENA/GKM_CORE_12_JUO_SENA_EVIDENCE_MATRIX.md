@@ -155,3 +155,12 @@ The new performance predicates are inherited from three frozen media-first accou
 | DEC05-SENA-P1-Q775 | REVISE edge / STRENGTHEN | Audible gratitude, surprise and teasing retain Sena’s viewpoint. | Late picture impressions rebutted; L154 excluded; private feelings OPEN. |
 
 [Source-aware character findings](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
+
+## December focused tests of persuasion and care
+
+| Question | Decision | Alternative or limit |
+| --- | --- | --- |
+| Sena Q711, P0 | **STRENGTHEN.** She articulates why she wants to develop Kotone, then loses her composure when Kotone appraises the pitch. | Kotone retained Sena’s title and questioned the claim of partnership. Conviction does not ensure successful recruitment. |
+| Sena Q738, P0 | **STRENGTHEN.** Sena accepts tea, explicitly locates her ease in Rinami’s company and then declines a shoulder massage. | The scene leaves room for self-discipline and embarrassment. It supplies no general aversion to touch, exclusive caregiver or romantic outcome. |
+
+[Recordings and live interpretive alternatives](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) · [Living core](GKM_CORE_12_JUO_SENA.md#five-sena-model)

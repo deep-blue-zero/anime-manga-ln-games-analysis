@@ -1040,6 +1040,12 @@ may form audibly distinct performance states. This remains unverified until dire
 
 ---
 
+<a id="five-sumika-model"></a>
+
+### When the question changes from carrying supplies to enjoying the day
+
+Sumika starts by asking for help with something heavy. She goes on to tell Temari that she wants her to enjoy the preparations, acknowledging the wish as her own. When Temari says she no longer knows how, Sumika responds with affection for that side of Temari and offers to teach her. The performance supports the ease with which she keeps an awkward exchange going. It also supplies a limit to the model of Sumika as a reliable reader of other people. Temari’s thought that she spoke too harshly is private. Her last outward response is to object to being pulled. Sumika’s light tone cannot tell us how the refusal felt, and her friendliness alone cannot establish the other person’s agreement. [Recorded refusal and invitation](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
+
 # 22. Institutional findings
 
 Sumika contributes several important Phase-8 institutional questions.

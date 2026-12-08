@@ -401,6 +401,10 @@ Hiro then coaches Temari toward a calmer approach. Temari's exaggerated cat voic
 - **Temari — STRENGTHEN animal preference/vulnerability:** liking animals and being comfortable around them are separate variables.
 - **Temari register — STRENGTHEN:** intense internal softness toward small/cute beings can coexist with embarrassed, defensive external control.
 
+### December recording of the cat encounter
+
+In the third part, Hiro’s prompting, the girl’s permission and Temari’s request for time have separate owners. Temari’s two author-marked inward turns carry delight, while her later soft comment on the fur makes that delight audible in the scene. The girl reports that the cat was petted. The focused recordings include the cat’s sound but supply no view of hand-to-fur contact in the sampled images. [Invitation and permission](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0090_03.txt#L22-L85) · [Preparation and the girl’s report](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0090_03.txt#L100-L157) · [Native hearing and image limits](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari)
+
 # 17. `story_0091` — Sena, Misuzu, and Ume: nostalgia can be converted into future civic practice
 
 The candy-shop visit reveals a three-way competence inversion. Ume knows the atmosphere and products through ordinary childhood experience. Misuzu has some experience, including candy games with Temari. Sena, despite being socially prominent and materially capable, has eaten almost none of it. When challenged by unfamiliarity, Sena responds in characteristic excess: she eventually proposes buying three of everything.

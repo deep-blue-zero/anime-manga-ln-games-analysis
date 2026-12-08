@@ -174,3 +174,12 @@ Q677/RA joins L72–171 ofsupport2-0061 part01 to outward/inward contrast; Q739/
 **PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN C05/C06 only within those local predicates.** The six factual errata correct RA's cue/intact edge box, RB's upright76 posture, right-chest hand and distinct96.517 left-hip/99.934 right-chest endpoints, and Lilja's single-right-fist states. False bow/dissolve/clasped-hands/continuous-gesture readings are rejected where dependent on them. Withdraw the caption/typewriter-derived101.75–102.05 shake-onset/peak band; actual shake/release and exact crackle extinction remain OPEN. All historical measurements, release manifests and native clause states retain their identity.
 
 [Current detailed character scope](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Exact guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The earlier Q677/Q739/Q740 pending lists are historical checkpoints. Current Temari pending is P0Q794/P1Q747. GateE and corpus GatesF/G remain OPEN; this adds no song rendition, source1.3 or private-body acceptance.
+
+## Recorded support contrasts — 2026-12-07
+
+| Guard | Mixed-sound evidence | Sampled image and scope |
+| --- | --- | --- |
+| Q794, 3-0090 part 03 | Excited inward lines give way to formal preparation, broken coaxing and quieter outward delight. | Child 44.6 s shows the dark background and pale, feathered speech and name panels of the inward turn. At 68.2 s Temari is on screen with the coaxing caption. At 73.9 s the cat’s label appears over Temari. The girl’s later report of petting is a different witness from a picture of contact. |
+| Q747, 3-0036 part 02 | A spoken refusal, a nonlexical pause, an inward qualification and an outward explanation have different force. | At 65.3 s the dark background and pale, feathered speech and name panels mark Temari’s private line. At 90 s she is alone on screen with her objection. Neither the precise effect on the private voice nor a handhold is established. |
+
+**STRENGTHEN** the two Temari-specific dialogue answers within these intervals. [Recordings and cue limits](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings) · [Interpretation](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari)

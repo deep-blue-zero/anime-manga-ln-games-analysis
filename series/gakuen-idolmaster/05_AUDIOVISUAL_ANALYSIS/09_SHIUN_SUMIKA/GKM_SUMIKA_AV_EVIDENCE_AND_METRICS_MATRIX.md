@@ -79,3 +79,7 @@ parent_authority: GKM_SUMIKA_COMPLETE_AUDIOVISUAL_BASELINE.md
 | `ENDLESS DANCE [紫雲清夏 Solo]` | CD/PHYSICAL BACKFILL / NONBLOCKING | future repertoire enrichment only |
 | breadth-song commus | OPTIONAL / NONBLOCKING | performance range established; exact character-authorship context not claimed |
 | isolated vocal stems | unavailable | no pure timbre/dynamics claims |
+
+## Sumika on the shared supply-errand recording — 2026-12-07
+
+**P1 Q747, STRENGTHEN.** The native reviewer heard Sumika’s playful approach, softer personal invitation, light reply after the refusal and renewed offer to teach. Sampled child images at 58.8 and 80.5 s place her on her own turns. The opportunity to hear the nickname later in the reviewed cuts does not restore its trimmed beginning in the first clip. The earlier principal placed the changed backing around 39 s. The earlier specialist and critic, and the focused reviewer, heard it around 43–44 s. L70 specifies a one-second fade and does not decide the first audible note, digital silence or crossfade. Temari has a separate answer on this guard. [From practical help to an invitation](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0036_02.txt#L37-L99) · [Sumika’s response and Temari’s objection](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0036_02.txt#L124-L163) · [Physical guard and focused windows](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings)

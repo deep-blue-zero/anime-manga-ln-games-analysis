@@ -148,3 +148,12 @@ The accepted Q788/Q789 person scopes remain bounded by their separate parts/guar
 | DEC05-SENA-P1-Q775 | REVISE edge / STRENGTHEN | Audible gratitude, surprise and teasing retain Sena’s viewpoint. | Late picture impressions rebutted; L154 excluded; private feelings OPEN. |
 
 [Source-aware character findings](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
+
+## Two December support recordings — 2026-12-07
+
+| Guard | Mixed-sound evidence | Picture and inference limits |
+| --- | --- | --- |
+| Q711, 3-0013 part 02 | Deliberate pauses during Sena’s distinction between recruits precede a sharp question, broken reaction and louder cry when Kotone criticizes her. | The original child images at 73.6 and 95.4 s locate the professional turn and the later turned-aside reaction. A deep-red blush and an exact final-vowel endpoint are unsupported. Earlier accounts disagree about echo in the memory. |
+| Q738, 3-0038 part 03 | The focused reviewer distinguishes the list-ending exhale around child 16–17 s, the fuller one around 61 s and the hesitation in refusing the massage. | Child 16.8 s places the first sigh in the work-list exchange, 59.8 s shows a raised cup, and 94.7 s shows Sena with the refusal. Brewing and physical handover are outside those pictures. |
+
+**STRENGTHEN** these two answers for Sena. The audible source is mixed program sound. [Original upload clocks and focused cuts](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings) · [Character reading](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)

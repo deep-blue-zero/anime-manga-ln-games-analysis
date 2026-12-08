@@ -381,6 +381,10 @@ Sumika is especially plausible as a bridge when a high-discipline character does
 
 ---
 
+### December recording of the supply errand
+
+The shopping conversation supports two different readings at once. Temari worries about the manner of her refusal, then explains how pursuing the top position displaced other pleasures. Sumika receives that disclosure with affection and offers to teach her. Her response keeps the outing possible, but Temari’s protest at being pulled leaves the question of enjoyment unresolved. The private reflection belongs to Temari alone. [Temari’s distinct Q747 answer](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Sumika’s distinct Q747 answer](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
+
 # 13. `story_0037` — China and Hiro: novelty, incompetence, and the promise of continued friendship
 
 China enthusiastically lists autumn foods and discovers that Hiro has barely experienced many seasonal dishes. She immediately invites Hiro to her home for matsutake rice. Food again becomes a route by which China expands another person's ordinary-life experience.
@@ -419,6 +423,10 @@ Part 3 provides the relational counterweight. Rinami notices Sena's fatigue and 
 - **Rinami — STRENGTHEN:** her care often begins with noticing load before being asked.
 
 ---
+
+### December recording of the council-room tea
+
+Sena’s two exhalations fall at different parts of the exchange. The first follows the list of work still to do. The second follows her acceptance of tea. She says aloud that she feels safe with Rinami and declines the massage offered next. The source supports receptiveness to this specific help and control over its extent. The cup near Sena’s mouth is visible in a sampled image. How it changed hands remains unestablished. [Tea, ease with Rinami and refusal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0038_03.txt#L76-L137) · [Bounded recording](../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)
 
 # 15. `story_0039` — Sena and Kotone: correct belief, wrong baseline
 

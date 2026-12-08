@@ -885,3 +885,18 @@ The nine original recorded objects below include the two studio releases used by
 | [3D View](https://www.youtube.com/watch?v=AXSlKBZ4nQY&t=5s), [performance outfit](https://x.com/i/status/2121878773524238337), [household uniform](https://x.com/i/status/2121878968680988672), [live preview](https://x.com/i/status/2121874134615670784) | The first three support a backing comparison and sampled clothes. The fourth is a 115.755 s vocal preview. The critic used images at 15.5 s in part 1 and 47.5 s in part 2 to read the performance shirt. The preview’s sung wording has its own hearing limits. The full solo, illustrated MV and edited multi-venue showcase retain their separate identities. |
 
 [Component-level dispositions](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#dec-retained-controls-and-kanae-launch)
+
+<a id="five-recordings"></a>
+
+## Four support recordings used for five December dialogue answers
+
+All times are seconds. The first interval is on the full upload. The next column gives the guard on the retained child clip derived from that upload. The last column lists the child-clock intervals the new reviewers actually inspected twice. All intervals include the start and exclude the endpoint.
+
+| Recording and person | Upload guard | Child guard | Focused child intervals |
+| --- | --- | --- | --- |
+| [Sena’s recruitment of Kotone](https://www.youtube.com/watch?v=IekyUzmTYd8&t=75s), 3-0013 part 02, Q711 | [75,176.400) | [2.234,103.632) | [5,21), [22,36), [42,52), [55,76.8), [76.8,98.5), [98.5,103.632) |
+| [Sena and Rinami’s tea](https://www.youtube.com/watch?v=O8Yz0T6NKYg&t=162s), 3-0038 part 03, Q738 | [162.200,252.140) | [7.185,97.123) | [8,18), [23,32), [54,67), [71,84), [86,97.123) |
+| [Temari with Hiro, the girl and the cat](https://www.youtube.com/watch?v=tM4Hhi1YIZY&t=213s), 3-0090 part 03, Q794 | [213.625,296.250) | [9.625,92.248) | [13,18), [24.5,28), [34,51.5), [53.5,57), [61,75), [75,81), [84,90) |
+| [Sumika and Temari collecting supplies](https://www.youtube.com/watch?v=uvsx8rPKSkw&t=76s), 3-0036 part 02, Q747 for each | [76.951,158.690) | [9.785,91.522) | [13,24), [29,33), [35.5,44.5), [48,52), [52,69), [69,79), [79,91) |
+
+The reviewers received the mixed sound and sampled displayed images within these finite excerpts. The original child rates are nominally 30, 60, 30 and 30 frames per second in table order. The approximately one-image-per-second reviewer display limits conclusions about gestures and contacts. The same cue delivered twice is one distinct clip. Earlier witnesses and later replays are identified in the [received decisions](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers).
