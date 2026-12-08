@@ -9,13 +9,17 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Voice acting and dialogue
+
+## Written solos and their separate voices — 2026-12-07
+
+The [three complete written readings](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md) bring lyric coverage to eleven of twenty. Ume’s plural wish identifies the group addressed by the words. Saki’s number rows let a reader anticipate the missing term. Kotone’s printed interjections leave their singers unidentified. These observations supply no separate hearing of a syllable, an answer from a second voice or a stem. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
 
 ## Written lyric evidence and heard voice — 2026-12-06
 

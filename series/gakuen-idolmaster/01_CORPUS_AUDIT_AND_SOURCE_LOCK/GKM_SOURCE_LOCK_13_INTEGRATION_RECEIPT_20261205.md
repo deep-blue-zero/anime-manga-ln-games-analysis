@@ -8,7 +8,7 @@ source_boundary: "Source Lock 1.3 revision 93; historical locks and audiovisual 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 publication_state: "Reviewed continuing-branch projection; main authority effective only after merge"
 version: "1.2"
 last_updated: "2026-12-06 — Producer complete written portrait receiving and maternal undertaking precision; earlier distributed source filing preserved"
@@ -16,6 +16,10 @@ created: "2026-12-05"
 ---
 
 # Source Lock 1.3 — source acceptance and receiving receipt
+
+## Three more complete lyric texts — 2026-12-07
+
+Eleven of the twenty supplementary lyric texts now have accepted complete readings. Nine remain outside that set. The three additions are [春と光](../05_AUDIOVISUAL_ANALYSIS/10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md). The [source identities and twenty-one decisions](GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md) distinguish original wording, official association, narrative comparison and open edition questions. The current portraits and their source-facing character records receive the effects on competition, the experience of mastery and a performer’s relationship with her audience. This transaction adds no narrative admission or audiovisual guard.
 
 ## Further supplementary TEXT receiving — 2026-12-06
 

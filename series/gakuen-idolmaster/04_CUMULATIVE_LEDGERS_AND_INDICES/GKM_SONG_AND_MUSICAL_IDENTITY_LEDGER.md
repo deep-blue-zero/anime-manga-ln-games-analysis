@@ -9,7 +9,7 @@ last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings rec
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
-supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 ---
 
 # SONG AND MUSICAL IDENTITY LEDGER
@@ -692,3 +692,13 @@ The current intake total is **eight accepted whole supplementary TEXT units / tw
 | Kanae, メタモルフォーゼ | **PRESERVE** the flower identification in the official sheet. **OPEN** on the social preview's exact articulation. |
 
 [Source identities, method, recording clocks and contrary evidence](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
+
+## Three solo lyric texts and the person being addressed — 2026-12-07
+
+The three works change what the imagined listener can do: join a shared wish, complete a number pattern or decide what to give a performer who has made her appeal visible. Eleven of the twenty supplementary lyric texts now have accepted whole readings. [Three-song receipt and complete dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md).
+
+**Ume · 春と光.** Ume uses a training target she understands and resists a forecast that claims to settle her future. She wishes the singing group good fortune at L56. The closing image of late flowering retains her ambition to surpass others. [Complete reading](../05_AUDIOVISUAL_ANALYSIS/10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Tests and edition limits](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md).
+
+**Saki · nazonazo.** The interrupted number game lets a reader anticipate 21. In Saki’s story rapid learning can end in a plateau, and Sena helps Saki recognize how much usable repertoire learning from others can give her. [Complete reading](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Tests and edition limits](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HANAMI_SAKI/GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md).
+
+**Kotone · 神かわいい.** The lyric exposes a public pitch while protecting a feeling the speaker calls real. Kotone’s Dear 024 connects wanting an audience’s affection to what its ticket holders deserve. The lyric’s listener remains unnamed. [Complete reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Tests and edition limits](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md).

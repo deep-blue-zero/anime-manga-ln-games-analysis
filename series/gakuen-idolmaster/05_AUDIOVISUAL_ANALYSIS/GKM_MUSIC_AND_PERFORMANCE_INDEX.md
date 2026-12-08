@@ -9,7 +9,7 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 created: "2026-09-09"
 last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded scene scores for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
@@ -21,9 +21,15 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 [December recording and performance comparison](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md) identifies the bridge staging in two *Unbalance* editions, tests the repeated passages in Lilja's and Sumika's instrumentals and compares three sections of Sena's two *Roar* instrumentals. It also locates Sumika's exchange with Saki, Sena's reaction to Kotone and Kanae's printed refrain. Its numerical results and sampled frames have separate scopes from the original listeners' judgments.
 
-## Current supplementary lyric TEXT scope — eight whole readings, 2026-12-06
+## Current supplementary lyric TEXT scope — eleven complete readings, 2026-12-07
 
-The latest receiving adds [いつかのわたし — complete TEXT reading](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md). Their complete, independently criticized arguments retain the admitted Japanese narrative countercases, hypothetical overreadings and open persona/performance questions. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) identifies all three exact wording witnesses and twenty bounded decisions. Current intake: **eight accepted whole TEXT units of twenty; twelve other TEXT units undispatched**. Earlier two- and five-unit paragraphs below retain their dated checkpoints.
+Eleven of the twenty supplementary lyric texts now have accepted complete readings. Nine remain outside that set. The three solo texts offer a group to join, a puzzle to solve and a public pitch whose speaker discloses the risk she is taking. Their performance realization remains an edition-specific question. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+<a id="current-supplementary-lyric-text-scope--eight-whole-readings-2026-12-06"></a>
+
+## December 6 checkpoint — eight complete lyric readings
+
+The latest receiving adds [いつかのわたし — complete TEXT reading](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md). Their complete, independently criticized arguments retain the admitted Japanese narrative countercases, hypothetical overreadings and open persona/performance questions. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) identifies all three exact wording witnesses and twenty bounded decisions. At that checkpoint, **eight of the twenty whole TEXT units had been accepted**, with twelve then undispatched. Earlier two- and five-unit paragraphs below retain their dated checkpoints.
 
 These are supplementary written readings, not new listening, motion or sung-edition inspection. The three character-local operative AV wrappers, READMEs, living cores, evidence matrices and song ledger receive the bounded representation findings; original music papers and release maps retain their historical generation. No new guard, own-person answer or gate closure follows. [Song ledger](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SONG_AND_MUSICAL_IDENTITY_LEDGER.md).
 

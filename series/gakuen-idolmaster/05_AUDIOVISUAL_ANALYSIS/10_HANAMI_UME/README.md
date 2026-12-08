@@ -15,6 +15,10 @@ last_updated: "2026-11-12"
 
 # Hanami Ume — audiovisual analysis
 
+## 春と光 in print
+
+Ume uses a training target she understands and resists a forecast that claims to settle her future. She wishes the singing group good fortune at L56. The closing image of late flowering retains her ambition to surpass others. [Complete lyric study](GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Current audiovisual scope](GKM_UME_CARBON_PLAYBACK_SUCCESSOR.md) · [Character portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/22_HANAMI_UME.md)
+
 **Current recorded comparison.** Ume’s short first yes confirms her sister as the target. In the later exchange she reports her reserve admission and prior athletic display, then accepts Sena’s conditional council invitation. Each affirmative answers its immediate question. The exact samples and captions leave the rendering of the full athletic display unsettled. Ume asks whether the juniors may take the assignment, asks whether the proposals would work for everyone, and voices the idea of a memory unique to that day. In the final exchange she gives Misuzu the floor and then replies more brightly to her proposal to finish the work together. The result of the plan remains outside these windows. [Guarded Event 005 and 024 adjudication](../GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md)
 
 Current claim wording and item-level completion are recorded in the [Carbon playback successor](GKM_UME_CARBON_PLAYBACK_SUCCESSOR.md). The baseline and Phase 3 completion report retain their original inspection boundary.

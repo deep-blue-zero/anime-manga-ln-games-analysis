@@ -95,3 +95,11 @@ The seven-scene report **STRENGTHENS** the current character model through diffe
 ## What Saki calls Mao, 2026-12-07
 
 At support 3-0117 part 03 L89–91 the sisters greet Mao together. The C2 specialist and independent critic hear Saki use Mao’s surname (有村先輩) where Ume uses her given name. The single 一同 caption prints the surname. Both versions preserve the senior address. This is one instance of Saki’s usage in this play scene. [Corresponding cue and edition](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_JAPANESE_VOICE_AND_REGISTER_LEDGER.md#saki-and-ume-greet-mao-in-the-same-caption)
+
+## nazonazo — supplementary wording, 2026-12-07
+
+The puzzle is one the reader can solve. In each number game the middle line substitutes an exclamation for the expected 21 and the next line restores the number. The persona gets to recognize the answer herself while making room for another solver. Closing a proof furnishes an occasion to ask for a new one. [Complete lyric study](GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+Dear 003 makes quick uptake the beginning of a difficulty for Saki. Once her early gains stop, another attempt may expose a ceiling. Saki fears a decisive loss to Ume in Dear 008 and stays despite that fear. In Dear 025 Rinha notices how fast Saki understands. Sena values the range of moves teaching can put in her hand and asks her to think how to use them. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HANAMI_SAKI/GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md)
+
+Arrangement, opening instrumentation, exact clock offsets and vocal performances on the number rows are independent questions. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)

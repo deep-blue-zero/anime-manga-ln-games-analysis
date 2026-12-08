@@ -2053,3 +2053,11 @@ Saki can explicitly suspend competition for a defined professional task and tran
 ## Guarded comparisons of the Hanami sisters — 2026-11-25
 
 Saki speaks a lyric about an unseen future, then sets an audience goal and asks the group to rest. The listening scope includes the ending of her earlier conclusion. It leaves its opening outside the window. Saki says the performance felt shared with the audience. She encourages Ume’s wish to try more covers and answers her in spoken wordplay. The audience and performance reach this exchange through the participants’ accounts. [Guarded Event 026 and support comparison](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HANAMI_SISTERS_EVENT_026_AND_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## nazonazo and the pleasure and risk of an unfinished problem
+
+The puzzle is one the reader can solve. In each number game the middle line substitutes an exclamation for the expected 21 and the next line restores the number. The persona gets to recognize the answer herself while making room for another solver. Closing a proof furnishes an occasion to ask for a new one.
+
+Dear 003 makes quick uptake the beginning of a difficulty for Saki. Once her early gains stop, another attempt may expose a ceiling. Saki fears a decisive loss to Ume in Dear 008 and stays despite that fear. In Dear 025 Rinha notices how fast Saki understands. Sena values the range of moves teaching can put in her hand and asks her to think how to use them. [Saki’s ceiling](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_003.txt#L91-L159) · [Saki considers losing to Ume](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_008.txt#L238-L277) · [Rinha’s observation and Sena’s advice](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_025.txt#L576-L618)
+
+[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md)

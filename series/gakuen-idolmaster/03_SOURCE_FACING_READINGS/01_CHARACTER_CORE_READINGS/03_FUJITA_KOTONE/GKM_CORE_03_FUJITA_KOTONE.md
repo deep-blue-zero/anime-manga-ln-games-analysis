@@ -1675,3 +1675,11 @@ Kotone gives Mao the category of older friend, drawing on years of care for youn
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Kotone’s E022-01 responses move from noticing how Mao feels to giving practical directions. She describes caring for her younger siblings, and the lullaby is a spoken offer. Her earlier room suggestion and her private speculation about fatigue have different roles. The scene leaves cause, bodily measurements and unbroken transport open. [Guarded care and summer adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#training-accepting-help-and-asking-for-one-thing)
+
+## 神かわいい and the listener’s stake
+
+The speaker exposes her sales technique and admits wanting to be liked, then stakes more than the listener has promised to return. A hair/deity pun and a sweets/classical-language joke let the listener watch her work. The speaker asks that real tears pass as pretended even as she considers what she can make of them. Near the end, wanting someone changes to wanting their company, followed by thanks.
+
+In Dear 024 Kotone hopes every person who paid for an expensive ticket leaves smiling. In the separate Yellow Big Bang！ communication she describes working hard on singing and dancing cutely yet finding the show disappointing. In Dear 037 Kotone names the Producer as the person she loves, sets retirement as a boundary and eventually releases him from her request about a partner. That precision marks a limit on interpreting the lyric’s unnamed listener. [Kotone’s obligation to ticket buyers](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_024.txt#L42-L104) · [Kotone on her disappointing show](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-fktn-3-001_03.txt#L48-L118) · [Kotone sets a limit with the Producer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_037.txt#L111-L160)
+
+[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md)

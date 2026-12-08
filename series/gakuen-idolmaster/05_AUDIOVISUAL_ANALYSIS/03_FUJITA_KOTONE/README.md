@@ -15,6 +15,10 @@ last_updated: "2026-12-03 — guarded dialogue and sonic scope"
 
 # Fujita Kotone — audiovisual analysis
 
+## 神かわいい in print
+
+The lyric exposes a public pitch while protecting a feeling the speaker calls real. Kotone’s Dear 024 connects wanting an audience’s affection to what its ticket holders deserve. The lyric’s listener remains unnamed. [Complete lyric study](GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Current audiovisual scope](GKM_KOTONE_CARBON_AV_UPDATE_20261125.md) · [Character portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md)
+
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
 Q572 tests Kotone in Event 022 part 04, parent [1176, 1248). The Japanese mixed-audio accounts separate her hesitant older-friend formulation from Mao's quiet response and overt welcome. The sampled reaction and measured pauses and score remain separate from inferred feelings. Digital-silence checks qualify the continuous-frying report. [Guarded Event 022 and 024 adjudication](../GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#kotone-describes-an-older-friend)

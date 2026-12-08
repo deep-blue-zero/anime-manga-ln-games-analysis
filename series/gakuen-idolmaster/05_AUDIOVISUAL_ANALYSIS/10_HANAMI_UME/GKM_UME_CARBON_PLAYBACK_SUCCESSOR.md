@@ -87,3 +87,11 @@ Ume’s tentative proposal to let Rinami do all the thinking gives way to renewe
 ## What Ume calls Mao, 2026-12-07
 
 In support 3-0117 part 03 L89–91 Ume joins Saki’s greeting. The single 一同 caption gives 有村先輩. The C2 specialist and independent critic distinguish Ume’s 麻央先輩 from Saki’s surname address on the overlapping mix. Ume’s choice offers a familiar way to address Mao while keeping 先輩. The usage is specific to this exchange. [Corresponding cue and edition](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_JAPANESE_VOICE_AND_REGISTER_LEDGER.md#saki-and-ume-greet-mao-in-the-same-caption)
+
+## 春と光 — supplementary wording, 2026-12-07
+
+What grows late can still outgrow its rivals. The lyric persona begins with a retest and questions what that result can say about a future. She keeps the language of full marks for her energy, imagines finding an answer by moving first and wishes the singing group good fortune at L56. In the closing lines (L58–66), the late flower still hopes to bloom more fully than anyone. [Complete lyric study](GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+Hiro finds a 50-lap target in Ume’s training plan. Ume can explain why the number fits her experience. In the school Produce scene, three ways of responding to her difficulties are alternative choices. In Event 014 it is Hiro who reports and recalls being urged to share frustration. Ume says she would encourage someone else differently. Her song can invite company without naming the friend who answers. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md)
+
+Precise syllables, word reading, performer allocation and MV or musical delivery need edition-specific evidence. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)

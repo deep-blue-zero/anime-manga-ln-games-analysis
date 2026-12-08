@@ -1463,6 +1463,10 @@ The new Mao/Tsubame role-play and short-act/duet sources require sonic reassessm
 For the new text context see the [Mao/Tsubame93 reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md), [Event031 and supports](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [inherited revision readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md). The authored `inst-unit-006` cue and short-act→song plan do not close any sound/composition question. No whole-corpus replay or duplicate inspection of alias editions is commissioned by this filing.
 
 
+### Later TEXT decisions for three solo music requests — 2026-12-07
+
+The availability rows above preserve the original dispatch. For `AV-MUSIC-20261205-UME-HARU-TO-HIKARI`, `AV-MUSIC-20261205-SAKI-NAZONAZO` and `AV-MUSIC-20261205-KOTONE-KAMI-KAWAII`, the complete original wording has since been read and independently reviewed. Their outstanding performance questions concern Ume’s sung syllables, Saki’s opening and number-game delivery, and Kotone’s interjection voices and effect origins. The studio vocals and instrumental editions have distinct identifiers in the [three-song evidence table](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md). This textual disposition adds no new recording dispatch or P0/P1 closure.
+
 ## Manifest50 three support parts, four own-person answers — 2026-12-06
 
 The original Phase5 commissioning rows retain their historical priorities and questions. This dated receiving answers only the four named own-person predicates at SourceLock1.2/revision88. No other participant or part inherits credit. In particular, the old skating shorthand about dependence must be read with the standing-success/joy counterevidence and not as a settled psychological diagnosis.

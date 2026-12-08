@@ -52,3 +52,11 @@ Q572 tests Kotone in Event 022 part 04, parent [1176, 1248). The Japanese mixed-
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Kotone’s E022-01 responses move from noticing how Mao feels to giving practical directions. She describes caring for her younger siblings, and the lullaby is a spoken offer. Her earlier room suggestion and her private speculation about fatigue have different roles. The scene leaves cause, bodily measurements and unbroken transport open. [Guarded care and summer adjudication](../GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#training-accepting-help-and-asking-for-one-thing)
+
+## 神かわいい — supplementary wording, 2026-12-07
+
+The speaker exposes her sales technique and admits wanting to be liked, then stakes more than the listener has promised to return. A hair/deity pun and a sweets/classical-language joke let the listener watch her work. The speaker asks that real tears pass as pretended even as she considers what she can make of them. Near the end, wanting someone changes to wanting their company, followed by thanks. [Complete lyric study](GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+In Dear 024 Kotone hopes every person who paid for an expensive ticket leaves smiling. In the separate Yellow Big Bang！ communication she describes working hard on singing and dancing cutely yet finding the show disappointing. In Dear 037 Kotone names the Producer as the person she loves, sets retirement as a boundary and eventually releases him from her request about a partner. That precision marks a limit on interpreting the lyric’s unnamed listener. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md)
+
+Printed game cries, effects, parenthetic prompts and interjections identify compositional functions; exact voices, arrangement and stem sources are edition questions. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
