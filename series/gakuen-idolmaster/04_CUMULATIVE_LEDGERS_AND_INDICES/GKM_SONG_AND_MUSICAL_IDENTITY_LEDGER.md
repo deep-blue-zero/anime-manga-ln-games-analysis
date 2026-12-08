@@ -748,3 +748,7 @@ For Saki the two clocks explain how a voice can claim the entrance. For Tsubame 
 ## ガラクタロード in the jacket upload of Tsubame’s game-size solo
 
 In the 144.94 s jacket upload, the specialist described maximum density through 1:50–2:21. The critic heard sparse keys and lighter backing at 1:49–1:57, a rebuild, then a fuller attack at 2:00–2:03. The local drop and recovery in measured level corroborate that dynamic contrast. Instrument identification rests on the critic’s listening. The change can make the returning attack consequential even when the image gives the listener no stage movement to follow. Personnel at the very end, correspondence with the commercial solo and Kotone’s festival-card decision have separate evidence requirements. [Tsubame’s recording, measured intervals and outstanding editions](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#dec-tsubame-garakuta-game-upload)
+
+## Two ways of giving time to an ensemble address
+
+The designers of 「ねえ、言っちゃうよ。」 give four successive glyphs a change of color apiece, then use two colors to hold the same plea across a cut. Typography can separate an utterance into beats or extend its time on screen. In *Agitato* the production credits identify visual contributors to the trio’s address. Both ensemble works leave specific solo tags unresolved. [Editions, image sequence and credits](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

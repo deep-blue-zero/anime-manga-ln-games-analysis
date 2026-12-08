@@ -111,3 +111,7 @@ Arrangement, opening instrumentation, exact clock offsets and vocal performances
 ## nazonazo — the opening discovery
 
 In *nazonazo*, a cry of discovery gets the first word. The D1 listeners hear the voice begin before the backing on the studio record. They report that the published instrumental omits that opening cry. Later, its [7,9), [95,97) and [185,187) s passages appear exactly one second later on the studio clock. Saki’s associated persona can take the pleasure of proclaiming a solution before offering the listener the next problem. The measured offset and printed number game leave the editor and the singers of individual sounds unknown. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005) · [Studio release](https://www.youtube.com/watch?v=2EDobJKhch4)
+
+## The trio’s official music video
+
+Saki shares the address in *Agitato* with Lilja and Ume. The official video names visual artists and an MV producer. The exchange of sung parts still cannot be assigned from these cards. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

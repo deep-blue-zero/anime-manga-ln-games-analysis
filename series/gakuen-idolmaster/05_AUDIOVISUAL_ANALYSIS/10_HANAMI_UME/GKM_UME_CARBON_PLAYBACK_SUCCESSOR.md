@@ -99,3 +99,7 @@ What grows late can still outgrow its rivals. The lyric persona begins with a re
 Hiro finds a 50-lap target in Ume’s training plan. Ume can explain why the number fits her experience. In the school Produce scene, three ways of responding to her difficulties are alternative choices. In Event 014 it is Hiro who reports and recalls being urged to share frustration. Ume says she would encourage someone else differently. Her song can invite company without naming the friend who answers. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md)
 
 Precise syllables, word reading, performer allocation and MV or musical delivery need edition-specific evidence. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+## The trio’s official music video
+
+Ume performs the shared address in *Agitato* alongside Saki and Lilja. Their participation and the visual artists’ named credits establish two different kinds of contribution. A pictured figure cannot by itself settle who sings a particular tag. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

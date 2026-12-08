@@ -166,3 +166,7 @@ The complete readings and current individual-package wrappers carry substantive 
 The focused native replay reports a fade and approximately unaccompanied spoken tail in 51/LA. Three blind reports and the final observer’s neutral impression hear continuing piano. The accounts are retained with their respective exposure. No song identity, acoustic zero or performance of the recalled live follows. Other support cue IDs and guards preserve their scope.
 
 [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Visual authorship and the timing of words
+
+*Agitato* names its visual artists and MV producer on screen. In 「ねえ、言っちゃうよ。」 a request continues across seven pale-yellow and seven cyan frames. The credited singers appear in two different orders on the end card and in the provider description. [Original images, personnel and frame times](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

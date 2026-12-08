@@ -26,3 +26,5 @@ Saki, Lilja and Ume’s association with the trio gives different performers a s
 [Registered printed witness](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L68) · [December recording comparison](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#printed-repertoire-and-checked-recordings) · [Complete text inventory](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md)
 
 [Saki’s audiovisual package](01_HANAMI_SAKI/README.md) · [Lilja’s audiovisual package](05_KATSURAGI_LILJA/README.md) · [Ume’s audiovisual package](10_HANAMI_UME/README.md)
+
+The official video credits visual artists and an MV producer during the performance of this shared address. These credits can identify makers of the images. The assignment of individual sung tags remains open. [Original credit cards and reading](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

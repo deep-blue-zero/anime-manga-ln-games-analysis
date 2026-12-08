@@ -87,3 +87,7 @@ A self-promise can allow gradual growth and can demand continued proof. Dear004 
 ## Returning to the earlier pitch level in いつかのわたし
 
 On the publisher instrumental, the final chorus at [250,292) s matches the pitch-class profile of the earlier [58,100) s chorus most closely at zero transposition (r = 0.99419). This supports the critical review's challenge to an early account of a one-semitone lift. In the lyric, the speaker renews a promise to herself. Its return over a familiar tonal frame gives renewed commitment a musical form without certifying that the promised self has already been attained. The measurement applies to these choruses. The future or past reference of the address, precise vocal delivery and transient harmonic changes elsewhere have separate evidence requirements. [Recording, method and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
+
+## The trio’s official music video
+
+Lilja’s place in the *Agitato* trio supports reading the staged request alongside her own dealings with a teacher. Its visual and production credits establish the makers’ roles. The particular voice that sings a given tag remains open. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

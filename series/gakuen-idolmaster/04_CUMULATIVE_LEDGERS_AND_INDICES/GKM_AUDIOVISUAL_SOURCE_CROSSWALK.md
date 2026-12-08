@@ -918,3 +918,7 @@ The reviewers received the mixed sound and sampled displayed images within these
 52/A is XEmmMRaYPdI [493,581.100) s. Q736 is yjEeT3cdIDI (first/last attended parent picture 212/305.100 s). Q797 is Ux_vBnK4wIY (234.533/355.833 s). For Mao 023 the separate UAaemEktREU samples near 136, 267.021, 564.022 and 567.022 s concern a revision 93 communication and add no dialogue guard.
 
 [Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## Original picture clocks for two ensemble music videos
+
+The 2560 × 1440 *Agitato* source (hSg9Yb28vZA) supplies the personnel cards. The 1920 × 1080 「ねえ、言っちゃうよ。」 source (ebTsJRw7e0c) supplies the typography and end credits. Both were decoded at 24 frames per second. The 48 kHz measurement of the second video’s audio ending uses a separate clock. [Two registered originals, exact pictures and character limits](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

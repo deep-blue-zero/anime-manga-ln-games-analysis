@@ -78,3 +78,7 @@ With Mao, Temari invokes Rinha when she is frightened. Rinha has no speaking tur
 In Event 027 Temari’s invitation to eat ramen comes before the two pronounced cheek changes. Misuzu accepts, Temari celebrates and Misuzu reminds her to keep to their diet until then. The first blush override is L476 after Misuzu’s answer, and the second is L488 at Temari’s renewed agreement. L462 is the invitation. The order matters because a glad response to acceptance differs from already knowing Misuzu will say yes. [The costume proposal, the lesson and the invitation](../../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENTS_027_028_030_TRANSCRIPT_REFRESH.md#dec-costume-ramen)
 
 Event 004 offers a different sort of assent. When Temari says she will go to the festival, the 160.5 s central image gives her a dark upper-face shadow with short blue strokes under one eye. Sumika treats the agreement as the success of her appeal. Lilja still calls the premise a misunderstanding. [Temari’s expression in the festival control](../../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENTS_001_005_DEEP_READING.md#dec-festival-control)
+
+## The trio’s official music video
+
+Temari appears first on the end card and in the description of 「ねえ、言っちゃうよ。」. The two-line request holds across a cut from yellow to cyan. Its insistence belongs to the staging of the trio’s address. The available images leave its singer unidentified. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
