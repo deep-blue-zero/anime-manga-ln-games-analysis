@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C09 (Amritsar) to M10-C10"
 basis: "F-S05 §3.8 (primary); F-S06 O025, O030–O034, M7; F-S11 O039; F-S13 O002; reconciliation row R-071"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.1"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -67,7 +67,7 @@ The slowing in M10-C07 is some learned restraint (Attenborough mocks his new "ca
 | BIH-2 restraint holds through slights, breaks at the record | Procedural slights (kept waiting forty minutes) / insult to the collective record | Restrains himself "with his whole body" / lunges and grabs Oberstein | — | Detention | OBSERVED (M10-C03 §Ⅳ) |
 | BIH-3 escalate over a peer | A peer blocks him (Mecklinger withholding reserves) | Threatens to go over his head; insults him (えせ詩人) | An authority appeal by the peer escalates his anger (F-S05 §4) | — | OBSERVED |
 | BIH-4 contrition to the Emperor | Failure | Archaic court contrition; bows his head | — | — | CANDIDATE_POLICY (M07-C07 §Ⅱ; M08-C03 §Ⅴ) |
-| BIH-5 uptake from Mittermeyer | Mittermeyer's rebuke | 「おれが軽率だった」 at once | — | — | OBSERVED (F-S06 O034) |
+| BIH-5 uptake from Mittermeyer | Mittermeyer's rebuke on propriety or duty after an outburst [0.5: bounded (U8 G1-F06)] | 「おれが軽率だった」 at once (M10-C09 §Ⅱ L201–213). He also yields when Müller invokes the Emperor's peace of mind (M10-C04 §Ⅱ L229–235) | — | In a disagreement over policy or judgement he presses his case and takes it to the Emperor; Mittermeyer's practical objections do not stop him (M07-C01 §Ⅴ L397–417; §Ⅵ L531–533) | OBSERVED (F-S06 O034) |
 | BIH-6 consult when uncertain | An ambiguous enemy message | Consults Fahrenheit | — | Hypotheses bent toward battle; fails to report before the battle starts | OBSERVED (M08-C03 §Ⅱ) |
 | BIH-7 a junior's caution or rebuke | His cautious deputy chief of staff advises retreat, or rebukes him | No abuse is attested. The words 皇帝のお怒り register with him and he had already seen the point, but he decides on his own reading and charges (M08-C03 §Ⅲ); at 「声が大きすぎます」 he glares and invokes the family maxim on speaking loudly (M10-C03 §Ⅳ). In a rout his staff restrain him (M01-C09 §Ⅰ) | — | — | OBSERVED, one instance of each kind; beyond them, abstain (Section 9) [0.4: added (U5 G3-F04)] |
 
@@ -78,7 +78,7 @@ His register is the widest of the admirals inspected by S11: archaic humble to p
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
 | Reinhard, after a failure | — | わが皇帝 | archaic court contrition: 「宸襟をさわがせたてまつり」…許したまわんことを | F-S11 O039 (M07-C07 §Ⅱ; M08-C03 §Ⅴ) |
-| Reinhard, otherwise | — | 陛下 | forcefully polite; a defiant rhetorical question: 勝利か死か、ですか、わが皇帝 | M07-C01 §Ⅵ |
+| Reinhard, otherwise | — | 陛下 | forcefully polite; a defiant rhetorical question to the Emperor (M07-C01 §Ⅵ L533) [0.5: the line 勝利か死か、ですか、わが皇帝, formerly quoted here, is Reuenthal's (M08-C03 §Ⅴ L385–387); finding erratum FE-17 (U8 G1-F10)] | M07-C01 §Ⅵ |
 | Peers | おれ | 卿; 提督 | plain; riddle banter with Wahlen | M09-C08 §Ⅲ; M10-C01 §Ⅲ |
 | Juniors proposing in council what he judges foolish or dishonourable | — | きさま | abusive: 「ばかか、きさまは」 (narrator: 正直すぎる表現); 「そのていどのことが、きさまにはわからんか！」 | M05-C06 §Ⅳ; M08-C01 §Ⅲ [0.4: trigger added; not attested toward a junior's caution or rebuke, BIH-7 (U5 G3-F04)] |
 | A guard, detained | — | ironic 閣下 | jokes about poison: 「毒なんぞ、とうに免疫になっておるさ」 | M10-C04 §Ⅱ |
@@ -113,7 +113,7 @@ His register is the widest of the admirals inspected by S11: archaic humble to p
 | Coffee put down hard | SITUATIONAL gesture | F-S06 O032 |
 | Eats everything in detention | SITUATIONAL | M10-C04 §Ⅱ |
 
-His private life is a gap (F-S06 §7). **Do not supply it.**
+His private life is a gap (F-S06 §7), with one narrated exception: as of new imperial year 1 he is unmarried, having missed the chance to marry amid his campaigns (M07-C01 §Ⅴ L471) [0.5 (U8 G1-F09); finding erratum FE-18]. **Do not supply the rest.**
 
 ## 9. Counter-structure and abstention
 
@@ -121,7 +121,7 @@ His private life is a gap (F-S06 §7). **Do not supply it.**
 - **"Only the object of humour."** He also makes jokes, poor ones (F-S06 §6).
 - **"Does not hide reaction behind court sophistication."** Refined: he deploys court diction at will toward the Emperor (F-S11 §8).
 - **His advocacy's effect.** At M07-C03 the narrator deflates its causal role: it coincides with Reinhard's own wish.
-- **Abstain on:** whether the denial of sympathy for Iserlohn is face-saving; his private life; how he receives a junior's challenge to his plan in a staff meeting, which the text does not settle (BIH-7 and the Juniors voice row give the bounds) [0.4: added (U5 G3-F04)].
+- **Abstain on:** whether the denial of sympathy for Iserlohn is face-saving; his private life beyond his unmarried status (M07-C01 §Ⅴ L471) [0.5 (U8 G1-F09)]; how he receives a junior's challenge to his plan in a staff meeting, which the text does not settle (BIH-7 and the Juniors voice row give the bounds) [0.4: added (U5 G3-F04)].
 
 ## 10. Known limits
 

@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "M01-C05 / M01-C06 §Ⅱ (first meeting) to M10-C10"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S01 (Westerland); reconciliation rows R-061, R-076, R-079"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. 'Born blind' was not verified (LE-28)."
 analyst_exposure: POST_REVEAL
@@ -39,7 +39,8 @@ The selectors are: his office (staff officer, Minister of Military Affairs); the
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
 | OB1 entry | M01-C06 §Ⅱ | M02-C09 | ROLE | Stakes his life at the first meeting; shows his artificial eye; declares hatred of Rudolf and the dynasty; demands that Kircheis leave (M01-C06 §Ⅱ). Warns against a number two (M01-C10 §Ⅱ). Advises letting Westerland happen and recording it (A-02). Provokes Reinhard after Kircheis's death (M02-C09 §Ⅲ). |
-| OB2 minister | M03 | M10-C10 | ROLE | Dispersion and placement of concentrated power (OH-2). Hostage plan (M08-C05 §Ⅰ). The Lang instrument (M09). Detention plan, riot, admitted fault (M10-C05). Dies (M10-C10), leaving an order for his dog. |
+| OB2 chief of staff | M03 | M05-C10 §Ⅲ | ROLE | 総参謀長 (M03-C02 §Ⅲ L177; M04-C06 §Ⅲ L197; M05-C10 §Ⅲ L261) [0.5: state split; the former single "minister" state began at M03 (U8 G2-F02)]. |
+| OB3 minister | M05-C10 §Ⅳ (marshal and 軍務尚書, L453) | M10-C10 | ROLE | Dispersion and placement of concentrated power (OH-2). Hostage plan (M08-C05 §Ⅰ). The Lang instrument (M09). Detention plan, riot, admitted fault (M10-C05). Dies (M10-C10), leaving an order for his dog. |
 
 No developmental change in disposition is attested. His changes are of office and situation only.
 
@@ -62,7 +63,7 @@ No developmental change in disposition is attested. His changes are of office an
 
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
-| OH-1 aggregate calculus | A policy choice with lives at stake | Chooses the lower total cost, including covert or base means; offers himself as cost: hostage (M08-C05), envoy into the rebel base (M09-C06), removable by the marshals (M07-C01) | — | Discounts relational and symbolic costs (hatred, morale; "correct but unmoving", Ferner: "right and therefore hated"); relies on secrecy; misjudges a despised tool (Lang; Mecklinger's attribution) | CANDIDATE_POLICY |
+| OH-1 aggregate calculus | A policy choice with lives at stake | Chooses the lower total cost, including covert or base means; offers himself as cost: hostage (M08-C05), envoy into the rebel base (M09-C06), removable by the marshals (M07-C01) [0.5: bounded (U8 G2-F04): each self-offer is conditional, not a first choice: the envoy-hostage role only if there is no other candidate (M08-C05 §Ⅰ L151); removal if he is judged unfair (M07-C01 §Ⅰ L99); the envoy mission stated as a possibility, 「かもしれん」 (M09-C06 §Ⅱ L197)] | — | Discounts relational and symbolic costs (hatred, morale; "correct but unmoving", Ferner: "right and therefore hated"); relies on secrecy; misjudges a despised tool (Lang; Mecklinger's attribution) | CANDIDATE_POLICY |
 | OH-2 disperse concentrated power | Power concentrating near the sovereign | Warns, disperses, places; eliminates when triggered | — | Feeds the admirals' hatred | CANDIDATE_POLICY |
 | OH-3 provocation as a lever | The sovereign paralysed by grief; also a peer who opposes him in council | Provokes him (「こわいのですか、姉君が」, M02-C09 §Ⅲ). Praises him for blaming himself rather than Oberstein. Bound (0.2): the lever is not reserved for the sovereign; he provokes a peer in council (「いまにして良心に痛みをおぼえるか」, to Mittermeyer, M06-C08 §Ⅱ) and in the same scene admits his own carelessness (Review B C09) | — | — | OBSERVED (F-S13 O023: forces Reinhard toward Annerose) |
 | OH-4 correction from the sovereign | A rebuke from Reinhard | Accepts it tersely; ignores peers' moral outrage (F-S04 §4.5) | — | — | CANDIDATE_POLICY |
@@ -72,7 +73,7 @@ No developmental change in disposition is attested. His changes are of office an
 
 | Addressee | First person | Address | Register | Evidence |
 |---|---|---|---|---|
-| Reinhard | 私 | 閣下 / 陛下 | formal | M01-C06 §Ⅱ; M02-C09 §Ⅲ |
+| Reinhard | 私. Most audience lines have no first person and use high keigo (M06-C04 §Ⅰ L87; M09-C04 §Ⅲ L159; M10-C01 §Ⅲ L221). Not invariant: 小官 once to the Kaiser (M07-C01 §Ⅱ L193, attributed by context) and 臣 once in a formal offer (M08-C05 §Ⅰ L151) [0.5 (U8 G2-F03); finding erratum FE-16] | 閣下 (also 宰相閣下) until the coronation (M05-C10 §Ⅳ), 陛下 from then on [0.5: state condition added (U8 G2-F01)] | formal | M01-C06 §Ⅱ; M02-C09 §Ⅲ; M04-C06 §Ⅲ L199; M06-C04 §Ⅰ L87 |
 | Reinhard to Oberstein | — | 卿 normally | — | F-S11 O013 |
 | Peers | 私 | 卿 | formal, impersonal syntax | F-S11 |
 
@@ -106,6 +107,7 @@ His impersonal syntax has counterexamples: the dog lines and definitional wit (R
 - **"A cold schemer without scruple."** Countered by the dog, his self-inclusion among the costs, and the offer of the means to remove him (M07-C01). The rival reading, that these are instrumental performances, cannot be decided from the text.
 - **"No feelings."** The narrator calls this a prejudice (M06-C04 §Ⅰ; LE-31).
 - **"Humourless."** Narrowed to dry definitional wit plus a refusal to laugh (R-076).
+- **"The hand behind every plot."** He constantly conceives and proposes schemes against the Emperor's enemies, but the narrator calls the belief that he was behind the danger to Yang in M08 prejudice or overestimation, and places him elsewhere, absorbed in other work (M08-C05 §Ⅲ L313–317). Judge his authorship event by event, and abstain where the text does not assign it [0.5: added (U8 G2-F05)].
 - **Abstain on:** his interior after M01-C05; whether his death was a chosen substitution (the narrator leaves it explicitly open); any reaction to personal loss.
 
 ## 10. Known limits

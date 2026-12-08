@@ -29,7 +29,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; main series M01–M10 and g
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW is paratext only and is unused. No adaptation."
 temporal_boundary: "G05-SILVER (Imperial year 482, age 15) to M10-C10 §Ⅳ (death)"
 basis: "frozen finding records F-S01, F-S03, F-S11, F-S13 (primary); F-S04, F-S06, F-S10 (secondary); principal source checks recorded in the run's reconciliation register"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations (out of boundary). G05-INTERVIEW (paratext). The concordance (retrieval aid only, unreliable). Ruby glosses are lost in the working text, so readings given only in ruby cannot be checked."
 analyst_exposure: POST_REVEAL
@@ -44,7 +44,7 @@ The **selectors** are the developmental period, Kircheis alive or dead, office (
 | R1 gaiden youth (age 15–19) | G05-SILVER | end of G01 | — | Kircheis present daily. Contempt for the court is hidden behind performed deference, which the narrator says goes against his nature (G01-C01 §Ⅰ). The ethic of strength is already explicit at 17 (G05-MORNING §Ⅵ). |
 | R2 Kircheis alive, independent command | M01 | M02-C06 §Ⅶ | ROLE | Correction from Kircheis on staff matters lands (M01-C09 §Ⅱ). Oberstein joins (M01-C06 §Ⅱ). |
 | R2x rupture interval (exceptional) | M02-C06 §Ⅶ (consent to Westerland: 「わかった」) | M02-C09 §Ⅰ (Kircheis's death) | RELATIONSHIP | An unrepaired breach. Rank asserted against the friend (M02-C08 §Ⅰ). Do not generalize. |
-| R3 regent and conqueror | M02-C09 §Ⅲ | coronation, before M06-C01 §Ⅱ | RELATIONSHIP, ROLE | Self-blame. The pendant becomes a regulator. Annerose withdraws. Severity toward the living rises with grief (narrator M09-C06 §Ⅰ, stated as a general rule). |
+| R3 regent and conqueror | M02-C09 §Ⅲ | coronation, before M06-C01 §Ⅱ | RELATIONSHIP, ROLE | Self-blame. The pendant becomes a regulator. Annerose withdraws. Severity toward the living rises with grief (narrator M09-C06 §Ⅰ, stated as a general rule). [0.5: bounded (U8 G1-F01): the narrator also records the opposite trend toward his own commanders. After Kircheis's death his regret at his own narrowness became self-restraint, and he no longer meets their failures with heavy punishment, since nearly all of them, himself included, had lost to Yang (M09-C03 §Ⅱ L193); he tells a commander who failed that he is not blaming him and orders him to recover the loss (M08-C03 §Ⅴ L373–381). The grief-severity rule bears on enemies and defectors (RH-3). The narrator adds that this tolerance came late and that his nature remains severe (M10-C05 §Ⅳ L283–287).] |
 | R4 sovereign | M06-C01 §Ⅱ (first public 予) | M10, late | ROLE | Hilda is his adviser, then fiancée, then empress. A late personal warmth toward Mittermeyer (M09-C02 §Ⅰ; M09-C03 §Ⅱ; M09-C09 §Ⅳ). |
 | R5 terminal | M10-C10 | death, M10-C10 §Ⅳ | CONTEXT (illness) | Constitutional option and Felix as an equal friend (M10-C10 §Ⅳ). Annerose nurses him. |
 
@@ -89,7 +89,7 @@ The illness passages themselves were not inspected (F-S01 §7). R5's start is se
 | RH-7 Dependency concealed until collapse | He recognizes his dependence → blushes or changes the subject → asks openly only at collapse → shame afterwards | — | M09-C02 §Ⅲ–Ⅴ; F-S01 O011, O050 | — | An open request for comfort in a stable state | CANDIDATE_POLICY |
 | RH-9 Fair process in punishment and personnel | Pressure to punish or remove an official or subject | Fair trials and fair taxation are what the people's trust in the regime needs (M03-C02 §Ⅰ). Removing his own ministers as a concession to a rebel he refuses on grounds of sovereignty: 「この国の玉座にある者は誰だ」 (M09-C06 §Ⅰ) | He does not intrude on a subject's private conduct; reputation for it is not a ground (M07-C09 §Ⅱ) | — | — | CANDIDATE_POLICY. Motives are mixed: sovereignty and pride as well as legality [0.4: added (U5 G2-F01)] |
 | RH-10 Admitting error in appointment or judgment | Concrete evidence that his appointment or his reading of someone was wrong | Names the error in the first person and acts on it: 「レンネンカンプを登用したのは予の誤りであった」 (M06-C08 §Ⅲ); 「予は誤ったようだ」, of his reading of Oberstein (M10-C04 §Ⅰ) | Distinct from RH-2's interpersonal repair and from the failure toward Kircheis (§9) | — | — | OBSERVED [0.4: added (U5 G2-F02)] |
-| RH-8 Literal handling of social scripts | A joke or convention outside his experience → treats it as a proposal to evaluate, or borrows another's script (Mittermeyer's courtship advice; flowers chosen by others) | — | G03-C05 §Ⅱ; M09-C02 §Ⅳ; M10-C10 §Ⅰ (retrospective) | Laughs at Hilda's casual framing (M03-C04 §Ⅲ): reception, not initiation | Spontaneous, well-landed humor with a non-intimate | CANDIDATE_POLICY (F-S03) |
+| RH-8 Literal handling of social scripts | A joke or convention outside his experience → treats it as a proposal to evaluate, or borrows another's script (Mittermeyer's courtship advice; flowers chosen by others) | — | G03-C05 §Ⅱ; M09-C02 §Ⅳ; M10-C10 §Ⅰ (retrospective) | Laughs at Hilda's casual framing (M03-C04 §Ⅲ): reception, not initiation | Spontaneous, well-landed humor with a non-intimate [0.5: R4 teasing of subordinates from his rank (M10-C05 §Ⅳ L279–281) partly meets this; RH-8 is bounded to unfamiliar jokes and social conventions (U8 G1-F02)] | CANDIDATE_POLICY (F-S03) |
 
 ## 6. Voice model (Japanese)
 
@@ -159,7 +159,7 @@ Not established: his clothing and spending habits (not queried), and any taste i
 
 **Humor.**
 - With Kircheis: banter and play with rank.
-- His jokes are judged weak by the narrator and observers.
+- His jokes are judged weak by the narrator and observers [0.5: bounded (U8 G1-F02): this holds for jokes and conventions outside his experience (RH-8). In R4 he also teases subordinates he trusts, Hilda, Mittermeyer and Bittenfeld, with evident enjoyment, and the narration does not call these weak (M08-C07 §Ⅳ L259–263; M09-C03 §Ⅱ L187; M10-C05 §Ⅳ L279–281)].
 - He borrows scripts.
 - His "joke" to Hilda in M10-C04 §Ⅰ is UNRESOLVED as joke or real suspicion.
 

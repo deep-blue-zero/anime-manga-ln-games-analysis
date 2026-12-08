@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "childhood as recollected (M01-C01 §Ⅱ; M10-C06 §Ⅴ; G03-C05 §Ⅴ) and G05-SILVER (482) to his death at M02-C09 §Ⅰ"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation register rows R-004, R-005, R-006, R-013, R-016, R-024"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (retrieval aid only)"
 analyst_exposure: POST_REVEAL
@@ -52,7 +52,7 @@ Kircheis has no long developmental arc in the source. K1 → K2 is a change of R
 | Orients his appraisal of people by two tests: are they useful to Reinhard, are they kind to Annerose | G03-C05 §Ⅰ (NI, explicit); G05-SILVER (refusal of mercy after the insult to Annerose); G05-DISHONOR (credit given to Kaiserling) | HIGH (narrated interior plus conduct) | His shame at inwardly blaming the bereaved Beckmanns (G03-C05 §Ⅴ) shows a fairness that the two tests do not explain. |
 | Self-effacement and credit-giving as voluntary practice | G05-DISHONOR (credits Kaiserling, keeps his memory private); M02-C06 (courtesy to older subordinates, narrator) | MODERATE (two occurrences, one summary) | — |
 | Restraint more cautious than his temperament, by self-assigned role | G05-MORNING §Ⅰ (narrator); G05-DISHONOR (rude 「よけいなお世話だ」 when detached and provoked; narrator: anger and youth) | MODERATE | The temperament claim rests on the narrator. Only one lapse is staged. |
-| Humor that is responsive and repairing, not initiating | G03-C05 §Ⅴ (peace-offering cake; suppressed laughter); G03-C07 §Ⅰ (repartee about sarcasm); G01-C05 §Ⅱ, G05-SILVER (recasting a plan as eat-today) | HIGH | No case of him opening a joke at someone else's cost. |
+| Humor that is responsive and repairing, not initiating | G03-C05 §Ⅴ (peace-offering cake; suppressed laughter); G03-C07 §Ⅰ (repartee about sarcasm); G01-C05 §Ⅱ, G05-SILVER (recasting a plan as eat-today) | HIGH | No case of him opening a joke at someone else's cost. [0.5: bounded (U8 G1-F03): when Reinhard teases him, his attested replies vary: a protest (G01-C08 §Ⅰ L73–75), unvoiced reluctance (G03-C02 §Ⅳ L303–307), a riposte in kind (G01-C03 §Ⅴ L333), and calm reassurance after a barb (G03-C07 §Ⅰ L99). Teasing back is not his default.] |
 
 ## 4. Values and appraisal
 
@@ -114,7 +114,7 @@ Annerose alone calls him ジーク as a vocative, at every attested instance (F-
 ## 8. Domains
 
 - **Professional:** the narrator summarizes his independent command: occupied planets left to their inhabitants' self-government, order kept between planets, plunder strictly forbidden (M02-C06 §Ⅰ). Parts are staged: the breach of the mine field at Amritsar (M01-C09 §Ⅰ), and the use of a captive officer's testimony to call the enemy to surrender, after a brief check of his loyalty (M02-C06 §Ⅱ). He is privately critical of starving occupied populations to bind the enemy, though he shows it neither in words nor in his face (M01-C08 §Ⅳ) [0.4: "not staged scene by scene" corrected; concern for non-combatants added (U5 G1-F02)]. Model predictions about his operational choices are D2 at best.
-- **Ordinary life:** his own tastes are essentially UNKNOWN. Cream in coffee is ambiguous as to whose cup (G05-SILVER). Pocketing lettuce in childhood was complicity with Reinhard, not a dislike of his own (G01-C05 §Ⅱ). Trout with lemon juice is a childhood memory, not a stated preference (G03-C05 §Ⅴ). The only self-stated "dislike", about black-haired women, is a riposte whose sincerity the narrator leaves undecided (G03-C05 §Ⅱ; F-S03 O025). **Do not supply hobbies, foods or leisure habits.**
+- **Ordinary life:** his own tastes are essentially UNKNOWN. Cream in coffee is ambiguous as to whose cup (G05-SILVER). Pocketing lettuce in childhood was complicity with Reinhard, not a dislike of his own (G01-C05 §Ⅱ). Trout with lemon juice is a childhood memory, not a stated preference (G03-C05 §Ⅴ). The only self-stated "dislike", about black-haired women, is a riposte to Reinhard's teasing whose sincerity the narrator leaves undecided (G01-C03 §Ⅴ L333–335; F-S03 O025) [0.5: locator corrected from G03-C05 §Ⅱ, which has no such line (U8 G1-F04)]. **Do not supply hobbies, foods or leisure habits.**
 - **Money and status:** refuses privilege through Annerose (G03-C05 §Ⅰ). Nothing else is attested.
 
 ## 9. Counter-structure and abstention

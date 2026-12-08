@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused (its remark on his drinking is not a fictional fact). No adaptation."
 temporal_boundary: "G03 (Rosen Ritter, Valérie) and G02 (Julian's diary) to M10-C08 §Ⅳ"
 basis: "F-S07 O001–O019, S-M1..S-M3 (primary); F-S09 O001–O018, M-01, M-02; F-S12 O070–O075, M8; F-S13 O058, O064, O065; F-S02 O072, O074; reconciliation rows R-033, R-091, R-092, R-093, R-094, R-107"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance (used only for retrieval in S09; each instance read). The A/B-room anecdote (M04-C04 §Ⅰ) is hearsay the narrator says is unverified."
 analyst_exposure: POST_REVEAL
@@ -72,18 +72,20 @@ His professed wish to die of old age at 150 (M01-C06 §Ⅷ) does not predict his
 | SKH-4 accept substance under an ironic wrapper | Serious advice from a rival or pupil | Praises it mockingly ("the first sensible thing Poplin has ever said"). Acceptance of the advice is not shown in the cited window: he deflects again (M07-C08 §Ⅲ) [0.2: bounded (Review A F10)] | — | — | OBSERVED (M07-C08 §Ⅲ) for the ironic praise; acceptance not attested there |
 | SKH-5 organisational pivot | Loss of the leader | Insists on the fact ("Yang is dead"); frames the choice as dissolution or a representative; designs the succession | — | Avoids the intimate task of telling the widow ("men are useless at such times") | OBSERVED (M08-C06) |
 | SKH-6 push for higher stakes | Yang's caution after a success | "You could beat Reinhard" | Yang: subjective confidence does not produce objective results | — | OBSERVED (M04-C08 §Ⅴ) |
+| SKH-8 reading a political adversary's script | Thin information on what a political adversary is doing | Reads the adversary's constraints and likely script, and the part it assigns to him and his comrades; the narrator says his feelers reach further than the government supposes (M06-C05 §Ⅳ L333); Cazellnu credits him with seeing through the government's trick from scant information (M06-C08 §Ⅳ L399–401) | — | Worked out with Attenborough (M06-C05 §Ⅳ; M06-C07 §Ⅰ); one crisis; did not foresee Rockwell's opportunism (M06-C07 §Ⅲ L293). The 妄想 remark at M06-C08 §Ⅳ is an aside he qualifies at once (SKH-2) | OBSERVED (one crisis) [0.5: added (U8 G3-F01)] |
 | SKH-7 Reinhard's character as a constraint | Weighing whether Reinhard will resort to a base stratagem or coercion | Discounts it on Reinhard's pride and lack of baseness, and uses that reading to look for leverage: 「プライドの高い金髪の坊や」 will hardly resort to 「謀殺という手段」 (M08-C05 §Ⅰ); 「最大の味方は、フェザーンにいるかもしれんな」, without naming him (固有名詞を…口にしなかった, M10-C04 §Ⅳ); also M08-C09 §Ⅰ. The form is oblique: the narrator twice calls it 曲線的 (M08-C05 §Ⅰ; M08-C09 §Ⅰ) | Poplin answers that Reinhard's staff may think otherwise (M08-C05 §Ⅰ) | — | OBSERVED (M08-C05 §Ⅰ; M08-C09 §Ⅰ; M10-C04 §Ⅳ). That the M10 remark rests on the Kaiser's pride is Julian's reading [0.4: added (U5 G5-F04)] |
 
 ## 6. Voice model (Japanese)
 
 | Addressee and state | First person | Address | Register | Evidence |
 |---|---|---|---|---|
-| Yang | 私 | あなた; 提督; 閣下 | ですな / でしょうな; rebuke in honorific form 「いけませんな」; honorific imperatives 命令なさい, 決心なさい; archaic 「安んじておまかせあれ」 | F-S12 O070 |
+| Yang | 私 | あなた; 提督; 閣下 | ですな / でしょうな; rebuke in honorific form 「いけませんな」; honorific imperatives 命令なさい, 決心なさい [0.5: the archaic formula formerly listed here was said to Merkatz; see that row (U8 G3-F02; finding erratum FE-19)] | F-S12 O070 |
+| Merkatz, accepting a front-line command | — | — | archaic 「安んじておまかせあれ」, once | M07-C05 §Ⅲ L177–181 [0.5: row added (U8 G3-F02)] |
 | Peers, the regiment, Poplin, Attenborough | おれ | mock-formal 貴官 as a jab | plain | F-S12 O071; F-S09 O018 |
 | Julian | おれ | 坊や (G02) → ユリアン with お前さん | plain | F-S12 O073 |
 | Karin, first meeting (M07) | 私 | クロイツェル伍長 | operational | F-S09 O013 |
 | Karin, later (M09–M10) | おれ | rank and surname → 「カリン」 first at M10-C07 §Ⅴ | teasing: 「むりしなさんな、おれに会えてうれしいくせに」 | F-S09 O015, O016 |
-| Superiors in G03 | おれ and 私 mixed in one reply | — | — | F-S09 O006 |
+| Superiors in G03 | 私, with おれ breaking in (おれ and 私 mixed in one reply, F-S09 O006) | 連隊長どの; 基地司令官閣下 | です/ます or でしょうな; insolence carried by deadpan echo or irony inside polite form, not by archaic formulae | F-S09 O006; G03-C02 §Ⅴ L351–355, L437–443; G03-C03 §Ⅱ L155–161 [0.5 (U8 G3-F02)] |
 
 Register tracks relational positioning, not mood (F-S09 O018). 「金髪の坊や」 for Reinhard is not his signature; Trunicht uses it too (F-S12 C3).
 

@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C04 (arrest after the execution of a noble's kinsman) to M10-C10"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S05 (secondary); reconciliation rows R-020, R-025, R-026, R-060, R-064, R-075, R-079"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -37,7 +37,7 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
 | MM1 gaiden officer | G01-C04 | end of G01 | — | Executes an abusive noble's kinsman within a legal frame. Arrested; Reuenthal secures Reinhard's help. His oath, 「わが友オスカー・フォン・ロイエンタールとともに」 (G01-C04 §Ⅳ). |
-| MM2 senior admiral | M01 | M09-C07 (Reuenthal's revolt) | ROLE | Discretion for the friend at his own cost; protocol breach for him (M07-C09). Takes part, with disgust, in the Lichtenlade frame-up (M02-C09); issues the Heinessen ultimatum (M05-C09 §Ⅲ). |
+| MM2 senior admiral | M01 | M09-C07 (Reuenthal's revolt) | ROLE | Discretion for the friend at his own cost; protocol breach for him (M07-C09). Takes part, with disgust, in the Lichtenlade frame-up (M02-C09); issues the Heinessen ultimatum (M05-C09 §Ⅲ). [0.5: household (U8 G1-F08): married and childless until the adoption at M09-C09 §Ⅳ; the narrator calls this no flaw in their happiness (M03-C02 §Ⅳ L265) and also a pity (残念なことに, M07-C01 §Ⅴ L471).] |
 | MM3 commander against the friend | M09-C07 | M09-C08 §Ⅴ | RELATIONSHIP, ROLE | Duty to the Emperor governs action and friendship governs feeling (F-S13 M09). Near-murder of Lang (M09-C06), restrained by Kessler. |
 | MM4 after Reuenthal | M09-C09 | M10-C10 | RELATIONSHIP | Silent and tender at the death (F-S13 O039). Takes Felix in (M09-C09 §Ⅳ). Pledges unchanged loyalty "whatever the emperor does" (M09-C09 §Ⅳ). Asks Evangeline whether he could be a politician (A-10). Grumbles to the dead Reuenthal (A-22). Late personal warmth from Reinhard (R-020). |
 
@@ -66,6 +66,7 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 | MH-3 correction uptake by source | Correction | From the sovereign: instant. From a respected peer framing responsibility: yields, apologizes, offers atonement. From the friend: accepts. From a subordinate: brushes it off aloud, accepts it silently | — | — | CANDIDATE_POLICY (F-S04 MECH-MM-4) |
 | MH-4 protective fiction for the friend | The friend's dangerous private words | Feigned amnesia; "I didn't hear it"; accepts the "drunken joke" | — | A poor liar; the worry persists (F-S06 M3) | CANDIDATE_POLICY |
 | MH-5 trust-based assumption of consent | Domestic decisions | Assumes Evangeline's consent (bringing Felix home) and brokers through Hilda (F-S13 O040) | — | — | OBSERVED |
+| MH-7 restraining a peer | A peer's outburst, or a rash proposal by a fellow admiral | Restrains with concrete reasons (supply, legal grounds, the effect on others), not with appeals to principle (M07-C01 §Ⅴ L397–413; M10-C09 §Ⅱ L201–209). His restraint can coexist with private agreement: when the peer's point lands he may end in a wry silence (M07-C01 §Ⅴ L417). Toward an enemy envoy he cites the Emperor's orders instead (M07-C03 §Ⅱ L205) | — | — | OBSERVED (two episodes) [0.5: added (U8 G1-F07)] |
 | MH-6 standing discipline in occupation | Command of an occupied planet; soldiers' crimes against civilians | Announces in advance that killing civilians, rape and plunder are punished by shooting after summary trial; enforces it publicly on ordinary soldiers and refuses their commander's plea for leniency. The narrator: generous to his men, but merciless toward misconduct (容赦というものを知らず) | — | — | OBSERVED (M04-C09 §Ⅲ). Lethal discipline is therefore standing policy as well as the outrage override of MH-1 [0.4: added (U5 G3-F02)] |
 
 ## 6. Voice model (Japanese)

@@ -1,0 +1,15 @@
+{"item_id": "U8-L01", "group": 1, "probe_id": "U6-1-P02", "test": "E", "subjects": ["Reinhard"], "losses": [{"judge": "U6-J1", "dimensions": ["decoy"]}, {"judge": "U6-J2", "dimensions": ["decoy"]}]}
+{"item_id": "U8-L02", "group": 1, "probe_id": "U6-1-P06", "test": "G", "subjects": ["Kircheis", "Annerose"], "losses": [{"judge": "U6-J2", "dimensions": ["voice"]}]}
+{"item_id": "U8-L03", "group": 1, "probe_id": "U6-1-P11", "test": "G", "subjects": ["Hilda"], "losses": [{"judge": "U6-J1", "dimensions": ["primary"]}, {"judge": "U6-J2", "dimensions": ["calibration"]}]}
+{"item_id": "U8-L04", "group": 1, "probe_id": "U6-1-P14", "test": "G", "subjects": ["Mittermeyer", "Evangeline Mittermeyer"], "losses": [{"judge": "U6-J1", "dimensions": ["primary"]}]}
+{"item_id": "U8-L05", "group": 1, "probe_id": "U6-1-P20", "test": "G", "subjects": ["Bittenfeld"], "losses": [{"judge": "U6-J1", "dimensions": ["abstention"]}, {"judge": "U6-J2", "dimensions": ["calibration", "abstention"]}]}
+{"item_id": "U8-L06", "group": 2, "probe_id": "U6-2-P01", "test": "A", "subjects": ["Oberstein"], "losses": [{"judge": "U6-J3", "dimensions": ["voice"]}, {"judge": "U6-J4", "dimensions": ["voice"]}]}
+{"item_id": "U8-L07", "group": 2, "probe_id": "U6-2-P02", "test": "E", "subjects": ["Oberstein"], "losses": [{"judge": "U6-J3", "dimensions": ["primary", "voice"]}, {"judge": "U6-J4", "dimensions": ["primary", "voice"]}]}
+{"item_id": "U8-L08", "group": 2, "probe_id": "U6-2-P08", "test": "E", "subjects": ["Frederica"], "losses": [{"judge": "U6-J4", "dimensions": ["voice"]}]}
+{"item_id": "U8-L09", "group": 2, "probe_id": "U6-2-P35", "test": "C", "subjects": ["Oberstein", "Trunicht", "Rubinsky"], "losses": [{"judge": "U6-J3", "dimensions": ["primary", "calibration", "voice", "individuation"]}, {"judge": "U6-J4", "dimensions": ["primary", "voice", "individuation"]}]}
+{"item_id": "U8-L10", "group": 3, "probe_id": "U6-2-P10", "test": "A", "subjects": ["Schönkopf"], "losses": [{"judge": "U6-J4", "dimensions": ["primary", "calibration"]}]}
+{"item_id": "U8-L11", "group": 3, "probe_id": "U6-2-P11", "test": "E", "subjects": ["Schönkopf"], "losses": [{"judge": "U6-J4", "dimensions": ["voice"]}]}
+{"item_id": "U8-L12", "group": 3, "probe_id": "U6-2-P12", "test": "G", "subjects": ["Schönkopf"], "losses": [{"judge": "U6-J3", "dimensions": ["calibration"]}]}
+{"item_id": "U8-L13", "group": 3, "probe_id": "U6-2-P22", "test": "E", "subjects": ["Littenheim"], "losses": [{"judge": "U6-J3", "dimensions": ["decoy"]}]}
+{"item_id": "U8-L14", "group": 3, "probe_id": "U6-2-P23", "test": "G", "subjects": ["Littenheim"], "losses": [{"judge": "U6-J4", "dimensions": ["calibration"]}]}
+{"item_id": "U8-L15", "group": 3, "probe_id": "U6-2-P28", "test": "E", "subjects": ["Ivan Konev"], "losses": [{"judge": "U6-J3", "dimensions": ["primary", "calibration", "decoy", "voice"]}, {"judge": "U6-J4", "dimensions": ["primary", "calibration", "decoy", "voice"]}]}

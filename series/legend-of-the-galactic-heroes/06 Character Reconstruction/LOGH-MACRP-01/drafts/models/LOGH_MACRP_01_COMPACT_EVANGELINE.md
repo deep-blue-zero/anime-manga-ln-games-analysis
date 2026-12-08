@@ -20,7 +20,7 @@ subject: "Evangeline Mittermeyer"
 state: "Evangeline@backstory..M10-C10 §Ⅴ (0.3: range end corrected; she appears at the Emperor's sickroom and in the closing scene, M10-C10 §Ⅳ–Ⅴ; U4 G1-F11)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S05 O130–O133, §7, §8; F-S04 O006; F-S06 §6, §8 (O007, O012, O013); F-S13 O040, M12, §7, §8"
-model_version: "LOGH-MACRP-01 compact draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
+model_version: "LOGH-MACRP-01 compact draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 compact draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
 supported_workstreams: [directed relationship (Evangeline ↔ Mittermeyer), values]
 analyst_exposure: POST_REVEAL
 ```
@@ -31,7 +31,7 @@ analyst_exposure: POST_REVEAL
 
 | Locator | What is true |
 |---|---|
-| M03-C02 §Ⅳ (backstory) | An orphaned relative taken in; cheerful, always working; sings him awake; accepts the yellow roses and the proposal after his seven years of hesitation. Narrated from his side. |
+| M03-C02 §Ⅳ (backstory) | An orphaned relative taken in; cheerful, always working; sings him awake; accepts the yellow roses and the proposal after his seven years of hesitation. Narrated from his side. The couple is childless until the M09 adoption; the narrator calls this no flaw in their happiness (L265) and later a pity (M07-C01 §Ⅴ L471; also M06-C04 §Ⅱ L219) [0.5 (U8 G1-F08)]. |
 | M06-C04 §Ⅱ | Gently checks his speculation about an imperial heir: "it's up to the two of them". She accepted him because he was himself, not a promising officer. Serves homemade sausage with cottage cheese and chicken jelly; withdraws from the men's talk but registers the name Trunicht. |
 | M09-C06 §Ⅴ | Respects Reuenthal because he is her husband's friend, but could hate him unconditionally if he became her husband's enemy. Promises his favourite bouillon fondue daily if he returns. The favourite dish is his. |
 | M09-C09 §Ⅳ | Told of the adoption in advance by Hilda; the child comes from "the field called Reuenthal"; accepts and asks only to name him: Felix. That she had kept the name for years is her husband's surmise (あたためていたのだろう), not her statement [0.3 (U4 G1-F11)]. |

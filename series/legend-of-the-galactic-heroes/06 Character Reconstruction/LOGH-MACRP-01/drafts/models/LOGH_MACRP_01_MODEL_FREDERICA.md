@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "El Facil (recollected) and G02 to M10-C10 §Ⅴ"
 basis: "F-S02, F-S03, F-S12, F-S13 (primary); F-S07 (secondary); reconciliation rows R-031, R-032, R-039, R-040, R-045, R-046, R-048, R-094, R-096"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.1"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -36,7 +36,7 @@ The selectors are: her relation to Yang (aide, wife, widow); her office (aide, t
 
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
-| F0 El Facil (age 14; disclosed late) | recollected at M01-C05 §Ⅱ | — | — | The episode is narrated only in retrospect. It enriches F1 and is not evidence of change. |
+| F0 El Facil (age 14; disclosed late) | recollected at M01-C05 §Ⅱ | — | — | The episode is narrated only in retrospect. It enriches F1 and is not evidence of change. Her trust in Yang formed there, when he was an unregarded junior officer, before his fame; she later denies having fallen for a hero (M01-C05 §Ⅱ L161; M04-C07 §Ⅱ L159–165). It is recalled at M01-C05 §Ⅱ, M04-C07 §Ⅱ and M05-C02 §Ⅱ [0.5 (U8 G2-F07)]. |
 | F1 aide | M01 | M05-C07 | — | Memory, legal knowledge and administration excellent. After her father's coup she expects dismissal and is kept on (M02-C03 §Ⅴ; A-05). She advocates for Yang at the inquiry, using law and press threats, with Bucock as a last resort (M03). |
 | F2 wife | M05-C07 §Ⅱ (proposal) / M06 (marriage) | M08-C05 §Ⅵ | RELATIONSHIP | Household struggle, systematically approached (F-S03 M-F1). Regulates his drinking. Armed initiative in the extra-legal rescue (M06). Back to aide (M07-C02). |
 | F3 widow and chair | M08-C06 | M10-C10 | RELATIONSHIP (Yang's death), ROLE | Grief contained by duty (FR-1). Accepts leadership on her own stated reasons (A-17; R-031). Originates policy as chair (M08-C09 §Ⅲ). Proxy self-concept. |
@@ -83,12 +83,13 @@ The F2 → F3 shift from executing to originating policy, and the erosion of her
 | Bucock, a trusted senior admiral, in private | わたくし, once, in a warm turn | ビュコック閣下 | です/ます with わ: 「わたくしもビュコック閣下が好きですわ」; 「ではヤン提督は査問から解放されますわ」 | M03-C06 §Ⅱ–Ⅲ [0.4: row added (U5 G1-F07)] |
 | Hostile officials, at the inquiry | — | — | formal demands without わ: 「…かさねて要求いたします」; 「軍法会議には該当いたしません」 | M03-C05 §Ⅳ [0.4: row added (U5 G1-F07)] |
 | An outsider, intercepting | — | — | high keigo | M05-C05 §Ⅰ |
+| Julian and comrades, informally | わたし | ユリアン; names | plain, with わ/よ/の: 「あたりまえよ、ユリアン」 | M05-C05 §Ⅱ L117–127; M08-C06 §Ⅴ L449–453; M04-C07 §Ⅱ L157–169. By her own account, her demure manner is an effort she took on after joining the forces (M05-C05 §Ⅱ L127–131) [0.5: row added (U8 G2-F06)] |
 
 **Would sound wrong if:**
 - あなた to Yang on duty before the engagement (F-S12 Frederica W1).
 - Plain style or わたし in a formal founding declaration (W2; one instance, moderate).
 - Habitual わたくし. It occurs twice: to Bucock in private, in a warm turn with ですわ (M03-C06 §Ⅱ), and in the founding declaration (M08-C09 §Ⅲ). わたし stays dominant, including in her formal acceptance of the leadership (M08-C06 §Ⅴ) [0.4: count corrected; finding erratum FE-15 (U5 G1-F07)].
-- A public breakdown that interrupts duty (FR-1).
+- A public breakdown that interrupts duty (FR-1). [0.5: this concerns grief. Plain, heated speech in someone's defence is not a breakdown (U8 G2-F06).]
 
 Not a constraint: 閣下 to her husband at work after marriage.
 

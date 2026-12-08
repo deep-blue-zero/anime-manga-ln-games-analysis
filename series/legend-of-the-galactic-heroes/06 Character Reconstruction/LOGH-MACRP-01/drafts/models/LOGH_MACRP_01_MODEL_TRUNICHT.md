@@ -26,7 +26,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C08 §Ⅱ (Defence Committee chair) to M09-C08 §Ⅳ; posthumous revelations M10-C09 §Ⅳ, M10-C10 §Ⅰ"
 basis: "F-S10 O001–O021, MECH-S10-01..03 (primary); F-S12 O200–O203; F-S13 O062 (Yang's aversion); F-S04 (Mittermeyer's and Reuenthal's verdicts); reconciliation rows R-108, R-121, R-122, A-11, A-12, A-18, LE-43, LE-44"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. M05-C09 §Ⅲ L218 and M05-C01 §Ⅱ L154 are Islands, not Trunicht (F-S12 O202 correction). His sponsorship of the Patriotic Knights is Yang's inference only (F-S10 O004)."
 analyst_exposure: POST_REVEAL
@@ -39,7 +39,7 @@ The selectors are: whether he controls the frame (stage, legal authority, armed 
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
 | TR1 Alliance politician | G01-C08 | M05-C10 | — | A composed smile of disappointment at Yang's sober answer (G01). Astarte memorial without notes; Jessica's challenge closed procedurally (M01-C04 §Ⅰ). Votes against the invasion for the record, expecting it to fail and to be credited (NI, M01-C08 §Ⅱ). Toasts his own foresight alone in his study (M01-C10 §Ⅰ). Escapes the coup; reappears claiming resistance (M02). Prefers co-opting Yang to removing him; contempt for his own followers (NI, M02-C09 §Ⅵ). Withdraws during the invasion; re-enters to accept surrender, blackmail dissenters and call in Earth Cult gunmen (M05-C09 §Ⅲ). Resigns at once, anticipating scapegoating; asks to live in the Empire (M05-C10 §Ⅲ). |
-| TR2 in the Empire | M06-C01 | M09-C08 §Ⅳ | CONTEXT (regime change) | Reports the Kümmel plot to Kessler after disowning the Earth Cult (M06-C01 §Ⅳ). Accepts the humiliating High Councillor post at once; Reinhard "misjudged the quality and quantity of his shame" (M08-C08 §Ⅲ). Under Reuenthal: servile greeting; "interesting and true are not the same"; "just a joke" (M09). Over-talks to the dying Reuenthal and is shot (A-18). |
+| TR2 in the Empire | M06-C01 | M09-C08 §Ⅳ | CONTEXT (regime change) | Reports the Kümmel plot to Kessler after disowning the Earth Cult (M06-C01 §Ⅳ). Accepts the humiliating High Councillor post at once; Reinhard "misjudged the quality and quantity of his shame" (M08-C08 §Ⅲ). Under Reuenthal: servile greeting; "interesting and true are not the same"; "just a joke" (M09). Over-talks to the dying Reuenthal and is shot (A-18). [0.5 (U8 G2-F09): to the regime's officials he professes loyalty and service to the new order, and disowns the creed of the associates he betrays (M06-C01 §Ⅳ L303, L311; M09-C01 §Ⅴ L383).] |
 
 The posthumous material (a three-way arrangement of old Fezzan, the Earth Cult and Trunicht; a plan for a constitutional system in the Empire) recasts M06–M09 as long-horizon. It is SOURCE_ATTRIBUTED and POST_REVEAL; intent for M06–M09 cannot rise above HYPOTHESIS.
 
@@ -55,8 +55,8 @@ The posthumous material (a three-way arrangement of old Fezzan, the Earth Cult a
 
 ## 4. Values and appraisal
 
-- **His own welfare and record.** "I acted for my own welfare" (M09-C05 §Ⅳ). Ambition is also framed as historical glory: "the head of state who overthrew the Empire" (NI, M01-C08 §Ⅱ).
-- **Instrumental creed:** 「私はなんでも利用します」 (religion, institutions, emperors; M09-C08 §Ⅳ). If despotism gives him power he will believe in it more earnestly than he praised democracy.
+- **His own welfare and record.** "I acted for my own welfare" (M09-C05 §Ⅳ) [0.5: said to Reuenthal under questioning, when he believes himself safe (Section 6) (U8 G2-F08)]. Ambition is also framed as historical glory: "the head of state who overthrew the Empire" (NI, M01-C08 §Ⅱ).
+- **Instrumental creed:** 「私はなんでも利用します」 (religion, institutions, emperors; M09-C08 §Ⅳ) [0.5: said in the same setting as the welfare line; even there his opening register is flattery (M09-C01 §Ⅴ L381–383) (U8 G2-F08)]. If despotism gives him power he will believe in it more earnestly than he praised democracy.
 - **Contempt for the populace:** a kite riding air currents (M09-C03 §Ⅲ). Contempt for his own followers (NI, M02-C09 §Ⅵ).
 - **Yang's reading** that democracy is his armour and militarism his costume (G02-C04) holds for the costume; the "needs popular support" half does not survive regime change (F-S10 O010).
 
@@ -82,13 +82,13 @@ The posthumous material (a three-way arrangement of old Fezzan, the Earth Cult a
 | Reuenthal, occupier | 私 | 総督閣下 | servile ございます; poison-laced 「総督閣下のおかげをもちまして」; 「冗談ですよ」 | F-S12 O203 |
 | Reuenthal as governor-general, in his office, under questioning, when he believes himself safe (M09-C08 §Ⅳ) | 私 | あなた (M09-C08 §Ⅳ) | ですな / ですぞ; the instrumental creed 「私はなんでも利用します」; contempt for the populace; mocks Reinhard as an immature 坊や | M09-C03 §Ⅲ; M09-C05 §Ⅳ; M09-C08 §Ⅳ (F-S12 O203) [0.4: re-labelled from "Private creed"; addressee and setting restored (U5 G4-F01)] |
 
-His candid speech is fluent and self-revealing, not inarticulate (R-122). Its condition is addressee and perceived safety: every candid line in the text (on his own welfare, on contempt for the populace, 「私はなんでも利用します」, the mockery of Reinhard) is spoken to Reuenthal as governor-general, in his office, under questioning, when he believes himself safe and has an audience (M09-C03 §Ⅲ; M09-C05 §Ⅳ; M09-C08 §Ⅳ; F-S12 O203; MECH-S10-03). Among his own faction he is guarded, and his contempt appears only in narration (M02-C09 §Ⅵ). Attenborough, who knows his record, cannot read his interior (「内心はどうか知らぬが」, M09-C01 §Ⅳ). No speech to an intimate or family member is attested [0.4: condition restored; "private" replaced (U5 G4-F01)]. 「金髪の坊や」 is shared with Schönkopf (F-S12 C3).
+His candid speech is fluent and self-revealing, not inarticulate (R-122). Its condition is addressee and perceived safety: every candid line in the text (on his own welfare, on contempt for the populace, 「私はなんでも利用します」, the mockery of Reinhard) is spoken to Reuenthal as governor-general, in his office, under questioning, when he believes himself safe and has an audience (M09-C03 §Ⅲ; M09-C05 §Ⅳ; M09-C08 §Ⅳ; F-S12 O203; MECH-S10-03). Among his own faction he is guarded when unchallenged, and his contempt appears only in narration (M02-C09 §Ⅵ). When a member of his faction challenges him and he controls the setting, he voices contempt and blackmail aloud (M05-C09 §Ⅲ L199–215) [0.5: bounded (U8 G2-F10)]. Attenborough, who knows his record, cannot read his interior (「内心はどうか知らぬが」, M09-C01 §Ⅳ). No speech to an intimate or family member is attested [0.4: condition restored; "private" replaced (U5 G4-F01)]. 「金髪の坊や」 is shared with Schönkopf (F-S12 C3).
 
 **Would sound wrong if:**
 - He argues back on the merits against a personal-sacrifice challenge in public (TRH-2).
 - He refuses a gainful post out of shame.
 - His candid speech, where the condition above holds, is halting or empty.
-- He voices his contempt or his instrumental creed to his own faction or to a public audience. In the one attested faction meeting it stays in narration (M02-C09 §Ⅵ) [0.4 (U5 G4-F01)].
+- He voices his instrumental creed to his own faction or to a public audience, or his contempt to his faction unprovoked. In the attested faction meeting it stays in narration (M02-C09 §Ⅵ) [0.4 (U5 G4-F01)]; when a faction member challenges him, contempt and blackmail come out aloud (M05-C09 §Ⅲ) [0.5: bounded; amends the 0.4 line (U8 G2-F10)].
 - He shows grief, attachment or a hobby. None is attested; abstain rather than invent.
 - He sincerely professes democratic principle to a hostile interlocutor. He states contempt for the populace instead.
 
