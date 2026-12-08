@@ -9,7 +9,7 @@ source_boundary: "Repository routes for 13 Phase 3 packages, supplementary Kanae
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 created: "2026-09-09"
 last_updated: "2026-12-06 — two source-facing lyric TEXT reading files; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded report and source routes for Mao, Lilja and Sumika; 2026-12-03 — Kotone guarded report and recording index; 2026-12-03 — Events 017 and 018 reconciliation record; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
@@ -17,13 +17,17 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual file index
 
+## Temari, Sena and two complete lyric readings — 2026-12-07
+
+[Temari’s source and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [ORDER FAKE, complete printed text reading](02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Sena’s source and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md) · [Roar, complete printed text reading](12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md). The two lyrics bring the registered total to thirteen complete readings. [Publication scope](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+
 ## December performance and edition comparisons
 
 [December recording and performance comparison](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md) identifies the bridge staging in two *Unbalance* editions, tests the repeated passages in Lilja's and Sumika's instrumentals and compares three sections of Sena's two *Roar* instrumentals. It also locates Sumika's exchange with Saki, Sena's reaction to Kotone and Kanae's printed refrain. Its numerical results and sampled frames have separate scopes from the original listeners' judgments.
 
-## Current supplementary lyric TEXT scope — eleven complete readings, 2026-12-07
+## Hanami sisters and Kotone checkpoint — eleven complete readings, 2026-12-07
 
-Eleven of the twenty supplementary lyric texts now have accepted complete readings. Nine remain outside that set. Each study identifies its exact sheet and physical line coordinates. The receiving record connects those wording objects with their distinct studio vocal and publisher instrumental. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+At the Hanami sisters and Kotone checkpoint, eleven of twenty supplementary lyric texts had complete readings. At that point nine remained. Each study identifies its exact sheet and physical line coordinates. The receiving record connects those wording objects with their distinct studio vocal and publisher instrumental. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
 
 <a id="current-supplementary-lyric-text-scope--eight-whole-readings-2026-12-06"></a>
 

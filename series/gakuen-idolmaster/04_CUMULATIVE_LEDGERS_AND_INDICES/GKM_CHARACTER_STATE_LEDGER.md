@@ -16,6 +16,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+## Two numbered character portraits — 2026-12-07
+
+[Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) are accepted at the individually declared boundaries. Their living cores continue to receive later sources. For Temari the recent support evidence separates voluntary preparation and continued refusal. For Sena the same professional confidence can invite direct criticism, while trust in Rinami permits different responses to different offers. [Sources and decisions](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+
 ## Schema
 
 | field | meaning |

@@ -17,6 +17,10 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+## Individual portrait receiving — 2026-12-07
+
+The [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) portraits preserve the individual performed-voice findings, including the distinction between an inward line and audible outward delight, and between a work-list exhalation and one following accepted tea. [Temari’s source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md)
+
 ## Recorded speech and performance at Source Lock 1.2, 2026-11-25
 
 The following entries use reported listening on the named recordings and separately verified source clocks and frames. The earlier Phase 3 and September entries record what was available to those passes. The [receiver reconciliation](../05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md) identifies the reviewed editions, speaker corrections and limits of reviewer independence.

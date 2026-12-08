@@ -9,13 +9,17 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 created: "2026-09-09"
 last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded scene scores for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Music, MVs and visual performance
+
+## Temari, Sena and two complete lyric readings — 2026-12-07
+
+[ORDER FAKE](02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) weighs redrawing a losing position against closing the gap to an opponent. [Roar](12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) stages a competitive call that increasingly allows someone else to answer. The specific heard versions and performance editions retain their own limits. [Temari’s recorded repertoire](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s recorded repertoire](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md)
 
 ## Five December recording comparisons
 
@@ -25,9 +29,9 @@ Saki’s exposed opening, Tsubame’s ringing pause, China’s narrated fable an
 
 [December recording and performance comparison](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md) identifies the bridge staging in two *Unbalance* editions, tests the repeated passages in Lilja's and Sumika's instrumentals and compares three sections of Sena's two *Roar* instrumentals. It also locates Sumika's exchange with Saki, Sena's reaction to Kotone and Kanae's printed refrain. Its numerical results and sampled frames have separate scopes from the original listeners' judgments.
 
-## Current supplementary lyric TEXT scope — eleven complete readings, 2026-12-07
+## Hanami sisters and Kotone checkpoint — eleven complete readings, 2026-12-07
 
-Eleven of the twenty supplementary lyric texts now have accepted complete readings. Nine remain outside that set. The three solo texts offer a group to join, a puzzle to solve and a public pitch whose speaker discloses the risk she is taking. Their performance realization remains an edition-specific question. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+At the Hanami sisters and Kotone checkpoint, eleven of twenty supplementary lyric texts had complete readings. At that point nine remained. The three solo texts offer a group to join, a puzzle to solve and a public pitch whose speaker discloses the risk she is taking. Their performance realization remains an edition-specific question. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
 
 <a id="current-supplementary-lyric-text-scope--eight-whole-readings-2026-12-06"></a>
 

@@ -9,7 +9,7 @@ last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings rec
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
-supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 ---
 
 # SONG AND MUSICAL IDENTITY LEDGER
@@ -19,6 +19,10 @@ supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT re
 > **Revision record — v2.14, 2026-11-15 (source-to-analysis audit corrections).** (1) GKM-SAA-076: the Rinami R2 `SUGAR FLAVOR` disposition "PHASE-3 BILATERAL CLOSE with Mao: synchronized peer difference" is kept for the performance (REVISE in scope) and the origin narrative is reopened (OPEN): Rinami's communication 018 and Mao's communication 017 tell the unit's origin with opposite initiators. (2) GKM-SAA-073, STRENGTHEN: a dated note in the Rinami R2 section. (3) GKM-SAA-228, STRENGTHEN: placement anchors in the Sumika `Campus mode!!` row. Earlier wording is kept in each row. The earlier `last_updated` value read "2026-08-22 — Rinami integrated musical identity R2 promoted; 13/13 character baselines complete".
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
+
+## Temari, Sena and two complete lyric readings — 2026-12-07
+
+In [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md), a difference in strength becomes a position the speaker can re-examine. The sheet gives the onward phrase the same wording at four physical positions. The performed passage remains contested. In [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md), the repeated challenge first draws the speaker’s own answer and later leaves the listener more space to respond. Three matched instrumental passages locate backing material and cannot supply a sung answer. The supplementary register now has thirteen complete readings. [Registered texts and their scope](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
 
 ## Source-matched song and scene comparisons, 2026-11-25
 

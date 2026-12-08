@@ -93,6 +93,10 @@ This matrix is subordinate to `GKM_CORE_12_JUO_SENA.md`. It keeps high-load Phas
 - **SENA-C05 (GKM-SAA-091, STRENGTHEN).** v2.0 counterpressure: “some values are partly comic or approximate”. The claim and its status are unchanged.
 - **SENA-C03 (GKM-SAA-026, cross-reference only).** C03 keeps its D-SENA scope. D-SAKI 024 realizes the displacement risk as a cross-route counter-state; see the core's cross-route defeat counter-track.
 
+## Individual source-fidelity decision — 2026-12-07
+
+[Sena’s complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) passed the individual review at the stated boundary. Q711 and Q738 retain the counterexamples concerning a recruit’s reception and a limit placed on care. [Roar](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) leaves the public challenge open to an answer without identifying which person must supply it.
+
 ## Matrix use rule
 
 Claims labeled **TEXT / AV PENDING** may guide acquisition but must not be converted into acoustic, choreographic or visual findings until the relevant source has been directly inspected. Claims labeled **RECIPIENT SIDE OPEN** must be retested in the relevant character, event, support-card and relationship phases rather than repeated as settled truths from Sena's route alone.

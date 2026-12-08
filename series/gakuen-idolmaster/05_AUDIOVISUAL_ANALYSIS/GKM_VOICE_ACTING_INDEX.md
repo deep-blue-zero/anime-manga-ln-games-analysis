@@ -9,7 +9,7 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-07 · eleven complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
@@ -17,9 +17,13 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Voice acting and dialogue
 
+## Temari’s and Sena’s numbered portraits
+
+Temari’s inward lift in the cat scene and her later, quieter outward delight support a distinction between manner and privacy. Sena’s broken answer after a recruitment pitch and the different sighs in the council room qualify accounts of command as a fixed register. The numbered portraits receive the earlier listening evidence alongside the separately read lyrics. [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) · [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) · [Four recording questions and two supplementary texts](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+
 ## Written solos and their separate voices — 2026-12-07
 
-The [three complete written readings](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md) bring lyric coverage to eleven of twenty. Ume’s plural wish identifies the group addressed by the words. Saki’s number rows let a reader anticipate the missing term. Kotone’s printed interjections leave their singers unidentified. These observations supply no separate hearing of a syllable, an answer from a second voice or a stem. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+The [three complete written readings](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md) brought lyric coverage to eleven of twenty at that checkpoint. Ume’s plural wish identifies the group addressed by the words. Saki’s number rows let a reader anticipate the missing term. Kotone’s printed interjections leave their singers unidentified. These observations supply no separate hearing of a syllable, an answer from a second voice or a stem. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
 
 ## Written lyric evidence and heard voice — 2026-12-06
 

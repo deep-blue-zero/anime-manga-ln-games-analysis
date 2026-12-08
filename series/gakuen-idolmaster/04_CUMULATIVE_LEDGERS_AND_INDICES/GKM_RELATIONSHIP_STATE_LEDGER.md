@@ -16,6 +16,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+## Temari and Sena at the portrait boundary — 2026-12-07
+
+[Temari’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) retains different consequences for Hiro’s prompting, the cat owner’s permission and Sumika’s offer of companionship. [Sena’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) distinguishes the title Kotone keeps in criticizing the scouting pitch from the ease Sena herself acknowledges with Rinami. Neither exchange turns a proposal into mutual consent.
+
 ## Schema
 
 | field | meaning |

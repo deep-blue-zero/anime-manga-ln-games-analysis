@@ -44,6 +44,10 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 Locators identify retrieval anchors, not permission to export a route fact globally. The continuity ledger remains controlling.
 
 
+## Temari and Sena, complete lyrics and narrative source maps — 2026-12-07
+
+[ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) uses registered witness GKM-LYR13-a3f693f197dc, 2,469 bytes, physical lines 1–124. [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) uses GKM-LYR13-c405b4309d3d, 2,152 bytes, physical lines 1–114. Their comparative scenes use the pinned Japanese narrative sources. [Temari’s edition routes](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s Japanese narrative locators](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md#sena-japanese-register)
+
 ## Phase 2 institutional locators
 
 | evidence ID | bounded claim | original name | A1 raw path | scope | Japanese retrieval anchor |
