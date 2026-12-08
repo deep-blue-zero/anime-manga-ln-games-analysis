@@ -27,6 +27,11 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 ---
 
 # GKM CORE 11 — HATAYA MISUZU / 秦谷美鈴
+
+## What the supplementary song texts establish
+
+Dear 010 L264–299 records Misuzu’s desire for recognition. In Dear 032, Temari supplies the interpretation of seeing her friend cry. The two songs offer different models of access to another person’s attention. [海奏ララバイ](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L264–299](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_010.txt#L264-L299).
+
 ## Phase 3 source-facing character deep reading
 
 > **Source-boundary exception — 2026-11-25 (guarded Event 022 or 024).** The earlier source boundary governs the original Phase 3 reading. The separate dated recorded paragraph uses the exact edition, source part and observed scope of this review. [Guarded Event 022 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#senas-proposal-and-the-juniors-distinct-answers)

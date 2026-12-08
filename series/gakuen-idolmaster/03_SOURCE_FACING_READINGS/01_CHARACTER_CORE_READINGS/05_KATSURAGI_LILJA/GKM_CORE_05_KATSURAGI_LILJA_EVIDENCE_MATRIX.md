@@ -62,6 +62,10 @@ This matrix routes the Phase-3 Lilja reading into falsifiable claims. `D-LILJA` 
 | LILJA-C29 | D-LILJA Prima Stella victory completes the courage-transmission thesis but is track-scoped. | `adv_dear_kllj_036-037` | P3 fragments include selection/final failures and Sena victory. | Any synthesis treating Dear 036 as universal continuity must be rejected. | High |
 | LILJA-C30 | Mature Lilja remains unfinished: self-worth, rest, and relationship beyond idolhood are not fully autonomous/resolved. | `adv_dear_kllj_037`; cidol010; recurring overwork. 2026-11-15: `adv_dear_kllj_037` L314–L375 (branch-scoped; GKM-SAA-204) | Strong confidence and leadership gains are real. 2026-11-15 (GKM-SAA-014): "relationship beyond idolhood" is bilaterally signalled and explicitly deferred (core §12.3); at Dear 037 the beyond-idolhood wording is the Producer's in branch 1 and Lilja's in branch 2; any romance conclusion stays OPEN. | Later sources demonstrate stable self-regulation, separation tolerance, and non-achievement self-worth. | Medium-high / open |
 
+## Character comparison from the complete printed texts
+
+A courteous performance of asking becomes a refusal to pretend that all is well. The closing appeal leaves the desired response unanswered. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L153–250](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_kllj_004.txt#L153-L250) · [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Claim clusters for later adversarial testing
 
 ### Talent taxonomy

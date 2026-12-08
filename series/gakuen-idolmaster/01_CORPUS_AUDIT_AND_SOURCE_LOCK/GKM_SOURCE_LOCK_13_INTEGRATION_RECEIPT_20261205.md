@@ -8,7 +8,7 @@ source_boundary: "Source Lock 1.3 revision 93; historical locks and audiovisual 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 publication_state: "Reviewed continuing-branch projection; main authority effective only after merge"
 version: "1.2"
 last_updated: "2026-12-06 — Producer complete written portrait receiving and maternal undertaking precision; earlier distributed source filing preserved"
@@ -17,9 +17,13 @@ created: "2026-12-05"
 
 # Source Lock 1.3 — source acceptance and receiving receipt
 
+## Complete supplementary lyric texts · December 7
+
+The twenty already registered supplementary wording objects have complete textual studies at this publication boundary. Thirteen previously had published readings; two further solo studies and five more works account for the seven additions. The original source-lock inventory and admissions retain their dates. [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
 ## Two further supplementary wording witnesses — 2026-12-07
 
-The complete studies of [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) and [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) increase the published count to thirteen of twenty at this receiving. Both sheets supplement the Japanese textual boundary. Studio, authored-video, game and instrumental evidence retains its edition-specific scope. The original availability table records intake. [Exact studies and publication boundary](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+The complete studies of [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) and [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) increased the published count to thirteen of twenty at that receiving. Both sheets supplement the Japanese textual boundary. Studio, authored-video, game and instrumental evidence retains its edition-specific scope. The original availability table records intake. [Exact studies and publication boundary](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
 
 ## Three more complete lyric texts — 2026-12-07
 

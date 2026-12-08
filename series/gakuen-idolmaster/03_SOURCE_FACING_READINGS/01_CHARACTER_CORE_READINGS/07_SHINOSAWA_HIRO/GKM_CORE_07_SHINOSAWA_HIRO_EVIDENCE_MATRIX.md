@@ -56,6 +56,10 @@ This matrix records Phase-3 claims, principal textual support, counterpressure, 
 | HIRO-C29 | The impossible idol project also restores ordinary peer/social experience after accelerated academic life. | Produce Events, China/Ume friendship, travel/seasonal/social commus, Dear 035 classmates. | Social unfamiliarity should not be exaggerated into total prior isolation. | Evidence shows rich ordinary peer life already existed and is unchanged. | MODERATE-STRONG |
 | HIRO-C30 | Best Phase-3 synthesis: **chosen impossibility becoming accountable attachment**. | Integrates C01–C29, especially Dear 005, 008, 020, 028–31, 035–37 + P2. | May underweight cute/image authorship or bodily ethics; final monograph can rebalance. | Later event/support/AV evidence shows core transformation follows a different organizing principle. | PROVISIONAL CANONICAL THESIS |
 
+## Character comparison from the complete printed texts
+
+The speaker first asks the other person to look at her “me.” She later asks that person to show it to her. Their answer remains open. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L189–287](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_shro_035.txt#L189-L287) · [め](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Track-bound verdict notes
 
 - `D-HIRO` Prima Stella victory is **not** merged into Series-3 conditional failure/normal fragments.

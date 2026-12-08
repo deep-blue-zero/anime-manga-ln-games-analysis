@@ -15,6 +15,10 @@ last_updated: "2026-12-02"
 
 # Hanami Saki — audiovisual analysis
 
+## Complete supplementary song texts
+
+[クロスファイア](../GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_SAKI_CARBON_PLAYBACK_SUCCESSOR.md).
+
 ## nazonazo in print
 
 The interrupted number game lets a reader anticipate 21. In Saki’s story rapid learning can end in a plateau, and Sena helps Saki recognize how much usable repertoire learning from others can give her. [Complete lyric study](GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Current audiovisual scope](GKM_SAKI_CARBON_PLAYBACK_SUCCESSOR.md) · [Character portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)

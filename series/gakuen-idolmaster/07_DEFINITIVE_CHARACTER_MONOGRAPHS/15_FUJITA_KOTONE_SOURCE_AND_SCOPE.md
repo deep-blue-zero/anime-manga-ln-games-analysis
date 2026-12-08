@@ -1,4 +1,5 @@
 ---
+supplementary_lyric_text: "FANTASTIC GATHERING! · Complete printed text at the December 7 boundary."
 series: GKM
 artifact_type: audiovisual_document
 scope: CHARACTER_FUJITA_KOTONE
@@ -15,6 +16,10 @@ last_updated: "2026-12-03"
 # Fujita Kotone · Source and scope
 
 This companion locates material claims in [the Phase 7 portrait](15_FUJITA_KOTONE.md). It preserves the distinction between the text, the Japanese performance attested by native observers, sampled picture evidence and interpretive use. The sources are locked Git objects at revision 88 and separately registered renditions. The current source facing Kotone core and specialist studies remain the primary homes for the underlying readings. The [guarded dialogue and sonic adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) assesses the sufficiency of that evidence.
+
+## Supplementary printed repertoire
+
+In support 3-0013/02 L31–146 Kotone’s reply belongs to her. Printed reactions can sustain a shared pace without specifying who sings each bracket or who was the object of the reported confession. Printed bracketed replies introduce both doubt and agreement into FANTASTIC GATHERING!; the voice heard answering at one point in L6 remains disputed. The sheet prints L32 once, while listeners report a performed repeat. Persistent backing shouts and separately heard lead tags give no biographical owner to the gossip. [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Continuity and access
 

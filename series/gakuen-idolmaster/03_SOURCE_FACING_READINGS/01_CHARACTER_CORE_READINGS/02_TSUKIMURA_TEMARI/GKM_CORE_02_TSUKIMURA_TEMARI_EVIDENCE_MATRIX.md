@@ -25,6 +25,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Claim revisions from the source-to-analysis audit (GKM-SAA findings) are recorded in the new section "Source-to-analysis audit claim revisions — 2026-11-15" at the end. Rows it revises carry a dated marker in place; their v2.0 wording is otherwise unchanged and recoverable. `TMR-S03` support wording is revised in place (GKM-SAA-121), with the earlier wording quoted in the revision table. New rows `TMR-R86-C03` (support 3-0106), `TMR-R86-C04` (support 3-0112), `TMR-R86-C05` (support 2-0078) and `TMR-R86-C06` (support 3-0114) execute the revision-86 core routing (GKM-SAA-108, GKM-SAA-275). `TMR-P03` support wording "first-name request" is corrected in place (GKM-SAA-006).
 
+## Character comparison from the complete printed texts
+
+The wish to choose someone and the wish to be chosen require separate acts. The final image admits that some losses cannot be gathered back. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L190–398](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_032.txt#L190-L398) · [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Individual source-fidelity decision — 2026-12-07
 
 [Temari’s complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) passed the individual review at the stated boundary. The Q794 and Q747 counterexamples continue to govern the character’s outward affect and response to an invitation. [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) adds a supplementary textual comparison for self-assessment rather than identifying a particular rival.

@@ -32,6 +32,10 @@ source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pendi
 
 > **Source-boundary update — 2026-12-03.** The dated additions use Source Lock 1.2 rev 88 and retained exact native support and event guards. The historical textual baseline and count remain as recorded. The new observations stay inside their stated edition and role. [Current Kotone AV scope](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
 
+## What the supplementary song texts establish
+
+In support 3-0013/02 L31–146 Kotone’s reply belongs to her. Printed reactions can sustain a shared pace without specifying who sings each bracket or who was the object of the reported confession. [FANTASTIC GATHERING!](../../../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L31–146](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L146).
+
 ## 0. Executive thesis
 
 Fujita Kotone is easy to reduce to a very effective comic pitch: the cute girl who loves money, works too much, complains loudly, and becomes increasingly affectionate toward the Producer who keeps paying attention to her. The source corpus does support every part of that description. It also makes the description radically insufficient.

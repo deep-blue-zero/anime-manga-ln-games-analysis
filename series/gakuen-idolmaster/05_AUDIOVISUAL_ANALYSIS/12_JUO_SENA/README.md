@@ -41,6 +41,10 @@ The integrated baseline preserves its Phase 3 generation. For current analytical
 
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 
+## Complete supplementary song texts
+
+[FANTASTIC GATHERING!](../GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md).
+
 ## Definitive portrait and supplementary song text
 
 [The definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) follows Sena as performer, recruiter and student leader across distinct outcomes. [Its source and musical scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md) identifies the separate recordings and line witnesses. [Roar](GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) examines what the public challenge asks of its listener.

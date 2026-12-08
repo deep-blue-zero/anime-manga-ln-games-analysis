@@ -21,6 +21,10 @@ source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pendi
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** This is the first explicit version field; the Phase-3 matrix (v2.0) and the 2026-11-12 Source Lock 1.1 note are unchanged except for three cells edited in place: the KOTO-C09 evidence cell, the KOTO-C13 claim cell and the KOTO-C23 claim cell. Their earlier wording, every transition, the new claim `KOTO-C31` and the A1 basis appear in the section *Source-to-analysis audit claim revisions — 2026-11-15* at the end. Dated notes are added under §3.3 and §4. The parent core is v2.1. No audiovisual evidence was used.
 
+## Character comparison from the complete printed texts
+
+Questions, objections and unfinished gossip make a private room into a shared runway. The duet leaves the reported confession unnamed. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L31–146](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L146) · [FANTASTIC GATHERING!](../../../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## 0. Use of this document
 
 This matrix prevents the Phase-3 reading from hardening into an unfalsifiable character essay. Each claim is provisional and may later be strengthened, narrowed, revised, or rejected by numbered events, support-card stories, Re;IRIS synthesis, other character cores, or direct audiovisual evidence.

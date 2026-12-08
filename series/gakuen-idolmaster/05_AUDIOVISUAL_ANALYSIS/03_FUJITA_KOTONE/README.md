@@ -15,6 +15,10 @@ last_updated: "2026-12-03 — guarded dialogue and sonic scope"
 
 # Fujita Kotone — audiovisual analysis
 
+## Complete supplementary song texts
+
+[FANTASTIC GATHERING!](../GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_KOTONE_CARBON_AV_UPDATE_20261125.md).
+
 ## 神かわいい in print
 
 The lyric exposes a public pitch while protecting a feeling the speaker calls real. Kotone’s Dear 024 connects wanting an audience’s affection to what its ticket holders deserve. The lyric’s listener remains unnamed. [Complete lyric study](GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Current audiovisual scope](GKM_KOTONE_CARBON_AV_UPDATE_20261125.md) · [Character portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md)

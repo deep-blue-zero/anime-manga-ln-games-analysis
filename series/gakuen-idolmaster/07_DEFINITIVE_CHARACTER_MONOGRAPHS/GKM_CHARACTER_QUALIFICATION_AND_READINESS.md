@@ -14,6 +14,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Character qualification and evidence readiness
 
+## Supplementary lyric coverage after the seven studies
+
+All twenty registered lyric TEXT objects now have complete readings. Seven additional studies expand the material available to the existing portraits and to continuing work on Lilja and Misuzu. A shared sheet counts once even when multiple performers are credited. The earlier individual Gate E and self-containment decisions, and any remaining person-specific dialogue or performance tasks, retain their separate authority. [Whole-text studies and scope](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
 ## Lilja and Rinami after three more guarded answers — 2026-12-07
 
 Lilja has no outstanding own P0 and retains central P1 Q658. Rinami has no outstanding own P0 and retains central P1 Q629, Q631, Q633 and Q745. Their individual Gate E reviews and corpus Gates F/G remain open. Six numbered portraits were public when the audiovisual review was decided. The separate publication of Temari and Sena brings the branch to eight. These scene decisions award no additional character acceptance.

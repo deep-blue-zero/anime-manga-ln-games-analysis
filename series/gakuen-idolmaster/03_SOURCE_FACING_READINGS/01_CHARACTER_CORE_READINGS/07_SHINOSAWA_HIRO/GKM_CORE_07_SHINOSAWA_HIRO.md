@@ -29,6 +29,11 @@ source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pendi
 ---
 
 # GKM CORE 07 — SHINOSAWA HIRO / 篠澤広
+
+## What the supplementary song texts establish
+
+Dear 024 identifies the idol in the classmate’s video; Dear 035 records the subsequent letter and Hiro’s permission. At L27 the speaker asks the other to look at her “me.” At L31 she asks the other to show it to her. The use of hiragana leaves room for more than one reading of “me.” The held studio sound has its own measured interval. [め](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L189–287](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_shro_035.txt#L189-L287).
+
 ## Phase 3 source-facing character deep reading
 
 > **REVISE — v2.2, 2026-11-25. Hiro’s two mission reports.** The earlier account condensed the aid and its outcome into one mission. Hiro first celebrates bringing Temari a useful clue in part 03. After Temari presents her gift in part 05, Hiro reports to Misuzu and says she enjoyed helping both friends. The previous wording is preserved in v2.1.

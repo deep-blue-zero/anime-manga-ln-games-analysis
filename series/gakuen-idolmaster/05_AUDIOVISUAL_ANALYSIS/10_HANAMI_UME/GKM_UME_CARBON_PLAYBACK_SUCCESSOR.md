@@ -14,6 +14,10 @@ last_updated: "2026-11-25"
 
 Use the following source and interval qualifications alongside the baseline and close readings. Times are seconds on the named recording unless written as minutes and seconds. The signed clause register separates the historical source from the edition a reviewer could inspect. [Carbon receiver reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md).
 
+## Printed address and the recorded editions
+
+The shorter written growl on the later return in クロスファイア supplies a visible change before the final surge. The listeners still disagree about who owns a rapid handoff or a giggle. In Agitato the shifts from courtesy to exasperation form a shared role on the page; the disputed recorded solo tags have their own more limited scopes. [クロスファイア](../GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Saki’s nightmare and her sister’s separate reply
 
 SRC-0094 places Dream-Ume inside Saki’s nightmare at 476–508.5 s. The eyes remain available in the cited opening at 488–490.5 s. Ume has no part in the 510–670 s stretch of this window. The later exchange with the real Ume and the later confession have separate scene boundaries. The initial bright, familiar approach gives way to a cooler, flatter withdrawal. Saki’s dream turns that contrast into a feared loss of her sister’s interest. The real Ume’s motives require her own scene.

@@ -9,7 +9,7 @@ source_boundary: "Repository routes for 13 Phase 3 packages, supplementary Kanae
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 created: "2026-09-09"
 last_updated: "2026-12-06 — two source-facing lyric TEXT reading files; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded report and source routes for Mao, Lilja and Sumika; 2026-12-03 — Kotone guarded report and recording index; 2026-12-03 — Events 017 and 018 reconciliation record; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
@@ -17,9 +17,13 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual file index
 
+## Complete supplementary lyric texts · December 7
+
+Three solo studies and four multi-performer studies complete the twenty registered supplementary Japanese lyric sheets. The new studies are [ワタシカワイイアヒルノコ](06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [め](07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [海奏ララバイ](11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [クロスファイア](GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [FANTASTIC GATHERING!](GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
 ## Temari, Sena and two complete lyric readings — 2026-12-07
 
-[Temari’s source and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [ORDER FAKE, complete printed text reading](02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Sena’s source and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md) · [Roar, complete printed text reading](12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md). The two lyrics bring the registered total to thirteen complete readings. [Publication scope](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+[Temari’s source and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [ORDER FAKE, complete printed text reading](02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Sena’s source and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md) · [Roar, complete printed text reading](12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md). Those two lyrics brought the registered total to thirteen complete readings at that checkpoint. [Publication scope](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
 
 ## December performance and edition comparisons
 

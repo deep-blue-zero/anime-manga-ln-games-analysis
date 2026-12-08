@@ -9,7 +9,7 @@ last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings rec
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
-supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT readings of twenty. Performance scopes remain edition-specific."
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 ---
 
 # SONG AND MUSICAL IDENTITY LEDGER
@@ -19,6 +19,18 @@ supplementary_lyric_text_receiving: "2026-12-07 · thirteen complete lyric TEXT 
 > **Revision record — v2.14, 2026-11-15 (source-to-analysis audit corrections).** (1) GKM-SAA-076: the Rinami R2 `SUGAR FLAVOR` disposition "PHASE-3 BILATERAL CLOSE with Mao: synchronized peer difference" is kept for the performance (REVISE in scope) and the origin narrative is reopened (OPEN): Rinami's communication 018 and Mao's communication 017 tell the unit's origin with opposite initiators. (2) GKM-SAA-073, STRENGTHEN: a dated note in the Rinami R2 section. (3) GKM-SAA-228, STRENGTHEN: placement anchors in the Sumika `Campus mode!!` row. Earlier wording is kept in each row. The earlier `last_updated` value read "2026-08-22 — Rinami integrated musical identity R2 promoted; 13/13 character baselines complete".
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
+
+## Complete supplementary lyric texts · December 7
+
+The last seven sheets distinguish receiving help from surrendering ambition, asking another to see oneself from asking for that person’s view of oneself, and keeping company from knowing another person’s mind. Those distinctions matter for China, Hiro and Misuzu as soloists. The four ensemble readings ask how another voice can answer a challenge, interrupt an apparent agreement, withhold a choice or continue an unanswered appeal.
+
+- [ワタシカワイイアヒルノコ](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The duckling keeps her name. Seeing the world from above changes why she wants to fly for herself. Whether she ever makes that flight remains open.
+- [め](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The speaker first asks the other person to look at her “me.” She later asks that person to show it to her. Their answer remains open.
+- [海奏ララバイ](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The water gives tears privacy. The singer still has to ask what hurts, and the listener’s skeptical laugh survives the offer of help.
+- [クロスファイア](../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The boast teaches a crowd the response and then turns challenge into a repeatable game. The audience can join without deciding the result.
+- [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — Questions, objections and unfinished gossip make a private room into a shared runway. The duet leaves the reported confession unnamed.
+- [慟哭のコンチェルト](../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The wish to choose someone and the wish to be chosen require separate acts. The final image admits that some losses cannot be gathered back.
+- [Agitato](../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — A courteous performance of asking becomes a refusal to pretend that all is well. The closing appeal leaves the desired response unanswered. [Twenty complete readings and fixed source rows](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
 
 ## Temari, Sena and two complete lyric readings — 2026-12-07
 

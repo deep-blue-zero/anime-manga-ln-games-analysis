@@ -18,6 +18,23 @@ Two exchanges become easier to read when the person addressed and the visible re
 
 The independent Gemini pass used main at `dc7af9d70563`. Its scene witnesses report continuous audio and visual samples at one frame per second, with individual exceptions documented in their batch records. The present comparison adds direct Japanese source checks, four newly inspected stills from retained parent recordings and three sets of numerical audio comparisons. Each still is the first output frame after a nominal seek on the **named parent recording's** presentation clock. The stills establish a visible state. The numerical comparisons establish relationships between selected audio passages. Descriptions of additional listening by Gemini remain attributable to its observers.
 
+<a id="printed-repertoire-and-checked-recordings"></a>
+
+## Complete supplementary lyric texts · December 7
+
+Each of the seven remaining printed texts now has a complete study. D-009, D-011, D-012 and D-014 through D-017 identify the separate recording comparisons. The lyric studies neither identify contested vocal parts nor extend source measurements across different editions. [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
+The following reports were inherited from the December recording reviewers. The complete-sheet reading adds textual context. The register identifies the editions compared.
+
+| Work and receiving component | Recorded finding and remaining limit |
+| --- | --- |
+| [海奏ララバイ](11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · D-011 · [recorded editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L47-L48) | The listeners separate the lead vocables from a vocal-like event in the first break (01:04–01:29) and a shimmer near the end of the second (02:56–02:59). A local pullback does not establish digital silence or the source of the remaining texture. |
+| [クロスファイア](GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · D-014 · [recorded editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L57-L58) | Listeners report a surviving instrumental texture at 01:49.5–02:02.5 and an impact near 03:18.5. Rapid turn exchanges and the ownership of a giggle remain disputed. A decoded peak cannot establish intentional clipping. |
+| [FANTASTIC GATHERING!](GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · D-015 · [recorded editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L60-L61) | The studio and instrumental comparison distinguishes surviving shouts from the lead, tags and scat. L32 is printed once and was reported to repeat in performance. Listeners differed over the direction of a reply corresponding to L6. |
+| [慟哭のコンチェルト](GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · D-016 · [recorded editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L63-L64) | The listeners report early exchange and a later reversal of prominent chorus roles. They retain disagreement about the whispered division and leading voice in the canon; the surviving sweep at approximately 00:43.5–00:45.75 does not identify an original studio stem. |
+| [Agitato](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · D-017 · [recorded editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L66-L67) | The credited trio’s authored MV and instrumental share a double beep near 01:30–01:31, while the sigh around 01:24 was reported in the vocal-bearing presentation. The two file clocks have an approximately 0.480 s offset. The printed parenthesis and unresolved solo tags cannot allocate every sound. |
+
+
 ## Temari’s and Sena’s individual portrait decisions
 
 The recorded dialogue answers and edition comparisons now contribute to two complete numbered portrayals. The decision changes the character roster, with no new listening guard or empirical promotion for any other speaker. [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) · [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) · [Lyric and scope receipt](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)

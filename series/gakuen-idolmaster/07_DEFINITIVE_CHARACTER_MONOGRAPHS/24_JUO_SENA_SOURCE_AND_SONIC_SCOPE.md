@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 character: Juo Sena
-source_boundary: "Japanese Source Lock 1.2 revision 88, identified written sources at Source Lock 1.3 revision 93, separately registered supplementary Roar sheet and edition-specific audiovisual evidence"
+source_boundary: "Japanese Source Lock 1.2 revision 88, identified written sources at Source Lock 1.3 revision 93, separately registered supplementary sheets for Roar and FANTASTIC GATHERING! and edition-specific audiovisual evidence"
 ---
 
 # Juo Sena · source and musical editions
@@ -19,6 +19,10 @@ source_boundary: "Japanese Source Lock 1.2 revision 88, identified written sourc
 Sena’s Dear outcome and the rival outcomes possible in Produce retain separate victors. Revision-93 written qualifications are identified in the portrait. Her final two P0 questions concern a recruitment pitch to Kotone and tea with Rinami. Kotone keeps the title in her first-name address. A different listening witness heard no distinctive echo in the remembered recruitment, while earlier accounts differed. Two sighs and a later refusal distinguish accepting tea from agreeing to a shoulder massage. No isolated breathing measurement, cup handover or exact final phoneme is established.
 
 The portrait has bounded answers for 21 P0 and five central P1 dialogue questions. Independent readers assessed its source fidelity, standalone reconstruction and individual audiovisual sufficiency at this boundary. The two most recent support recordings were heard as mixed audio with approximately one displayed picture per second in the focused cues. Their exact cuts and the other character’s question on a shared recording are identified separately. [Five support-dialogue answers](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers) · [Individual character assessment](GKM_CHARACTER_QUALIFICATION_AND_READINESS.md#temari-sena-portrait-acceptance)
+
+## Supplementary printed repertoire
+
+Support 3-0013/02 L31–146 records a recruiting exchange with real disagreement. The printed duet builds company through interruptions; those functions cannot identify the singer of a disputed reply. The call-and-response on the page of FANTASTIC GATHERING! makes a companion’s interruptions structurally useful. Backing shouts persist in the released instrumental. The disputed direction of a reply at L6 and the reported repeat of printed L32 belong to the listening record for those editions. [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Music and performance
 

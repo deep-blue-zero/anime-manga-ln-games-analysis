@@ -39,6 +39,10 @@ source_lock_13_further_receiving_scope: "Additional bounded written ordinary-con
 
 > **Correction record — 2026-11-12, Source Lock 1.0.** HSCA-002 extends H-SAKI-05 with a D-UME counter-track and scopes stable observation 19 to D-SAKI. HSCA-046 qualifies §3.6.1 and SAKI-L058 by the `咲季さん` choice. The 2026-11-07 record above describes v2.1 as issued.
 
+## What the supplementary song texts establish
+
+Support 3-0117/03 L49–164 distinguishes the sisters’ challenges from Mao’s judgment of their closeness. Agitato gives the closing plea to a dramatic speaker without naming the Teacher. [クロスファイア](../../../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L49–164](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0117_03.txt#L49-L164).
+
 ## 0. Executive thesis
 
 Hanami Saki is best understood not as a naturally invincible ace, nor as a secretly weak girl whose confidence is merely a mask, but as a **constructed all-rounder who repeatedly manufactures a condition called “Hanami Saki.”** That condition is made from routine, bodily discipline, rapid learning, strategic self-presentation, fear converted into motion, the obligation to remain an older sister worth chasing, and eventually the labor of a Producer, fans, rivals, teachers, songs, and institutions.

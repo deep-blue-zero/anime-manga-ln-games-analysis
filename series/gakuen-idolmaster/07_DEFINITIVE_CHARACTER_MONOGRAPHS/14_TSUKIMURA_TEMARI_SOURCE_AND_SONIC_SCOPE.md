@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 character: Tsukimura Temari
-source_boundary: "Japanese Source Lock 1.2 revision 88, Mao 023 part 01 at Source Lock 1.3 revision 93, separately registered supplementary ORDER FAKE sheet and edition-specific audiovisual evidence"
+source_boundary: "Japanese Source Lock 1.2 revision 88, Mao 023 part 01 at Source Lock 1.3 revision 93, separately registered supplementary sheets for ORDER FAKE and 慟哭のコンチェルト and edition-specific audiovisual evidence"
 ---
 
 # Tsukimura Temari · source and musical editions
@@ -19,6 +19,10 @@ source_boundary: "Japanese Source Lock 1.2 revision 88, Mao 023 part 01 at Sourc
 Temari’s own Dear route, Produce alternatives and Unit Story 01 keep separate story states. Mao’s communication 023 part 01 is a revision-93 written witness to peer conduct. Temari’s P0 Q794 and central P1 Q747 add the cat and festival-supplies scenes. In one she expresses delight aloud after her inward excitement. In the other she questions her harsh manner and maintains her refusal. The images show pale, feathered speech panels against a darkened scene in the private turns. In Q794 the focused listener heard resonance, while earlier reports differed. In Q747 the older principal put the change of score around child 39 s and the other listeners around 43–44 s. A one-second authored fade gives no exact audible first note.
 
 The portrait has bounded answers for 28 P0 and five central P1 dialogue questions. Independent readers assessed its source fidelity, standalone reconstruction and individual audiovisual sufficiency at this boundary. The two most recent support recordings were heard as mixed audio with approximately one displayed picture per second in the focused cues. Their exact cuts and the other character’s question on a shared recording are identified separately. [Five support-dialogue answers](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers) · [Individual character assessment](GKM_CHARACTER_QUALIFICATION_AND_READINESS.md#temari-sena-portrait-acceptance)
+
+## Supplementary printed repertoire
+
+Dear 032 L286–398 attributes jealousy and the wish to move Misuzu by singing to Temari. The printed repetitions and the reported chorus-role reversal permit reciprocal initiative without locating all culpability in one voice. In 慟哭のコンチェルト the first sung pairing of desires reaches an impasse in hearing; the last reaches an image of incomplete recovery. Listeners reported a change in who was prominent across the choruses. Their unresolved division of the whispered lines and the canon lead prevents that larger formal change from becoming a line-by-line cast. [慟哭のコンチェルト](../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Music and performance
 

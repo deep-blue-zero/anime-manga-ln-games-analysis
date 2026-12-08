@@ -17,6 +17,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Katsuragi Lilja — audiovisual analysis
 
+## Complete supplementary song texts
+
+[Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_LILJA_CARBON_AV_UPDATE_20261125.md).
+
 ## The spectator in the back row — 2026-12-07
 
 Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending. The recording supports the request and its audience rationale; rehearsal execution and audience response are open.

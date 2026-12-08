@@ -12,7 +12,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 source13_receiving_stage: "Bounded written revision after independent textual receiving and principal review; accepted revision 88 performance scope retained; no expanded catalog sonic acceptance"
-source13_audiovisual_scope: "Complete supplementary 春と光 lyric TEXT received 2026-12-07. Performed findings retain their named editions."
+source13_audiovisual_scope: "Complete supplementary 春と光, クロスファイア、Agitato · printed TEXT received 2026-12-07. Performed findings retain their named editions."
 ---
 
 # Hanami Ume
@@ -116,6 +116,8 @@ During the dog outing Ume reads Temari’s expression as wanting to play with th
 Event 026 provides two neighboring uses of projection. Before the live, Ume voices the idea that an idol should answer her own expectations and then urges herself on by her full name. The written turns carry no inward flag. The recorded close framing and change of delivery support an addressed-to-self turn while who else heard it stays open. Afterward her proposal to work with more partners and cover all the 765 Pro songs is a challenge she offers in conversation. Saki joins her in spoken wordplay around the title. Before the live she encourages herself. Afterward she puts an ambitious project to friends. Hearing the words names two acts, with the actual stage and successful performance of the proposed repertory left to other evidence. [Before the live](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HANAMI_SISTERS_EVENT_026_AND_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md#saki-gives-the-group-a-goal-and-ume-addresses-herself) · [After the live](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_HANAMI_SISTERS_EVENT_026_AND_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md#the-group-speaks-about-a-performance-already-given)
 
 ## What her music lets other people do
+
+Ume can call a contest into being before anyone has decided what a victory would mean. In クロスファイア the floor is asked whether it is moving and taught what to shout. Someone can join the challenge without refereeing it. In support 3-0117/03 Ume announces her own move and Saki counters; Mao names their closeness and wants to enter their game. Agitato lets Ume take part in a shared appeal whose uneasy changes of pose belong to the trio’s dramatic situation. Neither sheet establishes which performer owns each fast turn. [クロスファイア](../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L49–164](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0117_03.txt#L49-L164).
 
 There is a through-line in Ume's singing that comes out more clearly by comparing the invitations than by averaging pitch or calling every release a burst of energy. She wants to make effort catch on. Sometimes effort is a joke she offers to any viewer. Sometimes it is a question aimed at one exact listener who should try to answer. She also wants to look cute and to find an inherited language she can use without becoming a cover of someone else. Arrangement, sound and attention can change with the edition. The comparisons below are inherited performance reading, checked against the registered objects and source communications. The mixes combine production and voices.
 

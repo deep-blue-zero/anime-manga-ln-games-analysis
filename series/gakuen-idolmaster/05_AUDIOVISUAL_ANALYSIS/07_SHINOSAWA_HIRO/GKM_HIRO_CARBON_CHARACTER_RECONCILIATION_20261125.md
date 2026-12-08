@@ -13,6 +13,10 @@ last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
 
 # Shinosawa Hiro — current audiovisual findings
 
+## Printed address and the recorded editions
+
+The word for wind is stretched on the page. Listeners heard a sustained sound at about 178–192 s in the studio edition. The quiet corresponding instrumental interval gives the sound exposure; the native decode retains low-level material. Neither the typography nor the measurement establishes a single unaided voice, a breath duration or silence throughout the backing. [め](GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Present coverage and the September rebuild
 
 The September rebuild processed 33 sources and assessed 636 sampled still points. This later register adds source-qualified paired observations. It does not reassign the earlier analysis to a listener or expand its sampled stills to continuous motion. The exact preserved H04 derivative's prefix and track-identification corrections keep their original recorded scope. The historical [rebuild status](00_README_AND_REBUILD_STATUS.md), manifest and checksums remain the record of that run.

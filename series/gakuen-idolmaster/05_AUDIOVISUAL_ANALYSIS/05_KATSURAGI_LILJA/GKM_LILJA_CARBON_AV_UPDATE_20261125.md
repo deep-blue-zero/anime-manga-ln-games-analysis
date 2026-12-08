@@ -15,6 +15,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Katsuragi Lilja audiovisual reconciliation
 
+## Printed address and the recorded editions
+
+Agitato credits Lilja, Saki and Ume. The sheet prints the wish for someone to teach the speaker how love feels and a late refusal to feign well-being. Reviewers located a sigh near 01:24 in the vocal-bearing presentation and a double beep in both mixes. A printed parenthesis or a visually prominent performer cannot assign every audible response. [Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## The spectator in the back row — 2026-12-07
 
 Lilja first judges the venue more usable than she expected (L42). Rinami identifies its lateral room (L50/58). Lilja pauses over her senior address and the request to change choreography and fanservice (L70/75). Her steadier explanation identifies the people in the back row as the reason for enlarging the gestures (L90/94). China endorses the change and Rinami proposes rehearsal (L106/113). The guard ends before the following day’s show.

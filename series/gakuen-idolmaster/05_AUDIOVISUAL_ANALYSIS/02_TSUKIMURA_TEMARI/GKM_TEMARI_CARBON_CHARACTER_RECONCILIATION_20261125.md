@@ -14,6 +14,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Tsukimura Temari — current audiovisual findings
 
+## Printed address and the recorded editions
+
+In 慟哭のコンチェルト the first sung pairing of desires reaches an impasse in hearing; the last reaches an image of incomplete recovery. Listeners reported a change in who was prominent across the choruses. Their unresolved division of the whispered lines and the canon lead prevents that larger formal change from becoming a line-by-line cast. [慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## When Temari's listener changes the scene
 
 The first-year event supports a small, consequential change in attention. In E001-02 Sumika speaks the joke labelled `リーリヤ？`, A1 L341–342. The score starts fading around 442.8 s. During the ensuing gap in the score, Sumika performs the higher, breathier imitation around 444.8–448.0 s. Temari then arrests before the sixteen printed horizontal bars at L345. The 443.8–451.1 s interval of SRC-0039 is supported by LP-RPL-0322 and LP-RPL-0388. The first-year scene establishes that Temari reacts to a disruption in turn-taking and then asks for the others' names. It does not establish that the imitation voices Lilja's feelings or that the pause reveals Temari's private thought. In the later E001-05 exchange, paired reports hear a hesitant, quiet apology and a more deliberate nickname proposal at 1147–1185 s. The later packet-matched excerpt from the registered parent at 1174–1225 s hears Temari’s flat example, puzzled direct address and warmer response to Kotone’s nickname proposal. [Exact nickname readback](../GKM_CAFE_CINEMA_AND_NICKNAME_PERCEPTUAL_ADJUDICATION_20261125.md).

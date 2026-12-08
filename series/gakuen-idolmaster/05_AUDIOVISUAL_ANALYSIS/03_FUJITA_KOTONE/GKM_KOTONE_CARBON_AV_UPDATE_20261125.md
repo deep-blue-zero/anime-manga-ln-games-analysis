@@ -15,6 +15,10 @@ last_updated: '2026-11-25'
 
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
+## Printed address and the recorded editions
+
+Printed bracketed replies introduce both doubt and agreement into FANTASTIC GATHERING!; the voice heard answering at one point in L6 remains disputed. The sheet prints L32 once, while listeners report a performed repeat. Persistent backing shouts and separately heard lead tags give no biographical owner to the gossip. [FANTASTIC GATHERING!](../GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Dear 035–037 across renderings
 
 On the *captured* September 12 Dear 037 first choice, the native source-derived `SRC-0024` scene shows the lead-in renderings `もしも――` at about 7901 s and `これは――` at about 7913 s. The first-choice A1 counterparts are L411 and L419. The paired interval puts the score gap roughly at 7912.5–7943.0 s. The printed question at L512 appears near 7944.7 s as the streamer's speech masks the voiced line through about 7948.5 s. The next turn continues to around 7970.5 s. The former 7967 s endpoint cuts it short. This is a cue and clock repair, with the earliest dated captured branch preserved. A current script read supplies ellipses in both L411/L419 and L465/L472. The September 21 compact on `SRC-0025` shows the continuation from the second choice with approximate sound anchors 4442–4449, 4450–4456, 4473–4476 and 4485–4491 s. It cannot settle frame-exact punctuation changes for the same choice or prove unchanged voice across builds. Exclude the primarily credits interval of `PROP-0036-AV-03`. The manuscript's argument about Kotone setting the terms of her performance uses the two script branches; the achieved pair of choices in one build and like-for-like rendering comparison remain OPEN.

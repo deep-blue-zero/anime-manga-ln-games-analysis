@@ -13,6 +13,10 @@ This subordinate register supports the [AV crosswalk](GKM_AUDIOVISUAL_SOURCE_CRO
 
 The 54 recordings comprise ten revision93-related recordings and 44 music recordings. The latter are 43 primary retained objects and one quality alternate, including twenty official instrumental WAVs. Roar also has a separately retained web instrumental. At intake those files were awaiting comparison. The [subsequent check of three Roar passages](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#lilja-sumika-and-sena--musical-returns) found matching program positions in the two retained instrumental editions. The two Unbalance music videos belong to the ten revision93-related recordings and are referred to, not counted again, in the music route. Twenty lyric files belong to the TEXT lane and are not audio objects or A1 ADV.
 
+## Complete supplementary lyric texts · December 7
+
+The twenty already registered supplementary wording objects have complete textual studies at this publication boundary. Thirteen previously had published readings; two further solo studies and five more works account for the seven additions. The original source-lock inventory and admissions retain their dates. [Twenty complete readings and fixed source rows](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
 ## Two further complete lyric readings — 2026-12-07
 
 [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) and [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) have each received a complete reading. Thirteen of the twenty supplementary wording objects now have complete studies. The earlier inventory and its acquisition states retain their date. [Current lyrics and the two character portraits](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)

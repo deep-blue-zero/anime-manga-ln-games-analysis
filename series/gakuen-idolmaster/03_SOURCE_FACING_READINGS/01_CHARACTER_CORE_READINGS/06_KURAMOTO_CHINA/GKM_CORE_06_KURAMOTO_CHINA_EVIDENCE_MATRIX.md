@@ -55,6 +55,10 @@ This matrix records the bounded Phase-3 claims carried by `GKM_CORE_06_KURAMOTO_
 | CHINA-C29 | The Producer is chosen teacher/confidence scaffold and strategist, but dependency/enclosure remains open. | Dear 002, 003, 008, 013, 037; P1 true ending. | High | GakumasP is also a student in Producer education, not an outside adult manager. | Test refusal/separation, disagreement, and post-school continuity. |
 | CHINA-C30 | China critiques **atomized merit**, not merit itself: she values fair comparison, acquired skill, noncoercion, and accountability while rejecting the idea that achievement can be isolated from support. | Dear 006, 011, 020, 026, 032, 036. | High | This is synthetic analytical language, not a quoted ideology. | Phase 8 should test against institutional counterexamples and resource disparities. |
 
+## Character comparison from the complete printed texts
+
+The duckling keeps her name. Seeing the world from above changes why she wants to fly for herself. Whether she ever makes that flight remains open. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L118–223](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_kcna_009.txt#L118-L223) · [ワタシカワイイアヒルノコ](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Claim-transition summary
 
 ### STRENGTHEN

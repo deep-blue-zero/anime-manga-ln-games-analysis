@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 character: Juo Sena
-source_boundary: "Japanese Source Lock 1.2 revision 88, identified written sources at Source Lock 1.3 revision 93, separately registered supplementary Roar sheet and edition-specific audiovisual evidence"
+source_boundary: "Japanese Source Lock 1.2 revision 88, identified written sources at Source Lock 1.3 revision 93, separately registered supplementary sheets for Roar and FANTASTIC GATHERING! and edition-specific audiovisual evidence"
 ---
 
 # 24 — Juo Sena
@@ -145,6 +145,8 @@ The guarded Shibuya passages test how Sena responds when two juniors challenge h
 In a separate lesson-room support story, Temari says she will not accept Sena's production. Sena says that is acceptable and asks to hear her sing. Temari wants Sena’s appraisal. Sena then invites her to sing together. She later calls the represented unison exhilarating and says she is glad Temari was the partner. These are Sena's spoken appraisals. Three independent listeners report no identifiable singing in either musical-glyph passage, and no named sung work or isolated vocal performance follows from them. Sena's invitation to a later joint live remains prospective; Temari answers competitively and does not retract the production refusal. Recruitment, personal pleasure and their possible mixture remain open reasons for Sena's interest. Collaboration she proposes and appreciation she expresses need not become a completed producing relationship. [Sena's requests and appraisal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0076_02.txt#L16-L167) · [Verified recording and scope](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md#what-the-rehearsal-lets-them-agree-to)
 
 ## Songs as ways of occupying a room
+
+The room in FANTASTIC GATHERING! becomes a runway because two people keep answering each other. Their small objections are part of what keeps the party going. This gives Sena a revealing alternative to the public challenge in Roar: here the presence and initiative of a particular companion already shape the occasion. Her conversation with Kotone shows the cost of taking accord for granted. Calling them partners does not prevent Kotone from criticizing the pitch. The duet cannot resolve that disagreement or give the closing calls a named singer. [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L31–146](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L146).
 
 Sena's music gives a listener more than a fixed genre label or a voice attached to the same kind of speech. Her early contemporaries and successors judge her through repeatable public forms. The effect is different when she is a singular attraction, calls a collective into being, asks a rival to approach, or divides the center. Composition, vocal phrasing and staging are different contributors. The following comparisons use source-matched prior audiovisual observations. Song commus supply dramatic intentions. Authored video and in-game performance are distinct presentations. A full mix combines voices, instrumentation and effects and gives no isolated stem.
 

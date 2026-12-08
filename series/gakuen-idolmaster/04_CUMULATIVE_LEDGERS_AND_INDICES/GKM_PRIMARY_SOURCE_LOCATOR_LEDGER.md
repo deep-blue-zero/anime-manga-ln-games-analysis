@@ -43,6 +43,9 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 
 Locators identify retrieval anchors, not permission to export a route fact globally. The continuity ledger remains controlling.
 
+## Complete supplementary lyric texts · December 7
+
+The seven new studies map to seven existing supplementary wording objects. The complete inventory links each of the twenty registered object IDs to one public textual reading. The fixed source register remains the record of intake. [Twenty complete readings and fixed source rows](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
 
 ## Temari and Sena, complete lyrics and narrative source maps — 2026-12-07
 

@@ -15,6 +15,10 @@ last_updated: '2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving'
 
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
+## Printed address and the recorded editions
+
+The publisher instrumental retains the contrasting musical gestures associated with the swan and eagle. The studio listeners identified four narrated passages. The sheet supports four extended quoted speeches; assigning every inflection to a particular bar still requires a timestamp and the edition that was heard. [ワタシカワイイアヒルノコ](GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## The selection-failure voice
 
 The [older integrated baseline](GKM_CHINA_COMPLETE_AUDIOVISUAL_BASELINE.md) and [dialogue specialist](GKM_CHINA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) govern the initial recorded repertoire. In Produce Series 003, `adv_pstory_003_kcna_selection-failure-01.txt` L91–99 puts a blackout before three messages marked `ナレーション`. `PROP-0044`, `PROP-0284` and `PROP-0308` identify script and recorded portions of this evidence. In the complete retained failure capture the three Kanae-coded takes align at 43.77, 50.77 and 55.02 s. The China comparison takes begin around 36.64 and 62.40 s. Selected native frames show the iris shrinking across 42.8–43.2 s and retaining one lit point at 43.30 s and fully dark by 43.37 s. The recorded caption role stays narration. The blind and challenger recordings describe steady, clear narration. The challenger heard no distinct underlying whisper in the mix. The intended in-world narrator and any hypothetical masked whisper remain OPEN. Neither a nominal China model behind the blackout nor the recording's voice match makes these China speech. The separate study of China's musical identity does not draw from these voices.

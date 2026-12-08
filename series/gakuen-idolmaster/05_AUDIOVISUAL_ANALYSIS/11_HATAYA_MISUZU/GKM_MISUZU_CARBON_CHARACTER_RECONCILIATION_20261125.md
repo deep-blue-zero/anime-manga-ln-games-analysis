@@ -13,6 +13,10 @@ last_updated: "2026-11-25"
 
 # Hataya Misuzu — current audiovisual findings
 
+## Printed address and the recorded editions
+
+The lullaby ends in recurring printed vocables. The listeners distinguished the removed lead from material resembling a voice or shimmer that remains in the released instrumental. In the concerto the reported reversal of prominent chorus roles makes simultaneous fixed moral roles harder to sustain. The split at the whispered passages and the order in the canon stay open. [海奏ララバイ](GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Paired controls for relational action
 
 The September rebuild remains the record of 27 sources, 565 stills and computational comparisons. The present dispositions are later scene-qualified witness evidence. The [rebuild status](00_README_AND_REBUILD_STATUS.md), manifests, first-form evidence rows and earlier metrics retain their generation and byte scope.

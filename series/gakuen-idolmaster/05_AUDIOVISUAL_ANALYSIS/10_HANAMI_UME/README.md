@@ -15,6 +15,10 @@ last_updated: "2026-11-12"
 
 # Hanami Ume — audiovisual analysis
 
+## Complete supplementary song texts
+
+[クロスファイア](../GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_UME_CARBON_PLAYBACK_SUCCESSOR.md).
+
 ## 春と光 in print
 
 Ume uses a training target she understands and resists a forecast that claims to settle her future. She wishes the singing group good fortune at L56. The closing image of late flowering retains her ambition to surpass others. [Complete lyric study](GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Current audiovisual scope](GKM_UME_CARBON_PLAYBACK_SUCCESSOR.md) · [Character portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/22_HANAMI_UME.md)

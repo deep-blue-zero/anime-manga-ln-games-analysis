@@ -36,6 +36,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Version 2.1 applies the audit findings GKM-SAA-014, 059, 060, 104, 105, 107, 108, 123, 124, 197–205 and 206, and the historical finding HSCA-082, using STRENGTHEN, REVISE and OPEN; no claim is rejected. It adds branch labels in §12 and §12.2, a bounded §12.3 that records the romance-coded Lilja–Producer thread and keeps any romance conclusion OPEN (owner policy of 2026-11-15: record, bounded, OPEN), dated additions in §2–§4, §7.1, §9.2, §10.2, §11, §12.1–§12.2, §13.5, §14, §17.1, §18, §20 and §22, a new Source Lock 1.1 claim (`LILJA-R86-C03`), and the Phase-4/5 integration pointer section before §22. Under the owner decision of 2026-11-15, numbered-event, support-story and cross-track evidence now enters this core's body as dated, attributed additions; the pointer section indexes them. Every addition is marked with its date and audit ID. Where wording changed, the earlier formulation is quoted in a revision note. The rest of the Source Lock 1.0 reading and the 2026-11-12 Source Lock 1.1 supplement stand as issued. Cited A1 lines were re-read; no audiovisual evidence was used.
 
+## What the supplementary song texts establish
+
+Dear 004 L153–250 concerns Lilja’s response to the Producer’s defense, her resolve and her options in naming an ambition. A shared dramatic first person does not convert those lines into romance. [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L153–250](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_kllj_004.txt#L153-L250).
+
 ## Phase 3 source-facing character deep reading
 
 ## 0. Status, purpose, and evidence boundary

@@ -41,6 +41,10 @@ The [music CSV](SUPPORTING_DATA/GKM_TEMARI_MUSIC_SIGNAL_METRICS.csv) is historic
 
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 
+## Complete supplementary song texts
+
+[慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_TEMARI_CARBON_CHARACTER_RECONCILIATION_20261125.md).
+
 ## Definitive portrait and supplementary song text
 
 [The definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) follows Temari across her own route, distributed stories and changing performance conditions. [Its source and musical scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) identifies recordings by edition. [ORDER FAKE](GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) examines how the song’s speaker learns from an opponent and a former self.

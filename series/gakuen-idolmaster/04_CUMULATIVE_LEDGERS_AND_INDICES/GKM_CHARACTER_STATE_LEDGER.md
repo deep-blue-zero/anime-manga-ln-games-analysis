@@ -16,6 +16,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+## Agency and recognition in the completed lyric studies
+
+China’s duckling separates being helped to see a goal from acquiring the skill to reach it. Hiro’s speaker asks another to look at her “me” and later asks that person to show it to her. Misuzu’s lullaby makes company available without guaranteeing that a person will disclose pain. These works give a performer a model of address; they cannot replace the character’s words or choices in a particular narrative scene. [ワタシカワイイアヒルノコ](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [め](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [海奏ララバイ](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Two numbered character portraits — 2026-12-07
 
 [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) are accepted at the individually declared boundaries. Their living cores continue to receive later sources. For Temari the recent support evidence separates voluntary preparation and continued refusal. For Sena the same professional confidence can invite direct criticism, while trust in Rinami permits different responses to different offers. [Sources and decisions](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)

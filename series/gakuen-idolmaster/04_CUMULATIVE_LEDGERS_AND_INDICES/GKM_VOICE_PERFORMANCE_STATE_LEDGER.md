@@ -17,6 +17,10 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+## The seven printed studies and performed attribution
+
+The three new solo texts and four group texts now have complete written readings. Quoted narration in China’s song, the graphic extension in Hiro’s and the final printed vocables in Misuzu’s supply precise questions for comparison. A printed exchange or parenthetical in the duets and trio cannot allocate contested rapid entries, breaths, backing shouts, whispers or final tags. [Registered texts and individual studies](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md) · [Scoped recorded findings](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md).
+
 ## Individual portrait receiving — 2026-12-07
 
 The [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) portraits preserve the individual performed-voice findings, including the distinction between an inward line and audible outward delight, and between a work-list exhalation and one following accepted tea. [Temari’s source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md)

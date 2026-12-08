@@ -16,6 +16,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
+## What the ensemble lyrics ask of a partner
+
+Three duet sheets stage different kinds of reciprocity. In クロスファイア responding to the crowd or to another player does not establish who wins the sisters’ contest. In FANTASTIC GATHERING! interrupting can sustain an occasion; Kotone’s criticism of Sena in the scouting support remains a real disagreement. In 慟哭のコンチェルト the act of choosing cannot ensure that one is chosen in return. Temari’s recollection that Misuzu was taken from her belongs to Temari and never substitutes for Misuzu’s account. Agitato addresses a Teacher without identifying a pair of people in the narrative. [クロスファイア](../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Temari and Sena at the portrait boundary — 2026-12-07
 
 [Temari’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) retains different consequences for Hiro’s prompting, the cat owner’s permission and Sumika’s offer of companionship. [Sena’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) distinguishes the title Kotone keeps in criticizing the scouting pitch from the ease Sena herself acknowledges with Rinami. Neither exchange turns a proposal into mutual consent.

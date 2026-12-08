@@ -14,6 +14,10 @@ last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving; 
 
 Use the following source and interval qualifications alongside the baseline and close readings. Times are seconds on the named recording unless written as minutes and seconds. The signed clause register separates the historical source from the edition a reviewer could inspect. [Carbon receiver reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md).
 
+## Printed address and the recorded editions
+
+The call-and-response on the page of FANTASTIC GATHERING! makes a companion’s interruptions structurally useful. Backing shouts persist in the released instrumental. The disputed direction of a reply at L6 and the reported repeat of printed L32 belong to the listening record for those editions. [FANTASTIC GATHERING!](../GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Individual Gate E at the portrait boundary — 2026-12-07
 
 The recorded dialogue supports [the accepted Sena portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) at 21 own P0 and five central P1 answers. The [source and musical companion](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md) distinguishes the registered game, authored video and studio material from the [supplementary Roar text](GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md).

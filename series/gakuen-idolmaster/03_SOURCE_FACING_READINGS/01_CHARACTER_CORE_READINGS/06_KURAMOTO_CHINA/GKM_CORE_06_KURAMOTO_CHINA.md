@@ -23,6 +23,11 @@ revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN
 ---
 
 # GKM CORE 06 — KURAMOTO CHINA / 倉本千奈
+
+## What the supplementary song texts establish
+
+Dear 009 L118–223 supplies China’s negotiation. On the lyric sheet the request for help precedes a remembered view, while the final name for the bird stays the same. The sheet leaves the means of ascent open. [ワタシカワイイアヒルノコ](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L118–223](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_kcna_009.txt#L118-L223).
+
 ## Phase 3 source-facing character deep reading
 
 > **Source-boundary exception — 2026-11-25 (guarded Events 014 and 015 integration).** The original source boundary governs the Phase 3 textual baseline. The separately dated recorded addition in this document draws on Japanese mixed audio and sampled stills in the linked [case 1](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#china-shifts-from-addressing-a-teammate-to-calling-in-the-class) · [case 2](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#the-crowd-scene-reports-a-cheer-that-playback-elides). Source-scheduled actions, seen stills and heard delivery retain their individual scopes.
