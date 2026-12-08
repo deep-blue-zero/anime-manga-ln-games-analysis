@@ -11,6 +11,12 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # JAPANESE VOICE AND REGISTER LEDGER
 
+<a id="rinami-four-supports"></a>
+
+## Rinami’s printed marks and participants’ address
+
+In Q631 L89 the Japanese ends with a dash. Rinami’s embarrassment in L100 precedes Mao’s praise and her answer to it. In Q633 a printed ellipsis has an audible response. Mao supplies the accusation of teasing. The Q745 きっと qualifies Rinami’s account of another person’s intent, while China gives the enthusiastic promise and proposes ゆびきり. [Japanese sources and performed qualifications](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## What the printed and performed turns assign to each speaker
 
 Mao’s hesitant L142 search pledge gains force after the startled exchange. At L137 Mao thanks Lilja and begins her qualification about being in front of juniors. In L142 she completes the thought about being a perfect prince in her own way. Misuzu’s Q595 L78 contains an ellipsis with a separately reported sigh. The readers differ on the audible final particle at the end of L92. Q795 L53 sounded questioning, while L170 and L176 are separate turns about renewed memories and her pleasure. A displayed line boundary cannot time phonation. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

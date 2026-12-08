@@ -35,6 +35,12 @@ source_lock_13_further_receiving_scope: "Additional bounded written ordinary-con
 ---
 
 # GKM CORE 08 — HIMESAKI RINAMI / 姫崎莉波
+
+<a id="rinami-four-supports"></a>
+
+## What care looks like when Rinami has a choice
+
+A study question draws an ordinary habit out of someone who already seems accomplished. Mao names the routine and volunteers to try it. In a different conversation Rinami can admire a spectacular exit while wanting the opposite for her own career. Her beach warning returns Mao’s offered protection to its source. When she tells China about a graduated senior, she acknowledges what she once needed herself. These encounters make a lasting career and closeness with other people compatible with her professional ambition. [Four original exchanges](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) · [The longer professional and personal history](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md).
 ## Phase 3 source-facing character deep reading
 
 > **Current source-boundary clarification — 2026-12-05.** Earlier dated exceptions that refer to `source_boundary` and its carried-forward statement that audiovisual evidence had not yet been inspected describe the original value now preserved as `historical_source_boundary`. The current `source_boundary` governs the separately dated admitted textual and recorded additions. Each linked recording retains its own inspection limits; this clarification does not certify universal audiovisual completion.

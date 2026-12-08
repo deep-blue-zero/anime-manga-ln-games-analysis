@@ -12,6 +12,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # CHARACTER STATE LEDGER
 
+<a id="rinami-four-supports"></a>
+
+## Rinami’s agency across four supports
+
+Rinami describes a portable study habit, articulates a wish to keep changing onstage alongside her fans, answers a friend’s warning with a warning of her own and passes on an invitation she once received. These are four independent support settings. They establish options available to her without ordering them as stages of a single conversion. [Character study](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md) · [Decisive exchanges](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## December 7 · Two seniors who can receive an answer
 
 Mao moves from individual dorm responsibility to a shared search when Temari gives a practical reason, and from advising Lilja to accepting her admiration. Misuzu plans aid at a distance, describes how she organizes food for Temari, and voices pleasure in making new memories with her. The first two Misuzu scenes establish choices she makes. The train establishes a feeling she names. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

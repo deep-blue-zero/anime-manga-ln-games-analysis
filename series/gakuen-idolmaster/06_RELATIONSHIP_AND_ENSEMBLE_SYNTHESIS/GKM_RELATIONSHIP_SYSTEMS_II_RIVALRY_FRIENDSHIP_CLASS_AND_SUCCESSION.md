@@ -24,6 +24,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GKM RELATIONSHIP SYSTEMS II - RIVALRY, FRIENDSHIP, CLASS, AND SUCCESSION
 
+<a id="rinami-four-supports"></a>
+
+## Rinami passes on an invitation
+
+The former council senior and Rinami were not interchangeable occupants of an office. Rinami recalls being lost on her first outside assignment and being offered companionship. When she lets China into the secret, she asks China to decide how to extend that courtesy if she later has a junior. China supplies her own response. With Mao, comparable solicitude can be taken as teasing. The recipient matters to the meaning of the act. [Rinami and China](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank) · [Protection between peers](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#beach).
+
 ## How juniors answer care offered by a senior · December 7
 
 Temari asks Mao to lend her half the bottles and makes a practical case for sharing the dorm search. Mao accepts after Temari points out that they will finish the search faster together. Mao never states that this argument was her only reason. Lilja answers Mao’s advice with a specific judgment about her singing and princely example. Mao receives each junior’s contribution differently. In the chocolate conversation Sena takes an example from Misuzu’s dietary planning and decides to consult a professional for Kotone. The girls who would receive the care remain absent from that decision. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

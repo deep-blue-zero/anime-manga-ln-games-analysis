@@ -13,6 +13,12 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # VOICE PERFORMANCE STATE LEDGER
 
+<a id="rinami-four-supports"></a>
+
+## The intimacy and limits of Rinami’s reported voice
+
+The Q629 advice warms when Rinami describes what she actually does. Q631 moves from assurance to embarrassment and a second distinct bashful answer. Q633 turns a lighter question into an emphatic address, followed by Mao’s objection. In Q745 the recollection uses Rinami’s voice, including the senior’s remembered offer. Her lengthened きっと precedes a confidential request and China’s outspoken reply. [Inspection scope](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#inspection) · [Original recordings and exact source passages](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## Mao and Misuzu · December 7 role and delivery corrections
 
 Q651 and Q709 give listeners a chance to hear Mao regain assurance, then elsewhere receive a compliment with warmth that allows a reflective inflection. Q595 and Q650 distinguish Misuzu’s sigh and reconsideration from patient practical explanation, then private-sounding concern and amusement after Sena leaves. Q795 includes her audible yawn and her complete final expression of pleasure. A precise last release in Q595 and a distinct rail rumble in Q795 receive no affirmative credit. All listening claims identify the native reader’s scope. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

@@ -21,6 +21,12 @@ revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN
 
 # GKM CORE 08 — HIMESAKI RINAMI EVIDENCE / FALSIFICATION MATRIX
 
+<a id="rinami-four-supports"></a>
+
+## Four support cases and their strongest alternatives
+
+Q629 **STRENGTHEN** describing a learned study routine. Demonstration and results for Mao remain open. Q631 **STRENGTHEN** wanting to grow with fans. Mao’s ideal is admired and differs. Q633 **STRENGTHEN** reciprocal concern, with deadpan joking also consistent with the evidence. Mao is the person who calls it teasing. Q745 **STRENGTHEN** remembered assistance and a conditional offer to pass it on. China makes the pledge. The former senior’s intention, physical finger contact and later action remain open. [Scripts, original recordings, competing readings and controls](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 > **Source-boundary exception — 2026-11-25.** The Phase 3 baseline keeps its original textual scope. The separate section *Dated recorded evidence* assesses Japanese mixed audio and sampled stills from the reviewed Event 014 and 015 intervals. [Exact recording and cue scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#what-rinami-acknowledges-to-the-others-and-to-herself)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Parent core v2.1. Dated additions are marked inside the affected cells, so each earlier formulation stays readable in place. RINAMI-C31 is a new OPEN row. The claim-revision table at the end of this file lists every transition. A1 lines were re-read for each change. No audiovisual evidence was used.

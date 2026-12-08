@@ -19,6 +19,12 @@ legacy_supersession_notes:
 
 # HIMESAKI RINAMI — AV EVIDENCE AND METRICS MATRIX
 
+<a id="rinami-four-supports"></a>
+
+## What the four focused recordings support
+
+Thirty excerpts were presented twice to their respective native listeners. Sampled frames and mixed sound impose different limits. Five independent Q631 picture anchors give child +77.016 s, while the sampled audio offset is +77.020625 s. Both Q633 A04 presentations contain stereo digital zero throughout child 57.50–57.98 s. No isolated vocal or score stem was measured. [Guards, original identifiers and all thirty intervals](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#inspection).
+
 ## 0. Reading rule
 
 This matrix routes earlier textual claims and AV hypotheses to current dispositions. `PRESERVE`, `STRENGTHEN`, `REVISE`, `DOWNGRADE`, `REJECT`, and `OPEN` describe claim transitions, not moral approval. Exact wording remains text-controlled. Visual/audio findings are source-form specific.

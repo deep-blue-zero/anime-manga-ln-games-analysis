@@ -9,12 +9,18 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
+
+<a id="rinami-four-supports"></a>
+
+## Rinami’s story, songs and four final central support questions
+
+The [Himesaki Rinami character study](07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md) and [source and sonic companion](07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md) draw together the original Dear career, Produce alternatives, revised written evidence and specific recording editions. The [four support decisions](05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) address her method of studying, ambition to grow with fans, response to Mao’s protection and the memory she shares with China of kindness a former senior showed her. This is the eleventh completed historical-roster portrait. All her central recording questions have received person-specific decisions. The [character readiness record](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) carries the individual portrait decision.
 
 ## December 7 · Five further Mao and Misuzu support decisions
 

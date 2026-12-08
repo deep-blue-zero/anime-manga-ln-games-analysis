@@ -19,6 +19,12 @@ legacy_supersession_notes:
 
 # HIMESAKI RINAMI — MUSIC, MV, AND PERFORMANCE CLOSE READING
 
+<a id="rinami-four-supports"></a>
+
+## The spoken supports and the solo recording
+
+In the beach exchange, the onset of musical withdrawal, the interval of digital zero and the later comic cue have distinct evidence. Faint transients under the riverbank dialogue do not establish individual firework sounds. On the solo studio recording the instrumental break following the second wordless call creates space before the sung appeal resumes. [Q633 mixed-program evidence](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#beach) · [The studio and off-vocal comparison](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003).
+
 > **Current recording scopes — 2026-12-03.** Read the [character-local current reconciliation](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md) for accepted edition and performance qualifications. The [three-scene support adjudication](../GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md) adds only dialogue-score and reported-performance distinctions, with its own source/guard limits. Historical song metrics and release accounting below are unchanged.
 
 ## 0. Source-form discipline

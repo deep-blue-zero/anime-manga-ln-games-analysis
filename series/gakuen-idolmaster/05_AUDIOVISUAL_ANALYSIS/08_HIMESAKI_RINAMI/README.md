@@ -16,9 +16,15 @@ last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving; 
 
 # Himesaki Rinami — audiovisual analysis
 
+<a id="rinami-four-supports"></a>
+
+## Rinami with Mao and China
+
+The four central P1 recordings now have person-specific decisions. Begin with the [classroom, blossoms, beach and riverbank exchanges](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) for original video links, intervals and rejected observations, and use the [character and sonic evidence guide](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md) for the relation between those scenes, the tasting and sports festival, the four historical stages and her solo.
+
 ## Recipient-specific care and an interrupted recollection — 2026-12-07
 
-The two focused P0 predicates are received. Central P1 Q629/Q631/Q633/Q745 remain pending. Q736 separates tender speech from the edit suggesting Mao. Q797 distinguishes visible welling and the audible interruption from Mao’s interpretation.
+At the two-P0 checkpoint, central P1 Q629/Q631/Q633/Q745 were pending. The subsequent four-support decision appears above. Q736 separates tender speech from the edit suggesting Mao. Q797 distinguishes visible welling and the audible interruption from Mao’s interpretation.
 
 [Rinami’s two support-scene decisions](GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
 

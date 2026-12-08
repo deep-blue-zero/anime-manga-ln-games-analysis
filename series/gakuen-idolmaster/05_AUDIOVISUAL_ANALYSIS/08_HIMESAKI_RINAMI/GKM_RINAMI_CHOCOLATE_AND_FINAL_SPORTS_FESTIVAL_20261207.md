@@ -13,6 +13,12 @@ source_boundary: "Source Lock 1.2, revision 88; named recording editions only"
 
 # Rinami’s gift and her last sports festival
 
+<a id="rinami-four-supports"></a>
+
+## Subsequent school, beach and riverbank decisions
+
+Q736 and Q797 keep the source boundaries below. Four subsequent P1 decisions receive Rinami’s study advice, professional longevity, reversed protection and account of a council senior. [Four later support readings](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## Q736 · A chocolate sweet enough for black coffee
 
 Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient. [Japanese source, L25–152](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0047_03.txt#L25-L152) · [Recording at 4:30](https://www.youtube.com/watch?v=yjEeT3cdIDI&t=270s)
@@ -33,4 +39,4 @@ The earlier PA line belongs to Yu by nameplate and voice asset; L7 assigns the a
 
 Q736 uses yjEeT3cdIDI, child [9,102.167), original first/last attended picture 212.000/305.100 s. Focused child windows were [18,27), [62,75), [75,81), [85,93), [96,102.1). Q797 uses Ux_vBnK4wIY, child [9.034,130.449), original first/last attended picture 234.533/355.833 s. Focused windows were [78,93), [93,101), [101,108), [108,112), [112,120), [120,130). Endpoints of selected pictures differ from the half-open audio/video guard.
 
-Prior independent whole-child review was followed by a new native first pass, a preserved first account and separate replays of all eleven clips. An independent receiver checked 22 native media returns, both original Japanese sources and eighteen original-child picture samples. The public write-through reuses this listening and these original-child images. No new listening is attributed to its author. The native reader reported integer-second images with mixed program audio. Encoded source pictures were 640×360 at nominal 30 Hz. The narrow source-frame checks did not constitute a second full visual pass. These two nonnumbered P0 answers close Rinami’s pending Q736/Q797 only. She retains four central P1 questions, Q629/Q631/Q633/Q745. They carry no Manifest 54 seal. The separate M52 Hiroshima case awards only Lilja’s answer. [Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
+Prior independent whole-child review was followed by a new native first pass, a preserved first account and separate replays of all eleven clips. An independent receiver checked 22 native media returns, both original Japanese sources and eighteen original-child picture samples. The public write-through reuses this listening and these original-child images. No new listening is attributed to its author. The native reader reported integer-second images with mixed program audio. Encoded source pictures were 640×360 at nominal 30 Hz. The narrow source-frame checks did not constitute a second full visual pass. These two nonnumbered P0 answers close Rinami’s pending Q736/Q797 only. At the Q736/Q797 checkpoint, she retained four central P1 questions, Q629/Q631/Q633/Q745. They have since been received. They carry no Manifest 54 seal. The separate M52 Hiroshima case awards only Lilja’s answer. [Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)

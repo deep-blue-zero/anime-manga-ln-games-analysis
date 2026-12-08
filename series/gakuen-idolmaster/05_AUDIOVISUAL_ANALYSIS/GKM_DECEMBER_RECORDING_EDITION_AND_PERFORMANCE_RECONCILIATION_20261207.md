@@ -14,6 +14,12 @@ do_not_use_as_current_authority: false
 
 # What the December recordings change
 
+<a id="rinami-four-supports"></a>
+
+## Four additional Rinami support exchanges
+
+Rinami’s own Q629, Q631, Q633 and Q745 have completed focused receiving after the earlier title/header review. Q633 corrects an exact score-cut claim and Q745 corrects the new listener’s lakeside description. The changes retain Mao’s and China’s own speech and add no performance count to the music studies. [Four independent source dispositions](08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## Mao and Misuzu · Five support answers following the December independent return
 
 Accept Q651/Q709 for Mao and Q650/Q795 for Misuzu as STRENGTHEN. Revise Misuzu Q595 to intended indirect aid. Major corrections concern whose thought or compliment is heard, the absence of evidence that a recipient actually accepts care, and the earlier train-sound and coast claims. The native reports, checks of original frames and the fixed Japanese support person-specific decisions. The inclusive December 7 checkpoint is 179 distinct recording guards and 229 accepted character answers (169 P0, 60 P1). The numbered Manifest 52 checkpoint stays at 165 guards and 214 character answers. Eight central P1 answers remain open at this checkpoint: Mao Q530/Q571, Misuzu Q575/Q803 and Rinami Q629/Q631/Q633/Q745. No central P0 answer remains outstanding. These counts do not award an individual or corpus gate. [Mao’s dorm duty and junior counsel](04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

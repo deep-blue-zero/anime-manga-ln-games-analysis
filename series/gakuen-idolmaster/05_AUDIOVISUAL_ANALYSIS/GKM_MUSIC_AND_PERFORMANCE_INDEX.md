@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Music, MVs and visual performance
 
+<a id="rinami-four-supports"></a>
+
+## Musical evidence around Rinami’s four spoken supports
+
+Q633 bears on when a backing cue is present under conversation. The mixed recording and two presentations contradict the exact hard-cut account at child 58 s. Q745’s indistinct transients cannot identify individual fireworks. The speaker portraits add no song to Rinami’s repertoire. [Beach evidence](08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#beach) · [Separate stage, duet, studio and instrumental witnesses](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="sumika-ballet-festival"></a>
 
 ## Shiun Sumika’s musical coverage in her full portrait

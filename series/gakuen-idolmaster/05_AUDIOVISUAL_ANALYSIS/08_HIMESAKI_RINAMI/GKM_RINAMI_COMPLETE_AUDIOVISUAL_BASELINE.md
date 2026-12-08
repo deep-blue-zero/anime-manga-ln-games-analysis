@@ -21,6 +21,12 @@ revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE; no
 ---
 
 # GKM — HIMESAKI RINAMI COMPLETE AUDIOVISUAL BASELINE
+
+<a id="rinami-four-supports"></a>
+
+## Later evidence for reciprocal care and ambition
+
+The earlier integrated model gains four contrasts in the [school, blossoms, beach and riverbank study](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md). Rinami can articulate a preference for continuing onstage, receive a friend’s protection, recall needing someone else’s aid and leave a subsequent invitation to China. The [source and sonic companion](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md) brings these independently received dialogue editions together with the earlier staged and studio readings.
 ## Phase 3 integrated acting, voice, music, choreography, visual authorship, and character synthesis
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** These are text-control corrections only. No listening or motion review was performed, and no AV observation was changed. §5 (GKM-SAA-019): in Dear 020 each character credits the other with leading. The explicit “pulled each other” synthesis is found only in CIDOL 013_03 L197 (C4). §12 (GKM-SAA-003): “Genuine mutual love” is scoped to Rinami's explicit love and the Producer's hidden single-option acceptance. His romantic reciprocity is strongly implied but never voiced. The word “lover” in the §12 heading and in §7 is scoped the same way. Each earlier formulation is quoted at the point of change. Stronger claims remain AV-dependent and are routed to the Carbon queue.

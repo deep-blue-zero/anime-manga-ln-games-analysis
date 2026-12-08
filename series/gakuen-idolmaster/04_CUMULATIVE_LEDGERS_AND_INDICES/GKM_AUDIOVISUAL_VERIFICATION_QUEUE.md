@@ -15,6 +15,12 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # AUDIOVISUAL VERIFICATION QUEUE
 
+<a id="rinami-four-supports"></a>
+
+## Four Rinami support questions received
+
+Rinami’s Q629, Q631, Q633 and Q745 receive four own-person answers on four nonnumbered original guards. At the dated Q745 checkpoint, the inclusive count was 184 guards and 234 character answers, with thirteen P0 and six central P1 for Rinami. That count includes separately received Mao Q571. The numbered Manifest 52 counts remain 165 and 214. No peer automatically receives an answer. [Person-level accounting](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#accounting) · [Replayed excerpts](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#inspection).
+
 ## December 7 · Five further priority-zero questions resolved
 
 Record Mao Q651/Q709 and Misuzu Q650/Q795 as STRENGTHEN and Misuzu Q595 as REVISE. These are five distinct guards and five own-person answers. The inclusive December 7 checkpoint is 179 distinct recording guards and 229 accepted character answers (169 P0, 60 P1). The numbered Manifest 52 checkpoint stays at 165 guards and 214 character answers. Eight central P1 answers remain open at this checkpoint: Mao Q530/Q571, Misuzu Q575/Q803 and Rinami Q629/Q631/Q633/Q745. No central P0 answer remains outstanding. These counts do not award an individual or corpus gate. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

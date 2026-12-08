@@ -23,6 +23,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GKM SUPPORT SERIES 03 PART 026–050 DEEP READING
 
+<a id="rinami-four-supports"></a>
+
+## Rinami’s riverbank invitation to China
+
+In 3-0030 part 03 Rinami confides a place she learned of through another person’s care. She speaks both as the present narrator and as the person recounting an earlier invitation. A stretched きっと marks her inference about the senior. China can take up the invitation as she chooses. The pinky promise is her own turn. [Source, recording and sightline limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank).
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: all six masculine pronouns for Mao, on five lines in §10, §16, §20 and §22, now read she/her, or name Mao or the other participant where a pronoun would be ambiguous; a pronoun method note is added to §0. (2) REVISE, GKM-SAA-160: `story_0045` is a Class 1-2 ensemble, not a second-year one (`adv_csprt-3-0045_02` L52, L115; `adv_csprt-3-0015_02` L75, L83, L154); the §1.1 row and the §21 heading are relabelled. Earlier wording: “second-year ensemble” and “the second-year layer”. (3) REVISE, HSCA-097: a dated note in §9 attributes `なにもかも元通りになったわけじゃない` to Temari (`adv_csprt-3-0033_01` L114) and records that Misuzu's alternative method is left unexplained; the earlier paragraph is kept. (4) DOWNGRADE, GKM-SAA-159: the §17 referent becomes “probably Temari; unnamed in the source”, and the Misuzu transition drops the estrangement framing; the earlier transition wording is kept in the line. (5) STRENGTHEN, HSCA-129: Saki's ambivalence in `story_0035` is added to §11, and the §0 bullet is qualified. (6) STRENGTHEN, HSCA-109 (inference): the unvoiced `副会長` of `story_0038` is identified as very probably Tsubame in §14. (7) STRENGTHEN, GKM-SAA-206 (inference): §25 links `adv_csprt-3-0049_02` L33 to the Event 001 misattribution thread, with counterevidence stated.
 
 ## 0. Scope, method, and principal finding

@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual analysis
 
+<a id="rinami-four-supports"></a>
+
+## Himesaki Rinami’s four support exchanges
+
+[Four person-specific readings](08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) connect the study routine, career comparison, beach warning and riverbank pledge to their original gameplay guards. [Rinami’s source and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md) joins those decisions to the staged repertoire, character history and unresolved questions.
+
 ## December 7 · Five support-scene decisions
 
 Read the two Mao supports for the dorm head’s allowance for practical help and the limits she sets on a junior’s prince compliment. The three Misuzu supports distinguish proposed care from delivery, private diet planning from consent, and Temari’s interpretation from Misuzu’s voiced pleasure in renewed friendship. Each document identifies the original edition and the limits of what was seen and heard. [Mao’s dorm duty and junior counsel](04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

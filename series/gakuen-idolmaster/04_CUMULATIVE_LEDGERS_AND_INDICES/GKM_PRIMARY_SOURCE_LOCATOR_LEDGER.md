@@ -11,6 +11,12 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 
 # PRIMARY SOURCE LOCATOR LEDGER
 
+<a id="rinami-four-supports"></a>
+
+## Four support recordings for Rinami
+
+The fixed Japanese parts are 2-0003_02, 2-0013_02, 2-0020_01 and 3-0030_03 at revision 88. Each has a separate upload, source-clock interval and child presentation. [Recording identifiers and all attended intervals](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#inspection) · [Line-specific original scripts and interpretations](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## Five original support recordings and their fixed script parts
 
 | Own answer | Fixed Japanese support part, revision 88 | Original provider and half-open seconds |

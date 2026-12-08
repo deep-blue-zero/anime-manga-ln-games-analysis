@@ -11,6 +11,12 @@ status: "active; cumulative through Phase 6 side-character synthesis; dated1.3 t
 
 # INSTITUTION AND IDOL-SYSTEM LEDGER
 
+<a id="rinami-four-supports"></a>
+
+## How a council senior’s example travels
+
+Volunteering supplies the circumstance for a senior’s kindness and subsequent graduation separates the generations. Rinami herself infers the senior’s motive. Her present request lets China decide whether to guide another junior if the occasion arises. The narrated encounter and China’s promise give no evidence of a council rule or of a completed succession. [The riverbank conversation](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank).
+
 ## Dorm work, senior counsel and delegated expertise
 
 Mao’s dorm role can give her a reason both to begin the search herself and to accept a junior’s practical offer once it improves the search. Her counsel to Lilja also makes room for an admission of third-year pressure. In the chocolate support Misuzu describes a personally managed diet, while Sena chooses to seek professional nutritional advice for Kotone. The recording shows a distinction in how authority is exercised and gives no outcome for either recipient. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

@@ -19,6 +19,12 @@ legacy_supersession_notes:
 
 # GKM CORE 08 — HIMESAKI RINAMI AV REVISION ADDENDUM
 
+<a id="rinami-four-supports"></a>
+
+## Emphasis, embarrassment and remembered speech
+
+A more animated explanation of a study routine and an increasingly poised account of an idol’s career give two different forms of confidence with Mao. L100 in Q631 precedes Mao’s praise at L107. The beach reaction is heard where the script prints an ellipsis. At the river a lengthened きっと locates the former senior’s intention inside Rinami’s inference. Q745 leaves the pair’s hands out of view. [The four scene-level qualifications](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 ## Carbon carry-forward — 2026-11-25
 
 Four stage performances have paired existing reports across eight overlapping native parts, supplementing earlier exact-audio compact witnesses. Comparison permits work on delivery, arrangements and audience ties. It does not isolate the lead or establish vocal maturation across dissimilar productions. The exact E021-01 Rinami prohibition bounds practical care and authority without relying on the earlier truncated segment or exporting it as a standing rule. [Current recorded-evidence scope](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md). Earlier accounting and source locks below describe their own revisions.
@@ -148,13 +154,13 @@ Q681 places Rinami’s admiration and wish for evaluation in heard inner turns d
 
 LB’s two presentation elisions leave their contents and elapsed fictional duration open. LB54 and LB99 have authored hide flags. LC’s reported steady backing gives no exact seam bridge. The authored footsteps are unconfirmed. W21’s blush and W23/W04’s later smile are discrete states. W06 shows a sampled smiling, palms-together state rather than a continuous gesture, literal kinship or a new formal role.
 
-Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 remain open. Individual Gate E remains open. Historical release and observations stay attributable. [Current local performance evidence](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#manifest-51-recorded-responses--2026-12-06) · [Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+At Manifest 51, own P0 Q736/Q797, central P1 Q629/Q631/Q633/Q745 and individual Gate E were open. Historical release and observations stay attributable. [Current local performance evidence](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#manifest-51-recorded-responses--2026-12-06) · [Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
 
 ## Recipient-specific care and an interrupted recollection — 2026-12-07
 
 Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient. Rinami recalls the three years at Hatsuboshi, lists late lessons and council events, and interrupts herself (L158/173). Her caught question accompanies a change from the oblique shot to a face with bright lower-eye rims. The paired filled-tear effects and Mao’s words support depicting her eyes as welling. Mao calls the tears evidence of three years’ work (L185). The closing concert is already scheduled (L27). Sena describes it as encouragement for the juniors and invites the seniors to make it a fine concert together (L192/203). Rinami’s own explanation of the tears remains open.
 
-The two focused P0 predicates are received. Central P1 Q629/Q631/Q633/Q745 remain pending.
+At the two-P0 checkpoint, central P1 Q629/Q631/Q633/Q745 were pending. The subsequent four-support decision appears above.
 
 [Rinami’s two support-scene decisions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
 

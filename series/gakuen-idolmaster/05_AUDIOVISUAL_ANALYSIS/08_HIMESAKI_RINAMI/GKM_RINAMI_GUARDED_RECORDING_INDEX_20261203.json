@@ -415,7 +415,7 @@
     "M49-Q715-RINAMI-05",
     "M49-Q715-RINAMI-06"
   ],
-  "disposition": "These scopes are Japanese mixed dialogue and bounded pictures. Individual Gate E is open.",
+  "disposition": "These earlier entries concern Japanese mixed dialogue and bounded pictures. Individual Gate E was open at their filing. The four subsequent support decisions complete the character’s central question set.",
   "additional_adjudication": "GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05",
   "index_coverage_note": "Counts describe only the four own-person guards indexed here, not every historical Rinami answer. The three further guards were already filed publicly for a counterpart and add zero new project physical guards.",
   "public_write_through_increment": {
@@ -641,5 +641,211 @@
     "delta_guards": 2,
     "delta_own_answers": 2,
     "individual_gate_E": "OPEN"
+  },
+  "receiving_20261208_four_nonnumbered_supports": {
+    "source": "Source Lock 1.2 revision 88. One Rinami P1 per guard.",
+    "coverage": "One source-specific native worker per scene, two passes on noncontiguous selected intervals. Independent original source and original picture checks. No peer answer or numbered seal.",
+    "own_P0": 13,
+    "own_central_P1": 6,
+    "character_specific_reading": "GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md",
+    "individual_source_and_musical_review": "../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md",
+    "rows": [
+      {
+        "question": 629,
+        "source": "Resource/adv_csprt-2-0003_02.txt",
+        "git_blob": "234e8e44bbb03245ff4ca1c062f639902608b2ad",
+        "original_upload": "7dNHX4meIfU",
+        "parent_video_seconds": [
+          "107751/1000",
+          "206399/1000"
+        ],
+        "child_guard": [
+          6.735,
+          105.383
+        ],
+        "focused_child_seconds": [
+          [
+            "337/50",
+            "10"
+          ],
+          [
+            "22",
+            "26"
+          ],
+          [
+            "46",
+            "51"
+          ],
+          [
+            "51",
+            "61"
+          ],
+          [
+            "66",
+            "78"
+          ],
+          [
+            "78",
+            "88"
+          ],
+          [
+            "88",
+            "98"
+          ],
+          [
+            "98",
+            "5269/50"
+          ]
+        ],
+        "two_pass_presentations": 16,
+        "disposition": "STRENGTHEN with listed qualifications",
+        "passage": "GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#study"
+      },
+      {
+        "question": 631,
+        "source": "Resource/adv_csprt-2-0013_02.txt",
+        "git_blob": "8d3aa67d16671802f580950c1d2e251eb41757db",
+        "original_upload": "B47qf3tcC-0",
+        "parent_video_seconds": [
+          "84501/1000",
+          "96091/500"
+        ],
+        "child_guard": [
+          7.485,
+          115.166
+        ],
+        "focused_child_seconds": [
+          [
+            "15/2",
+            "11"
+          ],
+          [
+            "30",
+            "34"
+          ],
+          [
+            "45",
+            "55"
+          ],
+          [
+            "61",
+            "69"
+          ],
+          [
+            "83",
+            "94"
+          ],
+          [
+            "98",
+            "106"
+          ],
+          [
+            "106",
+            "2879/25"
+          ]
+        ],
+        "two_pass_presentations": 14,
+        "disposition": "STRENGTHEN with listed qualifications",
+        "passage": "GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#seasons"
+      },
+      {
+        "question": 633,
+        "source": "Resource/adv_csprt-2-0020_01.txt",
+        "git_blob": "110bfe81638d3c72e6e00c2eb4f1f474e8734435",
+        "original_upload": "zYFmXC16xRI",
+        "parent_video_seconds": [
+          "1/1000",
+          "79949/1000"
+        ],
+        "child_guard": [
+          0.018,
+          79.966
+        ],
+        "focused_child_seconds": [
+          [
+            "15",
+            "19"
+          ],
+          [
+            "26",
+            "33"
+          ],
+          [
+            "48",
+            "53"
+          ],
+          [
+            "53",
+            "58"
+          ],
+          [
+            "58",
+            "65"
+          ],
+          [
+            "65",
+            "72"
+          ],
+          [
+            "72",
+            "1999/25"
+          ]
+        ],
+        "two_pass_presentations": 14,
+        "disposition": "STRENGTHEN with listed qualifications",
+        "passage": "GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#beach"
+      },
+      {
+        "question": 745,
+        "source": "Resource/adv_csprt-3-0030_03.txt",
+        "git_blob": "a7297002a6b4ae69c898350c4422b00539b83142",
+        "original_upload": "9A2xm65SSHU",
+        "parent_video_seconds": [
+          "187501/1000",
+          "140941/500"
+        ],
+        "child_guard": [
+          8.485,
+          102.866
+        ],
+        "focused_child_seconds": [
+          [
+            "41",
+            "47"
+          ],
+          [
+            "48",
+            "59"
+          ],
+          [
+            "59",
+            "70"
+          ],
+          [
+            "71",
+            "79"
+          ],
+          [
+            "79",
+            "86"
+          ],
+          [
+            "86",
+            "92"
+          ],
+          [
+            "92",
+            "98"
+          ],
+          [
+            "98",
+            "5143/50"
+          ]
+        ],
+        "two_pass_presentations": 16,
+        "disposition": "STRENGTHEN with listed qualifications",
+        "passage": "GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank"
+      }
+    ]
   }
 }
