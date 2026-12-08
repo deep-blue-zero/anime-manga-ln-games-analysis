@@ -6,14 +6,14 @@ character_japanese: 黄前久美子
 scope: V01-V14_PLUS_ADULT_EPILOGUE
 generation: V2
 version: '0.3'
-status: historical_legacy
+status: active_provisional
 tier: A
 simulation_readiness: audited_provisional_pass
 validation_status: independent_audit_pass_with_minor_revisions_applied_and_verified_japanese_realization_and_cross_model_pending
 source_boundary: Initial locked Japanese EPUB core HIBIKE-V01 through HIBIKE-V14, canonical V2 sequential readings, deterministic locator indexes, movement checkpoints, and cumulative ledgers audited 2026-08-22
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 canonical_home: 04 Character Modeling/HIBIKE_KUMIKO_CHARACTER_MONOGRAPH.md
 independent_audit: 08 Audits and Manifests/HIBIKE_KUMIKO_CHARACTER_MONOGRAPH_AUDIT.md
 independent_audit_drive_id: 1W99ldYQZ9CEArB0pzFuiBlA6wmr_N4jC
