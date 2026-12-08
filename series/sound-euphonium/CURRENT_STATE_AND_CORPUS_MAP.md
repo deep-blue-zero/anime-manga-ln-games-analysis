@@ -188,9 +188,27 @@ phase2_asuka_japanese_realization_source_identity: V12 raw Japanese EPUB SHA-256
 phase2_asuka_japanese_realization_independent_native_speaker_validation: deferred
 phase2_asuka_japanese_realization_model_patch_required: false
 phase2_asuka_japanese_realization_constraints: AJ-01 through AJ-20 binding for downstream Asuka Japanese simulation
-phase2_next_authority_gate: 'Asuka Japanese realization gate closed with PASS WITH INTERNAL-EVALUATOR LIMITATION and no monograph patch. No mandatory Asuka-internal source-constrained gate remains. Highest-leverage next counterpart branch is Kaori: create HIBIKE_KAORI_CHARACTER_MONOGRAPH.md as a Tier-B counterpart prerequisite before any formal HIBIKE_ASUKA_KAORI_RECIPROCAL_MODEL_AUDIT.md; held-out/adaptation validation, later-supplement review, independent native-speaker validation, and remaining Tier-A expansion remain parallel later branches'
+phase2_next_authority_gate: 'Asuka Japanese realization gate closed with PASS WITH INTERNAL-EVALUATOR LIMITATION and no monograph patch. No mandatory Asuka-internal source-constrained gate remains. Correction 2026-12-06 (MACRP run HIBIKE-MACRP-2026-12-A, finding CS-01): HIBIKE_KAORI_CHARACTER_MONOGRAPH.md v0.1 exists (active_provisional, Tier B, provisional_partial, source_backtested_pre_independent_audit); the open Kaori gate is its independent audit and the formal Asuka-Kaori reciprocal investigation, both executing in that run. Held-out/adaptation validation, later-supplement review, independent native-speaker validation, and remaining expansion remain later branches'
 phase2_next_model_expansion: Asuka v0.2 patch verified; remaining Tier-A expansion order is not fixed and remains governed by HIBIKE_CHARACTER_MODELING_METHOD.md
-updated: '2026-08-26T15:47:00-04:00'
+updated: '2026-12-06T00:00:00-05:00'
+macrp_run:
+  run_id: HIBIKE-MACRP-2026-12-A
+  modes: MACRP-R + MACRP-T for all in-scope subjects; no MACRP-F
+  pass_state: active
+  run_record: 08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/HIBIKE_MACRP_RUN_RECORD_2026-12-A.md
+  baseline_commit: b477642a04756102962cbef6cefd2857f8ccb79b
+  held_artifacts:
+  - 08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/
+  - 04 Character Modeling/HIBIKE_KAORI_CHARACTER_MONOGRAPH.md
+  - 04 Character Modeling/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md
+  - 03 Longitudinal Ledgers/HIBIKE_CHARACTER_STATE_LEDGER.md
+  - 03 Longitudinal Ledgers/HIBIKE_RELATIONSHIP_STATE_LEDGER.md
+  - 03 Longitudinal Ledgers/HIBIKE_VOICE_REGISTER_LEDGER.md
+  - 03 Longitudinal Ledgers/HIBIKE_BEHAVIOR_GESTURE_LEDGER.md
+  - 03 Longitudinal Ledgers/HIBIKE_MUSIC_PEDAGOGY_PERFORMANCE_LEDGER.md
+  - 03 Longitudinal Ledgers/HIBIKE_INSTITUTIONAL_STATE_LEDGER.md
+  - 00 Frameworks and Methods/HIBIKE_CHARACTER_MODELING_METHOD.md
+  next_authorized_action: blinded judging and tally of the administered sealed tests, then a bounded patch round and acceptance as budget allows (tranche 4); writers touching a held artifact coordinate through the run record
 legacy_supersession_notes:
 - 'legacy supersedes: V2 Phase-1 sequential-complete pre-audit state of this same mutable corpus map'
 ---
@@ -436,6 +454,10 @@ The seven ledgers are mutable cumulative infrastructure and must continue to be 
   - KA-01 through KA-16 survive Japanese realization 16/16; AJ-01 through AJ-20 are binding realization constraints;
   - principal finding: Asuka's diagnostic Japanese identity is register mobility conditioned by state, addressee, jurisdiction, and exposure—not universal `うち`, maximal Kansai marking, permanent theatricality, or analyst-level omniscience;
   - independent native-speaker/dialect/prosodic validation remains deferred.
+- **`HIBIKE_KAORI_CHARACTER_MONOGRAPH.md`** — **v0.1 / Tier B / active provisional / provisional partial**; created 2026-08-26; `validation_status: source_backtested_pre_independent_audit`; 55,248 bytes at baseline `b477642a`.
+  - evidence-proportional Tier-B model; it was omitted from this inventory and from the Model-expansion track until the 2026-12-06 correction (MACRP finding CS-01);
+  - no independent audit and no formal Asuka-Kaori reciprocal audit exist at the baseline; both are executing in MACRP run `HIBIKE-MACRP-2026-12-A` (see the run section below).
+- **Authority-metadata note (MACRP finding CS-02, 2026-12-06).** In Git, the Kumiko, Reina, Shuuichi and Asuka monographs carry `status: historical_legacy` with `do_not_use_as_current_authority: true`; their earlier `audited_provisional` state survives only in `legacy_supersession_notes`, because the repository's machine status vocabulary has no `audited_provisional`. Under the validator's vocabulary they are therefore not current-eligible evidence, although the audit records above remain valid for the bytes they audited. The SHA-256 and byte sizes recorded in this map's front matter describe the pre-migration audited bytes; the current Git bytes differ by migration metadata. Restoring a current-eligible status requires a byte-equivalence check against the recorded audited hashes, or a review of the current bytes, in a separate project-local change. The MACRP run uses these four monographs as read-only baseline context and does not alter them.
 - remaining Tier-A candidates continue to be governed by `HIBIKE_CHARACTER_MODELING_METHOD.md` and must satisfy the validation suite before becoming simulation-grade authority.
 
 ---
@@ -876,6 +898,19 @@ None invalidates completion of the initial V01-V14 lock. Any later admission req
 
 ---
 
+## Active MACRP run — HIBIKE-MACRP-2026-12-A
+
+- **ID and modes:** `HIBIKE-MACRP-2026-12-A`; owner-authorized execution of MACRP-R and MACRP-T (Dense configuration) for the whole cast; no MACRP-F, no source admission, no anime analysis and no full sequential rereading.
+- **`pass_state`:** `active` (front-matter key `macrp_run`).
+- **Run record:** `08 Audits and Manifests/HIBIKE_MACRP_2026-12-A/HIBIKE_MACRP_RUN_RECORD_2026-12-A.md` (operational provenance, `draft_noncurrent`, never character evidence).
+- **Scope:** priority expansion subjects Kanade, Mizore, Nozomi, Yuuko, Natsuki and Mayu; Kaori independent audit and Asuka-Kaori reciprocal investigation; whole-cast qualification audit including Rikka/Tachibana, teachers, family and adults; reciprocal configurations Mizore-Nozomi, Yuuko-Natsuki, Kumiko-Kanade and others the evidence supports.
+- **Held artifacts:** the run folder; the Kaori monograph; the planned `04 Character Modeling/HIBIKE_CHARACTER_QUALIFICATION_REGISTER.md`; the six mutable cumulative ledgers (character state, relationship state, voice/register, behavior/gesture, music/pedagogy/performance, institutional state); and a revision note in `HIBIKE_CHARACTER_MODELING_METHOD.md`. Any other writer that would update one of these coordinates through the run record. Frozen readings, checkpoints, locator indexes, the source lock, existing audits and the immutable blind prediction are untouched.
+- **Authority treatment:** every output stays `draft_noncurrent` until the run's acceptance tranche; nothing in the run is current authority before then.
+- **Stage (tranche 3):** stages 2 and 3 are complete. Tranche 3 commits, under the run folder and all `draft_noncurrent`: v0.2 drafts for Kanade, Mizore, Nozomi, Yuuko, Natsuki and Mayu and the Kaori v0.2 revision, each revised after independent fidelity, adversarial and self-containment reviews and then frozen; a reviewed Azusa v0.2; unreviewed drafts for Taki, Haruka and Hazuki; four reciprocal audits; reconciliation records, ledger change sets and the first qualification register. The reread test was waived by the owner on 2026-12-06 (no MACRP-F). Sealed tests were administered to 19 respondents; judging is pending and nothing is accepted. The Kumiko and Asuka monographs carry new recorded obligations from the reciprocal audits; they were not edited.
+- **Next authorized action:** blinded judging and the tally, then one bounded patch round per tested draft and acceptance, as the execution budget allows; anything left becomes a recorded obligation in the run record.
+
+---
+
 ## Next steps
 
 The initial locked-core sequential pass, Kumiko/Reina model audits and validation gates, first blind anime-divergence evaluation, the Shuuichi individual audit/patch cycle, the formal Kumiko-Shuuichi / Team Oumae reciprocal audit, the source-constrained Shuuichi Japanese realization audit, the formal Kumiko-Asuka reciprocal audit, and the Asuka Japanese realization audit are **complete** at their recorded authority levels. The original blind prediction remains immutable. `HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH.md` v0.2 is now `audited_provisional / audited_provisional_pass`, and `HIBIKE_SHUUICHI_CHARACTER_MONOGRAPH_AUDIT.md` v1.1 records **PATCH VERIFICATION PASS** for the narrowly authorized R-01/R-02 changes. No additional Shuuichi semantic patch is authorized by that audit.
@@ -900,6 +935,6 @@ The first external branch test is closed for the supplied Episode 12 clip. The p
 
 ### Model-expansion track
 
-`HIBIKE_ASUKA_CHARACTER_MONOGRAPH.md` v0.2 is the fourth Tier-A model at `audited_provisional / audited_provisional_pass`; its A-01 through A-04 bounded patch has passed narrow verification. The formal Kumiko-Asuka reciprocal audit and **`HIBIKE_ASUKA_JAPANESE_REALIZATION_AUDIT.md` v1.0 are now both closed** with no Kumiko or Asuka monograph patch. Japanese realization passes 30/30 fixed positives, rejects 30/30 obvious controls and 18/18 fluent near-misses, passes 8/8 held-out analogues, and realizes KA-01 through KA-16 at 16/16; AJ-01 through AJ-20 are binding. There is therefore no remaining mandatory Asuka-internal source-constrained gate in the current stack. The highest-leverage next counterpart branch is **Kaori**: no canonical `HIBIKE_KAORI_CHARACTER_MONOGRAPH.md` currently exists, so a Tier-B Kaori model should be built and independently checked before any formal `HIBIKE_ASUKA_KAORI_RECIPROCAL_MODEL_AUDIT.md`. Blind/adaptation validation, later-supplement contradiction review, independent native-speaker validation, and remaining Tier-A monograph expansion remain parallel later branches; Tier-A expansion still has no fixed order beyond the evidence-density rules in `HIBIKE_CHARACTER_MODELING_METHOD.md`.
+`HIBIKE_ASUKA_CHARACTER_MONOGRAPH.md` v0.2 is the fourth Tier-A model at `audited_provisional / audited_provisional_pass`; its A-01 through A-04 bounded patch has passed narrow verification. The formal Kumiko-Asuka reciprocal audit and **`HIBIKE_ASUKA_JAPANESE_REALIZATION_AUDIT.md` v1.0 are now both closed** with no Kumiko or Asuka monograph patch. Japanese realization passes 30/30 fixed positives, rejects 30/30 obvious controls and 18/18 fluent near-misses, passes 8/8 held-out analogues, and realizes KA-01 through KA-16 at 16/16; AJ-01 through AJ-20 are binding. There is therefore no remaining mandatory Asuka-internal source-constrained gate in the current stack. The highest-leverage next counterpart branch is **Kaori**. *Corrected 2026-12-06 (MACRP finding CS-01):* this paragraph previously stated that no canonical `HIBIKE_KAORI_CHARACTER_MONOGRAPH.md` existed; v0.1 was in fact created on 2026-08-26 as a Tier-B `active_provisional` model and is listed above. What remains open is its independent audit and the formal `HIBIKE_ASUKA_KAORI_RECIPROCAL_MODEL_AUDIT.md`, both executing in MACRP run `HIBIKE-MACRP-2026-12-A`. Blind/adaptation validation, later-supplement contradiction review, independent native-speaker validation, and remaining Tier-A monograph expansion remain parallel later branches; Tier-A expansion still has no fixed order beyond the evidence-density rules in `HIBIKE_CHARACTER_MODELING_METHOD.md`.
 
 Do not call either individual model or the pair finally canonical until genuinely blind/external scenario evaluation, later-supplement contradiction review, and future triangle/broader-counterpart tests are satisfied. Generated dialogue remains noncanonical evidence.
