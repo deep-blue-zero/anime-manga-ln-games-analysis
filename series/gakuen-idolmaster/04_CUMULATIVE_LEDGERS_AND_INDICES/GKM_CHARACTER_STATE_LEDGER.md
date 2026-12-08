@@ -12,6 +12,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # CHARACTER STATE LEDGER
 
+<a id="lilja-q658"></a>
+
+## Lilja’s position after the ski-slope exchange
+
+Wanting Ume to listen is consistent with answering her warmly after she explains herself. Q658 establishes Lilja’s own response in one support performance. Her separately reviewed character portrait draws on that limit alongside her ambition, work with Sumika, Dear and Produce alternatives, and musical evidence. [Recorded support exchange](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
+
 > **REVISE — v2.17, 2026-11-25. Hiro’s written Event 023 outcome.** The earlier entry described Hiro as accurately reading her friends. The event establishes that Hiro brings Temari a clue, supports her choice and reports the outcome to Misuzu. Hiro marks her reading of Misuzu’s intention as conditional. The previous wording is preserved in v2.16.
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.

@@ -24,6 +24,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GKM RELATIONSHIP SYSTEMS II - RIVALRY, FRIENDSHIP, CLASS, AND SUCCESSION
 
+<a id="lilja-q658"></a>
+
+## Lilja and Ume on the ski slope
+
+Lilja’s complaint specifies a failure to listen. Ume already knows something went wrong and apologizes before Lilja says what it was. Warmth returns after Ume explains her excitement, yet it supplies no general permission to hurry Lilja again. Their later written race is a separate test of what Lilja welcomes doing with her friend. [The objection in its performed edition](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Lilja’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
+
 ## Recorded comparison note — 2026-11-25
 
 The exact 3-0086 support recording preserves Sena’s teasing frame, direct spoken liking and Tsubame's delivered response and boundary. Apply this scene to the variety of their dyad. Their relationship category remains OPEN. [Paired adjudication](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_TSUBAME_SUPPORT_3_0086_PERCEPTUAL_ADJUDICATION_20261125.md).

@@ -14,6 +14,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # AUDIOVISUAL SOURCE CROSSWALK
 
+<a id="lilja-q658"></a>
+
+## Support 2-0043 part 01, Q658
+
+One original Japanese upload, one nonnumbered guard and one own central P1 for Lilja. Ume’s turns supply the other side of the exchange. The seven retest passages all belong to the same child. [Japanese script, edition and clocks](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#source-and-edition) · [Physical source and individual scope](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
+
 > **Revision record — v2.5, 2026-11-15 (source-to-analysis audit corrections).** (1) GKM-SAA-076: the Mao-section `SUGAR FLAVOR` commu row maps to `adv_cidol-amao-3-017_01..03` while the Rinami rows map the duo to CIDOL 018; both are correct for their own character, and the row now says that the two commus are separate, non-additive C4 versions of the unit's origin. (2) GKM-SAA-265, STRENGTHEN: the `AV-HKNE-R88-05` row adds the backgrounds of two Kanae step variants. Existing cell text is kept. The earlier `last_updated` value read "2026-09-11 — RINHA-AV-20260911 bounded evidence integrated; perceptual review open".
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.

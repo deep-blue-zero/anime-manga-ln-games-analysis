@@ -10,15 +10,22 @@ revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
 revision_note: "2026-12-06. Adds the reviewed nonblocking disposition for the Event031 deputy written portrait, retaining the overlapping request as pending/uninspected. Earlier: adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated;1.3 retained availability only"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # AUDIOVISUAL VERIFICATION QUEUE
+
+<a id="lilja-q658"></a>
+
+## Lilja’s ski-slope objection, Q658
+
+One nonnumbered guard supplies one central P1 answer for Lilja. The original script puts Ume’s apology before Lilja’s objection, then Ume’s explanation before Lilja’s gentler reply. Comic sulking and genuine overload remain possible. The dated inclusive sequence was 171/221 before Q658 and 172/222 after it. The numbered Manifest 52 count stays at 165/214. No Lilja own P0 or central P1 remains. The separately reviewed repertoire and complete manuscript support her individual Gate E. [Edition, clocks and disputed components](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Individual qualification](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e)
 
 ## Manifest 52 and Rinami’s two additional P0 answers — 2026-12-07
 
 Manifest 52 adds one numbered P1 answer for Katsuragi Lilja. The numbered subtotal through 52 is **165 guards / 214 answers** (158 P0, 56 P1), with 11 own P0 and 12 central P1 pending in that numbered inventory. Including the previous four nonnumbered guards and five answers yields **169/219**. Two further nonnumbered Rinami P0 answers bring the **inclusive total to 171 guards / 221 answers** (163 P0, 58 P1), with **6 own P0 / 10 central P1** remaining. The two Rinami answers each count once. The original-frame checks for Mao and Tsubame add zero dialogue guards.
 
-Lilja P1 Q523 is received under numbered guard 52/A. P1 Q658 remains. Rinami P0 Q736 and Q797 are received individually through the focused, nonnumbered transaction. No own P0 remains for her. Four central P1 questions remain, Q629/Q631/Q633/Q745. The earlier numbered assignment for those two P0s is not a second receipt.
+At the Manifest 52 checkpoint Lilja P1 Q523 was received under numbered guard 52/A. P1 Q658 remained at that checkpoint. Rinami P0 Q736 and Q797 are received individually through the focused, nonnumbered transaction. No own P0 remains for her. Four central P1 questions remain, Q629/Q631/Q633/Q745. The earlier numbered assignment for those two P0s is not a second receipt.
 
 [Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
 
@@ -31,9 +38,9 @@ This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be
 
 ## Dialogue receiving after Manifest 51 — four additional recordings, 2026-12-07
 
-The numbered Manifest 51 subtotal remains **164 guards and 213 person-specific answers** (158 P0 and 55 P1). A separate focused review admitted four further physical guards and five individual dialogue answers. At this checkpoint, combining only Manifest 51 and the four additional guards yields **168 guards and 218 answers**, comprising **161 P0 and 57 P1**. Temari received P0 Q794 and P1 Q747, Sumika received her own P1 Q747 on that same guard, and Sena received P0 Q711 and Q738. These receipts resolve the listed questions in the current dialogue queue. The corresponding M53 and M56 dispatches retain their own status. A later numbered seal for one of these questions would not count as another individual answer. Three earlier applicability retirements remain separately recorded.
+The numbered Manifest 51 subtotal remains **164 guards and 213 person-specific answers** (158 P0 and 55 P1). A separate focused review admitted four further physical guards and five individual dialogue answers. At this checkpoint, combining only Manifest 51 and the four additional guards yields **168 guards and 218 answers**, comprising **161 P0 and 57 P1**. Temari received P0 Q794 and P1 Q747, Sumika received her own P1 Q747 on that same guard, and Sena received P0 Q711 and Q738. These receipts resolved the named questions in the dialogue queue at this dated checkpoint. The corresponding M53 and M56 dispatches retain their own status. A later numbered seal for one of these questions would not count as another individual answer. Three earlier applicability retirements remain separately recorded.
 
-| Remaining character | Open own P0 | Open central P1 |
+| Remaining character at the 168-guard checkpoint | Open own P0 at that checkpoint | Open central P1 at that checkpoint |
 | --- | --- | --- |
 | Arimura Mao | Q651, Q709 | Q530, Q571 |
 | Katsuragi Lilja | — | Q523, Q658 |
@@ -1504,7 +1511,7 @@ The original Phase5 commissioning rows retain their historical priorities and qu
 | Katsuragi Lilja P0Q739 | adv_csprt-3-0031_03 /same50/RB | **STRENGTHEN ordinary pleasure/tentative analogy; PRESERVE fear/rest/unfinishedness tests.** Tender reflection turns to practical effort pledge. Corrected single RIGHT-fist states reject clasped prayer or continuous nod. |
 | Tsukimura Temari P0Q740 | adv_csprt-3-0049_02 /50/RC | **STRENGTHEN ordinary aid, PRESERVE broad dependence tests.** Self-imputed taunt is denied; standing success/joy, caught boast, gliding refusal and conditional aid remain separate. No actual contact/release/fall or excluded outcome established. |
 
-Three physical guards add four own-person P0 answers once: adopted local and public158/203→161/207. The remaining Temari requests at the Manifest 50 checkpoint were P0Q794/P1Q747; Lilja's are P0Q735/Q769 and P1Q523/Q658. The full1.2 ledger has152P0 and55P1 answers,17ownP0 and13centralP1 pending; Source1.3 availability targets add none. Both individual GateE and GatesF/G remain OPEN, with no private-body or portrait acceptance.
+Three physical guards add four own-person P0 answers once: adopted local and public158/203→161/207. At Manifest 50, Temari still had P0 Q794 and P1 Q747 outstanding. Lilja still had P0 Q735/Q769 and P1 Q523/Q658. The Source Lock 1.2 ledger then contained 152 P0 and 55 P1 answers. Seventeen own P0 and thirteen central P1 were pending. Source Lock 1.3 availability added no answers at that checkpoint. Both individual Gate E decisions and corpus Gates F and G were open at Manifest 50.
 
 **OPEN-RB-01↔RB-MED-C2** retains exact sparkler crackle extinction under mixed sound. Later bounded hearing rejects the shared initial near15-second placement. **OPEN-RC-01↔RC-C6** retains shake existence/continuity/onset/peak, release and excluded aftermath. Withdraw the frozen03c caption/typewriter-derived101.75–102.05 onset band: the displayed beat underway at102.200 cannot measure a shake. All26 clause states, five disagreements, six factual errata and qualified05P recovery/counterversion history remain effective. [Substantive receiving](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact guards, identities and observations](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). No redundant replay is commissioned by this filing.
 

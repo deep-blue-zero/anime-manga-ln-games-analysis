@@ -12,6 +12,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # RELATIONSHIP STATE LEDGER
 
+<a id="lilja-q658"></a>
+
+## Lilja’s objection to Ume
+
+Ume’s apology precedes the complaint. Her explanation follows it, and Lilja answers more gently. The sequence preserves Ume’s initiative and Lilja’s ability to object within an affectionate friendship. [Support 2-0043, part 01](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Friendship and rivalry](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_RELATIONSHIP_SYSTEMS_II_RIVALRY_FRIENDSHIP_CLASS_AND_SUCCESSION.md#lilja-q658)
+
 > **REVISE — v2.18, 2026-11-25. The two relationships in the birthday inquiry.** The earlier rows treated reliance as negating Temari’s description of her friendship with Hiro and described high-trust double-agent cooperation between Hiro and Misuzu as established. Temari can disagree and still ask for help. Hiro’s private report and Misuzu’s thanks establish their cooperation at the end. The previous wording is preserved in v2.17.
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.

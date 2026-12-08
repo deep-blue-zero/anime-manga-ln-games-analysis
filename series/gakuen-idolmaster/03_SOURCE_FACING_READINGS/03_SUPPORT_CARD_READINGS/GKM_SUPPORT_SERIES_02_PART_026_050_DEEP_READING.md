@@ -549,7 +549,7 @@ Sena interprets this as sophisticated recipient-oriented production and immediat
 **Participants:** Lilja, Ume  
 **Functions:** snow work, reckless play, anger, sports confidence, competition
 
-After a joint job at a ski resort, Ume finds a sled and launches them downhill before Lilja has really consented to the speed. Lilja is openly angry afterward because Ume did not listen. Ume apologizes rather than treating the anger as surprising or illegitimate.
+After their job at the ski resort, Lilja gives partial assent, asks where Ume is going and asks her to wait. Ume apologizes at L160. Lilja then tells Ume why she is upset at L173. Ume admits that she got carried away, and Lilja answers more gently. The dialogue names a sled. The sampled recording leaves the ride and landing unseen. [Original exchange and competing readings](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md)
 
 This is valuable anti-flattening evidence: Lilja's softness does not mean absence of boundaries.
 
@@ -560,7 +560,7 @@ Part 2 gives Lilja a domain in which she expects to be strong. Growing up in a s
 - **Lilja — STRENGTHEN:** anger becomes explicit when a friend ignores her stated pace or safety needs.
 - **Lilja — STRENGTHEN:** she can enter competition confidently in domains where she has prior competence.
 - **Ume — STRENGTHEN:** enthusiasm can create consent/listening failures even when no harm is intended.
-- **Ume ↔ Lilja — STRENGTHEN:** the friendship can survive annoyance, apology, and immediate competitive play.
+- **Ume ↔ Lilja — STRENGTHEN:** they can express annoyance and affection within the first encounter and compete in the separate second part.
 
 ---
 

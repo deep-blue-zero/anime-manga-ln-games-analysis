@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual file index
 
+<a id="lilja-q658"></a>
+
+## Lilja’s ski-slope recording and character portrait
+
+[Support 2-0043 part 01, Q658](05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Original edition and child lookup](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json) · [Katsuragi Lilja](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md) · [Narrative and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
+
 ## Complete supplementary lyric texts · December 7
 
 Three solo studies and four multi-performer studies complete the twenty registered supplementary Japanese lyric sheets. The new studies are [ワタシカワイイアヒルノコ](06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [め](07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [海奏ララバイ](11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [クロスファイア](GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [FANTASTIC GATHERING!](GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).

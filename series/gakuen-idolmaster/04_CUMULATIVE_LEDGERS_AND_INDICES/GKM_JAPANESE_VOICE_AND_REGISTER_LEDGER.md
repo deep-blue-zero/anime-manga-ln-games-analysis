@@ -11,6 +11,12 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # JAPANESE VOICE AND REGISTER LEDGER
 
+<a id="lilja-q658"></a>
+
+## Lilja’s objection and final reply
+
+At L173 Lilja names Ume and complains that Ume does not listen. The short closing turn at L186 follows Ume’s explanation and contains no written pre-lexical sigh. The later listener heard an exhale and a gentler address on the recording. [Japanese turns and their delivery](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md)
+
 > **REVISE — v2.9, 2026-11-25. The friends’ written register in Event 023.** The earlier register entries treated Temari’s request as contradicting her own words and compressed Hiro’s agent game. Temari contests a label and later requests help. Hiro marks the clue in part 03 and the final report in part 05 as distinct successes. The previous wording is preserved in v2.8.
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.

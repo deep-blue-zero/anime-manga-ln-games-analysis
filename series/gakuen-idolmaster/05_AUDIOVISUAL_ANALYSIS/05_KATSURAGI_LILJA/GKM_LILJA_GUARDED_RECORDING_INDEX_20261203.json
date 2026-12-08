@@ -1304,8 +1304,8 @@
     "42-custody": "a51cf006c40781690e4ee65f54722e6b8f24613c072d6894693b1c30d71caec3",
     "26-sealed-disposition": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6"
   },
-  "readiness": "P0 Q735/Q769 and central P1 Q523/Q658 remain open after Manifest50.",
-  "gate_E": "OPEN",
+  "readiness": "Own P0 and central P1 clear after nonnumbered Q658. Source-fidelity, standalone reconstruction and musical adequacy accepted for this individual portrait.",
+  "gate_E": "COMPLETE_AT_BOUNDARY",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
   "adjudication": "GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md",
@@ -1646,5 +1646,61 @@
     "delta_guards": 1,
     "delta_own_answers": 1,
     "individual_gate_E": "OPEN"
+  },
+  "receiving_20261207_q658": {
+    "character": "Katsuragi Lilja",
+    "priority": "P1",
+    "Q": 658,
+    "source_lock": "1.2 revision 88",
+    "fixed_source": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0043_01.txt#L62-L186",
+    "upload_id": "jj24sMmOLmY",
+    "public_upload": "https://www.youtube.com/watch?v=jj24sMmOLmY",
+    "parent_sha256": "4811fb6f95a3b4e3a9b34539eb8888eb3429b2487ed2e188c286a7875cb26f37",
+    "child_sha256": "da3a1e6120b6e1e4530d7195f97f9b4bdbfb4e894ebbd1b72dee9b85248fdfd1",
+    "child_guard_s": [
+      0.467,
+      82.849
+    ],
+    "focused_child_intervals_s": [
+      [
+        26,
+        33
+      ],
+      [
+        36,
+        43
+      ],
+      [
+        46,
+        55
+      ],
+      [
+        55,
+        65
+      ],
+      [
+        66,
+        73
+      ],
+      [
+        73,
+        78
+      ],
+      [
+        78,
+        82.84
+      ]
+    ],
+    "physical_guard_delta": 1,
+    "own_answer_delta": 1,
+    "numbered_manifest_delta": 0,
+    "inclusive_subtotal_at_q658_only": {
+      "guards": 172,
+      "character_answers": 222
+    },
+    "earlier_top_level_readiness_at_manifest50": "P0 Q735/Q769 and central P1 Q523/Q658 remain open after Manifest50.",
+    "character_specific_reading": "GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md",
+    "individual_source_and_musical_review": "../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e",
+    "separate_whole_portrait_decision": "COMPLETE_AT_BOUNDARY"
   }
 }

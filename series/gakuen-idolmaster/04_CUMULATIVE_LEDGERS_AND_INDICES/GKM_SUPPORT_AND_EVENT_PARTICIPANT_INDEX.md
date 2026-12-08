@@ -176,7 +176,7 @@ Participant names are scene-presence indexes, not official card-owner metadata.
 | S2-0040 | support_series_2 `story_0040` | vocal trainer; Tsukimura Temari | 2 | 40 |
 | S2-0041 | support_series_2 `story_0041` | Hanami Saki; Himesaki Rinami | 2 | 40 |
 | S2-0042 | support_series_2 `story_0042` | Juo Sena; Hataya Misuzu; Fujita Kotone | 2 | 38 |
-| S2-0043 | support_series_2 `story_0043` | Katsuragi Lilja; Hanami Ume | 2 | 40 |
+| S2-0043 | support_series_2 `story_0043` · [Part 01, Lilja Q658](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) | Katsuragi Lilja; Hanami Ume | 2 | 40 |
 | S2-0044 | support_series_2 `story_0044` | Kuramoto China; Tsukimura Temari; Hataya Misuzu | 2 | 40 |
 | S2-0045 | support_series_2 `story_0045` | Tsukimura Temari; Arimura Mao | 2 | 40 |
 | S2-0046 | support_series_2 `story_0046` | Hanami Ume; Shinosawa Hiro; Kuramoto China | 2 | 39 |

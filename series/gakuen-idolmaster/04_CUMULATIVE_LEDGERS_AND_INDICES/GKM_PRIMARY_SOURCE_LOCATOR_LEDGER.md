@@ -11,6 +11,12 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 
 # PRIMARY SOURCE LOCATOR LEDGER
 
+<a id="lilja-q658"></a>
+
+## Ski-slope support, Lilja and Ume
+
+Support 2-0043 part 01, revision 88, L62–186. The original Japanese upload is jj24sMmOLmY and the cited child interval is [0.467,82.849) s. [Source, separate clocks and seven returns](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#source-and-edition) · [Lilja recording lookup](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
+
 | evidence ID | bounded claim | original name | A1 raw path | scope | Japanese retrieval anchor |
 | --- | --- | --- | --- | --- | --- |
 | `LOC-CONT-001` | Series 1 goal/rules | `adv_pstory_001_cmmn_world-explanation.txt` | `transcripts_raw/01_produce_main_story/series_001/cmmn=Common_-_shared/world-explanation.txt` | `P1` | `中間と最終、2回の試験` |

@@ -17,7 +17,7 @@ continuity_tracks:
 - D-LILJA
 - M-LILJA
 reasoning_route: GPT-5.6 Sol — Extra High
-last_updated: '2026-08-15'
+last_updated: "2026-12-07"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): branch labels for P1 ending-true-01 and Dear 037, a bounded §12.3 recording the romance-coded Lilja–Producer thread as OPEN, a graded refusal repertoire, dated event, support and cross-track integrations in the body, and a Phase-4/5 integration pointer section; cited A1 lines re-read; no audiovisual evidence used"
@@ -28,9 +28,16 @@ source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA / 葛城リーリヤ
+
+<a id="lilja-q658"></a>
+
+## When Lilja tells a friend to listen
+
+Lilja asks Ume to wait and later says precisely what Ume did wrong. She can object plainly to a friend and still soften when that friend answers. The gap and sampled pictures do not show how a sled was used. The separate race in part 02 has its own written evidence. [The graded objection in Q658](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
 
 > **Source-boundary exception — 2026-11-25 (Phase 7 four-event audiovisual integration).** The `source_boundary` in the front matter remains this reading's textual baseline. The dated 2026-11-25 addition in §7.1 (the Event 004 ball-toss game, `adv_event_004_main-04`) also draws on Japanese mixed audio and sampled stills. Heard and seen claims there are limited to the windows reviewed in the four-event perceptual adjudication (section [the coach becomes an opponent](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-coach-becomes-an-opponent)) and establish no wider audiovisual review of Katsuragi Lilja. Earlier dated recorded-evidence passages keep the scope of their own linked records.
 

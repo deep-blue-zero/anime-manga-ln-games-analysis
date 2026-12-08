@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
-last_updated: '2026-08-15'
+last_updated: "2026-12-07"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim wording changed or rejected): dated counterpressure and evidence additions to LILJA-C16, C25 and C30, and a new Source Lock 1.1 claim LILJA-R86-C03 for Communication 022"
@@ -21,9 +21,16 @@ source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA EVIDENCE MATRIX
+
+<a id="lilja-q658"></a>
+
+## What would falsify a simple reading of the smile
+
+Ume apologizes before Lilja’s explicit complaint at L173. The late smile at child 81.916 s supports a gentler close while leaving the force of the complaint intact. An account of uncomplicated enjoyment cannot explain Lilja’s repeated requests to slow down. The voice, selected pictures and script leave the depth of her distress open. [Evidence and competing readings](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Character synthesis](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Applies GKM-SAA-014, 059, 200, 201 and 204, and HSCA-082, to match the parent core v2.1. The provisional-claim wording of every row is unchanged. Dated additions in the evidence, counterpressure and trigger cells of `LILJA-C16`, `LILJA-C25` and `LILJA-C30` are marked "2026-11-15"; the text before each marker is the v2.0 cell. `LILJA-R86-C03` is added to the Source Lock 1.1 table as the next free ID in that series. The romance-coded Lilja–Producer thread stays OPEN (core §12.3).
 

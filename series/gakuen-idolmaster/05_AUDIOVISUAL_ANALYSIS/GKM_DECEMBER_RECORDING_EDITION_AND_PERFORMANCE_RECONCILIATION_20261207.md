@@ -14,6 +14,12 @@ do_not_use_as_current_authority: false
 
 # What the December recordings change
 
+<a id="lilja-q658"></a>
+
+## Lilja and Ume at the ski slope
+
+The listeners distinguished Lilja’s pointed objection around child 72.8–76.8 s from her exhale and gentler reply near the end. The original Japanese gameplay edition and the seven shorter returns constitute one nonnumbered guard. The source-faithful account keeps the comic and overload readings available. [Q658 recording and exact edition](05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Separate whole-portrait decision](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e)
+
 Two exchanges become easier to read when the person addressed and the visible reaction are kept together. Saki receives Sumika's thanks for spending time with Lilja. Kotone questions Sena's ability to recruit someone just after Sena has explained why Kotone is special to her. The new music comparisons answer a different question. Lilja's final chorus returns at the earlier pitch level, while Sumika's outro revisits an earlier passage a semitone higher. Neither finding requires that a lyric persona has completed a particular stage of personal growth.
 
 The independent Gemini pass used main at `dc7af9d70563`. Its scene witnesses report continuous audio and visual samples at one frame per second, with individual exceptions documented in their batch records. The present comparison adds direct Japanese source checks, four newly inspected stills from retained parent recordings and three sets of numerical audio comparisons. Each still is the first output frame after a nominal seek on the **named parent recording's** presentation clock. The stills establish a visible state. The numerical comparisons establish relationships between selected audio passages. Descriptions of additional listening by Gemini remain attributable to its observers.

@@ -14,6 +14,12 @@ supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT re
 
 # SONG AND MUSICAL IDENTITY LEDGER
 
+<a id="lilja-q658"></a>
+
+## Lilja’s solo and ensemble work in the full portrait
+
+A solo voice in いつかのわたし discovers progress that was difficult to see while making it. Agitato gives three performers a shared first person that finally admits a cost to pretending. The two published sheets contribute to Lilja’s character reading without supplying an individual casting for contested trio tags. [Solo study](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Trio study](../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [How the repertoire tests the portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
+
 > **REVISE — v2.17, 2026-11-25. The two songs on Temari’s single birthday CD for Misuzu.** This ledger adds the birthday song and lullaby as music made for one intended listener. Temari proposes making a CD and later says she sang both pieces. The source supplies her account of the recording and Misuzu’s intended listening. The previous wording is preserved in v2.16.
 
 > **Revision record — v2.14, 2026-11-15 (source-to-analysis audit corrections).** (1) GKM-SAA-076: the Rinami R2 `SUGAR FLAVOR` disposition "PHASE-3 BILATERAL CLOSE with Mao: synchronized peer difference" is kept for the performance (REVISE in scope) and the origin narrative is reopened (OPEN): Rinami's communication 018 and Mao's communication 017 tell the unit's origin with opposite initiators. (2) GKM-SAA-073, STRENGTHEN: a dated note in the Rinami R2 section. (3) GKM-SAA-228, STRENGTHEN: placement anchors in the Sumika `Campus mode!!` row. Earlier wording is kept in each row. The earlier `last_updated` value read "2026-08-22 — Rinami integrated musical identity R2 promoted; 13/13 character baselines complete".

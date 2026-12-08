@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Voice acting and dialogue
 
+<a id="lilja-q658"></a>
+
+## Lilja’s objection to Ume
+
+The same performer’s hesitation, alarm, complaint and gentler closing response are audible in one bounded Japanese gameplay guard. [The recorded turns](05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [The scope of the individual portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
+
 ## Complete supplementary lyric texts · December 7
 
 China’s sheet includes four quoted speeches. Hiro’s stretches a written syllable, and Misuzu’s lullaby ends with written wordless phrases. The four group songs distribute challenges, interruptions, appeals and responses across printed positions. Assigning a position to an audible singer requires its own recording evidence. [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).

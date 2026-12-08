@@ -9,11 +9,18 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
-last_updated: '2026-11-25'
+last_updated: "2026-12-07"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # Katsuragi Lilja audiovisual reconciliation
+
+<a id="lilja-q658"></a>
+
+## What Lilja’s complaint to Ume establishes
+
+The older comic-sulk reading catches the gentleness of the close. The earlier A1 specialist allowed that Lilja might genuinely have felt overwhelmed after trying to slow Ume down. The later listener heard either indulgence or fond resignation in her final reply. The later listener heard a pointed emphasis around child 72.8–76.8 s, an exhalation at about 80.1–80.7 and gentler final words. The picture at 81.916 s supports a small smile. Anger, forgiveness and a continuous sled movement cannot be measured from these samples. [Dissent and exact observations](GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Complete individual scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
 
 ## Printed address and the recorded editions
 
@@ -23,7 +30,7 @@ Agitato credits Lilja, Saki and Ume. The sheet prints the wish for someone to te
 
 Lilja first judges the venue more usable than she expected (L42). Rinami identifies its lateral room (L50/58). Lilja pauses over her senior address and the request to change choreography and fanservice (L70/75). Her steadier explanation identifies the people in the back row as the reason for enlarging the gestures (L90/94). China endorses the change and Rinami proposes rehearsal (L106/113). The guard ends before the following day’s show.
 
-Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending.
+Manifest 52 supplied one P1 answer, Q523. At that dated checkpoint central P1 Q658 remained pending.
 
 [Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
 
@@ -57,7 +64,7 @@ Lilja’s quieter inward account makes continuing to run a condition she uses to
 
 Lilja's Q739 answer gives ordinary shared leisure its own differentiated texture: pleasure, a tentative preference, regret, a lexical check and an explicitly tentative analogy between transient beauty and idol life. Her firmer practical pledge follows Temari's conditional reluctance, rather than completing a universal philosophy of loss. **STRENGTHEN LILJA-C26; PRESERVE C01/C30's broader tests.** The pleasure turns toward sustained effort, so stable nonachievement worth and rest remain open.
 
-The qualified pictures reject clasped prayer or a continuous nod: RIGHT fist down at90.000, single RIGHT fist at chest/ribbon at91.000, left arm down. Later bounded hearing rejects the initial shared15-second crackle placement; exact extinction stays OPEN-RB-01. The shared guard also keeps Temari's breath interpretation disputed. [Current local dialogue/evidence successor](GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Source and observations](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). RB supplies one own-person answer for Lilja; RC supplies zero. Her remaining P0Q735/Q769 and P1Q523/Q658 and GateE stay open. The frozen R1 specialists and release records preserve their evidence boundaries.
+The qualified pictures reject clasped prayer or a continuous nod: RIGHT fist down at90.000, single RIGHT fist at chest/ribbon at91.000, left arm down. Later bounded hearing rejects the initial shared15-second crackle placement; exact extinction stays OPEN-RB-01. The shared guard also keeps Temari's breath interpretation disputed. [Current local dialogue/evidence successor](GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Source and observations](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). RB supplies one own-person answer for Lilja; RC supplies zero. At Manifest 50, Lilja’s P0 Q735/Q769, P1 Q523/Q658 and individual Gate E were open. The later character-local findings above resolve these particular requests. The frozen R1 specialists and release records preserve their evidence boundaries.
 
 ## Manifest 51 recorded responses — 2026-12-06
 
@@ -67,7 +74,7 @@ The qualified pictures reject clasped prayer or a continuous nod: RIGHT fist dow
 
 W13 and W02 show her left-hand pose for LA, and W27 and W28 a left and a right chest pose in LC. Nine central views sustain shared observed uniform features and withdraw the previous different-outfit comparison. The samples do not establish intervening movements, pixel identity or complete wardrobe continuity. In LA the final authored hide flag remains true despite W02’s visible dialogue box. In LC the opening sigh is heard. The later replay phone tap does not show the photograph.
 
-No applicable own P0 remains in the current matched ledger. Central P1 Q523 and Q658 remain open. Individual Gate E remains open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+At the Manifest 51 checkpoint no applicable own P0 remained. Central P1 Q523 and Q658 then remained open. Individual Gate E remained open at that checkpoint. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
 
 ## Supplementary lyric TEXT — いつかのわたし (2026-12-06)
 
