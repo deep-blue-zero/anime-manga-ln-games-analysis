@@ -284,3 +284,24 @@ The alignment checks decoded the first audio stream from the beginning. One read
 ## Previously inspected December targets
 
 Thirty-five dispatch rows expressly reused earlier work. The café reading rests on its predecessor. Nine other historical character entries carry M1 rendition or interval recommendations, and the Kotone entry has targeted decisions on seven clauses. Rinha’s eighteen and Kanae’s six retain their named editions. [Full target-to-receipt table](GKM_DECEMBER_REUSE_OF_THIRTY_FIVE_PRIOR_TARGETS_20261207.md).
+
+<a id="seven-previously-received-dialogue-answers"></a>
+
+## Seven December comparisons with previously reviewed dialogue
+
+The December listeners returned to four recordings that already had character-specific judgments. The following seven findings preserve those judgments. Two people sometimes answer different questions on the same recording.
+
+| December return | Recording and previously accepted answer | What the comparison supports |
+| --- | --- | --- |
+| A-006 · Lilja | Q739, sparkler, 50/RB | Lilja searches for a word for her regret as the evening’s fireworks come to an end. When Temari later says she would hate for their idol work to end quickly, Lilja answers with a pledge to keep running so the brilliant moment might last. The steadiness of her voice can carry serious resolve. The crackle heard earlier does not establish the sound of the later falling ember. |
+| A-008 · Lilja and A-012 · Sumika | Q735, invitation, 51/LA | Lilja has already voiced her wish and her doubt about someone like herself when Sumika invites her to share the stage. At the café Sumika calls the invitation forceful, and Lilja tells her what it made possible. The earlier vow and the present replies have different speakers and times. The memory backdrop leaves both faces unseen. Three blind accounts and the final neutral listener heard piano under the vow. Two source-aware rechecks heard it fade around A2 57–59 seconds and judged the spoken tail around 60–63 seconds approximately unaccompanied. No signal test established digital silence. |
+| A-011 · Sumika and A-018 · Rinami | Q763, dance and care, 51/LB | Sumika’s second denial loses the bounce of the first. She goes on to identify her fear of dancing. Rinami’s conditional offer leaves Sumika room to answer. Rinami recalls being dismissed and fearing the stage, then identifies her Love*Sisters period. Sumika explicitly calls her former part a younger-sister role. An observer’s description of gentle delivery cannot establish how free the other person felt. No diagnosis, hair-twirling or physical contact follows from the selected pictures. |
+| A-007 · Lilja and A-019 · Rinami | Q769, remembered calls and home, 51/LC | Lilja’s sigh opens a recollection that gives way to present resolve. Her description of Rinami as sisterly follows Rinami speaking about calling her actual younger sister every day after leaving home. Rinami then imagines having Lilja as a younger sister. The exchange assigns neither an unspoken language to Lilja’s memory nor a fixed emotional cause to a tearless-looking frame. |
+
+[Manifest 50, with the two distinct answers on the sparkler recording](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Manifest 51, with the three sources, six answers and the separate score recheck](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md).
+
+<a id="revision-93-written-and-playback-boundaries"></a>
+
+## What revision 93 can establish about speech
+
+The December C-004 comparison preserves the written revision record for ten changed scripts and the four-turn introduction. Sena twice addresses Rinami’s Producer without the earlier suffix. Misuzu tells Tsubame she believes she had left the submissions with Ume. The scene supplies no witness to the transfer. Ume is the person named in the report, while Tsubame is hearing it. The new character-setting-group command binds Rinha to `gkgt` inside the `characterColors` field. It establishes the authored binding. The short introduction stages an administrative handoff and leaves the unit and its members unnamed. A recording from the revision displaying each changed line would be needed to attribute a new delivery to the actor. The same edition restriction applies to the rendered color and the introduction. [The revision readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) · [Japanese speech and register](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_JAPANESE_VOICE_AND_REGISTER_LEDGER.md).
