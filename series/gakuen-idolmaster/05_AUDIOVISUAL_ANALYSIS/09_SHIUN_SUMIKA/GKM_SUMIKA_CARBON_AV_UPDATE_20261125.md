@@ -8,10 +8,17 @@ source_boundary: Source Lock 1.2 and separately identified Carbon audiovisual wi
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-11-25'
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+last_updated: "2026-12-07"
 ---
 
 # Shiun Sumika audiovisual reconciliation
+
+<a id="sumika-ballet-festival"></a>
+
+## Ballet enthusiasm and festival thanks
+
+The two focused replay decisions revise the older single-register accounts. China’s written dots carry a reported exhale. Saki’s bare noun for comrade belongs to her answer to Sumika’s thanks. Who the noun includes and whether jealousy is painful remain open. [Exact sources and decisions](GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Original and child identities](GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json)
 
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
@@ -42,3 +49,27 @@ Sumika’s quiet inward account of fear contrasts with the brighter assurances s
 ## Shiun Sumika in the guarded event recordings — 2026-11-30
 
 Sumika’s warming reply to the rehearsal proposal and her qualified description of feeling seen have separate scenes and addressees. The styling exchange shows an offer that Hiro accepts and supplies no outcome. [Scoped recording adjudication](../GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences)
+
+## Manifest 51 recorded responses — 2026-12-06
+
+**Q735 · 51/LA.** Sumika remembers shared study and calls with lively delivery. The memory gives her a halting admission of her own wish, a gentler question, then emphatic reassurance and a spoken invitation to share the stage. Lilja has already stated both her wish and self-doubt before Sumika reassures her. Sumika identifies whose parents complained about phone costs. The café return lets Sumika describe the earlier invitation as forceful. Native reports hear wry delivery over newly upbeat backing. Neither cue determines her private guilt. The live, exam study and calls are remembered history. The presented flashback is a later conversation after that live.
+
+**Q763 · 51/LB.** Sumika’s bright greeting and quick first denial differ from the audible drop in her second denial. Rinami observes what she takes to be crying behind a smile. W15 shows no visible tears at that instant. After a wipe Sumika openly describes current dance fear and worry about burdening others, then trails into a weak laugh. The contrast does not diagnose her or establish a false façade. After Rinami’s report Sumika reacts with surprise, proposes an older-sister image and voices comfort before a flustered retraction. The nearest remarks about role and comfort are its natural target, though the text leaves the precise referent implicit. Her fear is not explicitly withdrawn and later recovery is not demonstrated.
+
+The three blind accounts and the later observer’s neutral impression put piano under the spoken invitation. Two focused source-aware replays report the tail around A2 60–63 s approximately unaccompanied after a fade. The latter is the current narrowly attended report, with contrary testimony retained. W09’s complete caption 33 ms before the seam does not locate its onset. W09 shows a different right pose from W10’s left-hand chest pose. W12’s dots match LA124. LB’s two wipes leave omitted contents and story duration open. The weak laugh and sampled expression do not expose inner motive or clinical status.
+
+At Manifest 51, own P0 Q674, central P1 Q471/Q747 and individual Gate E were still open. [Subsequent individual decision](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e). [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+
+## Supplementary lyric TEXT — Private Glitter (2026-12-06)
+
+The complete supplementary wording of **Private Glitter** makes browsing, small-scale craft and time spent choosing valuable before a final self-image is secured. Permission for an imperfect day sits beside wanting to become; the appetite for newness also allows a less reassuring reading. As a character-associated E comparison, the work strengthens ordinary chosen pleasure within Sumika’s musical representation without proving the end of fear or dissatisfaction.
+
+Event020 supplies actual learned fashion, window-shopping and deferred purchases under budget limits. Support3-0111 places patient makeup teaching beside an unauthorized photograph disclosure and Lilja’s objection: skill and care do not establish a faultless privacy ethic. Dear025 preserves an unenjoyed accomplished live, Temari’s independent judgment and Sumika’s particular complaint to her. Self-will can occur within a relationship. No nail-art skill, Sunday routine, collection, purchase, generalized disregard or completed cure is inferred from lyric nouns.
+
+[Private Glitter — complete TEXT reading](GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This is supplementary written representation, not a further Carbon perceptual observation. Existing guard IDs, pending requests and individual Gate E remain unchanged; the historical music specialist and release accounting retain their original scope.
+
+## Two kinds of return in Sumika's material
+
+In Event 004-05 L247–318, Sumika thanks **Saki** for the pleasure Lilja has had with her, allows that she may have felt a little jealousy and playfully tests Saki's claim to leadership. Saki answers through membership of the same group. At 1147 s the recording names Saki in the caption as she says the thanks are unnecessary. The exchange lets Sumika acknowledge her own stake in Lilja's attention while welcoming what Saki has given her. How much jealousy the teasing carries remains open. Temari's later conversation with Lilja is a separate interaction.
+
+The recorded counterpart to repeated choosing in *Private Glitter* is quite specific. On the publisher instrumental, the [224,231) s outro resembles [121,128) s most closely when the earlier pitch-class profile is raised by a semitone (r = 0.93650). A familiar passage can return altered without settling into a final self-image. The stereo mix leaves the source of its vocal-like sound open. [Q471 source, audio measurements and exact bounds](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)

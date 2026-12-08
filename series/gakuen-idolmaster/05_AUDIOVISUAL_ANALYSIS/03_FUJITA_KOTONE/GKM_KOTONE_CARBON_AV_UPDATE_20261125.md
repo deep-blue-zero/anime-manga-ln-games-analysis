@@ -15,6 +15,10 @@ last_updated: '2026-11-25'
 
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
+## Printed address and the recorded editions
+
+Printed bracketed replies introduce both doubt and agreement into FANTASTIC GATHERING!; the voice heard answering at one point in L6 remains disputed. The sheet prints L32 once, while listeners report a performed repeat. Persistent backing shouts and separately heard lead tags give no biographical owner to the gossip. [FANTASTIC GATHERING!](../GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Dear 035–037 across renderings
 
 On the *captured* September 12 Dear 037 first choice, the native source-derived `SRC-0024` scene shows the lead-in renderings `もしも――` at about 7901 s and `これは――` at about 7913 s. The first-choice A1 counterparts are L411 and L419. The paired interval puts the score gap roughly at 7912.5–7943.0 s. The printed question at L512 appears near 7944.7 s as the streamer's speech masks the voiced line through about 7948.5 s. The next turn continues to around 7970.5 s. The former 7967 s endpoint cuts it short. This is a cue and clock repair, with the earliest dated captured branch preserved. A current script read supplies ellipses in both L411/L419 and L465/L472. The September 21 compact on `SRC-0025` shows the continuation from the second choice with approximate sound anchors 4442–4449, 4450–4456, 4473–4476 and 4485–4491 s. It cannot settle frame-exact punctuation changes for the same choice or prove unchanged voice across builds. Exclude the primarily credits interval of `PROP-0036-AV-03`. The manuscript's argument about Kotone setting the terms of her performance uses the two script branches; the achieved pair of choices in one build and like-for-like rendering comparison remain OPEN.
@@ -52,3 +56,19 @@ Q572 tests Kotone in Event 022 part 04, parent [1176, 1248). The Japanese mixed-
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Kotone’s E022-01 responses move from noticing how Mao feels to giving practical directions. She describes caring for her younger siblings, and the lullaby is a spoken offer. Her earlier room suggestion and her private speculation about fatigue have different roles. The scene leaves cause, bodily measurements and unbroken transport open. [Guarded care and summer adjudication](../GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#training-accepting-help-and-asking-for-one-thing)
+
+## 神かわいい — supplementary wording, 2026-12-07
+
+The speaker exposes her sales technique and admits wanting to be liked, then stakes more than the listener has promised to return. A hair/deity pun and a sweets/classical-language joke let the listener watch her work. The speaker asks that real tears pass as pretended even as she considers what she can make of them. Near the end, wanting someone changes to wanting their company, followed by thanks. [Complete lyric study](GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+In Dear 024 Kotone hopes every person who paid for an expensive ticket leaves smiling. In the separate Yellow Big Bang！ communication she describes working hard on singing and dancing cutely yet finding the show disappointing. In Dear 037 Kotone names the Producer as the person she loves, sets retirement as a boundary and eventually releases him from her request about a partner. That precision marks a limit on interpreting the lyric’s unnamed listener. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md)
+
+Printed game cries, effects, parenthetic prompts and interjections identify compositional functions; exact voices, arrangement and stem sources are edition questions. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+## Greeting Mao before the double take
+
+In Mao 023 part 01 Kotone addresses the dorm leader, then asks about her startling outfit. The C2 specialist heard an extra greeting clause or startled sound. The critic’s replay supported one greeting with a hesitation before the question. Both accounts allow a deferential routine to give way to surprise. The source does not justify putting additional words into Kotone’s mouth. The exact original ten-second replay and both readings are recorded together. [Competing hearings and exact parent scope](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-c2-communications) · [Kotone’s single written greeting and question](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L236-L249) · [Mao recording at 02:58](https://www.youtube.com/watch?v=UAaemEktREU&t=178s)
+
+## Who supplies the answer in Kotone’s show
+
+In 神かわいい, L81 includes an audience-like response that the listeners locate near 02:44.8 even on the released backing. Kotone’s associated persona can set the terms of an exchange in advance, down to a place for the shout. Whether anyone at a particular performance answers on cue is a different question. The comic sound at L103 remains inseparable into voice and brass at the available scope. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007) · [Complete printed lyric](GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)

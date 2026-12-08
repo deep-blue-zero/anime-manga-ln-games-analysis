@@ -5,13 +5,14 @@ scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
 status: canonical
-source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
+source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion. Current textual scope additionally includes the bounded, independently reviewed Source Lock 1.3 revision 93 additions analyzed on 2026-12-05 and integrated on 2026-12-06; the preceding revision 88 recorded scopes and OPEN Gate E remain unchanged."
 historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Rinami complete character bundle (210 source objects / 6,057 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 individual_gate_e: OPEN
 source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[RINAMI]
 - P2[RINAMI]
@@ -23,9 +24,23 @@ last_updated: "2026-08-15; 2026-12-05 — further scoped own-person receiving an
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim rejected): adds the Producer-side mechanics of the romance with the conclusion kept OPEN, relocates the Dear 020 memory line, corrects inner-speech, branch and sequence labels, integrates dated event, support and cross-track evidence into the body, and adds a Phase-4/5 integration pointer section"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
+source_lock_13_further_receiving_date: "2026-12-06"
+source_lock_13_further_receiving_scope: "Additional bounded written ordinary-conduct/history witnesses; existing source13 metadata and all earlier recorded/portrait/readiness scopes preserved"
 ---
 
 # GKM CORE 08 — HIMESAKI RINAMI / 姫崎莉波
+
+<a id="rinami-four-supports"></a>
+
+## What care looks like when Rinami has a choice
+
+A study question draws an ordinary habit out of someone who already seems accomplished. Mao names the routine and volunteers to try it. In a different conversation Rinami can admire a spectacular exit while wanting the opposite for her own career. Her beach warning returns Mao’s offered protection to its source. When she tells China about a graduated senior, she acknowledges what she once needed herself. These encounters make a lasting career and closeness with other people compatible with her professional ambition. [Four original exchanges](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) · [The longer professional and personal history](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md).
 ## Phase 3 source-facing character deep reading
 
 > **Current source-boundary clarification — 2026-12-05.** Earlier dated exceptions that refer to `source_boundary` and its carried-forward statement that audiovisual evidence had not yet been inspected describe the original value now preserved as `historical_source_boundary`. The current `source_boundary` governs the separately dated admitted textual and recorded additions. Each linked recording retains its own inspection limits; this clarification does not certify universal audiovisual completion.
@@ -296,6 +311,8 @@ Support stories (C4) add the receiving side and ordinary teaching:
 - she mentors Temari's beauty care (`adv_csprt-2-0061_02.txt` L68–L103);
 - she draws on her own loneliness after moving away from home to support Lilja (`adv_csprt-3-0074_03.txt` L119).
 
+**Manifest 51, qualified support scenes — 2026-12-06.** Rinami can ask tentatively, disclose an analogous experience and accept another person’s description of her without turning it into a duty. With Sumika she explicitly refuses an easy claim of understanding before reporting her own removal and stage fear. Reported unit history neither supplies injury nor settles the administrative end of the unit. The later fluster and warm decision to remember a compliment qualify a uniformly composed caregiver model. With Lilja, Rinami’s reassurance makes room for the junior to decide whether to ask her parents and uses her own reported early loneliness rather than claiming knowledge of the parents. The sister hypothetical answers Lilja’s simile. These support scenes set no global chronology or durable persona outcome. [Guarded Manifest 51 evidence](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#manifest-51-recorded-responses--2026-12-06) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
 Limit: these are event-bound or modular states. They corroborate the mechanism but do not place D-RINAMI scenes in sequence.
 
 ### Ordinary-life inventory (2026-11-15, GKM-SAA-222)
@@ -317,6 +334,8 @@ Two items were not verified, hidden sweets and her own weight worries, and are n
 Limit: much of this texture also lives in the ledgers. It is recorded here because it bears on §5's claim that care is also her own pleasure.
 
 ---
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** At the menu contest Rinami praises Saki's rice texture, voices a calorie concern about Mao's apparent okonomiyaki before learning of its oatmeal substitution, and finds the two dishes hard to choose between (`adv_csprt-3-0117_01.txt` L33, L102–154). These are her stated appraisals, not an external nutrition test or evidence that retroactively verifies the previously unverified personal weight-worry item. In the separate hero-show support she narrates the ending and later observes that Tsubame has seemed happy throughout (`adv_csprt-2-0085_02.txt` L66, L181). Her observer testimony does not by itself establish that the show was well calibrated or that every quarrel is affection. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
 
 # 6. Romance is explicit, but its professional fusion is the real analytical problem
 
@@ -808,6 +827,14 @@ This is significant because it prevents the project from collapsing character-so
 
 ---
 
+## Supplementary lyric TEXT — a history that can keep giving direction (2026-12-06)
+
+The complete supplementary wording of **重なる夜空の痕跡に** makes layered history a source of direction while leaving the journey open. Its assertion that a song reaches someone is the lyrical speaker’s assurance, not independently observed reception. As a character-associated E comparison, this strengthens a representation of Rinami’s own ambition with relation and history still present, without declaring stable confidence or a completed future.
+
+Dear003 preserves the sincerity of earlier labor even when a presentation is corrected. Dear027 distinguishes inward competitive desire from outward togetherness and retains a changed ending without a changed earlier result. Dear031’s willingness to learn from Gekka defeats a hypothetical refusal of all comparison; Rinami’s reading of Gekka’s precise care is her appraisal, not new performance measurement. Support2-0013 supplies a long-career ideal, not lifetime completion. Venus, the companion, addressee and any allocation of parenthesized words to singers remain OPEN.
+
+[重なる夜空の痕跡に — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
+
 # 18. `Campus mode!!`: inheritance without submission to the producer's image
 
 CIDOL 007 places Rinami inside Hatsuboshi's inherited song tradition.
@@ -864,7 +891,7 @@ This makes `ガラクタロード` a high-priority AV falsification object: if t
 
 ### Support evidence: transmission in ordinary life (2026-11-15, GKM-SAA-108)
 
-STRENGTHEN. The same structure appears in council life (C4). Rinami shows China a private festival viewing place, explaining that a student-council senior, since graduated, showed it to her after finding her there (`adv_csprt-3-0030_03.txt` L80–L119). Something received from a senior passes to a junior. Limit: a modular state; the reading also treats it as an inherited council ritual.
+STRENGTHEN. The same structure appears in council life (C4). Rinami shows China a private festival viewing place and tells China how a senior found her when she lost the rest of the volunteer group. The senior invited her to watch the fireworks together. Rinami now shares the place with China alone and asks her to introduce a future junior if she has one. China explicitly promises. **REVISE, 2026-12-07.** Within this support, we witness how a personal inheritance might become a tradition. Its next enactment remains unknown. [Japanese support 3-0030-03 L80–174](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0030_03.txt#L80-L174)
 
 ---
 
@@ -981,6 +1008,12 @@ STRENGTHEN. Events and support stories give the pre-Producer history its own sce
 
 **STRENGTHEN — recorded first-year initiative (2026-12-02, Q515).** Rinami's opening concern and resolve at L470/L479 are inward language for the player. Her classmates receive the hesitant outward approach that follows. The music drops away around the strained onset, exposing an intake of breath. Her forceful command begins unaccompanied, and new backing enters during its sustained continuation. She then speaks more steadily and makes the fans' experience the reason for stopping the fighting. The named classmates give separate apologies, with Sena also voicing agreement. Rinami's throat-clear and final acknowledgment are complete before the guard. Her closing delivery admits self-conscious recovery, a poised or playful reset, or a mixture. The cause of the escalation and wider class effect remain open. The recording establishes a first-year act of initiative, while the later present-day statement about becoming class representative retains written-source status outside this guard. [Concern, command and explanation](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md#concern-command-and-explanation)
 - **Support (C4).** As a first-year she first mistook the dependable Mao for a senior (`adv_csprt-3-0051_01.txt` L108). She tells a still-formal Mao `有村さんは、カッコいいよ` (`adv_csprt-2-0075_02.txt` L142). In a later beach story she turns Mao's protective logic back onto Mao (`adv_csprt-2-0020_01.txt` L128–L150).
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** Rinami reports hearing Mao and Tsubame's dorm argument in Event031's dorm/Mao-Producer construction (`adv_event_031_main-02.txt` L377). Their later reciprocal acknowledgment of imperfect senior care and private disclosure are their own words, rather than Rinami's account of them (adv_event_031_main-03.txt L342–396, L480–585). Keep the family-home/Tsubame-Producer construction of parts04–06 separate. This new observer position adds peer context without making Rinami the authority over both participants' private motives. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
+
+**A rehearsal defended in her own words — Source Lock 1.3, 2026-12-06 (STRENGTHEN).** Mao023 part02 explicitly places the next scene two years earlier (narration L117). Rinami rehearses with Kana for a live two days away. When older students try to take their reserved room, Rinami explains that this is the last opportunity for the unit to practise together and begins to reject the dismissal of their live as play (L124–179). Mao then supplies the equal-rights and fan-occasion arguments, and Tsubame's later intervention helps end the pressure. Rinami contributes resistance before receiving that defense; she is not merely a silent object of somebody else's protection. [Exact historical scene](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt#L117-L286).
+
+Keep Rinami's interrupted reply distinct from Mao's subsequent speech and Kana's independent contribution. This is earlier ensemble conduct, not present council office, a shown formal school remedy or a new performed song. L316–321 returns the communication to present training. The [accepted communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) preserve the temporal marker and source identity. Earlier classroom initiative, Dear outcomes and all recorded guards retain their own boundaries.
 
 ### Rinami in other idols' routes: a track-bound index (2026-11-15, GKM-SAA-227)
 
@@ -1213,6 +1246,15 @@ This index implements GKM-SAA-104 and GKM-SAA-108 for Rinami, together with her 
 
 ---
 
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Support3-0117 part01; support2-0085 part02; Event031 parts02–03 | Situated food/narrator appraisals (§5); distinct observer and principal speakers (§23) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
+| Mao023 part02 | Explicit two-years-earlier rehearsal, Rinami's own resistance and received room-rights defense (§23) | [Communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) |
+
 # 29. High-load locator set
 
 The full publication-oriented locators belong in `GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md`. The following are the highest-load Phase-3 anchors:
@@ -1338,3 +1380,13 @@ These three received answers retain their own parts and guards. They extend the 
 - Support 2-0027 part01 / Q644: drink exchange and heard address, with taste and tactical intent open.
 - Support 2-0075 part02 / Q681: explicitly earlier admiration, omitted attempt and reciprocal practice proposal.
 - [Source-aware findings and exact recording routes](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05).
+
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient.
+
+Rinami recalls the three years at Hatsuboshi, lists late lessons and council events, and interrupts herself (L158/173). Her caught question accompanies a change from the oblique shot to a face with bright lower-eye rims. The paired filled-tear effects and Mao’s words support depicting her eyes as welling. Mao calls the tears evidence of three years’ work (L185). The closing concert is already scheduled (L27). Sena describes it as encouragement for the juniors and invites the seniors to make it a fine concert together (L192/203). Rinami’s own explanation of the tears remains open.
+
+Both scenes place a limit on extrapolation. Individual gift-making does not identify a lover, and hearing Rinami lose her thread does not disclose one fixed explanation for her emotion.
+
+[Rinami’s two support-scene decisions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)

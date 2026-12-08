@@ -20,9 +20,20 @@ last_updated: '2026-11-25'
 version: "2.2"
 revised: "2026-11-25"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 (STRENGTHEN / REVISE / PRESERVE / OPEN; no claim rejected): adds the GKM-SAA-002 origin and longing layer, revises the wager attribution, the 神格 genealogy, the Dear 020 branch labels and the Dear 035 speaker, integrates dated numbered-event and support-story evidence into the body, and adds the Phase-4/5 integration pointer section, with earlier wording kept in place. v2.2 records the 2026-11-25 written Event 023 revision."
+source_lock_13_textual_extension: "Edition-only adjacent written qualifier; no new heard pronunciation or character stage; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 07 — SHINOSAWA HIRO / 篠澤広
+
+## What the supplementary song texts establish
+
+Dear 024 identifies the idol in the classmate’s video; Dear 035 records the subsequent letter and Hiro’s permission. At L27 the speaker asks the other to look at her “me.” At L31 she asks the other to show it to her. The use of hiragana leaves room for more than one reading of “me.” The held studio sound has its own measured interval. [め](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L189–287](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_shro_035.txt#L189-L287).
+
 ## Phase 3 source-facing character deep reading
 
 > **REVISE — v2.2, 2026-11-25. Hiro’s two mission reports.** The earlier account condensed the aid and its outcome into one mission. Hiro first celebrates bringing Temari a useful clue in part 03. After Temari presents her gift in part 05, Hiro reports to Misuzu and says she enjoyed helping both friends. The previous wording is preserved in v2.1.
@@ -945,6 +956,9 @@ No statement here assumes those are vocally distinct until inspected.
 - the address shift: Hiro asks to be called `広`, and the Producer settles on `広さん` (Dear 020 L208–L226), a usable chronology marker for later communications;
 - the borrowed `無理っぽい`, which Hiro says is an imitation of a friend (`adv_cidol-shro-3-000_02.txt` L65–L78);
 - `私` instead of `わたし`, once, as she explains her unsuitability (Dear 010 L175);
+
+  **Edition qualification — Source Lock 1.3, 2026-12-06.** The preceding dated audit bullet records the earlier Source Lock 1.0 witness. In revision93, `adv_dear_shro_010.txt` M49/raw L175 now writes `そんなわたしに` rather than `そんな私に`. This removes that particular written exception in the current witness while preserving the surrounding unsuitability account and later cute-wish disclosure. It establishes neither a changed spoken *watashi* nor a new psychological stage. [Version-specific readback](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) · [Exact old/new source bindings](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv).
+
 - the deflation sigh `ふぅ` (P1 `after-audition-mid-normal-01` L22; Dear 017 L401–L436; Dear 018 L67; §2.1).
 
 ---

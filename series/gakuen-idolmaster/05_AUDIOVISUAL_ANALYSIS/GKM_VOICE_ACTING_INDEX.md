@@ -9,11 +9,63 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-07"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Voice acting and dialogue
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu’s admission to Sena and reply to Lilja
+
+One concluding statement about being found remains partly heard at the focused boundary. Misuzu’s closing reply to Lilja is heard in full. Their evidential limits turn on different things. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s school narration and fever memory
+
+The wordless answers, printed objections and authored lines in Q530/Q571 have different sound and screen boundaries. [School film and fever memory](04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## Rinami advising, disagreeing, teasing and remembering
+
+Her self-description with Mao and her confidential account to China give differently situated measured, bright, embarrassed and emphatic deliveries. Mao’s accusation of teasing and China’s pledge retain their speakers. [Four heard exchanges and timing limits](08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
+## December 7 · Stammer, sigh, yawn and voiced gratitude
+
+Mao’s two excerpts distinguish a recovered assurance from a qualified, warm response to praise. Misuzu’s three distinguish a sigh beneath a printed ellipsis, the practical register of food planning, and a yawn followed later by an explicit expression of joy. The character-local files separate audible delivery from a sampled pose or scripted interior thought. [Mao’s dorm duty and junior counsel](04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+<a id="sumika-ballet-festival"></a>
+
+## Shiun Sumika’s ballet enthusiasm and festival thanks
+
+A flatter question, sustained enthusiasm, quiet gratitude and a lightly qualified confession belong to distinct exchanges. [Speaker turns and qualified readings](09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [The separate balloon-art conversation](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
+
+<a id="lilja-q658"></a>
+
+## Lilja’s objection to Ume
+
+The same performer’s hesitation, alarm, complaint and gentler closing response are audible in one bounded Japanese gameplay guard. [The recorded turns](05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [The scope of the individual portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
+
+## Complete supplementary lyric texts · December 7
+
+China’s sheet includes four quoted speeches. Hiro’s stretches a written syllable, and Misuzu’s lullaby ends with written wordless phrases. The four group songs distribute challenges, interruptions, appeals and responses across printed positions. Assigning a position to an audible singer requires its own recording evidence. [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
+## Temari’s and Sena’s numbered portraits
+
+Temari’s inward lift in the cat scene and her later, quieter outward delight support a distinction between manner and privacy. Sena’s broken answer after a recruitment pitch and the different sighs in the council room qualify accounts of command as a fixed register. The numbered portraits receive the earlier listening evidence alongside the separately read lyrics. [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) · [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) · [Four recording questions and two supplementary texts](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+
+## Written solos and their separate voices — 2026-12-07
+
+The [three complete written readings](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md) brought lyric coverage to eleven of twenty at that checkpoint. Ume’s plural wish identifies the group addressed by the words. Saki’s number rows let a reader anticipate the missing term. Kotone’s printed interjections leave their singers unidentified. These observations supply no separate hearing of a syllable, an answer from a second voice or a stem. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+## Written lyric evidence and heard voice — 2026-12-06
+
+Three further complete lyric TEXT readings—[いつかのわたし — complete TEXT reading](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md)—receive written representation and narrative comparisons, not listening or sung-line allocation. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the current eight-of-twenty accepted TEXT scope. For musical representation use [the music index](GKM_MUSIC_AND_PERFORMANCE_INDEX.md); voice/register, delivery and performance still require their separately guarded witnesses. No voice claim is strengthened by the printed pronouns, parentheses, reassurance or imagined sound-world alone.
 
 Dialogue delivery, voice/register, scene acting and relation-specific performance. These links reach the specialist in each character's AV home. Use the integrated baseline and evidence/source records for the scope and limits of each reading.
 
@@ -128,3 +180,20 @@ Manifest 49 files three distinct physical guards and four own-person P0 answers.
 Temari’s newly filed local comparisons distinguish nostalgia and conditional invitation, gratitude through Kotone, competitive projection, private anticipation, a brief practical acknowledgment and food enjoyed privately. The softer response to Hiro’s thanks does not agree to Hiro’s relationship label. Complaint and defense in TT1 and denial and plausible concern in TT3 retain both sides of what Temari says. H04’s brief English solo is the one sung instance; H05’s group cue is spoken. Misuzu’s three scopes retain polite self-talk, reciprocal nostalgia, an independent competitive method and private resolve to do more. Current-room speech, inner speech, remembered or projected address, and reported conduct stay distinct.
 
 [Temari dialogue reading](02_TSUKIMURA_TEMARI/GKM_TEMARI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Misuzu dialogue reading](11_HATAYA_MISUZU/GKM_MISUZU_DIALOGUE_VOICE_ACTING_CLOSE_READING.md). Their exact guarded indexes preserve all clause dispositions, narrower caps, original disagreements and required edge qualifications. No blanket verification or new audition is implied.
+
+
+## Manifest50: outward thanks, private alarm and a practical pledge — 2026-12-06
+
+Temari's Q677 separates differently prompted modesty, courteous replies and inward alarm/delight. Her Q739 nonlexical contemplation and conditional career reluctance differ from renewed competitive resolve; her closing breath stays disputed. Q740 includes novice standing joy and later conditional help as distinct from defensive imputation. Lilja's Q739 moves from tender tentative reflection to firmer practical pledge, preserving her hedges and the unchanged backing. [Temari current dialogue](02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Lilja current dialogue/evidence successor](05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-liljas-sparkler-analogy-and-practical-pledge--2026-12-06) · [Exact sources, observation IDs and disagreements](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Retained native testimony, finite JPEG states and written roles have different warrant. Corrected poses and the withdrawn caption-to-shake onset inference govern the current readings. No isolated physiology, continuous gesture, new source1.3 or individual GateE credit is granted.
+
+## Manifest 51 — own dialogue and attributed support, 2026-12-06
+
+The guarded performance readings distinguish Lilja’s ready assurance from self-doubt, Sumika’s changing denials from her own disclosure, and Rinami’s conditional invitation and later assessment from the other speakers’ states. The heard sigh, weak laugh and later tap correction keep their own channels. No group-wide inner flags, hidden-motive resolution or unguarded recovery follows.
+
+[Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Lilja’s venue proposal and Rinami’s two support dialogues — 2026-12-07
+
+One numbered Hiroshima staging case and two independently received support scenes. Lilja’s senior address and audience rationale, Rinami’s hushed chocolate description, and the cut-off festival reminiscence have separate listeners, sources and speaker limits.
+
+[Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)

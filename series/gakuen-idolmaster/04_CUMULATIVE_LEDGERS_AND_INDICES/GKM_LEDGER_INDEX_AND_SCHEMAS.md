@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 Ledger Index and Schemas"
 project: "Gakuen Idolmaster"
 document_type: "ledger index"
-version: "2.1"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.2"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 created: "2026-08-13"
-last_updated: "2026-11-25 — Carbon residual evidence register; 2026-11-15 — source-to-analysis audit conventions and pronoun style note"
+last_updated: "2026-12-06 — Source Lock 1.3 text and typed availability routing; 2026-11-25 — Carbon residual evidence register; 2026-11-15 — source-to-analysis audit conventions and pronoun style note"
 ---
 
 # GKM LEDGER INDEX AND SCHEMAS
@@ -48,3 +48,15 @@ The dated 1.1 rows keep the original ledger schemas and source identities. Resol
 The [dispositions crosswalk](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_TO_ANALYSIS_AUDIT_DISPOSITIONS_20261115.md) maps every `GKM-SAA-nnn` finding to its homes. Each cumulative ledger records the corrections in a dated section named "Source-to-analysis audit corrections — 2026-11-15" (the claim-revision ledger: "[Source-to-analysis audit claim revisions — 2026-11-15](GKM_LEGACY_CLAIM_REVISION_LEDGER.md#source-to-analysis-audit-claim-revisions--2026-11-15)"). Those sections keep each ledger's existing schema. New locators use `LOC-SAA-nnnX`, where `nnn` is the audit number, and are listed in the [locator ledger](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#source-to-analysis-audit-corrections--2026-11-15). The participant index now fills its `mentioned_characters` field for support rows where an absent figure carries the scene, marking each figure named or unnamed. The source-identity ledger holds a source-anomaly table.
 
 **Style note — pronouns follow the character, not the persona (GKM-SAA-031, with GKM-SAA-013).** Mao's `ボク` and prince register are not grounds for masculine English pronouns. Every ledger and reading refers to Mao as she/her (see MAO-C14; `adv_dear_amao_003.txt` L81; `adv_cidol-amao-3-015_02.txt` L147). The same rule applies to any persona, role or first-person form: describe the persona as a persona and keep the character's own pronouns.
+
+## Source Lock 1.3 — dated receivers and typed availability, 2026-12-05
+
+The [declaration](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261205.md), [31-object delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) and [integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) distinguish the new textual boundary from older audiovisual editions. [GKM-R93 locator groups](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#source-lock-13--transcript-refresh-2026-12-05) route the21 added objects and ten inherited revisions. Dated rows retain each ledger's native columns and previous entries.
+
+| file | purpose |
+| --- | --- |
+| [GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md](GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) | Subordinate edition, reuse and pending request scope; availability is not inspection |
+| [GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv) | Curated metadata for54 recordings and20 lyric TEXT objects; no primary media or lyrics |
+| [GKM_OFFICIAL_PARATEXT_AND_CREATOR_COMMENTARY_REGISTER.md](GKM_OFFICIAL_PARATEXT_AND_CREATOR_COMMENTARY_REGISTER.md) | Official source and text-availability scope, separated from heard performance |
+
+The existing verification queue owns priority classification; the31 new routing targets are not31 inspections or automatic P0/P1 assignments. Historical1.2 guard/person-answer counts, individual Gate E decisions and source-lock closures keep their recorded scope. The current-state map remains the sole project entrypoint.

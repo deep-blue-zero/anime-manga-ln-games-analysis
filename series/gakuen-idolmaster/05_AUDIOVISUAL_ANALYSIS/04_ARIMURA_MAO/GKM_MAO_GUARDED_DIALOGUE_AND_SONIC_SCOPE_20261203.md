@@ -10,6 +10,16 @@ last_updated: "2026-12-03"
 
 # Arimura Mao — guarded dialogue and sonic scope
 
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s voice and her friends’ last words
+
+In the school film an objection to a narrator, a cough and the change into practical advice can be heard separately. The younger student’s objection appears unvoiced over Mao’s image. In the fever story the quiet spoken thanks, the later apology and the closing breath are all directed to Kotone, at different times and for different reasons. [School film and fever memory](GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+## December 7 review of Mao’s two P0 recordings
+
+At Q651 the start and recovery of Mao’s pledge precede her decision to accept Temari’s practical help. At Q709 the junior names the perfect prince. Mao thanks her and qualifies the obligation in her own words. The promise, counsel and thanks can be heard within the identified excerpts. Exact tremor, blush and a fixed private cost of princely presentation remain open. [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 Theatre craft, controlled self-presentation and the partly reciprocal work of care show different forms of agency.
 
 The admitted Japanese text and prior independent native mixed-audio observations are the basis of the following claims. The sampled pictures support local staging. They do not supply continuous motion. Original and excerpt clocks and attribution are in the recording index. [Recording index](GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json)
@@ -53,4 +63,4 @@ These guards contribute dialogue, mixed scene score and picture staging. The son
 | P1 Q600 | `adv_csprt-1-0003_01.txt` | 30/C | The request for maximal cuteness shifts Mao from poised answers to embarrassment, a defense of image strategy and a last question. | Trainer praise follows an elided first pose. The L125 caption is still visible in the last in-guard check. Mao’s L127 voice completes the question before the cap. No second pose or lasting acceptance is shown. |
 | P0 Q646 | `adv_csprt-2-0033_02.txt` | 42/M01 | Mao gives the Rose Prince line and adds the princess address to Sumika’s pose request. | Visible proximity, requested waist placement and actual hidden contact have different evidence. Core-strength comment permits earnest appraisal or teasing. |
 
-P0 Q651 and Q709 and central P1 Q530 and Q571 remain open. Individual Gate E remains open.
+At the December 3 boundary, P0 Q651/Q709 and central P1 Q530/Q571 were open. The December 7 scene decisions above receive both P0s. Q530/Q571 and individual Gate E remain open at that later checkpoint.

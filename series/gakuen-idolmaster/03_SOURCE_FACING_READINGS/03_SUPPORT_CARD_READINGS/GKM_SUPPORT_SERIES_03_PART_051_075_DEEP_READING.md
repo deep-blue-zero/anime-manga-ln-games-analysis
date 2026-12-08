@@ -380,11 +380,14 @@ The third part confirms that the interest persists outside the original visit. C
 
 # 15. `story_0064` — Rinami and Sumika: comfort becomes credible when the helper can disclose a different wound
 
+**Manifest 51, guarded part 03.** Rinami’s conditional invitation and refusal to claim equivalent experience precede her own account of removal and stage fear. Her appraisal about crying belongs to her. Sumika’s own current fear, weak laugh and later retraction are different acts. The retraction most naturally answers nearby role and comfort talk, with its precise object implicit. Both omitted conversations and actual fictional duration stay open. Sumika’s changed manner supplies no cure, and Rinami’s warm answer is no formal persona adoption. [Full adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+
+
 Sumika arrives jokingly asking Rinami to comfort her because a teacher scolded her for distributing sweets. Rinami takes the request more seriously than Sumika expected. She identifies the prosocial motive—Sumika wants people around her smiling—and gives direct physical and verbal reassurance. Sumika becomes embarrassed precisely because the care lands deeper than the joke framing intended.
 
 The food scene adds body pluralism. Rinami enjoys sweets but actively manages weight and uses the idea of a cheat day. Sumika says she has not needed the same kind of restriction. The contrast should remain body-specific rather than generalized into discipline versus irresponsibility.
 
-Part 3 is the major promotion. Sumika admits that dancing has become frightening after her injury history. (Provenance, HSCA-168, 2026-11-15: the scene summarizes the cause off-page with `――そんな感じで、今は踊るのが、ちょっと怖くなっちゃって` (`adv_csprt-3-0064_03` L62); no line names the injury, and `今は` marks a current state. The injury link is an inference, most plausibly continuous with the knee-injury fear in the Sumika core and the `story_0055` nightmare in §6, not text of this scene.) Rinami does not claim perfect equivalence. Instead she discloses a different stage wound: after being removed from her first-year unit, she became afraid of performing. She identifies this as the `Love☆しすたぁず` period and reveals that her old marketed role was more little-sister-coded than the older-sister identity Sumika now instinctively sees in her.
+In part 3 Sumika says dancing now frightens her. A presentation elision leaves the explanation she gave off-screen unspecified. (Provenance, HSCA-168, 2026-11-15: the scene summarizes the cause off-page with `――そんな感じで、今は踊るのが、ちょっと怖くなっちゃって` (`adv_csprt-3-0064_03` L62); no line names the injury, and `今は` marks a current state. The injury link is an inference, most plausibly continuous with the knee-injury fear in the Sumika core and the `story_0055` nightmare in §6, not text of this scene.) Rinami does not claim perfect equivalence. Instead she discloses a different stage wound: after being removed from her first-year unit, she became afraid of performing. She identifies this as the `Love☆しすたぁず` period and reveals that her old marketed role was more little-sister-coded than the older-sister identity Sumika now instinctively sees in her.
 
 ### Claim transitions
 
@@ -579,6 +582,9 @@ By the end Hiro has collected a set of surface markers—peace-sign photos, roll
 ---
 
 # 25. `story_0074` — Rinami and Lilja: older-sister care rests on shared distance from home
+
+**Manifest 51, guarded part 03.** The heard sigh, warm remembered home account and quieter longing are Lilja’s. Earlier lake, skating and gratin are reported. Rinami’s suggestion about the parents’ feelings is her inference from the photo sending. Her own loneliness and daily calls are narrated. Lilja says she is willing to ask and offers a simile; Rinami answers hypothetically. The phone back gives no visible photo. No call, change of frequency or new kinship is enacted here. [Full adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
 
 At a bookstore Rinami catches Lilja buying an anime magazine. Lilja initially minimizes the hobby as “art-related,” but Rinami recognizes the publication because she watched anime in middle school and submitted illustrations with her younger sister. Lilja's embarrassment quickly converts into excited invitation once she realizes Rinami can genuinely participate.
 

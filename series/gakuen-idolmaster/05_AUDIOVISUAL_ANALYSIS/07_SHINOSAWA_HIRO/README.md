@@ -35,6 +35,10 @@ The **AVE-FULL-20260910 rebuild is adopted** here. Start with the [rebuild map](
 
 Retained release checksums, including CHECKSUMS.md, describe their original ZIP member bytes and package paths; repository-adoption metadata and relocated addendum links intentionally change some Git bytes. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 
+## Complete supplementary song texts
+
+[め](GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_HIRO_CARBON_CHARACTER_RECONCILIATION_20261125.md).
+
 ## Later story-event recording
 
 [Scoped story-event review](../GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-unnamed-friend). Hiro uses dry commentary, then explains what she wants her friends to see. Her full gathering proposal and the later group agreement remain outside attendance.

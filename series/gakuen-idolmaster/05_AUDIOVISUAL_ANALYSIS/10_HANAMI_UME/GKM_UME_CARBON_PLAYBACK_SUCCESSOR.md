@@ -14,6 +14,10 @@ last_updated: "2026-11-25"
 
 Use the following source and interval qualifications alongside the baseline and close readings. Times are seconds on the named recording unless written as minutes and seconds. The signed clause register separates the historical source from the edition a reviewer could inspect. [Carbon receiver reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md).
 
+## Printed address and the recorded editions
+
+The shorter written growl on the later return in クロスファイア supplies a visible change before the final surge. The listeners still disagree about who owns a rapid handoff or a giggle. In Agitato the shifts from courtesy to exasperation form a shared role on the page; the disputed recorded solo tags have their own more limited scopes. [クロスファイア](../GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Saki’s nightmare and her sister’s separate reply
 
 SRC-0094 places Dream-Ume inside Saki’s nightmare at 476–508.5 s. The eyes remain available in the cited opening at 488–490.5 s. Ume has no part in the 510–670 s stretch of this window. The later exchange with the real Ume and the later confession have separate scene boundaries. The initial bright, familiar approach gives way to a cooler, flatter withdrawal. Saki’s dream turns that contrast into a feared loss of her sister’s interest. The real Ume’s motives require her own scene.
@@ -83,3 +87,23 @@ Ume’s short first yes confirms her sister as the target. In the later exchange
 ## Ume’s proposals, relationship labels and terms of approach
 
 Ume’s tentative proposal to let Rinami do all the thinking gives way to renewed participation. Rinami admires the ideas Ume and China produce and offers to check excess. She leaves the work of generating ideas to them. Actual use of that authority and any later effect on confidence are separate. Ume explicitly asks to be Saki’s friend after Saki calls Lilja one. Saki names sisterhood in answer. Ume proposes a contest and Lilja reacts with surprise. The delivered contrast adds performed evidence for the moves. Jealousy, teasing and a bid for attention remain possible readings. The scene records no agreement to a contest. Saki withdraws her first assent and asks Ume to approach from the front. Ume announces the change and reports satisfaction later. Sampled approach and the blackout leave contact, a catch and safety open. The revised invitation applies to this occasion. [Hanami Ume’s definitive monograph](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/22_HANAMI_UME.md) meets Gate E at the admitted boundary. [Guarded Ume adjudication](../GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## What Ume calls Mao, 2026-12-07
+
+In support 3-0117 part 03 L89–91 Ume joins Saki’s greeting. The single 一同 caption gives 有村先輩. The C2 specialist and independent critic distinguish Ume’s 麻央先輩 from Saki’s surname address on the overlapping mix. Ume’s choice offers a familiar way to address Mao while keeping 先輩. The usage is specific to this exchange. [Corresponding cue and edition](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_JAPANESE_VOICE_AND_REGISTER_LEDGER.md#saki-and-ume-greet-mao-in-the-same-caption)
+
+## 春と光 — supplementary wording, 2026-12-07
+
+What grows late can still outgrow its rivals. The lyric persona begins with a retest and questions what that result can say about a future. She keeps the language of full marks for her energy, imagines finding an answer by moving first and wishes the singing group good fortune at L56. In the closing lines (L58–66), the late flower still hopes to bloom more fully than anyone. [Complete lyric study](GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+Hiro finds a 50-lap target in Ume’s training plan. Ume can explain why the number fits her experience. In the school Produce scene, three ways of responding to her difficulties are alternative choices. In Event 014 it is Hiro who reports and recalls being urged to share frustration. Ume says she would encourage someone else differently. Her song can invite company without naming the friend who answers. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md)
+
+Precise syllables, word reading, performer allocation and MV or musical delivery need edition-specific evidence. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+## The trio’s official music video
+
+Ume performs the shared address in *Agitato* alongside Saki and Lilja. Their participation and the visual artists’ named credits establish two different kinds of contribution. A pictured figure cannot by itself settle who sings a particular tag. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Ume’s pickup and the measured space around it
+
+The first instrumental pullback in 春と光 opens space for a reported vocal pickup; the later pause sets up a collective-sounding return. Their interiors measure near −92 dBFS. The full original WAV windows measure −63.34 and −56.76 dBFS. Ume’s momentum is audible through interruptions and renewed attacks, with the sources of the surviving chants and chops still open. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) · [Complete printed lyric](GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md)

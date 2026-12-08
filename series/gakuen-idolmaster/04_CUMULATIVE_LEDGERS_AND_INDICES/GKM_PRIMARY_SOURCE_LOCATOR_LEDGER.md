@@ -2,14 +2,56 @@
 title: "Gakuen Idolmaster V2 - Primary Source Locator Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.17"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.19"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
 # PRIMARY SOURCE LOCATOR LEDGER
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Hataya Misuzu · Exact lines for choosing her own pace
+
+At revision 88, Event 024 part 01 L79/85 gives the promise, L101/109 the inner judgment and written rewind, L347/377/402 the retrieval, wish to resume napping and admission. Support 3-0083 part 02 L7/22 separates request and permission, L95/152 Misuzu’s counsel and L160/167 the question and her response. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s school film and fever locators
+
+Event 017 part 02, L60–147 and L159–295, separates commentary from action. Event 022 part 03, L143–307, L338–366 and L385–462, distinguishes food, thanks, apology and the last wordless turn. Both Japanese scripts are pinned at revision 88. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## Four support recordings for Rinami
+
+The fixed Japanese parts are 2-0003_02, 2-0013_02, 2-0020_01 and 3-0030_03 at revision 88. Each has a separate upload, source-clock interval and child presentation. [Recording identifiers and all attended intervals](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#inspection) · [Line-specific original scripts and interpretations](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
+## Five original support recordings and their fixed script parts
+
+| Own answer | Fixed Japanese support part, revision 88 | Original provider and half-open seconds |
+|---|---|---|
+| Mao Q651 | `adv_csprt-2-0045_02`, L44–189 | `2uqWo5TQqYw` [97.132, 205.317) |
+| Mao Q709 | `adv_csprt-3-0007_03`, L4–142 | `QWw5p32wlp4` [202.100, 314.767) |
+| Misuzu Q595 | `adv_csprt-1-0010_01`, L52–92 | `h1oVw8YAtkk` [0.450, 61.200) |
+| Misuzu Q650 | `adv_csprt-2-0042_02`, L15–119 | `0HJPnvRlOn0` [113.300, 198.000) |
+| Misuzu Q795 | `adv_csprt-3-0096_01`, L34–176 | `b9DqEUbJ_mA` [0.750, 99.300) |
+
+Each linked scene provides the fixed-source link, original clock, excerpt limitation and disposition. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika’s ballet and summer festival exchanges
+
+Japanese revision 88: support 2-0052 part 02, L12–162, and Event 004 part 05, L225–318. Kotone’s L225 is a contextual written locator outside the festival replay. [Both parent/child clock mappings](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#edition) · [Source identifiers](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json)
+
+<a id="lilja-q658"></a>
+
+## Ski-slope support, Lilja and Ume
+
+Support 2-0043 part 01, revision 88, L62–186. The original Japanese upload is jj24sMmOLmY and the cited child interval is [0.467,82.849) s. [Source, separate clocks and seven returns](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#source-and-edition) · [Lilja recording lookup](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
 
 | evidence ID | bounded claim | original name | A1 raw path | scope | Japanese retrieval anchor |
 | --- | --- | --- | --- | --- | --- |
@@ -43,6 +85,13 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 
 Locators identify retrieval anchors, not permission to export a route fact globally. The continuity ledger remains controlling.
 
+## Complete supplementary lyric texts · December 7
+
+The seven new studies map to seven existing supplementary wording objects. The complete inventory links each of the twenty registered object IDs to one public textual reading. The fixed source register remains the record of intake. [Twenty complete readings and fixed source rows](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
+## Temari and Sena, complete lyrics and narrative source maps — 2026-12-07
+
+[ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) uses registered witness GKM-LYR13-a3f693f197dc, 2,469 bytes, physical lines 1–124. [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) uses GKM-LYR13-c405b4309d3d, 2,152 bytes, physical lines 1–114. Their comparative scenes use the pinned Japanese narrative sources. [Temari’s edition routes](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s Japanese narrative locators](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md#sena-japanese-register)
 
 ## Phase 2 institutional locators
 
@@ -1809,3 +1858,160 @@ Sena receives P0 Q798 part01, Q596, Q652, Q516, Q517 and Q793, and P1 Q750, Q474
 | Juo Sena P1 Q775 | `adv_csprt-3-0056_01` | 44/C | 1 |
 
 [Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
+
+## Source Lock 1.3 — transcript refresh, 2026-12-05
+
+Revision 93 is pinned to `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. The [source declaration](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261205.md), [31-row per-object delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) and [integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) retain both source editions and exact Git blobs, raw-archive SHA-256 values, paths, physical lines and message counts. The seven new logical groups below partition **21 additions / 762 A1 messages**. Group08 routes **ten revised inherited objects**, without adding them to the new-object or new-event count. Bundle appearances supply no extra evidence identity.
+
+The [Mao/Tsubame communication and support reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) owns groups01,02,04. The [Event031 and support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) owns groups03,05,06,07. The [inherited revision readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) owns group08. Physical line references are for revision93; messages, narration and selected direction commands remain separate evidence.
+
+| Evidence ID | Admitted A1 group | Files / extracted messages | Decisive anchors by physical A1 line |
+| --- | --- | ---: | --- |
+| GKM-R93-01 | Mao communication023 parts01–03: `transcripts_raw/03_idol_communications/amao=Mao_Arimura/rank_3/episode_023/part_01.txt`<br>`transcripts_raw/03_idol_communications/amao=Mao_Arimura/rank_3/episode_023/part_02.txt`<br>`transcripts_raw/03_idol_communications/amao=Mao_Arimura/rank_3/episode_023/part_03.txt` | 3 / 139 | **C2 across communication tracks; ordered locally.** Mao023_01 L138/L226: villain self-renaming and inward apology; _02 L117: two-years-earlier narration, L187–275 peer intervention; _03 L78–91/L267–305: professional self-identification and former rival. |
+| GKM-R93-02 | Tsubame communication020 parts01–03: `transcripts_raw/03_idol_communications/atbm=Tsubame_Amaya/rank_3/episode_020/part_01.txt`<br>`transcripts_raw/03_idol_communications/atbm=Tsubame_Amaya/rank_3/episode_020/part_02.txt`<br>`transcripts_raw/03_idol_communications/atbm=Tsubame_Amaya/rank_3/episode_020/part_03.txt` | 3 / 116 | **C2 across communication tracks; ordered locally.** Tsubame020_01 L62–85: finite Mao-time explanation; _02 L126–182: quoted rehearsal and flat-reading accusation; _03 L194–280: fatigue, apology and reciprocal coaching, cue L250. |
+| GKM-R93-03 | Support2-0085 parts01–02: `transcripts_raw/04_support_card_stories/support_series_2/story_0085/part_01.txt`<br>`transcripts_raw/04_support_card_stories/support_series_2/story_0085/part_02.txt` | 2 / 40 | **C4 support continuity.** _01 L24–64/L166–193: hero assignment and audience-speed correction; _02 L27–28 and L138–147: Sena-attributed monster role and restrictive costume; L156–191: admission and recipient question. |
+| GKM-R93-04 | Support3-0116 parts01–03: `transcripts_raw/04_support_card_stories/support_series_3/story_0116/part_01.txt`<br>`transcripts_raw/04_support_card_stories/support_series_3/story_0116/part_02.txt`<br>`transcripts_raw/04_support_card_stories/support_series_3/story_0116/part_03.txt` | 3 / 60 | **C4 support continuity.** _01 L39–66/L160: little gaming exposure versus interest and target priority; _02 L55–72/L169–181: racing practice and one-in-five win retort; _03 L84–113: game/reality distinction and stopping for time; L146–184: unverified unnamed expert rumor. |
+| GKM-R93-05 | Support3-0117 parts01–03: `transcripts_raw/04_support_card_stories/support_series_3/story_0117/part_01.txt`<br>`transcripts_raw/04_support_card_stories/support_series_3/story_0117/part_02.txt`<br>`transcripts_raw/04_support_card_stories/support_series_3/story_0117/part_03.txt` | 3 / 60 | **C4 support continuity; council request recalled inside part02.** _01 L19: flavor improvement attributed to survey feedback; L82/L174/L182: written dialect and Rinami inward question; _02 L40–65: office register, L99–144: recipient advice and acceptance with recipient unnamed; _03 L6–53/L138–164: childhood games and present sister play joined by Mao. |
+| GKM-R93-06 | Event031 parts01–06: `transcripts_raw/06_story_events/event_031/main-01.txt`<br>`transcripts_raw/06_story_events/event_031/main-02.txt`<br>`transcripts_raw/06_story_events/event_031/main-03.txt`<br>`transcripts_raw/06_story_events/event_031/main-04.txt`<br>`transcripts_raw/06_story_events/event_031/main-05.txt`<br>`transcripts_raw/06_story_events/event_031/main-06.txt` | 6 / 343 | **E031-MAO 01–03; E031-TSUBAME 04–06; separate participant-conditioned constructions.** 01 L85–96/L283: short-act/song brief and dorm week; 02 L49–50: displayed unknown/script Saki; 03 L472/L575/L602–623: light, paired aspiration and cue/rehearsal; 04 L189–213/L275–344: different Producer and home arrangement; 05 L64–82/L312: family/teacher register; 06 L241–280/L299–342/L533–560: separate name proposals and accepted 乖轟《かいごう》. |
+| GKM-R93-07 | Common unit introduction01: `transcripts_raw/06_story_events/event/event_unit_introduction-01.txt` | 1 / 4 | **Separate common introduction; exact member/unit/event join OPEN.** L7–19: Asari asks for the next plan, Producer says unit activity, members remain unnamed when the object ends. |
+| GKM-R93-08 | Ten inherited revisions; exact original identities and old/new A1 routes are listed in the per-object delta and the table below. | 10 revised / 707 messages at each boundary; zero new messages | Nine changed message witnesses and one added presentation command. REVISE their written/version provenance; PRESERVE otherwise unchanged scene propositions and actual old AV editions. |
+| **New-object total** | **Seven groups; source objects counted once** | **21 / 762** | **No deletions or renames. The ten revisions are additional comparison work, not additions.** |
+
+### Group08 — exact revised witnesses
+
+| ID | Bounded claim | Original name | Raw path | Scope | Physical lines | Japanese anchor |
+| --- | --- | --- | --- | --- | --- | --- |
+| GKM-R93-08A | Rinha presentation binding only | `adv_cidol-hmsz-3-018_01.txt` | `transcripts_raw/03_idol_communications/hmsz=Misuzu_Hataya/rank_3/episode_018/part_01.txt` | C-MISUZU; revision93 comparison with revision88 | L3; all35 messages unchanged | `overwritecharactersettinggroup`; `name=燐羽 setting=gkgt` |
+| GKM-R93-08B | Sena addresses Rinami's Producer without さん | `adv_cidol-hrnm-3-007_02.txt` | `transcripts_raw/03_idol_communications/hrnm=Rinami_Himesaki/rank_3/episode_007/part_02.txt` | C-RINAMI; revision93 comparison with revision88 | M28/L162 | `やるわね、プロデューサー。` |
+| GKM-R93-08C | Misuzu names Ume as entrusted recipient, not addressee or completed delivery | `adv_dear_atbm_002.txt` | `transcripts_raw/05_dear_idol/atbm=Tsubame_Amaya/dear_002.txt` | D-TSUBAME; revision93 comparison with revision88 | M4/L30 | `佑芽さんに` replaces `花海さんに` |
+| GKM-R93-08D | Sena addresses Rinami's Producer without さん | `adv_dear_hrnm_033.txt` | `transcripts_raw/05_dear_idol/hrnm=Rinami_Himesaki/dear_033.txt` | D-RINAMI; revision93 comparison with revision88 | M53/L371 | `辣腕ね、莉波のプロデューサー。` |
+| GKM-R93-08E | Saki written self-reference; joint-training proposition retained | `adv_dear_hski_032.txt` | `transcripts_raw/05_dear_idol/hski=Saki_Hanami/dear_032.txt` | D-SAKI; revision93 comparison with revision88 | M49/L372 | `わたしと燕先輩の合同特訓を……` |
+| GKM-R93-08F | Saki remains speaker in Ume route; written self-reference | `adv_dear_hume_017.txt` | `transcripts_raw/05_dear_idol/hume=Ume_Hanami/dear_017.txt` | D-UME; revision93 comparison with revision88 | M52/L338 | `わたしの敵で……本当によかった。` |
+| GKM-R93-08G | Sena written self-reference; contest acknowledgment retained | `adv_dear_jsna_016.txt` | `transcripts_raw/05_dear_idol/jsna=Sena_Juo/dear_016.txt` | D-SENA; revision93 comparison with revision88 | M26/L204 | `私も、同じ気持ちよ。` |
+| GKM-R93-08H | Rinami remains speaker in Sena route; written self-reference | `adv_dear_jsna_031.txt` | `transcripts_raw/05_dear_idol/jsna=Sena_Juo/dear_031.txt` | D-SENA; revision93 comparison with revision88 | M34/L298 | `見てくれた？　いまの私を。` |
+| GKM-R93-08I | Hiro written self-reference; old 私 exception is edition-bound | `adv_dear_shro_010.txt` | `transcripts_raw/05_dear_idol/shro=Hiro_Shinosawa/dear_010.txt` | D-HIRO; revision93 comparison with revision88 | M49/L175 | `そんなわたしに` |
+| GKM-R93-08J | Misuzu remains speaker; written self-reference and line break | `adv_dear_ttmr_019.txt` | `transcripts_raw/05_dear_idol/ttmr=Temari_Tsukimura/dear_019.txt` | D-TEMARI; revision93 comparison with revision88 | M48/L300 | `次の『H.I.F』では、\nわたしが挑戦者です。` |
+
+These coordinates do not retarget an old recording to a newer script. In the Misuzu communication the added command shifts subsequent raw physical line numbers by one while leaving all messages/flags unchanged. The six 私/わたし changes do not establish a new spoken word or audible pause. The two suffix corrections establish current written address only. The prior Source Locks1.0–1.2 locator groups, dates and AV guards remain intact. Intro members, exact cross-track dispatch/interleaving and new perceptual performance findings remain OPEN.
+
+## Manifest 50 — exact revision 88 support locators, 2026-12-06
+
+[M50 source-aware adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [exact guard, source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Three physical guards support four own-person P0 answers: Temari Q677/Q739/Q740 and Lilja Q739. RB is shared once; Rinami in RA and Lilja in RC receive zero own-person credit. These locators receive the principal’s accepted 1.2 scope and do not extend the revision 93 source groups above. Public YouTube timestamps below are navigation into the identified parent; exact guard and child hashes remain controlling.
+
+| ID | Bounded claim | Original name | Raw path | Scope | Physical lines | Japanese anchor |
+| --- | --- | --- | --- | --- | --- | --- |
+| LOC-M50-RA | Temari’s outward modesty, gratitude and assent versus two separately marked private reactions | [adv_csprt-2-0061_01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0061_01.txt) | transcripts_raw/04_support_card_stories/support_series_2/story_0061/part_01.txt | C4; rev88 f8ff5ef7; M50/RA child [9.001,78.094), parent video [39.001,108.094); [lOOEOJXCjH4 at39s](https://www.youtube.com/watch?v=lOOEOJXCjH4&t=39) | L72–108; L120–144; L145–171; score L46/L57 | 姫崎先輩 / はい、もちろんです / isInner at L132/L162 |
+| LOC-M50-RB | Separate Temari and Lilja Q739 answers on the same firework conversation | [adv_csprt-3-0031_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0031_03.txt) | transcripts_raw/04_support_card_stories/support_series_3/story_0031/part_03.txt | C4; rev88 f8ff5ef7; M50/RB child [0.018,99.966), parent video [0.001,99.949); [J3XyJmzENKs](https://www.youtube.com/watch?v=J3XyJmzENKs&t=0) | L18–59; L69–110; L118–148; effect L15 | 名残惜しい / かもしれません / 走り続けます / 私だって、負けないから |
+| LOC-M50-RC | Temari’s denied imputation, distinct standing/gliding responses, conditional aid and closing alarm; no observed fall | [adv_csprt-3-0049_02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0049_02.txt) | transcripts_raw/04_support_card_stories/support_series_3/story_0049/part_02.txt | C4; rev88 f8ff5ef7; M50/RC child [8.401,107.727), parent video [92.401,191.727); [a53EFEyqIbo at92s](https://www.youtube.com/watch?v=a53EFEyqIbo&t=92) | L23–40; L60–124; L169–199; authored shake L192 | 雑魚がって？ / 言ってません！ / 離さない、なら / 転んじゃう |
+
+**Identity and clock qualification.** The approved child hashes are RA `c2fbe79d012e9c0f3ac63bf2d22f107e3c016ab41eceb5c678aacfce257bc7b0`, RB `6205bf1b126e684cb226a305317aaed571f82984780606393651893b75c28d4f` and RC `1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f7`. RC is 17,360,172 bytes. The historical 63-character `1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f` is an invalid digest; its original occurrences remain historical records, qualified by the corrected binding. Authored clip times, rendered parent video and child clocks are separate. Parent audio uses rational residual envelopes, not a universal sample-exact video shift. No excluded boundary sliver receives hearing credit.
+
+**Operative corrections to frozen witness descriptions.** RA’s running authored cue is L57 daily-001 after L46 stop, and the native-reported L162 thought box and cheek-cupping remain intact at child 78.033/78.067. RB 76.000 is upright with right hand at hip and lowered gaze, not a physical bow; RB 96.517 has left hand at hip, while 99.934/99.950 have right hand at chest. Lilja’s right fist is down at 90.000 and singly at chest at 91.000; clasped/prayer hands and a continuous nod are rejected. These precise corrections can defeat interpretations dependent on the false poses; they are not blanket immaterial changes.
+
+**REVISE the frozen 03c inference, preserving its bytes.** A displayed caption/blink beat underway at RC 102.200 does not establish rendered shake, onset or peak. Withdraw its caption/typewriter-to-shake inference and 101.75–102.05 onset band. OPEN-RC-01 / RC-C6 retains continuous shake, exact onset/peak and off-frame release; post 107.727 outcome is excluded. OPEN-RB-01 / RB-MED-C2 retains exact effect cessation. The five disagreements remain separately attributed in the index: closing breath/affect, sparkler cutoff, inner spatial processing, gliding retrigger seam and corrected finite pose/chirality evidence.
+
+Actual native delivery comprises mixed audio and finite JPEG-delivered pictures (51 source points; compression parameters unknown). RB pictures are 1080×1920 portrait, RA/RC 1920×1080 landscape. Nominal preview cadence has unexposed exact PTS; specified finite points do not establish a continuous pan, nod or shake, unseen contact or between-point absence. Operative testimony uses the separately recovered initial version from recovery 17 and later supplements; altered original-path counterversions and the historical post-freeze immutability failure remain preserved, not silently recertified.
+
+LOC-HSCA-006E above retains its proposed E001-dub connection as inference only. This guard confirms the local imputation/denial sequence and supplies no new direct E001 connection. Source Lock 1.3 locator groups and old edition-qualified sources remain unchanged.
+
+## Two complete official lyric TEXTs — 2026-12-06
+
+These are supplementary TEXT locator rows, outside A1 ADV and outside the historical narrative/performed-source counts. Original blank lines count. The [two-object receiving record](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md) binds exact source URLs, hashes, full-read acceptance and all twenty bounded dispositions. Exact wording observations remain descriptive TEXT; character-associated interpretations are E. Metadata alone does not establish a literal lyrical persona.
+
+| Locator | Exact object / physical lines | Retrieval and bounded use |
+| --- | --- | --- |
+| `LOC-LYR13-ULT` | `GKM-LYR13-3a87805045f1`; 1,811 bytes; SHA-256 `3a87805045f116bb7868cbd1ed137629864537edcdd327ae92a40588b53394f0`; L1–72 | [Whole Unbalance reading](../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md); unchanged returns L13–25/36–48/59–71, boundary L27–34, feigned understanding L50–57. [Official label download page](https://gakuen-label.idolmaster-official.jp/download) · [typed object register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv). |
+| `LOC-LYR13-MLT` | `GKM-LYR13-f2917488a23d`; 1,523 bytes; SHA-256 `f2917488a23dae2c7e13d8717dbb3ec3b09c04237d63faa59a9169930720fa05`; L1–53 | [Whole Metamorphose reading](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md); readiness L1–4/14–17/38–46, flower/light syntax L6–12, dream-address L20–21/49–50, chosen spotlight L52–53. [Official label download page](https://gakuen-label.idolmaster-official.jp/download) · [typed object register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv). |
+
+The following admitted Japanese sources test literary association rather than authorizing lyric autobiography. Source Lock1.3 uses revision93; the five Kanae sources retain their admitted Source Lock1.2 revision88 authority and are byte-identical in the retained revision93 custody route.
+
+| Narrative test / continuity | Exact public source / physical lines | Bounded comparison or counterevidence |
+| --- | --- | --- |
+| C-MAO023 · revision93 | [adv_cidol-amao-3-023_01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt), L88–138 | Film-noir/villain-role brief; crafted persona |
+| C-MAO023 earlier memory · revision93 | [adv_cidol-amao-3-023_02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt), L117; L187–286 | Two-years-earlier marker; different methods in shared defense; unrepeatable live L214–227 |
+| C-MAO023 · revision93 | [adv_cidol-amao-3-023_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_03.txt), L7–45 | Proposed back-to-back figure; no realized stage credit |
+| C-TSUBAME020 · revision93 | [adv_cidol-atbm-3-020_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-atbm-3-020_03.txt), L49–89; L194–280 | Fallible acting judgment, fatigue, apology and explicitly reciprocal coaching |
+| E031-MAO · revision93 | [adv_event_031_main-01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-01.txt), L85–120 | Short-act→song plan; proposed production |
+| E031-MAO · revision93 | [adv_event_031_main-02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-02.txt), L99–138; L415–456 | Privacy/partition and rehearsal disagreements |
+| E031-MAO · revision93 | [adv_event_031_main-03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt), L480–585; L607–695 | Explicit ideals disclosure; quoted role dialogue; rejected name |
+| E031-TSUBAME · revision93 | [adv_event_031_main-04.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-04.txt), L189; L199–344 | Different Producer/household premise; consultation objection |
+| E031-TSUBAME · revision93 | [adv_event_031_main-06.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-06.txt), L241–342; L509–560 | Distinct naming proposals and adopted combined name |
+| C-KANAE000 · revision88 | [adv_cidol-hkne-3-000_01.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-hkne-3-000_01.txt), L15–95; L133–172 | Named first solo, collaborative gift and self-imposed limits |
+| C-KANAE000 · revision88 | [adv_cidol-hkne-3-000_02.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-hkne-3-000_02.txt), L145–209 | Rejected outfit slogan; capacity to choose |
+| C-KANAE000 · revision88 | [adv_cidol-hkne-3-000_03.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-hkne-3-000_03.txt), L125–196 | Sun/shade, own purpose and acknowledgement; ends before live |
+| D-KANAE · revision88 | [adv_dear_hkne_008.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_008.txt), L433–541 | Fear of observation coexists with desire for idolhood |
+| D-KANAE · revision88 | [adv_dear_hkne_010.txt](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_010.txt), L212–312; L331–378 | Continued service, shared labor and China-referenced future; identity unfinished |
+
+The two Event031 constructions remain separate; no technical dispatch/interleaving or concatenated household history is certified. [Current story reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) retain the broader tests. The [official paratext register](GKM_OFFICIAL_PARATEXT_AND_CREATOR_COMMENTARY_REGISTER.md#two-complete-lyric-texts-current-metadata-receiving--2026-12-06) separately identifies the retained Unbalance character-credit witness. No new native listening, visual observation, A1/source-count retrofit or gate closure follows from these locator additions.
+
+## Three-solo exact TEXT locators — 2026-12-06
+
+| Key | Original object / physical scope | Reading and public retrieval |
+| --- | --- | --- |
+| `LOC-GKM-LYR13-f6f057edf7a9` | `GKM-LYR13-f6f057edf7a9`; 1228 bytes; SHA-256 `f6f057edf7a990b9f2e9abe93b4c44bdeda378dac3b6112b5aa23843bb2f7606`; L1–44; `学園アイドルマスター_初星学園_有村麻央_L’Espoir_Lyric.txt` | [Whole reading](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md); [official download page](https://gakuen-label.idolmaster-official.jp/download); [typed register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv) |
+| `LOC-GKM-LYR13-765659c3308b` | `GKM-LYR13-765659c3308b`; 1259 bytes; SHA-256 `765659c3308b92a24c815bd8dabd2e343f6974c217df58b5b2e7fda7323faf80`; L1–43; `学園アイドルマスター_初星学園_雨夜燕_濡羽色の薄明_Lyric.txt` | [Whole reading](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md); [official download page](https://gakuen-label.idolmaster-official.jp/download); [typed register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv) |
+| `LOC-GKM-LYR13-b63fcfd7cf3a` | `GKM-LYR13-b63fcfd7cf3a`; 1167 bytes; SHA-256 `b63fcfd7cf3a1da9c8f08701b5b04706c22709f4baabf8f956ea18a9b67acf4c`; L1–39; `学園アイドルマスター_初星学園_雨夜燕_Be proud_Lyric.txt` | [Whole reading](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md); [official download page](https://gakuen-label.idolmaster-official.jp/download); [typed register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv) |
+
+Direct narrative controls: `adv_cidol-amao-3-000_03.txt` L77–146; `adv_cidol-amao-3-007_02.txt` L285–397; `adv_cidol-amao-3-015_01.txt` L122–123 and `_03.txt` L54–109; `adv_event_022_main-05.txt` L277–289/L404–460; `adv_dear_atbm_002.txt` rev93 L84–205/L240–372; `adv_dear_atbm_019.txt` L11–39/L54–75/L117–154; `adv_dear_atbm_024.txt` L239–305; `adv_cidol-atbm-3-000_01.txt` L49–153 and `_03.txt` L68–116; `adv_cidol-atbm-3-020_03.txt` L194–280. Dear002’s training text is unchanged from88 despite its revised initial reference;020 is new93. All other declared tests retain their identical88/93 wording. Full source/claim/countercase responsibility is in each reading; no lyric persona is identified by this index.
+
+## Manifest 51 — exact revision 88 support locators, 2026-12-06
+
+| Guard / question | Pinned Japanese source | Attributed focus |
+| --- | --- | --- |
+| 51/LA / Q735 | [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) | Katsuragi Lilja message L22,36,58,75,90,107,111,113,136,142; Shiun Sumika message L8,29,49,65,83,96,109,115,117,124 |
+| 51/LB / Q763 | [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) | Himesaki Rinami message L22,37,54,77,83,91,99,115,136,158; Shiun Sumika message L14,29,46,62,67,97,123,130,142,149 |
+| 51/LC / Q769 | [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148) | Katsuragi Lilja message L4,32,55,62,66,71,87,99,132,139; Himesaki Rinami message L18,38,45,77,93,107,113,119,124,144 |
+
+The observation index binds the paired voice-command locators and per-message flags. The pin is revision 88. Current revision 93 files are a separate source lane.
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+<a id="dec-retained-b-japanese-witnesses"></a>
+
+## Japanese source joins for the December retained controls
+
+| Case | Fixed Japanese evidence | What the recording comparison adds |
+| --- | --- | --- |
+| Food report | [Temari’s inward turns and later cheek cue](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0106_01.txt#L76-L156) · [Middle part identity](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0106_02.txt#L1-L8) · [Rinami’s disclosure, quitting and shared love of idol work](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0106_03.txt#L87-L159) | The later review covers all three parts and keeps report, picture and lived memory distinct. |
+| Night walk | [Inward messages, reset and later tear effects](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0078_01.txt#L112-L204) · [Walking first and choosing a song](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0078_02.txt#L130-L182) | The central closing expressions belong to the two pictured singers; Rinha is invoked in their story. |
+| Costume and festival | [Sena shows the proposal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_027_main-03.txt#L175-L328) · [Temari asks Misuzu out for ramen](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_027_main-03.txt#L455-L488) · [Earlier shadow override](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L92-L93) · [Later shadow override and assent](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L269-L292) | The phone and the later festival expression belong to separate events. Event 004 remains a control for the Event 001 attribution. |
+| Kanae’s two support cards | [SR formally inward messages](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0084_01.txt#L90-L122) · [China’s analogy](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0084_02.txt#L73-L127) · [Food court and China’s choice](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_01.txt#L32-L91) · [Kanae invited to choose](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_02.txt#L7-L74) · [Finding an option for Kanae](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_02.txt#L74-L156) · [At the meal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_01.txt#L134-L164) · [Retelling it to Misuzu](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_03.txt#L43-L102) | The cleaning scene separates speaker from visible actor. Part 01 follows China’s choice through to the meal. Part 02 returns to the food-court counter to follow Kanae’s decision. Part 03 looks back from after the meal. |
+
+The launch chart, the promotional clothes and Tsubame’s jacket upload have recording locators in the [audiovisual crosswalk](GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#dec-retained-b-source-joins). They supply no additional Japanese narrative lines.
+
+<a id="five-fixed-japanese"></a>
+
+## Four revision-88 witnesses for the December support dialogues
+
+| Predicate | Decisive Japanese lines |
+| --- | --- |
+| Q711, Sena | [First-name request, Kotone’s reaction and the recollection](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L56) · [The proposed Producer role and Kotone’s criticism](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L78-L146) |
+| Q738, Sena | [Work list, fatigue and acceptance of tea](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0038_03.txt#L4-L81) · [Comfort with Rinami and the declined massage](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0038_03.txt#L94-L137) |
+| Q794, Temari | [Hiro asks, the girl gives permission and Temari thinks](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0090_03.txt#L22-L85) · [Preparation, coaxing, outward delight and thanks](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0090_03.txt#L100-L157) |
+| Q747, Sumika and Temari | [Supplies, invitation and public refusal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0036_02.txt#L37-L99) · [Private qualification, explanation, teaching offer and objection](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0036_02.txt#L106-L163) |
+
+[Upload and child clocks](GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings) · [Speaker-specific receiving decisions](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers)
+
+## New source and recording locators — 2026-12-07
+
+Hiroshima stage request and back-row rationale, Q523. [Japanese source, L42–113](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_015_main-03.txt#L42-L113) · [Recording at 8:48](https://www.youtube.com/watch?v=XEmmMRaYPdI&t=528s)
+
+Rinami’s chocolate Q736 and final festival Q797. [Japanese source, L104–169](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0047_03.txt#L104-L169) · [Recording at 4:30](https://www.youtube.com/watch?v=yjEeT3cdIDI&t=270s) · [Japanese source, L158–203](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0098_03.txt#L158-L203) · [Recording at 5:34](https://www.youtube.com/watch?v=Ux_vBnK4wIY&t=334s)
+
+Mao 023 original picture checks use UAaemEktREU in the revision 93 communication. The reclining camera/staging directions and Tsubame’s after-cinema address identify separate situations. [Japanese source, L50–60](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt#L50-L60) · [Recording at 4:27](https://www.youtube.com/watch?v=UAaemEktREU&t=267s) · [Japanese source, L192–212](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_03.txt#L192-L212) · [Recording at 9:24](https://www.youtube.com/watch?v=UAaemEktREU&t=564s)
+
+[Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## Official videos for Agitato and 「ねえ、言っちゃうよ。」
+
+MUS-055 (GKM-AV13-ddbc5470a144) shows the visual artists at 130.458 and 132.000 s and the MV producer at 138.792 s. MUS-058 (GKM-AV13-ec158e84b910) supplies the four-glyph sequence at 178.167–179.042 s, both parts of the caption at 205.833–206.375 s and the end credits at 236.500 s. Times follow each original’s picture clock. [First registered original](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L66) · [Second registered original](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L69) · [What each passage establishes](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Original sources for five additional solo comparisons
+
+| Character and work | Original objects | Evidence |
+| --- | --- | --- |
+| Mao · L’Espoir | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L12-L14) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) |
+| Rinami · 重なる夜空の痕跡に | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L18-L20) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) |
+| Ume · 春と光 | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L21-L23) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) |
+| Kotone · 神かわいい | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L30-L32) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007) |
+| Tsubame · Be proud | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L70-L71) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019) |

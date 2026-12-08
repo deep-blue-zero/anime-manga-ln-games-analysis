@@ -22,6 +22,10 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 02 PART 026–050 DEEP READING
 
+## Two decisions about helping in support series 02
+
+In 2-0042 part 02 Misuzu explains the preparations for Temari’s annual chocolate. Sena is the one who decides to consult a nutritionist for Kotone. In 2-0045 part 02 Mao has been working as dorm head. She initially invokes that duty when Temari offers help and then accepts a reason to divide the search. The first scene gives no recipient’s agreement. The second ends with Mao’s thanks for practical cooperation. Q650 belongs to Misuzu and Q651 to Mao. [Mao’s dorm duty and junior counsel](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: nine masculine pronouns for Mao in eight sentences (§3 two; §9 three; §21 two; the §27 Mao bullet one) now read she/her, or name Mao where a pronoun would be ambiguous; no analytical claim changes. A pronoun method note is added to §0. (2) §14: the dance trainer's pronoun now reads “her”, for consistency with the side-character synthesis and the Series 3 parts 076–102 reading; A1 dialogue does not itself establish the trainer's gender. (3) REVISE, HSCA-068: §25 adds a qualification and rewords its Sena ↔ Tsubame transition (earlier wording kept in the transition line); §27, §28 and §30.4 carry short dated cross-references.
 
 ## 0. Scope, method, and principal finding
@@ -549,7 +553,7 @@ Sena interprets this as sophisticated recipient-oriented production and immediat
 **Participants:** Lilja, Ume  
 **Functions:** snow work, reckless play, anger, sports confidence, competition
 
-After a joint job at a ski resort, Ume finds a sled and launches them downhill before Lilja has really consented to the speed. Lilja is openly angry afterward because Ume did not listen. Ume apologizes rather than treating the anger as surprising or illegitimate.
+After their job at the ski resort, Lilja gives partial assent, asks where Ume is going and asks her to wait. Ume apologizes at L160. Lilja then tells Ume why she is upset at L173. Ume admits that she got carried away, and Lilja answers more gently. The dialogue names a sled. The sampled recording leaves the ride and landing unseen. [Original exchange and competing readings](../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md)
 
 This is valuable anti-flattening evidence: Lilja's softness does not mean absence of boundaries.
 
@@ -560,7 +564,7 @@ Part 2 gives Lilja a domain in which she expects to be strong. Growing up in a s
 - **Lilja — STRENGTHEN:** anger becomes explicit when a friend ignores her stated pace or safety needs.
 - **Lilja — STRENGTHEN:** she can enter competition confidently in domains where she has prior competence.
 - **Ume — STRENGTHEN:** enthusiasm can create consent/listening failures even when no harm is intended.
-- **Ume ↔ Lilja — STRENGTHEN:** the friendship can survive annoyance, apology, and immediate competitive play.
+- **Ume ↔ Lilja — STRENGTHEN:** they can express annoyance and affection within the first encounter and compete in the separate second part.
 
 ---
 

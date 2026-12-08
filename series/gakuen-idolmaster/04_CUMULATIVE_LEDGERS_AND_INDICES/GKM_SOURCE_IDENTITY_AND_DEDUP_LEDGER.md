@@ -2,10 +2,10 @@
 title: "Gakuen Idolmaster V2 - Source Identity and Dedup Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.2"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.3"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-11-25 — Carbon character and claim write-through"
+last_updated: "2026-12-06 — Source Lock 1.3 text and typed availability routing; 2026-11-25 — Carbon character and claim write-through"
 status: "seeded; cumulative"
 ---
 
@@ -79,3 +79,17 @@ Source anomalies and conventions surfaced by the source-to-analysis audit (GKM-S
 ## Hiro’s distinct guard and person-answer keys — 2026-12-03
 
 The existing public China joins 43/RA (Event 002-01), 37/A (support 2-0068 part 01) and 37/B (support 3-0088 part 03) match the same locked source object, format, original/child hash and guard for Hiro. Those three additions are answer-level joins. Support 2-0021 part 01 (37/C), 3-0050 part 03 (46/A), Event 006 part 04 (48/A), and support 3-0010 part 01 and 3-0016 part 02 (48/B–C) are five new public guards. Q484 uses the Q483 parent at a distinct part and interval. Neither a repeated participant, a source asset with an omitted actor field nor an alternative language stream alters the physical guard identity. [Exact identity and union](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+
+## Source Lock 1.3 — identity, editions and aliases, 2026-12-05
+
+The [revision93 declaration](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261205.md), [31-object delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) and [integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) retain both source editions. The new A1 boundary is `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. Nothing below retargets an old recording or overwrites its source identity.
+
+| canonical delta group | basis | identity disposition |
+| --- | --- | --- |
+| Revision93 versus88 | Exact original filenames, Git blobs, raw paths and archive hashes in the per-object delta | 21 additions, ten modified objects, 4,042 byte-identical objects; zero deletions or moves. Current total:4,073 raw objects /104,136 raw messages /104,117 A2 extracted messages. The same19 A2 omissions remain; these are different accounting surfaces, not nineteen missing new scripts. |
+| GKM-R93-01 through07 | [Seven locator groups](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#source-lock-13--transcript-refresh-2026-12-05) | Seven retrieval groups partition21 added A1 objects /762 messages. Bundles, a generic introduction and a shared event title do not multiply source identities. The introduction's exact unit/member/event join remains OPEN. |
+| GKM-R93-08A throughJ | [Inherited revision readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) | Ten inherited objects /707 messages at each boundary, with nine changed message witnesses and one added presentation command. Both versions survive. Six orthographic changes and two removed honorifics are not new fictional events or newly heard words. Misuzu's named entrustment recipient is Ume; actual delivery is unverified. |
+| Event031 sides and portrait compilation | [Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [typed AV intake](GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) | Mao's Producer/dorm parts01–03 and Tsubame's Producer/home parts04–06 retain distinct participant-conditioned premises. The portrait compilation overlaps the sides and has its own clock; it is not a third independent event. Exact alignment precedes playback transfer or passage counting. |
+| Retained recording and lyric frontier | [74-object register](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv) | 54 physical recordings and20 lyric TEXT files;4,145,979,801bytes. Roar's two retained encodes share one provider identity. Unbalance music editions occur in the ten revision93-related recordings and are referred to, not duplicated, in the music work groups. Physical hashes distinguish files, not independent performances. No new global SRC allocation or perceptual attendance is asserted. |
+
+The ten revised scripts have no established exact revision93 recording in this intake. Existing Source Locks1.0–1.2 recordings and the frozen Manifest50 revision88 job retain their own editions. Presentation command `gkgt`, script actor/voice stems and sampled captions are not a measured runtime nameplate, heard identity or full playback.

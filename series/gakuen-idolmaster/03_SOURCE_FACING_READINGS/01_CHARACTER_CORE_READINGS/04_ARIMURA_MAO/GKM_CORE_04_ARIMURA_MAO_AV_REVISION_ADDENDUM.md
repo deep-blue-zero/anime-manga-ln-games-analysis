@@ -79,3 +79,13 @@ Mao’s polite replies to the trainer sit between her inward last-chance thought
 ## Arimura Mao in the guarded event recordings — 2026-11-30
 
 N03/N04 separate inward language and its breathy transition from the spoken recommendation. N07 gives Mao the initiative in proposing a different rehearsal. The knee question belongs to Hiro and the answer to Sumika. Exact earlier backing in N03 remains open. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+## A rest close to the floor — 2026-12-07
+
+At about 267.021 s in the Mao 023 upload (part 02 child 17 s), Mao’s upturned face is seen from above against wooden flooring as she cools down. Her own L50 statement, sitting and reclining cues, downward camera and near-floor position at L52–58 support lying back to recover. The close shot cannot show the full body or establish how she moved into the pose. Her decision to cool down establishes a discrete recovery action in this practice, without diagnosing exhaustion.
+
+[Mao 023 original-frame controls](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## L’Espoir in the December recording comparison
+
+In the studio *L’Espoir*, repetitions keep the invitation in the air as the journey continues. The sheet’s late move from a singular traveler to a plural gives that waiting a possible destination. Neither the repetitions nor an unidentified instrumental glide tells us how a particular audience responded to Mao. [Recording, original intervals and limits](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) · [Character audiovisual reading](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_CARBON_AV_UPDATE_20261125.md)

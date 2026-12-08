@@ -2,11 +2,11 @@
 title: "Gakuen Idolmaster V2 - Branch Divergence Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.3"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.4"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-11-26 — separate Saki Dear and Unit Story sleep evidence"
-status: "active; cumulative through Phase 3 Shiun Sumika textual core pass"
+last_updated: "2026-12-06 — Source Lock1.3 dated continuity and affiliation controls; 2026-11-26 — separate Saki Dear and Unit Story sleep evidence"
+status: "active; cumulative; dated entries retain their source boundaries"
 ---
 
 # BRANCH DIVERGENCE LEDGER
@@ -246,3 +246,16 @@ Source authority: the owner-authorized change plan of the source-to-analysis aud
 | `BR-R88-HKNE-RESULT` · Kanae Produce 001 | Native A, C and True results are attested in the specified captures. The B/D compilation presents associated ending dialogue with uploader letter graphics. Seven transition scripts and sixteen wrapper takes have matched sound evidence. | Native B/D HUD, exact rendered conditions, lesson/supply2 Run B tails and dispatch from overlapping thresholds remain OPEN. [Current Kanae evidence and inspection](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md) |
 | `BR-HIRO-STRUCTURE` and AV-CARBON-SAA-221 | Indexed Hiro asset onsets at about 134.62, 139.42 and 184.53 s, along with the song comparison, bind the D `光景` dance rehearsal wrapper. The same recording moves on to a separate E narrative ending. Native grade badge, exact spoken rendering and how two written closing lines align to the single ending voice still need their specific evidence. | [Documentary and perceived state](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_CARBON_CHARACTER_RECONCILIATION_20261125.md) |
 | Misuzu C performance · AV-CARBON-SAA-241 | The recorded Misuzu-coded opening assets match the C-stage capture at about 3.08 and 5.18 s. The written messaging labels the character Ume, while the actor and voice assets identify Misuzu. The runtime speaker label remains OPEN. | [Current Misuzu scope](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARBON_CHARACTER_RECONCILIATION_20261125.md) |
+
+
+## Source Lock 1.3 — participant affiliations and unproven source joins (admitted 2026-12-05; integrated 2026-12-06)
+
+The original branch ledger remains intact. The following rows add merge controls, not a newly discovered gameplay selector or deletion of any earlier branch. Original source identities and raw bindings are in the [revision93 delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); the two current source-facing studies supply the scoped interpretation.
+
+| branch ID | track | source family | divergent states | invariant evidence allowed | merge rule | confidence | note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BR-R93-E031-AFFILIATION | E031-MAO versus E031-TSUBAME | GKM-R93-06: `adv_event_031_main-01/02/03.txt` versus `adv_event_031_main-04/05/06.txt`; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | Mao-Producer recruitment and dorm week versus Tsubame-Producer recruitment and several-day Amaya-home stay; each has its own consultation and naming state | Comparable complementary craft, conflict and responses to help, with each statement kept in its source construction | NO confirmed additive biography; C3-like participant separation, not a verified dispatch predicate | high for affiliations and local order; OPEN technical selection | No explicit branch/choice selector found in these A1 files; similar drink-bar memory does not make the stays consecutive |
+| BR-R93-COMMUNICATION-JOINS | M-MAO023 / M-TSUBAME020 / E031 | GKM-R93-01/02/06: `adv_cidol-amao-3-023_01/02/03.txt`; `adv_cidol-atbm-3-020_01/02/03.txt`; Event031 six scripts; [communication](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [event](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | Each communication is internally ordered; the repeated noir/duet premise does not establish a complete interleaving with either Event031 construction | Domain-specific expertise and distinct partner responses may be compared | CONDITIONAL comparison; no automatic appointment, stay or final-live merge | high for internal order; cross-family join OPEN | Mao023 part02 L117–313 is explicitly two years earlier, returning to present L316–321; retain that boundary in any excerpt |
+| BR-R93-SUPPORT-JOINS | C4 support states relative to new communications/Event031 | GKM-R93-03/04/05: support2-0085, support3-0116, support3-0117, all admitted parts; [readings](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) / [arcade](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | No mutual-exclusion or technical branch predicate established; separately modular show, arcade and menu/play states, with internal recalls | Situated care, learning, competitive pleasure and stopping counterexamples | C4 comparison; no additive global biography or invented developmental onset | high for the source-local facts; exact wider placement OPEN | Support3-0117 part01's survey improvement and part02's accepted advice do not establish advice-to-tasting chronology or causality; preserve unnamed recipient and relationship-specific physical permission |
+
+The separate `adv_event_unit_introduction-01.txt` L7–19 names no members or event. It selects neither Event031 affiliation and does not join the communication and support states. New Source Lock1.3 text contributes no native UI/dispatch observation and no new Gate E/F/G closure; earlier recording editions and source-lock scopes remain as recorded.

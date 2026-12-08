@@ -1,4 +1,5 @@
 ---
+supplementary_lyric_text: "め · Complete printed text at the December 7 boundary."
 series: GKM
 artifact_type: character_monograph
 status: canonical
@@ -140,6 +141,8 @@ In a separate support commu, Hiro uses Temari’s advice to China as a point of 
 In the bath discussion Hiro moves from a spare refusal through explanation to the warmer 癒やされたい (wanting to be soothed). The wider turn matters to the sound of the line. She continues to hold the same preference. At China’s house her voiced question about friendship brings two startled answers. Later she names the embarrassment and appeals to Ume. Authored staging and sampled pictures support the blush. The native listeners differ on how shy she sounds. Her visible response adds to what she says without settling her prosody. In the infirmary Misuzu’s punctuation-only replies and Hiro’s brief questioning sound have positively identified voice resources and corresponding native observations. Misuzu’s second sound remains disputed in quality. Their staggered responses make room for two people to remain puzzled and for Hiro to say plainly that she wants them to get along. The pauses alone would leave too much of that interaction unheard. [H37][H38][H39]
 
 ## 8. Musical identity and the people it asks listeners to see
+
+In め, looking closely at someone is work the speaker asks another person to do. Calling herself wind makes that work difficult. By the end she asks that person to show her her own “me.” Whether the other can give her that view remains open. Hiro’s former classmate in Dear 035 changes what Hiro knows about her school life by writing back. Their exchange reaches an answer the song leaves open. The length of a printed syllable invites attention to the long sound in the studio edition; it cannot measure a breath or establish what else shares the mix. [め](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L189–287](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_shro_035.txt#L189-L287).
 
 Hiro's song sequence works on degrees of access to a person whom listeners may first read as ethereal, frail or conceptually unusual. Her school life is full of practical limitations; her authored screen appearances can place an apparently slight body inside imagery that acts on a scale the body alone cannot. There is no single visual signature or settled timbral diagnosis. The documented examples below give different uses for her body, address and withheld information. The rebuild used measurements and sampled frames, while its song-shape descriptions also inherit earlier listening interpretations. Per-stage gestures, audio layers and composed or lyrical persona should retain their respective attributions. [H11]
 

@@ -22,6 +22,16 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 03 PART 076–102 DEEP READING
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Support 3-0083 part 02 · Who asks to follow
+
+Lilja takes the initiative and later tentatively describes feeling physically lighter. Misuzu permits her to come along, recommends a breather and states her view of sustainable effort. Her fully heard ending deflects Lilja’s question about whether Misuzu was worried. [Concert promise and skipped class](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Support 3-0096 part 01 · Misuzu names the occasion
+
+At Q795, Temari observes excitement and later interprets sleep. Misuzu separately asks whether she may be excited, responds to the invitation to look out, and expresses joy in making new memories after reconciliation. This part supplies the spoken reference to the sea and the train interior. A coastal exterior belongs to a subsequent part. [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** Each change is a dated note; the earlier wording stays in place above it. (1) REVISE, HSCA-008: §4 corrects “remains physically present” to continuity of admiration (`adv_csprt-3-0078_03` L136–L151) and links the scene to the Mao core's admired-prince loss. (2) REVISE, HSCA-130: §15 anchors Saki's earlier disappointment and the `限界を超えるお手本` vow to Event 005 main-04 (L360–L404; Events 001–005 reading §7.7) and records that Sena, not Saki, quotes the vow back (`adv_csprt-3-0089_03` L125–L140). (3) STRENGTHEN, HSCA-139: §23 adds Ume's confirmation that Saki's “everyone's big sister” stance is a current worry of hers (`adv_csprt-3-0097_03` L92). (4) STRENGTHEN, GKM-SAA-108: a dated owner-policy note under §33.4 records that durable support-story deltas now enter the character cores and that the revision-86 routing has been completed; the original exit statement is kept.
 
 ## 0. Scope, method, and principal finding
@@ -401,6 +411,10 @@ Hiro then coaches Temari toward a calmer approach. Temari's exaggerated cat voic
 - **Temari — STRENGTHEN animal preference/vulnerability:** liking animals and being comfortable around them are separate variables.
 - **Temari register — STRENGTHEN:** intense internal softness toward small/cute beings can coexist with embarrassed, defensive external control.
 
+### December recording of the cat encounter
+
+In the third part, Hiro’s prompting, the girl’s permission and Temari’s request for time have separate owners. Temari’s two author-marked inward turns carry delight, while her later soft comment on the fur makes that delight audible in the scene. The girl reports that the cat was petted. The focused recordings include the cat’s sound but supply no view of hand-to-fur contact in the sampled images. [Invitation and permission](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0090_03.txt#L22-L85) · [Preparation and the girl’s report](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0090_03.txt#L100-L157) · [Native hearing and image limits](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari)
+
 # 17. `story_0091` — Sena, Misuzu, and Ume: nostalgia can be converted into future civic practice
 
 The candy-shop visit reveals a three-way competence inversion. Ume knows the atmosphere and products through ordinary childhood experience. Misuzu has some experience, including candy games with Temari. Sena, despite being socially prominent and materially capable, has eaten almost none of it. When challenged by unfamiliarity, Sena responds in characteristic excess: she eventually proposes buying three of everything.
@@ -516,6 +530,8 @@ Part 3 gives Rinha a separate relation with Ume. She comes to support Ume and Sa
 - **Phase-6 Rinha dossier — HIGH PRIORITY:** this story should be one of the direct anchors for reconstructing Rinha as a person rather than only as an absent cause in Temari/Misuzu material.
 
 # 24. `story_0098` — sports festival: private care and institutional succession occupy the same lunch break
+
+Rinami recalls the three years at Hatsuboshi, lists late lessons and council events, and interrupts herself (L158/173). Her caught question accompanies a change from the oblique shot to a face with bright lower-eye rims. The paired filled-tear effects and Mao’s words support depicting her eyes as welling. Mao calls the tears evidence of three years’ work (L185). The closing concert is already scheduled (L27). Sena describes it as encouragement for the juniors and invites the seniors to make it a fine concert together (L192/203). Rinami’s own explanation of the tears remains open. [Guarded dialogue and source limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
 
 Part 1 is a compact Sena/Kotone care scene. Kotone is nervous about an invited lunch with her admired senior but also genuinely thrilled. Sena arrives with an elaborate homemade bento, having learned formal dashi technique from Tsubame, and reveals that the food has been shaped into a Kotone character design. Kotone's inner response is intense: food made specifically for her by the idol she admires is almost definitionally delicious to her. The scene strengthens affection without resolving the standing production-consent problem.
 

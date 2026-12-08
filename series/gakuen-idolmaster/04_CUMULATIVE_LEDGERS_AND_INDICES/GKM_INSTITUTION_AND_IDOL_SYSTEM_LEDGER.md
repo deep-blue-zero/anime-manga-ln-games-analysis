@@ -2,14 +2,36 @@
 title: "Gakuen Idolmaster V2 - Institution and Idol-System Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.8"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.10"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scoped Sena appraisal and considered support; 2026-11-25 — Event 024 reported repertoire reception"
-status: "active; cumulative through Phase 6 side-character synthesis"
+last_updated: "2026-12-06 — Event031 permission and requested dorm-duty substitution qualified; 2026-12-06 — Source Lock1.3 bounded state and institution findings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scoped Sena appraisal and considered support; 2026-11-25 — Event 024 reported repertoire reception"
+status: "active; cumulative through Phase 6 side-character synthesis; dated1.3 textual additions"
 ---
 
 # INSTITUTION AND IDOL-SYSTEM LEDGER
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## When independence conflicts with school expectations
+
+In April Sena already announced class. Misuzu says that was why she tried to evade it, and Ume had to retrieve her. In February Sena can act as her Producer and receive a professional assurance. The two points distinguish individual discretion from reliability to the group. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Daily schedules and the course boundary
+
+Mao recommends an attainable schedule and daily practice, yet interrupts the school film to help a general-course student. Her view that a course does not change someone’s need is explicit. In the fever story she holds herself responsible as a third-year for ignoring the trainer. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## How a council senior’s example travels
+
+Volunteering supplies the circumstance for a senior’s kindness and subsequent graduation separates the generations. Rinami herself infers the senior’s motive. Her present request lets China decide whether to guide another junior if the occasion arises. The narrated encounter and China’s promise give no evidence of a council rule or of a completed succession. [The riverbank conversation](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank).
+
+## Dorm work, senior counsel and delegated expertise
+
+Mao’s dorm role can give her a reason both to begin the search herself and to accept a junior’s practical offer once it improves the search. Her counsel to Lilja also makes room for an admission of third-year pressure. In the chocolate support Misuzu describes a personally managed diet, while Sena chooses to seek professional nutritional advice for Kotone. The recording shows a distinction in how authority is exercised and gives no outcome for either recipient. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
 
 | system ID | English label | Japanese | scope | explicit rule/fact | continuity role |
 | --- | --- | --- | --- | --- | --- |
@@ -682,3 +704,22 @@ These revisions govern the two `story_0066` statements in the Phase 5 section ab
 ## Junior work, appraisal and prospective authority — 2026-12-03
 
 Event 025 part 01’s accountability request and part 05’s spring pledge have their own prior guards. Part 03 CX1 supports China proposing shared idol-earned funding for food and Misuzu proposing menu work. Part 04 CX2 shows three juniors coordinating attention to the seniors’ preferences and receiving verbal appraisal. At L84–201 the earlier work report remains written in this transaction. Appreciation and demonstrated cooperation matter to trust, with current office, final succession and later administrative competence left at their own sources. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+
+## Source Lock 1.3 — bounded state and institutional additions (admitted 2026-12-05; integration 2026-12-06)
+
+These additions use the accepted revision93 textual readings: [Mao/Tsubame communications and arcade](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md), [Event031 and other supports](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md), and [ten inherited revisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md). The [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds original source identities, raw hashes, Git blobs and exact A1 routes; [the integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) records acceptance and remaining propagation obligations. Group IDs are retrieval routes, not additional source objects. These are authored message/staging observations and attributed reports, with inference bounded in each row. No new listening, rendered motion, native dispatch or Gate E/F/G credit is claimed. Historical rows, source locks, corpus counts and guarded AV editions remain intact.
+
+| system ID | English label | Japanese | scope | explicit rule or statement | principal evidence | continuity use |
+| --- | --- | --- | --- | --- | --- | --- |
+| SYS-R93-ROOM-RIGHT | Booked room and coercive senior pressure | 予約 / 平等 | Mao023 part02, explicitly two years earlier | Mao defends equal booked-room use and fan stakes against older students’ attempt to displace Rinami’s rehearsal; Tsubame backs the claim through formal address and an intimidating training offer; the older students leave | GKM-R93-01; `adv_cidol-amao-3-023_02.txt` L117–286, L316–321; communication reading | STRENGTHEN historical institutional counterevidence: a stated right does not enforce itself. No current office, formal complaint/remedy, universal senior behavior or ethical equivalence of means. |
+| SYS-R93-AMAYA-ROLES | Kinship and instruction in the Amaya school | 母君 / 叔父君 / 師範代 / 書道 / 剣道 | E031-TSUBAME family-home construction | Tsubame explains that family members are also teachers, distinguishes uncle from deputy-instructor address and describes calligraphy/kendo facilities; reports father’s idol-discipline proposal and family contact, then a grandfather’s ethical rebuke after her technical childhood victory | GKM-R93-06; `adv_event_031_main-05.txt` L64–134, L144–246, L312 | STRENGTHEN differentiated family/institution roles. Reports remain reports; no quantified wealth, identified unnamed Juo pupil, Juo Kunio merge or universal moral endorsement of family authority. |
+| SYS-R93-P-LABOR | Finite Producer labor and bounded technical advice | 時間 / 休み / 演技指導 | Tsubame020 local communication sequence | Tsubame states a wish to spare Mao’s finite time; Producer supplies researched but admitted makeshift preparation and recommends Mao; later he describes exhaustion, Tsubame apologizes and the peers arrange reciprocal instruction | GKM-R93-02; `adv_cidol-atbm-3-020_01.txt` L62–179; `_03.txt` L194–280 | STRENGTHEN / COMPLICATES production-as-coordination: actual labor cost and changed allocation are explicit. Planned day off is not shown recovery or proof sustainable workloads are institutionally secured. |
+| SYS-R93-P-CONSULT | Effective arrangements and consultation order | 共同生活 / 許可 | Event031 two separately retained Producer affiliations | In the family-home version the Producer reports receiving Tsubame’s mother’s permission for Mao to stay and asking someone else to handle Mao’s dorm duties. The request’s acceptance and the work’s completion are unconfirmed. Tsubame objects to the order of consultation, and the mother’s later welcome and the pair’s useful cooperation are separately shown | GKM-R93-06; `adv_event_031_main-01.txt` L85–120, L263–285; `main-04.txt` L182–213, L275–344 (L292/L302/L322/L333); `main-05.txt` L19–56; Event reading | REVISE dorm staffing status and PRESERVE enabling capacity and the process objection. No general policy, universal simultaneous assignment, blanket consent, surveillance or staged crime follows. |
+| SYS-R93-DORM-SERVICE | Concrete senior service and fallible responsibility | 寮長 / スタンプ | E031-MAO dorm construction | Mao offers a sleep-stamp reward redeemable for specified help, Kotone says it is too precious to use, and Mao later recalls failures while trying to guide juniors as seniors guided her; Tsubame acknowledges comparable dependence in council duty | GKM-R93-06; `adv_event_031_main-03.txt` L94–160, L327–396 | STRENGTHEN dorm/council care as learned labor with recipient choice, not effortless maternal essence, proved reward redemption or a formal universal school entitlement. |
+| SYS-R93-MENU-FEEDBACK | Nutrition governance and recipient enjoyment | 栄養 / アンケート | Support3-0117, separately modular scenes | A council nutrition commission prompts Saki to seek a method for imagining recipient pleasure; separately she attributes flavor improvement to survey requests and receives situated tasting judgments | GKM-R93-05; `adv_csprt-3-0117_02.txt` L31–144; `_01.txt` L12–33, L43–174 | STRENGTHEN existing student-input/recipient-calibration propositions; no advice-caused survey outcome, measured health effect, named imagined recipient or universal cafeteria policy. |
+| SYS-R93-AUDIENCE-PACE | Child-audience work and performance constraints | ヒーローショー / 着ぐるみ | Support2-0085 hero show | Tsubame recognizes that children cannot follow the competitive practice; the act nevertheless finishes nearly instantly, Ume admits excess, and Sena says her monster costume prevented normal movement; other appraisals are voiced by distinct participants | GKM-R93-03; `adv_csprt-2-0085_01.txt` L166–193; `_02.txt` L27–76, L95–191 | STRENGTHEN / COMPLICATES audience-directed training: intent, recognizability and enjoyable performance are separate tests. No general combat verdict or independently measured audience outcome. |
+
+**Version-only preservation.** The two removed address suffixes, six revised first-person spellings and Rinha’s added `gkgt` presentation command correct version-specific language/source provenance, not a psychological or institutional event. Preserve their earlier scene readings and actual recording editions; no new personality, romance, in-world narrator identity or observed outfit is established. The separate Misuzu→Ume entrustment revision names the reported recipient but does not prove delivery. [Complete inherited revision controls](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md)
+
+**Continuity and refusal limits.** Event031 parts01–03 and04–06 retain their distinct Producer affiliations, recruitments and stays. No explicit A1 selector, complete interleaving with the communications or join from the separate generic unit introduction is established. Mao023’s two-years-earlier scene, current preparation, C4 supports, recollections and future undertakings stay distinct. A practical benefit does not erase a consultation objection, and one stopping or apology instance does not certify global resolution. Nonassigned ledgers and monographs retain their own outstanding write-through obligations.

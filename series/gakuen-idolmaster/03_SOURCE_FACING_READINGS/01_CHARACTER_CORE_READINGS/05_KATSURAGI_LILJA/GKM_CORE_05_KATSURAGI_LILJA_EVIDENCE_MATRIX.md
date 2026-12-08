@@ -9,13 +9,28 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Lilja complete character bundle;
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-15'
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+last_updated: "2026-12-07"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim wording changed or rejected): dated counterpressure and evidence additions to LILJA-C16, C25 and C30, and a new Source Lock 1.1 claim LILJA-R86-C03 for Communication 022"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the final central P1. One nonnumbered ski-slope guard and one individual answer."
 ---
 
 # GKM CORE 05 — KATSURAGI LILJA EVIDENCE MATRIX
+
+<a id="lilja-q658"></a>
+
+## What would falsify a simple reading of the smile
+
+Ume apologizes before Lilja’s explicit complaint at L173. The late smile at child 81.916 s supports a gentler close while leaving the force of the complaint intact. An account of uncomplicated enjoyment cannot explain Lilja’s repeated requests to slow down. The voice, selected pictures and script leave the depth of her distress open. [Evidence and competing readings](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Character synthesis](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Applies GKM-SAA-014, 059, 200, 201 and 204, and HSCA-082, to match the parent core v2.1. The provisional-claim wording of every row is unchanged. Dated additions in the evidence, counterpressure and trigger cells of `LILJA-C16`, `LILJA-C25` and `LILJA-C30` are marked "2026-11-15"; the text before each marker is the v2.0 cell. `LILJA-R86-C03` is added to the Source Lock 1.1 table as the next free ID in that series. The romance-coded Lilja–Producer thread stays OPEN (core §12.3).
 
@@ -54,6 +69,10 @@ This matrix routes the Phase-3 Lilja reading into falsifiable claims. `D-LILJA` 
 | LILJA-C29 | D-LILJA Prima Stella victory completes the courage-transmission thesis but is track-scoped. | `adv_dear_kllj_036-037` | P3 fragments include selection/final failures and Sena victory. | Any synthesis treating Dear 036 as universal continuity must be rejected. | High |
 | LILJA-C30 | Mature Lilja remains unfinished: self-worth, rest, and relationship beyond idolhood are not fully autonomous/resolved. | `adv_dear_kllj_037`; cidol010; recurring overwork. 2026-11-15: `adv_dear_kllj_037` L314–L375 (branch-scoped; GKM-SAA-204) | Strong confidence and leadership gains are real. 2026-11-15 (GKM-SAA-014): "relationship beyond idolhood" is bilaterally signalled and explicitly deferred (core §12.3); at Dear 037 the beyond-idolhood wording is the Producer's in branch 1 and Lilja's in branch 2; any romance conclusion stays OPEN. | Later sources demonstrate stable self-regulation, separation tolerance, and non-achievement self-worth. | Medium-high / open |
 
+## Character comparison from the complete printed texts
+
+A courteous performance of asking becomes a refusal to pretend that all is well. The closing appeal leaves the desired response unanswered. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L153–250](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_kllj_004.txt#L153-L250) · [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Claim clusters for later adversarial testing
 
 ### Talent taxonomy
@@ -88,3 +107,55 @@ These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_05_KATS
 ## Guarded Event 012 evidence — 2026-11-26
 
 **STRENGTHEN within the named guards.** Lilja’s quieter inward account makes continuing to run a condition she uses to justify standing beside Sumika. In the later exchange she says aloud that she wants to become an idol and asks Saki to teach her. The spoken choice supplies initiative where the quieter self-account laid out a constraint. Her final reflective delivery has its own presentation, with no demonstrated in-story audience. Lilja proposes leaving the larger-stage promise open, then asks Sumika to support and guide her. The listeners report a measured request with its own rising end. This gives her an initiative of her own in the agreement. Her next spoken answer and individual inward line before the show have separate roles. The picture and dialogue leave actual hand contact and the stage result open. [Guarded Event 012 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_012_COACHING_AND_RECIPROCAL_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+
+## Source Lock 1.3 — Lilja's dorm-room request and comparison (2026-12-06)
+
+| Existing claim | Dated transition and new evidence | Counterpressure / surviving test |
+| --- | --- | --- |
+| LILJA-C26 | **STRENGTHEN**, source-local. In Event031 main-03 Lilja explains the shared room's spider problem (L190), appraises the seniors' combination (L293), and names the シルヴェスタ pair ロウ/マルク as her comparison (L307). [Exact written sequence](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311). | Her practical need, reported outcome and fictional comparison are separate evidence. Do not infer an observed removal method, measured fear, all-insect phobia, universal teamwork or a joined timeline with the earlier C3 insect request. |
+| LILJA-C18 | **PRESERVE** the existing performance-authorship claim; extend its ordinary contextual base. Familiar fiction becomes an explicit way of interpreting peers. | This analogy alone is not new stage authorship or proof of the pair's private motives. Tsubame's L311 objection remains direct counterpressure to treating it as an accepted mutual definition. The original authorship falsifier stays live. |
+
+The [source-facing reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) bind the original script, commit, blob, raw hash and A1 route. This is a written Source Lock1.3 addition, with no new AV inspection, old count revision or gate credit.
+
+
+## Manifest50 claim receiving — 2026-12-06
+
+The rows below receive revision88 recordings without replacing historical claim wording, confidence or falsifiers. All transitions follow the governed claim translation.
+
+| Existing claim | Disposition | Received increment | Surviving countertest |
+| --- | --- | --- | --- |
+| LILJA-C26 | **STRENGTHEN, local** | Q739 pleasure, regret, lexical check and tentative idol-life analogy followed by practical effort pledge. | Leisure reconnects to work; original confidence and non-idol-life counterpressure preserved. |
+| LILJA-C01 / LILJA-C30 | **PRESERVE** | The firmer practical pledge is a neighboring resolve witness. | No fear trial, sustainable rest, resolved autonomy or closed arc; original confidence/falsifiers preserved. |
+
+[Exact scene argument](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [26 states, five disagreements, six factual errata and both OPENs](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The false bow/clasped-hands/continuous-gesture and caption-derived shake-onset interpretations receive no support. This is no fresh author perception, new source1.3 answer, GateE or private-body acceptance.
+
+## Manifest 51 claim receiving — 2026-12-06
+
+| Existing claim | Current transition | Guarded evidence and remaining test |
+| --- | --- | --- |
+| LILJA-C01 | REVISE the asymmetry of confidence | Q735 shows ready assurance about Sumika, then Lilja’s own wish alongside self-doubt before the invitation. Her later counterfactual does not establish absent desire or exclusive causation. |
+| LILJA-C30 | PRESERVE unfinished authorship and STRENGTHEN scene-local agency | Q735 preserves peer catalysis without abolishing Lilja’s initiative. Q769 adds willingness to ask about contact while homesickness remains; no completed call or recovery. |
+
+[Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Complete supplementary lyric TEXT — いつかのわたし (2026-12-06)
+
+[いつかのわたし — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). Original physical coordinates belong to `GKM-LYR13-288411048d21` (L1–42); prior core claim confidence and falsification targets remain unchanged. The table receives the new representation argument, not new S1 conduct or direct performance.
+
+| New claim | Role / original locus | Disposition and adverse control |
+| --- | --- | --- |
+| `LILJA-IW-T1` | TEXT descriptive; L3–6; L8–12; L18–27; L35–39 | ACCEPT descriptive pattern. Impossibility changes from quoted judgment to a condition; incremental continuation retains difficulty. |
+| `LILJA-IW-E1` | E; L30–32 against L1–6 | STRENGTHEN repertoire comparison; PRESERVE unfinished state. Counted distance qualifies deficit; Dear004 and Communication010 inward doubt are overlapping perspectives, not independent incidents or achieved security. |
+| `LILJA-IW-E2` | E; L8–12; L23–27; L35–42 | PRESERVE governed effort; consequence OPEN. Self-promise may permit growth or demand proof; Event012 ineffective strain/correction and Support3-0083 rest prevent unlimited-effort authorization. |
+| `LILJA-IW-E3` | E; L15–27; L35–42 | PRESERVE initiative and received support. Self-address cannot erase Support3-0042’s own wish before invitation or Dear004’s explicitly received support. |
+| `LILJA-IW-O1` | F / OPEN; Complete L1–42 | OPEN. Speaker, quoted discourager, tears, dated event and final time-direction remain unassigned; no performed observation. |
+| `META-LILJA-IW-B` | S2 / B; Official work and retained description L3 | ACCEPT bounded work association. Label work/credits and Lilja-named artwork, with retained NexTone metadata naming Lilja, support work association only. |
+
+No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.
+
+## The spectator in the back row — 2026-12-07
+
+LILJA-C08 gains a counterexample to treating spectator attention as an aspiration without practical consequences. The response to a real venue led to an actionable proposal. The unseen rehearsal and absent audience response distinguish her reasoning from its effect.
+
+[Lilja’s Hiroshima staging decision](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)

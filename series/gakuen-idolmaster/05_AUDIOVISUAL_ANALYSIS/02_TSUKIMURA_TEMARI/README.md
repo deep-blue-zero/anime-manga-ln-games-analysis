@@ -11,7 +11,8 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: "2026-09-09"
 last_updated: "2026-12-05 — guarded event/support write-through"
-guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 50. Historical evidence and measurement boundaries retain their own scope."
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Tsukimura Temari — audiovisual analysis
@@ -40,6 +41,14 @@ The [music CSV](SUPPORTING_DATA/GKM_TEMARI_MUSIC_SIGNAL_METRICS.csv) is historic
 
 Retained release checksums describe historical ZIP member bytes and package paths. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
 
+## Complete supplementary song texts
+
+[慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_TEMARI_CARBON_CHARACTER_RECONCILIATION_20261125.md).
+
+## Definitive portrait and supplementary song text
+
+[The definitive portrait](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) follows Temari across her own route, distributed stories and changing performance conditions. [Its source and musical scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) identifies recordings by edition. [ORDER FAKE](GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) examines how the song’s speaker learns from an opponent and a former self.
+
 ## Recorded Event 023 evidence — 2026-11-25
 
 Temari disputes Hiro's label at L197, asks for advice at L219–223, declines the video at L310–319 and invites her to shop at L344. Hiro responds at L346 and L355. These are separate audible acts in part 01. Misuzu at L272 is recalled and Rinha is imagined. Their distinctly authored modes bound the comparison. [Guarded Event 023 adjudication](../GKM_PHASE7_EVENT_023_PRIVATE_PERFORMANCE_PERCEPTUAL_ADJUDICATION_20261125.md#disputed-closeness-and-accepted-help)
@@ -55,3 +64,8 @@ The latest guarded support observations cover Q766/A, Q788/B, Q789/C, Q713/D and
 ## Accepted support and event scope — 2026-12-05
 
 Read the [current guarded adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) with the [exact recording and retained clause index](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). Sixteen additional Temari own-person answers distinguish ordinary shared pleasure, negotiated food, mediated gratitude, independent rivalry, peer defense, turn-taking, public embarrassment and the short Halloween solo. Q489 remains separately filed in the same guarded documents. P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E and Gates F/G remain open. The superseded request packet and historical rebuild/completion/checksum records retain their exact boundaries.
+
+
+## Current Manifest50 receiving — 2026-12-06
+
+At Manifest 50, Temari's own Q677/Q739/Q740 had bounded answers in50/RA/RB/RC: outward appreciation versus private body-comment alarm, tentative shared-time reflection and renewed resolve, then novice success and conditional help. [Manifest50 adjudication](../GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact guards, sources and observations](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The [current local scope](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06), current baseline/dialogue/evidence additions and living core receive the consequences. Earlier dated pending lists above describe their checkpoints. **Current pending: P0Q794 and P1Q747; GateE remains OPEN.** Read the six corrected picture/cue facts, withdrawn caption-to-shake onset inference and both media OPENs with these answers. No song expansion, source1.3 or private-body promotion follows.

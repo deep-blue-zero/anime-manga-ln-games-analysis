@@ -17,6 +17,13 @@ status: "canonical Phase-3 source-facing artifact; provisional, not a definitive
 audiovisual_status: "Existing music/MV baseline and specifically received dialogue/performance scopes are integrated at their recorded evidence levels; remaining own-person requests and individual Gate E remain open."
 historical_phase3_audiovisual_status: "textual and scripted-dramaturgy analysis complete; music/MV and selected dialogue-performance evidence requested but not yet inspected"
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM CORE 02 — TSUKIMURA TEMARI / 月村手毬
@@ -28,6 +35,14 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 > **Source-boundary exception — 2026-12-03.** The dated Q489 addition in §3.2.10 uses the separate revision-88 Event 008 part 03 guard RB. Its source and recorded limits are indexed in the scoped addendum. [Temari’s guarded Q489 answer](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q489-temaris-reading-of-the-viral-clips)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Targeted corrections and integrations from the source-to-analysis audit (GKM-SAA findings). REVISE: the Dear 035–037 address sequence (§2.5, §10.4; GKM-SAA-006), the summer-H.I.F. causal clause (§2.4; GKM-SAA-121), the U1 "weak center" scope and exit bullet (§2.6; GKM-SAA-032, GKM-SAA-167), Misuzu's ability in Temari's eyes (§2.3; GKM-SAA-049), the Event 008 fan scene and authorship of plural fandom (§3.2.10, §11.1, §26; GKM-SAA-008), the Misuzu–Producer arc (§7.2; GKM-SAA-045), the consent pattern (§10.2; GKM-SAA-044), the self-love conditionality (§17.4, H-TEMARI-03; GKM-SAA-046) and criticism preferences (§18, §20; GKM-SAA-184). DOWNGRADE: Rinha's protective motive to effect language (§3.2.9, §9.1, §17.5; GKM-SAA-042). STRENGTHEN: Kaya Kei as Temari's first idol (new §3.2.13a; GKM-SAA-043), the STEP3 variance turn (§3.1.1, §6.2; GKM-SAA-007), family and childhood (§3.3.5, §5.1; GKM-SAA-047), Temari in other idols' Dear tracks (§1.3, §16.8, §25; GKM-SAA-048), and P3 traceability items (GKM-SAA-163, 179–183). The same address error outside the named targets is also corrected (§14.2, §23.3; GKM-SAA-006). Owner decision 1 (amended): numbered-event and support evidence (E007, E016, E023; support 3-0106, 3-0112, 2-0078 and 3-0114; GKM-SAA-104, GKM-SAA-108, GKM-SAA-275) now sits in the body as dated additions, indexed by the new "Phase-4/5 integration pointers" section before §22. Every changed sentence quotes its v2.0 wording in the dated note beside it; romance-coded material stays OPEN.
+
+## What the supplementary song texts establish
+
+Dear 032 L286–398 attributes jealousy and the wish to move Misuzu by singing to Temari. The printed repetitions and the reported chorus-role reversal permit reciprocal initiative without locating all culpability in one voice. [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L190–398](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_032.txt#L190-L398).
+
+## Definitive portrait at the admitted boundary
+
+[The Temari monograph](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) joins this living source reading to her relationships, ordinary conduct, voice, musical repertoire and alternate story outcomes. The complete text of [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) contributes the comparison with the speaker’s former self. [Sources and performance editions](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md)
 
 ## 0. Executive thesis
 
@@ -856,6 +871,12 @@ Support-card and event passes should search specifically for unproductive pleasu
 
 ---
 
+## 7.6 Praise about knowledge, body and stage answers different needs — Manifest50, 2026-12-06
+
+In support2-0061 part01, Rinami's praise of Temari's stretching knowledge first receives modesty, polite thanks and agreement to practise together again. A later muscle/fat-balance compliment instead produces a guarded outward reply and private alarm about weight. When Rinami explains the dancing and stage-presence meaning, subdued thanks precede private delight in the senior's kindness. The heard contrast reinforces the script's outward/inward division without making Rinami a hearer of Temari's thoughts. Temari's uncertain belief that she had lost weight remains her belief, not a measured outcome.
+
+This **STRENGTHENS** the local ordinary-care basis of TMR-C06 and supplies body-comment sensitivity beside TMR-B02; it **PRESERVES** B02's actual eating-permission claim and broader tests. The scene contains no food transaction or diagnosis. It also preserves TMR-C02's rejection of a singular false-mask account: controlled thanks and private feeling are both Temari's, with different immediate stimuli. The actual edge pictures keep her private thoughtbox and cheek-cupping intact. [Q677's exact scope and corrected cue/pictures](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06). This is revision88/C4 support evidence, separate from Source1.3 textual receiving and all historical source counts.
+
 # 8. Failure and rivalry
 
 ## 8.1 Temari refuses therapeutic reinterpretation of losing
@@ -1117,7 +1138,27 @@ Their own core readings may reveal costs Temari does not see.
 
 Within U1, Saki and Kotone make conflict more distributed. Temari cannot make one person the sole caretaker, origin, or rival. The unit’s health may depend precisely on having several partially overlapping relationships.
 
+## 12.6 A senior’s apparent change — Source Lock 1.3, 2026-12-06
+
+**PRESERVE the broader model; add this scene-level peer witness.** In Mao’s rank-3 communication023, Temari’s greeting breaks into an extended exclamation at L153. She asks what has happened at L187 and reacts with “あの真面目な有村先輩” — that normally diligent Arimura-senpai — at L206. Her prior appraisal of Mao makes this particular encounter intelligible. Mao has told her not to address her casually, called herself an evil idol and announced that she might skip the vocal lesson (L177–217). Temari’s question and appraisal answer the unexpected conduct Mao presents; they supply no completed lesson-skipping event or general judgment about Mao’s character. [Pinned Japanese A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226)
+
+The earlier acting brief belongs to the Mao–Producer exchange. Mao’s apology to Temari at L226 is explicitly inner speech. Temari’s own turns do not establish that she knows the acting purpose. Her interrupted greeting, question and diligence appraisal are three different written acts, not evidence of general timidity, hostility or a settled belief that Mao has permanently changed. This is C1 within the host communication M-MAO023, with no fixed placement in D-TEMARI. It adds no heard affect, new audiovisual observation, portrait-boundary expansion or Gate E completion. The [complete communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) retains the role experiment and its limits; the [revision93 source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds the original name, source blob, raw hash and A1 route.
+
 ---
+
+## 12.7 Lilja: shared pleasure, conditional resolve and novice help — Manifest50, 2026-12-06
+
+The sparkler exchange lets Temari share ordinary wonder and wistfulness before Lilja offers a tentative analogy about a finite idol career. Temari's pause has heard nonlexical contemplation, followed by receptive agreement and a conditional reluctance to end idol work quickly. Lilja's practical pledge then draws moved recognition and Temari's qualified competitive answer. Warmth and pride can coexist; the closing breath is disputed. The upright/right-hip/lowered-gaze picture at76.000 supplies no physical bow, and the left-hip96.517/right-chest99.934 states supply no continuous heart gesture. **STRENGTHEN TMR-C05** for this qualified peer-rival possibility without turning rivalry into a necessary condition of every care relationship.
+
+The skating support shows another aspect of their relationship. Temari herself imputes the harsh 雑魚 judgment, which Lilja denies. She then experiences standing unaided as a joyful success before gliding becomes a new frightening task. Her conditional acceptance of help is followed by wonder, enjoyment, boasting and alarm. Those distinctions counter a model of uninterrupted helplessness. **STRENGTHEN TMR-C06** locally while **PRESERVING TMR-C03/P04** and their broader laziness/dependence confidence and falsifiers. Hands/skates, actual release or a fall are not pictured; prolonged care redistribution and Producer-dependence remain different tests.
+
+The two modular supports are not dated stages of one development. Neither the finite-time analogy nor skating as live preparation proves leisure wholly independent of work. [Q739/Q740 exact evidence and alternatives](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Source/edition/guard index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The RC shake-onset band inferred from caption/typewriter progress is withdrawn; exact crackle extinction and actual shake/release remain open. Lilja's comparative help inRC grants her zero own-person Q740 credit.
+
+<a id="five-temari-model"></a>
+
+### When Temari lets someone see what she wants
+
+The cat scene gives Temari an ordinary preference with a condition she states herself. She worries that being touched might trouble the animal. Once the girl who knows it gives permission and Temari has time to prepare, the excitement heard in her inward turns becomes a softer, audible expression of pleasure. A bystander could hear that change without access to her thoughts. With Sumika, what becomes audible is a limit. Temari explains that pursuing the top idol position meant giving things up, and she no longer knows how to have the kind of fun Sumika proposes. Her inward doubt concerns how harshly she spoke. She still objects when Sumika pulls her along. For a new situation, a change from refusal to personal explanation is evidence that Temari has chosen to tell someone more. Her consent to the proposed activity needs a separate sign. [Two recorded support scenes and their limits](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari)
 
 # 13. Songs and provisional musical identity
 
@@ -1225,6 +1266,10 @@ The distinction among:
 is analytically decisive. English “cool” can obscure the extent to which Temari and the Producer are redefining the category from within.
 
 ---
+
+## 14.9 Ordinary restraint does not erase the inward voice — Manifest50, 2026-12-06
+
+Q677 distinguishes flustered modesty, courteous thanks and inward alarm/delight without making private thought available to the peer. Q739's printed twelve-dot turn includes a heard nonlexical event rather than mathematical silence; the closing half-chuckle versus gather-resolve inhale/sigh stays disputed. Q740 contrasts wounded imputation, first-standing joy, caught bravado, gliding refusal and conditional acceptance of help. These are native-reported mixed-sound observations with finite JPEG picture controls, not new isolated-voice measurements or continuous motion by this core's integrator. They refine the relation-specific repertoire while preserving the larger claims' confidence and countertests. [Current dialogue/evidence successor](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06).
 
 # 15. Institutional fit and friction
 

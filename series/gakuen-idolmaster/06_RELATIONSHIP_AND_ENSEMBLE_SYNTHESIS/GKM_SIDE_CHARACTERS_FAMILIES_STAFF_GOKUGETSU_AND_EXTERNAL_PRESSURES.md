@@ -5,7 +5,7 @@ analytical_role: side_character_synthesis
 scope: SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES
 generation: V2
 status: canonical
-source_boundary: 'GAKUMAS V2 Source Lock 1.0 through completed Phases 0-5 and Phase-6 Relationship Systems I-II: cumulative NPC/side-character, relationship, institution, continuity, character, source-locator, theme, and AV infrastructure; thirteen character-core readings; four numbered-event readings; eight support-card readings; and targeted speaker/mention searches across raw corpus surfaces for distributed figures. The original pass treated Kaya Rinha at the structural side-character level. Her subsequent Source Lock 1.2 reconstruction is routed in the body.'
+source_boundary: 'GAKUMAS V2 Source Lock 1.0 through completed Phases 0-5 and Phase-6 Relationship Systems I-II: cumulative NPC/side-character, relationship, institution, continuity, character, source-locator, theme, and AV infrastructure; thirteen character-core readings; four numbered-event readings; eight support-card readings; and targeted speaker/mention searches across raw corpus surfaces for distributed figures. The original pass treated Kaya Rinha at the structural side-character level. Her subsequent Source Lock 1.2 reconstruction is routed in the body. Dated2026-12-06 sections add Source Lock1.3 written family, historical rehearsal and industry witnesses; earlier source counts and recorded scopes remain intact.'
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
 source_revision: 32
@@ -13,9 +13,9 @@ governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
 created: '2026-08-24'
-version: '2.3'
-revised: '2026-12-02'
-revision_note: '2026-12-02. Adds bounded Shuka professional, peer and teaching evidence in section 7.9 with current supplementary portrait routing. Earlier revision: 2026-11-25. Routes Rinha’s independent purpose and her distinct roles as fan, mentor and participant to the distributed Phase 6 dossier. Earlier revision: Source-to-analysis audit 2026-11-15 targeted corrections (REVISE / STRENGTHEN / OPEN): merges the Juo father, 十王社長 and Ryuusei Juo into one entity, adds route-scoped family, staff, Gokugetsu/961 and secondary-figure evidence, and records China household gatekeeping as OPEN; all other content unchanged'
+version: '2.6'
+revised: '2026-12-06 — maternal relay undertaking precision; 2026-12-06 — Event031 deputy written portrait routing; Source Lock1.3 side-character extension; prior 2026-12-02'
+revision_note: '2026-12-06. REVISE the mother’s relay shorthand to an undertaking, with transmission unshown (main05 L52–56); qualification unchanged. Earlier: 2026-12-06. Adds independently reviewed source13 Amaya, room-right, Kana and unnamed-industry witnesses with qualified later-source routing. Earlier: 2026-12-02. Adds bounded Shuka professional, peer and teaching evidence in section 7.9 with current supplementary portrait routing. Earlier revision: 2026-11-25. Routes Rinha’s independent purpose and her distinct roles as fan, mentor and participant to the distributed Phase 6 dossier. Earlier revision: Source-to-analysis audit 2026-11-15 targeted corrections (REVISE / STRENGTHEN / OPEN): merges the Juo father, 十王社長 and Ryuusei Juo into one entity, adds route-scoped family, staff, Gokugetsu/961 and secondary-figure evidence, and records China household gatekeeping as OPEN; all other content unchanged'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -444,6 +444,18 @@ The Producer met Misuzu's parents on the day he signed her, and they attend her 
 
 Temari says the two families' parents are close (009_01 L120); the Producer's question presumes that the girls travelled from Kyoto, and Temari does not dispute it (L114). In D-TEMARI her parents attend H.I.F. and propose publishing a book on how they raised top idol Temari, which she asks the Producer to stop; he adds that he speaks sarcastically to her alone (`adv_dear_ttmr_035` L206–L268). Misuzu's D-MISUZU 027 portrait gives an outside view of the child Temari: round, often falling and crying, noisy and warm, the friend who restored goodness to a cold, precocious Misuzu (`adv_dear_hmsz_027` L196–L297). That counter-portrait partly answers the Temari core's question about her childhood self-account. SL1.1 adds the two families' summer trips (`adv_event_027_main-02` L318–L377) and shared Halloweens (`adv_csprt-3-0112_03` L49–L127).
 
+## 2.10A The Amaya family school — Source Lock 1.3 addition, 2026-12-06
+
+The Amaya-home construction of Event031 adds a family whose personal and instructional roles overlap. Mao notices Tsubame's polite address to her mother. Tsubame says this was acquired gradually and explains that family members are also teachers. Later she begins to call the kendo deputy `叔父君`, uncle, and corrects herself to `師範代`, deputy instructor. These are particular written choices of address. They establish neither an independently heard change of tone nor a rule that affection is absent when an institutional title is used. ([Event031 main-05](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-05.txt#L64-L89) L64–89 and L312.)
+
+Tsubame describes a school cultivating calligraphy and kendo, with facilities made necessary by its pupils. Her comparison with the Juo and Kuramoto houses gives a local measure of scale, not an income figure or an ownership history. She reports a father so supportive that he seriously proposed an idol discipline within the school. She also reports that an unnamed Juo family member's study there led to contact between the families and to her meeting Sena. The scene does not independently give the father's decisions or identify that pupil as Kunio, Ryuusei, Sena or another named person. (Main-05 L89–191.)
+
+Tsubame's account of defeating Sena in childhood trial lessons supplies a separate limit to family pride. Her grandfather rebuked the spirit in which she had won. This supports an inherited ethical demand that skill and victory do not exhaust worth; it does not let the analyst judge the complete event from Sena's viewpoint. The Amaya grandfather is not thereby Juo Kunio. The deputy's subsequent son-in-law joke meets Tsubame's explicit refusal. It supplies no engagement, reciprocal wish or universal family consent. (Main-05 L205–246, L345–348.)
+
+**STRENGTHEN / COMPLICATES.** Family resources, encouragement, standards, teasing and pressure can coexist without being morally averaged. Keep the mother, deputy/uncle, reported father, reported grandfather and unidentified pupil separate. These witnesses expand the living relational account; they do not automatically create five independently usable portraits. The [full Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) keeps this home construction distinct from the Mao-Producer dorm construction and the separate communications. Exact source identities, raw hashes and A1 routes are in the [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv). No native selector or new audiovisual inspection is credited here.
+
+**Subsequent person-level receiving at the admitted1.3 boundary.** The mother remains `DEFERRED_EVIDENCE`: the three hospitality/undertaking boxes and separately reported permission do not yet show her own response to competing duties. At main05 L52–56 she agrees to pass Tsubame’s message; completed transmission is unshown. The Event031 deputy/uncle is `COMPLETE_AT_BOUNDARY` in the [bounded written portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_KENDO_DEPUTY_INSTRUCTOR.md), after separate independent self-containment/fidelity checks and principal acceptance. Technical instruction, the requested-entry explanation, favorable appraisal/rejected family joke, guest admission and correction are integrated without inventing a deep private psychology. The [source and receiving companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_KENDO_DEPUTY_INSTRUCTOR_SOURCE_AND_SCOPE.md#acceptance-at-this-boundary) retains Tsubame020 identity uncertainty, the unnamed final rebuke recipient and the unresolved performed scope of AV-R93-EV031-TSUBAME. The [qualification register](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md#qualification-and-publication-boundaries) records one later1.3 supplementary acceptance outside the unchanged historical49-person/31-complete1.2 cohort. No universal family consent, new AV answer/guard, numbered-idol gate or corpus Gates F/G completion is asserted.
+
 ## 2.11 Family synthesis: support should be decomposed, not morally averaged
 
 Across these households, 'supportive family' is far too coarse.
@@ -460,6 +472,7 @@ Across these households, 'supportive family' is far too coarse.
 | Arimura | early agency support | shame-driven self-concealment | visibility restored without coercive correction |
 | Shiun | training/history archive | inherited expectation | provenance reused under self-authored terms |
 | Hataya | inherited relational proximity | old intimacy may feel inevitable | later adult relation becomes chosen/revised |
+| Amaya — dated Source Lock 1.3 extension | family teaching, practice facilities and reported support for idolhood | kinship overlaps instructional authority; winning does not settle ethical worth | distinguish each family role and Tsubame's actual refusals; reports do not supply other family members' full perspectives |
 
 The family-level reconstruction rule is:
 
@@ -626,6 +639,14 @@ These figures matter less as individual biographies than as **origin points of r
 They demonstrate a major Gakumas institutional mechanism:
 
 > **schools reproduce themselves through remembered treatment, not only written policy.**
+
+---
+
+## 3.6 A booked room and unequal enforcement — Source Lock 1.3 addition, 2026-12-06
+
+In Mao rank-3 communication023 part02, narration at L117 places the rehearsal-room encounter **two years earlier**; L316–321 returns to present training. Rinami and Kana have a live two days away. Older students try to take over their reserved room and diminish the first-years' performance as play. Mao defends both equal access and the nonreplaceable occasion of meeting fans. Tsubame supports the rule claim, then offers the seniors a demanding joint practice. An older student's recognition of her strength relative to Sena helps bring their departure. ([Exact script](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt#L117-L286) L117–286.)
+
+This is a bounded institutional counterexample to treating equal rules as sufficient protection. The observed correction comes through peers; no formal complaint, teacher intervention or administrative remedy is shown. Mao's appeal to equal rights and Tsubame's effective intimidation must remain distinguishable means. Their success neither makes the pressure official school policy nor proves that all seniors behave this way. Do not give either student a present office inside this flashback. The encounter adds historical conduct for Rinami and Kana, not a later career outcome. The [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) retains the precise temporal marker, witness roles and present return. **STRENGTHEN / COMPLICATES**, with a formal safeguard and any subsequent remedy still OPEN.
 
 ---
 
@@ -1030,6 +1051,8 @@ Cross-link (GKM-SAA-074; 2026-11-15): the supporter path is one that Rinami hers
 
 **Kana’s separate choice of work (REVISE) — 2026-11-25.** Kana reports enjoying support for idols and wanting to study stage direction. The evidence for aptitude comes from her account. Her attendance at the festival shows one way to support Rinami now (`adv_dear_hrnm_022` L40–73 and `adv_dear_hrnm_033` L172–218). Rinami’s separate Event 028 report describes similar plans for an unnamed leader; the identification and later professional work are open. The [reviewed portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_FORMER_LOVE_SISTERS_KANA.md) establishes Kana’s own conduct and its written scope. The “later stage-direction path”, “adjacent professional competence” and “differentiated professional futures” earlier in this section therefore describe a stated plan and self-assessed aptitude, not an established career.
 
+**Earlier rehearsal witness — Source Lock 1.3, 2026-12-06.** Mao023 part02 adds Kana's presence beside Rinami in the explicitly two-years-earlier reserved-room scene (L117–286). The immediate live is two days away. This is evidence of earlier unit participation under senior pressure, kept distinct from Kana's later transfer and stage-making aspiration. It identifies no completed training, present job or confirmed former-leader attribution. [Bounded communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md). **STRENGTHEN** the historical witness; **PRESERVE** the existing portrait's career and attribution limits.
+
 ## 7.3 `owl`
 
 The former Hatsuboshi idol admired by Hiro functions as a historical model of constructed idol persona and collaborative/public artifact.
@@ -1057,6 +1080,8 @@ The figure is an important counterfactual model:
 > **role transition does not have to mean identity death.**
 
 **Identity and track variants (GKM-SAA-192) — 2026-11-15.** The figure is named only in the communication track: 龍月真希 (ruby りゅうげつまき), a member of the troupe 劇団『プラネタリウム』, whose tickets the Producer gives Mao (M-MAO, `adv_cidol-amao-3-015_01` L114–L123). The tracks differ. In D-MAO 010 she is the childhood top star who played princes, retired from musical theatre to become an actress, and whose screen work Mao had avoided until she finds her still cool (`adv_dear_amao_010` L267–L333). In M-MAO 015 Mao says she has watched all her films "since then" (L155), which may presuppose the Dear 010 viewing; that sequence is an inference. In P1 she is a retired stage actress whose favourite product Mao uses (`adv_pstory_001_amao_after-step-2-normal-02` L107–L114). Each state belongs to its track, and the name is not attested in the D-MAO or P1 files.
+
+**Separate industry witnesses — Source Lock 1.3, 2026-12-06.** In Mao023 part03 a staff member recognizes Mao's childhood advertising and assumes idol work is a path back to acting. Mao politely reintroduces herself as an idol (L58–91). Later Mao reports seeing an old child-actor rival's success in a film, which she finds encouraging even while acknowledging the competitive feeling (L243–305). The first encounter tests how industry memory frames her present work; the second shows an effect on Mao from someone pursuing another field. Neither passage names that rival as 龍月真希, Shion or another existing profile. The staff member and film rival remain separate roles, and the rival's motives remain unknown. [Exact script](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_03.txt#L58-L91) · [Communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md). **STRENGTHEN** the claim that professional history stays available to other people's judgments; **PRESERVE** the named Maki attribution and person-level deferral.
 
 ## 7.6 Sumika's former ballet observers and classmates
 
@@ -1667,3 +1692,12 @@ Hiwatari Kanae now has a focal Dear and playable Produce corpus in revision 88. 
 ## China’s household as recalled and described to Kotone — 2026-12-03
 
 **STRENGTHEN** — Support 3-0075 part 02, CX3/Q779. China recalls daily lessons, isolation from visits and childhood tears. Her present reassurance and reported contentment can coexist. L108’s emphasized family is unnamed. China invites Kotone and the younger sisters to chestnut picking; Kotone accepts and the outing stays future. Held pre-cap text and artwork identify no relative or in-guard maid. Kotone’s two reported nonlexical sounds do not disclose her thoughts. The separately documented childhood help from Kanae retains its own Dear/card sources. [Exact guarded evidence](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+
+## Source Lock 1.3 — limits of this side-character extension (2026-12-06)
+
+The dated Amaya, reserved-room, Kana and industry passages extend this living source-facing analysis using revision93 at `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. They do not rewrite the original Phase6 source boundary or the separately accepted person-level portraits. The [source declaration](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261205.md), [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) and [integration receipt](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md) distinguish source admission from downstream acceptance.
+
+The separate four-message unit introduction names only Asari and the Producer; it supplies no unit membership, no Event031 selector and no materially new Asari personality or career fact. **PRESERVE** the existing Asari portrait. The inherited Rinha communication gains a character-setting instruction while retaining all35 messages and their speakers; the [edition readback](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REVISION_READBACK_20261205.md) supplies the exact command-level scope. **PRESERVE** Rinha's accepted dossier and eighteen-target perceptual boundary, including C073 OPEN. Written address and orthography corrections in the ten inherited objects do not yield new heard delivery, psychological development, rival-school membership or singing evidence. No existing Gokugetsu portrait, song interpretation or recorded edition is promoted from them.
+
+The new accounts of supportive family, forceful seniors and useful production remain counterexamples and extensions within particular tracks, not grounds to collapse all Producers, care into consent, apparent force into a combat ranking, or comedy into verified surveillance. The thematic, NPC and participant ledgers carry their separately dated rows; the character and relationship syntheses retain the fuller consequences for the idols themselves.

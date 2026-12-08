@@ -24,6 +24,22 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # HATAYA MISUZU AV EVIDENCE AND FALSIFICATION MATRIX
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Two recording limits for Misuzu
+
+Q575 has eleven discontinuous excerpts totaling 99.28 seconds and a complete written L402 in the last included original picture. Q803 has eight totaling 74.75 seconds inside a narrower approval than historical H4. It supplies the entire last answer. Neither repeated presentation nor one-second image sampling supplies continuous motion. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Subsequent evidence tested against original frames · December 7
+
+| Own answer | Positive control | Limit or correction |
+|---|---|---|
+| Q595 · REVISE | L78 ellipsis and reported sigh, L82/L90 indirect plan | No completed handover, receipt or settled final voiced release at the clip cut. |
+| Q650 · STRENGTHEN | Menu considerations at L43–69, Sena’s own L91 decision | Recipient consent, health outcome and angry slam unsupported. |
+| Q795 · STRENGTHEN | Heard complete L176 after separate L170. L176 visibly complete at child 95.016 s. | Temari owns the fatigue judgment. Distinct rail rumble and a visible coast within part 01 are withdrawn. |
+
+The rebuild’s measurements and numbered claims below retain their historical scope. [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 ## Inherited evidence vocabulary
 
 - **AV-DIRECT:** directly staged audio/visual evidence.

@@ -18,9 +18,16 @@ revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of ev
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # GKM SUPPORT SERIES 03 PART 026–050 DEEP READING
+
+<a id="rinami-four-supports"></a>
+
+## Rinami’s riverbank invitation to China
+
+In 3-0030 part 03 Rinami confides a place she learned of through another person’s care. She speaks both as the present narrator and as the person recounting an earlier invitation. A stretched きっと marks her inference about the senior. China can take up the invitation as she chooses. The pinky promise is her own turn. [Source, recording and sightline limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#riverbank).
 
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: all six masculine pronouns for Mao, on five lines in §10, §16, §20 and §22, now read she/her, or name Mao or the other participant where a pronoun would be ambiguous; a pronoun method note is added to §0. (2) REVISE, GKM-SAA-160: `story_0045` is a Class 1-2 ensemble, not a second-year one (`adv_csprt-3-0045_02` L52, L115; `adv_csprt-3-0015_02` L75, L83, L154); the §1.1 row and the §21 heading are relabelled. Earlier wording: “second-year ensemble” and “the second-year layer”. (3) REVISE, HSCA-097: a dated note in §9 attributes `なにもかも元通りになったわけじゃない` to Temari (`adv_csprt-3-0033_01` L114) and records that Misuzu's alternative method is left unexplained; the earlier paragraph is kept. (4) DOWNGRADE, GKM-SAA-159: the §17 referent becomes “probably Temari; unnamed in the source”, and the Misuzu transition drops the estrangement framing; the earlier transition wording is kept in the line. (5) STRENGTHEN, HSCA-129: Saki's ambivalence in `story_0035` is added to §11, and the §0 bullet is qualified. (6) STRENGTHEN, HSCA-109 (inference): the unvoiced `副会長` of `story_0038` is identified as very probably Tsubame in §14. (7) STRENGTHEN, GKM-SAA-206 (inference): §25 links `adv_csprt-3-0049_02` L33 to the Event 001 misattribution thread, with counterevidence stated.
 
@@ -222,7 +229,7 @@ The trio's banter should not be written as uniformly warm. Much of its warmth is
 
 ---
 
-# 6. `story_0030` — Rinami and China: a student-council kindness becomes an inherited ritual
+# 6. `story_0030` — Rinami and China: Rinami shares her senior’s kindness and China promises to pass it on
 
 China is assigned her first festival patrol with Rinami and is overwhelmed by ordinary festival culture: baby castella, glowing bracelets, spiral food, shaved ice. Rinami correctly infers that China has never attended a festival and decides that they can enjoy it while completing the patrol.
 
@@ -236,7 +243,7 @@ Part 3 makes the inheritance explicit. Rinami takes China to a quiet place to wa
 
 - **Rinami → China — PROMOTE/STRENGTHEN:** senior care is explicitly intergenerational; Rinami reproduces care she once received.
 - **China — STRENGTHEN:** her sheltered background includes absence of common festival experiences, not merely lack of technical/social competence.
-- **Student council — PROMOTE:** institutional culture includes informal memory transmission and protected rituals that are not written rules.
+- **Student council — PROMOTE:** a council relationship gives private generosity a route beyond the first two people. China promises to tell a future junior if she has one (L150–174); that next handoff remains prospective. [Japanese support 3-0030-03 L80–174](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0030_03.txt#L80-L174)
 
 ### Phase-8 formulation
 
@@ -245,6 +252,8 @@ Part 3 makes the inheritance explicit. Rinami takes China to a quiet place to wa
 ---
 
 # 7. `story_0031` — Lilja and Temari: teaching competence and a shared theory of fleeting brilliance
+
+**Manifest50 source-aware receiving — 2026-12-06 (part03 only).** Temari's initial wish that it continue has the fireworks/evening as immediate referent; Lilja's later idol analogy cannot turn it retroactively into a complete career doctrine. Lilja's 名残惜しい lexical check and explicit hedges keep her reflection tentative. Temari's printed twelve-dot turn contains a heard nonlexical event, followed by receptivity and conditional reluctance. Lilja's practical pledge is firmer over unchanged score, with RIGHT fist down90.000 then single RIGHT fist at chest/ribbon91.000, left arm down. A clasped prayer or continuous nod is rejected. Temari's76.000 upright/right-hip/lowered-gaze picture is no bow; her closing breath keeps warmth/pride/resolve alternatives. The earlier §7 formulation survives as a bounded interpretive relation, not a universally adopted doctrine or completed response to actual career loss. Parts01/02's invitation and instruction remain separately textual in this M50 attendance. [Temari/Lilja Q739 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md#rb--a-tentative-analogy-and-two-different-answers) · [Exact shared guard and OPEN crackle limit](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json).
 
 Lilja impulsively buys handheld fireworks because they are a Japanese summer custom she wants to try. Sumika is unavailable, so Lilja asks Temari. Temari is surprised but keeps the promise and shows up.
 
@@ -378,6 +387,10 @@ Sumika is especially plausible as a bridge when a high-discipline character does
 
 ---
 
+### December recording of the supply errand
+
+The shopping conversation supports two different readings at once. Temari worries about the manner of her refusal, then explains how pursuing the top position displaced other pleasures. Sumika receives that disclosure with affection and offers to teach her. Her response keeps the outing possible, but Temari’s protest at being pulled leaves the question of enjoyment unresolved. The private reflection belongs to Temari alone. [Temari’s distinct Q747 answer](../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Sumika’s distinct Q747 answer](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
+
 # 13. `story_0037` — China and Hiro: novelty, incompetence, and the promise of continued friendship
 
 China enthusiastically lists autumn foods and discovers that Hiro has barely experienced many seasonal dishes. She immediately invites Hiro to her home for matsutake rice. Food again becomes a route by which China expands another person's ordinary-life experience.
@@ -416,6 +429,10 @@ Part 3 provides the relational counterweight. Rinami notices Sena's fatigue and 
 - **Rinami — STRENGTHEN:** her care often begins with noticing load before being asked.
 
 ---
+
+### December recording of the council-room tea
+
+Sena’s two exhalations fall at different parts of the exchange. The first follows the list of work still to do. The second follows her acceptance of tea. She says aloud that she feels safe with Rinami and declines the massage offered next. The source supports receptiveness to this specific help and control over its extent. The cup near Sena’s mouth is visible in a sampled image. How it changed hands remains unestablished. [Tea, ease with Rinami and refusal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0038_03.txt#L76-L137) · [Bounded recording](../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)
 
 # 15. `story_0039` — Sena and Kotone: correct belief, wrong baseline
 
@@ -482,6 +499,9 @@ A character's strongest relationship can appear in scenes where the other person
 ---
 
 # 18. `story_0042` — Sumika and Lilja: the joint idol future begins as an interpersonal invitation
+
+**Manifest 51, guarded part 03.** Sumika recalls study and states her own ambition. Lilja’s stated wish and immediate hesitation precede Sumika’s reassurance and spoken invitation. The café counterfactual credits the promise as an enabling condition. It does not eliminate Lilja’s earlier desire. The later wry self-appraisal leaves private guilt open. The guarded memory presents the post-live conversation rather than the earlier concert. [Full adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147)
+
 
 Snow prompts memories of the pair's earlier life. Sumika contrasts the local climate with Hokkaido and Sweden, while Lilja remembers Sumika being cold in Swedish winters. The two have enough shared pre-Hatsuboshi history that these comparisons are ordinary banter rather than exposition.
 
@@ -576,6 +596,8 @@ Part 3 shows Mao and Rinami practicing critique because juniors will eventually 
 
 # 23. `story_0047` — Ume and Rinami: Valentine's care depends on modeling the recipient
 
+Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient. [Guarded dialogue and source limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
 Ume asks Rinami what to make for Saki. Rinami begins not with “make chocolate” but with the recipient model: what does Saki actually like? Ume's first answer is herself, because Saki repeatedly says she loves Ume. Rinami laughs but keeps searching for practical variables. Ume eventually identifies high-protein food and supplements, leading to a protein-bar design rather than a generic confection.
 
 This is a clean demonstration of recipient-specific care engineering.
@@ -614,6 +636,8 @@ Part 3 adds reciprocity. Sena made chocolates for student-council members and gi
 ---
 
 # 25. `story_0049` — Lilja and Temari: vulnerability creates a new teacher–learner direction
+
+**Manifest50 source-aware receiving — 2026-12-06 (part02 only).** Temari voices the 雑魚 imputation and Lilja explicitly denies it. First standing alone brings Temari joy and a caught boast before gliding becomes a different frightening task. Conditional acceptance of help, wonder, enjoyment, further boasting and closing alarm remain distinct. This **STRENGTHENS** ordinary assistance while **PRESERVING** broader dependence/laziness tests; it supplies no enduring diagnosis or completed redistribution of care. The crop establishes no hands/skate contact, actual release or fall. Withdraw the frozen03c caption/typewriter-derived101.75–102.05 shake-onset/peak band; the caption underway at102.200 cannot establish a rendered shake. Exact shake/release and excluded aftermath remain OPEN-RC-01. Lilja's contribution is context with zero own-person Q740 credit. Parts01/03 retain textual scope rather than inheriting this part02 attendance. [Temari Q740 adjudication](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md#rc--novice-assistance-includes-success-and-pleasure) · [Exact source/guard and clause states](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json).
 
 Temari needs skating practice for work and assumes that Lilja's northern-European background makes her a suitable teacher. The assumption is only partly accurate—Lilja says she is not especially good compared with peers back home—but she is competent enough to help.
 
@@ -830,6 +854,8 @@ These are textual register findings only. Delivery intensity remains an AV quest
 
 # 31. Audiovisual verification queue additions
 
+**Current disposition of targets7–8 — Manifest50, 2026-12-06.** The original numbered requests below remain historical commissioning text. Target7/support3-0031 part03 now has separate bounded P0Q739 answers for Temari and Lilja in shared50/RB. Target8/support3-0049 part02 now has Temari's bounded P0Q740 answer in50/RC; Lilja has zero own Q740 credit. Current source-aware findings and their counterevidence sit in§§7/25 above. Exact crackle extinction and actual shake/release remain OPEN, with no blanket clause closure or individual GateE decision. [Current queue dispositions](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md#manifest50-three-support-parts-four-own-person-answers--2026-12-06).
+
 Textual progression is not blocked by AV, but the following are high-value discrimination targets.
 
 ## P0
@@ -952,6 +978,6 @@ The result is a stronger downstream reconstruction model:
 
 > **Model not only what a character does for someone she cares about, but what she remembers, repeats, revises, hands forward, and refuses to recreate.**
 
-For Phase 6, the highest-priority promotions from this tranche are Temari–Misuzu repaired-state architecture; Ume–China–Hiro friendship maturation; Sumika–Lilja origin-to-reciprocity continuity; Sena–Rinami private/public role permeability; Mao–Rinami ordinary intimacy plus Valentine coding; and Temari–Lilja reciprocal trust. For Phase 8, `Campus mode!!`, student-council ritual transmission, and dorm tradition should be treated as examples of institutional continuity enacted through interpersonal care.
+For Phase 6, the highest-priority promotions from this tranche are Temari–Misuzu repaired-state architecture; Ume–China–Hiro friendship maturation; Sumika–Lilja origin-to-reciprocity continuity; Sena–Rinami private/public role permeability; Mao–Rinami ordinary intimacy plus Valentine coding; and Temari–Lilja reciprocal trust. For Phase 8, compare `Campus mode!!` and dorm tradition with two ways festival practices continue. In support 3-0069, Tsubame calls watching the fireworks together after patrol a council custom. In 3-0030, Rinami shares the place her senior once showed her. Whether China will have a junior and a chance to repeat that kindness remains open. [Tsubame and the council after patrol, L12–39](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0069_03.txt#L12-L39)
 
 The next architecture-defined support boundary is `support_series_3_part_051-075.dialogue.txt` → `GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING.md`.
