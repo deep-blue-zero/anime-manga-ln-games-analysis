@@ -56,7 +56,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`shuukura`](characters/index/shuukura.md) | 5 |
 | [`silent-witch`](characters/index/silent-witch.md) | 4 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
-| [`sound-euphonium`](characters/index/sound-euphonium.md) | 1 |
+| [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 37 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
@@ -121,6 +121,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Assassin (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-assassin) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-assassin@original-light-novel` | — |
 | [Asui Tsuyu](characters/index/my-hero-academia.md#asui-tsuyu) | My Hero Academia manga | `my-hero-academia:asui-tsuyu@manga` | — |
 | [Asuka Nishino](characters/index/chiramune.md#asuka-nishino) | Chiramune light novel | `chiramune:asuka-nishino@light-novel` | — |
+| [Asuka Tanaka](characters/index/sound-euphonium.md#asuka-tanaka) | Sound! Euphonium original novels | `sound-euphonium:asuka-tanaka@original-novels` | 田中あすか |
 | [Asumi Ogasawara](characters/index/kamakura-sho.md#asumi-ogasawara) | Original Japanese novel continuity | `kamakura-sho:asumi-ogasawara@original-novel` | おがさわら あすみ; 小笠原亜澄 |
 | [Atsuko](characters/index/blue-archive.md#atsuko) | Blue Archive game | `blue-archive:atsuko@game` | — |
 | [Augusta](characters/index/wuthering-waves.md#augusta) | Wuthering Waves game | `wuthering-waves:augusta@game` | — |
@@ -387,6 +388,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
 | [Konuki Sayo](characters/index/makeine.md#konuki-sayo) | Makeine light novel | `makeine:konuki-sayo@light-novel` | 小抜 小夜 |
 | [Kujo Ume](characters/index/tokyo-7th-sisters.md#kujo-ume) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kujo-ume@game` | — |
+| [Kumiko Oumae](characters/index/sound-euphonium.md#kumiko-oumae) | Sound! Euphonium original novels | `sound-euphonium:kumiko-oumae@original-novels` | 黄前久美子 |
 | [Kuonji Shizuka](characters/index/tokyo-7th-sisters.md#kuonji-shizuka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kuonji-shizuka@game` | — |
 | [Kuramoto China](characters/index/the-idolmaster.md#kuramoto-china) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:kuramoto-china@mobile-game-phase-3-core` | 倉本千奈 |
 | [Kuranosuke Iwanami](characters/index/chiramune.md#kuranosuke-iwanami) | Chiramune light novel | `chiramune:kuranosuke-iwanami@light-novel` | — |
@@ -565,6 +567,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Regulus Corneas](characters/index/re-zero.md#regulus-corneas) | Re:Zero main light novel | `re-zero:regulus-corneas@light-novel` | — |
 | [Rei](characters/index/tokyo-7th-sisters.md#first-spirit-rei) | Tokyo 7th Sisters game | `tokyo-7th-sisters:first-spirit-rei@game` | — |
 | [Reid Astrea](characters/index/re-zero.md#reid-astrea) | Re:Zero main light novel | `re-zero:reid-astrea@light-novel` | — |
+| [Reina Kousaka](characters/index/sound-euphonium.md#reina-kousaka) | Sound! Euphonium original novels | `sound-euphonium:reina-kousaka@original-novels` | 高坂麗奈 |
 | [Reiner Braun](characters/index/attack-on-titan.md#reiner-braun) | Attack on Titan manga | `attack-on-titan:reiner-braun@manga` | — |
 | [Reinhard](characters/index/re-zero.md#reinhard) | Re:Zero main light novel | `re-zero:reinhard@light-novel` | — |
 | [Reinhard von Lohengramm](characters/index/legend-of-the-galactic-heroes.md#reinhard-von-lohengramm) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | Reinhard von Müsel; ラインハルト・フォン・ローエングラム |
@@ -646,6 +649,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Shoji Mezo](characters/index/my-hero-academia.md#shoji-mezo) | My Hero Academia manga | `my-hero-academia:shoji-mezo@manga` | — |
 | [Shorekeeper](characters/index/wuthering-waves.md#shorekeeper) | Wuthering Waves game | `wuthering-waves:shorekeeper@game` | — |
 | [Shumel](characters/index/konosuba.md#shumel) | Original light-novel continuity, scoped cohort monograph | `konosuba:shumel@original-light-novel` | シュメール・ミード・ひゃんひゃん |
+| [Shuuichi Tsukamoto](characters/index/sound-euphonium.md#shuuichi-tsukamoto) | Sound! Euphonium original novels | `sound-euphonium:shuuichi-tsukamoto@original-novels` | 塚本秀一 |
 | [Siegwald](characters/index/konosuba.md#siegwald) | Original light-novel continuity, scoped cohort monograph | `konosuba:siegwald@original-light-novel` | ジーク; ジークヴァルト; ヴォルフガング・ジークヴァルト |
 | [Sigrika](characters/index/wuthering-waves.md#sigrika) | Wuthering Waves game | `wuthering-waves:sigrika@game` | — |
 | [Sir Nighteye](characters/index/my-hero-academia.md#sir-nighteye) | My Hero Academia manga | `my-hero-academia:sir-nighteye@manga` | — |
