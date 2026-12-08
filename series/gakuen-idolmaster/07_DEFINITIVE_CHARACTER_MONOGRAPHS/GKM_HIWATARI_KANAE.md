@@ -10,7 +10,7 @@ source_boundary: Source Lock 1.2 revision 88, with separately routed earlier Chi
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-12-06 — bounded complete Metamorphose lyric E paragraph; performed1.2 scope preserved; 2026-11-25"
+last_updated: "2026-12-07"
 ---
 
 # Hiwatari Kanae
@@ -77,7 +77,7 @@ The vetted audiovisual handoff identified sixteen recorded takes across eight op
 
 | Responsibility | Japanese primary witness and scope |
 | --- | --- |
-| Formative choice and China’s public/individual purpose | `adv_dear_hkne_000-02-horizontal.txt` L822–867, `adv_dear_hkne_000-04-horizontal.txt` L264–268 and L682–724, `adv_dear_hkne_000-05-horizontal.txt` L476–650, `adv_dear_hkne_001.txt` L264–282 and L421–450. |
+| Formative choice and China’s public/individual purpose | `adv_dear_hkne_000-02-horizontal.txt` L822–867, `adv_dear_hkne_000-04-horizontal.txt` L264–268 and L682–724, `adv_dear_hkne_000-05-horizontal.txt` L190–279, L325–405 and L476–650 ([episode 05 recording and the separate closing voice cues](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#horizontal-episode-zero-part-05)), `adv_dear_hkne_001.txt` L264–282 and L421–450. |
 | Transfer conditions and consent asymmetry | `adv_dear_hkne_001.txt` L474–505 and L538–639. The independent-pass condition is the Producer’s proposal at L498. |
 | Earlier partnership and rivalry | `adv_dear_kcna_024.txt` L136–151, `adv_dear_kcna_023.txt` L337–385, `adv_cidol-kcna-3-016_01.txt` L75–89 and L166–198. Keep the China-track and communication contexts. |
 | Public gaze and explicit aim | `adv_dear_hkne_004.txt` L99–162 and L345–537, `adv_dear_hkne_006.txt` L245–285 and L399–423, `adv_dear_hkne_008.txt` L122–146, L433–479, L504–541 and L669–723; the two inner messages have assigned voice assets at L711 and L723. |

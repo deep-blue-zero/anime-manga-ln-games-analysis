@@ -9,12 +9,24 @@ source_boundary: "Source Lock 1.2 revision 88, the accepted Carbon handoff and e
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-12-07"
 ---
 
 # Hiwatari Kanae — evidence and inspection
 
 Times are seconds from the start of the identified recording. Script line numbers use the Japanese text at Source Lock 1.2. Carbon’s blind and challenger receipts describe what the two sessions actually opened. Audio comparisons against publisher assets identify a take and a clock. They add no listener or observation of emotional delivery. This package reuses the accepted work. [Pinned Japanese scripts](https://github.com/DreamGallery/Campus-adv-txts/tree/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource) · [Playback and receiver scope](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md)
+
+## Horizontal Episode Zero, part 05
+
+**Source correction, 7 December 2026.** The new *AV-CARBON-KNA-001* observation comes from horizontal Episode Zero **05**, `adv_dear_hkne_000-05-horizontal`, in the 298.681-second Japanese upload `3Yx3MmtkN2w` (SHA-256 `99a773c2227d765cf152751c3542a7d9d22e0594f82c7b61c41b4231515557fa`). The December dispatcher pointed to horizontal **04** for this target. Part 04 supplies China's H.I.F. victory and Kanae's reaction there. Part 05 revisits the distance between spectator and performer and contains the closing consultation. The original upload clock is used below. [Part 04 victory](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-04-horizontal.txt#L682-L724) · [Part 05 reflection](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L325-L405) · [Japanese recording](https://www.youtube.com/watch?v=3Yx3MmtkN2w)
+
+| Original recording | What the evidence supports |
+|---|---|
+| Opening, about 0:02–0:24 | Gemini’s dialogue specialist and separate critic report hearing short China vocalizations during Producer-captioned narration. Part 05 gives China distinct voice cues at L46/51/62/63 alongside the Producer’s printed narration. A caption naming the Producer does not identify the overlapping voice. [Opening script](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L12-L70) |
+| Audience, about 2:55–2:58 | A source-frame check near 176.0 s shows Kanae centered among overlapping spectators and penlights under her named caption about supporting China. L374–375 attaches right and left tear effects to Kanae’s eye bones. The source identifies the affected person. The still does not establish whose hands hold the foreground lights or how the audience as a whole feels. [Kanae’s line, voice cue and eye effects](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L346-L375) · [Audience frame location](https://www.youtube.com/watch?v=3Yx3MmtkN2w&t=176s) |
+| Consultation, about 4:46–4:55 | China audibly asks to consult the Producer in the listening accounts. L630 prints that request and L632 assigns its voice. The next China cue at L633 has `volume=0` and a mouth-animation setting. The listeners distinguish this beat from the audible request. A source frame near 290.0 s shows China without diagnostic words; that still alone cannot establish motion, silence or the proposal’s wording. At L650 the Producer reacts in print to a proposal concerning Kanae. [Closing commands and response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L630-L650) · [Consultation frame location](https://www.youtube.com/watch?v=3Yx3MmtkN2w&t=290s) |
+
+The listeners received the Japanese mixed track with pictures sampled at one frame per second. The two original-source picture checks above concern only the indicated instants. The meaning for Kanae rests on her own subsequent request for practical experience at L476–526. It does not require identifying an uncaptioned idol in the intervening montage. [Kanae’s stated purpose](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L476-L526) · [Character reading](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#watching-china-from-the-audience)
 
 ## Character questions and dispositions
 

@@ -91,3 +91,7 @@ Saki projects her call and criticizes the inefficiency she has been watching as 
 ## Care, peer planning and repertoire in speech — 2026-12-02
 
 The seven-scene report **STRENGTHENS** the current character model through different performed responses. Saki's flattered answer to Kotone's rehearsal tease differs from her startled cry and insistence on friendship in the lunch scene. She makes a food-rule exception for Ume, receives Rinami's report eagerly, assesses Temari's endurance and addresses Sena with a role-specific judgment. The trainer controls turn allocation in the lesson. Saki's short pitched quotation and final dorm-room call put her view of inherited repertoire into dialogue. These scopes preserve each speaker's initiative and leave the proposed plans' implementation open. [Exact scenes and limits](GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)
+
+## What Saki calls Mao, 2026-12-07
+
+At support 3-0117 part 03 L89–91 the sisters greet Mao together. The C2 specialist and independent critic hear Saki use Mao’s surname (有村先輩) where Ume uses her given name. The single 一同 caption prints the surname. Both versions preserve the senior address. This is one instance of Saki’s usage in this play scene. [Corresponding cue and edition](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_JAPANESE_VOICE_AND_REGISTER_LEDGER.md#saki-and-ume-greet-mao-in-the-same-caption)

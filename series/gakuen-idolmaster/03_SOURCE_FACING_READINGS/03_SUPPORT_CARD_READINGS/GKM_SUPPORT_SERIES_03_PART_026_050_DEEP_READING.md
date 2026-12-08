@@ -223,7 +223,7 @@ The trio's banter should not be written as uniformly warm. Much of its warmth is
 
 ---
 
-# 6. `story_0030` — Rinami and China: a student-council kindness becomes an inherited ritual
+# 6. `story_0030` — Rinami and China: Rinami shares her senior’s kindness and China promises to pass it on
 
 China is assigned her first festival patrol with Rinami and is overwhelmed by ordinary festival culture: baby castella, glowing bracelets, spiral food, shaved ice. Rinami correctly infers that China has never attended a festival and decides that they can enjoy it while completing the patrol.
 
@@ -237,7 +237,7 @@ Part 3 makes the inheritance explicit. Rinami takes China to a quiet place to wa
 
 - **Rinami → China — PROMOTE/STRENGTHEN:** senior care is explicitly intergenerational; Rinami reproduces care she once received.
 - **China — STRENGTHEN:** her sheltered background includes absence of common festival experiences, not merely lack of technical/social competence.
-- **Student council — PROMOTE:** institutional culture includes informal memory transmission and protected rituals that are not written rules.
+- **Student council — PROMOTE:** a council relationship gives private generosity a route beyond the first two people. China promises to tell a future junior if she has one (L150–174); that next handoff remains prospective. [Japanese support 3-0030-03 L80–174](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0030_03.txt#L80-L174)
 
 ### Phase-8 formulation
 
@@ -962,6 +962,6 @@ The result is a stronger downstream reconstruction model:
 
 > **Model not only what a character does for someone she cares about, but what she remembers, repeats, revises, hands forward, and refuses to recreate.**
 
-For Phase 6, the highest-priority promotions from this tranche are Temari–Misuzu repaired-state architecture; Ume–China–Hiro friendship maturation; Sumika–Lilja origin-to-reciprocity continuity; Sena–Rinami private/public role permeability; Mao–Rinami ordinary intimacy plus Valentine coding; and Temari–Lilja reciprocal trust. For Phase 8, `Campus mode!!`, student-council ritual transmission, and dorm tradition should be treated as examples of institutional continuity enacted through interpersonal care.
+For Phase 6, the highest-priority promotions from this tranche are Temari–Misuzu repaired-state architecture; Ume–China–Hiro friendship maturation; Sumika–Lilja origin-to-reciprocity continuity; Sena–Rinami private/public role permeability; Mao–Rinami ordinary intimacy plus Valentine coding; and Temari–Lilja reciprocal trust. For Phase 8, compare `Campus mode!!` and dorm tradition with two ways festival practices continue. In support 3-0069, Tsubame calls watching the fireworks together after patrol a council custom. In 3-0030, Rinami shares the place her senior once showed her. Whether China will have a junior and a chance to repeat that kindness remains open. [Tsubame and the council after patrol, L12–39](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0069_03.txt#L12-L39)
 
 The next architecture-defined support boundary is `support_series_3_part_051-075.dialogue.txt` → `GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING.md`.

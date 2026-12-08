@@ -951,17 +951,9 @@ Misuzu's route treats direct anger as acquired relational competence. She later 
 
 *(2026-11-15; GKM-SAA-084.)* Misuzu's own account of the unit, including the reproaches she still remembers, the concession of the centre to Temari and the promise she let Rinha 'cut into', is in §5.2.1; her account of Rinha's distress remains her belief, contested by Rinha.
 
-## 5.7 Post-rupture residue — care persists after permission is revoked
+## 5.7 Post-rupture residue — a familiar act becomes a question
 
-Support Series 1 provides one of the best small-scale SyngUp scenes.
-
-After the rupture, Misuzu no longer directly hands Temari the drink and towel she prepared.
-
-She still prepares them.
-
-This distinction should govern the entire repair model:
-
-> **separation can revoke delivery permission without erasing the care habit.**
+**REVISE, 2026-12-07.** Misuzu says she has prepared Temari’s extra drink and towel. She catches herself, says she no longer needs to do this and then considers leaving them by Temari’s things. The SyngUp! history makes the changed relationship intelligible. In this scene the limit is one Misuzu voices to herself. Temari gives the trainer her own plans for further practice and never says what help she would welcome. Misuzu’s indirect plan may respect that distance or preserve a caretaking role without asking. The choice matters even though the scene ends before its outcome. [Japanese support 1-0010-01 L52–98](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0010_01.txt#L52-L98)
 
 The pair's grievance likewise contains active defense. Temari complains about Misuzu, but resists an outsider flattening Misuzu into a bad person. Misuzu can describe the training incompatibility without retroactively denying affection.
 

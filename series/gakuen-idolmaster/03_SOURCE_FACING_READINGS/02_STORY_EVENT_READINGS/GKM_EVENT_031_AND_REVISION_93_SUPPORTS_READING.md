@@ -123,6 +123,10 @@ The final part shifts to childhood and present roughhousing. Saki recalls runnin
 
 The contrast is not proof that physical roughness is never conflict. It shows how these sisters classify and enact a relationship-specific form of play, with continuing retaliation, enjoyment and competition. Mao participates rather than remaining the permanent observer/caregiver. Her previously established only-child history can make her expressed envy legible, but this scene itself does not specify that she wishes for a sibling; importing that cause as a direct statement would overread the line.
 
+### The sisters greet Mao, 2026-12-07
+
+The fixed part 03 caption gives 一同 a single surname address. It assigns Saki and Ume separate, overlapping voice cues. The December C2 specialist and independent critic hear Saki say 有村先輩 and Ume say 麻央先輩. The critic replayed the mixed excerpt at approximately 04:40–04:44.5 in the retained parent, including the greeting at 04:41–04:42 and Ume’s short onset. The sisters share the greeting and the honorific while choosing different names for Mao in this exchange. It supplies one situated example of each sister’s address. The underlying Japanese remains as printed. [Japanese support 3-0117-03 L89–91](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0117_03.txt#L89-L91) · [retained performance, 04:41](https://www.youtube.com/watch?v=iNqsXx-e9dM&t=281s)
+
 ## Consequences and limits
 
 The new textual evidence mostly strengthens and specifies the matured character models. Mao's princehood remains a chosen ethical and theatrical project, but the new ordinary-life witnesses prevent it from swallowing her privacy, teasing, food habits and wish to play. Tsubame's heroic vocation remains sincere and personally imaginative, but the children's show reminds the analysis that intent, technical skill and reaching an audience are distinct achievements. Saki's care becomes more recipient-sensitive through admitted uncertainty and usable advice, while Ume's affection, physicality and competitive response retain their relationship-specific forms.

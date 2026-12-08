@@ -9,7 +9,7 @@ source_boundary: "Source Lock 1.2 revision 88 through Dear 010, Produce Series 0
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-12-07"
 ---
 
 # Hiwatari Kanae — audiovisual analysis
@@ -23,6 +23,7 @@ The [Metamorphose whole-text reading](GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT
 | To follow | Read |
 | --- | --- |
 | Kanae’s early story, dialogue and emotional delivery | [Integrated reading, from requested imitation to public address](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#what-kanae-agrees-to-perform) |
+| Why watching China compete leads Kanae to seek firsthand experience | [Horizontal Episode Zero 05, character reading](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#watching-china-from-the-audience) and [corrected recording, captions and voice cues](GKM_KANAE_EVIDENCE_AND_INSPECTION.md#horizontal-episode-zero-part-05) |
 | The uses of shared repertoire, her first original, and differences between stage and illustrated editions | [Integrated reading, music and editions](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#a-song-chosen-with-her-and-claimed-by-her) |
 | Which recording supports a claim, who inspected which edition, and which corrections carry forward | [Evidence and inspection accounting](GKM_KANAE_EVIDENCE_AND_INSPECTION.md) |
 | Native Produce outcomes, partial voice takes and the next evidence that would change the answer | [Produce evidence](GKM_KANAE_EVIDENCE_AND_INSPECTION.md#produce-voice-matches-and-result-screens) and [reassessment triggers](#what-would-change-this-reading) |

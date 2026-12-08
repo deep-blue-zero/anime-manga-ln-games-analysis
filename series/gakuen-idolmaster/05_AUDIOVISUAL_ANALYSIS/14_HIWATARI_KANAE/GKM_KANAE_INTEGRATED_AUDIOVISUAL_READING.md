@@ -9,12 +9,18 @@ source_boundary: "Source Lock 1.2 revision 88 and the individually identified Ca
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-12-07"
 ---
 
 # Hiwatari Kanae — dialogue, song and the decision to appear
 
 A stand-in’s job gives Kanae an excellent reason to take the center mark. It gives her little preparation for what happens when the light comes on and a member of staff asks her to sing. Later, alone in front of an audience, she can address strangers with the same respect she uses in service. The strongest comparison is between the purposes her voice serves in these scenes. A fixed personality trait such as shyness leaves out her pleasure in singing, her professional competence and her ability to refuse an assignment.
+
+## Watching China from the audience
+
+After China's H.I.F. victory, Kanae finds herself picking up something China forgot at school. The task is familiar. The classroom reminds her how much of China's working life now unfolds elsewhere. Misuzu notices that Kanae looks lonely and suggests that two people can keep the same stride yet see different things from different heights. Kanae takes up that thought in her own words. As her caption speaks of reaching the same height so she can continue supporting China, the recording places her among the audience penlights. The script gives Kanae the tear effects in that shot. Distance matters to Kanae, although she initially questions Misuzu’s suggestion that she looks lonely (L198–214). Her tears leave room for pride in China as well as a sense of separation. What Kanae wants to do about the distance is clearer in her next conversation. [Misuzu’s question and Kanae’s answer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L190-L389) · [Episode 05, audience shot](https://www.youtube.com/watch?v=3Yx3MmtkN2w&t=176s)
+
+Kanae asks about public classes and open-campus opportunities. She wants firsthand experience of the work China does so she can support her better. Performing has become a practical possibility that Kanae herself goes looking for, even while she gives service as her reason. When China hurries off with an idea, Kanae asks where she is going. Her uncertainty matters. Kanae has initiated the search for experience; China's consultation with the Producer is a further initiative whose contents Kanae has yet to hear. [Their exchange and China’s departure](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L476-L602) · [Closing consultation](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L630-L650) · [Edition, voice and picture evidence](GKM_KANAE_EVIDENCE_AND_INSPECTION.md#horizontal-episode-zero-part-05)
 
 ## What Kanae agrees to perform
 

@@ -449,7 +449,7 @@ Phase-4 relationship hypothesis promoted for Phase 6 testing: relation produces 
 | Lilja ↔ Sumika | **STRENGTHEN** | S0006/S0007 ordinary micro-myths, lottery luck, shared ice cream, karaoke, and affect contagion provide low-stakes substrate for later REVERSI intimacy |
 | Sumika ↔ Kotone | **STRENGTHEN** | S0007 concrete pleasure (crepe promise) is used knowingly to restore Kotone's work affect |
 | China ↔ Ume ↔ Hiro | **STRENGTHEN** | S0008/S0009 friends track concrete training progress, joke about low status, and define differentiated next goals without denying incompetence |
-| Misuzu ↔ Temari | **PROMOTE — Phase-6 SyngUp evidence** | S0010 direct delivery has ended but care habit persists through drink/towel preparation and indirect placement; separation ≠ emotional extinction |
+| Misuzu ↔ Temari | **PROMOTE — Phase-6 SyngUp evidence** | S0010 (REVISE 2026-12-07) Misuzu reports the supplies are ready and proposes leaving them by Temari’s things. Whether she acts or Temari welcomes it stays OPEN. Separation leaves the care habit intact. |
 | Misuzu ↔ Ume | **STRENGTHEN** | S0010 low-pressure baking rapport includes Ume's gratitude and Misuzu's willingness to accept reciprocal help |
 | Sena ↔ Rinami | **STRENGTHEN** | S0011 recruitment planning and incoming-student preparation show ordinary governance work beneath dramatic succession ideology |
 | Tsubame ↔ Saki | **STRENGTHEN** | S0012 precise technical mentorship and recognition of coachability/etiquette precede later senior-junior respect |
@@ -566,7 +566,7 @@ Phase-4 relationship hypothesis promoted for Phase 6 testing: relation produces 
 | Mao ↔ Rinami | **STRENGTHEN / OPEN** | laundry, tea, homework/craft, mutual admiration; Valentine black-coffee chocolate cue associates strongly with Mao | preserve ordinary intimacy; romantic coding open, not adjudicated |
 | Temari ↔ Lilja | **PROMOTE** | fireworks, philosophical exchange, skating lesson, hand-holding under fear, direct thanks | reciprocal-teaching peer dossier |
 | Sena ↔ Kotone | **STRENGTHEN / REVISE** | running pursuit correctly identifies growth potential but uses Sena's elite dosage; Kotone converts irritation into self-authored effort | distinguish genuine belief from poor calibration and consent friction |
-| Rinami → China | **PROMOTE** | festival viewing spot received from a former senior is deliberately handed to China with instruction to pass it onward | institutionalized care-transmission dossier |
+| Rinami → China | **PROMOTE** | Rinami shares the spot with China and asks her to tell a future junior. China promises; a later handoff is open. | personal transmission through a council relationship |
 | Mao → Lilja | **STRENGTHEN** | dorm sweet-potato tradition and migration affirmation become senior care; Lilja reciprocates with Swedish food knowledge | cultural/institutional reciprocity |
 | Saki ↔ Sumika | **PROMOTE** | Sumika turns rest/play into challenge; Saki accepts arcade leisure without surrendering competitive identity | leisure-expansion / peer-competition dossier |
 

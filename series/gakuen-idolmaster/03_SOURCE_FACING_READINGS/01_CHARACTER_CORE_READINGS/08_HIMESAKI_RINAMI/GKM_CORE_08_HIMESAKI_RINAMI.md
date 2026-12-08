@@ -885,7 +885,7 @@ This makes `ガラクタロード` a high-priority AV falsification object: if t
 
 ### Support evidence: transmission in ordinary life (2026-11-15, GKM-SAA-108)
 
-STRENGTHEN. The same structure appears in council life (C4). Rinami shows China a private festival viewing place, explaining that a student-council senior, since graduated, showed it to her after finding her there (`adv_csprt-3-0030_03.txt` L80–L119). Something received from a senior passes to a junior. Limit: a modular state; the reading also treats it as an inherited council ritual.
+STRENGTHEN. The same structure appears in council life (C4). Rinami shows China a private festival viewing place and tells China how a senior found her when she lost the rest of the volunteer group. The senior invited her to watch the fireworks together. Rinami now shares the place with China alone and asks her to introduce a future junior if she has one. China explicitly promises. **REVISE, 2026-12-07.** Within this support, we witness how a personal inheritance might become a tradition. Its next enactment remains unknown. [Japanese support 3-0030-03 L80–174](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0030_03.txt#L80-L174)
 
 ---
 
