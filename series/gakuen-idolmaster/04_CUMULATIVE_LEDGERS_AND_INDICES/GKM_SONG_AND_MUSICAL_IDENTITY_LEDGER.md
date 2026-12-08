@@ -14,6 +14,12 @@ supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT re
 
 # SONG AND MUSICAL IDENTITY LEDGER
 
+<a id="mao-school-film-and-fever"></a>
+
+## A jingle inside remembered care
+
+Q571 contains a local commercial jingle sung by Mao during illness. Its narrative importance is Kotone’s response about protecting her throat. It is separate from the released solo and duet editions and does not add a complete song source. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="sumika-ballet-festival"></a>
 
 ## Private Glitter in the Shiun Sumika portrait

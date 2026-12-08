@@ -10,6 +10,12 @@ last_updated: "2026-12-03"
 
 # Arimura Mao — guarded dialogue and sonic scope
 
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s voice and her friends’ last words
+
+In the school film an objection to a narrator, a cough and the change into practical advice can be heard separately. The younger student’s objection appears unvoiced over Mao’s image. In the fever story the quiet spoken thanks, the later apology and the closing breath are all directed to Kotone, at different times and for different reasons. [School film and fever memory](GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## December 7 review of Mao’s two P0 recordings
 
 At Q651 the start and recovery of Mao’s pledge precede her decision to accept Temari’s practical help. At Q709 the junior names the perfect prince. Mao thanks her and qualifies the obligation in her own words. The promise, counsel and thanks can be heard within the identified excerpts. Exact tremor, blush and a fixed private cost of princely presentation remain open. [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)

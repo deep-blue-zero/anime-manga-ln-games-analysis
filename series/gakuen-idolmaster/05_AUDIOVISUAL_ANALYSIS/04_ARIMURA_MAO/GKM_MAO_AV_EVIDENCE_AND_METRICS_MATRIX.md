@@ -15,6 +15,12 @@ parent_authority: GKM_MAO_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 # ARIMURA MAO — AV EVIDENCE AND METRICS MATRIX
 
+<a id="mao-school-film-and-fever"></a>
+
+## Two event recordings and their controls
+
+Q530 uses nine replayed intervals. At child 76.958 Rinami’s call is fully printed while its final sound is outside the new hearing. Q571 uses thirteen intervals with gaps. At child 200.500 Kotone’s full line remains on screen and Mao’s new box begins by 201.000. Neither sequence authorizes continuous-motion or exact-motive claims. [School film and fever memory](GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## Subsequent edition-specific claim rows · December 7
 
 | Own answer | Decisive evidence | Rival account or limit |

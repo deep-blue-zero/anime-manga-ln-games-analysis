@@ -10,6 +10,12 @@ last_updated: "2026-12-03"
 
 # Arimura Mao — scoped audiovisual addendum
 
+<a id="mao-school-film-and-fever"></a>
+
+## School film and fever memory
+
+Mao’s coffee protest, cough, offer of help and exit belong to Q530. The closing appraisal belongs to Rinami. Q571 places the jingle and quiet thanks in the earlier caregiving scene, then the apology and wordless response in the present. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## Two later tests of the princely senior · December 7
 
 The stammered pledge at Q651 and the quiet hesitation over height at Q709 change the local rhetorical task. Mao recommits herself in the first instance and gives Lilja room to affirm her in the second. Temari’s inward admiration and Lilja’s explicit compliment belong to different observers. The native recordings permit both real effort and warmth within the senior role. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)

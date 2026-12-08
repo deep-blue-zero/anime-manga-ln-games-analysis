@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual file index
 
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s two guarded event studies
+
+The recording study covers Mao’s filmed school day and Kotone’s memory of Mao’s fever. It links both provider clocks, speaker corrections and the complete portrait. [School film and fever memory](04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Himesaki Rinami’s four support recordings

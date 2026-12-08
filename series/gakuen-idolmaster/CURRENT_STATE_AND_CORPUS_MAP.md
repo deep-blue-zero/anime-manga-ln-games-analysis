@@ -16,6 +16,12 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+<a id="mao-school-film-and-fever"></a>
+
+## Arimura Mao’s completed portrait
+
+Mao can choose princely work while welcoming a junior’s judgment about how it looks. The complete portrait follows her from childhood casting through competing stage roles, dorm life and the occasions when she needs care. Q530 and Q571 provide her final two central event answers. Mao is the twelfth completed portrait in the historical roster. Across the separate December reviews through Q530, 185 distinct guards have supplied 235 character answers (169 P0 and 66 P1). The earlier numbered Manifest 52 remains at 165 guards and 214 answers. [School film and fever memory](05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Rinami’s story, songs and four final central support questions

@@ -24,6 +24,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GKM RELATIONSHIP SYSTEMS II - RIVALRY, FRIENDSHIP, CLASS, AND SUCCESSION
 
+<a id="mao-school-film-and-fever"></a>
+
+## Two friends as witnesses to Mao’s role
+
+Rinami can tease Mao’s presentation on camera and choose to end with admiration. Kotone tells Mao that the others wanted to help. Neither friend simply confirms Mao’s view of what a senior owes; both add a perspective Mao could not supply herself. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Rinami passes on an invitation

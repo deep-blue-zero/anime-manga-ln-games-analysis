@@ -11,6 +11,12 @@ status: "active; cumulative; historical source, phase and recording scopes prese
 
 # LEGACY CLAIM REVISION LEDGER
 
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s ordinary conduct and the prince claim
+
+REVISE the school-film and fever readings where a narrator’s assessment or remembered third party supplied Mao’s perspective. Preserve Mao’s concrete acts of aid and gratitude. Leave the exact cause of the cough and final nonlexical response open. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## December 7 support corrections · Focalization, outcome and edition
 
 Q595 REVISE to Misuzu’s intended indirect aid. The completed placement and recipient response are unverified. Q650 retains her dietary planning while assigning the nutritionist to Sena. Q795 retains Misuzu’s joy but rejects a distinct train rumble and visible coast in part 01. Q651 attributes the fear-and-duty inference to Temari, and Q709 the perfect-prince compliment to Lilja. Both Mao readings gain strength without access to a hidden motive. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

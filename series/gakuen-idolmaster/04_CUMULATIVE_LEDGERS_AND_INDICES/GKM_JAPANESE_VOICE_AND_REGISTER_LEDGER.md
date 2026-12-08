@@ -11,6 +11,12 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # JAPANESE VOICE AND REGISTER LEDGER
 
+<a id="mao-school-film-and-fever"></a>
+
+## Whose voice carries the appraisal
+
+In Q530 the junior’s printed refusal has no separate spoken voice, while Rinami’s narration calls Mao a prince. In Q571 the words of Mao’s apology and the later punctuation marking Mao’s response to Kotone belong to distinct turns. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Rinami’s printed marks and participants’ address

@@ -22,6 +22,12 @@ do_not_use_as_current_authority: false
 
 # GKM EVENTS 021+ DEEP READING
 
+<a id="mao-school-film-and-fever"></a>
+
+## Event 022 part 03 · The person absent from the memory
+
+Kotone can tell Mao how the residents responded precisely because Mao missed their conversation. Mao’s own apology comes earlier. Her final answer to Kotone’s declaration is voiced without a new lexical apology. [School film and fever memory](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 > **REVISE — v1.3, 2026-11-25. Hiro’s inquiry and report, Temari’s choice and Misuzu’s account of giving.** The earlier reading treated Temari’s request for help as contradicting her description of the friendship and credited Hiro with knowing Misuzu’s intentions. Temari disputes the label and still chooses Hiro’s help. Misuzu describes giving in her own terms. Hiro reaches a conditional interpretation, brings Temari a clue and reports separately to Misuzu. Temari proposes making the CD and later says she sang both songs on it. The previous wording is preserved in v1.2.
 
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** First versioned revision; the text before this date, including the 2026-11-12 Source Lock 1.1 pointer at the end, counts as v1.0. Dated notes mark each change: §1.3 and §8 "branch-gated" defined as continuity gating, with Event 029 main-01 choice-invariant (GKM-SAA-273, PRESERVE gating, REVISE terminology); §1.3 the Event 024 culture festival linked to Event 028, with the dating tension left OPEN (GKM-SAA-270); §2.1 boundary condition on Rinami's protective command (GKM-SAA-271, STRENGTHEN); §2.4 and §10 Tsubame's E021 transition relabelled from REVISE to STRENGTHEN (origin datum) (HSCA-108); §2.5 the observation-deck memory reattributed to Tsubame (GKM-SAA-030, REVISE); §3 Sena's unspecified help with Kotone's work load (GKM-SAA-156, STRENGTHEN); §5.4 the `ENDLESS DANCE` commons arises from competing possessive claims (HSCA-028, STRENGTHEN); §10 and §18 owner-policy note on core integration (GKM-SAA-104). Earlier formulations stay in place beside each note.

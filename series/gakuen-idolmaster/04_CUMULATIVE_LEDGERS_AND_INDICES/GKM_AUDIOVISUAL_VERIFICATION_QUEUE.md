@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.13"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
 revision_note: "2026-12-06. Adds the reviewed nonblocking disposition for the Event031 deputy written portrait, retaining the overlapping request as pending/uninspected. Earlier: adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated;1.3 retained availability only"
@@ -14,6 +14,12 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 ---
 
 # AUDIOVISUAL VERIFICATION QUEUE
+
+<a id="mao-school-film-and-fever"></a>
+
+## December 8 · Mao’s two event requests resolved
+
+Q530 and Q571 now have own-person decisions at the named recordings. Q530 supplies 9 focused fragments and Q571 supplies 13. Neither answer assigns a second person, a new song edition or a further event part. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
 
 <a id="rinami-four-supports"></a>
 

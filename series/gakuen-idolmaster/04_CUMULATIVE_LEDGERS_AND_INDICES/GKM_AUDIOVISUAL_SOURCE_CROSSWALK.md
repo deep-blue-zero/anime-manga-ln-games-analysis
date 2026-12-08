@@ -14,6 +14,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # AUDIOVISUAL SOURCE CROSSWALK
 
+<a id="mao-school-film-and-fever"></a>
+
+## Two Japanese Mao event editions
+
+Event 017 part 02 uses maJ15KFNcL8 at provider 247.950–390.700 s. Event 022 part 03 uses 0GYf2Vyyr-Q at 678.000–875.000 s. The guard bounds, focused media fragments and original script rows are identified in the receiving record. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Four guarded support comparisons for Himesaki Rinami

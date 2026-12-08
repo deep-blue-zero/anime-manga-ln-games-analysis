@@ -12,6 +12,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # CHARACTER STATE LEDGER
 
+<a id="mao-school-film-and-fever"></a>
+
+## When Mao interrupts and when Mao receives
+
+In the school film her role permits a quick interruption for someone outside her course. When ill she accepts care and names what she wants, then apologizes for ignoring the trainer. She can listen to a friend contradict her account of being a burden. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Rinami’s agency across four supports

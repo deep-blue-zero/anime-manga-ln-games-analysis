@@ -11,6 +11,12 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 
 # PRIMARY SOURCE LOCATOR LEDGER
 
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s school film and fever locators
+
+Event 017 part 02, L60–147 and L159–295, separates commentary from action. Event 022 part 03, L143–307, L338–366 and L385–462, distinguishes food, thanks, apology and the last wordless turn. Both Japanese scripts are pinned at revision 88. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Four support recordings for Rinami

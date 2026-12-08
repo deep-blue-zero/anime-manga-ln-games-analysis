@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual analysis
 
+<a id="mao-school-film-and-fever"></a>
+
+## Arimura Mao · School film and fever memory
+
+Two later event studies resolve Mao’s own school-film and fever questions. The reader-facing sources preserve the respective speakers, time windows and limits. [School film and fever memory](04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Himesaki Rinami’s four support exchanges

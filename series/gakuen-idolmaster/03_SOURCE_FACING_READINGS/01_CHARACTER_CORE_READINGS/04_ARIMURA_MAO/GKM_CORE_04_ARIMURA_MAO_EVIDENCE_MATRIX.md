@@ -26,6 +26,12 @@ source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; 
 
 # ARIMURA MAO — EVIDENCE AND FALSIFICATION MATRIX
 
+<a id="mao-school-film-and-fever"></a>
+
+## Two tests of the princely role
+
+Q530 supports practical aid and a cultivated public role together. Rinami’s narration about milk and sugar is distinct from Mao’s self-report. Q571 separates an explicit apology, spoken thanks and a final nonlexical response. A concealed preference, the cause of a cough and exact private affect remain open. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## Tests of public steadiness and dependence · December 7
 
 **Q651:** a prediction that Mao will insist on working alone fails when she accepts Temari’s division of labor. A prediction that she must privately conquer fear to protect others also exceeds the evidence. Temari owns that account. **Q709:** an uncomplicated performance of senior certainty is challenged by Mao’s explicit admission of haste and her stammer about height. A theory of concealed despair fails to explain the easy gratitude listeners also hear in her answer to Lilja. The recordings support role-specific responsibility that can accommodate receiving something from a junior. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)

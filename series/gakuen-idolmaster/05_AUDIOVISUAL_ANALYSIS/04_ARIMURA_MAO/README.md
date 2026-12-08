@@ -15,6 +15,12 @@ last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing
 
 # Arimura Mao — audiovisual analysis
 
+<a id="mao-school-film-and-fever"></a>
+
+## Arimura Mao · School film and fever memory
+
+Two later event studies resolve Mao’s own school-film and fever questions. The reader-facing sources preserve the respective speakers, time windows and limits. [School film and fever memory](GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## Dorm duty and junior counsel · December 7
 
 Start with the two accepted Mao answers for her response to Temari’s offer of help (Q651) and to Lilja’s appreciation after late practice (Q709). Both distinguish what Mao acknowledges from what her junior thinks of her. At the five-scene December 7 checkpoint, Mao has two open central P1 questions (Q530 and Q571). [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)

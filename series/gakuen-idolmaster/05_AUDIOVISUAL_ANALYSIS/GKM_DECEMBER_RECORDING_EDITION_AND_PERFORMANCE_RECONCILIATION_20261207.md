@@ -14,6 +14,12 @@ do_not_use_as_current_authority: false
 
 # What the December recordings change
 
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s filmed day and Kotone’s fever recollection
+
+December A-026 and A-027 receive person-specific REVISE dispositions. A concern printed before a cutoff need not have finished sounding. The junior’s school-course objection and Kotone’s report about the dorm do not belong to Mao. [School film and fever memory](04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## Four additional Rinami support exchanges

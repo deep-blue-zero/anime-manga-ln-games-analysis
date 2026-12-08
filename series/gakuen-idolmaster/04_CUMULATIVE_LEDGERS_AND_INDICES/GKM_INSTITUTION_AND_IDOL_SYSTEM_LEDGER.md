@@ -11,6 +11,12 @@ status: "active; cumulative through Phase 6 side-character synthesis; dated1.3 t
 
 # INSTITUTION AND IDOL-SYSTEM LEDGER
 
+<a id="mao-school-film-and-fever"></a>
+
+## Daily schedules and the course boundary
+
+Mao recommends an attainable schedule and daily practice, yet interrupts the school film to help a general-course student. Her view that a course does not change someone’s need is explicit. In the fever story she holds herself responsible as a third-year for ignoring the trainer. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 <a id="rinami-four-supports"></a>
 
 ## How a council senior’s example travels

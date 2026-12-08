@@ -31,6 +31,12 @@ source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; 
 
 # GKM CORE 04 — ARIMURA MAO / 有村麻央
 
+<a id="mao-school-film-and-fever"></a>
+
+## When someone else tells Mao who she is
+
+Mao willingly abandons Rinami’s camera schedule to help a younger student outside her course. Rinami gets the last word on princehood. With Kotone, Mao can specify the food she wants and apologize for ignoring the trainer. Kotone’s assurance draws a wordless sound. These are two ways of receiving a friend’s account of her. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## What Mao lets a junior do for her · December 7
 
 A princely reputation does not require Mao to occupy the giving side of every exchange. On dorm duty she initially invokes her responsibility when Temari asks to borrow half the bottles to help, then thanks her once she points out they will finish faster. In the practice room Mao can counsel patience precisely because she admits that being in her third year makes her impatient. Lilja’s praise of her singing and princely example draws a grateful answer qualified by the juniors in whose presence Mao wants to live up to it. Her hesitation about height is genuine evidence of awkwardness in that turn. Its purpose and its depth remain open. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)

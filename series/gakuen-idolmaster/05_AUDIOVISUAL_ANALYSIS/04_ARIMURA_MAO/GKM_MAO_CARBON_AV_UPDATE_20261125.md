@@ -13,6 +13,12 @@ last_updated: '2026-11-25'
 
 # Arimura Mao audiovisual reconciliation
 
+<a id="mao-school-film-and-fever"></a>
+
+## Two December corrections for Mao
+
+The later named recordings refine the school-film and fever accounts. Rinami voices the prince appraisal. Kotone describes offers made when Mao was absent. The earlier Carbon observations and their edition boundaries retain their own dates. [School film and fever memory](GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
 ## Later support recordings · December 7
 
 The dorm leader allows Temari to turn help into a workable division of labor. The late-practice senior allows Lilja’s compliment to stand while limiting what she undertakes as a prince. These scenes strengthen two conditional forms of Mao’s composure. The November clauses keep their original recording editions and attribution. [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
