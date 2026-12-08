@@ -207,3 +207,7 @@ The received support dialogue gives distinct responses for Lilja, Rinami and Sum
 The current dialogue additions cover Lilja P1 Q523 and Rinami P0 Q736/Q797. Mao 023 also has four original picture checks in its existing revision 93 communications analysis.
 
 [Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## Previously inspected December targets
+
+The December handoff reused eighteen Rinha scene decisions, eleven earlier character claims and six Kanae targets. The eleven include recommendations and decisions of different weights. [Find each earlier scene and its actual authority](GKM_DECEMBER_REUSE_OF_THIRTY_FIVE_PRIOR_TARGETS_20261207.md).

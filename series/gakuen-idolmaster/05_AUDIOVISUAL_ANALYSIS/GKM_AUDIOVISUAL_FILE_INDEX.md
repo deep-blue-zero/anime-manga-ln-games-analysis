@@ -230,3 +230,7 @@ Three exact physical guards file six separately attributed support answers. The 
 One numbered Hiroshima staging case and two independently received support scenes. Lilja’s senior address and audience rationale, Rinami’s hushed chocolate description, and the cut-off festival reminiscence have separate listeners, sources and speaker limits.
 
 [Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+## Previously inspected December targets
+
+[Thirty-five previously inspected targets reused in December](GKM_DECEMBER_REUSE_OF_THIRTY_FIVE_PRIOR_TARGETS_20261207.md) identifies each Rinha interval, the scope of eleven older character claims and the recorded source of each of six Kanae targets.

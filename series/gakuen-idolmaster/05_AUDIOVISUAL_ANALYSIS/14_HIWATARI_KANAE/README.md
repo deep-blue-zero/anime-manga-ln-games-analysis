@@ -41,3 +41,7 @@ The [Metamorphose whole-text reading](GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT
 - New material identifying the speaker behind the blackout in China’s separate P3 scene would affect that attribution. The episode is outside the evidence used here for Kanae’s performed address.
 
 [Series audiovisual index](../README.md) · [Carbon playback reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md) · [Residual evidence register](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md)
+
+## Previously inspected December targets
+
+The December reviewers reused four revision-88 targets, the Dear upload and the separate full 3D *初*. The Dear 004 walk request for *Wonder Scale* and her fragment of *初* as a stand-in belong to different moments. [The six Kanae targets and their recording evidence](../GKM_DECEMBER_REUSE_OF_THIRTY_FIVE_PRIOR_TARGETS_20261207.md#kanaes-four-revision-88-targets-and-two-debut-objects).
