@@ -11,6 +11,10 @@ status: "active; cumulative; historical source, phase and recording scopes prese
 
 # SUPPORT AND EVENT PARTICIPANT INDEX
 
+## Five support performances · Who speaks for whom
+
+Mao owns Q651 with Temari (2-0045 part 02) and Q709 with Lilja (3-0007 part 03). Misuzu owns Q595 (1-0010 part 01, planned aid for Temari), Q650 (2-0042 part 02, speaking with Sena about absent recipients) and Q795 (3-0096 part 01, traveling with Temari). A reference to Kotone or Rinha supplies no speaking turn or answer for either in these reviewed passages. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
 ## Schema

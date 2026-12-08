@@ -28,6 +28,10 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # GKM CORE 11 — HATAYA MISUZU / 秦谷美鈴
 
+## Who can answer for Misuzu’s care and pleasure · December 7
+
+When direct aid feels out of place Misuzu can redesign the encounter so she need never ask the recipient. Her decision about a towel and drink leaves room for Temari, while still letting Misuzu determine how the help should reach her. Her annual chocolate comes with plans for other meals. Neither conversation supplies Temari’s consent. On the train Misuzu can speak for herself. She asks whether she may be excited and later says that making new memories with Mari-chan after making up pleases her. Temari notices how animated she looks and privately interprets her sleep. Those perceptions and Misuzu’s own explanation answer different questions. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 ## What the supplementary song texts establish
 
 Dear 010 L264–299 records Misuzu’s desire for recognition. In Dear 032, Temari supplies the interpretation of seeing her friend cry. The two songs offer different models of access to another person’s attention. [海奏ララバイ](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L264–299](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_010.txt#L264-L299).

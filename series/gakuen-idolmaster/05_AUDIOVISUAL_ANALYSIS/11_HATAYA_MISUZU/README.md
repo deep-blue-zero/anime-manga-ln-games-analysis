@@ -16,6 +16,10 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # Hataya Misuzu — audiovisual analysis
 
+## Three decisions by Misuzu · December 7
+
+Q595 revises the towel and drink to a stated plan with an unconfirmed outcome. Q650 strengthens the account of care becoming dietary planning. Q795 strengthens Misuzu’s own declaration of pleasure after reconciliation and corrects two train-scene observations. At the five-scene December 7 checkpoint, Misuzu has two open P1 questions (Q575 and Q803). [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 **Current recorded comparison.** Misuzu gives her own reasons for volunteering, examines the proposals, and suggests turning Ume’s idea into practical work. She asks for the floor before proposing that they finish the work together. Her earlier formal apology is separately audible, with the ensuing self-description crossing the first guard. The plan leaves her private motives and the final result open. [Guarded Event 005 and 024 adjudication](../GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#ume-and-misuzu-agree-to-work-together)
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)

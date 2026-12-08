@@ -12,6 +12,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # RELATIONSHIP STATE LEDGER
 
+## Five bounded support interactions · December 7
+
+Temari–Mao Q651 ends in accepted practical help. Lilja–Mao Q709 ends in thanks with a qualification about the senior role. Misuzu–Temari Q595 leaves an intended provision unconfirmed. Misuzu–Sena Q650 distinguishes an account of making chocolate for Temari from Sena’s decision about Kotone. Misuzu–Temari Q795 directly voices pleasure in renewed companionship. The participants’ thoughts, judgments and responses remain individually attributable. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-ballet-festival"></a>
 
 ## Sumika with China, Saki and Temari

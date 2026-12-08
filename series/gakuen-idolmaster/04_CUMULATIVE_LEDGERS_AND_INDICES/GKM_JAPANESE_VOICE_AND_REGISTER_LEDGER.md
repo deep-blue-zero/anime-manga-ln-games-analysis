@@ -11,6 +11,10 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # JAPANESE VOICE AND REGISTER LEDGER
 
+## What the printed and performed turns assign to each speaker
+
+Mao’s hesitant L142 search pledge gains force after the startled exchange. At L137 Mao thanks Lilja and begins her qualification about being in front of juniors. In L142 she completes the thought about being a perfect prince in her own way. Misuzu’s Q595 L78 contains an ellipsis with a separately reported sigh. The readers differ on the audible final particle at the end of L92. Q795 L53 sounded questioning, while L170 and L176 are separate turns about renewed memories and her pleasure. A displayed line boundary cannot time phonation. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-ballet-festival"></a>
 
 ## Who names the ballet and who gives the reason for thanks

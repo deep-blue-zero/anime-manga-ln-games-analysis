@@ -463,10 +463,60 @@
     "P0_Q764": "Reported-only in U02; no Misuzu actor, voice or central viewport. Zero own answer.",
     "P1_Q573": "Separate duplicate discriminator belongs to Temari. Retained recalled Misuzu reconciliation earns no substitute answer."
   },
-  "readiness": "P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open.",
+  "readiness": "At the December 7 five-scene checkpoint all central P0 questions for Hataya Misuzu have own answers. P1 Q575/Q803 and individual Gate E remain open.",
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "incremental_local_person_parts": 0,
   "public_count_note": "Three own-person answers are filed in this tranche. Shared U01/U03/U04 physical filing is counted once with the Temari tranche; this index adds no duplicate guard.",
-  "adjudication": "GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md"
+  "adjudication": "GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md",
+  "december_7_nonnumbered_focused_receiving": {
+    "previous_readiness_at_original_index_date": "P0 Q595/Q650/Q795 and P1 Q575/Q803 remain open.",
+    "inspection_boundary": "Fixed Japanese at Source Lock 1.2 revision 88, earlier whole-guard accounts, focused listener reports and independent original-frame checks. The earlier index and its new_playback_credit describe their own evidence generation.",
+    "decision_document": "GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md",
+    "own_person_answers": [
+      {
+        "Q": "Q595",
+        "person": "Hataya Misuzu",
+        "priority": "P0",
+        "transition": "REVISE",
+        "fixed_script": "adv_csprt-1-0010_01",
+        "part_recording_id": "h1oVw8YAtkk",
+        "provider_guard_seconds_half_open": [
+          0.45,
+          61.2
+        ],
+        "accepted_scope": "Decision to leave supplies indirectly. Placement, recipient uptake and precise last release remain open.",
+        "section": "q595"
+      },
+      {
+        "Q": "Q650",
+        "person": "Hataya Misuzu",
+        "priority": "P0",
+        "transition": "STRENGTHEN",
+        "fixed_script": "adv_csprt-2-0042_02",
+        "part_recording_id": "0HJPnvRlOn0",
+        "provider_guard_seconds_half_open": [
+          113.3,
+          198.0
+        ],
+        "accepted_scope": "Annual chocolate and surrounding meal planning. Sena chooses the consultation for Kotone.",
+        "section": "q650"
+      },
+      {
+        "Q": "Q795",
+        "person": "Hataya Misuzu",
+        "priority": "P0",
+        "transition": "STRENGTHEN",
+        "fixed_script": "adv_csprt-3-0096_01",
+        "part_recording_id": "b9DqEUbJ_mA",
+        "provider_guard_seconds_half_open": [
+          0.75,
+          99.3
+        ],
+        "accepted_scope": "Acknowledged excitement and joy at renewed memories with Mari-chan. No distinct rail rumble or visible coast established in part 01.",
+        "section": "q795"
+      }
+    ],
+    "cumulative_ceiling": "Inclusive 179 guards / 229 own answers after all five. Numbered M52 remains 165/214. No new song, partner answer or gate."
+  }
 }

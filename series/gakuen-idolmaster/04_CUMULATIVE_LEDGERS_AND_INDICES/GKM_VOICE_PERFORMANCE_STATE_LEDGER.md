@@ -13,6 +13,10 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # VOICE PERFORMANCE STATE LEDGER
 
+## Mao and Misuzu · December 7 role and delivery corrections
+
+Q651 and Q709 give listeners a chance to hear Mao regain assurance, then elsewhere receive a compliment with warmth that allows a reflective inflection. Q595 and Q650 distinguish Misuzu’s sigh and reconsideration from patient practical explanation, then private-sounding concern and amusement after Sena leaves. Q795 includes her audible yawn and her complete final expression of pleasure. A precise last release in Q595 and a distinct rail rumble in Q795 receive no affirmative credit. All listening claims identify the native reader’s scope. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-ballet-festival"></a>
 
 ## From a flatter question to delight, and from thanks to teasing

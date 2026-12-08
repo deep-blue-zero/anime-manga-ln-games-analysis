@@ -11,6 +11,18 @@ status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 
 # PRIMARY SOURCE LOCATOR LEDGER
 
+## Five original support recordings and their fixed script parts
+
+| Own answer | Fixed Japanese support part, revision 88 | Original provider and half-open seconds |
+|---|---|---|
+| Mao Q651 | `adv_csprt-2-0045_02`, L44–189 | `2uqWo5TQqYw` [97.132, 205.317) |
+| Mao Q709 | `adv_csprt-3-0007_03`, L4–142 | `QWw5p32wlp4` [202.100, 314.767) |
+| Misuzu Q595 | `adv_csprt-1-0010_01`, L52–92 | `h1oVw8YAtkk` [0.450, 61.200) |
+| Misuzu Q650 | `adv_csprt-2-0042_02`, L15–119 | `0HJPnvRlOn0` [113.300, 198.000) |
+| Misuzu Q795 | `adv_csprt-3-0096_01`, L34–176 | `b9DqEUbJ_mA` [0.750, 99.300) |
+
+Each linked scene provides the fixed-source link, original clock, excerpt limitation and disposition. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-ballet-festival"></a>
 
 ## Sumika’s ballet and summer festival exchanges

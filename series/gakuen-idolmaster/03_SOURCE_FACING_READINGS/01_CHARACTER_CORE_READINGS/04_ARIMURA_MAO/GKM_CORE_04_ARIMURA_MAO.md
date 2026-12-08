@@ -31,6 +31,10 @@ source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; 
 
 # GKM CORE 04 — ARIMURA MAO / 有村麻央
 
+## What Mao lets a junior do for her · December 7
+
+A princely reputation does not require Mao to occupy the giving side of every exchange. On dorm duty she initially invokes her responsibility when Temari asks to borrow half the bottles to help, then thanks her once she points out they will finish faster. In the practice room Mao can counsel patience precisely because she admits that being in her third year makes her impatient. Lilja’s praise of her singing and princely example draws a grateful answer qualified by the juniors in whose presence Mao wants to live up to it. Her hesitation about height is genuine evidence of awkwardness in that turn. Its purpose and its depth remain open. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 > **Source-boundary exception — 2026-11-25 (guarded Event 022 or 024).** The earlier source boundary governs the original Phase 3 reading. The separate dated recorded paragraph uses the exact edition, source part and observed scope of this review. [Guarded Event 022 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#mao-in-illness-and-memory)
 
 > **Source-boundary exception — 2026-11-25 (Phase 7 four-event audiovisual integration).** The `source_boundary` and `av_status` in the front matter remain this reading's textual baseline. The dated 2026-11-25 addition in §9.7 (the later Event 003 shop conversation with Sumika, `adv_event_003_main-03`) also draws on Japanese mixed audio and sampled stills. Heard and seen claims there are limited to the windows reviewed in the four-event perceptual adjudication (section [repair at the beach restaurant](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#repair-at-the-beach-restaurant)) and establish no wider audiovisual review of Arimura Mao.

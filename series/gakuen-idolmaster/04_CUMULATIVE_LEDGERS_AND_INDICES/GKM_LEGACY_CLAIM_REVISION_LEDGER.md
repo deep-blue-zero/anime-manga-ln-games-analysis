@@ -11,6 +11,10 @@ status: "active; cumulative; historical source, phase and recording scopes prese
 
 # LEGACY CLAIM REVISION LEDGER
 
+## December 7 support corrections · Focalization, outcome and edition
+
+Q595 REVISE to Misuzu’s intended indirect aid. The completed placement and recipient response are unverified. Q650 retains her dietary planning while assigning the nutritionist to Sena. Q795 retains Misuzu’s joy but rejects a distinct train rumble and visible coast in part 01. Q651 attributes the fear-and-duty inference to Temari, and Q709 the perfect-prince compliment to Lilja. Both Mao readings gain strength without access to a hidden motive. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
 
 ## Schema

@@ -13,6 +13,10 @@ last_updated: "2026-11-25"
 
 # Hataya Misuzu — current audiovisual findings
 
+## Later support recordings · December 7
+
+Q595 revises the scope of Misuzu’s offer. She chooses an indirect method, but the camera and voices supply no completed handover. Q650 sharpens the distinction between personalized knowledge and a recipient’s consent. Q795 gives Misuzu a first-person statement of relational joy that a partner’s guess about her fatigue cannot displace. Its first part loses the distinct rail sound and the visible coastline previously attributed to it. [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 ## Printed address and the recorded editions
 
 The lullaby ends in recurring printed vocables. The listeners distinguished the removed lead from material resembling a voice or shimmer that remains in the released instrumental. In the concerto the reported reversal of prominent chorus roles makes simultaneous fixed moral roles harder to sustain. The split at the whispered passages and the order in the canon stay open. [海奏ララバイ](GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).

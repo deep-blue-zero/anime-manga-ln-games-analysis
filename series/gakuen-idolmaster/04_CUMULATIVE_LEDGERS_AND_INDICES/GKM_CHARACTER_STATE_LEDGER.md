@@ -12,6 +12,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # CHARACTER STATE LEDGER
 
+## December 7 · Two seniors who can receive an answer
+
+Mao moves from individual dorm responsibility to a shared search when Temari gives a practical reason, and from advising Lilja to accepting her admiration. Misuzu plans aid at a distance, describes how she organizes food for Temari, and voices pleasure in making new memories with her. The first two Misuzu scenes establish choices she makes. The train establishes a feeling she names. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-ballet-festival"></a>
 
 ## Sumika’s pleasure and self-consciousness

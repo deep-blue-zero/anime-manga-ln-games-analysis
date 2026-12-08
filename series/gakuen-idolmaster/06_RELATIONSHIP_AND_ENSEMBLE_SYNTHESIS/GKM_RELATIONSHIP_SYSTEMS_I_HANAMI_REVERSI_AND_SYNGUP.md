@@ -23,6 +23,10 @@ do_not_use_as_current_authority: false
 
 # GKM RELATIONSHIP SYSTEMS I — HANAMI, REVERSI, AND SYNGUP
 
+## Temari and Misuzu after making up · December 7
+
+Q795 gives each friend a viewpoint on the trip. Temari judges that Misuzu is animated and later privately interprets her sleep. Misuzu asks for room to be excited and explicitly says that building new memories together makes her happy. This is unusually direct evidence of her investment in repaired companionship. It cannot establish agreement on what repair means for Rinha. In Q595 the wish to help Mari-chan leads Misuzu to plan an indirect delivery. The recording gives neither a completed exchange nor the response Temari would have made. [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **REVISE — v2.3, 2026-11-25. The birthday exchange in the SyngUp relationship.** The earlier account gave Misuzu a settled intention that Temari should spend time thinking about her. Misuzu says she delights in someone important to her being full of her. Hiro conditionally applies that image to the time Temari spends choosing the gift. Temari chooses what to make and later confirms what she sang. The previous wording is preserved in v2.2.
 
 ## Recorded comparison note — 2026-11-25

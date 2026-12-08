@@ -17,6 +17,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual file index
 
+## December 7 · Two character-local support readings
+
+Mao’s file covers Q651 dorm duty with Temari and Q709 late practice with Lilja. Misuzu’s file covers Q595 the indirect towel-and-drink plan, Q650 the annual chocolate and Q795 the train journey. Each entry includes the original provider intervals, Japanese locators, observed turn boundaries and contested details. [Mao’s dorm duty and junior counsel](04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-ballet-festival"></a>
 
 ## Sumika’s ballet and festival recordings

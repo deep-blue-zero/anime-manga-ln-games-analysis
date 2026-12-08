@@ -26,6 +26,10 @@ source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; 
 
 # ARIMURA MAO — EVIDENCE AND FALSIFICATION MATRIX
 
+## Tests of public steadiness and dependence · December 7
+
+**Q651:** a prediction that Mao will insist on working alone fails when she accepts Temari’s division of labor. A prediction that she must privately conquer fear to protect others also exceeds the evidence. Temari owns that account. **Q709:** an uncomplicated performance of senior certainty is challenged by Mao’s explicit admission of haste and her stammer about height. A theory of concealed despair fails to explain the easy gratitude listeners also hear in her answer to Lilja. The recordings support role-specific responsibility that can accommodate receiving something from a junior. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** The new section [Source-to-analysis audit claim revisions — 2026-11-15](#source-to-analysis-audit-claim-revisions--2026-11-15) records claim dispositions from the source-to-analysis audit (`GKM-SAA-nnn`) and residual historical-audit findings (`HSCA-nnn`), with A1 locators and counterevidence; it adds `MAO-C31`. As in the Source Lock 1.1 supplement, the rows of §1–§3 are left unchanged, so each earlier formulation stays recoverable. The parent core v2.1 gives the observations and interpretations.
 
 ## 0. Use

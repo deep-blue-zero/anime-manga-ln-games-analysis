@@ -1110,9 +1110,45 @@
     "26-sealed-disposition": "43828a77ac48330a20233d37b46cb22b27c4320bec056ec06a03c3758a8676b6",
     "30-sealed-disposition": "d74bb4718fd0f36dcbe0a1b2638e3bef094f67706e658de498191da64996476f"
   },
-  "readiness": "P0 Q651 and Q709 and central P1 Q530 and Q571 remain open.",
+  "readiness": "At the December 7 five-scene checkpoint all central P0 questions for Arimura Mao have own answers. P1 Q530/Q571 and individual Gate E remain open.",
   "gate_E": "OPEN",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
-  "adjudication": "GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md"
+  "adjudication": "GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md",
+  "december_7_nonnumbered_focused_receiving": {
+    "previous_readiness_at_original_index_date": "P0 Q651 and Q709 and central P1 Q530 and Q571 remain open.",
+    "inspection_boundary": "Fixed Japanese at Source Lock 1.2 revision 88, earlier whole-guard accounts, focused listener reports and independent original-frame checks. The earlier index and its new_playback_credit describe their own evidence generation.",
+    "decision_document": "GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md",
+    "own_person_answers": [
+      {
+        "Q": "Q651",
+        "person": "Arimura Mao",
+        "priority": "P0",
+        "transition": "STRENGTHEN",
+        "fixed_script": "adv_csprt-2-0045_02",
+        "part_recording_id": "2uqWo5TQqYw",
+        "provider_guard_seconds_half_open": [
+          97.132,
+          205.317
+        ],
+        "accepted_scope": "Promise to seek the snake and decision to share dorm duty. Temari owns the inner explanation.",
+        "section": "q651"
+      },
+      {
+        "Q": "Q709",
+        "person": "Arimura Mao",
+        "priority": "P0",
+        "transition": "STRENGTHEN",
+        "fixed_script": "adv_csprt-3-0007_03",
+        "part_recording_id": "QWw5p32wlp4",
+        "provider_guard_seconds_half_open": [
+          202.1,
+          314.767
+        ],
+        "accepted_scope": "Third-year counsel, height hesitation, and Mao’s qualified acceptance of Lilja’s prince compliment.",
+        "section": "q709"
+      }
+    ],
+    "cumulative_ceiling": "Inclusive 179 guards / 229 own answers after all five. Numbered M52 remains 165/214. No new song, partner answer or gate."
+  }
 }

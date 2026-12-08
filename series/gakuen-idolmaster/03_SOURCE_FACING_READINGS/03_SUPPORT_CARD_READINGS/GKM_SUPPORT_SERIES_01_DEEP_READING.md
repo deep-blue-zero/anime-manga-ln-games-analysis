@@ -22,6 +22,10 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 01 DEEP READING
 
+## Support 1-0010 part 01 · Misuzu’s revised offer
+
+L52–92 follow supplies already made ready through a sigh to Misuzu’s proposal to leave them by the belongings. Her final warning can be heard, within a disputed clip-edge release. This is evidence that Misuzu has found a way to act without a direct exchange. It leaves Temari’s receipt and response unobserved. Q595 belongs to Misuzu. [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** GKM-SAA-274: §6.1 gains an inference-labelled paragraph identifying the trainer's `あなたの事情` (`adv_csprt-1-0004_01` L65) as most probably Rinami's assigned Love☆しすたぁず little-sister persona (`adv_csprt-3-0064_03` L115, L123; `adv_csprt-2-0004_02` L71). The §6.1 Rinami REVISE is reworded (STRENGTHEN, wording REVISE) so that “little-sister” names an assigned persona, not an identity; the earlier wording is kept in the transition line. No other claim changes.
 
 ## 0. Scope, method, and principal finding

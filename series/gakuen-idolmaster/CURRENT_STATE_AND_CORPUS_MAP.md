@@ -16,6 +16,10 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+## December 7 · Five further Mao and Misuzu support decisions
+
+Mao’s Q651/Q709 and Misuzu’s Q595/Q650/Q795 now have person-specific dialogue decisions. The inclusive December 7 checkpoint is 179 distinct recording guards and 229 accepted character answers (169 P0, 60 P1). The numbered Manifest 52 checkpoint stays at 165 guards and 214 character answers. Eight central P1 answers remain open at this checkpoint: Mao Q530/Q571, Misuzu Q575/Q803 and Rinami Q629/Q631/Q633/Q745. No central P0 answer remains outstanding. These counts do not award an individual or corpus gate. Ten of the thirteen historical-roster portraits retain individual acceptance. Mao, Misuzu and Rinami remain in preparation. [Mao’s dorm duty and junior counsel](05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-individual-portrait"></a>
 
 ## Shiun Sumika’s completed portrait
@@ -135,7 +139,7 @@ This assessment satisfies the requirement to assess necessary musical expansion 
 
 The [new availability frontier](04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) remains **54 physical recordings and 20 lyric TEXT files**, `AVAILABLE_UNINSPECTED`. These revisions provide no new listening, lyric-content, picture or motion inspection credit and no whole 1.3 sonic closure. The four existing individual Gate E decisions continue to govern the retained 1.2 performance scopes. Six numbered portraits and 31 person-level portraits remain complete at their declared boundaries, seven numbered obligations remain pending, and Gates F/G remain open. Other characters' decisions and residual source/edition questions retain their own scope.
 
-Mao's separate old own P0 Q651/support2-0045_02 and Q709/support3-0007_03 and central P1 Q571/Event022-03 and Q530/Event017-02 remain unreceived. Her new written findings do not complete her first individual gate. Manifest 50 remains exclusively revision 88 evidence at **161 guards / 207 answers**, with 17 P0 and 13 central P1 pending; this written revision adds no dispatch answer, gate or phase-exit credit. The dated intake and portrait checkpoints below preserve their initial scopes and are qualified by this current four-portrait boundary assessment.
+At that earlier source-refresh checkpoint Mao's separate P0 Q651/support2-0045_02 and Q709/support3-0007_03 and central P1 Q571/Event022-03 and Q530/Event017-02 were unreceived. The December 7 five-scene checkpoint above receives the two P0s. Her new written findings do not complete her first individual gate. Manifest 50 remains exclusively revision 88 evidence at **161 guards / 207 answers**, with 17 P0 and 13 central P1 pending; this written revision adds no dispatch answer, gate or phase-exit credit. The dated intake and portrait checkpoints below preserve their initial scopes and are qualified by this current four-portrait boundary assessment.
 
 ## Manifest50 accepted scope and distributed receiving — 2026-12-06
 

@@ -15,6 +15,10 @@ last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing
 
 # Arimura Mao — audiovisual analysis
 
+## Dorm duty and junior counsel · December 7
+
+Start with the two accepted Mao answers for her response to Temari’s offer of help (Q651) and to Lilja’s appreciation after late practice (Q709). Both distinguish what Mao acknowledges from what her junior thinks of her. At the five-scene December 7 checkpoint, Mao has two open central P1 questions (Q530 and Q571). [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
 
 **Official lyric TEXT — 2026-12-06.**

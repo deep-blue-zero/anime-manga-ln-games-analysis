@@ -13,6 +13,10 @@ last_updated: '2026-11-25'
 
 # Arimura Mao audiovisual reconciliation
 
+## Later support recordings · December 7
+
+The dorm leader allows Temari to turn help into a workable division of labor. The late-practice senior allows Lilja’s compliment to stand while limiting what she undertakes as a prince. These scenes strengthen two conditional forms of Mao’s composure. The November clauses keep their original recording editions and attribution. [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 ## Mao’s glasses and her cool-down — 2026-12-07
 
 At about 136 s in Mao 023 part 01, Mao’s central outfit has dark lenses with thin gold-tone rims, a dark jacket and a tied purple ribbon. The illustrated side panels depict other outfits. The frame establishes appearance only.

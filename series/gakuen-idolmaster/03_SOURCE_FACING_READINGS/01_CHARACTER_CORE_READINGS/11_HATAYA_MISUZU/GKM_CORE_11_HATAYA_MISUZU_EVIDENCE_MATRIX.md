@@ -18,6 +18,10 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # GKM CORE 11 — HATAYA MISUZU EVIDENCE / FALSIFICATION MATRIX
 
+## Tests of care, consent and reserve · December 7
+
+Q595 defeats the equation of intent with effective support. The proposed indirect action lacks a recipient’s response. Q650 shows the scale of the planning Misuzu can undertake for Temari and the limits of attributing Sena’s separate professional consultation to her. Q795 challenges the inference that sleep proves indifference to reconciliation. Misuzu explicitly speaks of happiness at making new memories. Her statement can coexist with fatigue. No admission of another character’s private experience follows. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Source-boundary exception — 2026-11-25.** The Phase 3 baseline keeps its original textual scope. The separate section *Dated recorded evidence* assesses Japanese mixed audio and sampled stills from the reviewed Event 014 and 015 intervals. [Exact recording and cue scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#exertion-relief-and-friendship-across-four-windows)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Rows MISUZU-C09, C10, C17, C20, C22, C23, C24 and C33 are revised or strengthened in place, and MISUZU-C46 (GKM-SAA-004) and MISUZU-C47 (GKM-SAA-025) are added at the end of the table. The section *Source-to-analysis audit corrections — 2026-11-15* at the end adds the revision-86 support notes and the Source Lock 1.1 communication note, and records every replaced formulation. The version key was added in this revision to match the parent core (v2.1).

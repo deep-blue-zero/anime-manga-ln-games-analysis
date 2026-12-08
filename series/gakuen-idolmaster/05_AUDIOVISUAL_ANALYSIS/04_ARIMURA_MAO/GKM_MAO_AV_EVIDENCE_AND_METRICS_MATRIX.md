@@ -15,6 +15,15 @@ parent_authority: GKM_MAO_COMPLETE_AUDIOVISUAL_BASELINE.md
 
 # ARIMURA MAO — AV EVIDENCE AND METRICS MATRIX
 
+## Subsequent edition-specific claim rows · December 7
+
+| Own answer | Decisive evidence | Rival account or limit |
+|---|---|---|
+| Q651 · STRENGTHEN | Mao’s stammered commitment (L142) and acceptance of help (L175–189) | L125/131/151 are Temari’s inward account. Two arm positions cannot measure fear. |
+| Q709 · STRENGTHEN | Mao admits third-year haste (L102) and receives Lilja’s praise on limited terms (L125–142) | Height as genuine concern, considerate diversion, or both remains possible. The music cannot choose among them. |
+
+The earlier tables retain their original source and measurement boundary. [Mao’s dorm duty and junior counsel](GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 ## 1. Textual AV-hypothesis adjudication
 
 | ID | textual hypothesis | disposition | current AV formulation | strongest sources | limit |

@@ -10,6 +10,10 @@ last_updated: "2026-12-03"
 
 # Arimura Mao — scoped audiovisual addendum
 
+## Two later tests of the princely senior · December 7
+
+The stammered pledge at Q651 and the quiet hesitation over height at Q709 change the local rhetorical task. Mao recommits herself in the first instance and gives Lilja room to affirm her in the second. Temari’s inward admiration and Lilja’s explicit compliment belong to different observers. The native recordings permit both real effort and warmth within the senior role. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 This dated addendum links the [living core](GKM_CORE_04_ARIMURA_MAO.md) to the December guarded evidence. The [original addendum](GKM_CORE_04_ARIMURA_MAO_AV_REVISION_ADDENDUM.md) and [original evidence matrix](GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX.md) retain their historical boundaries. [Dialogue and sonic scope](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording index](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_GUARDED_RECORDING_INDEX_20261203.json)
 
 Theatre craft, controlled self-presentation and the partly reciprocal work of care show different forms of agency.

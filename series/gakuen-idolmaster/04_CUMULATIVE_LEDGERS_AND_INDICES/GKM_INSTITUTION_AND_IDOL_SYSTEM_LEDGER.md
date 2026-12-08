@@ -11,6 +11,10 @@ status: "active; cumulative through Phase 6 side-character synthesis; dated1.3 t
 
 # INSTITUTION AND IDOL-SYSTEM LEDGER
 
+## Dorm work, senior counsel and delegated expertise
+
+Mao’s dorm role can give her a reason both to begin the search herself and to accept a junior’s practical offer once it improves the search. Her counsel to Lilja also makes room for an admission of third-year pressure. In the chocolate support Misuzu describes a personally managed diet, while Sena chooses to seek professional nutritional advice for Kotone. The recording shows a distinction in how authority is exercised and gives no outcome for either recipient. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 | system ID | English label | Japanese | scope | explicit rule/fact | continuity role |
 | --- | --- | --- | --- | --- | --- |
 | `INST-HATSU` | regular performance | `初` | `P1` | intermediate/final exams gate participation | first Produce objective |

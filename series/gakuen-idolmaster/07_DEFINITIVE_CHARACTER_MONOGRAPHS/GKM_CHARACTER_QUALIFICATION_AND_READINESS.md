@@ -15,6 +15,10 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # Character qualification and evidence readiness
 
+## December 7 · Mao and Misuzu after their final P0 supports
+
+Mao now has own answers for Q651 and Q709. Her central P1 event decisions Q530 and Q571 remain. Misuzu now has own answers for Q595, Q650 and Q795. Her P1 Q575 and Q803 remain. Rinami’s four P1 questions are separate. Each of the three retains her existing open individual Gate E and the manuscript and sonic review obligations appropriate to her portrait. The ten previously accepted historical-roster portraits retain their own decisions. The inclusive December 7 checkpoint is 179 distinct recording guards and 229 accepted character answers (169 P0, 60 P1). The numbered Manifest 52 checkpoint stays at 165 guards and 214 character answers. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 <a id="sumika-individual-portrait"></a>
 
 ## Individual acceptance of Shiun Sumika
@@ -436,7 +440,7 @@ Independent review of the three revised portraits passed both self-containment a
 
 The [typed availability record](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) retains the acquisition-time `AVAILABLE_UNINSPECTED` rows. [The subsequent lyric decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md) identify the three solo texts received here. Instrumentals are not lead-vocal stems; lyric files are TEXT, not heard singing. New music can be selected when it becomes material, with shared objects reviewed once and person-specific reasoning kept distinct. A genuinely interpretation-blocking new claim requires observation or narrowing; optional enrichment is not an unstated global gate. No whole expanded-catalog sonic completion, new individual Gate E, count increment, Gate F/G or Phase7 exit follows from these bounded written revisions.
 
-Mao remains a separate `QUALIFIED_PENDING` production obligation. Her old own P0 Q651/support2-0045_02 and Q709/support3-0007_03 and central P1 Q571/Event022-03 and Q530/Event017-02 remain unreceived. Her new written findings are usable in the existing source-facing home or reviewed noncurrent body, but neither this assessment nor new Unbalance availability completes her first individual gate. M50’s accepted1.2 counts and other persons’ decisions are unchanged.
+Mao remains a separate `QUALIFIED_PENDING` production obligation. At that earlier boundary her own P0 Q651/support2-0045_02 and Q709/support3-0007_03 and central P1 Q571/Event022-03 and Q530/Event017-02 were unreceived. The December 7 five-scene checkpoint above receives the two P0s. Her new written findings are usable in the existing source-facing home or reviewed noncurrent body, but neither this assessment nor new Unbalance availability completes her first individual gate. M50’s accepted1.2 counts and other persons’ decisions are unchanged.
 
 ## Two complete lyric TEXTs and bounded portrait receiving — 2026-12-06
 

@@ -22,6 +22,10 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 03 PART 076–102 DEEP READING
 
+## Support 3-0096 part 01 · Misuzu names the occasion
+
+At Q795, Temari observes excitement and later interprets sleep. Misuzu separately asks whether she may be excited, responds to the invitation to look out, and expresses joy in making new memories after reconciliation. This part supplies the spoken reference to the sea and the train interior. A coastal exterior belongs to a subsequent part. [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** Each change is a dated note; the earlier wording stays in place above it. (1) REVISE, HSCA-008: §4 corrects “remains physically present” to continuity of admiration (`adv_csprt-3-0078_03` L136–L151) and links the scene to the Mao core's admired-prince loss. (2) REVISE, HSCA-130: §15 anchors Saki's earlier disappointment and the `限界を超えるお手本` vow to Event 005 main-04 (L360–L404; Events 001–005 reading §7.7) and records that Sena, not Saki, quotes the vow back (`adv_csprt-3-0089_03` L125–L140). (3) STRENGTHEN, HSCA-139: §23 adds Ume's confirmation that Saki's “everyone's big sister” stance is a current worry of hers (`adv_csprt-3-0097_03` L92). (4) STRENGTHEN, GKM-SAA-108: a dated owner-policy note under §33.4 records that durable support-story deltas now enter the character cores and that the revision-86 routing has been completed; the original exit statement is kept.
 
 ## 0. Scope, method, and principal finding
