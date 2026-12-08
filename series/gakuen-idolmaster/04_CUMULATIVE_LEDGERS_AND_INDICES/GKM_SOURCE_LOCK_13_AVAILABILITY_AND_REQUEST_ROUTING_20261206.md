@@ -13,6 +13,10 @@ This subordinate register supports the [AV crosswalk](GKM_AUDIOVISUAL_SOURCE_CRO
 
 The 54 recordings comprise ten revision93-related recordings and 44 music recordings. The latter are 43 primary retained objects and one quality alternate, including twenty official instrumental WAVs. Roar also has a separately retained web instrumental. Those are distinct files pending component comparison; no audio-equivalence claim is made here. The two Unbalance music videos belong to the ten revision93-related recordings and are referred to, not counted again, in the music route. Twenty lyric files belong to the TEXT lane and are not audio objects or A1 ADV.
 
+## Subsequent edition checks — 2026-12-07
+
+The original availability table retains its December 6 intake state. The later comparison identifies specific passages of the Lilja and Sumika publisher instrumentals, corresponding sections of both Sena instrumentals, and distinct bridge images in the Mao/Tsubame MV and game capture. It also separates Kanae's written refrain from the social preview's disputed articulation. Consult the later receiving for the editions and exact inspected bounds. [December recording comparison](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
+
 ## Edition and reuse rules
 
 The frozen inventory04 SHA-256 is `529df9ec9bd6c67ffcf53e4f9b1b786c36d2cf382dacad1f1c080af6b4e75d77`; dispatch05 is `0349f5e71481550828fc99a1424b5b26d09a894bf355e557d8602e41fd12cefe`. They are bound by inventory08 `c6b145239df4f1fda62de3dfb4eec90a0214a43059f2c1a5a3bef987fb4c2e4c` and admitted local1.3 receipt `4002eaada6e8e114562a781115391ffa41b339b527bf3e55fbcc00c792acd8f8`. This note projects curated identity and availability from those records. Raw acquisition reports and source objects remain outside the publication tree.

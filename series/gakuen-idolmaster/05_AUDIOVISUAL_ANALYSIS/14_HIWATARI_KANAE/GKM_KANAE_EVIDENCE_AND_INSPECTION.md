@@ -73,3 +73,12 @@ Seven Produce transition scripts have eight verified occurrences. The nighttime 
 A prediction about precedence where the master’s conditions overlap still needs replicated native results. The school, garden or arena view alone cannot establish a narrative ending or identify unprinted captions. [Registered residual RES-01](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md) · [Dated live-scene master](https://github.com/vertesan/gakumasu-diff/blob/edc305aac3ac0204806c96164ce36fb795ba81e1/ProduceLive.yaml)
 
 [Integrated reading](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md) · [Sufficiency and reassessment](README.md#gate-e-at-the-current-boundary)
+
+## メタモルフォーゼ preview and printed refrain
+
+| Witness | Disposition |
+| --- | --- |
+| Official sheet GKM-LYR13-f2917488a23d, physical L2/15/39/44 | **PRESERVE** the recurring printed words “cause I’m the roses.” |
+| Social live preview 2121874134615670784, duration 115.755 s | **OPEN** on exact articulation of the fast English refrain in this preview. The sheet supports one reading of the passage. The separately retained instrumental adds no audible vocal to the comparison. |
+
+[Character and edition reconciliation](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)

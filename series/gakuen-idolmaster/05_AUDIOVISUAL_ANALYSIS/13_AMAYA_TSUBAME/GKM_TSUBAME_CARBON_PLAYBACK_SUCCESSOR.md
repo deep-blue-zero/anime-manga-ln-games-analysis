@@ -101,3 +101,7 @@ The complete *Be proud* text gives costly labor an adversarial credential: elite
 [Complete 濡羽色の薄明 reading](GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Complete Be proud reading](GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Source roles and receiving](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
 
 These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.
+
+## Tsubame in the Unbalance bridge
+
+At 80.5 s the retained game performance isolates Tsubame in the spotlight. In the illustrated MV's neighboring bridge line, the 146.5 s frame instead shows Mao at the table with the opposing chair empty. The two productions can foreground different partners within the same passage. Tsubame's capacity to carry the visual focus here is evidence about this staging. It supplies no assignment of the disputed bridge vocal or proof that a particular version of the in-story act took place. The family's 031-06 conclusion gives separate written evidence of the idols' approval of 乖轟 as their name. [Bridge frames, exact editions and source variants](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)

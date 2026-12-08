@@ -152,3 +152,7 @@ The source archive root is `gakuen-idolmaster-transcripts-archive/` at revision9
 | `adv_event_unit_introduction-01.txt` | `transcripts_raw/06_story_events/event/event_unit_introduction-01.txt` | `c8c0a1d378ca83d9ca2b29dd937f58c578409496` | Separate common introduction; exact unit join OPEN |
 
 [Source declaration](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261205.md) · [Mao/Tsubame communication and support reading](../01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## The two names in the subsequent recording comparison
+
+The December comparison confirms why the residence version matters. In 031-03 L655–695 the Producer's proposal elicits an immediate, shared criticism from Mao and Tsubame. Their capacity to answer together is the joke. In 031-06 L509–560, the pair welcome the name 乖轟 made from their contributions. The alternative suggested in the dorm is a rejected proposal. The later illustrated and game versions of *Unbalance* give different visual prominence to the two performers on the bridge. Those releases can inform a reading of the partnership without placing either version of the naming scene on a common performance calendar. [Recording comparison and exact editions](../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)

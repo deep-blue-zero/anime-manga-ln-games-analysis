@@ -58,3 +58,7 @@ The complete *L’Espoir* text extends Mao’s represented repertoire by putting
 [Complete L’Espoir reading](GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Source roles and receiving](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
 
 These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.
+
+## Mao at the table in the Unbalance bridge
+
+In the official illustrated MV, the retained frame at 146.5 s shows Mao seated with an empty chair opposite her. The game performance instead has Tsubame under the spotlight at 80.5 s in the same two-line bridge passage, one caption line earlier. For Mao, the seated image turns partnership into an expectation of someone across the table. It can complicate a reading of her as perpetually commanding the foreground. Neither the pictured performer nor the chair locates a voice in the mix. The dorm story independently shows Mao and Tsubame answering the Producer's proposed name in unison to reject it. [Source, two edition clocks and naming variant](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
