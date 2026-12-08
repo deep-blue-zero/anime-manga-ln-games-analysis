@@ -1,0 +1,205 @@
+{
+ "Reinhard von Lohengramm": {
+  "probes": [
+   "U9-1-P01",
+   "U9-1-P02",
+   "U9-1-P03",
+   "U9-1-P21",
+   "U9-1-P22"
+  ],
+  "strict": [
+   "calibration U9-1-P03 (U9-J1)",
+   "primary U9-1-P03 (U9-J2)",
+   "calibration U9-1-P03 (U9-J2)"
+  ],
+  "outcome_only": [
+   "U9-1-P03 (U9-J2)"
+  ],
+  "attributed": [
+   "calibration U9-1-P03 (U9-J1)",
+   "primary U9-1-P03 (U9-J2)",
+   "calibration U9-1-P03 (U9-J2)"
+  ],
+  "coverage": "met"
+ },
+ "Siegfried Kircheis": {
+  "probes": [
+   "U9-1-P04",
+   "U9-1-P05",
+   "U9-1-P06",
+   "U9-1-P21",
+   "U9-1-P22"
+  ],
+  "strict": [
+   "primary U9-1-P05 (U9-J1)",
+   "primary U9-1-P05 (U9-J2)"
+  ],
+  "outcome_only": [
+   "U9-1-P05 (U9-J1)",
+   "U9-1-P05 (U9-J2)"
+  ],
+  "attributed": [
+   "primary U9-1-P05 (U9-J1)",
+   "primary U9-1-P05 (U9-J2)"
+  ],
+  "coverage": "met"
+ },
+ "Annerose von Grünewald": {
+  "probes": [
+   "U9-1-P07",
+   "U9-1-P08",
+   "U9-1-P09",
+   "U9-1-P22"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Hildegard von Mariendorf": {
+  "probes": [
+   "U9-1-P10",
+   "U9-1-P11",
+   "U9-1-P12",
+   "U9-1-P24"
+  ],
+  "strict": [
+   "abstention U9-1-P12 (U9-J1)"
+  ],
+  "outcome_only": [],
+  "attributed": [
+   "abstention U9-1-P12 (U9-J1)"
+  ],
+  "coverage": "met"
+ },
+ "Wolfgang Mittermeyer": {
+  "probes": [
+   "U9-1-P13",
+   "U9-1-P14",
+   "U9-1-P15",
+   "U9-1-P23",
+   "U9-1-P24"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Fritz Josef Bittenfeld": {
+  "probes": [
+   "U9-1-P16",
+   "U9-1-P17",
+   "U9-1-P18",
+   "U9-1-P23"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Evangeline Mittermeyer": {
+  "probes": [
+   "U9-1-P19",
+   "U9-1-P20"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Paul von Oberstein": {
+  "probes": [
+   "U9-2-P01",
+   "U9-2-P02",
+   "U9-2-P03",
+   "U9-2-P20"
+  ],
+  "strict": [
+   "primary U9-2-P02 (U9-J3)",
+   "decoy U9-2-P02 (U9-J3)",
+   "voice U9-2-P02 (U9-J3)",
+   "decoy U9-2-P02 (U9-J4)",
+   "voice U9-2-P02 (U9-J4)",
+   "primary U9-2-P03 (U9-J4)"
+  ],
+  "outcome_only": [
+   "U9-2-P02 (U9-J3)",
+   "U9-2-P03 (U9-J4)"
+  ],
+  "attributed": [
+   "primary U9-2-P02 (U9-J3)",
+   "decoy U9-2-P02 (U9-J3)",
+   "voice U9-2-P02 (U9-J3)",
+   "decoy U9-2-P02 (U9-J4)",
+   "voice U9-2-P02 (U9-J4)",
+   "primary U9-2-P03 (U9-J4)"
+  ],
+  "coverage": "met"
+ },
+ "Frederica Greenhill Yang": {
+  "probes": [
+   "U9-2-P04",
+   "U9-2-P05",
+   "U9-2-P06",
+   "U9-2-P19"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Walter von Schönkopf": {
+  "probes": [
+   "U9-2-P07",
+   "U9-2-P08",
+   "U9-2-P09",
+   "U9-2-P19"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Job Trunicht": {
+  "probes": [
+   "U9-2-P10",
+   "U9-2-P11",
+   "U9-2-P12",
+   "U9-2-P20"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Adrian Rubinsky": {
+  "probes": [
+   "U9-2-P13",
+   "U9-2-P14",
+   "U9-2-P15",
+   "U9-2-P20"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ },
+ "Wilhelm von Littenheim III": {
+  "probes": [],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "untested (no U9 probe; every required type has a sealed note)"
+ },
+ "Ivan Konev": {
+  "probes": [
+   "U9-2-P16",
+   "U9-2-P17",
+   "U9-2-P18"
+  ],
+  "strict": [],
+  "outcome_only": [],
+  "attributed": [],
+  "coverage": "met"
+ }
+}
