@@ -169,3 +169,7 @@ The web instrumental of *Roar* and the official WAV give closely matching backin
 ## 「ねえ、言っちゃうよ。」 — the image after the chord
 
 In the official *「ねえ、言っちゃうよ。」* video D4b locates the end card at 236.5 s, by which point the decoded audio was already zero. Both channels become exactly zero at 236.233500 s on the decoded audio clock. The end of the work can therefore be felt before the final image disappears. Sena’s membership in the credited ensemble does not give her a solo at 218–220 s. Neither the order of the names nor the length of the silent tail localizes a singer. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018) · [Official music video](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=235s)
+
+## A costume the others can see
+
+In Event 027 part 03 Sena shows Temari and Misuzu a costume on her phone. At 119 s the central scene depicts the device in Sena’s hand. The viewer cannot make out the costume design. She solicits their response and leaves them a way to change the proposal even after Temari accepts. This gives her enthusiasm a practical limit that can be missed if the scene is reduced to Sena deciding what the juniors should wear. [Sena’s offer and the two juniors’ different responses](../../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENTS_027_028_030_TRANSCRIPT_REFRESH.md#dec-costume-ramen)

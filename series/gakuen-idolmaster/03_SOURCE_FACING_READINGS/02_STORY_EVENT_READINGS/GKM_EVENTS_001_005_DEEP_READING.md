@@ -587,6 +587,14 @@ Class 1-1's relational language remains combative even as its behavior becomes i
 
 ---
 
+<a id="dec-festival-control"></a>
+
+## The expression that accompanies Temari’s agreement
+
+In the recording of Event 004 part 01, Temari wears a checked casual blazer, while Kotone wears a casual jacket and Saki, Sumika and Lilja wear school outfits. At about 51 s the script explicitly clears Temari’s upper-face shadow. At 160.5 s, when she says she will go too, the central image shows dark shading and short blue strokes under her eye. L279 activates the shadow. Neither of the two commands sets a cheek blush. Sumika hears another agreement to come to the festival and credits her use of Lilja’s appeal. Lilja calls it a misunderstanding. Temari’s expression complicates the easy success Sumika claims; it cannot settle everything Temari thought about attending.
+
+This is a later festival scene. The dubbed line in Event 001 has its own source, delivery and previously settled speaker attribution. [Event 004 recording](https://www.nicovideo.jp/watch/sm45316802?from=160) · [Costume assignments](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L2-L3) · [First shadow setting](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L92-L93) · [Agreement, second shadow setting and Lilja’s response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-01.txt#L269-L292) · [Separate Event 001 guarded answer](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md)
+
 # 7. Event 005 — Sena's prototype agency and the politics of succession
 
 **Sources:** `adv_event_005_main-01` through `main-05`  

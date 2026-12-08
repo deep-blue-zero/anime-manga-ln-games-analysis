@@ -44,6 +44,14 @@ SRC-0007, the 83.3 s STAGE_W edition, ends with a temple salute and open-eyed cl
 
 Relevant Carbon propositions are `PROP-0026`, `PROP-0229`, `PROP-0247`, `PROP-0267`, `PROP-0298`, `PROP-0313`.
 
+<a id="dec-tsubame-garakuta-game-upload"></a>
+
+## The withdrawal in the game-size *ガラクタロード*
+
+The 144.94 s game-size upload carries a jacket image. Its musical contrast can be heard without treating the pictured smile as an acted gesture. Gemini’s specialist described maximum arrangement density from 1:50 to 2:21, and its principal grouped that stretch into a single final chorus. The critical listener heard the band pull back to sparse keys and light accompaniment at its entrance. On closer listening the critic placed the quieter passage at 1:49–1:57, the rebuild at 1:57–2:00 and the fuller attack at 2:00–2:03. Independent measurements of the original upload corroborate the change in level. Successive one-second stereo windows measure about −11.5 dBFS RMS at 107 s, −19.1 at 111 s and −11.0 at 120 s. On the critic’s hearing the accompaniment gives the voice more room before the full backing returns. Its return lends the final chorus a second entrance. The measurements identify the change in level. The identification of keys rests on the critic’s hearing.
+
+The exact make-up of the ending and the identity of any backing voices remain disputed. The game-size upload, the separately matched 144.453 s game master, the STAGE_W and FES stage captures, and the commercial single each have their own evidentiary uses. The commercial CD and Kotone’s separate festival-card choice remain acquisition requests. [Jacket upload at the withdrawal](https://www.youtube.com/watch?v=ksMh8Mh42kw&t=109s) · [Exact editions and outstanding choice](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md)
+
 ## Whose voice and whose decision
 
 Tsubame challenges Rinami in Event 028 part 5 on SRC-0051 at 217.0–265.8 s. Rinami’s run, panting at 319.0–321.8 s and off-screen declaration from 325 s belong to Rinami, who chooses to participate. The earlier classroom meal on SRC-0049 supplies no contest witness. Across the tested formal scenes Tsubame uses 私 and 貴様. The SRC-0120 concert has her call お前ら at 92–94 s. Some Dear scenes use お前. The tested absence of 俺様 is bounded. SRC-0003’s results/streamer window cannot supply her dialogue; SRC-0005 is separately masked by streamer sound.
