@@ -260,10 +260,10 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | [`LLS-MD-S2E05-05`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e05-daily-host) | S2E05 | Natsumi performs/organizes the phone address → participants redirect it → shared games and inclusion logistics → Mei celebration/Chisato praise/joint cheer → captioned capture/protest → recognizable composition on channel item | Natsumi host/producer; eight participants with independent play goals; local/remote audiences; Chisato→Mei invitation | performed_camera_address + ordinary_play + capture_and_circulation | M2 | Camera form diagnoses access/attention and reuse of a social moment. Enjoyment belongs to play, not assumed viewing of edited footage; image recurrence is not blanket publication consent. | Existing full spoken brand/program-score/spatial bridge/play reports + N-M/R03 audible sustained game bed with device/program source unresolved; celebration/actual thumbnail-change capture/protest/entry coarse order. Press owner/target order/file supplier/permission/exact synchrony unknown. |
 | [`LLS-MD-S2E05-06`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e05-practice-host) | S2E05 | repeated practice-channel routine/earnings slip → intervening planning/run/rest → unexpected directed comment → awkward response/retreat | Natsumi hosts/directs; Kanon supplies take; members witness portions; audience beyond screen invoked | performed_camera_address + directed_take + comparative_repetition | M2 | The natural-smile demand makes an existing mismatch under the changed filming brief especially legible. Fatigue/surprise/comedy/altered brief rival stable incapacity; no uploaded interview, singing failure or viewer result is established. | Existing full recurring spoken brand/earnings echo/changed brief/directed take account. Hesitation precedes smile instruction/laughter/retreat; full coarse M2 duty addressed, fatigue/surprise/comedy rivals retained. Fine motion timing unused/unverified. |
 | [`LLS-MD-S2E05-07`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e05-ed) | S2E05 | hope/repeated light → singular uncertainty → difficult achievement/singing/communication → neighbor-directed company and collective future | printed Natsumi singing credit; consistent Natsumi-like heard lead/backing uncertainty; distributed pictured company/table/group; episode viewers | production_theme + presentation_space + relational_vignettes | M2 | Represents affiliation alongside unresolved separation; familiar ensemble M1 closure is a serious rival. Credit/pictured focus/lyric person/heard owner distinct; no story repair or ninth admission. | N-L/R06 continuous intro/full parallel verses/build/two chorus phases/tag/vocal release + coarse image joins. Consistent Natsumi-like lead; backing/doubling unresolved, residual instrumental tail cutoff-bounded. Preferred M2 juxtaposition with serious M1 featured-character closure rival; no story repair. |
-| `LLS-MD-S2E06-01` | S2E06 | Natsumi proposes a separate sister-group/unit identity -> Kinako/Mei/Shiki reject identity separation and restate separate practice as a route back toward championship-seeking Liella! | Kinako; Mei; Shiki; Natsumi | `choreography_or_performance_preparation` + `hybrid` | M2 | shows that a manipulated training context can be re-authored by participants without pretending its origin was clean: temporary spatial separation does not become musical/group-identity separation | direct JT + AF |
-| `LLS-MD-S2E06-02` | S2E06 | mediated practice footage -> Chisato raises target to the second-years' choreography by school festival -> junior hesitation -> Natsumi invokes responsibility for the stated dream and recommits the cohort | first-year cohort; Chisato as remote performance-governance authority; Natsumi as producer turned aspirational challenger | `choreography_or_performance_preparation` + `audition_or_evaluation` + `hybrid` | M3 | converts performance-media evidence from comparison pressure into evidence-responsive goal calibration, then turns the juniors' own aspiration into a reason to continue rather than withdraw | direct JT + AF + AM |
-| `LLS-MD-S2E06-03` | S2E06 | Kanon answers Natsumi's dream-ineligibility claim through embodied imitation/synchronization -> member coordination -> audience-heart/stage-unity explanation | Kanon; Natsumi | `rehearsal` + `musical_demonstration` + `hybrid` | M3 | makes performance knowledge experiential before identity certainty: synchronized movement demonstrates complementary pursuit and gives Natsumi a bodily sample of the live-state Kanon names as Liella!'s dream | direct JT + AF + AM |
-| `LLS-MD-S2E06-04` | S2E06 | explicit nine-member count -> non-ranked school-festival `ビタミンSUMMER！` live -> post-performance Natsumi `見つけたかも… 私の… 夢！` | nine-member Liella! including Natsumi; Yuigaoka school-festival audience | `formal_live_performance` + `hybrid` | M3 | enacts ninth-member incorporation and functions as an epistemic experiment: membership and participation precede Natsumi's ability to name desire, and the live produces evidence from which a possible dream becomes self-reportable | direct JT + AF + AM; title directly present in corrected Japanese lyric layer; end-credit title/performer block not promoted beyond retained-frame evidence reviewed |
+| [`LLS-MD-S2E06-01`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-01) | S2E06 | present sister/unit proposal → distinct objections and existing Liella!-directed purpose; objection precedes narrowing | Kinako; Mei; Shiki; Natsumi | choreography_or_performance_preparation + hybrid | M2 diagnostic; M1 dialogue-context rival | refusal constrains intended identity capture without recovering E5 consultation, new agency or a generalized self-worth rule | typed chronology/current designs; recap document separate; qualitative comic delivery attributed, no new full-scene hearing |
+| [`LLS-MD-S2E06-02`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-02) | S2E06 | viewed item → harder target/present difficulty → Chisato summer conditional/Kanon deadline assurance → one undertaking in the junior exchange, with planning/competition rationale → later concern/challenge | juniors; Chisato task authority; Kanon phrase completion; Ren supplement; Natsumi challenger | choreography_or_performance_preparation + audition_or_evaluation + hybrid | M3 changed assignment; M2 challenge subdivision | actual task changes; no receipt/mastery/parity or necessary recommitment; co-timed E349/350/color do not allocate owners | Text/still/existing reports + Early R03 attributed phrase map; clipped Ren tail and later planning/competition rationale with one undertaking retain their own channels; no three individual pledges are transcribed; no AM promotion |
+| [`LLS-MD-S2E06-03`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-03) | S2E06 | invitation/refusal/account → reciprocal failed-aspiration/help account → forest clasp/model gesture/later offer and reported trying | Kanon; Natsumi; Keke/others credited in Kanon’s account | rehearsal + musical_demonstration + hybrid | M2 instruction/trying versus M3 relational event | shared pursuit proposed/tried; no guaranteed success, failed-speech declaration, first bodily participation or private conversion instant; piano precedes later clasp | full Text/still/native and existing Gemini night form, Middle R06 newly supports onset flank only; gesture joins/fine sync/lateGanchor not promoted |
+| [`LLS-MD-S2E06-04`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-04) | S2E06 | unowned reassurance/differentiated welcome → bare count/beat-led launch → depicted nine-person live → positive possible dream | nine-member Liella!; school-festival context, no inferred empty public | formal_live_performance + hybrid | M3 joint act; M2 diagnostic narrow rival | recognition precedes live/self-report; multiple contributors, no sole cause/parity/permanent center/contract settlement; reassurance owner OPEN | Text count/lyrics/depicted nine; existing complete qualitative live form with layered-voice limits; Late R07/R08 new bookends only; credits documentary, no numeric promotion |
 | `LLS-MD-S2E07-01` | S2E07 | unrestricted Love Live! song task -> Chisato proposes Kanon lyrics / Ren composition -> Keke questions the senior default -> first-years acknowledge inexperience without renouncing membership | nine-member Liella!; Chisato as club-president allocator; Kanon/Ren as established creative specialists; Keke/first-years as succession-pressure field | `composition_songwriting` + `choreography_or_performance_preparation` | M2 | makes high-stakes creative authority explicitly contestable while preserving evidence-based specialization: equal membership does not automatically mean equal authority in every technical domain, but senior defaults now acquire a path-dependence question | direct JT + AF |
 | `LLS-MD-S2E07-02` | S2E07 | Ren accepts the composition task -> task pressure repeatedly cues game thoughts -> Ren reports that she cannot compose and treats the interference as impermissible | Ren; Mei as confidante; Liella!/Love Live! task as absent creative object | `composition_songwriting` + `silence_or_music_withdrawal` | M2 | demonstrates that specialist authority can become functionally unavailable when institutional overload, attention capture and role-purity shame are concentrated in one person; the block is task-specific rather than evidence of global musical incapacity | direct JT + AF; opening Ren humming retained as M1 baseline contrast |
 | `LLS-MD-S2E07-03` | S2E07 | burden redistribution + disclosure/shared play -> Ren keeps her own room key -> Kanon lyric sheet is received -> Ren `いい歌` -> piano creative motion resumes before the ordinary ED | Ren as composer/pianist; Kanon as lyricist; Liella! co-bearing field | `composition_songwriting` + `musical_demonstration` + `hybrid` | M3 | enacts creative re-entry without de-authoring: social/institutional burden is distributed, but Ren remains the composer who evaluates Kanon's words and returns to the piano; support restores access to authorship rather than replacing authorship | direct JT + AF + AM; exact final-song identity/completion OPEN |
@@ -4757,156 +4757,37 @@ This calibration **does not advance `backfill_boundary`**. Formal ledger populat
 
 ### S2E06 - reclaimed authorship, embodied performance knowledge and the ninth-member epistemic live
 
-**Observation status:** `retrospective_backfill`  
-**Prospective semantic horizon:** S1E01-S2E06 only. Frozen Season-1 authority plus canonical S2E01-S2E05 are prior state; S2E07+ evidence is sealed.  
-**Canonical source:** `LLS_s02e06_screenshots.zip`, Drive ID `1TxyQ66qYATyq16yzvbC82nPkj8W70ew5`; 207,418,802 bytes; SHA-256 `b89352612260c337375d4169f853e882de18d720795f1005e4146b690fe9d20d`; ZIP CRC PASS. Complete audio SHA-256 `af3512c7395816cb8a3e6eef6f4489f0dde184cb683ef8c62af6ccd4020ac763`, MP3 48 kHz stereo, 28,443,233 bytes, ffprobe 1422.120 s. 1,007 retained frames, 54 contact sheets, 446 normalized Japanese analytical rows.  
-**Insert-song identification:** corrected Japanese lyric cues directly contain `ビタミンSUMMER！` inside the school-festival performance. The V2.2 artifact's external franchise title cross-check is not required for the V2.3 semantic claim. A dedicated Japanese end-credit insert-song title/performer block was not promoted from the retained credit frames reviewed here; singer-by-line allocation, exact harmony and instrumentation remain OPEN unless directly supportable.
+Legacy navigation headings are retained for existing links; use the linked Volume02 analysis for current claims, qualifications and competing readings.
 
-The S2E06 screen yields **four full events: 1 x M2 + 3 x M3**. The principal chain is **manipulated separation -> participant re-authorship -> evidence-responsive harder choreography -> dream-accountability recommitment -> embodied synchronization pedagogy -> explicit ninth-member recognition -> non-ranked live -> post-performance emergence of a possible personal dream**.
-
----
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy).
 
 #### `LLS-MD-S2E06-01` - temporary separation is refused as a separate performance identity
 
-**Event class:** `choreography_or_performance_preparation` + `hybrid`  
-**Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:00:32.88-00:01:39.21`.  
-**Participants:** Kinako, Mei, Shiki, Natsumi.
-
-**Direct evidence and mechanism:**
-
-- Natsumi immediately attempts to redescribe the camp as a new `Liella!` sister group requiring its own name.
-- The juniors reject the premise. Kinako states that separate practice exists because they want to catch the seniors and become useful to the Liella! aiming for victory.
-- Mei makes the attachment conditional in a stronger way: if she cannot become useful to `Liella!`, she does not intend to continue as a school idol; Shiki aligns with the common position.
-- Natsumi privately acknowledges that she expected separation to make the juniors easier to control.
-
-**Causal status:** the event **demonstrates and legitimizes** reclaimed authorship; it does not erase the manipulated origin.
-
-**V2.3 significance:** S2E05 established that a real choice can emerge from a contaminated information environment. S2E06 now shows that later authorship is possible without pretending the origin was clean. The juniors refuse Natsumi's preferred identity consequence and preserve Liella! as the object of the camp. Spatial/training separation therefore does not equal musical or institutional secession.
-
-**Limit:** Mei's `力になれないなら` commitment is not unambiguously healthy; it preserves common identity while leaving OPEN a utility-conditioned form of self-worth.
-
-**Compact synthesis:**
-> The manipulated choice is neither fake nor magically purified. The first-years reclaim it by refusing the identity Natsumi hoped to manufacture. Their camp remains a route toward shared Liella! performance, not an alternative group project.
-
----
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-01).
 
 #### `LLS-MD-S2E06-02` - mediated practice evidence becomes a harder goal rather than a removal criterion
 
-**Event class:** `choreography_or_performance_preparation` + `audition_or_evaluation` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Envelope:** Chisato's remote calibration approximately `00:11:09.48-00:11:45.45`; junior hesitation and Natsumi intervention approximately `00:11:55.60-00:13:16.01`.  
-**Participants:** Kinako/Mei/Shiki; Chisato; Natsumi.
-
-**Direct evidence and mechanism:**
-
-- Chisato says the current state is still difficult, but the practice video changes what she thinks can become reachable over the summer.
-- She raises the target to the second-years' level/steps by the school festival rather than using the gap to exclude the juniors from the performance.
-- The juniors initially experience the new target as a suddenly higher hurdle.
-- Natsumi re-enters using the juniors' own stated dream: if surpassing the seniors' stage is their dream, they should take responsibility for having named it; she then says filming them convinced her the dream is not impossible and may be reachable through effort.
-
-**Causal status:** the event **changes and re-legitimizes** the training state. Performance media no longer functions only as S2E05 comparison pressure; it also becomes evidence from which the president can calibrate a harder but time-bounded task.
-
-**Claim transition:**
-
-- S2E05 `public visibility -> burden/manipulation`: **PRESERVE**.
-- any stronger claim that mediated performance evidence is inherently corrupting: **REJECT**.
-- Chisato's presidency as adaptive/evidence-responsive rather than uniformly protective: **STRENGTHEN**.
-- junior equality with seniors: **REJECT**; Chisato explicitly states present difficulty.
-
-**Compact synthesis:**
-> The same media topology that helped produce anxiety in S2E05 can also support good calibration. Chisato watches the juniors' actual work, raises the goal without declaring the gap solved, and leaves the cohort responsible for pursuing it. Natsumi then unexpectedly turns from exploiting aspiration to defending it.
-
----
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-02).
 
 #### `LLS-MD-S2E06-03` - Kanon turns performance philosophy into an embodied anti-fatalistic lesson
 
-**Event class:** `rehearsal` + `musical_demonstration` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Envelope:** approximately `00:16:46.75-00:18:52.18`; embodied imitation begins around `00:17:43.84`, with Kanon's performance explanation around `00:18:14.98-00:18:52.18`.  
-**Participants:** Kanon and Natsumi.
-
-**Pre-event state:** Natsumi says repeated failed dreams taught her that she is unlike Kanon - not the kind of person who is allowed to dream. Kanon answers with her own failed music-course aspiration and a relational principle: people can compensate for each other's missing/reaching limits and pursue a dream together.
-
-**Embodied transition:**
-
-- Kanon stops at explanation and tells Natsumi to imitate her.
-- They perform a small synchronization exercise.
-- Kanon names the relevant performance mechanism: members align their breathing/timing (`息をそろえて`); when supporters' hearts move too, `ステージ全てが一つになる`; that is the best moment, and a live like that is `私たちの夢`.
-
-**Causal status:** this event **demonstrates** the anti-fatalistic claim and creates a bounded lived sample of the thing Natsumi says she cannot possess. It is not merely a metaphorical conversation about dreams.
-
-**Performance ideology:** Liella!'s dream is framed here neither as individual technical supremacy nor only as winning. The live ideal is coordinated mutuality that expands into audience/stage unity. Competition remains an active institutional goal elsewhere; this event does not erase it.
-
-**Backward links:**
-
-- **STRENGTHEN** S1E03's relation between co-presence and available performance capability.
-- **STRENGTHEN / GENERALIZE** S2E04's anti-pretrial `向いてない` rule: Natsumi's stronger evidence base of actual past failures still does not warrant total person-type exclusion from future dreaming.
-- **REVISE** any mentorship model that treats Kanon mainly as verbal encourager; she can move from autobiographical argument to concise physical demonstration.
-
-**Compact synthesis:**
-> Kanon does not persuade Natsumi to adopt a dream as a proposition. She gives her a small piece of the performance state first. Synchronization makes complementarity bodily, and Kanon's explanation identifies the desired live as coordinated members plus a moved audience becoming one stage. Experience is allowed to precede self-definition.
-
----
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-03).
 
 #### `LLS-MD-S2E06-04` - `ビタミンSUMMER！` makes ninth-member performance an epistemic experiment
 
-**Event class:** `formal_live_performance` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Envelope:** explicit member recognition/count approximately `00:19:36.32-00:20:16.70`; song approximately `00:20:16.70-00:21:42.21`; immediate post-live response approximately `00:21:45.72-00:22:07.04`.  
-**Performers:** directly visible nine-member Liella!, including Natsumi.  
-**Audience/configuration:** Yuigaoka school-festival/public performance field; immediate purpose is enjoyment/representation rather than ranked result.
-
-**Pre-live architecture:**
-
-- Natsumi is explicitly told she is now `Liella!`.
-- The group counts through nine and Natsumi occupies the ninth-member fact before she has a fully articulated personal dream.
-- The collective pre-live instruction is `今日は 思いっきり…！ / 楽しんじゃおう！`, not a ranking or proof command.
-
-**Internal performance form:** retained frames directly show the performance moving from backstage/curtain-group intimacy into a highly saturated public stage, then rotating focality across the expanded ensemble rather than visually treating Natsumi as a detached guest. Exact singer-by-line allocation is not inferred from camera focus. The corrected Japanese lyric layer directly contains `ビタミンSUMMER！` during the performance.
-
-**Dramatic function:** the live **enacts** formal ninth-member incorporation and functions as an **epistemic experiment**. Natsumi does not need to know a stable dream before participating. She receives:
-
-1. shared pursuit without an independent dream requirement;
-2. embodied synchronization rehearsal;
-3. camp labor;
-4. explicit membership recognition;
-5. a non-ranked public live;
-6. post-performance self-report.
-
-Only after that sequence does she say `見つけたかも… 私の… 夢！`. The cautious `かも` matters: the performance enables discovery without converting one euphoric result into total certainty.
-
-**Succession consequence:** S2E05 left a full expanded-member live OPEN. S2E06 closes that question not with an eight-person endpoint but by adding Natsumi and directly staging nine-member Liella!. Membership expansion is therefore materially audible/visible rather than merely administrative.
-
-**Competition distinction:** Love Live! victory remains a real group objective, but this character-changing live is non-ranked. That matters because Natsumi's defensive history is organized around failed result-oriented dreams. The school-festival stage offers meaningful performance experience without first requiring a new grand aspiration to survive competitive judgment.
-
-**Compact synthesis:**
-> S2E06 gives Natsumi membership before certainty and experience before a settled dream. The nine-member count makes belonging public; `ビタミンSUMMER！` makes it performative; the post-live `見つけたかも… 私の… 夢！` makes the causal order explicit. The live does not illustrate a preexisting conversion. It helps produce the knowledge from which conversion becomes thinkable.
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-04).
 
 #### S2E06 claim-transition audit against prior authority
 
-| Earlier claim/state | S2E06 pressure | Transition | Current formulation |
-|---|---|---|---|
-| S2E05 participant choice can be genuine yet manipulated | juniors reject sister-group identity and restate camp as Liella!-oriented | **STRENGTHEN / REVISE** | authorship can be reclaimed after contaminated origins; manipulation remains part of the causal record |
-| S2E05 public performance media intensifies comparison burden | Chisato uses practice footage to raise a bounded, evidence-based target | **REVISE** | mediated visibility is not morally univocal; it can create anxiety/manipulation or support legitimate calibration depending on control and use |
-| S2E04 pre-trial self-type exclusion is suspect | Natsumi generalizes repeated actual failures into `夢をみていい人とは違う` | **STRENGTHEN / GENERALIZE** | even evidence-based failure history does not by itself justify total person-type exclusion from future aspiration |
-| Kanon mentorship works by autobiographical imperfection and verbal access | she moves Natsumi through imitation and synchronization before dream certainty | **STRENGTHEN / REVISE** | Kanon can teach through embodied performance experience, not only narration or reassurance |
-| expanded Liella! membership had reached eight-member ritual/practice but no full expanded live | nine-member school-festival performance directly shown | **REVISE / CLOSE OPEN** | nine-member Liella! full-performance capability is directly demonstrated at S2E06 |
-| Natsumi is an external manipulative producer with deeper motive/desire OPEN | dream-failure history, sincere defense of others' aspiration, embodied rehearsal, membership and live lead to possible dream discovery | **REVISE / STRENGTHEN** | monetization remains real, but her money orientation is partly a defensive measurable fallback after failed aspiration; school-idol desire emerges through participation rather than preceding it |
-
-**Frozen checkpoint/model-ledger impact:** **no mutation required.** Canonical V2.2 S2E06 already contains the reclaimed-separation thesis, Chisato's remote calibration, Natsumi's dream/failure structure, Kanon's embodied instruction, nine-member membership and the `ビタミンSUMMER！` live. V2.3 adds the formal music-as-action distinctions: **media as calibration vs manipulation, synchronization as embodied epistemic pedagogy, non-ranked performance as a safer aspiration experiment, and the live as causal production of self-knowledge rather than illustration of a preexisting dream**. Frozen Season-1 and Season-2 checkpoints remain untouched.
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-claim-transition-audit).
 
 #### Open musical/performance questions after S2E06
 
-1. Whether the juniors can sustain the raised same-choreography target under competitive conditions remains OPEN.
-2. Mei's utility-conditioned `Liella!` commitment may be healthy loyalty, risky self-instrumentalization, or both; later evidence must distinguish them.
-3. Natsumi's post-live `夢` statement is intentionally cautious (`かも`); whether the emerging desire stabilizes and how it coexists with monetization remain OPEN.
-4. Exact singer-by-line allocation, harmony and instrumentation inside `ビタミンSUMMER！` are not inferred from retained camera focus/mixed-track measurement.
-5. No S2E07+ evidence is admitted to resolve these questions during this backfill.
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-open-questions).
 
 #### S2E06 compact episode musical synthesis
 
-> **S2E06 turns performance into a mechanism for reclaiming authorship and discovering desire. The juniors refuse to let Natsumi rename temporary separation into a separate identity; Chisato then uses actual practice footage to raise their goal without declaring the skill gap solved. Natsumi unexpectedly defends the dream she had tried to exploit, revealing that repeated failed aspirations have taught her to retreat toward measurable money rather than risk wanting again. Kanon answers not only with autobiography but with movement: imitate, synchronize, feel what coordinated members and a responsive audience can make. The school-festival live then completes the causal experiment. Natsumi is counted as the ninth member before she knows what that means internally, performs `ビタミンSUMMER！` in a non-ranked public setting, and only afterward says she may have found her dream. V2.3 therefore reads the live not as celebration pasted onto a completed conversion but as one of the experiences that makes the conversion knowable to Natsumi herself.**
+Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-backfill-synthesis).
 
 ### S2E07 - differentiated creative authority, role-sustainability failure and piano re-entry
 
