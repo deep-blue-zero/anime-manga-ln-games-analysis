@@ -18,10 +18,10 @@ character_reconstruction_runs:
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    The run's principal completes U8, a targeted source review of the rules
-    behind the 14 unaccepted subjects' U6 losses (draft 0.5), and then U9, a
-    fresh sealed test of the result, sealed before any draft change. 38 of the
-    52 subjects meet the acceptance criteria. Awaiting the owner: the route A
+    The run's principal completes U9, a fresh sealed test of the 14 unaccepted
+    subjects' drafts after U8 (draft 0.5), frozen at the tranche 12 head. The
+    U9 set was sealed and published before any draft change. 38 of the 52
+    subjects meet the acceptance criteria. Awaiting the owner: the route A
     promotion change for hold H2 (run record Sections 1 and 13)
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
