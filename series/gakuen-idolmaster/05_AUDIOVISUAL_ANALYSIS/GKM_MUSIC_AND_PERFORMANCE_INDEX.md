@@ -17,6 +17,10 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Music, MVs and visual performance
 
+## Five December recording comparisons
+
+Saki’s exposed opening, Tsubame’s ringing pause, China’s narrated fable and Hiro’s sustained climax each change what a listener can follow when the backing is heard separately. The official ensemble video supplies a different test because its sound can end while its closing image remains. [Saki · nazonazo](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005) · [Tsubame · 濡羽色の薄明](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d008) · [China · ワタシカワイイアヒルノコ](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d009) · [Hiro · め](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d012) · [Temari, Sena and Misuzu · 「ねえ、言っちゃうよ。」](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018).
+
 ## December performance and edition comparisons
 
 [December recording and performance comparison](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md) identifies the bridge staging in two *Unbalance* editions, tests the repeated passages in Lilja's and Sumika's instrumentals and compares three sections of Sena's two *Roar* instrumentals. It also locates Sumika's exchange with Saki, Sena's reaction to Kotone and Kanae's printed refrain. Its numerical results and sampled frames have separate scopes from the original listeners' judgments.

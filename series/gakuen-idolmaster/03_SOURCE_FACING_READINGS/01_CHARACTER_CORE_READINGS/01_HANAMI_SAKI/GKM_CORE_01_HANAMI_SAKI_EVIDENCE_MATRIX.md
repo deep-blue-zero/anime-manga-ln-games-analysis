@@ -177,3 +177,7 @@ These are dated tests of retained claims, based on independently reviewed, princ
 | `LYR13-SAKI-07` | L1–5, 17–25, 38–42, 106–109 | OPEN — Arrangement, opening instrumentation, exact clock offsets and vocal performances on the number rows are independent questions. | REV-D-005 contains attributed hearing and a separate instrumental offset. Textual resolution does not determine its rendering. No new hearing of either registered recording. |
 
 [Saki’s ceiling](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_003.txt#L91-L159) · [Saki considers losing to Ume](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_008.txt#L238-L277) · [Rinha’s observation and Sena’s advice](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_025.txt#L576-L618)
+
+## nazonazo — recording-edition test, 2026-12-07
+
+**REV-D-005.** A two-second excerpt on each channel returned the same +48,000 samples at 48 kHz at three anchors (studio minus instrumental). The exposed opening is attributed to the D1 listeners. The number-game voices, editorial intent and origins of the short sounds have separate evidence. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_CARBON_PLAYBACK_SUCCESSOR.md).

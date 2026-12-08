@@ -149,3 +149,7 @@ The new performance predicates are inherited from three frozen media-first accou
 | Difficulty has value in every situation | In Q484 Hiro wants soothing and Ume and China apply the answer. In Q724 Hiro enjoys exertion and asks to get along across a difference. | No Hiro authorship of the bath idea, safe return to training or Misuzu assent in the guard. |
 
 [Guarded comparison](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Seventeen own-person scopes](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md)
+
+## め — recording-edition test, 2026-12-07
+
+**REV-D-012.** In [178,193) s, 43.6207% of original native PCM channel samples were zero. The same instrumental decoded to 48 kHz stereo float had a zero fraction of 0.002764. The voice-bearing studio had much higher RMS (−17.51 vs −88.72 dBFS using identical decode settings). The D3a listeners’ held-tone account can be evaluated against that contrast. It supplies no isolated vocal stem, single-breath duration or dither identification. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d012) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_CARBON_CHARACTER_RECONCILIATION_20261125.md).

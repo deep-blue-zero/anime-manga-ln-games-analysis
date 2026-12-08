@@ -192,3 +192,7 @@ The exact witness `GKM-LYR13-3a87805045f1` is a supplementary TEXT object. These
 | `TSB-LYR13-B01` | Effort as credential and potential exclusion | L1–4/L10–13/L25–39; whole L1–39 | Inability/choice of softness; real labor not sufficient; Producer diagnosis disputed; public fan obligation | Dear002 rev93 L84–205/L240–372;communication000 part01 L49–153 and part03 L68–116;020 part03 L194–280 | [Whole source-facing reading](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
 
 These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.
+
+## 濡羽色の薄明 — recording-edition test, 2026-12-07
+
+**REV-D-008.** Native stereo PCM windows at [213.0,213.1), [214.7,214.8) and [214.8,214.9) rule out the proposed interval of complete silence. The last two RMS values are −57.15 and −56.81 dBFS. They leave personnel and any buried keyboard open. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d008) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md).

@@ -59,3 +59,59 @@ A single caption can stand in for different spoken words. In support 3-0117 the 
 In horizontal Episode Zero 05, Kanae is the spectator singled out among the H.I.F. penlights. She wants to understand China’s work well enough to support her and begins asking about practical opportunities. The audience shot, Kanae’s own stated reason, and China’s later consultation have distinct speakers and evidentiary functions. The correct script is part 05. China’s voiced request to consult the Producer and the muted cue that follows it also have separate dispositions. [Kanae’s character reading](14_HIWATARI_KANAE/GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#watching-china-from-the-audience) · [Script and recording comparison](14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#horizontal-episode-zero-part-05)
 
 All 70 external revision proposals now have individual local dispositions and a separate source review. They comprise 34 dialogue proposals, nine historical or Kanae proposals, four revision-93 proposals, twenty musical proposals and three aggregate rows. The first publication received selected findings from nine rows. Subsequent changes above receive additional specified components. A recorded disposition can preserve an existing finding, narrow it, reject it, or identify a question that still needs a particular recording. For example, the historical file digests are unavailable for PEND-014, 015 and 017, which need independent evidence of identity. The fourteen stronger proposition limits have different remedies, including an exact whole parent for Rinha’s C073 where whole-container scope is claimed. [Residual evidence by claim](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md)
+
+## Five recording comparisons — entrances, withdrawals and endings
+
+The listeners in Gemini’s December corpus review supplied the descriptions of the sounds and images below. The later measurements use the retained originals identified by the typed register. Each clock starts on the named edition.
+
+<a id="december-music-d005"></a>
+
+### Saki · nazonazo
+
+Gemini’s December listeners heard the opening discovery cry exposed before the backing entered on the studio release. Those listeners report that the publisher instrumental lacks that vocal entrance. The printed game gives a reader an answer to anticipate. In the vocal edition, the persona gets to announce discovery before the backing has established the pulse. This is one way to stage delight in solving a problem. The confident gesture need not predict how Saki responds to a possible defeat in her own story.
+
+The retained studio vocal (MUS-013) and publisher instrumental (MUS-014) were separately decoded to stereo 48 kHz float. For each channel, a two-second instrumental excerpt was sought within a six-second studio window by normalized waveform correlation. Instrumental [7,9), [95,97) and [185,187) s matched studio [8,10), [96,98) and [186,188) s. The six maxima fall exactly 48,000 samples later on the studio clock. The left/right correlations were 0.843203/0.844700, 0.741449/0.745966 and 0.755802/0.761282, respectively.
+
+**REV-D-005.** STRENGTHEN clock correspondence at those three anchors. A constant offset there cannot identify an editor, the cause of the difference, a compression process, the performers of the number game or the source of every short voice-like sound. Descriptions of the entrance come from the listeners. The clock comparison does not hear the first syllable. [Studio release](https://www.youtube.com/watch?v=2EDobJKhch4) · [Complete printed lyric study](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+<a id="december-music-d008"></a>
+
+### Tsubame · 濡羽色の薄明
+
+Gemini’s listeners describe a guitar-centered passage that seems to withdraw before the closing attack. The publisher instrumental keeps sounding in that opening. The trailing sound gives the listener something to follow while waiting for the next entry. Holding back can create expectancy even when the backing never comes to a complete stop. In the separate vocal account the listeners hear an address where physical L31 of the retained sheet leaves a quotation blank. The apparent addressee could be another person or part of the speaking self. The record supplies no named partner.
+
+On the original 44,100 Hz stereo 16-bit instrumental WAV (MUS-028), both channels were measured together in original PCM. The D2 critic placed the ringdown at approximately [212.6,214.9) s. RMS was −13.33 dBFS at [212.6,212.7), −29.17 at [213.0,213.1), −46.97 at [213.5,213.6), −57.15 at [214.7,214.8), and −56.81 at [214.8,214.9). It rose to −14.61 at [214.9,215.0) and −8.79 at [215.0,215.1). An independent calculation also covered all 23 consecutive 100 ms blocks over [212.6,214.9) on the original WAV. The longest continuous run with both channels exactly zero lasted one native sample frame. The retained file runs 221.500 s.
+
+**REV-D-008.** REJECT the proposed interval of digital silence. PRESERVE a substantial withdrawal and re-entry, with a nonzero tail and slight variation near its floor. Guitar-centered is an attributed description of the mix. The measurements cannot establish instrumentation, personnel, or the reason a lyric slot was left blank. This song cannot answer the separate commercial Garakuta Road recording question. [Studio release](https://www.youtube.com/watch?v=e0uXn0t9BbQ&t=212s) · [The sheet’s blank address](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+<a id="december-music-d009"></a>
+
+### China · ワタシカワイイアヒルノコ
+
+The December observers heard four narrated passages in the studio release and reported their absence from the publisher instrumental. They still heard contrasting gestures for the swan and eagle and a comic droop under an interruption. The voice can tell the listener how the duckling sees a comparison. Without that narration the contrasting musical gestures can carry the turn in the fable on their own. A theatrical role can make ambition playable for China without turning either bird into a portrait of a named classmate.
+
+The original publisher WAV (MUS-031) contains 27,360,000 stereo sample frames at 96,000 Hz, with three bytes per sample (24-bit PCM), or 285.000 s. The continuous WAV staged for listening contains 13,680,000 stereo frames at 48,000 Hz with two bytes per sample (16-bit PCM), also 285.000 s. The separately released studio vocal is MUS-030. The heard four-part difference is the D2 listeners’ account. An independent check converted the original to 48 kHz stereo signed 16-bit PCM and decoded the full staged copy in that same format. All 13,680,000 stereo frames matched across the 285 s. The SHA-256 of both decoded PCM payloads was `f99adbbc5791dbcd78f02475dc0e1e899981a56ea482a2e51ab97cc06a82e943`. The comparison establishes correspondence at the listening copy’s resolution. The observers heard that copy.
+
+**REV-D-009.** PRESERVE the identified original and listening-copy formats. REJECT the claim that these formats or the reported stereo/level/lag differences prove an archival pre-master, a specific equalizer or limiter, live orchestral personnel, or the use of a sample library. Those technical explanations require separate production evidence. [Studio release](https://www.youtube.com/watch?v=A1KhwOZxzP0)
+
+<a id="december-music-d012"></a>
+
+### Hiro · め
+
+The D3a principal and specialist describe a playful pickup followed by a high sustained sound at roughly 178–192 s in the studio release and a forceful return of the band. With nearly all the level withdrawn from the corresponding instrumental interval, duration itself takes on dramatic weight. A listener has time to wonder how long the sound can continue. Its release and the return change that experience even without identifying every vocal layer. Hiro’s character-associated recording can make exposure both playful and demanding. A long tone on a finished recording gives no measure of one performer’s unaided breath capacity.
+
+For [178,193) s of the original 44.1 kHz/16-bit stereo instrumental (MUS-025), peak was −67.39 and RMS −88.56 dBFS. Exactly 43.6207% of individual channel samples were zero and 130,181 of 661,500 stereo frames had two zeros. When this same file was decoded to 48 kHz stereo float, 3,980 of 1,440,000 channel values were zero (fraction 0.002764), including 920 two-zero frames. Its RMS was −88.72 dBFS. The studio vocal release (MUS-022), decoded identically for the same clock interval, measured −17.51 dBFS RMS and −1.74 dBFS peak. Short one-second studio windows beginning at 180, 185 and 190 s had maxima of 838, 829 and 824 Hz within the preselected 750–900 Hz band.
+
+**REV-D-012.** REVISE literal silence to a very low nonzero instrumental floor. The two zero fractions use different sample grids. They do not diagnose dither or a mastering algorithm. The band-limited maxima and level contrast cannot identify a fundamental, exclude every other layer, assign all sounds to Hiro’s performer, or separate voices from instruments. The MV and unofficial edited game capture have different clocks and are outside this comparison. [Studio release](https://www.youtube.com/watch?v=VwBPRFADFx4&t=178s)
+
+<a id="december-music-d018"></a>
+
+### Temari, Sena and Misuzu · 「ねえ、言っちゃうよ。」
+
+The D4b listeners heard the final chord decay. The specialist’s account places the emptied coastal locations and an unopened envelope in the preceding outro, then an end-credit card. In this official video the chord still has time to die away before the remaining image is left without sound. That gives an unfinished address a formal ending without supplying a reply. It does not identify an idol as the owner of the envelope or tell us which character sings the exposed late line.
+
+For the retained official MV (MUS-058), the first audio stream was decoded from the beginning to 48 kHz stereo float. Relative to the first decoded audio frame, frame 11,339,207 (zero-based) was the last with a nonzero channel. Both channels were then exactly zero from 236.233500 s to the end of decoded audio at 240.001458 s: 180,862 consecutive frames, or 3.767958 s. The cataloged container duration is 240.021 s. Those two endpoints belong to different clocks. D4b separately inspected the end card at 236.5 s.
+
+**REV-D-018.** REVISE the claim that the whole last five seconds were silent. The zero-run describes the named decode. The short caption around 206 s, disputed late wording around 216–217 s, and the faceless solo around 218–220 s require their own visual or vocal evidence. The credited chorus and differing name order on the card and in metadata cannot allocate that line. No separate official instrumental accompanies this object in the intake. [Official music video](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=235s)
+
+[Recorded objects and comparison bounds](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md) · [Musical identity and character interpretations](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SONG_AND_MUSICAL_IDENTITY_LEDGER.md)

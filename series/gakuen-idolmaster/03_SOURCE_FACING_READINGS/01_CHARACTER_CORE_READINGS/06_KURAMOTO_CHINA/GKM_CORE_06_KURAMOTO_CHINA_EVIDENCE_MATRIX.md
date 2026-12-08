@@ -148,3 +148,7 @@ The new performance predicates are inherited from three frozen media-first accou
 | CHINA-C01/C13 | **REVISE attribution** Q779: the recalled child and the present reassurance belong to China. The invitation addresses a particular family need through Kotone and her sisters. | **OPEN** who China meant by close-in-age family and how Kotone privately construed the statement. Keep separately sourced Kanae evidence and the future outing apart. |
 
 [Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## ワタシカワイイアヒルノコ — recording-edition test, 2026-12-07
+
+**REV-D-009.** The 285.000 s original publisher WAV is stereo 96 kHz/24-bit PCM. The continuous 285.000 s listening copy is 48 kHz/16-bit PCM. The D2 observers heard the four narrations withdraw. The file format and hearing identify neither a mastering chain nor a live ensemble. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d009) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_CARBON_AV_UPDATE_20261125.md).

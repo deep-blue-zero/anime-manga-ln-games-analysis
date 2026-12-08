@@ -66,3 +66,7 @@ Misuzu points to their resumed shared life and agrees it has not returned to its
 ## Five guarded SyngUp support scenes
 
 The listening supports distinct deliveries in her admission of enjoyment, hesitation and lunch assent, filtered question over the phone and voiced changes in her dream and its waking frame. The matched scope is Q766/A, Q788/B, Q713/D and Q714/E. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## 「ねえ、言っちゃうよ。」 — the image after the chord
+
+The December specialist describes an unopened envelope and emptied seaside locations near the end of the official *「ねえ、言っちゃうよ。」* video. After the closing chord has decayed, the final 3.767958 seconds of decoded audio are exactly zero in both channels. The form can sustain the prospect of an unanswered message without identifying who sent it. Misuzu’s association with the ensemble cannot establish that the envelope is hers or that she sings the late faceless solo. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018) · [Official music video](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=235s)
