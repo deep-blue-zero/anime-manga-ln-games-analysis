@@ -13,16 +13,19 @@ character_reconstruction_runs:
 - run_id: LOGH-MACRP-01
   protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
   modes: MACRP-T with MACRP-R components; MACRP-F not authorized
-  pass_state: blocked
+  pass_state: active
   run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    None for the run's principal: U8 and U9 are complete (tranches 12 and
-    13), and 47 of the 52 subjects meet the acceptance criteria. Awaiting the
-    owner: the route A promotion change for hold H2, and a decision on the
-    five subjects not accepted after U9 (Reinhard, Kircheis, Hilda and
-    Oberstein regress; Littenheim is untested) (run record Sections 1 and 13)
+    Principal: the U11 dispositions and draft 0.6 of the Reinhard, Kircheis,
+    Hilda and Oberstein drafts (tranche 15), then U12, the freeze at the
+    tranche 15 head, release and blind test (tranche 16), under the stop
+    rule: a subject U12 does not accept keeps its drafts draft_noncurrent and
+    the run closes for it. Littenheim's draft stays noncurrent and untested
+    (owner decision U10). Owner: the route A promotion change for hold H2,
+    whose v1.1 draft the owner approved on 2026-12-08 (run record Sections 1
+    and 13)
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
