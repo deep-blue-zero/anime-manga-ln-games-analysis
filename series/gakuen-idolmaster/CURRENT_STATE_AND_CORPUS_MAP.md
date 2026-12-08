@@ -16,6 +16,19 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+<a id="specialist-studies-at-the-admitted-boundary"></a>
+
+## Four specialist studies at the admitted boundary
+
+The thirteen numbered portraits have passed independent review. Gate F is satisfied at the current source boundary. The first four specialist studies test their arguments across characters, routes and recording editions. Each links its original sources and counterexamples.
+
+- [Hatsuboshi Academy](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/03_HATSUBOSHI_ACADEMY_EDUCATION_PRODUCTION_AND_INSTITUTIONAL_PHILOSOPHY.md). Who gets a chance to be assessed, who controls the work, and what the academy can infer from a result.
+- [Body and material life](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/07_BODY_TRAINING_FOOD_HEALTH_MONEY_LABOR_AND_MATERIAL_LIFE.md). How students and their families allocate time, food, money and labor, including who decides when someone can rest.
+- [Inheritance and succession](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/08_TRADITION_INHERITANCE_SENPAI_KOUHAI_GRADUATION_AND_SUCCESSION.md). How accepting an office differs from inheriting a song, continuing a practice or promising to remain someone’s rival.
+- [Producer pedagogy and power](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/09_PRODUCER_PEDAGOGY_READING_COAUTHORSHIP_POWER_AND_ETHICS.md). How individualized teaching can give a pupil room to decide, and how a Producer can spend the pupil’s future without securing assent.
+
+The remaining six specialist studies and final series audit retain separate review and publication decisions.
+
 <a id="misuzu-concert-promise-and-rest"></a>
 
 ## Hataya Misuzu completes the thirteen numbered portraits
@@ -451,7 +464,7 @@ The completed historical phases retain their declared source boundaries. The dat
 | 5 — Support Cards | COMPLETE — 498/498 support scripts, 9,777/9,777 messages; eight canonical support readings | `03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/` |
 | 6 — Relationship/Ensemble Synthesis | **COMPLETE at Source Lock 1.2** — Relationship Systems I and II, side-character synthesis, Rinha crosswalk, dated evidence matrix and independently reviewed dossier | [Kaya Rinha dossier](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) and [gate receipt](05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md) |
 | 7 — Definitive Character Monographs | **COMPLETE at the present admitted boundaries. All thirteen numbered monographs are accepted.** Rinha’s Phase 6 dossier and the supplementary portraits retain their separate person-level decisions. | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
-| 8 — Thematic/Institutional Synthesis | PENDING separate Gate F determination and independent specialist review | `08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/` |
+| 8 — Thematic/Institutional Synthesis | IN PROGRESS — Gate F satisfied, four independently reviewed studies published | [Specialist studies](#specialist-studies-at-the-admitted-boundary) |
 | 9 — Full-series/adversarial audit | PENDING | `09_FINAL_READER_FACING_SYNTHESIS/` |
 | 10 — Legacy reconciliation/indices/release | PENDING — Document 27 is an active provisional comparative reference | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
 

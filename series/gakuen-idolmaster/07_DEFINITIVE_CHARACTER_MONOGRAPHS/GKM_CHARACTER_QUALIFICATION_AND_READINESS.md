@@ -15,6 +15,15 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # Character qualification and evidence readiness
 
+## From the numbered portraits to the specialist studies
+
+The full thirteen-character set, the mature cumulative ledgers and identified counterexamples support the corpus synthesis gate. Character-specific limitations and recorded edition boundaries continue to apply within each comparison. The first four studies use the portraits to test distinct institutional and interpersonal questions.
+
+- [Hatsuboshi Academy](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/03_HATSUBOSHI_ACADEMY_EDUCATION_PRODUCTION_AND_INSTITUTIONAL_PHILOSOPHY.md). Who gets a chance to be assessed, who controls the work, and what the academy can infer from a result.
+- [Body and material life](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/07_BODY_TRAINING_FOOD_HEALTH_MONEY_LABOR_AND_MATERIAL_LIFE.md). How students and their families allocate time, food, money and labor, including who decides when someone can rest.
+- [Inheritance and succession](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/08_TRADITION_INHERITANCE_SENPAI_KOUHAI_GRADUATION_AND_SUCCESSION.md). How accepting an office differs from inheriting a song, continuing a practice or promising to remain someone’s rival.
+- [Producer pedagogy and power](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/09_PRODUCER_PEDAGOGY_READING_COAUTHORSHIP_POWER_AND_ETHICS.md). How individualized teaching can give a pupil room to decide, and how a Producer can spend the pupil’s future without securing assent.
+
 <a id="misuzu-concert-promise-and-rest"></a>
 
 ## Hataya Misuzu at the admitted boundary
