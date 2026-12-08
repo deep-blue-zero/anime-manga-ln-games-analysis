@@ -103,3 +103,7 @@ Precise syllables, word reading, performer allocation and MV or musical delivery
 ## The trio’s official music video
 
 Ume performs the shared address in *Agitato* alongside Saki and Lilja. Their participation and the visual artists’ named credits establish two different kinds of contribution. A pictured figure cannot by itself settle who sings a particular tag. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Ume’s pickup and the measured space around it
+
+The first instrumental pullback in 春と光 opens space for a reported vocal pickup; the later pause sets up a collective-sounding return. Their interiors measure near −92 dBFS. The full original WAV windows measure −63.34 and −56.76 dBFS. Ume’s momentum is audible through interruptions and renewed attacks, with the sources of the surviving chants and chops still open. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) · [Complete printed lyric](GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md)

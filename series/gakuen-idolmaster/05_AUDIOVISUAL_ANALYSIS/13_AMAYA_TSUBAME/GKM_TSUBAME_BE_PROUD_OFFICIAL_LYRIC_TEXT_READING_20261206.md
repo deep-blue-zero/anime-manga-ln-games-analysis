@@ -79,3 +79,7 @@ The separate Source Lock1.3 communication020 part03 L194–280 supplies a practi
 | An adversarial persona need not exhaust Tsubame's public ethic. | Heel communication000 part01 L49–153; part03 L68–116; communication020 part03 L194–280. | These do not provide Be proud's fictional production history. | S1 countercases supporting qualified repertoire E. |
 
 The material consequence is to add a disputed defense of earned distinction to Tsubame's written repertoire, preserving the difference between refusing erasure and refusing accountability. The existing heroic-rivalry and fan-obligation arguments should receive that tension, not be replaced by a generic portrait of arrogant aggression or an equally generic celebration of grit. No new voice, delivery, arrangement, choreography, musical intensity, commercial-CD equivalence or Gate E result follows. Printed evidence is sufficient for this reading; no new media job is required unless a later argument depends on how an exact performance addresses or answers its audience.
+
+## The separately recorded edition
+
+The December instrumental supplies a noisy bridge, a later featured solo and a measured end to the decay. Both PCM channels are exactly zero for the final 42,518 stereo frames. The different spacing of the repeated words at L12 and L38 supplies no equivalent timing information for a sung edition. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019)

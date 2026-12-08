@@ -57,3 +57,7 @@ A separate support story gives Rinami an explicit future ideal. Against Mao's pi
 The new TEXT reading strengthens the associated representation of Rinami as someone whose desire can continue through changed roles and painful results, with prior work remaining available to a future self and audience. It qualifies a simple triumphal reading: the affirmations do not prove durable self-belief, successful reception or a final end to comparison. The story supplies concrete wants and work; the song supplies a different imaginative scale for holding them together.
 
 No specific biographical moment, romantic recipient, Venus identity, theological belief, recovered memory or completed future is established. No new vocal affect, parenthesized voice allocation, arrangement, harmonic development, camera movement or staging has been inspected. The 58-line file is not proof of exact wording in every sung edition. Individual Gate E, pending scene requests and corpus Gates F/G retain their separate scopes.
+
+## The separately recorded edition
+
+Two studio calls around 00:29 and 01:38 have no separate printed words. The later call gives way to an instrumental passage around 01:42–02:02. A listener can hear the arrangement sustain the forward motion before the next verbal address. Who “Venus” might name remains open. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003)

@@ -157,3 +157,7 @@ Rinami names China and Misuzu when explaining her different flavors to Ume (L25/
 The two focused P0 predicates are received. Central P1 Q629/Q631/Q633/Q745 remain pending.
 
 [Rinami’s two support-scene decisions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+## 重なる夜空の痕跡に in the December recording comparison
+
+The December listeners’ second wordless call in 重なる夜空の痕跡に precedes an instrumental break, leaving the song’s movement to other parts before the words resume. This changes how the recording paces the request to be heard. Neither the answering texture nor the printed name Venus supplies a named relationship for Rinami. [Recording, original intervals and limits](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) · [Character audiovisual reading](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md)

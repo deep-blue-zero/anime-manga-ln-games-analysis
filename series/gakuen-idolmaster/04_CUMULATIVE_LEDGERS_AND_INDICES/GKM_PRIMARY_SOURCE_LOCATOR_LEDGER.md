@@ -1975,3 +1975,13 @@ Mao 023 original picture checks use UAaemEktREU in the revision 93 communication
 ## Official videos for Agitato and 「ねえ、言っちゃうよ。」
 
 MUS-055 (GKM-AV13-ddbc5470a144) shows the visual artists at 130.458 and 132.000 s and the MV producer at 138.792 s. MUS-058 (GKM-AV13-ec158e84b910) supplies the four-glyph sequence at 178.167–179.042 s, both parts of the caption at 205.833–206.375 s and the end credits at 236.500 s. Times follow each original’s picture clock. [First registered original](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L66) · [Second registered original](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L69) · [What each passage establishes](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Original sources for five additional solo comparisons
+
+| Character and work | Original objects | Evidence |
+| --- | --- | --- |
+| Mao · L’Espoir | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L12-L14) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) |
+| Rinami · 重なる夜空の痕跡に | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L18-L20) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) |
+| Ume · 春と光 | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L21-L23) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) |
+| Kotone · 神かわいい | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L30-L32) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007) |
+| Tsubame · Be proud | [Registered editions](GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L70-L71) | [Checked intervals and reading](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019) |

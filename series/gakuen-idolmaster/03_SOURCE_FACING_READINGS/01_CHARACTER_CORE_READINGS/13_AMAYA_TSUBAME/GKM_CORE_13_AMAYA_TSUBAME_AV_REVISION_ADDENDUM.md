@@ -66,3 +66,7 @@ Tsubame directs Ume to finish collecting the paperwork. Her recorded recollectio
 Around 564.022 and 567.022 s (part 03 child 116 and 119 s), Tsubame comments to Arimura about the film’s final revenge scene on the evening shopping street. The first picture has a strained, downturned expression. The second shows a more open, smiling mouth with bright reflections at the eyes. Earlier listeners described sob-like delivery. The pictures establish expressive change across the two samples. A separate droplet, visible track, identified tear mechanism and what happened between the pictures remain open. The addressee and subject of the reaction identify an exchange about acting. They do not establish a general propensity to cry.
 
 [Mao 023 original-frame controls](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## Be proud in the December recording comparison
+
+In Be proud the scored display can continue beyond the verbal challenge. Its noisy-textured bridge and later featured instrumental solo are heard on the separately released backing. They offer an analogy to Tsubame’s pride in demonstrable skill without proving which feelings she discloses while singing. [Recording, original intervals and limits](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019) · [Character audiovisual reading](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md)

@@ -67,3 +67,7 @@ Event022 supplies the strongest limit on automatic confident biography. At `adv_
 | The work declares Mao's literal current confidence, itinerary or relationship. | No decisive source. | Persona, addressee and chronology are unassigned. | F/OPEN; do not adopt. |
 
 The material consequence is a new written comparison in Mao's repertoire: guidance can invite someone into a future that the guide is still making. It should supplement the existing account of transmissible craft and relational selfhood, retaining the actual costs and corrections of teaching. It supports no new statement about timbre, melody, sung prosody, movement, realized flight imagery, audience response or equivalence to a game, studio, live or commercial edition. No new playback is necessary for the claims made here; a later performed claim would need its own exact edition and inspection.
+
+## The separately recorded edition
+
+The December studio listeners report repeated hooks and two wordless belts beyond the 44 printed physical lines. Repeating the invitation can extend the time in which an answer might come. The source of the instrumental’s upper glides near 02:27 and 02:41 remains open. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001)

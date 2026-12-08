@@ -170,3 +170,7 @@ The focused native replay reports a fade and approximately unaccompanied spoken 
 ## Visual authorship and the timing of words
 
 *Agitato* names its visual artists and MV producer on screen. In 「ねえ、言っちゃうよ。」 a request continues across seven pale-yellow and seven cyan frames. The credited singers appear in two different orders on the end card and in the provider description. [Original images, personnel and frame times](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Five December solo recordings
+
+[Mao · L’Espoir](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) · [Rinami · 重なる夜空の痕跡に](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) · [Ume · 春と光](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) · [Kotone · 神かわいい](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007) · [Tsubame · Be proud](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019). The studies distinguish repeated studio calls, instrumental answers, audible breaks and an exactly measured ending.

@@ -219,3 +219,60 @@ The following decisions receive eight components of Gemini’s December review. 
 In *Agitato*, the original 2560 × 1440 official video (MUS-055) shows the visual artists Pensil. and くさじろう×ばん犬 at 130.458 and 132.000 s. At 138.792 s the card names MV producer 矢野圭将. The provider’s description supplies the corresponding credits, including Kusajiro×bangken. **STRENGTHEN** those production attributions. The trio performs a shared request for instruction. The credits identify some of the people responsible for its visual presentation. The singers of individual solo tags remain **OPEN**. [Original artist card](https://www.youtube.com/watch?v=hSg9Yb28vZA&t=130s) · [Producer card](https://www.youtube.com/watch?v=hSg9Yb28vZA&t=138s) · [Complete printed address](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
 
 In 「ねえ、言っちゃうよ。」 (MUS-058), the pictures sampled at 178.167–179.042 s successively put 全, 身, 全 and 霊 on pink, white, pale yellow and cyan. Here color paces the four-character expression one glyph at a time. At 205.833–206.375 s a new color carries an unchanged two-line request across the cut. Together the passages show two distinct ways typography gives time to the words. The 236.500 s card lists Temari, Misuzu and Sena in that order. The official description places Sena before Misuzu. The production credits identify Eri Sasaki for chorus, ao-WiFi for words, composition and arrangement, Ryo Deguchi for instruments and Yoru Harusame for logo and lyric design. Neither ordering assigns a singer to the late solo. Both reviewers inspected the original pictures and retained provider descriptions. This comparison adds no new listening. [Four glyphs](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=178s) · [Two-line request](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=205s) · [End card](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=236s) · [Separately measured audio ending](#december-music-d018)
+
+<a id="five-december-solo-editions"></a>
+
+## Five solos and the responses built into their recordings
+
+These five comparisons bring the separately received December listeners’ observations back to the original studio releases, instrumental tracks and printed Japanese sheets. The timing and level checks below were repeated on the registered files. New numerical tests measure only the named editions and intervals.
+
+<a id="solo-edition-d001"></a>
+
+### Mao · An invitation Mao’s listener can take up
+
+**REVISE the correspondence between print and performance.** The 44-line sheet prints a destination still unwritten (L7), twice asks about the ride (L17 and L33) before asking again at L41, and moves from a first person still on the bridge (L35) to a plural still on the way (L43). The studio listeners report *yukisaki* at L7, repeated hooks, delay on “feeling” and two wordless belts. The written lines for the recurring hooks appear once at each printed location. The reviewers’ difference over whether to count the repetitions as a textual divergence reflects what they count as a new unit. The extended invitation has a musical consequence either way. The voice has time to ask again before anyone has answered.
+
+The main lead, the identifiable “Shall we go” and the delayed words drop away in the released instrumental according to the listeners. Fitted waveform passages at [27,29), [147,149) and [160,162) s match the studio version best at zero lag on both 12 kHz channels. An independent 24 kHz mono comparison found zero lag in three one-second checks. The upper glides around 02:27 and 02:41 leave their source **OPEN**. A glide on the backing and a wordless vocalization in the studio can overlap. Neither test identifies a production stem. A person can know where she wants to take the audience while acknowledging that she is still making the crossing herself. [Complete printed L’Espoir](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Registered editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L12-L14)
+
+<a id="solo-edition-d003"></a>
+
+### Rinami · What continues between Rinami’s calls
+
+**REVISE the verse boundary and retain the unprinted calls.** The 58-line sheet alternates a desire to be heard with affirmations of being loved. In the studio recording the listeners place two wordless calls around 00:29–00:32 and 01:38–01:42. The second call leads into roughly twenty seconds of instrumental interplay (01:42–02:02). The later exchange around 02:18–02:33 brings out guitar and bass in the listeners’ account. A proposed second-verse entrance at 01:47 would erase most of that earlier break. The arrangement leaves time for the instruments to carry forward a pulse established around the voice. When the voice returns, it can rejoin an activity that has continued in its absence.
+
+At four two-second instrumental windows beginning at 29, 98, 110 and 145 s, the studio material matches 80 samples earlier at 12 kHz, about 6.67 ms, in both channels. Independent one-second tests at 24 kHz gave 161 samples earlier, about 6.71 ms. The estimates belong to their own grids. The listeners’ packages overlapped by 4.030 s at a split. That material contributes one passage of the recording. The word “Venus,” and the occurrence of answering or backing figures, establish neither a particular beloved nor an independently identified second singer. [Complete printed 重なる夜空の痕跡に](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Registered editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L18-L20)
+
+<a id="solo-edition-d004"></a>
+
+### Ume · Ume’s pickup and the measured space around it
+
+**REVISE the two published level estimates.** The December listeners distinguish a vocal pickup over a pullback of the backing around 01:15.7 from a later pause around 02:12.1 before the chant and clipped sounds return. Their descriptions of the reduced energy fit the original instrumental. Their quoted levels around −92 to −94 dBFS do not describe the complete specified WAV intervals. Two independent direct reads of the 44.1 kHz stereo 16-bit PCM gave the following results. Each row uses combined-channel RMS; the end time is excluded.
+
+| Original instrumental interval | Frames | RMS | Highest absolute PCM sample |
+| --- | ---: | ---: | ---: |
+| [75.66,76.16) s | 22,050 | −63.34 dBFS | 233 |
+| [75.76,76.06) s, inside the first | 13,230 | −91.72 dBFS | 3 |
+| [132.12,132.64) s | 22,932 | −56.76 dBFS | 486 |
+| [132.22,132.54) s, inside the second | 14,112 | −91.54 dBFS | 4 |
+
+The quieter middle of each interval explains why a listener could experience a break. Samples near the boundaries raise the full-window averages. All four intervals retain nonzero samples. Exact digital silence and a specific dither process have no support from these levels. Where the first break leaves room for the voiced pickup, the later break gives the returning ensemble texture a fresh attack. This is one of the ways a song about momentum lets its speaker begin again.
+
+The 66-line sheet prints みせよう at L9. The listeners’ focused comparison reports a shorter *miyō*. Their hearings of 花弁 at L60 divide between *kaben* and *hanabira*. Both questions concern delivery. The printed text retains its claim about making potential bloom and its closing late flower. Reported chant, chopped textures and applause-like sounds survive on the instrumental. Their makers and the source of the rapid L40 sounds remain **OPEN**. At three tested windows (48, 88 and 158 s) the studio material falls 113 samples earlier than the instrumental at 12 kHz, about 9.42 ms. The independent 24 kHz tests give the same difference in time. [Complete printed 春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Registered editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L21-L23)
+
+<a id="solo-edition-d007"></a>
+
+### Kotone · Who supplies the answer in Kotone’s show
+
+**REVISE the claim that the solo’s acting is all absent from the written page.** The 109-line sheet includes the parenthetic “HEY” at L81 and the elephant joke and its answering sound at L103. The December listeners hear group-like shouts on the released instrumental, including the event near 02:44.8 corresponding to L81. They distinguish these from prominent lead and skit elements in the studio recording. They also report the comic instrumental sound near 03:13–03:14, where the mix makes it hard to divide a vocal imitation from a brass-like effect. The cue on the page gives a performer something comic to do. It cannot decide which component made the released sound.
+
+Two-second comparisons of left and right channels at instrumental 36, 164 and 178 s give zero lag at 12 kHz. Independent one-second mono comparisons give zero at 24 kHz as well. This supports comparison at those local coordinates. It cannot assign a shout to Kotone, attribute an audible response to an actual fan, or determine a studio stem. The call has a place in the arrangement before a live audience gets a chance to answer. That helps explain how the song can rehearse a form of intimacy while leaving its reception to the people in the room. [Complete printed 神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Registered editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L30-L32)
+
+<a id="solo-edition-d019"></a>
+
+### Tsubame · How long Tsubame’s instrumental ending lasts
+
+**PRESERVE the distinction between the written challenge and the released backing.** On the 39-line *Be proud* sheet, L12 and L38 return to the same words for a weapon and a source of pride, with different spacing. The repeated declaration reasserts a right to stand on stage and directs a challenge at anyone who has not paid the same cost. The December listeners describe a noisy-textured passage at 01:52–02:05 and a featured instrumental solo at 02:53–03:10. Those accounts can explain why the backing supplies its own display of virtuosity. The timbre alone does not identify feedback, a choir or a production stem.
+
+The new WAV ends after 8,665,650 stereo frames at 44.1 kHz, exactly 196.5 s. Its last nonzero frame (index 8,623,131, counting from zero) has channel values 0 and −1. Both channels are then exactly zero for 42,518 frames, from about 195.535873 s to the end. **STRENGTHEN** the edition-specific ending. The intake added the instrumental and the printed lyric. Earlier listening to a vocal or video performance belongs to its own edition. The WAV supplies no fresh observation about how Tsubame voiced a word, and it cannot answer the commercial-CD question about a different song. [Complete printed Be proud](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Registered editions](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_REGISTER_20261206.tsv#L70-L71)
+
+The alignment checks decoded the first audio stream from the beginning. One reader used two-second, separately normalized stereo-channel windows at 12 kHz with a ±250 ms search. An independent reader used downmixed one-second windows at 24 kHz with a ±30 ms search. Each lag is the offset of the best-matching studio passage from its instrumental counterpart. The direct WAV level and sample-zero tests used native-rate stereo PCM. No new perceptual listening was claimed for those measurements.
