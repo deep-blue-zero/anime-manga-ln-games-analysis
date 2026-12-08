@@ -6,11 +6,11 @@ artifact_type: character_monograph
 scope: Kanae through Dear 010, the admitted Produce Series 001 variants, and contemporary support and song material
 generation: V2
 status: canonical
-source_boundary: Source Lock 1.2 revision 88, with separately routed earlier China story states and separately identified retained audiovisual editions
+source_boundary: Source Lock 1.2 revision 88, with separately routed earlier China story states and separately identified retained audiovisual editions; supplementary official Metamorphose lyric TEXT received 2026-12-06 outside ADV/performed editions
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-12-07"
 ---
 
 # Hiwatari Kanae
@@ -59,6 +59,8 @@ A student reading only her skill at preparedness could miss strain. She transfer
 
 Costume explains what musical freedom would change. Kanae calls the maid uniform armor, something that enlists posture and ongoing vigilance. A new outfit makes her feel less constricted. In the commu’s final approach to the stage she feels freer through repeated singing of the song and wearing the outfit. She hears the audience, steps out from the shade of the person she still calls her sun, and calls the song and stage her own. The story ends before the performance itself. The work of becoming visible was prepared by people who knew her and eventually accepted by the person who must appear. That is the strongest supported musical dramaturgy at this boundary.
 
+The complete official *Metamorphose* lyric gives this first-person claim a further textual structure. Readiness begins as a question and becomes an exclamation late in the text, while yesterday's shedding changes into today's wish to change and tomorrow's continuing song (original lyric L1–4, L14–17, L38–46). Repeated flower self-identification, received light and a feeling retained as treasure make the change less like discarding every earlier attachment. The public spotlight at L52–53 is a chosen possibility, while the dream-address at L20–21/L49–50 keeps its addressee unnamed. At L9–11 the new flower ordinarily remains the grammatical subject of brightness; this does not settle its figurative identity or the fear and touching roles around it. The song can intensify Kanae's claim to a purpose of her own without proving that she abandons China or service, which Dear010 explicitly continues. This is an E reading of the complete supplementary wording witness received on 2026-12-06, outside A1 ADV, rather than a new observation of hesitation, melody, voice or movement. The separate SRC-0125/0131 editions, unobserved diegetic concert and admitted Source Lock1.2 performance boundary remain as described above. [Whole lyric reading](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Exact object, source roles and counterevidence](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
 The vetted audiovisual handoff identified sixteen recorded takes across eight opening and closing scenes through comparison to publisher audio. It matched seven Produce transitions. The lesson and second supply transitions have partial matches in the inspected run. Their final voiced segments remain unconfirmed. The retained run evidence supports native A, C and True endings. B and D ending dialogue is visible in the edited compilation, around 303/349 s and 109/145 s respectively. Its letters are editorial overlays. In the corresponding D transcript she calls her run a failure, while that E transcript explicitly says she failed the examination. The master records A/B/C/D/E/True hints and four performance-wrapper grade mappings. Native B/D result banners, live-grade and wrapper caption display, treatment of overlapping thresholds and replicated dispatch remain open. The scene and publisher asset matches identify recorded takes and their staging. Heard delivery belongs to the individual scene observations. Correspondence between some templates and a true gameplay selection condition needs a native display. The broader claim that Kanae sings with a stable distinct timbre, that her training caused a measurable improvement, or that the documented release occupies a particular slot after all the story variants requires other evidence.
 
 ## Conditional behavioral profile
@@ -75,7 +77,7 @@ The vetted audiovisual handoff identified sixteen recorded takes across eight op
 
 | Responsibility | Japanese primary witness and scope |
 | --- | --- |
-| Formative choice and China’s public/individual purpose | `adv_dear_hkne_000-02-horizontal.txt` L822–867, `adv_dear_hkne_000-04-horizontal.txt` L264–268 and L682–724, `adv_dear_hkne_000-05-horizontal.txt` L476–650, `adv_dear_hkne_001.txt` L264–282 and L421–450. |
+| Formative choice and China’s public/individual purpose | `adv_dear_hkne_000-02-horizontal.txt` L822–867, `adv_dear_hkne_000-04-horizontal.txt` L264–268 and L682–724, `adv_dear_hkne_000-05-horizontal.txt` L190–279, L325–405 and L476–650 ([episode 05 recording and the separate closing voice cues](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#horizontal-episode-zero-part-05)), `adv_dear_hkne_001.txt` L264–282 and L421–450. |
 | Transfer conditions and consent asymmetry | `adv_dear_hkne_001.txt` L474–505 and L538–639. The independent-pass condition is the Producer’s proposal at L498. |
 | Earlier partnership and rivalry | `adv_dear_kcna_024.txt` L136–151, `adv_dear_kcna_023.txt` L337–385, `adv_cidol-kcna-3-016_01.txt` L75–89 and L166–198. Keep the China-track and communication contexts. |
 | Public gaze and explicit aim | `adv_dear_hkne_004.txt` L99–162 and L345–537, `adv_dear_hkne_006.txt` L245–285 and L399–423, `adv_dear_hkne_008.txt` L122–146, L433–479, L504–541 and L669–723; the two inner messages have assigned voice assets at L711 and L723. |

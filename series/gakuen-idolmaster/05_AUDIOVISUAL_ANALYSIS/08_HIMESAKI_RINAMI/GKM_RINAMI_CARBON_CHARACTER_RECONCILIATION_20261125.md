@@ -8,10 +8,26 @@ source_boundary: "Source Lock 1.2 revision 88, scene- and edition-bounded paired
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # Himesaki Rinami — current audiovisual findings
+
+<a id="rinami-four-supports"></a>
+
+## Four additional own-person P1 decisions
+
+The school and blossom scenes strengthen two forms of self-description. The beach reversal leaves Mao’s complaint and Rinami’s possible motives distinct. At the river the former senior’s words are reported by Rinami, who gives China the choice of becoming a senior in turn. The earlier Q745 title and setting observation is retained at its own scope. The four answers belong to Rinami. [Four accepted decisions and the specific corrections](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) · [Their place in her portrayal](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md).
+
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient. Rinami recalls the three years at Hatsuboshi, lists late lessons and council events, and interrupts herself (L158/173). Her caught question accompanies a change from the oblique shot to a face with bright lower-eye rims. The paired filled-tear effects and Mao’s words support depicting her eyes as welling. Mao calls the tears evidence of three years’ work (L185). The closing concert is already scheduled (L27). Sena describes it as encouragement for the juniors and invites the seniors to make it a fine concert together (L192/203). Rinami’s own explanation of the tears remains open.
+
+At the two-P0 checkpoint, central P1 Q629/Q631/Q633/Q745 were pending. The subsequent four-support decision appears above.
+
+[Rinami’s two support-scene decisions](GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
 
 ## Recovered original performances and the limit of the hearing
 
@@ -106,3 +122,45 @@ Rinami notices Mao repeatedly drinking black coffee and proposes a swap: she off
 The silent two-years-earlier card locates a first-year lesson. Rinami’s performed inward turns express admiration, a wish to be evaluated and her impression that peers hesitate. Mao volunteers aloud; the attempt is elided. Mao calls it a failure and links her imagined coolness to height, but Rinami says Mao is cool now, acknowledges her own failure to volunteer and proposes practicing together to catch Sena and Tsubame. Mao’s warm acceptance answers that proposal, rather than proving lasting self-acceptance or a measured gain. The peers’ hesitation is Rinami’s viewpoint. The school-studio attempt and its concrete mistakes are unseen. The first faint end-card blend at 103.767 child/193.767 parent is inside the 103.798 cap; the last checked fully opaque picture is 103.733 child. Treat that blend solely as an uploader overlay, without diegetic or motion inference. Mild editorial anticlimax and economical earnest pacing remain alternatives; a generic transition asset proves no comic intention. [Pinned Japanese source](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0075_02.txt).
 
 The assigned person scopes give no additional answer to a comparative speaker. Source commands, heard delivery and sampled pictures retain separate warrant. Individual Gate E remains open; the dated Phase 3 releases, accepted music scope and other unresolved requests keep their own authority.
+
+## Manifest 51 recorded responses — 2026-12-06
+
+**Q763 · 51/LB.** Rinami quietly asks about Sumika and leaves joining her conditional. She thanks Sumika, explicitly limits any claim to understand, and offers her own account of first-year unit removal and subsequent stage fear. Rinami supplies no injury. The partly elided account belongs to her narration, not an enacted former-unit scene. Later her startled question and sampled blush contrast with her warm thanks and choice to remember Sumika’s compliment. That answer neither installs a formal persona nor settles the relationship category. Conditional wording and attended delivery support a considerate reading while motive stays open.
+
+**Q769 · 51/LC.** Rinami’s warm inquiry and photo praise lead to a question about calls. Her inference about the parents’ feelings rests on their sending photos. Rinami then tells Lilja that she felt lonely after leaving home and used to call her own younger sister daily. The photos, parents’ feelings and earlier calls are not independently shown. She answers Lilja’s sister simile with a chuckle and a playful hypothetical. W06 captures a smiling palms-together state. The sequence does not show role adoption or establish its order relative to the other support stories.
+
+LB’s two presentation elisions leave their contents and elapsed fictional duration open. LB54 and LB99 have authored hide flags. LC’s reported steady backing gives no exact seam bridge. The authored footsteps are unconfirmed. W21’s blush and W23/W04’s later smile are discrete states. W06 shows a sampled smiling, palms-together state rather than a continuous gesture, literal kinship or a new formal role.
+
+At Manifest 51, own P0 Q736/Q797, central P1 Q629/Q631/Q633/Q745 and individual Gate E were open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Supplementary lyric TEXT — 重なる夜空の痕跡に (2026-12-06)
+
+The complete supplementary wording of **重なる夜空の痕跡に** makes layered history a source of direction while leaving the journey open. Its assertion that a song reaches someone is the lyrical speaker’s assurance, not independently observed reception. As a character-associated E comparison, this strengthens a representation of Rinami’s own ambition with relation and history still present, without declaring stable confidence or a completed future.
+
+Dear003 preserves the sincerity of earlier labor even when a presentation is corrected. Dear027 distinguishes inward competitive desire from outward togetherness and retains a changed ending without a changed earlier result. Dear031’s willingness to learn from Gekka defeats a hypothetical refusal of all comparison; Rinami’s reading of Gekka’s precise care is her appraisal, not new performance measurement. Support2-0013 supplies a long-career ideal, not lifetime completion. Venus, the companion, addressee and any allocation of parenthesized words to singers remain OPEN.
+
+[重なる夜空の痕跡に — complete TEXT reading](GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This is supplementary written representation, not a further Carbon perceptual observation. Existing guard IDs, pending requests and individual Gate E remain unchanged; the historical music specialist and release accounting retain their original scope.
+
+## Q745 — sharing the place, 2026-12-07
+
+Rinami invites China away from the crowd and the two admire the fireworks. The graduated senior who once found Rinami after she became separated is present through Rinami’s telling. Rinami now singles China out, and China promises to tell a future junior. **REVISE** any reading that has Rinami surrender the spot and depart alone, or treats the promised future handoff as accomplished. The authored scene uses a night riverbank. In the December A3b return the critic recorded a focused picture check correcting the sampled episode header to 内緒の約束 (Q745/RD, child 00:09–01:42). This verifies the displayed title; evaluation of Rinami’s full performed response remains a separate question. [Japanese support 3-0030-03 L80–174](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0030_03.txt#L80-L174)
+
+## A short answer to Mao’s experiment
+
+In Mao 023 part 01 Rinami first asks about Mao’s appearance. At L295 the message contains punctuation and is flagged hidden. L296 assigns Rinami a brief vocal turn. The C2 principal described a silent stare, while the specialist and replay critic heard a breathy questioning sound. An exact match to the original recording verifies the replay they used. Rinami gives Mao little to work with in that moment. Mao’s later report of being scolded has a different speaker and cannot supply the missing content of a reprimand. [Received release, replay and disputed hearing](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-c2-communications) · [Mao 023 part 01, score stop and Rinami cue](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L275-L303) · [Mao’s retrospective report](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L306-L326) · [Mao recording at 03:29](https://www.youtube.com/watch?v=UAaemEktREU&t=209s)
+
+<a id="dec-food-report"></a>
+
+## When the advice changes direction
+
+Rinami teaches Temari to tell the viewers what eating feels like. Temari’s first attempts have an inward commentary of their own. Six formally inward turns in the first part belong to Temari. At 76 s the central picture shows her looking down while she judges her report. At 100 s the picture shows her hands raised and pink cheeks as she exclaims over the food. The cheek setting belongs to the latter moment, at script L156. The Gemini listeners also report a throat-clear near 57 s. The ramen pictured around the sides of the video is part of the upload’s illustration. It cannot show what either actor handles in the central scene.
+
+Later Rinami remembers coming here with her unit and says that the others have quit. She asks whether Temari has ever wanted to stop. Temari says she has often thought of it, describes the hard practice and the trouble she caused her teammates, and says she loves being an idol. Temari then asks whether Rinami too loves being an idol. Rinami’s brief assent answers that second question. The junior has found something of her own to offer. Rinami’s memory of being the one who stayed still matters, even if her tact also helps Temari speak. [Food-report recording](https://www.youtube.com/watch?v=T7ChC-LPEHc&t=76s) · [Temari’s inward turns and later expression](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0106_01.txt#L76-L156) · [The question about quitting and the question about loving idol work](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0106_03.txt#L87-L159)
+
+## What continues between Rinami’s calls
+
+In 重なる夜空の痕跡に the second reported wordless call gives way to about twenty seconds of instrumental playing. Rinami’s associated song of recognition can spend that time away from its voiced appeal and still have a pulse for the returning phrase to join. The two sampling grids place the corresponding studio material about 6.7 ms before the instrumental material in the tested passages. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) · [Complete printed lyric](GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+## Listening to the older-sister comparison in context
+
+Q763 gives Rinami a conditional way to offer company to Sumika, then room to speak about being dismissed and fearing the stage. Rinami identifies the Love*Sisters period, and Sumika explicitly names the younger-sister role. Q769 gives the sister vocabulary three different owners and referents. Rinami speaks of the actual younger sister she used to call every day after leaving home. Lilja compares Rinami to an older sister. Rinami imagines the pleasure of having Lilja as a younger sister. The remembered professional part, the family relationship and the wished-for kinship all matter to her, and none proves that another person accepted care or physical contact in these conversations. [The two comparisons and earlier person-specific decisions](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#seven-previously-received-dialogue-answers).

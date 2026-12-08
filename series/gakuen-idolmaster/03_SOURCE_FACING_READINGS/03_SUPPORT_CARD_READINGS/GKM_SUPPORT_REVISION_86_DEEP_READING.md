@@ -49,6 +49,10 @@ A1 line numbers are 1-based. The suffix `_01` denotes part 01 in the displayed s
 - `adv_csprt-3-0063_03.txt`, `transcripts_raw/04_support_card_stories/support_series_3/story_0063/part_03.txt`, L31. China reports watching the anime Lilja recommended. Revision 86 changes `おススメ` to `おすすめ`, preserving the speaker, referent, tone register and participation. The reading of Lilja's privacy concerns and their developing friendship stays supported under both versions. Keep the old locators for the historical Phase 5 reading.
 - `adv_startup_other-01_hski-01.txt` L7, L18 and `adv_startup_other-01_hski-02.txt` L7, L17 are two autumn startup clips from a night-lit dorm corridor. Saki names 4 a.m. in both. In the first Saki asks if an unnamed addressee kept the agreement to wake and refers to `スポーツの秋` with companions. In the second she says she has invited a running companion and anticipates the run. These are C4 seasonal anchors. They support the social side of Saki's early-morning training without identifying who joined or proving a fixed run in any route.
 
+## Recorded counterparts to two support readings
+
+In 3-0106, Temari’s inward criticism of a food report opens onto a different exchange in part 03, where Rinami asks whether Temari has wanted to quit. Temari answers from her own experience and asks whether Rinami too loves being an idol. The December recording review separates that change of speaker and purpose from the food illustrations around the screen. In 2-0078, the closing two-shot shows Mao and Temari smiling as they sing the tune Temari proposed. It gives the childhood commercial song a practical use on the night walk while leaving the earlier fear intact. [Rinami and Temari reporting food](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#dec-food-report) · [Mao and Temari walking together](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_CARBON_AV_UPDATE_20261125.md#dec-courage-song)
+
 ## Core and ledger integration
 
 | Existing home | Proposed bounded disposition | Source and counterevidence |

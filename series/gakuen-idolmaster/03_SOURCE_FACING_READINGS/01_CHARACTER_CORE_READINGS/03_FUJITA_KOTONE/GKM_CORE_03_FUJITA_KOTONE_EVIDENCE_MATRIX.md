@@ -9,11 +9,21 @@ source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1, source-to-analysis audit 2026-11-15: REVISE KOTO-C09 (evidence attribution), KOTO-C13 (scope), KOTO-C23 (qualify 'reciprocal'), KOTO-C02, C07, C28; STRENGTHEN C06, C08, C10, C12, C16, C21, C22, C24, C27; ADD KOTO-C31; OPEN kept for romance status and institutional asymmetry; first explicit version field, the Phase-3 matrix being v2.0"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # FUJITA KOTONE — EVIDENCE AND FALSIFICATION MATRIX
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** This is the first explicit version field; the Phase-3 matrix (v2.0) and the 2026-11-12 Source Lock 1.1 note are unchanged except for three cells edited in place: the KOTO-C09 evidence cell, the KOTO-C13 claim cell and the KOTO-C23 claim cell. Their earlier wording, every transition, the new claim `KOTO-C31` and the A1 basis appear in the section *Source-to-analysis audit claim revisions — 2026-11-15* at the end. Dated notes are added under §3.3 and §4. The parent core is v2.1. No audiovisual evidence was used.
+
+## Character comparison from the complete printed texts
+
+Questions, objections and unfinished gossip make a private room into a shared runway. The duet leaves the reported confession unnamed. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L31–146](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L146) · [FANTASTIC GATHERING!](../../../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## 0. Use of this document
 
@@ -284,3 +294,32 @@ The initial claim IDs keep their Phase 3 evidence with a dated subsequent result
 | KOTO-C28 | **STRENGTHEN with a restrictive case.** Q491/F01–F02 shows a limited task prompt and explicitly reciprocal friendship. Q619/K02 gives the opposite pressure: a good practical suggestion leaves the social proposal unsettled. In Q661 Kotone receives a separate request before accepting. | A one-time intervention does not prove that she always knows another person’s interests. Sumika cannot hear Kotone’s inner remarks. F03/F04 and R04 are comparisons with existing scope rather than new numbered Kotone rows. |
 
 Q618/Q555/Q572 retain their published answers and technical limits. The six P0 and six P1 parts together furnish the dialogue scope for individual consideration. The principal disposition and full portrait have separate homes.
+
+
+## Source Lock 1.3 — Kotone's valued offer at the dorm (2026-12-06)
+
+| Existing claim | Bounded new evidence and transition | Counterevidence and falsification boundary |
+| --- | --- | --- |
+| KOTO-C22 | **STRENGTHEN / COMPLICATES** the exchange-grammar account specifically. Kotone welcomes a promised Hatsumi-chan stamp and calls the offered benefit too precious to use. Mao explains the full-card offer of her time for cleaning, massage or food. [Exact main-03 L94–160](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L94-L160). | A senior's nonmonetary time can have legible value while the benefit remains unused. A promised stamp, full-card rule and valued offer are distinct states. No completed card, redemption, delivered service, universal debt-free trust or hidden motive is established. |
+| KOTO-C03 | **PRESERVE** the existing causal claim about overwork masking idol capacity. Receive Kotone's early-sleep/rising statement as a local self-report. | This scene supplies no causal rest-to-capacity intervention or independent measurement of sleep compliance or idol performance. The original claim and falsifiers remain unchanged. |
+| KOTO-C28 | **PRESERVE** the existing social/audience-intelligence claim. Receive the outward appearance question and inward food hypothesis in Mao023 as differentiated ordinary conduct. | An unanswered tentative explanation neither establishes an interpretive error nor decisively tests broad social/audience intelligence. It is not a diagnosis, spoken accusation or evidence that Kotone knew the acting brief. |
+
+In [Mao023 part01 L238–261](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L238-L261), Kotone asks about the unfamiliar appearance, then privately wonders if Mao ate something bad. Keep that tentative private explanation separate from the outward question and the acting purpose known elsewhere in the script.
+
+The [source-facing reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) supply the argument and original-name/commit/blob/raw-hash/A1 bindings. This written addition changes no original Phase3 message count and credits no new perception, voice performance or gate. Prior portrait/readiness and AV decisions retain their stated boundaries.
+
+## 神かわいい — supplementary lyric and narrative controls, 2026-12-07
+
+[Complete 神かわいい reading](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) tests the printed persona against separate revision 88 scenes. The ranges below count original physical lines. REJECT concerns hypothetical extensions. The final OPEN row preserves the boundary of written evidence. [Wording identity and all 21 decisions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+| Claim | Original lyric lines | Decision and scope | Japanese narrative control or edition limit |
+| --- | --- | --- | --- |
+| `LYR13-KOTONE-01` | L1–23 | STRENGTHEN — The speaker makes marketing technique and bravado visible while naming her wish to be liked. Her risk precedes her question to the listener. | The skit is an invitation to recognize a persona. No literal bet or real answer occurs. dear_fktn_024 42–104. |
+| `LYR13-KOTONE-02` | L26–41, 59–73, 89–104 | STRENGTHEN — Hair/deity and sweets/classical-register wordplay make the performer’s craft legible, while the marionette, hard worker and plea for help make the audience matter. | A rhetorical appeal for help is different from a recorded state of distress or proof of a personal hobby. cidol-fktn-3-001_03 48–118 and 186–240. |
+| `LYR13-KOTONE-03` | L45–56, 97–105 | REVISE — The text tests romance and contract as ways of addressing a listener. Its closing request is company. | Cute threat and suspicion of a catch still color the address. The listener is not identified. dear_fktn_037 111–160 and 285–300. |
+| `LYR13-KOTONE-04` | L77–86 | STRENGTHEN — Real tears get a pretended cover story, remain available for use, and are followed by embarrassment and a new bid for recognition. | This supports coexisting agency and exposure. It neither binds a staged cry to a biographical event nor establishes every display is candid. dear_fktn_024 65–104 (audience motive, no tear identification). |
+| `LYR13-KOTONE-05` | L41, 56, 73, 103–109 | STRENGTHEN — The address moves through desire, solicitation, help and then wanting to be with a listener and expressing thanks. | Gratitude can itself finish a practiced public routine. No actual fan response is reported. cidol-fktn-3-001_03 186–240; dear_fktn_024 75–91. |
+| `LYR13-KOTONE-06` | L12–23, 45–56, 77–81 | REJECT — A diagnosis of manipulative insincerity, actual gambling or romance with a named Producer cannot be established from this lyric. | Kotone explicitly names romantic feeling and sets a boundary in Dear 037; its existence does not identify the song listener. Technical polish can disappoint ticket buyers. dear_fktn_037 111–160 and 285–300; cidol-fktn-3-001_03 48–118. |
+| `LYR13-KOTONE-07` | L20–23, 53–56, 81, 103–109 | OPEN — Printed game cries, effects, parenthetic prompts and interjections identify compositional functions; exact voices, arrangement and stem sources are edition questions. | REV-D-007 reports a mix comparison and leaves origins and speaker assignments open; no audio inspection in this reading. Separate studio and publisher instrumental in the identity map. |
+
+[Kotone’s obligation to ticket buyers](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_024.txt#L42-L104) · [Kotone on her disappointing show](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-fktn-3-001_03.txt#L48-L118) · [Kotone sets a limit with the Producer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_037.txt#L111-L160)

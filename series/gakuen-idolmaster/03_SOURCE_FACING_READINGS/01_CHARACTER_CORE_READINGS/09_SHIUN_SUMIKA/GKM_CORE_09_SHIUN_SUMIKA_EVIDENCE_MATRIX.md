@@ -9,13 +9,26 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Sumika character-owned textual c
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
+last_updated: "2026-12-07"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN; no claim rejected, no claim ID changed): scopes SUMIKA-C10 and C28, corrects the C16 counterpressure, and adds evidence or counterpressure to C02, C03, C04, C05, C09, C14, C15, C17, C19, C22, C23 and C28"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 09 — SHIUN SUMIKA EVIDENCE / FALSIFICATION MATRIX
+
+<a id="sumika-ballet-festival"></a>
+
+## Testing Sumika’s reticence and possessiveness
+
+Q674 and Q471 both REVISE. Specific ballet enthusiasm survives initial hesitation. Genuine jealousy and affectionate exaggeration both fit the festival performance. The former scene cannot identify the cause of the hesitation and the latter cannot say how Saki understood the confession. Q747 separately STRENGTHENS the account of an invitation that persists after refusal. [Decisive turns](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival) · [Evidence against perfectly calibrated care](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** The front matter carried no version key; the generation-V2 matrix with its 2026-11-12 HSCA-005 correction is treated as v2.0. **REVISE:** SUMIKA-C10 scope (GKM-SAA-134), C16 counterpressure (GKM-SAA-132), C28 evidence labels (GKM-SAA-134). **STRENGTHEN** (evidence or counterpressure added): C02 (HSCA-169), C04, C05 and C19 (GKM-SAA-078), C05 and C22 (GKM-SAA-228), C09 and C23 (GKM-SAA-077), C14 and C15 (GKM-SAA-229), C22 (GKM-SAA-021); after verifier fix V4, C03, C04, C17 and C28 (GKM-SAA-104, GKM-SAA-108 event and support deltas). Earlier cell wording that changed is kept in the table "Source-to-analysis audit revisions — 2026-11-15" at the end. Parent core: `GKM_CORE_09_SHIUN_SUMIKA.md` v2.1. A1 lines re-read for each change; no audiovisual evidence used.
 
@@ -108,3 +121,47 @@ The Event 003 part 05 clip separately presents the shutter, Sumika’s account o
 ## Shiun Sumika in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN within the accepted intervals.** Q531 and Q533 strengthen Sumika’s voiced self-assessment and qualified account of avoidance. Q532’s sampled carryover image is contextual to Hiro’s scope and gives Sumika no separate answer. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#two-disclosures-with-different-audiences)
+
+
+## Source Lock 1.3 — Sumika requests ordinary practical help (2026-12-06)
+
+| Existing claim | Bounded transition and witness | Counterpressure / surviving test |
+| --- | --- | --- |
+| SUMIKA-C04 | **STRENGTHEN** the bounded ordinary-conduct evidence received under this claim. In Event031 main-03 Sumika asks Mao for help (L167), says she cannot handle the unusually large spider (L205), and later expresses relief (L266). Lilja separately supplies the room report, appraisal and fictional comparison. [Exact written sequence](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311). | A local openly expressed need is not permanent helplessness or proof that all concealment is resolved. Mao's tentative species/Hokkaido explanation is hers; the removal method is elided. No diagnosis, heard affect, clinical recovery or generic false-gyaru reading follows. |
+| SUMIKA-C13 | **PRESERVE** the causal relational claim about hiding weakness damaging Sumika/Lilja equality. The local request to Mao remains ordinary evidence. | Asking a senior for spider assistance does not test whether concealment damages the two friends' equality more than weakness itself. No new causal finding or resolution follows. |
+| OPEN-SUMIKA-06 | **PRESERVE OPEN**, with a bounded additional counterexample to always serving as protector. Here she openly receives senior assistance with her roommate. | This low-stakes event does not decide whether she over-functions as Lilja's technical regulator in the Dear/support cases or whether their larger role balance remains sustainable. |
+
+Use the [source-facing Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) for original-name/commit/blob/raw-hash/A1 provenance. Historical claim wording, source counts and prior portrait/readiness and AV decisions retain their stated boundaries.
+
+## Manifest 51 claim receiving — 2026-12-06
+
+| Existing claim | Current transition | Guarded evidence and remaining test |
+| --- | --- | --- |
+| SUMIKA-C02/C04/C08 | REVISE the scope of the fear evidence | Q763’s second denial, own current dance-fear account and waning laugh contrast speech and delivery. The omitted explanation, injury cause, clinical condition and sincerity remain open. The later retraction has an implicit referent; it does not explicitly withdraw the fear account or establish recovery. |
+| SUMIKA-C06/C13 | STRENGTHEN bounded shared promise initiation | Q735 supplies Sumika’s reassurance and invitation after Lilja has stated her own wish. The self-critique and delivery leave private guilt open. This earlier conversation does not settle the later route’s causal concealment claim. |
+
+[Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+
+## Complete supplementary lyric TEXT — Private Glitter (2026-12-06)
+
+[Private Glitter — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). Original physical coordinates belong to `GKM-LYR13-55d686e7d515` (L1–66); prior core claim confidence and falsification targets remain unchanged. The table receives the new representation argument, not new S1 conduct or direct performance.
+
+| New claim | Role / original locus | Disposition and adverse control |
+| --- | --- | --- |
+| `SUMIKA-PG-T1` | TEXT descriptive; L17–25; L42–50 | ACCEPT descriptive pattern. Choosing time and small craft are valued activities; newness and still wanting more retain pressure. |
+| `SUMIKA-PG-E1` | E; L29–40; L60–65 | STRENGTHEN bounded representation; recovery OPEN. Acceptance and becoming coexist; Dear025’s unenjoyed accomplished live prevents a completed cure. |
+| `SUMIKA-PG-E2` | E; L17–25; L42–50 | PRESERVE differentiated fashion model. Event020 establishes learned pleasure and practical economy. No lyric-derived weekly routine, possessions or nail-art skill. |
+| `SUMIKA-PG-E3` | E; L42–50, tested against Support3-0111 | REJECT hypothetical perfect-privacy extrapolation only. Patient cosmetic teaching coexists with unauthorized photo disclosure and Lilja’s protest. No established claim is falsely retracted. |
+| `SUMIKA-PG-E4` | E; L29–34; L60–65 | PRESERVE relationally bounded self-will. Dear025’s particular complaint to Temari does not establish solitude, permanent liberation or disregard for everyone. |
+| `SUMIKA-PG-O1` | F / OPEN; Complete L1–66 | OPEN. Day, speaker, addressee, collection, recurring routine, voice, arrangement and motion remain unestablished. |
+| `META-SUMIKA-PG-B` | S2 / B; Official work and retained description L3 | ACCEPT bounded work association. Label work/credits and Sumika-named artwork plus retained naming support association; discrepant release dates remain unharmonized. |
+
+No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.
+
+## December focused test of Sumika’s invitation
+
+| Question | Decision | Falsifying pressure |
+| --- | --- | --- |
+| P1 Q747, support 3-0036 part 02 | **STRENGTHEN.** Sumika moves from a practical shopping need to an explicitly personal invitation, then offers to teach Temari how to enjoy the preparations. | A light outward response to the refusal cannot establish immunity to hurt. Temari’s final protest tests whether Sumika has recognized the limit of the invitation. |
+
+[Independent listening and exact source](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) · [Implications for Sumika’s ordinary conduct](GKM_CORE_09_SHIUN_SUMIKA.md#five-sumika-model)

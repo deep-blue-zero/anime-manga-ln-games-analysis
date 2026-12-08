@@ -12,6 +12,13 @@ last_updated: "2026-11-25"
 
 # Tsubame — Carbon playback corrections
 
+## Tsubame’s response after the film — 2026-12-07
+
+Around 564.022 and 567.022 s (part 03 child 116 and 119 s), Tsubame comments to Arimura about the film’s final revenge scene on the evening shopping street. The first picture has a strained, downturned expression. The second shows a more open, smiling mouth with bright reflections at the eyes. Earlier listeners described sob-like delivery. The pictures establish expressive change across the two samples. A separate droplet, visible track, identified tear mechanism and what happened between the pictures remain open.
+
+[Mao 023 original-frame controls](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+
 Use the following source and interval qualifications alongside the baseline and close readings. Times are seconds on the named recording unless written as minutes and seconds. The signed clause register separates the historical source from the edition a reviewer could inspect. [Carbon receiver reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md).
 
 ## Support 3-0086-03 records a definition and its qualification
@@ -43,6 +50,14 @@ Relevant Carbon propositions are `PROP-0228`, `PROP-0229`, `PROP-0235`, `PROP-02
 SRC-0007, the 83.3 s STAGE_W edition, ends with a temple salute and open-eyed closed-lip smirk at 81–82.8 s. SRC-0128, the approximately 164 s FES 3DMV, gives three shouts across 7.1–24.8 s and a closed-eye beaming smile at 154–157.8 s. The visible smile supplies no audible laugh. The 144.453 s publisher game master matches named portions of the stage mixes. Treat common recorded music as a comparison control. Distinct camera, gesture and audience-address choices carry the difference between these editions. Isolated vocal stems, CD track 14 and Kotone’s alternate branch remain separate questions.
 
 Relevant Carbon propositions are `PROP-0026`, `PROP-0229`, `PROP-0247`, `PROP-0267`, `PROP-0298`, `PROP-0313`.
+
+<a id="dec-tsubame-garakuta-game-upload"></a>
+
+## The withdrawal in the game-size *ガラクタロード*
+
+The 144.94 s game-size upload carries a jacket image. Its musical contrast can be heard without treating the pictured smile as an acted gesture. Gemini’s specialist described maximum arrangement density from 1:50 to 2:21, and its principal grouped that stretch into a single final chorus. The critical listener heard the band pull back to sparse keys and light accompaniment at its entrance. On closer listening the critic placed the quieter passage at 1:49–1:57, the rebuild at 1:57–2:00 and the fuller attack at 2:00–2:03. Independent measurements of the original upload corroborate the change in level. Successive one-second stereo windows measure about −11.5 dBFS RMS at 107 s, −19.1 at 111 s and −11.0 at 120 s. On the critic’s hearing the accompaniment gives the voice more room before the full backing returns. Its return lends the final chorus a second entrance. The measurements identify the change in level. The identification of keys rests on the critic’s hearing.
+
+The exact make-up of the ending and the identity of any backing voices remain disputed. The game-size upload, the separately matched 144.453 s game master, the STAGE_W and FES stage captures, and the commercial single each have their own evidentiary uses. The commercial CD and Kotone’s separate festival-card choice remain acquisition requests. [Jacket upload at the withdrawal](https://www.youtube.com/watch?v=ksMh8Mh42kw&t=109s) · [Exact editions and outstanding choice](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md)
 
 ## Whose voice and whose decision
 
@@ -85,3 +100,35 @@ A separate paired review records Tsubame’s stated reassessment of Lilja’s re
 ## Council review and succession — 2026-11-26
 
 Tsubame directs Ume to finish collecting the paperwork. Her recorded recollection of entrusting the school to the juniors differs from her present questions about their readiness. Her concern leaves the graduation decision outside this exchange. [Guarded Event 025 adjudication](../GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) The Dear, later support and song-edition cases keep their existing evidence scopes.
+
+## Official lyric TEXT: a peer project that retains difference — 2026-12-06
+
+The [complete Unbalance lyric TEXT reading](../GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) supplies an E interpretation of the Mao/Tsubame project's shared direction without identical rules or comprehensive understanding (L5–8/L15–17/L50–57). Its back-to-back figure at L15/L38/L61 corresponds to Mao's written proposal in communication023 part03 L7–45. The exact repeated block L13–25/L36–48/L59–71 returns without resolving the boundary and qualified knowledge at L27–34. This permits trust without total access, while avoidance, romantic fragility and a crafted buddy persona remain counterreadings.
+
+This associated representation strengthens the current peer-reciprocity argument without supplying another action by Tsubame. Communication020 part03 L194–280 still makes inquiry, apology and changed labor necessary to cooperation. Event031 part04 L199–344 still records her consultation objections, separately from the dorm/Mao-Producer track. The [retained official MV description](https://www.youtube.com/watch?v=kMGWOyHvOi0), logical L25/L28, independently credits the character pair (S2/B metadata), without assigning a lyric line, author or fictional speaker. The 72-line witness `GKM-LYR13-3a87805045f1` adds no new hearing, timbre, tempo, choreography, staged realization, literal romance or Gate E credit. The four-song performed corpus and its exact editions retain their existing scope, as do the historical Phase 3 specialist studies and measurements. [Receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
+## Additional solo lyric TEXT — 2026-12-06
+
+The complete *濡羽色の薄明* wording adds recognition that can precede successful expression, with unhealed wounds carried into today’s singing (L18–26/L36–43). The special sky at L11–12 admits inability or disaffection as well as refusal; it does not prove a deliberate rule against exceptional achievement. Omitted subjects, changing address spellings, the unfilled quotation at L31 and final singer remain unassigned. The offer can be caring recognition, self-address or idealized rescue, including an aestheticization of endurance. Tsubame’s heroic ideal supplies a correspondence, but Shion’s explicit refusal at Dear019 L117–133 prevents a guaranteed-saving biography; Gekka’s different response cannot answer for her. Dear024 L239–305 preserves Sena’s own choice. This is associated literary E, not a newly enacted rescue or vocal change.
+
+The complete *Be proud* text gives costly labor an adversarial credential: elite/talent labels are resisted (L1–4/L25–29), but the speaker uses that claim to exclude others and renews the boundary at L36–39. Acknowledged bravado can be earned without being sufficient grounds for judging everyone else. The negative at L11/L37 retains inability to become rounded or softer as well as chosen refusal. Dear002’s actual revision93 training discussion L84–205/L240–372 tests the boast: effort is real, Producer’s alibi diagnosis is disputed, and Tsubame can reopen advice without confirmed durable menu adoption. Her negotiated heel role belongs to a different work’s communication000 part01 L49–153, while part03 L68–116 preserves responsibility to fans. In communication020 part03, Mao first asks about the exhausted appearance; Tsubame’s later concern, apology and acknowledged reliance precede reciprocal instruction with Mao (L194–280). Solitary persona is not literal solo labor or a universal social ethic. No new delivery or audience response is inferred.
+
+[Complete 濡羽色の薄明 reading](GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Complete Be proud reading](GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Source roles and receiving](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.
+
+## Tsubame in the Unbalance bridge
+
+At 80.5 s the retained game performance isolates Tsubame in the spotlight. In the illustrated MV's neighboring bridge line, the 146.5 s frame instead shows Mao at the table with the opposing chair empty. The two productions can foreground different partners within the same passage. Tsubame's capacity to carry the visual focus here is evidence about this staging. It supplies no assignment of the disputed bridge vocal or proof that a particular version of the in-story act took place. The family's 031-06 conclusion gives separate written evidence of the idols' approval of 乖轟 as their name. [Bridge frames, exact editions and source variants](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
+
+## 濡羽色の薄明 — the decay before the re-entry
+
+The D2 observers describe the late guitar-centered withdrawal in *濡羽色の薄明* as a pause before the renewed attack. In the publisher WAV’s [214.7,214.8) s window, RMS still reaches −57.15 dBFS. At [214.9,215.0) it has risen to −14.61 dBFS. The residual sound carries the preceding gesture into the listener’s wait. Earlier, the sheet leaves space at L31 and the listeners hear a vocal address there. A possible invitation to someone else and a possible address to another version of the self both survive. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d008) · [Studio release](https://www.youtube.com/watch?v=e0uXn0t9BbQ&t=212s)
+
+## What the Producer is saying in rehearsal
+
+Tsubame asks the Producer to commit to the part after hearing what she calls a flat reading. The insult that follows belongs to the dialogue he is rehearsing. He explicitly invokes the script when Tsubame challenges him. This makes her own instruction consequential for both rehearsal partners. It gives no basis for calling the insult an improvised judgment or for claiming to hear an unvoiced Producer performance. Tsubame uses the same professional title in this communication and for her uncle in Event 031. Only Event 031 supplies the kinship evidence. Whether the same person appears in both remains open. [Rehearsal and title adjudication](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-c2-communications) · [Tsubame rehearses with the Producer](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-atbm-3-020_02.txt#L126-L182) · [The communication’s deputy instructor](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-atbm-3-020_02.txt#L19-L87) · [Tsubame addresses the Event 031 instructor](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-05.txt#L303-L319)
+
+## How long Tsubame’s instrumental ending lasts
+
+The listeners’ bridge and featured solo in Be proud place part of its display of hard-won virtuosity in the backing. From 195.535873 s both channels of the original WAV are exactly zero to the end at 196.5 s. This account of one instrumental leaves the vocal delivery and the commercial solo on the separate memorial disc to their own editions. [Recording, original intervals and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019) · [Complete printed lyric](GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)

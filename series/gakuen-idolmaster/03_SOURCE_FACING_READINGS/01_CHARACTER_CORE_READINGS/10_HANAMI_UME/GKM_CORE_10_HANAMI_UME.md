@@ -23,11 +23,21 @@ reasoning_route: GPT-5.6 Sol — Extra High
 last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN / OPEN): attribution, track-label and branch-scope fixes, dated additions on loss language, relational fears, intuition, receiving care, the exclusivity reflex (coding only), 961 Pro, Sena as would-be producer, Unit Story 01 relationships and M-UME anchors, a new Phase-4/5 integration pointer section, and integration of Phase-4 event and Phase-5 support evidence into the body by claim; no audiovisual evidence used"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 10 — HANAMI UME / 花海佑芽
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Applies the owner-authorized change plan of the source-to-analysis audit of 2026-11-15 to this core. **REVISE:** §6.1 mechanism of a legitimate win (GKM-SAA-137); §6.4 attribution of the 'idols guide idols' line to the Producer (GKM-SAA-135); §8 track labels (GKM-SAA-138); §10 use of Dear 023 (GKM-SAA-024); §11 differentiation of the parents (GKM-SAA-239); §12 attribution of the Worst Three label and story framing (GKM-SAA-136, with GKM-SAA-127 and GKM-SAA-280); §18 'gap in the Producer's gaze' (GKM-SAA-081). **STRENGTHEN:** §5 evidence route and exclusivity pointer (GKM-SAA-235, GKM-SAA-082); §6.2 receiving care (GKM-SAA-023); new §6.5 loss language (GKM-SAA-079); §7 relational fears (GKM-SAA-083, HSCA-144); §10 intuition and reverse influence (GKM-SAA-080, GKM-SAA-024); §19 961 Pro (GKM-SAA-236); §20 (GKM-SAA-081); new §21.7 (GKM-SAA-238, HSCA-141); §22.2 (GKM-SAA-082, HSCA-139); §22.5 (GKM-SAA-237, Event 005); new §22.8 Unit Story 01 (GKM-SAA-113); §24 M-UME anchors (GKM-SAA-139); §26 notes (HSCA-060, HSCA-145). **OPEN:** OPEN-UME-05 and every romance-coded reading stay open. A §0 scope note and the section 'Phase-4/5 integration pointers — 2026-11-15 (source-to-analysis audit)' implement the owner's decision that event and support evidence enters the cores. Each dated note quotes the earlier formulation it replaces; the v2.0 text also remains recoverable from Git history. No audiovisual evidence was used. **Integration pass (same date; GKM-SAA-104/108, verifier fix V4):** Phase-4 event and Phase-5 support evidence enters the body as dated paragraphs, one per affected claim, in §2 (UME-C04), §3 (C03), §4 (C15), §5 (C36), §9 (C16), §11 (C20), §12 (C21), §13 (C05), §14 (C23), §16.6 (C37), §21.7 and §22.5 (C25, C42); all are STRENGTHEN, and narrowing or counterweights are stated in place. Verifier fix V8 added the Support Series 3 Part 076–102 delta and corrected a speaker attribution in §22.5.
+
+## What the supplementary song texts establish
+
+The dropkick is Ume’s announced move at support 3-0117/03 L68; Mao’s invitation to join is later. Reprised controller directions can organize a public response without proving a winner. [クロスファイア](../../../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L49–164](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0117_03.txt#L49-L164).
 
 ## Phase 3 source-facing character deep reading
 
@@ -225,6 +235,8 @@ That makes her later honesty about fear more significant. Ume does not simply �
 **Calibration rather than perception (2026-11-15, GKM-SAA-104/108; STRENGTHEN UME-C36; COMPLICATES a 'blunt athlete' reading).** Event and support stories place Ume's ordinary-life error in intensity, not in failing to notice. She notices Temari's cold hands at once, then presses an acupressure point with the force she uses on Saki, hurts her, and apologizes immediately (support 2-0063_01 L103–L178). She launches Lilja down a slope on a sled without listening; Lilja is angry, and Ume apologizes (support 2-0043_01 L94–L186). Her friends say her massage hurts, and Saki tells her to fit the treatment to the recipient (support 3-0004_03 L116–L128). In Event 009 a barrage of questions overloads Lilja; Ume fears she is disliked, and Kotone explains that she simply asked too much at once (`adv_event_009_main-04.txt` L247–L341). Ume also reads Temari's unspoken wish to pet a dog and reports securing the owner's permission (support 2-0067_01 L61–L119). In part 02, Ume builds teasing from Temari's spoken account. After Temari leaves, Ume says `からかいすぎちゃった！` (L150–L203). Her recognition after the exchange leaves the timing of her initial intent and her ability to gauge that limit beforehand open. [Paired part 02 evidence](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261125.md#temaris-answer-to-ume). These episodes distinguish social perception from recurrent errors of force and pace. Track: support and event.
 
 ---
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** In the children's hero-show support Ume enthusiastically accepts Tsubame's instruction and competitive practice. They recognize trained movement in one another's inward lines. Tsubame then notices that children cannot follow the fight, and Ume agrees (`adv_csprt-2-0085_01.txt` L56–149, L183–193). The public act nevertheless ends almost instantly; Ume admits they overdid it and Sena explains that her monster costume prevented normal movement (`adv_csprt-2-0085_02.txt` L121–156). This extends UME-C36's distinction between perception and errors of force/pace. Ume reports audience excitement, while Tsubame doubts whether the relayed adult comment was praise (L95–115). Neither general inability to adapt nor a measured combat hierarchy follows. The recognition and admission are textual; actual delivery is not inspected here. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
 
 # 6. Losing well: competition as an ethical system
 
@@ -784,6 +796,8 @@ Despite colloquial intensity, Ume can use appropriate professional and audience-
 
 Audiovisual analysis is still needed to determine pitch, breath, volume contour, laugh behavior, fear states, and how strongly voice acting differentiates public-performance Ume from private Ume.
 
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** Saki's account of a council request includes Ume addressing her as `花海さん` and using a formal commission before returning to an idol-development directive (`adv_csprt-3-0117_02.txt` L36–65). The setting/color transition frames a recollection, not a second present-day conversation. Office register is available within the sister bond; it does not show that intimacy vanished or establish heard vocal formality. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
+
 ## 21.7 Ordinary texture and idiolect (2026-11-15, GKM-SAA-238; STRENGTHEN; folds in HSCA-141)
 
 - **Full-name address at challenge peaks.** `お姉ちゃん` gives way to `花海咲季` when Ume issues or answers a challenge (Dear 008 L130; Dear 022 L121; Dear 031 L157; and, C1 @ D-SAKI, Saki's Dear 033 L544). This qualifies §21.2: at these peaks the rival register overrides the kinship term. At the same peaks Ume announces herself by full name as well (`花海佑芽が！`, Dear 031 L157).
@@ -800,6 +814,8 @@ Audiovisual analysis is still needed to determine pitch, breath, volume contour,
 These items are texture, not thesis; some are trivial or single-scene.
 
 ---
+
+**Source Lock 1.3 — 2026-12-05 (STRENGTHEN).** In support3-0117 Ume praises her sister's cooking and Mao's competing dish, then finds the result a tie (`adv_csprt-3-0117_01.txt` L43–154). This gives two situated positive responses, not proof of dishonesty, inability to taste or independently measured health benefit. In `adv_csprt-3-0117_03.txt` she initiates comic physical play with Saki, who retaliates and calls the exchange a contest; Mao joins after first questioning it (L68–164). The permission is relationship- and scene-specific. Existing examples in §3 and the guarded terms-of-approach evidence retain their separate boundaries. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`. Full-context placement refined by that author.
 
 # 22. Relationship map at the Phase-3 boundary
 
@@ -994,6 +1010,14 @@ Integration pass, 2026-11-15: every row, including the Support Series 3 Part 076
 
 ---
 
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Support2-0085 parts01–02; support3-0117 parts01–03 | Force/pace calibration (§5; UME-C36), recalled office register (§21.6), situated taste and sibling play (§21.7) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
+
 # 26. Counterevidence and open questions
 
 ## OPEN-UME-01 — Can renewable rivalry become compulsive escalation?
@@ -1122,3 +1146,11 @@ Ume says an idol should answer her own expectations and addresses herself by her
 ## Ume’s proposals, relationship labels and terms of approach
 
 **STRENGTHEN UME-C03 and UME-C16** within their own support and event tracks. Ume’s tentative proposal to let Rinami do all the thinking gives way to renewed participation. Rinami admires the ideas Ume and China produce and offers to check excess. She leaves the work of generating ideas to them. Actual use of that authority and any later effect on confidence are separate. Saki withdraws her first assent and asks Ume to approach from the front. Ume announces the change and reports satisfaction later. Sampled approach and the blackout leave contact, a catch and safety open. The revised invitation applies to this occasion. [Hanami Ume’s definitive monograph](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/22_HANAMI_UME.md) supplies the separate whole portrait. [Guarded Ume adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## 春と光 and the uses of a measure
+
+What grows late can still outgrow its rivals. The lyric persona begins with a retest and questions what that result can say about a future. She keeps the language of full marks for her energy, imagines finding an answer by moving first and wishes the singing group good fortune at L56. In the closing lines (L58–66), the late flower still hopes to bloom more fully than anyone.
+
+Hiro finds a 50-lap target in Ume’s training plan. Ume can explain why the number fits her experience. In the school Produce scene, three ways of responding to her difficulties are alternative choices. In Event 014 it is Hiro who reports and recalls being urged to share frustration. Ume says she would encourage someone else differently. Her song can invite company without naming the friend who answers. [Hiro and Ume read the training plan](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0009_01.txt#L24-L82) · [Hiro recalls Ume’s encouragement](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_014_main-03.txt#L331-L413) · [Ume refuses the counterfactual route](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hume_023.txt#L87-L211)
+
+[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md)

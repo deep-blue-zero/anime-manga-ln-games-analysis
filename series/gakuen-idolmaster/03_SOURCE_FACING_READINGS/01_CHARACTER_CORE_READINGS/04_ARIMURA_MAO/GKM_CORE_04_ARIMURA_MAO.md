@@ -21,9 +21,25 @@ av_status: requested_not_integrated
 version: "2.2"
 revised: "2026-11-25"
 revision_note: "v2.1 applies the source-to-analysis audit 2026-11-15 (STRENGTHEN / REVISE / OPEN / PRESERVE; no claim rejected): adds §2.3a, §8.4a, §8.6, §12.5, §14.5, dated event and support integrations and the Phase-4/5 integration pointer section, and revises §2.2 wording, §2.8, §2.9, §8.5, §9.1, the §9.3 heading and §12.4, with earlier wording kept in place; v2.2 records the dated written source correction, with the v2.1 wording recoverable from Git history."
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 04 — ARIMURA MAO / 有村麻央
+
+<a id="mao-school-film-and-fever"></a>
+
+## When someone else tells Mao who she is
+
+Mao willingly abandons Rinami’s camera schedule to help a younger student outside her course. Rinami gets the last word on princehood. With Kotone, Mao can specify the food she wants and apologize for ignoring the trainer. Kotone’s assurance draws a wordless sound. These are two ways of receiving a friend’s account of her. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+## What Mao lets a junior do for her · December 7
+
+A princely reputation does not require Mao to occupy the giving side of every exchange. On dorm duty she initially invokes her responsibility when Temari asks to borrow half the bottles to help, then thanks her once she points out they will finish faster. In the practice room Mao can counsel patience precisely because she admits that being in her third year makes her impatient. Lilja’s praise of her singing and princely example draws a grateful answer qualified by the juniors in whose presence Mao wants to live up to it. Her hesitation about height is genuine evidence of awkwardness in that turn. Its purpose and its depth remain open. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
 
 > **Source-boundary exception — 2026-11-25 (guarded Event 022 or 024).** The earlier source boundary governs the original Phase 3 reading. The separate dated recorded paragraph uses the exact edition, source part and observed scope of this review. [Guarded Event 022 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#mao-in-illness-and-memory)
 
@@ -507,6 +523,10 @@ The child-actor history gives Mao concrete strengths:
 
 Her problem is not “too much acting.” It is **using acting to avoid self-revision**.
 
+**Source Lock 1.3 — December 5, 2026; STRENGTHEN / EXTENDS.** Acting remains Mao's real technical capital without making her expert in every role. In rank3 communication023 she admits having practiced villains but never performed one on a proper stage. Her first experiment mistakes villainous appeal for personally skipping training and announcing nighttime sweets. Her inward apology to Temari records the discomfort this causes; the announcements do not establish that she actually skips training or eats the snacks. The Producer apologizes for his explanation and refers her to Tsubame. Later Mao asks for frank criticism and treats Tsubame's qualified difficulty separating the villain from everyday Mao as reason to practice again. Tsubame admits that her own familiarity may explain the difficulty. Mao's learning is therefore observed in the exchange; an objective failure verdict is not. (`adv_cidol-amao-3-023_01.txt` L107–138,L177–256,L306–333; `adv_cidol-atbm-3-020_03.txt` L31–89.) [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) Specialist contribution: `/root/dec05_new_material_inventory`.
+
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** Event031 connects Mao's acting history to a noir-like gun-and-sword short act that is intended to move into a song. Mao recognizes the genre and recalls her mafia-film role; the Producer identifies the eighth movie appearance (adv_event_031_main-01.txt L37–96). In the dorm/Mao-Producer version Mao recognizes Tsubame's kendo skill but recommends more theatrical `外連味` (adv_event_031_main-03.txt L36–80). In the separate family-home/Tsubame-Producer version she accepts dojo instruction, citing prior stage-sword experience (adv_event_031_main-05.txt L366–396). These sources extend MAO-C10 without equating combat, staged action and inspected performance. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
+
 ## 5.2 The limit of intuitive theatrical language
 
 `Campus mode!!` gives a revealing teaching scene. Mao initially tells Kotone to move like a hummingbird and express the soul of Hatsuboshi—language vivid to Mao but too impressionistic to teach reliably. The Producer makes her translate felt image into concrete instruction: fingers, toe placement, posture, angle, timing.
@@ -565,6 +585,8 @@ This makes dorm leadership a form of repayment rather than proof of innate mater
 The U1 intervention during Saki and Temari's escalating food fight is representative. Mao enters as authority, listens to Kotone's judgment that the conflict is important, temporarily permits it, and sets herself as the escalation backstop. That is small evidence of **bounded authority rather than immediate command**.
 
 **2026-11-15 addition (GKM-SAA-104): STRENGTHEN.** In E028 (Source Lock 1.1) Mao is coaching first-years in theatre and says that, as a third-year, she wants to leave something to her juniors (`3年生として、後輩たちに、／なにか残していければと思って。`, `adv_event_028_main-02` L124–L137); Kotone separately reports that Mao is teaching her theatre and comedy (`adv_event_028_main-01` L272). Seniority again takes the form of transmissible craft (compare §5.2 and E011 in §9.7).
+
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** In Event031's dorm version Kotone receives sleep-routine stamps and Mao offers practical service; Kotone says the reward is too precious to use (adv_event_031_main-03.txt L94–160). Mao helps Sumika and Lilja with a large spider and says it left peacefully, but its precise species is her tentative identification and the removal is elided (L167–311). After patrol she acknowledges failures in guiding juniors; Tsubame answers with her own inadequacy and help received from Sena, Rinami and juniors (L327–396). This strengthens MAO-C16 through Mao's own fallibility rather than treating her as an effortless refuge. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
 
 ## 6.4 Protector identity can suppress Mao's own needs
 
@@ -816,6 +838,10 @@ These items promote Mao's ensemble role and narrow MAO-C18: her senior overreach
 
 ---
 
+**Source Lock 1.3 — December 5, 2026; STRENGTHEN / COMPLICATES, Mao and Tsubame.** Their new communication sequences add a productive but abrasive same-year partnership. Mao admires Tsubame's vocal, dance and stage presence, while Tsubame respects Mao's acting and wants to prepare before using her finite time. After the Producer becomes exhausted by rehearsal and song preparation, Mao offers acting help and asks for song/dance advice in exchange; Tsubame accepts and acknowledges excessive reliance on him. The earlier room-right intervention is explicitly set two years before current rehearsal: Mao defends Rinami's and カナ's reserved practice, and Tsubame reinforces the rule with intimidating status and challenge. Their shared purpose predates the new duet; their means remain distinct. Neither their renewed quarrels nor this protective incident establishes Mao as everybody's refuge. (`adv_cidol-amao-3-023_02.txt` L76–117,L124–286,L316–341; `adv_cidol-atbm-3-020_01.txt` L62–85; `adv_cidol-atbm-3-020_03.txt` L194–280.) [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) Specialist contribution: `/root/dec05_new_material_inventory`.
+
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** Event031 has two separate recruitment/cohabitation constructions: parts01–03 place Tsubame in Mao's dorm room with Mao's Producer, while parts04–06 take Mao to Tsubame's family home with Tsubame's Producer. In the dorm version ordinary friction coexists with mutual disclosure: Mao refuses to laugh at Tsubame's hero dream and names her prince aspiration beside it (adv_event_031_main-03.txt L480–585). In the family version their `乖` and `轟` proposals contribute different aims, apparent opposition with coordination and resounding audience reach, to `乖轟` (adv_event_031_main-06.txt L228–342, L520–560). The dorm version's `プリンスマイル＆ツバメロディ` is a rejected comic proposal (adv_event_031_main-03.txt L672–695), not a second accepted name. Do not convert these sides into one proven chronology or this bond into established romance. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
+
 # 10. Fans, audience, and public image
 
 ## 10.1 Early stage logic: display the ideal
@@ -928,6 +954,8 @@ This material gives the polished prince a regional/childhood texture that should
 
 Mao's default register is standard Japanese, and the Osaka communication itself frames the dialect as a joke (`なんで急に関西弁やねーんって。`, `adv_cidol-amao-3-013_01` L30–L34). Whether Kansai is Mao's native dialect or an acquired register is not stated and stays OPEN. The companion dialogue and voice-acting close reading (§10) has been corrected to match.
 
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** Support3-0117 adds a playful culinary-competition use of Kansai-style language, conspicuous enough for Rinami's inner question (adv_csprt-3-0117_01.txt L82–182). Event031 also places `なんやと？` in Mao's response to a rice/okonomiyaki criticism (adv_event_031_main-02.txt L289–318). These extend the contextual repertoire without settling native-versus-acquired dialect or establishing heard delivery. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
+
 ## 12.5 Address and register map (2026-11-15, GKM-SAA-193)
 
 STRENGTHEN. A sweep of Mao's lines gives a register map that §12.1–§12.3 did not record:
@@ -992,6 +1020,14 @@ This is strong evidence that mature performance is not anti-acting; it is acting
 ## 13.5 `ガラクタロード` / H.I.F. material
 
 The textual H.I.F. route uses prescribed/free-song structure established in Phase 2. Mao's actual sonic handling of the common song should later be compared against Saki, Temari, and other available performances. No sonic conclusion belongs in this document.
+
+## 13.6 `アンバランス`: shared direction without complete understanding — 2026-12-06
+
+**STRENGTHEN the associated project's representation; E interpretation, supplementary lyric TEXT.** The complete official wording witness `GKM-LYR13-3a87805045f1` gives Mao and Tsubame's project a language for continuing together without identical rules or exhaustive access to each other's thoughts. Shared direction at L5–8 and L15–17 coexists with the rejection of feigned understanding at L50–57. This extends the relational and transformable-self arguments above as a reading of the associated work; it supplies no new action or confession by Mao. The same printed block returns at L13–25, L36–48 and L59–71, so its final assurance need not mean that the partners have resolved every difficulty. The threatened boundary and merely felt answer at L27–34 keep fragile trust, avoidance and a theatrical buddy persona viable beside the preferred trust reading. [Complete lyric TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md).
+
+The association is supported separately by the [retained official MV description](https://www.youtube.com/watch?v=kMGWOyHvOi0), description logical L25/L28, which identifies the track and credits Mao and Tsubame as character singers, and by the admitted production context. Mao's back-to-back proposal in `adv_cidol-amao-3-023_03.txt` L7–45 corresponds to lyric L15/L38/L61 at written-plan scope. The metadata establishes character–work association (S2/B); neither it nor the text assigns a line, a fictional author or a literal lyrical persona to Mao. The earlier unrepeatable-live explanation in `adv_cidol-amao-3-023_02.txt` L214–227 also supports treating lyric L14/L37/L60 as renewed attention to each meeting rather than a definite breakup or final concert.
+
+The story's explicit repair remains decisive counterevidence to a universal rule of wordless trust: Tsubame asks about the Producer's exhaustion, apologizes and accepts Mao's acting-for-song/dance exchange (`adv_cidol-atbm-3-020_03.txt` L194–280). Event031's dorm/Mao-Producer and family-home/Tsubame-Producer versions remain separate; the latter's consultation objections (`adv_event_031_main-04.txt` L199–344) cannot become consent through the lyric. Historical core boundaries and counts above retain their scope. This dated supplement adds no hearing, choreography, performed-edition equivalence or Gate E/F/G credit. [Receiving and source roles](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
 
 ---
 
@@ -1070,6 +1106,10 @@ STRENGTHEN. These items are mostly self-report, gathered across tracks and used 
 The theme ledger already records the hidden-tastes pattern; these items extend §14.1's claim that Mao policed pleasure by its fit with the prince image. They are cross-track and do not form one biography.
 
 ---
+
+**Source Lock 1.3 ordinary life — December 5, 2026; STRENGTHEN.** Mao invites Tsubame to an arcade on a day off and teaches unfamiliar games. She has practiced a racing game because being able to drive would look cool and calls it preparation for the future; this is a hobby aspiration, not a real driving credential. She remains a beginner in the fighting game, reports Saki's proficiency and named rank and repeats a rumor of a hidden expert without identifying that person. In a separate communication, her cinema encounter with an old child-actor rival brings acknowledged comparison but primarily encouragement; after an adult mistakes idol work for a stepping stone to acting, Mao reasserts her professional identity as an idol. These communication and support states remain separately placed. (`adv_csprt-3-0116_01.txt` L7–66; `adv_csprt-3-0116_02.txt` L55–72,L181; `adv_csprt-3-0116_03.txt` L38–61,L122–184; `adv_cidol-amao-3-023_03.txt` L58–91,L267–305.) [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) Specialist contribution: `/root/dec05_new_material_inventory`.
+
+**Source Lock 1.3 addition — 2026-12-05 (STRENGTHEN; source reading independently reviewed and adopted by the principal).** Mao explicitly values privacy while arranging a partition, gives herself more room and meets Tsubame's demand for ruler measurement (adv_event_031_main-02.txt L80–138). She describes daily boiled eggs, oatmeal and banana as convenient and nutritious and calls boiled eggs a specialty; her oatmeal okonomiyaki and rice pairing later meets Tsubame's objection (L242–318). The claims about nutrition are the characters' explanations. Mao asks for the night-light in adv_event_031_main-03.txt L472, without a stated diagnosis. In support3-0117 she recognizes childhood outdoor games, expresses envy at Saki's memories, then joins the sisters' comic roughhousing (adv_csprt-3-0117_03.txt L6–40, L103–164). The last scene itself does not state that she wishes for a sibling. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) Specialist contribution: `/root/source13_event031_support_author`.
 
 # 15. Branch topology and non-additivity
 
@@ -1241,6 +1281,15 @@ This index lists the numbered-event, support-story and other-route evidence inte
 
 ---
 
+### Source Lock 1.3 textual integration pointers — analyzed December 5; integrated December 6, 2026
+
+The dated additions above carry accepted textual findings. Historical Phase 3 counts, earlier source states and recorded inspection scopes remain separate. [Exact 31-object delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Source acceptance and propagation receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Newly admitted source family | Current body home and limit | Owning accepted reading |
+| --- | --- | --- |
+| Revision93 communication023; communication020; support3-0116 | Acting limits (§5.1), same-year exchange/history (§9.7), arcade/current idol profession (§14.5) | [Source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) |
+| Event031 parts01–06; support3-0117 parts01–03 | Technical practice (§5.1), fallible care (§6.3), separate pair versions (§9.7), written dialect (§12.4), privacy/food/play (§14.5) | [Source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) |
+
 # 19. Relationship and later-corpus questions
 
 ## Support-card / event targets
@@ -1396,3 +1445,11 @@ Mao’s polite replies to the trainer sit between her inward last-chance thought
 ## Arimura Mao in the guarded event recordings — 2026-11-30
 
 **STRENGTHEN — recorded register and agency (2026-11-30).** Mao’s private comparison with someone she admired is delivered separately from the external exchange. She offers Sena a concrete adjustment to her smile. In the rehearsal scene she proposes a simpler arrangement and asks a conditional question about Sumika’s participation. Hiro names the knee issue and Sumika answers for herself. The recording neither identifies the comparison target nor shows the revised plan performed. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+## Three-solo complete TEXT receiving — 2026-12-06
+
+The complete *L’Espoir* text extends Mao’s represented repertoire by putting the inviting guide within the unfinished trip. The singular first person is also still crossing at L35; the last return makes the road collective at L43. The unanswered comfort questions at L17/L33/L41 permit care and confident presentation without proving assent. This E comparison fits Mao’s relational self-account in Fluorite communication000 part03 L77–146, but its production history is not L’Espoir’s origin. Concrete counterpressure matters: her bird image confuses Kotone until she gives usable instructions (communication007 part02 L285–397), and she admits needing Kotone’s company to face Sena’s live (Event022 part05 L277–289/L404–460). The represented guide can need correction and accompaniment. Plural membership, remembered light and lyric biography remain open; no new voice, movement, sung role or edition equality is supplied.
+
+[L’Espoir](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Exact receiving and 27 dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.

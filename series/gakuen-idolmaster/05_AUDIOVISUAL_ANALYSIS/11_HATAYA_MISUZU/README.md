@@ -16,6 +16,16 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # Hataya Misuzu — audiovisual analysis
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## The complete Misuzu portrait and the last two recorded answers
+
+The final two individual questions compare her promise to Sena in February with April lesson evasion, and her rest with Lilja with the pupil’s own account of relief. The complete portrait and its source map preserve the historical September evidence and separately dated perceptual hearings. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Three decisions by Misuzu · December 7
+
+Q595 revises the towel and drink to a stated plan with an unconfirmed outcome. Q650 strengthens the account of care becoming dietary planning. Q795 strengthens Misuzu’s own declaration of pleasure after reconciliation and corrects two train-scene observations. At the five-scene December 7 checkpoint, Misuzu has two open P1 questions (Q575 and Q803). [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 **Current recorded comparison.** Misuzu gives her own reasons for volunteering, examines the proposals, and suggests turning Ume’s idea into practical work. She asks for the floor before proposing that they finish the work together. Her earlier formal apology is separately audible, with the ensuing self-description crossing the first guard. The plan leaves her private motives and the final result open. [Guarded Event 005 and 024 adjudication](../GKM_PHASE7_EVENT_005_RECRUITMENT_AND_024_COUNCIL_PLANNING_PERCEPTUAL_ADJUDICATION_20261126.md#ume-and-misuzu-agree-to-work-together)
 
 [All character AV files](../GKM_AUDIOVISUAL_FILE_INDEX.md) · [Project state](../../CURRENT_STATE_AND_CORPUS_MAP.md)
@@ -39,6 +49,10 @@ Start with the [current audiovisual findings](GKM_MISUZU_CARBON_CHARACTER_RECONC
 The **AVE-FULL-20260910 rebuild is adopted** here. Start with the [rebuild map](00_README_AND_REBUILD_STATUS.md) and [claim-by-claim review](SUPPORTING_DATA/FULL_REBUILD_CLAIM_REVIEW.md). Source materialization and technical documentation have been rebuilt; fresh perception remains sampled still review, with no direct listening or continuous-motion review. [Import provenance](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_AVE_FULL_REBUILD_IMPORT_20260910.md) records the bounded adoption.
 
 Retained release checksums, including CHECKSUMS.md, describe their original ZIP member bytes and package paths; repository-adoption metadata and relocated addendum links intentionally change some Git bytes. The [recovery audit](../../10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_RECOVERY_INTEGRATION_AUDIT_20260909.md) records recovered originals and repository derivatives.
+
+## Complete supplementary song texts
+
+[海奏ララバイ](GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Character-specific musical evidence and edition limits](GKM_MISUZU_CARBON_CHARACTER_RECONCILIATION_20261125.md).
 
 ## Later story-event recording
 

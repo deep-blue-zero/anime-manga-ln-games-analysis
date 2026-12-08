@@ -13,6 +13,10 @@ last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving"
 
 # Shinosawa Hiro — current audiovisual findings
 
+## Printed address and the recorded editions
+
+The word for wind is stretched on the page. Listeners heard a sustained sound at about 178–192 s in the studio edition. The quiet corresponding instrumental interval gives the sound exposure; the native decode retains low-level material. Neither the typography nor the measurement establishes a single unaided voice, a breath duration or silence throughout the backing. [め](GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Present coverage and the September rebuild
 
 The September rebuild processed 33 sources and assessed 636 sampled still points. This later register adds source-qualified paired observations. It does not reassign the earlier analysis to a listener or expand its sampled stills to continuous motion. The exact preserved H04 derivative's prefix and track-identification corrections keep their original recorded scope. The historical [rebuild status](00_README_AND_REBUILD_STATUS.md), manifest and checksums remain the record of that run.
@@ -62,3 +66,7 @@ Hiro subsequently invokes China’s responsibility maxim and asks for another co
 ## Eight additional Hiro guarded answers — 2026-12-03
 
 The scoped additions follow Hiro’s own contributions to entrance results, proposed and refused closeness, the difference between first asking and later accepting friendship, and her distinct account of rest and effort. The selected Q737 mix has captioned Ume turns without discernible Ume voice. Q722 records Ume’s reassurance. Q484 and Q724 are guarded dialogues with mixed score, authored cues and finite frames. The older Carbon reconciliation remains the source for M2B, the distinct late Dear caption discrepancy and music controls. [New guarded dialogue and individual sonic scope](GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact edition index](GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+
+## め — the held tone and the backing
+
+In *め*, the D3a listeners hear the buoyant pickup become a long exposed tone before the band returns. For [178,193) s the studio release measures −17.51 dBFS RMS in a stereo 48 kHz float decode. Its publisher instrumental, decoded the same way, measures −88.72. The contrast helps explain how the music invites a listener to attend to passing time and makes the re-entry an event. The original 44.1 kHz PCM backing still has a very low, nonzero floor. Its exact-zero proportion changes on resampling. This arrangement can make a sustained sound feel precarious. The performer’s breath capacity and the provenance of every layer remain open. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d012) · [Studio release](https://www.youtube.com/watch?v=VwBPRFADFx4&t=178s)

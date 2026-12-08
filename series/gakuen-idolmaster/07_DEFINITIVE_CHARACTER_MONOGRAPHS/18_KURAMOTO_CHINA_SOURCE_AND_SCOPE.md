@@ -5,7 +5,7 @@ artifact_type: audiovisual_document
 scope: CHARACTER_KURAMOTO_CHINA
 generation: V2
 status: canonical
-source_boundary: "Source Lock 1.2 revision 88 with separately registered Japanese playback editions"
+source_boundary: "Source Lock 1.2 revision 88 with separately registered Japanese playback editions and supplementary ワタシカワイイアヒルノコ printed TEXT"
 source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: 00c4aa0ac283557ee56948ff2a71363562a2c345
 do_not_use_as_current_authority: false
@@ -17,6 +17,10 @@ last_updated: "2026-12-03"
 # Kuramoto China · Source and scope
 
 This companion locates [the full portrait](18_KURAMOTO_CHINA.md) and its [individual audiovisual scope](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). The locked Japanese resource is revision 88. Physical lines preserve the difference between words uttered to another character, player-facing thoughts, recalled speech and a present report. Childhood reminiscence and China’s current account of home are each her own testimony. No recording establishes a separate narrator’s knowledge of those events.
+
+## Supplementary printed repertoire
+
+Dear 009 L118–223 supplies China’s negotiation. On the lyric sheet the request for help precedes a remembered view, while the final name for the bird stays the same. The sheet leaves the means of ascent open. The publisher instrumental retains the contrasting musical gestures associated with the swan and eagle. The studio listeners identified four narrated passages. The sheet supports four extended quoted speeches; assigning every inflection to a particular bar still requires a timestamp and the edition that was heard. [ワタシカワイイアヒルノコ](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Continuity and retrieval
 

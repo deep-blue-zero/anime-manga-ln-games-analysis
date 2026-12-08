@@ -13,6 +13,20 @@ last_updated: "2026-11-25"
 
 # Hataya Misuzu — current audiovisual findings
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Subsequent independent hearings for two December scenes
+
+STRENGTHEN Q575 for the contrast between cooperation and intentional evasion across two story dates. REVISE Q803 for expressed advice, Lilja’s initiative and uncertainty about forethought. A face at the doorway does not establish the encounter was arranged. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Later support recordings · December 7
+
+Q595 revises the scope of Misuzu’s offer. She chooses an indirect method, but the camera and voices supply no completed handover. Q650 sharpens the distinction between personalized knowledge and a recipient’s consent. Q795 gives Misuzu a first-person statement of relational joy that a partner’s guess about her fatigue cannot displace. Its first part loses the distinct rail sound and the visible coastline previously attributed to it. [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+## Printed address and the recorded editions
+
+The lullaby ends in recurring printed vocables. The listeners distinguished the removed lead from material resembling a voice or shimmer that remains in the released instrumental. In the concerto the reported reversal of prominent chorus roles makes simultaneous fixed moral roles harder to sustain. The split at the whispered passages and the order in the canon stay open. [海奏ララバイ](GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Paired controls for relational action
 
 The September rebuild remains the record of 27 sources, 565 stills and computational comparisons. The present dispositions are later scene-qualified witness evidence. The [rebuild status](00_README_AND_REBUILD_STATUS.md), manifests, first-form evidence rows and earlier metrics retain their generation and byte scope.
@@ -66,3 +80,17 @@ Misuzu points to their resumed shared life and agrees it has not returned to its
 ## Five guarded SyngUp support scenes
 
 The listening supports distinct deliveries in her admission of enjoyment, hesitation and lunch assent, filtered question over the phone and voiced changes in her dream and its waking frame. The matched scope is Q766/A, Q788/B, Q713/D and Q714/E. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+## 「ねえ、言っちゃうよ。」 — the image after the chord
+
+The December specialist describes an unopened envelope and emptied seaside locations near the end of the official *「ねえ、言っちゃうよ。」* video. After the closing chord has decayed, the final 3.767958 seconds of decoded audio are exactly zero in both channels. The form can sustain the prospect of an unanswered message without identifying who sent it. Misuzu’s association with the ensemble cannot establish that the envelope is hers or that she sings the late faceless solo. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018) · [Official music video](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=235s)
+
+## What Misuzu actually accepts
+
+Sena’s phone makes the proposed costume visible in Event 027 part 03. Misuzu says it is fine if Temari wants it. Her later pause when Temari asks Sena for a lesson supplies no explicit objection. When Temari invites her out for ramen afterward, Misuzu does say yes and adds that they have to keep to their diet until then. The decisive difference is between a pause whose meaning Temari can only consider and an answered invitation with a practical condition. [The three decisions and their pictured setting](../../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENTS_027_028_030_TRANSCRIPT_REFRESH.md#dec-costume-ramen)
+
+In Kanae’s lunch support, Misuzu enters after the meal and listens to China’s account of it. She is the school-vest figure in the central scene at 220 s. China tells her that sauce got on her cheek. Kanae adds that eating the burger by hand would have been sticky. Misuzu laughs softly. China thinks she is being laughed at, and Misuzu tells her that eating so neatly even at a food court is like her. [The recording and the order of the meal](../14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#dec-kanae-support-editions)
+
+## The trio’s official music video
+
+The end card of 「ねえ、言っちゃうよ。」 places Misuzu between Temari and Sena. The provider lists her third. Both identify her participation. The late solo and any chorus overlap still require independent vocal evidence. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

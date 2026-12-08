@@ -2,22 +2,57 @@
 title: "Gakuen Idolmaster V2 - Song and Musical Identity Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.17"
-source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
+version: "2.20"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scene soundtrack and repertoire boundaries for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 ---
 
 # SONG AND MUSICAL IDENTITY LEDGER
+
+<a id="mao-school-film-and-fever"></a>
+
+## A jingle inside remembered care
+
+Q571 contains a local commercial jingle sung by Mao during illness. Its narrative importance is Kotone’s response about protecting her throat. It is separate from the released solo and duet editions and does not add a complete song source. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="sumika-ballet-festival"></a>
+
+## Private Glitter in the Shiun Sumika portrait
+
+Enjoying the time it takes to choose gives the lyric speaker an ordinary pleasure. Beside Sumika’s solo, duet and common-song editions, the printed sheet tests the temptation to attribute all of her self-presentation to fear after injury. The twenty-sheet register and prior edition-specific performance limits stay at their documented boundary. [Complete printed study](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Musical sufficiency in the full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e)
+
+<a id="lilja-q658"></a>
+
+## Lilja’s solo and ensemble work in the full portrait
+
+A solo voice in いつかのわたし discovers progress that was difficult to see while making it. Agitato gives three performers a shared first person that finally admits a cost to pretending. The two published sheets contribute to Lilja’s character reading without supplying an individual casting for contested trio tags. [Solo study](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Trio study](../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [How the repertoire tests the portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
 
 > **REVISE — v2.17, 2026-11-25. The two songs on Temari’s single birthday CD for Misuzu.** This ledger adds the birthday song and lullaby as music made for one intended listener. Temari proposes making a CD and later says she sang both pieces. The source supplies her account of the recording and Misuzu’s intended listening. The previous wording is preserved in v2.16.
 
 > **Revision record — v2.14, 2026-11-15 (source-to-analysis audit corrections).** (1) GKM-SAA-076: the Rinami R2 `SUGAR FLAVOR` disposition "PHASE-3 BILATERAL CLOSE with Mao: synchronized peer difference" is kept for the performance (REVISE in scope) and the origin narrative is reopened (OPEN): Rinami's communication 018 and Mao's communication 017 tell the unit's origin with opposite initiators. (2) GKM-SAA-073, STRENGTHEN: a dated note in the Rinami R2 section. (3) GKM-SAA-228, STRENGTHEN: placement anchors in the Sumika `Campus mode!!` row. Earlier wording is kept in each row. The earlier `last_updated` value read "2026-08-22 — Rinami integrated musical identity R2 promoted; 13/13 character baselines complete".
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
+
+## Complete supplementary lyric texts · December 7
+
+The last seven sheets distinguish receiving help from surrendering ambition, asking another to see oneself from asking for that person’s view of oneself, and keeping company from knowing another person’s mind. Those distinctions matter for China, Hiro and Misuzu as soloists. The four ensemble readings ask how another voice can answer a challenge, interrupt an apparent agreement, withhold a choice or continue an unanswered appeal.
+
+- [ワタシカワイイアヒルノコ](../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The duckling keeps her name. Seeing the world from above changes why she wants to fly for herself. Whether she ever makes that flight remains open.
+- [め](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The speaker first asks the other person to look at her “me.” She later asks that person to show it to her. Their answer remains open.
+- [海奏ララバイ](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The water gives tears privacy. The singer still has to ask what hurts, and the listener’s skeptical laugh survives the offer of help.
+- [クロスファイア](../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The boast teaches a crowd the response and then turns challenge into a repeatable game. The audience can join without deciding the result.
+- [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — Questions, objections and unfinished gossip make a private room into a shared runway. The duet leaves the reported confession unnamed.
+- [慟哭のコンチェルト](../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — The wish to choose someone and the wish to be chosen require separate acts. The final image admits that some losses cannot be gathered back.
+- [Agitato](../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) — A courteous performance of asking becomes a refusal to pretend that all is well. The closing appeal leaves the desired response unanswered. [Twenty complete readings and fixed source rows](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
+## Temari, Sena and two complete lyric readings — 2026-12-07
+
+In [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md), a difference in strength becomes a position the speaker can re-examine. The sheet gives the onward phrase the same wording at four physical positions. The performed passage remains contested. In [Roar](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md), the repeated challenge first draws the speaker’s own answer and later leaves the listener more space to respond. Three matched instrumental passages locate backing material and cannot supply a sung answer. The supplementary register now has thirteen complete readings. [Registered texts and their scope](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
 
 ## Source-matched song and scene comparisons, 2026-11-25
 
@@ -619,3 +654,111 @@ The existing music studies retain their distinct sung, staged or mixed evidence.
 **Temari Q487/H04 — bounded performed instance.** Three first observers hear a short English Halloween solo over lowered backing around the retained E007 parent1312.25–1321.95s. Japanese A1 part05 assigns L475/L483 through L481/L484 and ducks the backing at L482. The heard instance bears on using a musical skill in a social emergency. China reports the children’s response. Her report is not an independently measured causal effect. The excerpt supplies neither an a-cappella master, a complete identified song, isolated technique, a choir nor the later team performance. H05’s L649 collective cue is spoken. [Source and exact guard](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#public-address-fear-and-a-useful-skill).
 
 The Q706 joined phrase is spoken. Q593 gives no exercise or song. Q564’s desired cover opportunity and earlier moon-viewing or birthday-song recollections do not acquire a full performance through these guards. Existing musical editions keep their own listening, image, source and measurement boundaries.
+
+## Source Lock 1.3 — authored short-act and song design, 2026-12-05
+
+The [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [Event 031/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) add textual production design at revision 93, `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. **STRENGTHEN** the bounded account of acting and song as coauthored performance work (**EXTENDS** the repertoire questions). Actual musical realization remains **OPEN**.
+
+| character | song | official_title_JA | release_or_story_state | solo_unit_ensemble | composition_arrangement | vocal_profile | dramatic_function | AV_status | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mao and Tsubame | new short-act/song project | exact official song title not established by these cited A1 spans | separate communication tracks; E031-MAO parts01–03 and E031-TSUBAME parts04–06 | planned duo | no new heard composition/arrangement finding | no new heard vocal finding | Producer proposes an MV-like short act and seamless entry into song; complementary acting and performance knowledge become shared work. | textual design; AV-C for authored commands; listening pending | Event03101 L85–96 and Event03105 L323–338 state the design. Tsubame020_03 L243–280 explicitly exchanges Mao's acting guidance for song/dance advice. Preserve the two recruitment/cohabitation premises and the communications' local order; no exact cross-track interleaving, completed live or audience effect is certified. |
+| Mao and Tsubame | `sud_bgm_adv_inst-unit-006` (cue identity) | no song/master identity inferred by ear | Tsubame communication020 part03 L250; Event031 part03 L602 | instrumental cue under dialogue/rehearsal | cue assignment only | not applicable to the cue assignment | The same authored cue ID occurs around renewed peer collaboration and the later quoted rehearsal. | AV-C only; exact-recording listening pending | Event03103 authors `fadeTime=1 offsetTime=23`; Tsubame020_03 supplies no offset in the cited cue. Shared ID does not establish a heard master match, affect, tempo, instrumentation, vocal allocation or a completed seamless transition. Event03103 L607/L621 and Tsubame020_03 L288/L298/L314 are quoted rehearsal dialogue, not a full sung take. |
+
+The [versioned source delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds exact A1 paths, Git blobs and archive hashes. Retain the prior musical baselines and recording editions. Available recordings, acquisition metadata and matching captions alone supply no new perceptual credit; no original-boundary request, individual Gate E or Gate F/G closes through these rows.
+
+## Manifest 50 — dialogue score and effect limits, 2026-12-06
+
+These three support guards supply **score/effect witnesses under spoken dialogue**, not sung performances, new sonic identities or complete masters. Source Lock 1.2 / revision 88 controls them; the authored 1.3 short-act/song project above remains uninspected for sound. Native listening is attributed to the retained qualified witnesses, not this receiving author. [M50 source-aware adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [exact guard, source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json).
+
+| character | song | official_title_JA | release_or_story_state | solo_unit_ensemble | composition_arrangement | vocal_profile | dramatic_function | AV_status | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Temari; Rinami contextual | dialogue score: sud_bgm_adv_daily-001 | authored cue ID, not a song title | Q677 support2-0061 part01; M50/RA [9.001,78.094) | not a sung ensemble | REVISE running-cue attribution to L57 daily-001 after L46 stop; L9 daily-002 is an earlier cue | spoken outer/inner contrast only | Score accompanies modesty/gratitude, private weight alarm and later delight; hearing reports faint inner spatial sheen beneath the mix | qualified native mixed-sound evidence; RA-C5 MIXED | The actual A1 L46/L57 sequence is distinct from heard onset. Correct frozen 04B’s L9 attribution without rewriting frozen bytes. No isolated DSP cause, composition analysis, vocal stem or music-caused emotion is established. |
+| Temari and Lilja | dialogue score: sud_bgm_adv_evening-001; sparkler effect | cue/effect IDs, not song/master identity | Q739 support3-0031 part03; shared M50/RB [0.018,99.966) | spoken two-person scene | A1 L10 score and L15 sparkler assignment are separate; no new arrangement finding | dialogue and nonlexical expression, not singing | The leisure/transience exchange runs over backing; reported effect absence contradicts the initial roughly 15-second crackle account | REJECT the initial cutoff account; exact cessation OPEN-RB-01 / RB-MED-C2 | Qualified native hearing reports clean effect absence approximately 8.5–16s under the mix, without mathematical zero or exact extinction. A1 cue duration cannot fix the rendered cessation. One BER excerpt delivered twice remains one source-derived asset. No BGM transition or ambient wind/water/insect effect is reported in this guard; broader absence is unproved. |
+| Temari; Lilja contextual | dialogue score: daily-001; skating effects | cue/effect IDs, not song/master identity | Q740 support3-0049 part02; M50/RC [8.401,107.727) | spoken scene; no sung take | A1 L7 assigns score; L130 push-off and L141/L154 same-asset gliding effects have distinct commands | spoken fear, delight, enjoyment, boast and alarm | Native witnesses distinguish push-off from sustained glide but cannot independently separate the L141→L154 retrigger seam beneath speech/score | RC-C5 MIXED; authored times are not rendered seam measurements | Preserve DISAGREE-04 rather than manufacturing two heard cues at the script boundary. No new song, composition, whole-master or vocal-technique credit follows; the exact rendered shake belongs to the separate OPEN-RC-01 visual clause. |
+
+The inherited first-choice, alternate-choice, CD and game/MV editions retain their individual coverage. These guards add no hearing of the new 1.3 duet, lyric files or instrumental acquisitions, and close no music-ledger request by work-title association.
+
+## Two complete official lyric TEXT readings — 2026-12-06
+
+Two whole supplementary wording witnesses are accepted in the [curated receiving record](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md); this is literary TEXT receiving, with no new sung or staged observation. The 31 changed ADV objects remain complete; two of twenty lyric texts are accepted, eighteen not read in this receiving, and all 54 newly retained recordings remain uninspected. Historical rows above preserve their own edition/accounting dates.
+
+| Work / exact object | Material E consequence for musical representation | Counterevidence and boundary |
+| --- | --- | --- |
+| [Unbalance](../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · `GKM-LYR13-3a87805045f1`, L1–72 | STRENGTHEN shared direction without identical rules or exhaustive knowledge. The unchanged returns L13–25/36–48/59–71 enact a repeatable textual settlement, while L27–34 and L50–57 preserve fragile distance and reject feigned understanding. | Avoidant noncommunication and a crafted buddy persona remain alternatives. Mao023's back-to-back production figure and Event031's public use of difference are E comparisons; explicit apologies, consultation objections and reciprocal labor prevent a universal no-talk rule. No line allocation, literal romance or realized duet follows. |
+| [Metamorphose](../05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · `GKM-LYR13-f2917488a23d`, L1–53 | STRENGTHEN Kanae's accepted ownership/visibility model with the lyric's revised readiness and yesterday→today→tomorrow grammar. First-person purpose grows through received light and retained feeling rather than total self-erasure. | The L9 flower ordinarily remains L11's brightness subject; its symbolic identity and L12 ellipsis remain open. The unassigned dream-address is not a fixed beloved. Dear010's continued service and China-referenced dream constrain documentary liberation claims. SRC-0125/0131 and the unobserved diegetic live retain separate scopes. |
+
+Exact wording is descriptive supplementary TEXT; interpretations are E with admitted S1 narrative tests. S2/B concerns independently established official carrier/title/character–work metadata only. No arrangement, tempo, timbre, harmony, melody, sounded rhyme or musical-form conclusion follows from printed repetition. [Source identities, roles and all twenty dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md#source-roles).
+
+## Three complete solo wording witnesses — 2026-12-06
+
+| Work | New E musical-representation argument | Strongest retained counterpressure | Complete reading |
+| --- | --- | --- | --- |
+| L’Espoir | Guide still crossing, singular-to-plural unfinished movement L35/L43 | Unanswered assent; confident guide; failed teaching and needed company | [Complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+| 濡羽色の薄明 | Recognition without cure; singing with wounds L18–26/L36–43 | Inability/disaffection, self-address, appropriated rescue, Shion refusal | [Complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+| Be proud | Labor contests labels and becomes credential for exclusion L1–4/L25–39 | Inability to soften, defensive armor, disputed training diagnosis and public responsibility | [Complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows. [Exact receiving and27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md)
+
+## Manifest 51 — scene accompaniment and spoken invitation, 2026-12-06
+
+A2 in support 3-0042 part 03 follows a spoken invitation across a disputed accompaniment change. The three blind initial accounts and the fresh neutral A2 impression hear continued piano. Two focused source-aware replays report fade around 57–59 s and an approximately unaccompanied spoken tail around 60–63 s. This section receives that narrower attended report while keeping the contrary accounts. The spoken invitation supplies no performed song, new cue identity, acoustic-zero test or rendition comparison. The live being recalled is a different reported event. In LB the invitation’s reported fade and the soft backing across the later transition have their own scope. In LC the recurring script cue and reported backing do not establish sample-level continuity across the packaging seam.
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Three further whole lyric TEXT readings — 2026-12-06
+
+The current intake total is **eight accepted whole supplementary TEXT units / twenty**, with twelve still undispatched. The earlier two- and five-unit receiving paragraphs retain their respective historical checkpoints. This is written musical representation; no new sonic or stage evidence is claimed. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md).
+
+| Work / exact wording object | Accepted character-associated E contribution | Decisive controls and open performance boundary | Complete argument |
+| --- | --- | --- | --- |
+| いつかのわたし; `GKM-LYR13-288411048d21`; original L1–42 | The complete supplementary wording of **いつかのわたし** turns quoted impossibility into a condition under which the next step remains possible. Its late recognition of distance already travelled qualifies a measure of the self made only from what is still missing. As a character-associated E comparison, this strengthens the range of Lilja’s musical representation; it does not establish an achieved secure self or date a change in her story. | Dear004 and overlapping Communication010 inward doubt; Event012 method and bodily cost; Support3-0083 rest; own wish plus Sumika’s invitation. No achieved secure self, solitary origin or sung-edition identity. No new timbre, arrangement, movement or staging finding. | [いつかのわたし — complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+| 重なる夜空の痕跡に; `GKM-LYR13-5276741dbc6c`; original L1–58 | The complete supplementary wording of **重なる夜空の痕跡に** makes layered history a source of direction while leaving the journey open. Its assertion that a song reaches someone is the lyrical speaker’s assurance, not independently observed reception. As a character-associated E comparison, this strengthens a representation of Rinami’s own ambition with relation and history still present, without declaring stable confidence or a completed future. | Dear003 sincere prior labor; Dear027 unchanged earlier result and reciprocal ambition; Dear031 comparative learning; long-career ideal remains prospective. Venus, listener, sung allocation and verified reception remain OPEN. No new timbre, arrangement, movement or staging finding. | [重なる夜空の痕跡に — complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+| Private Glitter; `GKM-LYR13-55d686e7d515`; original L1–66 | The complete supplementary wording of **Private Glitter** makes browsing, small-scale craft and time spent choosing valuable before a final self-image is secured. Permission for an imperfect day sits beside wanting to become; the appetite for newness also allows a less reassuring reading. As a character-associated E comparison, the work strengthens ordinary chosen pleasure within Sumika’s musical representation without proving the end of fear or dissatisfaction. | Event020 learned fashion and budget; Support3-0111 teaching plus unauthorized photograph; Dear025 unenjoyed accomplishment and particular complaint. No routine, nail skill, possessions, privacy perfection or cure. No new timbre, arrangement, movement or staging finding. | [Private Glitter — complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+
+## December edition comparisons — 2026-12-07
+
+| Work | Source-bound disposition |
+| --- | --- |
+| Lilja, いつかのわたし | **REJECT** the external semitone-lift reading for the two compared choruses. The publisher WAV at [58,100) and [250,292) s favors no transposition. Returning to the familiar frame permits renewed address without claiming completed self-transformation. |
+| Sumika, Private Glitter | **STRENGTHEN** the raised reprise on the publisher WAV, [121,128) and [224,231) s. Recurrence with a one-semitone change makes variation audible within a repeated passage. The source of the vocal-like sound remains open. |
+| Sena, Roar | **STRENGTHEN** correspondence between the web instrumental and WAV in [15,20), [95,100) and [170,175) s. Two encodes give closely matching program material in those sections. Exact mastering and mix lineage remain open. |
+| Mao and Tsubame, アンバランス | **REVISE** the external MV locator to kMGWOyHvOi0. At the bridge the MV (146.5 s) gives Mao the table while the game capture HNwnuZpJivw (80.5 s) gives Tsubame the spotlight. The neighboring lyric lines belong to the same bridge. The vocal split remains open. |
+| Kanae, メタモルフォーゼ | **PRESERVE** the flower identification in the official sheet. **OPEN** on the social preview's exact articulation. |
+
+[Source identities, method, recording clocks and contrary evidence](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
+
+## Three solo lyric texts and the person being addressed — 2026-12-07
+
+The three works change what the imagined listener can do: join a shared wish, complete a number pattern or decide what to give a performer who has made her appeal visible. Eleven of the twenty supplementary lyric texts now have accepted whole readings. [Three-song receipt and complete dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md).
+
+**Ume · 春と光.** Ume uses a training target she understands and resists a forecast that claims to settle her future. She wishes the singing group good fortune at L56. The closing image of late flowering retains her ambition to surpass others. [Complete reading](../05_AUDIOVISUAL_ANALYSIS/10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Tests and edition limits](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md).
+
+**Saki · nazonazo.** The interrupted number game lets a reader anticipate 21. In Saki’s story rapid learning can end in a plateau, and Sena helps Saki recognize how much usable repertoire learning from others can give her. [Complete reading](../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Tests and edition limits](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HANAMI_SAKI/GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md).
+
+**Kotone · 神かわいい.** The lyric exposes a public pitch while protecting a feeling the speaker calls real. Kotone’s Dear 024 connects wanting an audience’s affection to what its ticket holders deserve. The lyric’s listener remains unnamed. [Complete reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Tests and edition limits](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md).
+
+## What the arrangement leaves the listener to do — five December comparisons
+
+For Saki the two clocks explain how a voice can claim the entrance. For Tsubame a ringdown makes the next attack feel anticipated. China’s instrumental can tell a fable after the spoken narration withdraws. Hiro’s backing falls far enough in level for a sustained sound to occupy attention. The ensemble video brings the music to an end before the image has finished.
+
+**Saki · nazonazo.** A two-second excerpt on each channel returned the same +48,000 samples at 48 kHz at three anchors (studio minus instrumental). The exposed opening is attributed to the D1 listeners. The number-game voices, editorial intent and origins of the short sounds have separate evidence. [Recording evidence and interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005).
+
+**Tsubame · 濡羽色の薄明.** Native stereo PCM windows at [213.0,213.1), [214.7,214.8) and [214.8,214.9) rule out the proposed interval of complete silence. The last two RMS values are −57.15 and −56.81 dBFS. They leave personnel and any buried keyboard open. [Recording evidence and interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d008).
+
+**China · ワタシカワイイアヒルノコ.** The 285.000 s original publisher WAV is stereo 96 kHz/24-bit PCM. The continuous 285.000 s listening copy is 48 kHz/16-bit PCM. The D2 observers heard the four narrations withdraw. The file format and hearing identify neither a mastering chain nor a live ensemble. [Recording evidence and interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d009).
+
+**Hiro · め.** In [178,193) s, 43.6207% of original native PCM channel samples were zero. The same instrumental decoded to 48 kHz stereo float had a zero fraction of 0.002764. The voice-bearing studio had much higher RMS (−17.51 vs −88.72 dBFS using identical decode settings). The D3a listeners’ held-tone account can be evaluated against that contrast. It supplies no isolated vocal stem, single-breath duration or dither identification. [Recording evidence and interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d012).
+
+**Temari, Sena and Misuzu · 「ねえ、言っちゃうよ。」.** The official MV’s decoded audio ends with 180,862 consecutive stereo frames whose two channels are zero at 48 kHz, beginning at 236.233500 s and ending at 240.001458 s. The 240.021 s container clock, prior chord decay and late solo attribution have distinct evidentiary roles. [Recording evidence and interpretation](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018).
+
+## ガラクタロード in the jacket upload of Tsubame’s game-size solo
+
+In the 144.94 s jacket upload, the specialist described maximum density through 1:50–2:21. The critic heard sparse keys and lighter backing at 1:49–1:57, a rebuild, then a fuller attack at 2:00–2:03. The local drop and recovery in measured level corroborate that dynamic contrast. Instrument identification rests on the critic’s listening. The change can make the returning attack consequential even when the image gives the listener no stage movement to follow. Personnel at the very end, correspondence with the commercial solo and Kotone’s festival-card decision have separate evidence requirements. [Tsubame’s recording, measured intervals and outstanding editions](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#dec-tsubame-garakuta-game-upload)
+
+## Two ways of giving time to an ensemble address
+
+The designers of 「ねえ、言っちゃうよ。」 give four successive glyphs a change of color apiece, then use two colors to hold the same plea across a cut. Typography can separate an utterance into beats or extend its time on screen. In *Agitato* the production credits identify visual contributors to the trio’s address. Both ensemble works leave specific solo tags unresolved. [Editions, image sequence and credits](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Who can answer the soloist
+
+Mao’s repeated invitation leaves the imagined traveler time to answer. In Rinami’s solo the instrumental break carries the movement between voiced appeals. Ume’s pickup and later withdrawal of the backing give a renewed attack two different kinds of preparation. Kotone’s arranged shout lets the accompaniment anticipate a listener’s possible response. Tsubame’s *Be proud* gives the instrumental a display of its own before the file ends in measurable silence. These uses of a backing track assign different amounts of time and initiative to what surrounds the lead. None establishes a particular addressee or backing singer. [Mao’s recording](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) · [Rinami’s recording](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) · [Ume’s recording](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) · [Kotone’s recording](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007) · [Tsubame’s recording](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019)

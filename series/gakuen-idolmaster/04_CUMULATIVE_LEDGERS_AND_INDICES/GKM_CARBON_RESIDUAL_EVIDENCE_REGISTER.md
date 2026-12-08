@@ -8,12 +8,14 @@ source_boundary: A1 Source Locks 1.0–1.2 and separately evidenced recorded-med
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-12-08"
 ---
 
 # Carbon residual evidence register
 
 The [reconciliation receipt](../05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md) accepts observations at their proved edition and interval. This register keeps all 26 final handoff keys. There are no assigned local replays outstanding. One key concerns a group of historical containers, eleven concern an unavailable edition, gameplay capture or official provenance, and fourteen concern proposition-level limits. Some proposition keys depend on the same missing material as an acquisition key. A new source can change its corresponding claim after the normal evidence and source-control checks. The broader [AV verification queue](GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md) has a separate purpose.
+
+The December 8 portrait and external-proposal milestones have their own denominators. All thirteen historical numbered portraits are complete at the admitted boundary. The inclusive person-dialogue tally is 187 distinct guards and 237 answers; Manifest 52 remains 165 guards and 214 answers. All seventy external proposals received separate claim-level review. These facts do not answer a Carbon whole-edition, gameplay or acquisition question. [Person dialogue accounting](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md#accounting) · [External proposal receiving](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#later-character-receiving-and-the-full-proposal-review)
 
 ## Historical edition and acquisition
 
@@ -45,7 +47,7 @@ The [reconciliation receipt](../05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_LOCAL_PLAYBAC
 | PEND-031 / H-AV-020 / OPEN | Hiro’s crisis, victory and recommitment establish one trajectory. Sustainable multi-concert work without recurring crisis remains untested. | Evidence of multiple performances in the relevant trajectory with health and scheduling conditions accounted for. |
 | PEND-032 / MZ-AV-013 / OPEN | The affectionate Misuzu exchanges retain the institutional asymmetry and possibility of a closed dyad. | Test consequential refusal, access to other advisers and practical contestability of Producer authority. |
 | PEND-033 / MZ-AV-030 / REVISE and OPEN | Direct imagery in the official *Yorunite* MV supports a mixed-media reading. The camera and score leave private romantic motive open. | A separate narrative witness could establish a particular character’s intent. An MV image alone supplies no such confirmation. |
-| PEND-034 / MZ-AV-038 / DOWNGRADE and OPEN | Specific ensemble acts can be mediated by Misuzu. The identified classroom and other settings require separate locators. | Define a bounded ensemble and story state. Look for contrasts where Misuzu lacks authority, fails or leaves resolution to others. |
+| PEND-034 / MZ-AV-038 / DOWNGRADE and OPEN | Later exact Q575 and Q803 now locate two distinct cases. Misuzu promises she can take responsibility before an audience, earlier evades an announced lesson, and in a separate support permits Lilja to follow and recommends rest. Lilja reports possible relief. This resolves the missing bounded classroom comparison, with no general rule that Misuzu organizes outcomes. The concert is elided. The corridor response and any planned inducement remain open. [Q575 and Q803](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) | A claim about Misuzu’s general authority needs a specified ensemble and story state, with contrasting decisions and their outcomes. The final two central dialogue answers establish their individual scope rather than a general group mechanism. |
 | PEND-035 / MZ-AV-044 / OPEN | *Superlative* and *VEIL* supply grandeur and enclosure imagery. The latter can coexist with explicit vows to subjugate. | Compare consequences for the agency of distinct people. Preserve opposed readings where both fit. |
 | PEND-036 / MZ-AV-045 / OPEN | Shared blocking and rival equality are compatible with independent agents in specific scenes. *VEIL* also admits a subsumption reading. | Find contrasting story consequences for people who remain in, contest or leave Misuzu’s care. Keep the song’s plural staging and enclosing imagery visible. |
 | PEND-037 / KANAE-R88-C05 / OPEN | The True walk-out and wordless closing performance are supported within the inspected editions. Exact lip-movement count and B/D gameplay interpretation remain open. | Native-resolution continuous evidence could support motion detail. Gameplay claims need the independent result and HUD captures and threshold checks under PEND-023 and PEND-025. |

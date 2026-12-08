@@ -9,12 +9,24 @@ source_boundary: "Source Lock 1.2 revision 88, the accepted Carbon handoff and e
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: "2026-11-25"
+last_updated: "2026-12-07"
 ---
 
 # Hiwatari Kanae — evidence and inspection
 
 Times are seconds from the start of the identified recording. Script line numbers use the Japanese text at Source Lock 1.2. Carbon’s blind and challenger receipts describe what the two sessions actually opened. Audio comparisons against publisher assets identify a take and a clock. They add no listener or observation of emotional delivery. This package reuses the accepted work. [Pinned Japanese scripts](https://github.com/DreamGallery/Campus-adv-txts/tree/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource) · [Playback and receiver scope](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md)
+
+## Horizontal Episode Zero, part 05
+
+**Source correction, 7 December 2026.** The new *AV-CARBON-KNA-001* observation comes from horizontal Episode Zero **05**, `adv_dear_hkne_000-05-horizontal`, in the 298.681-second Japanese upload `3Yx3MmtkN2w` (SHA-256 `99a773c2227d765cf152751c3542a7d9d22e0594f82c7b61c41b4231515557fa`). The December dispatcher pointed to horizontal **04** for this target. Part 04 supplies China's H.I.F. victory and Kanae's reaction there. Part 05 revisits the distance between spectator and performer and contains the closing consultation. The original upload clock is used below. [Part 04 victory](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-04-horizontal.txt#L682-L724) · [Part 05 reflection](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L325-L405) · [Japanese recording](https://www.youtube.com/watch?v=3Yx3MmtkN2w)
+
+| Original recording | What the evidence supports |
+|---|---|
+| Opening, about 0:02–0:24 | Gemini’s dialogue specialist and separate critic report hearing short China vocalizations during Producer-captioned narration. Part 05 gives China distinct voice cues at L46/51/62/63 alongside the Producer’s printed narration. A caption naming the Producer does not identify the overlapping voice. [Opening script](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L12-L70) |
+| Audience, about 2:55–2:58 | A source-frame check near 176.0 s shows Kanae centered among overlapping spectators and penlights under her named caption about supporting China. L374–375 attaches right and left tear effects to Kanae’s eye bones. The source identifies the affected person. The still does not establish whose hands hold the foreground lights or how the audience as a whole feels. [Kanae’s line, voice cue and eye effects](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L346-L375) · [Audience frame location](https://www.youtube.com/watch?v=3Yx3MmtkN2w&t=176s) |
+| Consultation, about 4:46–4:55 | China audibly asks to consult the Producer in the listening accounts. L630 prints that request and L632 assigns its voice. The next China cue at L633 has `volume=0` and a mouth-animation setting. The listeners distinguish this beat from the audible request. A source frame near 290.0 s shows China without diagnostic words; that still alone cannot establish motion, silence or the proposal’s wording. At L650 the Producer reacts in print to a proposal concerning Kanae. [Closing commands and response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L630-L650) · [Consultation frame location](https://www.youtube.com/watch?v=3Yx3MmtkN2w&t=290s) |
+
+The listeners received the Japanese mixed track with pictures sampled at one frame per second. The two original-source picture checks above concern only the indicated instants. The meaning for Kanae rests on her own subsequent request for practical experience at L476–526. It does not require identifying an uncaptioned idol in the intervening montage. [Kanae’s stated purpose](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hkne_000-05-horizontal.txt#L476-L526) · [Character reading](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md#watching-china-from-the-audience)
 
 ## Character questions and dispositions
 
@@ -25,6 +37,14 @@ Times are seconds from the start of the identified recording. Script line number
 | AV-HKNE-R88-03, supporting, PROP-0040 | Retain the spoken and printed variants and the separately credited ending. | Only the named capture documents this player-name rendering. The script anchor is Dear 010 L375–383. |
 | AV-HKNE-R88-04, assigned P1, PROP-0041 | Retain the stand-in, mirror and run observations within their named windows. Correct the attribution of the sung sound-check fragment. | *Wonder Scale* is requested for the walk. The sound check uses 「ひとつの夢」. The run supplies action and interior wording. |
 | AV-HKNE-R88-05 and RES-01, PROP-0042 | Retain verified voice takes, grade-specific script mappings and the natural A/C/True narrative results. Refine the other story/dialogue and caption claims. | Native B/D banners, a native live-grade or wrapper text for unverified cases, the full endings of two partial takes and replicated dispatch remain open. |
+
+## Supplementary official lyric TEXT witness — 2026-12-06
+
+| Exact witness and receiving | Claim consequence and limit |
+| --- | --- |
+| `GKM-LYR13-f2917488a23d`, Metamorphose; 1,523 bytes; SHA-256 `f2917488a23dae2c7e13d8717dbb3ec3b09c04237d63faa59a9169930720fa05`; original physical L1–53, including blanks. [Whole-text reading](GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Receiving and source roles](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). | Supplementary TEXT wording observations and E literary interpretations extend `KANAE-R88-C04`/`C06`: iterative readiness L1–4/L14–17/L38–46, first-person purpose L4/L17/L41/L46, chosen visibility L6–12/L52–53, received resources and retained feeling L23–36. The flower identity and dream-address remain unassigned. No S1/A lyric remap, new audio observation, literal authorship, exclusive ownership or abandoned service follows. |
+
+**PRESERVE the performed and narrative controls.** Communication000 part03 L183–196 ends at the intention to perform; standalone recordings cannot fill that event. Dear010 L212–312/L331–378 retains service and an open idol identity. Five decisive commu000/Dear008/010 objects are byte-identical in the revision88 and revision93 custody routes, preserving their Source Lock1.2 narrative attribution. The new wording witness is not certified as the exact SRC-0125/SRC-0131 cut, so the edition table, assigned P1 dispositions, existing early-person Gate E and native-interface residuals remain unchanged. It creates no new hearing or source/answer count.
 
 ## Dear and performance editions
 
@@ -65,3 +85,41 @@ Seven Produce transition scripts have eight verified occurrences. The nighttime 
 A prediction about precedence where the master’s conditions overlap still needs replicated native results. The school, garden or arena view alone cannot establish a narrative ending or identify unprinted captions. [Registered residual RES-01](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md) · [Dated live-scene master](https://github.com/vertesan/gakumasu-diff/blob/edc305aac3ac0204806c96164ce36fb795ba81e1/ProduceLive.yaml)
 
 [Integrated reading](GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md) · [Sufficiency and reassessment](README.md#gate-e-at-the-current-boundary)
+
+## メタモルフォーゼ preview and printed refrain
+
+| Witness | Disposition |
+| --- | --- |
+| Official sheet GKM-LYR13-f2917488a23d, physical L2/15/39/44 | **PRESERVE** the recurring printed words “cause I’m the roses.” |
+| Social live preview 2121874134615670784, duration 115.755 s | **OPEN** on exact articulation of the fast English refrain in this preview. The sheet supports one reading of the passage. The separately retained instrumental adds no audible vocal to the comparison. |
+
+[Character and edition reconciliation](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md)
+
+<a id="dec-kanae-support-editions"></a>
+
+## Two released debut supports
+
+| Recording and part | What is established | Scope |
+| --- | --- | --- |
+| [SR cleaning support](https://www.youtube.com/watch?v=4vij8KwORi0&t=51s), 2-0084 parts 01–02 | At 51 s China speaks offscreen while Kanae is visible. Part 01 formally marks Kanae’s thoughts at L92 and L122; neither part contains a facial-decal override. | Kanae worries as China stretches. China spots the stepladder at L111. Kanae’s inward response at L122 expresses relief. Who placed it and its exact position in the rendered scene remain open. |
+| [SSR lunch support](https://www.youtube.com/watch?v=P6h0W7O7C2w&t=220s), 3-0115 parts 01–03 | Part 01 moves from China choosing the giant burger at the food court to the meal. Part 02 returns to the point just after that choice and follows Kanae deciding what to eat. Part 03 follows the meal as China tells Misuzu about the burger. Misuzu wears the school vest specified at part 03 L2 and visible at 220 s. China’s central character model and the surrounding card illustration have different clothes. | Part 01 L134 sets Kanae’s cheek lines to 0.035, while L144 and L164 set China’s four components to zero. Part 02 L107 zeroes Kanae’s components. Part 03 L94 sets China’s four components to one. An override is an instruction to the renderer. A near-zero setting cannot establish a private decision to conceal embarrassment. |
+
+[SR inner turns](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0084_01.txt#L90-L122) · [China finds and chooses the giant burger](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_01.txt#L32-L91) · [SSR meal expressions](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_01.txt#L134-L164) · [Part 02 resumes with China’s choice already made](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_02.txt#L7-L74) · [China invites Kanae to choose and suggests vegetables](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_02.txt#L73-L156) · [Later conversation](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0115_03.txt#L43-L102)
+
+<a id="dec-kanae-rollout-editions"></a>
+
+## Introduction, commercial and watchalong
+
+At 16 s in the [introduction PV](https://www.youtube.com/watch?v=luYgCyAZyA4&t=16s), the five labeled directions have ten rings each. Measuring the filled polygon against the outer vertices in the retained 1920×1080 frame places singing and dance around three rings, expression around one, and both awareness of her aspiration and initiative apart from her mistress at the center within line thickness. The lower axes do not support readings of 1.2 and 0.4 rings. The diagram gives approximate proportions. Native game attributes require their own evidence. The lesson outfit belongs to the figure on that card.
+
+In the [launch CM](https://www.youtube.com/watch?v=2WDYoLT7bJQ&t=22s) Kanae holds a fist near her chest at 22.0 s. It is still visible at the edge of the 23.5 s shot. The tighter face crop at 24.3 s shows her direct gaze and leaves the fist out of view. The sampled pictures contradict the proposed eye-wiping reading. Keep the final line’s more familiar register tied to that commercial. The separate [implementation PV](https://www.youtube.com/watch?v=1kVjYU2spj8) and the [anniversary program](https://www.youtube.com/watch?v=oZz02ianHeo&t=1090s) serve different purposes. In the [Episode Zero watchalong](https://www.youtube.com/watch?v=Ld7yezToNwI), the December observers reported no overlay commentary in the two inspected slices, nominally 0–210 s and 1860 s to the end. Keyframe lead-in makes the cut boundaries approximate. The reviewers left the intervening span open. These sources do not fill the native B/D dispatch and precedence questions above.
+
+<a id="dec-kanae-turnarounds"></a>
+
+## 3D View and two costume turnarounds
+
+In the [performance-outfit turnaround](https://x.com/i/status/2121878773524238337) at 8 and 24 s, the exposed ear in each profile shows no dangling earring. The [household-uniform front](https://x.com/i/status/2121878968680988672) at 1 s shows a scalloped stand collar and buttons, without a bow at the throat. In this household-uniform view Gemini’s critic distinguished the front buttons from the bow at the back of the headdress and counted six small buttons along the edge of each white cuff. These observations describe these models from these views. Hair and angle can obscure small accessories.
+
+In the [separate live preview](https://x.com/i/status/2121874134615670784), the critic read “Whatever the wind / takes me” below the WAYFARER device on the performance shirt. The legible enlarged frames were at 15.5 s in part 1 and 47.5 s in part 2 (about 98.4 s on the joined clock). This corrects the critic’s initial reading of “Wherever”.
+
+In the [separate 3D View](https://www.youtube.com/watch?v=AXSlKBZ4nQY&t=5s), the instrumental material after the spoken line closely matches the social performance-outfit turnaround. The December critic’s 48 kHz comparison gave correlation about 0.994. An independent comparison of the 3D View’s [5.8,7.5) s mid signal, resampled to 24 kHz, found its counterpart at approximately 30.36 s on that turnaround (correlation 0.986, fitted residual −46.25 dBFS). The same query window on the household turnaround correlated at 0.999 against another position in the performance-outfit upload. Evidence for a separately audible exhale in that interval is insufficient. None of the comparisons isolates every physical breath or establishes how the backing was made. The 115.755 s song preview and its disputed sung English phrase retain the separate disposition in [the preview and printed refrain](GKM_KANAE_EVIDENCE_AND_INSPECTION.md#メタモルフォーゼ-preview-and-printed-refrain).

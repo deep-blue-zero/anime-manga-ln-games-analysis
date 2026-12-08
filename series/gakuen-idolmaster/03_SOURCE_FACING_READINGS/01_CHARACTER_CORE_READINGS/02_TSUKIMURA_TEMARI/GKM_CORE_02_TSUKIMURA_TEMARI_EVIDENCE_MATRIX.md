@@ -12,11 +12,26 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 claim revisions: REVISE, STRENGTHEN, DOWNGRADE and ADD transitions for existing TMR claims, with four new revision-86 support rows (TMR-R86-C03 to TMR-R86-C06)."
 status: "active provisional matrix; must be revised after events, support cards, Misuzu/Rinha passes, and AV inspection"
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — EVIDENCE AND FALSIFICATION MATRIX
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Claim revisions from the source-to-analysis audit (GKM-SAA findings) are recorded in the new section "Source-to-analysis audit claim revisions — 2026-11-15" at the end. Rows it revises carry a dated marker in place; their v2.0 wording is otherwise unchanged and recoverable. `TMR-S03` support wording is revised in place (GKM-SAA-121), with the earlier wording quoted in the revision table. New rows `TMR-R86-C03` (support 3-0106), `TMR-R86-C04` (support 3-0112), `TMR-R86-C05` (support 2-0078) and `TMR-R86-C06` (support 3-0114) execute the revision-86 core routing (GKM-SAA-108, GKM-SAA-275). `TMR-P03` support wording "first-name request" is corrected in place (GKM-SAA-006).
+
+## Character comparison from the complete printed texts
+
+The wish to choose someone and the wish to be chosen require separate acts. The final image admits that some losses cannot be gathered back. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L190–398](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_032.txt#L190-L398) · [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
+## Individual source-fidelity decision — 2026-12-07
+
+[Temari’s complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) passed the individual review at the stated boundary. The Q794 and Q747 counterexamples continue to govern the character’s outward affect and response to an invitation. [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) adds a supplementary textual comparison for self-assessment rather than identifying a particular rival.
 
 ## 0. Use of this document
 
@@ -247,3 +262,37 @@ The received source/performance increments below supplement the earlier matrix; 
 | P0 Q707 / 47/TT3 | Temari’s own embedded earlier rebuke warns Kotone against pushing away her dream, then her present interruption and stumbling passing-by explanation answer Kotone’s workplace account. Kotone reports her injury, the decision to miss the shift, and the later call and visit. Saki reacts to Kotone’s report. L59/L66 are Temari’s assigned earlier voiced speech; Contrasting embarrassment and concern are supported readings; Temari denies worry and claims she was passing by; No witnessed visit, injury, caller or confession; Saki’s later judgment remains open; L74 authored restoration precedes L73, and L82 comes after onset L83. Describe backing return around the return to the cafeteria; the reported BGM gap is distinct from silence of the full mix [Scoped adjudication](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md). | [Pinned Japanese](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0002_03.txt#L40-L148) |
 
 [Full source/guard index](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). Individual Gate E remains open; new listening and local answer credit are zero.
+
+
+## Source Lock 1.3 — a host-communication peer witness (2026-12-06)
+
+This dated addition uses revision93 at `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. The earlier source locks, claims, confidence judgments and recorded scopes retain their own boundaries. The [31-row source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) supplies the original-object bindings.
+
+| Source / story state | Written increment and body route | Disposition / counterevidence |
+| --- | --- | --- |
+| `adv_cidol-amao-3-023_01.txt` L153, L187, L206; C1 within M-MAO023, externally unplaced against D-TEMARI | Temari’s interrupted greeting/exclamation, question about what happened, and appraisal of Mao as normally diligent give her own reading of the apparent change. [Core §12.6](GKM_CORE_02_TSUKIMURA_TEMARI.md#126-a-seniors-apparent-change--source-lock-13-2026-12-06) · [Pinned A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226) | **PRESERVE** existing broad character claims and confidence; receive one bounded own-behavior witness without a new global claim ID. Mao’s acting brief and L226 inner apology are not Temari’s established knowledge. Her three acts do not establish global timidity, hostility, permanent change in Mao or heard affect. |
+
+This is written source receiving only. Existing revision88 audiovisual evidence, portrait declarations, individual Gate E and the open questions above are unchanged.
+
+
+## Manifest50 claim receiving — 2026-12-06
+
+The rows below receive revision88 recordings without replacing historical claim wording, confidence or falsifiers. All transitions follow the governed claim translation.
+
+| Existing claim | Disposition | Received increment | Surviving countertest |
+| --- | --- | --- | --- |
+| TMR-C02 | **PRESERVE** | Q677 outward modesty/thanks and private alarm/delight; Q740 caught bravado and novice joy. | No false-mask totalization or completed persona integration; original confidence/falsifier preserved. |
+| TMR-C05 | **STRENGTHEN, qualified** | Q739 receptive contemplation and renewed peer-rival answer; breath warmth/pride alternatives retained. | No proof rivalry is necessary for all care or one exclusive breath motive; original confidence retained. |
+| TMR-C06 | **STRENGTHEN, local** | Q677 Rinami stretching care and appreciation; Q740 Lilja novice aid with standing success and enjoyment. | No lasting redistribution of crisis labor, restored unit or chronological stage; original confidence/falsifier retained. |
+| TMR-C03 / TMR-P04 / TMR-B02 | **PRESERVE** | Q740 pressures uninterrupted helplessness; Q677 supplies neighboring body-comment sensitivity. | No laziness/dependence resolution, eating-permission event, objective weight measure or diagnosis; original tests/confidence unchanged. |
+
+[Exact scene argument](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [26 states, five disagreements, six factual errata and both OPENs](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The false bow/clasped-hands/continuous-gesture and caption-derived shake-onset interpretations receive no support. This is no fresh author perception, new source1.3 answer, GateE or private-body acceptance.
+
+## December focused support questions
+
+| Question | Decision | Counterexample or limit |
+| --- | --- | --- |
+| Temari Q794, P0 | **STRENGTHEN** conditional openness. After permission and preparation, delight that began inwardly becomes audible in the outward fur comment. | Temari initially deflects, then explicitly raises the animal’s welfare after Hiro asks the girl. Strong inner affect does not entail purely reserved outward conduct. No visible contact or definite addressee of the thanks. |
+| Temari Q747, P1 | **STRENGTHEN** the distinction between revising a manner of delivery and revoking a decision. Temari discloses what aiming for the top cost her. | The private qualification is followed by explanation and a later objection. Sumika cannot be assumed to know the private thought. |
+
+[Audible and sampled evidence](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Consequence for reconstruction](GKM_CORE_02_TSUKIMURA_TEMARI.md#five-temari-model)

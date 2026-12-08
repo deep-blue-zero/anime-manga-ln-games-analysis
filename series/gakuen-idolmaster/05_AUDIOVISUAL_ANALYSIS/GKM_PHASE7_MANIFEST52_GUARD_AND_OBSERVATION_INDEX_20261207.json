@@ -1,0 +1,461 @@
+{
+  "series": "GKM",
+  "manifest": 52,
+  "source_revision": 88,
+  "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "adjudication": "GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md",
+  "guard": {
+    "id": "52/A",
+    "Q": 523,
+    "priority": "P1",
+    "person": "Katsuragi Lilja",
+    "upload": "XEmmMRaYPdI",
+    "parent_seconds_half_open": [
+      493,
+      581.1
+    ],
+    "presentation_boundaries_seconds": [
+      493,
+      520,
+      550,
+      566,
+      581.1
+    ],
+    "source": "Resource/adv_event_015_main-03.txt",
+    "source_blob": "d4b4a8d29542bc21c4c0174820d5b21269568d7a",
+    "picture_count": 5286,
+    "stereo_frame_count": 4228800
+  },
+  "own_transition": "STRENGTHEN",
+  "other_person_answers": 0,
+  "numbered_before": [
+    164,
+    213
+  ],
+  "numbered_after": [
+    165,
+    214
+  ],
+  "inclusive_after_M52_before_Rinami": [
+    169,
+    219
+  ],
+  "qualified_clauses": [
+    {
+      "id": "Q523-C01",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L8 ([narration], EXPLICIT_hide_true)",
+        "L21/L22 (莉波 hrnm-001)",
+        "L23 (スタッフ unvoiced)",
+        "L24 (スタッフ unvoiced)"
+      ],
+      "scope": "The opening identifies a live studio in Hiroshima. P01 shows a sky and clouds behind the location card. Rinami greets the host. Staff permission appears as dialogue text, with no voiced line or corresponding staff voice reported by the listener."
+    },
+    {
+      "id": "Q523-C02",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L31/L32 (千奈 kcna-001; non-decisive motion/facial tags L28-L30)"
+      ],
+      "scope": "China expresses nervousness about the stage. Her wording and the listener’s account of a wavering, expressive register supply this characterization. Her particular worries and every instant of the opening pose exceed those observations."
+    },
+    {
+      "id": "Q523-C03",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L42/L43 (リーリヤ kllj-001; non-decisive looktarget/motion/facial tags L36-L41)"
+      ],
+      "scope": "Lilja quietly notices that the stage affords more usable space than she expected. Her line straddles the first packaging seam. The audible phrasing and on-screen line establish a spatial appraisal before she offers a change."
+    },
+    {
+      "id": "Q523-C04",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L50/L51 (莉波 hrnm-002)",
+        "L58/L59 (莉波 hrnm-003)"
+      ],
+      "scope": "Rinami identifies lateral space and says what the performers could only discover at the venue. These remarks belong to Rinami. The native samples support different visible hand positions and leave the intermediate gesture unresolved."
+    },
+    {
+      "id": "Q523-C05",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L70/L71 (リーリヤ kllj-002)",
+        "L75/L76 (リーリヤ kllj-003; non-decisive motion/facial tags L63-L69, L72-L74)"
+      ],
+      "scope": "Lilja gathers herself, addresses Himesaki as her senior and asks whether they could adjust choreography and fanservice. The listener hears an intake of breath, a pause and an interrogative delivery. P02’s caption and face support the proposal while the caption obscures hand position."
+    },
+    {
+      "id": "Q523-C06",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L83/L84 (莉波 hrnm-004; non-decisive motion/facial tags L81-L82)"
+      ],
+      "scope": "Rinami’s brief voiced question interrupts the exchange. The listener describes surprise. The script’s facial asset label cannot establish anger."
+    },
+    {
+      "id": "Q523-C07",
+      "sealed06": "SUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "L90/L91 (リーリヤ kllj-004)",
+        "L94/L95 (リーリヤ kllj-005; non-decisive motion/facial tags L88-L89, L92-L93)"
+      ],
+      "scope": "Lilja thinks larger gestures are feasible and wants people in the back row to see. Her movement proposal has an explicitly audience-oriented rationale. P03 contains a bent arm and hand near the upper chest. It cannot establish rehearsal execution or spectator visibility."
+    },
+    {
+      "id": "Q523-C08",
+      "sealed06": "MIXED / NUANCED",
+      "exact_open": null,
+      "source_lines": [
+        "L106/L107 (千奈 kcna-002)",
+        "L113/L114 (莉波 hrnm-005, EXPLICIT_hide_true)",
+        "L115-L116 (ttn_adv_transition_event_time In/Out)",
+        "L117 (actorupdategroup hrnm/kcna; kllj omitted)"
+      ],
+      "scope": "China endorses the idea and Rinami gives permission. The scene then skips time. P04 bounds one aperture state. The unseen rehearsal, its exact revisions and its execution remain open."
+    },
+    {
+      "id": "Q523-C09",
+      "sealed06": "MIXED / NUANCED",
+      "exact_open": null,
+      "source_lines": [
+        "L122 (actorsweat kcna)",
+        "L124/L125 (千奈 kcna-003)",
+        "L129 (actorsweat hrnm)",
+        "L133/L134 (莉波 hrnm-006)",
+        "L141/L142 (千奈 kcna-004)",
+        "L150/L151 (莉波 hrnm-007, EXPLICIT_hide_true)",
+        "L152 (bgmstop fadeTime=1)",
+        "L154 (ttn_adv_transition_event_change type=In)"
+      ],
+      "scope": "After the elision, China is winded and Rinami reminds her the performance is tomorrow, then proposes resting and sightseeing. P05 supports a hands-together pose at that instant. P06 shows an ongoing graphic transition. Specific sweat, complete occlusion, or the actual rehearsal sequence require separate evidence."
+    },
+    {
+      "id": "Q523-C10",
+      "sealed06": "CONTRADICTED",
+      "exact_open": null,
+      "source_lines": [
+        "Non-decisive script reference only: L11 (bgmplay sud_bgm_adv_audition-001)",
+        "L115-L116 (no bgmstop/bgmplay authored)",
+        "L152 (bgmstop fadeTime=1)",
+        "L153 (out-of-scope post-transition bgmplay sud_bgm_adv_outside-001)"
+      ],
+      "scope": "The tested proposition was an audible transition from stopped or absent backing music to a distinctly new cue. The final listener reports a recognizably continuous upbeat bed through the skip, panting and boundary. Preserve the first observer’s contrary account. Exact soundtrack asset identity and the reason for a late accent remain unestablished."
+    },
+    {
+      "id": "Q523-C11",
+      "sealed06": "UNSUPPORTED",
+      "exact_open": null,
+      "source_lines": [
+        "Discontinuous references: L75 (proposal)",
+        "L90 (feasibility)",
+        "L94 (rear-row intention)",
+        "L106 (endorsement)",
+        "L113 (rehearsal permission)",
+        "L115-L116 (clock skip)",
+        "L117 (asset update)",
+        "L124 (post-skip exhaustion)",
+        "L133 ('千奈ちゃん、本番は明日だよ。')"
+      ],
+      "scope": "Approval and fatigue make rehearsal plausible. The guard gives no view of the revised routine being executed or of the next day’s audience responding, and Rinami explicitly locates the performance on the following day."
+    },
+    {
+      "id": "Q523-C12",
+      "sealed06": "INSUFFICIENT / OPEN",
+      "exact_open": "OPEN-01",
+      "source_lines": [
+        "L70/L71 (kllj-002)",
+        "L75/L76 (kllj-003)",
+        "L90/L91 (kllj-004)",
+        "L94/L95 (kllj-005); non-decisive facial tags L65/L67/L74/L89/L93"
+      ],
+      "scope": "OPEN-01. Breath, deferential address and hesitation support an observable performance of care in making a request. Confidence, anxiety, strategic politeness and their relative contributions remain underdetermined."
+    },
+    {
+      "id": "Q523-C13",
+      "sealed06": "INSUFFICIENT / OPEN",
+      "exact_open": "OPEN-02",
+      "source_lines": [
+        "L115-L116 (clock skip)",
+        "L117 (actorupdategroup updates hrnm/kcna only; omits kllj)",
+        "L120/L128/L137/L145 (single-character actorlayoutgroup framing kcna/hrnm only)"
+      ],
+      "scope": "OPEN-02. Lilja has no identified later line or visible evidence of a changed outfit or the specific revisions she practiced. Her omission from a post-skip script action and selected images cannot establish absence from the room."
+    },
+    {
+      "id": "Q523-C14",
+      "sealed06": "INSUFFICIENT / OPEN",
+      "exact_open": "OPEN-03",
+      "source_lines": [
+        "L18 (bow motion)",
+        "L122 (actorsweat kcna)",
+        "L129 (actorsweat hrnm)",
+        "L150 (EXPLICIT_hide_true)",
+        "L152 (bgmstop fadeTime=1, uncalibrated)",
+        "L154 (event_change type=In, uncalibrated)",
+        "plus all inter-second visual gaps"
+      ],
+      "scope": "OPEN-03. The exact last sample narrows the tail by proving a transition at 581.083. Its onset and motion, fine bodily marks, subsecond gestures and faint masked sounds remain subject to specific, separate limits. The listener’s late bright sound is time-adjacent evidence with uncertain source and cause."
+    },
+    {
+      "id": "Q523-C15",
+      "sealed06": "INSUFFICIENT / OPEN",
+      "exact_open": "OPEN-04",
+      "source_lines": [
+        "NO script cue (reported projection lineage only: old-child 9637/20 coded lineage, same-index child PCM FAIL, 24-sample overlap UNKNOWN)"
+      ],
+      "scope": "OPEN-04. Input clocks, payload identities, transport geometry and the original color-conversion failure are established technically. Native model preprocessing, precise selection of a frame within a printed second, and the reason for the old child’s 24-sample difference remain unknown."
+    },
+    {
+      "id": "Q523-C16",
+      "sealed06": "OUT_OF_SCOPE",
+      "exact_open": null,
+      "source_lines": [
+        "NO in-guard AV cue; post-transition script context L153/L155, L156-L274 (hiroshima-street / Hiroshima Castle), L275-L451 (okonomiyaki restaurant, including sole [se] tag L346), plus static editorial side art"
+      ],
+      "scope": "Subsequent Hiroshima scenes, other guards and the performance itself lie outside the inspected interval or belong to other story material. The script’s authored times have no demonstrated conversion to the recording clock."
+    }
+  ],
+  "message_roles": [
+    {
+      "id": "T01",
+      "line": 8,
+      "name": null,
+      "voice_line": null,
+      "voice_asset": null,
+      "inner_present": false,
+      "hide": true
+    },
+    {
+      "id": "T02",
+      "line": 21,
+      "name": "莉波",
+      "voice_line": 22,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-001",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T03",
+      "line": 23,
+      "name": "スタッフ",
+      "voice_line": null,
+      "voice_asset": null,
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T04",
+      "line": 24,
+      "name": "スタッフ",
+      "voice_line": null,
+      "voice_asset": null,
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T05",
+      "line": 31,
+      "name": "千奈",
+      "voice_line": 32,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kcna-001",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T06",
+      "line": 42,
+      "name": "リーリヤ",
+      "voice_line": 43,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kllj-001",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T07",
+      "line": 50,
+      "name": "莉波",
+      "voice_line": 51,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-002",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T08",
+      "line": 58,
+      "name": "莉波",
+      "voice_line": 59,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-003",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T09",
+      "line": 70,
+      "name": "リーリヤ",
+      "voice_line": 71,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kllj-002",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T10",
+      "line": 75,
+      "name": "リーリヤ",
+      "voice_line": 76,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kllj-003",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T11",
+      "line": 83,
+      "name": "莉波",
+      "voice_line": 84,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-004",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T12",
+      "line": 90,
+      "name": "リーリヤ",
+      "voice_line": 91,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kllj-004",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T13",
+      "line": 94,
+      "name": "リーリヤ",
+      "voice_line": 95,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kllj-005",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T14",
+      "line": 106,
+      "name": "千奈",
+      "voice_line": 107,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kcna-002",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T15",
+      "line": 113,
+      "name": "莉波",
+      "voice_line": 114,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-005",
+      "inner_present": false,
+      "hide": true
+    },
+    {
+      "id": "T16",
+      "line": 124,
+      "name": "千奈",
+      "voice_line": 125,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kcna-003",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T17",
+      "line": 133,
+      "name": "莉波",
+      "voice_line": 134,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-006",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T18",
+      "line": 141,
+      "name": "千奈",
+      "voice_line": 142,
+      "voice_asset": "sud_vo_adv_event_015_main-03_kcna-004",
+      "inner_present": false,
+      "hide": false
+    },
+    {
+      "id": "T19",
+      "line": 150,
+      "name": "莉波",
+      "voice_line": 151,
+      "voice_asset": "sud_vo_adv_event_015_main-03_hrnm-007",
+      "inner_present": false,
+      "hide": true
+    }
+  ],
+  "labels": {
+    "SUPPORTED": 7,
+    "MIXED / NUANCED": 2,
+    "CONTRADICTED": 1,
+    "UNSUPPORTED": 1,
+    "INSUFFICIENT / OPEN": 4,
+    "OUT_OF_SCOPE": 1
+  },
+  "open": {
+    "OPEN-01": "Q523-C12",
+    "OPEN-02": "Q523-C13",
+    "OPEN-03": "Q523-C14",
+    "OPEN-04": "Q523-C15"
+  },
+  "disagreements": [
+    {
+      "id": "DIFF-01",
+      "linked": "Q523-C10",
+      "effective": "05P reports perceptually continuous recognizable backing across the clock graphic, panting and the A3/A4 join, against A’s earlier silence/new music account. No track/stem identity or independently measured transition follows."
+    },
+    {
+      "id": "DIFF-02",
+      "linked": "Q523-C07",
+      "effective": "P03 preserves one bent arm crossing toward the upper chest. 05P identifies the anatomical left hand of the nearly frontal figure; prior observers used differing side labels. The audience-directed intention comes from Lilja’s words."
+    },
+    {
+      "id": "DIFF-03",
+      "linked": "Q523-C09",
+      "effective": "A curved dark stand-like element occupies a similarly placed background position on the sampled A3/A4 frames; 05P disputes the stray hair reading. Whole-interval immobility and exact object mechanics cannot be certified."
+    },
+    {
+      "id": "DIFF-04",
+      "linked": "Q523-C09",
+      "effective": "P05 is a hands-together, open-eyed Rinami at the exact timestamp. 05P reports softer open eyes and a different hand state on the nominal A4 00:11 image. The differing images do not expose a specific subsecond frame selection or blink."
+    },
+    {
+      "id": "DIFF-05",
+      "linked": "Q523-C05",
+      "effective": "05P reports hands raised near the chest on A2’s labeled stills. P02 supplies a caption and upper-body cropping at one exact native instant. An unseen low hand position and a universal native sampling offset cannot be derived."
+    },
+    {
+      "id": "DIFF-06",
+      "linked": "Q523-C03 / Q523-C09 / Q523-C14",
+      "effective": "05P reports legible late A1 words, resolving earlier observer uncertainty for that presentation; reports a closing bright sound. P06 shows late stepped bands and dots. Their causal relationship, onset and continuous path remain open."
+    },
+    {
+      "id": "DIFF-07",
+      "linked": "Q523-C08 / Q523-C09",
+      "effective": "Locked L113 has a period and L124 three printed small-kana forms. First-hand listener reports comparing the printed text to the supplied video and hearing panting. Auditory rises and counted printed syllables may differ."
+    }
+  ],
+  "corrected_still_scope": {
+    "P01": "Warm natural color, central blue sky and white clouds behind unvoiced location caption. Sky and the location are legible; the still cannot identify an onset of sound or a change between frames.",
+    "P02": "Lilja in a light sailor-collar uniform and ribbon, with the proposal under her nameplate. The upper sleeves continue down to the caption. The lower forearms and both hands are hidden. Do not adopt the worker’s conclusion that the hands were low or infer the precise phase of a backend sample.",
+    "P03": "The arm on the viewer’s right bends across Lilja’s torso, hand over upper chest, consistent with her anatomical left hand. The other sleeve descends to the overlay. The caption gives her rear-row intention; the image identifies neither hand trajectory nor spectators’ actual view.",
+    "P04": "Warm pale-peach field with a small central aperture showing brown hair. Attribution from adjacent story is contextual. No full body, garment, cheek, or legible skin effect is present at this instant.",
+    "P05": "Rinami name, open eyes, clasped hands, light blouse, dark bodice/straps and pendant. At exact parent 577 a faint vertical mark ends in a small bead on the anatomical right cheek, viewer left. It is compatible with a depicted sweat mark and narrows OPEN-03 at this instant. L129 supplies textual context; cause, engine implementation, exact onset, motion, emotional tears and physiology remain unresolved. The L122 China question remains unresolved.",
+    "P06": "Cream/peach horizontal bands and a three-dot display coexist with remnants of the previous image near the bottom. No next-scene content identifies a completed location change. The single image proves a transition graphic at that instant; exact onset, course and causation with the audible closing accent remain open."
+  },
+  "character_gate_E": "OPEN; central P1 Q658 remains",
+  "corpus_gates_F_G": "OPEN"
+}

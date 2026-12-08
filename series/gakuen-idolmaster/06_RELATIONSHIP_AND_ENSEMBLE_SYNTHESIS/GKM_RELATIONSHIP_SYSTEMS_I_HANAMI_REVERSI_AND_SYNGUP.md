@@ -5,23 +5,27 @@ analytical_role: relationship_systems_synthesis
 scope: RELATIONSHIP_SYSTEMS_I_HANAMI_REVERSI_AND_SYNGUP
 generation: V2
 status: canonical
-source_boundary: 'GAKUMAS V2 Source Lock 1.0 through completed Phases 0-5: six governing character-core readings (Saki, Ume, Lilja, Sumika, Temari, Misuzu), four canonical numbered-event readings, eight canonical support-card readings covering 498/498 support scripts / 9,777/9,777 support messages, cumulative relationship/continuity/character/source-locator infrastructure, and already-integrated audiovisual findings. The original generation treats Kaya Rinha through the pre-dossier distributed direct/mediated evidence. The dated 2026-11-25 revision draws on the Phase 6 dossier at Source Lock 1.2, as specified in the body. The 2026-11-07 correction (§3.5.1) additionally re-reads Unit Story 01 Episode 01 Part 03 and Episode 04 Parts 04–25 and Saki Dear 009/022 from the A1 raw scripts; these sources were already inside the Saki core''s Phase-3 scope, so no new source object is admitted.'
+source_boundary: 'GAKUMAS V2 Source Lock 1.0 through completed Phases 0-5: six governing character-core readings (Saki, Ume, Lilja, Sumika, Temari, Misuzu), four canonical numbered-event readings, eight canonical support-card readings covering 498/498 support scripts / 9,777/9,777 support messages, cumulative relationship/continuity/character/source-locator infrastructure, and already-integrated audiovisual findings. The original generation treats Kaya Rinha through the pre-dossier distributed direct/mediated evidence. The dated 2026-11-25 revision draws on the Phase 6 dossier at Source Lock 1.2, as specified in the body. The 2026-11-07 correction (§3.5.1) additionally re-reads Unit Story 01 Episode 01 Part 03 and Episode 04 Parts 04–25 and Saki Dear 009/022 from the A1 raw scripts; these sources were already inside the Saki core''s Phase-3 scope, so no new source object is admitted. The dated 2026-12-06 additions use the separately admitted Source Lock 1.3 / revision93 textual communication, Event031 and support readings; historical corpus accounting and earlier audiovisual scopes are preserved.'
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
 source_revision: 32
 governing_method: GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.2
 governing_architecture: GAKUEN_IDOLMASTER_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V2.md v2.4
 governing_continuity: GKM_CONTINUITY_AND_STORY_STATE_MAP.md v2.1
-version: '2.3'
+version: '2.4'
 created: '2026-08-24'
-revised: '2026-11-25 — Carbon write-through and written Event 023 revision'
-revision_note: '2026-11-25. Admits the distributed Rinha dossier for the post-unit relationship, distinguishing the café disagreement, the return promise and the prospective dissolution live. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): track-scoped and evidence-routed additions to the Hanami (§3), REVERSI (§4) and SyngUp (§5, one coordinated pass incl. new §5.2.1 and §5.9.2) systems, romance-coded material recorded as bounded and OPEN, and corrected §12 routing; earlier formulations kept recoverable. v2.3 records the 2026-11-25 written Event 023 revision.'
+revised: '2026-12-06 — Source Lock1.3 dated relationship integration; 2026-11-25 — Carbon write-through and written Event 023 revision'
+revision_note: '2026-12-06. Adds independently reviewed Source Lock1.3 textual Hanami, Mao–Tsubame, audience and Producer relationship findings with distinct affiliations and earlier evidence preserved. 2026-11-25. Admits the distributed Rinha dossier for the post-unit relationship, distinguishing the café disagreement, the return promise and the prospective dissolution live. Earlier revision: Source-to-analysis audit 2026-11-15 corrections (PRESERVE / STRENGTHEN / REVISE / OPEN): track-scoped and evidence-routed additions to the Hanami (§3), REVERSI (§4) and SyngUp (§5, one coordinated pass incl. new §5.2.1 and §5.9.2) systems, romance-coded material recorded as bounded and OPEN, and corrected §12 routing; earlier formulations kept recoverable. v2.3 records the 2026-11-25 written Event 023 revision.'
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 ---
 
 # GKM RELATIONSHIP SYSTEMS I — HANAMI, REVERSI, AND SYNGUP
+
+## Temari and Misuzu after making up · December 7
+
+Q795 gives each friend a viewpoint on the trip. Temari judges that Misuzu is animated and later privately interprets her sleep. Misuzu asks for room to be excited and explicitly says that building new memories together makes her happy. This is unusually direct evidence of her investment in repaired companionship. It cannot establish agreement on what repair means for Rinha. In Q595 the wish to help Mari-chan leads Misuzu to plan an indirect delivery. The recording gives neither a completed exchange nor the response Temari would have made. [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
 
 > **REVISE — v2.3, 2026-11-25. The birthday exchange in the SyngUp relationship.** The earlier account gave Misuzu a settled intention that Temari should spend time thinking about her. Misuzu says she delights in someone important to her being full of her. Hiro conditionally applies that image to the time Temari spends choosing the gift. Temari chooses what to make and later confirms what she sang. The previous wording is preserved in v2.2.
 
@@ -418,6 +422,12 @@ This pair has unusually broad access permission:
 
 But mature modeling must not confuse **broad permission with unlimited permission**. Ume can self-author vocation. Saki cannot simply decide what Ume's future should mean because she once designed her training.
 
+### Source Lock 1.3: advice, feedback and the sisters' own classifications (2026-12-06)
+
+**STRENGTHEN, with the existing permission boundary preserved.** In `adv_csprt-3-0117_02.txt` L31–144, Saki admits that nutritional design does not tell her what other people will enjoy. Mao suggests picturing one particular idol, borrowing a theatre method for imagining an audience member. Saki accepts the advice but does not name that person. Ume is a contextual possibility, not an established referent. Independently, Saki attributes improved flavor to survey requests and Rinami praises the rice texture in `_01.txt` L12–33. The survey and advice are separate witnesses; neither establishes their causal or temporal order. This extends recipient-relative care without making a globally dated conversion out of two modular scenes.
+
+Ume praises both Saki's and Mao's dishes, and the tied contest proceeds toward noodles (`_01.txt` L43–174). Her response preserves affection and competition without proving dishonesty, an inability to judge food or a measured nutritional benefit. In `_03.txt` L6–53 Saki recalls outdoor games and pretend meals of mud, leaves and acorns, then describes current arguments becoming contests. The later dropkick, retaliation and hold are classified as play by these sisters, while Mao questions the exchange before joining (L68–164). This gives their ordinary relationship more texture. It does not close §3.9's burnout question, establish absence of serious conflict or make permission for physical play transferable to another partner. Ume's formal council commission in `_02.txt` L36–65 also shows that an office register can coexist with the sister bond. [Full source-facing reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Original source identities and A1 routes](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv)
+
 ## 3.8 Jealousy and social expansion — attachment without enclosure
 
 Events and support stories repeatedly test whether the sister bond can tolerate external friendship.
@@ -470,6 +480,7 @@ Ume's separately reasoned first preference for 100 Pro converges with Saki's alr
 | `勝ち逃げ` is a `D-SAKI` mechanism *(2026-11-15; GKM-SAA-109)* | **STRENGTHEN** | the protected hierarchy is a cross-track invariant (`D-SAKI` + `U1`) with track-specific mechanisms: field-switching in `D-SAKI`; pre-practised contests and a concealed footrace in `U1`, ended at `04_21` (§3.2 note) |
 | Saki can celebrate Ume without pretending not to hurt *(2026-11-15; GKM-SAA-162)* | **REVISE** | Saki celebrates Ume sincerely while hiding how much it hurts; U1 frames the front as self-aware 強がり, `D-SAKI` as truthful (§3.5 note) |
 | the Hanami bond is argued from Ume's side *(2026-11-15; GKM-SAA-040, GKM-SAA-178, GKM-SAA-023)* | **STRENGTHEN** | the Producer's `D-SAKI` theory makes Ume's older sister the ingredient Saki lacks; Saki co-shapes Ume's repertoire; Ume chooses to ask for expected help. *2026-11-26 qualification of GKM-SAA-023.* Her renewed reluctance remains in the same choice, and the visit itself lies beyond it (§3.1, §3.7) |
+| recipient-relative care and sister play (Source Lock 1.3, 2026-12-06) | **STRENGTHEN / PRESERVE LIMITS** | support3-0117 separately supplies accepted advice, survey-responsive flavor work, Ume's situated praise and sister-classified contests (§3.7); it supplies no causal ordering between advice and tasting, unlimited bodily permission or global end to conflict |
 
 ## 3.11 Hanami reconstruction rules
 
@@ -944,17 +955,9 @@ Misuzu's route treats direct anger as acquired relational competence. She later 
 
 *(2026-11-15; GKM-SAA-084.)* Misuzu's own account of the unit, including the reproaches she still remembers, the concession of the centre to Temari and the promise she let Rinha 'cut into', is in §5.2.1; her account of Rinha's distress remains her belief, contested by Rinha.
 
-## 5.7 Post-rupture residue — care persists after permission is revoked
+## 5.7 Post-rupture residue — a familiar act becomes a question
 
-Support Series 1 provides one of the best small-scale SyngUp scenes.
-
-After the rupture, Misuzu no longer directly hands Temari the drink and towel she prepared.
-
-She still prepares them.
-
-This distinction should govern the entire repair model:
-
-> **separation can revoke delivery permission without erasing the care habit.**
+**REVISE, 2026-12-07.** Misuzu says she has prepared Temari’s extra drink and towel. She catches herself, says she no longer needs to do this and then considers leaving them by Temari’s things. The SyngUp! history makes the changed relationship intelligible. In this scene the limit is one Misuzu voices to herself. Temari gives the trainer her own plans for further practice and never says what help she would welcome. Misuzu’s indirect plan may respect that distance or preserve a caretaking role without asking. The choice matters even though the scene ends before its outcome. [Japanese support 1-0010-01 L52–98](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0010_01.txt#L52-L98)
 
 The pair's grievance likewise contains active defense. Temari complains about Misuzu, but resists an outsider flattening Misuzu into a bad person. Misuzu can describe the training incompatibility without retroactively denying affection.
 
@@ -1667,6 +1670,8 @@ This is not a replacement for `GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md`; it is a co
 - Support Series 3 `story_0052` — Ume explicitly separates old follow-Saki motive from mature idol self-authorship.
 - Support Series 3 `story_0092` — Saki's "love + chemistry" care model.
 
+- **Source Lock 1.3, support3-0117** — independent survey/advice witnesses and the unnamed imagined recipient; ordinary childhood games, situated tasting and relationship-specific play (§3.7). [Revision93 event/support reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Exact source identities](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv).
+
 ## 12.2 REVERSI
 
 - Lilja Dear 001/007/010/035 — Sumika as world-opener / shared dream origin.
@@ -1791,3 +1796,11 @@ These cases should be read beside the earlier moon-viewing argument and invitati
 The following comparisons reuse the accepted native mixed-sound and sampled-picture observations; this filing adds no new inspection. Q723 shows Sena asking whether her producing expertise explains Misuzu’s scouting choice. Misuzu denies that explanation and does not disclose her original motive. Sena eventually suspends the inquiry and commits to improving so that Misuzu may tell her voluntarily. Patience and saving face remain compatible interpretations. Neither the earlier sigh nor the refusal establishes a concealed intention.
 
 In Q746 Rinami listens while Sena describes the difficulty of producing, defends her scouting judgment, complains about the recruits and recognizes limits in talent-only selection. Her weary censure of Misuzu coexists with calling her worth producing. Misuzu’s quoted voice belongs to a recalled insert, distinct from Rinami’s present participation. These cases supply Sena’s conduct and her model of Misuzu, rather than direct proof of Misuzu’s hidden motive. The continuing professional commitment matters beside the frustration; it does not establish consent to every demand or an exclusive protective purpose. [Sena’s guarded account](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact clauses and operative qualifications](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json).
+
+## Manifest 51 — REVERSI invitation receives an existing wish, 2026-12-06
+
+In support 3-0042 part 03 Sumika recalls the earlier live and admits her own wish, then asks about Lilja’s. Lilja is confident when encouraging Sumika but hesitant about herself. She voices the wish and immediately doubts her suitability before Sumika tells her she can do it. Sumika’s invitation makes shared action available. Lilja’s later judgment that she would not be there without the promise acknowledges how much it helped and leaves her earlier initiative intact. This is an early modular support comparison, with no exact placement among other supports or in a Dear or Produce branch.
+
+The café return has Sumika assess her earlier forwardness over upbeat backing. Wryness can coexist with regret and does not settle private guilt. Compare this initiating invitation with the later Event 012 reciprocal asks and the separate Dear accounts of pressure. A promise can be enabling for Lilja while the two later disagree about what it demands. The spoken invitation does not enact the concert being remembered or itself supply shared singing.
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147)

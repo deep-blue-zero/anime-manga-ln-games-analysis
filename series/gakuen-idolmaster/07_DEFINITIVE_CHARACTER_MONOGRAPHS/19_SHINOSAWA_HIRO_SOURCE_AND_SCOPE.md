@@ -5,7 +5,7 @@ artifact_type: audiovisual_document
 scope: CHARACTER_SHINOSAWA_HIRO
 generation: V2
 status: canonical
-source_boundary: "Source Lock 1.2 revision 88 with separately registered Japanese playback editions"
+source_boundary: "Source Lock 1.2 revision 88 with separately registered Japanese playback editions and supplementary め printed TEXT"
 source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: b68f7186de6bf0dd523d032a7075352fb6c63877
 do_not_use_as_current_authority: false
@@ -19,6 +19,10 @@ last_updated: "2026-12-03"
 [Complete portrait](19_SHINOSAWA_HIRO.md) · [Guarded dialogue and musical controls](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording and source index](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
 
 The source lock is 1.2, Japanese resource revision 88. Use the exact Git objects and physical lines. An authored voice line, a rendered sample, a timed mixed audio excerpt and a character’s account of a performance establish different facts. The declarative, player-facing and quoted voices retain their original audience and story function.
+
+## Supplementary printed repertoire
+
+Dear 024 identifies the idol in the classmate’s video; Dear 035 records the subsequent letter and Hiro’s permission. At L27 the speaker asks the other to look at her “me.” At L31 she asks the other to show it to her. The use of hiragana leaves room for more than one reading of “me.” The held studio sound has its own measured interval. The word for wind is stretched on the page. Listeners heard a sustained sound at about 178–192 s in the studio edition. The quiet corresponding instrumental interval gives the sound exposure; the native decode retains low-level material. Neither the typography nor the measurement establishes a single unaided voice, a breath duration or silence throughout the backing. [め](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Continuity and source comparisons
 

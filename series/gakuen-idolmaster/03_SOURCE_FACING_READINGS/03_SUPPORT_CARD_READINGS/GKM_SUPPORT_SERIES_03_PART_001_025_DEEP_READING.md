@@ -22,6 +22,10 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 03 PART 001–025 DEEP READING
 
+## Support 3-0007 part 03 · A junior answers her adviser
+
+Q709 gives the two speakers distinct reasons for speaking. Mao tells the first-year to explore her possibilities at her own pace and reassures her that a Producer who recognizes her will come along. Mao can urge patience while admitting how her own third year feels. Lilja can value her singing and her example independently of her height. The thanks and qualification at L137–142 show how Mao takes up the compliment. They do not resolve why she introduced height at L115. [Mao’s dorm duty and junior counsel](../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: all 17 masculine pronouns for Mao, on 8 lines in §7, §9, §24 and §29, now read she/her, or name Mao or the other participant where a pronoun would be ambiguous; no analytical claim changes. A pronoun method note is added to §0. (2) STRENGTHEN, GKM-SAA-158 (P3, owner-adjudicated, dissent preserved): §13 records that Misuzu names unnamed estranged friends in both class 1-1 and class 1-3 (`adv_csprt-3-0011_01` L81, L107–L119), with Temari and Kaya Rinha as inference-labelled probable referents and the HSCA-119 dissent recorded. The earlier §13 clause read “openly acknowledging that work gives her a non-awkward reason to speak to Temari”. (3) REVISE, HSCA-128: the enrolment-reason locator moves from §25 (`story_0023`) to §5 (`adv_csprt-3-0003_02` L69). (4) REVISE, HSCA-115: §26 now gives the prediction to Saki only, reads Kotone's emphasised line as ironic alignment with Temari, and notes that part 2 precedes part 1 in content. Earlier wording is kept in each section.
 
 ## 0. Scope, method, and principal finding
@@ -418,6 +422,10 @@ Part 3 moves into reputation. Kotone worries that public familiarity with the sc
 Do not infer from Sena's instant `友達` adoption that Kotone has consented to every implication Sena attaches to friendship.
 
 ---
+
+### December recording of the second part
+
+Kotone’s first-name-plus-title address matters because it answers Sena’s earlier invitation to dispense with ceremony while retaining some of that distance. Sena’s measured account of Kotone as the first person she wanted to develop as a Producer gives way to a sharp question and broken reply when the recruit criticizes her pitch. The performance strengthens the difference between conviction and persuasion. The encounter supplies no mutual agreement that the two are partners. [The requested address](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L56) · [Proposal and response](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L78-L146) · [Recording and remaining disputed details](../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)
 
 # 16. `story_0014` — respect, rivalry, recruitment, and borrowed belief
 
