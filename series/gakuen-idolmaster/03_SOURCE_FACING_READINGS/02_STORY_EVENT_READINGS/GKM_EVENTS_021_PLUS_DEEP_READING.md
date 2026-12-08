@@ -22,6 +22,12 @@ do_not_use_as_current_authority: false
 
 # GKM EVENTS 021+ DEEP READING
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Event 024 part 01 · A student and an idol at different dates
+
+Sena’s February inward appraisal follows Misuzu’s confident commitment in the concert send-off and Ume’s separate invitation to watch. The April class encounter places Misuzu’s own admission of evasion after other students explain her absence. The relationship supports a change in responsibility without supplying every intermediate step. [Concert promise and skipped class](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Event 022 part 03 · The person absent from the memory

@@ -13,6 +13,12 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # VOICE PERFORMANCE STATE LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Two laughs with different conversational consequences
+
+Misuzu’s quiet laugh follows an admission to Sena that she meant to escape a lesson. With Lilja, a laugh precedes her complete refusal to settle whether she was looking out for her. The source determines position and wording. Playfulness, sheepishness and privacy still depend on the exchange. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Camera voice, sung jingle and a wordless reply

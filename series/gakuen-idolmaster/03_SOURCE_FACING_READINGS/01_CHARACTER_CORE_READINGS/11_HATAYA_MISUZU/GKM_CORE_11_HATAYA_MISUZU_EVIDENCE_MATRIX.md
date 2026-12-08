@@ -18,6 +18,12 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # GKM CORE 11 — HATAYA MISUZU EVIDENCE / FALSIFICATION MATRIX
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## When a missed class is and is not an act of care
+
+Q575 strengthens deliberate lesson avoidance in April and a chosen public obligation to Sena in February. Q803 revises the proposed covert intervention. Lilja initiates following, reports her own relief and never receives a definite answer about a plan. [Concert promise and skipped class](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Tests of care, consent and reserve · December 7
 
 Q595 defeats the equation of intent with effective support. The proposed indirect action lacks a recipient’s response. Q650 shows the scale of the planning Misuzu can undertake for Temari and the limits of attributing Sena’s separate professional consultation to her. Q795 challenges the inference that sleep proves indifference to reconciliation. Misuzu explicitly speaks of happiness at making new memories. Her statement can coexist with fatigue. No admission of another character’s private experience follows. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

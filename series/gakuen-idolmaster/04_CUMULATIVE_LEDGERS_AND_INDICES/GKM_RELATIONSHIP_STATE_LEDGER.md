@@ -12,6 +12,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # RELATIONSHIP STATE LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu with Sena, Ume and Lilja
+
+Sena has to ask for the absent pupil and can later rely on the idol’s commitment. Ume finds Misuzu and receives a teasingly polite acknowledgment. Lilja takes the initiative to follow and asks about concern after the nap. She gets a complete answer that permits more than one reading of Misuzu’s motive. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Mao with Rinami and Kotone

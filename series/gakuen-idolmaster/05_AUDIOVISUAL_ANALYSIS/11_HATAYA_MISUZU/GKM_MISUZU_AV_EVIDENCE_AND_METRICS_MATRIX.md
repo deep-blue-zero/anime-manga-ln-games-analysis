@@ -24,6 +24,12 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # HATAYA MISUZU AV EVIDENCE AND FALSIFICATION MATRIX
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Two recording limits for Misuzu
+
+Q575 has eleven discontinuous excerpts totaling 99.28 seconds and a complete written L402 in the last included original picture. Q803 has eight totaling 74.75 seconds inside a narrower approval than historical H4. It supplies the entire last answer. Neither repeated presentation nor one-second image sampling supplies continuous motion. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Subsequent evidence tested against original frames · December 7
 
 | Own answer | Positive control | Limit or correction |

@@ -13,6 +13,12 @@ last_updated: "2026-12-05"
 
 # Hataya Misuzu — guarded dialogue and sonic scope
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Where the two closing answers stop
+
+In Q575 the words explaining evasion are intelligible, while the following phrase about being found extends beyond the final focused excerpt. In Q803 the whole equivocal reply is audible after a laugh and a pause. The question it leaves open concerns intention, not missing words in Misuzu’s final reply. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Three individually received P0 recordings · December 7
 
 The L78 sigh and the plan at L82/L90 identify a reconsideration. They cannot confirm a delivered gift. Practical explanations in the chocolate scene belong to Misuzu, the nutritionist decision to Sena. On the train the listeners heard Misuzu’s complete expression of joy in this renewed friendship. Distinct rail rumble and a rendered coast in part 01 are withdrawn. [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

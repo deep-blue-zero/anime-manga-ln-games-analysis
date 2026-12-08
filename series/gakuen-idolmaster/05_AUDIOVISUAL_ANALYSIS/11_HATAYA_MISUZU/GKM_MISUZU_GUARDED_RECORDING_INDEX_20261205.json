@@ -463,8 +463,8 @@
     "P0_Q764": "Reported-only in U02; no Misuzu actor, voice or central viewport. Zero own answer.",
     "P1_Q573": "Separate duplicate discriminator belongs to Temari. Retained recalled Misuzu reconciliation earns no substitute answer."
   },
-  "readiness": "At the December 7 five-scene checkpoint all central P0 questions for Hataya Misuzu have own answers. P1 Q575/Q803 and individual Gate E remain open.",
-  "gate_E": "OPEN",
+  "readiness": "All eighteen applicable P0 and five central P1 questions for Hataya Misuzu have person-specific answers. The thirteen historical-roster portraits are complete at the admitted boundary.",
+  "gate_E": "COMPLETE_AT_BOUNDARY",
   "new_playback_credit": 0,
   "incremental_local_person_parts": 0,
   "public_count_note": "Three own-person answers are filed in this tranche. Shared U01/U03/U04 physical filing is counted once with the Temari tranche; this index adds no duplicate guard.",
@@ -518,5 +518,172 @@
       }
     ],
     "cumulative_ceiling": "Inclusive 179 guards / 229 own answers after all five. Numbered M52 remains 165/214. No new song, partner answer or gate."
+  },
+  "december_final_event_and_support": {
+    "previous_readiness_at_december_7": "At the December 7 five-scene checkpoint all central P0 questions for Hataya Misuzu have own answers. P1 Q575/Q803 and individual Gate E remain open.",
+    "study": "GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md",
+    "portrait": "../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md",
+    "current_person_P0": [
+      465,
+      519,
+      558,
+      559,
+      560,
+      561,
+      595,
+      650,
+      706,
+      710,
+      713,
+      714,
+      733,
+      734,
+      762,
+      766,
+      788,
+      795
+    ],
+    "current_person_P1": [
+      574,
+      575,
+      576,
+      577,
+      803
+    ],
+    "zero_credit_retirements": [
+      764,
+      573
+    ],
+    "scope": "Nonnumbered receiving, fixed revision 88. The later focused passes were by the assigned observer per excerpt. Original picture checks and the earlier accounts are distinguished in the study.",
+    "own_person_answers": [
+      {
+        "Q": "Q803",
+        "person": "Hataya Misuzu",
+        "priority": "P1",
+        "transition": "REVISE",
+        "fixed_script": "adv_csprt-3-0083_02",
+        "provider": "Up0DwYb5DXo",
+        "historical_parent_seconds": [
+          109.65,
+          228.2
+        ],
+        "guarded_child_seconds": [
+          5.648,
+          124.197
+        ],
+        "focused_approved_child_seconds": [
+          5.648,
+          121.78
+        ],
+        "focused_excerpt_child_seconds": [
+          [
+            6.0,
+            14.0
+          ],
+          [
+            14.0,
+            24.0
+          ],
+          [
+            51.0,
+            59.0
+          ],
+          [
+            63.0,
+            74.0
+          ],
+          [
+            74.0,
+            84.0
+          ],
+          [
+            87.0,
+            97.0
+          ],
+          [
+            101.0,
+            112.0
+          ],
+          [
+            115.0,
+            121.75
+          ]
+        ],
+        "focused_duration_s": 74.75,
+        "distinct_focused_readers": 5,
+        "passes_per_excerpt": 2,
+        "study": "GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md#q803"
+      },
+      {
+        "Q": "Q575",
+        "person": "Hataya Misuzu",
+        "priority": "P1",
+        "transition": "STRENGTHEN",
+        "fixed_script": "adv_event_024_main-01",
+        "provider": "aS6q0UHUt_0",
+        "historical_parent_seconds": [
+          23.0,
+          216.0
+        ],
+        "guarded_child_seconds": [
+          6.283,
+          199.283
+        ],
+        "focused_approved_child_seconds": [
+          6.283,
+          199.283
+        ],
+        "focused_excerpt_child_seconds": [
+          [
+            24.0,
+            34.0
+          ],
+          [
+            44.0,
+            53.0
+          ],
+          [
+            57.0,
+            67.0
+          ],
+          [
+            74.0,
+            84.0
+          ],
+          [
+            115.0,
+            125.0
+          ],
+          [
+            145.0,
+            158.0
+          ],
+          [
+            158.0,
+            163.0
+          ],
+          [
+            163.0,
+            173.0
+          ],
+          [
+            173.0,
+            180.0
+          ],
+          [
+            184.0,
+            193.0
+          ],
+          [
+            193.0,
+            199.28
+          ]
+        ],
+        "focused_duration_s": 99.28,
+        "distinct_focused_readers": 8,
+        "passes_per_excerpt": 2,
+        "study": "GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md#q575"
+      }
+    ]
   }
 }

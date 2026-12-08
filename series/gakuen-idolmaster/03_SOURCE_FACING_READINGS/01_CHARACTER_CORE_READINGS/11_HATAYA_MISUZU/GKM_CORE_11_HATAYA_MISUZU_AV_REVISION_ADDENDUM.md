@@ -18,6 +18,12 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # Misuzu — current AV integration addendum
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## An audible admission and a deliberate non-answer
+
+The earlier April Misuzu voices her intention to evade a scheduled lesson. Her final phrase about being found is incomplete in the newly focused hearing. In Q803 she voices the whole answer to Lilja. Its completeness still leaves concern and advance planning undecided. [Concert promise and skipped class](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Decisions, outcomes and first-person feeling · December 7
 
 Revise the drink-and-towel episode to an audible reconsideration and stated future arrangement. Preserve the practical reach and boundary problem in the chocolate planning. On the train, strengthen Misuzu’s explicitly voiced pleasure in renewed companionship. The supposed distinct train rumble and a view of the coastline in part 01 have been withdrawn. These are later person-specific support decisions with separate playback provenance from the 45-claim rebuild. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

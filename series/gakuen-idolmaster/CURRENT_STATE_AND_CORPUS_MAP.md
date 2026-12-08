@@ -16,6 +16,12 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Hataya Misuzu completes the thirteen numbered portraits
+
+Misuzu can offer another student permission to rest and make her own class come looking for her. Her promise to Sena in February, after an earlier April absence, tests when others can rely on her. Her complete portrait brings these hearings together with her family history, professional desires, the three SyngUp! accounts and her changing repertoire. All thirteen historical-roster portraits are complete at this boundary. The separate supplementary portraits retain their own accounting. The final two central P1 answers bring the inclusive project count to 187 guards and 237 answers (169 P0 and 68 P1). This roster decision confers neither specialist nor release acceptance. [Concert promise and skipped class](05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Arimura Mao’s completed portrait
@@ -276,7 +282,7 @@ The [Kaya Rinha dossier](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_C
 
 The [recorded-scene evidence](05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md) meets the targeted §15 gate. The [dated matrix](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_EVIDENCE_MATRIX.md#recorded-scene-adjudication--2026-11-25) records current claim transitions while retaining the 73 historical IDs and later C074. A distinct source-first reviewer tested the core model, source bindings and affect comparisons. The dossier passed separate self-containment and source-fidelity checks at this boundary. The remediated matrix and §15 gate passed independent readback. This closes the Phase 6 exit because the relationship and side-character syntheses can now draw on an independent person-level Rinha account. The commissioned whole-container C073 promotion, stronger motive and romance interpretations, and a sung Rinha profile remain open. [Dear 020’s exact scene and addressee correction](05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#dear-020-memory-and-present-addressees) separates Temari’s recalled request from the current coaching of Shion and Nadeshiko.
 
-Phase 7 candidate production proceeds under per-character Gate E. Source-facing character cores remain living artifacts. Phase 8 and Documents 01–12 remain subject to Gate F.
+At the November 25 Phase 6 closeout, Phase 7 candidate production began under per-character Gate E. All thirteen historical-roster portraits subsequently completed individual review at their admitted boundaries. The character cores remain living artifacts. See the [current phase table](#phase-state) for the separate specialist and release gates.
 
 ## Current audiovisual reconciliation — 2026-11-25
 
@@ -444,8 +450,8 @@ The completed historical phases retain their declared source boundaries. The dat
 | 4 — Numbered Events | COMPLETE — 136/136 dedicated event scripts, 8,507/8,507 messages; four canonical tranche readings | `03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/` |
 | 5 — Support Cards | COMPLETE — 498/498 support scripts, 9,777/9,777 messages; eight canonical support readings | `03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/` |
 | 6 — Relationship/Ensemble Synthesis | **COMPLETE at Source Lock 1.2** — Relationship Systems I and II, side-character synthesis, Rinha crosswalk, dated evidence matrix and independently reviewed dossier | [Kaya Rinha dossier](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) and [gate receipt](05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md) |
-| 7 — Definitive Character Monographs | IN PROGRESS — Ume, Saki, Tsubame, Kotone, China and Hiro complete; seven numbered monographs pending; 31 person-level portraits complete at their declared boundaries, including Rinha’s Phase 6 dossier | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
-| 8 — Thematic/Institutional Synthesis | PENDING | `08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/` |
+| 7 — Definitive Character Monographs | **COMPLETE at the present admitted boundaries. All thirteen numbered monographs are accepted.** Rinha’s Phase 6 dossier and the supplementary portraits retain their separate person-level decisions. | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
+| 8 — Thematic/Institutional Synthesis | PENDING separate Gate F determination and independent specialist review | `08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/` |
 | 9 — Full-series/adversarial audit | PENDING | `09_FINAL_READER_FACING_SYNTHESIS/` |
 | 10 — Legacy reconciliation/indices/release | PENDING — Document 27 is an active provisional comparative reference | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
 
@@ -469,7 +475,7 @@ The completed historical phases retain their declared source boundaries. The dat
 
 ## Canonical retrieval route
 
-[Document 26](09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) compares how staff, families, rivals and outside institutions shape what other people can choose. Its [sources and scope](09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md) route the Japanese evidence, competing readings and individual portraits. The [Phase 6 side-character synthesis](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) remains the source-facing reference. Phase 7 is in progress. Gates F and G remain open.
+[Document 26](09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) compares how staff, families, rivals and outside institutions shape what other people can choose. Its [sources and scope](09_FINAL_READER_FACING_SYNTHESIS/26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md) route the Japanese evidence, competing readings and individual portraits. The [Phase 6 side-character synthesis](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) remains the source-facing reference. All thirteen numbered Phase 7 portraits are complete at their admitted boundaries. Gates F and G remain open.
 
 For a mature claim, prefer:
 

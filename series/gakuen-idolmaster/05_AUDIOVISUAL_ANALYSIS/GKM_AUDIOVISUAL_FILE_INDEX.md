@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual file index
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu · A concert promise and a skipped class
+
+Two edition-specific studies connect Event 024 part 01 and support 3-0083 part 02 with the complete character reading. They distinguish actual replay excerpts, archived longer recordings and separately checked original pictures. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Mao’s two guarded event studies

@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Audiovisual analysis
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu · Final event and support recordings
+
+The complete numbered portrait now joins Misuzu’s final two central P1 scopes to the guarded dialogue and musical studies in her own audiovisual package. The historical technical rebuild retains its original inspection methods and date. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Arimura Mao · School film and fever memory

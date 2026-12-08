@@ -17,6 +17,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Voice acting and dialogue
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu’s admission to Sena and reply to Lilja
+
+One concluding statement about being found remains partly heard at the focused boundary. Misuzu’s closing reply to Lilja is heard in full. Their evidential limits turn on different things. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Mao’s school narration and fever memory

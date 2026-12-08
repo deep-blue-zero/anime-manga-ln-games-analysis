@@ -16,6 +16,12 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # Hataya Misuzu — audiovisual analysis
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## The complete Misuzu portrait and the last two recorded answers
+
+The final two individual questions compare her promise to Sena in February with April lesson evasion, and her rest with Lilja with the pupil’s own account of relief. The complete portrait and its source map preserve the historical September evidence and separately dated perceptual hearings. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Three decisions by Misuzu · December 7
 
 Q595 revises the towel and drink to a stated plan with an unconfirmed outcome. Q650 strengthens the account of care becoming dietary planning. Q795 strengthens Misuzu’s own declaration of pleasure after reconciliation and corrects two train-scene observations. At the five-scene December 7 checkpoint, Misuzu has two open P1 questions (Q575 and Q803). [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

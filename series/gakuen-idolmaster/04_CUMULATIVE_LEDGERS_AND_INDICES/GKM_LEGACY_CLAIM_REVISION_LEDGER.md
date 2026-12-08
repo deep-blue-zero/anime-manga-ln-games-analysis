@@ -11,6 +11,12 @@ status: "active; cumulative; historical source, phase and recording scopes prese
 
 # LEGACY CLAIM REVISION LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu · REV-A-031 and REV-A-032
+
+REVISE the attribution of a covert plan in Q803. Direct counsel and Lilja’s report of relief survive the challenge to the proposed corridor expression. STRENGTHEN Q575 for Misuzu’s own statements at the two dates. The event does not prove continuous personality change or a particular laugh motive. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Mao’s ordinary conduct and the prince claim

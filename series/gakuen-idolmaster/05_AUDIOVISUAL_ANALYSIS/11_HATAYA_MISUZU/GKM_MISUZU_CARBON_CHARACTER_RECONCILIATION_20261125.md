@@ -13,6 +13,12 @@ last_updated: "2026-11-25"
 
 # Hataya Misuzu — current audiovisual findings
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Subsequent independent hearings for two December scenes
+
+STRENGTHEN Q575 for the contrast between cooperation and intentional evasion across two story dates. REVISE Q803 for expressed advice, Lilja’s initiative and uncertainty about forethought. A face at the doorway does not establish the encounter was arranged. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Later support recordings · December 7
 
 Q595 revises the scope of Misuzu’s offer. She chooses an indirect method, but the camera and voices supply no completed handover. Q650 sharpens the distinction between personalized knowledge and a recipient’s consent. Q795 gives Misuzu a first-person statement of relational joy that a partner’s guess about her fatigue cannot displace. Its first part loses the distinct rail sound and the visible coastline previously attributed to it. [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

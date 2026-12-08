@@ -14,6 +14,12 @@ do_not_use_as_current_authority: false
 
 # What the December recordings change
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu · December A-031 and A-032
+
+Q803 revises the earlier account of planned intervention. Misuzu’s advice and final equivocation stand, but her advance intentions are open. Q575 strengthens her distinct April and February responses to Sena. The full admission to hiding and the later partly heard phrase belong to different portions of the closing box. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Mao’s filmed day and Kotone’s fever recollection

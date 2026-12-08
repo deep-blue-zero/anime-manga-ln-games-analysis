@@ -15,6 +15,12 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # AUDIOVISUAL VERIFICATION QUEUE
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## December 8 · Misuzu’s final two central P1 answers
+
+Q803 REVISE and Q575 STRENGTHEN are separately accepted for Misuzu. With 18 P0 and five central P1 answers for her, the inclusive historical-roster count is now 187 guards and 237 person answers. The 165 guards and 214 answers of numbered Manifest 52 remain its dated baseline. Other acquisition and edition-specific questions keep their own status. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## December 8 · Mao’s two event requests resolved

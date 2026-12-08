@@ -11,6 +11,12 @@ status: "active; cumulative; historical source, phase and recording scopes prese
 
 # SUPPORT AND EVENT PARTICIPANT INDEX
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Actual speakers in the April classroom and skipped class
+
+In Event 024 the February promise is Misuzu’s, the title and invitation are Ume’s, and the inward appraisal is Sena’s. In April the early class chorus belongs to Ume and China while Misuzu is absent. In support 3-0083 Lilja starts the outing and describes relief. Misuzu gives the advice and closing reply. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## The speakers in two Mao events

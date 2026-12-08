@@ -22,6 +22,12 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 03 PART 076–102 DEEP READING
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Support 3-0083 part 02 · Who asks to follow
+
+Lilja takes the initiative and later tentatively describes feeling physically lighter. Misuzu permits her to come along, recommends a breather and states her view of sustainable effort. Her fully heard ending deflects Lilja’s question about whether Misuzu was worried. [Concert promise and skipped class](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Support 3-0096 part 01 · Misuzu names the occasion
 
 At Q795, Temari observes excitement and later interprets sleep. Misuzu separately asks whether she may be excited, responds to the invitation to look out, and expresses joy in making new memories after reconciliation. This part supplies the spoken reference to the sea and the train interior. A coastal exterior belongs to a subsequent part. [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

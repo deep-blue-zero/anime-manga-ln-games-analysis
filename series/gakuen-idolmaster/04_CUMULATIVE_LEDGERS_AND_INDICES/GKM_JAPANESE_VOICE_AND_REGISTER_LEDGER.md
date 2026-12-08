@@ -11,6 +11,12 @@ status: "active; cumulative through complete Phase-3 character audiovisual integ
 
 # JAPANESE VOICE AND REGISTER LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Politeness can admit evasion and preserve discretion
+
+Misuzu’s measured February commitment and April admission to Sena both preserve courteous address. With Lilja, “I think” marks a view about sustainable effort. A laugh and the settling final question leave Lilja’s interpretation alive. The listener hears its last syllable; it is the motive that remains uncertain. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Whose voice carries the appraisal

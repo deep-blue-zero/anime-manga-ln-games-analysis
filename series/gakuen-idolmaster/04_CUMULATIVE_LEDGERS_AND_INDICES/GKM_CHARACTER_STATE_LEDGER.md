@@ -12,6 +12,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # CHARACTER STATE LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu’s independence at a cost and as an invitation
+
+In April she tries to avoid a scheduled lesson. In February she accepts the senior’s public assignment. With Lilja she can let someone else share the freedom she claims for herself. Her class pays a small practical cost for her absence, while Lilja wonders aloud if the rest has helped. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## When Mao interrupts and when Mao receives

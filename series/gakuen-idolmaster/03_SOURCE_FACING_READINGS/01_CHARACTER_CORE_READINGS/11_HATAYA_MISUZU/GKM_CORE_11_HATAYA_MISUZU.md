@@ -28,6 +28,12 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # GKM CORE 11 — HATAYA MISUZU / 秦谷美鈴
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Two uses of Misuzu’s freedom to set the pace
+
+Misuzu’s classmates can pay for her independence in time spent finding her. In another classroom encounter, Lilja actively seeks permission to follow her. Rest becomes an opportunity to help when the other person has scope to take it up. Misuzu’s laugh deflects Lilja’s question about concern. Advance planning remains open. [Concert promise and skipped class](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Who can answer for Misuzu’s care and pleasure · December 7
 
 When direct aid feels out of place Misuzu can redesign the encounter so she need never ask the recipient. Her decision about a towel and drink leaves room for Temari, while still letting Misuzu determine how the help should reach her. Her annual chocolate comes with plans for other meals. Neither conversation supplies Temari’s consent. On the train Misuzu can speak for herself. She asks whether she may be excited and later says that making new memories with Mari-chan after making up pleases her. Temari notices how animated she looks and privately interprets her sleep. Those perceptions and Misuzu’s own explanation answer different questions. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)

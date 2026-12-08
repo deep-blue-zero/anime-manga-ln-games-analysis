@@ -11,6 +11,12 @@ status: "active; cumulative through Phase 6 side-character synthesis; dated1.3 t
 
 # INSTITUTION AND IDOL-SYSTEM LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## When independence conflicts with school expectations
+
+In April Sena already announced class. Misuzu says that was why she tried to evade it, and Ume had to retrieve her. In February Sena can act as her Producer and receive a professional assurance. The two points distinguish individual discretion from reliability to the group. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Daily schedules and the course boundary

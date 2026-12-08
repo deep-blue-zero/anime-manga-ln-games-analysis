@@ -14,6 +14,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # AUDIOVISUAL SOURCE CROSSWALK
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu’s final event and support recording editions
+
+Event 024 uses aS6q0UHUt_0, parent 23.000–216.000 s. Support 3-0083 uses Up0DwYb5DXo, historical parent 109.650–228.200 s. The latter’s child H4 has a narrower focused approval and eight still narrower excerpts. The two parent clocks cannot be exchanged. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Two Japanese Mao event editions

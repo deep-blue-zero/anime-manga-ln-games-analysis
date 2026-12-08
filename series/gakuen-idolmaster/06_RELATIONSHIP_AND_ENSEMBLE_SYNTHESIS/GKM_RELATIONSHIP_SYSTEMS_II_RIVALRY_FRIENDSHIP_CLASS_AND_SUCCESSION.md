@@ -24,6 +24,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GKM RELATIONSHIP SYSTEMS II - RIVALRY, FRIENDSHIP, CLASS, AND SUCCESSION
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Who initiates care, and who does the extra work
+
+Misuzu’s respect for her own pace can become a burden on Ume when someone needs to fetch her. With Lilja the junior initiates the outing and experiences the nap as relief; Misuzu’s concern and any private plan are separate questions. Sena gets a concrete commitment in the February send-off. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 <a id="mao-school-film-and-fever"></a>
 
 ## Two friends as witnesses to Mao’s role

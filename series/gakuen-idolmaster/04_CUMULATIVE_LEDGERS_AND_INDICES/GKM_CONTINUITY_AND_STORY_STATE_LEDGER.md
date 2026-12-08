@@ -11,6 +11,12 @@ status: "active; cumulative; dated entries retain their source boundaries"
 
 # CONTINUITY AND STORY-STATE LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Event 024 part 01 · February shown before April
+
+The concert send-off is shown first. Following Sena’s inward appraisal, a written transition rewinds to April and the senior’s encounter with the absent pupil. The February date comes from the written opening outside Q575’s guarded pictures. The recorded comparison supplies two states rather than an account of the intervening year. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
 ## Governing fields
 
 | field | meaning |
