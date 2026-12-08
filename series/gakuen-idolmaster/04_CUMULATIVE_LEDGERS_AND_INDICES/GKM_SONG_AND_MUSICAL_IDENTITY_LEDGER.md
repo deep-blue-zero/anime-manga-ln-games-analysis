@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.20"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — two complete supplementary lyric TEXT readings received; 2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — scene soundtrack and repertoire boundaries for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s audience address and inherited repertoire; 2026-12-03 — Manifest 41 dialogue score; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 revised: "2026-11-25"
 revision_note: "Recorded-scene adjudication at the revision-88 source boundary. The dated baselines and previous revisions follow. v2.17 records the 2026-11-25 written Event 023 revision."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
@@ -13,6 +13,12 @@ supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT re
 ---
 
 # SONG AND MUSICAL IDENTITY LEDGER
+
+<a id="sumika-ballet-festival"></a>
+
+## Private Glitter in the Shiun Sumika portrait
+
+Enjoying the time it takes to choose gives the lyric speaker an ordinary pleasure. Beside Sumika’s solo, duet and common-song editions, the printed sheet tests the temptation to attribute all of her self-presentation to fear after injury. The twenty-sheet register and prior edition-specific performance limits stay at their documented boundary. [Complete printed study](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Musical sufficiency in the full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e)
 
 <a id="lilja-q658"></a>
 

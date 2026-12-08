@@ -5,12 +5,18 @@ document_type: "persistent ledger"
 version: "2.18"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Source Lock1.3 bounded state and institution findings; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13); dated1.3 textual additions"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # CHARACTER STATE LEDGER
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika’s pleasure and self-consciousness
+
+Expert attention to an ensemble and a prima surfaces when China pursues an unexpected common interest. At the festival, welcoming another friendship coexists with a potentially uncomfortable feeling. Both scenes resist a single explanation of Sumika’s brightness. [Two dialogue revisions](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md)
 
 <a id="lilja-q658"></a>
 

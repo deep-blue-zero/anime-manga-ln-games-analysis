@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.2"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.3; audiovisual editions remain separate"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Source Lock1.3 bounded written receiving; 2026-11-15 — source-to-analysis audit corrections"
+last_updated: "2026-12-07"
 status: "active; cumulative; historical source, phase and recording scopes preserved"
 ---
 
@@ -196,7 +196,7 @@ Participant names are scene-presence indexes, not official card-owner metadata.
 | key | support story | participants | scripts | messages |
 | --- | --- | --- | ---: | ---: |
 | S2-0051 | support_series_2 `story_0051` | Kuramoto China; Hataya Misuzu; Amaya Tsubame | 2 | 40 |
-| S2-0052 | support_series_2 `story_0052` | Kuramoto China; Shiun Sumika | 2 | 39 |
+| S2-0052 | support_series_2 `story_0052` · [Part 02, Q674](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) | Kuramoto China; Shiun Sumika | 2 | 39 |
 | S2-0053 | support_series_2 `story_0053` | Katsuragi Lilja; Shinosawa Hiro | 2 | 40 |
 | S2-0054 | support_series_2 `story_0054` | Shiun Sumika; Arimura Mao | 2 | 40 |
 | S2-0056 | support_series_2 `story_0056` | Shinosawa Hiro; Amaya Tsubame | 2 | 40 |

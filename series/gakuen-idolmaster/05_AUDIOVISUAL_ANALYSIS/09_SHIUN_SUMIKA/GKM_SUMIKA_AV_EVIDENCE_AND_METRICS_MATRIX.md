@@ -9,12 +9,18 @@ source_boundary: 22-logical-source staged Sumika AV packet plus Source Lock 1.0 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-17'
+last_updated: "2026-12-07"
 title: Gakuen Idolmaster V2 — Shiun Sumika AV Evidence and Metrics Matrix
 parent_authority: GKM_SUMIKA_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
 
 # SHIUN SUMIKA — AV EVIDENCE AND METRICS MATRIX
+
+<a id="sumika-ballet-festival"></a>
+
+## Two additional original-clock dialogue guards
+
+The focused playback used eight ballet and six festival passages. Independent source-frame checks bracketed speaker and caption changes around child 71.008–71.508 and 88.008–88.308 s in the ballet recording and 59.000–59.500 s at the festival. The replay observer’s table and summary differ by one picture per pass. [Exact limits of the visual claim](GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#inspection) · [Clock mapping](GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#edition)
 
 ## 1. Evidence-claim matrix
 

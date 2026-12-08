@@ -17,7 +17,7 @@ continuity_tracks:
 - D-SUMIKA
 - M-SUMIKA
 reasoning_route: GPT-5.6 Sol — Extra High
-last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
+last_updated: "2026-12-07"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN / OPEN; no claim rejected): corrects §8, §10 and §14.3, scopes §6 and §7, adds dated event and support integrations under owner decision 1 as amended, and adds the Phase-4/5 integration pointer section"
@@ -30,6 +30,12 @@ source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pendi
 ---
 
 # GKM CORE 09 — SHIUN SUMIKA / 紫雲清夏
+
+<a id="sumika-ballet-festival"></a>
+
+## Letting somebody else recognize what matters
+
+It is China who names Swan Lake and Sumika who delights in ensemble precision and a prima’s variation. At the festival Sumika can name a possible jealousy without claiming Lilja’s attention back. In the balloon-art exchange her capacity to act for someone else can carry her past a spoken refusal. These are different ways her playful approach can reveal or obscure an investment. [The ballet and festival conversations](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Temari’s response](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) · [Full character portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md)
 
 > **Source-boundary exception — 2026-11-25 (Phase 7 four-event audiovisual integration).** The `source_boundary` in the front matter remains this reading's textual baseline. The dated 2026-11-25 addition in §3 (the later Event 003 shop conversation with Mao, `adv_event_003_main-03`) also draws on Japanese mixed audio and sampled stills. Heard and seen claims there are limited to the windows reviewed in the four-event perceptual adjudication (section [repair at the beach restaurant](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#repair-at-the-beach-restaurant)) and establish no wider audiovisual review of Shiun Sumika.
 

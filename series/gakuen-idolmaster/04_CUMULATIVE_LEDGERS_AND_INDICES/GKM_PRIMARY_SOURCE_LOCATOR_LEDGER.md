@@ -5,11 +5,17 @@ document_type: "persistent ledger"
 version: "2.19"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — exact two complete lyric TEXT locators and admitted narrative tests; 2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 status: "active; cumulative through Phase 6 Kaya Rinha source-crosswalk routing"
 ---
 
 # PRIMARY SOURCE LOCATOR LEDGER
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika’s ballet and summer festival exchanges
+
+Japanese revision 88: support 2-0052 part 02, L12–162, and Event 004 part 05, L225–318. Kotone’s L225 is a contextual written locator outside the festival replay. [Both parent/child clock mappings](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#edition) · [Source identifiers](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json)
 
 <a id="lilja-q658"></a>
 

@@ -5,13 +5,19 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock1.3 typed availability, not perceptual coverage; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
 revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13);1.3 retained availability only"
 ---
 
 # VOICE PERFORMANCE STATE LEDGER
+
+<a id="sumika-ballet-festival"></a>
+
+## From a flatter question to delight, and from thanks to teasing
+
+The ballet listener heard Sumika’s short flatter reply give way to extended enthusiasm. At the festival a short pause precedes the quiet thanks, whereas a separate breathy catch precedes her later chuckle. The recordings support that temporal distinction without establishing a fixed motive. [Script and focal hearings](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival) · [Sampling limits](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#inspection)
 
 <a id="lilja-q658"></a>
 

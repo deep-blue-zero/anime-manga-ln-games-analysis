@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.13"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Event031 deputy written-scope nonblocking disposition; Source Lock1.3 typed availability, not perceptual coverage; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — nineteen Mao, Lilja and Sumika answers; 2026-12-03 — Kotone nine guarded person-part answers; 2026-12-03 — five guarded support answers from Manifest 41; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
 revision_note: "2026-12-06. Adds the reviewed nonblocking disposition for the Event031 deputy written portrait, retaining the overlapping request as pending/uninspected. Earlier: adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: v2.10 resolves one recorded support P0 at its observed scope. v2.9 event and support outcomes remain separately dated."
 status: "active; Phase 6 complete at Source Lock 1.2; Phase 7 dialogue and performance requests individually adjudicated;1.3 retained availability only"
@@ -14,6 +14,12 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 ---
 
 # AUDIOVISUAL VERIFICATION QUEUE
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika’s final two dialogue answers
+
+One nonnumbered ballet guard supplied own P0 Q674 and one festival guard supplied own central P1 Q471. Sumika’s Q747 with Temari was already received separately. At these two decisions the inclusive roster reached 174 physical guards and 224 person answers, 164 P0 and 60 P1. Five own P0 and eight central P1 remained. Numbered Manifest 52 retains its earlier 165/214. Sumika’s personal dialogue queue is clear. [Clocked editions and replay ranges](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#edition) · [Separate whole-portrait decision](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e)
 
 <a id="lilja-q658"></a>
 

@@ -1385,8 +1385,8 @@
     "35-intake": "8ecd83da4b48d3e1e572d7b61a031d8ee538a0d66e880ca2494c4eb8bc990a2b",
     "35-proof": "17bb89efa8425e9fcc25c2b89cbbef477a2be1429bff57eeea7b54a2cde4de31"
   },
-  "readiness": "P0 Q674, Q735 and Q763 and central P1 Q471 and Q747 remain open at this dated matrix. Q747 uses support 3-0036 part 02, which has its own question and source.",
-  "gate_E": "OPEN",
+  "readiness": "Own P0 and central P1 clear after separate Q747, Q674 and Q471. The complete portrait, standalone reconstruction and musical coverage passed independent review.",
+  "gate_E": "COMPLETE_AT_BOUNDARY",
   "new_playback_credit": 0,
   "public_scope_note": "This per-person index cannot add recording objects a second time; partner and historical records are comparison unless named in an own-person row. No new song edition.",
   "adjudication": "GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md",
@@ -1601,5 +1601,133 @@
       }
     ],
     "historical_index_fields_retain_previous_scope": true
+  },
+  "receiving_20261207_q674_q471": {
+    "character": "Shiun Sumika",
+    "prior_root_summary_at_its_dated_checkpoint": {
+      "readiness": "P0 Q674, Q735 and Q763 and central P1 Q471 and Q747 remain open at this dated matrix. Q747 uses support 3-0036 part 02, which has its own question and source.",
+      "gate_E": "OPEN"
+    },
+    "answers": [
+      {
+        "priority": "P0",
+        "id": "k6GiI0DZc8s",
+        "f": "adv_csprt-2-0052_02.txt",
+        "parent": "a18d4ef8b449191d57605bed97369a961b89bd9cb64937803c344076dc16a735",
+        "child": "83fa2e4d6d2bd5b26194ed22bba33dbd2df0602a8e20044d42db539f1d0af12a",
+        "c": [
+          6.876,
+          118.225
+        ],
+        "p": [
+          106.351,
+          217.7
+        ],
+        "offset": 99.475,
+        "formats": "299+140",
+        "lim": "L12-L162",
+        "Q": 674,
+        "fixed_script": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0052_02.txt#L12-L162",
+        "focused_child_intervals_s": [
+          [
+            10,
+            17
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            39,
+            50
+          ],
+          [
+            65,
+            72
+          ],
+          [
+            72,
+            81
+          ],
+          [
+            81,
+            90
+          ],
+          [
+            90,
+            102
+          ],
+          [
+            109,
+            117.9
+          ]
+        ],
+        "disposition": "REVISE"
+      },
+      {
+        "priority": "P1",
+        "id": "eOXV4EBQ5Cs",
+        "f": "adv_event_004_main-05.txt",
+        "parent": "de653ac77f81ba96a9a48dec50ed4867e9e16690813cf3f29d899ec657632eb8",
+        "child": "9f6044773172f8a9a947f770bbffe53c2937e12d051efcb0bddbeffbe3360f4d",
+        "c": [
+          7,
+          127
+        ],
+        "p": [
+          1093,
+          1213
+        ],
+        "offset": 1086,
+        "formats": "137+251-1",
+        "lim": "L225-L318",
+        "Q": 471,
+        "fixed_script": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_004_main-05.txt#L225-L318",
+        "focused_child_intervals_s": [
+          [
+            40,
+            50
+          ],
+          [
+            50,
+            55
+          ],
+          [
+            55,
+            59
+          ],
+          [
+            59,
+            65
+          ],
+          [
+            65,
+            72
+          ],
+          [
+            72,
+            80.8
+          ]
+        ],
+        "disposition": "REVISE"
+      }
+    ],
+    "parent_and_child_digest_algorithm": "SHA-256",
+    "clock_key": "c is the permitted half-open child interval, p the matched parent picture interval, offset added to child picture time gives parent picture time. Focused native presentations cover only the listed subintervals.",
+    "physical_guard_delta": 2,
+    "own_answer_delta": 2,
+    "numbered_manifest_delta": 0,
+    "inclusive_at_decision": {
+      "guards": 174,
+      "own_answers": 224,
+      "remaining_own_P0": 5,
+      "remaining_central_P1": 8
+    },
+    "numbered_52_prior": {
+      "guards": 165,
+      "own_answers": 214
+    },
+    "character_specific_reading": "GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md",
+    "individual_source_and_musical_review": "../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e"
   }
 }

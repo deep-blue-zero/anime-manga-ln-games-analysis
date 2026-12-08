@@ -11,11 +11,17 @@ superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-07"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Voice acting and dialogue
+
+<a id="sumika-ballet-festival"></a>
+
+## Shiun Sumika’s ballet enthusiasm and festival thanks
+
+A flatter question, sustained enthusiasm, quiet gratitude and a lightly qualified confession belong to distinct exchanges. [Speaker turns and qualified readings](09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [The separate balloon-art conversation](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
 
 <a id="lilja-q658"></a>
 

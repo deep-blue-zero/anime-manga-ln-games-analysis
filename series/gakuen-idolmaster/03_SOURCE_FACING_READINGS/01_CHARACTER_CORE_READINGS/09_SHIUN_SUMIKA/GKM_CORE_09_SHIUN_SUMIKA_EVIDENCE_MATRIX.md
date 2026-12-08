@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
-last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
+last_updated: "2026-12-07"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE / STRENGTHEN; no claim rejected, no claim ID changed): scopes SUMIKA-C10 and C28, corrects the C16 counterpressure, and adds evidence or counterpressure to C02, C03, C04, C05, C09, C14, C15, C17, C19, C22, C23 and C28"
@@ -23,6 +23,12 @@ source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pendi
 ---
 
 # GKM CORE 09 — SHIUN SUMIKA EVIDENCE / FALSIFICATION MATRIX
+
+<a id="sumika-ballet-festival"></a>
+
+## Testing Sumika’s reticence and possessiveness
+
+Q674 and Q471 both REVISE. Specific ballet enthusiasm survives initial hesitation. Genuine jealousy and affectionate exaggeration both fit the festival performance. The former scene cannot identify the cause of the hesitation and the latter cannot say how Saki understood the confession. Q747 separately STRENGTHENS the account of an invitation that persists after refusal. [Decisive turns](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival) · [Evidence against perfectly calibrated care](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** The front matter carried no version key; the generation-V2 matrix with its 2026-11-12 HSCA-005 correction is treated as v2.0. **REVISE:** SUMIKA-C10 scope (GKM-SAA-134), C16 counterpressure (GKM-SAA-132), C28 evidence labels (GKM-SAA-134). **STRENGTHEN** (evidence or counterpressure added): C02 (HSCA-169), C04, C05 and C19 (GKM-SAA-078), C05 and C22 (GKM-SAA-228), C09 and C23 (GKM-SAA-077), C14 and C15 (GKM-SAA-229), C22 (GKM-SAA-021); after verifier fix V4, C03, C04, C17 and C28 (GKM-SAA-104, GKM-SAA-108 event and support deltas). Earlier cell wording that changed is kept in the table "Source-to-analysis audit revisions — 2026-11-15" at the end. Parent core: `GKM_CORE_09_SHIUN_SUMIKA.md` v2.1. A1 lines re-read for each change; no audiovisual evidence used.
 

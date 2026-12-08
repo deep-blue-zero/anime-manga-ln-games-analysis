@@ -5,7 +5,7 @@ document_type: "persistent ledger"
 version: "2.6"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Source Lock1.3 typed availability, not perceptual coverage; 2026-12-03 — Mao, Lilja and Sumika’s guarded recording identities; 2026-12-03 — Kotone guarded original and child source routes; 2026-12-03 — Manifest 41 guarded support editions; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 revised: "2026-12-06 — availability-only extension; prior 2026-11-15"
 revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: v2.5 correction (source-to-analysis audit 2026-11-15; transitions REVISE in scope and STRENGTHEN): the SUGAR FLAVOR commu row now names both non-additive C4 commu versions (GKM-SAA-076); AV-HKNE-R88-05 records the Kanae step backgrounds as AV-C staging evidence (GKM-SAA-265); no media identity changed"
 status: "active; Phase-3 character audiovisual crosswalk complete at 13/13;1.3 retained availability only"
@@ -13,6 +13,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 ---
 
 # AUDIOVISUAL SOURCE CROSSWALK
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika, Q674 and Q471
+
+The original uploads k6GiI0DZc8s and eOXV4EBQ5Cs contribute two different physical guards. Each supplies one answer for Sumika alone. The 14 replay subdivisions use the same two child editions. [Editions and offsets](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#edition) · [Verified media scope](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#inspection)
 
 <a id="lilja-q658"></a>
 

@@ -22,6 +22,12 @@ do_not_use_as_current_authority: false
 
 # GKM EVENTS 001–005 DEEP READING
 
+<a id="sumika-ballet-festival"></a>
+
+## What Sumika asks Saki to hear
+
+At the festival Sumika thanks Saki for playing with Lilja before she lightly admits she might be jealous. Saki answers the thanks. Her bare noun for comrade at L295 leaves subject and number unstated. A genuine twinge and affectionate exaggeration both survive the replay. Sumika’s subsequent play with the word “leader” makes no demand that Lilja give up the new friendship. [Original turns and the six replay passages](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** First versioned revision; the text before this date, including the 2026-11-12 HSCA-006 correction in §6.7, counts as v1.0. Dated notes mark each change: §3.1 Kotone's internal-progression status (GKM-SAA-267, STRENGTHEN); §3 AV request and §14 row narrowed from voice ownership to delivery (GKM-SAA-272, PRESERVE attribution, REVISE request scope); §4.6 and §9.2 cross-source confirmation of the unnamed friend (GKM-SAA-106, STRENGTHEN); §7.6 and §13.10 bearing evidence for Misuzu's capacity question (GKM-SAA-106, OPEN retained); §6.7 the Support 3-0049 echo of the dubbed line (GKM-SAA-206, STRENGTHEN); §8 owner-policy note on core integration (GKM-SAA-104). Earlier formulations stay in place beside each note.
 
 ## 0. Scope, method, and principal finding
@@ -495,7 +501,7 @@ The scene should not be overread as secret romance or hidden favoritism. Its ana
 
 ## 6.3 Sumika deliberately loosens exclusivity
 
-When the group becomes separated in the crowd, Sumika and Temari eventually find the others but remain at a distance. Sumika explains that Lilja is becoming friends with Saki and Kotone without her, so she wants to watch rather than interrupt—even though she is a little jealous.
+When the group becomes separated in the crowd, Sumika and Temari eventually find the others but remain at a distance. Sumika explains that Lilja is becoming friends with Saki and Kotone without her, so she wants to watch rather than interrupt—though she later tells Saki that she might be a little jealous.
 
 This is a crucial refinement to the Lilja–Sumika relationship.
 
@@ -826,9 +832,9 @@ Event delta: singing contest turns recognized strength into Saki's unilateral de
 ### Sumika ↔ Lilja
 
 Early relation: preexisting high trust and intuitive emotional translation.  
-Event delta: Sumika converts Lilja's fear into group action, later deliberately remains outside Lilja's new social interaction despite jealousy.
+Event delta: Sumika converts Lilja's fear into group action, later deliberately remains outside Lilja's new social interaction while acknowledging possible jealousy.
 
-**State:** secure-enough attachment to permit differentiated social expansion; possession risk present as felt jealousy but not enacted enclosure.
+**State:** secure-enough attachment to permit differentiated social expansion; the later admission allows jealousy while the degree of any hurt remains open.
 
 ### Lilja ↔ Temari
 
@@ -1020,7 +1026,7 @@ That is not universally benign—rivalry can still become coercive—but it expl
 Several scenes distinguish helping from possessing.
 
 - Saki aids exhausted Kotone without demanding her private story.
-- Sumika gives Lilja room to form new friendships despite jealousy.
+- Sumika gives Lilja room to form new friendships while acknowledging possible jealousy.
 - Rinami reframes Mao without deciding Mao's ambition for her.
 - Tsubame protects Kotone's confidential history.
 - Mao's error with Sumika occurs precisely when concern becomes presumed jurisdiction; repair requires restoring Sumika's authorship.
@@ -1254,7 +1260,7 @@ Promote:
 - China: Worst Three low-rank state; practice-as-answer-to-anxiety.
 - Hiro: friends create a prosocial boundary around desired difficulty.
 - Rinami: festival/audience reframe; institutional critique inside soft register.
-- Sumika: family service obligation; deliberate nonpossessive handling of jealousy.
+- Sumika: family service obligation; deliberate nonpossessive response to a friendship she says she might envy.
 - Ume: Worst Three identity; athletic ability and idol talent; Sena’s unresolved initial assessment.
 - Misuzu: early Class 1-2 reputation gap; jealous friend state; student-council motive OPEN.
 - Sena: pseudo-agency successor project; Saki rival reclassification; Ume epistemic failure.
@@ -1323,7 +1329,7 @@ The biggest corrections are not new secret backstories. They are **mechanisms**:
 - China answers anxiety through governed practice and social responsibility.
 - Hiro's appetite for difficulty stops where it would make friends pay for her pleasure.
 - Rinami can criticize institutions without abandoning warmth.
-- Sumika can feel jealousy without enclosing Lilja and can choose obligation without advertising it as seriousness.
+- Sumika can voice possible jealousy without enclosing Lilja and can choose obligation without advertising it as seriousness.
 - Ume turns low rank into propulsion while remaining difficult for elite measurement to interpret.
 - Misuzu's softness comfortably contains truancy, possessiveness, competence, and care.
 - Sena's successor project becomes most generative when people refuse to remain successors.

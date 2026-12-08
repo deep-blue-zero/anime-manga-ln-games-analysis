@@ -5,12 +5,18 @@ document_type: "persistent ledger"
 version: "2.19"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 — Source Lock1.3 bounded state and institution findings; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 status: "active; cumulative through Phase 6 Systems I + II and Kaya Rinha evidence matrix; dated1.3 textual additions"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # RELATIONSHIP STATE LEDGER
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika with China, Saki and Temari
+
+China notices the quality of Sumika’s ballet attention. Saki receives thanks for playing with Lilja and gives a reason why the thanks were unnecessary. The line leaves whom she includes as comrades grammatically unstated. Sumika’s invitation to Temari shows the further possibility that Sumika can support a friend and press too far in the same interaction. [China and Saki](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Temari’s refusal](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) · [Relationship reading](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_RELATIONSHIP_SYSTEMS_II_RIVALRY_FRIENDSHIP_CLASS_AND_SUCCESSION.md#sumika-ballet-festival)
 
 <a id="lilja-q658"></a>
 

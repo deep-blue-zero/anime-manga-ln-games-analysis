@@ -24,6 +24,12 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GKM RELATIONSHIP SYSTEMS II - RIVALRY, FRIENDSHIP, CLASS, AND SUCCESSION
 
+<a id="sumika-ballet-festival"></a>
+
+## How Sumika leaves room for another friendship
+
+Thanking Saki recognizes that Lilja’s pleasure need not come from Sumika. The light admission that she may be jealous leaves room for genuine cost. Saki does not undertake to manage that feeling. In the ballet support, it is China’s curiosity that gives Sumika room to speak. With Temari the direction reverses, and Sumika’s invitation does not cancel the other girl’s objection to being pulled. [Festival and ballet exchanges](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival) · [Temari’s objection](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika)
+
 <a id="lilja-q658"></a>
 
 ## Lilja and Ume on the ski slope

@@ -14,6 +14,12 @@ do_not_use_as_current_authority: false
 
 # What the December recordings change
 
+<a id="sumika-ballet-festival"></a>
+
+## Shiun Sumika’s two final dialogue questions
+
+Separate focused returns qualify her reserve and enthusiasm with China and her teasing, thanks and possible jealousy with Saki. Both are revisions. Eight plus six short replay passages add two guards, each for Sumika alone. [Exact two-source receipt](09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Separate portrait decision](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e)
+
 <a id="lilja-q658"></a>
 
 ## Lilja and Ume at the ski slope

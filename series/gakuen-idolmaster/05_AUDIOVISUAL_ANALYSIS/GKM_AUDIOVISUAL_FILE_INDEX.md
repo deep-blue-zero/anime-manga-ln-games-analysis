@@ -11,11 +11,17 @@ superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 created: "2026-09-09"
-last_updated: "2026-12-06 — two source-facing lyric TEXT reading files; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded report and source routes for Mao, Lilja and Sumika; 2026-12-03 — Kotone guarded report and recording index; 2026-12-03 — Events 017 and 018 reconciliation record; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-07"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Audiovisual file index
+
+<a id="sumika-ballet-festival"></a>
+
+## Sumika’s ballet and festival recordings
+
+[Original editions, clocks and replay passages](09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#edition) · [Recording lookup](09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json) · [Full Shiun Sumika portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md) · [Narrative and musical scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md)
 
 <a id="lilja-q658"></a>
 

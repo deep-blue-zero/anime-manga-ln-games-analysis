@@ -9,10 +9,16 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
-last_updated: '2026-11-25'
+last_updated: "2026-12-07"
 ---
 
 # Shiun Sumika audiovisual reconciliation
+
+<a id="sumika-ballet-festival"></a>
+
+## Ballet enthusiasm and festival thanks
+
+The two focused replay decisions revise the older single-register accounts. China’s written dots carry a reported exhale. Saki’s bare noun for comrade belongs to her answer to Sumika’s thanks. Who the noun includes and whether jealousy is painful remain open. [Exact sources and decisions](GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Original and child identities](GKM_SUMIKA_GUARDED_RECORDING_INDEX_20261203.json)
 
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
@@ -52,7 +58,7 @@ Sumika’s warming reply to the rehearsal proposal and her qualified description
 
 The three blind accounts and the later observer’s neutral impression put piano under the spoken invitation. Two focused source-aware replays report the tail around A2 60–63 s approximately unaccompanied after a fade. The latter is the current narrowly attended report, with contrary testimony retained. W09’s complete caption 33 ms before the seam does not locate its onset. W09 shows a different right pose from W10’s left-hand chest pose. W12’s dots match LA124. LB’s two wipes leave omitted contents and story duration open. The weak laugh and sampled expression do not expose inner motive or clinical status.
 
-Own P0 Q674 and central P1 Q471/Q747 remain open. Individual Gate E remains open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+At Manifest 51, own P0 Q674, central P1 Q471/Q747 and individual Gate E were still open. [Subsequent individual decision](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e). [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
 
 ## Supplementary lyric TEXT — Private Glitter (2026-12-06)
 

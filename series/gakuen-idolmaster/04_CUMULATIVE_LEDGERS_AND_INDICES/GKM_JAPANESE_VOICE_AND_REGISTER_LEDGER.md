@@ -5,11 +5,17 @@ document_type: "persistent ledger"
 version: "2.11"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-12-06 - Manifest 50 revision 88 qualified support receiving; 2026-12-06 — Source Lock 1.3 textual source/version integration; 2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — Mao, Lilja and Sumika’s guarded Japanese registers; 2026-12-03 — Kotone guarded peer, care and audience registers; 2026-12-03 — Manifest 41 guarded support registers; 2026-12-02 — bounded Shuka portrait and source routing"
+last_updated: "2026-12-07"
 status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
 ---
 
 # JAPANESE VOICE AND REGISTER LEDGER
+
+<a id="sumika-ballet-festival"></a>
+
+## Who names the ballet and who gives the reason for thanks
+
+China names Swan Lake. Sumika supplies the ensemble and prima detail. At the festival the subject and number of Saki’s bare 仲間 remain unstated at L295. That line follows her answer to thanks. The qualifier on Sumika’s earlier admission leaves the strength of jealousy open. [Original Japanese and turn order](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival)
 
 <a id="lilja-q658"></a>
 
