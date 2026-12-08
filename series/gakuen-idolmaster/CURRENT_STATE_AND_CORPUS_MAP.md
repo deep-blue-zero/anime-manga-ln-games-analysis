@@ -16,6 +16,21 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+<a id="ten-specialist-studies"></a>
+
+## The ten specialist studies
+
+The six studies below complete the specialist set at the admitted boundary. Read them alongside the four studies of the academy, material life, inheritance and the Producer. Each study has its own source and counterexample companion.
+
+- [Idolhood and visibility](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/04_IDOLHOOD_TALENT_POPULARITY_PERFORMANCE_VISIBILITY_AND_PRIMA_STELLA.md). What a performance or a vote can establish about an idol who wants to be seen.
+- [Rivalry and recognition](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/05_RIVALRY_COMPETITION_AMBITION_FAILURE_AND_RECOGNITION.md). How competition can make another person worth pursuing, even after one of them wins.
+- [Care, friendship and autonomy](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/06_SUPPORT_CARE_DEPENDENCY_AUTONOMY_FRIENDSHIP_AND_LOVE.md). Who can offer help, who can refuse it, and what even a welcome intervention leaves unsettled.
+- [Japanese language and performed voice](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/10_JAPANESE_LANGUAGE_VOICE_ACTING_AND_CHARACTER_PERFORMANCE.md). How address, hesitation, comic timing and nonlexical sound differentiate speakers in particular recordings.
+- [Music, vocal identity and dramaturgy](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/11_MUSIC_SONG_VOCAL_IDENTITY_AND_DRAMATURGY.md). How a song assigns a voice, builds an imagined listener and changes meaning between printed, studio and staged editions.
+- [Relationships and ensemble life](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/12_MAJOR_RELATIONSHIP_SYSTEMS_AND_ENSEMBLE_ECOLOGY.md). How friendships, rivals and working groups distribute authority, obligation and access to another person.
+
+[Academy, material life, inheritance and Producer studies](#specialist-studies-at-the-admitted-boundary).
+
 <a id="specialist-studies-at-the-admitted-boundary"></a>
 
 ## Four specialist studies at the admitted boundary
@@ -27,7 +42,7 @@ The thirteen numbered portraits have passed independent review. Gate F is satisf
 - [Inheritance and succession](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/08_TRADITION_INHERITANCE_SENPAI_KOUHAI_GRADUATION_AND_SUCCESSION.md). How accepting an office differs from inheriting a song, continuing a practice or promising to remain someone’s rival.
 - [Producer pedagogy and power](08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/09_PRODUCER_PEDAGOGY_READING_COAUTHORSHIP_POWER_AND_ETHICS.md). How individualized teaching can give a pupil room to decide, and how a Producer can spend the pupil’s future without securing assent.
 
-The remaining six specialist studies and final series audit retain separate review and publication decisions.
+These four were the first specialist studies published at this boundary.
 
 <a id="misuzu-concert-promise-and-rest"></a>
 
@@ -464,7 +479,7 @@ The completed historical phases retain their declared source boundaries. The dat
 | 5 — Support Cards | COMPLETE — 498/498 support scripts, 9,777/9,777 messages; eight canonical support readings | `03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/` |
 | 6 — Relationship/Ensemble Synthesis | **COMPLETE at Source Lock 1.2** — Relationship Systems I and II, side-character synthesis, Rinha crosswalk, dated evidence matrix and independently reviewed dossier | [Kaya Rinha dossier](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) and [gate receipt](05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md) |
 | 7 — Definitive Character Monographs | **COMPLETE at the present admitted boundaries. All thirteen numbered monographs are accepted.** Rinha’s Phase 6 dossier and the supplementary portraits retain their separate person-level decisions. | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
-| 8 — Thematic/Institutional Synthesis | IN PROGRESS — Gate F satisfied, four independently reviewed studies published | [Specialist studies](#specialist-studies-at-the-admitted-boundary) |
+| 8 — Thematic/Institutional Synthesis | COMPLETE at this admitted boundary, with all ten independently reviewed studies | [All ten studies](#ten-specialist-studies) |
 | 9 — Full-series/adversarial audit | PENDING | `09_FINAL_READER_FACING_SYNTHESIS/` |
 | 10 — Legacy reconciliation/indices/release | PENDING — Document 27 is an active provisional comparative reference | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
 

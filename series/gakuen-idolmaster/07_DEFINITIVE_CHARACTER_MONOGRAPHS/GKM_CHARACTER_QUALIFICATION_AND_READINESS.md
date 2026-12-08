@@ -15,6 +15,21 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # Character qualification and evidence readiness
 
+<a id="ten-specialist-studies"></a>
+
+## The ten specialist studies
+
+The six studies below complete the specialist set at the admitted boundary. Read them alongside the four studies of the academy, material life, inheritance and the Producer. Each study has its own source and counterexample companion.
+
+- [Idolhood and visibility](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/04_IDOLHOOD_TALENT_POPULARITY_PERFORMANCE_VISIBILITY_AND_PRIMA_STELLA.md). What a performance or a vote can establish about an idol who wants to be seen.
+- [Rivalry and recognition](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/05_RIVALRY_COMPETITION_AMBITION_FAILURE_AND_RECOGNITION.md). How competition can make another person worth pursuing, even after one of them wins.
+- [Care, friendship and autonomy](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/06_SUPPORT_CARE_DEPENDENCY_AUTONOMY_FRIENDSHIP_AND_LOVE.md). Who can offer help, who can refuse it, and what even a welcome intervention leaves unsettled.
+- [Japanese language and performed voice](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/10_JAPANESE_LANGUAGE_VOICE_ACTING_AND_CHARACTER_PERFORMANCE.md). How address, hesitation, comic timing and nonlexical sound differentiate speakers in particular recordings.
+- [Music, vocal identity and dramaturgy](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/11_MUSIC_SONG_VOCAL_IDENTITY_AND_DRAMATURGY.md). How a song assigns a voice, builds an imagined listener and changes meaning between printed, studio and staged editions.
+- [Relationships and ensemble life](../08_THEMATIC_AND_INSTITUTIONAL_SYNTHESIS/12_MAJOR_RELATIONSHIP_SYSTEMS_AND_ENSEMBLE_ECOLOGY.md). How friendships, rivals and working groups distribute authority, obligation and access to another person.
+
+[All ten studies in the corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md#ten-specialist-studies).
+
 ## From the numbered portraits to the specialist studies
 
 The full thirteen-character set, the mature cumulative ledgers and identified counterexamples support the corpus synthesis gate. Character-specific limitations and recorded edition boundaries continue to apply within each comparison. The first four studies use the portraits to test distinct institutional and interpersonal questions.
