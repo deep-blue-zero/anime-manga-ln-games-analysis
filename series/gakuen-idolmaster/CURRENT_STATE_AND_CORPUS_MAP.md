@@ -16,6 +16,16 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+<a id="phase-10-release-boundary"></a>
+
+## Phase 10 at the admitted boundary
+
+Phase 10 brings together the legacy reconciliation, comparative matrices, source locator ledger and verified file inventory at the admitted boundary. The analytical work through Phase 9 is complete at this boundary. Gate G passed for the frozen package at this source boundary.
+
+Analytical input commit `cfa310d1268710d93e4bd9d831382dfa543bb966`. This page is the live route for later changes. The release reader map describes the selected edition and its evidence limits.
+
+[Frozen reader map](00_README_AND_CORPUS_MAP.md) · [File inventory](10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_V2_RELEASE_FILE_MANIFEST.json) · [SHA-256 ledger](10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_V2_RELEASE_SHA256.sha256).
+
 <a id="full-series-reading"></a>
 
 ## The full-series reading
@@ -489,7 +499,7 @@ The completed historical phases retain their declared source boundaries. The dat
 | 7 — Definitive Character Monographs | **COMPLETE at the present admitted boundaries. All thirteen numbered monographs are accepted.** Rinha’s Phase 6 dossier and the supplementary portraits retain their separate person-level decisions. | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
 | 8 — Thematic/Institutional Synthesis | COMPLETE at this admitted boundary, with all ten independently reviewed studies | [All ten studies](#ten-specialist-studies) |
 | 9 — Full-series/adversarial audit | COMPLETE at the admitted boundary | [Series synthesis, story architecture and independent audit](#full-series-reading) |
-| 10 — Legacy reconciliation/indices/release | Legacy reconciliation and Document 27 complete at this boundary. Release verification pending | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
+| 10 — Legacy reconciliation/indices/release | COMPLETE at this admitted boundary. Gate G passed for the frozen package. | [Legacy ledger](04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER.md) · [Release boundary](#phase-10-release-boundary). |
 
 ## Phase 3 character state
 
