@@ -9,12 +9,17 @@ source_boundary: "Navigation to existing analytical and provenance artifacts; so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 created: "2026-09-09"
 last_updated: "2026-12-03 — guarded dialogue, scene sound and evidence routing"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Katsuragi Lilja — audiovisual analysis
+
+## Complete supplementary lyric TEXT — 2026-12-06
+
+[いつかのわたし — complete TEXT reading](GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a complete source-facing reading, with separately admitted Japanese narrative tests and all persona/performance uncertainties retained. Its current local integration is in [the operative character wrapper](GKM_LILJA_CARBON_AV_UPDATE_20261125.md) and [the living core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KATSURAGI_LILJA/GKM_CORE_05_KATSURAGI_LILJA.md); [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the exact wording identity and bounded decisions. The original music specialist and `00_README_AND_DOCUMENT_MAP.md` remain historical deliveries. This later written evidence neither adds heard performance nor closes Gate E.
 
 ## Manifest 51 scope — 2026-12-06
 

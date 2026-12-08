@@ -9,6 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Sumika character-owned textual c
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"
@@ -134,3 +135,19 @@ Use the [source-facing Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT
 | SUMIKA-C06/C13 | STRENGTHEN bounded shared promise initiation | Q735 supplies Sumika’s reassurance and invitation after Lilja has stated her own wish. The self-critique and delivery leave private guilt open. This earlier conversation does not settle the later route’s causal concealment claim. |
 
 [Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+
+## Complete supplementary lyric TEXT — Private Glitter (2026-12-06)
+
+[Private Glitter — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). Original physical coordinates belong to `GKM-LYR13-55d686e7d515` (L1–66); prior core claim confidence and falsification targets remain unchanged. The table receives the new representation argument, not new S1 conduct or direct performance.
+
+| New claim | Role / original locus | Disposition and adverse control |
+| --- | --- | --- |
+| `SUMIKA-PG-T1` | TEXT descriptive; L17–25; L42–50 | ACCEPT descriptive pattern. Choosing time and small craft are valued activities; newness and still wanting more retain pressure. |
+| `SUMIKA-PG-E1` | E; L29–40; L60–65 | STRENGTHEN bounded representation; recovery OPEN. Acceptance and becoming coexist; Dear025’s unenjoyed accomplished live prevents a completed cure. |
+| `SUMIKA-PG-E2` | E; L17–25; L42–50 | PRESERVE differentiated fashion model. Event020 establishes learned pleasure and practical economy. No lyric-derived weekly routine, possessions or nail-art skill. |
+| `SUMIKA-PG-E3` | E; L42–50, tested against Support3-0111 | REJECT hypothetical perfect-privacy extrapolation only. Patient cosmetic teaching coexists with unauthorized photo disclosure and Lilja’s protest. No established claim is falsely retracted. |
+| `SUMIKA-PG-E4` | E; L29–34; L60–65 | PRESERVE relationally bounded self-will. Dear025’s particular complaint to Temari does not establish solitude, permanent liberation or disregard for everyone. |
+| `SUMIKA-PG-O1` | F / OPEN; Complete L1–66 | OPEN. Day, speaker, addressee, collection, recurring routine, voice, arrangement and motion remain unestablished. |
+| `META-SUMIKA-PG-B` | S2 / B; Official work and retained description L3 | ACCEPT bounded work association. Label work/credits and Sumika-named artwork plus retained naming support association; discrepant release dates remain unharmonized. |
+
+No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.

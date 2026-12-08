@@ -8,6 +8,7 @@ source_boundary: Source Lock 1.2 and separately identified Carbon audiovisual wi
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: '2026-11-25'
 ---
 
@@ -52,3 +53,11 @@ Sumika’s warming reply to the rehearsal proposal and her qualified description
 The three blind accounts and the later observer’s neutral impression put piano under the spoken invitation. Two focused source-aware replays report the tail around A2 60–63 s approximately unaccompanied after a fade. The latter is the current narrowly attended report, with contrary testimony retained. W09’s complete caption 33 ms before the seam does not locate its onset. W09 shows a different right pose from W10’s left-hand chest pose. W12’s dots match LA124. LB’s two wipes leave omitted contents and story duration open. The weak laugh and sampled expression do not expose inner motive or clinical status.
 
 Own P0 Q674 and central P1 Q471/Q747 remain open. Individual Gate E remains open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160)
+
+## Supplementary lyric TEXT — Private Glitter (2026-12-06)
+
+The complete supplementary wording of **Private Glitter** makes browsing, small-scale craft and time spent choosing valuable before a final self-image is secured. Permission for an imperfect day sits beside wanting to become; the appetite for newness also allows a less reassuring reading. As a character-associated E comparison, the work strengthens ordinary chosen pleasure within Sumika’s musical representation without proving the end of fear or dissatisfaction.
+
+Event020 supplies actual learned fashion, window-shopping and deferred purchases under budget limits. Support3-0111 places patient makeup teaching beside an unauthorized photograph disclosure and Lilja’s objection: skill and care do not establish a faultless privacy ethic. Dear025 preserves an unenjoyed accomplished live, Temari’s independent judgment and Sumika’s particular complaint to her. Self-will can occur within a relationship. No nail-art skill, Sunday routine, collection, purchase, generalized disregard or completed cure is inferred from lyric nouns.
+
+[Private Glitter — complete TEXT reading](GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This is supplementary written representation, not a further Carbon perceptual observation. Existing guard IDs, pending requests and individual Gate E remain unchanged; the historical music specialist and release accounting retain their original scope.

@@ -9,12 +9,17 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 created: "2026-09-09"
 last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — recorded roles and listeners for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue delivery; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Voice acting and dialogue
+
+## Written lyric evidence and heard voice — 2026-12-06
+
+Three further complete lyric TEXT readings—[いつかのわたし — complete TEXT reading](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md)—receive written representation and narrative comparisons, not listening or sung-line allocation. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the current eight-of-twenty accepted TEXT scope. For musical representation use [the music index](GKM_MUSIC_AND_PERFORMANCE_INDEX.md); voice/register, delivery and performance still require their separately guarded witnesses. No voice claim is strengthened by the printed pronouns, parentheses, reassurance or imagined sound-world alone.
 
 Dialogue delivery, voice/register, scene acting and relation-specific performance. These links reach the specialist in each character's AV home. Use the integrated baseline and evidence/source records for the scope and limits of each reading.
 

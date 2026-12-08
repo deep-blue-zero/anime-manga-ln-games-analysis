@@ -9,6 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Sumika complete character bundle
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[SUMIKA]
 - P2[SUMIKA]
@@ -732,6 +733,14 @@ This is the audiovisual object's central future test:
 Textually, that is what the commu claims.
 
 ---
+
+## 14.4 `Private Glitter` — choosing can be a pleasure before it is a finished image (2026-12-06)
+
+The complete supplementary wording of **Private Glitter** makes browsing, small-scale craft and time spent choosing valuable before a final self-image is secured. Permission for an imperfect day sits beside wanting to become; the appetite for newness also allows a less reassuring reading. As a character-associated E comparison, the work strengthens ordinary chosen pleasure within Sumika’s musical representation without proving the end of fear or dissatisfaction.
+
+Event020 supplies actual learned fashion, window-shopping and deferred purchases under budget limits. Support3-0111 places patient makeup teaching beside an unauthorized photograph disclosure and Lilja’s objection: skill and care do not establish a faultless privacy ethic. Dear025 preserves an unenjoyed accomplished live, Temari’s independent judgment and Sumika’s particular complaint to her. Self-will can occur within a relationship. No nail-art skill, Sunday routine, collection, purchase, generalized disregard or completed cure is inferred from lyric nouns.
+
+[Private Glitter — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_09_SHIUN_SUMIKA_EVIDENCE_MATRIX.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
 
 # 15. REVERSI: relationship history becomes production material
 

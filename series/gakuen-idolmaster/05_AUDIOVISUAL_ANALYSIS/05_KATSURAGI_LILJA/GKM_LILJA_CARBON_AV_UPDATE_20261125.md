@@ -8,6 +8,7 @@ source_boundary: Source Lock 1.2 and separately identified Carbon audiovisual wi
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: '2026-11-25'
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
@@ -54,3 +55,11 @@ The qualified pictures reject clasped prayer or a continuous nod: RIGHT fist dow
 W13 and W02 show her left-hand pose for LA, and W27 and W28 a left and a right chest pose in LC. Nine central views sustain shared observed uniform features and withdraw the previous different-outfit comparison. The samples do not establish intervening movements, pixel identity or complete wardrobe continuity. In LA the final authored hide flag remains true despite W02’s visible dialogue box. In LC the opening sigh is heard. The later replay phone tap does not show the photograph.
 
 No applicable own P0 remains in the current matched ledger. Central P1 Q523 and Q658 remain open. Individual Gate E remains open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Supplementary lyric TEXT — いつかのわたし (2026-12-06)
+
+The complete supplementary wording of **いつかのわたし** turns quoted impossibility into a condition under which the next step remains possible. Its late recognition of distance already travelled qualifies a measure of the self made only from what is still missing. As a character-associated E comparison, this strengthens the range of Lilja’s musical representation; it does not establish an achieved secure self or date a change in her story.
+
+A self-promise can allow gradual growth and can demand continued proof. Dear004 and the overlapping inward Communication010 encounter preserve both resolve and the concealment of fragility; these are not two independent incidents. Event012’s costly, inefficient running and the corrective instruction, together with accepted rest in Support3-0083, keep effort governed by method and bodily limits. Support3-0042 preserves Lilja’s own wish before Sumika’s catalytic invitation. Received support remains part of the model. The song’s speaker, quoted discourager, tears and temporal address remain unbound.
+
+[いつかのわたし — complete TEXT reading](GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This is supplementary written representation, not a further Carbon perceptual observation. Existing guard IDs, pending requests and individual Gate E remain unchanged; the historical music specialist and release accounting retain their original scope.

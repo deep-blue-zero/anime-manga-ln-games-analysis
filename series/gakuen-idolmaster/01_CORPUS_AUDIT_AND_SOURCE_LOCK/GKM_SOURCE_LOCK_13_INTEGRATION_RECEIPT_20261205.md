@@ -8,6 +8,7 @@ source_boundary: "Source Lock 1.3 revision 93; historical locks and audiovisual 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 publication_state: "Reviewed continuing-branch projection; main authority effective only after merge"
 version: "1.2"
 last_updated: "2026-12-06 — Producer complete written portrait receiving and maternal undertaking precision; earlier distributed source filing preserved"
@@ -15,6 +16,12 @@ created: "2026-12-05"
 ---
 
 # Source Lock 1.3 — source acceptance and receiving receipt
+
+## Further supplementary TEXT receiving — 2026-12-06
+
+[three-work receiving and twenty bounded dispositions](GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) receives three complete arguments: [いつかのわたし — complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md). A source-first critic tested each whole argument, original wording and admitted narrative countercases; principal acceptance preserves all twenty bounded dispositions. The current semantic intake total is **eight accepted whole TEXT units of twenty**, with twelve other TEXT units undispatched. Initial availability and the earlier two-/five-unit receiving counts remain historical checkpoints. This adds no primary narrative or performed-source admission and adopts no findings from the separately inventoried 54 recordings.
+
+Distributed public receivers are the character-local operative wrappers and READMEs, three living cores and their evidence matrices, the song ledger, AV navigation and current map. Original release music specialists, inspection records and checksum-bound packages remain unchanged. The private Lilja, Rinami and Sumika monographs and Music11 receivers are explicitly pending separate complete-body/source-map integration and review, not silently certified by this receipt. Guards/answers remain 164/213; 11 P0 and 13 central P1 remain pending; six numbered monographs remain accepted and seven pending; individual Gate E and Gates F/G remain OPEN. Publication and audited merge require their own actual integration transaction.
 
 The complete bounded textual delta has received independent source-aware review and principal adoption. This receipt separates that acceptance from distributed maintenance, audiovisual inspection, portrait acceptance and publication. It accompanies a reviewed transaction on the continuing `series/gakuen-idolmaster` branch; it does not assert that the transaction has already merged. Main authority advances through the accepted merge, its exact-head audits and the canonical [current-state map](../CURRENT_STATE_AND_CORPUS_MAP.md). Source reading at the locally admitted boundary was authorized before publication.
 

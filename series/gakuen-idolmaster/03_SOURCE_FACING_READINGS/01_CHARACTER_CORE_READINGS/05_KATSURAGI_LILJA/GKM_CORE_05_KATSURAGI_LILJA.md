@@ -9,6 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Lilja complete character bundle 
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[LILJA]
 - P2[LILJA]
@@ -265,6 +266,14 @@ Her mature stage logic is therefore not “look how hard I work.” It is:
 This is why technical improvement does not replace visible effort in her identity. Technique eventually allows effort to become less desperate and more intentional, but the act of reaching remains central.
 
 ---
+
+## Supplementary lyric TEXT — counted distance and the cost of a promise (2026-12-06)
+
+The complete supplementary wording of **いつかのわたし** turns quoted impossibility into a condition under which the next step remains possible. Its late recognition of distance already travelled qualifies a measure of the self made only from what is still missing. As a character-associated E comparison, this strengthens the range of Lilja’s musical representation; it does not establish an achieved secure self or date a change in her story.
+
+A self-promise can allow gradual growth and can demand continued proof. Dear004 and the overlapping inward Communication010 encounter preserve both resolve and the concealment of fragility; these are not two independent incidents. Event012’s costly, inefficient running and the corrective instruction, together with accepted rest in Support3-0083, keep effort governed by method and bodily limits. Support3-0042 preserves Lilja’s own wish before Sumika’s catalytic invitation. Received support remains part of the model. The song’s speaker, quoted discourager, tears and temporal address remain unbound.
+
+[いつかのわたし — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
 
 # 6. Fans: from proof of existence to a circuit of courage
 

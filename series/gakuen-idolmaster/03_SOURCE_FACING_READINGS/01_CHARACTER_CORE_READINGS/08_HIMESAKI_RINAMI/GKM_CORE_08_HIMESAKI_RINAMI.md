@@ -12,6 +12,7 @@ source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[RINAMI]
 - P2[RINAMI]
@@ -819,6 +820,14 @@ This is significant because it prevents the project from collapsing character-so
 `36℃ U･B･U` can be closely relevant to Rinami's actual romance **and** remain a crafted work whose truth depends on imagination and performance rather than one-to-one confession.
 
 ---
+
+## Supplementary lyric TEXT — a history that can keep giving direction (2026-12-06)
+
+The complete supplementary wording of **重なる夜空の痕跡に** makes layered history a source of direction while leaving the journey open. Its assertion that a song reaches someone is the lyrical speaker’s assurance, not independently observed reception. As a character-associated E comparison, this strengthens a representation of Rinami’s own ambition with relation and history still present, without declaring stable confidence or a completed future.
+
+Dear003 preserves the sincerity of earlier labor even when a presentation is corrected. Dear027 distinguishes inward competitive desire from outward togetherness and retains a changed ending without a changed earlier result. Dear031’s willingness to learn from Gekka defeats a hypothetical refusal of all comparison; Rinami’s reading of Gekka’s precise care is her appraisal, not new performance measurement. Support2-0013 supplies a long-career ideal, not lifetime completion. Venus, the companion, addressee and any allocation of parenthesized words to singers remain OPEN.
+
+[重なる夜空の痕跡に — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
 
 # 18. `Campus mode!!`: inheritance without submission to the producer's image
 

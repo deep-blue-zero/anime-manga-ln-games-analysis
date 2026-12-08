@@ -9,11 +9,16 @@ source_boundary: "Navigation to existing analytical and provenance artifacts; so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 created: "2026-09-09"
 last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # Himesaki Rinami — audiovisual analysis
+
+## Complete supplementary lyric TEXT — 2026-12-06
+
+[重なる夜空の痕跡に — complete TEXT reading](GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a complete source-facing reading, with separately admitted Japanese narrative tests and all persona/performance uncertainties retained. Its current local integration is in [the operative character wrapper](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md) and [the living core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI.md); [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the exact wording identity and bounded decisions. The original music specialist and `00_README_AND_DOCUMENT_MAP.md` remain historical deliveries. This later written evidence neither adds heard performance nor closes Gate E.
 
 ## Manifest 51 scope — 2026-12-06
 

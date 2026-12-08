@@ -8,6 +8,7 @@ source_boundary: "Source Lock 1.2 revision 88, scene- and edition-bounded paired
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
@@ -116,3 +117,11 @@ The assigned person scopes give no additional answer to a comparative speaker. S
 LB’s two presentation elisions leave their contents and elapsed fictional duration open. LB54 and LB99 have authored hide flags. LC’s reported steady backing gives no exact seam bridge. The authored footsteps are unconfirmed. W21’s blush and W23/W04’s later smile are discrete states. W06 shows a sampled smiling, palms-together state rather than a continuous gesture, literal kinship or a new formal role.
 
 Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 remain open. Individual Gate E remains open. [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Supplementary lyric TEXT — 重なる夜空の痕跡に (2026-12-06)
+
+The complete supplementary wording of **重なる夜空の痕跡に** makes layered history a source of direction while leaving the journey open. Its assertion that a song reaches someone is the lyrical speaker’s assurance, not independently observed reception. As a character-associated E comparison, this strengthens a representation of Rinami’s own ambition with relation and history still present, without declaring stable confidence or a completed future.
+
+Dear003 preserves the sincerity of earlier labor even when a presentation is corrected. Dear027 distinguishes inward competitive desire from outward togetherness and retains a changed ending without a changed earlier result. Dear031’s willingness to learn from Gekka defeats a hypothetical refusal of all comparison; Rinami’s reading of Gekka’s precise care is her appraisal, not new performance measurement. Support2-0013 supplies a long-career ideal, not lifetime completion. Venus, the companion, addressee and any allocation of parenthesized words to singers remain OPEN.
+
+[重なる夜空の痕跡に — complete TEXT reading](GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This is supplementary written representation, not a further Carbon perceptual observation. Existing guard IDs, pending requests and individual Gate E remain unchanged; the historical music specialist and release accounting retain their original scope.

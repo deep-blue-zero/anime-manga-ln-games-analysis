@@ -9,6 +9,7 @@ source_boundary: GAKUMAS V2 Source Lock 1.0 — Lilja complete character bundle;
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: '2026-08-15'
 version: "2.1"
 revised: "2026-11-15"
@@ -126,3 +127,18 @@ The rows below receive revision88 recordings without replacing historical claim 
 | LILJA-C30 | PRESERVE unfinished authorship and STRENGTHEN scene-local agency | Q735 preserves peer catalysis without abolishing Lilja’s initiative. Q769 adds willingness to ask about contact while homesickness remains; no completed call or recovery. |
 
 [Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Complete supplementary lyric TEXT — いつかのわたし (2026-12-06)
+
+[いつかのわたし — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). Original physical coordinates belong to `GKM-LYR13-288411048d21` (L1–42); prior core claim confidence and falsification targets remain unchanged. The table receives the new representation argument, not new S1 conduct or direct performance.
+
+| New claim | Role / original locus | Disposition and adverse control |
+| --- | --- | --- |
+| `LILJA-IW-T1` | TEXT descriptive; L3–6; L8–12; L18–27; L35–39 | ACCEPT descriptive pattern. Impossibility changes from quoted judgment to a condition; incremental continuation retains difficulty. |
+| `LILJA-IW-E1` | E; L30–32 against L1–6 | STRENGTHEN repertoire comparison; PRESERVE unfinished state. Counted distance qualifies deficit; Dear004 and Communication010 inward doubt are overlapping perspectives, not independent incidents or achieved security. |
+| `LILJA-IW-E2` | E; L8–12; L23–27; L35–42 | PRESERVE governed effort; consequence OPEN. Self-promise may permit growth or demand proof; Event012 ineffective strain/correction and Support3-0083 rest prevent unlimited-effort authorization. |
+| `LILJA-IW-E3` | E; L15–27; L35–42 | PRESERVE initiative and received support. Self-address cannot erase Support3-0042’s own wish before invitation or Dear004’s explicitly received support. |
+| `LILJA-IW-O1` | F / OPEN; Complete L1–42 | OPEN. Speaker, quoted discourager, tears, dated event and final time-direction remain unassigned; no performed observation. |
+| `META-LILJA-IW-B` | S2 / B; Official work and retained description L3 | ACCEPT bounded work association. Label work/credits and Lilja-named artwork, with retained NexTone metadata naming Lilja, support work association only. |
+
+No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.

@@ -12,6 +12,7 @@ source_revision: 88
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 version: "2.1"
 revised: "2026-11-15"
@@ -159,3 +160,19 @@ The new performance predicates are inherited from three frozen media-first accou
 | RINAMI-C04/C05/C06 | REVISE care and role scope | Q763’s conditional invitation, limited equivalence and remembered compliment and Q769’s hedged inference and playful hypothetical warrant local reciprocity. Neither establishes hidden motive, literal kinship, or a formal persona adoption. |
 
 [Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## Complete supplementary lyric TEXT — 重なる夜空の痕跡に (2026-12-06)
+
+[重なる夜空の痕跡に — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). Original physical coordinates belong to `GKM-LYR13-5276741dbc6c` (L1–58); prior core claim confidence and falsification targets remain unchanged. The table receives the new representation argument, not new S1 conduct or direct performance.
+
+| New claim | Role / original locus | Disposition and adverse control |
+| --- | --- | --- |
+| `RINAMI-KY-T1` | TEXT descriptive; L7–20; L23–27; L46–58; L16 versus L52 | ACCEPT descriptive pattern. Layered history and the changed swimming phrase supply direction without completed comprehension. |
+| `RINAMI-KY-E1` | E; L7–20; L46–58 | STRENGTHEN repertoire comparison; PRESERVE sincere prior labor. Dear003’s corrected presentation does not make earlier effort unreal or abolish production and rehearsal. |
+| `RINAMI-KY-E2` | E; L14; L29–36; L43; L47 | STRENGTHEN bounded comparison; durability OPEN. Dear027’s inward ambition and outward togetherness coexist; asserted reception is not verified and an earlier failed result remains failed. |
+| `RINAMI-KY-E3` | E; L7–11 | REJECT hypothetical all-comparison extrapolation only. Dear031’s comparative learning survives a refusal to compare herself with passers-by. No previously established repository claim is retracted. |
+| `RINAMI-KY-E4` | E; L38–58 | PRESERVE prospective long-career ideal. Support2-0013’s contrasting career ideals support an open future, not an accomplished lifetime. |
+| `RINAMI-KY-O1` | F / OPEN; Complete L1–58 | OPEN. Venus, companion, addressee, biography, religion, sung-role allocation and edition equality remain unbound. |
+| `META-RINAMI-KY-B` | S2 / B; Official work, MONACA entry and retained description L3 | ACCEPT bounded work association. Official work/credits, explicit MONACA work entry and retained metadata naming Rinami do not identify a sung role or addressee. |
+
+No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.
