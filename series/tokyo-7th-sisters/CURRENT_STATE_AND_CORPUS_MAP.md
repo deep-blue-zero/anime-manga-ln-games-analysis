@@ -4,7 +4,7 @@ artifact_id: T7S_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: Tokyo 7th Sisters
 generation: V1
-version: "12.170.1"
+version: "12.170.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ do_not_use_as_literary_evidence: true
 source_boundary: "c20260909-r484; complete 235-document 2034 Main horizon plus first 280 non-Main i-n-g episodes / T7S_B0080–T7S_B0181 are reconstructed and integrated; remaining 2034 non-Main stays routed; 2053 and crossover semantics remain gated; Intimacy current aggregate 349 primary documents/49 family portfolios through T7S_B0230; Short current aggregate45independent primary messages throughT7S_B0232; B0231first3known-exposure history retained; B0240 closes two complete Event portfolios501010101and501010201; all previous source/chronology qualifications retained; B0241 closes two complete Event portfolios502010301and502010401; all previous source/chronology qualifications retained; B0242 closes complete three-chapter Event family200240/502010501-503; all previous source/chronology qualifications retained; B0243 closes fifteen complete Event documents in three original five-chapter families200250/200260/200270; all original chronology, exposure and modality qualifications retained; B0244 closes fourteen complete Event documents in separate original families200280/200290/200300 (5/4/5); all prior chronology, exposure and modality qualifications retained; B0245 closes fifteen complete Event documents in original families200310/200320/200330 (5/5/5), with explicit camp front/back continuity and all prior chronology/exposure/modality limits retained; B0246 closes fifteen complete Event documents in original families200340/200350/200360 (5/5/5); prior source, chronology and modality limits retained; B0247 closes eleven complete Event documents in original families200370/200380/200390 (2/5/4); prior source, chronology and modality limits retained; B0248 closes fifteen complete Event documents in original families200400/200410/200420 (5/4/6); prior source, chronology and modality limits retained; B0249 closes seven complete Event documents in original families200430/200440/200450 (2/1/4); prior source, chronology and modality limits retained; B0250 closes five complete Event documents in original families200460/200470/200480 (1/2/2); prior source, chronology and modality limits retained; B0251 closes eight complete Event documents in original families200490/200500/200510 (2/2/4); prior source, chronology, modality and erratum limits retained; B0252 closes three complete single-document Event families200520/200530/200540; prior source, chronology, modality and erratum limits retained; B0253 closes original Event family200550/all6chapters; prior source, chronology, modality and erratum limits retained; B0254 closes complete original Event family200560/all6chapters; prior source,chronology,modality and erratum limits retained; B0255 closes complete original Event family200570/all6chapters; prior source,chronology,modality and erratum limits retained; B0256 closes complete original Event family200580/all6chapters; prior source,chronology,modality and erratum limits retained; B0257 closes complete original Event family200590/all6chapters; prior source,chronology,modality and erratum limits retained; B0258 closes complete original Event family200600/all6chapters; prior source,chronology,modality and erratum limits retained; B0259 closes complete original Event family200610/all6chapters; prior source,chronology,modality and erratum limits retained; B0260 closes the single original Event family NM-EVENT-200620, episode 519026601 through P243 under the 2034 source boundary"
 architecture_lifecycle: EVOLVING
 created: 2026-09-09
-last_updated: 2026-11-17
+last_updated: 2026-12-08
 project_initialization:
   status: canonical
   architecture_lifecycle: EVOLVING
@@ -87,6 +87,8 @@ major_story_structures:
 ---
 
 # Tokyo 7th Sisters — current state and corpus map
+
+西園ホノカ (にしぞの ホノカ) is **Nishizono Honoka**, or **Honoka Nishizono** in Western name order, of Le☆S☆Ca. Use this reading for `IDENTITY-0083` / `CHAR-0063` throughout the project. The [identity erratum](09%20Audits%20and%20Manifests/T7S_NISHIZONO_HONOKA_IDENTITY_ERRATUM_01.md) corrects the full name in B0160 and B0248 and maps the preserved local join key to the existing discovery subject.
 
 Current correction: [B0244 Musubi departure erratum01](09%20Audits%20and%20Manifests/T7S_B0244_MUSUBI_DEPARTURE_ERRATUM_01.md) qualifies the frozen reading's line1039 and current REL-1652 through REV-0044: Musubi announces departure; completion is not established. SourceLock12.153 retains the B0244/1014primary/1101consumed boundary and all original known-then receipts.
 
