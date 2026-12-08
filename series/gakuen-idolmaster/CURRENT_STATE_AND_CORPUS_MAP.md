@@ -16,6 +16,14 @@ lilja_individual_portrait: "2026-12-07 · COMPLETE_AT_BOUNDARY. Q658 was the fin
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+<a id="full-series-reading"></a>
+
+## The full-series reading
+
+The [series synthesis](09_FINAL_READER_FACING_SYNTHESIS/01_FULL_SERIES_SYNTHESIS_STORY_THEMES_AND_ARGUMENT.md) asks what a result lets others judge and who still has a decision to make. The [story guide](09_FINAL_READER_FACING_SYNTHESIS/02_STORY_ARCHITECTURE_CONTINUITY_BRANCHES_AND_TIMELINE.md) shows which events can be placed in order, where a recollection changes the sequence, and where different routes remain compatible. The [independent adversarial audit](09_FINAL_READER_FACING_SYNTHESIS/GKM_FINAL_ADVERSARIAL_AUDIT.md) tests both readings against institutional, musical and relationship counterexamples.
+
+The [comparative reference matrices](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) index the supporting cases, unresolved propositions and their revision triggers. The [December recording reconciliation](05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md) traces all seventy proposals from the independent review to their published outcomes. Historical checkpoint counts below refer to the evidence available at each named checkpoint.
+
 <a id="ten-specialist-studies"></a>
 
 ## The ten specialist studies
@@ -480,8 +488,8 @@ The completed historical phases retain their declared source boundaries. The dat
 | 6 — Relationship/Ensemble Synthesis | **COMPLETE at Source Lock 1.2** — Relationship Systems I and II, side-character synthesis, Rinha crosswalk, dated evidence matrix and independently reviewed dossier | [Kaya Rinha dossier](06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) and [gate receipt](05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md) |
 | 7 — Definitive Character Monographs | **COMPLETE at the present admitted boundaries. All thirteen numbered monographs are accepted.** Rinha’s Phase 6 dossier and the supplementary portraits retain their separate person-level decisions. | [Qualification and readiness](07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_CHARACTER_QUALIFICATION_AND_READINESS.md) |
 | 8 — Thematic/Institutional Synthesis | COMPLETE at this admitted boundary, with all ten independently reviewed studies | [All ten studies](#ten-specialist-studies) |
-| 9 — Full-series/adversarial audit | PENDING | `09_FINAL_READER_FACING_SYNTHESIS/` |
-| 10 — Legacy reconciliation/indices/release | PENDING — Document 27 is an active provisional comparative reference | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
+| 9 — Full-series/adversarial audit | COMPLETE at the admitted boundary | [Series synthesis, story architecture and independent audit](#full-series-reading) |
+| 10 — Legacy reconciliation/indices/release | Legacy reconciliation and Document 27 complete at this boundary. Release verification pending | [Document 27](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_OPEN_QUESTIONS_AND_LIMITS.md) · [Sources and scope](10_RELEASE_MANIFEST_AND_ARCHIVE/27_COMPARATIVE_REFERENCE_MATRICES_SOURCE_AND_SCOPE.md) |
 
 ## Phase 3 character state
 
