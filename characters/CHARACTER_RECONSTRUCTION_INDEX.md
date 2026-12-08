@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 314; `STALE` 8; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 313; `STALE` 8; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -41,7 +41,6 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`konosuba`](reconstruction_index/konosuba.md) | 45 | 45 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 2 | 3 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
-| [`makeine`](reconstruction_index/makeine.md) | 1 | 1 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
 | [`monogatari-series`](reconstruction_index/monogatari-series.md) | 2 | 2 |
@@ -213,7 +212,6 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:robota@television-anime` | [`lycoris-recoil-robota-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-robota-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:tokuda-kazuhiko@novels` | [`lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `CANDIDATE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
-| `makeine:hakamada-sousuke@light-novel` | [`makeine-hakamada-sousuke-light-novel-narrow-monograph-20261206-01`](reconstruction_index/makeine.md#makeine-hakamada-sousuke-light-novel-narrow-monograph-20261206-01) | `CANDIDATE` | `C` | `a0beabd92822fcd8452da0249663458ea8380ca3` |
 | `mass-effect:commander-shepard@paragon-player-archetype` | [`mass-effect-paragon-shepard-archetype-20261023-01`](reconstruction_index/mass-effect.md#mass-effect-paragon-shepard-archetype-20261023-01) | `CANDIDATE` | `D` | `c5166e2059fd671dcaac2283fd72b4c04f88be06` |
 | `mass-effect:commander-shepard@renegade-player-archetype` | [`mass-effect-renegade-shepard-archetype-20261109-01`](reconstruction_index/mass-effect.md#mass-effect-renegade-shepard-archetype-20261109-01) | `CANDIDATE` | `D` | `5aa25a60a918015bb973776732340cf205f9d39e` |
 | `medalist:inori-yuitsuka@manga` | [`medalist-inori-yuitsuka-manga-v01-v15-monograph-20261118-01`](reconstruction_index/medalist.md#medalist-inori-yuitsuka-manga-v01-v15-monograph-20261118-01) | `CANDIDATE` | `C` | `3fe7c1f414e92b3555444bd1342cc3bb13fe0b26` |
