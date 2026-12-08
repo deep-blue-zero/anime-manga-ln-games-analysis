@@ -17,6 +17,13 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Katsuragi Lilja — audiovisual analysis
 
+## The spectator in the back row — 2026-12-07
+
+Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending. The recording supports the request and its audience rationale; rehearsal execution and audience response are open.
+
+[Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
+
+
 ## Complete supplementary lyric TEXT — 2026-12-06
 
 [いつかのわたし — complete TEXT reading](GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a complete source-facing reading, with separately admitted Japanese narrative tests and all persona/performance uncertainties retained. Its current local integration is in [the operative character wrapper](GKM_LILJA_CARBON_AV_UPDATE_20261125.md) and [the living core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KATSURAGI_LILJA/GKM_CORE_05_KATSURAGI_LILJA.md); [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the exact wording identity and bounded decisions. The original music specialist and `00_README_AND_DOCUMENT_MAP.md` remain historical deliveries. This later written evidence neither adds heard performance nor closes Gate E.

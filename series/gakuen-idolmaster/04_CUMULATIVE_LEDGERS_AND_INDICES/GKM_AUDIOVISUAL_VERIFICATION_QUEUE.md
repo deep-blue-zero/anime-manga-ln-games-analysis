@@ -14,6 +14,15 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # AUDIOVISUAL VERIFICATION QUEUE
 
+## Manifest 52 and Rinami’s two additional P0 answers — 2026-12-07
+
+Manifest 52 adds one numbered P1 answer for Katsuragi Lilja. The numbered subtotal through 52 is **165 guards / 214 answers** (158 P0, 56 P1), with 11 own P0 and 12 central P1 pending in that numbered inventory. Including the previous four nonnumbered guards and five answers yields **169/219**. Two further nonnumbered Rinami P0 answers bring the **inclusive total to 171 guards / 221 answers** (163 P0, 58 P1), with **6 own P0 / 10 central P1** remaining. The two Rinami answers each count once. The original-frame checks for Mao and Tsubame add zero dialogue guards.
+
+Lilja P1 Q523 is received under numbered guard 52/A. P1 Q658 remains. Rinami P0 Q736 and Q797 are received individually through the focused, nonnumbered transaction. No own P0 remains for her. Four central P1 questions remain, Q629/Q631/Q633/Q745. The earlier numbered assignment for those two P0s is not a second receipt.
+
+[Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+
 > **Revision record — v2.8, 2026-11-15 (source-to-analysis audit corrections).** Adds [Source-to-analysis audit routing — 2026-11-15](#source-to-analysis-audit-routing--2026-11-15). The earlier `last_updated` value read "2026-11-07 — AV-DIA-SAKI-007 registered as P2 optional (Saki core v2.1 correction); RINHA-AV-20260911 state unchanged". No closed character queue is edited or reopened, and the Rinha gate stays open.
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.

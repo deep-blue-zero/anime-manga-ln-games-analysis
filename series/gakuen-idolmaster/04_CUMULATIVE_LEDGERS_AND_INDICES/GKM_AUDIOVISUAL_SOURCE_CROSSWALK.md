@@ -900,3 +900,9 @@ All times are seconds. The first interval is on the full upload. The next column
 | [Sumika and Temari collecting supplies](https://www.youtube.com/watch?v=uvsx8rPKSkw&t=76s), 3-0036 part 02, Q747 for each | [76.951,158.690) | [9.785,91.522) | [13,24), [29,33), [35.5,44.5), [48,52), [52,69), [69,79), [79,91) |
 
 The reviewers received the mixed sound and sampled displayed images within these finite excerpts. The original child rates are nominally 30, 60, 30 and 30 frames per second in table order. The approximately one-image-per-second reviewer display limits conclusions about gestures and contacts. The same cue delivered twice is one distinct clip. Earlier witnesses and later replays are identified in the [received decisions](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers).
+
+## Three revision 88 guards and a revision 93 picture check — 2026-12-07
+
+52/A is XEmmMRaYPdI [493,581.100) s. Q736 is yjEeT3cdIDI (first/last attended parent picture 212/305.100 s). Q797 is Ux_vBnK4wIY (234.533/355.833 s). For Mao 023 the separate UAaemEktREU samples near 136, 267.021, 564.022 and 567.022 s concern a revision 93 communication and add no dialogue guard.
+
+[Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)

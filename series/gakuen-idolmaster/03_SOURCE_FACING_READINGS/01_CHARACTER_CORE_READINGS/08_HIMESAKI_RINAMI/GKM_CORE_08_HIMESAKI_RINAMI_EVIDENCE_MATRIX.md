@@ -176,3 +176,9 @@ The new performance predicates are inherited from three frozen media-first accou
 | `META-RINAMI-KY-B` | S2 / B; Official work, MONACA entry and retained description L3 | ACCEPT bounded work association. Official work/credits, explicit MONACA work entry and retained metadata naming Rinami do not identify a sung role or addressee. |
 
 No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.
+
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+Q736 tests whether tenderness in an unnamed chocolate gift identifies its recipient. The juxtaposed coda suggests Mao; Rinami supplies no name. Q797 tests whether Rinami calls the tears pride. The tear effects, close view and heard interruption support welling; the explicit meaning belongs to Mao.
+
+[Rinami’s two support-scene decisions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)

@@ -1639,5 +1639,12 @@
       }
     ],
     "historical_index_fields_retain_previous_scope": true
+  },
+  "receiving_20261207_manifest52": {
+    "decision": "Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending.",
+    "current_receiving": "../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md",
+    "delta_guards": 1,
+    "delta_own_answers": 1,
+    "individual_gate_E": "OPEN"
   }
 }

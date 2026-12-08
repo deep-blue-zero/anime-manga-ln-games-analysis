@@ -689,3 +689,9 @@ These four own answers use three physical guards; the shared RB guard is counted
 | Q738, Sena | The focused reviewer distinguishes a short exhale during the unfinished to-do list and a fuller one after tea is accepted. The closing refusal hesitates audibly. | Duration and exact end of the refusal, treatment after the cap and the private motive for refusing. [Council room](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) |
 
 These are attributed hearings of the mixed program audio over the listed cue intervals. No stem, calibrated breath measurement or continuous facial track was examined for these answers. [Exact windows](GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings)
+
+## Three guarded speech contrasts — 2026-12-07
+
+Lilja’s softer address becomes steadier as she identifies a back-row spectator. Rinami’s Q736 description is hushed and voiced; the Ume turns have no heard matching voice in this capture. In Q797 Rinami shifts from remembering to a caught question. The later short breath cannot safely be assigned to her. Tsubame’s sob-like Mao 023 delivery comes from the prior listener; the new two original pictures supply expressions only.
+
+[Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)

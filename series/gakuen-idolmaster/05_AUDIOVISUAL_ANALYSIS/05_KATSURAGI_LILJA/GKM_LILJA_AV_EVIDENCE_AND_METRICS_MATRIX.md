@@ -113,3 +113,9 @@ Supported by `桜フォトグラフ`, N.I.A. proof obligation, and Dear 037. Cou
 The integrated thesis is stable:
 
 > **courage made circulatory through permeable world-making.**
+
+## The spectator in the back row — 2026-12-07
+
+Q523: L42→L70/75→L90/94 supports a change in communicative stance, heard over one bounded guard. The visible hand near the chest at 547 s cannot decide motive. The revised show was never shown in this scope.
+
+[Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)

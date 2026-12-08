@@ -13,6 +13,15 @@ last_updated: '2026-11-25'
 
 # Arimura Mao audiovisual reconciliation
 
+## Mao’s glasses and her cool-down — 2026-12-07
+
+At about 136 s in Mao 023 part 01, Mao’s central outfit has dark lenses with thin gold-tone rims, a dark jacket and a tied purple ribbon. The illustrated side panels depict other outfits. The frame establishes appearance only.
+
+At about 267.021 s in the Mao 023 upload (part 02 child 17 s), Mao’s upturned face is seen from above against wooden flooring as she cools down. Her own L50 statement, sitting and reclining cues, downward camera and near-floor position at L52–58 support lying back to recover. The close shot cannot show the full body or establish how she moved into the pose.
+
+[Mao 023 original-frame controls](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
 ## Dear 022 and the difference between a cue and a heard performance

@@ -11,6 +11,15 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Katsuragi Lilja — guarded dialogue and sonic scope
 
+## The spectator in the back row — 2026-12-07
+
+Lilja first judges the venue more usable than she expected (L42). Rinami identifies its lateral room (L50/58). Lilja pauses over her senior address and the request to change choreography and fanservice (L70/75). Her steadier explanation identifies the people in the back row as the reason for enlarging the gestures (L90/94). China endorses the change and Rinami proposes rehearsal (L106/113). The guard ends before the following day’s show.
+
+Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending.
+
+[Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
+
+
 The selected exchanges show how Lilja chooses a teachable task, responds to an unseen audience, and borrows a friend’s way of offering care.
 
 The admitted Japanese text and prior independent native mixed-audio observations are the basis of the following claims. The sampled pictures support local staging. They do not supply continuous motion. Original and excerpt clocks and attribution are in the recording index. [Recording index](GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)

@@ -14,6 +14,15 @@ last_updated: "2026-11-25; 2026-12-03 — Manifest 41 scoped support receiving; 
 
 # Himesaki Rinami — current audiovisual findings
 
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient. Rinami recalls the three years at Hatsuboshi, lists late lessons and council events, and interrupts herself (L158/173). Her caught question accompanies a change from the oblique shot to a face with bright lower-eye rims. The paired filled-tear effects and Mao’s words support depicting her eyes as welling. Mao calls the tears evidence of three years’ work (L185). The closing concert is already scheduled (L27). Sena describes it as encouragement for the juniors and invites the seniors to make it a fine concert together (L192/203). Rinami’s own explanation of the tears remains open.
+
+The two focused P0 predicates are received. Central P1 Q629/Q631/Q633/Q745 remain pending.
+
+[Rinami’s two support-scene decisions](GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+
 ## Recovered original performances and the limit of the hearing
 
 Four native game stage programs received paired performance observations across eight overlapping pieces of registered original media. Earlier compact whole-stage matches contribute the same historical encoded audio at the stated clocks. These are four inherited editions with new paired review, rather than eight fresh performances. Remove the earlier Rinami aid attribution on SRC-0049. The retained source constitutes a different witness. The two scored older supportive statements under SRC-0051 can retain applicable exact-audio/clock status within their bounded comparison; they do not replace the independently sealed E021 request.

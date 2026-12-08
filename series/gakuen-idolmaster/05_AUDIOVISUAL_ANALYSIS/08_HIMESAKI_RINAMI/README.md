@@ -16,6 +16,13 @@ last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving; 
 
 # Himesaki Rinami — audiovisual analysis
 
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+The two focused P0 predicates are received. Central P1 Q629/Q631/Q633/Q745 remain pending. Q736 separates tender speech from the edit suggesting Mao. Q797 distinguishes visible welling and the audible interruption from Mao’s interpretation.
+
+[Rinami’s two support-scene decisions](GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+
 ## Complete supplementary lyric TEXT — 2026-12-06
 
 [重なる夜空の痕跡に — complete TEXT reading](GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a complete source-facing reading, with separately admitted Japanese narrative tests and all persona/performance uncertainties retained. Its current local integration is in [the operative character wrapper](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md) and [the living core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI.md); [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the exact wording identity and bounded decisions. The original music specialist and `00_README_AND_DOCUMENT_MAP.md` remain historical deliveries. This later written evidence neither adds heard performance nor closes Gate E.

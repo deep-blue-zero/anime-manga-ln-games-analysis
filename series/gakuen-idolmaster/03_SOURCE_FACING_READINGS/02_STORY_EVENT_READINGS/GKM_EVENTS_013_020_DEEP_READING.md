@@ -437,7 +437,7 @@ China then suggests researching Hiroshima itself so the MC can be locally respon
 
 ## 4.3 Lilja's audience imagination becomes stagecraft
 
-At the venue, Lilja notices that the stage is wider than expected and proposes changing gesture and fanservice scale so people in the back can see clearly.
+At the venue, Lilja says the stage gives them more room to work than she expected (L42). Rinami singles out the lateral space (L50/58). Lilja addresses her senior cautiously before asking to change the choreography and fanservice (L70/75). Her delivery steadies as she offers a concrete criterion at L90/94. A person in the back row should be able to see. [Heard proposal and rehearsal limits](../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
 
 Lilja's proposal extends her attention from executing the movement to what a person at the back can see. China endorses the idea and Rinami suggests trying it in rehearsal (`adv_event_015_main-03` L42–113).
 

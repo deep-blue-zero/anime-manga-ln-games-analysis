@@ -60,3 +60,9 @@ This addendum routes Phase-3 textual claims through the complete audiovisual pas
 ## Guarded council dialogue — 2026-11-26
 
 Tsubame directs Ume to finish collecting the paperwork. Her recorded recollection of entrusting the school to the juniors differs from her present questions about their readiness. Her concern leaves the graduation decision outside this exchange. [Guarded Event 025 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT_025_COUNCIL_SUCCESSION_PERCEPTUAL_ADJUDICATION_20261125.md) Check the report for the prop, hearing and graduation limits.
+
+## Responding to the revenge scene — 2026-12-07
+
+Around 564.022 and 567.022 s (part 03 child 116 and 119 s), Tsubame comments to Arimura about the film’s final revenge scene on the evening shopping street. The first picture has a strained, downturned expression. The second shows a more open, smiling mouth with bright reflections at the eyes. Earlier listeners described sob-like delivery. The pictures establish expressive change across the two samples. A separate droplet, visible track, identified tear mechanism and what happened between the pictures remain open. The addressee and subject of the reaction identify an exchange about acting. They do not establish a general propensity to cry.
+
+[Mao 023 original-frame controls](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)

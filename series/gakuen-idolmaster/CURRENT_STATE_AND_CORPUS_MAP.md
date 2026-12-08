@@ -15,6 +15,15 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # GAKUEN IDOLMASTER V2 — CURRENT STATE AND CORPUS MAP
 
+## Lilja’s Hiroshima rehearsal and Rinami’s two support scenes — 2026-12-07
+
+Manifest 52 adds one numbered P1 answer for Katsuragi Lilja. The numbered subtotal through 52 is **165 guards / 214 answers** (158 P0, 56 P1), with 11 own P0 and 12 central P1 pending in that numbered inventory. Including the previous four nonnumbered guards and five answers yields **169/219**. Two further nonnumbered Rinami P0 answers bring the **inclusive total to 171 guards / 221 answers** (163 P0, 58 P1), with **6 own P0 / 10 central P1** remaining. The two Rinami answers each count once. The original-frame checks for Mao and Tsubame add zero dialogue guards.
+
+Lilja has no outstanding own P0 and retains central P1 Q658. Rinami has no outstanding own P0 and retains central P1 Q629, Q631, Q633 and Q745. Their individual Gate E reviews and corpus Gates F/G remain open. Six numbered portraits were public when the audiovisual review was decided. The separate publication of Temari and Sena brings the branch to eight. These scene decisions award no additional character acceptance.
+
+[Lilja’s Hiroshima staging decision](05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+
 ## Temari, Sena and two complete lyric readings — 2026-12-07
 
 The definitive character studies of [Tsukimura Temari](07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Juo Sena](07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) bring the historical numbered roster to **eight of thirteen**. Temari’s portrait follows the conditions under which she voices a desire, accepts care or keeps a refusal in force. Sena’s portrait tests the reach of her professional judgment against the different answers other people give her. Their individual Gate E reviews passed at the source boundaries specified in each portrait. The other five numbered assignments and corpus Gates F and G remain open.

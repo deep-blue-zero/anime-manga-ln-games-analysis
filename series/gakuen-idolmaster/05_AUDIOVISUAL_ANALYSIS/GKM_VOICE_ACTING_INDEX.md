@@ -153,3 +153,9 @@ Temari's Q677 separates differently prompted modesty, courteous replies and inwa
 The guarded performance readings distinguish Lilja’s ready assurance from self-doubt, Sumika’s changing denials from her own disclosure, and Rinami’s conditional invitation and later assessment from the other speakers’ states. The heard sigh, weak laugh and later tap correction keep their own channels. No group-wide inner flags, hidden-motive resolution or unguarded recovery follows.
 
 [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Lilja’s venue proposal and Rinami’s two support dialogues — 2026-12-07
+
+One numbered Hiroshima staging case and two independently received support scenes. Lilja’s senior address and audience rationale, Rinami’s hushed chocolate description, and the cut-off festival reminiscence have separate listeners, sources and speaker limits.
+
+[Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)

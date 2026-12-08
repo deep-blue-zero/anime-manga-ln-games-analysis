@@ -185,3 +185,9 @@ The complete readings and current individual-package wrappers carry substantive 
 The received support dialogue gives distinct responses for Lilja, Rinami and Sumika and files three exact recording guards. Use the three current character packages for active voice claims and the registered historical releases for their original scopes.
 
 [Katsuragi Lilja](05_KATSURAGI_LILJA/README.md) · [Himesaki Rinami](08_HIMESAKI_RINAMI/README.md) · [Shiun Sumika](09_SHIUN_SUMIKA/README.md) · [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Hiroshima staging and two Rinami support scenes — 2026-12-07
+
+The current dialogue additions cover Lilja P1 Q523 and Rinami P0 Q736/Q797. Mao 023 also has four original picture checks in its existing revision 93 communications analysis.
+
+[Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)

@@ -1374,3 +1374,13 @@ These three received answers retain their own parts and guards. They extend the 
 - Support 2-0027 part01 / Q644: drink exchange and heard address, with taste and tactical intent open.
 - Support 2-0075 part02 / Q681: explicitly earlier admiration, omitted attempt and reciprocal practice proposal.
 - [Source-aware findings and exact recording routes](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05).
+
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient.
+
+Rinami recalls the three years at Hatsuboshi, lists late lessons and council events, and interrupts herself (L158/173). Her caught question accompanies a change from the oblique shot to a face with bright lower-eye rims. The paired filled-tear effects and Mao’s words support depicting her eyes as welling. Mao calls the tears evidence of three years’ work (L185). The closing concert is already scheduled (L27). Sena describes it as encouragement for the juniors and invites the seniors to make it a fine concert together (L192/203). Rinami’s own explanation of the tears remains open.
+
+Both scenes place a limit on extrapolation. Individual gift-making does not identify a lover, and hearing Rinami lose her thread does not disclose one fixed explanation for her emotion.
+
+[Rinami’s two support-scene decisions](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)

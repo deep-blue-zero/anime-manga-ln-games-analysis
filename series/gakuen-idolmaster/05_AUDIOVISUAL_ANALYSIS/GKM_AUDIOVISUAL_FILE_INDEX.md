@@ -208,3 +208,9 @@ The complete readings and current individual-package wrappers carry substantive 
 Three exact physical guards file six separately attributed support answers. The individual current packages preserve actor, voice and relationship constraints alongside the frozen Phase 3 evidence. None extends source admission or individual Gate E.
 
 [Katsuragi Lilja](05_KATSURAGI_LILJA/README.md) · [Himesaki Rinami](08_HIMESAKI_RINAMI/README.md) · [Shiun Sumika](09_SHIUN_SUMIKA/README.md) · [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Lilja’s venue proposal and Rinami’s two support dialogues — 2026-12-07
+
+One numbered Hiroshima staging case and two independently received support scenes. Lilja’s senior address and audience rationale, Rinami’s hushed chocolate description, and the cut-off festival reminiscence have separate listeners, sources and speaker limits.
+
+[Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)

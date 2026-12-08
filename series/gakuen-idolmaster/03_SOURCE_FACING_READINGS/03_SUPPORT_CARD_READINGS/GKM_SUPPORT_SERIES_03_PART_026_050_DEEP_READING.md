@@ -590,6 +590,8 @@ Part 3 shows Mao and Rinami practicing critique because juniors will eventually 
 
 # 23. `story_0047` — Ume and Rinami: Valentine's care depends on modeling the recipient
 
+Rinami names China and Misuzu when explaining her different flavors to Ume (L25/35). Ume first asks why the flavors differ (L20). Later she exclaims about the surprisingly sweet filling (L88/100). Rinami’s reply grows quieter but remains voiced (L104/117/120). Her answer catches when Ume admires the unnamed recipient (L139/142). Mao’s sneeze in the hallway makes her a plausible referent. Rinami never identifies the recipient. [Guarded dialogue and source limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
 Ume asks Rinami what to make for Saki. Rinami begins not with “make chocolate” but with the recipient model: what does Saki actually like? Ume's first answer is herself, because Saki repeatedly says she loves Ume. Rinami laughs but keeps searching for practical variables. Ume eventually identifies high-protein food and supplements, leading to a protein-bar design rather than a generic confection.
 
 This is a clean demonstration of recipient-specific care engineering.

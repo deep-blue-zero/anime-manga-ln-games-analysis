@@ -12,6 +12,13 @@ last_updated: "2026-11-25"
 
 # Tsubame — Carbon playback corrections
 
+## Tsubame’s response after the film — 2026-12-07
+
+Around 564.022 and 567.022 s (part 03 child 116 and 119 s), Tsubame comments to Arimura about the film’s final revenge scene on the evening shopping street. The first picture has a strained, downturned expression. The second shows a more open, smiling mouth with bright reflections at the eyes. Earlier listeners described sob-like delivery. The pictures establish expressive change across the two samples. A separate droplet, visible track, identified tear mechanism and what happened between the pictures remain open.
+
+[Mao 023 original-frame controls](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+
 Use the following source and interval qualifications alongside the baseline and close readings. Times are seconds on the named recording unless written as minutes and seconds. The signed clause register separates the historical source from the edition a reviewer could inspect. [Carbon receiver reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md).
 
 ## Support 3-0086-03 records a definition and its qualification

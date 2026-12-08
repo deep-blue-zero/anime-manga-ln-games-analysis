@@ -142,3 +142,9 @@ The rows below receive revision88 recordings without replacing historical claim 
 | `META-LILJA-IW-B` | S2 / B; Official work and retained description L3 | ACCEPT bounded work association. Label work/credits and Lilja-named artwork, with retained NexTone metadata naming Lilja, support work association only. |
 
 No new observed voice, habitual behavior, date, branch outcome, privacy virtue or achieved psychological recovery is inferred. Gate E and pending perceptual claims retain their separate dispositions.
+
+## The spectator in the back row — 2026-12-07
+
+LILJA-C08 gains a counterexample to treating spectator attention as an aspiration without practical consequences. The response to a real venue led to an actionable proposal. The unseen rehearsal and absent audience response distinguish her reasoning from its effect.
+
+[Lilja’s Hiroshima staging decision](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)

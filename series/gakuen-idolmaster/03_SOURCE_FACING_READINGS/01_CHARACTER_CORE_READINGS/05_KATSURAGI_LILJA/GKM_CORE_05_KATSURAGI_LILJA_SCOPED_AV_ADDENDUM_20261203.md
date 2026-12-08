@@ -48,3 +48,11 @@ Core§§13.7/17.2 now receive those ordinary conduct and voice consequences. The
 W13 and W02 show her left-hand pose for LA, and W27 and W28 a left and a right chest pose in LC. Nine central views sustain shared observed uniform features and withdraw the previous different-outfit comparison. The samples do not establish intervening movements, pixel identity or complete wardrobe continuity. In LA the final authored hide flag remains true despite W02’s visible dialogue box. In LC the opening sigh is heard. The later replay phone tap does not show the photograph.
 
 No applicable own P0 remains in the current matched ledger. Central P1 Q523 and Q658 remain open. Individual Gate E remains open. Historical release and observations stay attributable. [Current local performance evidence](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest-51-recorded-responses--2026-12-06) · [Full adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+## The spectator in the back row — 2026-12-07
+
+Lilja first judges the venue more usable than she expected (L42). Rinami identifies its lateral room (L50/58). Lilja pauses over her senior address and the request to change choreography and fanservice (L70/75). Her steadier explanation identifies the people in the back row as the reason for enlarging the gestures (L90/94). China endorses the change and Rinami proposes rehearsal (L106/113). The guard ends before the following day’s show.
+
+Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending.
+
+[Lilja’s Hiroshima staging decision](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)

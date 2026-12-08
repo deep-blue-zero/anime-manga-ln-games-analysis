@@ -61,8 +61,7 @@
           "child": "92.667"
         }
       }
-    }
-  ,
+    },
     {
       "guard": "28/K04",
       "part": "adv_csprt-2-0058_01",
@@ -635,5 +634,12 @@
       }
     ],
     "historical_index_fields_retain_previous_scope": true
+  },
+  "receiving_20261207_two_nonnumbered_supports": {
+    "decision": "The two focused P0 predicates are received. Central P1 Q629/Q631/Q633/Q745 remain pending.",
+    "current_receiving": "GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md",
+    "delta_guards": 2,
+    "delta_own_answers": 2,
+    "individual_gate_E": "OPEN"
   }
 }

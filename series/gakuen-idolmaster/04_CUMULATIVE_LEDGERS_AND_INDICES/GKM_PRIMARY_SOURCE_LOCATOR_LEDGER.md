@@ -1946,3 +1946,13 @@ The launch chart, the promotional clothes and Tsubame’s jacket upload have rec
 | Q747, Sumika and Temari | [Supplies, invitation and public refusal](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0036_02.txt#L37-L99) · [Private qualification, explanation, teaching offer and objection](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0036_02.txt#L106-L163) |
 
 [Upload and child clocks](GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings) · [Speaker-specific receiving decisions](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#five-dialogue-answers)
+
+## New source and recording locators — 2026-12-07
+
+Hiroshima stage request and back-row rationale, Q523. [Japanese source, L42–113](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_015_main-03.txt#L42-L113) · [Recording at 8:48](https://www.youtube.com/watch?v=XEmmMRaYPdI&t=528s)
+
+Rinami’s chocolate Q736 and final festival Q797. [Japanese source, L104–169](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0047_03.txt#L104-L169) · [Recording at 4:30](https://www.youtube.com/watch?v=yjEeT3cdIDI&t=270s) · [Japanese source, L158–203](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0098_03.txt#L158-L203) · [Recording at 5:34](https://www.youtube.com/watch?v=Ux_vBnK4wIY&t=334s)
+
+Mao 023 original picture checks use UAaemEktREU in the revision 93 communication. The reclining camera/staging directions and Tsubame’s after-cinema address identify separate situations. [Japanese source, L50–60](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_02.txt#L50-L60) · [Recording at 4:27](https://www.youtube.com/watch?v=UAaemEktREU&t=267s) · [Japanese source, L192–212](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_03.txt#L192-L212) · [Recording at 9:24](https://www.youtube.com/watch?v=UAaemEktREU&t=564s)
+
+[Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)

@@ -15,6 +15,15 @@ manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three gua
 
 # Katsuragi Lilja audiovisual reconciliation
 
+## The spectator in the back row — 2026-12-07
+
+Lilja first judges the venue more usable than she expected (L42). Rinami identifies its lateral room (L50/58). Lilja pauses over her senior address and the request to change choreography and fanservice (L70/75). Her steadier explanation identifies the people in the back row as the reason for enlarging the gestures (L90/94). China endorses the change and Rinami proposes rehearsal (L106/113). The guard ends before the following day’s show.
+
+Manifest 52 supplies one P1 answer, Q523. Central P1 Q658 remains pending.
+
+[Lilja’s Hiroshima staging decision](../GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md)
+
+
 The dated claims below qualify the named passages in the Phase 3 baseline, dialogue and music specialists, and any matching row of the evidence matrix. Original releases, checksums, source inventory and inspection accounts retain their historical scope. The revision evaluates existing Carbon evidence and pinned Japanese ADV text.
 
 ## Who performs a named voice

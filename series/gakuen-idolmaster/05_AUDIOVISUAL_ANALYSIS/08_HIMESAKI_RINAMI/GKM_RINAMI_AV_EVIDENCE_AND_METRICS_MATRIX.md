@@ -103,3 +103,9 @@ The separate Q515 command question is already answered within its own guard. Its
 | DEC05-RINAMI-P0-Q681 | STRENGTHEN / REVISE edge | Earlier-lesson inward admiration, joint-practice proposal and warm acceptance. | Attempt omitted; no objective failure/gain; first in-cap end-card blend non-diegetic. |
 
 [Source-aware character findings](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](GKM_RINAMI_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
+
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+Q736: heard lowering of a still-voiced turn supported; a literal whisper, heard Ume prosody and named recipient are unsupported. Q797: visible lower-eye change and a self-interrupted phrase supported; a falling tear, sobbing, exact onset and certainty about the later breath remain open. No new acoustic measurement follows.
+
+[Rinami’s two support-scene decisions](GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
