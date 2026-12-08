@@ -260,6 +260,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
   - [`gkm-rinami-complete-audiovisual-baseline` — GKM Himesaki Rinami complete audiovisual baseline](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_COMPLETE_AUDIOVISUAL_BASELINE.md)
   - [`gkm-rinami-dialogue-voice-acting-close-reading` — Himesaki Rinami dialogue, register and voice-acting close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_DIALOGUE_VOICE_ACTING_CLOSE_READING.md)
   - [`gkm-rinami-music-mv-performance-close-reading` — Himesaki Rinami music, MV and performance close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md)
+  - [`gkm-v2-companion-himesaki-rinami` — GKM V2 source and sonic scope companion: Himesaki Rinami](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md)
   - [`gkm-v2-monograph-himesaki-rinami` — GKM V2 definitive monograph: Himesaki Rinami](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md)
 
 <a id="hisakawa-hayate"></a>
@@ -469,6 +470,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
   - [`gkm-sena-complete-audiovisual-baseline` — GKM Juo Sena complete audiovisual baseline](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md)
   - [`gkm-sena-dialogue-voice-acting-close-reading` — Juo Sena dialogue and voice-acting close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_DIALOGUE_VOICE_ACTING_CLOSE_READING.md)
   - [`gkm-sena-music-mv-performance-close-reading` — Juo Sena music, MV and performance close reading](../../series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md)
+  - [`gkm-v2-companion-juo-sena` — GKM V2 source and sonic scope companion: Juo Sena](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md)
   - [`gkm-v2-monograph-juo-sena` — GKM V2 definitive monograph: Juo Sena](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md)
 
 <a id="kanzaki-ranko"></a>
@@ -516,6 +518,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
   - `katsuragi-lilja-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-05-katsuragi-lilja` — GKM CORE 05 KATSURAGI LILJA](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KATSURAGI_LILJA/GKM_CORE_05_KATSURAGI_LILJA.md)
+  - [`gkm-v2-companion-katsuragi-lilja` — GKM V2 source and sonic scope companion: Katsuragi Lilja](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
   - [`gkm-v2-monograph-katsuragi-lilja` — GKM V2 definitive monograph: Katsuragi Lilja](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
 
 <a id="kaya-rinha"></a>
@@ -835,6 +838,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
   - `shiun-sumika-reviewed-corpus`: GAME OTHER: Current Phase-3 source-facing character core over the character-owned text corpus and admitted shared continuity evidence. Under the living-core policy (architecture §18.1, 2026-11-15) it also integrates numbered-event, support-story and other-route evidence into its body as dated, attributed additions, each kept in its own track and listed in the core's Phase-4/5 integration pointers. It is substantial but remains earlier than the planned definitive Phase-7 monograph.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
   - [`gkm-core-09-shiun-sumika` — GKM CORE 09 SHIUN SUMIKA](../../series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/09_SHIUN_SUMIKA/GKM_CORE_09_SHIUN_SUMIKA.md)
+  - [`gkm-v2-companion-shiun-sumika` — GKM V2 source and sonic scope companion: Shiun Sumika](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md)
   - [`gkm-v2-monograph-shiun-sumika` — GKM V2 definitive monograph: Shiun Sumika](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md)
 
 <a id="takagaki-kaede"></a>
@@ -882,6 +886,7 @@ Reviewed analysis subjects in the `the-idolmaster` namespace of the [Character A
 - Analytical coverage:
   - `tsukimura-temari-phase-7-monograph`: GAME OTHER: Definitive Phase-7 monograph through Temari's Dear route (D-TEMARI), Produce branches, Unit Story 01, other idols' Dear routes and separately placed events and supports at Japanese Source Lock 1.2 revision 88, plus one identified Source Lock 1.3 revision 93 written encounter (Mao communication 023 part 01) that adds no new listening, motion or sung evidence. Each track keeps its own story state; recorded and musical claims are limited to the editions it names and the separately registered ORDER FAKE and 慟哭のコンチェルト sheets.; continuity `gakuen-idolmaster-mobile-game`
 - Reviewed current evidence:
+  - [`gkm-v2-companion-tsukimura-temari` — GKM V2 source and sonic scope companion: Tsukimura Temari](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md)
   - [`gkm-v2-monograph-tsukimura-temari` — GKM V2 definitive monograph: Tsukimura Temari](../../series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md)
 
 <a id="yonai-p"></a>
