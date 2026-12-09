@@ -2308,135 +2308,113 @@ These preserve the distinct O8 §18 questions at the E8 horizon; a local act, ne
 | 15. Sharing under direct elimination | A trusted first showing occurs; durability under direct elimination pressure is untested. |
 
 ---
+<a id="s2e09-behavior"></a>
+
 ## S2E09 rules and nine-prior-state claim transitions
+
+Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E09_GPT_AUDIT_RECONCILIATION_V2_4.md), [source/clock limits](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note) and [source-specific decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e09-accepted-source-specific-records). Horizon: S1E01–S2E09; accepted after actual whole distinct criticism, same-C successor readback, and six exact terminal repairs verified by independent readback and root disposition. Canonical application and publication remain separate.
 
 ### Frozen competition model — STRENGTHEN / EXPAND
 
-`Chance Way` advances Liella!, Sunny Passion is eliminated, and Wien defeats the defending champions alone. S2E09 therefore strengthens that competitive results are real and unstable rather than ceremonial. It simultaneously preserves the frozen rule that rank is not the sovereign measure of worth. **Current formulation:** winning matters enough to change workload and strategy, but not enough to make current members interchangeable inputs that can be silently removed for probability optimization.
+Liella!’s already-known advancement and Sunny Passion’s newly reported loss give competitive consequences to different stages. A smaller roster is proposed as advantageous. The group prepares as nine despite that forecast. Neither option’s relative probability of success is demonstrated.
 
 ### Frozen connected heterogeneity / distributed authority — STRENGTHEN UNDER CONSEQUENCE
 
-The first large post-S2E08 result crisis does not collapse authority back into Kanon. Chisato owns performance calibration, Sumire proposes a roster strategy, Keke owns the decisive relationship repair, Ren handles rule/institutional checks, and the first-years articulate their own cohort position. Kanon remains integrative but not monopolistic.
+Chisato diagnoses and consults. Kanon points to progress and defends the present membership. Sumire interprets the competitive implication and proposes five. Ren asks about feasibility and names the school-wide purpose. Keke states the joy concern and requests the visit. The juniors initiate their own address. Several people change the course of the dispute.
 
 ### S2E03 Kanon result-discounting — DOWNGRADE RECURRENCE / OPEN DIRECT-DEFEAT TEST
 
-Liella! advances and Wien directly devalues Kanon's stage. Kanon does **not** answer with `たまたま` or discount the positive result; she defends Love Live! immediately. This is strong counterevidence to continuous result-discounting. A direct personal defeat by Wien has not yet occurred under the S2E09 seal, so that trigger remains OPEN.
+Kanon’s defense of the stage after success is positive local evidence. She does not use `たまたま` in that exchange. The disappointing-result antecedent remains OPEN; this episode does not establish her response after a direct loss.
 
 ### S2E03 Kinako failure-burden rule — STRENGTHEN / EXPAND PROSPECTIVELY
 
-No actual loss occurs. Kinako nevertheless joins the first-year proposal to withdraw before Tokyo regional when the junior cohort is framed as lowering victory odds. **Revision:** burden attribution can become prospective and cohort-based, not only retrospective and individual.
+Kinako participates in a prospective, cohort-level offer before a Liella! loss. Preserve the earlier actual-setback condition: this does not test a failure caused by or attributed to Kinako, nor establish global self-rejection.
 
 ### S2E06 Mei utility-conditioned belonging — STRENGTHEN / NARROW
 
-Mei responds to perceived lower competitive utility by offering stage withdrawal, not global exit from Liella! or school idols. **Current formulation:** perceived low utility can trigger task-specific self-removal; global belonging remains more durable than the earlier formulation might imply.
+Mei helps propose absence from one stage. Her S2E04 entry/self-type question and S2E06 usefulness condition remain distinct. Actual inability, performance failure and a consequent membership decision remain OPEN; no longitudinal ranking of belonging’s durability is established.
 
 ### S2E07–S2E08 institutional co-bearing — STRENGTHEN UNDER COMPETITIVE CONSEQUENCE
 
-Advancement does not cause Ren or Kanon to reclaim student-council work. Distributed support remains active and emotionally recognized.
+The school helpers receive thanks after advancement. Ren’s concern about reliance, Yae’s response and Kokono’s inclusive reply preserve the helpers’ agency. Their earlier offer and work retain value while duration, staffing and sustainable cost remain OPEN. No council-hour or interference measure is supplied.
 
 ### S2E08 first-year relevance-based authority — PRESERVE / PRESSURE
 
-Kinako's situated knowledge was creatively load-bearing in S2E08. S2E09 shows that one domain of genuine authority does not automatically erase performance hierarchy. Succession must therefore protect both facts at once: juniors can be authoritative in relevant domains while still needing development in others.
+Kinako’s E8 contribution concerned crowd observation and stage conception. The four’s E9 musical address demonstrates initiative in another setting. Neither occasion assigns future lyrics, composition or choreography authorship. The separate E8 `LLS-BHV-KINAKO-S2-006` occurrence is preserved outside this replacement.
 
 ### LLS-BHV-KANON-S2-004 — Constitutive group identity bounds result-maximizing roster optimization
 
-- **Trigger:** a proposal to improve victory odds by removing current members from the competition stage.
-- **Perceived stakes:** advancement, school/community expectations, and the meaning of Liella! as the present nine-person group.
-- **Observed response:** Kanon rejects victory achieved through a five-member redefinition: `ここにいる全員が「Liella！」なんだもん！`
-- **Rule:** when optimization conflicts with what Kanon treats as a constitutive relationship/group commitment, she can treat the identity constraint as non-negotiable rather than maximize result probability.
-- **Limitation:** does not imply all roster changes are forbidden under every practical condition.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+When teammates are proposed as strategic absentees, Kanon can make the identity of the intended victor decisive. Her own ground here is that everyone present is Liella!. The observation concerns this proposal and leaves practical absences and differentiated roles possible.
 
 ### LLS-BHV-KEKE-S2-005 — Protective nondisclosure can preserve another value while exporting burden
 
-- **Trigger:** a private high-stakes condition threatens Keke's continuation in school idols.
-- **Perceived stakes:** if the group knows, their joyful self-authored participation may become rescue labor directed at saving Keke.
-- **Observed response:** Keke refuses full-group disclosure and says she wants everyone to sing happily together.
-- **Secondary effect:** Sumire becomes the sole carrier of the hidden stake and begins making roster decisions around it.
-- **Rule:** Keke may preserve relational joy through selective nondisclosure even when doing so transfers decision burden to a confidant.
-- **Governance limitation:** once the hidden stake materially changes third-party participation decisions, secrecy becomes structurally unstable.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN.
+Keke refuses disclosure when urged to tell the group and describes the joyful activity she wants to continue. Protecting others’ motives is a credible explanation. Sumire independently acts on what she knows. The consequences of that action make an explanation relevant to others, without assigning Keke responsibility for choosing the five-person strategy.
 
 ### LLS-BHV-SUMIRE-S2-001 — Protective goal can be hidden behind a credible self-interested motive
 
-- **Trigger:** Keke's continuation appears to depend on Love Live! results and Wien raises the competitive threat.
-- **Goal:** maximize chance of winning and prevent Keke from being returned to Shanghai.
-- **Observed response:** proposes a five-second-year roster while foregrounding a genuine show-business ambition and privately preparing to be regarded as a villain.
-- **Break condition:** first-years voluntarily offer the same sacrifice; Sumire cannot accept the concrete cost.
-- **Rule:** Sumire can use a real self-interested motive as strategic cover for relational protection and tolerate negative social judgment.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Sumire can foreground a genuine professional ambition while withholding a more personal stake. She anticipates blame, proposes five, then rejects the juniors’ concrete offer and explains her attachment and wish to repay Keke. The evidence establishes her local reversal more securely than a reusable calculation of exactly when she will reverse course.
 
 ### LLS-BHV-FIRSTYEAR-S2-001 — Cohort solidarity can generate collective self-removal
 
-- **Trigger:** salient senior-junior performance gap + belief the group may lose if juniors participate.
-- **Observed response:** first-years collectively approach Sumire and offer to stand down.
-- **Rule:** strong junior cohesion can support agency while also stabilizing an inferiority/sacrifice model.
-- **Limitation:** this is task-specific; no first-year quits Liella!.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+A cohesive cohort can originate a serious offer to stand down under asymmetric information and competitive pressure. The four choose their addressee, sing and state what they will forgo. Their agency matters both in making the offer and in confronting Sumire with its cost.
 
 ### LLS-BHV-KINAKO-S2-006 — Burden attribution can become prospective
 
-- **Trigger:** evidence that the junior cohort may reduce winning probability before an actual loss.
-- **Observed response:** participates in voluntary stage withdrawal.
-- **Contrast:** S2E03 followed an actual disappointing result and involved personal causal self-blame.
-- **Rule:** Kinako's burden vulnerability can activate prospectively around anticipated competitive harm without global self-rejection.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN / EXPAND.
+Kinako takes part in an anticipated, cohort-level stage sacrifice. Preserve the earlier actual-setback condition. The E8 occurrence with the same ID, **Outsider status can become epistemic authority**, Behavior L2266–2270, remains the separate crowd-observation and stage-conception entry.
 
-### LLS-BHV-MEI-S2-002 — Utility concern first manifests as task-specific withdrawal
+<a id="lls-bhv-mei-s2-002--utility-concern-first-manifests-as-task-specific-withdrawal"></a>
 
-- **Trigger:** juniors are judged competitively weaker and victory matters intensely.
-- **Observed response:** Mei supports withdrawing from the next competition stage.
-- **Counterevidence:** she does not leave Liella! or renounce school idols.
-- **Rule:** perceived inability to contribute enough may first reduce Mei's claim to a specific task/stage rather than her entire membership.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN / NARROW.
+### LLS-BHV-MEI-S2-002 — Utility concern can inform a stage-specific sacrifice
 
-### LLS-BHV-CHISATO-S2-003 — Competition calibration can move from protected load to explicit consent
+Mei questions waiting for senior persuasion and supports the one-stage offer. Perceived usefulness may contribute alongside shared obligation to seniors and school. This does not date a first manifestation, identify a private threshold or answer how she responds after actual failure.
 
-- **Trigger:** specialist evidence that juniors are improving but not yet at a winning level.
-- **Initial response:** withholds the gap judgment and quietly adjusts training to avoid overwork.
-- **Pressure:** hidden stakes and roster sacrifice become explicit.
-- **Revised response:** asks juniors if they are ready, then begins special training for all nine.
-- **Rule:** Chisato can move from protective pacing toward harder demands when stakes are explicit and the people bearing the cost affirm participation.
-- **Limitation:** long-term safety/sustainability of this escalation remains OPEN.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+<a id="lls-bhv-chisato-s2-003--competition-calibration-can-move-from-protected-load-to-explicit-consent"></a>
+
+### LLS-BHV-CHISATO-S2-003 — Competition calibration includes consultation and a collective readiness question
+
+Chisato balances a specialist assessment with the admission that the juniors have progressed. She consults, shares a training task and later asks about readiness for nine-person preparation. Kanon declares the start and aim. The collective call supports practical uptake. Individual consent, safe pacing and results remain open.
 
 ### LLS-BHV-WIEN-S2-002 — Competitive challenge can be framed as aesthetic-legitimacy demonstration
 
-- **Trigger:** approaching direct competition with Kanon/Liella!.
-- **Observed response:** claims she will teach Kanon `本当の歌`, calls Kanon's stage `ちっぽけで くだらない`, and says Kanon will understand on competition day.
-- **Rule:** Wien may frame rivalry not merely as rank comparison but as a demonstration of what she considers aesthetically legitimate/real.
-- **Open:** criteria and motive remain unknown.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Wien makes the upcoming competition a promised demonstration of what she considers real song. She addresses Kanon personally. A specific aesthetic criterion, cause of the prior victory and general judgment about every school-idol stage remain unknown.
 
 ### LLS-BHV-NATSUMI-S2-004 — Pro-group urgency can reactivate unethical attention tactics
 
-- **Trigger:** a threatening rival appears capable of eliminating even defending champions.
-- **Goal:** protect Liella!'s chance of winning.
-- **Observed response:** proposes covert sabotage and fabricated online scandal; peers veto and nothing is executed.
-- **Rule:** Natsumi's pro-group alignment does not yet guarantee spontaneous ethical filtering of learned attention-economy tactics.
-- **De-escalation:** clear peer prohibition is currently effective.
-- **Confidence:** high for proposal; no inference of execution.
-- **Revision state:** STRENGTHEN.
+Natsumi’s pro-group activity coexists with two objectionable suggestions under rival pressure. Mei objects to both, Shiki joins the vial joke, and the second suggestion follows the first objection. Neither suggestion is implemented. The scene shows local intervention, with durable spontaneous restraint still untested.
 
 ### Keke secrecy / healthy cohesion ≠ total transparency — REVISE / GOVERNANCE BOUNDARY ADDED
 
-Prior evidence established that close relationships can remain healthy without total information symmetry. S2E09 preserves that claim but adds a boundary: **a private fact becomes group-governance relevant when decisions made around it materially impose costs on or remove participation from uninformed third parties.** This does not produce a blanket duty of disclosure; it identifies when secrecy ceases to be purely personal.
+Decisions prompted by a private concern can affect other people’s access to the stage. This case creates grounds to ask for an explanation. Sumire’s refusal and Keke’s nine-person answer precede the Shanghai explanation. The observation does not make disclosure the necessary cause of their membership defense, assign Keke authorship of the five-person strategy or create a blanket duty to disclose every private fact.
 
 ### Sumire recognition wound — STRENGTHEN REVISION
 
-Sumire's willingness to be read as selfish/villainous for Keke's sake is strong counterevidence to a model in which public recognition remains her overriding need. Recognition remains important, but relational protection can override favorable self-presentation.
+Sumire tolerates the prospect of disapproval here and can foreground a genuine professional ambition while acting on attachment. Her reversal confronts the juniors’ concrete offer and labor. Actual replacement pressure remains a different test; neither a universal reversal threshold nor a permanent cure of the recognition wound is established.
 
 ### Nine-member succession system — STRENGTHEN / EXPAND
 
-S2E09 tests whether junior inclusion survives the moment exclusion appears strategically rational. The system initially wavers but ultimately rejects both senior-imposed and junior-self-authored removal. **Current formulation:** belonging is robust when it survives high-stakes arguments that the less experienced members are competitively optional.
+Cohort initiative and unequal experience coexist with a firm claim to participation. The juniors offer a cost they would bear; Sumire refuses and Keke affirms nine before disclosure. The endpoint is preparation and collective mobilization, not demonstrated individual informed assent, safe pacing or a competitive result.
+
+### Inherited forward conditions retained through S2E09
+
+| Accepted antecedent | E9 consequence and remaining test |
+|---|---|
+| 1. Actual result, L2294 | Advancement was known at E8. E9 reconfirms and publicizes it. Placing, votes, margin and number qualifying remain unknown. Number qualifying and total entrant field are distinct. |
+| 2. Kanon if the result disappoints, L2295 | Kanon defends Love Live! after advancement and external devaluation. A disappointing result for her group remains untested here. |
+| 3. Kinako under a competitive setback, L2296 | A prospective cohort offer extends the evidence. It does not test failure caused by or attributed to Kinako. |
+| 4. Mei under uselessness/failure, L2297 | She supports missing one stage under perceived comparative disadvantage. Actual inability, performance failure and a consequent membership decision remain open. |
+| 5. Longer-term co-bearing, L2298 | Thanks and the helpers’ responses show continuing recognition. Actual duration, sustainable cost and staffing remain unmeasured. |
+| 6. Kanon’s office under sustained pressure, L2299 | The club dispute absorbs attention. There is no measurement of council hours or interference with her other work. |
+| 7. Whether Ren’s concern continues to narrow, L2300 | Renewed concern and gratitude give another occasion. They establish neither a private-shame baseline nor a narrowing trend. |
+| 8. Future junior craft authority, L2301 | The four devise an address and perform it together. Authorship of lyrics, composition or choreography and future authority in those crafts remain open. |
+| 9. Anticipating boundaries before intervention, L2302 | The rival discussion adds two proposals and local objections. Prior anticipation in privacy, trust and commercial matters remains open. |
+| 10. Earlier contract/revenue accounting, L2303 | Neither likes nor a proposed scandal accounts for earlier proceeds or settles the contract. |
+| 11. Keke’s pressure in group decisions, L2304 | Sumire’s later explanation strongly links that pressure to **her E9 roster proposal**. It supplies no retrospective cause for the E8 venue choice. Information circle, fixed date, exact threshold and enforcement remain open. |
+| 12. Wien and new evaluation evidence, L2305 | E8 established spectator evidence. E9 adds a reported win and a direct voiced challenge. Vote, criteria, personal motive, comparative winning device and future result remain open. |
+| 13. Course/material/prestige asymmetries, L2306 | School-wide identification continues. A first-/second-year performance assessment does not measure resources or prestige across courses. |
+| 14. Aria’s school choice, L2307 | Aria’s hospitality and knowledge of a café visitor leave open whether she will even sit Yuigaoka’s exam and whether she will enroll. |
+| 15. Sharing under direct elimination, L2308 | Defeated rivals initiate contact, congratulate and advise. Sensitive sharing while the two parties directly compete for survival remains untested. |
+
+The distinct E8 viewer-address and Ren-composition questions remain in the [Music forward-condition account](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation), at their own antecedents.
 
 ---
 
