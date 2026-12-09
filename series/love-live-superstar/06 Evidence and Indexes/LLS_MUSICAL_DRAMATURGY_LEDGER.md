@@ -264,9 +264,14 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | [`LLS-MD-S2E06-02`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-02) | S2E06 | viewed item → harder target/present difficulty → Chisato summer conditional/Kanon deadline assurance → one undertaking in the junior exchange, with planning/competition rationale → later concern/challenge | juniors; Chisato task authority; Kanon phrase completion; Ren supplement; Natsumi challenger | choreography_or_performance_preparation + audition_or_evaluation + hybrid | M3 changed assignment; M2 challenge subdivision | actual task changes; no receipt/mastery/parity or necessary recommitment; co-timed E349/350/color do not allocate owners | Text/still/existing reports + Early R03 attributed phrase map; clipped Ren tail and later planning/competition rationale with one undertaking retain their own channels; no three individual pledges are transcribed; no AM promotion |
 | [`LLS-MD-S2E06-03`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-03) | S2E06 | invitation/refusal/account → reciprocal failed-aspiration/help account → forest clasp/model gesture/later offer and reported trying | Kanon; Natsumi; Keke/others credited in Kanon’s account | rehearsal + musical_demonstration + hybrid | M2 instruction/trying versus M3 relational event | shared pursuit proposed/tried; no guaranteed success, failed-speech declaration, first bodily participation or private conversion instant; piano precedes later clasp | full Text/still/native and existing Gemini night form, Middle R06 newly supports onset flank only; gesture joins/fine sync/lateGanchor not promoted |
 | [`LLS-MD-S2E06-04`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e06-04) | S2E06 | unowned reassurance/differentiated welcome → bare count/beat-led launch → depicted nine-person live → positive possible dream | nine-member Liella!; school-festival context, no inferred empty public | formal_live_performance + hybrid | M3 joint act; M2 diagnostic narrow rival | recognition precedes live/self-report; multiple contributors, no sole cause/parity/permanent center/contract settlement; reassurance owner OPEN | Text count/lyrics/depicted nine; existing complete qualitative live form with layered-voice limits; Late R07/R08 new bookends only; credits documentary, no numeric promotion |
-| `LLS-MD-S2E07-01` | S2E07 | unrestricted Love Live! song task -> Chisato proposes Kanon lyrics / Ren composition -> Keke questions the senior default -> first-years acknowledge inexperience without renouncing membership | nine-member Liella!; Chisato as club-president allocator; Kanon/Ren as established creative specialists; Keke/first-years as succession-pressure field | `composition_songwriting` + `choreography_or_performance_preparation` | M2 | makes high-stakes creative authority explicitly contestable while preserving evidence-based specialization: equal membership does not automatically mean equal authority in every technical domain, but senior defaults now acquire a path-dependence question | direct JT + AF |
-| `LLS-MD-S2E07-02` | S2E07 | Ren accepts the composition task -> task pressure repeatedly cues game thoughts -> Ren reports that she cannot compose and treats the interference as impermissible | Ren; Mei as confidante; Liella!/Love Live! task as absent creative object | `composition_songwriting` + `silence_or_music_withdrawal` | M2 | demonstrates that specialist authority can become functionally unavailable when institutional overload, attention capture and role-purity shame are concentrated in one person; the block is task-specific rather than evidence of global musical incapacity | direct JT + AF; opening Ren humming retained as M1 baseline contrast |
-| `LLS-MD-S2E07-03` | S2E07 | burden redistribution + disclosure/shared play -> Ren keeps her own room key -> Kanon lyric sheet is received -> Ren `いい歌` -> piano creative motion resumes before the ordinary ED | Ren as composer/pianist; Kanon as lyricist; Liella! co-bearing field | `composition_songwriting` + `musical_demonstration` + `hybrid` | M3 | enacts creative re-entry without de-authoring: social/institutional burden is distributed, but Ren remains the composer who evaluates Kanon's words and returns to the piano; support restores access to authorship rather than replacing authorship | direct JT + AF + AM; exact final-song identity/completion OPEN |
+| [`LLS-MD-S2E07-01`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-01) | S2E07 | Song question → proposed pair → junior replies → instrument preparation → later account | Sumire asks; Chisato recommends; Kanon asks; Ren undertakes | `production_decision + creative_preparation` | M2 planning / M3 adopted undertaking | Differentiated replies and cross-scene adoption; no junior capacity trial or assent inferred from Mei’s question | JT/AF; attributed G; N02/N03 |
+| [`LLS-MD-S2E07-02`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-02) | S2E07 | Reported composing distraction → Mei’s analogy/request → later distinct piano occasion | Ren; Mei; nearby watchers | `creative_block_report + conversation` | M2 | Reported difficulty over continuing warm underscore; no measured ability shutdown or scoreless confession suppression | JT/AF; attributed G; N05 |
+| [`LLS-MD-S2E07-03`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-03) | S2E07 | School reflection → credited page/appraisal → room/hall piano → ending | Ren; Kanon as lyricist; household listeners; program viewer | `creative_reengagement + hybrid_sound_bridge` | M2; historical M3 recoverable | Positive renewed engagement; no completed competition song, exact hand–note sync or durable cure | JT/AF; attributed G; N06; defined MP3 audit |
+| [`LLS-MD-S2E07-04`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-04) | S2E07 | Idol recording/game performance → effort/player reveal → OP threshold | Displayed Sunny Passion; Ren as player; program viewer | `mediated_recording + game_play` | M2 | School-idol participation includes ordinary game enjoyment; recording, player and framed idol figures remain separate | JT/AF; attributed existing G |
+| [`LLS-MD-S2E07-05`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-05) | S2E07 | Complete WE WILL!! entrances/development/release and changing picture focus | Credited Liella!; pictured members; program viewer | `production_OP + presentation_space` | M1 presentation / local M2 comparison | Collective presentation compared with differentiated creative allocation; no audible nine-singer census or unique-convention claim | JT/AF/native credits; N01 complete and focused second pass |
+| [`LLS-MD-S2E07-06`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-06) | S2E07 | Notebook return → two piano passages → pause/device/game reveal | Mei as approaching listener; Ren’s revealed context | `listening + source_reveal` | M2 | Piano expectation and ordinary play coexist; exact player/room/tune of both passages remains open | JT/AF; attributed G; N04 |
+| [`LLS-MD-S2E07-07`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-07) | S2E07 | Short school-piano passage → phone/door interruption → offer and counsel | Ren; Kanon; Mei overhearing | `creative_activity + interruption` | M2 | Music-room activity reappears without proving a finished song, first regained note or caused confession suppression | JT/AF; distinct existing G account |
+| [`LLS-MD-S2E07-08`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-08) | S2E07 | Coda continuation → complete ED lead/arrangement → final release | Ren/Aoyama credited; rotating nine-person pictures; program viewer | `production_ED + hybrid_sound_bridge` | M2 local formal relation | Leading timbre, credit, lyric persona and pictured members remain distinct; no backing census or in-story ED audience | JT/AF/native credits; G; N06 complete and focused second pass |
 | `LLS-MD-S2E08-01` | S2E08 | remote-preliminary visibility problem -> Keke spectacle -> Natsumi transactional capture -> symbolic-place requirement -> open-campus no-live counterexample | nine-member Liella!; remote viewers/formal electorate; Yuigaoka student council | `audition_or_evaluation` + `choreography_or_performance_preparation` + `hybrid` | M2 | establishes attention as a task-contingent governed resource rather than a permanent entitlement or morally neutral quantity | direct JT + AF |
 | `LLS-MD-S2E08-02` | S2E08 | Sunny Passion private stage preview -> community-authored island stage -> island/school representation -> trust boundary on preview | Sunny Passion; Liella! as trusted rival audience; island collaborators | `choreography_or_performance_preparation` + `musical_demonstration` + `hybrid` | M2 | demonstrates ecology-representing competition and rival knowledge sharing without collapsing competition into hostility | direct JT + AF |
 | `LLS-MD-S2E08-03` | S2E08 | Kinako newcomer perception -> school-wide survey/prior stage memory -> Kanon `道` synthesis -> junction stage selected | Kanon; Kinako; Yuigaoka students/student council; nine-member Liella! | `choreography_or_performance_preparation` + `composition_songwriting` + `hybrid` | M3 | enacts distributed stage authorship and makes junior situated knowledge load-bearing without false equality of technical craft | direct JT + AF |
@@ -4791,130 +4796,43 @@ Full current E6 analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_
 
 ### S2E07 - differentiated creative authority, role-sustainability failure and piano re-entry
 
-**Backfill status:** COMPLETE under V2.3.  
-**Observation status:** `retrospective_backfill`.  
-**Prospective semantic horizon:** S1E01-S2E07 only. Frozen Season-1 authority plus canonical S2E01-S2E06 are prior state; S2E08+ evidence is sealed.  
-**Canonical source:** `LLS_s02e07_screenshots.zip`, Drive ID `1ABphhaKnd3brMlkjneM0bSWFO0hRkW1h`; 179,694,542 bytes; SHA-256 `13ed4318d43eae64006d647b0a00343b4ba7cafc3882a02f818cae22951753ac`; ZIP CRC PASS. Complete audio SHA-256 `c6d73fbfa99f58d33ba7d4a5ba2edf5a5b62448340c4b0c4a2503a5c1f0fb678`, MP3 48 kHz stereo, 28,463,393 bytes, ffprobe 1423.128 s. 865 retained frames, 46 contact sheets, 471 normalized Japanese analytical rows.  
-**Insert-song credit screen:** no new school-idol insert performance occurs in S2E07. The ordinary Season-2 ending `追いかける夢の先で` begins at approximately `00:22:08.00`. Retained end-credit frames reviewed do not supply a dedicated S2E07 insert-song block requiring promotion. The closing piano is diegetic creative activity, not treated as a named insert song.
+**Current reconciliation route.** The full accepted S2E07 analysis is in [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation), one logical Music home. Its current classifications are M2 planning/M3 cross-scene undertaking for01, M2 reported block for02, and M2 renewed engagement for03. Added04–08 address cold open, OP, first and second school piano occasions, and ED.
+
+The nine legacy heading lines below are retained solely to preserve historical anchors, rather than as unqualified current formulations. The [pre-revision Music entry](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/936c2efff9110acc21e4a37dff20d44b1c59d8f3/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md#L4792) retains all original prose and measurement history. The [episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md) and [101 claim decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records) explain the changes.
 
 #### Episode musical thesis
 
-S2E07 is deliberately a **performance-infrastructure episode rather than a performance-result episode**. Its most important musical action is the failure and restoration of songwriting capacity around Ren.
-
-The episode establishes three different propositions that should not be collapsed:
-
-1. **nine-member belonging does not flatten technical authority** - Chisato still proposes Kanon for lyrics and Ren for composition;
-2. **holding legitimate creative authority does not guarantee access to one's own expertise** - Ren's assigned composition becomes unavailable when administrative overload, game preoccupation and role-purity shame converge;
-3. **support need not de-author the specialist** - after administrative co-bearing, disclosure and shared play, Ren remains the composer, receives Kanon's words, and returns to the piano herself.
-
-The V2.2 reading called the cooperative boss fight a performance analogue. V2.3 **preserves the analogy but does not promote the game scene into a standalone musical event**: it is M1 causal/structural context. The actual music-as-action endpoint is quieter. Ren is again alone at the piano, but this solitude no longer means solitary-duty isolation because the burden around the act has been redistributed.
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation). The historical heading remains an addressable route.
 
 #### Event screen
 
-| Event | Significance | Decision |
-|---|---:|---|
-| Ren's brief entrance humming before the Love Live! announcement | M1 | retain as baseline evidence that informal musicality is available before the high-stakes composition problem; no full entry |
-| unrestricted Love Live! song task -> Kanon/Ren authorship assignment -> Keke succession challenge | M2 | full entry: makes differentiated creative authority explicit and contestable |
-| assigned composition becomes cognitively blocked under overload/role-purity shame | M2 | full entry: specialist authority is present while functional creative access fails |
-| cooperative game boss sequence | M1 | preserve as causal/structural analogy for coordinated difference; not itself a school-idol/music event |
-| Kanon lyric sheet -> Ren `いい歌` -> piano resumes after co-bearing/disclosure | M3 | full entry: creative motion returns without removing Ren's authorship |
-| ordinary ending `追いかける夢の先で` | M0/M1 | framing only; no standalone S2E07 ledger event |
-
----
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation). The historical heading remains an addressable route.
 
 #### `LLS-MD-S2E07-01` - nine-member belonging makes the senior creative default visible rather than automatically obsolete
 
-**Event class:** `composition_songwriting` + `choreography_or_performance_preparation`  
-**Significance:** M2 - diagnostic  
-**Envelope:** approximately `00:04:48.03-00:05:08.91`.  
-**Participants:** nine-member Liella!; Chisato as club-president allocator; Kanon and Ren as established lyric/composition specialists; Keke and the first-years as succession-pressure field.
-
-**Pre-event state:** S2E06 has already directly staged nine-member Liella!. The newly announced Love Live! preliminary is fully remote and permits free song choice, so the immediate problem is not who belongs to the group but how the expanded group will author a high-stakes song.
-
-**Creative-authority allocation:** Chisato says, as club president, that Kanon should handle lyrics and Ren composition. Keke immediately asks whether that remains appropriate `せっかく１年生が入ったのに？`. Kinako answers that this is the first-years' first Love Live!, while Natsumi treats their presence itself as novelty.
-
-**Causal status:** the scene **legitimizes provisionally** rather than permanently settles differentiated creative authority. The experienced pairing is retained, but the fact that Keke challenges it means the distribution is now an explicit governance choice rather than invisible tradition.
-
-**Succession consequence:** S2E06 proves that newcomers can be full stage members before every domain of expertise is equalized. S2E07 extends that distinction into authorship. Equal belonging and equal technical authority are separate variables.
-
-**Path-dependence risk:** the current assignment can be evidence-based and still become self-reinforcing if juniors never receive opportunities to build the experience later used to justify senior selection. S2E07 does not show that this has become unjust; it makes the risk legible and leaves permanence OPEN.
-
-**Compact synthesis:**
-> Nine-member Liella! does not respond to expansion by pretending every member has identical creative readiness. Chisato keeps the Kanon/Ren specialist pairing, but Keke's immediate objection makes that senior concentration contestable. V2.3 therefore records a calibrated asymmetry rather than either exclusion or flat equality.
-
----
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-01). The historical heading remains an addressable route.
 
 #### `LLS-MD-S2E07-02` - legitimate composer authority becomes unusable when person-role infrastructure fails
 
-**Event class:** `composition_songwriting` + `silence_or_music_withdrawal`  
-**Significance:** M2 - diagnostic  
-**Distributed envelope:** Ren's acceptance is established by Mei's `作曲 引き受けたのか？` around `00:06:26.96-00:06:30.83`; explicit block around `00:12:51.28-00:13:11.93`.  
-**Participants:** Ren as assigned composer; Mei as confidante; the Love Live! song as the absent creative object.
-
-**Baseline contrast:** Ren briefly enters humming around `00:03:05.96-00:03:08.76`. That fragment is too small to promote beyond M1, but it prevents the later problem from being read as global absence of musical engagement.
-
-**Creative block:** Ren says she cannot compose. The more she thinks `曲を作らねば`, the more games cross her mind (`ゲームが脳裏をよぎり`). She then treats this not only as a distraction but as something `許されない`.
-
-**Causal status:** the event **demonstrates** a failure of access to expertise rather than a failure of expertise itself. Ren has the role, prior competence and formal assignment; what breaks is the sustainable infrastructure around the person carrying the role.
-
-**Performance-ideology consequence:** technical authority cannot be evaluated only by who is most capable in the abstract. A high-skill performer/composer can still become a single point of failure when administrative duty, private shame and creative obligation are concentrated together.
-
-**Acoustic note:** the explicit composition-block dialogue (`00:12:54.01-00:13:00.85`) rechecks at approximately -23.83 dBFS mean RMS and -24.57 dBFS median 100 ms RMS in the mixed track. The interpretive claim therefore rests on the direct wording and behavior rather than on inventing an acoustically silent creative void.
-
-**Compact synthesis:**
-> S2E07 separates authority from availability. Ren is still the chosen composer, but the song cannot be produced merely by naming the correct expert. Overload and shame can make a valid specialist assignment nonfunctional, turning personnel sustainability into part of musical authorship itself.
-
----
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-02). The historical heading remains an addressable route.
 
 #### `LLS-MD-S2E07-03` - co-bearing restores creative motion without transferring Ren's authorship
 
-**Event class:** `composition_songwriting` + `musical_demonstration` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Causal envelope:** Kanon's vice-presidential co-bearing and Ren's disclosure/shared-play resolution precede the endpoint; direct musical endpoint approximately `00:21:43.38-00:22:08.00`.  
-**Participants:** Ren as composer/pianist; Kanon as lyricist; Liella! as the social co-bearing field.
-
-**Pre-event state:** the episode has redistributed student-council load by allowing Kanon to become vice president, falsified Ren's expectation that ordinary private desire disqualifies her from office, and converted the game's solo-punishment problem into shared play. The game sequence remains M1 contextual analogy here rather than a standalone musical event.
-
-**Endpoint evidence:** after Ren says that Yuigaoka has given her wonderful encounters and that she wants to make the school still better, the image cuts to a written sheet visibly marked `作詞` with Kanon's name. Ren responds `フフッ｡ いい歌｡`, then the source explicitly marks `(ピアノ)` while retained frames show her hands at the grand piano and a later wide frame leaves her physically alone in the room.
-
-**Causal status:** the scene **enacts** restored creative access. Crucially, it does not solve overload by removing Ren from the composition role. Administrative burden and shame are redistributed; the specialist remains the specialist and re-enters the work herself.
-
-**Solitude distinction:** the final visual solitude is not a return to S1-style solitary burden. The preceding social system has changed. Ren can be alone while composing because she is no longer alone in carrying the institution or in managing the shame around her private self.
-
-**Authorship topology:** Kanon's words enter Ren's workspace as an authored artifact; Ren evaluates them positively and supplies the visible piano work. This restates distributed authorship as sequential complementarity rather than interchangeable labor. The source does **not** establish the final competition arrangement, singer allocation or complete song object.
-
-**Acoustic form:** the reflection immediately before the endpoint (`00:21:23.32-00:21:43.44`) rechecks at approximately -26.24 dBFS mean RMS / -31.80 dBFS median 100 ms RMS. The explicitly piano-labeled interval (`00:21:45.78-00:21:54.49`) is lower-energy at approximately -34.60 dBFS mean RMS / -40.46 dBFS median 100 ms RMS. This supports a quiet creative-resolution field after the much louder cooperative sequence without assigning subjective timbre or emotion from measurement alone.
-
-**Completion limit:** `いい歌` plus continued piano establishes positive appraisal and resumed work. It does not prove that the Love Live! preliminary song is finished. That remains **OPEN** at the S2E07 boundary.
-
-**Compact synthesis:**
-> The episode's strongest music-as-action moment is not a public live. Kanon's lyric sheet arrives after Ren has accepted help without surrendering office or personhood; Ren calls it a good song and returns to the piano. Co-bearing has changed the conditions of creation while preserving differentiated authorship. The same person can remain president, composer, gamer and recipient of help without purifying herself back into a role-only identity.
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e07-03). The historical heading remains an addressable route.
 
 #### S2E07 claim-transition audit against prior authority
 
-| Earlier claim/state | S2E07 pressure | Transition | Current formulation |
-|---|---|---|---|
-| S2E06 nine-member incorporation demonstrates equal belonging without proving equal technical authority | Chisato retains Kanon/Ren for high-stakes lyrics/composition and Keke questions the default | **PRESERVE / STRENGTHEN** | membership equality and technical-authority distribution remain distinct; the senior default is currently supportable but now explicitly contestable |
-| S1E09 differentiated expertise requires coordinated workflow | the Kanon/Ren pairing recurs, but Ren's composition becomes unavailable because the person carrying the role is overloaded/shame-bound | **STRENGTHEN / REVISE** | creative workflow depends not only on dependency order and semantic truth but on sustainable person-role infrastructure |
-| Ren's co-bearing can preserve rather than erase her authority | Kanon becomes vice president; shared disclosure/play follows; Ren still evaluates Kanon's lyric sheet and returns to the piano herself | **STRENGTHEN** | support can redistribute institutional/social burden while leaving specialist creative authorship intact |
-| solitude has often accompanied Ren's self-overburdening | the episode ends with Ren physically alone at the piano after accepted co-bearing and disclosure | **REVISE** | solitude itself is not the pathology; unsupported responsibility and role-purity control are. Solitary creative work can be healthy inside a non-solitary support architecture |
-| V2.2 treats the cooperative boss fight as a performance analogue | V2.3 applies the stricter music-as-action scope | **PRESERVE / DOWNGRADE** | the co-op remains a useful structural analogy for coordinated difference and co-bearing but is M1 context, not a standalone musical-dramaturgy event |
-| final piano may be the Love Live! composition | source shows Kanon-authored lyric sheet, `いい歌`, and resumed piano but no completion statement | **OPEN** | resumed creative motion is direct; final competition-song identity/completion is not yet established |
-
-**Frozen checkpoint/model-ledger impact:** **no mutation required.** Canonical V2.2 S2E07 already contains the senior-weighted creative assignment, Ren's composition failure, vice-presidential co-bearing, disclosure/co-op resolution and piano return. V2.3 adds the domain-specific mechanism: **creative authority can be valid but unavailable under unsustainable load; succession makes senior authorship contestable without requiring flat equality; and co-bearing can restore creative access without de-authoring the specialist.** Frozen Season-1 and Season-2 checkpoints remain untouched; the four model-facing ledgers do not require rewrite.
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation). The historical heading remains an addressable route.
 
 #### Open musical/performance questions after S2E07
 
-1. Whether the first-years acquire materially larger composition/lyric/choreography authority as experience accumulates remains OPEN.
-2. Whether the closing lyric/piano object becomes the final Love Live! preliminary song remains OPEN; S2E08+ evidence is sealed here.
-3. Whether Ren can preserve creative availability when institutional and competitive pressure intensify remains OPEN.
-4. Whether Kanon's new vice-presidential burden eventually competes with her own lyric/performance work remains OPEN.
-5. The game co-op remains a structural analogy rather than evidence that any non-musical coordinated activity should be treated as a performance event.
-6. No S2E08+ evidence is admitted to resolve these questions during this backfill.
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation). The historical heading remains an addressable route.
 
 #### S2E07 compact episode musical synthesis
 
-> **S2E07 relocates musical dramaturgy from the public stage into the infrastructure that makes a stage possible. Nine-member Liella! keeps a differentiated creative system: Chisato assigns Kanon the words and Ren the music, but Keke's objection makes the senior default visible and therefore revisable rather than natural law. The crucial failure is then not bad composition but unavailable composition—Ren has the role and the skill yet cannot work while administrative burden, game preoccupation and role-purity shame converge. The episode repairs the surrounding system rather than replacing the composer. Kanon accepts vice-presidential co-bearing, Ren discloses the supposedly disqualifying hobby, and the group converts a punishing solo game into shared action. V2.3 retains that co-op as analogy rather than inflating it into music. The actual musical endpoint is quieter: Kanon's lyric sheet enters Ren's hands, Ren says `いい歌`, and piano work resumes. Creative authority has survived because responsibility became shareable.**
+Current formulation, source evidence, counterreadings and limits: [Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation). The historical heading remains an addressable route.
+
+---
 
 ### S2E08 - governed visibility, distributed stage authorship and `Chance Way` as relational competition
 

@@ -1831,100 +1831,68 @@ Evidence scope: the accepted reconciliation integrates specified authored AV obs
 
 ## S2E07 boundary — role-purity shame, institutional co-bearing, and ordinary vulnerability
 
+<a id="s2e07-state"></a>
+
+*Through S2E07. This is the post-G reconciliation of the frozen Japanese text and still observations with the frozen GPT precomparison findings, the accepted episode reconciliation, and root’s scoped audiovisual adjudication. E denotes a Japanese ASS event; its original physical line is E + 18. NS, D and OV identify current pictures. G line numbers identify the existing G7 report. G and N01–N06 supply attributed hearing and sampled visual observations. The confidence of a present action does not carry over to its motive or durability.*
+
 ### Hazuki Ren @ S2E07
 
-- **Prior state:** Season 1 revised Ren's `わたくしが頑張るしかない` solitary-duty model through co-bearing; by S2E06 there had been no return to exclusionary prestige gatekeeping.
-- **Current institutional load:** remains student-council president, accepts composition responsibility for the new Love Live! preliminary song, and is independently confirmed by the headmistress to be over-centralizing student-council work despite repeated advice to appoint secretary/treasurer support.
-- **Private competing desire:** has become strongly interested in video games, plays late enough to lose sleep, and is stuck on a difficult boss.
-- **Self-conception under shame:** treats ordinary gaming overuse as potentially incompatible with being `生徒会長` / the person who holds the school together.
-- **Defensive strategy:** concealment + imagined catastrophic social judgment + externalized stimulus control. She asks Mei to hold the game-room key until composition is finished and says removing games from sight should restore `今までのわたくし`.
-- **Critical evidence distinction:** the harsh reactions from other Liella! members shown after `こんなことがバレた日には` are Ren's imagined consequences, not the group's actual attitudes.
-- **Corrective relation:** accepts Kanon's offer to become student-council vice president; formal co-bearing is added without removing Ren from presidency.
-- **Disclosure transition:** after Mei advises honesty and survivable conflict, Ren tells the group about the games and apologizes for concealing the issue.
-- **Actual group response:** relief/laughter/teasing rather than disqualification; Kinako says the revelation makes previously distant Ren more relatable.
-- **Co-op competence:** when the group helps with a boss described as punishing solo, Ren remains tactical coordinator (`皆さん まずは 体力を半分まで削ります`, `かのんさん！ 後ろに回って！`).
-- **Endpoint self-regulation:** declines renewed external key custody (`いえ 大丈夫です`); treat as current reduction in lockout need, not a durable cure.
-- **Institutional meaning revision:** mother's school is now explicitly valued for giving Ren `とてもステキな出会い`; stewardship remains but is increasingly relational/reciprocal rather than only inherited duty.
-- **Creative endpoint:** returns to piano and says `いい歌`; resumed creative motion is established, but completion/identity of the Love Live! song remains OPEN.
-- **Confidence:** high for episode-local transitions; long-run balance OPEN.
+- **Work and fatigue.** Ren remains student-council president and undertakes composition for the remote preliminary. The chairwoman asks about overwork, recalls advising her to recruit a secretary and treasurer, and says Ren has continued alone while the school is small. The council notice lists actual work, including the festival, open campus, volunteering and autumn concert. The record establishes neither repeated warnings nor refusal of particular appointees. Shiki’s report of *repeated* questions concerns **Kanon asking about composition**. Ren acknowledges game-related sleep loss. Both the council concern and the gaming explanation have evidence. Their respective shares of her fatigue remain unknown. [E0166–0216, E0283–0284, E0313–0317; NS0426 at 688.104 s; G137–139; N03]
+- **Pleasure and difficulty.** Ren calls out while playing the *HOT PASSION!!* music game, loses before the displayed track ends, and is revealed in her brightly lit room. She recounts playing at Keke’s, enjoys introducing Mei to the collection and recommends games that Mei tries. Saya encourages recreation and relates the father’s reparative reason for the gifts. Later Ren tells Mei that the more she thinks she must make the song, the more games cross her mind. Enjoyment, lost sleep, deadline pressure and fear of judgment all matter. Clinical addiction, loneliness as the cause, and a first-ever encounter with games at Keke’s are stronger claims than the evidence permits. The family account adds no new test of her father’s location and leaves earlier accepted evidence intact. [E0001–0028, E0242–0317, E0411–0424; D01, D05; G122–124, 143–145; N05]
+- **Secrecy and the key.** Ren asks Mei to keep the game-room key until composition is finished. Only afterward does Mei suggest Kanon instead. Ren expects the absence of games to help concentration. In explaining her fear about Kanon, she describes the president as 「この学校をまとめる／存在でなければいけません」. Her subsequent claim ends 「今までのわたくしに／戻れるのです！」. The four imagined fellow second-years are Kanon, Keke, Sumire and Chisato. Their presence is counted more securely than four distinct judgments. Mei even questions the characterization of Chisato. Ren’s bargaining for more play time gives the key a practical purpose alongside the wish to recover an earlier self. Mei’s accidental discovery explains why she is available to help. [E0320–0355/L338–373; D06/NS0399; G145, 260–262]
+- **Help and disclosure.** Ren receives Kanon’s request to serve as vice president and thanks her. Mei says she heard the exchange, presents the key back to Ren in context, and advises her to speak for herself. Seven members are already sorting council materials when Ren sees them. In the subsequent clubroom scene she faces eight, confirms the games, and, when asked about lost sleep, apologizes for keeping quiet. Her explicit sleep-loss assent occurred earlier with Mei at E0316–0317. Her feared disqualification does not occur. The sequence supports complementary contributions by Kanon, Mei and the helpers, with Ren making the disclosure. Her hesitation during the office exchange leaves its unspoken object open. [E0524–0559, E0560–0598; NS0606–0608, D09, D10; G158–164]
+- **Expertise in company.** Ren remains president. During the boss fight she gives the group a half-health target and directs **Kanon** to circle behind. Kanon answers. The earlier solitary tactical muttering now has someone who can use it. Keke, Natsumi and Kanon bring skills of their own. Accepting their help is a meaningful change in how this task gets done. An achievement appears; the final input and completion of all trophies remain unidentified. [E0177–0183, E0606–0655; D11/NS0750; G166–170]
+- **Home and creative endpoint.** Ren declines Saya’s fresh offer to keep the key. She says her mother’s school gave wonderful encounters **to her** and promises to make it more wonderful. The maternal photograph at the home piano visually recalls the phone beside the school piano. At home a cropped horizontal lyricist credit strongly points to Kanon. Ren attends to the sheet and is the likely speaker of 「いい歌」. G reports piano sounding from the room, more muffled in the hall with Saya and Chibi, then broadening into the ED arrangement. This supports renewed engagement with musical material bearing another member’s contribution. Earlier preparation and two school piano occasions also belong to that history. The exact music, finished lyric or melody, hand delivery, submission and continuous speaking while playing remain unestablished. Lasting balance and Ren’s response to a future major institutional failure remain **OPEN**. [E0207–0211, E0221–0233, E0500–0512, E0666–0682; NS0584, NS0781–0786; N03–N04, N06; G156–159, 172–182]
+
+Accepted S1 history supplies a comparison with situated duty, the cooperation-promise breach, ordinary pupils’ grievance, maternal inference and eventual shared work. E7 shows a recurrence of taking too much on alone and a capacity to accept help. It supplies no renewed exclusionary decision or proof that the earlier and present difficulties have a single private cause.
 
 ### Shibuya Kanon @ S2E07
 
-- **Prior state:** strong informal integrative centrality under Chisato's formal club presidency; S2E04 showed deliberate refusal of Liella! presidency.
-- **Concern:** notices Ren's workload and wants to help the student council.
-- **Residual self-doubt:** initially answers Chisato's suggestion with `私なんて…`.
-- **Corrective uptake:** accepts Chisato returning Kanon's own anti-fatalistic rule (`自分ができないって思い込んでるだけ`).
-- **Formal-office decision:** voluntarily seeks the **student-council vice presidency**, clarifying that S2E04 was not global office aversion.
-- **Process:** obtains headmistress permission first, then asks Ren privately for consent; says `力になりたい` and wants to help build the school Ren inherited from her mother.
-- **Qualified agency:** `頼りない私だけど` coexists with decisive preparation/action rather than withdrawal.
-- **Authority topology:** new formal student-council role is designed to **redistribute Ren's burden**, unlike Liella! presidency, which would have concentrated already-high Kanon centrality.
-- **Not established:** durability of the vice-presidential workload; whether added institutional office overloads Kanon; no direct S2E03 result-discounting retest.
-- **Confidence:** high.
+Kanon explains why the group can meet at her family café. Later, as one of Chisato’s proposed writers, **Kanon asks where the first-years fit**. N02 supports her ownership of E0159 through the voice, solo framing and matching follow-up. She qualifies her concession to the juniors, notices Ren’s condition and later tells Ren she wants to start making the song. The coda byline gives positive evidence of her contribution. The extent of the manuscript and the time it reached Ren remain open. [E0103–0114, E0155–0165, E0207–0210; D03/NS0210 for Chisato’s recommendation, NS0212 at 296.000 s for Kanon’s question, NS0784–0786; N02–N03]
+
+Kanon recognizes Chisato’s club work, recalls that she did not stand for election last year and says she wants to help. Chisato asks 「じゃあ やってみたら？」. Kanon begins 「私なんて… あ…」. Chisato then cites her own attempt at the presidency and returns words credited to Kanon. **Kanon chooses the vice presidency.** She tells Ren why the school matters to her, asks 「どうかな？」, receives 「あ…」, and the appointment document is shown. She then reports permission already obtained from the chairwoman, makes Ren’s willingness the outstanding condition and asks Ren to teach her the work. Mei overhears. The seven helpers and their sorting establish practical action before disclosure. The date of assent, authorship of the document, net change in Ren’s hours and future demands on Kanon remain open. [E0375–0397, E0513–0545, E0560–0573; NS0426, NS0606–0608; G148, 158–162]
+
+Accepted S2E04 concerned a vacant **club** presidency, Keke’s initiating credit and Kanon’s own coordinating history. E7 establishes willingness to hold this different office while she still qualifies her ability. Complete confidence and an invariant policy against concentrating authority would both overstate the comparison. Her experience of the game also lets her offer Ren concrete company after disclosure. A game victory supplies no new S2E03 ranked-outcome test. [E0596–0628; G164–168]
 
 ### Arashi Chisato @ S2E07
 
-- **Club role:** formal president remains operational; in Love Live! planning she proposes Kanon lyrics + Ren composition `部長として`.
-- **Mentorship transition:** returns Kanon's own anti-fatalistic lesson after Kanon says `私なんて`, explicitly grounding the correction in Chisato's decision to challenge herself as club president.
-- **System implication:** mentor/mentee direction is reciprocal and state-dependent; Kanon does not permanently own the group's self-authorship correction.
-- **Confidence:** high.
+Chisato introduces **Manmaru, the owl**, at Kanon’s café. At outdoor practice she speaks 「部長としては」 and recommends Kanon for lyrics and Ren for composition. Later she recognizes Kanon’s concern, cites her own decision to try the club presidency and gives Kanon back her own words. Accepted S2E04 D462–463 supplies their childhood antecedent. This is reciprocal encouragement between friends with different present responsibilities. Chisato neither selects the vice-presidential office for Kanon nor conducts a writing trial. Her actual pleasure after Ren speaks and her affirmative 「マル～！」 also give a concrete answer to Ren’s imagined punitive Chisato. [E0103–0114, E0155–0165, E0333–0345, E0375–0397, E0588–0601; N02; G132, 145, 148, 164–167]
 
 ### Yoneme Mei @ S2E07
 
-- **Starting role:** accidental discoverer/confidante of Ren's hidden gaming and first custodian of the room key.
-- **Confidentiality behavior:** does not immediately expose Ren to the group; later encourages Ren to disclose herself once concealment is distorting Kanon's support relationship.
-- **Relational counsel:** `正直に 全部 話した方がいい`; allows that Kanon may be angry, but argues that friends learn hidden sides, sometimes fight, and grow closer.
-- **Autobiographical basis:** begins `私も昔 四季と…` before stopping; exact historical event remains OPEN, but Shiki-related relational learning is clearly being invoked as evidence.
-- **Cross-cohort authority:** provides high-value relationship knowledge upward to a second-year senior.
-- **Mei/Shiki relation:** thanks Shiki for genuinely worrying about her; Shiki's flustered response further confirms that explicit appreciation affects their relation strongly.
-- **Utility-conditioned belonging:** no failure test occurs; prior S2E06 risk remains OPEN, while this episode broadens Mei's demonstrated contribution beyond performance technique.
-- **Confidence:** high for present relational action; historical detail OPEN.
+Mei goes back for a notebook. With it already in hand she pauses at piano sounds and subsequently discovers Ren playing on the phone. N04 particularly associates the closer, second passage with Ren at the grand piano; hands and keys are concealed while it sounds. Mei interrupts Ren’s improvised offers of a Sunny Passion photograph and carbonara bread and asks for an explanation. She enjoys trying the machines, keeps the confidence, and agrees to hold the key. At the bench she takes Ren’s difficulty seriously, then compares it with **sometimes wanting** to watch idol footage while studying. Ren holds her hands and asks for guidance. Mei supplies an analogy, without claiming to have yielded to the urge or found a remedy. [E0218–0260, E0265–0355, E0411–0424; D04–D06; N04–N05]
+
+Mei resists pressure to tell the others, disputes the embellished embrace, and objects to Shiki’s drink proposal. After overhearing Kanon, she urges **Ren** to speak, allows that Kanon might be angry, and begins 「私も昔 四季と…」. The missing predicate leaves the precedent open even given earlier accepted Mei–Shiki history. During play, **before victory**, Mei thanks Shiki for caring about **Mei**. She later carries Shiki as they leave. These actions establish discretion, judgment, direct appreciation and practical care across two different relationships. S2E06’s question about Mei’s belonging under actual performance failure remains untested. [E0465–0499, E0536–0559, E0626–0665; G153–159, 169–176]
 
 ### Wakana Shiki @ S2E07
 
-- **Boundary-setting contribution:** immediately vetoes Natsumi's attempt to package an apparent romance rumor as attention content (`禁止`).
-- **Mei relation:** receives direct thanks from Mei for serious concern; responds with unusually visible/linguistic embarrassment and `メイ… 思わせぶり…`.
-- **Interpretive limit:** strong mutual care/embarrassment evidence is admissible; romantic motive is not established by S2E07 alone.
-- **Confidence:** high for behavior; motive OPEN.
+Shiki’s “Me too” follows Kinako’s first-entry remark. Later she gives the hearsay about Kanon’s repeated inquiries. Her goggled observation of the bench, the written こい reading and G’s reported deadpan delivery make her a strong contextual source for the romantic interpretation. How much the watchers overheard and the ownership of each isolated exclamation remain open. Shiki uses a grabber and 「禁止」 to interrupt Natsumi’s editable draft. In the clubroom she also presses Mei to explain herself in front of five others and offers a drink said to make her want to talk. Mei says 「やめろ」. No administration or effect is shown. Shiki receives Mei’s thanks during play. Her coloring, 「思わせぶり」 and the blame joke on departure support embarrassment, affection and comedy. Neither their romantic status nor a physiological cause follows. [E0160–0164, E0213–0215, E0398–0499, E0626–0665; NS0510, NS0561; N05; G149–154, 169–176]
 
 ### Onitsuka Natsumi @ S2E07
 
-- **Dream durability — STRENGTHEN:** explicitly states that having designated school idols as her dream, she will mobilize her `マニー` and influencer knowledge to support Liella!.
-- **Resource integration:** money/media competence is now consciously offered as pro-group capability rather than only external monetization.
-- **Method-level lag:** apparent romance-rumor opportunity immediately triggers sensationalist attention packaging until Shiki vetoes it.
-- **Current governance state:** membership aligns her goal more quickly than it aligns every method; peer veto presently functions as an external governance brake.
-- **Unresolved:** internalization of privacy/commercial norms; transparent repair of earlier contract/revenue issue; dream durability under setback.
-- **Confidence:** high.
+Following S2E06’s social welcome, joint performance and tentative dream report, Natsumi narrates her entry in the first person. At the café she explicitly treats school-idol activity as her chosen dream and offers her 「マニー」 and influencer knowledge to Liella!. Her concern over spending and the group’s mixed reception remain part of the commitment. She explains the melon souvenir by a preference she heard about and later jokes that the newcomers’ presence already brings freshness. She proposes video for council record management and takes on smaller enemies in the game. These are distinct ways of participating. [E0069–0165, E0560–0568, E0610–0628; N02; G128–136, 162, 168]
+
+Her romance-scoop copy remains unfinished in an editor when Shiki intervenes. An enticing draft is positive evidence of a continuing publicity risk. Transmission, income, reputational damage and voluntary adoption of a privacy norm are unverified. The stated dream is firmer than in E6; its durability under setback, the earlier contract and revenue questions, and her future handling of other people’s information remain **OPEN**. [E0445–0452; NS0510 at 838.337 s; G152, 246; accepted S2E06 L53–57, 63]
 
 ### Sakurakoji Kinako @ S2E07
 
-- **Status-distance observation:** after Ren's disclosure, says she had thought Ren was from a `遠い世界`; ordinary vulnerability makes the senior more relatable.
-- **Succession implication:** senior imperfection can reduce prestige distance without erasing expertise/authority.
-- **Confidence:** high locally.
+Kinako cites the newcomers’ first Love Live! entry. At E0215/L233 the Japanese text **names Kinako quoting Ren**, after Shiki’s hearsay. After disclosure, Kinako says she had thought of Ren as someone from a distant world. Greater present approachability is a supported contextual inference from when she recalls that former distance. It gives no measure of the other juniors’ previous feelings or their technical readiness. [E0160–0162, E0213–0215, E0588–0592; N02–N03; D10; G164, 444]
 
 ### Tang Keke @ S2E07
 
-- **Competition role:** strongly engaged in the newly announced Love Live! structure and treats qualification difficulty seriously.
-- **Creative-authority check:** immediately questions Chisato's default Kanon-lyrics/Ren-composition plan because first-years have now joined.
-- **Nondisclosure:** no new evidence materially changes the concealed Shanghai/competitive burden; preserve OPEN.
-- **Confidence:** high for episode-local competition/authority behavior.
+Keke brings the competition announcement to the café and objects when the others say what she meant to announce. Remote preliminaries and free song choice are explicit. The contrast with last year’s solo and rap tasks is raised as a question, and the narrowing toward the Tokyo tournament carries a reported qualification. Keke also figures in Ren’s account of playing at her home, welcomes Ren’s enthusiasm, proposes cooperative play and takes the support role. Kanon owns the later first-year question. Earlier evidence about Keke’s broad return condition, Sumire’s knowledge and the S2E01 Shanghai inquiry and reprieve retains its accepted scope. E7 settles neither enforcement nor the unfinished must-win inference. [E0130–0165, E0265–0290, E0583–0628; N02; G133–136, 144, 164–168]
 
 ### Heanna Sumire @ S2E07
 
-- **Show-business lens:** interprets apparent internal romance primarily as reputational/professional risk, contrasting with Natsumi's instinct to exploit the same rumor for attention.
-- **Recognition state:** no high-value replacement/role-loss test; prior revision remains current.
-- **Confidence:** medium-high/high locally.
+Sumire already wears the melon souvenir, reads ahead of Keke’s announcement, and **asks indoors what to do about the song**. During the rumor she raises professional reputational risk and also objects to intrusive handling. Mei supplies the protest against embellishing the embrace. Sumire later helps with council files and watches the co-op. These actions preserve her professional judgment and ordinary participation. S2E07 offers no new replacement or role-loss test. [E0103–0107, E0130–0155, E0430–0499, E0560–0573, E0606–0655; N02; G132–133, 153, 162, 168; O1133]
 
 ### Nine-member Liella! @ S2E07
 
-- **Membership:** stable nine-member social formation after Natsumi's S2E06 incorporation.
-- **Creative authority:** Love Live! song authorship remains senior-weighted (Kanon lyrics / Ren composition) under Chisato's president recommendation; Keke makes the senior default discussable, but juniors themselves note inexperience.
-- **Current authority principle:** equal belonging does not imply flat domain authority; permanence/path-dependence of senior creative defaults remains OPEN.
-- **Transparency principle:** group cohesion can contain concealed ordinary personhood if the relation supports self-disclosure, possible anger, repair, and continued belonging.
-- **Co-bearing principle:** institutional support (Kanon vice-president) and game co-op both distribute burden while preserving Ren's task-specific authorship.
-- **Connected heterogeneity:** the co-op sequence materially enacts differentiated roles toward a shared goal.
-- **Competition state:** Love Live! preliminary pressure is active; no Wien or direct ranked-outcome retest occurs.
-- **Confidence:** high.
+Nine-member belonging carries forward from E6. Eight attend the café in Ren’s absence. At practice, Chisato proposes the writing pair, Kanon raises the juniors’ place, Kinako cites first entry, Shiki concurs briefly, and Natsumi offers a joke about freshness. Mei gives no audible reply in N02. Instrument preparation and Ren’s own later statements establish an **adopted undertaking across scenes**. Future junior creative authority remains open. Neither equal membership nor the selected pair demonstrates comparative writing skill, unanimity or a permanent entitlement. [E0155–0165, E0207–0216, E0320–0325, E0411–0415; N02–N03]
 
+Seven help in the council room before disclosure. Eight face Ren afterward. The welcome includes surprise, pleasure, mild reproach and laughter. In the game, Natsumi, Keke, Ren and Kanon play while Chisato, Sumire, Kinako, Mei and Shiki watch. Eight names accompany the victory call; another cheer has six names. These are distinct groups and events. Shared work and play preserve Ren’s membership and authority while allowing the others to contribute. The public pursuit of Mei’s confidence also shows how curiosity can put pressure on someone. Openness has both consequences in this episode. Qualification is a live concern, with no new ranked result or Wien confrontation. [E0430–0499, E0560–0655; D10–D11; G153–154, 161–170]
+
+Current revision: [S2E07 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e07-accepted-reconciliation) and [101 material dispositions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records). Earlier formulations remain recoverable at the pre-revision commit.
 
 ---
 

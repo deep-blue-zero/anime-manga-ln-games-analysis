@@ -4,10 +4,10 @@ series: LLS
 artifact_id: LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX
 artifact_type: evidence_index
 generation: V2.4
-date: '2026-12-08'
+date: '2026-12-09'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: historical V2 through S3E08; independent AV36/36 frozen draft_noncurrent; GPT audit/reconciliation analytically accepted through S2E06 (18/36); verified published checkpoint S2E05 via PR831; E6 publication/CI pending at the analytical integration checkpoint
+source_boundary: historical V2 through S3E08; GPT audit/reconciliation analytically accepted through S2E07 (19/32 audits;19/36 reconciliations); verified published/merged checkpoint S2E06 via PR840; E7 publication/CI pending; independent AV36/36 remains frozen draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,7 +22,7 @@ This is the single cumulative route for V2.4 AV inspection receipts, source/cloc
 
 The [current map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) owns current operational state. The [execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md), [companion method](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) and [reconciliation profile](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) govern the work. The [claim-revision ledger](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) owns accepted formulations and transition history; this index points to them. The five existing ledgers remain the cumulative interpretive homes.
 
-Current analytical frontier: **S2E06 (18/32 audits; 18/36 reconciliations), source-critical readback and root analytical acceptance complete**. E6 publication/CI remained pending at this analytical integration checkpoint. [Music Main](LLS_MUSICAL_DRAMATURGY_LEDGER.md) and [Volume02/full E4–E6 component](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md) remain one logical Music home.
+Current analytical frontier: **S2E07 (19/32 audits;19/36 reconciliations), substantive source-aware criticism, exact repair readbacks and root analytical acceptance complete.** E6 publication/merge is verified through PR840; E7 publication/CI remain separate gates. [Music Main](LLS_MUSICAL_DRAMATURGY_LEDGER.md) and [Volume02/full E4–E7 component](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md) remain one logical Music home.
 
 An index receipt certifies only the documented inspection/process fact. An independent candidate's observations do not become current narrative findings by being indexed. Keep its `draft_noncurrent` identity and distinguish run-local acceptance from cross-run integration.
 
@@ -739,3 +739,66 @@ The links below are proposed canonical routes and anchors for later integration.
 ### Remaining consequences
 
 The reassurance owner/addressee, precise laptop source/title/end, fine contact/voice joins, chorus population, microscopic tail and unpromoted numerical precision remain bounded open matters. Future competitive skill, possible benchmark-as-legitimacy effects, dream durability and commercial permissions/accounts also remain open. These limits coexist with affirmative agency, care, production, practical teaching and nine-person performance. The actual amended prose passed source-aware critical repair readback and root analytical acceptance at the 2026-12-08 integration checkpoint; publication and CI are recorded separately.
+
+
+<a id="s2e07-gpt-audit-reconciliation-accepted"></a>
+<a id="s2e07-source-note"></a>
+
+## S2E07 — source channels, observation order and accepted scope
+
+**Analytically accepted, 2026-12-09 UTC.** The [episode reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e07-accepted-reconciliation), [101 material dispositions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records) and five existing cumulative homes carry the accepted findings. This note records evidence and limitations; publication and exact-head CI remain separate gates.
+
+### Sources and locator resolver
+
+The unchanged [original GPT reading](../02%20Episode%20Deep%20Readings/Season%202/LLS_S2E07_DEEP_READING_V2.md) is 66,823 bytes, SHA-256 `ac4a778780fd5b9262c4141c97e5be2bdc7f00b44cd027e3e58f00c60b0b0266`. The unchanged [completed Gemini reading](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S2E07_INDEPENDENT_AV_DEEP_READING_V2_4.md) is 136,100 bytes, SHA-256 `4c4712bed13e0cf29229d643ec677f5b38fa2108ad7d0b4c19a4669941d9156a`. O/G line numbers in the addendum and claim ledger refer to those original documents. Four G preview-title tokens were masked in current workers' comparison copies; current claims use no preview/future story evidence. That does not retroactively certify the old G reviewer's nonexposure.
+
+The historical bundle is `LLS_s02e07_screenshots.zip`, 179,694,542 bytes, SHA-256 `13ed4318d43eae64006d647b0a00343b4ba7cafc3882a02f818cae22951753ac`. The current raw-video source is the neoDESU Season2 S02E07 edition: video stream 0 is HEVC and Japanese audio stream 1 is AAC, 48 kHz stereo. Technical full duration and permitted narrative extent differ. Current Japanese evidence includes E0001–0718; E0719 and the following preview are excluded. The last permitted caption ends at 1415.48 s; the exclusive picture boundary is 1415.914 s. The indexed image pool contains 911 eligible native pictures, comprising 857 retained and 54 additional extractions, represented by 46 overview sheets plus independently selected native detail. An indexed pool is not a claim that every native picture was individually enlarged by every worker.
+
+| Locator | Meaning and limit |
+|---|---|
+| E0001–0718 / L | Current original Japanese Dialogue event / original physical ASS line, **L=E+18**. Styled Rubi and co-timed rows remain distinct. Inline names remain evidence even where Name is blank. |
+| NS / OV / D | Current native-picture index / overview sheet and panel / selected detail. In particular NS0210 at 295.295 s belongs to Chisato's E0158; NS0212 at 296.000 s lies within Kanon's E0159. NS0510 at 838.337 s is the unfinished editor, NS0606–0608 the appointment image, NS0784–0786 the lyricist-credit context, NS0887 the OP credit and NS0825–0826 the ED credits. The private source-clock index retains the full frame bindings. |
+| O / G | Original-document lines. G's Frame, CUE and ASS-EXTRA remain its own locator system, not replacements for current NS/E. |
+| N01–N06 | Later bounded Japanese audiovisual observations. Local seconds are approximate to about one second. Video PTS offsets, decoded-audio sample ordinals and delivered picture-grid times remain separate. |
+| AM | Defined MP3 mixed-track measurements, not isolated voices, physical hearing or emotional/physiological tests. Historical recipes and new fixed-route calculations remain separately attributed. |
+
+### Independent work and exposure order
+
+Four distinct, own-probed GPT contexts supplied the principal audit, language/character/relationship work, Music/voice/visual/score work and source-aware criticism. The principal's complete current-unit route included Japanese text and the full overview survey with selected native details. Specialists made their own source encounters and diagnostic selections. Verified text and image capability supplied no GPT firsthand hearing or native-motion perception. Requested substantive configuration was `gpt-6.2-astra/high`; observed runtime model, provider and effort were unavailable and remain UNKNOWN.
+
+Seventeen valid GPT precomparison reports and their critical repairs were preserved before comparison. The overall precomparison freeze is SHA-256 `1a2b313f09be0d8b9692c7cca41ab9b055e1f135ce008ff0c7f405b75a970f47`. It retained sixteen AV/measurement queue items and did not claim their completion. Whole existing-G review followed that freeze, with three review returns. The bounded safe authored-support inventory located no original specialist report within its declared pointers and roots; this is not a claim of global absence or deletion. G's scene reports remain attributed evidence; its completion labels, internal consensus and English companion add no independent perception.
+
+Only after that review were six remaining material AV needs selected. A bounded return to the original reviewer was unavailable after the documented metadata recovery; one suitable independent route was used. Three continuing Gemini observers had verified route capabilities and prior probe/series exposure, including E6 exposure. Their source logs were independent of the supplied current-claim interpretation, not pristine series-blind contexts. They froze three source reports before current-claim adjudication, then returned three no-tool comparisons. Later focused full-OP/full-ED second inspections were explicitly same-context and post-exposure, adding two preserved reports. All eight authored returns were read whole by the integrator. Runtime model was `gemini-4-neon-high`, high was requested, and separately observed effort remained UNKNOWN. Effective perception was approximately one-picture-per-second with approximately one-second interleaved Japanese audio; native-rate motion, fine pixel resolution, fine synchronization and stereo preservation on the model surface remain unverified.
+
+The complete GPT documentary total is 27 authored returns: seventeen precomparison, three existing-G reviews and seven postcomparison drafting/register/criticism/readback returns. Counts record contributions, not votes or independent witnesses. The integrated prose underwent distinct source-aware criticism, exact repair readbacks and root adjudication. The original O7 was recovered unelided; its twenty-one section families, twelve literal counterreadings and thirteen individual questions are accounted for in the addendum and claim records. All 160 historical short witnesses in the refined register matched their named old sources; that mechanical fact did not by itself establish semantic correctness.
+
+### Warranted bounded AV and queue disposition
+
+| Source interval, half-open seconds | Material need after existing-G review | Current use |
+|---|---|---|
+| N01 `[63.9,156.93)` | Complete OP form, picture/voice allocation and joins | Initial complete pass plus post-exposure focused whole-clip second pass; coarse formal map and local M2 comparison, without named phrase/singer census. |
+| N02 `[288.03,310.98)` | Proposal, intervening question and differentiated replies | Two diagnostic encounters before comparison; Sumire/Chisato/Kanon functions separated, juniors' replies retain their different modalities. |
+| N03 `[378.62,401.71)` | Ren's undertaking, preparatory acts and reported inquiry | Two diagnostic encounters before comparison; adoption established across scenes, not Mei's question treated as assent. Primary inline Kinako and staircase owners are retained despite auditory discrimination limits. |
+| N04 `[407.11,440.81)` | Two first-approach piano passages and device reveal | Two diagnostic encounters before comparison; distinguish music, pause, electronic game and revealed context; exact performer/source/tune remains bounded open. |
+| N05 `[771.28,804.81)` | Reported composing block, analogy, request, held hands and score | Two diagnostic encounters before comparison; warm underscore continues, with no verified music-withdrawal or confession-suppression cause. |
+| N06 `[1317.0,1415.914)` | Coda continuation and whole ED form/credit relation | Initial whole pass plus post-exposure focused whole-clip second pass. Leading timbre and rotating nine-person pictures are distinct properties; backing/doubling and exact population remain open. |
+
+Six clips supply 305.214 unique source seconds, ten initial/diagnostic calls and two later focused calls. Every clip was encountered twice, without describing the focused passes as blind corroboration. N01/N06 video PTS intercepts are +63.900334/+1317.000668s; decoded-audio ordinal intercepts are +63.9/+1317.0s. Padding and a held final picture add no source coverage. Suitable picture extraction/processing used the RTX 3080 Ti GPU 0 with CUDA/NVDEC, scale_cuda and h264_nvenc. Deterministic hashing, sample decoding/statistics and fixed-bin arithmetic used CPU because those operations require the exact selected decoder/sample path rather than video encoding acceleration.
+
+The eight precomparison AV families are now dispositioned at their accepted property scopes: cold-open game recording/player/reveal by existing G plus primary text/stills; creative undertaking by N02/N03 plus later Ren evidence; first discovery by G/N04; reported block and distinct second piano occasion by N05 and existing G; home coda by native byline/context, existing G and N06; complete OP and ED by their complete first and focused second passes; relational delivery by attributed existing G, native context and N05. M2/M3 duties were satisfied at those scopes. Their completion does not establish every possible stronger audiovisual property.
+
+The OP second pass localizes thickening around local 32–33 s already heard more generally on 燃やすんだ in the first account. It is refinement, not a newly invented missed event. ED local 5–6 s strings/shimmer and roughly 7 s rhythm remain approximate. G's broader coda/ED thresholds and Late's crop-relative estimates remain separately attributed. ED rough lyric compression was revised after exposure to primary wording, not a new blind phonetic proof. OP particle and N05 mora flags remain unconfirmed; primary Japanese text governs quotation. No confirmed subtitle divergence was established.
+
+### Defined acoustic audit
+
+The complete MP3 is 28,463,393 bytes, SHA-256 `c6d73fbfa99f58d33ba7d4a5ba2edf5a5b62448340c4b0c4a2503a5c1f0fb678`. Complete decoding and fourteen fixed windows on each of two fixed routes were audited using declared sample-index/rate clocks: 48 kHz stereo and mono16 kHz float. One-hundred-millisecond bins, the final partial bin and all 28 aggregates were retained. Seventy summary values were independently recomputed from saved bins; maximum floating-point difference was approximately 7.105×10⁻¹⁵. No shift, gain or window search was fitted to an earlier answer.
+
+The eight historical queue families—O§15.1–15.7 and oldMD02/MD03—retain their recipes and differences. The new bounded conclusions are: (1) permitted-scope MP3 sample peak −1.3723767618dBFS corroborates G's rounded −1.37 at that MP3 scope; (2) cooperative play reaches −1.88116dBFS on the stereo route versus +0.9283004843dBFS on mono16k float, without reproducing the old +1.08 recipe or proving clipping; (3) apology-to-response has a small whole-window RMS rise while bin median falls on both routes, supporting no robust large energetic release; (4) current ffprobe 1423.082667 s / start 0.023021 s differs from historical 1423.128 s, and three old 8 kHz anchors do not certify whole-file synchronization; (5) the reflection-to-following-appraisal/piano window becomes quieter on both routes, while cooperative play is relatively energetic, without measuring cure, player or tune.
+
+Exact decoded-MP3 half-open windows are apology `[1095.63,1101.44)`, response `[1101.44,1109.68)`, response core `[1101.44,1109.0)`, reflection `[1283.32,1303.44)`, following appraisal/piano `[1305.78,1314.49)`, explicitly piano-captioned subinterval `[1310.18,1314.49)`, cooperative play `[1179.78,1245.18)` and additionalMD02 `[774.01,780.85)`. E0577 distress extends into the response window; neither bin occupancy nor mixed-track RMS isolates a speaker. O's old coda medians −31.99/−40.35 and MD03's −31.80/−40.46 retain separate provenance. Exact G pitch/key/ducking, inferred physiology and microscopic scoreless intervals are not promoted.
+
+### Accepted routes and retained uncertainty
+
+Current homes: [State](LLS_CHARACTER_STATE_LEDGER.md#s2e07-state), [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e07-behavior), [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e07-relationship), [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e07-voice), and [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation) with its [Main event route](LLS_MUSICAL_DRAMATURGY_LEDGER.md). IDs MD01–03 retain their identities/history; MD04–08 address cold open, OP, first school piano, second school piano and ED. The [claim continuation](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records) records all 101 decisions and their exact source-predicate coverage.
+
+Optional uncertainty includes first-piano performer/tune/shared room or instrument, faint score continuity differences, precise vocal populations/allocations, phonetic variants, subsecond hand–note/cut synchronization and microscopic tails. Narrative uncertainties include song identity/completion/submission, durable cure, net workload, past Shiki conflict's missing predicate, household motives, exclusivity of Shanghai knowledge and all thirteen original forward questions. These remain explicit. They do not conceal an unfinished observation required for the accepted coarse claims. Agreement alone verifies no private cause or inner state.

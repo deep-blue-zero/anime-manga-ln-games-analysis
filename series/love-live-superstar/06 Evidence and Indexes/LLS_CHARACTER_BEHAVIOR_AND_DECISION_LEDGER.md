@@ -2080,134 +2080,105 @@ E5 strategic framing uses an already voiced concern and an omitted consultation.
 
 ## S2E07 rules and seven-prior-state claim transitions
 
+<a id="s2e07-behavior"></a>
+
+*The seven behavior identifiers retain their original referents. The formulations below are post-G S2E07 revisions, attributable to the frozen Japanese events and pictures, the frozen GPT precomparison findings, the existing G7 reading and root’s integrated adjudication of N01–N06. E + 18 gives the original ASS line. G and N performance descriptions are attributed observations. The rules describe demonstrated responses and their counterconditions through this episode. Earlier accepted findings keep their original horizons.*
+
 ### Frozen Ren solitary-duty model — PRESERVE / REVISE-NARROW / STRENGTHEN CORRIGIBILITY
 
-Ren's solitary-duty architecture recurs in ordinary administration and private self-image: she still over-centralizes student-council work, hides a hobby as role-disqualifying, and attempts to restore an older self through external lockout. It does **not** recur as S1 exclusionary prestige gatekeeping. She accepts Kanon's vice presidency and group co-op. **Current formulation:** solitary duty/role purity can recur without resetting the character; current Ren is more corrigible and can preserve authority while accepting help.
+The chairwoman reports continued solo council work in a small school after advice to recruit help. Ren links a gaming problem to the obligations of the presidency and seeks external control of the room key. She subsequently takes administrative help, plays with others and gives effective instructions. These ordinary situations extend the accepted S1 comparison without reenacting its exclusionary decision. Future conduct under institutional failure remains open. [E0189–0206, E0320–0355, E0513–0535, E0606–0628]
 
 ### Frozen task-contingent/distributed authority — STRENGTHEN / EXPAND ACROSS INSTITUTIONS
 
-Kanon's S2E04 refusal of Liella! presidency and S2E07 acceptance of student-council vice presidency are consistent when authority is evaluated by distribution need. The vice presidency reduces Ren's over-concentrated workload. In the game co-op, Ren still calls tactics while others supply complementary roles. **Current formulation:** co-bearing need not de-author the current leader, and formal office is not automatically attached to the most central personality.
+Kanon undertakes the vice-presidential role with Ren continuing as president. Seven members do actual sorting. In a different setting Keke proposes co-op, Natsumi handles lesser enemies, Kanon brings experience, and Ren gives tactics. Both scenes show help compatible with the incumbent’s competence. Only the game supplies a depicted win. The administrative hours saved remain unknown. [E0524–0535, E0560–0573, E0606–0655; G158–170]
 
 ### Frozen healthy cohesion != total transparency — STRENGTHEN / EXPAND
 
-Ren conceals an ordinary but shame-laden hobby; Mei initially protects the confidence; later Ren discloses it herself. Mei explicitly allows the possibility of anger and conflict as survivable parts of friendship. **Current formulation:** healthy cohesion need not begin with complete information, but it requires enough trust/repair capacity that relevant shame can become shareable without redefining belonging.
+Mei first protects Ren’s confidence. Later she recommends that Ren speak for herself and acknowledges that Kanon might be angry. Ren chooses to speak and remains welcome. The group also pursues a romantic interpretation despite having heard only an uncertain amount of the bench conversation. Local benefits of disclosure and local costs of unsolicited pursuit both belong in this rule. The episode enacts neither compulsory disclosure nor a Kanon–Ren quarrel and repair. [E0398–0499, E0536–0598; N05; G149–164]
 
 ### Frozen Ren maternal-school burden — REVISE / STRENGTHEN RELATIONAL STEWARDSHIP
 
-S2E07's ending retains maternal inheritance while adding that the school gave Ren `ステキな出会い`. **Current formulation:** Yuigaoka is not only a responsibility inherited from Ren's mother; it is a relational ecology that has also given value back to Ren.
+The mother made the school, the school gave wonderful encounters **to Ren**, and Ren promises to improve it. This gives stewardship a personal return as well as an inherited obligation. The promise is present behavior; the improvement is prospective. The accepted S1 maternal inference remains situated in its earlier crisis. [E0517–0523, E0670–0678; G177–178]
 
 ### S2E04 anti-fatalistic rule — STRENGTHEN / RECIPROCALIZE
 
-Chisato uses her own presidency as evidence and returns Kanon's `思い込んでるだけ` rule when Kanon says `私なんて`. **Current formulation:** self-authorship corrections circulate among members; mentorship direction changes with the active vulnerability.
+Chisato credits the words to Kanon and uses her own attempt at the presidency to answer Kanon’s self-doubt. Accepted S2E04 D462–463 supplies the childhood antecedent. Kanon later acts while still qualifying her own ability. This supports a reversal in who encourages whom, with the efficacy of the wording by itself open. [E0375–0397, E0513–0535; G148]
 
 ### S2E04/S2E05 Kanon formal-decentering model — STRENGTHEN / CLARIFY
 
-Kanon's vice-presidential request demonstrates that S2E04 did not establish global office aversion. **Current formulation:** Kanon accepts formal office when the role solves a concrete distribution problem and refuses it when it would unnecessarily concentrate authority.
+At the vacant E4 club presidency Kanon protected Keke’s initiating credit and considered how her own previous coordination bore on choosing someone else. Chisato initially declined and later volunteered. E5 preserved Kinako’s assent, differing junior replies, interested steering, an elided consultation and Chisato’s permission. In E7 Kanon seeks a different office, with permission already obtained and Ren’s willingness still a condition. These episodes support task-specific decisions, not a fixed private rule for choosing offices or obtaining consent. [E0375–0397, E0513–0535; accepted S2E04–05 at V3 scope]
 
 ### S2E06 Natsumi dream — STRENGTHEN
 
-`見つけたかも…私の…夢` becomes `スクールアイドルを夢と定めた以上` with explicit commitment of money/influencer knowledge to Liella!. Dream durability increases, though failure durability remains OPEN.
+The tentative E6 identification of a possible dream becomes 「スクールアイドルを夢と定めた以上」 and a concrete offer of money and influencer knowledge. Accepted E6 social and performing incorporation precedes that change in wording. Commitment is more explicit; durability under failure remains open. [E0069–0092, E0115–0129; accepted S2E06 L53–63; G128, 132]
 
 ### S2E05/S2E06 Natsumi commercial risk — PRESERVE / REVISE INTO EMBEDDED GOVERNANCE
 
-Natsumi's rumor-clickbait reflex recurs after membership. Shiki immediately vetoes it. **Current formulation:** pro-group goal alignment does not automatically remove attention-economy method reflexes; internal group governance is now a required part of integrating Natsumi's competence.
+The pledge, an offer to use video for council records, and a sensational editable draft all come from the same member. Shiki intervenes in the last of these. That is one observed instance of peer restraint. Recurring mandatory supervision, a public scandal, repaired earlier terms and internalized privacy standards would require additional evidence. [E0445–0452, E0566–0567; NS0510; G152, 162]
 
 ### Nine-member creative authority — PRESERVE DIFFERENTIATED AUTHORITY / OPEN PERMANENCE RISK
 
-Chisato defaults to Kanon lyrics and Ren composition; Keke challenges the senior concentration; juniors themselves cite first-time inexperience. **Current formulation:** equal membership is compatible with evidence-based asymmetric technical authority, but a senior default can become path-dependent if junior opportunity never expands.
+Sumire asks the song question indoors. Chisato proposes Kanon’s lyrics and Ren’s music at outdoor practice. **Kanon** asks about the first-years. Kinako cites their first entry, Shiki adds “Me too,” Natsumi makes the freshness joke, and Mei gives no audible answer in this exchange. Ren asks about the announcement, Kanon wants to start songwriting, and Ren prepares the instrument. Mei subsequently *asks* whether Ren took on composition. Ren’s deadline for key custody and her composing account establish uptake. Deliberation is M2; the adopted undertaking across scenes is M3. No comparative trial, unanimous consent, junior incapacity or permanent division of labor follows. Accepted S1E09 supplies a precedent for coordinating lyrics and melody, not a required sequence of production. [E0155–0165, E0207–0216, E0320–0325, E0411–0415; N02–N03; accepted CR0715–0716]
 
 ### S2E06 Mei utility-conditioned belonging — PRESERVE / OPEN
 
-No actual failure/exit test occurs. S2E07 instead gives strong evidence that Mei already contributes non-performance relational expertise. This broadens `Liella!の力` but does not remove the utility-conditioned risk.
+The earlier concern about how Mei understands her usefulness remains open under actual performance failure. Here her contribution includes keeping a confidence, supplying a relatable comparison, advising a senior and thanking a friend. Her ability to help in these ways broadens the evidence of participation. [E0320–0355, E0411–0424, E0536–0559, E0626–0640]
 
 ### S2E03 Kanon result-discounting — PRESERVE / OPEN
 
-Competition urgency returns without direct ranked failure or Wien talent challenge. No valid retest.
+Keep prior Tokyo rank distinct from Yoyogi special recognition. The earlier 「たまたま」 concerns the warrant of champions’ attention and praise, with pragmatic defense of Love Live! a credible reading. E7’s qualification discussion and game victory supply no corresponding ranked-performance test. [E0130–0155, E0640–0655; accepted S2E03 at V3 scope]
 
 ### Keke concealed Shanghai burden — PRESERVE / OPEN
 
-No material disclosure or decision change in S2E07.
+Preserve the broad prior return condition, Sumire’s information, the S2E01 Shanghai question and reprieve report, and the interrupted must-win inference. E7 adds no settlement, exclusive-confidante census, precise parental contract or enforcement decision. Keke’s competition enthusiasm here has its own immediate occasion. [E0130–0155; accepted S1 and S2E01–02 at V3 scope]
 
 ### Wien targeted talent framework — PRESERVE / OPEN
 
-No new Wien evidence.
+A Sunny Passion recording, Ren’s proposed Sunny Passion photograph and talk of tougher qualification provide no new encounter with Wien or judgment of the members’ abilities. [E0001–0028, E0130–0155, E0248–0260]
 
 ### LLS-BHV-REN-S2-002 — Role-purity shame can convert ordinary private desire into concealment
 
-- **Character/state:** Ren @ S2E07.
-- **Trigger:** a private pleasure/self-control problem feels inconsistent with her model of what a student-council president must be.
-- **Perceived stakes:** school legitimacy, peers' respect, Love Live! representation, and continuity of her competent public self.
-- **Observed response:** conceals gaming, imagines catastrophic peer judgments, rejects Kanon as key custodian, and externalizes control by asking Mei to hold the room key.
-- **Self-model marker:** `ゲームさえ視界に入らなければ / 今までのわたくしに / きっと戻れる`.
-- **Countercondition:** trusted disclosure + non-disqualifying group response + distributed help.
-- **Limitation:** practical gaming overuse is real; shame is not the only problem.
-- **Evidence:** `00:09:55–10:52`; disclosure at `00:18:12–18:53`.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+**Trigger and stakes.** Games are enjoyable, sleep has suffered, and Ren has a song to compose. She believes the president must be someone who holds the school together. Fear of losing established peers’ respect is supported. Institutional invalidation is an imagined consequence, not an actual sanction.
+
+**Response.** Ren asks Mei to hold the room key at **E0320/L338**. *Then* Mei suggests Kanon at E0326–0327/L344–345. Keeping games out of sight is Ren’s proposed aid to concentration until she finishes. Her separate predicates are 「この学校をまとめる／存在でなければいけません」 and 「今までのわたくしに／戻れるのです！」. She still bargains for an hour, half a day or until tomorrow. The sequence gives no basis for a rule that Ren chooses junior confidantes.
+
+**Countercondition and limit.** Mei’s discovery makes secrecy shared; counsel, real help and the group’s reception make another course possible. Ren ultimately declines Saya’s renewed offer. Present conduct is well supported. Durable control, sole causation, clinical dependency and a purged private self remain unwarranted. [E0265–0355, E0411–0424, E0536–0598, E0666–0678; D05–D06; N05; G143–145, 159–164, 177]
 
 ### LLS-BHV-REN-S2-003 — Co-bearing can preserve rather than displace Ren's authority
 
-- **Trigger:** a task is becoming punishing/inefficient under solo responsibility and others offer bounded support.
-- **Observed responses:** accepts Kanon as vice president while remaining president; accepts co-op game support while continuing as tactical caller.
-- **Model implication:** help does not inherently threaten Ren's sense of legitimate authority once the relation is trusted and the task boundary is clear.
-- **Counterexample:** she initially resists secretary/treasurer distribution and hides the hobby, so this is a corrigibility rule, not a default acceptance rule.
-- **Evidence:** `00:15:56–16:45`; `00:19:23–20:45`.
-- **Confidence:** high locally.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+**Trigger and response.** Council work has been concentrated in Ren. Kanon offers to serve under her, asks to learn the job, and enlists sorting help. Later Kanon says solo play is *said* to be punishing. Four members take complementary playing roles. Ren sets a target, addresses Kanon and receives an answer.
+
+**Countercondition and limit.** Ren previously kept doing council work alone after the chairwoman’s advice and initially hid her gaming. No rejection of named staff is attested. Acceptance of bounded help in these two settings is established. Routine willingness, a net reduction in labor, and conduct in a major crisis remain open. [E0189–0206, E0513–0535, E0560–0573, E0606–0655; NS0426, D11; G158–170]
 
 ### LLS-BHV-KANON-S2-005 — Self-authored formal service after motive/task fit
 
-- **Character/state:** Kanon @ S2E07.
-- **Trigger:** identifies a trusted peer's sustained overload and a formal role that can distribute the burden without displacing the peer.
-- **Perceived stakes:** Ren's welfare + stewardship of Yuigaoka + institutional continuity.
-- **Observed response:** gets headmistress permission, asks Ren privately to become vice president, states help motive, and leaves final consent to Ren.
-- **Residual uncertainty:** `私なんて`, later `頼りない私だけど`.
-- **Model implication:** Kanon need not feel fully qualified before acting; office acceptance is task-fit rather than status-seeking.
-- **Evidence:** `00:11:54–12:16`; `00:15:51–16:45`.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+**Trigger and choice.** Kanon sees work she wants to share and recalls that she did not stand for election last year. Chisato invites a try. Kanon chooses vice president, qualifies her competence, and tells Ren she wants to help her and their school.
+
+**Procedure and consequence.** 「どうかな？」 and Ren’s 「あ…」 precede the appointment image. Kanon then reports the chairwoman’s prior permission, makes Ren’s willingness the final condition and asks for instruction. Mei overhears. Sorting is underway before Ren tells the group about gaming. Preparing a document in advance can make an offer weighty. The scene establishes neither self-appointment, the document’s drafter, a privately timed assent nor suppression of a confession. Kanon’s prepared action is compatible with residual self-doubt. [E0375–0397, E0513–0545, E0560–0573; NS0606–0608; G148, 158–162]
 
 ### LLS-BHV-CHISATO-S2-004 — Received anti-fatalistic rule can be returned to its originator
 
-- **Character/state:** Chisato @ S2E07.
-- **Trigger:** Kanon expresses premature self-exclusion from a desired/useful role (`私なんて`).
-- **Observed response:** cites her own choice to challenge club presidency and explicitly returns Kanon's previous rule that she may only be assuming she cannot do it.
-- **Model implication:** mentorship is reciprocal and evidence-based rather than fixed by character hierarchy.
-- **Evidence:** `00:12:02–12:16`.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+**Trigger and response.** Kanon acknowledges Chisato’s work, recalls not standing for election and says she wants to help. Chisato invites her to try. Kanon then begins 「私なんて… あ…」. Chisato responds by citing her own attempt at club leadership and returning words explicitly credited to Kanon. Reciprocity is established in the specific exchange. The eventual office and final decision are Kanon’s. [E0375–0397/L393–415; accepted S2E04 D462–463; G148, 285]
 
 ### LLS-BHV-MEI-S2-004 — Personal relational learning can become upward disclosure counsel
 
-- **Character/state:** Mei @ S2E07.
-- **Trigger:** a senior fears that revealing a shame-laden ordinary fact will damage a friendship/support relation.
-- **Observed response:** recommends self-disclosure, refuses to promise the other person will never be angry, and argues that friends can learn hidden sides, fight sometimes, and become closer.
-- **Autobiographical support:** starts `私も昔 四季と…` but does not finish; exact precedent OPEN.
-- **Model implication:** rough/direct Mei can serve as relationship advisor across seniority.
-- **Evidence:** `00:16:53–17:44`.
-- **Confidence:** high for present rule / medium for historical basis.
-- **Revision state:** OPEN.
+**Trigger and response.** Having learned the secret, kept it and heard Kanon’s offer, Mei presents the key back and recommends that Ren tell the truth herself. She allows possible anger because Kanon has been worried. She says friends can learn such sides of one another and *sometimes* quarrel and grow closer. The earlier bench comparison likewise offers understanding without a demonstrated solution.
+
+**Countercondition and limit.** Mei’s discretion and her own 「やめろ」 under questioning matter to the scope of her advice. She neither threatens exposure nor promises a painless outcome. 「私も昔 四季と…」 invokes a possible personal precedent but leaves the action unsaid. The exact past event, its efficacy, and any rule requiring all confidences to be disclosed remain open. [E0411–0424, E0490–0499, E0536–0559; N05; G154, 159]
 
 ### LLS-BHV-NATSUMI-S2-005 — Pro-group dream does not automatically remove attention-economy method reflex
 
-- **Character/state:** Natsumi @ S2E07, ninth member with explicit school-idol dream.
-- **Trigger:** apparent sensational rumor involving Liella! members.
-- **Observed response:** begins packaging the rumor for attention until Shiki vetoes the idea.
-- **Counterevidence:** at episode opening she explicitly commits money/influencer knowledge to supporting Liella!.
-- **Current rule:** membership/dream alignment changes the goal faster than every learned media method; external/internal boundary feedback remains necessary.
-- **Evidence:** opening support statement; rumor sequence around `00:13:57–14:01`.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+**Trigger and response.** A romantic interpretation attracts Natsumi’s attention. The PHOTO preview precedes Natsumi’s actual unfinished publicity draft and Shiki’s veto. Mei arrives afterward; the embellished embrace retelling comes later, at E0476–0482. These are distinct events, and the later story cannot have prompted the earlier draft. At NS0510 the draft contains 「禁断の熱愛発覚!!??」, a promise to the reader and unfinished 「詳細はおになっ」 in an open editor. Shiki intervenes with the grabber and 「禁止」. Natsumi asks for the phone back.
+
+**Counterevidence and limit.** The dream pledge and proposed council-record use show constructive intent in other contexts. No send, audience, revenue, realized harm, willing compliance or general privacy agreement is established. One interruption supplies the present behavioral evidence. [E0115–0129, E0398–0452, E0566–0567; D07, D08, NS0510; G149–154, 246]
 
 ### LLS-BHV-LIELLA-S2-007 — Ordinary vulnerability can reduce prestige distance without devaluing expertise
 
-- **Trigger:** a highly competent/status-distant senior discloses an ordinary private imperfection.
-- **Observed response:** junior Kinako says Ren had seemed from a `遠い世界`; disclosure makes her more relatable while no one removes Ren's authority or expertise.
-- **Model implication:** succession access can improve through human legibility, not only through explicit instruction about beginner history.
-- **Evidence:** `00:18:40–18:48` and surrounding response.
-- **Confidence:** high locally.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+**Trigger and response.** After Ren confirms the games and apologizes when asked about lost sleep, Kinako describes **her own** earlier perception of a distant senior. Kanon recognizes an unfamiliar side, Chisato expresses pleasure, Keke welcomes the enthusiasm, and mild reproach accompanies the laughter. Ren remains a member and president and shortly directs play.
 
+**Countercondition and limit.** The public interrogation of Mei shows another possible result of interest in private matters. Eight listeners do not yield eight identified laughers, four equally distant juniors or a general entitlement to disclosure. Greater approachability is supported for Kinako. Its duration and transfer to other members or future succession decisions remain open. [E0453–0499, E0572–0601, E0620–0628; D10–D11; G153–154, 163–169]
+
+Current revision: [S2E07 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e07-accepted-reconciliation) and [101 material dispositions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records). Earlier formulations remain recoverable at the pre-revision commit.
 
 ---
 
