@@ -2,10 +2,10 @@
 title: Maebashi Witches V2 Source Manifest
 series: MAEBASHI
 artifact_type: source_manifest
-scope: Intended TV episode inventory and future verified source identity
+scope: TV episode inventory, verified source identities and Phase 2 caption and song evidence
 generation: V2
 status: canonical
-source_boundary: "Verified technical inventory of Japanese TV WebRip E01–E12; MAEBASHI-E01–E12 inspected and frozen in MAEBASHI-V2-IND-AV-01, and reconciled against pinned 18-file V1 baseline in MAEBASHI-V2-V1-REC-01"
+source_boundary: "Verified technical inventory of Japanese TV WebRip E01–E12; MAEBASHI-E01–E12 inspected and frozen in MAEBASHI-V2-IND-AV-01, and reconciled against pinned 18-file V1 baseline in MAEBASHI-V2-V1-REC-01. Phase 2 registers the owner-supplied AT-X SRT archive, clock alignment and published insert-song evidence"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 **Source lock: VERIFIED_TECHNICAL_INVENTORY (E01–E12 WebRip 1080p HEVC-10bit + Japanese AAC + JP-only ASS derivative + partial screenshot derivatives verified on 2026-12-05). Verified continuous-video source objects: 12 (`MAEBASHI-E01-RAW-WEBRIP` through `MAEBASHI-E12-RAW-WEBRIP`). V2 inspected episodes: 12/12 (`MAEBASHI-E01`–`MAEBASHI-E12` accepted and frozen within `MAEBASHI-V2-IND-AV-01` on `2026-12-05T22:21:32Z`, `draft_noncurrent`). V1 claim reconciliation: 12/12 episodes + 3 downstream V1 essays ACCEPTED under `MAEBASHI-V2-V1-REC-01` (`2026-12-05`), with all 6 canonical V2 longitudinal ledgers and consolidated magic/customer/institutional-ethics workspace populated.**
 
-The twelve source MKVs sit inside the local primary-source pipeline under the directory labeled `BD Raws/`, but filenames and stream metadata identify them as **WebRip 1080p HEVC-10bit AAC ASSx2** (`Nekomoe kissaten&LoliHouse`), not Blu-ray rips (recorded as `MAEBASHI-SRC-ANOM-0001`). Every episode carries uniform stream topology: HEVC 10-bit 1920x1080 video at `24000/1001` fps (`start_time = 0.000s`), Japanese AAC 44.1 kHz 2-channel stereo audio (`0:a:0`, `language=jpn`), and two embedded bilingual ASS subtitle tracks (`JPSC` stream #2 and `JPTC` stream #3). The pre-existing `analysis_artifacts/` directories extract frames from JP-hardsubbed MKVs and contain no embedded audio (`has_audio = false`), so they are classified as `partial_episode_derivative` rather than complete `episode_bundle` objects (`MAEBASHI-SRC-ANOM-0002`). For V2 continuous-AV inspection, clean un-hardsubbed 1280x720 H.264/AAC MP4 segments (4m10s windows with 10s overlap, preview intervals quarantined prior to prospective freeze) and complete 44.1 kHz stereo PCM WAV audio are derived deterministically per episode directly from each verified raw WebRip MKV, with exact clock formula `source_time_sec = source_start_sec + clip_time_sec` and `0.000s` clock offset against the raw MKV and JP-only ASS layer (E06 hardsub duration differs by `0.001s`, `MAEBASHI-SRC-ANOM-0004`).
+The twelve source MKVs sit inside the local primary-source pipeline under the directory labeled `BD Raws/`, but filenames and stream metadata identify them as **WebRip 1080p HEVC-10bit AAC ASSx2** (`Nekomoe kissaten&LoliHouse`), not Blu-ray rips (recorded as `MAEBASHI-SRC-ANOM-0001`). Every episode carries uniform stream topology: HEVC 10-bit 1920x1080 video at `24000/1001` fps (`start_time = 0.000s`), Japanese AAC 44.1 kHz 2-channel stereo audio (`0:a:0`, `language=jpn`), and two embedded bilingual ASS subtitle tracks (`JPSC` stream #2 and `JPTC` stream #3). The pre-existing `analysis_artifacts/` directories extract frames from JP-hardsubbed MKVs and contain no embedded audio (`has_audio = false`), so they are classified as `partial_episode_derivative` rather than complete `episode_bundle` objects (`MAEBASHI-SRC-ANOM-0002`). For V2 continuous-AV inspection, clean un-hardsubbed 1280x720 H.264/AAC MP4 segments (4m10s windows with 10s overlap, preview intervals quarantined prior to prospective freeze) and complete 44.1 kHz stereo PCM WAV audio are derived deterministically per episode directly from each verified raw WebRip MKV, with nominal MP4 clock formula `source_time_sec = source_start_sec + clip_time_sec`. The historic standalone WAV sample clock runs about 19 ms earlier than the matching MKV event. The JP-only ASS retains its authored cue clock (E06 hardsub duration differs by `0.001s`, `MAEBASHI-SRC-ANOM-0004`).
 
 The intended primary language is Japanese. Broadcast, streaming, disc, and other edits are not assumed equivalent; this V2 run locks the verified WebRip edition. Do not transfer V1's bundle durations, counts, frame IDs, or timestamps onto a newly supplied encode without verification.
 
@@ -61,7 +61,7 @@ An `episode_bundle` must satisfy the [global semantic definition](../../../../go
 **Verified source-object records (verified 2026-12-05 via `ffprobe` + SHA-256 on local primary-source pipeline `Maebashi_Witches/analysis_pipeline`):**
 
 - **Logical access root:** `primary-source://Maebashi_Witches/analysis_pipeline/` (private local workstation evidence plane; raw media, full transcripts, and absolute paths kept outside Git).
-- **Declared citation clock:** Raw WebRip MKV presentation timeline (`start_time = 0.000s`, `24000/1001` fps). Derived clean MP4 segments follow `source_time_sec = source_start_sec + clip_time_sec` with `0.000s` offset against raw MKV and JP-only ASS.
+- **Declared citation clock:** Raw WebRip MKV presentation timeline (`start_time = 0.000s`, `24000/1001` fps). Derived clean MP4 segments follow `source_time_sec = source_start_sec + clip_time_sec` as a nominal mapping. The Phase 2 audio anchors place MP4 sound within −0.5 to +1.0 ms of the source. A standalone WAV event precedes raw time by approximately 19 ms. Use the locally verified timeline for sub-frame claims.
 - **Open technical anomalies affecting all units:** `MAEBASHI-SRC-ANOM-0001` (edition label), `MAEBASHI-SRC-ANOM-0002` (partial derivative classification), `MAEBASHI-SRC-ANOM-0003` (fansub JP-only ASS provenance & stripped screen/title styles).
 
 | Source Object ID | Unit ID | Class | Bytes | Duration (s) | SHA-256 | Streams / Provenance |
@@ -136,7 +136,28 @@ Keep that comparison receipt, V1 sources, profile excerpts, and audit questions 
 
 - **Pinned repository HEAD commit at V1 release:** `175c83c3d6bdafd7f6c1236abee4b4edc2ecdf17` (`PR #811`, exact-head `Repository integration audit` passed `527/527`, Actions run `47577090502`).
 - **Pinned `V1 Analysis/` subtree last commit:** `518f14ae4d4bb36c88fbea4cc152f95dc92d1ce9` (`18` untouched V1 files; full SHA-256 baseline receipt recorded in [MAEBASHI_AV_COVERAGE_AND_RECONCILIATION_INDEX.md](../07%20Audits%20and%20Manifests/MAEBASHI_AV_COVERAGE_AND_RECONCILIATION_INDEX.md) §5).
-- **Reconciliation coverage & scope boundary:** All `12` V1 episode readings (including every appended audiovisual clip refinement and explicit self-correction pass) plus all `3` completed-series downstream V1 specialist/comparative essays (`MAEBASHI_YUINA_CHARACTER_ROLE_ANALYSIS.md`, `MAEBASHI_CHOCO_KOTONE_COMPARATIVE_ANALYSIS.md`, `MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md`) were audited (`254` material claims total) under `MAEBASHI-V2-V1-REC-01` with `24/24` contested empirical claims verified via blind Stage B neutral AV reinspection (`0` isolation violations). All `7` external non-Maebashi anime/game franchises referenced in the V1 comparative essays remain strictly `OUT_OF_SCOPE / NOT_INSPECTED`; no supplemental narrative materials were admitted. All `18` original V1 files and all `26` frozen independent V2 files remain byte-identical and preserved untouched.
+- **Reconciliation coverage & scope boundary:** All `12` V1 episode readings (including every appended audiovisual clip refinement and explicit self-correction pass) plus all `3` completed-series downstream V1 specialist/comparative essays (`MAEBASHI_YUINA_CHARACTER_ROLE_ANALYSIS.md`, `MAEBASHI_CHOCO_KOTONE_COMPARATIVE_ANALYSIS.md`, `MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md`) were audited (`254` material claims total) under `MAEBASHI-V2-V1-REC-01` with 24 targeted clip returns in two Stage B contexts. The E12 lyric observer had seen the subtitle before the clip. All `7` external non-Maebashi anime/game franchises referenced in the V1 comparative essays remain strictly `OUT_OF_SCOPE / NOT_INSPECTED`; no supplemental narrative materials were admitted. All `18` original V1 files and all `26` frozen independent V2 files remain byte-identical and preserved untouched.
+
+## Phase 2 caption and lyric witnesses
+
+The owner supplied a ZIP labelled shincaps AT-X, SHA-256 `3f57a73ab1eaf15217c8151fd473b81f92701ae4becd5a6c855271bf6497d94f`. It contains 4,480 UTF-8 SRT blocks over 12 episodes. The files supply an additional written witness, including speaker names when explicitly marked. The original broadcast stream, styling and upstream caption lineage were unavailable. Some blocks contain multiple speakers. Interpret comparisons using matched cues rather than applying a global shift. Across 1,683 unique dialogue anchors the early/late median offsets (AT-X minus WebRip) were +32.32/+42.35 s in E02 and +31.72/+41.69 s in E12. Source intervals in current analytical ledgers use the WebRip clock unless otherwise stated.
+
+| Supplement ID | SRT blocks | Member SHA-256 |
+|---|---:|---|
+| MAEBASHI-E01-ATX-SRT | 400 | `9ad86ef5dafd3d347319c538c92d5039d757310addd59ab17e41fb7c096f8e85` |
+| MAEBASHI-E02-ATX-SRT | 392 | `6a4021834bddbf41f839f774c959b8cc8811d9eb45b66af85c26634ab6005c20` |
+| MAEBASHI-E03-ATX-SRT | 354 | `7bd2d71957a038ead268efe8a506118644ce5721f434416b500fd07b14e22221` |
+| MAEBASHI-E04-ATX-SRT | 398 | `e28e2b82c4eb793dece1aa9b0840a3c29a0b29d619bf63381edd786884afc0ca` |
+| MAEBASHI-E05-ATX-SRT | 401 | `594a2dcb099ce25c720bb085864eba6cb02f49e7b17e1fee10131eb798f930e2` |
+| MAEBASHI-E06-ATX-SRT | 381 | `e7e07da58a1ab49796ae2f9d74d64ea0fa2113b2d7433776bd7ca8492c3bbf89` |
+| MAEBASHI-E07-ATX-SRT | 353 | `e0826472547d06026a1c28e756ea76d8a8aac30277cba3329194f681fafe7e32` |
+| MAEBASHI-E08-ATX-SRT | 354 | `50d3fe7812fb2740399c0fc0e693d49267dc9899d3372eac9e59eae1418e8f86` |
+| MAEBASHI-E09-ATX-SRT | 359 | `517bcd7bca456964d2dbfa87c2fbdf0fdc5ed437609be336f28d89adce85038a` |
+| MAEBASHI-E10-ATX-SRT | 371 | `40f3392c004b2e6d9a685e635e29473069c74f60eae18070fbfb6f2780893cae` |
+| MAEBASHI-E11-ATX-SRT | 329 | `3be73d98b451498c19421fc30e5e607a43240e183351988b86fec3fa8f4da851` |
+| MAEBASHI-E12-ATX-SRT | 388 | `ec2af45386582b891083c448f24957244af15e44da18657bbc72e22a109f1e2f` |
+
+The owner’s E02 same-line listening comparison, E06/E08 observations, E08 captioned still and two public insert-song lyric references are attributed individually in the [Phase 2 correction record](../07%20Audits%20and%20Manifests/Reconciliation/MAEBASHI_V2_PHASE2_CORRECTION_RECORD.md). The songs and captions serve the already admitted E01–E12 narrative boundary.
 
 ## Maintenance
 
