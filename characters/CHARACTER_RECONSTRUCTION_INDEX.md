@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 322; `STALE` 10; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 324; `STALE` 10; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -23,7 +23,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | --- | ---: | ---: |
 | [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 16 |
 | [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
-| [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 1 | 1 |
+| [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 4 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 4 | 5 |
@@ -64,7 +64,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
 | [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 19 | 20 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
-| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 3 | 3 |
+| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 4 | 4 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
 | [`uma-musume`](reconstruction_index/uma-musume.md) | 1 | 1 |
@@ -93,6 +93,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `86-eighty-six:vladilena-milize@original-light-novels` | [`86-eighty-six-vladilena-milize-ln-cmr-profile-20261116-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-vladilena-milize-ln-cmr-profile-20261116-01) | `CANDIDATE` | `B` | `d68f3465126a2a95fd36138af773ccaea10d8e9a` |
 | `a-sisters-all-you-need:itsuki-hashima@original-light-novels` | [`a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01`](reconstruction_index/a-sisters-all-you-need.md#a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01) | `CANDIDATE` | `B` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `ascendance-of-a-bookworm:benno@light-novel` | [`ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
+| `ascendance-of-a-bookworm:frieda@light-novel` | [`ascendance-of-a-bookworm-frieda-light-novel-v02-v03-distributed-20261209-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-frieda-light-novel-v02-v03-distributed-20261209-01) | `CANDIDATE` | `E` | `7b816be6bcb46277895c1b32064d951527bc2313` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01) | `CANDIDATE` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `SUPERSEDED` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
 | `attack-on-titan:hange-zoe@manga` | [`attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01) | `CANDIDATE` | `B` | `8e753e6f45c1bf86b78945f6e3bfff008851f762` |
@@ -404,6 +405,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `three-days-of-happiness:miyagi@original-novel` | [`three-days-of-happiness-miyagi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-miyagi-original-novel-monograph-20261119-01) | `CANDIDATE` | `C` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `to-be-hero-x:dragon-boy@animated-series` | [`to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01) | `CANDIDATE` | `C` | `7b816be6bcb46277895c1b32064d951527bc2313` |
 | `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `CANDIDATE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `CANDIDATE` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `to-be-hero-x:x@animated-series` | [`to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01) | `CANDIDATE` | `E` | `f79e49071be39667e2fc5d5be5a5f3e9ae503589` |
