@@ -28,7 +28,7 @@ Analytical input commit `cfa310d1268710d93e4bd9d831382dfa543bb966`. This page is
 
 ## Ordinary-life reconciliation · December 9
 
-`GKM-OL-20261209` is an active MACRP-R and targeted MACRP-T run on the thirteen numbered portraits. It holds the project-local audit record and working revisions of affected character evidence. The principal's next action is independent source and receiving-artifact inspection. The frozen Phase-10 edition remains available through its reader map. [Run scope, ownership and evidence](01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_ORDINARY_LIFE_MACRP_RUN_20261209.md)
+`GKM-OL-20261209` used MACRP-R and targeted MACRP-T to trace ordinary-life evidence across all thirteen numbered portraits. Support 2-0080 was read at revision 86, but the fish, curry and paste decisions did not reach Hiro's and Lilja's character records. Thirty-seven successor files cover ten characters. Six more revise the shared ledgers and source-facing readings. A blinded test also exposed a poorly routed statement about Mao's taste in coffee and an ambiguity about who paid Kotone for lunches. Current-authority promotion is blocked pending the separate owner-reviewed governance change required for frozen Phase-10 members. The historical edition remains available through its reader map. [Run scope, ownership and evidence](01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_ORDINARY_LIFE_MACRP_RUN_20261209.md)
 
 <a id="full-series-reading"></a>
 

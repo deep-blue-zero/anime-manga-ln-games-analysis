@@ -251,6 +251,12 @@ The next sources with highest expected information gain are:
 
 
 
+### Who pays for Temari’s lunch?
+
+| Existing claim | Support-card evidence | Limit |
+|---|---|---|
+| KOTO-C17/C22 | Kotone says Temari pays her to make lunches. Misuzu proposes a subscription under which she would supply the ingredients and cook for Temari. Kotone refuses to collect money while doing none of the work and asks Misuzu to cook with her. [Part 01, M15–17 · L139–157](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0065_01.txt#L139-L157) · [Part 02, M5–20 · L45–165](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0065_02.txt#L45-L165) | C4 relative to the solo routes. The earlier service identifies its customer. The rejected proposal establishes neither a new payer nor agreed subscription terms. |
+
 ### December 9 proposal · a roommate’s care in U1
 
 | Claim comparison | Observation and test |
