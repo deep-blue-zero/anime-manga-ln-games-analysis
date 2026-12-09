@@ -2182,141 +2182,132 @@ Current revision: [S2E07 reconciliation](../04%20Retrospective%20Music%20and%20P
 
 ---
 
+<a id="s2e08-behavior"></a>
+
 ## S2E08 rules and eight-prior-state claim transitions
+
+Accepted S2E08 audit/reconciliation at its stated source horizon. Earlier formulations remain in the pre-revision Git witness; source and channel limits are recorded in the [episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E08_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e08-accepted-reconciliation) and [source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e08-source-note). Historical headings and IDs retain their referents; the qualified current text governs. GPT inspection here supplies Japanese text/still evidence; later AV findings remain attributed reports.
 
 ### Frozen school co-production/shared authorship — STRENGTHEN / EXPAND
 
-Mixed-course student government, open-campus pluralism, distributed council labor, school-wide stage proposals, and the prior collectively produced stage all become inputs to Liella!'s competition performance. **Current formulation:** Liella! can represent Yuigaoka legitimately only by preserving the agency of non-idol contributors who materially author the institution.
+Schoolmates supply accounts work, their own preferences and competing stage proposals. The earlier collective stage is remembered; Sunny Passion's islanders provide a separate model of community contribution. These are positive forms of participation. The local interpretation is that Liella!'s adopted representation draws on a wider school and community. A rule that representation is legitimate *only* under one specified authorship condition is stronger than the episode demonstrates. Kanon remains the central synthesizer and public speaker, rather than all contributions becoming identical.
 
 ### Frozen ordinary/music-course hierarchy OPEN — STRENGTHEN INCLUSION / PARTIALLY STRUCTURALIZE
 
-Ren explicitly supports non-music-course student-council participation and Kinako becomes secretary. Inclusion is now a governance design choice, not only softened interpersonal attitude. Do not overstate this as proof that all curricular/prestige hierarchy is gone.
+Ren supports inclusion outside the music course; Kinako becomes secretary and Nanami treasurer. Ren's public invitation and the play-help request enact collaboration. They do not settle how far curricular, material or prestige differences continue to soften or persist. Kinako's acceptance does not identify the ballet performer.
 
 ### Frozen/S2E03 competition serious but non-sovereign — STRENGTHEN / EXPAND
 
-Viewer popularity materially decides the round. Liella! nevertheless distinguishes raw spectacle, transactional capture, and representative invitation. **Current formulation:** competition may require optimizing visibility without granting the popularity metric authority over all values or all legitimate methods.
+Popularity voting makes attracting viewers consequential. Keke proposes scale, Natsumi contributes reasoning and incentives, and Sumire interrupts the escalating pitch. The group adopts a meaningful place and invitation. These acts support a local distinction among means, not a universal ethical doctrine, completed vote-buying transaction, rule breach or approval of the initial photo tier.
 
 ### S2E03/S2E07 task-contingent centrality — STRENGTHEN / EXPAND TO VISIBILITY
 
-Liella! recedes at open campus to prevent its prestige from monopolizing attention, then deliberately seeks visibility in the preliminary. **Current formulation:** attention/centrality is a task-governed resource, not a permanent entitlement attached to prior success.
+The group forgoes another campus live, citing preparation and Nanami's concern that other clubs would receive less attention. Members help and enjoy other activities. Later the group seeks competitive visibility. Task-sensitive allocation is a useful interpretation of these contrasting choices; actual suppression or its measured prevention is not established, and the final festival presentation does not renounce spectacle.
 
 ### S2E07 Ren/Kanon co-bearing — STRENGTHEN UNDER HIGHER STAKES
 
-Council peers take on substantial work during Love Live! preparation. Ren's `甘える` concern recurs, but explicit peer desire to share the outcome permits acceptance. Co-bearing expands from dyad to institution.
+Classmates offer help during the competition run and explain their own wish to share joy, help and avoid regret. Contextual Kanon raises the national-run conditional; contextual Ren worries about prolonged reliance. Ren's courtesy and concern about burden coexist with affection and practical stakes. Neither one line of 甘える nor accepting the offer establishes dependency shame or a permanent psychological repair. Seven members already helped with council work in E7: this is additional participation, not the first expansion beyond a Ren/Kanon dyad.
 
 ### S2E07 Kanon vice-presidency overload risk — DOWNGRADE IMMEDIATE CONCERN / OPEN LONG-RUN
 
-S2E08 shows active work redistribution rather than Kanon simply inheriting Ren's overload. This lowers the current-risk estimate without proving indefinite sustainability.
+Kanon formally becomes vice president and new helpers actually undertake difficult accounts work. This establishes capacity and redistribution. It does not measure her net workload, saved hours or durable staffing, nor prove that added office can no longer conflict with songwriting or performance. Keep the long-run question OPEN.
 
 ### S2E07 first-year creative-authority permanence risk — STRENGTHEN / PARTIALLY ADVANCE
 
-Kinako's newcomer/rural perspective materially unlocks the final stage concept. **Current formulation:** first-year authority can expand through relevance/situated knowledge without pretending technical expertise is equal in all domains.
+Kinako's account of enjoying crowded streets becomes one useful input to Kanon's thought. The outing also supplies companionship and food enjoyment; Kanon leaves room for Kinako to decline. A relevant junior contribution is demonstrated without proving that no local could notice the same thing, that it was otherwise unavailable knowledge, or that a junior-to-senior authority ladder has permanently changed. No test of technical songwriting skill occurs.
 
 ### S2E07 Natsumi embedded-governance problem — STRENGTHEN DIAGNOSIS / STRENGTHEN BOUNDARY RESPONSIVENESS
 
-The vote-photo/money proposal and attempted trusted-preview leak reproduce attention-economy optimization under genuinely pro-group motives. Peer veto and explicit trust framing stop the acts. Norm anticipation remains OPEN.
+Useful cost/vote reasoning coexists with risky proposals and phone behavior. The photo suggestion escalates into an added-money condition before interruption; no transaction or approved initial tier is established. Apparent capture precedes the stage reveal, followed by reported cup obstruction and phone lowering. Contextual Shiki's 信頼関係 and Natsumi's わ…分かってますの support local responsiveness as distinct turns. They do not prove a later-design recording/leak, deletion or durable anticipation of privacy, trust and commercial boundaries. Private intent/outcomes remain OPEN.
 
 ### S2E07 Ren piano/composition OPEN — RESOLVE / STRENGTHEN
 
-S2E08 recap explicitly states that Ren completed the song after relational distance narrowed. Preserve S2E07's earlier uncertainty as historically correct; S2E08 supplies the later resolution.
+E8's recap reports song completion after greater closeness with the group. Completion is known by E8, while E7's uncertainty about a particular piano-passage identity/completion date remains historically correct and its accepted composition undertaking is preserved. The report does not date completion to a particular E7 piano moment, identify an earlier tune, prove submission/handoff, or establish a single cause or lasting cure.
 
 ### Mei utility-conditioned belonging — PRESERVE / OPEN
 
-Strong participation and perseverance rhetoric do not constitute a failure test. `力になれないなら…やるつもりはない` remains active as a vulnerability model.
+Mei contributes her labelled declaration and participates. Her blunt retort and stadium enthusiasm differ from 生で見てえ～！ and ありがたきお言葉…！ during SUNNY PASSION's well-wishing; the latter is not an office utterance. Advancement supplies no actual uselessness/failure test, and the unfinished Shiki anecdote retains its missing predicate.
 
 ### Keke concealed Shanghai/result burden — PRESERVE / OPEN
 
-No new direct disclosure or decision evidence.
+Sumire’s knowledge of the accepted broad return condition is established. The full informed circle, fixed deadline and family enforcement remain open. Keke's proposals, practical participation and affinity with Mei are positive evidence. The present stadium deliberation does not establish that concealed family pressure directed the group decision.
 
 ### Kanon S2E03 result-legitimacy discount — PRESERVE / OPEN
 
-No ranked result and no analogous Wien talent challenge occur.
+The school-news picture establishes Tokyo advancement. Rank, totals, margin and voter motives remain unknown. No comparable response to praise or direct talent challenge occurs. How Kanon responds if a result disappoints retains the earlier condition; advancement is not that test.
 
 ### Wien targeted talent/rank framework — PRESERVE / OPEN
 
-No new Wien evidence occurs in S2E08.
+An earlier/current direct image comparison strongly supports contextual identification of the spectator as Wien. This is new spectator evidence, but it supplies no new spoken judgment, vote or motive. Sampled presence and lack of an acknowledgment shown do not establish whole-performance attendance, sustained refusal to applaud or universal unawareness.
 
 ### LLS-BHV-KANON-S2-008 — Distributed evidence can be synthesized into group meaning
 
 - **Character/state:** Kanon @ S2E08.
-- **Trigger/context:** group needs a competition concept that distinguishes Liella! without misrepresenting the school/group.
-- **Perceived stakes:** viewer visibility, competitive advancement, fidelity to Liella!/Yuigaoka.
-- **Observed process:** gathers/receives input from open-campus ecology, Aria, Sunny Passion, local inquiry, Kinako, student-body proposals, and prior school-stage memory; compresses recurring structures into `人が集まる街` → `道`; develops the junction concept and public explanation.
-- **Goal:** produce a representation the group can actually stand behind, not merely generate impressions.
-- **Limitation:** Kanon remains central synthesizer; do not convert this into flat authorship or claim she never produces ideas independently.
-- **Evidence:** S2E08 `00:05:44–05:51`, `09:58–10:09`, `11:04–12:25`, `13:05–14:29`, `16:23–19:43`.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Trigger/context:** a popularity-vote preliminary and a need for a distinctive stage.
+- **Observed process:** Chisato supplies the symbolic-place criterion; Kanon subsequently receives Aria's question, the rival stage example, Kinako's observations, competing school proposals and the memory of last year's stage. She repeats 人が集まる街 and 道, runs to the avenue and develops the public explanation.
+- **Local interpretation:** other people's specific contributions become inputs to a representation Kanon gives public form. She did not originate every useful criterion or the memo's prior street-performance proposal.
+- **Limit:** 分かった気がした and なんじゃないかな keep the founding explanation conjectural. Unreadable book print supplies no archival confirmation; exact final avenue name remains unverified.
+- **Evidence:** E0184–0188/L209–213; the inquiry, outing and memo contexts; NS0472–0473 and NS0501–0505; the avenue address. Approximate new source observations remain attributed to their reviewer.
 
 ### LLS-BHV-LIELLA-S2-008 — Visibility is task-contingent
 
 - **Character/system:** Liella! @ S2E08.
-- **Trigger:** the same high-prestige group operates in different institutional tasks.
-- **Open campus stakes:** plural representation of Yuigaoka; too much Liella! attention would suppress other clubs.
-- **Response:** no Liella! live; members support other activities.
-- **Preliminary stakes:** viewer popularity determines advancement.
-- **Response:** deliberately construct a memorable stage and public identity claim.
-- **Current rule:** accumulated visibility does not create a permanent entitlement to center attention; visibility should be allocated according to representational task.
-- **Evidence:** S2E08 `00:06:41–07:30` contrasted with preliminary planning/final stage.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Campus choice:** preparation is a stated aim and Nanami forecasts attention concentration; members support other activities.
+- **Preliminary choice:** visibility matters under viewer voting; the final address invites encounter with Liella! and Yuigaoka.
+- **Local interpretation:** one group makes different visibility choices in different tasks. No measured audience suppression or universal entitlement rule follows.
 
 ### LLS-BHV-REN-S2-004 — Long-duration help can reactivate dependency shame, but supporter authorship can reframe it
 
-- **Character/state:** Ren @ S2E08 after S2E07 co-bearing correction.
-- **Trigger:** peers offer to carry student-council work for a potentially long national-competition period.
-- **Perceived stakes:** risk that she is exploiting others / `甘える` rather than responsibly leading.
-- **Observed response:** raises the dependency concern rather than simply accepting.
-- **De-escalation/correction:** peers state their own desire to celebrate, help, and avoid regret; the labor is reframed as their authored participation in a shared outcome.
-- **Outcome:** Ren accepts the distributed arrangement rather than reclaiming the tasks.
-- **Limitation:** recurrence shows solitary-duty architecture is not erased; durability under still greater failure remains OPEN.
-- **Evidence:** S2E08 `00:14:43–16:03`.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Historical heading retained:** the current interpretation does not establish the diagnosis named in this heading.
+- **Observed response:** contextual Kanon raises how long national competition might take; contextual Ren hesitates about relying that much on classmates. Nanami, Kokono and Yae state their own reasons for helping. Ren thanks them; accounts work later shows both labor and difficulty.
+- **Local interpretation:** acceptance preserves the helpers' agency and adds practical capacity. Courtesy and concern about imposing are viable readings alongside residual solitary-duty pressure.
+- **Limit:** no total outsourcing, first-ever team support, saved-hours measurement or lasting staffing/psychological resolution is established.
 
 ### LLS-BHV-KINAKO-S2-006 — Outsider status can become epistemic authority
 
-- **Character/state:** Kinako @ S2E08, recent Tokyo/Yuigaoka arrival and first-year member.
-- **Trigger:** established members are searching for the meaning of an environment they have normalized.
-- **Relevant asymmetry:** Kinako grew up with fewer people and experiences the city's density as salient.
-- **Observed response:** describes lively streets/crowds as intrinsically exciting; Kanon treats the observation as evidence, not naive novelty.
-- **Outcome:** observation becomes a load-bearing input into `人が集まる街` and the road/junction stage concept.
-- **Model implication:** junior authority can be strongest where difference in biography produces otherwise unavailable perception.
-- **Evidence:** S2E08 `00:13:05–14:29`.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Observed response:** Kinako happily accepts company, enjoys the town and explains how its crowds excite her given her upbringing. Kanon takes up that observation in the stage search.
+- **Local interpretation:** junior perspective can matter without equal technical expertise or a necessary senior/junior hierarchy. Companionship remains part of the event.
+- **Limit:** no claim that all locals were blind to the city, that an interview was planned, or that this information was uniquely necessary.
 
 ### LLS-BHV-NATSUMI-S2-005 — STRENGTHEN / METHOD-PERSISTENCE
 
-S2E08 directly reproduces S2E07's pattern under higher competition stakes. Pro-group desire does not automatically remove attention-economy methods: Natsumi proposes voter incentives using private member material and nearly treats a trusted rival preview as viral content. Her current goal alignment is genuine; method alignment remains incomplete.
+Natsumi's useful planning and enthusiasm coexist with suggestions about photos and money and apparent capture of a trusted call. Distinguish the photo proposal, unfinished additional-money suggestion and later call behavior. Neither a completed exploitative transaction nor a revealed-stage leak is demonstrated. Pro-group participation does not by itself prove or disprove a specific private motive.
 
 ### LLS-BHV-NATSUMI-S2-006 — Explicit trust/privacy framing can brake optimization after activation
 
-- **Character/state:** Natsumi @ S2E08, integrated ninth member with media/producer competence.
-- **Trigger:** sees content/attention opportunity before independently foregrounding confidentiality.
-- **Observed response:** starts to propose posting Sunny Passion's trusted preview.
-- **Boundary input:** peers invoke the trust relation.
-- **Response:** acknowledges `信頼関係` and does not proceed.
-- **Implication:** she is boundary-responsive; spontaneous boundary anticipation remains unproven.
-- **Evidence:** S2E08 `00:11:04–12:25`.
-- **Confidence:** high locally.
-- **Revision state:** OPEN.
+- **Observed response:** phone capture is apparent before the reveal; the cup obstructs the view, contextual Shiki supplies the trust reminder, and Natsumi responds and lowers the phone.
+- **Local interpretation:** a peer intervention is followed by visible local response. Separate the two speakers and avoid assigning 信頼関係 to Natsumi.
+- **OPEN:** start/stop command, saved/deleted/uploaded files, later-stage capture, private motive and durable anticipation of privacy, trust and commercial boundaries. No between-sample tap or exact voice/gesture timing is certified.
 
 ### LLS-BHV-LIELLA-S2-009 — Popularity competition can be answered through representative invitation
 
-- **Character/system:** nine-member Liella! @ S2E08.
-- **Trigger:** viewer popularity determines competitive advancement and many entrants make distinctiveness necessary.
-- **Rejected sufficient routes:** raw scale divorced from identity; transactional vote capture.
-- **Observed response:** construct a stage from the real supporting ecology—school, students, roads, community, rival example, newcomer perspective—and address viewers as people whose paths may intersect.
-- **Goal:** stand out by communicating what Liella! is connected to.
-- **Limitation:** S2E08 does not establish whether this strategy wins the ranked round.
-- **Evidence:** S2E08 `00:05:44–05:51`, `16:23–21:55`.
-- **Confidence:** high for chosen strategy; outcome OPEN.
-- **Revision state:** OPEN.
+- **Observed response:** a school/community-supported stage and Kanon's address join Liella!'s and Yuigaoka's roads with the addressee. The final insert title is Chance Day, Chance Way!, distinct from the episode title Chance Way.
+- **Outcome:** the school-news picture establishes Tokyo advancement. Actual rank, voter causation and unique effectiveness of the venue/address remain OPEN.
+- **Local interpretation:** representative invitation is one adopted answer to a visibility problem; success does not prove every rejected proposal illegitimate or every earlier act causally necessary.
 
+### S2E08 forward thresholds retained at their original scope
+
+These preserve the distinct O8 §18 questions at the E8 horizon; a local act, new outcome or preserved OPEN is not a complete underlying model.
+
+| Original forward question | Current bounded implication |
+|---|---|
+| 1. Actual result | Advancement is established; ordinal placing, vote total, margin and number qualifying remain unknown. |
+| 2. Kanon if the result disappoints | OPEN. E8 gives no comparable response to praise/direct talent challenge or a disappointing result; preserve the earlier antecedent. |
+| 3. Kinako under a competitive setback | OPEN. Venue refusal is a setback to a plan, not a qualifying defeat caused by or attributed to her. |
+| 4. Mei under uselessness/failure | OPEN. Participation does not test 力になれないなら under actual performance failure. |
+| 5. Longer-term co-bearing | Helpers offer to continue until Love Live! ends and actually undertake work; actual duration, sustainable cost and durable staffing remain untested. |
+| 6. Kanon’s office under sustained pressure | Appointment/local relief are real; hours and conflicts with other work remain unknown. |
+| 7. Whether Ren’s concern continues to narrow | OPEN. One 甘える concern and gratitude prove neither a private-shame baseline nor a narrowing trend. |
+| 8. Future junior craft authority | OPEN. Stage conception and office do not assign lyrics, composition or choreography. |
+| 9. Anticipating boundaries before intervention | Privacy, trust and commercial anticipation remain OPEN despite two different local responses. |
+| 10. Earlier contract/revenue accounting | OPEN. Membership, the pitch and call supply no explicit accounting/repair. |
+| 11. Keke’s pressure in group decisions | OPEN. Sumire’s knowledge is established; informed circle, deadline/enforcement and effect on this decision are unestablished. |
+| 12. Wien and new evaluation evidence | Current spectator evidence is new; voiced evaluation, vote, competitive status and motive remain unknown. |
+| 13. Course/material/prestige asymmetries | Inclusion is demonstrated; further softening, resources and persistent prestige differences remain OPEN. |
+| 14. Aria’s school choice | OPEN. Whether even to sit this school’s exam is undecided; a visit is not enrollment. |
+| 15. Sharing under direct elimination | A trusted first showing occurs; durability under direct elimination pressure is untested. |
 
 ---
-
 ## S2E09 rules and nine-prior-state claim transitions
 
 ### Frozen competition model — STRENGTHEN / EXPAND
