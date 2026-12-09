@@ -1,3 +1,10 @@
+---
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 <a id="s2e05-accepted-reconciliation"></a>
 
 # S2E05 — Membership, everyday access and the authority to shape a choice
