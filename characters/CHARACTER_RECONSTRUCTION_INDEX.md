@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 317; `STALE` 10; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 318; `STALE` 10; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -62,7 +62,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
 | [`solo-leveling`](reconstruction_index/solo-leveling.md) | 3 | 4 |
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
-| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 18 | 19 |
+| [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 19 | 20 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
 | [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 3 | 3 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
@@ -392,6 +392,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `the-idolmaster:murasame-shuka@mobile-game` | [`the-idolmaster-murasame-shuka-mobile-game-v2-monograph-20261203-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-murasame-shuka-mobile-game-v2-monograph-20261203-01) | `CANDIDATE` | `C` | `15cfe45a1905336d6092325dec87738002dca227` |
 | `the-idolmaster:neo-asari@mobile-game` | [`the-idolmaster-neo-asari-mobile-game-v2-monograph-20261126-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-neo-asari-mobile-game-v2-monograph-20261126-01) | `CANDIDATE` | `C` | `411012e3bd227ffc2d6771a5391e7193a0a16bab` |
 | `the-idolmaster:ninomiya-asuka@cinderella-girls-mobile-games` | [`the-idolmaster-ninomiya-asuka-cinderella-girls-mobile-games-monograph-audit-20261207-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-ninomiya-asuka-cinderella-girls-mobile-games-monograph-audit-20261207-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
+| `the-idolmaster:nitta-minami@cinderella-girls-mobile-games` | [`the-idolmaster-nitta-minami-cinderella-girls-mobile-games-monograph-audit-20261209-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-nitta-minami-cinderella-girls-mobile-games-monograph-audit-20261209-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
 | `the-idolmaster:takagaki-kaede@cinderella-girls-mobile-games` | [`the-idolmaster-takagaki-kaede-cinderella-girls-mobile-games-monograph-audit-av-20261208-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-takagaki-kaede-cinderella-girls-mobile-games-monograph-audit-av-20261208-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
 | `the-idolmaster:yonai-p@u149-anime` | [`the-idolmaster-yonai-p-u149-anime-20261023-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-yonai-p-u149-anime-20261023-01) | `CANDIDATE` | `D` | `dd7112797976a61f5e85517b86a233f597ecbb1d` |
 | `three-days-of-happiness:himeno@original-novel` | [`three-days-of-happiness-himeno-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-himeno-original-novel-monograph-20261119-01) | `CANDIDATE` | `D` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
