@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-11-26'
 status: active_provisional
 scope: New attributable claim transitions and source-locator routes across the V2 corpus
-source_boundary: Existing V2 through S3E08; accepted S1E01-S1E08 audit/reconciliation deltas; later audit units pending
+source_boundary: Existing V2 through S3E08; physical main contains accepted S1E01-S1E08 deltas; accepted continuation coverage is routed below
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -895,3 +895,6 @@ The following exact shared definitions apply wherever their labels occur. They a
 ## Current physical continuation
 
 The same logical ledger continues in [Volume 02](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s1e09-accepted-source-specific-records), beginning with LLS-CR-0669. Its accepted S1E09 tranche ends at LLS-CR-0729. The eight-column schema and global sequence are unchanged. Every earlier byte and all 695 physical historical rows (668 unique IDs, 50 exact OPEN records) in this named entrypoint are preserved. Physical continuation addresses the 1 MiB review limit.
+
+
+The accepted S2E06 continuation is [Volume 04](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_04.md#s2e06-accepted-source-specific-records), LLS-CR-1591–1877, following [Volume 03](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_03.md#s2e05-accepted-source-specific-records). Its 287 bounded decisions retain the same eight columns and global sequence; six local aliases share three decisions rather than receiving extra IDs. All earlier rows and the Volume03 S2E05 header remain preserved.

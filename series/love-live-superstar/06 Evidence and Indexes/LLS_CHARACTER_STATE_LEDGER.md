@@ -1743,102 +1743,91 @@ Evidence scope: the accepted reconciliation integrates specified authored AV obs
 - **Confidence and horizon:** strong for the bounded local text/pictured sequence and specified authored AV observations; the latter are attributed reports, not this compiler’s own hearing. Interleaved audio/coarse 1 fps images do not certify fine synchronization, native motion, private motives or future outcomes. This state uses the specifically attributed R06 prelap/lead account; complete ED/coda form analysis belongs to Music. No preview semantics is imported.
 
 ---
-## S2E06 boundary — reclaimed cohort autonomy, dream eligibility, and nine-member incorporation
+<a id="s2e06-state"></a>
+
+## S2E06 boundary — differentiated agency, reciprocal trial and nine-member incorporation
+
+**Status: analytically accepted at the 2026-12-08 integration checkpoint.** [Source channels, local finding keys and limitations](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e06-source-note).
 
 ### Shibuya Kanon @ S2E06
 
-- **Prior state:** informal integrative centrality remains active under Chisato's formal presidency; S2E05 motive-sensitive openness toward Natsumi was ethically promising but commercially risky.
-- **Senior-distance response:** worries about the first-years being physically separate, but accepts peers' reminder that giving them room is itself part of senior responsibility rather than overriding the approved experiment.
-- **Action:** travels to Hokkaido with supplies because she remains concerned about both the first-years and Natsumi, while leaving the training decision itself under Chisato's governance.
-- **Mentorship development:** autobiographical disclosure becomes **barrier-specific**. With Natsumi, Kanon does not reuse the S2E01 “I started unable too” script mechanically; she discloses her own failed music-course dream to attack Natsumi's stronger premise that repeated failure means she is not a person who may dream.
-- **Relational proposition:** `お互い 欠けてるところや / 届かないところを補い合って / 一緒に 夢を追いかけることはできるよって` reframes inadequacy through complementarity rather than guaranteed individual sufficiency.
-- **Embodied coaching:** when verbal argument reaches its limit, Kanon shifts to `来て！ / 私をまねして。`, using synchronized movement as a bounded trial rather than demanding prior belief.
-- **Performance philosophy:** explicitly describes member synchronization, audience response, and the whole stage becoming one (`ステージ全てが一つになる`) as a peak live-state and part of `私たちの夢`.
-- **Leadership topology:** strong integrative concern persists without reclaiming the presidency or cancelling Chisato's remote training authority.
-- **Not established:** whether Kanon's S2E03 result-discounting recurs under a direct ranked/talent failure; whether her charitable read of Natsumi is accompanied by adequate commercial-boundary enforcement after membership.
-- **Confidence:** high for S2E06 mechanisms; OPEN for unresolved risks.
+- **Prior state:** integrative concern remains active under Chisato's formal presidency. The new disclosure does not prove Kanon previously knew Natsumi's specific history or eliminate the commercial-risk rival to her charitable approach.
+- **Company and senior responsibility:** Kanon had imagined lively summer practice with everyone and wonders what went wrong. Keke calls for the childhood friend; Chisato comforts her. Ren, not Keke, explicitly names waiting as an additional senior duty. Giving room and missing shared company coexist. The statement does not impose an absolute ban on later support. [E116–147; F02; CG06.]
+- **Visit:** Kanon describes her father's forgotten-item errand, father-linked costume, a wish to bring refreshments for everyone, concern for Natsumi and a request that Natsumi keep the visit from the others in Tokyo. She reports hearing a little and apologizes. The present listener, the group intended to benefit and the Tokyo people from whom Kanon wants the visit kept are distinct; the Tokyo group is not the request recipient. No completed supply distribution or single-purpose rescue journey is established. [E459–476; F13.]
+- **Reciprocal account:** after Natsumi refuses the invitation and contrasts herself with people allowed to dream, Kanon cites her music-course failure and credits Keke and others with teaching mutual help. Complementarity concerns pursuing together, not guaranteed success. [E477–515; F14.]
+- **Practical invitation:** existing Gemini observations report being led, imitation, wobble/laughter and a later offered-hand response. Keep the forest clasp, modeled palm and later offer/contact distinct. The source does not declare that speech failed; no gesture dates enrollment or the first private commitment. [F1012/1014,1065/1066,1110/1111/1121; F15; CG23–26.]
+- **Performance ideal:** Kanon names member coordination, supporters moving with them and a whole stage becoming one as 最高の瞬間 and 私たちの夢. This is her proposed live ideal, not a certified report of Natsumi's sensation or an observed audience's inner state.
+- **Limits:** formal presidency remains Chisato's. The summer assurance is allocated by phrase as reported below, and the later nine-member declaration has separate reported Kanon-like voice support rather than identifying the earlier reassurance; exact night gesture joins remain unverified; no new ranked trigger tests the earlier result-discounting interpretation. Commercial accountability stays separate from concern. Confidence is strong for written account/invitation, bounded for attributed AV and interpretation.
 
 ### Arashi Chisato @ S2E06
 
-- **Formal role:** club president + choreography/training authority operating across physical distance.
-- **Governance development:** respects the first-years' separate-summer request without informational abandonment; observes evidence from afar and changes the assignment when she judges their capacity higher than expected.
-- **Training decision:** raises the hurdle to the same steps used by the second-years while explicitly preserving the present gap (`今のままじゃ難しい`) and the remaining time horizon.
-- **Revision from S2E05:** presidency now includes **delegated autonomy + evidence-responsive challenge calibration**, not only permission-setting and load governance.
-- **Risk newly exposed:** some evidence reaches her through edited/media surfaces; whether she independently verifies mediated readiness remains OPEN.
-- **Confidence:** high episode-locally.
+- **Role and action:** president/choreography authority at a distance; comforts Kanon, attends to practice footage, acknowledges not hearing part of the seniors' discussion, then proposes a harder task. [E126–147,318–323,337–374; F06.]
+- **Task:** same steps as the seniors, with present difficulty, confidence/pressure context, promised choreography and festival horizon. The junior call exchange already contains one っす-marked undertaking to try (E361–362), alongside Shiki’s planning and the competition rationale; it does not transcribe three individual pledges. Neither actual receipt nor mastery, optimal calibration or validated forecast follows. Early R03 reports a phrase-level handoff: Chisato gives the summer-effort conditional, then Kanon supplies the festival-deadline assurance and 私はそう思う. E349/E350 are co-timed with blank raw Names and the same yellow markup; those written features establish neither an owner nor a speaker change at the caption boundary. Use the reported voice/opposed coarse mouth-state evidence, not color or a whole-row attribution. The choreography promise, pressure explanation, video-based confidence and present-difficulty qualification remain Chisato’s. [F06/25; Early R03 phrase map; scoped review AV04.]
+- **Positive development:** judgment changes in response to media rather than treating the prior target as fixed. Edited footage is a consequential sample, not an independent readiness examination; trust and pressure can coexist.
+- **Welcome:** A reassurance names Natsumi as already Liella!, but its owner remains OPEN. Frozen native/contextual and final G evidence favors Chisato; Late R07 favors a Kanon-like orange-haired voice at medium-high confidence while expressly retaining a silver-haired alternative and no lip sync. Do not choose by vote, publication or recency, or infer a Chisato-specific contract/organizational decision or Kanon-specific rule from the line. Its immediate addressee also remains open. [F18; Late R07 L30; scoped review AV08.]
+- **Limits:** do not convert copresence into every senior's explicit assent, or a successful later live into proof of the assignment's optimal difficulty. The summer assurance has the reported Chisato → Kanon phrase handoff below. Confidence is strong for the task judgment, contextual for unlabelled speech.
 
 ### Sakurakoji Kinako @ S2E06
 
-- **Cohort identity:** rejects Natsumi's proposed separate/sister-group identity; separate practice is still explicitly in service of Liella! and its championship goal.
-- **Dream development:** first-year aspiration shifts from merely not burdening seniors toward a positive shared dream of surpassing the seniors' prior stage and making Liella! stronger.
-- **Pressure response:** accepts the raised task and Natsumi's harsh challenge without reverting to withdrawal.
-- **Relational development:** after Natsumi asks whether ninth-member inclusion is really acceptable, Kinako cites observed effort/training as concrete evidence that Natsumi belongs.
-- **New capacity:** begins propagating to a peer the evidence-based anti-self-removal logic that seniors previously supplied to her.
-- **Risk:** generous motive attribution can still outrun evidence; she initially interprets Natsumi's business activity as proof of a healthy goal and mistakes denial for modesty.
-- **Confidence:** high for action/desire; medium-high for lateral-inclusion rule.
+- **Self-directed purpose:** separate practice is for Liella! and its championship aim. Kinako wants the juniors' addition to make Liella! stronger relative to the seniors' earlier stage. This extends an existing purpose; it is not newly supplied by Natsumi or the night lesson. Her aesthetic comment and the identity objection precede Natsumi's narrowing. [E26–65,248–264; F01/05.]
+- **Participation:** willingness to try is voiced during the call before Natsumi's rebuke. She later thanks Natsumi for the daytime exchange. This supports her uptake without certifying Mei/Shiki's private reactions or a necessary reversal of quitting.
+- **Ordinary care and boundary:** welcomes visitors and interprets Kuromitsu's call. At the laptop, she asks about Natsumi's dream and goal (E264,266–268). In the bath, she checks the temperature, thanks Natsumi for the daytime exchange and praises her for having a goal. She initially reads denial as modesty, then infers from Natsumi's CEO work that she has a goal; Natsumi rejects that inference and Kinako acknowledges the request for space. Care can coexist with mistaken interpretation. [E186–222,258–277,417–443; F03/05/10.]
+- **Peer welcome:** Late R07 specifically supports the Kinako question → Mei camp-practice evidence → Shiki enthusiasm allocation through reported voices and sampled mouth context. These remain attributed hearing rather than newly supplied raw Text labels or native lip sync. Shiki’s right hand on Natsumi’s left shoulder/back and Mei’s hand/wrist connection directed toward the circle are reported sampled states; continuous pushing/guiding and rig transfer are not verified. Enthusiasm is not skill rank or a universal price of belonging. [F19/25; Late R07 L32–43.] Kinako’s labelled later laugh is another turn; this does not demonstrate learned anti-removal logic transmitted from seniors.
+- **Limits:** the E3 competitive self-blame referent of BHV004 remains intact. No actual current withdrawal, permanent innocence or universal suffix rule is established. Confidence is strong for the local aim/care and qualified for clause owners/rule transmission.
 
 ### Yoneme Mei @ S2E06
 
-- **Identity commitment:** explicitly rejects a separate first-year group and states that if she cannot become a force for Liella!, she does not intend to do school idols.
-- **Revision from S2E04:** `向いてない` no longer blocks participation under difficult practice; instead a new conditional legitimacy rule appears: **participation must make her useful to Liella!**
-- **Pressure response:** protests feasibility when the hurdle rises but does not exit or reclassify herself as categorically unsuited.
-- **Open risk:** actual failure could activate `力になれないなら…やるつもりはない`; no exit test has yet occurred.
-- **Confidence:** high for stated boundary belief; longitudinal consequence OPEN.
+- **Commitment:** in the alternative-unit discussion Mei states that if she cannot be a force for Liella!, she does not intend to do school idols, qualified by at least for me. This is positive group-specific attachment and a limit on her own intention. [E51–57; F16.]
+- **Pressure:** the abruptness complaint at E373–374 is contextually attributed to her; the raw turn has no inline personal owner. E382 explicitly names Mei’s objection about looking slack, distinct from Natsumi’s accusation of actual slacking. She does not thereby request removal or demonstrate a failure-triggered exit rule.
+- **Care and company:** asks whether exhausted Natsumi is all right, says the food looks good (うまそう！, E216), and is reported showing meal pleasure and accommodating Shiki asleep against her on the bus. Late R07 specifically attributes the camp-practice clause to her and reports her hand/wrist connection with Natsumi toward the circle, without continuous-guiding proof. [E186–222,564–570; CG08/29.]
+- **Limits:** no generalized utility-conditioned self-worth or claim that difficult practice no longer ever activates 向いてない. The accepted E4 boundary and hypothetical refusal case remain qualified. Confidence is strong for the written own-intention condition, local/attributed for care, open for longitudinal generalization.
 
 ### Wakana Shiki @ S2E06
 
-- **Identity commitment:** rejects separate-group identity and aligns with the first-years' Liella!-strengthening goal.
-- **Planning style:** answers a difficult emotional target through `目標があった方が 計画は立てやすい`, converting aspiration into a planning variable rather than reassurance.
-- **Continuity:** can state low feasibility bluntly while continuing the work; pessimistic estimation still does not equal withdrawal.
-- **Open risk:** possible alignment with Mei's utility-conditioned belonging is not yet enough to establish the same rule independently.
-- **Confidence:** medium-high.
+- **Agency:** the sister-group objection precedes the narrowing; its owner is unlabelled in E37–38. Shiki explicitly aligns with Mei at E58 and says a goal makes planning easier. Me too does not independently repeat every Mei condition or establish absolute allegiance. [E37–38,58,357–358; F17.]
+- **Practical contribution:** uses a device to recall Natsumi's pledge; existing Gemini reports describe running-machine control and physical comedy. Retain the useful qualitative account without an exact unverified button operation, payer or mechanism. House comment and post-travel discomfort are ordinary participation, not low investment. [F03; CG07/08.]
+- **Support:** current sampled order includes Shiki holding a yellow vessel; existing Gemini reports name her immediate offer to Natsumi. Late R07 specifically reports right-hand contact on Natsumi’s left shoulder/back and attributes the enthusiasm clause; the push and exact sync remain unverified; most eager is not skill rank or a general test for worthiness. [F794–803,1170–1177; F09/19.]
+- **Continuity and limits:** the E5 negative estimate with continued work remains a distinct BHV002 referent. Current planning language supplies no successful plan, readiness forecast or stable strict performance-gated trust. Confidence is strong for written planning/alignment and bounded for attributed physical support.
 
 ### Onitsuka Natsumi @ S2E06
 
-- **Starting state:** external producer/manipulator who engineered physical first-year separation for monetizable access; still frames attention through `マニー` and continues sensational/clickbait experimentation.
-- **Manipulation failure:** her proposed separate/sister-group identity is rejected. The first-years preserve Liella! as their object, so physical separation does not become identity capture.
-- **Money motive — REVISE / EXPAND:** money has an explicit future-security function (`年を取った時に 困らないように`) and becomes a measurable fallback after a history of repeatedly failed dreams. This **does not erase** genuine money preference, contract opacity, evasion, or instrumental relationship management.
-- **Autobiographical correction:** current `夢がない` is no longer historically literal. She says she had many dreams and learned none would come true (`何も叶わないって分かった`).
-- **Self-category under vulnerability:** compares herself to Kanon as someone unlike a `夢をみていい人`; repeated failure has become a category of **dream ineligibility**.
-- **Other-directed aspiration:** before permitting herself a dream, she can recognize the first-years' goal as potentially reachable and defend it forcefully (`諦めるくらいなら…夢なんて語ってほしくない`).
-- **Relational transition:** Kanon's analogous failed-dream disclosure and complementarity argument destabilize the exclusion category; embodied trial follows rather than instant ideological conversion.
-- **Contribution evidence:** remains with the Hokkaido cohort, films/edits, trains intensely enough that Kinako later cites her effort, and participates in the school-festival performance.
-- **Membership:** formally established as **Liella!'s ninth member** in dialogue, the explicit nine-member count, costume/formation, and performance.
-- **Endpoint:** after performing, says `見つけたかも… 私の… 夢！`; the `かも` records tentative self-authorization, not a permanent cure of dream fatalism.
-- **Unresolved:** contract/revenue repair; durability of the new dream under setback; how producer/media competence will be governed as an internal contribution.
-- **Confidence:** high for S2E06 causal and membership transitions; OPEN for durability/repair.
+- **Starting relation:** first-year peer and still-external producer to the eight, with explicit commercial self-advantage and a bounded steering inference from E5. The omitted consultation does not establish total authorship of the juniors' goal or achieved control.
+- **Identity proposal:** offers names and an alternative sister/unit frame; encounters distinct resistance, narrows the proposal, retreats to one idea and privately complains that separation has not yielded expected control. Refusal limits steering while leaving commercial questions active. Recap document pictures do not establish a fresh unit contract. [E26–65; F01.]
+- **Production:** films and edits, says meal lateness came from editing, and later resumes festival presentation. A normal public practice item differs from sensational editing alternatives. Views/subscribers are not payout; real work does not by itself prove general competence or benevolent motive. [F03/04; CG09–12.]
+- **Money and self-account:** names future security, says earning is about all she has left and relates repeated failed dreams to her distinction from people allowed to dream. The represented pairings are Olympic gold / being told she was last again; becoming a scientist capable of winning a Nobel Prize / a named arithmetic test marked 15 (no denominator supplied); and becoming a model who travels the world / height disappointment. These support her account of disappointment without establishing objective career incapacity. Board/test 鬼塚夏美, raw inline (鬼夏美) and separate Rubi おにつか remain distinct witnesses (E/D19–20, 324–334, 495–498; frames F620/627/628/632–634/640/642). Compensation is plausible; safe measurability, exclusive motive and a fully resolved psychology remain unproved. [F11/12.]
+- **Others versus self:** challenges the juniors to take responsibility for their stated aspiration and judges it potentially reachable while withholding an equivalent possibility from herself. Encouragement, projection and pressure can coexist. The junior call exchange already contains one っす-marked undertaking to try (E361–362), alongside Shiki’s planning and the competition rationale; it does not transcribe three individual pledges. This precedes the challenge. [F07.]
+- **Participation:** exercise-like endpoints precede Kanon's invitation; Gemini reports tripod setup then entry into the juniors' line and later shared running/vessel offer. Production, demonstration and brief trying remain live; no first commitment, sustained intrinsic rehearsal or cure is certified. [F08/09; CG19/20.]
+- **Reciprocity and limits:** accepts bath care, corrects Kinako's goal inference and requests space; later refuses Kanon's invitation before hearing the failed-course/mutual-help account and trying with her. Desuno persists in thanks and positive aftermath as well as defense. A smile or suffix absence is not a truth detector.
+- **Membership and endpoint:** the reassurance, ninth count, costume and depicted joint live establish social/diegetic membership. Administrative registration and commercial settlement are distinct. After performance she calls it 最高だった and says 見つけたかも… 私の… 夢！. Preserve かも, private-content limits and multiple contributors rather than a permanent cure or sole musical cause. [F18–21.]
+- **Open:** permissions, actual expenses/receipts, later terms, producer work inside the group and durability under a new setback. Confidence is strong for written self-account/status, limited for exclusive causal mechanisms and attributed AV precision.
 
 ### Heanna Sumire @ S2E06
 
-- **Commercial role:** re-raises the Natsumi contract issue at the school festival rather than treating emotional integration as automatic commercial absolution.
-- **System function:** remains an important professional-boundary counterweight inside a group inclined toward relational understanding.
-- **Confidence:** high locally.
+- **Action:** her hypothetical juniors-as-stars/seniors-as-support scenario is not an actual reassignment. Existing Gemini reports contextually attribute the suspicion to Sumire and the proposal to hear Natsumi’s account to Ren. E309–316 leaves those personal owners unlabelled; E317 separately labels Sumire’s Hokkaido objection. The two positions remain distinct. [E282–323; F33.]
+- **Commercial scrutiny:** receives specific support for the backstage contract question from Late R07 local 00:04–00:06: the report identifies the blonde questioner’s voice and open mouth opposite a closed-mouth companion; welcome does not answer all its practical terms. Her later reported smile/shared staging can coexist with scrutiny without proving forgiveness or settled trust. [E557–563; F18.]
+- **Confidence:** strong for the differentiated written positions; suspicion/inquiry owners remain contextual, while the contract question has the stated attributed auditory/sampled-mouth support. The following reassurance remains unowned.
 
 ### Hazuki Ren @ S2E06
 
-- **Natsumi relation:** remains vigilant about motive and favors direct conversation rather than silently trusting the new producer relation.
-- **Institutional/competition state:** no return to prestige gatekeeping; planning for competition remains compatible with junior inclusion.
-- **Confidence:** medium-high/high locally.
+- **Senior ethic:** explicitly voices waiting as an additional senior duty. This corrects the particular Keke attribution without erasing collective patience. [E139/L157; F02.]
+- **Procedure and participation:** contextually favors hearing Natsumi out rather than converting suspicion into conviction. Her engagement in the call and festival address are positive acts; an open mouth does not allocate an exact unlabelled assurance clause. [E296–323,337–374,546–556; F33.]
+- **Limits:** no new return to prestige exclusion or proof of completely equal governance. Confidence is strong for the inline waiting label, bounded for contextual turns.
 
 ### Tang Keke @ S2E06
 
-- **Senior-role development:** explicitly frames patience / giving first-years room as something seniors need to do rather than constant intervention.
-- **Competition burden:** no new S2E06 evidence materially advances the concealed Shanghai/next-competition burden; retain prior OPEN state.
-- **Confidence:** high for senior restraint; prior burden state preserved.
+- **Positive acts:** explicitly cues the childhood friend to help Kanon, advocates uploads, teases Sumire and joins competition/festival preparation. These differ from Ren's waiting statement and need not be compressed into a generic restraint role. [E116–147,282–323; F02/33.]
+- **Reciprocal history:** Kanon explicitly credits Keke and others when explaining what made shared aspiration possible; she is a named contributor to Kanon's account, not an invisible prerequisite.
+- **Limit:** the prior concealed burden remains at its accepted horizon, with no new E6 resolution or inference from absence. Confidence is strong for local contributions; prior uncertainty remains.
 
 ### Nine-member Liella! @ S2E06
 
-- **Current membership:** Kanon, Keke, Sumire, Chisato, Ren, Kinako, Mei, Shiki, Natsumi.
-- **Succession state:** physical cohort separation has been reclaimed around a shared Liella! goal rather than becoming a separate identity.
-- **Authority topology:** Kanon remains integrative/relational interpreter; Chisato remains formal president/training authority; seniors collectively practice restraint; juniors hold a real internal development project.
-- **Developmental principle:** self-authorship does not require a causally pure origin. A manipulated context can be reclaimed if participants reject the manipulator's identity frame and re-articulate the goal in their own terms.
-- **New risk:** “surpass the second-years” can function constructively as aspiration but could become another legitimacy threshold.
-- **Performance endpoint:** ninth-member incorporation occurs through participation before Natsumi reaches stable dream certainty.
-- **Confidence:** high for S2E06 endpoint.
+- **Composition:** Kanon, Keke, Sumire, Chisato, Ren, Kinako, Mei, Shiki and Natsumi.
+- **Agency:** the juniors' own continuing aim constrains an interested producer's proposal. Useful work and strategic intent coexist; an elided consultation is not replaced by a pure-origins story or total-capture story.
+- **Authority:** Chisato remains formal president/training authority; Kanon offers personal concern and trial; other seniors contribute restraint, advocacy and scrutiny. The junior exchange includes one undertaking to try with planning/competition reasoning, followed by activity; it does not transcribe three personal pledges. No final equality, perfect senior plan or achieved same-step parity is certified.
+- **Incorporation:** social recognition and the ninth count precede the depicted joint live and possible dream report. Reported ring arrangement and featured performance positions can enrich that endpoint without proving permanent center, complete trust or school registration.
+- **Prospective benchmark:** Whether surpassing the earlier stage might later become a minimum price of legitimacy remains an open prospective question. Contrary evidence matters: Kinako chooses the comparative benchmark and names the higher hurdle herself; Mei limits the condition to her own intention; the group welcomes Natsumi before she can name a personal dream. Future competitive use is untested. Kinako’s agency in asking to restore a difficult aim is already present at S2E02 L60, and Kanon offers practical rehearsal access at S2E01 L34. E6 develops these capacities; it does not originate either one.
 
-
-
----
+- **Formal alternatives:** night M2 instruction/trying and relational M3 remain live. Successful staging does not validate every governing arrangement. Contract/permission questions survive a positive social endpoint.
 
 ## S2E07 boundary — role-purity shame, institutional co-bearing, and ordinary vulnerability
 

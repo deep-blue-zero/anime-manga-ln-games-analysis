@@ -2044,110 +2044,106 @@ The original reports 100 ms RMS summaries from a 16 kHz mono derivative of the m
 Specific handback, roof, notebook and game-room observations above now have bounded authored AV support; existing G-J supports the separately identified inquiry, reply and permission-scene performers. Remaining limits include exact contact/button/target order, published-file supplier/consent, fine synchrony/stereo, precise mixture/stem or optional AM values, and private/future states. AV-L R06 and root’s specific adjudication now supply the ending bridge/lead/release account, without wholly undoubled-solo, unbound earlier-ED or beyond-cutoff claims. All three source finals were read as authored evidence; no media was personally inspected here. Reported evidence never becomes this compiler’s direct hearing.
 
 ---
-## S2E06 voice updates — dream eligibility, remote presidency, and ninth-member incorporation
+<a id="s2e06-voice"></a>
+
+## S2E06 voice updates — differentiated registers, contextual owners and tentative discovery
+
+**Status: analytically accepted at the 2026-12-08 integration checkpoint.** [Source channels, local finding keys and limitations](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e06-source-note).
 
 ### Onitsuka Natsumi
 
-#### Public producer / clickbait mode — PRESERVE
+#### Producer, editorial and private-strategic language
 
-- Continues to experiment with attention-maximizing presentation even after the S2E05 conflict; sensational language such as the `Liella！ 解散…` / `Infighting?!` framing belongs to an audience-acquisition mode rather than transparent private description.
-- Preserve the distinction between real production skill and manipulative framing.
+Keep the sensational 内紛!? / 解散 秒読み!! editing alternatives distinct from speech and later public practice item. She says she became absorbed in editing and returns to festival presenter address. Production and membership coexist; a visible phone does not prove active REC. The private 思ったより強情ですの / 引き離せば…思いのままに… complaint preserves the ending while openly expressing frustrated control. Desuno alone therefore identifies neither benevolent intent nor a fake-versus-true self. [F01/03/04/25; CG10/12/37.]
 
-#### Irritated private-strategic mode
+#### Self-account, money and refusal
 
-- `思ったより 強情ですの。`
-- `引き離せば / 思いのままにできると思いましたのに。`
-- Stylized `ですの` persists even when the pragmatic function is openly instrumental; register marker alone does not reveal benevolent intent.
+- 別に… 特に… ないんですの。
+- 本当にないから… こうしているんですの。
+- マニーを稼ぐくらいしか… ないんですの。
+- 私はこれまでたくさんの夢をみてきて / 何も叶わないって分かったんですの。
+- かのん先輩のような / 夢をみていい人とは違うんですの。
 
-#### Dream-denial / defensive vulnerability mode
+Preserve the stated future-security reason and the distinction between everyday お金 and characterized マニー across their actual utterances. The suffix remains in self-account and thanks as well as strategic performance. Existing Gemini descriptions of lower or quieter delivery are attributed listening reports; their exact F0 does not isolate sincerity, a sole motive or an historically acquired defense. Childhood absence of the ending does not date the creation of a permanent persona. [F11/12/25; CG15/37.]
 
-- `別に… 特に… ないんですの。`
-- `本当にないから… こうしているんですの。`
-- `マニーを稼ぐくらいしか… ないんですの。`
-- `私は これまで たくさんの夢をみてきて / 何も叶わないって分かったんですの。`
-- `かのん先輩のような / 夢をみていい人とは違うんですの。`
-- **Voice rule:** when self-aspiration becomes the topic, Natsumi's branded confidence can collapse into ellipsis, self-limiting category language, and explanatory `から`/`違う` constructions. Do not simulate this as universal meekness; it is state-specific.
+#### Challenge, reciprocal care and boundary
 
-#### Other-person dream protection mode
+責任は持つべきですの is obligation; 夢なんて語ってほしくない is a negative wish, not imperative morphology. The challenge concerns a goal she judges possibly reachable, and can encourage and pressure simultaneously. The junior call exchange already contains one っす-marked undertaking to try (E361–362), alongside Shiki’s planning and the competition rationale; it does not transcribe three individual pledges. Kinako's later thanks does not certify every listener's private reaction or a previously abandoned undertaking. [E357–362,375–425; F07.]
 
-- `だったら… 責任は持つべきですの！`
-- `諦めるくらいなら…`
-- `夢なんて 語ってほしくない！`
-- The speech is substantially harsher than her vulnerable self-description. Natsumi can defend another person's reachable dream through direct moralized demand before she can authorize her own.
+The bath begins with temperature care and thanks before goal inference and denial. 戻ってて下さいですの marks a characterful polite refusal; do not rely on an unargued technical double-honorific label. Kinako acknowledges the boundary. An elided or punctuated form is not an authenticated acoustic duration. [E417–443; F10/25.]
 
-#### Belonging uncertainty
+#### Belonging, ninth count and tentative personal report
 
-- `ほ… ほんとにいいの？`
-- The stammer/confirmation request is direct evidence that formal inclusion is not simply assumed by Natsumi even after she has trained and contributed.
+ほ…ほんとにいいの？ is a permission/confirmation question in a scene where she is already costumed and recognized. It does not supply an administrative joining procedure or prove a complete private state. Her ninth count is explicitly labelled in the typed witness; co-timed 8/9 and ruby are not heard onsets. [E557–585, especially E583; F19/20.]
 
-#### Tentative self-authorization
-
-- `最高だった…ですの…`
-- `見つけたかも… 私の… 夢！`
-- Preserve `かも` and ellipsis. The line is discovery under uncertainty, not the speech of someone claiming a permanently settled life goal.
+最高だった…ですの… and 見つけたかも…私の…夢！ preserve the positive evaluation, ellipsis, first-person possessor and かも. Compare Kanon's 最高の瞬間 / 私たちの夢 without fixing Natsumi's entire vocation or a sole cause. Five seniors' explicitly labelled response differs from all eight companions visibly present. Existing Gemini reports can add tears, catchphrase and delivery at attributed scope; numeric pitch cannot prove a liberated true voice. [E624–630; F20/25.]
 
 ### Shibuya Kanon
 
-#### Barrier-specific autobiographical mentoring
+- **Concern and company:** wanted lively summer practice with everybody; concern does not erase a wish for shared company. Keke's childhood-friend cue and Ren's waiting-duty statement have different owners.
+- **Stated relations:** father-related errand/costume, refreshments wish for everyone, concern for Natsumi, little overhearing plus apology and a request that Natsumi keep the visit from the others in Tokyo. Present addressee is not automatically sole beneficiary.
+- **Reciprocal account:** names her failed music-course aspiration and credits Keke/others. お互い…補い合って…追いかけることはできる concerns shared pursuit, not guaranteed talent or success.
+- **Trial language:** 来て！ / 私をまねして follows reflection. It does not announce that speech failed or prove exact synchronized breathing. Keep summons, model gesture and later offered hand separate.
+- **Live ideal:** calls whole-stage unity 最高の瞬間 and 私たちの夢; question/suggestion about pleasure is not Natsumi's report.
+- **Ownership limits:** Early R03 reports a phrase-level handoff: Chisato gives the summer-effort conditional, then Kanon supplies the festival-deadline assurance and 私はそう思う. E349/E350 are co-timed with blank raw Names and the same yellow markup; those written features establish neither an owner nor a speaker change at the caption boundary. Use the reported voice/opposed coarse mouth-state evidence, not color or a whole-row attribution. The choreography promise, pressure explanation, video-based confidence and present-difficulty qualification remain Chisato’s. [F06/25; Early R03 phrase map; scoped review AV04.] The aftermath question has reported Kanon-like voice support. Backstage reassurance remains OPEN as set out below; no line is assigned solely because the original or published final did so.
 
-- Kanon does not answer Natsumi with generic optimism. She says she too has experienced setbacks and names her failed music-course path as counterevidence to Natsumi's dream-ineligibility category.
-- `お互い 欠けてるところや / 届かないところを補い合って / 一緒に 夢を追いかけることはできるよって` uses complementarity grammar rather than talent certification.
-- **Model rule:** Kanon can adapt the autobiographical disclosure to the other person's actual exclusion premise; do not recycle identical “I was bad at first” phrasing in every mentorship scene.
-
-#### Explanation → embodied directive shift
-
-- After reflective dialogue, Kanon compresses into `来て！ / 私をまねして。`
-- This is concise, action-oriented coaching without Chisato's technical diagnostic register. Its function is experiential proof of synchrony/collectivity.
-
-#### Performance-philosophy mode
-
-- Describes members synchronizing first, then supporters' hearts moving with them, until `ステージ全てが一つになる`.
-- Calls that state `最高の瞬間` and connects it to `私たちの夢`.
-- Treat as an attested conceptual register for explaining what live performance means to her, not a generic poetic catchphrase.
+The later declaration that there are now nine has separate reported Kanon-like voice support. It is not the earlier disputed reassurance and does not allocate that earlier turn.
 
 ### Arashi Chisato
 
-#### Remote president / coach mode
+Chisato has already considered raising the hurdle at E322–323. Within the call, her promise to send choreography (E339–340) precedes the pressure explanation, video-based judgment, present-difficulty qualification and summer assurance. Planning, competition reasoning and one っす-marked undertaking follow; these are not three individually transcribed pledges. Early R03 reports a phrase-level handoff: Chisato gives the summer-effort conditional, then Kanon supplies the festival-deadline assurance and 私はそう思う. E349/E350 are co-timed with blank raw Names and the same yellow markup; those written features establish neither an owner nor a speaker change at the caption boundary. Use the reported voice/opposed coarse mouth-state evidence, not color or a whole-row attribution. The choreography promise, pressure explanation, video-based confidence and present-difficulty qualification remain Chisato’s. [F06/25; Early R03 phrase map; scoped review AV04.] Actual task receipt/mastery and optimal calibration remain unverified.
 
-- Gives an upgraded assignment while explicitly acknowledging current difficulty rather than hiding it.
-- The communicative structure is: evidence of progress → raise target → preserve difficulty truth → give a time horizon.
-- This is distinct from both S1 direct physical coaching and S2E05 formal permission language; presidency now includes remote calibration.
+A reassurance names Natsumi as already Liella!, but its owner remains OPEN. Frozen native/contextual and final G evidence favors Chisato; Late R07 favors a Kanon-like orange-haired voice at medium-high confidence while expressly retaining a silver-haired alternative and no lip sync. Do not choose by vote, publication or recency, or infer a Chisato-specific contract/organizational decision or Kanon-specific rule from the line. Its immediate addressee also remains open. [F18; Late R07 L30; scoped review AV08.] (鬼) labels Natsumi’s hesitant reply separately; hearing-only offscreen uncertainty does not erase that Text witness.
 
 ### Sakurakoji Kinako
 
-#### Cohort-dream ownership
+Preserve first-person-plural Liella!-directed purpose and earlier-stage benchmark, the initial magazine-like aesthetic comment, willingness during the call, daytime thanks, goal question and bath boundary acknowledgment. Late R07 specifically supports her first question, Mei’s practice clause and Shiki’s enthusiasm at attributed hearing/sampled-mouth scope. Do not assign all three to her. [F01/05/07/10/19.]
 
-- Uses first-person-plural language to define the first-years' goal as surpassing the seniors' stage and strengthening Liella!, not creating a separate identity.
-- At Natsumi's belonging doubt, shifts into concrete evidence language about how hard Natsumi practiced rather than broad reassurance.
+G6 L310 cites っす in anger, joy and withdrawal. Kinako also has turns without the ending, including なんで and ふ～ん. The examples support recurrence across emotions and leave an every-utterance rule unsupported. Orthography is not a measured accent, loudness or emotion. [CG38.]
 
 ### Yoneme Mei
 
-#### Rough commitment / utility language
-
-- `｢Liella！｣の力になれないなら / スクールアイドル やるつもりはない。`
-- Rough directness now carries commitment as much as defensiveness. Do not infer low attachment from blunt/negative grammar.
+Liella!の力になれないなら…やるつもりはない, qualified by at least for me, states an own-intention boundary in the proposed alternative-unit context. Bluntness can express strong attachment; it does not establish global utility-conditioned self-worth. Keep her separate welfare question, food-looks-good response (うまそう！, E216), contextually attributed but unlabelled abruptness complaint (E373–374), explicitly labelled looking-slack objection (E382), and camp-practice clause. The camp-practice clause remains unlabelled in Text but receives specific Late R07 voice/sampled-mouth attribution; her later invitation labels only its own turn. [F03/16/19/25.]
 
 ### Wakana Shiki
 
-#### Plan-oriented response to aspiration
+Me too is local alignment; Reverse is reported code-switching in device comedy. The explicit planning comparative says a goal makes planning easier, not that she supplied a successful plan or a validated feasibility forecast. The enthusiasm clause is specifically attributed to her by Late R07 and existing voice reports, but the raw co-timed Natsumi reaction does not label it. Most eager is not skill rank or a general condition of belonging. Shoulder support remains a separate reported act. [F17/19; CG29/38.]
 
-- `目標があった方が 計画は立てやすい。`
-- Continues the terse analytical register: emotionally significant group goals are translated into operational/planning utility rather than embellished reassurance.
+### Hazuki Ren
 
-### S2E06 acoustic state notes
+Ren explicitly owns 何も言わずに待つのも…上級生として必要なことです. Preserve も as an additional duty rather than an absolute no-intervention command. The proposal to hear Natsumi's account is different from voiced suspicion; its exact unlabelled ownership is contextual. Her festival address and polite register remain positive contributions. Early R03 specifically reports her encouragement/collective-confidence supplement; its clipped final qualification remains written/contextual evidence rather than a newly heard full tail. A call still alone does not assign an unrelated clause. [F02/33.]
 
-- Natsumi's first-year dream-responsibility speech (`~768.25–796.01 s`) median 100 ms mixed-track RMS ~**−28.43 dBFS**.
-- The **3.70 s** interval after her unfinished `そういう夢があるというのは…` is much lower energy, median ~**−57.74 dBFS**, supporting a formal hinge before filming resumes; no emotion is inferred from level alone.
-- Natsumi's no-goal/money disclosure (`~887.8–900.95 s`) median ~**−34.76 dBFS**.
-- Kanon's complementarity statement (`~1032.45–1057.87 s`) median ~**−30.66 dBFS**.
-- The ~**5.97 s** reflective interval before `私をまねして` is lower energy, median ~**−46.55 dBFS**, separating verbal argument from embodied trial.
-- The embodied lesson (`~1063.84–1123.63 s`) median ~**−35.34 dBFS**.
-- Nine-member count-in (`~1178.33–1216.70 s`) median ~**−30.50 dBFS**.
-- Final `見つけたかも… 私の…夢！` median ~**−25.37 dBFS**; first ~6 s of ED ~**−24.82 dBFS**. These measurements describe episode-local mix structure, not permanent vocal timbre.
+### Tang Keke
 
+Preserve the spoken childhood-friend cue, upload advocacy, teasing and festival/competition preparation. Ren's waiting sentence must not be transferred to her. The localized contrast デス / standard polite forms can be retained without an only-one-exception claim: the existing Japanese report lists several non-katakana forms. These written variants do not establish how many deliveries sounded relaxed. Kanon also names her as a source of the mutual-help account. [F02/14/25; CG38.]
 
+### Heanna Sumire
 
----
+Separate her imagined juniors' takeover from actual junior statements, and suspicion from the proposal to hear Natsumi’s side, contextually attributed to Ren. Late R07 local 00:04–00:06 supports Sumire’s contract question through the reported voice and sampled opposed mouth states. This is stronger than contextual allocation alone and remains distinct from Natsumi’s hesitation and the separately unowned backstage reassurance. Branded address オニナッツ does not by itself diagnose enduring distrust; later shared staging/smile does not prove forgiveness. [F18/33.]
+
+### Ensemble, lyrics and credits
+
+Written Sumire 3/Ren 5/Kinako 6/Mei 7/Shiki 8/Natsumi 9 are explicit;1/2/4 are unlabelled. Ruby and co-timing need separate hearing. Nine credited/depicted performers, lyric person, camera focus and actual heard solo/duo/unison are different witnesses. Existing Gemini supplies qualitative festival relays with layered-voice limits, not an independently isolated stem map. [F20/21/23.]
+
+First written OP lyric is E70 at 01:49.09;E66–69 is approach. Insert E586–588 is music-caption lead-in; first written lyric E589 is 20:34.98. The five written fields are not by themselves five heard musical sections. ED opening先に, internal先で僕は and credited先で remain distinct. Preserve exact credit 澁谷かのん, separately normalized 渋谷, nine CVs and弦編曲 as documentary fields; none establishes a heard instrument, every audible singer or member creative ownership. Early R01 supplies a complete nine-division OP heard map and Late R08 a complete six-division ED map with staged bridge, all at coarse attributed scope. Exact onsets, crowded syllables, singer population and sync remain unpromoted. [F21–24; AV01/10.]
+
+### Historical acoustic reporting — not current performed-voice verification
+
+Preserve all nine original median 100 ms mixed-track RMS reports, with stated historical mono 16 kHz processing. No current reproduction, isolated-voice status or numerical promotion is claimed:
+
+| Historical referent | Reported interval | Median dBFS |
+|---|---|---:|
+| Responsibility speech |768.25–796.01 s|−28.43|
+| Following interval |reported 3.70 s caption gap|−57.74|
+| No-goal/money disclosure |887.80–900.95 s|−34.76|
+| Complementarity |1032.45–1057.87 s|−30.66|
+| Pre-imitation transition |reported 5.97 s interval|−46.55|
+| Lesson |1063.84–1123.63 s|−35.34|
+| Membership-to-launch aggregate |1178.33–1216.70 s|−30.50|
+| Final self-report |original final-line window|−25.37|
+| ED start |first roughly 6 seconds|−24.82|
+
+The 3.70 interval is shared E410/411 end 13:16.01 → E412 start 13:19.71. The 5.97 interval 17:37.87 → 17:43.84 contains co-timed E516/517あ…/来て！17:39.67–41.67; it is not caption silence or uninterrupted reflection. Long membership-to-launch energy is not the ninth voice. Gemini’s additional F0/peak/floor/BPM/key figures remain attributed reports with incompatible processing/boundary baselines; filtering a mix is not voice isolation. No-score, silence, low energy and perceived intimacy differ. Required hearing is separate from conditional numerical lineage. [F30–32; AV11 conditional.]
 
 ## S2E07 voice updates — role-purity shame, reciprocal mentoring, and cooperative authority
 
