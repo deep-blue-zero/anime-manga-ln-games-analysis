@@ -1960,134 +1960,123 @@ Mei's E4 expectation that Shiki nearby *might* help was conditional. Co-presence
 - **Primary claim disposition:** REVISE — the composite healthy-system checklist as a verified general prediction.
 
 ---
+<a id="s2e06-behavior"></a>
+
 ## S2E06 rules and six-prior-state claim transitions
 
-### Frozen task-contingent authority — STRENGTHEN / EXPAND
+**Status: analytically accepted at the 2026-12-08 integration checkpoint.** [Source channels, local finding keys and limitations](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e06-source-note).
 
-S2E06 preserves the S2E05 split between integrative and formal authority. Kanon remains deeply concerned and personally travels to Hokkaido, but she does not cancel Chisato's approved training structure. Chisato independently raises the assignment after seeing evidence of junior progress. **Current formulation:** informal care/meaning and formal training/governance can remain simultaneously active across distance without collapsing into shadow presidency.
+### Frozen task-contingent authority — PRESERVE / QUALIFY
 
-### S2E05 mixed-authorship separation — REVISE / STRENGTHEN
+Kanon's concern and Chisato's presidency operate concurrently. Chisato comforts Kanon, attends to a video and changes the assignment; Kanon later visits and offers Natsumi a personal trial. This does not demonstrate a shadow presidency, optimal coordination or a categorical nonintervention rule that both necessarily violate. Ren names waiting as an additional duty, and the group call with the seniors present differs from Kanon asking Natsumi to keep the visit from the others in Tokyo. [F02/06/13; CG06/16/22.]
 
-The first-years explicitly reject Natsumi's sister-group identity frame and state that their separate work is for Liella!. This rejects any simple reading that Natsumi successfully authored their identity or goal. At the same time, her manipulation remains part of the causal history. **Current formulation:** a choice can become more self-authored after a contaminated origin when participants reject the manipulator's objective and re-articulate the activity around their own enduring commitment.
+### S2E05 mixed-authorship separation — REVISE / PRESERVE AGENCY
 
-### S2E01–S2E05 senior/junior prestige gap — REVISE / EXPAND
+The juniors' Liella!-directed purpose predates the E6 proposal. Their different objections constrain Natsumi's preferred identity frame; they do not recover the omitted E5 consultation or prove that her concern supplied their goal. Preserve interested steering alongside real junior choice and production labor. Later refusal does not purify every earlier arrangement or make it irrelevant. [F01/26; CG03/44.]
 
-The juniors now name a positive dream: surpass the second-years' prior stage and make Liella! stronger. Senior excellence therefore becomes not only exclusionary comparison but also a chosen developmental benchmark. **OPEN:** whether this benchmark later becomes a minimum legitimacy condition.
+### S2E01–S2E05 senior/junior gap — PRESERVE BENCHMARK / REJECT PARITY
 
-### S2E04 anti-fatalistic `向いてない` rule — STRENGTHEN / GENERALIZE
+Kinako wants their addition to help Liella! surpass the earlier stage. Chisato revises a task after video while acknowledging current difficulty. These are different positions, not a named test of each person's worth or proof the gap has closed. The live demonstrates joint participation, not independently measured equal skill. [F05/06/21.]
 
-Natsumi uses a more abstract exclusion category than Mei: repeated failed dreams imply she is not like a person who is allowed to dream. Kanon's response attacks the category rather than promising success. **Current formulation:** premature categorical self-exclusion can attach not only to an activity (`向いてない`) but to the right to aspire at all.
+Whether surpassing the earlier stage might later become a minimum price of legitimacy remains an open prospective question. Contrary evidence matters: Kinako chooses the comparative benchmark and names the higher hurdle herself; Mei limits the condition to her own intention; the group welcomes Natsumi before she can name a personal dream. Future competitive use is untested. Kinako’s agency in asking to restore a difficult aim is already present at S2E02 L60, and Kanon offers practical rehearsal access at S2E01 L34. E6 develops these capacities; it does not originate either one.
 
-### S2E05 Natsumi monetization model — REVISE, NOT REJECT
+### S2E04 anti-fatalistic 向いてない comparison — QUALIFY GENERALIZATION
 
-S2E06 establishes money as both genuinely valued and partly a safe/measurable substitute tied to future security after repeated aspiration failure. Prior contract opacity, evasion, clickbait experimentation, and instrumental manipulation remain factual. Explanation changes motive depth; it does not retroactively remove agency or responsibility.
+Natsumi's repeated-failure self-account differs from Mei's earlier prediction of unsuitability. Kanon supplies a failed aspiration and reports what others taught her about shared pursuit. The comparison challenges categorical exclusion without declaring past failures imaginary, guaranteeing success or proving one stable treatment rule across unlike triggers. [F12/14/16; accepted E4L31–33.]
 
-### S2E05 Kanon motive-sensitive openness — STRENGTHEN / QUALIFY
+### S2E05 Natsumi monetization model — REVISE MECHANISM
 
-Kanon was correct that Natsumi had an unspoken motive/history. Her Hokkaido intervention reaches that concealed vulnerability. But the episode does not establish a complete contractual repair. **Current formulation:** motive-sensitive patience can uncover information necessary for effective support, but understanding motive is not equivalent to resolving governance or commercial harm.
+Preserve commercial interest, future security, little-else wording, ordinary production and the disappointed-dream account. Compensation is a serious interpretation. A safe/measurable substitute, loss-of-control mechanism or sole origin is not established. E5 stated that remuneration was waived and video income assigned to the company under a production-expense rationale. Kanon assents because earning revenue is outside the purpose of Liella!’s activity. The limited defined-work rights fragments and her assent remain distinct from complete understanding, particular capture permissions, verified accounts or receipts, net proceeds and later terms. E6 welcome settles none of them. [F04/11/18.]
 
-### S2E03 Kanon result-discounting vulnerability — PRESERVE / OPEN
+### S2E05 Kanon motive-sensitive openness — REVISE RETROSPECTIVE WARRANT
 
-No direct ranked failure/talent comparison strong enough to retest the S2E03 `たまたま` / legitimacy-discounting mechanism occurs. Do not mark resolved.
+The current disclosure gives Kanon something specific to answer. It does not verify that she earlier knew its hidden content or eliminate the risk of insufficient scrutiny. Empathetic access and governance are distinct; concern before membership is positive evidence without a clairvoyance claim. [F13/14/18/27.]
 
-### Keke concealed competitive burden — PRESERVE / OPEN
+### S2E03 Kanon appraisal/competition defense — PRESERVE NON-EQUIVALENT TEST
 
-S2E06 does not add sufficient new evidence to change the prior nondisclosure model.
+The accepted earlier account distinguishes defending competition and discounting praise-as-warrant from a generalized self-devaluation rule. E6 supplies no equivalent ranked trigger to confirm or cure it. Do not promote a stable deficit from this non-equivalent occasion. [F27; accepted E3L56.]
+
+### Keke concealed competitive burden — PRESERVE PRIOR SCOPE
+
+Keep the accepted prior uncertainty without a new claim that current silence proves either disclosure or concealment. Keke's present advocacy, teasing and contribution to Kanon's account remain positive acts.
 
 ### LLS-BHV-KANON-S2-004 — Barrier-specific autobiographical counterexample
 
-- **Character/state:** Kanon @ S2E06.
-- **Trigger:** another person turns a history or limitation into categorical exclusion from a valued future.
-- **Perceived stakes:** the person may refuse a meaningful activity not because failure is certain but because she believes people like her are not entitled to aspire.
-- **Observed response:** Kanon selects analogous autobiographical failure that directly attacks the false generalization, then reframes pursuit through complementarity and shared effort rather than guaranteed individual competence.
-- **Escalation:** when explanation alone is insufficient and a bounded trial exists, she shifts into concise embodied invitation (`来て！ / 私をまねして`).
-- **Evidence:** Natsumi dream-ineligibility → failed music-course disclosure → complementarity → embodied synchronization lesson.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Local trigger:** Natsumi distinguishes herself from people entitled to dream after reporting failed aspirations.
+- **Observed response:** Kanon cites her own failed music-course aspiration and credits Keke/others with teaching mutual help. The proposition is that people can pursue together, not that all ambitions succeed.
+- **Practical sequence:** summons/imitation follow reflective exchange. Existing Gemini reports add being led, wobble/laughter and later offered-hand response; forest clasp, model palm and later contact differ.
+- **Limit:** speech is not declared exhausted; exact synchrony, first commitment and private conversion are not certified. No general rescue mechanism or verified earlier foresight.
+- **Confidence:** strong written response; attributed qualitative AV; exact joins pending. [F14/15; CG23–26.]
 
-### LLS-BHV-CHISATO-S2-003 — Delegated autonomy with evidence-responsive hurdle raising
+### LLS-BHV-CHISATO-S2-003 — Evidence-responsive assignment with present difficulty
 
-- **Character/state:** Chisato @ S2E06, formal president/choreography authority.
-- **Trigger:** juniors have requested independent work; subsequent evidence indicates greater capacity than initially assumed.
-- **Observed response:** respects distance, monitors without constant intervention, then raises the task to senior choreography while explicitly acknowledging that it remains difficult now.
-- **Healthy condition:** challenge is calibrated from evidence and time horizon rather than from founder status alone.
-- **Risk:** edited/mediated evidence may distort readiness.
-- **Confidence:** high episode-locally.
-- **Revision state:** OPEN.
+- **Local trigger:** viewing the practice item changes Chisato's assessment.
+- **Observed response:** raises the target to senior steps for the festival, considers confidence/pressure and acknowledges difficulty. Early in the call, Chisato promises to send the choreography later (E339–340).
+- **Uptake:** The call includes Shiki’s planning rationale, competition reasoning and one っす-marked undertaking to try (E361–362) before the later challenge; it does not transcribe three individual pledges.
+- **Limit:** no actual receipt/mastery, optimal calibration, independently verified readiness or validated forecast. Edited evidence and later uncertainty remain relevant.
+- **Confidence:** strong written judgment and undertaking; the attributed phrase-level summer handoff: Chisato conditional → Kanon festival assurance/私はそう思う, with E349/350 co-timing/color not an owner crosswalk. [F06/17; CG16/17.]
 
-### LLS-BHV-KINAKO-S2-004 — Received inclusion logic can propagate laterally
+### LLS-BHV-KINAKO-S2-004 — Local peer welcome; transmission hypothesis unproved
 
-- **Character/state:** Kinako @ S2E06.
-- **Trigger:** a peer questions whether she is legitimately allowed to belong after visibly contributing.
-- **Observed response:** points to concrete effort/participation evidence instead of accepting the peer's self-exclusion.
-- **Evidence:** Natsumi's `ほんとにいいの？` at the festival and Kinako's reference to how hard Natsumi practiced.
-- **Confidence:** medium-high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Historical identity warning:** E3 uses this identifier for competitive self-blame and a seniors-only counterfactual. That prior predicate remains unchanged; this E6 heading is a distinct documentary occurrence, not a replacement or fresh alias.
+- **Local response:** Late R07 specifically supports the Kinako question → Mei camp-practice evidence → Shiki enthusiasm allocation through reported voices and sampled mouth context. These remain attributed hearing rather than newly supplied raw Text labels or native lip sync. Shiki’s right hand on Natsumi’s left shoulder/back and Mei’s hand/wrist connection directed toward the circle are reported sampled states; continuous pushing/guiding and rig transfer are not verified. Enthusiasm is not skill rank or a universal price of belonging. [F19/25; Late R07 L32–43.] Kinako’s own question is not all three clauses or proof of learned rule transmission.
+- **Positive evidence:** The junior call exchange contains one contextually suffix-marked undertaking to try alongside planning/competition reasoning, not three transcribed personal pledges. Kinako later thanks Natsumi, offers bath care and acknowledges a boundary. Peer welcome is substantive without proving a learned senior anti-removal rule propagated laterally.
+- **Limit:** the Kinako → Mei → Shiki peer-clause allocation is supported by the attributed Late R07 hearing, not by raw written Name labels or native lip sync; Kinako’s labelled laugh does not itself label adjacent speech. Backstage reassurance remains separately unowned OPEN.
+- **Confidence:** strong differentiated clauses/care, contextual owners and low confidence in transmission mechanism. [F07/10/19/28.]
 
-### LLS-BHV-MEI-S2-002 — Utility-conditioned school-idol legitimacy
+### LLS-BHV-MEI-S2-002 — Liella!-specific own-intention boundary
 
-- **Character/state:** Mei @ S2E06.
-- **Trigger:** evaluates whether continued school-idol participation is justified.
-- **Current rule:** if she believes she cannot become a meaningful force for Liella!, she may treat continued participation as illegitimate (`力になれないなら…やるつもりはない`).
-- **Contrast:** difficult practice no longer automatically produces S2E04 `向いてない` withdrawal.
-- **Counterevidence:** no actual failure/exit test yet.
-- **Confidence:** high for stated boundary belief; OPEN longitudinally.
-- **Revision state:** OPEN.
+- **Local trigger:** an alternative sister/unit identity is proposed.
+- **Observed response:** Mei says she does not intend school-idol activity if she cannot be a force for Liella!, qualified by at least for me.
+- **Positive predicate:** group-specific commitment and a limit on her own intention; blunt negative grammar is not weak attachment.
+- **Limit:** no actual failure-triggered removal, generalized utility-conditioned self-worth or evidence that all difficult practice no longer invokes unsuitability. Earlier E4 boundaries remain their own evidence.
+- **Confidence:** strong local written condition, longitudinal rule open. [F16; E51–57.]
 
-### LLS-BHV-SHIKI-S2-002 — Difficult emotional goal becomes a planning variable
+### LLS-BHV-SHIKI-S2-002 — Goal as planning aid
 
-- **Character/state:** Shiki @ S2E06.
-- **Trigger:** group receives an ambitious but potentially reachable target.
-- **Observed response:** reframes the target through planning utility (`目標があった方が 計画は立てやすい`) rather than reassurance or emotional amplification.
-- **Confidence:** medium-high; consistent with prior analytical register.
-- **Revision state:** OPEN.
+- **Historical identity warning:** retain E5’s distinct negative estimate with continued attention/work. No overwrite or renumbering of that prior scope.
+- **Local response:** Me too aligns with Mei locally; later a goal makes planning easier. This is an explicit comparative, not a supplied successful plan or readiness forecast.
+- **Positive breadth:** device reminder, ordinary camp participation, attributed vessel offer and shoulder support coexist with concise speech.
+- **Limit:** no full adoption of every Mei condition, superior reasoning rank or strict performance-gated trust.
+- **Confidence:** strong written alignment/planning; attributed physical support; wider rule remains open. [F17/19/28.]
 
-### LLS-BHV-NATSUMI-S2-001 — PRESERVE / EXPAND
+### LLS-BHV-NATSUMI-S2-001 — PRESERVE COMMERCIAL INTEREST / QUALIFY FALLBACK
 
-Attention remains monetizable in Natsumi's model, but S2E06 shows that money is not merely an appetite for clicks. It also functions as a future-security metric and a safer goal category after repeated failed aspirations. Preserve genuine commercial interest and strategic behavior.
+Preserve E1's separate try-before-fit advice and E5's monetization predicate at their original locations. Current views, editing and money language support commercial interest; future security and little-else testimony add context. The current boundary does not establish safe measurement as a mechanism, verified payout or production competence as an exclusive motive. [F04/11/28.]
 
-### LLS-BHV-NATSUMI-S2-002 — REVISE / RENUMBER-SCOPE
+### LLS-BHV-NATSUMI-S2-002 — PRESERVE E5 FRAMING; DISTINGUISH E6 HYPOTHESIS
 
-S2E05 used this ID for incentive-adaptive strategic framing. Preserve that prior evidence, but S2E06 adds a distinct mechanism that should not overwrite it: **failed aspiration → safe-metric substitution**. For current modeling, treat incentive-adaptive framing as still active and the following two mechanisms as additional S2E06 rules.
+E5 strategic framing uses an already voiced concern and an omitted consultation. Preserve its qualified steering inference. E6 refusal shows limits to intended control and existing junior purpose; it does not reconstruct that consultation. The separate 002B hypothesis below must not overwrite or be silently allocated away from this historical predicate. [F01/26/28.]
 
-### LLS-BHV-NATSUMI-S2-002B — Failed aspiration can produce safe-metric substitution
+### LLS-BHV-NATSUMI-S2-002B — Historical safe-metric formulation, DOWNGRADE TO HYPOTHESIS
 
-- **Trigger:** repeated meaningful aspirations are remembered as failures.
-- **Perceived stakes:** another dream risks renewed invalidation and loss of control.
-- **Observed response:** retreat toward measurable/security-oriented goals such as money and deny/downgrade the category of personal dream.
-- **Evidence:** childhood failed-dream sequence; `何も叶わないって分かった`; future-security explanation for money.
-- **Limitation:** money also has independent value; do not reduce all commercial behavior to defense.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+- **Established local evidence:** future-security reason, earning-as-little-else language and the later dream-ineligibility account, alongside the three represented pairings: Olympic gold / being told she was last again; becoming a scientist capable of winning a Nobel Prize / a named arithmetic test marked 15 with no stated denominator; and becoming a model who travels the world / height disappointment. These remain representations/self-account, not objectively failed careers.
+- **Interpretation:** compensation is plausible; retreat to a safe, measurable or controllable substitute is a weaker hypothesis.
+- **Counterconditions:** real liking of money, practical needs and production interest remain compatible. Her earlier try-before-fit advice resists a timeless anti-dream persona.
+- **Limit:** no sole causal origin, permanent defense structure or objective inability is certified. Preserve the historical 002B occurrence; no identifier is reassigned here.
+- **Confidence:** strong testimony; moderate compensation; low safe-measurement mechanism. [F11/12/28.]
 
-### LLS-BHV-NATSUMI-S2-003 — Reachable other-person dream can bypass self-directed cynicism
+### LLS-BHV-NATSUMI-S2-003 — Other-directed aspiration beside self-exclusion
 
-- **Trigger:** observes sustained effort toward a dream she comes to judge as realistically reachable.
-- **Observed response:** strongly defends that dream (`諦めるくらいなら…夢なんて語ってほしくない`) despite denying herself equivalent aspiration.
-- **Risk:** value-protective urgency can become coercive/harsh.
-- **Confidence:** high episode-locally.
-- **Revision state:** OPEN.
+- **Historical identity warning:** E5 uses 003 for exposure/evasion and renewed access without proven repair. Preserve that record intact.
+- **Local trigger:** Natsumi hears discouragement after the junior call exchange already supplied one undertaking to try alongside Shiki’s planning and competition reasoning. She relates the discouragement to their stated goal and what filming suggested; three individual pledges are not transcribed.
+- **Response:** invokes responsibility (E396). If they are going to give up, she says she does not want them talking about dreams (E398–401). She judges their goal possibly reachable while denying herself equivalent aspiration.
+- **Uptake/limit:** Kinako later thanks her, not proof every junior was rescued or that quitting had been decided. Encouragement, pressure, projection and concern can coexist; no permanent moral transformation.
+- **Confidence:** strong written asymmetry, bounded causal/trait interpretation. [F07/10/11/28.]
 
-### LLS-BHV-NATSUMI-S2-004 — Bounded shared trial can reopen dream eligibility
+### LLS-BHV-NATSUMI-S2-004 — Trial, welcome and performance precede possible dream
 
-- **Trigger:** invited into a collective aspiration without needing to prove a unique personal dream first.
-- **Observed sequence:** refusal → dream-failure disclosure → relational counterexample → embodied trial → sustained practice → belonging uncertainty → performance → tentative first-person dream recognition.
-- **Evidence:** Kanon invitation through `見つけたかも… 私の… 夢！`.
-- **Limitation:** durability under later failure remains OPEN.
-- **Confidence:** high for S2E06 sequence.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Sequence:** earlier camp bodily involvement → invitation/refusal/self-account → reciprocal failed-aspiration account and practical trial → backstage recognition/uncertainty → ninth count and depicted joint live → positive, tentative self-report.
+- **Positive evidence:** Gemini’s attributed motion observations enrich participation, laughter and hand initiatives. A personal dream need not be specified before social inclusion and trying.
+- **Limit:** do not convert the elided practice interval into fully observed sustained rehearsal, locate one necessary conversion instant or erase continued production. Membership does not settle commercial terms.
+- **Confidence:** strong written/social order; attributed qualitative AV; private content and durability open. [F08/14/15/18–21.]
 
-### LLS-BHV-LIELLA-S2-007 — Contaminated-origin choices can be reclaimed without denying causal history
+### LLS-BHV-LIELLA-S2-007 — Junior purpose constrains an interested frame
 
-- **Trigger:** a group choice was partly induced by an actor with misaligned incentives, but participants retain an independent underlying goal.
-- **Observed response:** first-years reject Natsumi's intended identity split, preserve Liella! as the object, and use the separate context for their own development.
-- **Model implication:** do not infer either pure autonomy or pure manipulation from origin alone; track later re-articulation, retained alternatives, and who benefits.
-- **Confidence:** high episode-locally.
-- **Revision state:** OPEN.
-
-
-
----
+- **Local evidence:** the juniors reject a separate identity and articulate different contributions to a continuing Liella!-directed purpose. Later social recognition and joint performance materially incorporate Natsumi.
+- **Model implication:** choice and steering can coexist; track what participants already wanted, what is actually proposed and which later outcomes occur. A successful event does not validate every arrangement that preceded it.
+- **Limit:** no pure origin, total capture, reconstructed consultation, skill parity or equal-authority constitution is inferred.
+- **Confidence:** strong bounded agency/status, qualified causal history. [F01/20/26; all eight original counterreadings retained in addendum.]
 
 ## S2E07 rules and seven-prior-state claim transitions
 

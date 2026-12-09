@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-12-08'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: Historical V2 through S3E08; independent AV36/36 frozen draft_noncurrent; GPT audit/reconciliation analytically accepted through S2E05 (17/36); S2E04 integrated via PR826; green main2db230e0; E5 application/readback/publication PENDING
+source_boundary: historical V2 through S3E08; independent AV36/36 frozen draft_noncurrent; GPT audit/reconciliation analytically accepted through S2E06 (18/36); verified published checkpoint S2E05 via PR831; E6 publication/CI pending at the analytical integration checkpoint
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,7 +22,7 @@ This is the single cumulative route for V2.4 AV inspection receipts, source/cloc
 
 The [current map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) owns current operational state. The [execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md), [companion method](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) and [reconciliation profile](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) govern the work. The [claim-revision ledger](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) owns accepted formulations and transition history; this index points to them. The five existing ledgers remain the cumulative interpretive homes.
 
-Current analytical frontier: **S2E05 (17/32 audits; 17/36 reconciliations), application/readback/publication PENDING**. The [named Music ledger](LLS_MUSICAL_DRAMATURGY_LEDGER.md) and [physical Volume02/full E4–E5 component](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md) remain one logical Music home.
+Current analytical frontier: **S2E06 (18/32 audits; 18/36 reconciliations), source-critical readback and root analytical acceptance complete**. E6 publication/CI remained pending at this analytical integration checkpoint. [Music Main](LLS_MUSICAL_DRAMATURGY_LEDGER.md) and [Volume02/full E4–E6 component](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md) remain one logical Music home.
 
 An index receipt certifies only the documented inspection/process fact. An independent candidate's observations do not become current narrative findings by being indexed. Keep its `draft_noncurrent` identity and distinguish run-local acceptance from cross-run integration.
 
@@ -518,3 +518,224 @@ The82properties preserve all77original lineages plus five splits/additions. Thei
 | AV16-P01 / AV16-P01 | Establish actual ED/preview/terminal sonic boundaries, voice/music presence and source with calibrated component clocks. | REQUIRED_COARSE_OBSERVATION_ADDRESSED_OPTIONAL_OR_INTRINSIC_DETAIL_RETAINED; existing root-admitted reports/native/component evidence; existing S PARATEXT §2.1/§6.5 + current component metadata | Qualitative ED→preview jingle/title call→terminal quiet outline retained at attributed scope, separate clocks. | No semantic preview input, exact-zero run or sample-perfect endpoint/universal offset. |
 | AV16-P02 / AV16-P02 | Determine relation of final generic marker and black retained endpoint to actual media, without a universal offset or digital-zero inference. | REQUIRED_COARSE_OBSERVATION_ADDRESSED_OPTIONAL_OR_INTRINSIC_DETAIL_RETAINED; existing root-admitted reports/native/component evidence; existing S PARATEXT + current technical facts | Actual video/audio-container/MP3/retained black endpoints distinguished, generic final marker identified as such. | Black/marker does not verify digital silence. Exact3.43s zero unused/unverified; no cross-component equality. |
 | AV16-P03 / AV16-P03 | Do not use semantic preview content or next-episode outcomes as current evidence. | INTRINSIC_OR_LOGICAL_LIMIT_EXPLICITLY_RETAINED; source/logical boundary, no speculative verification claim; M header/§2 E25; S §0/§6.5; G preview record | Existing work explicitly isolates preview as paratext and it supplies no current-episode story evidence here. | No semantic preview/future-episode inspection is authorized or needed for this boundary question. |
+
+
+<a id="s2e06-gpt-audit-reconciliation"></a>
+
+<a id="s2e06-source-note"></a>
+
+## S2E06 — source channels, provenance and local keys
+
+**Status: analytically accepted at the 2026-12-08 integration checkpoint.** This note accompanies the source-critically accepted receiving prose. It records evidence scope and unresolved limits. Actual repaired-prose critical readback and root analytical acceptance are complete; publication and CI remained separate pending duties at this analytical integration checkpoint.
+
+### Different observation channels
+
+GPT’s verified source route here is Japanese text and retained stills. Written speaker labels, contextual reconstruction, sampled mouth states, credits, camera focus and lyric person remain distinct witnesses. The independent GPT findings were frozen before the completed Gemini episode reading was opened. The later comparison led to bounded questions rather than a new whole-episode source pass.
+
+The current Japanese hearing and coarse audiovisual statements are attributed to three separately frozen Gemini 4 Neon reports: Early R01–03, Middle R04–06 and Late R07–08. The source model was actually observed as `gemini-4-neon-high`; separate effort and lower-level transport remain UNKNOWN. These continuing contexts had their own probes and earlier-episode exposure; the current episode comparison was withheld until each observation froze. Delivery interleaved roughly one-second audio units and approximately one picture per second. Effective resolution, native continuous motion, stereo separation and fine lip/music synchronization are not established by that route.
+
+Strict source-controller **FAIL remains preserved**. Eight ordered ACTIVE→identical-single-DONE native-read groups and one SUCCESS plus one intended final in each of three contexts received separate bounded admission. This is not a general parser PASS or source truth. Report SHA256s: early `0268cc82297fe7f283fc9aa1dc8fbc40a7037255c7b3914d69c4d01f8961b2a3`; middle `b83a1d5da64db530342f93461e19dd362ea7291648c31264ff6a56f0fb6d6014`; late `abc25dbd0c5144ff5d6e9dafc5c07bcdd748ec435b480586030347bd96d7fa92`. Raw provider/session/reasoning/signature/message/tool bodies are not public evidence.
+
+Historical Gemini whole-night and festival-interior observations retain their own reported coverage and provenance; they do not inherit the current route’s probes, delivery records or fresh-inspection credit. Current clips newly inspect the onset and festival bookends, not those whole interiors. No new acoustic measurement or GPT hearing is claimed. For the final GPT critic, gpt-6.2-astra/high was requested, while actual model, effort and provider remained unexposed; the earlier critic transport PASS does not relabel the source controller’s FAIL.
+
+### Compared versions and ordering witnesses
+
+- Original GPT O6: **72,439 B**, SHA256 `824d5bf602e426bcc1510e3f2982c8212055d59b2d66638e44b9abc47e994965`.
+- Completed independent G6: **148,014 B**, SHA256 `927e3126edce6cc776d91f60219bedb3cf71a63c569bd3ef8122fb315c76eb46`.
+- Frozen GPT audit: **29,622 B**, SHA256 `5cf203534fa8e8997f7f86b6ca104ec5698907b2b5f5c0af079d3c80d43a0b74`.
+- Overall GPT precomparison barrier: **5,619 B**, SHA256 `cff9b9d6f1b57258769c74e041021518ff126a57097147b32e065b1f3735f275`, recorded **2026-12-08 08:28:24.214843 UTC**.
+- Completed-G review/remaining-needs barrier: **8,617 B**, SHA256 `b55133dcb468114bd8109c02841e8cabd85f11eceabbd8dd68183f1a20a07e9c`, recorded **2026-12-08 08:57:36.313558 UTC**.
+
+These identify the compared versions and recorded ordering; they do not certify current episode acceptance or perception.
+
+### Recorded source objects
+
+| Object | Identity and scope |
+|---|---|
+| Screenshot bundle | 207,418,802 B; SHA256 `b89352612260c337375d4169f853e882de18d720795f1005e4146b690fe9d20d` |
+| Corrected Japanese ASS | 73,899 B; SHA256 `249f3de7e3313fe968566224f25ab440aaaee1f83ea0f5a996a6f71a987ddeba`; current 671 raw Dialogue events: 648 Default / 23 Rubi, raw Names blank. Physical ASS-L, E/D and historical CUE namespaces remain distinct. |
+| Complete MP3 | 28,443,233 B; SHA256 `af3512c7395816cb8a3e6eef6f4489f0dde184cb683ef8c62af6ccd4020ac763`; current duration 1422.080 s, start 0.023021 s, 48 kHz stereo. |
+| BD MKV | 496,100,429 B; SHA256 `92a5c2d90634c53c1723103441bdb82ffde8d96317464a091102a6bf755edb37`; video index 0 HEVC Main10, 1920×1080, 24000/1001; Japanese AAC index 1, 48 kHz stereo. MKV/video 1422.088 s and JP AAC 1422.080 s are separate component clocks. |
+
+### Delivered clip preparation and effective set
+
+Actual video preparation used the **RTX 3080 Ti with NVDEC/CUDA/scale_cuda/NVENC**. CPU work covered audio, depth conversion, DSP, hashing and probes; model inference ran remotely. The original preparation manifest is **40,516 B**, SHA256 `25e063a08f381185d0797ef9f5685db93836258f777ea28010cd377ebbd91893`; the current-only R08 repair manifest is **9,274 B**, SHA256 `f424ba0f02e4f7f526a763c5ba264b821a695adc12ed585cd17b599672030ba2`. Root's actual-output/endpoint acceptance is SHA256 `aea7e7cfd6eebfe688d46a3562df643b7c59ef15633cf69879d12fd684254162`. Original R08 was withheld before worker delivery: the effective set was **seven original clips plus one current-episode-only R08 endpoint repair**. No preview was supplied as worker input. This records actual accepted preparation/delivery, not an inference from executable names, byte counts or model settings.
+
+The selected exports used device 0 and Japanese audio. The eight original needs totaled 434 seconds; the repaired R08 endpoint at 1414.97 seconds makes the delivered total 433.97 seconds.
+
+Eight source intervals were **105–204; 464–515; 657–689; 843–860; 910–948; 988–1018; 1167–1218; 1299–1414.970 s**, totalling **433.970 s** in three authored returns.
+
+### Clock and witness namespaces — F29–F30
+
+The immutable archive retains **1,007 local stills**; GPT current delivery admits ordinals 1–994 and excludes 13 transition/preview stills, ending at F001449 (filename nominal 1408.657 s). Clean workers received 50 overview pages plus 12 initial native details; own-requested supplements have separate actual scopes. Exact still copies establish the sampled image states. Intervening motion remains unobserved on that route. Full 671-event text is preserved; E0671 is documentary, not evidence about the following unit or ending duration. Historical G's **1,027 image-index entries = 1,007 local + 20 shared OP/ED references**, not 1,027 unique current images or extra independent perception.
+
+Nominal filename/cache clocks, ASS times, container lengths and component starts/ends remain separate.
+
+| Retained clock report or source fact | Value | Limit |
+| --- | --- | --- |
+| Historical same-file MP3 duration report | 1422.120 s | Historical assertion, not a new measurement. |
+| Current retained MP3 metadata duration | 1422.080 s | Different from the historical reported duration; no automatic caption alignment follows. |
+| Current retained MP3 start | 0.023021 s | A component start, not an ASS offset. |
+| Current retained MKV duration | 1422.088 s | Container duration is not a dialogue/frame join. |
+| Selected Japanese AAC end | 1422.080 s | Distinct from the container and MP3 start namespaces. |
+| Current nominal filename/cache differences | 26 entries at ±1 ms | Nominal metadata, not a universal source-PTS or ASS calibration. |
+
+These are retained historical reports or current verified technical metadata, as labelled. This render performs no new measurement. The duration comparison does **not** prove ASS alignment, zero drift or voice/music onset coincidence.
+
+The three sampled waveform comparisons are reused recorded numerical evidence: three fixed **5 s windows at 18, 700 and 1350 s**, sampled at **8 kHz** on the normalized decoded-sample clock, with zero best-sample lag. Their SHA256-bound receipt is `dff9b2b4c6b7ea543db6b99cc1bea4007e350b3fc10ed13c12c3ae40cfad348c`; recorded raw/MP3 identities match the current technical reuse qualification. They were not rerun here and establish no full-episode, container-packet, ASS, visual synchronization or perception claim.
+
+### Concrete witness preservation — F12 and F23
+
+The represented pairings are Olympic gold / being told she was last again; becoming a scientist capable of winning a Nobel Prize / a named arithmetic test marked 15 with no denominator; and becoming a model who travels the world / height disappointment. They support Natsumi’s account without deciding objective career incapacity. Board/test 鬼塚夏美, raw inline (鬼夏美) and separate Rubi おにつか are distinct carriers at E/D19–20, 324–334 and 495–498, with frames F620/627/628/632–634/640/642. Raw spelling is not silently corrected. Likewise insert credit 澁谷かのん and normalized search spelling 渋谷 remain separately identified. Credits describe documentary participation; they do not isolate a heard instrument or voice.
+
+### Review-record identities
+
+These identify the earlier final candidate review and source adjudication, not current episode acceptance.
+
+Final critic authored SHA256 `c5f5b4e5048e98acfdcdd92697ff781404a26b065f5e23c830d7c4440fc3ee31` found the scoped evidence obligations adequate but required receiving-prose repairs. Root AV adjudication is `db789f58bb47759d5cf4080c5c87cd1cd23ad4b15c114d80ab302927f5f8e4f9`.
+
+### Current qualified properties
+
+- Early R03 supports Chisato’s summer-effort conditional followed by Kanon’s festival assurance and 私はそう思う. E349/350 are co-timed, their raw Names are blank, and their shared yellow markup is not a speaker key. The clipped Ren tail and later planning/undertaking keep their written or historical-report channels.
+- Backstage reassurance ownership and immediate addressee remain OPEN. Native/contextual and historical final Gemini evidence favors Chisato; current Late R07 favors a Kanon-like voice while retaining a silver-haired alternative and no lip sync. Neither recency nor agreement settles it. Sumire’s earlier contract question and the later likely Kanon nine-member declaration have separate positive report support.
+- Late R07 supports Kinako’s question, Mei’s practice clause and Shiki’s enthusiasm at attributed hearing/sampled-mouth scope. Shiki’s right hand on Natsumi’s left shoulder/back and Mei’s hand/wrist connection toward the circle are sampled states; continuous pushing/guiding, exact contact onset and phone custody remain unresolved.
+- Early R02 reports light comic underscore, brighter female-vocal pop, withdrawal while the laptop stays open, then slower score before and through closure. The historical Starlight Prologue identification, device-versus-program source and incompatible old/new end estimates remain OPEN. Natsumi’s stated thought that she might use the footage for production and Kinako’s benchmark use are different stated relations to the same material.
+- Middle R04–05 supports music resolving before the first bath dialogue, then suspense before the bear reveal on the later departure flank. The intervening confession has historical coverage only; no 65.4/77–78-second no-music census or subthreshold-zero assertion is promoted.
+- Middle R06 reports piano during walking/shared pursuit. The later retained F1012/F1014 samples place the forest clasp after that onset. The Japanese/English score/gesture compression discrepancy belongs to the historical Gemini reports; it does not leave that newly resolved coarse order undecided. R06 ends during the conditional exchange before Natsumi’s explicit refusal, captioned at 16:58.10; the later explicit refusal retains its typed-witness channel. Exact joins and subjective ownership remain open.
+- Late R07 supports bare count/solo lead, then beat before collective launch. Keke and Mei are absent from the sampled individual views; this does not establish every intervening cut. Written named counts, ruby and co-timing remain separate from heard onsets.
+- Full nine-division OP and six-division ED accounts are attributed coarse heard forms. Historical festival middle plus separate sampled picture progression and current closing bookend are complementary channels. Exact voices/layers/population, microscopic ED residue and numerical precision remain unpromoted.
+
+### AV01–AV11 coverage crosswalk
+
+This table groups the detailed properties above and the local finding/comparison routes below. It adds no independent witness or competing source record.
+
+| Group | Outcome and retained limit |
+|---|---|
+| AV01 — OP | Complete nine-division heard-form map is attributed current evidence. M1 thematic/presentation treatment and M0/M2 rivals remain argued alternatives; no isolated singer count or numeric promotion. |
+| AV02 — ordinary/device work | Qualified existing observations and own GPT text/stills remain; payer, money transfer, cook and apparatus mechanism are not invented. No full camp repeat. |
+| AV03 — laptop | Female-vocal pop in the programme mix and subsequent score/order are positive attributed evidence. Song identity, device/score/mixed diegesis and conflicting fade estimates remain OPEN. Lid closure does not cut music already reported ended. |
+| AV04 — call | Reported Chisato conditional→Kanon festival assurance/first-person confidence is phrase-level. Co-timed blank-Name captions and shared color establish no speaker-row boundary or native lip synchronization. |
+| AV05 — participation | Bodily participation and tripod/line evidence remain qualified; no first intrinsic commitment, sustained practice or active recording assertion follows. |
+| AV06 — bath/bear | New edge checks support initial bath dialogue without discernible score and suspense before the reveal. Retain coarse order, not a full absence census or digital zero. |
+| AV07 — night | Direct invitation precedes reported piano growth and later clasp. Existing attributed full-night form is retained; the new clip resolves onset only. Distinct gesture states and M2/M3 causal rivals survive; no conversion proved by music alone. |
+| AV08 — backstage/count | Reassurance owner and immediate addressee remain OPEN/unallocated despite Chisato-favoring context/native evidence and a Kanon-like voice report. Positive peer clauses, Shiki shoulder/back contact and Mei hand/wrist connection are states; pushing/guiding/initiation/phone custody need separate support. Count→beat→group-call order is coarse. |
+| AV09 — festival | Existing attributed complete qualitative relay/ensemble/exit form and GPT wording/picture analysis remain distinct from new launch/exit bookends. M3 joint-act and M2 rival survive; no new full-festival hearing, parity, permanent center or global audience-absence certificate. |
+| AV10 — ED | Current report adds staged bridge and six-division heard form, complete sung phrase/resolving decay at the bounded endpoint. Picture/lyric/credit/audible allocation remain distinct. Fine onset, stems, singer counts, identical prior asset and micro-tail beyond the crop are unverified. |
+| AV11 — numbers | No new F0/BPM/key/peak/stereo or absence-census promotion. All nine original RMS values/windows remain qualified historical reports. Caption gaps/spans are text arithmetic, not silence, contemplation or voice offsets. |
+
+### Historical acoustic reports — F31–F32
+
+The following are nine historical median 100 ms mixed-track RMS reports under the stated mono 16 kHz processing. They are not newly reproduced measurements, isolated voices or emotional/sincerity tests.
+
+| Historical referent | Historical window | Median dBFS |
+| --- | --- | ---: |
+| Responsibility speech | 768.25–796.01 s | −28.43 |
+| Following interval | reported 3.70-second caption gap | −57.74 |
+| No-goal/money disclosure | 887.80–900.95 s | −34.76 |
+| Complementarity | 1032.45–1057.87 s | −30.66 |
+| Pre-imitation transition | reported 5.97-second interval | −46.55 |
+| Lesson | 1063.84–1123.63 s | −35.34 |
+| Membership-to-launch aggregate | 1178.33–1216.70 s | −30.50 |
+| Final self-report | original final-line window | −25.37 |
+| ED start | first roughly six ED seconds | −24.82 |
+
+E410/411 end together at 13:16.01; E412 begins at 13:19.71, giving a 3.70-second caption gap. The 17:37.87–17:43.84 interval contains co-timed E516/517 あ… / 来て！ at 17:39.67–17:41.67 (1.80 + 2.00 + 2.17 seconds). Caption arithmetic proves neither silence nor reflection or an isolated voice offset. Additional historical Gemini F0, BPM, key, peak, floor and stereo figures receive no numerical promotion.
+
+### Portable local keys and proposed receiving routes
+
+`P`, `L`, `M` and `C` identify GPT responsibilities: principal reading; Japanese/language/character analysis; music/voice/visual/score analysis; and the distinct source-aware critic. Their native-credit and refinement observations retain their stated scopes. A physical ASS locator such as `L607` uses L followed by digits and is distinct from the language-role label. The music refinement entries C10–12 are M’s local refinement keys, not the C critic responsibility.
+
+F01–F33 identify the local finding entries below. They are not global claim IDs. CG01–CG48 identify Stage 2 comparison topics containing proposed contributions, revisions, rejections and open issues; they do not endorse all assertions inside a group. Current dispositions apply only to the particular claims stated in the receiving prose. E/D identify typed event/Dialogue locators, L a physical ASS line, and frame F plus three or more digits a retained image identifier. Source captions and frame clocks are not interchangeable.
+
+The links below are proposed canonical routes and anchors for later integration. No global claim allocation or live-link test is claimed by this render.
+
+| Local finding | Subject | Proposed receiving homes |
+| --- | --- | --- |
+| <a id="s2e06-f01"></a>F01 | Naming chronology and existing junior agency | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy) |
+| <a id="s2e06-f02"></a>F02 | Ren’s additional waiting duty; differentiated senior company | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f03"></a>F03 | Pledge, work, hospitality and ordinary camp conduct | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f04"></a>F04 | Metrics, editing, circulation and presenter continuity | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f05"></a>F05 | Earlier-stage benchmark and laptop encounter | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy) |
+| <a id="s2e06-f06"></a>F06 | Changed assignment and phrase-level summer assurance | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f07"></a>F07 | Responsibility challenge, modality and specific uptake | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state) |
+| <a id="s2e06-f08"></a>F08 | Bodily participation before the night lesson | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f09"></a>F09 | Vessel holders, care and separate phone grip | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f10"></a>F10 | Bath care, correction and acknowledged boundary | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f11"></a>F11 | Security, money and qualified compensation account | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice) |
+| <a id="s2e06-f12"></a>F12 | Represented setbacks, ambitions and distinct name carriers | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f13"></a>F13 | Errand, concern, partial overhearing and confidentiality request | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f14"></a>F14 | Invitation, condition, refusal and reciprocal help | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy) |
+| <a id="s2e06-f15"></a>F15 | Three gestures, practical trial and score order | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f16"></a>F16 | Mei’s Liella!-specific own-intention boundary | [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f17"></a>F17 | Shiki’s alignment, planning and support | [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f18"></a>F18 | Contract question and unowned membership reassurance | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f19"></a>F19 | Differentiated peer clauses and sampled contact states | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f20"></a>F20 | Ninth count, live and tentative personal dream | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice) |
+| <a id="s2e06-f21"></a>F21 | Festival lyric fields, picture progression and exit | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f22"></a>F22 | Complete OP and M0/M1/M2 alternatives | [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f23"></a>F23 | Exact credits, glyphs and documentary performers | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f24"></a>F24 | Complete ED, bridge, portraits and lyric variants | [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f25"></a>F25 | Registers, wording, address and owner limitations | [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f26"></a>F26 | Junior agency and unresolved authorization | [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy) |
+| <a id="s2e06-f27"></a>F27 | Earlier Kanon appraisal under a different trigger | [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior) |
+| <a id="s2e06-f28"></a>F28 | Historical BHV collisions, 002B and predicate scope | [Behavior](LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md#s2e06-behavior); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship) |
+| <a id="s2e06-f29"></a>F29 | Archive, witness, courier and observation namespaces | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f30"></a>F30 | Historical/current duration and start clocks | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f31"></a>F31 | Nine historical mixed-track RMS reports | [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f32"></a>F32 | Caption arithmetic distinct from silence or voice offset | [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy); [Source note](#s2e06-source-note) |
+| <a id="s2e06-f33"></a>F33 | Imagined applauding public, suspicion and inquiry | [Addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation); [State](LLS_CHARACTER_STATE_LEDGER.md#s2e06-state); [Voice](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#s2e06-voice); [Relationship](LLS_RELATIONSHIP_CONDITIONING_MATRIX.md#s2e06-relationship); [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy) |
+
+| Comparison key | Topic |
+| --- | --- |
+| <a id="s2e06-cg01"></a>CG01 | Persisted identity, capability and blind-order claims |
+| <a id="s2e06-cg02"></a>CG02 | Frame counts, normalized cues and clock namespaces |
+| <a id="s2e06-cg03"></a>CG03 | Chronology of naming, objection and junior agency |
+| <a id="s2e06-cg04"></a>CG04 | Chemistry board, erasure and ownership |
+| <a id="s2e06-cg05"></a>CG05 | OP function and complete internal treatment |
+| <a id="s2e06-cg06"></a>CG06 | Waiting ethic, companionship and senior differentiation |
+| <a id="s2e06-cg07"></a>CG07 | Pledge, fares, device control and physical comedy |
+| <a id="s2e06-cg08"></a>CG08 | Hospitality, exhaustion, care and bus company |
+| <a id="s2e06-cg09"></a>CG09 | Early soft smile and first/genuine interiority |
+| <a id="s2e06-cg10"></a>CG10 | Screen metrics, editing alternatives and public circulation |
+| <a id="s2e06-cg11"></a>CG11 | Starlight Prologue: image, audible playback and listener access |
+| <a id="s2e06-cg12"></a>CG12 | Thumbnail change, dismissal and ethical cause |
+| <a id="s2e06-cg13"></a>CG13 | Senior suspicion, fantasy and inquiry |
+| <a id="s2e06-cg14"></a>CG14 | Childhood representations and current self-account |
+| <a id="s2e06-cg15"></a>CG15 | Money, practical security and compensation mechanism |
+| <a id="s2e06-cg16"></a>CG16 | Call assessment, task horizon and one undertaking in the junior exchange |
+| <a id="s2e06-cg17"></a>CG17 | Summer-to-festival reassurance owner |
+| <a id="s2e06-cg18"></a>CG18 | Challenge uptake, modality and audience |
+| <a id="s2e06-cg19"></a>CG19 | Tripod, earlier bodily participation and practice motive |
+| <a id="s2e06-cg20"></a>CG20 | Yellow vessel relay and physical support |
+| <a id="s2e06-cg21"></a>CG21 | Bath care, denial, refusal and acoustic boundaries |
+| <a id="s2e06-cg22"></a>CG22 | Errand, concern, discretion and partial overhearing |
+| <a id="s2e06-cg23"></a>CG23 | Invitation, mutual help and proposed dream definition |
+| <a id="s2e06-cg24"></a>CG24 | Three hand gestures and timing of score entry |
+| <a id="s2e06-cg25"></a>CG25 | Flowers, nine colors and proposed audience analogy |
+| <a id="s2e06-cg26"></a>CG26 | Night M2/M3 alternatives and peak-to-psychology inference |
+| <a id="s2e06-cg27"></a>CG27 | Backstage question, reassurance owner and addressee |
+| <a id="s2e06-cg28"></a>CG28 | Prior contract disclosure, recognition and unresolved governance |
+| <a id="s2e06-cg29"></a>CG29 | Peer clauses, shoulder support and contingent recognition |
+| <a id="s2e06-cg30"></a>CG30 | Ring geometry and count attribution |
+| <a id="s2e06-cg31"></a>CG31 | Festival live: full form, featured figures and heard voices |
+| <a id="s2e06-cg32"></a>CG32 | Audience, fantasy applause and time-of-day presentation |
+| <a id="s2e06-cg33"></a>CG33 | Aftermath, question, possible dream and earlier live ideal |
+| <a id="s2e06-cg34"></a>CG34 | ED prelap and E5 mirror relation |
+| <a id="s2e06-cg35"></a>CG35 | Complete ED form, ordinary portraits, relay and lyric variants |
+| <a id="s2e06-cg36"></a>CG36 | Production credits, exact glyph and creative ownership |
+| <a id="s2e06-cg37"></a>CG37 | Seven register layers, pronouns and real-voice rhetoric |
+| <a id="s2e06-cg38"></a>CG38 | Kinako/Keke exceptions and local multilingual forms |
+| <a id="s2e06-cg39"></a>CG39 | Directional relationships, local care and general rules |
+| <a id="s2e06-cg40"></a>CG40 | Subtitle divergence, names and correction discipline |
+| <a id="s2e06-cg41"></a>CG41 | AM methods, numerical accuracy and mixed-track limitations |
+| <a id="s2e06-cg42"></a>CG42 | Historical O6 medians and caption-gap arithmetic |
+| <a id="s2e06-cg43"></a>CG43 | G evidence ledger and coverage labels |
+| <a id="s2e06-cg44"></a>CG44 | Rival readings and original eight counterreadings |
+| <a id="s2e06-cg45"></a>CG45 | Reached state and noncurrent ledger delta safeguards |
+| <a id="s2e06-cg46"></a>CG46 | Phase3 criticism response and zero factual dissent |
+| <a id="s2e06-cg47"></a>CG47 | English companion consistency and compressed claims |
+| <a id="s2e06-cg48"></a>CG48 | Existing score and tail contradictions beyond the final main table |
+
+### Remaining consequences
+
+The reassurance owner/addressee, precise laptop source/title/end, fine contact/voice joins, chorus population, microscopic tail and unpromoted numerical precision remain bounded open matters. Future competitive skill, possible benchmark-as-legitimacy effects, dream durability and commercial permissions/accounts also remain open. These limits coexist with affirmative agency, care, production, practical teaching and nine-person performance. The actual amended prose passed source-aware critical repair readback and root analytical acceptance at the 2026-12-08 integration checkpoint; publication and CI are recorded separately.
