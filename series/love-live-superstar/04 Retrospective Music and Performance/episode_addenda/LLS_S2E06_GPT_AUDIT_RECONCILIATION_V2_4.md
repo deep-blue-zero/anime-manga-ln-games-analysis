@@ -1,3 +1,10 @@
+---
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 <a id="s2e06-accepted-reconciliation"></a>
 
 # S2E06 — differentiated agency, reciprocal trial and ninth-member performance
