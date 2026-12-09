@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 320; `STALE` 10; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 322; `STALE` 10; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -55,7 +55,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 1 | 1 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
-| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 8 | 8 |
+| [`shiboyugi`](reconstruction_index/shiboyugi.md) | 10 | 10 |
 | [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 17 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
@@ -341,9 +341,11 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `shiboyugi:hakushi@light-novel` | [`shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-hakushi-light-novel-sby-p007-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `shiboyugi:kinko@light-novel` | [`shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-kinko-light-novel-sby-p002-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
 | `shiboyugi:kokutou@light-novel` | [`shiboyugi-kokutou-light-novel-sby-p003-monograph-20261209-01`](reconstruction_index/shiboyugi.md#shiboyugi-kokutou-light-novel-sby-p003-monograph-20261209-01) | `CANDIDATE` | `E` | `08c2dc853c4c2b94f8307698dac193c16c451523` |
+| `shiboyugi:kyara@light-novel` | [`shiboyugi-kyara-light-novel-sby-p009-monograph-20261209-01`](reconstruction_index/shiboyugi.md#shiboyugi-kyara-light-novel-sby-p009-monograph-20261209-01) | `CANDIDATE` | `D` | `08c2dc853c4c2b94f8307698dac193c16c451523` |
 | `shiboyugi:moegi@light-novel` | [`shiboyugi-moegi-light-novel-sby-p008-monograph-20261209-01`](reconstruction_index/shiboyugi.md#shiboyugi-moegi-light-novel-sby-p008-monograph-20261209-01) | `CANDIDATE` | `C` | `08c2dc853c4c2b94f8307698dac193c16c451523` |
 | `shiboyugi:momono@light-novel` | [`shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01`](reconstruction_index/shiboyugi.md#shiboyugi-momono-light-novel-sby-p004-monograph-20261205-01) | `CANDIDATE` | `C` | `e308fc756f0ac153945fccd5b1e96f5dd414f275` |
 | `shiboyugi:shiro@light-novel` | [`shiboyugi-shiro-light-novel-sby-p054-monograph-20261123-01`](reconstruction_index/shiboyugi.md#shiboyugi-shiro-light-novel-sby-p054-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
+| `shiboyugi:sumiyaka@light-novel` | [`shiboyugi-sumiyaka-light-novel-sby-p010-monograph-20261209-01`](reconstruction_index/shiboyugi.md#shiboyugi-sumiyaka-light-novel-sby-p010-monograph-20261209-01) | `CANDIDATE` | `E` | `08c2dc853c4c2b94f8307698dac193c16c451523` |
 | `shiboyugi:yuuki@light-novel` | [`shiboyugi-yuuki-light-novel-sby-p001-monograph-20261115-01`](reconstruction_index/shiboyugi.md#shiboyugi-yuuki-light-novel-sby-p001-monograph-20261115-01) | `CANDIDATE` | `C` | `57a2a2026b88f3c9d09fbe0b4f90b62c4d768690` |
 | `shine-post:homare@television-anime` | [`shine-post-homare-television-anime-v2-monograph-20261124-01`](reconstruction_index/shine-post.md#shine-post-homare-television-anime-v2-monograph-20261124-01) | `CANDIDATE` | `C` | `7d20d2aaa6412717da53d6470d87ad3edcb98741` |
 | `shine-post:hotaru@television-anime` | [`shine-post-hotaru-television-anime-v2-monograph-20261123-01`](reconstruction_index/shine-post.md#shine-post-hotaru-television-anime-v2-monograph-20261123-01) | `CANDIDATE` | `C` | `0714a2ec3b5ab57ef119380931d20bfc02941fd7` |
