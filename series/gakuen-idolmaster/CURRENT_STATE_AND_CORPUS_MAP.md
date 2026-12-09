@@ -26,6 +26,10 @@ Analytical input commit `cfa310d1268710d93e4bd9d831382dfa543bb966`. This page is
 
 [Frozen reader map](00_README_AND_CORPUS_MAP.md) · [File inventory](10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_V2_RELEASE_FILE_MANIFEST.json) · [SHA-256 ledger](10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_V2_RELEASE_SHA256.sha256).
 
+## Ordinary-life reconciliation · December 9
+
+`GKM-OL-20261209` is an active MACRP-R and targeted MACRP-T run on the thirteen numbered portraits. It holds the project-local audit record and working revisions of affected character evidence. The principal's next action is independent source and receiving-artifact inspection. The frozen Phase-10 edition remains available through its reader map. [Run scope, ownership and evidence](01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_ORDINARY_LIFE_MACRP_RUN_20261209.md)
+
 <a id="full-series-reading"></a>
 
 ## The full-series reading
