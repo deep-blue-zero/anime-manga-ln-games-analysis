@@ -2371,73 +2371,94 @@ Raw E0116/L141 prints (四季)Me too…｡; the observer instead heard water-lik
 ### Helpers' situated forms of reference
 
 かのんちゃん during the helpers' offer and contextual Kokono's 葉月さん in the later workload remark preserve distinct forms of reference. The latter is a remark about Hazuki, not necessarily direct address to her. Prior familiarity, office and occasion are viable influences; this contrast does not isolate one private cause or a permanent social distance.
+<a id="s2e09-voice"></a>
+
 ## S2E09 voice updates — secrecy, sacrifice, competitive legitimacy, and antagonistic attachment
+
+Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E09_GPT_AUDIT_RECONCILIATION_V2_4.md), [source/clock limits](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note) and [source-specific decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e09-accepted-source-specific-records). Horizon: S1E01–S2E09; accepted after actual whole distinct criticism, same-C successor readback, and six exact terminal repairs verified by independent readback and root disposition. Canonical application and publication remain separate.
 
 ### Shibuya Kanon
 
 #### Constitutive-membership declaration
 
-- `５人だけで出場して勝っても 何の意味もない`
-- `「Liella！」全員で挑まなきゃ意味がない！`
 - `ここにいる全員が「Liella！」なんだもん！`
-- Under group-definition pressure, Kanon's speech becomes short, categorical, and first-principle oriented rather than probabilistic.
+- Kanon objects to benching current teammates and identifies everyone present as Liella!. Keep her ground distinct from Chisato’s sentence about the meaning of a five-person victory.
 
 #### Immediate defense against Wien
 
-- Wien's `本当の歌` / `ちっぽけで くだらない` challenge receives immediate `くだらなくなんかない！` and `「ラブライブ！」は 最高の場所！`
-- No `たまたま` or result-minimizing qualifier appears here.
-- Model implication: direct external devaluation can currently activate defense of the shared domain rather than inward evidence discounting.
+- Wien’s `本当の歌` / `ちっぽけで くだらない` challenge receives `くだらなくなんかない！` and `「ラブライブ！」は 最高の場所！`.
+- Kanon answers a personal address by defending the stage the group shares. No `たまたま` appears in that exchange. A disappointing-result response remains a different, untested antecedent.
+- A report of the encounter to peers is not depicted. That absence does not establish that she never shared it offscreen.
 
 #### Repair self-correction
 
-- After anger at Sumire, Kanon can acknowledge that Sumire may have her own circumstances and apologize for yelling.
-- Do not model Kanon's categorical group language as inability to revise interpersonal handling.
+- In the senior discussion, Kanon acknowledges raising her voice while Chisato proposes hearing Sumire’s circumstances. Chisato reassures her and Ren adds a qualified view. Keke requests the visit.
+- Categorical membership language coexists with reconsideration of interpersonal handling. This is not evidence that Kanon alone completes every part of the repair.
+
+#### Closing declaration and lead call
+
+- `今日から特訓開始するよ`
+- `この９人で勝つために！`
+- These start and aim declarations belong to Kanon after Chisato’s readiness question. Kanon also leads the later `Liella!` call.
+- The collective response supports practical mobilization. The exact performed articulation and number of separately audible voices remain OPEN; the written collective caption and the listening reports are separate witnesses.
 
 ### Tang Keke
 
 #### Protective nondisclosure / boundary refusal
 
 - `すみれには… 関係ないデス`
-- Asked whether she cannot trust the others, Keke answers `できません`.
-- She then specifies the value being protected: `可可は みんなと楽しく歌っていたいのデス` / `それが 可可が夢みた スクールアイドルなのデス`.
-- The blunt refusal should not be flattened into simple distrust; the following explanation defines a protected relational ideal.
+- `できません` answers the recommendation to tell everyone. It is not a direct answer to the earlier question about trusting the others; intervening turns introduce the recommendation to tell everyone.
+- `可可は みんなと楽しく歌っていたいのデス` / `それが 可可が夢みた スクールアイドルなのデス` specify the activity and relation she wishes to preserve.
+- Preserve the repeated polite `いません`, the more urgent pleas at the rooftop and the later quiet request to visit as different occasions. G9 reports the quieter rain refusal and later intimate delivery; kana spelling alone cannot establish vocal temperature or timbre.
+
+#### First changed-menu announcement
+
+- Keke announces the first changed menu at E0352/L00370; PART02 hears her turn at approximately739.4–741.4source seconds. Chisato’s greeting and her native-frame holding of the papers are separate acts. No sole maker or continuous custody follows.
 
 #### Junior-protective serious mode
 
-- On whether to tell first-years about the gap, Keke speaks without comic escalation: `今 話したら きっと 頑張りすぎてしまう気がします` and fears `歌うのが つらくなってしまう`.
-- This is a load-regulation register: direct concern about how information can change effort and affect.
+- `今 話したら きっと 頑張りすぎてしまう気がします`
+- `歌うのが つらくなってしまう` occurs within a forecast qualified by `と思います`.
+- `気がします` and `と思います` qualify predictions about overwork and pain. Consultation’s `みんなで…歌いたい` and private `みんなと…歌っていたい` express related wishes in different contexts; neither is a measurement of the juniors’ future response.
 
 #### Nine-member restoration
 
 - `９人でいいんですよ`
 - `大切なのは 全員で歌うことデス`
 - `みんなで 最高のステージにすることなんデス`
-- When the group has begun treating skill hierarchy as roster hierarchy, Keke uses simple declarative value language rather than elaborate persuasion.
+- Keke gives this all-sing answer before the wider Shanghai explanation. Its wording defends participation without proving that every member has already understood or accepted the private stakes.
 
 #### Anger + attachment coexistence
 
-- `うるさい！` and repeated `大嫌いデス` remain semantically real anger.
-- Endpoint: `大嫌いで… 大好きデス`.
-- Simulation rule: with Sumire under high-intensity relational conflict, contradiction can be expressed explicitly rather than resolved into a single clean affective label.
-- Do not automatically convert this into romance; it is direct evidence of antagonistic high attachment.
+- Keke lists Sumire’s interventions and later says `大嫌いで… 大好きデス`.
+- Complaint and attachment remain distinct, coexisting acts. Sumire’s repeated `うるさい` protests are her interrupted replies, not Keke’s protest sequence.
+- Keke’s earlier `うるさいですね` at E0075/L00093 belongs to the entrants exchange. Keep that written occasion separate from the shrine.
+- The episode does not settle the relationship into a single clean affective label or establish romance. Her future experience of wider disclosure remains OPEN.
 
 ### Heanna Sumire
 
 #### Strategically selfish public register
 
-- Foregrounds `ショウビジネスの世界に返り咲きたい` and `目立って 目立って 目立ちまくって` when defending the five-member proposal.
-- These statements correspond to real prior ambitions, but S2E09 shows the register can also function as plausible cover for a concealed protective stake.
+- `ショウビジネスの世界に返り咲きたい`
+- `目立って 目立って 目立ちまくって`
+- The established ambition is credible and incomplete as an explanation. It can be foregrounded while a more personal concern remains unstated.
+- G9 reports theatrical delivery and a quieter `本気よ`. These are attributed delivery observations, not effects established by spelling alone.
+
+#### Responsive execution/winning gloss
+
+- `できてるのと 勝てるかどうかは また別の話` is retained as the existing written fragment under Sumire, with `ってことでしょ` marking its confirmation-seeking, responsive form.
+- Chisato supplies the assessment to which Sumire responds. Do not move the whole diagnosis into Sumire’s mouth or leave this gloss attributed to Chisato.
 
 #### Private villain-self-talk
 
 - `悪者になる覚悟は できてたはずでしょ？`
-- Private speech makes explicit that being negatively judged is an accepted cost, not an unintended surprise.
+- `はずでしょ？` is self-address about anticipated blame. It supports willingness to bear disapproval here without establishing a universal reversal threshold or how Sumire would respond to actual replacement.
 
 #### Attachment disclosure
 
 - `あんたと一緒にいたいのよ…`
 - `３年間 一緒に スクールアイドル やりきりたいの！`
-- Under collapse of strategic cover, Sumire becomes direct, relational, and temporally concrete.
+- Sumire’s wish becomes direct, relational and temporally specific. Her tiara testimony concerns having been helped and wanting to repay Keke; it does not erase her active uptake of the tiara in S1E10 or establish a completed return gift.
 
 #### Public disclosure under overload
 
@@ -2445,32 +2466,57 @@ Raw E0116/L141 prints (四季)Me too…｡; the observer instead heard water-lik
 - `結果残さないと この子が…`
 - `可可が… 連れ戻されちゃうの…！`
 - `いなくなっちゃうの～！`
-- Speech breaks from strategy into repeated consequence/person naming; preserve the escalation rather than smoothing it into a calm summary.
+- Repeated consequence and person naming are part of the actual utterance sequence. Preserve the broken formulation instead of replacing it with a calm summary or merging it into the three-year wish.
+- The explanation gives the gathered group access to Sumire’s reasons. It neither establishes the exact external terms/enforcement actor nor makes disclosure the necessary cause of Sumire’s refusal or Keke’s earlier nine-person answer. Do not infer Keke’s future acceptance of the disclosure.
+
+#### Interrupted protest to Keke
+
+- During Keke’s list of interventions, Sumire makes two completed `うるさい` protests and an unfinished third. The existing `うるさい！` fragment belongs to this reply, not to Keke’s complaint.
+- Complaint, interrupted reply, attachment and later teasing are separate actions. No exact overlapping voice count is inferred.
 
 ### Arashi Chisato
 
 #### Specialist competitive calibration
 
 - `まだ 私たちと かなり実力差がある`
-- `できてるのと 勝てるかどうかは また別の話`
-- Coaching/presidential speech remains concise and criterion-based; “can execute” and “can win” are explicitly separated.
+- Chisato also acknowledges progress and qualifies her competitive forecast. Assessment is not a measured gap or proof of five-person superiority.
+- The execution/winning `ってことでしょ` gloss belongs to Sumire. Preserve the difference between Chisato’s diagnosis and another speaker’s interpretation.
+
+#### Five-person-victory objection
+
+- `５人だけで出場して勝っても 何の意味もない`
+- This objection belongs to Chisato, following her `そうだよ！`, rather than being absorbed into Kanon’s membership sentence. Diagnosis and objection coexist in the specialist’s speech.
 
 #### Consent-facing escalation
 
 - `じゃあ １年生 覚悟はいい？`
-- `今日から特訓開始するよ`
-- `この９人で勝つために！`
-- After the governance crisis becomes explicit, Chisato frames harder training as a challenge that requires acknowledgement rather than a hidden workload increase.
+- Chisato presents the nine-person preparation plan and asks the first-years about readiness. The following `今日から特訓開始するよ` and `この９人で勝つために！` belong to Kanon.
+- A readiness question and collective call support practical uptake. They do not establish four separate informed declarations, safe pacing, identical motives or future technical improvement.
 
 ### Sakurakoji Kinako / first-year cohort
 
 #### Self-removal as supportive request
 
-- `だから 次のステージには立たない`
-- `東京大会は ２年生 ５人で立つんですの`
-- `勝つところを 見せて下さいっす！`
-- The register is not defeatist collapse; the juniors present withdrawal as a contribution to the collective goal.
-- This is important for simulation: harmful self-exclusion can be voiced positively/prosocially.
+- The G9 recheck attributes `だから 次のステージには立たない` to Mei. It attributes `そして 私たちに…` to Shiki; do not use that line as evidence of Mei changing her pronoun.
+- Natsumi’s `東京大会は ２年生 ５人で立つんですの` and Kinako’s `勝つところを 見せて下さいっす！` retain distinct registers in the collective offer.
+- Kinako asks Sumire to listen, states the four’s feelings and asks to see the seniors win. Mei questions losing and waiting for senior persuasion; Natsumi names expectations and Shiki recalls the work.
+- The offer is serious, prospective and confined to one stage. Its supportive grammar does not remove pressure or establish actual membership exit, and no missing habitual suffix proves a “true voice” or lasting personality change.
+
+### Hazuki Ren
+
+#### Reliance, school purpose and qualified mediation
+
+- Ren’s thanks retain concern about receiving help. Her polite declaration names winning and rejoicing with everyone at school as the purpose.
+- Her later `たぶん` qualifies her supposition about agreement with Kanon. It is her view, not nine independent declarations.
+- Feasibility questions, reassurance and the question behind the tree are different contributions. None makes Ren the proposer of five or the sole author of repair.
+
+### Yonome Mei / Wakana Shiki
+
+#### Ordinary attention, objections and cohort initiative
+
+- Mei resists attention to her cuteness, objects to both rival tactics and questions simply waiting. Shiki’s like concerns the post picturing Mei; she also participates in the vial joke and supplies distinct remarks and a turn in the later address.
+- The closing focused report attributes the startled exclamation to Natsumi and the following `こんなに…` to Shiki. Preserve that reported attribution rather than collapsing the speakers into a generic junior response.
+- Occasion-specific phrasing is evidence for these actions; it does not establish an invariant personality register or an exact voice count in the shared song.
 
 ### Wien Margarete
 
@@ -2478,32 +2524,42 @@ Raw E0116/L141 prints (四季)Me too…｡; the observer instead heard water-lik
 
 - `私が 本当の歌を教えてあげる`
 - `当日 その意味が分かるから`
-- The challenge is declarative and instructional in form: Wien positions herself as the person who will demonstrate a standard to Kanon.
-- `ちっぽけで くだらない` directly devalues Kanon's stage/community framework.
-- Do not invent the unstated criteria behind `本当の歌`.
+- `ちっぽけで くだらない` devalues the stage Kanon defends. Full-name address, `あなた`, `～てあげる` and future demonstration put Wien in an instructional relation to Kanon.
+- G9 reports a right-weighted opening address; mix position alone does not fix a physical sound-source location. The specific “real song” criterion, deeper motive and winning musical device remain OPEN.
 
 ### Sunny Passion
 
 #### Loss-without-devaluation mode
 
-- Can say `慢心` / `油断` may have contributed while also stating they did not deliberately hold back.
-- `たった一人に負けちゃったんだよね` names the structural shock without denying Wien's result.
-- Advice to Liella! becomes temporally urgent: `一回一回を これが最後ってつもりで 挑んだ方がいいよ`.
-- Their voice under loss remains generous toward Liella!, preserving mentor/rival coexistence.
+- `慢心` / `油断` are possible self-explanations; the duo also says it did not deliberately hold back.
+- `たった一人に負けちゃったんだよね` names the shock without isolating its winning cause.
+- `一回一回を これが最後ってつもりで 挑んだ方がいいよ` gives finite-opportunity advice.
+- G9 reports a filtered call, bright greeting, Yuna’s faltering warning and a brighter advisory turn. Grief and encouragement can coexist; neither uniform private agreement nor absence of disappointment follows.
 
 ### Onitsuka Natsumi
 
 #### Threat-response attention tactics
 
-- Under Wien threat, Natsumi can rapidly propose sabotage or online `炎上` manipulation in a comic operational register.
-- The scene is evidence of available proposal grammar, not execution.
-- Peer veto remains sufficient to stop the tactic in this boundary.
+- Rival pressure prompts the liquid and fabricated-gossip suggestions. No tactic is carried out. Mei objects to both; Shiki participates in the first joke, and the second suggestion follows the first objection.
+- Proposal grammar and local intervention are not proof of either execution or durable anticipatory restraint.
+
+#### Congratulation, practical worry and formal offer
+
+- Excitement about congratulations and the post response, worry about sore muscles, the remark about school expectations and the formal `んですの` offer belong to different occasions.
+- Shiki’s like, Mei’s embarrassed resistance and Natsumi’s pleasure have different objects. Do not collapse them into a single praise recipient or treat every register as a tactic.
+
+### School voices and local addressees
+
+- Kokono’s broadcast and inclusive reply, Yae’s response, Aria’s visitor report and the children’s thanks retain their own speakers and audiences.
+- Mao attributes the call initiative to Yuna. Keke retains `サニパ様`. Remote encouragement and local community thanks are related consequences with different addressees, not an undifferentiated chorus.
 
 ### Acoustic notes
 
-- First-year message setup (`~1042.3–1057.18`) is unusually low-energy at about **−59.82 dBFS median**, followed by the first-year song (`~1062.65–1087.58`) at about **−25.83 dBFS median** and then the verbal withdrawal proposal.
-- The formal sequence therefore moves **quiet approach → materially fuller musical statement → self-removal declaration**.
-- Keke/Sumire confession/disclosure scenes sit in a lower-energy mixed-track range overall than the first-year song, but local escalation into the public Shanghai disclosure and `大嫌いで…大好きデス` is directly visible in cue structure and timing. Use these measurements as formal energy/timing evidence only.
+- Preserve the historical mixed-track measurement report: setup `~1042.3–1057.18` at about **−59.82 dBFS median**, then the historical song window `~1062.65–1087.58` at about **−25.83 dBFS median**. These are the old reported windows/values, not a fresh computation or an exact bound on the two raw singing captions.
+- Mixed-track levels describe those windows. They cannot identify a voice, certify score absence, measure subjective delivery, establish emotion or date a private psychological switch. The historical quiet-to-fuller description remains a measurement comparison at its stated scope; the song-before-withdrawal sequence has its separate textual and pictured witnesses.
+- G9 reports expanding accompaniment through the embrace and recession toward `大嫌いで… 大好きデス`. The closing focused observer reports the transition and pickup at its delivered scope. These are attributed hearings, not consequences inferred from the RMS values.
+- E0588/L00606 writes `(２人)フフッ｡` during the teasing exchange, positively labeling a paired laugh. G9 identifies Keke and Sumire; PART05 hears laughter but leaves its source uncertain and mentions another possible vicinity. Keep the written label, G9’s identification and the later hearing’s uncertainty distinct.
+- A breath-like pickup precedes Kanon’s call. E0594/L00612 writes `(一同)スーパースタート！`; this settles the caption and its collective label. G9 renders `スーパースタート！`, while PART05 heard `スーパー、スター！`. Exact performed final syllables and separately audible voice count remain OPEN.
 
 ---
 

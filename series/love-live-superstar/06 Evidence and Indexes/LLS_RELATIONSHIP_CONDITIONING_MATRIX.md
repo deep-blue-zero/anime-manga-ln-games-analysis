@@ -2219,108 +2219,75 @@ Kanon addresses people present and those who may watch remotely, presenting Liel
 The group participates in a wider ecology whose members have their own work and preferences. Chisato supplies the symbolic-place criterion; Kanon later connects inputs and speaks; Kinako contributes through an enjoyable outing; schoolmates work and propose; trusted rivals share a stage example. Distinguishing these acts gives the network more substance than flat co-authorship. The campus choice and competition performance support task-sensitive visibility without proof of suppressed audiences or an absolute rule. Tokyo advancement is positive; durable staffing, personal failure tests, hidden motives and voter causation remain OPEN. Contextually identified Wien is a spectator, with no new spoken verdict or shown acknowledgment.
 
 ---
+<a id="s2e09-relationship"></a>
+
 ## S2E09 directional updates — protective secrecy, cohort self-removal, and nine-member repair
+
+Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E09_GPT_AUDIT_RECONCILIATION_V2_4.md), [source/clock limits](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note) and [source-specific decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e09-accepted-source-specific-records). Horizon: S1E01–S2E09; accepted after actual whole distinct criticism, same-C successor readback, and six exact terminal repairs verified by independent readback and root disposition. Canonical application and publication remain separate.
 
 ### Keke → Sumire @ S2E09
 
-- **State:** close conflict partner / sole confidant for the active Shanghai-result condition.
-- **What Sumire activates:** both trust-through-confidentiality and frustration when Sumire converts that knowledge into unilateral protection.
-- **Behavior:** refuses that the hidden condition is Sumire's business, resists broader disclosure, later asks to be the one who goes to Sumire for repair.
-- **Speech:** high-intensity anger and attachment coexist; ends with `大嫌いで… 大好きデス`.
-- **Governance tension:** Keke wants to preserve joyful self-authorship for the group, but concentrating the secret in Sumire makes Sumire bear the rescue problem alone.
-- **Confidence:** high.
+Keke tells Sumire to leave the matter alone and refuses the proposal to tell everyone. Later she asks to go to Sumire, affirms the nine, names Sumire’s meddling, and expresses attachment while embracing her. The complaint remains intelligible within that attachment. Keke’s reaction to living with wider disclosure remains open.
 
 ### Sumire → Keke @ S2E09
 
-- **State:** confidant / rival-friend whose own future is now emotionally entangled with Keke's ability to remain.
-- **What Keke activates:** protective planning strong enough to override Sumire's desire to be favorably understood.
-- **Behavior:** researches/infers the continuing result condition, proposes a five-member roster, accepts villain framing, rejects Keke's demand that she stay out of it, and ultimately discloses the stake publicly.
-- **Deep relational statement:** wants to remain with Keke and complete all three school-idol years together.
-- **Material continuity:** the S1 tiara remains a recognized symbol of having been “saved” by Keke; Sumire frames current action partly as repayment.
-- **Risk:** confidentiality breach is real; do not idealize the protective motive into flawless behavior.
-- **Confidence:** high.
+Sumire knows enough to ask about Shanghai. She acts without Keke’s authorization, wants their three years together, and explains repayment through the tiara she actively took up in S1E10. Presenting it gives the group a way to understand her actions. Its continued grasp and her broken protest preserve vulnerability and disagreement. No sole-knower census or completed return gift is established.
 
 ### Second-years → first-years @ S2E09
 
-- **State:** experienced cohort toward less experienced equal members.
-- **Pressure:** Chisato identifies a real skill gap; Keke/Ren fear explicit disclosure will cause harmful overwork.
-- **Initial behavior:** withhold the full performance judgment and alter training quietly.
-- **System problem:** protection reduces juniors' information while decisions about their workload/competition role are already becoming consequential.
-- **End-state repair:** after the crisis, first-years are explicitly asked to accept harder training while remaining on the nine-member route.
-- **Confidence:** high.
+Chisato assesses the remaining gap while acknowledging progress and consults her peers. Ren anticipates that the juniors will worry; Keke forecasts overwork and finding singing painful. Kanon entrusts the menu to Chisato and Keke. Their closed deliberation has this preparation rationale before Sumire’s roster proposal. Kanon objects, Chisato rejects the value of a five-person victory, and Ren names joy with the school. The juniors are told to prepare. At the end Chisato asks about readiness and Kanon declares the common aim. Real differences in authority persist through practical inclusion.
 
 ### First-years → second-years @ S2E09
 
-- **State:** cohesive junior cohort under high-stakes comparison.
-- **Behavior:** independently offers to withdraw from the Tokyo regional stage so second-years can maximize victory probability.
-- **Relational meaning:** this is not rejection of the seniors; it is prosocial self-removal aimed at supporting them.
-- **Failure mode:** admiration/solidarity can turn hierarchy into a sacrifice norm.
-- **Repair:** accept the seniors' refusal of exclusion and recommit to the harder shared route.
-- **Confidence:** high.
+Mei questions simply waiting. Natsumi names the students, Shiki recalls the work and Kinako asks Sumire to listen. The four first sing as a group, then offer to miss one stage and ask to see the seniors win. Sumire, their addressee and the original proposer, answers in terms of their own labor. This is initiative shaped by loyalty and pressure.
 
 ### Kanon → Wien @ S2E09
 
-- **State:** targeted rival relation becomes more direct.
-- **What Wien activates:** defense of Love Live! and the shared stage/community model rather than self-discounting.
-- **Behavior:** immediately rejects `くだらない` and asserts Love Live! as `最高の場所`.
-- **Unresolved:** reaction after direct competitive defeat remains untested.
-- **Confidence:** high.
+Kanon answers a personal challenge by defending the stage the group shares and naming Love Live!. A later report to peers is absent from the depicted action. The disclosure history outside those scenes and her response to a later defeat remain open.
 
 ### Wien → Kanon @ S2E09
 
-- **State:** targeted competitor with demonstrated ability to eliminate Sunny Passion.
-- **Behavior:** deliberately approaches/provokes Kanon and frames the coming contest as instruction in `本当の歌`.
-- **Relational asymmetry:** Wien currently claims evaluative authority over Kanon's stage without explaining the underlying standard.
-- **Unresolved:** why Kanon specifically matters to Wien.
-- **Confidence:** high for observed targeting; motive OPEN.
+Aria reports the earlier visit. Wien’s subsequent full-name address and promised demonstration are direct. Her reason for the visit, criterion for “real song” and personal motive remain open.
 
 ### Kanon → Sumire @ S2E09
 
-- **State:** group integrator confronting a proposal that violates Kanon's constitutive membership model.
-- **Behavior:** becomes categorical/angry in defense of all nine, then later recognizes Sumire may have hidden circumstances and apologizes for yelling.
-- **Leadership transition:** does not insist on personally resolving the dyad once Keke asks to go.
-- **Implication:** Kanon's integrative centrality can include yielding repair to the relationship with the most relevant evidence.
-- **Confidence:** high.
+Kanon objects to Sumire’s proposal because everyone present constitutes Liella!. Later, while Chisato proposes hearing Sumire’s circumstances, Kanon acknowledges her own loudness and receives reassurance. Keke requests the visit. Kanon’s integrative role includes considering an absent teammate’s reasons and making room for the person who requests the repair; it does not make her the sole author of that repair.
 
 ### Chisato → first-years @ S2E09
 
-- **State:** president/dance specialist toward junior members.
-- **Behavior:** privately diagnoses gap; initially protects them from the diagnosis; later asks for readiness and initiates special training for all nine.
-- **Conditioning:** autonomy-respecting coaching remains vulnerable to paternalism when Chisato predicts that information itself may be harmful.
-- **Current correction:** explicit stakes + consent before load escalation.
-- **Confidence:** high.
+Chisato’s assessment includes progress and a remaining gap. She consults peers and shares the preparation task with Keke. Her readiness question addresses the juniors, while Kanon declares the start and nine-person aim. Practical inclusion and collective mobilization are depicted; each junior’s individual informed consent, safe workload and future improvement remain OPEN.
 
 ### Sunny Passion → Liella! @ S2E09
 
-- **State:** admired senior rival/mentor after their own elimination.
-- **Behavior:** proactively congratulates Liella!, gives candid self-analysis, identifies Wien as the person who beat them, and urges Liella! to treat each annual chance as potentially final.
-- **Relational meaning:** competitive loss does not destroy generosity, trust, or mentorship.
-- **Confidence:** high.
+Mao attributes the contact initiative to Yuna. The duo offers congratulations, a qualified account of loss and finite-opportunity advice. Keke retains `サニパ様`. Remote speech, the represented stage and local children’s thanks have different audiences. Generosity after elimination deepens the rivalry without settling sensitive sharing under direct mutual elimination.
 
 ### Liella! → current membership @ S2E09
 
-- **State:** nine-member group forced to decide whether membership is constitutive or probability-contingent.
-- **Conflict:** both a senior and the juniors themselves generate five-member-stage logic for protective reasons.
-- **Resolution:** group restores `９人` as the competition unit and chooses more difficult shared training.
-- **Current relation rule:** membership can constrain optimization; less experienced members are not merely performance inputs removable whenever the expected score rises.
-- **Confidence:** high.
+The juniors offer a cost they themselves would bear. Sumire refuses, Keke affirms all nine, and only afterward does the Shanghai concern circulate more widely. The nine prepare together while incomplete information, distinct reasons for competing and Chisato’s assessment of a remaining performance gap persist. The replay gives her an object of expert review; it does not independently measure execution errors.
 
 ### Liella! → competition @ S2E09
 
-- **State:** advanced to Tokyo regional; reigning champion Sunny Passion eliminated by Wien.
-- **Meaning:** victory becomes more urgent and uncertain.
-- **Observed governance response:** ambition increases effort but does not ultimately authorize silent roster sacrifice.
-- **Current formulation:** **winning matters enough to increase the shared cost of effort, not enough to unilaterally redefine who belongs.**
-- **Confidence:** high.
+Liella!’s advancement was already known at E8. Sunny Passion’s newly reported elimination and Wien’s challenge make the competitive prospect more demanding. Sumire proposes five as advantageous, but relative winning probabilities and the full applicability of the reported vacancy provision are not demonstrated. The group prepares as nine; its Tokyo result remains OPEN.
 
 ### Keke's private stake → group governance @ S2E09
 
-- **Prior state:** selective nondisclosure was compatible with close cohesion.
-- **New condition:** the hidden stake becomes a reason another member proposes removing third parties from the competition stage.
-- **Transition:** secrecy crosses from private asymmetry into collective governance.
-- **Current rule:** disclosure pressure increases when uninformed members are asked to bear material costs or lose participation because decisions are being made around the concealed fact.
-- **Limitation:** this is not a blanket rule that all secrets must be disclosed.
-- **Confidence:** high.
+Keke refuses the recommendation to tell everyone and describes the joyful singing she wishes to preserve. Sumire acts on what she knows without Keke authorizing the five-person strategy. The proposal puts the juniors’ stage places in question and bears on their deliberation, making an explanation relevant. They retain their places throughout. Sumire’s refusal and Keke’s nine-person affirmation precede disclosure. No sole-knower census, blanket duty of disclosure or necessary-disclosure cause for the membership defense follows.
+
+### Chisato ↔ Kanon / senior repair @ S2E09
+
+Chisato proposes listening to Sumire alone and makes room for her circumstances. Kanon acknowledges her own loudness. Chisato’s reassurance concerns the care she hears in Kanon’s objection. Ren adds qualified support. Keke requests the visit. Kanon remains active in defense and mobilization while different relationships contribute different parts of the repair.
+
+### Ren ↔ school helpers / Liella! ↔ school @ S2E09
+
+Ren expresses thanks and concern about reliance. Yae responds and Kokono claims the school for everyone. Later Ren expressly includes the school in the purpose of winning. The helpers’ own work and hopes matter. No particular helper is established as the cause of advancement or a permanent substitute officeholder.
+
+### Liella! ↔ Natsumi / junior peers @ S2E09
+
+Congratulation, Shiki’s like on the post picturing Mei, Mei’s embarrassed resistance and Natsumi’s pleasure are distinct social acts. So are Shiki’s vial, Mei’s objections, Sumire’s intervention and Natsumi’s later support of the seniors. The group continues to include Natsumi while contesting particular suggestions.
+
+### Liella! → Sunny Passion @ S2E09
+
+Keke retains `サニパ様` after learning of the duo’s defeat. Continued admiration and reception of advice coexist with the competitive shock. This reverse direction is distinct from Sunny Passion’s decision to contact and encourage Liella!; future sensitive sharing under direct mutual elimination remains untested.
 
 ---
 
