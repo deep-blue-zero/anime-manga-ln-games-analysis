@@ -1896,114 +1896,67 @@ Current revision: [S2E07 reconciliation](../04%20Retrospective%20Music%20and%20P
 
 ---
 
+<a id="s2e08-state"></a>
+
 ## S2E08 boundary — competitive visibility, distributed school authorship, and outsider epistemic authority
+
+Accepted S2E08 audit/reconciliation at its stated source horizon. Earlier formulations remain in the pre-revision Git witness; source and channel limits are recorded in the [episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E08_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e08-accepted-reconciliation) and [source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e08-source-note). Historical headings and IDs retain their referents; the qualified current text governs. GPT inspection here supplies Japanese text/still evidence; later AV findings remain attributed reports.
 
 ### Shibuya Kanon @ S2E08
 
-- **Formal institutional state:** publicly instantiated as Yuigaoka student-council vice president while remaining a Liella! member; S2E04's authority transfer is therefore clarified as anti-concentration rather than anti-office.
-- **Competition problem:** accepts that the remote Love Live! preliminary requires Liella! to become memorable because viewer popularity determines advancement, but does not treat all attention-generating methods as equivalent.
-- **Representational criterion:** asks for a place capable of communicating `｢Liella！｣と結ヶ丘 / そして 私たちのこと` and functioning as a `シンボル`.
-- **Creative process:** gathers input from the school ecology, Aria's institutional-history question, Sunny Passion's community-rooted stage, local/family inquiry, Kinako's newcomer perception, student-body stage proposals, and memory of last year's collectively produced stage.
-- **Synthesis:** compresses Kinako's city observation into `人が集まる街`, then `表参道` into `道`, and develops the junction thesis: roads gather, people gather, dreams/hopes connect.
-- **Public role:** becomes principal verbal interpreter of the final stage while explicitly representing an ecology larger than herself or Liella!.
-- **New demonstrated capacity:** can solve a group meaning problem by **soliciting and synthesizing situated evidence rather than asserting an individually generated answer**.
-- **Visibility governance:** accepts Liella!'s deliberate receding at open campus so other clubs can receive attention, then deliberately seeks visibility in Love Live! where visibility is task-relevant.
-- **Unresolved:** no ranked result occurs; S2E03 result-legitimacy discount remains untested. Long-run vice-presidential load remains OPEN despite local distributed support.
-- **Confidence:** high.
+Kanon is publicly appointed student-council vice president. This instantiates her earlier choice to help Ren; it does not turn S2E04 into an invariant rule against holding more than one office. Chisato contextually proposes the shared symbolic-place criterion at E0184–0188/L209–213. Kanon subsequently investigates, combines other people's contributions and becomes the principal public interpreter of the chosen stage. Those are distinct contributions, rather than evidence that Kanon originated every useful criterion or street-performance idea.
+
+Aria's founding-site question and Kanon's library research precede the SUNNY PASSION call. On the following Sunday Kanon asks her mother for a favorite place, then walks with Kinako before consulting competing school proposals and recalling the previous collective stage. The invitation leaves room for Kinako's schedule and supports companionship as well as useful observation. Kanon repeats the thought of a city where people gather. 分かった気がした and なんじゃないかな keep her founding explanation conjectural. Her consequential act is to give the adopted place a present meaning for Liella! and Yuigaoka; the exact final avenue name and junction geometry remain unverified.
+
+Kanon addresses people at the venue and people who may watch remotely. Her wish joins Liella!'s road and Yuigaoka's road with the addressee. The school-news picture establishes Tokyo advancement, not rank, voter motives or the unique efficacy of the site. The earlier recognition/competition question keeps its accepted scope: E8 supplies no comparable response to praise or a direct talent challenge, and does not answer how Kanon responds if a result disappoints. Her sustained council workload and conflicts with other work remain open.
 
 ### Hazuki Ren @ S2E08
 
-- **Song state:** S2E07's resumed-piano uncertainty is later resolved: the S2E08 recap states that after relational distance narrowed, Ren completed the song.
-- **Institutional design:** remains student-council president and is identified as the person who argued that students outside the music course should enter council governance for the school's sake.
-- **Shared-school language:** asks the student body to create together a school that everyone can be proud of (`共につくっていきましょう`).
-- **Course-hierarchy transition:** no return to S1 prestige gatekeeping; cross-course inclusion is now encoded in formal governance through Kanon/Kinako/Nanami appointments.
-- **High-stakes co-bearing test:** when peers offer to carry council work for the duration of Love Live!, Ren worries that sustained reliance would be `甘える`.
-- **Corrective evidence:** peers articulate their own desire to share Liella!'s joy, help with what they can, and avoid regret; Ren accepts the distributed relation rather than reclaiming all work.
-- **Workload validation:** another student, after handling the work, directly realizes how much Ren had been carrying.
-- **Maternal-school state:** Yuigaoka increasingly realizes her mother's desired unity through other people's authorship rather than Ren's solitary preservation.
-- **Current residual risk:** long-duration support can still activate dependency-shame vocabulary even after S2E07's co-bearing correction.
-- **Confidence:** high.
+The recap reports that Ren completed the song after greater closeness with the group. Completion is therefore known by E8; it is not backdated to a particular E7 piano instant, linked to an identified earlier tune, or made proof of handoff/submission or a permanent creative cure. Fictional creative responsibility and the program's real composer/arranger credit have different scopes.
+
+Ren remains council president. The chairwoman formally announces the appointments; Mei reports Ren's cross-course recommendation. Ren looks ahead to all three grades being present the following year and the current month's open campus before inviting everyone to build a school they can be proud of. After reported favorable magazine coverage, Kanon tells Ren that the school is becoming what Ren's mother wished. This is Kanon's present assessment, not founding testimony from either mother. Whether material/prestige asymmetries continue to soften or persist remains open beyond the appointments and play invitation. Later, contextual Kanon raises the national-run conditional and contextual Ren worries about prolonged reliance. Nanami, Kokono and Yae offer help for their own purposes; accounts work exposes its difficulty. Courtesy, practical burden and affection remain alternatives to a diagnosis of dependency shame. Seven members already helped before E7's disclosure. Sustained staffing and workload remain open, and one concern followed by gratitude establishes neither a private-shame baseline nor a narrowing trend.
 
 ### Sakurakoji Kinako @ S2E08
 
-- **Formal role:** student-council secretary; first-year/newcomer status now carries real institutional responsibility.
-- **Cross-course contribution:** asked by Ren to help the music-course play, providing another enacted bridge across Yuigaoka's course structure.
-- **Situated epistemic contribution:** Kanon explicitly recognizes that Kinako only arrived in the city this year and therefore asks her to walk around as a relevant observer.
-- **Key perception:** contrasts Tokyo's crowded, lively streets with the sparsely populated place where she grew up and explains that the density of people itself excites her.
-- **Creative consequence:** her observation becomes the evidence from which Kanon recognizes `人が集まる街`, materially contributing to the final road/junction stage concept.
-- **Developmental transition:** **access recipient → access bridge → institutional officer + creative/epistemic contributor**.
-- **Important asymmetry:** this does not claim equal technical expertise in lyrics/composition/choreography; her authority is high because her perspective is most relevant to this question.
-- **Unresolved:** no actual competitive failure occurs, so S2E03 burden attribution is not retested.
-- **Confidence:** high.
+Kinako becomes council secretary, agrees to help the music-course play and continues her own practice. That request does not identify her as the pictured ballet performer. On the outing she welcomes Kanon's company, enjoys food and the bustle, and explains why dense crowds excite someone from her home setting. Kanon's uptake makes this a real creative contribution. It does not prove that the outing was planned as an interview, that every local had become blind to the city, or that Kinako's knowledge was uniquely necessary. The earlier questions about her response to blamed competitive failure remain untested.
 
 ### Onitsuka Natsumi @ S2E08
 
-- **Goal state:** school-idol/Liella! alignment remains behaviorally active; she uses producer/influencer reasoning in service of the group's preliminary success.
-- **Attention-economy reflex:** because viewer popularity determines advancement, proposes vote incentives using private member photos and begins an additional-money tier before Sumire stops her.
-- **Trust/privacy reflex:** when Sunny Passion shares a preview specifically on the basis of trust, Natsumi immediately sees viral-posting value and must again be stopped.
-- **Boundary responsiveness:** after the trust relation is named explicitly, she acknowledges `信頼関係｡ わ... 分かってますの` and does not continue the action.
-- **Revision:** S2E07's diagnosis is **STRENGTHENED**: membership changed her goal alignment faster than her learned methods. External/internal peer governance works locally; spontaneous anticipation of privacy/commercial boundaries remains OPEN.
-- **Comic/pragmatic evidence:** trend sensitivity also produces a poorly judged open-campus product experiment; treat as method overreach, not as moral malice.
-- **Dream durability:** final nine-member participation supports continued school-idol investment, but no major setback test occurs.
-- **Confidence:** high for method pattern and boundary responsiveness; OPEN for internalization.
+Natsumi identifies cost and voting problems, proposes photos for people voting for Liella! and begins an additional-money condition. Sumire interrupts the escalating pitch before that additional benefit is named; this does not establish acceptance of the first tier. The replies say that the constraint is already understood and ask about method, rather than praising her. During balance practice it is Natsumi who expresses admiration, すご～いですの～！. Her trying the food product and useful participation belong beside the risky proposals. Neither a completed transaction, specified rule breach nor realized exploitative outcome is established.
+
+The phone image is consistent with capturing the remote call before the stage reveal. Contextual Shiki's 信頼関係 and Natsumi's わ…分かってますの are separate turns within one caption interval, not one Natsumi quotation or a text-timed vocal handover. The interface and reported lowering do not prove that the later design was captured, saved, uploaded or deleted. Continued participation and local response do not certify anticipation of privacy, trust and commercial boundaries or settle earlier contract/revenue accounting. Earlier accepted dream/member state retains its prior scope; current conduct does not reveal one motive for every act. Leftovers and mixed food reactions, including a favorable assessment, preserve experimentation/comedy without fraud, uniform failure or injury diagnoses.
 
 ### Tang Keke @ S2E08
 
-- **Competition state:** recognizes the remote preliminary as a visibility problem and proposes maximal spectacle through a stadium/360-degree broadcast plan.
-- **Persistence value:** joins Mei in explicit school-idol refusal of premature surrender; accepts practical rejection without abandoning the underlying competitive goal.
-- **Cross-cohort affinity:** S2E08 strengthens a pragmatic/value similarity with Mei around school-idol perseverance.
-- **Unresolved:** concealed Shanghai/result burden receives no new direct disclosure or decision evidence.
-- **Confidence:** high locally.
+Keke proposes conspicuous stage examples and an ambitious stadium plan in the supplied Gaien wording; the more specific venue and refusal grounds remain unverified. Mei's labelled declaration and Keke's agreement preserve affinity without one shared quotation. Keke initially treats another campus live as manageable; forgoing it is a particular choice, with preparation as stated aim and Nanami's audience concern as forecast. Treasury interest, practical enthusiasm and a proposed school-idol sister act for Kanon and Aria remain positive details. Sumire's knowledge of the broad prior return condition is established. The full informed circle, fixed deadline and enforcement remain open; the present competitive/local-school reasons do not establish that family pressure directed this group decision.
 
 ### Yoneme Mei @ S2E08
 
-- **School-idol identity:** now actively voices the anti-fatalistic perseverance logic that once had to be applied to her; participates in the exaggerated `諦めない` exchange with Keke.
-- **Positive investment:** strong group/competition engagement continues.
-- **Utility-conditioned belonging:** no actual failure or uselessness evidence occurs; `力になれないなら…やるつもりはない` remains **PRESERVE / OPEN** rather than resolved.
-- **Confidence:** high for current investment; failure response OPEN.
+Mei reports Ren's cross-course recommendation, voices her own refusal to give up without trying and participates in preparation. Her blunt response to sleepy Kinako and stadium declaration differ from the later SUNNY PASSION exchange: 生で見てえ～！ is followed by ceremoniously appreciative ありがたきお言葉…！ when the duo wishes both groups a wonderful live. She reports the ceremony rationale rather than accepting a newly announced office. The earlier Mei–Shiki anecdote stays unfinished; neither a refused venue nor advancement tests belonging under actual performance failure/uselessness.
 
 ### Heanna Sumire @ S2E08
 
-- **Professional-boundary role:** immediately vetoes Natsumi's vote/private-photo/money proposal.
-- **Developmental significance:** show-business experience that once fed recognition anxiety is increasingly functioning as practical group-protective expertise.
-- **Recognition wound:** no meaningful replacement/center test occurs.
-- **Confidence:** high locally.
+Sumire interrupts Natsumi's escalating photo/money pitch; this does not ratify its initial tier. She continues ordinary group/school participation. Show-business experience is relevant context, not proof of her unspoken grounds or a universal doctrine. Her office ambition is ordinary character evidence. No meaningful replacement or center-loss test occurs.
 
 ### Arashi Chisato @ S2E08
 
-- **Current role:** club president and senior member operating within an episode centered more heavily on institutional/competition design than training governance.
-- **Institutional behavior:** accepts Liella!'s open-campus decentering and contributes to other-school activity rather than insisting on an idol-centered event.
-- **No forced delta:** S2E08 does not supply enough new evidence for a major presidency-rule revision.
-- **Confidence:** high for local behavior.
+Chisato contributes the symbolic-place criterion that Kanon later develops. Her club presidency therefore has a concrete creative/representational expression here, without a demonstrated trial of anyone's technical songwriting skill. Her attention to round things, the food/leftovers exchange and care for others' reactions also matter. They should survive the institutional interpretation rather than disappear under a no-major-delta label. The scene supports useful situated acts, not an automatically revised permanent presidency rule.
 
 ### Wakana Shiki @ S2E08
 
-- **Current state:** fully normalized nine-member participant; continues concise boundary/support functions.
-- **No major new deep-state evidence:** S2E07's unfinished Mei/Shiki history remains OPEN.
-- **Confidence:** medium-high.
+Shiki's named さすが acknowledges the cross-course recommendation. Her contextually attributed 色… is a color observation, not Mei's how-to-eat question. Initial パス, later tasting and favorable 意外と イケる remain distinct from Mei's マジかよ！. Trust reminder, training and stillness joke have different occasions; raw Me too remains separate from uncertain water-like hearing. She supplies 私たちの… before Kinako's ステージ…, rather than owning both halves. G8 and the later PART09 observer describe her assisting Natsumi on arrival; assistance is reported action, while a possible background groan and exact owner remain uncertain hearing. Sampled stillness does not diagnose a permanent trait or continuous immobility. Private phone outcomes and the earlier unfinished Mei–Shiki predicate remain open.
 
 ### Aria @ S2E08
 
-- **Current status:** prospective student deciding her future; has not committed to Yuigaoka.
-- **Epistemic contribution:** asks why the school was built in this particular location despite the prior music-school history, exposing a question Ren herself cannot fully answer and redirecting the stage-location inquiry.
-- **Other light evidence:** book-oriented interest and family resemblance are present but insufficient for a large model.
-- **Confidence:** high for episode-local contribution; broader model low/OPEN.
+Aria says she came to surprise Kanon and because she needs to consider her future. She delights in books once in the library; this is not stated as an arrival motive. She has not decided whether to sit this school's exam or chosen Yuigaoka. Her founding-site question helps Kanon's inquiry. Ren's unfinished reply, Kanon's not-yet-found clue and the mother's favorite-place exchange are different events, not three failed answers to one historical question. Unreadable print does not verify founder motive. Her own pleasure and decision remain part of the account.
 
 ### Nine-member Liella! @ S2E08
 
-- **Competition system:** must seek viewer attention because popularity determines the preliminary, but rejects transactional voter capture and raw spectacle as sufficient identity answers.
-- **Visibility rule:** deliberately recedes at open campus so other clubs can be seen; deliberately stands out in Love Live! because representation/competition make visibility task-relevant.
-- **Creative authorship:** final stage concept is distributed-input / integrative-synthesis rather than single-author inspiration.
-- **First-year authority:** Kinako's situated newcomer knowledge becomes load-bearing without erasing expertise differences.
-- **Institutional relation:** school peers, student-council labor, course inclusion, student-body proposals, and prior school-wide stage memory materially produce the conditions for Liella!'s performance.
-- **Rival relation:** Sunny Passion remains simultaneously trusted, admired, and competitive; knowledge sharing does not erase rivalry.
-- **Performance thesis:** `Chance Way` invites the viewer into a junction of Liella!, Yuigaoka, roads, people, dreams, and hopes rather than treating the voter as a raw metric.
-- **Rank boundary:** S2E08 does not establish the preliminary result.
-- **Confidence:** high for chosen strategy and system state; outcome OPEN.
+The episode juxtaposes two visibility problems: a live that might overshadow other clubs and a popularity-based qualifier for which standing out matters. The campus forecast, preparation aim, actual participation in other activities and ambitious final festival presentation coexist. They do not establish a universal ethical law against spectacle or prove audience suppression.
 
+Schoolmates' work, calculations, preferences, proposals and camera activity support the stage without complete outsourcing or transfer of every office. SUNNY PASSION shows a community-prepared stage, not a completed concert. Islanders prepared it imagining the duo. The possibility of a last local school-idol stage gives their invitation to visit its own stakes; large Tokyo venues remain conditional. Rival goodwill and competition coexist, while trusted sharing under direct elimination remains untested.
 
----
-
+The full insert title is Chance Day, Chance Way!; Chance Way remains the episode title. Written nine-person insert attribution, four-first-year ending singing credits, the ending's singular lyric persona and nine-person pictures remain distinct from actual heard allocation. The current spectator is strongly contextually identifiable as Wien from the critic's direct earlier/current comparison; no new spoken verdict, vote, departure duration or universal unawareness follows. Tokyo advancement is established by NS0743 at1324.000. Rank, margins, voting causation and the unresolved personal/institutional failure tests remain open.
 ## S2E09 boundary — protective secrecy, competitive sacrifice, and nine-member recommitment
 
 ### Shibuya Kanon @ S2E09

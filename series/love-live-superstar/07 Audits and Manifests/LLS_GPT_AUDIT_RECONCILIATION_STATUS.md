@@ -6,7 +6,7 @@ artifact_type: analytical_execution_audit
 generation: V2.4
 date: '2026-12-09'
 status: active_provisional
-source_boundary: historical V2 through S3E08; GPT audit/reconciliation analytically accepted through S2E07 (19/32 audits;19/36 reconciliations); verified published/merged checkpoint S2E06 via PR840; E7 publication/CI pending
+source_boundary: historical V2 through S3E08; GPT audit/reconciliation analytically accepted through S2E08 (20/32 audits;20/36 reconciliations); verified published/merged checkpoint S2E07 via PR844; E8 publication/CI pending
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -42,12 +42,12 @@ Both remote heads were refreshed: `main` was `fbd2c92646d0e1098208776c6625c8648d
 
 | Coverage | Verified kickoff result | This assignment's accepted completion |
 |---|---|---|
-| Historical GPT episode artifacts | 32 files, S1E01–S3E08, 2,203,951 bytes | 19/32 audits accepted through S2E07; E6 publication/merge verified through PR840; E7 publication/CI pending |
-| Frozen independent AV artifacts | 36 files, S1E01–S3E12, 5,521,237 bytes; all draft_noncurrent | 19/36 reconciliations accepted through S2E07; independent run remains frozen/noncurrent; E7 publication/CI pending |
+| Historical GPT episode artifacts | 32 files, S1E01–S3E08, 2,203,951 bytes | 20/32 audits accepted through S2E08; E7 verified merged via PR844; E8 publication/CI pending |
+| Frozen independent AV artifacts | 36 files, S1E01–S3E12, 5,521,237 bytes; all draft_noncurrent | 20/36 reconciliations accepted through S2E08; independent run remains frozen/noncurrent; E8 publication/CI pending |
 | New GPT continuation readings | S3E09–S3E12 absent from historical episode homes | 0/4 |
 | Musical backfill | Through S3E02; six episodes remain | 0/6 remaining backfills closed |
 | Historical V2 continuation hold | ACTIVE at S3E09 | Release not yet earned |
-| Shared claim/reconciliation registers | No prior V2.4 transition or reconciliation rows at kickoff |S2E07 allocates LLS-CR-1878–1978: 21 PRESERVE / 20 STRENGTHEN / 30 REVISE / eight DOWNGRADE / four REJECT / 18 OPEN. Census: 2,005 physical / 1,978 unique / 194 exact-primary OPEN / 1,784 non-OPEN, preserving 27 legacy duplicate references. Main/Volumes 02–05 contain 695/765/157/287/101 physical rows. Existing rows and frozen original readings remain unchanged. E6 publication/merge verified; E7 publication/CI pending. |
+| Shared claim/reconciliation registers | No prior V2.4 transition or reconciliation rows at kickoff | S2E08 allocates LLS-CR-1979–2093: 31 PRESERVE / 15 STRENGTHEN / 27 REVISE /20 DOWNGRADE /three REJECT /19 OPEN. Census: 2,120 physical /2,093 unique /213 exact-primary OPEN /1,880 non-OPEN;27 legacy duplicates retained. Main/Volumes02–05:695/765/157/287/216 physical rows. E7 merged; E8 publication/CI pending. |
 
 All 68 episode files were hashed. The aggregate SHA-256 over sorted repository-relative POSIX path, TAB, lowercase file digest, LF is `af3e091e36da6a67e88295d37fa80a8bc6b5aa1017cb89b1b4a070e8ddf6c923` for historical readings and `fdc6ceff8855c5c5f6bf818d36cb3c981fabb51d00ca5b0bf23e72ec9fe76f2e` for independent readings. All 36 abbreviated public-artifact hashes in the AV index matched their files. Versions, freeze labels and coverage statements are declarations to audit, not new tests of perception.
 
@@ -351,3 +351,15 @@ S2E07 allocates LLS-CR-1878–1978: 21 PRESERVE / 20 STRENGTHEN / 30 REVISE / ei
 [Accepted E7 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e07-accepted-reconciliation), [Music](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e07-current-gpt-audit-reconciliation), [claims](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records) and [source/exposure/queue receipt](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e07-source-note) preserve the accepted scope. Twenty-seven GPT returns and eight bounded Gemini source/adjudication/focused returns remain privately recoverable, with actual exposure and capability limits. No further material inspection is selected; optional uncertainties and all 13 original questions remain explicit.
 
 E7 analytical acceptance and this canonical write-through are distinct from final applied readback, staged author preflight, commit/push, a new PR and exact-final-head Repository integration audit. S2E08 may begin only from the verified E7 branch checkpoint after those checks; PR review/merge may remain pending. No E7 push, green audit or merge is claimed by this authored checkpoint.
+
+## 2026-12-09 — S2E08 analytical checkpoint and E7 publication update
+
+S2E07’s commit ef2a1084da3d0a3301e976ad0fee2d319cb7e7b4 was preserved in PR844’s final head3cfd26a03ee1570e9e777ca1941310e0c7aeb1a0 and merge08c2dc853c4c2b94f8307698dac193c16c451523. Current main8fc4457f9def7e4bc9f9da45ed9414fb2f72d4b1 includes only unrelated character curation after that merge; its exact audit48300219650 passed. The local continuing branch preserved both remote histories before this candidate.
+
+S2E08’s independent GPT audit/specialists/critic froze before the whole completed existing Gemini reading and scoped supporting records were reviewed. Bounded additional AV work followed that review, and all five authored source returns were frozen before feedback. Actual final source-aware criticism required actor, chronology, lyric grammar, old-target fairness and routing repairs. Those exact repairs and finite readbacks are complete; source limits and optional uncertainty remain explicit.
+
+The accepted 115 decisions are LLS-CR-1979–2093 (31 PRESERVE,15 STRENGTHEN,27 REVISE,20 DOWNGRADE,three REJECT,19 OPEN). The resulting census is2,120 physical /2,093 unique /213 exact-primary OPEN /1,880 non-OPEN with27 legacy duplicates. Four current character homes and one logical Music home receive the bounded consequences. The eight E8 Music entries retain four earlier identities and add05–08; original GPT/Gemini artifacts and frozen checkpoints are unchanged.
+
+This is analytical acceptance and a prepublication record. Actual application/readback, staged author preflight, commit/push, the new open PR and exact final-head audit are separately required before S2E09 primary work. Historical V2 remains throughS3E08; six S3E03–08 backfills and their readback remain outstanding, and the S3E09 hold remains ACTIVE. Season2/Season3 checkpoints remain to be completed at their prescribed boundaries. No supplemental material or new full-series synthesis is admitted.
+
+[Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E08_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e08-accepted-reconciliation); [source note](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e08-source-note); [claims](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e08-accepted-source-specific-records).
