@@ -4,8 +4,8 @@ series: MAEBASHI
 artifact_type: current_state_corpus_map
 scope: Maebashi Witches project routing, retained V1 analysis, and V2 audiovisual foundation
 generation: V2
-source_boundary: "Japanese TV WebRip E01–E12. The 18 V1 and 26 frozen independent V2 files retain their historical identities. Phase 2 revises current evidence, score and readiness using this edition, separately labelled caption/lyric witnesses and owner observations."
-source_boundary: "Existing V1 analysis of TV Episodes 1–12 preserved with attributable V2 claim revisions/errata; V2 WebRip TV E01–E12 independent AV run MAEBASHI-V2-IND-AV-01 FROZEN (2026-12-05T22:21:32Z); V1 claim reconciliation MAEBASHI-V2-V1-REC-01 COMPLETED (12/12 episodes + 3 downstream essays ACCEPTED; all 6 canonical V2 longitudinal ledgers and magic/customer/institutional-ethics evidence home populated; stopped prior to character monographs, converged specialist syntheses, and final reconciled full-series synthesis)"
+status: canonical
+source_boundary: "Japanese TV WebRip E01–E12. The 18 V1 and 26 frozen independent V2 artifacts retain their historical identities. MAEBASHI-V2-IND-AV-01 froze on 2026-12-05 at 22:21:32Z. MAEBASHI-V2-V1-REC-01 covered 12 episodes and three downstream essays. Phase 2 updates the six canonical ledgers and the magic/customer/ethics evidence using separately attributed captions, published lyrics and owner observations. Character monographs, specialist syntheses and the final series synthesis await their own review."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false

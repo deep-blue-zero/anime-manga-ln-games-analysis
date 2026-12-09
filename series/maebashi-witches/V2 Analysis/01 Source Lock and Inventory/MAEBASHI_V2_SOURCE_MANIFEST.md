@@ -157,7 +157,7 @@ The owner supplied a ZIP labelled shincaps AT-X, SHA-256 `3f57a73ab1eaf15217c815
 | MAEBASHI-E11-ATX-SRT | 329 | `3be73d98b451498c19421fc30e5e607a43240e183351988b86fec3fa8f4da851` |
 | MAEBASHI-E12-ATX-SRT | 388 | `ec2af45386582b891083c448f24957244af15e44da18657bbc72e22a109f1e2f` |
 
-The owner’s E02 same-line listening comparison, E06/E08 observations, E08 captioned still and two public insert-song lyric references are attributed individually in the [Phase 2 correction record](../07%20Audits%20and%20Manifests/Reconciliation/MAEBASHI_V2_PHASE2_CORRECTION_RECORD.md). The songs and captions serve the already admitted E01–E12 narrative boundary.
+The owner’s two E02 captioned stills and same-line pitch and timbre comparison, E06/E08 observations, E08 captioned still and two public insert-song lyric references are attributed individually in the [Phase 2 correction record](../07%20Audits%20and%20Manifests/Reconciliation/MAEBASHI_V2_PHASE2_CORRECTION_RECORD.md). The songs and captions serve the already admitted E01–E12 narrative boundary.
 
 ## Maintenance
 
