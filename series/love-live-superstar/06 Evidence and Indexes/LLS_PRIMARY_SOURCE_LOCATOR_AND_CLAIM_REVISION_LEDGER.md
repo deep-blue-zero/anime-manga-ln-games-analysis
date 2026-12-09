@@ -898,3 +898,5 @@ The same logical ledger continues in [Volume 02](LLS_PRIMARY_SOURCE_LOCATOR_AND_
 
 
 The accepted S2E06 continuation is [Volume 04](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_04.md#s2e06-accepted-source-specific-records), LLS-CR-1591–1877, following [Volume 03](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_03.md#s2e05-accepted-source-specific-records). Its 287 bounded decisions retain the same eight columns and global sequence; six local aliases share three decisions rather than receiving extra IDs. All earlier rows and the Volume03 S2E05 header remain preserved.
+
+The accepted S2E07 continuation is [Volume 05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records), LLS-CR-1878–1978, following Volume04. It adds 101 decisions (21 PRESERVE / 20 STRENGTHEN / 30 REVISE / eight DOWNGRADE / four REJECT / 18 OPEN). The current census is 2,005 physical / 1,978 unique / 194 exact-primary OPEN / 1,784 non-OPEN, preserving 27 legacy duplicates. Existing Main and Volumes 02–04 rows retain their original bytes.

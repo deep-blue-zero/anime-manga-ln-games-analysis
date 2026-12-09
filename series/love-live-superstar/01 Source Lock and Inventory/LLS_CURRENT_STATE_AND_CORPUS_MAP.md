@@ -4,7 +4,7 @@ artifact_type: corpus_map
 artifact_role: CURRENT_STATE_AND_CORPUS_MAP
 generation: V2.4
 status: active_provisional
-source_boundary: technical source lock S1E01-S3E12; historical V2 analysis through S3E08; audit/reconciliation analytically accepted through S2E06; verified committed/published checkpoint S2E05 via PR831; E6 publication/CI pending at the analytical integration checkpoint
+source_boundary: technical source lock S1E01-S3E12; historical V2 through S3E08; GPT audit/reconciliation analytically accepted through S2E07 (19/32 audits;19/36 reconciliations); verified published/merged checkpoint S2E06 via PR840; E7 publication/CI pending
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -18,18 +18,18 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
-  next_permitted_operation: S2E07_AUDIT
+  next_permitted_operation: S2E08_AUDIT
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: S1E01
   terminal_boundary: S3E12
-  committed_high_water_mark: S2E05
-  analytically_accepted_high_water_mark: S2E06
-  next_candidate_operation: S2E07_AUDIT
+  committed_high_water_mark: S2E06
+  analytically_accepted_high_water_mark: S2E07
+  next_candidate_operation: S2E08_AUDIT
   checkpoint_publication: S1_CHECKPOINT_verified_merged_PR807
   season1_checkpoint_status: accepted_committed_and_verified_merged
-  next_reading_gate: actual_S2E06_application_independent_readback_author_preflight_commit_push_new_PR_and_exact_final_head_audit_SUCCESS_before_S2E07_AUDIT
+  next_reading_gate: actual_S2E07_application_independent_readback_author_preflight_commit_push_new_PR_and_exact_final_head_audit_SUCCESS_before_S2E08_AUDIT
   confirmation_between_units: false
   run_state: active
 independent_av_run:
@@ -47,7 +47,7 @@ independent_av_run:
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-Current phase: **GPT audit/reconciliation is analytically accepted through S2E06 (18/32 historical audits and 18/36 reconciliations).** E5 publication is verified through externally merged PR831. Actual substantive C2 criticism and source-aware repaired-prose readback/root acceptance are complete. At this analytical integration checkpoint, E6 canonical application/independent readback, staged author preflight, commit/push, a new PR and exact-final-head Repository integration audit remain pending. S2E07 stays gated until the verified E6 episode checkpoint; PR review/merge may then remain pending.
+Current phase: **GPT audit/reconciliation is analytically accepted through S2E07 (19/32 historical audits and 19/36 reconciliations).** E6 publication/merge is verified through PR840 and the passing exact-main audit. E7 substantive source-aware criticism, actual repair readbacks and root analytical acceptance are complete. This tranche supplies the canonical write-through; final applied readback, staged author preflight, commit/push, a new PR and exact-final-head audit remain separate required gates before S2E08. PR review/merge may then remain pending.
 
 Preserved independent-lane closure: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN (`S1E01–S3E12`, 36/36 independent episode units, Season 1–3 independent checkpoints, and full S1–S3 independent retrospective synthesis all frozen in the `draft_noncurrent` lane prior to any cross-run V2 comparison). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
 
@@ -75,7 +75,7 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 - Frozen Season-1 horizon: **S1E01–S1E12**. Frozen Season-2 horizon: **S1E01–S2E12**. Neither checkpoint is rewritten by this amendment.
 - **S3E09 continuation hold: ACTIVE.** Its existing backfill-plus-audit release condition remains binding.
 - **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, committed independent high-water mark `S3E12`, next unit `NONE`) completed in the noncurrent lane while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
-- **Independent AV candidate (`LLS-V24-IND-AV-01`): COMPLETED_FROZEN_AWAITING_RECONCILIATION; accepted units 36/36 (`S1E01–S3E12`); capability VERIFIED.** Candidate readings are stored under [02 Episode Deep Readings/Independent AV V2.4](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) as `draft_noncurrent` (`do_not_use_as_current_authority: true`). The independent run did not write the five canonical V2 ledgers; accepted GPT audit/reconciliation deltas reach those homes through S2E06 at this analytical integration checkpoint. The mandatory Season1 delta and bounded synthesis are verified merged through PR807; S2E01 through PR812 and S2E02 through PR817. S2E03 andS2E04 are integrated through merged PR823/826; E5 publication is verified through PR831; E6 publication/CI remained pending at this analytical integration checkpoint. No wholesale independent-run promotion follows.
+- **Independent AV candidate (`LLS-V24-IND-AV-01`): COMPLETED_FROZEN_AWAITING_RECONCILIATION; accepted units 36/36 (`S1E01–S3E12`); capability VERIFIED.** Candidate readings remain [draft_noncurrent](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) and are not promoted wholesale. Accepted GPT reconciliation deltas reach the five homes through S2E07. The mandatory Season1 delta/bounded synthesis are verified merged through PR807; S2E01–S2E06 through PR812/817/823/826/831/840 respectively. E7 publication/CI remain separate gates.
 - Newly accepted interpretations use **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN** transitions. Existing readings, checkpoints and ledgers remain recoverable; AV observations are contestable evidence rather than automatic corrections.
 
 ## Existing musical-dramaturgy backfill
@@ -280,3 +280,18 @@ Accepted [S2E03 audit/reconciliation](../04%20Retrospective%20Music%20and%20Perf
 [Accepted E6 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E06_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e06-accepted-reconciliation), [287 claim decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_04.md#s2e06-accepted-source-specific-records), [source channels and local limits](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e06-source-note) and [complete Music body](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e06-musical-dramaturgy) carry the accepted content. The original GPT/Gemini readings and earlier freezes remain untouched.
 
 At this analytical integration checkpoint, E6 canonical application/independent readback, staged author preflight, commit/push, a new PR and exact-final-head Repository integration audit remain pending. S2E07 stays gated until the verified E6 episode checkpoint; PR review/merge may then remain pending. Last verified committed/published episode remains E5 via PR831 at this checkpoint; no future E6 SHA, PR or CI success is invented. Required season checkpoints/bounded syntheses, the existing backfill obligations and continuation holds, sequential completion through S3E12 and the pause before supplements/new full-series work remain unchanged.
+
+
+<a id="s2e07-accepted-reconciliation"></a>
+
+## S2E07 accepted analytical reconciliation — integration checkpoint (2026-12-09 UTC)
+
+S2E06 publication is now verified: commit `936c2efff9110acc21e4a37dff20d44b1c59d8f3` passed its exact-head audit; [PR840](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/840) was merged externally. The reconciled main head `f0aed5a293686257a0773fbf2c09a249b73cd7de` passed [Repository integration audit48196049491](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/48196049491). The earlier dated E6 pending-publication statements remain historical checkpoints.
+
+**Analytically accepted through S2E07: 19/32 historical audits and 19/36 reconciliations.** The independent GPT audit/specialists/criticism and precomparison freeze preceded whole existing-G review; only then were warranted bounded AV and defined acoustic checks performed. Distinct source-aware criticism and actual exact prose repair readbacks passed. Root accepted 101 material dispositions, including 160 byte-matched historical witnesses, with no quota of corrections and no agreement-as-verification rule.
+
+S2E07 allocates LLS-CR-1878–1978: 21 PRESERVE / 20 STRENGTHEN / 30 REVISE / eight DOWNGRADE / four REJECT / 18 OPEN. Census: 2,005 physical / 1,978 unique / 194 exact-primary OPEN / 1,784 non-OPEN, preserving 27 legacy duplicate references. Main/Volumes 02–05 contain 695/765/157/287/101 physical rows. Existing rows and frozen original readings remain unchanged.
+
+[Accepted E7 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md), [source note](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e07-source-note) and [101 dispositions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records) route the five current homes. Historical V2 remains through S3E08, backfill through S3E02 (26/32), S3E09 hold ACTIVE, and independent 36/36 completion remains noncurrent.
+
+E7 analytical acceptance and this canonical write-through are distinct from final applied readback, staged author preflight, commit/push, a new PR and exact-final-head Repository integration audit. S2E08 may begin only from the verified E7 branch checkpoint after those checks; PR review/merge may remain pending. No E7 push, green audit or merge is claimed by this authored checkpoint.
