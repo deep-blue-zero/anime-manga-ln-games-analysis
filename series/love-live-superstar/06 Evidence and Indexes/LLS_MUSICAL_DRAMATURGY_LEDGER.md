@@ -280,9 +280,9 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | <a id="lls-md-s2e08-06"></a>`LLS-MD-S2E08-06` | S2E08 | park count → outing → helpers' offer → practice counts/claps, accounts and bodily exercise | Kinako/Kanon/Liella! (trainees); Nanami/Kokono/Yae (helpers/accounts); separately labelled club member (instruction role) | `choreography_or_performance_preparation` + `hybrid` | M2 | connects preparation and difficult work; Natsumi expresses admiration; count ownership remains disputed and no continuous mastery/beat relation is certified | primary Japanese/native sampled poses; B3 PART07/08 whole/focused; G155–156; E0490–0494/L515–519 |
 | <a id="lls-md-s2e08-07"></a>`LLS-MD-S2E08-07` | S2E08 | intro across news → complete 追いかける夢の先で → permitted final sustain/chord/pose | four first-year singers (printed credit); nine pictured members (program depiction); viewers (nonperforming audience) | `hybrid` | M2 formal comparison / M1 presentation | thinner phrases and fuller blend coexist with different credit/picture populations; no exact heard census, ED-wide dining census or fictional allocation decision | primary Japanese/native credits/tail; B4 PART11 complete/focused and G201–202 coarse development through 1414.955 s exclusive |
 | <a id="lls-md-s2e08-08"></a>`LLS-MD-S2E08-08` | S2E08 | retrospective creative undertaking/distraction/help → Ren's report of completion | Ren (narrator/reported composer); recalled Liella!/Kanon (participants/helpers); program viewers (audience) | `hybrid` | M2 reported work-status change / M1 recap presentation | completion known by E8; exact tune/session/submission and sustainable composition under later pressure remain open | E0003–0021/L28–46; B1 PART01 whole/focused recap 0–29.97 s; earlier accepted E7 undertaking |
-| `LLS-MD-S2E09-01` | S2E09 | Sunny Passion defeat testimony / mediated Wien evidence -> direct Wien `本当の歌` hierarchy toward Kanon | Sunny Passion as defeated benchmark/witness; Wien Margarete as result-backed solo challenger; Kanon/Liella! as future competitors | `audition_or_evaluation` + `hybrid` | M2 | gives Wien's selection/talent hierarchy real competitive authority without treating rank as proof that her aesthetic definition is complete or universally true | direct JT + AF; complete defeated-stage performance/causal win factors OPEN |
-| `LLS-MD-S2E09-02` | S2E09 | current-group performance footage -> real first-/second-year gap -> protected withholding -> hidden Keke stake -> Sumire five-member Tokyo optimization -> current-group rejection | Chisato/Kanon/Keke/Sumire/Ren as evaluators; Kinako/Mei/Shiki/Natsumi as affected current members | `audition_or_evaluation` + `choreography_or_performance_preparation` + `hybrid` | M3 | separates evaluation from removability: performance evidence can justify harder calibration and differentiated responsibility without silently redefining the current nine-member group as a selectable five-person roster | direct JT + AF |
-| `LLS-MD-S2E09-03` | S2E09 | first-years ask Sumire to listen -> unnamed sung message -> voluntary self-removal -> Sumire rejection -> Keke all-nine/all-sing rule -> disclosure -> consented nine-member special training | Kinako/Mei/Shiki/Natsumi; Sumire as intended listener; Keke and Liella! as governance field; Chisato as training authority | `informal_singing` + `musical_demonstration` + `choreography_or_performance_preparation` + `hybrid` | M3 | makes self-removal's cost audible/embodied: the juniors demonstrate themselves as a coordinated performance subject precisely to argue for disappearing, breaking the exclusion chain and converting it into informed consent to harder shared effort | direct JT + AF + AM; sung object source-labeled only `(歌声)`, exact title/lyrics/allocation OPEN |
+| [`LLS-MD-S2E09-01`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e09-01) | S2E09 | Defeat testimony and mediated Wien representation → later direct “real song” challenge | Sunny Passion report their result. Wien challenges Kanon. Liella! receives the call. Children address the duo locally. | `audition_or_evaluation` + `hybrid` | M2 | A reported solo victory gives the promise competitive weight while its musical criterion remains unstated. | Japanese text, sampled stage/article, G9 call and low-resonance report. Full judged performance and winning cause open. |
+| [`LLS-MD-S2E09-02`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e09-02) | S2E09 | Replay → cohort diagnosis → consultation/menu → five-person proposal and objections | Chisato assesses and consults. Kanon cites progress and entrusts the menu to Chisato and Keke. Sumire glosses and draws the roster inference. Ren anticipates worry, asks about permission and names the school’s purpose. Keke forecasts overwork and pain, then announces. The four juniors respond. | `audition_or_evaluation` + `choreography_or_performance_preparation` + `hybrid` | M3 connected sequence, M2 replay | Chisato’s assessed cohort gap supports a preparation change, without independently measuring execution errors. Sumire draws the further roster inference. The roster stays nine. | Japanese text, NS0295/0314, NS0443–0445/0451, G9, PART02–04. Chisato holds at two entrance samples. Keke announces. Strategic permission and superior odds open. |
+| [`LLS-MD-S2E09-03`](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e09-03) | S2E09 | Listening request → group vocalise → spoken withdrawal offer → refusal → Keke’s nine-person answer → Shanghai explanation and later training | Four juniors author the address. Sumire listens and refuses. Keke affirms all singing. Sumire explains the tiara and Shanghai concern. Chisato asks readiness and Kanon declares the aim. | `informal_singing` + `musical_demonstration` + `choreography_or_performance_preparation` + `hybrid` | M3 | Performing makes the cost of absence perceptible. The words specify it. The refusal and all-sing answer precede disclosure. | E0495–0496 and following dialogue, NS0616/0630/0677/0709, G9 `EV-13–15`, PART05. Parts, sole musical causation and individual assent open. |
 | `LLS-MD-S2E10-01` | S2E10 | S2E09 all-nine training commitment -> cross-year lyric/choreography/music collaboration -> Kinako/Shiki/Mei report finished craft outputs -> Sumire adds costume design | nine-member Liella!; Chisato/Shiki choreography lane; Ren/Mei music lane; Kanon/Kinako lyric lane; Sumire costume lane | `composition_songwriting` + `choreography_or_performance_preparation` + `musical_demonstration` + `hybrid` | M3 | converts constitutive membership into productive authorship: unequal skill remains real, but juniors materially help author the competitive object rather than merely being protected from removal | direct JT + AF + AM |
 | `LLS-MD-S2E10-02` | S2E10 | completed distributed outputs -> reflection on effort/support/difficulty/growth/joy -> situated Liella! `true song` formulation | nine-member Liella! as reflective creative collective | `composition_songwriting` + `hybrid` | M2 | conceptualizes the group's lived ecology as source material for song without claiming a universal ontology of music | direct JT + AF |
 | `LLS-MD-S2E10-03` | S2E10 | Wien backstage song-as-power doctrine -> directly credited `Edelstein` solo -> Liella! intimidation / Kanon acknowledges overwhelming performance without self-erasure | Wien Margarete; Liella! as rival audience; Kanon as interpretive focal | `competition_performance` + `formal_live_performance` + `hybrid` | M3 | gives Wien's aesthetic hierarchy performed form while preserving counterevidence inside the song and demonstrating that acknowledged rival superiority need not reactivate Kanon's positive-evidence discounting | direct JT + AF + AM + Japanese end-credit title/performer credit (`Edelstein`; Wien Margarete) |
@@ -4881,187 +4881,42 @@ The full current S2E08 component is in [Music Volume02](LLS_MUSICAL_DRAMATURGY_L
 [Read the full current E8 analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e08-current-gpt-audit-reconciliation).
 
 ---
+<a id="s2e09-music"></a>
 ### S2E09 - result-backed hierarchy, roster optimization pressure and sung self-removal
 
-**Backfill status:** COMPLETE under V2.3.  
-**Observation status:** `retrospective_backfill`.  
-**Prospective semantic horizon:** S1E01-S2E09 only. Frozen Season-1 authority plus canonical S2E01-S2E08 are prior state; S2E10+ evidence is sealed.  
-**Canonical source:** `LLS_s02e09_screenshots.zip`, Drive ID `1YkrW-B2n7dMPgoY7jCzKPNEUXyCCeZW4`; 174,358,412 bytes; SHA-256 `b873d0924a0eba40c594974eb79c94d94c8daac54c71c63fbc0c0387f39b468c`; ZIP CRC PASS. Complete audio SHA-256 `e03c75fb962b92e5e18e8d1ae77d6103f15667dbe2ce70d56dc6d04312a2d6cf`, MP3 48 kHz stereo, 28,463,461 bytes, ffprobe 1423.128 s. 815 retained frames, 43 contact sheets, 439 normalized Japanese analytical rows.  
-**Performance/source-identification screen:** S2E08's `Chance Way` receives a formal ranked consequence in the opening recap: Liella! advances from the district preliminary to the Tokyo regional. This is entered as an M1 result transition on the existing S2E08 performance rather than duplicated as a new S2E09 live. The only new directly source-marked singing object in S2E09 is the first-year cohort's brief message to Sumire at approximately `00:17:42.65-00:18:02.64`; corrected Japanese labels it only `(歌声)`. Exact title, lyrics, singer-by-line allocation, harmony and arrangement remain OPEN. No dedicated S2E09 `挿入歌` credit was located in the retained Japanese end-credit frames reviewed. The ordinary Season-2 ending is directly credited as `追いかける夢の先で`; earlier mutable-ledger/map references that used the incorrect `追いかける夢の先に` form are corrected as factual title metadata only, with no semantic or frozen-authority change.
+The complete current [S2E09 musical reconciliation](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation) is in Volume02 of this same logical home. It treats the recap, complete opening, three maintained events, full connected shrine encounter, closing call and complete ending. The three event IDs and historical chapter routes remain available below; current source and exposure limits are in the [E9 source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note).
 
 #### Episode musical thesis
 
-S2E09 asks what **performance evidence is allowed to govern** once victory becomes urgent.
-
-The episode begins by validating one narrow institutional fact about S2E08: `Chance Way` was sufficient for Liella! to advance. It immediately refuses to let that success become reassurance. Sunny Passion, the reigning benchmark, does not advance; their own account identifies Wien Margarete as the single performer who defeated them, and they say that hearing her after their own performance left them `圧倒された`. Later Wien appears directly before Kanon and names her coming performance as `本当の歌`, describing Kanon's stage as small and meaningless. Rank therefore gives Wien's hierarchy real competitive force without proving that her aesthetic definition is philosophically true.
-
-The more consequential musical-governance problem comes from Liella!'s own performance footage. Chisato watches the current group and explicitly distinguishes **being able to execute the material** from **being able to win with it**. The first-years' improvement is real; so is the remaining gap. This is not a misunderstanding to be corrected away. The problem is what follows from the evidence.
-
-S2E06 had already shown one legitimate output from mediated performance evidence: Chisato could acknowledge difficulty, raise the target and calibrate harder preparation. S2E09 now presents another possible inference: use the same inequality to optimize the roster. Sumire combines the technical gap, Sunny Passion's defeat, Wien's result-backed threat and Keke's concealed Shanghai/result condition into a five-second-year Tokyo-stage proposal. The proposal is strategically intelligible. It is also rejected because it silently changes the object supposedly being optimized.
-
-The strongest V2.3 formulation is therefore:
-
-> **performance competence may govern calibration, training intensity and task allocation; it does not by itself decide who counts as the performing group.**
-
-If the current nine are Liella!, a five-person victory is not simply a cheaper route to the same end. It changes the collective whose victory is being pursued.
-
-The first-years then make the episode harder. They are not forced offstage. They infer the seniors' stakes, choose solidarity and voluntarily reproduce the removal logic themselves. Crucially, they communicate that decision through **singing before speech**. After asking Sumire to listen, the source enters a prolonged low-energy threshold and then a clearly marked sung interval. Retained frames show Kinako, Mei, Shiki and Natsumi clustered together and hand-linked; corrected Japanese supplies only `(歌声)`. Immediately afterward they explain that they have sent their feelings to Sumire and state that they will not stand on the next stage.
-
-That formal ordering makes the contradiction perceptible:
-
-> **the juniors demonstrate their belonging through coordinated song in order to justify disappearing from the performance that matters most.**
-
-Dialogue alone can state the sacrifice. The sung message gives Sumire direct experiential evidence of what is being sacrificed: not four abstract roster slots, but four current participants who have acquired enough shared musical agency to address a senior together through performance. Sumire, who could defend removal while she was proposing it as optimization, cannot accept it when the affected performers embody the proposal's cost in front of her.
-
-Keke's arrival then turns the contradiction into an explicit performance principle: `９人でいいんですよ`, `大切なのは 全員で歌うことデス`, and everyone must make the best stage together. This is not an argument for lower standards. The episode closes by increasing the cost of participation: Chisato presents a special-training plan, asks the first-years whether they are prepared, and begins training `この９人で勝つために`.
-
-S2E09 therefore adds a second major correction to the project's consent model. S2E05 showed that a sincere choice can emerge from a strategically manipulated environment. S2E09 shows that a sincere choice can also reproduce exclusion **without an external manipulator**, when participants reason from incomplete information and an internalized hierarchy of performance value. Voluntariness remains morally relevant, but it is not enough to prove that a governance decision is well-informed or that the institution should accept the sacrifice.
-
-The episode's musical answer to `勝利のために` is accordingly precise:
-
-> **increase the shared cost of preparation if the members knowingly accept it; do not convert unequal competence into silent removability, and do not let a hidden stake make other members optimize themselves out of the group.**
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation).
 
 #### Event screen
 
-| Event | Significance | Decision |
-|---|---:|---|
-| `Chance Way` recap -> district advancement / Tokyo-regional qualification | M1 / result transition | strengthen S2E08's formal-result state; do not duplicate the prior performance or claim that the V2.3 dramaturgical interpretation caused the votes |
-| Sunny Passion defeat testimony / mediated Wien evidence -> direct Wien `本当の歌` hierarchy toward Kanon | M2 | full entry: result gives Wien's performance hierarchy real competitive authority while leaving her full aesthetic criteria and motive OPEN |
-| group-performance footage -> acknowledged first-/second-year gap -> protected withholding -> Sumire five-member optimization -> Kanon/current-group rejection | M3 | full entry: technical evidence legitimately diagnoses a gap but cannot by itself authorize redefining current membership as a selectable roster variable |
-| first-years ask Sumire to listen -> unnamed sung message -> voluntary self-removal -> Sumire rejection -> Keke all-nine/all-sing rule -> disclosure -> consented nine-member special training | M3 | full entry: coordinated singing embodies the value the juniors are volunteering to sacrifice and converts self-removal into an informed collective-governance problem |
-| ordinary ending `追いかける夢の先で` | M0/M1 | framing only; exact title directly verified in Japanese end credit; no standalone S2E09 event |
-
----
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation).
 
 #### `LLS-MD-S2E09-01` - Wien's hierarchy becomes result-backed without becoming self-proving
 
-**Event class:** `audition_or_evaluation` + `hybrid`  
-**Significance:** M2 - diagnostic  
-**Distributed envelope:** Sunny Passion call approximately `00:04:14.41-00:06:04.82`; direct Wien challenge approximately `00:11:30.25-00:12:02.34`.  
-**Participants:** Sunny Passion as defeated incumbent benchmark and retrospective witnesses; Wien Margarete as result-backed solo challenger; Kanon/Liella! as observers and future competitors.
-
-**Pre-event state:** Wien has already entered the corpus as a directly demonstrated solo performer in S2E03, won the Yoyogi event and individualized her evaluation toward Kanon. Sunny Passion have functioned as Liella!'s strongest established benchmark across performance, mentoring, community representation and formal competition. S2E08 has just made Liella!'s own performance strategy institutionally consequential but has not yet supplied its result.
-
-**Result-backed testimony:** Sunny Passion confirm that they failed to advance and that they lost to a single performer. They identify Wien, say she sang after them, and state `聴いた瞬間 / 圧倒された`. V2.3 treats this as evaluative testimony about a performance event whose complete musical object is not re-performed for the analyst here. The safe claim is therefore **competitive-performance authority**, not reconstruction of an unseen full arrangement.
-
-**Finite-chance pressure:** Sunny Passion then stress the scarcity of Love Live! attempts: once per year means only three high-school opportunities, so every attempt must be approached as though it may be the last. Their defeat converts benchmark excellence into evidence that accumulated reputation does not guarantee institutional survival.
-
-**Direct hierarchy statement:** Wien later appears in Kanon's local orbit and asks why Kanon is singing there. She promises `私が 本当の歌を教えてあげる`, calls Kanon's singing/stage small and meaningless, and says Kanon will understand her words on the day of competition. Kanon explicitly refuses the devaluation: `くだらなくなんかない` and `｢ラブライブ！｣は 最高の場所`.
-
-**Causal status:** this event **legitimizes/diagnoses** Wien's competitive threat and **represents** an unresolved performance ideology conflict. Sunny Passion's result means Wien's hierarchical claims can no longer be dismissed as pure boast. It does **not** establish that ranking proves `本当の歌`, that Wien possesses a complete superior philosophy, or that Liella!'s relational/community stage is artistically false.
-
-**Relation to S2E08:** `Chance Way` and Sunny Passion's community-authored stage had both made ecology and encounter viable competitive dramaturgy. S2E09 does not yet negate those models; it introduces a solo competitor whose result makes a sharper selection/talent hierarchy impossible to ignore.
-
-**Acoustic limit:** the direct challenge contains substantial lower-energy space around speech in the mixed track rather than continuous maximal sonic aggression. This supports a controlled challenge structure only; no subjective vocal timbre or actor-intent claim is derived from the measurement.
-
-**OPEN:** the complete musical criteria behind Wien's `本当の歌`; exact causal reasons for her win over Sunny Passion; her deeper motive toward Kanon; whether result hierarchy and her aesthetic hierarchy will remain aligned.
-
-**Compact synthesis:**
-> S2E09 gives Wien's hierarchy institutional teeth without turning it into truth by scoreboard. Sunny Passion's defeat establishes that a single solo performer can overturn the reigning benchmark, and Wien then explicitly names what she offers as `本当の歌`. Kanon refuses the implied conclusion that Liella!'s stage is therefore meaningless. The competition now contains a real result-backed aesthetic dispute whose criteria remain deliberately unresolved.
-
----
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e09-01).
 
 #### `LLS-MD-S2E09-02` - valid skill-gap evidence becomes invalid when converted into silent membership optimization
 
-**Event class:** `audition_or_evaluation` + `choreography_or_performance_preparation` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Distributed envelope:** founder-only footage deliberation approximately `00:08:10.65-00:09:37.64`; Keke/Sumire stake confrontation approximately `00:09:56.02-00:11:06.63`; five-member proposal/debate approximately `00:12:32.11-00:14:49`.  
-**Participants:** Chisato as performance-governance evaluator; Kanon/Keke/Sumire/Ren as second-year deliberators; Kinako/Mei/Shiki/Natsumi as affected current members; Keke's hidden result condition as a governing but asymmetrically known stake.
-
-**Performance evidence is real:** Chisato explicitly asks only the second-years to remain, says video has made the situation clear, and states `まだ 私たちと かなり実力差がある`. When the others point out how hard the first-years work and that their recent stage was successful, Chisato does not deny it. She makes the sharper distinction: `できてるのと / 勝てるかどうかは また別の話`. This is a high-confidence diagnostic claim about the group's own readiness hierarchy.
-
-**Protective withholding:** the seniors immediately confront an information-governance problem. Ren expects the first-years would worry if told. Keke argues more strongly that they are already working hard and that revealing the gap now could push them too far and make singing painful: `歌うのが つらくなってしまうと思います`. She restates that she wants everyone to sing happily. The provisional policy becomes: do not tell the first-years; adjust the training menu instead.
-
-**Important continuity with S2E06:** mediated performance evidence is not inherently exclusionary. In S2E06 Chisato used video to calibrate the juniors toward a harder but shared choreography goal. S2E09 proves that the same evidentiary category can support a different governance inference. The ethical question is not whether the gap exists; it is **what authority the gap is granted**.
-
-**Hidden-stake escalation:** Sumire separately confronts Keke about the result condition and being taken back to Shanghai. Keke does not deny the stake, but resists disclosure because she wants to sing happily with everyone rather than make their school-idol activity a rescue mission for her. The motive protection is real. So is its cost: Sumire becomes the sole additional carrier of a stake that can alter roster decisions.
-
-**Five-member proposal:** after Wien's result-backed threat, Sumire proposes that the Tokyo regional be performed by only the five second-years. She explicitly frames this as a way to beat Wien and invokes rules that permit current members not to appear. The proposal therefore combines valid performance evidence with asymmetrical personal stakes into a formally available optimization strategy.
-
-**Group-identity objection:** Kanon rejects the proposal categorically: even if the five perform and win, that victory has no meaning if it is achieved by excluding current members; the current group is Liella!. Ren and others likewise question what it would mean for only five to sing. V2.3 does not treat this as evidence denial. The skill gap remains true after the objection.
-
-**Causal status:** this event **demonstrates** the gap, then **enacts** a governance fork. Performance evidence can authorize harder training and differentiated responsibility; it cannot, without a separate legitimate group decision, redefine the current performing subject from nine members to five.
-
-**Constitutive-goal distinction:** the episode is stronger than “friendship matters more than winning.” If `Liella!` now refers to the nine-member group, then “maximize the chance that Liella! wins by removing four members” risks changing the referent of the goal. The proposed optimization may improve an output metric while transforming the collective whose output is being optimized.
-
-**Pressure on S2E05 task-contingent participation:** S2E05 established that unequal readiness does not make weaker members optional on a community-facing stage whose job is to represent current Liella!. S2E09 is the ranked stress test. Ranked competition increases the legitimacy of technical calibration, but the episode still refuses the inference that lower-current-skill members are automatically expendable.
-
-**Pressure on transparency doctrine:** Keke's nondisclosure remains intelligible as motive protection, but once the hidden stake helps generate a roster-removal proposal it stops being purely private in effect. The episode is preparing the later distinction that a private fact can become a **governance fact** when it materially changes other members' participation choices.
-
-**Compact synthesis:**
-> The S2E09 skill gap is not a false premise. Chisato's performance evidence is treated as real, and the regional stakes make it relevant. The failure occurs one inference later: Sumire combines that evidence with Keke's hidden result condition and converts a preparation problem into a membership-optimization problem. S2E09 therefore separates **evaluation** from **removability**. A group may acknowledge unequal competence and demand more work without silently turning its weaker current members into interchangeable roster variables.
-
----
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e09-02).
 
 #### `LLS-MD-S2E09-03` - the first-years sing their belonging in order to volunteer their disappearance
 
-**Event class:** `informal_singing` + `musical_demonstration` + `choreography_or_performance_preparation` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Causal envelope:** request to be heard approximately `00:17:22.30`; sung core `00:17:42.65-00:18:02.64`; self-removal and rejection `00:18:07.58-00:19:14.11`; disclosure/relational repair through approximately `00:21:19.54`; nine-member special-training recommitment approximately `00:21:19.54-00:22:03.02`.  
-**Participants:** Kinako, Mei, Shiki and Natsumi as first-year sung-message performers/self-removal authors; Sumire as intended listener and prior removal proposer; Keke and the remaining seniors as collective-governance participants; Chisato as final training authority.
-
-**Pre-event state:** the juniors know that the seniors are worried about winning and know they are the less-experienced cohort. They do not yet possess the complete private information architecture behind Sumire's proposal. Their prior Season-2 history nevertheless gives them genuine agency, strong cohort solidarity and repeated experience of measuring themselves against seniors.
-
-**Voluntary origin:** the four first-years discuss the problem themselves and choose to approach Sumire. This is not an externally scripted withdrawal. Their decision is sincere, collective and motivated by concern for the seniors' year-long effort, the school's expectations and the desire to improve Liella!'s chance of victory.
-
-**Performance before proposition:** they do not begin with the roster statement. They tell Sumire `聴いてほしいっす`, coordinate themselves physically, and sing. Corrected Japanese marks the core only as `(歌声)` across approximately 19.99 seconds. Retained frames show the four members clustered together, repeatedly hand-linked and visibly participating in the sung act. V2.3 does not invent a title, lyric transcription, harmony structure or individual vocal allocation beyond this source support.
-
-**Acoustic transition:** a fresh 100 ms mono-downmix check places the pre-song setup at roughly `-56.8 dBFS` median and the sung interval at roughly `-22.8 dBFS`, an approximately **34 dB median rise**. This is used only to establish a pronounced low-energy threshold into the sung message. It is not evidence for timbre, orchestration or emotion.
-
-**Speech after song:** the juniors then explain that they have sent their feelings to Sumire and announce `だから 次のステージには立たない`, asking the second-years to stand at the Tokyo regional and show them a win. The order matters. The song is not a consolation after withdrawal; it is the medium through which they authenticate the seriousness of the withdrawal.
-
-**Formal contradiction:** that authenticity is precisely why the performance undercuts their proposal. The people volunteering to vanish from the next stage have just demonstrated a shared capacity and desire to communicate as Liella! participants. **Performance becomes evidence of the value being sacrificed.** Abstract roster mathematics cannot make that cost perceptible in the same way.
-
-**Sumire reversal:** Sumire immediately refuses. She invokes the juniors' morning-to-night daily practice and the fact that they have worked so that everyone can rejoice together. The first-years correctly notice that this contradicts Sumire's own earlier five-member proposal. The contradiction is diagnostic: removal was easier to formulate when Sumire imagined herself unilaterally absorbing responsibility than when the intended beneficiaries enact the same sacrificial logic themselves.
-
-**Keke's performance rule:** Keke resolves the membership proposition in explicitly musical terms: `９人でいいんですよ`, `大切なのは 全員で歌うことデス`, and `みんなで / 最高のステージにする`. Membership is not merely an administrative roster count. It is defined through common performance authorship.
-
-**Disclosure threshold:** Sumire's protective strategy then collapses into enough disclosure for the group to understand the hidden Keke stake. This does not establish a rule that every private fact must always be public. It **REVISES/BOUNDS** the earlier transparency doctrine: once a hidden condition is materially changing who may perform and why others are volunteering sacrifice, enough of the condition must become shareable for collective agency to be informed.
-
-**Consent after information:** the repair does not lower the competitive target. Chisato produces a new special-training plan for nine-member Tokyo-regional participation, asks the first-years `覚悟はいい？`, and begins `今日から特訓開始するよ`. The semantic endpoint is `この９人で勝つために`. The affected cohort is therefore asked to consent not to exclusion but to **higher shared effort under disclosed stakes**.
-
-**Causal status:** the sung message **demonstrates** commitment and **enacts** the contradiction that breaks the exclusion chain. It does what ordinary debate could not: it makes Sumire encounter the juniors as an already coordinated performance subject at the exact moment they ask to cease being one on the ranked stage.
-
-**Consent-model consequence:** S2E05 showed sincere choice inside an externally manipulated environment. S2E09 shows another failure mode: sincere choice inside **asymmetric information and internalized hierarchy**. Agency over willingness to sacrifice is real; it does not create automatic authority for the institution to accept the sacrifice.
-
-**Joy/effort consequence for Keke:** `みんなで楽しく歌っていたい` is not an anti-effort doctrine. The episode ends with special training. The protected principle is that competitive urgency should not silently replace everyone's self-authored reason for being there or decide that some current members may disappear for another member's hidden need.
-
-**Compact synthesis:**
-> The first-years' brief unnamed song is S2E09's decisive musical action. They sing together to prove the sincerity of a proposal that they should not sing on the Tokyo stage. That contradiction turns self-removal from an abstract optimization into an embodied loss: Sumire hears the current junior cohort functioning as a performance subject and then hears them volunteer to erase that subject. Keke answers in the same domain—everyone sings, everyone makes the stage—and the group finally converts protective secrecy and selective optimization into informed consent to harder nine-member preparation. The episode does not abolish standards; it changes what unequal standards are allowed to do.
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e09-03).
 
 #### S2E09 claim-transition audit against prior authority
 
-| Earlier claim/state | S2E09 pressure | Transition | Current formulation |
-|---|---|---|---|
-| S2E08 `Chance Way` is a competitive strategy whose formal result remains sealed | opening recap confirms district advancement to the Tokyo regional | **STRENGTHEN / RESOLVE RESULT** | the stage was institutionally sufficient to advance; the source does not establish that its relational dramaturgy, location, technical execution or any single factor caused the vote |
-| S2E03 competition is serious but does not totalize performance value | Sunny Passion falls to Wien; Wien's solo hierarchy becomes result-backed; Sumire seeks five-member optimization | **STRENGTHEN / STRESS-TEST** | competition is urgent and finite, but result pressure still does not receive automatic authority to redefine current group membership |
-| S2E06 mediated performance evidence can support legitimate harder calibration | S2E09 footage demonstrates a real junior gap, then becomes part of a five-member optimization argument | **REVISE / EXPAND** | evidence is not self-governing: the same diagnostic fact can support calibrated development or exclusion depending on the normative inference made from it |
-| S2E05 task-contingent participation allows unequal preparation without weaker-member erasure on a representative stage | Tokyo regional makes ranked optimization materially more attractive | **STRENGTHEN / GENERALIZE** | ranked stakes expand the legitimate role of technical evaluation, but current membership remains a constraint on unilateral roster optimization rather than a disposable input |
-| S2E05 sincere choice can be causally contaminated by a manipulated choice environment | first-years independently and sincerely volunteer self-removal without an external manipulator scripting the decision | **REVISE / EXPAND** | voluntariness alone is insufficient: asymmetric information and internalized hierarchy can also generate sincere exclusionary choices |
-| S2E06 juniors reclaim a manipulated separate-practice context and reassert common Liella! identity | the same cohort later offers to remove itself from the ranked stage for the group's result | **STRENGTHEN BOUNDARY** | identity commitment can coexist with self-sacrifice; saying “we are Liella!” does not prevent members from reasoning that Liella! may be better served by their absence |
-| Frozen S1 / prior S2: Keke protects group motive by compartmentalizing her result burden | Sumire carries the hidden stake alone and uses it to justify selective participation | **STRENGTHEN / EXPOSE COST** | motive protection is coherent, but privacy becomes a governance problem when its effects alter other members' performance rights and reasons for action |
-| Healthy cohesion does not require total prior transparency | enough disclosure becomes necessary only after the hidden stake changes roster decisions and junior sacrifice | **REVISE / BOUND** | privacy remains legitimate; **governance-relevant effects** create a disclosure threshold when informed collective choice is otherwise impossible |
-| S2E03 Sumire articulates anti-removability after Kinako's failure counterfactual | Sumire herself proposes removability under a much higher personal/competitive stake, then rejects it when juniors enact the same logic | **REVISE / DEEPEN** | anti-removability is not effortless doctrine; S2E09 shows Sumire can violate it protectively, then recover it when the cost becomes embodied and relationally immediate |
-| Keke values joyful collective singing | final response is not lower effort but consented special training `この９人で勝つために` | **STRENGTHEN / CLARIFY** | joy/collectivity is compatible with severe preparation; the contested issue is imposed motive and removability, not difficulty itself |
-| Wien's earlier victory demonstrates competence and talent hierarchy | Sunny Passion defeat and direct `本当の歌` challenge give the hierarchy stronger result authority | **STRENGTHEN, KEEP OPEN** | Wien is a credible elite benchmark; rank does not yet prove her aesthetic definition or explain the complete basis of her superiority |
-
-**Frozen checkpoint/model-ledger impact:** **no mutation required.** Canonical V2.2 S2E09 already contains the district advancement, Sunny Passion defeat, Wien challenge, junior-gap evaluation, Keke nondisclosure, Sumire five-member proposal, first-year self-removal, all-nine repair, disclosure threshold and special-training endpoint. V2.3 adds the formal performance mechanisms: **result-backed but non-self-proving aesthetic hierarchy; performance evidence as calibration-versus-removal fork; constitutive membership as a constraint on optimization; the first-year song as embodied proof of the value being sacrificed; and consent evaluated through information architecture rather than voluntariness alone.** Frozen Season-1 and Season-2 checkpoints remain untouched; no rewrite of the four model-facing ledgers is required.
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation).
 
 #### Open musical/performance questions after S2E09
 
-1. The Tokyo-regional result and the actual S2E10 competition performance remain SEALED.
-2. Wien's complete `本当の歌` criteria, deeper motive and exact performance-form comparison against Liella! remain OPEN.
-3. The unnamed first-year sung message has no source-grounded title or lyric transcription in corrected Japanese; singer-by-line allocation, harmony and arrangement remain OPEN.
-4. Whether the first-year skill gap narrows enough for the regional stage remains OPEN; S2E09 establishes a training commitment, not its technical result.
-5. Whether Keke's disclosed Shanghai/result condition changes other members' future motives in precisely the way she feared remains OPEN.
-6. Whether Sumire's recovered anti-removability rule survives another higher-stakes optimization problem remains OPEN.
-7. Whether the S2E09 information-governance correction becomes a stable group norm remains OPEN.
-8. No S2E10+ evidence is admitted to resolve these questions during this backfill.
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation).
 
 #### S2E09 compact episode musical synthesis
 
-> **S2E09 turns performance evidence into a governance stress test. `Chance Way` gains a formal consequence—Liella! advances—but Sunny Passion's defeat proves that even the strongest benchmark can disappear from the bracket, while Wien's direct `本当の歌` challenge makes her selection-oriented hierarchy result-backed without making it philosophically self-proving. Inside Liella!, Chisato's footage review establishes a real first-/second-year gap and correctly distinguishes being able to perform from being able to win. The crisis begins when that valid diagnostic fact is combined with Keke's hidden Shanghai stake and converted into Sumire's five-member optimization proposal. The juniors then reproduce the logic voluntarily. Their answer to Sumire is musical before it is verbal: four first-years ask her to listen, sing together across a pronounced acoustic threshold, and only then say they will leave the next stage. The performance makes their own proposed absence legible as loss. Keke answers with an explicit all-nine/all-sing doctrine, the hidden stake becomes sufficiently disclosed for informed choice, and Chisato converts the repair into harder special training `この９人で勝つために`. Unequal competence remains real; what changes is its jurisdiction. It may calibrate preparation. It may not silently decide who still counts as Liella!.**
-
+Current analysis: [Music Volume02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s2e09-current-gpt-audit-reconciliation).
 
 ### S2E10 - cross-year authorship, competing song ontologies and ranked nine-member enactment
 

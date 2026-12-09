@@ -4,7 +4,7 @@ artifact_type: ledger
 artifact_role: MUSICAL_DRAMATURGY_LEDGER_PHYSICAL_CONTINUATION
 generation: V2.4
 status: active_provisional
-source_boundary: S1E01-S2E08
+source_boundary: S1E01-S2E09
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,7 +14,7 @@ logical_entrypoint: LLS_MUSICAL_DRAMATURGY_LEDGER.md
 
 # Musical dramaturgy ledger — Volume02
 
-This is the physical continuation of the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). The two files form one logical cumulative home. This part contains the complete accepted S2E04 through S2E08 event analyses; it introduces no separate claim system or analytical responsibility. Original readings and earlier entries retain their history. Its current corrections are attributable to the S2E04–S2E08 audit/reconciliations and the same claim register.
+This is the physical continuation of the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). The two files form one logical cumulative home. This part contains the complete accepted S2E04 through S2E09 event analyses; it introduces no separate claim system or analytical responsibility. Original readings and earlier entries retain their history. Its current corrections are attributable to the S2E04–S2E09 audit/reconciliations and the same claim register.
 
 <a id="s2e04-musical-dramaturgy"></a>
 
@@ -1252,3 +1252,119 @@ E0003–0021/L28–46 and the recap pictures connect Ren's composing obligation,
 The later report resolves whether the song has been completed byE8. It preserves E7's already accepted adopted lyric/composition undertaking and renewed piano engagement without retroactively making every E7 instant an identified completed song. The stated relation between closeness and finishing is part of the recap account; isolated private cause, arrangement authorship, exact session, tune identity and handoff/submission remain unknown. The program's real composition/arrangement credit has a different scope from fictional Ren's task.
 
 The musical consequence is a new stated starting condition for the preliminary planning, rather than a demonstrated durable cure. Warm retrospective scoring may frame the report positively; neither that score nor later genre supplies a psychological diagnosis. Stage choice, the final performance and Tokyo advancement retain their own evidence and cannot date the earlier finishing act.
+
+
+<a id="s2e09-current-gpt-audit-reconciliation"></a>
+
+### S2E09 — performance evidence, the proposed five and an addressed offer
+
+**Status:** accepted after actual whole distinct criticism, same-C successor readback, and six exact terminal repairs verified by independent readback and root disposition; exposed audit/reconciliation, horizon S1E01–S2E09. Canonical application and publication remain separate. [Episode account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E09_GPT_AUDIT_RECONCILIATION_V2_4.md) and [source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note) define identity, attribution, clocks and limits. Main retains the three original event IDs and routes. The complete OP and ED now have positive M2 formal accounts; the original M3 preparation and shrine obligations retain their full connected context.
+
+#### Episode musical thesis
+
+E9 asks what performance evidence lets people conclude about one another. Sunny Passion can report being overwhelmed, Chisato can use footage to question readiness, and juniors can make their participation perceptible by singing to Sumire. These three occasions carry different authority. The first gives Wien’s challenge competitive weight. The second makes harder preparation credible. The third lets the people whose places are being discussed address the proposer directly. The juniors’ subsequent words specify the sacrifice. Sumire’s answer cites their work, and Keke affirms a shared stage. Those are the consequences that give the shrine encounter its M3 significance.
+
+#### Event screen
+
+| Event and source envelope | Treatment |
+|---|---|
+| Recap and public reception, 0–145 s | M1 retrospective presentation, M2 reuse and reception of the earlier stage. Sumire’s narration, school broadcast, social recognition and the discovery of an absent rival have different speakers and audiences. |
+| Complete *WE WILL!!*, with setup/return at 140–244 s | M1 recurrent opening, M2 formal comparison. The complete interior is now described by the bounded observer. |
+| Defeat testimony and later direct challenge | `LLS-MD-S2E09-01`, M2 in E9. The reported prior competition changed the duo’s state. The complete judged performance is unavailable. |
+| Players, cohort diagnosis, first menu and roster dispute | `LLS-MD-S2E09-02`, M2 diagnostic replay within an M3 decision sequence. Separate evaluation, interpretation, preparation, objection and proposal. |
+| Junior deliberation, shrine performance and consequences | `LLS-MD-S2E09-03`, M3 whole encounter. Include approach, sung interior, spoken offer, refusal, Keke’s answer, disclosure, embrace and later mobilization. |
+| Group call and complete *追いかける夢の先で* | M2 for the performed commitment and formal comparison, M1 for conventional ending placement. The transition overlap is counted once. |
+| Other scene sounds | G9 `EV-02/05/07/09/11/14/15` support situated changes in score or perspective. `EV-10/12` support episodes of exposed sound at bounded fidelity. Raw E0201/L00219, E0294/L00312 and E0422/L00440 are transition markers with no unique instrument, reprise or source established by the marks. `EV-17` lies outside the narrative horizon. |
+
+#### Recap and complete opening
+
+The recap uses Sumire’s narration and earlier performance pictures, including changing formations and paired contacts. G9 reports a bright string/piano-like accompaniment. Kokono’s broadcast and individual posts then redistribute attention from the group picture to schoolmates and particular members. The post counts are evidence of displayed social reception. The spectator’s expression and the pictured camera views do not establish a voter response or the source of a transmitted feed. Keke’s missing-champions report interrupts the celebration. The regular opening enters while the question is unresolved. [NS0027/17.851, NS0032/22.689, NS0034/25.108, NS0037, NS0054, NS0065. G9 `EV-01–03`.]
+
+The following approximate **source seconds** come from the whole and focused PART01 encounter. Its first utterance enters mid-sentence. Voice density and instrument descriptions are listening impressions.
+
+| Source seconds | Audible development and pictured context |
+|---|---|
+| 140–145 | Keke’s urgent report, a short surprised response and brief relative quiet lead into running figures and the opening attack. |
+| 145–156 | A thick ensemble hook enters almost immediately over a driving band sound. Running figures, light on steps and the costumed group open into the title. |
+| 156–167 | A riff and three repeated calls bridge the title, plaza formation and brief club-board picture. |
+| 167–189 | The texture clears for changing foreground phrases. There are local returns to thicker blend and a particularly exposed, lighter accompaniment near 184–185 s before the sound builds again. The pictures move among small groups and individuals. |
+| 189–205 | Shorter exchanges quicken across the readiness/start material. Rising voice and accompaniment and a brief instrumental lift lead to the refrain. |
+| 205–230 | Denser ensemble sound returns. Short foreground emphases remain audible within it. Paired and individual pictures give way to the final joined declaration. The observer revised confidence downward on some thickly mixed lyric syllables. The raw written lyric remains the textual witness. |
+| 229–235 | The sung close gives way to a short, sharply articulated instrumental cadence over the final group pose. |
+| 235–244 | Chisato wonders what happened, Sumire raises elimination, and Keke objects. The episode title appears during the return to the interrupted discussion. |
+
+The printed opening credit gives *WE WILL!!*, Liella! and nine character/CV entries, with lyrics by 宮嶋淳子, composition by Motokiyo and arrangement by 山下洋介. Collective language and the alternation of smaller foregrounds with ensemble passages make an episode-local comparison possible. The regular opening format also explains its placement. Camera focus, cast list and changing vocal color do not identify a phrase owner. [NS0147/210.000. G9 §2.2. PART01.]
+
+<a id="lls-md-s2e09-01"></a>
+
+#### `LLS-MD-S2E09-01` — existing defeat-testimony / mediated Wien evidence / direct challenge entry
+
+**Class and significance:** `audition_or_evaluation` + `hybrid`, M2. The earlier qualifier is reported. E9 presents its effects through the duo, an article, a short representation and a subsequent challenge to Kanon.
+
+The duo’s mediated greeting gives way to their account of the person who performed after them. G9 reports a brief low, resonant impression around 05:22–05:26, without a distinguishable winning melody. Yuna’s warning falters, then brightens as she frames it as advice. Their generosity also has a local aftermath among the children. Later, a word addressed to Kanon from a higher position on the steps leads to Wien’s promise to teach “real song.” G9 reports a sparse sound field and a right-weighted entrance. The juxtaposition gives the promise credibility as a competitive challenge. It leaves the precise musical criterion unarticulated. Neither the position of an image nor the balance of the mix fixes a physical sound-source location. [O9 L261–289, L341–359. G9 `EV-04/05/10`, `CL-01/04`. Music Main L4936–4960.]
+
+<a id="lls-md-s2e09-02"></a>
+
+#### `LLS-MD-S2E09-02` — existing performance-review / five-person proposal entry
+
+**Class and significance:** `audition_or_evaluation` + `choreography_or_performance_preparation` + `hybrid`. M2 for the replay as diagnosis, M3 for the connected decisions.
+
+A performance previously offered to an audience is now reviewed on devices. The phone comparison includes Wien and Liella!. The laptop shows the group. G9 distinguishes no recognizable player soundtrack, although a low difference signal cannot prove a muted player. Chisato’s spoken diagnosis concerns the cohorts. It is her expert assessment, not an independent measurement of execution errors. Kanon points to common steps. Sumire gives the confirmation-seeking execution/winning gloss. Ren anticipates that the juniors will worry; Keke forecasts pushing too hard and finding singing painful. Chisato consults, and Kanon entrusts the menu to Chisato and Keke. In this closed discussion, Sumire also reports that the juniors had themselves spoken of a gap. These are already reasons to review training before Sumire advances a roster argument. [NS0295, NS0314. G9 `EV-06/08`, `CUE-0172–0190`.]
+
+At the first rooftop entrance Chisato holds sheets in NS0444/0445. Keke announces the change. Sumire proposes five. Ren asks whether it is permitted. Sumire reports the ban on adding someone who did not participate in the preliminary and the allowance for an unavoidable vacancy. The juniors can hear that proposal even though they did not attend the closed diagnosis. The bounded hearing puts Kanon’s interruption, Chisato’s five-person objection and Ren’s school-wide purpose in succession. G9 reports thinning before the proposal, a deep dip after it and returning tension. PART03 hears quiet piano/string-like scoring under the later objections. PART04 distinguishes feet, clothes and voices without separately discernible score at the school entrance, followed by street ambience. These observations support local contrasts. They cannot certify G9’s proposed continuous 96.5- or 192.5-second scoreless spans. [PART02–04. G9 `EV-10–12`.]
+
+The consequential change is in what the group will allow a technical judgment to do. Footage supports further practice. Deciding to remove performers requires an additional judgment about whose victory is sought. Chisato herself rejects victory with five and Ren identifies the school’s participation in the end. The technical concern survives their objections. Strategic legality, relative probabilities, numerical workload and the future result stay open. [Music Main L4964–4992.]
+
+<a id="lls-md-s2e09-03"></a>
+
+#### `LLS-MD-S2E09-03` — the first-years sing their belonging in order to volunteer their disappearance
+
+**Class and significance:** `informal_singing` + `musical_demonstration` + `choreography_or_performance_preparation` + `hybrid`, M3 across the connected encounter.
+
+The school instruction to keep preparing precedes the juniors’ street discussion. Their reasons concern the seniors’ effort, the school’s hopes and what might help the group win. They have yet to hear Sumire’s Shanghai explanation. At the shrine, Sumire’s work, her sister’s request and the juniors’ arrival establish an ordinary setting. Kinako asks about Sumire’s clothes, Natsumi says they suit her, and Kinako asks Sumire to listen, establishing a definite addressee. Exposed environmental and movement sounds are part of G9’s account of the approach. Sumire is the listener whom the four address. No picture dates the arrival of every later witness.
+
+The two Japanese singing captions, E0495/L00513 at 1062.65–1078.44 and E0496/L00514 at 1078.44–1082.64, mark singing. G9 hears *la*-like material: a short opening near 17:43, a breath-like break around 17:47, a longer, fuller span, and a held close around 18:02. It distinguishes no instrumental backing. “Apparently unaccompanied group vocalise” is warranted at that fidelity. Rounded low-band energy, spectral peaks and a phrase-average level difference cannot establish four independent parts, a precisely shared breath or continuous crescendo. G9’s C-major-like close is a plausible hearing with reported C/E/G components. A definitive voicing, borrowed harmonic function and exact acoustic bounds remain open. The rubi `おも` belongs with the ensuing statement of feelings. It is no sung word.
+
+The inward group, sampled links, later joined outward line and bow give the address a visible change of form. NS0630 shows all three neighboring links. Every intervening clasp or release and its relation to a sound remain unverified. Kinako says the four have sent their feelings. The linked relay specifies withdrawal and asks to see the seniors win. G9 reports a return to movement and speech, piano-like scoring around Sumire’s response, and a forceful refusal. The demonstration matters because the proposed absence now has four identifiable authors and a listener who knows their work. A song-alone psychological switch would lose the work done by the words and the reply.
+
+After Keke’s nine-person answer, Sumire says she wants to see all three school-idol years through with Keke and presents the tiara. When the juniors ask what Shanghai means, she says that if they cannot win or leave a result, Keke will be taken back. Her earlier question about whether the condition still applies and her inference from the previous reprieve leave the exact family terms independently unestablished. G9 reports expanding accompaniment through the embrace, a swell near the first `大嫌い`, then recession toward `大嫌いで… 大好きデス`. Sumire’s protest is distinct from Keke’s complaint. The proposed stage has already been challenged and refused. Disclosure gives the gathered group access to Sumire’s reasons. It does not settle a family contract or confer retrospective consent. The next preparation includes all nine. [Music Main L4996–5030. G9 `EV-12–15`, `CL-06/07`. NS0616, NS0624, NS0630, NS0661, NS0677, NS0709. PART05 opening.]
+
+#### Closing preparation, call and complete ending
+
+The closing sequence starts with Ren’s question behind the tree at E0576/L00594, source 1279.54 s. Kanon calls on Chisato. Chisato responds. PART05 reports the quiet cue at the shrine subsiding across the transition. Chisato presents the sheets at practice, Natsumi exclaims, Shiki comments on the quantity and Sumire and Keke tease. E0588/L00606 captions `(２人)フフッ｡`; G9 identifies Keke and Sumire, while PART05 hears laughter without securely assigning it. Chisato asks the juniors about readiness. Kanon declares the start and purpose and leads the later call. E0594/L00612 writes `(一同)スーパースタート！`; G9 uses that rendering and PART05 heard `スーパー、スター！`. The performed final syllables and individual voice count remain open. This performed collective commitment merits M2. The two-finger signs in NS0739 point around an opening. The overhead sample is 1318.567 s, while the collective caption boundary is 1318.58. Their proximity cannot establish a palm stack, a footfall synchronized to a particular syllable or nine separately audible voices.
+
+The café picture at NS0259 associates an orange-rimmed star badge with the bag by Sumire’s chair. In NS0742 the matching badge sits on the bag neighboring the charm-bearing one. NS0746 shows the horned figure with a looped, knotted-looking cord. An ordinary tied attachment is compatible with these pictures; recurrence and a knot do not establish repair, ownership or a route between wearers. [NS0259/395.395, NS0742/1322.321, NS0746/1326.000.]
+
+| Portion | Formal account |
+|---|---|
+| Declaration through bag insert, approximately 1310–1328 s | Both reports distinguish a high, light bridge, rhythmic thickening, call, instrumental continuation over the bags and a sung entrance. PART05 hears bell-like sound near the end of Kanon’s statement and a drum/full-band entrance around her breath and call, approximately 1316–1318. G9 locates a preparatory arpeggio around 21:50, a transient near 21:58 and a **sustained** beat/bass entrance around 22:02–03. Preserve these descriptions and their differing criteria for an entrance. The 1323.02 music marker does not time every layer. |
+| Sung beginning and early body, approximately 1328–1363 s | PART05 hears a thinner foreground sing the opening `先に` before its clip ends at 1331.390. G9 describes alternating verse foreground and the returned or overlapping `輝いてるから`. For **1331.390–1363.000**, the auditory account is G9’s. The new listener did not receive this interval. |
+| Later development, approximately 1363–1377 s | PART06 enters during an instrumental link. The shorter exchanges exemplified by `できそうで／できないが／できた時は／嬉しくて` carry across this transition, with their latter part heard after 1363 s before the broader refrain around 1377 s. The observer hears a compact blend with small changes in foreground over a buoyant rhythm, a lift and an exposed connecting vocal sound. Individual café pictures give way to the strawberry. Some initial syllables remained uncertain on rehearing. |
+| First refrain span, approximately 1377–1394 s | Broader sustained sound and lighter response phrases accompany the table sequence. The singing credit appears while Kanon offers food to Chisato. Sumire offers toward Keke, and further neighbor-directed offers extend across the table. The last pictured reaction complicates a reading of a uniform, perfectly completed relay. No uninterrupted path for every fork or morsel is certified. |
+| Return and close, approximately 1395–1415.998 s exclusive | The related refrain melody returns over paired pictures and then sofa portraits in threes. PART06 hears the final vocal sustain end at approximately 1413–1414, with a resolving chord and diminishing tail at the cut. The last native nine-person portrait has raw video PTS 1415956 at time base 1/1000. The final lyric caption, visual cutoff and exact disappearance of residual sound are separate coordinates. |
+
+The E9 ending is *追いかける夢の先で*. Its printed singers are Tang Keke (Liyuu) and Heanna Sumire (ペイトン尚未). The credit gives lyrics by 畑亜貴, composition by 石黒剛 and 常楽寺澪, arrangement by 久保田真悟（Jazzin’park） and string arrangement by 兼松衆. E8 credited four first-years. In E9 the lyric’s `僕は`, the printed pair, the compact audible blend and the nine pictured people each describe a different thing. Changing foreground over shared company gives the episode a fitting formal ending. Routine ending presentation remains a credible explanation of its grammar. No first-ever priority, singer-by-bar allocation, fictional composition decision, precise common key with the shrine song, or permanent relational settlement is required. [NS0775, NS0808. E0596–0633/L00614–00651. G9 `EV-16`, `SP-06`. PART05–06. E8 Music Volume02 L1228–1242.]
+
+#### S2E09 claim-transition audit against prior authority
+
+E8 already established advancement, school participation and the distinction between effective representation and isolated voter causation. E9 gives that result consequences for the school and rival field. The school’s stake can motivate a junior offer of absence even as Ren uses the school’s stake to argue for common rejoicing. Mediated footage can support differentiated preparation, and the juniors can use performance on their own initiative to make a proposed loss of participation intelligible. The enduring effects of the viewer address, future junior technical authorship and Ren’s compositional agency under pressure remain open.
+
+#### Open musical/performance questions after S2E09
+
+Wien’s winning device and full criteria, technical improvement under the new training, the Tokyo result, the shrine song’s title or lexical text, exact vocal parts in the shrine and ending, and any fictional authorship of those arrangements remain open. Approximate heard textures and a positive account of the ending cadence can be retained now. An exact acoustic endpoint, note-to-person assignment, isolated soundtrack or beat-to-contact claim would require different evidence.
+
+#### S2E09 compact episode musical synthesis
+
+The opening lets a nine-person presentation interrupt an unresolved question about a defeated champion. Two replays then make past performance available for scrutiny. At the shrine, the juniors use performing together to address the person who proposed that they stand aside. Sumire’s refusal and Keke’s answer restore a nine-person aim before the personal stake becomes public. A collective call carries that aim into an ending with two credited singers and nine pictured members. Each change in musical form matters without measuring the group’s competitive chances.
+
+#### Distinct inherited musical forward conditions
+
+| Accepted antecedent | E9 consequence and remaining test |
+|---|---|
+| Viewer address and the junction strategy, E8 Music Volume02 L1190 | Public reception and acknowledgment of advancement do not isolate the invitation’s effect on viewers or its lasting effect on relations among competition, audience and place. |
+| Ren’s ongoing composition, E8 Music Volume02 L1191 | E8 reported completion of a song. E9 replay, ending production credits and a shared menu task supply no new evidence of Ren composing under sustained pressure, delivering another piece or controlling its arrangement. |
+
+
+#### Historical mixed-track measurements
+
+O9 reports 100 ms mixed-track RMS windows: setup 1042.30–1057.18 s, median −59.82 dBFS; its designated song window 1062.65–1087.58 s, median −25.83 dBFS. The two written singing events instead end at1082.64 s; the numerical window includes4.94 s after them and the setup ends5.47 s before them. Old Music L5009 separately reports a100 ms mono-downmix check of approximately−56.8/−22.8 dBFS, about34 dB apart, without stating both numerical time bounds there. These are attributed historical recipes/results, not a fresh reproduction or an established explanation of their approximately3 dB offset. Retain the contrast at each declared scope. It cannot certify silence, backing, timbre, emotional state, exact onset or a pure vocal level. G9's scene-specific listening gives the positive coarse vocalise/score account above. Its low-band ratios, spectral/F0 estimates, stereo correlation and side-channel floors do not independently certify exact parts, key, dry speech, physical direction or a long universal absence of score.
