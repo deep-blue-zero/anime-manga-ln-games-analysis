@@ -905,3 +905,6 @@ The accepted S2E08 continuation is [Volume05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLA
 
 
 The accepted S2E09 continuation is [Volume05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e09-accepted-source-specific-records), `LLS-CR-2094`–`LLS-CR-2175`. Its 82 bounded decisions preserve the same eight columns and global sequence. The current census is 2202 physical / 2175 unique / 231 exact-primary OPEN / 1944 non-OPEN, preserving27 legacy duplicates. Earlier Main/Volumes02–04 and E7/E8 rows remain byte-preserved. [Source and critical scope](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note).
+
+
+The accepted S2E10 continuation is [Volume05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e10-accepted-source-specific-records), `LLS-CR-2176`–`LLS-CR-2233`. The 58 decisions continue the shared eight-column register. The current census is 2260 physical / 2233 unique / 242 exact-primary OPEN / 1991 non-OPEN, including 27 legacy duplicate residuals. [Source and critical scope](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e10-source-note).
