@@ -4,14 +4,14 @@ artifact_type: deep_reading
 scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion. Current textual scope additionally includes the bounded, independently reviewed Source Lock 1.3 revision 93 additions analyzed on 2026-12-05 and integrated on 2026-12-06; the preceding revision 88 recorded scopes and OPEN Gate E remain unchanged."
 historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Rinami complete character bundle (210 source objects / 6,057 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 predecessor_individual_gate_e: OPEN
 source_revision: 88
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[RINAMI]
@@ -38,13 +38,13 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIM
 
 # GKM CORE 08 — HIMESAKI RINAMI / 姫崎莉波
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_08_HIMESAKI_RINAMI.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_08_HIMESAKI_RINAMI.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="rinami-four-supports"></a>
 
 ## What care looks like when Rinami has a choice
 
-A study question draws an ordinary habit out of someone who already seems accomplished. Mao names the routine and volunteers to try it. In a different conversation Rinami can admire a spectacular exit while wanting the opposite for her own career. Her beach warning returns Mao’s offered protection to its source. When she tells China about a graduated senior, she acknowledges what she once needed herself. These encounters make a lasting career and closeness with other people compatible with her professional ambition. [Four original exchanges](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) · [The longer professional and personal history](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md).
+A study question draws an ordinary habit out of someone who already seems accomplished. Mao names the routine and volunteers to try it. In a different conversation Rinami can admire a spectacular exit while wanting the opposite for her own career. Her beach warning returns Mao’s offered protection to its source. When she tells China about a graduated senior, she acknowledges what she once needed herself. These encounters make a lasting career and closeness with other people compatible with her professional ambition. [Four original exchanges](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) · [The longer professional and personal history](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_ORDINARY_LIFE_DRAFT.md).
 ## Phase 3 source-facing character deep reading
 
 > **Current source-boundary clarification — 2026-12-05.** Earlier dated exceptions that refer to `source_boundary` and its carried-forward statement that audiovisual evidence had not yet been inspected describe the original value now preserved as `historical_source_boundary`. The current `source_boundary` governs the separately dated admitted textual and recorded additions. Each linked recording retains its own inspection limits; this clarification does not certify universal audiovisual completion.
@@ -839,7 +839,7 @@ The complete supplementary wording of **重なる夜空の痕跡に** makes laye
 
 Dear003 preserves the sincerity of earlier labor even when a presentation is corrected. Dear027 distinguishes inward competitive desire from outward togetherness and retains a changed ending without a changed earlier result. Dear031’s willingness to learn from Gekka defeats a hypothetical refusal of all comparison; Rinami’s reading of Gekka’s precise care is her appraisal, not new performance measurement. Support2-0013 supplies a long-career ideal, not lifetime completion. Venus, the companion, addressee and any allocation of parenthesized words to singers remain OPEN.
 
-[重なる夜空の痕跡に — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
+[重なる夜空の痕跡に — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
 
 # 18. `Campus mode!!`: inheritance without submission to the producer's image
 
@@ -1243,7 +1243,7 @@ This index implements GKM-SAA-104 and GKM-SAA-108 for Rinami, together with her 
 | Support 2-0031 | not re-read | Ume, Rinami and Saki's drink (CSL: relays Ume's admiration to Saki) | indexed only, not yet integrated | S02b §7 | Phase 5 — Series 2 Part 026–050 |
 | Support 2-0041 | not re-read | Saki and Rinami, sister separation anxiety | indexed only, not yet integrated | S02b §17 | Phase 5 — Series 2 Part 026–050 |
 | Support 2-0060 | not re-read | Hiro and Rinami, ordinary firsts | indexed only, not yet integrated | S02c §9 | Phase 5 — Series 2 Part 051–074 |
-| Support 3-0006 part 03 (Q708, 2026-12-03) | `adv_csprt-3-0006_03.txt` L30–142 | China chooses Rinami as an idol model and compares her to Sena. Rinami replies outwardly and then resolves inwardly to try. | §22, received C4 support | S03a §8 | [December 3 character-state ledger](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER.md#manifest-41-support-state-distinctions--2026-12-03) |
+| Support 3-0006 part 03 (Q708, 2026-12-03) | `adv_csprt-3-0006_03.txt` L30–142 | China chooses Rinami as an idol model and compares her to Sena. Rinami replies outwardly and then resolves inwardly to try. | §22, received C4 support | S03a §8 | [December 3 character-state ledger](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER_ORDINARY_LIFE_DRAFT.md#manifest-41-support-state-distinctions--2026-12-03) |
 | Support 3-0024 part 03 (Q715, 2026-12-03) | `adv_csprt-3-0024_03.txt` L44–141 | Questions a possible cause, offers a joint hardship-aid search and separately responds to Sena | §22, received C4 support | S03a §26 | Own Q715 in Manifest 49/C |
 | Support 3-0034 | not re-read | Mao and Rinami, laundry, tea and craft | indexed only, not yet integrated | S03b §10 | Phase 5 — Series 3 Part 026–050 |
 | Support 3-0034 part 03 (December 9 written addition) | `adv_csprt-3-0034_03.txt` M008–011 L62–87, M014–020 L113–153 | Rinami asks about matching the embroidered cat and accepts Mao’s offer of instruction. | §5 | S03b §10 | Phase 5 — Series 3 Part 026–050 |
@@ -1325,7 +1325,7 @@ Recommended routing:
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
+The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
 
 ### Rinami makes a career decision through the work she has already done
 
@@ -1339,7 +1339,7 @@ Rinami treats three years of acting as an idol as evidence about what she wants.
 
 ### Rinami teaches a professional craft and receives a peer's answer
 
-During the beach shoot, Temari realizes that her precise description has left out her immediate enjoyment. Rinami models a reaction directed to the viewer and Temari follows it. Afterward, Rinami recalls that her former unit partners quit and asks Temari about quitting. Temari gives her own answer, `でも、アイドル、好きだから`, and asks Rinami whether she feels the same. Rinami agrees. `adv_csprt-3-0106_01.txt` L76–152, `adv_csprt-3-0106_02.txt` L110–164 and `adv_csprt-3-0106_03.txt` L93–159. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md).
+During the beach shoot, Temari realizes that her precise description has left out her immediate enjoyment. Rinami models a reaction directed to the viewer and Temari follows it. Afterward, Rinami recalls that her former unit partners quit and asks Temari about quitting. Temari gives her own answer, `でも、アイドル、好きだから`, and asks Rinami whether she feels the same. Rinami agrees. `adv_csprt-3-0106_01.txt` L76–152, `adv_csprt-3-0106_02.txt` L110–164 and `adv_csprt-3-0106_03.txt` L93–159. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md).
 
 Rinami has a learned reporting method she can teach. The person Rinami helps with the assignment then offers language for Rinami's uncertainty about remaining an idol. Temari's description of her cool image and Rinami's own memories remain perspective-specific. The pauses and delivery need AV inspection.
 

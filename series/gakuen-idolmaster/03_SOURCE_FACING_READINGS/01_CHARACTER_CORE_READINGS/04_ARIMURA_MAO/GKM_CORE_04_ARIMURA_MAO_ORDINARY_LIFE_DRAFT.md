@@ -3,11 +3,11 @@ series: GKM
 artifact_type: source_facing_character_core
 scope: CHARACTER_04_ARIMURA_MAO
 generation: V2
-status: draft_noncurrent
+status: active_provisional
 source_boundary: GAKUMAS V2 Source Lock 1.0; Mao-owned textual corpus plus already-canonical shared/U1 institutional evidence; no Mao audiovisual performance analysis
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 document_id: GKM_CORE_04_ARIMURA_MAO
 project: Gakuen Idolmaster V2 Full-Corpus Synthesis
 phase: 3
@@ -33,13 +33,13 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARI
 
 # GKM CORE 04 — ARIMURA MAO / 有村麻央
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_04_ARIMURA_MAO.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_04_ARIMURA_MAO.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="mao-school-film-and-fever"></a>
 
 ## When someone else tells Mao who she is
 
-Mao willingly abandons Rinami’s camera schedule to help a younger student outside her course. Rinami gets the last word on princehood. With Kotone, Mao can specify the food she wants and apologize for ignoring the trainer. Kotone’s assurance draws a wordless sound. These are two ways of receiving a friend’s account of her. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+Mao willingly abandons Rinami’s camera schedule to help a younger student outside her course. Rinami gets the last word on princehood. With Kotone, Mao can specify the food she wants and apologize for ignoring the trainer. Kotone’s assurance draws a wordless sound. These are two ways of receiving a friend’s account of her. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md).
 
 ## What Mao lets a junior do for her · December 7
 
@@ -899,7 +899,7 @@ This lets Mao fail, retrain, change presentation, test repertoire, and build a n
 
 100Pro is not presented as a cartoon villain. It has stronger professional networks and experienced staff. Ryuusei's position—that professional Mao should have professional production—is rational.
 
-**PRESERVE — HSCA-012 source qualification (2026-11-26).** Before Mao enters in Dear 024, Ryuusei tells Sena that he would prefer to avoid the risk to Mao’s debut from entering the heavily covered H.I.F. Sena rebukes him. Mao later asks whether entering 100Pro would cost her the Producer. In Dear 026 the Producer proposes supplying a result that shows he is the best person for her. Mao pledges to win H.I.F. as that result. Ryuusei says people would recognize a win and that 100Pro would gain both the winning idol and the Producer if it happened. His earlier influence on entry or outcome, and whether Mao knew of the remark, remain open. See `adv_dear_amao_024.txt` L176–197 and L241–275, and `adv_dear_amao_026.txt` L211–233 and L249–267. [Written claim revisions](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER.md#dated-living-core-claim-revisions--2026-11-26).
+**PRESERVE — HSCA-012 source qualification (2026-11-26).** Before Mao enters in Dear 024, Ryuusei tells Sena that he would prefer to avoid the risk to Mao’s debut from entering the heavily covered H.I.F. Sena rebukes him. Mao later asks whether entering 100Pro would cost her the Producer. In Dear 026 the Producer proposes supplying a result that shows he is the best person for her. Mao pledges to win H.I.F. as that result. Ryuusei says people would recognize a win and that 100Pro would gain both the winning idol and the Producer if it happened. His earlier influence on entry or outcome, and whether Mao knew of the remark, remain open. See `adv_dear_amao_024.txt` L176–197 and L241–275, and `adv_dear_amao_026.txt` L211–233 and L249–267. [Written claim revisions](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER_ORDINARY_LIFE_DRAFT.md#dated-living-core-claim-revisions--2026-11-26).
 
 Mao's refusal is therefore stronger than a simple critique of commercialization. She already wants professional work. She objects to **professionalization that requires severing the production relation through which her current agency was built**.
 
@@ -1409,7 +1409,7 @@ And the final direction of movement is not toward a stable label but toward `0�
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
+The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
 
 ### Succession changes the title and preserves a personal star
 
@@ -1433,7 +1433,7 @@ The scene makes contract review a distinct form of care during Mao's move toward
 
 ### Temari names the courage in Mao's conduct
 
-Mao privately admits being afraid during the dorm test of courage. Temari feels Mao's hand tremble and asks about the fear. Mao admits it, Temari calls her cool for going first anyway, and the two sing the commercial jingle Temari proposes. `adv_csprt-2-0078_01.txt` L112–155 and `adv_csprt-2-0078_02.txt` L79–182. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md).
+Mao privately admits being afraid during the dorm test of courage. Temari feels Mao's hand tremble and asks about the fear. Mao admits it, Temari calls her cool for going first anyway, and the two sing the commercial jingle Temari proposes. `adv_csprt-2-0078_01.txt` L112–155 and `adv_csprt-2-0078_02.txt` L79–182. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md).
 
 Temari helps articulate and sustain a prince role that can include a visible limitation. The companion Mao is trying to reassure becomes an active participant in the reassurance. Mao asks Temari to keep the fear private. The acknowledgement supports this pair's exchange, with public use of vulnerability still open.
 

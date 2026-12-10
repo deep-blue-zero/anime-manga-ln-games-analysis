@@ -3,10 +3,10 @@ title: "Tsukimura Temari · source and musical editions"
 series: GKM
 generation: V2
 artifact_type: audiovisual_document
-status: draft_noncurrent
-supersedes: []
+status: canonical
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 character: Tsukimura Temari
 source_boundary: "Japanese Source Lock 1.2 revision 88, Mao 023 part 01 at Source Lock 1.3 revision 93, separately registered supplementary sheets for ORDER FAKE and 慟哭のコンチェルト and edition-specific audiovisual evidence"
@@ -16,9 +16,9 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOUR
 
 # Tsukimura Temari · source and musical editions
 
-> **Working successor · December 9.** The [Phase-10 predecessor](14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-[Complete portrait](14_TSUKIMURA_TEMARI.md) · [Cat and festival dialogues](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Earlier guarded dialogues](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) · [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+[Complete portrait](14_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) · [Cat and festival dialogues](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Earlier guarded dialogues](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) · [ORDER FAKE](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
 
 Temari’s own Dear route, Produce alternatives and Unit Story 01 keep separate story states. Mao’s communication 023 part 01 is a revision-93 written witness to peer conduct. Temari’s P0 Q794 and central P1 Q747 add the cat and festival-supplies scenes. In one she expresses delight aloud after her inward excitement. In the other she questions her harsh manner and maintains her refusal. The images show pale, feathered speech panels against a darkened scene in the private turns. In Q794 the focused listener heard resonance, while earlier reports differed. In Q747 the older principal put the change of score around child 39 s and the other listeners around 43–44 s. A one-second authored fade gives no exact audible first note.
 
@@ -62,4 +62,4 @@ The following fifteen files are the earlier musical comparison set. Durations id
 | [叶えたい、ことばかり-(1080p25)](https://www.youtube.com/watch?v=WTrdlgJqqAw) | 246.931 |
 | [4K HDR「雨上がりのアイリス」 (Re;IRIS 花海咲季・藤田ことね・月村手毬 SSR)【学マス⧸学園アイドルマスタ⧸Gakuen idolm@ster MV】-(1080p60)](https://www.youtube.com/watch?v=LVyxMurwkQQ) | 199.459 |
 
-[Source-facing Temari reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI.md) · [Evidence and counterexamples](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX.md) · [Three later recorded supports](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md)
+[Source-facing Temari reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) · [Evidence and counterexamples](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md) · [Three later recorded supports](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md)

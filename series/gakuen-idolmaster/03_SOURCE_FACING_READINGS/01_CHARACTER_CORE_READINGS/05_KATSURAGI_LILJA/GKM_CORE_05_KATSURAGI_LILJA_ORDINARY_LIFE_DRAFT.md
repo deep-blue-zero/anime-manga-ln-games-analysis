@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_KATSURAGI_LILJA_PHASE3_CORE
 character: Katsuragi Lilja / 葛城リーリヤ
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Lilja complete character bundle (210 source objects / 5,791 messages), with legacy V1 used only for claim-revision comparison; audiovisual evidence not yet inspected
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KATSURAGI_LILJA/GKM_CORE_05_KATSURAGI_LILJA.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[LILJA]
@@ -35,13 +35,13 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KAT
 
 # GKM CORE 05 — KATSURAGI LILJA / 葛城リーリヤ
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_05_KATSURAGI_LILJA.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_05_KATSURAGI_LILJA.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="lilja-q658"></a>
 
 ## When Lilja tells a friend to listen
 
-Lilja asks Ume to wait and later says precisely what Ume did wrong. She can object plainly to a friend and still soften when that friend answers. The gap and sampled pictures do not show how a sled was used. The separate race in part 02 has its own written evidence. [The graded objection in Q658](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
+Lilja asks Ume to wait and later says precisely what Ume did wrong. She can object plainly to a friend and still soften when that friend answers. The gap and sampled pictures do not show how a sled was used. The separate race in part 02 has its own written evidence. [The graded objection in Q658](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md)
 
 > **Source-boundary exception — 2026-11-25 (Phase 7 four-event audiovisual integration).** The `source_boundary` in the front matter remains this reading's textual baseline. The dated 2026-11-25 addition in §7.1 (the Event 004 ball-toss game, `adv_event_004_main-04`) also draws on Japanese mixed audio and sampled stills. Heard and seen claims there are limited to the windows reviewed in the four-event perceptual adjudication (section [the coach becomes an opponent](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-coach-becomes-an-opponent)) and establish no wider audiovisual review of Katsuragi Lilja. Earlier dated recorded-evidence passages keep the scope of their own linked records.
 
@@ -288,7 +288,7 @@ The complete supplementary wording of **いつかのわたし** turns quoted imp
 
 A self-promise can allow gradual growth and can demand continued proof. Dear004 and the overlapping inward Communication010 encounter preserve both resolve and the concealment of fragility; these are not two independent incidents. Event012’s costly, inefficient running and the corrective instruction, together with accepted rest in Support3-0083, keep effort governed by method and bodily limits. Support3-0042 preserves Lilja’s own wish before Sumika’s catalytic invitation. Received support remains part of the model. The song’s speaker, quoted discourager, tears and temporal address remain unbound.
 
-[いつかのわたし — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
+[いつかのわたし — complete TEXT reading](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [bounded evidence/falsification receiving](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md) · [three-work receiving and twenty bounded dispositions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md). This dated supplementary TEXT extension preserves the core’s historical source counts, separately guarded AV findings and existing central model; it supplies no new habit or performed observation.
 
 # 6. Fans: from proof of existence to a circuit of courage
 
@@ -1041,7 +1041,7 @@ Recommended routing:
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
+The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
 
 ### Campaign leadership means adjusting a method to another person
 
@@ -1055,7 +1055,7 @@ Lilja learns to accept collaborators' proposals while keeping responsibility for
 
 ### Costume craft develops through trust and control of disclosure
 
-Lilja tells Saki that she started cosplaying after arriving in Japan. She describes making her own costumes and learning makeup from Sumika. She protests when Sumika shows a photo without asking. Lilja describes embodying a character's point of view and considers a future use for that skill in idol work. `adv_csprt-3-0111_02.txt` L6–148 and `adv_csprt-3-0111_03.txt` L11–166. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md).
+Lilja tells Saki that she started cosplaying after arriving in Japan. She describes making her own costumes and learning makeup from Sumika. She protests when Sumika shows a photo without asking. Lilja describes embodying a character's point of view and considers a future use for that skill in idol work. `adv_csprt-3-0111_02.txt` L6–148 and `adv_csprt-3-0111_03.txt` L11–166. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md).
 
 The hobby gives Lilja a setting to practice authoring appearances, with reciprocal craft support and her own boundaries around public disclosure. Saki takes her craft seriously enough to ask for an expert's advice. Lilja is still considering public idol use in this story. The relation between these Halloween preparations and the numbered event is unestablished.
 

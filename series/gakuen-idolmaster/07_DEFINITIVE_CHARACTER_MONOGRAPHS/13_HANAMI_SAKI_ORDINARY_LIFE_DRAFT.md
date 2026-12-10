@@ -5,11 +5,11 @@ subject: Hanami Saki / 花海咲季
 artifact_type: character_monograph
 scope: Hanami Saki through the admitted Dear, Produce, Unit Story, event, support, communication and performance states
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Source Lock 1.3 revision 93 at 38aa158b2709c0602d375b2dc3fc56f1ba8b887e for identified written additions; inherited narrative coordinates and accepted audiovisual claims remain at Source Lock 1.2 revision 88 f8ff5ef7b243f2f7e3b2723def31072874539ca9 and their named recording editions. New catalog performances are excluded from sonic-completion claims."
-supersedes: []
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 source13_receiving_stage: "Bounded written revision after independent textual receiving and principal review; accepted revision 88 performance scope retained; no expanded catalog sonic acceptance"
 source13_audiovisual_scope: "Complete supplementary nazonazo, クロスファイア、Agitato · printed TEXT received 2026-12-07. Performed findings retain their named editions."
@@ -19,7 +19,7 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md"
 
 # Hanami Saki
 
-> **Working successor · December 9.** The [Phase-10 predecessor](13_HANAMI_SAKI.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](13_HANAMI_SAKI.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 Hanami Saki likes being the person others are glad to chase. She studies opponents, cooks for people she wants to keep strong, speaks her own name as if announcing the result in advance, and takes considerable pleasure in doing hard things well. For a long time these pleasures depended on her ability to anticipate that her lead would disappear. As an athlete she could excel quickly in a new field and move on before reaching the same humiliating plateau again. With her younger sister Ume, the lead also meant love, usefulness and a shared future. Idolhood threatens all three at once. Saki's development is a change in the conditions under which she will stay: she can remain in a contest once it has exposed her limits, and can gradually let another person help decide what she might become. Winning still matters. The loss that frightens her most is a world in which nobody with whom she wants to compete has reason to turn back.
 

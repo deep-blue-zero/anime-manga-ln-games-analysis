@@ -4,9 +4,12 @@ series: GKM
 generation: V2
 artifact_type: evidence_matrix
 character: Arimura Mao
-status: canonical
+status: superseded
 source_boundary: "Named Source Lock 1.2 and 1.3 Japanese texts and exact recording editions."
 last_updated: "2026-12-08"
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # Arimura Mao — sources, editions and counterexamples
