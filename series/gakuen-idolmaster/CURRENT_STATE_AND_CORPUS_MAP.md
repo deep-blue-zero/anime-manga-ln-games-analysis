@@ -26,6 +26,10 @@ Analytical input commit `cfa310d1268710d93e4bd9d831382dfa543bb966`. This page is
 
 [Frozen reader map](00_README_AND_CORPUS_MAP.md) · [File inventory](10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_V2_RELEASE_FILE_MANIFEST.json) · [SHA-256 ledger](10_RELEASE_MANIFEST_AND_ARCHIVE/GKM_V2_RELEASE_SHA256.sha256).
 
+## Ordinary-life reconciliation · December 9
+
+`GKM-OL-20261209` used MACRP-R and targeted MACRP-T to trace ordinary-life evidence across all thirteen numbered portraits. Support 2-0080 was read at revision 86, but the fish, curry and paste decisions did not reach Hiro's and Lilja's character records. Thirty-seven successor files cover ten characters. Six more revise the shared ledgers and source-facing readings. A blinded test also exposed a poorly routed statement about Mao's taste in coffee and an ambiguity about who paid Kotone for lunches. Current-authority promotion is blocked pending the separate owner-reviewed governance change required for frozen Phase-10 members. The historical edition remains available through its reader map. [Run scope, ownership and evidence](01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_ORDINARY_LIFE_MACRP_RUN_20261209.md)
+
 <a id="full-series-reading"></a>
 
 ## The full-series reading

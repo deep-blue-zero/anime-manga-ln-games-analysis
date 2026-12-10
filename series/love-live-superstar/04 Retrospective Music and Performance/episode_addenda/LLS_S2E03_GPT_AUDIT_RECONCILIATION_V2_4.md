@@ -1,7 +1,10 @@
 ---
 title: "Love Live! Superstar!! S2E03 — GPT audit and reconciliation"
 episode: S2E03
-status: accepted_analysis
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 semantic_evidence_boundary: S1E01-S2E03
 source_language: ja
 source_media_and_private_execution_records_in_Git: false
