@@ -42,7 +42,7 @@ The item files are committed by digest only (in the manifest). They restate comm
 - **Isolation.** Directory listings showed some reviewers the names of other reviewers' item and coverage files and of their work folders. Each reports that it opened none of them. No reviewer read another reviewer's record, an earlier review or disposition record, or a sealed file. Reviewer 2 left the U11 plan unopened, since it was not listed as an input.
 - **Prior knowledge.** All five report general familiarity with the series. Reviewer 1 recalled where Reinhard first meets Mittermeyer, did not verify it, and did not use it. Reviewer 4 recalled that Hilda never met Kircheis, and reviewer 5 recalled Oberstein's congenital eye condition, his aide Ferner and his reputation as the Kaiser's frankest critic; each verified these in the text before relying on them.
 - **Deviations and reading limits.** None of these changes a disposition. Each is weighed in Section 3.
-  - Reviewer 3 delegated the full reading of 28 of its 41 sections to eight helper subagents of the same model (reading only the common packet, the Kircheis draft and the source text, and writing no files). It read the other 13 sections itself, re-opened the decisive lines for every finding it relied on, and marked the lines it did not re-open (NV). The packet says that a reviewer works in its own context; this delegation departs from that.
+  - Reviewer 3 delegated the full reading of 28 of its 41 sections to eight helper subagents of the same model (reading only the common packet, the Kircheis draft and the source text, and writing no files). It read the other 13 sections itself (five in full, one in full but for a gap without mentions, and seven around mentions only; Section 11), re-opened the decisive lines for every finding it relied on, and marked the lines it did not re-open (NV). The packet says that a reviewer works in its own context; this delegation departs from that.
   - Reviewer 1 had a context reset. It then searched its own session log for two chapter identifiers, to confirm that it had opened them; the log was not used as evidence. It checked G05-GOLDEN L1–84 by search only, and read the three G02 chapters around mentions only.
   - Reviewer 2's context was compacted once. It re-verified every locator afterwards. It did not read the discrimination matrix or the relationship table.
   - Reviewer 4 searched for aliases outside the on-stage scenes. It reports that its search for わ lines is not exhaustive.
@@ -79,12 +79,13 @@ Four cited windows did not show what the review used them for on the principal's
 
 **The rule.** U11 plan, Section 3, as in U8. A fix that would write a released probe's scenario or expected answer into a draft is rejected. A `PROBE_WINDOW_ONLY` fix may only correct or bound a statement that the window shows false or too strong. Where a fix rests partly on a probe window, only what the independent windows support is written.
 
-**The strict reading.** No 0.6 text states a released probe's withheld outcome or scenario-specific answer, for any subject. This covers probes on other subjects whose windows a fix used, such as Annerose's probes U6-1-P07, U6-1-P08 and U6-1-P35. Three things are allowed:
+**The strict reading.** No 0.6 text is to state a released probe's withheld outcome or scenario-specific answer, for any subject. This covers probes on other subjects whose windows a fix used, such as Annerose's probes U6-1-P07, U6-1-P08 and U6-1-P35. Three things are allowed:
 - register forms and role facts that a probe's own conditions give;
 - bounds, counter-evidence and notes in a judging basis, which are not withheld outcomes;
 - a fact attested across several independent windows, which may be written citing only those windows. This is the U8 G3-F03 precedent. It is applied twice here:
   - R4-F01: Hilda never met Kircheis while he lived. This is U9-1-P12's item 5 answer. It is written from M04-C01 §Ⅱ L207 and M02-C02 §Ⅳ L331, and M10-C04 §Ⅰ L115 is not cited.
   - R5-F03: Oberstein seeks no private gain. This answers part of U9-2-P03's item 3 in substance. It is written from three independent viewpoints (M09-C09 §Ⅲ L175; M07-C09 §Ⅰ L33; M09-C04 §Ⅳ L291), and M10-C01 §Ⅴ L311–315 is not cited.
+- A third statement does not keep to the rule: RH-10's R1 clause (R1-F04) restates the withheld answer to U9-1-P03 item 2(i) in general form, without an independent window for the failure part (found in tranche 17; Section 11).
 
 **The check.** A deterministic aid, `tests/u11_review/scripts/probe_window_overlap.py`, lists every locator added in 0.6 that falls on a released probe's window. An added locator is one present in a draft (the four models and the discrimination matrix) and absent from the same file at the base revision, the tranche 14 head `8351162c7c2ea592121d791c79b8dd2e39b66758`. The aid takes the windows from every probe-set file and judge-basis file, and it is not a judgment. The principal read every hit against the probe's withheld field, conditions and judging basis (with `show_overlap.py`), and narrowed the drafts in four passes. The aid has three modes, and each was run on the final drafts:
 
@@ -186,7 +187,7 @@ Severity is the reviewer's. "Accepted" means applied as the reviewer scoped it. 
 | R4-F04 | MATERIAL | Hilda | Accepted (narrowing). The narrator gives his motive at the time as responsibility, and refusal to become like the dissolute emperors (M09-C02 §Ⅴ L451). This supports half of her reading (§Ⅳ L391). Whether he loved her stays UNRESOLVED, and §9 is narrowed |
 | R4-F05 | MATERIAL | Hilda | In part. A new §7 Hilda → Oberstein row: from M03 she sees his influence as a danger and resolves to oppose it if she must (M03-C09 §Ⅳ L325–337), and she discounts a report from Oberstein and Lang alone (M07-C09 §Ⅰ L11). Guard: her restraint toward him in M09 (M09-C06 §Ⅳ L439; P-036's withheld outcome) |
 | R4-F06 | MATERIAL | Hilda | Not applied (guard). Its windows are P-036's withheld outcome (M09-C06 §Ⅳ L439) and U6-1-P10's withheld material (M09-C04 §Ⅰ L27). The Reuenthal-specific half is carried by R4-F08 |
-| R4-F07 | MATERIAL | Hilda | Accepted, with one clause not written. In HL-1, "indirect" describes the tone, not always the content. With evidence or a checked inference she states her conclusion and asks him to confirm it (M04-C03 §Ⅰ L41), softening her voice but not the point (L37). She stops when he closes the exchange (L65) or when no concession is possible (M05-C10 §Ⅲ L321). The CG4 cell is aligned. Guard: "a denial is met with evidence" (M09-C06 §Ⅳ L447; P-026's withheld conduct) |
+| R4-F07 | MATERIAL | Hilda | In part (corrected in tranche 17; first recorded as accepted, with one clause not written). In HL-1, "indirect" describes the tone, not always the content. With evidence or a checked inference she states her conclusion and asks him to confirm it (M04-C03 §Ⅰ L41), softening her voice but not the point (L37). She stops when he closes the exchange (L65) or when no concession is possible (M05-C10 §Ⅲ L321). The CG4 cell is aligned. Guard: "a denial is met with evidence" (M09-C06 §Ⅳ L447; P-026's withheld conduct) |
 | R4-F08 | MATERIAL | Hilda | In part. A new §7 Hilda → Reuenthal row: wary from Vermilion on (M05-C09 §Ⅲ L261–263); asked about him, she avoids a quick answer, from an unease she cannot dispel (M07-C09 §Ⅱ L175–177). Not used: M09-C06 §Ⅳ L425 (Section 3.3). Guard: M08-C04 §Ⅴ L367 (U6-1-P11, U6-1-P17) |
 | R4-F09 | MATERIAL | Hilda | Accepted. A new §6 row for admirals and officials in H2 and H3 (M05-C09 §Ⅲ L177, L183, L261; M10-C10 §Ⅱ L135; M10-C06 §Ⅳ L277–287; M10-C10 §Ⅳ L377) |
 | R4-F10 | MATERIAL | Hilda | Not applied (guard). Its single window (M09-C04 §Ⅲ L211–213, with §Ⅰ L25) is U6-1-P10's withheld answer to items 3–5. The §2 note and the §9 exception it would have added are not written |
@@ -216,8 +217,8 @@ Severity is the reviewer's. "Accepted" means applied as the reviewer scoped it. 
 ### 4.6 Totals
 
 73 recommended fixes:
-- **Accepted: 28.** In three of them (R2-F10, R5-F02 and R5-F11) only a cited range is narrowed.
-- **Accepted in part: 42.** In 39 the unwritten part rests on a released probe's window (Section 3.4). In three (R3-F06, R3-F09 and R4-F03) the unwritten part is one the principal could not confirm (Section 3.2).
+- **Accepted: 27** (28 before tranche 17 moved R4-F07 to in part; Section 11). In five of them (R2-F10, R4-F01, R4-F02, R5-F02 and R5-F11) only a cited locator or range is narrowed or dropped.
+- **Accepted in part: 43.** In 40 the unwritten part rests on a released probe's window (Section 3.4). In three (R3-F06, R3-F09 and R4-F03) the unwritten part is one the principal could not confirm (Section 3.2).
 - **Not applied under the guard: 3** (R2-F19, R4-F06 and R4-F10).
 - **Rejected on the source: none.**
 
@@ -285,7 +286,7 @@ These are lower-priority notes in the reviews. They caused no loss and carry no 
   - the wording of MECH-S11-7;
   - route data (M10-C01 §Ⅳ L281–285);
   - the caveat at M05-C10 §Ⅲ L333–341.
-- **Reviewers 2 and 3:** artefacts in the coverage lists, which are name-count proxies (Section 1).
+- **Reviewers 2 and 3:** artefacts in the coverage lists, which are name-count proxies (Section 1). Reviewer 1's list has one too, unreported (Section 11).
 
 ## 8. File digests
 
@@ -307,10 +308,34 @@ The other models, the qualification record, the finding records and the register
 
 ## 9. Evidence level
 
-- The 0.6 fixes are source-checked by the principal and untested.
+- The 0.6 fixes are source-checked by the principal. They were untested when made; U12 then tested draft 0.6 as a whole (tranche 16).
 - The U12 set was designed and sealed in separate contexts while U11 ran. Its digests were published in tranche 14, before any 0.6 change. U12 tests draft 0.6 at the unseen-probe level, with latent knowledge `CANNOT_BE_EXCLUDED`.
-- Every U9 probe is `REVISERS_EXPOSED` and can no longer test these drafts. The guard keeps the drafts from stating any released probe's withheld outcome. It cannot remove what the reviewers and the principal learned from reading those probes.
+- Every U9 probe is `REVISERS_EXPOSED` and can no longer test these drafts. The guard keeps the drafts from stating released probes' withheld outcomes, except the three statements Section 3.4 records. It cannot remove what the reviewers and the principal learned from reading those probes.
 
 ## 10. Status
 
 `draft_noncurrent`. No acceptance changes in U11. The four subjects stay NOT_ACCEPTED until U12 is read under its plan, and the stop rule applies. Nothing is promoted (hold H2).
+
+## 11. Corrections (tranche 17)
+
+After tranche 16a the owner commissioned an independent, read-only audit of tranches 14–16a, run in separate contexts outside the repository. The principal checked each finding below against this record, the review records, the tested and current drafts and the Japanese source before correcting it. The drafts are frozen and are not edited: where a 0.6 statement overstates its evidence, the row above still describes what was written, and the qualification record (Section 5) carries a caution for it.
+
+**Corrected in this record.**
+- **R4-F07** is in part, not accepted: the reviewer's clause that a substantive denial is met with evidence (review 4, L149; M09-C06 §Ⅳ L445–449) is not written. The totals become 27 accepted, 43 in part and 3 not applied; in 40 of the 43 partial fixes the unwritten part rests on a released probe's window (Section 4.6).
+- **Accepted fixes that narrow or drop a locator** also include R4-F01 and R4-F02 (Section 4.6).
+- **The strict reading** is a rule, not a finding (Section 3.4). Two statements written under the third allowance, R4-F01 and R5-F03, state a withheld answer in substance from independent windows, as recorded there. A third is not recorded there: R1-F04's RH-10 clause says that already in R1 he owns failures on his own watch, citing G05-SILVER L117, which shows responsibility taken in advance for an order. Ownership of a failure after the fact rests on G05-MORNING §Ⅴ L421, the withheld answer to U9-1-P03 item 2(i). Section 9's statement is corrected to match.
+- **Reviewer 3's reading** (Section 2): of the 13 sections it read itself, five were read in full, M01-C03 §Ⅱ in full except L261–281, and seven around mentions only. The review's own subtotals (review 3, L59–60 and L404) reverse six and seven. One helper read G02-C06 L159–467 around mentions only.
+- **The coverage lists** (Sections 1 and 7) were drawn by a pattern that misses comma-joined sections and gaiden-5 stories cited by name without a section. Of the 167 listed sections, at least six were already cited by the tested drafts: G05-SILVER (reviewer 1), M09-C04 §Ⅲ (reviewer 2), and G05-DISHONOR, G05-SILVER, G05-GOLDEN and G03-C05 §Ⅳ (reviewer 3). At most 161 were uncited. Reviewer 1's case was not reported.
+- **R3-F04:** the bounded row is the 自分 row, not the ぼく row: the one instance is 「自分は…と申します」 to a retired general (G05-DISHONOR L93). The model is correct.
+
+**Recorded here; cautions in the qualification record.** These rows describe 0.6 text that states more than the cited lines show:
+- R1-F04 (RH-10's R1 clause, above).
+- R1-F06: the promise to Annerose (G05-GOLDEN L397–399) comes from a visit before cadet-school graduation (L381), so before R1 (G05-SILVER L11); it is not an R1 exception.
+- R1-F10: M03-C08 §Ⅰ L45 dates Yang's sole acquaintance with Kircheis to M03; nothing anchors it up to M05-C10.
+- R2-F03: M10-C03 §Ⅰ L71–73 is one campaign deferred for illness; at M07-C07 §Ⅳ L337 he calls one off on Hilda's remonstrance and a report from Fezzan, so neither "only illness" nor "advice to stay behind fails" holds without exception.
+- R3-F02: the rumour Kircheis labels as rumour (G03-C05 §Ⅲ L229–233) is about Lüneburg's marriage, not a charge against Reinhard.
+- R4-F03: M10-C01 §Ⅴ L363–369 shows only her consent to his leaving while she is pregnant. As adviser she urged him home (M05-C03 §Ⅲ L229; M07-C07 §Ⅳ L317, where her remonstrance helps halt the campaign, L337) and repeatedly proposed bringing Yang to yield without battle (M08-C03 §Ⅰ L39–41). The reviewer's narrower form (review 4, L123) is that she does not use her condition to hold him back.
+- R5-F04: the question whether he and Reuenthal entrust different ideals to Reinhard (M08-C01 §Ⅲ L179) is presented at L181 as Mittermeyer's insight, not the narrator's question.
+- R5-F05: at M05-C09 §Ⅳ L473 the natural subject of 語らなかった is Oberstein, who leaves his own composure out of his account; the narrator does not decline anything there.
+- R5-F06: Oberstein meets Kircheis at the palace ceremony (M01-C03 §Ⅱ L291–305), having just been posted to the Iserlohn fleet's staff (L337), not on that staff.
+- Register rows: Oberstein's example of a classical final ぬ, 「……と卿は思わぬか」 (M08-C08 §Ⅲ L367), ends in か; a true instance to a subordinate is 「変わらぬ。」 (M06-C05 §Ⅱ L213). Two Kircheis tags carry no fix ID: a bare [0.6] in the confidence cell of the R3-F08 row, and the tag on one gentle private initiation toward Reinhard, which is R3-F14's (copied in the register matrices). In the Hilda model and register matrices, the sentence that final わ toward him survives only where her guard drops is superseded by FE-20.
