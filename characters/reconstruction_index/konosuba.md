@@ -112,6 +112,39 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:angie@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ANGIE_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:anna-filante-esteroid@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/anna-filante-esteroid@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/anna-filante-esteroid@original-light-novel.jsonl)
+
+<a id="konosuba-anna-filante-esteroid-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-anna-filante-esteroid-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:anna-filante-esteroid`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_ANNA\_CHARACTER\_MONOGRAPH.md \(12,892 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 46 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Anna Filante Esteroid \(アンナ＝フィランテ＝エステロイド\), the child ghost resident in the party's mansion. Its evidence is source-known returns to the Japanese EPUBs: bounded MAIN02 U016 \(P200-530: Aqua's naming and reported biography, the hostile dolls, the exorcism, the grave and its inscription\) and U017 P312, complete YORI01 U012 \(Aqua's reported teasing, admitted false blame, the story condition and the privacy disclosures\), complete MAIN16 U011 and the U013 interlude \(Aqua's first-person account of the final-story request\), and complete YORI04 fiction bodies \(U018 P46-51 and P671-678, the adventure book's printed author name; U020 P509-522, the waiting audience\), located by unit and paragraph. It claims no image, residual or independent reading. The only uncited file the evidence-gaps report lists for her at basis\_commit is series/konosuba/09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record whose treatment of her is one table row, read only as such. The KonoSuba V16 deep reading, V16 voice comparison register and V16-V17 checkpoint discuss her MAIN16 request from Aqua's side below the report threshold; they are not curated on this subject and were not used.
+- Temporal boundary: The monograph's four source contexts, kept separate and each paragraph-located: MAIN02 U016-U017 \(naming, the exorcism night, the grave and household arrangement\); YORI01 U012 \(Aqua's report of teasing, the false-blame exchange and the story condition\); MAIN16 U011 and U013 \(the final-story request before Aqua leaves, and its consequence\); and YORI04 U018 and U020 \(the book's author attribution and her waiting for the adventure account\). The monograph does not place the YORI01 and YORI04 episodes relative to the main-volume sequence, and nothing about her life before death beyond Aqua's report and the grave inscription is assessed.
+- Basis commit: `c687af41a421cd91de8c62032ebd0387fab97a9a`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `35de5d60d65a79bb17eaf0106b2f6d1dc373a6d8573ecd9a6cea4d47f2cea0b4`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology The four located contexts from MAIN02 U016 to YORI04 U020, with the Yorimichi episodes unplaced; nothing before her death beyond the reported biography and grave inscription.; interlocutor Aqua as the one who perceives and mediates her, Kazuma as the household member who cannot, Wiz and the YORI04 party as the monograph samples them; the refusal applies equally to any other counterpart.; settings The party's mansion and its garden grave only; No unmediated speech, physical departure from the mansion or authorship act may be granted; No use of the uncurated Aqua-centered V16 readings
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `aqua-side-analysis-uncited` (evidence gap): series/konosuba/02 Sequential Readings/KONOSUBA\_V16\_DEEP\_READING.md, 03 Longitudinal Ledgers/KONOSUBA\_V16\_VOICE\_COMPARISON\_REGISTER.md and 04 Checkpoints and Model Validation/KONOSUBA\_V16-V17\_FINAL\_SEQUENTIAL\_CHECKPOINT.md discuss her MAIN16 request from Aqua's side but are not curated on this subject; the grades rest on her monograph alone.
+  - `authorship-attribution-only` (evidence-backed limitation): The adventure book carries her full name as author, but no writing, manuscript, publication or placement act is observed.
+  - `biography-reported` (evidence-backed limitation): Her noble parentage, the maid mother's disappearance, illness, early death and abandonment are Aqua's account; the grave verifies the full name at the mansion and nothing else.
+  - `child-subject` (evidence-backed limitation): She is a child; any use must remain age-appropriate and nonsexual, and the adults' comic language around her supplies no mature motive.
+  - `final-request-not-strategic` (evidence-backed limitation): The final-story request delays Aqua and she misses the carriage, but the monograph refuses to read it as a plan to obstruct the campaign or knowledge of its outcome.
+  - `hostile-dolls-excluded` (evidence-backed limitation): The moving dolls, pursuit and window dolls of the exorcism night are expressly attributed to wandering ghosts, and the frightening red-eyed girl is Megumin; her liking for dolls does not make them her acts.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no image or residual evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `privacy-intrusion-unresolved` (evidence-backed limitation): The private-practice disclosures have real effects on Kazuma, but neither harmless play nor a malicious surveillance policy is established, and the reach of her observation is unknown.
+  - `voice-mediated` (evidence-backed limitation): Nearly all wording attributed to her is Aqua's mediation or translation; no independent Japanese or English voice is established.
+- Evidence at basis commit:
+  - [`konosuba:anna-filante-esteroid@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c687af41a421cd91de8c62032ebd0387fab97a9a/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ANNA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:aqua@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/aqua@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/aqua@original-light-novel.jsonl)
@@ -1239,6 +1272,37 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - [`konosuba:levi@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LEVI_CHARACTER_MONOGRAPH.md)
   - [`konosuba:levi@original-light-novel#evidence-index`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_LEVI_EVIDENCE_INDEX.md)
   - [`konosuba:levi@original-light-novel#reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LEVI_RECONSTRUCTION_MODEL.md)
+
+### Subject `konosuba:liliantine@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/liliantine@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/liliantine@original-light-novel.jsonl)
+
+<a id="konosuba-liliantine-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-liliantine-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:liliantine`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_LILIANTINE\_CHARACTER\_MONOGRAPH.md \(11,915 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Liliantine \(リリアンティーヌ; Liliantine is the working retrieval spelling\), a noble pupil distantly related to Darkness and tutored by Megumin. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) in four interleaved diary frames, located by paragraph \(P118-145, P209-223, P280-287, P313-319\), with a declared bounded EXP03 identity return. It claims no fresh image or private-focalization evidence. The only uncited file the evidence-gaps report lists for her at basis\_commit is series/konosuba/09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record whose treatment of her is one table row, read only as such.
+- Temporal boundary: YORI-03 U018 only, in the monograph's four teaching frames: the arrangement and the crater-city lesson \(P118-145\), the mana lesson and announced history lesson \(P209-223\), the accumulating invented Crimson history and the adults' worry \(P280-287\), and the closing report of her understanding, grades, imitated poses and the end of the job \(P313-319\). The frames are parts of one narrated relationship, not independent trials. Nothing before the arrangement or after the job ends is assessed.
+- Basis commit: `c687af41a421cd91de8c62032ebd0387fab97a9a`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b9190fba2359c3b956dfca320154ab28ba635fdfe1c0889746479f09306e2ad4`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from the arrangement to the end of the tutoring job; nothing before or after.; interlocutor Megumin as her preferred teacher, with Darkness, Kazuma and her guardians as observing adults, as the monograph samples them; the refusal applies equally to any other counterpart.; settings Lessons in her noble household only; Age-appropriate use only; No response to the job's end, challenge by a teacher or guardian, or conduct outside lessons may be granted
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` NOT_ASSESSED; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `adult-concerns-are-theirs` (evidence-backed limitation): Kazuma's and Darkness's worries about overconfidence and corrupting influence are the observers' concerns, not evidence of her confusion.
+  - `child-subject` (evidence-backed limitation): She is a child; any use must remain age-appropriate, and no adult motive may be supplied.
+  - `distinct-from-lalatine` (evidence-backed limitation): Liliantine is not Lalatina, later Lalatine, the adult marriage claimant; the similar name creates no shared identity or plot.
+  - `job-end-mediated` (evidence-backed limitation): The link between her imitated poses and the end of the job is Kazuma's counterfactual; no dismissal meeting, guardian judgment or her own response is shown.
+  - `no-generator` (evidence-backed limitation): Bright-pupil curiosity, admiration of a teacher, ordinary imitation and enjoyment of fantastic stories remain substantial rivals; the monograph identifies no behavioral generator.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `understanding-is-reported` (evidence-backed limitation): That she enjoyed the invented history as stories rather than believing it is Kazuma's closing report, not a contemporaneous test of each belief, and it does not establish general critical skill.
+- Evidence at basis commit:
+  - [`konosuba:liliantine@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c687af41a421cd91de8c62032ebd0387fab97a9a/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LILIANTINE_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:lolisa@original-light-novel`
 
