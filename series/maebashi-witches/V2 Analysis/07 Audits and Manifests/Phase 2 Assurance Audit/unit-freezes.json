@@ -1,0 +1,1442 @@
+[
+  {
+    "unit": "E01",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T05:45:51Z",
+    "sha256": "234d420c5d9af4f063b7ed6a888d6a3b3da1054d5d3e6207813219944b4936e4",
+    "receipt_match": true,
+    "trace_sha256": "ef1601350ef41fa3c4480abad3be363fef4478a4b35c086117807e71c1dd1081",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T05:16:24Z",
+    "reads": 31,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "05",
+      "06",
+      "01"
+    ]
+  },
+  {
+    "unit": "E01",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T05:45:51Z",
+    "sha256": "1005cb1f9fc284317c8296b6873c8554da659927aedffd8773eea5887f5c5f44",
+    "receipt_match": true,
+    "trace_sha256": "d2b1ae8b0b2e59b654ea4f8649508db51b430b4fcb93ba5611ebd27298767d23",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T05:16:25Z",
+    "reads": 20,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "03",
+      "06",
+      "01"
+    ]
+  },
+  {
+    "unit": "E01",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T05:45:51Z",
+    "sha256": "51b4c2c6e3388f5fe3e3725a7ee9e8bae361966519badce850df2ae3ac16824e",
+    "receipt_match": true,
+    "trace_sha256": "fa4029bda768f70aca3d90ce4d829faea9a095bbe9b441f3c1b82a20587a2289",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T05:16:25Z",
+    "reads": 21,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "05",
+      "06",
+      "02",
+      "03",
+      "04"
+    ]
+  },
+  {
+    "unit": "E01",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T05:45:51Z",
+    "sha256": "0811f4789f21bf23a871524f4ae7c3860cd7fc53a1ee073edda4e4531f431048",
+    "receipt_match": true,
+    "trace_sha256": "1d05ee6cde3b53fb469b8dfd1b3165155f2bd2ecb2dce59939cad077df99cabc",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T05:16:25Z",
+    "reads": 29,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E01",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T05:45:51Z",
+    "sha256": "329f431dcab456752a8724249ea03b7faec4b3f4a89a8cf6c72dc1b30a65af61",
+    "receipt_match": true,
+    "trace_sha256": "b6ea361a9755041ab3388a57dd0c1fb102f9822222e3202f5064897301d1f2ab",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T05:16:26Z",
+    "reads": 12,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E02",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T06:55:00Z",
+    "sha256": "0bbb80cfea1cbdaeec2f047787c4e75326fbc5b2440a1e2866d021878de5e2e8",
+    "receipt_match": true,
+    "trace_sha256": "4cfd6c70687cf01ef23cc4fb87204507abbaf23eed0491bacbcf8edd55141190",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T06:32:15Z",
+    "reads": 51,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E02",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T06:55:00Z",
+    "sha256": "1e42cf530add837dadb0744ede4d9ec0d2a1c9b3dbdfd969b22beb09d17e2d18",
+    "receipt_match": true,
+    "trace_sha256": "b737201b6feda004d74f086b8467af24c00f08a64e68be57b7e325ecfcc7e733",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T06:32:15Z",
+    "reads": 96,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E02",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T06:55:00Z",
+    "sha256": "d01abb0c623967c1ce51d911b51b65d3a2224a09dd2a75288d4c666b0ab36ec4",
+    "receipt_match": true,
+    "trace_sha256": "973741bd1cc98063e316a13c3bf314a8ecf997f38753ef9c516743d5bd6324ba",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T06:32:15Z",
+    "reads": 67,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E02",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T06:55:00Z",
+    "sha256": "a113bb3bb7268c37038aedd9e80ac9f1c0f5d5b656704c6354ab675cde0ef8b8",
+    "receipt_match": true,
+    "trace_sha256": "9119dbc7ac7836fd665ff42914ecddaeef9f4d946576da2d2f10962da9da07ab",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T06:32:15Z",
+    "reads": 60,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E02",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T06:55:00Z",
+    "sha256": "f5a84af65df1a88104547fb4194d6ce4ca8326e4df7ad2a2744fcf704b48b496",
+    "receipt_match": true,
+    "trace_sha256": "df3921b9911ea16fff47be785e55f9ad0122054fb68f72bfc350eb4a3f591782",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T06:32:15Z",
+    "reads": 72,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E03",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T07:45:06Z",
+    "sha256": "033311319ed8e4c595fcdb90f535966c5059e1ddba6139caee49a5a89bcfd2c4",
+    "receipt_match": true,
+    "trace_sha256": "2e04b1179eb273be496c102ca38117551eaa6d94742a2ad2576dabeeff7009ea",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T07:25:19Z",
+    "reads": 67,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E03",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T07:45:06Z",
+    "sha256": "c08f0bae70a721e99450a5bce3d238f035fbb29da00dcec1029764ba49fd6768",
+    "receipt_match": true,
+    "trace_sha256": "6fe6666bd4b66ae8af9ea073f098fdd559ee4c9430911dff2bb8f765aa93a670",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T07:25:19Z",
+    "reads": 83,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E03",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T07:45:06Z",
+    "sha256": "a077bd50bea48b85da2c63365c25322223ba74f06f9096986d867dfca3b71af1",
+    "receipt_match": true,
+    "trace_sha256": "f1a4d870d5db86b4695c18ce017190505f3afc85617841cdd7a27d5791573a76",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T07:25:19Z",
+    "reads": 77,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E03",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T07:45:06Z",
+    "sha256": "c74783b2456b72166266a2b0e43fa4412e6b6f2fcd00f110ef178d1185f01ba9",
+    "receipt_match": true,
+    "trace_sha256": "89120966542c811b1239d6da342ab744c3386318c6056ed9ce0dbfb16bc3e122",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T07:25:19Z",
+    "reads": 50,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E03",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T07:45:06Z",
+    "sha256": "b6d83c459ad9c3c10ef33f4142dc9c21e5a2d3b8f25d1ad3d652680f812481cd",
+    "receipt_match": true,
+    "trace_sha256": "7a79f0c2a14c5dd160abbc7268ac7042af8a0ef8fffbbf0b21f9ccfc7c748f9b",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T07:25:19Z",
+    "reads": 34,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E04",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T09:06:38Z",
+    "sha256": "977caa6076577ae4fcc7a754981f42c939caeb7bb8607f7618fc3875101268eb",
+    "receipt_match": true,
+    "trace_sha256": "fb78d164e928bad03b9779019fdce34ea6def382256001bd9baba4ccf88d24d3",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T08:22:23Z",
+    "reads": 82,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E04",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T09:06:38Z",
+    "sha256": "f0cbd25a0be2f46d597a933b2de3767a6eb2fda85a7772f2df164e82dd05e77b",
+    "receipt_match": true,
+    "trace_sha256": "da953a6153706548fbb18cc29696079d73f7bc027b31e828fa95645e2fc838da",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T08:22:23Z",
+    "reads": 63,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E04",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T09:06:38Z",
+    "sha256": "4c5ce0e6f1a70ad509c11f0ce1a3e332b0210c050a1da6cbb592e7583b4631f8",
+    "receipt_match": true,
+    "trace_sha256": "db2431f313012ad6ad6f1b9be66869115e8fef885fb94009186de8a3adcf581e",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T08:22:23Z",
+    "reads": 147,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E04",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T09:06:38Z",
+    "sha256": "221cea3efd5e686262cc8ae671c3f538ab40220bf9f3a4fd7ef6f48bfcf87d2f",
+    "receipt_match": true,
+    "trace_sha256": "73cd6eb76cae1473db40a4dbeb302589801752b873ae8907d43e7118fd09dd23",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T08:22:23Z",
+    "reads": 87,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E04",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T09:06:38Z",
+    "sha256": "c17fdbd231458482eea100c4beaea0f2c5caed4fc047eb7e3c9398c953cff513",
+    "receipt_match": true,
+    "trace_sha256": "65e8866d4af20fa2834473b7764c1b3f6408f4843f281fc4f01cee314674552b",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T08:22:24Z",
+    "reads": 58,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E05",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T10:11:55Z",
+    "sha256": "ea9475e28a3303ffc37a3fa84cd5269f62cb67d9c8224e9f35851d16f452d02a",
+    "receipt_match": true,
+    "trace_sha256": "020f63b93901d50ce3417616eaefe4e4335804415616a57edb59394278e04126",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T09:44:00Z",
+    "reads": 81,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E05",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T10:11:55Z",
+    "sha256": "7e1264513716efd9134e7e839ad13a89bfec8db49484702499300923459006b4",
+    "receipt_match": true,
+    "trace_sha256": "a3f05d24e94d45006e913b3a6ac88ebec0e83d76250be7f9f58f5652b8216758",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T09:44:00Z",
+    "reads": 76,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E05",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T10:11:55Z",
+    "sha256": "d8042ca7fba6b92d0978fe8f7eb6c378a79dbc7f2e56607a2b34928d49f282c2",
+    "receipt_match": true,
+    "trace_sha256": "cf135a373f0a84c8af64b27a4167b6d1f3132a15cd37601f58c7ea5c34920730",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T09:44:01Z",
+    "reads": 85,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E05",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T10:11:55Z",
+    "sha256": "f7a7351ca7b49a3873a38495224f4edb1e8b0b60fbc8ce4b2216a9281ae9c522",
+    "receipt_match": true,
+    "trace_sha256": "ccd8ca86397773f6b169f3a2486f5d0733a8bd53649de294933e580447fd8374",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T09:44:01Z",
+    "reads": 72,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E05",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T10:11:55Z",
+    "sha256": "b1000583d78c1862d498a11b00a282a2be5ecdd967f0d0080107613bcb9e2180",
+    "receipt_match": true,
+    "trace_sha256": "1e1c5a50420f99fe8467ef103a0b08da3c35210b17f7c051a451f3ecd5918e8f",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T09:44:01Z",
+    "reads": 51,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E06",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T13:21:21Z",
+    "sha256": "25a98a9f7e88689be24eaf448f80cc4365ed8fe9e5a1224f639dfe5a614a7ec8",
+    "receipt_match": true,
+    "trace_sha256": "b44b46770cc878259f6afa11766bef1abee59af4895d6fc3b757593e2b0ff5f1",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T10:46:30Z",
+    "reads": 99,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E06",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T13:21:21Z",
+    "sha256": "9178096b487dde28906f55910c8e80f2a3a7e3ddaeadad4f3b4e83c2fa965dd3",
+    "receipt_match": true,
+    "trace_sha256": "4ab0af1b8f5630b4ef4c45d57aa847196404c78942572bc4ce968aa1cd7373d7",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T13:05:24Z",
+    "reads": 34,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E06",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T13:21:21Z",
+    "sha256": "abaf40aed8f1ba95a0c3433d75fe186ce127fe1ee44b53e01f2221761b95e9c8",
+    "receipt_match": true,
+    "trace_sha256": "e4bd3a458ab0feed84665fe2f36a272ba4d9a293cfef5af06fcc7e97f2c4fb0a",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T10:46:31Z",
+    "reads": 544,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E06",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T13:21:21Z",
+    "sha256": "542f9f74f4547e48bb7a1db22794d6d07cdc882a1ab1d1295cb133a8ccbf223a",
+    "receipt_match": true,
+    "trace_sha256": "420ac84ce93ac18e127dd3b05ccd2fa93448463e649c636b3ad2605b9e85bc0f",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T10:46:31Z",
+    "reads": 105,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E06",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T13:21:21Z",
+    "sha256": "a973d41ce437b9a65486c7b08924f395720d94c5fc73fefb78984fddc93753e5",
+    "receipt_match": true,
+    "trace_sha256": "1172c103555bfe2e6fabef72d027f4cad38008386b2b93bf9d00157111b3b6ca",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T10:46:31Z",
+    "reads": 70,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E07",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T14:42:14Z",
+    "sha256": "ba51c4bac01ae38822d222a357e2ae4299589a1977552bbdfe71f51c979224bb",
+    "receipt_match": true,
+    "trace_sha256": "5e5a1a6cdbaf75d600ffd23f46f5af588cb2653045cfb157f6c8c27f5ee53d05",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T14:10:10Z",
+    "reads": 23,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E07",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T14:42:14Z",
+    "sha256": "e0ed129190247cb61889d5aaeb17328fdbf998e37672498b56a4245b588df79b",
+    "receipt_match": true,
+    "trace_sha256": "8902b7ff2ab751effaea1eba6a5304c7fe21a146ac78293e746738ebc202d843",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T14:10:10Z",
+    "reads": 36,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E07",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T14:42:14Z",
+    "sha256": "2673781b65b8b9282a2e00138eb8d5a88e5a21ac99c2fe7a691ee10ae0cf841e",
+    "receipt_match": true,
+    "trace_sha256": "2a35174e54ce3b96d851cdf1995043769e87656437c0e1b0cc149b6a72317231",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T14:10:10Z",
+    "reads": 49,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E07",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T14:42:14Z",
+    "sha256": "c0bb5d309922db97cec5d392633c0ae8277d0efd59f9f7b133cf7a00a7eeb899",
+    "receipt_match": true,
+    "trace_sha256": "45984e690a1172edeee3857cc3e85865dd65d41a7992032fcd8c4ec7658f868a",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T14:10:10Z",
+    "reads": 29,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E07",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T14:42:14Z",
+    "sha256": "b95d277c6e96000cb425f14fd3b5e473f41e833799da7a26055e82223d1c4d18",
+    "receipt_match": true,
+    "trace_sha256": "63f01837535dd65bb62fb7c7c5a0a58ffa00e284aaf66998f7363f8386f16ee6",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T14:10:10Z",
+    "reads": 31,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E08",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T15:46:14Z",
+    "sha256": "b6c9e7fe92dffa3dbe435c871fa3b36714d1ca9ae9bf1abdef3dbe1a54ab022b",
+    "receipt_match": true,
+    "trace_sha256": "4d684b834550d37e0e99dc5e58f490a71780fd2bdf53d070ebe2e43bbfdfe3c5",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T15:23:33Z",
+    "reads": 27,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E08",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T15:46:14Z",
+    "sha256": "fca1b76acbc8d9ba76a2a2f960863f687890ae4523e2115c01558ac87589ff4b",
+    "receipt_match": true,
+    "trace_sha256": "e3b20e368b8ab27b2fb7dc5b03369001e462283e0bcdaff4c76c4423e7634d3e",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T15:23:33Z",
+    "reads": 39,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E08",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T15:46:14Z",
+    "sha256": "c9d024d3a7ab9d79f33891bbec2377ea24631aab2ff223cfa9b18bfbb821b597",
+    "receipt_match": true,
+    "trace_sha256": "e84768166c0d95aca3cbb14372b99ba85f973864f328ca2a05d67564c474025c",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T15:23:34Z",
+    "reads": 43,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E08",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T15:46:14Z",
+    "sha256": "0e5a9993d777784a7c2d6f84de814c7a28ce26c4158118767ca2faa52c87b1e2",
+    "receipt_match": true,
+    "trace_sha256": "6501715978d1fd3d13630e7044ec695f409a968ecae6b8b4e15bae75763e4ce4",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T15:23:34Z",
+    "reads": 35,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E08",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T15:46:14Z",
+    "sha256": "ff546c2a0bed3e6953b63879429a8255cbe6a7fc80ae2b195f3f7fdbe4eb8526",
+    "receipt_match": true,
+    "trace_sha256": "d8cd0d708847ca3d348205b35ea3e6a0449367056d9c52e0c90b201b33aaeb68",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T15:23:34Z",
+    "reads": 30,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E09",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T17:01:38Z",
+    "sha256": "c025fd349cd70fd8d7fb7a12a1e94bccacd2e47fd42f30fcd51177af6ced067b",
+    "receipt_match": true,
+    "trace_sha256": "e980bd947162a17d93f28fa8799cd7474313bda12f8bc1945154f6ab9a50b8d6",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T16:27:21Z",
+    "reads": 24,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E09",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T17:01:38Z",
+    "sha256": "4d3d19350df84025a891b6a021a2e4168afbfc829e7f19104c9dec396fc32e1f",
+    "receipt_match": true,
+    "trace_sha256": "bd2a511a819b2c710413e7f17bbb29cd0e867a3eed8c4b032cc09136bf9b5990",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T16:27:21Z",
+    "reads": 39,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E09",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T17:01:38Z",
+    "sha256": "cfc57b6696299a1dc3cd3cf6114f8be85d8edbec3e56b2ab46ced25010068c7d",
+    "receipt_match": true,
+    "trace_sha256": "04c5326b60f878baa71ae75d6860b4dbc50d2cf2dd53bb89890d4adb0f7e9528",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T16:27:21Z",
+    "reads": 56,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E09",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T17:01:38Z",
+    "sha256": "7ac667a56eb8039e3781316f4f08cc1c3b92a051a51092959e5170ffc3edb718",
+    "receipt_match": true,
+    "trace_sha256": "c5855fd7e9606eb10936439b95174a2d0c08c77b7d5efc47af60fb1c021e5f3c",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T16:27:21Z",
+    "reads": 30,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E09",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T17:01:38Z",
+    "sha256": "cd81974001109d9a40f3408d0e50916a1f62c964a9b977f7c875ef3a0042c106",
+    "receipt_match": true,
+    "trace_sha256": "4017b5fd81670e5901d4d748fada8b923ce10682986b18be9eba068b7a300776",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T16:27:21Z",
+    "reads": 28,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E10",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T18:17:21Z",
+    "sha256": "010d4e4468fcbd23eff7f145d24f532ea93d6b15bc32e6b7378f420bafa79474",
+    "receipt_match": true,
+    "trace_sha256": "9c009e5dec5bd33af32bffaeb15bb2cac31597d3601972c6627ed99e2779b70f",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T17:45:27Z",
+    "reads": 20,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E10",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T18:17:21Z",
+    "sha256": "0e0122a186ec80683bba20f5255a120bc315d698ac5156367d4a25ded6be4251",
+    "receipt_match": true,
+    "trace_sha256": "e84feb6ba8df991178203c6ce31185f84acd7fa450c600084e2aae77cf086633",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T17:45:27Z",
+    "reads": 39,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E10",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T18:17:21Z",
+    "sha256": "d0826b409fc16b457c1192756185436d50ef1aa017888cf1ce3dd7f705171274",
+    "receipt_match": true,
+    "trace_sha256": "35091e757ac0a35875ca66b99d1e3a03af8c9ebc0f1fea159468c65eb9a3e056",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T17:45:27Z",
+    "reads": 47,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E10",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T18:17:21Z",
+    "sha256": "2eb81ea3bb47d83f78de9fb2967d83d864b9e3a24b7fae7138bc373bc652e943",
+    "receipt_match": true,
+    "trace_sha256": "9ef39bda8e9f70f3964d22f4881caeee22a3656b238f21aed05c9d28028a1170",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T17:45:28Z",
+    "reads": 26,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E10",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T18:17:21Z",
+    "sha256": "b3734dab0b3aa93a65cf3dfabf1229d25b6a1844ed264ce089079c63c36d7c76",
+    "receipt_match": true,
+    "trace_sha256": "961e7c454750c0800ff3c2616e2d2a65d8040760b3fbf7e2cfc0710592cd3058",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T17:45:28Z",
+    "reads": 24,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E11",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T19:33:48Z",
+    "sha256": "b782f4f92c8bb60e03ca69eb35ffdbe49aacf20e670f1da08683c1e9e8240573",
+    "receipt_match": true,
+    "trace_sha256": "4247db04955116c8ab5a6107f4eeab11d2240d614a4384c9ad1fbeb7bd18f3f4",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T19:02:53Z",
+    "reads": 21,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E11",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T19:33:48Z",
+    "sha256": "a2c550fe9ea50d2809ce8e360d03736ffbf8c589b0af6923182a186e971c90a6",
+    "receipt_match": true,
+    "trace_sha256": "39d7b6374be82555e03cbef51d43505e0d21c28fd2308e8824ea5c4fd2e73be3",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T19:02:53Z",
+    "reads": 41,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E11",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T19:33:48Z",
+    "sha256": "561728babe755b48d44effd5ebbf1b714f742387e41db2c2a70c82cd4898e649",
+    "receipt_match": true,
+    "trace_sha256": "6d08fea86b9acaeb7bf41341f08a7bbc7c7441a7244c3a1293a8dc337bed39e8",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T19:02:53Z",
+    "reads": 52,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E11",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T19:33:48Z",
+    "sha256": "43aab0fc9df4539db9622ce5b6a3d07ed415a58937bafb2c27a126fbb0cfae5c",
+    "receipt_match": true,
+    "trace_sha256": "a854271505488f9567a66530a9576c6ba1afc72e9915c718e6b771ba76a908d2",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T19:02:53Z",
+    "reads": 26,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E11",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T19:33:48Z",
+    "sha256": "5465721fdf9898e82ec16b363589b7ebf2218f64f6f988637a9d88602f183fe1",
+    "receipt_match": true,
+    "trace_sha256": "17813d002feebad0b4a5daa3d3f5deb67bce58fc507422fda4e6f74c43c8fa60",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T19:02:54Z",
+    "reads": 23,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E12",
+    "role": "principal",
+    "receipt_freeze": "2026-12-05T20:55:21Z",
+    "sha256": "edfdf802ad7039d21c2332f39f276a86e73f52daad18d605feeb71143d301c52",
+    "receipt_match": true,
+    "trace_sha256": "44f10a1fecc74a34d7b13756869a4fbabc6499c1d11511df06e315dc3632a122",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T20:23:20Z",
+    "reads": 31,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E12",
+    "role": "jp_voice_char",
+    "receipt_freeze": "2026-12-05T20:55:21Z",
+    "sha256": "9eecfb63246470f7d5098a60ac5b40d66a9f1c1ea599c6ccb3d2dc5e2267387a",
+    "receipt_match": true,
+    "trace_sha256": "14664a3e4b9d5c053d31600b24f9580d57d11fabb53cd1df43470202dfcff601",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T20:23:20Z",
+    "reads": 45,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E12",
+    "role": "music_sound",
+    "receipt_freeze": "2026-12-05T20:55:21Z",
+    "sha256": "9b097524866a28a38b5a8db31d9b0842d74a6963d0fd6122411c911e37d12f03",
+    "receipt_match": true,
+    "trace_sha256": "993ca8e6d88f5e7abc72f688807521d103bd59a9a6ab75d746b887454313451b",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T20:23:20Z",
+    "reads": 65,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E12",
+    "role": "visual_acting",
+    "receipt_freeze": "2026-12-05T20:55:21Z",
+    "sha256": "84d2abd77ba905f8d859f74430078050459c1fbee34341ef9e0131bbc5cb2f48",
+    "receipt_match": true,
+    "trace_sha256": "49e96de8d875ff672048afb57d5163b37052051f04f35c0a5e67807a0b334901",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T20:23:20Z",
+    "reads": 43,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  {
+    "unit": "E12",
+    "role": "critic",
+    "receipt_freeze": "2026-12-05T20:55:21Z",
+    "sha256": "0e707d9efc04799e060266a810dd2554900e06baea63c03605022b547a5aea5f",
+    "receipt_match": true,
+    "trace_sha256": "3ff2fbb7964264c87d022b7d9ee78b5442ff15d22e4d3dd327b8c660051f84c0",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ],
+    "initial_time": "2026-12-05T20:23:20Z",
+    "reads": 25,
+    "probe_seen": true,
+    "flag_count": 0,
+    "direct_segment_reads": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  }
+]
