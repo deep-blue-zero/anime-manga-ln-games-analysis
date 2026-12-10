@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 330; `STALE` 10; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 332; `STALE` 10; `SUPERSEDED` 47
 
 ## Namespaces
 
@@ -53,7 +53,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 3 | 3 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
-| [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 1 | 1 |
+| [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 3 | 3 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
 | [`shiboyugi`](reconstruction_index/shiboyugi.md) | 10 | 10 |
 | [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
@@ -340,6 +340,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `re-zero:theresia-van-astrea@light-novel` | [`re-zero-theresia-van-astrea-ln-v01-v20-model-20261028-01`](reconstruction_index/re-zero.md#re-zero-theresia-van-astrea-ln-v01-v20-model-20261028-01) | `CANDIDATE` | `C` | `6e50c633339b9e2b2d569d0f0eea53a7290cdc16` |
 | `re-zero:wilhelm-van-astrea@light-novel` | [`re-zero-wilhelm-van-astrea-ln-v01-v16-model-20261024-01`](reconstruction_index/re-zero.md#re-zero-wilhelm-van-astrea-ln-v01-v16-model-20261024-01) | `CANDIDATE` | `C` | `38cb5cbdb32ef77596f93b4d2c5c7ee1609ca357` |
 | `rent-a-girlfriend:kazuya-kinoshita@manga` | [`rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01`](reconstruction_index/rent-a-girlfriend.md#rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01) | `CANDIDATE` | `B` | `1de2076a382ed3e41e8c1965ec2a2172e449c57a` |
+| `rent-a-girlfriend:kuribayashi@manga` | [`rent-a-girlfriend-kuribayashi-manga-evidence-ledger-20261210-01`](reconstruction_index/rent-a-girlfriend.md#rent-a-girlfriend-kuribayashi-manga-evidence-ledger-20261210-01) | `CANDIDATE` | `E` | `fde373ac769e1c000d3d4c67e6afa57c5153ef0f` |
+| `rent-a-girlfriend:umi@manga` | [`rent-a-girlfriend-umi-manga-evidence-ledger-20261210-01`](reconstruction_index/rent-a-girlfriend.md#rent-a-girlfriend-umi-manga-evidence-ledger-20261210-01) | `CANDIDATE` | `E` | `fde373ac769e1c000d3d4c67e6afa57c5153ef0f` |
 | `sayonara-lara:grace@anime` | [`sayonara-lara-grace-anime-literary-monograph-20261204-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-grace-anime-literary-monograph-20261204-01) | `CANDIDATE` | `C` | `9c90caef2bdc394922eb4c45f157f2577de70fed` |
 | `sayonara-lara:lara@anime` | [`sayonara-lara-lara-anime-literary-monograph-20261123-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lara-anime-literary-monograph-20261123-01) | `CANDIDATE` | `B` | `b7ca76f82dbe313393519d9dc2dd1ac861489101` |
 | `sayonara-lara:lisa@anime` | [`sayonara-lara-lisa-anime-literary-monograph-20261205-01`](reconstruction_index/sayonara-lara.md#sayonara-lara-lisa-anime-literary-monograph-20261205-01) | `CANDIDATE` | `C` | `f6d2b1bed210cac61e1730aa2ca589d3ac1da880` |
