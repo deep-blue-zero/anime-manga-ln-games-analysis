@@ -1,3 +1,10 @@
+---
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 <a id="s2e07-accepted-reconciliation"></a>
 
 # S2E07 — creative responsibility, accepted help and ordinary play
