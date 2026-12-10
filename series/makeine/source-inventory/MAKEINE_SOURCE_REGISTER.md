@@ -3,17 +3,17 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "4.0"
+version: "4.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY: Japanese V01-V09, V08.5, SSS, and unique held BOOKWALKER prose bonuses (16 sequential units covering all 26 verified EPUB packages; ARTWORKS classified non-narrative paratext; Official Anime Guide withheld; manga excluded)"
+authority_generation: MAKEINE-ANIME-S01-RUN-01
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY PREPARED (12 episodes S01E01-S01E12, 0/12 accepted); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
 
@@ -113,9 +113,43 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 - **Illustration locator:** `<PACKAGE-KEY>@<SHA256[:12]>::spine:<N>::img:<epub-image-member>` with explicit visual-inspection status (`DIRECTLY_INSPECTED` vs. `INVENTORIED_NOT_INSPECTED`).
 - Reflowable ebook display pages are never cited as print page numbers.
 
+## Locked Anime Season 1 Witness Inventory & Admission Manifest (`MK-ANIME-S01-RUN-01`, Prepared 2026-12-09)
+
+**Preparation status:** `PREPARE_ANIME_RUN` **COMPLETE (2026-12-09)** — see [anime preparation receipt](../audits/MAKEINE_ANIME_RUN_PREPARATION_RECEIPT.md). **Run ID:** `MK-ANIME-S01-RUN-01` (`continuous_sequential`, `S01E01`–`S01E12`, `source_stream: ANIME`). **Logical source collection alias:** `MAKEINE_ANIME_SOURCE_COLLECTION_01` (private local path mapping retained outside Git). **Installment identity:** Television anime Season 1 (*Makeine: Too Many Losing Heroines!* / 負けヒロインが多すぎる！, 12 episodes, Blu-ray 1080p `HEVC` 10-bit `yuv420p10le` `24000/1001 fps` dual-audio `MKV` sources with Japanese `Opus 48 kHz` 2-channel audio stream #2, paired with independently audited synchronized episode bundles, PCM-verified `48 kHz 16-bit` stereo Japanese `FLAC` audio, byte-identical AT-X Japanese broadcast closed-caption `SRT`/`ASS` subtitles, and embedded Blu-ray English `ASS` secondary reference).
+
+**Duplicate/secondary remux reconciliation:** A local single-audio Japanese remux mirror directory (12 `MKV` files containing video stream #0, Japanese `Opus` stream #1, and English dialogue `ASS` stream #2) was audited and classified as a secondary convenience remux of the primary dual-audio Blu-ray `MKV` masters; it is never double-counted. No hidden OVAs, specials, or additional episodes exist inside the source collection. `MK-REF-ANIME-GUIDE` remains strictly **`WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`**, adaptation comparison (`MAKEINE_ADAPTATION_CROSSWALK.md`) remains deferred until the whole Season 1 anime-native run is frozen, and the **manga adaptation remains permanently `EXCLUDED`**.
+
+### Verified 12-Episode Anime Witness Table (`S01E01`–`S01E12`)
+
+| Seq | Unit ID | Primary Witness ID | Source MKV Bytes | Source MKV `SHA-256[:12]` | Video / JP Audio Dur (`s`) | JP FLAC `SHA-256[:12]` | Primary JP AT-X SRT `SHA-256[:12]` | JP Cues / EN Ref | Clean Frames / Sheets / Shots | 3-Window Timing Peaks (`s`) | Bundle / SRT Integrity | Reading Status |
+| ---: | :--- | :--- | ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | `S01E01` | `MK-WIT-AN-S01E01-BD-JA` | 377,375,607 | `5edf23ff597f` | `1441.107` / `1441.118` | `77aaef8773d7` | `7b9e15edc7a2` | `380` / `348` | `877` / `44` / `425` | `+0.2`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
+| 2 | `S01E02` | `MK-WIT-AN-S01E02-BD-JA` | 334,155,709 | `1c20ce1811c6` | `1441.107` / `1441.118` | `06e593820a08` | `9e62d969b85b` | `388` / `478` | `720` / `36` / `320` | `0.0`, `0.0`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 3 | `S01E03` | `MK-WIT-AN-S01E03-BD-JA` | 374,746,720 | `1295b5ca81a3` | `1441.107` / `1441.118`\* | `15b13eb2f601` | `e5db3c60800d` | `372` / `357` | `833` / `42` / `378` | `0.0`, `0.0`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
+| 4 | `S01E04` | `MK-WIT-AN-S01E04-BD-JA` | 370,994,381 | `d53080499764` | `1501.000` / `1501.008`\* | `d525b93c7cfb` | `976ca9558d9a` | `359` / `337` | `750` / `38` / `334` | `+0.1`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
+| 5 | `S01E05` | `MK-WIT-AN-S01E05-BD-JA` | 316,631,570 | `0fbbeb1c669b` | `1441.107` / `1441.118`\* | `2b3eb4669af9` | `9d2879da97e9` | `341` / `354` | `771` / `39` / `391` | `+0.2`, `+0.2`, `+0.2` | `VALID` / `IDENTICAL` | `PENDING` |
+| 6 | `S01E06` | `MK-WIT-AN-S01E06-BD-JA` | 344,688,362 | `91d7b4efaeb8` | `1441.107` / `1441.118`\* | `25748443c042` | `df0e9ad956c4` | `352` / `350` | `728` / `37` / `330` | `0.0`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
+| 7 | `S01E07` | `MK-WIT-AN-S01E07-BD-JA` | 310,493,522 | `6f7e03021a40` | `1441.107` / `1441.118` | `122dc6019913` | `d5b43016d10a` | `335` / `306` | `616` / `31` / `220` | `+0.2`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 8 | `S01E08` | `MK-WIT-AN-S01E08-BD-JA` | 285,652,559 | `0b8c6f846df5` | `1441.107` / `1441.118` | `9b64c9ebd51b` | `8d285b4e8525` | `367` / `359` | `651` / `33` / `317` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 9 | `S01E09` | `MK-WIT-AN-S01E09-BD-JA` | 269,978,965 | `c8a7ee9b7a2e` | `1441.107` / `1441.118` | `3e291b19e7bb` | `f3204f3031a9` | `320` / `307` | `662` / `34` / `311` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 10 | `S01E10` | `MK-WIT-AN-S01E10-BD-JA` | 275,735,290 | `b48826326fe8` | `1441.107` / `1441.118` | `0d27ca276524` | `2e0006387859` | `343` / `336` | `672` / `34` / `300` | `0.0`, `0.0`, `+0.2` | `VALID` / `IDENTICAL` | `PENDING` |
+| 11 | `S01E11` | `MK-WIT-AN-S01E11-BD-JA` | 219,122,535 | `6a2131ec5e2f` | `1440.981` / `1440.993` | `1e8a88909129` | `4836a0582355` | `350` / `326` | `550` / `28` / `231` | `0.0`, `0.0`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
+| 12 | `S01E12` | `MK-WIT-AN-S01E12-BD-JA` | 270,166,039 | `983dfc5b5ad8` | `1441.107` / `1441.118` | `24bad308c303` | `3ce82f156444` | `380` / `360` | `650` / `33` / `265` | `0.0`, `-0.1`, `-0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+
+*\*Container-header vs. stream duration note (`S01E03`–`S01E06`):* Container format duration tags report `1441.750 s` (`E03`), `1502.020 s` (`E04`, extended 25-minute episode), `1442.960 s` (`E05`), and `1443.000 s` (`E06`) due to MKV mux/subtitle tail padding; video stream #0 and Japanese audio stream #2 durations agree within `0.008–0.012 s` across all 12 episodes (`0.000 s` timing offset applied). On `E04`–`E06`, bundle frame extraction logged 1–2 trailing-frame single-pass mismatches (`1163→1162`, `1272→1270`, `1157→1155`) and automatically completed via `cuda` `seek-per-frame` with `0` corrupt images. `S01E08` has 8 Japanese subtitle cues at `>=23:30` (post-credits material to be inspected and separated from any preview at `S01E08`).
+
+### Reproducible Anime Locator Contract
+
+All anime-native locators pair a verified witness prefix with calibrated episode-bundle coordinates and explicit evidence-channel tags:
+
+- **Continuous AV / Audio locator:** `MK-WIT-AN-S01E<NN>-BD-JA@<SHA256[:12]>::t:<HH:MM:SS.ss>-<HH:MM:SS.ss>` (with continuous working derivative `CAV [1.0 fps]` and/or PCM FLAC `AO`, calibrated at `0.000 s` offset).
+- **Japanese Subtitle (`TXT`) locator:** `MK-WIT-AN-S01E<NN>-ATX-JA-SUB@<SHA256[:12]>::C<NNN>::<HH:MM:SS.ss>-<HH:MM:SS.ss>` (distinguishing spoken dialogue, `＜...＞` voiceover/monologue, and `((...))` offscreen/embedded dialogue; secondary Blu-ray English `ASS` always marked `EN_REF`).
+- **Clean Frame (`FRM`) locator:** `MK-BND-AN-S01E<NN>::<exact_bundle_frame_filename.jpg>` (`1920x1080` unoverlaid JPEG, with contact sheet used for overview navigation only).
+- **Deterministic Measurement (`AM`) locator:** `MK-BND-AN-S01E<NN>::AM::<metric>@<HH:MM:SS.ss>`.
+
 ## Later anime and companion preparation
 
-`MK-REF-ANIME-GUIDE` remains `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`. Anime preparation (`PREPARE_ANIME_RUN`) becomes eligible only after `checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md` is accepted and frozen, and is explicitly outside the authorization of `MK-NOVEL-RUN-01`.
+`MK-REF-ANIME-GUIDE` remains **`WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`**. `PREPARE_ANIME_RUN` succeeded on 2026-12-09 following the frozen novel-boundary checkpoint (`checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md`), opening `MK-ANIME-S01-RUN-01` (`S01E01`–`S01E12`). Adaptation comparison (`MAKEINE_ADAPTATION_CROSSWALK.md`) remains locked until the complete 12-episode anime-native pass is frozen.
 
 ## Reconciliation witness and calendar notes (`MAKEINE-NOVEL-RECONCILIATION-01`, 2026-12-06)
 
