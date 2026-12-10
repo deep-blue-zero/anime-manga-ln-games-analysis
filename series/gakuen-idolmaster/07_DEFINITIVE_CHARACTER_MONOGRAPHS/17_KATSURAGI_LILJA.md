@@ -4,10 +4,10 @@ series: GKM
 generation: V2
 artifact_type: character_monograph
 character: Katsuragi Lilja
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: "2026-12-07"
 source_boundary: "Japanese Source Lock 1.2 revision 88 and the admitted written Event 031 dorm scene at Source Lock 1.3 revision 93. Historical supplements, registered Japanese audiovisual editions and two separately registered printed lyric texts retain their own limits."
 individual_gate_e: COMPLETE_AT_BOUNDARY

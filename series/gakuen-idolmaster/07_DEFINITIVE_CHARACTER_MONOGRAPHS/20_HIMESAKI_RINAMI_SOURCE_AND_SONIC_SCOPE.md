@@ -4,10 +4,10 @@ series: GKM
 generation: V2
 artifact_type: audiovisual_document
 character: Himesaki Rinami
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: "2026-12-08"
 source_boundary: "Written Source Lock 1.2 revision 88 plus individually identified revision 93 sources. Earlier story locks and Japanese recording editions retain their stated scope. Each focused audiovisual finding is limited to its own recording and attended intervals."
 ---

@@ -2422,208 +2422,176 @@ The distinct E8 viewer-address and Ren-composition questions remain in the [Musi
 
 ### Frozen competition model — STRENGTHEN
 
-Wien is now the strongest direct rival yet and the Tokyo regional is underway. Liella! publicly names `優勝` as a desired outcome while also naming audience smiles and all-nine advancement. After Wien's intimidating stage, Kanon reorients the group toward supporters and delivering Liella!'s song rather than denying the threat. **Current formulation:** competition can intensify standards and fear without becoming the sole source of meaning.
+In the public statement Kanon recalls last year’s disappointment, says they have worked to reach the final together, hopes to aim for victory if possible and wants to give a live that makes people smile. These are purposes and aspirations, not a promise of a result. After a rival solo that makes following it seem daunting, Kanon directs attention to the people who came. Competition changes the stakes and the members still have a reason to perform for others.
 
 ### Frozen connected heterogeneity / task-contingent authority — STRENGTHEN / EXPAND INTO CRAFT AUTHORSHIP
 
-S2E10 directly resolves a major open question from S2E07-S2E08. First-years do not need equal mastery to gain real authorship. Chisato/Shiki co-create choreography through structured feedback, Ren/Mei co-compose using Mei's piano history, and Kanon/Kinako co-write through reciprocal vulnerability. Authority remains differentiated but becomes permeable by task/relevance.
+Chisato asks Shiki to judge a first movement. Ren offers Mei the next musical turn. Later joint work and Mei’s report support shared composition. Kinako and Kanon work through the cost of exposing lyrics, and a phrase on the working page enters the regional song. The project gives unevenly experienced people consequential jobs. The bounded encounter hears the guitar before the player’s reveal, then Keke invites everyone to complete the emerging piece. A shift from solo guitar to rhythmic strings and a percussive lift accompanies the move into collaborative work. This supports the presentation of the transition; it does not assign each musical idea or prove that rest caused the composition. B supports likely Ren first, then Mei, from the brisk indoor example, Ren’s explicit handoff, Mei’s mirrored preparation and the gentler, muffled piano over the exterior view. Neither passage shows fingers contacting keys. Exact creative shares remain open. [Bounded E/F reports, overlapping source context counted once.]
 
 ### Frozen healthy cohesion / conflict tolerance — STRENGTHEN
 
-Keke and Sumire return to ordinary bickering immediately after S2E09's high-stakes attachment/confidentiality rupture. Their repair is therefore not dependent on permanent surface harmony.
+E9’s resumed teasing already placed irritation alongside attachment. E10 adds an argument about preparing a sign, three people reaching to steady it, a patched public backdrop and a later fishing tease. This quarrel can coexist with common work. It leaves other disputes and confidentiality to their own evidence.
 
 ### S2E03 Kanon result-discounting — REVISE / NARROW
 
-Wien's demonstrated superiority plus public devaluation does **not** reproduce `たまたま` or self-invalidating legitimacy logic before the result. Kanon acknowledges Wien's skill and asks what `true song` means. **Current rule:** talent comparison alone is insufficient; an adverse ranked outcome, especially one Kanon personalizes, remains the strongest untested trigger. Tokyo-regional outcome is OPEN at S2E10.
+E9 supplied a defense of the shared stage after advancement and external devaluation. E10 adds inquiry, positive appraisal of Margarete’s singing and dancing, and action after an intimidating solo, all before Liella!’s own result. `たまたま` does not recur here. A disappointing result, including one Kanon might personalize, remains an untested antecedent. The audiovisual report of a stern reaction followed by smiling encouragement adds effortful mobilization within this pre-result case. It does not establish her response to a loss. (G10 L138–139, L211.)
 
 ### S2E04 anti-premature-fit rule — STRENGTHEN / EXPAND
 
-Shiki initially treats co-choreography as impossible because she compares herself to Chisato's dance mastery. Chisato changes the relevant qualification from “equal dancer” to “person whose judgment can shape choreography.” Premature fit exclusion can therefore be corrected through **task decomposition**, not only reassurance.
+Shiki believes joint choreography requires competing with Chisato. Asking her to judge an initial movement gives her a different basis for accepting responsibility. The later settled-choreography report supports uptake. Exact mastery and the movement she influenced are unmeasured. The reported contrast between the compressed initial objection and a more projected practice count adds a performed dimension to uptake, without measuring a permanent removal of self-doubt. (G10 L132, L134, L213.)
 
 ### S2E06 Mei utility-conditioned belonging — STRENGTHEN CAPACITY / DOWNGRADE CURRENT WITHDRAWAL
 
-Mei's piano/composition lane supplies direct evidence that she can help Liella! in a consequential craft domain. Rough minimization persists, but she acts. The failure branch remains OPEN if future evidence tells her she cannot contribute.
+Mei contributes while minimizing her skill. The work supplies evidence of something she can do for Liella!. The earlier offer concerned one stage before an actual loss. Actual inability, failed performance and a consequent decision about belonging remain open.
 
 ### S2E06/S2E08 Natsumi metric model — STRENGTHEN DUAL-SYSTEM FORMULATION
 
-Natsumi can identify an ordinary non-monetized desire when explicitly asked what she wants, yet `映える`, money, wasted-time, and `バズる` language immediately recur. Personal desire capacity is strengthening faster than spontaneous non-metric valuation.
+The supported scope of this historical heading is coexistence. Natsumi can name a personal wish when asked and still assess footage through money, suitability and attention. G10 locates the quieter searching delivery in `私の… やりたいこと…` at E449; the snowball wish at E451 is emphatic and retains her characteristic register. E10 supplies no measurement of discrete psychological systems or their relative development. Kinako’s subsequent lesson wish is a different turn. The bounded lodge encounter strongly supports Shiki, then Ren and Keke as the subsequent speakers. Natsumi’s commercial judgment and the other members’ renewed lesson wishes must not be merged into one speaker’s change of register. [E467–470; bounded E report.]
 
 ### S2E07 first-year creative-authority risk — STRENGTHEN / SUBSTANTIALLY RESOLVE
 
-Kinako, Shiki, and Mei produce named lyrics/choreography/music outputs for the Tokyo stage. Junior authorship is no longer only epistemic or relational. Long-run recurrence remains OPEN.
+For the Tokyo piece, Kinako, Shiki and Mei take part in tasks that reach completion or decision. This answers the question of actual local responsibility. Independent practice on a later project and particular shares remain open.
 
 ### S2E07 Ren ordinary-person/co-bearing model — STRENGTHEN / EXPAND
 
-Cooperative gaming with Mei becomes a bridge into composition mentorship. Ordinary shared interest can lower role distance without de-authoring Ren's expertise.
+Mei can remind an absorbed Ren of their purpose. Ren can then remember Mei’s playing and offer a turn. Ordinary companionship and specialist authority coexist. The game may ease the exchange, though causal necessity is untested.
 
 ### S2E08 shared ecology — STRENGTHEN / CONCEPTUALIZE
 
-Liella!'s ecology becomes an explicit account of song: effort, support, growing together, fun, difficulty, and unique joy overflow into music. The definition is explicitly situated (`私たちにとって`).
+Successive members name effort, support, growth, enjoyment and difficulty as antecedents of feelings that can overflow into song. The bounded fire encounter differentiates Keke’s fun, Mei’s difficulty, Sumire’s joy, Shiki’s overflow into song and Chisato’s retrospective group history. Kanon offers the conclusion `私たちにとって` with `なんじゃないかな`. E8’s links among stage, people and place acquire a specific account of shared creation.
 
 ### S2E09 first-year self-removal — DOWNGRADE AS CURRENT ACTIVE STATE / PRESERVE UNDER FAILURE TRIGGER
 
-First-years respond to regional preparation by authoring the stage rather than offering withdrawal. This is positive counterevidence but not a completed failure test because S2E10 does not reveal the result.
+The four first-years who offered to miss one stage before hearing Sumire’s Shanghai explanation now help prepare the regional piece and perform it with the five second-years. Three make identifiable craft contributions. They had already exercised initiative in choosing Sumire as listener. E10 changes the kind of contribution available. Failure attributed to Kinako and actual failure or uselessness for Mei remain distinct tests.
 
 ### S2E09 Keke burden / Keke-Sumire repair — PRESERVE / STRENGTHEN DYAD DURABILITY
 
-Shanghai/result condition remains unresolved. Ordinary bickering after disclosure demonstrates that the relationship can return to low-stakes conflict without reopening the attachment threat.
+Sumire asked about the continuing condition, inferred a requirement from the reprieve and acted on her fear. Keke refused the recommendation to tell everyone. Sumire refused the juniors’ offer and Keke affirmed nine before Sumire described the feared return. E10 adds continued work and ordinary conflict. Family terms, Keke’s response to wider disclosure and later confidential decisions remain open.
 
 ### S2E09 Wien aesthetic-legitimacy challenge — STRENGTHEN / EXPAND
 
-Wien publicly generalizes her critique to Love Live! and later states `歌は力` / self-built future through song. Her challenge is now a worldview, not merely provocation. The pressure behind that worldview remains OPEN.
+Margarete’s personal E9 promise now has a public target and a backstage account of means and purpose. Her statements support a serious position on song and leave room for strategic provocation. Her criteria and the cause of the earlier victory remain open.
 
 ### LLS-BHV-LIELLA-S2-010 — Cross-year unity can be built through structured co-authorship rather than equalized skill
 
-- **Trigger:** nine-member group must prepare for high-stakes competition while senior/junior skill asymmetry remains salient.
-- **Perceived stakes:** cohesion, succession, competitive readiness, and meaningful junior inclusion.
-- **Observed response:** senior specialists design contribution structures; first-years take load-bearing lyrics/choreography/composition responsibility.
-- **Rule:** unequal mastery can coexist with shared authorship when experts create real decision lanes instead of either monopolizing craft or pretending parity.
-- **Counterexample/limitation:** persistence across future projects remains OPEN.
-- **Evidence:** S2E10 `１年生と２年生が 共同で作る`; Chisato/Shiki 04:17–05:08; Ren/Mei 05:10–06:06; Kanon/Kinako 06:06–07:18; completion report 15:44–15:53.
-- **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+Under pressure to field a competitive nine, Chisato offers a feedback task, Ren offers a musical turn and Kanon offers a way into lyric work with refusal still available. Later rehearsal, staff page, lyric page and reports substantiate collaboration. Confidence is high for this project. Precisely whose idea was retained and whether the arrangements recur remain open. [E149–244, E487–493, E588. Behavior L2475–2484.]
 
 ### LLS-BHV-CHISATO-S2-008 — Over-instrumentalized effort can trigger deliberate non-training recovery time
 
-- **Trigger:** members voluntarily intensify practice while getting better/winning dominates attention.
-- **Perceived stakes:** sustainability and preservation of the activity as something other than an optimization regime.
-- **Observed response:** Chisato cancels practice (`今日は～ 練習なし～！`), states `頑張るためには 休みも大事`, and explicitly asks everyone to forget song/practice and play.
-- **Rule:** Chisato's presidency can authorize genuinely non-instrumental time when competition instrumentalizes too much of group life.
-- **Limitation:** later creative benefit is emergent, not the stated purpose.
-- **Evidence:** 12:05–12:43.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+**Corrected scope: Chisato supports a teammate’s decision to suspend practice and explains the value of rest for continued effort.** She interprets the junior practice and, after Kanon’s announcement and Kinako’s question, says `頑張るためには 休みも大事！`. The later composition is an emergent benefit. Whether Chisato would support another member’s rest decision under greater competitive pressure remains open. [E390–391/L408–409, E403–406/L421–424. Behavior L2486–2495.]
 
 ### LLS-BHV-CHISATO-S2-009 — Skill-gap self-exclusion can be answered by changing the contribution unit
 
-- **Trigger:** junior interprets a creative assignment as requiring parity with an expert and therefore says it is impossible.
-- **Observed response:** Chisato rejects the `compete with me at dance` premise, defines the task as joint choreography thinking, and scaffolds first-move → junior-opinion iteration.
-- **Rule:** Chisato can preserve high standards while redefining a task so relevant judgment becomes actionable before mastery parity.
-- **Evidence:** 04:29–05:08.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Chisato answers Shiki’s objection by defining a task she can perform before matching the expert. Chisato will propose movement and asks for Shiki’s assessment. Later participation and the decision report give the invitation weight. No particular accepted suggestion or final approval by Chisato is depicted. [E150–182, E395–397, E491.]
 
 ### LLS-BHV-KANON-S2-009 — Shared creative shame can be disclosed to invite junior authorship without coercion
 
-- **Trigger:** junior has personally meaningful creative material but withdraws it from embarrassment.
-- **Observed response:** Kanon says disclosure is not required, validates the notebook, reveals her own continuing embarrassment and desire to tear up early notebooks, then asks `一緒に 頑張ってみよ？`.
-- **Rule:** Kanon may reduce prestige distance by exposing a matched ongoing vulnerability rather than presenting senior confidence as the admission price for authorship.
-- **Evidence:** 06:22–07:18.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Kanon protects Kinako’s refusal, acknowledges the notebook’s personal value, describes continuing embarrassment and invites joint effort. Kinako supplies a joke to which Kanon responds. The outcome is participation with a meaningful option to keep private material private. [E216–244, NS0483–0489.]
 
 ### LLS-BHV-KANON-S2-010 — Rival superiority can trigger interpretive inquiry rather than self-discounting before outcome
 
-- **Trigger:** rival who defeated defending champions publicly devalues Love Live! and demonstrates exceptional technical/artistic competence.
-- **Observed response:** Kanon calls the rival overwhelming/complete in her world, asks `本当の歌って 何なんだろう？`, and preserves Liella!'s legitimacy and prior success.
-- **Rule:** competitive comparison alone is insufficient to activate S2E03-style positive-evidence discounting at the S2E10 state.
-- **Limitation:** direct adverse ranked result remains OPEN.
-- **Evidence:** 10:33–11:39 and post-`Edelstein` 19:00–19:42.
-- **Confidence:** high.
-- **Revision state:** REVISE/NARROW prior recurrence model.
+Faced with a formidable entrant and a public teaching claim, Kanon asks what true song means and calls earlier singing and dancing overwhelming. Chisato contributes the own-world judgment. After the regional solo Kanon leads her team toward its audience. This particular sequence establishes an available pre-result response. Direct loss and its interpretation remain open. [E359–382, E546–556.] The completed audiovisual reading first records a stern reaction and then a smile and forward invitation. Intimidation and action coexist in the sequence. (G10 L138–139, L390.)
+
+### Shibuya Kanon’s S2E10 practice-menu request and invitation to play
+
+After seeing the juniors practising, Kanon calls the other seniors’ attention, asks whether she may choose tomorrow’s menu, then announces no practice the following day. Chisato gives the rest principle. Ren most plausibly voices the tentative diagnosis about fixation on improvement and victory. Kanon takes it up and asks everyone to put song and training aside for once and play. The break takes effect. The intervening permission and four individual declarations of assent remain unrecorded. This is Kanon’s actor-specific Behavior entry without a new identifier. [E398–415/L416–433.]
 
 ### LLS-BHV-MEI-S2-005 — Defensive skill minimization can coexist with contribution when the task is jointly scaffolded
 
-- **Trigger:** Mei is asked to use piano/creative skill whose history she frames as parent-imposed.
-- **Observed response:** `私に期待すんなよ？` / `勘弁してくれよ…` while nevertheless entering composition and helping complete the music.
-- **Rule:** rough negative competence language does not equal refusal; trusted collaboration + concrete usefulness can sustain action.
-- **Evidence:** 05:22–05:59; completion at 15:49.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Mei’s `期待すんなよ？` accompanies a parent-imposed history, a reminder to Ren about composing and later shared work. Her `曲も完成したぞ` supplies a positive consequence. B supports likely Ren first, then Mei from the indoor example, explicit handoff, mirrored preparation and changed exterior piano perspective, while neither passage shows fingers contacting keys. The staff-page work and completion report support partnership independently of that assignment. Childhood enjoyment and a durable response to future inability remain open. [E183–208, E492, NS0471–0474.]
 
 ### LLS-BHV-REN-S2-005 — Ordinary shared interest can bridge into domain mentorship without surrendering expertise
 
-- **Trigger:** serious creative task follows low-stakes cooperative play with a junior.
-- **Observed response:** Ren moves from co-op gaming into composition, cites direct evidence of Mei's piano, invites her turn, and remains a domain partner rather than either sovereign or spectator.
-- **Rule:** ordinary personhood can reduce role distance in a way that makes expertise more transmissible.
-- **Limitation:** Ren's inference that persistence means Mei did not hate piano is not omniscient fact.
-- **Evidence:** 05:10–06:06.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Ren gets carried away with co-op, receives Mei’s reminder, cites having heard her and offers her the next musical turn. The written piano cue, later pencil at staff paper beside Mei and Mei’s completion report support shared composition. The bounded audiovisual sequence supports an inference of Ren first and Mei afterward, combining the invitation, mirrored gesture and gentler, muffled piano in the exterior view. No hand/key contact is visible, so the player order remains inferential. Ren’s `はずです` remains an inference about Mei: From the fact that Mei continued, Ren infers that Mei probably did not dislike playing. It supplies neither Mei’s reason for continuing nor a declaration that she loved piano. [E183–208/L201–226, E492/L510, NS0206–0211, NS0471–0474.] The reported shift from excited, formally phrased gaming to quieter encouragement adds a change of occasion. Neither that change nor the outdoor piano perspective identifies the hands responsible for each sounding example. (G10 L132, L161–162, L215.)
 
 ### LLS-BHV-NATSUMI-S2-007 — Direct invitation can expose a non-monetized want hidden by productivity framing
 
-- **Trigger:** peer explicitly asks what Natsumi herself wants during a deliberately non-training day.
-- **Observed response:** hesitation `私の… やりたいこと…` → direct wish for an all-out snowball fight.
-- **Rule:** relational permission can help Natsumi identify simple wants not pretranslated into money/content/brand utility.
-- **Counterevidence:** immediately resumes wasted-time/content framing; later calls co-creation a viral topic.
-- **Evidence:** 13:25–14:15.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+Chisato asks what Natsumi wants. Natsumi answers with an all-out snowball fight. The pleasure requires company. Her upload objection and `バズる` judgment later concern different objects. Her prior ability to name the wish, spontaneous expression on a later occasion, and anticipatory privacy judgment remain independently open. [E438–470, E480–486.]
 
 ### LLS-BHV-WIEN-S2-003 — Song is framed as power for self-authored future construction
 
-- **Trigger:** imminent direct stage competition and repeated `true song` challenge to Kanon.
-- **Observed response:** `歌は力` / `そして 私は 未来を 私自身でビルドする` / `歌の力で`.
-- **Rule:** Wien currently presents song as the power through which she will construct her future herself.
-- **Open:** causal need/constraint and Kanon-specific targeting.
-- **Evidence:** 16:46–17:10; public low-level declaration 09:29–09:48.
-- **Confidence:** high for stated doctrine; OPEN for origin.
-- **Revision state:** STRENGTHEN/EXPAND.
+Margarete names Kanon before the regional stage and states `歌は力`, `私自身でビルドする`, `歌の力で`. Confidence is high about speaker, future, agent and chosen means. The need behind this claim, the reason for the addressee and how much her stance also serves provocation remain open. [E516–524.]
 
 ### LLS-BHV-LIELLA-S2-011 — Situated shared meaning can answer a universal legitimacy challenge without denying rival competence
 
-- **Trigger:** rival claims monopoly on `true song` and demonstrates exceptional performance competence.
-- **Observed response:** Liella! articulates `私たちにとっての 本当の歌` from shared effort/support/growth/joy while Kanon independently acknowledges Wien's skill.
-- **Rule:** Liella! can preserve its own meaning under hierarchy pressure by specifying the relational source of its song rather than disproving the rival's competence.
-- **Limitation:** Kanon's direct backstage `本当の歌じゃない` becomes more categorical than the reflective group formulation.
-- **Evidence:** 15:53–16:31; 10:59–11:39; 16:46–17:22.
-- **Confidence:** high.
-- **Revision state:** OPEN.
+**Margarete judges the competition and claims authority to teach school idols. Her words leave exclusive authority unstated. Kanon later rejects the account put to her.** Between those occasions, the group gathers lived experiences at the fire and Kanon proposes what makes song true *for us*. Kanon’s admiration for the rival’s singing and dancing and Chisato’s appraisal of her artistic world can stand alongside disagreement about purpose. The bounded loft encounter supports the actual speaker split: Kanon pauses into the question, Chisato replies calmly with a smile, and Kanon infers love of song as the strings rise. Performed warmth does not turn Kanon’s inference into knowledge of Margarete’s private motive. [Bounded D report.] The extent of Kanon’s categorical rejection remains open. [E327–333, E366–382, E494–510, E520–529.]
 
 ### S2E10 sealed competition endpoint
 
-- `Edelstein` and `Sing! Shine! Smile!` both occur.
-- Results display begins and reveals placements through second place.
-- **First place / Tokyo-regional winner remains OPEN at the S2E10 boundary.**
-- Any result-conditioned rule transition must wait for S2E11 or later evidence if and when sequentially admissible.
----
+Both credited regional inserts occur. Fifth, fourth and third appear with portraits. Two `2nd` cards give an ordinal without an entrant identifier. The bounded J examiner hears chimes begin at the results display, the groove enter by fourth place, and the vocal start as the unresolved second-place image gives way to the ribbon and ending presentation. The musical continuation does not supply the missing entrant identity or the members’ response to a known placing. First place, each main act’s rank and all result-conditioned Behavior transitions remain open.
 
+### Incoming Behavior conditions at the S2E10 regional
+
+Each pair of L locators gives the earlier Behavior parent and its accepted E9 continuation.
+
+| Condition | Parent / E9 L | Current disposition |
+|---|---|---|
+| 1. Actual result | 2294 / 2401 | Advancement was known at E8 and publicized in E9. The available Tokyo display leaves both main entrants’ placements unidentified. Earlier placing, votes, margin, number qualifying and total field remain separate questions. |
+| 2. Kanon after disappointment | 2295 / 2402 | E9 gave defense of the stage after advancement. E10 gives inquiry and mobilization before the regional decision. A disappointing outcome for her own group is untested. |
+| 3. Kinako under setback | 2296 / 2403 | The E9 collective offer was prospective. E10 lyric participation is positive. Neither tests a failure caused by or attributed to Kinako. |
+| 4. Mei under uselessness or failure | 2297 / 2404 | E4 entry/self-classification and E6 usefulness remain separate. Mei supported a one-stage sacrifice in E9. Shared composition in E10 leaves actual inability, failed performance and a consequent membership decision open. |
+| 5. Longer-term co-bearing | 2298 / 2405 | **Ren thanked the school helpers and expressed concern about relying on them. Yae responded to Ren. Kokono claimed the school for everyone.** Ren later named rejoicing with the school as a purpose of winning. E10 adds attendance and Yae’s question to Kokono at the board. Duration, staffing and sustainable cost of the helpers’ work remain unmeasured. E9 Relationships L2280–2282. |
+| 6. Kanon’s office under sustained pressure | 2299 / 2406 | Representation, creative work and scheduling occupy her here. Council hours and interference with other work remain open. |
+| 7. Ren’s concern about reliance | 2300 / 2407 | Gratitude and renewed concern were both present in E9. Her E10 work gives no private-shame baseline or trend toward relief. |
+| 8. Future junior craft authority | 2301 / 2408 | E8 supplied Kinako’s crowd insight. E9’s juniors devised a sung address to Sumire. E10 supplies consequential lyric, choreography and music work for this project. Independent authority, exact shares and recurrence remain open. |
+| 9. Anticipating boundaries | 2302 / 2409 | In E9 Natsumi proposed liquid and fabricated gossip, Shiki joined the vial joke, Mei objected to both and neither tactic was executed. E10 adds an upload-suitability judgment, an offshot and Sumire’s pictured response. Prior consent, uploader and anticipation of privacy, trust and commercial limits remain open. |
+| 10. Contract and earlier proceeds | 2303 / 2410 | Followers and likes measure displayed attention. They give no account of prior proceeds, revenue distribution or settlement of the contract. |
+| 11. Keke’s pressure in decisions | 2304 / 2411 | **Sumire** asked whether the condition still applied, inferred a result requirement from the reprieve and proposed five. **Keke** refused the recommendation to tell everyone. The juniors offered one stage before hearing Sumire’s explanation. Sumire refused and Keke affirmed nine **before** Sumire stated the feared return. This bears on Sumire’s E9 proposal. It supplies no retrospective cause for the E8 venue or a new E10 roster decision. Exact threshold, date, enforcement, information circle and Keke’s experience of disclosure remain open. |
+| 12. Margarete and evaluation | 2305 / 2412 | E8 spectator evidence, E9 defeat testimony and direct challenge retain their authority. E10 adds the public judgment, backstage aim and means, and current solo. Winning device, votes, criteria, visiting/targeting motive and current place remain open. |
+| 13. Course, resource and prestige asymmetries | 2306 / 2413 | Cross-year craft access is demonstrated on the regional project. School-course resources and prestige have no comparable measure here. |
+| 14. Aria’s school choice | 2307 / 2414 | Aria reported a café visitor in E9 and participates in household reception here. Neither act settles whether she will sit the exam or enroll. |
+| 15. Sharing under direct elimination | 2308 / 2415 | **Mao credits Yuna with initiating contact.** Mao and Yuna report their defeat. Possible `慢心` or `油断` is their qualified self-assessment. They congratulate and encourage Liella! to approach each opportunity as potentially the last. Local children thank **the duo**, and Keke continues to say `サニパ様`. These directions and audiences differ. Post-elimination generosity leaves sensitive sharing while both competitors face elimination untested. E9 State L2013–2014, Relationships L2260–2262, L2288–2290. |
+
+The literal `LLS-BHV-KINAKO-S2-006` has two inherited occurrences. **E8 Behavior L2266–2270**, “Outsider status can become epistemic authority,” concerns Kinako enjoying company, describing the excitement of crowds and Kanon taking up her observation in the stage search. **E9 Behavior L2361–2363**, “Burden attribution can become prospective,” concerns a cohort offer about one stage. Both retain their destinations and qualifiers. E10’s lyric work is a third, distinct occasion.
 ## S2E11 rules and eleven-prior-state claim transitions
 
 ### Frozen competition model — STRENGTHEN / DIFFERENTIATE
 
-Liella! wins the Tokyo regional; Wien is second; the nine-member group advances nationally. The favorable verdict is real enough to trigger institutional consequences, including the failure of Wien's Love-Live-based Vienna re-entry condition. S2E11 simultaneously separates several evaluative layers: Wien can still be individually formidable, public critics can call her song good, and her conduct can be condemned. **Current formulation:** rank is real and consequential, but rank, technical excellence, aesthetic value, conduct legitimacy, and personhood/relational worth remain non-identical.
+Liella! wins the Tokyo regional and advances nationally. Wien is second. The loss prevents her from meeting this run’s victory condition for possible recommended-transfer consideration. A guaranteed institutional promise remains unestablished. Wien’s individual skill, an anonymous commenter’s praise of her song and criticism of her conduct concern different objects. Rank, technical excellence, aesthetic value, conduct legitimacy and relational worth retain their separate meanings. The article’s qualified account of abuse and the later private stadium insult have different audiences.
 
 ### Frozen connected heterogeneity / task-contingent authority — STRENGTHEN
 
-The cross-year-authored S2E10 stage wins Tokyo. This does not prove every junior contribution caused the result, but it is direct counterevidence to the claim that retaining junior authorship made victory impossible. Differentiated expertise survives inside successful distributed production.
+The cross-year-authored S2E10 stage wins Tokyo. Junior participation was compatible with victory. Each contribution’s causal share remains undetermined. The recap uses craft and performance pictures under narration and instrumental backing. It supplies no newly heard notes from either E10 performance. The complete OP’s collective vocal entrance and changing textures counterpose a group presentation to the preceding objection. A voter’s reason remains outside that formal contrast.
 
 ### Frozen healthy cohesion without total transparency — PRESERVE / PRESSURE
 
-Kanon initially keeps the Vienna invitation private while deliberating. Unlike Keke's S2E09 burden, the hidden fact has not yet been used to govern others' participation. Once the rumor becomes relationally active, Kanon discloses the offer and her decision. **Current formulation:** private deliberation is compatible with healthy cohesion until hidden information begins materially governing other people's choices; then disclosure pressure rises.
+Kanon initially keeps the invitation private while deliberating, then communicates the offer and her choice. In E9 **Sumire** inferred a result requirement and acted on it by proposing five. **Keke** declined the proposal to tell everyone. That use of information in another person’s participation decision differs from private deliberation over Kanon’s own invitation. The comparison does not settle all privacy boundaries or make every unshared fact a governance failure.
 
-### Frozen Kanon integrative centrality — STRENGTHEN / OPEN FOUNDER-INDEPENDENCE RISK
+<a id="frozen-kanon-integrative-centrality--strengthen--open-founder-independence-risk"></a>
 
-Kanon remains the person who pursues the rival's motive, integrates result legitimacy, and becomes the object of intense group concern when departure is rumored. Kinako's comic `remaining seniors cannot be trusted` line shows that relational trust remains disproportionately Kanon-centered despite distributed governance and authorship. The group is decentralized in work before it is fully decentralized in attachment.
+### Frozen Kanon integrative centrality — Attachment distinguished from operational dependence
+
+Kanon pursues the rival’s motive, defends result legitimacy and becomes an object of concern when departure is rumored. Reinspection separates Kinako’s `当たり前っすよ！` from Natsumi’s conditional lead-in and qualified punch line, Sumire’s challenge and Natsumi’s deflection. Those differentiated turns establish neither a collective senior ranking nor failed succession. Distributed work, separation alarm and a locally performed joke are different properties. [E518–524.]
 
 ### Frozen Chisato shared/facilitated agency — STRENGTHEN / EXPAND
 
-Chisato can advocate a route that would physically separate her from Kanon. Her final `留学してほしい` is stated as a personal honest preference rather than a command or presidential order. This is strong counterevidence to the old worthiness/proximity model. Whether the intervention becomes paternalistic remains OPEN because Kanon's response is sealed.
+Chisato can advocate a route that would physically separate her from Kanon. Her final `留学してほしい` states her own wish. Formal presidential authority remains absent. This challenges a simple proximity model, while the public setting adds pressure. Kanon responds `ちぃちゃん…`. Her last stated decision remains to stay. Autonomy-supporting challenge, paternalistic pressure and the effect of the appeal remain OPEN.
 
 ### S2E01 prestige/access model — STRENGTHEN COUNTEREVIDENCE TO PERMANENT JUNIOR GAP
 
-Public reaction specifically praises this year's new members after the Tokyo victory. The first-years are therefore socially legible as contributors rather than merely protected learners. The skill gap may remain, but membership/creative legitimacy is no longer reducible to founder history.
+Public reaction specifically praises this year’s new members after the Tokyo victory. The first-years are socially legible as contributors. A remaining skill gap is compatible with that creative and membership legitimacy. Founder history alone cannot account for their current standing.
 
-### S2E03 Kanon positive-evidence discounting — REVISE / DOWNGRADE AS CURRENT VULNERABILITY
+<a id="s2e03-kanon-positive-evidence-discounting--revise--downgrade-as-current-vulnerability"></a>
 
-Wien remains individually overwhelming, yet Kanon accepts Liella!'s favorable rank and says `私たちの方が…勝ったと思ったから`. Rival superiority does not invalidate group success. This is the strongest prospective narrowing of the S2E03 rule so far. Future recurrence remains possible under a different trigger; do not erase the historical state.
+### S2E03 Kanon transition — Defense of a favorable result; adverse-result response OPEN
+
+Kanon defends a favorable result when the runner-up suggests Liella! withdraw from the final: `だって 私たちの方が／勝っていたと思うから｡` The nine’s intention to deliver their song and hope `一つになれたらと…` supply her criterion. She judges `その想いは… あなたより強かった`. Technique and achieved audience unanimity remain outside that personal comparison. Her response to a disappointing result she might blame on herself remains OPEN. [E306–322.]
 
 ### S2E03 Wien targeted-Kanon model — STRENGTHEN / PARTIALLY EXPLAIN
 
-Wien expects Kanon specifically to validate her performance hierarchy (`あなたなら分かるでしょ？`). Later, Vienna-linked authorities also treat Kanon as valuable enough that Wien could return under her. This makes Kanon's status in Wien's model more intelligible, but the original source of Wien's person-specific fixation remains partly OPEN.
+Margarete expects Kanon to recognize which singing was more skillful (`あなたなら分かるでしょ？`). The reported result condition allows possible recommended-transfer consideration, with the deciding subject unstated. A separate later family instruction permits return with Kanon if she goes and tells Margarete to learn under her. Chisato infers esteem from that report. Neither account reveals the academy’s deliberations or settles the original person-specific targeting.
 
 ### S2E06 Natsumi goal/norm model — STRENGTHEN BOUNDED INTERNALIZATION
 
-Natsumi uses media competence to diagnose backlash without immediately monetizing or manipulating it. This is positive evidence that goal alignment can propagate into methods, while prior extraction reflexes remain historically valid.
+Natsumi reports backlash without an immediate extraction proposal: a bounded positive use of media competence. Current café reinspection supports Kanon as the exclusion-post reader, correcting G’s Natsumi attribution. Its writer remains unknown. A different voice reads the disappointed compliment. Natsumi’s later playback of costumed Sumire despite protest supplies counterevidence to a general boundary-respecting norm. Contract, proceeds and prior consent remain separate. [E122–143, E340–375.]
 
 ### S2E07 Ren co-bearing — STRENGTHEN
 
-Ren narrates victory as the work of Liella! **and the school community** and publicly thanks supporters while occupying both student-council and idol roles. Co-bearing has become part of success narration rather than only a remedy for overload.
+Ren marks surpassing the previous-year record. **Kanon** credits the group and school community. Ren’s later public thanks combines student-council and Liella! roles. These separate acts support co-bearing under success without measuring sustained workload, staffing or relief from Ren’s earlier concern about reliance. [E47–53, E323–335.]
 
 ### S2E09 junior self-removal — STRENGTHEN COUNTEREVIDENCE
 
-The nine-member group wins the very regional for which junior exclusion had appeared strategically rational. New members receive explicit public praise. This does not prove the original skill-gap concern irrational; it proves that junior inclusion was compatible with winning.
+The nine-member group wins the regional for which junior exclusion had appeared strategically rational. New members receive explicit public praise. Junior inclusion was compatible with winning. The earlier concern about a skill gap remains a distinct historical judgment.
 
 ### S2E09 Keke Shanghai/result stake — PRESERVE / OPEN
 
@@ -2631,7 +2599,7 @@ No direct family/external resolution appears. Tokyo victory may matter, but the 
 
 ### S2E10 junior authorship — STRENGTHEN
 
-The first direct ranked consequence of the cross-year-authored artifact is Tokyo victory. Preserve the causal restraint: **the system won with junior authorship**, not “junior authorship is proven to be why it won.”
+The first direct ranked consequence of the cross-year-authored artifact is Tokyo victory. **The system won with junior authorship**. Junior authorship’s causal share in the victory remains undetermined.
 
 ### S2E10 Kanon rival inquiry — STRENGTHEN
 
@@ -2639,15 +2607,17 @@ After winning, Kanon does not simply dismiss the defeated rival. She researches 
 
 ### S2E10 Wien `歌は力` future-construction doctrine — STRENGTHEN / EXPLAIN
 
-The power sought through song is now concrete: public victory was meant to rebuild eligibility for a Vienna institution after entrance rejection and restore a route toward standing beside older sisters.
+Wien reports seeking victory as a condition for possible recommended-transfer consideration after exam rejection. The older sister at the academy and the plural wish to stand beside her sisters are separate statements. The deciding subject is unstated. Family recommendation improves her reported chances. Admission remains conditional. [E244–295.]
 
 ### S2E10 Wien self-authorship — REVISE / BOUND
 
-Wien will accept an unwanted Kanon-dependent return route if it restores school access, even while resenting it. `私自身でビルドする` is therefore an aspirational self-model/fallback, not refusal of all dependency.
+Margarete resents returning with Kanon and begins `それで 学校に入れるのなら それでも…`. The unfinished concession qualifies absolute independence. Acceptance and enrollment remain unconfirmed. `かのんがダメなら` allows failure of the broader route involving Kanon. She then asserts `自分の力だけで`. [E550–567.]
 
-### S2E10 Kanon route/identity model — STRENGTHEN SELF-AUTHORSHIP / OPEN PREMATURE-CLOSURE RISK
+<a id="s2e10-kanon-routeidentity-model--strengthen-self-authorship--open-premature-closure-risk"></a>
 
-Kanon declines a prestigious old-dream-compatible route because Yuigaoka restored her love of singing and gave her present goals. The refusal is genuinely authored. Chisato's informed counter-position keeps the question of adequate deliberation OPEN.
+### S2E10 Kanon route/identity model — Affirmative choice; deliberation remains OPEN
+
+Kanon declines a supported old-dream-compatible route and explains that she became able to say again that she loves singing at Yuigaoka. Accumulating shared happiness is one expressed goal, alongside staying and continuing school-idol life. She confirms her answer through E573 at 20:19.37. Chisato’s contrary wish makes adequacy of deliberation debatable. It does not itself establish premature closure as a new behavioral vulnerability.
 
 ---
 
@@ -2656,23 +2626,23 @@ Kanon declines a prestigious old-dream-compatible route because Yuigaoka restore
 - **Character/state:** Kanon @ S2E11.
 - **Trigger/context:** an elite, fully supported Vienna study offer reconnects directly with her childhood professional singing aspiration.
 - **Perceived stakes:** future musical training/status versus the relationally transformed meaning singing now has at Yuigaoka.
-- **Active goal:** continue singing in a way that preserves the school/community path through which she regained `歌が大好き` and the goal of sharing collective happiness.
-- **Observed response:** privately deliberates; then tells the group she will not go; cites restored love of singing, desire to remain all three years, continued school-idol activity, and confidence that her chosen path was not wrong; formally confirms refusal to the headmistress.
+- **Active goal:** remain and continue singing at the school where she became able to say again that she loves singing. Accumulating shared happiness is **one** of her expressed goals. It does not prove all ambition or other routes have ceased to matter.
+- **Observed response:** deliberates privately. Announces she will stay. Then explains her renewed ability to say `歌が大好き`, desire to remain through the school years and goal of accumulating shared happiness. The later joy account is spoken in the present nighttime street over entering piano/strings. She subsequently confirms her answer in the office through E573. The earlier stadium argument about reaching listeners remains a separate occasion. [E306–322, E482–506, E568–573.]
 - **Important negative evidence:** no `向いてない`, no talent disqualification, no burden-based transfer of opportunity, no claim that she is undeserving.
-- **Escalation/pressure:** Chisato later says she wants Kanon to study abroad, reopening deliberation.
+- **Escalation/pressure:** Chisato states her own wish before the group. Kanon names her friend. No revised decision follows. Chisato already heard Kanon’s explanation outside the café, but her later office conversation is omitted.
 - **Limitation:** S2E11 cannot determine whether refusal survives informed challenge or whether it was premature.
-- **Evidence:** `00:17:03–18:06`; `00:20:04–20:16`.
+- **Evidence:** `00:17:03–18:06`; `00:20:04–20:19.37` (E568–573, including the confirmation).
 - **Confidence:** high.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Revision state:** STRENGTHEN the observed positive state. Future challenge remains OPEN.
 
 ### LLS-BHV-WIEN-S2-004 — Institutional exclusion can convert victory into an eligibility instrument
 
 - **Character/state:** Wien @ S2E11.
-- **Trigger/history:** failed entrance examination to the desired Vienna music school associated with older sisters/family musical status.
+- **Trigger/history:** reported failed exam at the school attended by an older sister, alongside the distinct wish to stand beside her sisters. The pictured performer is unnamed. No guaranteed family-controlled route follows.
 - **Perceived stakes:** restoring eligibility, institutional recognition, and the future of standing beside older sisters.
-- **Observed strategy:** enters Love Live! because winning would make recommendation/transfer reconsideration possible.
+- **Observed strategy:** reports that winning would permit consideration of a recommended transfer. Family recommendation improves her reported chances. The deciding subject remains unstated.
 - **Failure response:** after second place, rejects the verdict and devalues the judging audience/stage that placed Liella! above her.
-- **Model implication:** competition can become instrumentally totalizing when an external institution ties future access to the result.
+- **Model implication:** a reported result condition can make a contest instrumentally load-bearing for access. The speaker leaves the deciding subject unstated, so this does not establish an independently verified institutional rule or guaranteed admission.
 - **Counterexample:** public appreciation of Wien's song survives the result, showing that losing does not erase aesthetic value even if Wien's eligibility route collapses.
 - **Evidence:** `00:10:01–10:49`.
 - **Confidence:** high.
@@ -2681,55 +2651,82 @@ Kanon declines a prestigious old-dream-compatible route because Yuigaoka restore
 ### LLS-BHV-WIEN-S2-005 — Self-building ideal can bend toward disliked dependency when dream access is otherwise blocked
 
 - **Character/state:** Wien @ S2E11.
-- **Trigger:** family tells Wien she can return if Kanon studies in Vienna and that she should learn singing under Kanon.
+- **Trigger:** Margarete reports that the family permits her to return with Kanon if Kanon goes and instructs **Margarete** to study under her. It does not report Kanon accepting a teaching role.
 - **Perceived stakes:** re-entry to the school/dream route versus status cost of being carried by a rival.
-- **Observed response:** explicitly resents returning `かのんに連れられて`, but says she will accept it if that allows enrollment.
-- **Fallback:** if Kanon refuses, immediately reasserts that she will make the dream happen `自分の力だけで`.
-- **Model implication:** independence is a valued identity/fallback, not an absolute behavioral prohibition on dependency.
-- **Evidence:** `00:19:21–19:57`.
+- **Observed response:** resents returning with Kanon (`しゃく`) and starts an unfinished concession if that would let her enter. Family permission and the instruction to Wien to learn under Kanon are reported. Completed acceptance and Kanon’s teaching commitment remain unconfirmed.
+- **Fallback:** if the route involving Kanon does not work out (`かのんがダメなら`), reasserts `自分の力だけで`. The condition is broader than an exclusive refusal by Kanon.
+- **Model implication:** independence is a valued identity and fallback. Margarete’s entertained dependency qualifies an absolute prohibition on receiving help.
+- **Evidence:** `00:19:21–20:01.55`, through the full fallback (E550–567).
 - **Confidence:** high.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-CHISATO-S2-010 — High-stakes care can be framed as owned counter-preference rather than substituted decision
 
 - **Character/state:** Chisato @ S2E11.
-- **Trigger:** Kanon makes a deliberate choice to refuse a major opportunity; Chisato acquires additional information about its significance/consequences.
+- **Trigger:** Kanon makes a deliberate choice to refuse a major opportunity. Chisato acquires additional information about its significance/consequences.
 - **Perceived stakes:** Kanon's future growth/opportunity, possible consequences for Wien, and likely separation from Liella!/Chisato.
-- **Observed response:** follows Wien for explanation; directly witnesses Kanon's formal refusal; tells the group she knows they may oppose her; marks statement as her own `正直な気持ち`; says she wants Kanon to study abroad.
+- **Observed response:** hears Kanon’s refusal and reasons outside the café, pursues Wien and obtains a further disclosure under physical/interpersonal pressure. Her later office conversation remains unshown, and overhearing remains unestablished. On the roof she anticipates opposition, owns her `正直な気持ち`, and says `私 かのんちゃんに… 留学してほしい`. [E482–515, E535–579, E607–619.]
 - **Authority boundary:** does **not** invoke presidency or claim the right to decide.
-- **Counterpressure:** Chisato possesses information Kanon may not yet know and applies relational pressure after an explicit refusal; paternalism risk remains OPEN.
+- **Counterpressure:** Chisato possesses information Kanon may not yet know and applies relational pressure after an explicit refusal. Paternalism risk remains OPEN.
 - **Evidence:** `00:18:44–20:33`; `00:21:28–21:54`.
-- **Confidence:** high for framing; downstream state OPEN.
+- **Confidence:** high for framing. Downstream state OPEN.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-LIELLA-S2-012 — Competitive validation can strengthen distributed authorship without eliminating relational centrality
 
 - **System/state:** Liella! @ S2E11.
 - **Trigger:** first ranked consequence of S2E10's cross-year-authored regional artifact.
-- **Observed outcome:** nine-member formation wins Tokyo and advances nationally; public commentary praises the new members; no post-win reversion to founder-only authorship.
-- **Persistent asymmetry:** possible Kanon departure produces strong concern and Kinako explicitly centers trust on Kanon over other seniors.
-- **Current rule:** **operational/creative decentralization and relational centrality can coexist; success in the former does not automatically produce founder-independent attachment in the latter.**
+- **Observed outcome:** nine-member formation wins Tokyo and advances nationally. Public commentary praises the new members. No post-win reversion to founder-only authorship.
+- **Persistent attachment:** possible departure elicits concern and differentiated junior responses. Natsumi owns both the conditional lead-in and qualified joke, challenged by Sumire. Kinako’s alarm and Shiki’s reply remain separate. The relay affords no absolute trust ranking, cohort consensus or operational dependence. [E518–524.]
+- **Current rule:** **a group can succeed with distributed craft and remain strongly attached to an individual. That attachment leaves operational dependence and a stable hierarchy of trust unestablished.**
 - **Evidence:** `00:00:39–01:34`; `00:04:03–04:15`; `00:16:21–18:22`.
-- **Confidence:** high for system result; medium-high for relational asymmetry.
-- **Revision state:** OPEN/STRENGTHEN candidate.
+- **Confidence:** high for the result and positive recognition. Limited for a broader founder-dependence claim.
+- **Revision state:** STRENGTHEN the successful participation state. Adverse-trigger questions remain OPEN.
 
 ### LLS-BHV-NATSUMI-S2-008 — Media monitoring can become group reputation diagnosis without immediate extraction
 
 - **Character/state:** Natsumi @ S2E11.
 - **Trigger:** Wien's post-result statement produces fast online backlash relevant to the competitive field.
-- **Observed response:** monitors intensity and reports representative comments, including one that praises Wien's song while criticizing the situation.
+- **Observed response:** reports the escalation. Current listening, native NS0198 and E135 support Kanon as the exclusion-post reader. G’s Natsumi assignment is corrected. The disappointed compliment is a different quoted response. No reader is thereby its anonymous writer or a known voter.
 - **Absent response:** no immediate proposal to monetize, fabricate, sabotage, or package the backlash for Liella!.
-- **Limitation:** older virality/money reflexes remain available under other triggers.
+- **Limitation/counterexample:** later plays the costumed Sumire video while Sumire protests. One non-extractive report does not settle prior consent, general anticipatory media norms, contract settlement or earlier proceeds. Local comic initiative proves no permanent transfer of another member’s teasing role.
 - **Evidence:** `00:04:31–04:46`.
 - **Confidence:** medium-high.
 - **Revision state:** OPEN.
 
+### Incoming Behavior conditions — separate E11 consequences
+
+The earlier accepted rows remain at their original destinations. These current consequences preserve each question; missing reinspection does not reopen accepted past findings. Parent/E9 locators are canonical Behavior lines; accepted E10 continuation L2529–2543 remains untouched.
+
+| Condition | Parent / E9 L | E11 consequence and remaining boundary |
+|---|---|---|
+| 1. Actual result | 2294 / 2401 | Tokyo placing resolves: Liella! advances and Margarete is second. Votes, margin, complete regional field and number of Tokyo qualifiers stay separate; the article’s 47 schools concerns the national final. |
+| 2. Kanon after disappointment | 2295 / 2402 | Favorable-result defense is positive evidence. A disappointing outcome she might blame on herself remains untested. |
+| 3. Kinako under setback | 2296 / 2403 | Winning participation and junior praise strengthen the positive state. A setback caused by or attributed to Kinako remains untested. |
+| 4. Mei under uselessness or failure | 2297 / 2404 | Shared craft gains a result. Actual inability or failed performance and a membership consequence remain OPEN; lifting Sumire is not that test. |
+| 5. Longer-term co-bearing | 2298 / 2405 | Ren’s two-role thanks and school celebration add a public occasion. Sustainable helper work, staffing and cost remain unmeasured; Kanon owns the group-and-school credit. |
+| 6. Kanon’s office under sustained pressure | 2299 / 2406 | Personal deliberation and group communication do not measure sustained council hours or interference with other work. |
+| 7. Ren’s concern about reliance | 2300 / 2407 | Public gratitude establishes neither a private-shame baseline nor a relief trend. |
+| 8. Future junior craft authority | 2301 / 2408 | One collaborative artifact succeeds and juniors are praised. Exact shares, independent authority and recurrence remain OPEN; Shiki’s independent choreography is a distinct trigger, not settled by this result. |
+| 9. Anticipating boundaries | 2302 / 2409 | In E9 Natsumi proposed the liquid and fabricated gossip, Shiki joined the vial joke, Mei objected, and neither tactic was executed. E11 reporting is locally non-extractive; Kanon voices the exclusion post without authoring it. Playback despite Sumire’s protest supplies counterevidence. Prior consent and general anticipation of harm remain untested here. |
+| 10. Contract and earlier proceeds | 2303 / 2410 | No financial account, revenue distribution or contract settlement is supplied. |
+| 11. Keke’s pressure in decisions | 2304 / 2411 | Sumire inferred a result requirement and proposed five; Keke declined telling everyone. Tokyo victory supplies no exact family threshold, deadline, enforcement or ruling on Shanghai. Earlier decision order and the consequences of disclosure remain distinct. |
+| 12. Margarete and evaluation | 2305 / 2412 | Tokyo second place and the reported transfer condition add evidence. Original targeting and voting criteria remain separate unknowns. |
+| 13. Course, resource and prestige asymmetries | 2306 / 2413 | A funded invitation to Kanon is concrete, not a comparable general measure of course resources, prestige or equitable access. |
+| 14. Aria’s school choice | 2307 / 2414 | Her greeting and ordinary participation give no exam or enrollment decision. |
+| 15. Sharing under direct elimination | 2308 / 2415 | Kanon’s inquiry follows a completed regional result. Sensitive sharing while both groups still face that elimination remains untested. Mao/Yuna’s earlier audience and qualified self-assessment remain intact. |
+
+The inherited `LLS-BHV-KINAKO-S2-006` occurrences retain both headings and destinations: **E8 L2266–2270**, “Outsider status can become epistemic authority,” and **E9 L2361–2363**, “Burden attribution can become prospective.” E10 lyric work and E11’s result are distinct further occasions; do not merge or renumber the older records.
+
+Other carried conditions retain different triggers: Chisato supporting someone else’s rest decision, Natsumi spontaneously naming a noncommercial wish, anticipating harm, and accounting for earlier proceeds are not interchangeable tests. No E11 favorable result answers them by proxy or reopens an accepted earlier occurrence.
+
+The two Music conditions remain in Music Volume02: **viewer address and junction strategy** (accepted E10 L1534) gains the reported experience of shared joy, not a recovered voting mechanism; **Ren’s ongoing composition** (L1535) gains a result for existing work, not a new composition or independent delivery. They are cross-routes, not two added Behavior records.
+
 ### S2E11 behavioral endpoint
 
-> **The Tokyo result validates the nine-member system without making every hierarchy disappear. Kanon can now receive favorable ranked evidence without self-negation, then decline a prestigious opportunity through affirmative present-route authorship. Wien's victory fixation becomes causally intelligible as an eligibility strategy after institutional exclusion, and her self-reliance ideal proves conditional rather than absolute. Chisato's care develops into explicit counter-preference: she can challenge Kanon's authored choice without claiming decision rights. The unresolved S2E12 problem is whether that challenge produces deeper authorship, burden substitution, or a new route entirely.**
+> **The Tokyo result supports the nine-member system while leaving other hierarchies open. Kanon defends favorable ranked evidence and declines a prestigious opportunity through affirmative present-route authorship. Her response to her own adverse result remains untested. Wien’s reported eligibility strategy explains the importance of victory to her. Her unfinished concession qualifies absolute self-reliance. Chisato states an owned counter-preference and places public pressure on Kanon’s choice. The consequences remain unresolved at the episode boundary.**
 
 ---
-
 ## S2E12 rules and twelve-prior-state claim transitions
 
 ### Frozen S1 Kanon fear-integration model — STRENGTHEN / EXPAND

@@ -2565,194 +2565,178 @@ Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Mus
 
 ## S2E10 voice updates — shared authorship, non-instrumental desire, and competing `true song` grammars
 
+Written language, turns and addressees remain distinct from performed qualities. Inline labels, local color patterns, register and group composition have different attribution strengths. The qualitative performed observations below are attributed to the completed G10 audiovisual account and, where expressly identified, the subsequent bounded audiovisual reports at their retained scopes. They are not new listening by this document’s preparer. Exact pitch, level, tempo and subsecond measurements are not adopted. Where the two listeners differed, individual entries retain the alternative and the evidence that favors a reading.
+
 ### Shibuya Kanon
 
 #### Reciprocal creative-vulnerability mode
 
-- With Kinako, Kanon does not speak from a completed/mastered position. Directly attested: `私もね すっごい恥ずかしいんだ`, `ノート全部 ビリビリにしたいくらい`, `私なんて 一人じゃ てんでダメ`.
-- Pragmatic function: reduce prestige distance by exposing an ongoing matched vulnerability, then invite `一緒に 頑張ってみよ？`.
-- **Simulation caution:** `私なんて` is not automatically identity collapse. Here it coexists with agency, mentoring, and creative work; interpret against behavior/state.
+`無理しなくていいよ` protects Kinako’s refusal. `私もね すっごい恥ずかしいんだ`, `ビリビリにしたいくらい` and `一人じゃ てんでダメ` bound Kanon’s disclosure. She can speak this way and continue mentoring. `一緒に 頑張ってみよ？` follows the junior’s own `巻き添え` joke. [E216–244.]
 
 #### Rival-interpretive inquiry mode
 
-- `本当の歌って 何なんだろう？` converts threatening comparison into a meaning question.
-- Kanon can give direct positive evaluation of an antagonist: `すごいと思うよ`, `自分の世界を完全に描けてる`.
-- She then marks inference explicitly/semantically: `マルガレーテちゃんも きっと歌が大好き`—the `きっと` belongs to Kanon's interpretation, not narrator-level certainty.
-- Her reception language becomes image-based: `ただ それだけが胸に刺さる` / `まるで氷… みたいで…` for the `勝つ` motive she perceives.
+`みんな すごく頼もしいよ` concerns the juniors. `それとは別に` introduces `本当の歌って 何なんだろう？`. Kanon calls the earlier singing and dancing `圧倒的`. Following Chisato’s answer, Kanon’s `きっと`, `はず` and `みたいで` mark inference, expectation and simile. `胸に刺さる` describes her own reception. The bounded D examiner reports weighted pauses in her appraisal of singing and dancing, a searching pause into the true-song question, and a warmer continuation about love as strings rise. This enriches the performed inquiry without confirming the private feeling she infers. [E359–382/L377–400; bounded D report.]
 
 #### Situated reflective `true song` mode
 
-- Group reflection uses the qualifier `私たちにとって` and tentative `なんじゃないかな`.
-- Model implication: when not in direct conflict, Kanon's meaning language can be situated and exploratory rather than universalizing.
+`それが 私たちにとっての／本当の歌なんじゃないかな` names a constituency and leaves the proposition tentative. `その気持ち` refers back to effort, support, shared growth, difficulty and joy articulated across turns. [E494–508.]
 
 #### Antagonistic categorical correction
 
-- Backstage Wien challenge produces compressed repetition: `違う…` → `違うよ…` → `そんなの… 本当の歌じゃない`.
-- This mode is more categorical than the earlier reflective formulation; preserve state dependence rather than smoothing into one philosophical register.
+`違う…`, `違うよ…` and `そんなの…／本当の歌じゃない` reject the preceding declaration more categorically. E526’s `(可可 すみれ)ん？` shares the first objection’s interval. Kanon’s projection, intended range of listeners and Margarete’s uptake remain open. [E520–529.]
 
 #### Public representation despite discomfort
 
-- Remote press: after Keke's `えっと…`, Kanon continues a coherent institutional statement integrating previous failure, `全員で決勝`, possible `優勝`, and audience smiles.
-- Afterward, she admits formal public speech still feels unfamiliar/uncomfortable in substance; competence ≠ comfort.
+Chisato opens. Kanon supplies the school-club identification, the group gives its name, and Chisato’s hesitation leaves Kanon to carry the substantive statement. Chisato later thanks her. Kanon says they have worked to reach the final together, hope to aim for victory if possible, and want to give a live that makes people smile. Kanon later says the words came out and that these appearances still feel unfamiliar. [E294–319.] The audiovisual account contrasts Kanon’s more flowing continuation with the let-down immediately afterward. Competent public speech need not feel effortless. (G10 L133, L211.)
 
 #### Post-rival mobilization
 
-- After `Edelstein`, concise action language returns: `さあ いこう！` / `Liella！の歌を 渋谷の街に響かせようよ！`.
-- Function: does not debate Wien further; redirects group attention to audience/community task.
+`さあ いこう！` moves the group on after the solo. Kanon names the people who came from school and says `渋谷の街に響かせようよ！` The written `Song for All！` belongs to the later collective turn. [E553–571.]
+
+#### Kanon’s S2E10 change from a menu question to a play invitation
+
+`私が決めても いい？` asks permission. `今日は～ 練習なし～！` implements the next day’s schedule. `１回` limits the proposed suspension and `みんなで楽しく遊ぼう！` invites everyone. The elongation is a written property of **Kanon’s** announcement. Its pitch contour and duration remain open. [E398–415.]
 
 ### Arashi Chisato
 
 #### Task-reframing mentorship
 
-- `別に ダンスで 私と競争しようっていうんじゃないよ？` explicitly rejects Shiki's assumed comparison frame.
-- `一緒に 振り付けを考える` / `力を貸してほしいんだ` gives direct collaborative purpose while preserving Chisato's specialist position.
-- Her next lines operationalize participation through first-move → observe → opinion, showing coaching language can redesign the task rather than merely encourage effort.
+`別に ダンスで 私と競争しようっていうんじゃないよ？`, `一緒に 振り付けを考える` and `力を貸してほしいんだ` give Shiki a reason to participate. Proposing first, watching and giving an opinion turn encouragement into a specified task. [E150–182.] G10 describes a measured approach and gentler delivery beside Shiki’s compressed refusal and awkward comparison. The relevant contrast is in how this invitation is offered, not a numerical pitch threshold. (G10 L132, L212.)
 
 #### Playful authoritative rest mode
 
-- `今日は～ 練習なし～！` uses playful elongation for a real policy decision.
-- Followed by concise principle `頑張るためには 休みも大事！` and then stronger de-instrumentalization `歌も練習も 全部忘れて みんなで楽しく遊ぼう！`.
-- **Model rule:** playful delivery does not imply low authority; Chisato can soften the surface while making a binding training decision.
+**Corrected scope.** Chisato’s supported turn is `頑張るためには 休みも大事！` in support of Kanon’s announcement. The elongated cancellation and invitation to forget practice belong to Kanon. Chisato later makes a separate personal invitation by asking Natsumi what she wants to do. [E403–413, E438–458.]
+
+#### Chisato’s S2E10 conference acknowledgment and loft appraisal
+
+At the conference Chisato opens; Kanon supplies the school-club identification, the group gives its name, and Chisato’s hesitation leaves Kanon to carry the substantive statement. Chisato later thanks her. In the loft, both `すごいと思うよ｡` and `自分の世界を完全に描けてる｡` belong to Chisato’s response to Kanon about Margarete. Her appraisal credits an artist’s achievement without endorsing the teaching claim. [E294–319, E372–373/L390–391.] The bounded D examiner supports the alternating ownership: Kanon’s weighted skill appraisal and searching question precede Chisato’s calm answer and gentle smile; Kanon then continues with her inference of love. Sparse piano thins around the handoff and strings rise with Kanon’s continuation. These reported changes support different occasions of reflection rather than one speaker delivering both appraisals.
 
 ### Yonome Mei
 
 #### Rough competence-minimization mode
 
-- `私に期待すんなよ？` and `勘弁してくれよ…` occur inside a scene in which Mei ultimately contributes.
-- She frames piano history bluntly: `小さい頃から 親にやらされてただけだからな`.
-- **Simulation caution:** rough/negative surface is compatible with cooperation and vulnerability; do not overtranslate into hostility/refusal.
+`私に期待すんなよ？`, `勘弁してくれよ` and the limiting `だけ` in the account of childhood lessons coexist with cooperation. Mei can remind Ren of their task, object to Shiki’s remark, protest on the ice and ask where Kanon is. These turns have distinct addressees and purposes. [E183–208, E325–342, E417–425, E472.]
 
 #### Creative completion mode
 
-- Later reports `曲も完成したぞ` with direct, compact completion language.
-- Current voice model includes an available matter-of-fact competence mode after participation has become concrete.
+`曲も完成したぞ` is Mei’s compact report that the piece is finished. Her `ぞ` and earlier rough minimization can both belong to a contributing partner. The report leaves compositional shares open. [E492/L510.]
 
 ### Wakana Shiki
 
 #### Compressed feasibility judgment
 
-- `それは理解｡ でも無理｡` separates intellectual agreement from practical self-assessment with minimal verbal padding.
-- Extended beetle/roly-poly analogy supplies a dry, technical-comic comparison framework rather than emotional self-denigration.
-- The subsequent behavioral shift after task reframing means `無理` should often be treated as a current model of feasibility, not a permanent preference/value.
+`それは理解｡ でも無理｡` separates agreement about the aim from an objection to the imagined requirement. The elaborate comparison with insects gives the economical judgment a comic sequel. Later `(四季)ツー スリー フォー` begins the count through eight and back to one and two. The written count leaves clap and beat relation open. [E150–182, E395–397.] The completed audiovisual reading identifies the brief, uninflected 無連絡 in the visit discussion, contrasts Shiki’s restrained reply to the angry members with the projected practice count, and gives 大漁 the same economical form. It also reports count-associated handclaps. These are occasion-specific observations; exact beat alignment and the numerical amplitude comparison are not adopted. (G10 L129, L134–135, L213, L248, L268.)
 
 #### Creative completion mode
 
-- `振り付け 決まった` is maximally compressed and matter-of-fact; high-value sample for confident domain-status reporting.
+`振り付け 決まった` reports a settled decision in few words. It supports sustained involvement. The phrasing leaves the author of an individual step unspecified. The bounded E examiner strongly identifies the earlier brief `私も` at E468/L486 with Shiki through the close-up, mouth movement and voice, after Kinako’s renewed lesson wish. Her economy can voice renewed participation as well as objection; it does not establish a lasting removal of doubt. [E468/L486, E491/L509; bounded E report.]
 
 ### Sakurakoji Kinako
 
 #### Creative-shame mode
 
-- Begins with enthusiastic senior address `かのん先輩～` and asks whether lyrics have “descended,” then reveals the notebook before retracting: `やっぱり 恥ずかしい！`.
-- Self-minimization: `そんな… きな子の言葉なんて とても…`.
-- Under matched vulnerability, she can accept collaboration without needing a dramatic confidence declaration.
+`かのん先輩～`, the question about lyrics descending, the notebook offer, `やっぱり 恥ずかしい！` and devaluation of `きな子の言葉` give the invitation a real cost. `巻き添え` lets Kinako interpret Kanon in return. [E209–244.]
+
+#### Conference-side reaction
+
+The bounded audiovisual examiner associates E287/L305 始まった with braided Kinako from pictured mouth/breath and voice continuity. G10 concurs despite the caption color. This short room reaction precedes Chisato’s opening of the formal address, Kanon’s school-club identification and the group’s name. Chisato later hesitates and thanks Kanon after the substantive statement. The attribution is a performed-source finding rather than a conclusion from color alone. [E287/L305; G10 L262.]
 
 #### Authorship completion
 
-- `出来たっす 歌詞` preserves characteristic `っす` register while announcing a serious creative output.
-- Model implication: Kinako's informal junior speech does not diminish substantive authorship.
+`出来たっす 歌詞` is a strong contextual attribution, with no inline speaker name. Junior register persists in a consequential report. At E467/L485 the same register and later labeled `先輩たちも？` strongly identify Kinako’s admission that she already wants another lesson after the different day. The bounded E encounter strongly supports Shiki’s brief `私も`, then Ren’s polite assent and Keke’s explicit self-naming. Their private reasons remain unspecified. [E464–471, E490; bounded E report.]
 
 ### Hazuki Ren
 
 #### Ordinary co-op mode
 
-- Gaming can elicit overt frustration/excitement (`難しすぎます！`) within her otherwise formal baseline.
-- The mode is not incompatible with rapid return to composed mentoring.
+`難しすぎます！` belongs to a scene of absorbed play. Ren says she got carried away. Mei reminds her of composing and the exchange returns to music. [E183–193/L201–211.] The audiovisual account describes excited gaming without the loss of Ren’s polite grammar, followed by quieter encouragement. The repeated conditional 晴れていれば in the lodge lets that same formality carry a dry comment. (G10 L128, L132, L215, L250.)
 
 #### Evidence-based encouragement with inference
 
-- `続けてこられたということは 嫌いじゃなかったはずです` uses polished inference rather than empty praise.
-- Important simulation rule: Ren may reason from behavior/history to motive, but such statements remain her inference and can be wrong.
+`続けてこられたということは／嫌いじゃなかったはずです` reasons from persistence. From the fact that Mei continued, Ren infers that Mei probably did not dislike playing. The phrase negates dislike in the past; it is not a double negation or an explanation of why Mei continued. Mei supplies the parental-insistence account. Ren cites having heard her play, and `はず` leaves the judgment inferential rather than declaring love for piano. Ren is also the probable speaker of the formal, tentative `かもしれません` diagnosis at E408–410; that ownership remains contextual. For `実は わたくしも` at E469, the bounded E examiner adds the close-up, mouth movement and polite voice after Shiki’s turn, strengthening this particular attribution. The two occasions retain different evidentiary bases.
 
 #### Turn-allocation mentorship
 
-- `フフッ｡ 次は メイさんですよ` combines mild warmth with direct task handoff.
+`フフッ｡ 次は メイさんですよ` offers Mei the next musical turn. The written invitation and piano annotation establish different properties. The bounded audiovisual observation supports an inferred Ren-first, Mei-afterward sequence from the invitation, mirrored gesture and gentler, muffled exterior piano. No hand/key contact is visible, so the player order remains an inference. [E207–208/L225–226.]
 
 ### Tang Keke
 
 #### Formal-public stall
 
-- `えっと…` during the remote press event is a meaningful vulnerable mode because ordinary Keke is often highly explicit and forward-moving.
-- She later thanks Kanon for helping. Do not model Keke as universally fluent merely because she is enthusiastic and theatrical in familiar contexts.
+**Corrected scope.** The E10 hesitation and thanks previously assigned to Keke belong to Chisato. Keke’s own public-facing initiative is to argue for visibly handmade preparation. `可可もデス` explicitly joins the lesson wish. `みんなで完成させましょう` later asks everyone to finish the piece Kanon is bringing forth. These occasions support advocacy, assent and invitation. The bounded E examiner hears the guitar before its player is revealed and places Keke’s invitation after the downstairs listeners’ discovery; her invitation turns an emerging piece into an explicit task for everyone, without assigning her its melody. [E245–291, E294–319, E470–486; bounded E report.] At E277 the caption remains 頑張るですぅ～！. G10 reports 頑張らないとー. The bounded examiner finds the overlapping high cry too masked for a lexical verdict, with heard alternatives including -ですー and がんばらな…. Retain SUBTITLE_DIVERGENCE_SUSPECTED and the different witnesses. This cry supplies no secure Keke suffix-loss rule.
 
 #### Post-repair bickering with Sumire
 
-- `すみれが うるさいからデ～ス！` returns to familiar irritated/comic dyadic grammar after S2E09's emotional confession.
-- The `デ～ス` stylization here belongs to low-stakes conflict continuity, not relational rupture.
+`すみれが うるさいからデ～ス！` gives Keke’s explanation of their fighting. The stylized ending appears during continued preparation. E9’s complaint, embrace and resumed teasing remain its relational antecedents. [E245–278.]
 
 ### Heanna Sumire
 
 #### Post-repair ordinary irritation
 
-- `可可が強情なだけよ` presents Keke's stubbornness as a mundane explanation while the relationship remains intact.
-- Useful contrast with S2E09's serious attachment/villain-mode speech.
+`可可が強情なだけよ` gives Sumire’s competing explanation. Her virtual-background idea and fishing tease keep the quarrel practical and familiar. `衣装も考えてみたわよ` offers a costume concept beside more definitive completion reports. The mask-post sequence supplies a pictured reaction without a transcribable protest. [E245–291, E425–438, E493, NS0477–0482.]
 
 ### Onitsuka Natsumi
 
 #### Relationship-model confusion
 
-- Observes Keke/Sumire: `抱き合って 泣いてみたり けんかしてみたり / それで いいんですの？`.
-- This is a compact attested sample of Natsumi trying to reconcile affective closeness with overt conflict.
+`抱き合って 泣いてみたり けんかしてみたり／それで いいんですの？` directs a genuine question to the people involved. The nearby cost complaint concerns a damaged production object. [E245–278.]
 
 #### Non-monetized desire-search mode
 
-- `私の… やりたいこと…` contains a rare pause around first-person desire not already formatted as a business/content objective.
-- Once identified, speech becomes exuberant: `思い切り 雪合戦したかったんですの～！`.
+`私の… やりたいこと…` takes up Chisato’s question. `思い切り 雪合戦したかったんですの～！` names the wish. The typography supports written hesitation and elongation. Whether she will spontaneously articulate another noncommercial wish and how long she pauses audibly remain open. [E438–458.] G10 locates the quieter, less ornamented delivery particularly in the searching `私の… やりたいこと…` at E449. Her answer at E451, `思い切り 雪合戦したかったんですの～！`, is emphatic and retains Natsumi’s characteristic register. Renewed commercial phrasing follows in the lodge. Search, answer and later money/content language remain different occasions for the same person. (G10 L135–136, L214, L246.) The outdoor `うん、うん` at E458 remains a disputed attribution: the current examiner favors Kanon from timbre and turn-taking, consistent with the ASS color, while G10 assigns Natsumi. The sampled mouth is not conclusive, and NS0437 is too early to decide. Kanon is the better current attribution with Natsumi retained as the credible alternative; this turn cannot securely establish a Natsumi bare-register mode. Inside, Shiki’s close-up supports E468, followed by Ren and Keke. Natsumi’s upload complaint and later `バズる` response remain separately attributable. [Bounded E report.]
 
 #### Metric reflex recurrence
 
-- `もっと 映える映像を`, money-value talk, `時間を無駄にしてしまったですの`, and later `これは バズる話題ですの！` preserve a strong attention/productivity lexical field.
-- The new desire mode and old metric mode coexist; neither should erase the other.
+`映える`, money, `時間を無駄にしてしまったですの` and `バズる` concern footage, a play object, a pre-regional upload and news of co-creation respectively. The lesson-desire sentence ends in Kinako’s `っす`. The bounded E examiner strongly supports Shiki for E468’s bare agreement, followed by Ren and Keke. That short sequence should not be used as another Natsumi register. [E438–486; bounded E report.]
 
 ### Wien Margarete
 
 #### Public universal-evaluator mode
 
-- `ここが いかに低レベルであるかを / スクールアイドルたちに 知ってもらうため` positions Wien above the field as evaluator/teacher.
-- `私が 本当の歌を教えてあげる` is declarative and hierarchical, with almost no mitigation.
+`ここが いかに低レベルであるかを` identifies the competition as the object of the judgment. `スクールアイドルたちに` identifies learners. `私が 本当の歌を教えてあげる` gives Margarete the position of teacher. Exclusive authority remains unstated. [E327–333.]
 
 #### Self-authored power doctrine
 
-- `歌は力` is extremely compressed definitional grammar.
-- `そして 私は 未来を 私自身でビルドする / 歌の力で` combines self-emphasis (`私自身で`) with directly attested loanword `ビルドする`.
-- Model implication: Wien's current serious ideological mode is concise, declarative, self-authorizing, and future-oriented.
-- **Do not** invent accent/foreign phonology from this textual evidence.
+`歌は力` gives a compressed definition. `私は 未来を 私自身でビルドする` specifies agent and object. `歌の力で` specifies means. The loanword `ビルドする` is directly written. Accent, phonology and private history require separate evidence. [E520–524.] The completed audiovisual account gives the solo a softer opening, heavier central passage, brighter intensification and several different smiles. These reported changes add expressive range to the declarative public persona. A smile’s contempt, emancipation or autobiographical meaning remains interpretation. (G10 L138, L174–177, L216.) The bounded G examiner reports a wordless vocal tail, a near-dark instrumental break and stepping, then the major golden-light expansion before the revealed face and `光れ` vocal entry. The bright field subsequently darkens while the vocal continues. This supports a coarse progression; it does not support G10’s exact 18:04.5 light/lyric join, a subsecond attack-level coincidence, or native-rate lip synchronization. The performer’s continuing sound when her face turns away is a heard property, not visible mouth evidence.
 
 #### Kanon-targeted address
 
-- Repeated full-name `澁谷かのん` functions as marked direct targeting before the doctrinal challenge.
-- Motive for the targeting remains OPEN.
+`澁谷かのん` singles out the backstage addressee. The public declaration addressed a field of learners. Why Margarete chooses this person and whether she hears the subsequent rejection remain open. [E516–529.]
 
 ### Liella! ensemble / ritual
 
-- Public identity line remains `結ヶ丘スクールアイドル部 ｢Liella！｣！` followed by outward task `たくさんの人に歌を届けよう！`.
-- Inherited ritual persists under maximum rival intimidation: `Song for Me！ Song for You！ / Song for All！`.
-- The ensemble voice therefore preserves self → other → all sequencing at the point of direct competition.
+`結ヶ丘スクールアイドル部 ｢Liella！｣！` and `たくさんの人に歌を届けよう！` give identity and outward task. `よん` and `なな` are readings for the numbers. `Song for Me！ Song for You！` precedes `(一同)Song for All！`. The collective label, the nine portraits, and the number of independently audible voices are distinct properties. The four-junior reaction and Keke/Sumire’s paired response have smaller written constituencies. [E404–405, E473–474, E525–526, E557–571.]
 
+
+
+The bounded E/F examiner hears the guitar before Kanon’s reveal and through Keke’s invitation, then a change to rhythmic strings and a percussive lift as the scene moves into shared work. The wordless sequence passes through rehearsal, the Mei/Ren staff-page work, the offshot, Kinako/Kanon’s lyric page and Sumire’s costume sketch. Its broader, lighter and expanding score phases are reported presentation, not a record of which member composed each sounding part. The E/F overlap is one source occurrence.
+
+At the fire, completed-work reports precede Kanon’s effort, support and growth; Keke names fun, Mei difficulty, Sumire a joy found here, Shiki feeling overflowing into song, and Chisato the group’s history. Kanon’s `私たちにとって` and `なんじゃないかな` keep her conclusion situated and tentative. The native Japanese explicitly names Ren at E507/L525 and Natsumi at E508/L526. The bounded examiner’s uncertain wide-shot hearing instead favors Mei or possibly Shiki for the latter brief `本当の歌`; with no conclusive mouth cue, this remains a minority acoustic alternative rather than a replacement for caption-named Natsumi. The relay must not become a claim that all nine speak each proposition together. The examiner reports the orchestral work sequence thinning to piano and fire sounds, strings returning under Kanon, and the unfinished `本当の…` passing through a fire surge into the venue fanfare. This is a coarse performed transition, not an exact attack-level synchronization claim. [Bounded F report.]
+
+The bounded H examiner hears an opening blend give way to lighter keys and beat under Kinako’s foreground at E584/L602 `ちいさい瞬きが`; Natsumi joins through E585–587. At E588/L606 `楽しいを越えて`, the sound gains energy and the foreground shifts to Shiki and Mei. The succeeding `傷ついて` and `知った` have individual emphases associated with Shiki and Mei; their E589/L607 and E590/L608 captions share an interval, so those written times do not independently resolve their performed boundary. Kanon comes forward at E591/L609 `もっと楽しいって気持ち`, with broader voices and clapping around `気持ち`, before the full-texture E592/L610 `夢みてるんだ` return. These are supported foreground associations within a mixed arrangement, not proof of exclusive solos, a count of every joining voice, or syllable-tight synchronization. The lyric page, performing image and heard allocation remain different witnesses to the passage.
+
+The bounded J examiner hears the ending begin instrumentally while the results display is still unresolved: chimes at the board, a groove by fourth place, then the vocal entry as the second-place banner yields to the ribbon. The lean lead-and-answer opening has a parallel melodic return, followed by stop-start traded phrases and a wordless pickup into a thicker refrain. The refrain returns with the thicker texture, and `変えようよ 未来を` is sustained before the resolving instruments resonate toward the permitted cutoff. G10’s first-pass principal and voice specialist proposed a Kanon–Chisato duet edition. Its adjudicated principal preferred a nine-member edition with differentiated early foregrounds. J reports a close lead and echo, a parallel return, stop-start exchanges, a rising pickup, a fuller chorus and a resolving instrumental tail. Those observations do not determine the edition. E616–617’s repetition therefore has a reported performed echo even though the exact singer census and named allocation remain unsettled. The nine-name credit, pictured subjects and mixed-master width cannot independently count the active voices. No character is shown singing through this ending presentation, so pictured dressing, assistance, food and touch do not identify the voices in the recording. The observation covers the ending and its permitted instrumental tail without subsequent-episode material.
 ### Acoustic-state notes @ S2E10
 
-- Kanon's reflective `true song` block (630.61–699.38) is a lower-energy mixed-track space (~−31.68 dBFS) than nearby junior practice/rest decisions.
-- Wien backstage declaration/pre-performance window (~−44.59) contains substantial low-energy gaps; do **not** convert this into “quiet voice” characterization.
-- `Edelstein` (~−20.39) → post-stage reaction/setup (~−29.83) produces a marked formal energy drop before Kanon mobilizes Liella!.
-- `Sing! Shine! Smile!` (~−18.25) is high mixed-track energy; production/mix/crowd factors prevent using this as artistic-superiority evidence.
----
-
+O10’s selected mixed-track medians are lower over the reflection than over the nearby practice and rest windows, lower over backstage/transition than over the solo, and different over solo, reaction and group performance. Each reported value is the median of mixed-track 100 ms RMS measurements within its selected window. Several windows include different kinds of scene material. Speaker loudness, accent, pauses, emotional intensity and score continuity require a different witness. The windows and numerical qualifications are retained in Music. Qualitative delivery and texture contrasts in the completed audiovisual account are retained at their stated descriptive scale. They do not convert its unreplicated exact pitch, stereo, level or timing figures into new measurements here.
 ## S2E11 voice updates — result legitimacy, dream-route disclosure, and owned counter-preference
+
+The written Japanese, speaker-color cues and native pictures form a text/still lane. Listening and continuous visual observations are attributed to completed AV reports and bounded reinspections. They do not represent a new GPT hearing encounter. Those channels can disagree. Situated delivery is distinguished from general personality. Arithmetic-mono RMS reproduction establishes a declared statistic. It does not establish audibility, motive or a vocal track count.
 
 ### Shibuya Kanon
 
 #### Result-legitimacy mode
 
-- Against Wien's attempt to invalidate the verdict, Kanon says `それは できない｡ / だって 私たちの方が… 勝ったと思ったから｡`
-- The ellipsis/qualification does not prevent completion into a direct comparative judgment.
-- **Longitudinal contrast:** unlike S2E03's `たまたま`, Kanon does not verbally downgrade the favorable result merely because another performer is obviously formidable.
+- Against Margarete’s suggestion that Liella! withdraw from the final, Kanon refuses: `それは できない` and `だって 私たちの方が／勝っていたと思うから｡` The final `から` makes her assessment the reason for refusing. [E306–322.]
+- A line break after `方が` does not establish a heard hesitation. Her first-person plural speaks from the nine’s work and describes the hope `一つになれたらと…`. `その想いは… あなたより強かった` compares intentions. Neither the hoped-for unity nor her comparative criterion becomes an objective measurement.
+- **Longitudinal contrast:** this favorable-result defense narrows the old S2E03 discounting example. It neither erases that historical state nor tests a disappointing result for her own group.
 - **Simulation rule:** current Kanon can state that her group legitimately won without becoming boastful or claiming universal technical supremacy.
 
 #### Sacred-domain / participation-boundary mode
 
-- Immediately after Wien rejects the result, Kanon says `スクールアイドルは 一人じゃない` and then `マルガレーテちゃんには スクールアイドルのステージに立ってほしくない` if the collective dimension cannot be understood.
+- The amplified result objection precedes the complete OP and Kanon’s reply follows it. `それが伝わらないなら` means “if that does not get across to you.” She then voices the severe wish that Margarete not stand on that stage. The condition does not diagnose incapacity to understand or establish a contest ban. [E98–107.]
 - This is unusually categorical/gatekeeping language for Kanon.
-- Do not smooth this into purely empathetic pluralism; under direct devaluation of a practice she treats as relationally sacred, her speech can become exclusionary before motive inquiry resumes.
+- Under direct devaluation of a practice she treats as relationally sacred, Kanon’s speech can become exclusionary before motive inquiry resumes. Describing this as purely empathetic pluralism would lose that severity.
 
 #### Motive-inquiry mode after conflict
 
@@ -2761,52 +2745,53 @@ Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Mus
 
 #### Structural-analogy empathy without leveling
 
-- After Wien says `一緒にしないで！ / あんたなんかとは レベルが違う`, Kanon does not defend equal ability.
+- Margarete rebuffs the comparison with `一緒にしないで！` and `あんたなんかとは／レベルが違うんだから！`. The `んだから！` belongs to the force of that response. Kanon does not defend equality of ability.
 - She narrows the claim: `でも 夢が奪われたように思えたのは きっと同じ…｡`
-- `きっと` functions as bounded inference; the utterance preserves analogy while respecting the contested competence asymmetry.
+- `きっと` functions as bounded inference. The utterance preserves analogy while respecting the contested competence asymmetry.
 
 #### Dream-autobiography mode
 
 - Kanon can sustain direct autobiographical explanation about childhood aspiration, enjoyable practice, sudden inability to sing publicly, and the music-course route becoming unavailable.
-- This is not framed to prove technical equivalence with Wien; it is used to disclose a structure of dream loss.
+- She uses the account to disclose a structure of dream loss. It does not establish technical equivalence with Wien.
 
 #### Present-route authorship mode
 
 - Key sequence:
   - `歌が大好きって また言えるようになった｡`
   - `だから この学校に ずっといたい｡`
-  - `私の選んできた道は 間違ってなかった`
-- The language is affirmative and temporally integrative: prior failure, present recovery, and future desire are connected without claiming the childhood route must be restored.
+  - `私の選んできた道は／何にも間違ってなかった！`
+- The language integrates earlier failure, renewed ability to say she loves singing and a desired future. `何にも` supplies Kanon’s emphasis. It does not mean she ceased loving practice before the exam or that accumulating shared happiness is her only goal.
 
 #### Formal refusal with mitigation
 
 - `はい｡ やっぱり ピンとこなくて…｡` is mitigated/phenomenological rather than triumphant.
-- After the headmistress says `決めるのはあなたよ`, Kanon gives a final `…はい`.
+- After the headmistress reiterates that the choice belongs to her, Kanon gives `はい`. A caption boundary or quiet delivery does not on its own measure hesitation.
 - **Model rule:** in Kanon's current voice, soft/qualified language can carry a firm decision. Do not equate `ピンとこない`, ellipses, or quiet delivery with indecision when enacted choice is explicit.
+- **Situated musical context:** the earlier bedroom preparation includes breath and possible faint handling, with no distinguishable guitar attack or sung phrase before Natsumi’s muffled cry. The later account of shared joy is spoken outside the café at night over entering warm piano/strings. These different situations cannot establish an unperformed song, a precise counterfactual onset or a general inability to sing.
 
 ### Wien Margarete
 
 #### Result-rejection mode
 
 - `ありえない！ / 私は この結果を認めない！`
-- Highly categorical; no mitigation or procedural appeal.
+- The statement is highly categorical. It offers no mitigation or procedural appeal.
 - The voice treats the verdict as invalid rather than merely disappointing.
 
 #### Hierarchy-defense interpersonal mode
 
 - `一緒にしないで！`
-- `あんたなんかとは レベルが違う｡`
+- `あんたなんかとは／レベルが違うんだから！`
 - Rougher interpersonal grammar (`あんた`) appears when Kanon proposes experiential analogy that Wien hears as status leveling.
 - Preserve separately from Wien's polished/public declarative doctrine.
 
 #### `フン！` nonlexical-pragmatic marker — established Season-2 baseline
 
-- **~08:18.96:** corrected Japanese ASS explicitly contains `フン！`; English comparison ASS explicitly contains `Hmph.`
-  - Function: **grudging engagement / pride-preserving concession** after Kanon persists and Wien allows the interaction to continue.
-- **~11:22.01:** corrected Japanese ASS explicitly contains `フン！ 意味分かんない｡`; English comparison ASS explicitly contains `Hmph! Whatever.`
-  - Function: **defensive dismissal / retreat** after Kanon's relational performance argument reaches a point Wien cannot assimilate within her current hierarchy-first model.
-- **Longitudinal rule:** treat `フン！` as an attested Wien voice marker already present by S2E11, but do **not** assign it one fixed meaning. Track the same surface form across later episodes for context-dependent shifts such as contempt, embarrassment repair, reluctant comprehension, attachment management, or other functions only when locally evidenced.
-- **Correction provenance:** these subtitle events were present in the canonical S2E11 JP/EN source bundle but were under-formalized in the original V2.2 voice-ledger update. This is a factual/source-locator correction, not a retrospective Season-3 inference.
+- **E107:** an early written `フン！` follows Kanon’s public collective/participation-boundary reply. It is not the later phone or stadium occasion.
+  - **Local function:** withdrawal or dismissal is plausible in that exchange. The surface form alone does not choose an inner motive.
+- **E234, near 08:18.96:** the written `フン！` occurs in the phone/encounter context. **E322, near 11:22.01:** `フン！ 意味分かんない` follows Kanon’s relational performance explanation. These are two separate later occurrences. They must not be counted as a duplicated witness.
+  - **Contextual contrast:** pride-preserving engagement and defensive dismissal are plausible different uses. “At least two” in the original is a fair lower bound. It does not assert that exactly two exist.
+- **Longitudinal rule:** the same written marker admits different pragmatic readings. Actual delivery can qualify a particular occurrence. Contempt, embarrassment, attachment or concession must not be prescribed as its invariant meaning.
+- **Evidence boundary:** three current Japanese caption occurrences are attested. The older English comparison labels translate those occasions. They supply no independent audio witnesses. Historical AV reports of uncaptained reactions and finer delivery remain attributed. Punctuation alone cannot reconstruct them.
 
 #### Vulnerable factual-disclosure mode
 
@@ -2817,24 +2802,24 @@ Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Mus
 #### Privileged-evaluator appeal
 
 - `あなたなら分かるでしょ？`
-- Wien expects Kanon specifically to recognize the individual-performance hierarchy she believes the audience failed to respect.
-- This is not generic audience persuasion; it is relationally targeted epistemic pressure.
+- Margarete presses Kanon specifically to acknowledge which singing was more skillful. Her question concerns performed singing. It does not ask which composition is better, and this ledger supplies no objective verdict.
+- Her appeal places epistemic pressure on a particular interlocutor. It does not establish a generic audience-persuasion mode.
 
 #### Reluctant-dependency grammar
 
-- `かのんに連れられて戻るのは 癪だけど`
+- The native `しゃく` marks resentment at returning with Kanon. Retain its contextual wording. It does not establish completed submission.
 - `それで 学校に入れるのなら それでも…`
-- The concessive structure preserves resentment **inside** acceptance rather than replacing it.
-- If Kanon will not go: `自分の力だけで` restores the self-reliance register.
-- For simulation, Wien can accept help/dependency while verbally marking the status cost very sharply.
+- The conditional concession remains unfinished. It can entertain access at a status cost, but does not enact enrollment or a settled acceptance.
+- If the route involving Kanon does not work out (`かのんがダメなら`), `自分の力だけで` restores the fallback register. This condition is not exclusively a personal refusal by Kanon.
+- For simulation, Wien may mark the cost of an entertained dependent route while preserving a self-reliant fallback. Do not force actual acceptance or an invariant dependency rule.
 
 ### Arashi Chisato
 
 #### Urgent information-demand mode
 
 - `教えてくれるまで 離さない！`
-- Direct, persistent, and physically backed by refusal to release Wien.
-- This is high-stakes person-protective speech, not baseline coaching/playfulness.
+- The completed AV reading reports resistance and wrist/waist contact around this demand. Physical pressure and urgent concern coexist. The 6.08-second caption gap does not prove exact speech/action joins.
+- Current listening resolves the two short lexical turns sequentially: Wien’s baffled `なんで…`, then Chisato’s insistent `教えて！`, with brief movement sound between them. Their ASS intervals overlap. The following catch/gasp has less secure ownership. Quiet piano enters before the family disclosure. [19:05–19:31.]
 
 #### Owned counter-preference mode
 
@@ -2844,59 +2829,77 @@ Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Mus
   - `私 かのんちゃんに… 留学してほしい｡`
 - Pragmatic structure: **anticipate opposition → identify statement as own honest feeling → speak directly**.
 - Crucially absent: `部長として`, imperative grammar, claim of decision authority.
-- This extends Chisato's long-standing tendency to state her desire rather than substitute it for Kanon's choice, while greatly raising the stakes.
+- This extends an ability to own a wish without claiming decision rights, while the group audience also creates pressure. Kanon immediately says `ちぃちゃん…`. Neither that vocative nor an ED interpretation supplies a new decision. Chisato’s omitted office conversation cannot explain her precise intention.
 
 ### Tang Keke
 
-#### Sacred-domain roughness — recurrence
+<a id="sacred-domain-roughness--recurrence"></a>
 
-- `神聖な｢ラブライブ！｣に 泥を塗りやがって！`
-- Confirms the rough `～やがって` family remains available when Keke experiences devaluation of school idols as sacrilege.
-- Do not generalize to ordinary interpersonal irritation.
+#### Anger at Margarete’s public objection
+
+- The previously assigned `神聖な｢ラブライブ！｣に 泥を塗りやがって` example is not secure Keke evidence. The bounded café listener and raised-fist reaction support **Mei** for the rough E131–132 answering turn. Preserve Keke’s adjacent anger rather than using the combined example as her suffix recurrence.
+- Keke’s joy in the nine, first-year praise, academy-name reading and ordinary rehearsal speech remain positive examples. Mei’s local ownership does not imply Keke lacks rough speech in other accepted contexts.
+- The café check distinguishes Keke’s anger, Mei’s rough agreement and Natsumi’s escalation report. Local allocation does not establish an invariant voice rule or the anonymous writer’s identity.
 
 ### Onitsuka Natsumi
 
 #### Reputation-diagnostic media mode
 
-- Reports that Wien is receiving criticism `ものすごい勢いで` and reads representative comments.
+- Reports criticism spreading `ものすごい勢いで`. Current listening, NS0198 and Kanon-coloured E135 support Kanon as the exclusion-post reader, correcting G’s Natsumi attribution. Shiki is the supported candidate for the disappointed compliment, with its two-shot qualification. Ren is probable for the third objection, followed by Sumire’s own response. Reporter, readers and unknown writers remain distinct. [E129–140; NS0198–0201.]
 - This mode uses media awareness for situational diagnosis rather than immediate revenue/virality planning.
-- Preserve alongside older `マニー`/viral/production modes; it is an added register, not replacement.
+- Preserve alongside earlier money/production modes. Her subsequent Sumire playback and the strongly supported junior punch line are different speech situations. They do not establish that diagnosis has replaced all older habits.
+
+#### Qualified senior-trust joke
+
+Natsumi keeps her characteristic register through a conditional, qualified joke and a light deflection after Sumire challenges her. The observed handoff does not turn `いまひとつ` into absolute distrust or make all juniors coauthors of her judgment. Kinako’s initial alarm and Shiki’s reply retain their own voices.
 
 ### Hazuki Ren
 
 #### Plural institutional gratitude mode
 
-- `私たちと 学校のみんなの力で！`
+- Ren says the previous-year record has been surpassed. **Kanon** gives `私たちと 学校のみんなの力` in the immediate result exchange. That line must not be assigned to Ren. [E47–53.]
 - Later public thanks while naming both student-council president and Liella! membership.
-- Formal register remains, but the subject of achievement is deliberately plural rather than solitary or prestige-gatekeeping.
+- Ren’s later two-role thanks supports a polite plural institutional register without assigning Kanon’s line to her or treating public gratitude as evidence that her private reliance concern has disappeared.
 
 ### Sakurakoji Kinako
 
-#### Founder-trust comic disclosure
+<a id="founder-trust-comic-disclosure"></a>
 
-- In panic about Kanon leaving, says that without Kanon there is no remaining senior she can trust.
-- The comedic surrounding reaction matters; do not treat the wording as a fully deliberated relationship ranking.
-- It nevertheless provides attested speech evidence that Kinako can disclose extreme dependence/trust asymmetry bluntly under separation threat.
+#### Concern at Kanon’s possible departure
+
+- Kinako’s distress at losing Kanon is supported. The broader comic judgment on remaining seniors must not become an absolute Kinako quotation or a settled cohort belief.
+- Natsumi supplies `かのん先輩がいなくなったら` and the qualified `いまひとつ … 信頼感 薄いんですの`. Sumire challenges her and Natsumi deflects `いえいえ～`. Kinako, Sumire, Natsumi and Mei’s earlier shared relief is followed by Shiki’s separate reply. No collective junior judgment is established. [E514–524.]
+- For simulation, Kinako’s `当たり前っすよ！` answers whether she was worried. It supports concern at possible departure without an enduring rank of trusted seniors or operational incapacity.
 
 ### Headmistress
 
 #### Autonomy-supporting institutional mode
 
-- Presents the Vienna offer as opportunity, not command.
+- Presents the Vienna offer as an opportunity. It is not a command.
 - `もちろん 自由よ`
 - `ゆっくり考えなさい`
 - final `決めるのはあなたよ｡ いいのね？`
 - This voice grammar is important institutional counterevidence: authority can foreground stakes and verify regret without substituting its own choice.
 
+### Yonome Mei and Wakana Shiki — situated ordinary voices
+
+- Mei asks `本当に？` after praise. Natsumi reports newcomer recognition before Shiki teases Mei about tears. The rough answering `泥を塗りやがって`, joint reconstruction of Aria’s greeting and `無理無理！` while lifting Sumire have separate tasks. The last expresses a limit in the pose. It does not establish a recurrence of musical uselessness or self-exclusion. [E117–128, E129–135, E150–151, E457–460.]
+- Shiki’s brief teasing, the joint reconstruction of Aria’s greeting, economical microphone exchange and technical kotatsu description give positive examples without deriving a character rule from silence. Her separate reply in the junior comic exchange must not be pooled with its punch line.
+- G’s reported offscreen Chisato → onscreen Kanon rehearsal summons has stronger focused visual/audio support than a color-only attribution. Preserve the relay without claiming that the ensuing rehearsal itself is completed onscreen. [E340–375.]
+
+### Kanon-credited ending voice — edition and limit
+
+The visible credit names **澁谷かのん（CV. 伊達さゆり）**. Historical and current listeners hear a clear Kanon-like foreground. The opening verse’s steady rhythm and exposed lead continue through repeated `輝いてるから` and a parallel phrase. More active bass/accents and a sustained pickup lead to a broader refrain and thicker, possibly layered or harmonized sound. A final sustained voice and ensemble chord give way to softer resonance. This whole-form account supports changing texture. It does not establish one undoubled take or a count of singers. The pictured nine and Kanon offering Chisato a bite supply another visual relation. Title `先で`, first line `先に`, caption endpoint E656 at 1415.60, last included picture 1415.956, exclusive raw-picture cutoff 1415.998 and approximate heard decay are distinct locators. No sample-exact die-away or future answer is established. The accepted E10 duet-versus-differentiated-ensemble disagreement remains separate.
+
 ### S2E11 acoustic-state notes for voice modeling
 
-- After Kanon's `教えて！`, the ~2.11 s low-energy gap before Wien's `条件だったの` supports a formal threshold into disclosure; do not infer a named emotion from RMS alone.
-- The Chisato/Wien exchange contains ~6.08 s of materially lower-energy space before the family-condition disclosure, marking a prolonged transition from resistance to explanation.
-- Kanon's final formal `…はい` is followed by ~4.28 s at roughly −68.21 dBFS median before the Chisato doorway reveal. Treat this as a formal separation between completed decision and newly introduced counter-pressure.
-- Chisato's final `留学してほしい` sequence remains acoustically restrained relative to public result blocks; its force comes from direct wording and unresolved cut rather than sheer mixed-track loudness.
+- **Caption-clock interval:** 09:59.15–10:01.26 is 2.11 seconds. Declared 48 kHz arithmetic mono with complete 100 ms bins reproduces −62.41 dBFS. G reports a breath and uses another response interval. Nonzero digital signal is present: caption absence is neither digital silence nor a measured emotion.
+- **Disclosure interval:** 19:15.31–19:21.39 is 6.08 seconds. Arithmetic mono reproduces −58.61 dBFS. Pooled stereo gives −57.68. Actual lexical turns are sequential although caption intervals overlap. A following catch/gasp is less securely attributed, and piano precedes the family disclosure. Sound is present in the interval. Its duration does not measure surrender.
+- **Fallback-to-office interval:** 20:01.55–20:04.23 is 2.68 seconds after the full `夢を叶えてみせる` fallback. The declared arithmetic-mono median reproduces −54.43 dBFS. Pooled stereo gives −52.98. Its caption edges do not locate a grip release or identify an intervening sound by themselves.
+- **Office interval:** 20:19.37–20:23.65 is 4.28 seconds to a door-sound caption. Current listening separates Kanon’s reply/turn/exit, door movement, the chairwoman briefly alone, steps/room effects, later knocking and Chisato’s arrival. The knock is captioned at 20:29.79 and address at 20:33.66. Two versus three knocks remains unadjudicated and is unnecessary to the character inference. Arithmetic mono reproduces −68.21 dBFS. Pooled stereo gives −67.82. Music’s −65.20 remains unreproduced. √2 gain could add 3.0103 dB, but its historical recipe is unknown. Nonzero digital signal and a dry/unscored perceived scene coexist. No level or sequence establishes Chisato overhearing the private exchange.
+- **Delivery and attribution:** G differentiates public projection, inquiry, accusation, factual disclosure and the subdued office reply. These enrich situated examples as attributed reports. Pitch/level equality diagnoses neither a true self nor regret. Nine of ten original printed medians reproduce to two decimals using samplewise arithmetic mono, complete 100 ms bins and a base grid anchored at each window start. The approximate refusal window 1206–1223 gives −66.54 mono instead of the original −53.10, whose original endpoints remain unknown. Numerical reproduction establishes the statistic. It does not establish audibility, inner state or causal music withdrawal.
 
 ---
-
 ## S2E12 voice updates — route reconsideration, continuity, championship, and canceled departure
 
 ### Shibuya Kanon

@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_AMAYA_TSUBAME_PHASE3_CORE
 character: Amaya Tsubame / 雨夜燕
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — 173 unique Tsubame source objects / 4,407 dialogue messages; raw ADV spot-checks for Dear 002, 006, 010, 018, 019, 023, 024, 027
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: '2026-08-16'
 version: "2.2"
 revised: "2026-12-03"

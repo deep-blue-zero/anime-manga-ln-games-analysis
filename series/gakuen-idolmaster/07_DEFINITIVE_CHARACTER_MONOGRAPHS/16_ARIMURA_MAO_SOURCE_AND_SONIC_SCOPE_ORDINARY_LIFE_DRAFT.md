@@ -4,21 +4,21 @@ series: GKM
 generation: V2
 artifact_type: evidence_matrix
 character: Arimura Mao
-status: draft_noncurrent
+status: canonical
 source_boundary: "Named Source Lock 1.2 and 1.3 Japanese texts and exact recording editions."
 last_updated: "2026-12-08"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md"
 ---
 
 # Arimura Mao — sources, editions and counterexamples
 
-> **Working successor · December 9.** The [Phase-10 predecessor](16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-Mao’s own accounts of childhood casting and adult ambition belong to her Dear story. A communication can give a figure a name that the Dear scene withholds. A Produce failure or an event role supplies another set of possibilities. Use the source key in [the portrait](16_ARIMURA_MAO.md) to locate the claim, then use the ranges below to check what Mao says, what the Producer proposes, or what a junior reports having seen.
+Mao’s own accounts of childhood casting and adult ambition belong to her Dear story. A communication can give a figure a name that the Dear scene withholds. A Produce failure or an event role supplies another set of possibilities. Use the source key in [the portrait](16_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md) to locate the claim, then use the ranges below to check what Mao says, what the Producer proposes, or what a junior reports having seen.
 
 ## What the recordings support
 

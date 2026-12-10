@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_KATSURAGI_LILJA_PHASE3_CORE
 character: Katsuragi Lilja / 葛城リーリヤ
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Lilja complete character bundle; AV not yet inspected
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KATSURAGI_LILJA/GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-12-07"
 version: "2.1"
@@ -28,13 +28,13 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KAT
 
 # GKM CORE 05 — KATSURAGI LILJA EVIDENCE MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="lilja-q658"></a>
 
 ## What would falsify a simple reading of the smile
 
-Ume apologizes before Lilja’s explicit complaint at L173. The late smile at child 81.916 s supports a gentler close while leaving the force of the complaint intact. An account of uncomplicated enjoyment cannot explain Lilja’s repeated requests to slow down. The voice, selected pictures and script leave the depth of her distress open. [Evidence and competing readings](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Character synthesis](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
+Ume apologizes before Lilja’s explicit complaint at L173. The late smile at child 81.916 s supports a gentler close while leaving the force of the complaint intact. An account of uncomplicated enjoyment cannot explain Lilja’s repeated requests to slow down. The voice, selected pictures and script leave the depth of her distress open. [Evidence and competing readings](../../../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Character synthesis](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Applies GKM-SAA-014, 059, 200, 201 and 204, and HSCA-082, to match the parent core v2.1. The provisional-claim wording of every row is unchanged. Dated additions in the evidence, counterpressure and trigger cells of `LILJA-C16`, `LILJA-C25` and `LILJA-C30` are marked "2026-11-15"; the text before each marker is the v2.0 cell. `LILJA-R86-C03` is added to the Source Lock 1.1 table as the next free ID in that series. The romance-coded Lilja–Producer thread stays OPEN (core §12.3).
 
@@ -106,11 +106,11 @@ A courteous performance of asking becomes a refusal to pretend that all is well.
 | LILJA-C26 · STRENGTHEN | SITUATIONAL_CHOICE. With Sumika, Lilja proposes sorting both collections and says she will send all but her favorites home. `adv_csprt-2-0073_02.txt` m6–7,10–20 L53–64,90–192. | Their room gains space. The transfer of any particular item remains open. |
 | LILJA-C26 · STRENGTHEN | SITUATIONAL_CHOICE to protect attentive viewing of an explicitly liked idol. Lilja declines karaoke and proposes discussing the broadcast after Temari asks for the channel. `adv_csprt-3-0018_02.txt` m12–20 L108–168. | No shared viewing is reported. In another support she actively invites China to see an anime once China answers her question about its romantic content, `adv_csprt-2-0064_01.txt` m11–19 L87–139. |
 
-Each row concerns an optional encounter, C4 against owned stories. The same occurrences reach the [draft core’s §13.5 and Phase-4/5 pointers](GKM_CORE_05_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md).
+Each row concerns an optional encounter, C4 against owned stories. The same occurrences reach the [core’s §13.5 and Phase-4/5 pointers](GKM_CORE_05_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md).
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_05_KATSURAGI_LILJA.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
+These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_05_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
 
 | Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
 | --- | --- | --- | --- | --- |

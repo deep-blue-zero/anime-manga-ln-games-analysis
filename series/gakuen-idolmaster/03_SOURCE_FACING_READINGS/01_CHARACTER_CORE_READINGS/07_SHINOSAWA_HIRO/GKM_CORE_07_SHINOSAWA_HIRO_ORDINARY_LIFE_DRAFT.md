@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_SHINOSAWA_HIRO_PHASE3_CORE
 character: Shinosawa Hiro / 篠澤広
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Hiro complete character bundle (207 source objects / 5,653 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/07_SHINOSAWA_HIRO/GKM_CORE_07_SHINOSAWA_HIRO.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 continuity_tracks:
 - P1[HIRO]
 - P2[HIRO]
@@ -32,7 +32,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/07_SHI
 
 # GKM CORE 07 — SHINOSAWA HIRO / 篠澤広
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_07_SHINOSAWA_HIRO.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_07_SHINOSAWA_HIRO.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 ## What the supplementary song texts establish
 
@@ -1055,7 +1055,7 @@ Raw A1 Drive spot checks were completed for at least `adv_dear_shro_008`, `020`,
 
 ## Phase-4/5 integration pointers — 2026-11-15 (source-to-analysis audit)
 
-**Guarded continuation — 2026-12-03.** The numbered portrait gathers the standing written and recorded evidence. This core’s added entries in §§3, 9.1 and 22 locate the eight new published Hiro answers by body, relationship and ordinary conduct. [Definitive portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md) · [Source and scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md) · [Exact guard and question join](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+**Guarded continuation — 2026-12-03.** The numbered portrait gathers the standing written and recorded evidence. This core’s added entries in §§3, 9.1 and 22 locate the eight new published Hiro answers by body, relationship and ordinary conduct. [Definitive portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_ORDINARY_LIFE_DRAFT.md) · [Source and scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md) · [Exact guard and question join](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
 
 Added under owner decision 1 as amended (GKM-SAA-104, GKM-SAA-108). The table indexes the numbered-event and support-story evidence now integrated into the body of this core, plus the cross-route items of GKM-SAA-219. It does not replace the owning readings or the character-state ledger (CSL) rows. Reading abbreviations: E001–005, E006–012, E013–020 and E021+ are the `GKM_EVENTS_*_DEEP_READING.md` files in `02_STORY_EVENT_READINGS/`; S01, S02a/b/c and S03a/b/c/d are the Support Series 1, Series 2 parts 001–025 / 026–050 / 051–074 and Series 3 parts 001–025 / 026–050 / 051–075 / 076–102 readings in `03_SUPPORT_CARD_READINGS/`. CSL rows are cited by the heading of the ledger section that holds the Shinosawa Hiro row.
 
@@ -1083,7 +1083,7 @@ Added under owner decision 1 as amended (GKM-SAA-104, GKM-SAA-108). The table in
 | support 3-0037 | `adv_csprt-3-0037_03.txt` L114–L117 | promise to keep making memories | S03b §13 | Phase 5 — Support Series 3 Part 026–050 | §9.1 |
 | support 3-0050 | `adv_csprt-3-0050_03.txt` L79–L134 | friendship no longer needs proof | S03b §26 | Phase 5 — Support Series 3 Part 026–050 | §9.1 |
 | support 3-0066 | `adv_csprt-3-0066_01.txt` L154–L178; `adv_csprt-3-0066_02.txt` L138–L146; `adv_csprt-3-0066_03.txt` L29–L136 | withheld deepest motive; Sena's anomaly; popularity outruns ability | S03c §17 | Phase 5 — Support Series 3 Part 051–075 | §1.1, §8.1, §13 |
-| support 3-0066 part 03 (C4), 2026-12-03 | `adv_csprt-3-0066_03.txt` L9–137 | Q765. Hiro's proposed dismissal, Sena's denial and Hiro's later adoption of a different phrase. Hiro asks for consultation. | S03c §17 | [December 3 character-state ledger](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER.md#manifest-41-support-state-distinctions--2026-12-03) | §8.1, §13 |
+| support 3-0066 part 03 (C4), 2026-12-03 | `adv_csprt-3-0066_03.txt` L9–137 | Q765. Hiro's proposed dismissal, Sena's denial and Hiro's later adoption of a different phrase. Hiro asks for consultation. | S03c §17 | [December 3 character-state ledger](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER_ORDINARY_LIFE_DRAFT.md#manifest-41-support-state-distinctions--2026-12-03) | §8.1, §13 |
 | support 3-0073 | `adv_csprt-3-0073_02.txt` L35–L174; `adv_csprt-3-0073_03.txt` L156–L180 | challenge-preserving accommodation; gyaru experiment | S03c §24 | Phase 5 — Support Series 3 Part 051–075 | §3.1, §22 |
 | support 3-0088 | `adv_csprt-3-0088_03.txt` L53–L125 | an inner China as action guide | S03d §14 | Phase 5 closure - Support Series 3 Part 076-102 | §9.1 |
 | support 2-0080 (SL1.1, December 9 draft) | `adv_csprt-2-0080_01.txt` m6–13,16–20 L50–98,137–171 and `adv_csprt-2-0080_02.txt` m4–20 L28–141 | names a cafeteria preference and an efficient food, and asks a peer about a possible tasting | revision-86 support reading, story 2-0080 | C4 cafeteria exchange | §22, HIRO-C29 |
@@ -1179,7 +1179,7 @@ Recommended routing:
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_07_SHINOSAWA_HIRO_EVIDENCE_MATRIX.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
+The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_07_SHINOSAWA_HIRO_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
 
 ### Hiro preserves uncertainty while accepting collaborative resources
 
@@ -1193,7 +1193,7 @@ Hiro wants to answer her audience while retaining the experience she chose. The 
 
 ### An ordinary friendship involves reciprocal practical adjustment
 
-Hiro explicitly calls Misuzu a dear friend and asks her to make a summer memory together. Misuzu makes room for Hiro's wish and offers shade when Hiro struggles. Later Hiro notices that Misuzu avoids the spicy dishes and asks to find food both will enjoy. `adv_csprt-3-0107_02.txt` L99–135, `adv_csprt-3-0107_01.txt` L105–159 and `adv_csprt-3-0107_03.txt` L124–178. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md).
+Hiro explicitly calls Misuzu a dear friend and asks her to make a summer memory together. Misuzu makes room for Hiro's wish and offers shade when Hiro struggles. Later Hiro notices that Misuzu avoids the spicy dishes and asks to find food both will enjoy. `adv_csprt-3-0107_02.txt` L99–135, `adv_csprt-3-0107_01.txt` L105–159 and `adv_csprt-3-0107_03.txt` L124–178. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md).
 
 Hiro helps choose and revise a shared activity. Both participants act on the other person's needs as the outing changes. Hiro's guess about Misuzu's preference is met with deflection. The clearest evidence is Hiro's offer to find a mutually acceptable option.
 

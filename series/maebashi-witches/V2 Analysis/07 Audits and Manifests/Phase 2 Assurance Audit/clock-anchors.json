@@ -1,0 +1,374 @@
+[
+  {
+    "ep": "E01",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -17.596,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9989
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.254,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.023,
+        "segment_correlation": 0.9957
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -19.025,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": -0.748,
+        "segment_correlation": 0.9899
+      }
+    ],
+    "wav_frames": 62399324
+  },
+  {
+    "ep": "E02",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -18.594,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.363,
+        "segment_correlation": 0.9998
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -19.184,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9986
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.526,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": -0.34,
+        "segment_correlation": 0.9908
+      }
+    ],
+    "wav_frames": 62397440
+  },
+  {
+    "ep": "E03",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -19.32,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.249,
+        "segment_correlation": 0.998
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -19.184,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9952
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.095,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": 0.091,
+        "segment_correlation": 0.9967
+      }
+    ],
+    "wav_frames": 62398464
+  },
+  {
+    "ep": "E04",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -18.594,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9995
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.141,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": 1.02,
+        "segment_correlation": 0.9978
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.594,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": -0.295,
+        "segment_correlation": 0.9919
+      }
+    ],
+    "wav_frames": 62399368
+  },
+  {
+    "ep": "E05",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -17.596,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9988
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.254,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.023,
+        "segment_correlation": 0.999
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.798,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": -1.497,
+        "segment_correlation": 0.9953
+      }
+    ],
+    "wav_frames": 62400512
+  },
+  {
+    "ep": "E06",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -17.596,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9935
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.254,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.023,
+        "segment_correlation": 0.9997
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.095,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": 1.134,
+        "segment_correlation": 0.9961
+      }
+    ],
+    "wav_frames": 62402560
+  },
+  {
+    "ep": "E07",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -19.32,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.249,
+        "segment_correlation": 0.9991
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.254,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.023,
+        "segment_correlation": 0.9996
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.095,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": 0.204,
+        "segment_correlation": 0.9975
+      }
+    ],
+    "wav_frames": 62400512
+  },
+  {
+    "ep": "E08",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -18.594,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.363,
+        "segment_correlation": 0.9938
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.254,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.136,
+        "segment_correlation": 0.9969
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.095,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": 0.204,
+        "segment_correlation": 0.999
+      }
+    ],
+    "wav_frames": 62400512
+  },
+  {
+    "ep": "E09",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -19.32,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.249,
+        "segment_correlation": 0.9981
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.753,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.522,
+        "segment_correlation": 0.9995
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.095,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": 0.091,
+        "segment_correlation": 0.9953
+      }
+    ],
+    "wav_frames": 62402560
+  },
+  {
+    "ep": "E10",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -18.594,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9969
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.753,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.522,
+        "segment_correlation": 0.997
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.798,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": -1.497,
+        "segment_correlation": 0.9952
+      }
+    ],
+    "wav_frames": 62399329
+  },
+  {
+    "ep": "E11",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -18.594,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": -0.227,
+        "segment_correlation": 0.9995
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.254,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": -0.023,
+        "segment_correlation": 0.9979
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.798,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": -0.499,
+        "segment_correlation": 0.9951
+      }
+    ],
+    "wav_frames": 62402560
+  },
+  {
+    "ep": "E12",
+    "pts": 0.019,
+    "anchors": [
+      {
+        "raw_time": 26,
+        "wav_minus_raw_ms": -18.481,
+        "correlation": 1.0,
+        "segment": 1,
+        "segment_nominal_minus_raw_ms": 0.59,
+        "segment_correlation": 0.9761
+      },
+      {
+        "raw_time": 712,
+        "wav_minus_raw_ms": -18.141,
+        "correlation": 1.0,
+        "segment": 3,
+        "segment_nominal_minus_raw_ms": 1.02,
+        "segment_correlation": 0.9977
+      },
+      {
+        "raw_time": 1385,
+        "wav_minus_raw_ms": -18.095,
+        "correlation": 1.0,
+        "segment": 6,
+        "segment_nominal_minus_raw_ms": 0.204,
+        "segment_correlation": 0.989
+      }
+    ],
+    "wav_frames": 62663680
+  }
+]

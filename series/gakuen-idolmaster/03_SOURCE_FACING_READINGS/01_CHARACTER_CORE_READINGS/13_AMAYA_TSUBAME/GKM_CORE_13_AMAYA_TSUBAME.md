@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_AMAYA_TSUBAME_PHASE3_CORE
 character: Amaya Tsubame / 雨夜燕
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Tsubame complete character bundle (173 unique source objects / 4,407 dialogue messages), with eight high-load Dear scenes verified against A1 raw ADV scripts; legacy Gakumas analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 title: Gakuen Idolmaster V2 — Amaya Tsubame Phase-3 Character Core Deep Reading
 version: "2.3"
 revised: "2026-12-03"

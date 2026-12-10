@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_SHINOSAWA_HIRO_PHASE3_CORE
 character: Shinosawa Hiro / 篠澤広
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/07_SHINOSAWA_HIRO/GKM_CORE_07_SHINOSAWA_HIRO_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: '2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence'
 version: "2.1"
 revised: "2026-11-15"
@@ -19,7 +19,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/07_SHI
 
 # GKM CORE 07 — SHINOSAWA HIRO EVIDENCE / FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_07_SHINOSAWA_HIRO_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_07_SHINOSAWA_HIRO_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Source-boundary exception — 2026-11-25.** The Phase 3 baseline keeps its original textual scope. The separate section *Dated recorded evidence* assesses Japanese mixed audio and sampled stills from the reviewed Event 014 and 015 intervals. [Exact recording and cue scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#hiro-and-ume-distinguish-choosing-a-challenge-from-deciding-who-pays-for-it)
 
@@ -84,7 +84,7 @@ The textual pass does **not** decide:
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_07_SHINOSAWA_HIRO.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
+These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_07_SHINOSAWA_HIRO_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
 
 | Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
 | --- | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ The new performance predicates are inherited from three frozen media-first accou
 | Friendship depends on solving a definition | Q722 asks, receives separate answers and reacts with embarrassment. Q737 emphasizes liking somebody now and keeps affection through hypothetical distance. | Distinct recordings and Ume audio states, with future relationships and past history open. |
 | Difficulty has value in every situation | In Q484 Hiro wants soothing and Ume and China apply the answer. In Q724 Hiro enjoys exertion and asks to get along across a difference. | No Hiro authorship of the bath idea, safe return to training or Misuzu assent in the guard. |
 
-[Guarded comparison](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Seventeen own-person scopes](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md)
+[Guarded comparison](../../../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Seventeen own-person scopes](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md)
 
 ## め — recording-edition test, 2026-12-07
 
