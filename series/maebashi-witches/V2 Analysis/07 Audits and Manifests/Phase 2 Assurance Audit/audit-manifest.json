@@ -1,0 +1,155 @@
+{
+  "title": "Maebashi Witches V2 Phase 2 independent analytical assurance audit",
+  "entrypoint": "MAEBASHI_V2_PHASE2_ASSURANCE_AUDIT.md",
+  "baseline": "5354ece8ec2a8867d1d997ee372157c6ee70eb9f",
+  "closing_live_main": "b477642a04756102962cbef6cefd2857f8ccb79b",
+  "format": "Portable, unpublished repository review package. SHA-256 values below are taken from the packaged file bytes. Private source media and raw runtime transcripts are retained outside this package.",
+  "validation": {
+    "parseable_json_evidence_files": 12,
+    "internal_package_link_occurrences": 106,
+    "pinned_source_link_occurrences": 1327,
+    "markdown_documents": 12,
+    "other_https_link_occurrences": 3,
+    "claim_records": 254,
+    "substantive_v1_pairs": 130,
+    "individual_hypotheses": 66,
+    "changed_hypothesis_categories": 9,
+    "historical_correction_entries": {
+      "V2": 21,
+      "V1": 26
+    },
+    "open_seams": 10,
+    "open_sub_seams": 8,
+    "architecture_rows": 10,
+    "readiness_rows": 8,
+    "findings_by_severity": {
+      "MATERIAL": 11,
+      "OBSERVATION": 1,
+      "MINOR": 1
+    },
+    "private_gemini_stream_digests_verified": 11,
+    "preview_audio_boundaries_checked": 11
+  },
+  "files": [
+    {
+      "name": "audio-measurements.json",
+      "sha256": "ca979f9eb5ee4c6950feee3a375a67899abd73d28c030b2f7669a838e6549907",
+      "bytes": 13032
+    },
+    {
+      "name": "audiovisual.md",
+      "sha256": "129ee5051f530666328b9292cb0e39793bf0f60c5b13256859be59b427dcf57b",
+      "bytes": 12923
+    },
+    {
+      "name": "baseline.json",
+      "sha256": "b48729c1c05e79fa38d94f9988d1c33fcac90b4d2548512c2ecf0013efb8e0bc",
+      "bytes": 15988
+    },
+    {
+      "name": "claim-audit.md",
+      "sha256": "224c26a0099b4483484c38ed8cc3477c8090bbaa39057353530cb8a2f34619dd",
+      "bytes": 148053
+    },
+    {
+      "name": "claim-index.json",
+      "sha256": "ca941d908ab92a551b836de5bd36e0bbda16f4880c418e5bbfa14df153d60b59",
+      "bytes": 302752
+    },
+    {
+      "name": "clock-anchors.json",
+      "sha256": "3cbc7046e3bb8472d6f8ef7ae80216ee04a36acf577dcabec6fd7cc1c1d65f9f",
+      "bytes": 9224
+    },
+    {
+      "name": "continuity.md",
+      "sha256": "4d93c062300941c6c521adc76bc28e205a2c0cd503b82760bf74ae98c3829c6a",
+      "bytes": 6628
+    },
+    {
+      "name": "correction-lineage.md",
+      "sha256": "8858b6b930aea0f486cefbf808eb1b0cce49210559f53dfd11f5ecba456091c6",
+      "bytes": 77365
+    },
+    {
+      "name": "delegation-receipts.json",
+      "sha256": "35a115442d7f50d6978208ea42076832bbd8e0f30f62304fa0695405447d259b",
+      "bytes": 42023
+    },
+    {
+      "name": "domain-evidence.md",
+      "sha256": "3996d8c0c35e671865c3342ec5fcb483c76364a0857ef72da54eb0b7f178262f",
+      "bytes": 26146
+    },
+    {
+      "name": "findings.md",
+      "sha256": "1058c0e11545556574a800d1808b119b74d4b4db6b82ef26d5d4aa32c6474169",
+      "bytes": 15202
+    },
+    {
+      "name": "git-integrity.json",
+      "sha256": "4c1d8df28a529d31e30ba5318430e48455ba7dc564a31b473ffb7c116489c7c6",
+      "bytes": 34529
+    },
+    {
+      "name": "hypotheses.md",
+      "sha256": "4d019524449d661f45776183e6241a2287c410ecc289401cd45d5c27ef2ab912",
+      "bytes": 75918
+    },
+    {
+      "name": "MAEBASHI_V2_PHASE2_ASSURANCE_AUDIT.md",
+      "sha256": "65e4ff25b368e062b43fd1f1102408a50254004aff54a9d6eb02794d90838321",
+      "bytes": 20471
+    },
+    {
+      "name": "observation-packets.md",
+      "sha256": "786d0944047e58ccc915c1e68518f19cfda7c64e2ccf474c00e7a667a54263ed",
+      "bytes": 2417
+    },
+    {
+      "name": "phase1-review-lineage.json",
+      "sha256": "fda892281cf533a4f2ca84c63d5c1e924dd12ae66b9231bf5f03cfd775585556",
+      "bytes": 42227
+    },
+    {
+      "name": "phase1-source-delivery.json",
+      "sha256": "118e6312af78d50b110d8a372e2f680d071ff6e43b6181a62c9f2ccb49cb6c5f",
+      "bytes": 22386
+    },
+    {
+      "name": "preview-audio.json",
+      "sha256": "dedc37c5957c60f20c0377928aeb9caac4d70f942fff58134b15b2979dda9126",
+      "bytes": 9114
+    },
+    {
+      "name": "proposed-revisions.md",
+      "sha256": "9749dd71e78dc2b4f670102ea13522061e2178627ff3a0d510f41ee46b82d4d9",
+      "bytes": 9665
+    },
+    {
+      "name": "provenance.md",
+      "sha256": "8f41d026add2dee7ae175b2e1afa640d0cb8c46e2ca577ee49164bbb13f0c815",
+      "bytes": 18658
+    },
+    {
+      "name": "source-identity.json",
+      "sha256": "d1aa8e21f3c1e43b046b30ff23d588fe02f1b1ecbc0cee0b3a50f0eae329fe81",
+      "bytes": 52270
+    },
+    {
+      "name": "stage-b-freezes.json",
+      "sha256": "82bcd708dc0fdb3e110387261a212aeb886a5ebf6641002e08068aeffa4fb235",
+      "bytes": 755
+    },
+    {
+      "name": "unit-freezes.json",
+      "sha256": "998d6ae9ef21480ca276a41e374761e63513964b04a8932dad1139ff20fc5ad1",
+      "bytes": 35852
+    },
+    {
+      "name": "verification-queue.md",
+      "sha256": "cfc88c3b1036283b167e5b041b2289ec7ce56e2bb06fd1ffa4e3837cbec0696a",
+      "bytes": 4879
+    }
+  ]
+}
