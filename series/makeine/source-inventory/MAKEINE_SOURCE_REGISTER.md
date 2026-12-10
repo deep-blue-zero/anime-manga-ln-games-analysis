@@ -3,14 +3,14 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "4.4"
+version: "4.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-ANIME-S01-RUN-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY ACTIVE (12 episodes S01E01-S01E12, 7/12 accepted: S01E01-S01E07); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY ACTIVE (12 episodes S01E01-S01E12, 8/12 accepted: S01E01-S01E08); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
 last_updated: 2026-12-10
@@ -130,13 +130,13 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 | 5 | `S01E05` | `MK-WIT-AN-S01E05-BD-JA` | 316,631,570 | `0fbbeb1c669b` | `1441.107` / `1441.118`\* | `2b3eb4669af9` | `9d2879da97e9` | `341` / `354` | `771` / `39` / `391` | `+0.2`, `+0.2`, `+0.2` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 6 | `S01E06` | `MK-WIT-AN-S01E06-BD-JA` | 344,688,362 | `91d7b4efaeb8` | `1441.107` / `1441.118`\* | `25748443c042` | `df0e9ad956c4` | `352` / `350` | `728` / `37` / `330` | `0.0`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 7 | `S01E07` | `MK-WIT-AN-S01E07-BD-JA` | 310,493,522 | `6f7e03021a40` | `1441.107` / `1441.118` | `122dc6019913` | `d5b43016d10a` | `335` / `306` | `616` / `31` / `220` | `+0.2`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
-| 8 | `S01E08` | `MK-WIT-AN-S01E08-BD-JA` | 285,652,559 | `0b8c6f846df5` | `1441.107` / `1441.118` | `9b64c9ebd51b` | `8d285b4e8525` | `367` / `359` | `651` / `33` / `317` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 8 | `S01E08` | `MK-WIT-AN-S01E08-BD-JA` | 285,652,559 | `0b8c6f846df5` | `1441.107` / `1441.118` | `9b64c9ebd51b` | `8d285b4e8525` | `367` / `359` | `651` / `33` / `317` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 9 | `S01E09` | `MK-WIT-AN-S01E09-BD-JA` | 269,978,965 | `c8a7ee9b7a2e` | `1441.107` / `1441.118` | `3e291b19e7bb` | `f3204f3031a9` | `320` / `307` | `662` / `34` / `311` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
 | 10 | `S01E10` | `MK-WIT-AN-S01E10-BD-JA` | 275,735,290 | `b48826326fe8` | `1441.107` / `1441.118` | `0d27ca276524` | `2e0006387859` | `343` / `336` | `672` / `34` / `300` | `0.0`, `0.0`, `+0.2` | `VALID` / `IDENTICAL` | `PENDING` |
 | 11 | `S01E11` | `MK-WIT-AN-S01E11-BD-JA` | 219,122,535 | `6a2131ec5e2f` | `1440.981` / `1440.993` | `1e8a88909129` | `4836a0582355` | `350` / `326` | `550` / `28` / `231` | `0.0`, `0.0`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
 | 12 | `S01E12` | `MK-WIT-AN-S01E12-BD-JA` | 270,166,039 | `983dfc5b5ad8` | `1441.107` / `1441.118` | `24bad308c303` | `3ce82f156444` | `380` / `360` | `650` / `33` / `265` | `0.0`, `-0.1`, `-0.1` | `VALID` / `IDENTICAL` | `PENDING` |
 
-*\*Container-header vs. stream duration note (`S01E03`–`S01E06`):* Container format duration tags report `1441.750 s` (`E03`), `1502.020 s` (`E04`, extended 25-minute episode), `1442.960 s` (`E05`), and `1443.000 s` (`E06`) due to MKV mux/subtitle tail padding; video stream #0 and Japanese audio stream #2 durations agree within `0.008–0.012 s` across all 12 episodes (`0.000 s` timing offset applied). On `E04`–`E06`, bundle frame extraction logged 1–2 trailing-frame single-pass mismatches (`1163→1162`, `1272→1270`, `1157→1155`) and automatically completed via `cuda` `seek-per-frame` with `0` corrupt images. `S01E08` has 8 Japanese subtitle cues at `>=23:30` (post-credits material to be inspected and separated from any preview at `S01E08`).
+*\*Container-header vs. stream duration note (`S01E03`–`S01E06`):* Container format duration tags report `1441.750 s` (`E03`), `1502.020 s` (`E04`, extended 25-minute episode), `1442.960 s` (`E05`), and `1443.000 s` (`E06`) due to MKV mux/subtitle tail padding; video stream #0 and Japanese audio stream #2 durations agree within `0.008–0.012 s` across all 12 episodes (`0.000 s` timing offset applied). On `E04`–`E06`, bundle frame extraction logged 1–2 trailing-frame single-pass mismatches (`1163→1162`, `1272→1270`, `1157→1155`) and automatically completed via `cuda` `seek-per-frame` with `0` corrupt images. `S01E08`'s 8 Japanese subtitle cues at `>=23:30` were directly inspected and verified as part of a genuine post-credits narrative C-part inside `生徒会室` (`22:24`–`24:00`, `C340`–`C367`; zero next-episode preview).
 
 ### Reproducible Anime Locator Contract
 
