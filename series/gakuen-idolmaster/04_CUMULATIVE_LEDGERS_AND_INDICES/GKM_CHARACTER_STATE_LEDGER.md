@@ -6,8 +6,12 @@ version: "2.18"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
 last_updated: "2026-12-07"
-status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13); dated1.3 textual additions"
+status: superseded
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+phase10_status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13); dated1.3 textual additions"
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # CHARACTER STATE LEDGER

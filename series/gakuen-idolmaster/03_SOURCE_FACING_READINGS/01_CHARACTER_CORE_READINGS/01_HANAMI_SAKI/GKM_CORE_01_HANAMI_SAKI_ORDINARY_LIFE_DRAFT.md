@@ -13,11 +13,11 @@ governing_continuity: "GKM_CONTINUITY_AND_STORY_STATE_MAP.md"
 created: "2026-08-13"
 revised: "2026-11-15"
 revision_note: "v2.2 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no v2.1 claim rejected): applies GKM-SAA-036–041, 104, 105, 108, 109, 114, 118–120, 162, 163, 168–178 and 279 and HSCA-045, 052, 129, 131 and 136, integrating cross-track, numbered-event and support-card evidence into the body as dated, A1-located additions, adding the Phase-4/5 integration pointers section and locators SAKI-L065–L075; no audiovisual evidence used"
-status: draft_noncurrent
+status: canonical
 authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: canonical Phase-3 source-facing artifact; provisional, not a definitive monograph"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HANAMI_SAKI/GKM_CORE_01_HANAMI_SAKI.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 audiovisual_status: "textual and scripted-dramaturgy analysis complete; selected music/MV and dialogue-performance evidence requested but not yet inspected"
 source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
 source_lock_13_revision: 93
@@ -33,7 +33,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HAN
 
 # GKM CORE 01 — HANAMI SAKI / 花海咲季
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_01_HANAMI_SAKI.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_01_HANAMI_SAKI.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Source-boundary exception — 2026-11-25 (Phase 7 four-event audiovisual integration).** The `audiovisual_status` in the front matter remains this reading's textual baseline. The dated 2026-11-25 additions in §9.4 (the Event 004 ball-toss stall, `adv_event_004_main-04`) and §11.3 (the Event 008 Animate counter, `adv_event_008_main-02`) also draw on Japanese mixed audio and sampled stills. Heard and seen claims there are limited to the windows reviewed in the four-event perceptual adjudication (sections [the coach becomes an opponent](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-coach-becomes-an-opponent) and [the fan and the idol image](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_FOUR_EVENT_PERCEPTUAL_ADJUDICATION_20261125.md#the-fan-and-the-idol-image)) and establish no wider audiovisual review of Hanami Saki. Earlier dated recorded-evidence passages keep the scope of their own linked records.
 
@@ -647,7 +647,7 @@ Inside U1, a peer rather than the Producer keeps the night watch. This bears on 
 
 **Cross-track comparison, without merger.** `D-SAKI` states the same fear awake, before a contest Saki goes on to win: Ume will overtake her, run toward her dream, `負けたやつへの興味は失せて……` / `二度と振り向いてくれなくなる。` (`adv_dear_hski_009.txt`). U1 states it as an involuntary dream after a defeat. In both tracks the actual Ume asks for Saki’s continued presence: `あたしを置いていかないで！！` after winning in `adv_dear_hski_022.txt`, and the request to keep challenging in `04_21`. The fear is therefore a cross-track invariant of Saki (method §4.3). The nightmare, the sleeplessness depicted in that sequence and the `悔しくなかったら` confession belong to U1. The daily crying after the `D-SAKI` summer loss (`adv_dear_hski_027.txt`) is a separate state and is not the U1 insomnia.
 
-**REVISE — Written qualification (HSCA-049, 2026-11-26).** In D-SAKI, Saki tells the Producer that he will have to listen to her doubts each night until the audition (`adv_dear_hski_025.txt` L894–898). The request leaves the actual nightly schedule open. After a good-night exchange she says the Producer kept her company until she felt sleepy. She tells Rinha that she normally goes to bed earlier and has recently found it hard to get to sleep (`adv_dear_hski_026.txt` L9–89). Rinha’s part is the conversation that follows in the training centre corridor. The preceding room, medium of contact and any later watch remain open. In a separate phone communication Saki describes feeling at ease while trying an aroma she likes. She then asks the Producer to speak about his own vulnerability because she has been doing most of the talking (`adv_cidol-hski-3-018_01.txt` L4–66 and L96–105). The exchange gives her room to request both a listener and disclosure in return. A cause or cure for the sleep difficulty remains open. [Written claim revisions](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER.md#dated-living-core-claim-revisions--2026-11-26).
+**REVISE — Written qualification (HSCA-049, 2026-11-26).** In D-SAKI, Saki tells the Producer that he will have to listen to her doubts each night until the audition (`adv_dear_hski_025.txt` L894–898). The request leaves the actual nightly schedule open. After a good-night exchange she says the Producer kept her company until she felt sleepy. She tells Rinha that she normally goes to bed earlier and has recently found it hard to get to sleep (`adv_dear_hski_026.txt` L9–89). Rinha’s part is the conversation that follows in the training centre corridor. The preceding room, medium of contact and any later watch remain open. In a separate phone communication Saki describes feeling at ease while trying an aroma she likes. She then asks the Producer to speak about his own vulnerability because she has been doing most of the talking (`adv_cidol-hski-3-018_01.txt` L4–66 and L96–105). The exchange gives her room to request both a listener and disclosure in return. A cause or cure for the sleep difficulty remains open. [Written claim revisions](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER_ORDINARY_LIFE_DRAFT.md#dated-living-core-claim-revisions--2026-11-26).
 
 **Evidence status.** Occurrence and wording: T-A, A1-verified. Fear structure: T-A for the fears themselves; T-C for their link to `01_03`. The `それ` echo: T-D. Staging: AV-C only; the cue placement, fade durations and cut order reported above are script commands read from A1 metadata, not playback measurements. No voice, animation or rendered/perceptual timing claim is made. An optional, non-blocking audiovisual target is registered as AV-DIA-SAKI-007 (§23.3). Locators: SAKI-L054, SAKI-L058, SAKI-L059 and SAKI-L061–L064 (§26).
 
@@ -1662,7 +1662,7 @@ These contradictions are not errors to be reconciled prematurely. They are the a
 
 ## Phase-4/5 integration pointers — 2026-11-15 (source-to-analysis audit)
 
-December 9 proposal for §6.2 and SAKI-C10/C11. The [revision-86 support reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md) names support 2-0080. Hiro supplies the eater’s retrospective assessment in part 02. Saki’s birthday in §3.5 has its own seasonal setting. [Support 2-0080 part 02, M7–20 · L50–141](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-2-0080_02.txt#L50-L141)
+December 9 proposal for §6.2 and SAKI-C10/C11. The [revision-86 support reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md) names support 2-0080. Hiro supplies the eater’s retrospective assessment in part 02. Saki’s birthday in §3.5 has its own seasonal setting. [Support 2-0080 part 02, M7–20 · L50–141](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-2-0080_02.txt#L50-L141)
 
 This section implements owner decision 1, as amended, for the Saki core (GKM-SAA-104, GKM-SAA-108, with the Saki items of GKM-SAA-105 and the Batch 2 cross-track findings). Each item below now sits in the body section named after the arrow, as a dated, attributed addition with its own track label and counterevidence. The table indexes those additions; it does not replace them, and the core's argument is not rewritten. Erratum applied (GKM-SAA-104): Sena as Saki's idol origin was already in §12.5; only the E005 locator was missing.
 
@@ -1729,7 +1729,7 @@ The seven later recording answers enter the core body at their substantive homes
 | Saki P1 Q580, Event 026 part 03 | §13.4 | Short dialogue quotations, with no full song or isolated vocal take. |
 | Saki P1 Q718, support 3-0000 part 02 | §12.3 | Saki's declaration comes last and gives no additional consent. |
 
-[Exact script and original recording locators](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI.md)
+[Exact script and original recording locators](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md) · [Definitive Saki portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/13_HANAMI_SAKI_ORDINARY_LIFE_DRAFT.md)
 
 # 22. Event and support-card verification targets
 
@@ -2030,11 +2030,11 @@ Saki’s victory does not end the race. It gives her a more honest back from whi
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
+The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
 
 ### Recovery belongs to Saki’s training
 
-During a declared `完全休養日`, Saki tells Misuzu that she wants to heal mental and physical fatigue so she can return to idol work at full strength. Saki proposes `全力でぼーっとする`. Misuzu recognizes a method different from her own, then arranges another nap. Ume describes Saki's recurring `おやすみモード` on holidays. `adv_csprt-2-0055_01.txt` L71–121 and `adv_csprt-2-0055_02.txt` L58–151. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md).
+During a declared `完全休養日`, Saki tells Misuzu that she wants to heal mental and physical fatigue so she can return to idol work at full strength. Saki proposes `全力でぼーっとする`. Misuzu recognizes a method different from her own, then arranges another nap. Ume describes Saki's recurring `おやすみモード` on holidays. `adv_csprt-2-0055_01.txt` L71–121 and `adv_csprt-2-0055_02.txt` L58–151. [Support-card reading](../../03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md).
 
 Saki applies discipline to lowering her demands as well as raising them. Misuzu can appreciate a different reason for a practice they share. Ume's teasing complaint shows that protected recovery can make Saki less available to people she loves. Saki says she rests to sustain future work. The scene does not establish recovery as wholly independent of performance.
 
@@ -2072,4 +2072,4 @@ The puzzle is one the reader can solve. In each number game the middle line subs
 
 Dear 003 makes quick uptake the beginning of a difficulty for Saki. Once her early gains stop, another attempt may expose a ceiling. Saki fears a decisive loss to Ume in Dear 008 and stays despite that fear. In Dear 025 Rinha notices how fast Saki understands. Sena values the range of moves teaching can put in her hand and asks her to think how to use them. [Saki’s ceiling](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_003.txt#L91-L159) · [Saki considers losing to Ume](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_008.txt#L238-L277) · [Rinha’s observation and Sena’s advice](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_025.txt#L576-L618)
 
-[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md)
+[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md)

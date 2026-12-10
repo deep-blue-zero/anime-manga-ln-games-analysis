@@ -5,12 +5,14 @@ artifact_type: audiovisual_document
 scope: CHARACTER_FUJITA_KOTONE
 character: Fujita Kotone
 generation: V2
-status: canonical
+status: superseded
 source_lock: "1.2 / resource revision 88"
 source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: 9d041c3822b6923cda437c59d885febfd0382d2e
-do_not_use_as_current_authority: false
+do_not_use_as_current_authority: true
 last_updated: "2026-12-03"
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md]
 ---
 
 # Fujita Kotone · Source and scope

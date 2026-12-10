@@ -5,11 +5,11 @@ subject: "Amaya Tsubame / 雨夜燕"
 artifact_type: "audiovisual_documentation"
 scope: "Primary anchors, competing readings and individual Gate E boundary for Tsubame's definitive portrait"
 generation: "V2"
-status: draft_noncurrent
+status: canonical
 source_boundary: "Source Lock 1.2 revision 88 at f8ff5ef7b243f2f7e3b2723def31072874539ca9, with separately identified audiovisual editions"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-12-06 — bounded supplementary lyric TEXT receiving; previous performed boundary retained; 2026-12-03"
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md"
@@ -17,9 +17,9 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE
 
 # Amaya Tsubame — sources, competing readings and audiovisual scope
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-The [portrait](25_AMAYA_TSUBAME.md) combines the Japanese Dear, Produce, event, support, outing and music evidence at Source Lock 1.2 revision 88. The line spans below identify physical Japanese lines in the pinned scripts. Dear results and later promises belong to Tsubame's Dear route. Other Produce outcomes, support histories and choices supply their own comparisons. Hearing and sampled visual evidence retain the edition, guard and original native-observer scope of each witness.
+The [portrait](25_AMAYA_TSUBAME_ORDINARY_LIFE_DRAFT.md) combines the Japanese Dear, Produce, event, support, outing and music evidence at Source Lock 1.2 revision 88. The line spans below identify physical Japanese lines in the pinned scripts. Dear results and later promises belong to Tsubame's Dear route. Other Produce outcomes, support histories and choices supply their own comparisons. Hearing and sampled visual evidence retain the edition, guard and original native-observer scope of each witness.
 
 ## Rivalry, training and the decision to retire
 
@@ -49,12 +49,12 @@ The 83.321-second historical SRC-0007 registration and the directly reviewed 83.
 
 ## Later supplementary lyric TEXT receiving — 2026-12-06
 
-The [current portrait](25_AMAYA_TSUBAME.md#how-a-voice-can-turn-an-audience-into-a-counterpart) receives a bounded E paragraph from the complete [Unbalance wording reading](../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md), `GKM-LYR13-3a87805045f1`, original L1–72. Shared direction without complete knowledge (L5–8/L15–17/L50–57) strengthens the associated peer-project representation, with the fragile boundary and avoidant alternative at L27–34 retained. Explicit consultation objections, apology and changed labor remain narrative counterevidence to a universal no-talk ethic. The source's unmarked lines remain unallocated; the separate retained official-description character credit supplies S2/B association, not fictional authorship or autobiography. [Exact object, source-role clarification and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+The [current portrait](25_AMAYA_TSUBAME_ORDINARY_LIFE_DRAFT.md#how-a-voice-can-turn-an-audience-into-a-counterpart) receives a bounded E paragraph from the complete [Unbalance wording reading](../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md), `GKM-LYR13-3a87805045f1`, original L1–72. Shared direction without complete knowledge (L5–8/L15–17/L50–57) strengthens the associated peer-project representation, with the fragile boundary and avoidant alternative at L27–34 retained. Explicit consultation objections, apology and changed labor remain narrative counterevidence to a universal no-talk ethic. The source's unmarked lines remain unallocated; the separate retained official-description character credit supplies S2/B association, not fictional authorship or autobiography. [Exact object, source-role clarification and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
 
 This later TEXT receipt qualifies intake-era lyric availability without revising the earlier individual Gate E or the performed sources above. It adds no newly heard voice, staged duet, act-to-song synchronization, guard, answer or gate credit. All prior1.2 performance editions and residual comparisons remain in force; the identified revision93 written additions keep their separate source keys in the portrait. Exact lyric wording remains outside A1 ADV and does not become a new narrative action by Tsubame.
 
 ## Two further complete solo TEXT witnesses — 2026-12-06
 
-[濡羽色の薄明](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Be proud](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) add two bounded E repertoire paragraphs to [the current portrait](25_AMAYA_TSUBAME.md#how-a-voice-can-turn-an-audience-into-a-counterpart). The first preserves unnamed address, inability/disaffection toward a special sky, wounds and Shion’s refusal. The second preserves inability/choice in hardening, contested effort diagnosis, negotiated persona, fan obligation and reciprocal labor. Mao’s initial fatigue question remains distinct from Tsubame’s later concern/apology. The whole earlier body, L422 qualification, independent Source Lock1.2 portrait/individual Gate E history and all performed-edition residuals remain unchanged.
+[濡羽色の薄明](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Be proud](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) add two bounded E repertoire paragraphs to [the current portrait](25_AMAYA_TSUBAME_ORDINARY_LIFE_DRAFT.md#how-a-voice-can-turn-an-audience-into-a-counterpart). The first preserves unnamed address, inability/disaffection toward a special sky, wounds and Shion’s refusal. The second preserves inability/choice in hardening, contested effort diagnosis, negotiated persona, fan obligation and reciprocal labor. Mao’s initial fatigue question remains distinct from Tsubame’s later concern/apology. The whole earlier body, L422 qualification, independent Source Lock1.2 portrait/individual Gate E history and all performed-edition residuals remain unchanged.
 
 [Three-unit receiving and27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) records the already completed per-work fidelity/self-containment review. Exact bounded portrait propagation is a separate review scope; prior lyric review alone does not establish it. No new hearing, guard, answer or gate is received.

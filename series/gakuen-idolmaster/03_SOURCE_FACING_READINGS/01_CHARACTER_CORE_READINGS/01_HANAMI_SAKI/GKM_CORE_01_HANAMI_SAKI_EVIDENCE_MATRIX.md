@@ -10,11 +10,11 @@ source_lock: "GAKUMAS V2 Source Lock 1.0"
 created: "2026-08-13"
 revised: "2026-11-15"
 revision_note: "v2.2 source-to-analysis audit 2026-11-15 corrections (STRENGTHEN / REVISE / OPEN; no claim retired): appends dated limiting evidence and sources to SAKI-C02, C03, C04, C05, C13, C15, C16, C18, C26 and C31 (GKM-SAA-036–041, 118, 172) and adds SAKI-C35 for the H-SAKI-05 partial tests (GKM-SAA-037, 114; HSCA-131), parallel to parent core v2.2"
-status: active_provisional
+status: superseded
 authority_note: "Authority quartet completed 2026-12-03 from this file's earlier free-text status: active provisional apparatus"
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HANAMI_SAKI/GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
 source_lock_13_revision: 93
 source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"

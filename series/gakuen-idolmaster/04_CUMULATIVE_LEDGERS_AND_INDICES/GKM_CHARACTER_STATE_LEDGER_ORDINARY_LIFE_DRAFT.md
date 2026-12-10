@@ -6,18 +6,18 @@ version: "2.18"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
 last_updated: "2026-12-07"
-status: draft_noncurrent
+status: active_provisional
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CHARACTER_STATE_LEDGER.md"
 ---
 
 # CHARACTER STATE LEDGER
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CHARACTER_STATE_LEDGER.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CHARACTER_STATE_LEDGER.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="misuzu-concert-promise-and-rest"></a>
 
@@ -29,13 +29,13 @@ In April she tries to avoid a scheduled lesson. In February she accepts the seni
 
 ## When Mao interrupts and when Mao receives
 
-In the school film her role permits a quick interruption for someone outside her course. When ill she accepts care and names what she wants, then apologizes for ignoring the trainer. She can listen to a friend contradict her account of being a burden. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+In the school film her role permits a quick interruption for someone outside her course. When ill she accepts care and names what she wants, then apologizes for ignoring the trainer. She can listen to a friend contradict her account of being a burden. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md).
 
 <a id="rinami-four-supports"></a>
 
 ## Rinami’s agency across four supports
 
-Rinami describes a portable study habit, articulates a wish to keep changing onstage alongside her fans, answers a friend’s warning with a warning of her own and passes on an invitation she once received. These are four independent support settings. They establish options available to her without ordering them as stages of a single conversion. [Character study](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI.md) · [Decisive exchanges](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+Rinami describes a portable study habit, articulates a wish to keep changing onstage alongside her fans, answers a friend’s warning with a warning of her own and passes on an invitation she once received. These are four independent support settings. They establish options available to her without ordering them as stages of a single conversion. [Character study](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_ORDINARY_LIFE_DRAFT.md) · [Decisive exchanges](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
 
 ## December 7 · Two seniors who can receive an answer
 
@@ -45,13 +45,13 @@ Mao moves from individual dorm responsibility to a shared search when Temari giv
 
 ## Sumika’s pleasure and self-consciousness
 
-Expert attention to an ensemble and a prima surfaces when China pursues an unexpected common interest. At the festival, welcoming another friendship coexists with a potentially uncomfortable feeling. Both scenes resist a single explanation of Sumika’s brightness. [Two dialogue revisions](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md)
+Expert attention to an ensemble and a prima surfaces when China pursues an unexpected common interest. At the festival, welcoming another friendship coexists with a potentially uncomfortable feeling. Both scenes resist a single explanation of Sumika’s brightness. [Two dialogue revisions](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_ORDINARY_LIFE_DRAFT.md)
 
 <a id="lilja-q658"></a>
 
 ## Lilja’s position after the ski-slope exchange
 
-Wanting Ume to listen is consistent with answering her warmly after she explains herself. Q658 establishes Lilja’s own response in one support performance. Her separately reviewed character portrait draws on that limit alongside her ambition, work with Sumika, Dear and Produce alternatives, and musical evidence. [Recorded support exchange](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md)
+Wanting Ume to listen is consistent with answering her warmly after she explains herself. Q658 establishes Lilja’s own response in one support performance. Her separately reviewed character portrait draws on that limit alongside her ambition, work with Sumika, Dear and Produce alternatives, and musical evidence. [Recorded support exchange](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md)
 
 > **REVISE — v2.17, 2026-11-25. Hiro’s written Event 023 outcome.** The earlier entry described Hiro as accurately reading her friends. The event establishes that Hiro brings Temari a clue, supports her choice and reports the outcome to Misuzu. Hiro marks her reading of Misuzu’s intention as conditional. The previous wording is preserved in v2.16.
 
@@ -63,7 +63,7 @@ China’s duckling separates being helped to see a goal from acquiring the skill
 
 ## Two numbered character portraits — 2026-12-07
 
-[Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) are accepted at the individually declared boundaries. Their living cores continue to receive later sources. For Temari the recent support evidence separates voluntary preparation and continued refusal. For Sena the same professional confidence can invite direct criticism, while trust in Rinami permits different responses to different offers. [Sources and decisions](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+[Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) are accepted at the individually declared boundaries. Their living cores continue to receive later sources. For Temari the recent support evidence separates voluntary preparation and continued refusal. For Sena the same professional confidence can invite direct criticism, while trust in Rinami permits different responses to different offers. [Sources and decisions](GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
 
 ## Two menus and a friend's invitation · written Support 2-0080
 
@@ -974,7 +974,7 @@ PRESERVE the written distinction between protecting her reputation, remembering 
 
 Add the guarded tests of Tsubame at Q596, Q652 and Q798. First place in academics and second place in a dance test are rankings by different standards. Her competitive remark to Sena and her own account of an everyday study routine belong to the same classroom scene. Her interview rejects a title she says she once accepted and then asks others for support. The claim of complacency is her new self-report, while the wish to throw the title away belongs to her particular preview of H.I.F. Q683 and Q808 support different judgments of what a senior should ask a junior to do or disclose. The dated addition does not fix these flexible support occurrences to a single Dear timeline.
 
-Dear 021's earlier unusual leniency and enjoyment of training have their own order before Sena announces early retirement. The later judgment of distress comes from the Producer. Dear 027 explicitly records Tsubame's distrust of a renewed assurance just before she sets the wager’s conditions. Separate state outcomes remain anchored to their owning routes. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Tsubame's primary source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE.md)
+Dear 021's earlier unusual leniency and enjoyment of training have their own order before Sena announces early retirement. The later judgment of distress comes from the Producer. Dear 027 explicitly records Tsubame's distrust of a renewed assurance just before she sets the wager’s conditions. Separate state outcomes remain anchored to their owning routes. [Guarded Tsubame adjudication](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Tsubame's primary source companion](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md)
 
 ## Manifest 41 support-state distinctions — 2026-12-03
 
@@ -1007,7 +1007,7 @@ Each row concerns Fujita Kotone’s own state in the named support or event part
 | Q491 · Event 009 part 04, F01/F02 | **STRENGTHEN** local social brokerage. Kotone notices the flood of questions, asks Ume to wait, reassures Lilja, names mutual friendship, offers help and gives one prompt about finishing cream. | Lilja and Ume contribute to what follows. Kotone’s L570 comment is outward and L579/611 are inward. Full piping, eating and exclusive causal credit remain open. |
 | Q579 · Event 026 part 02, R03 | **STRENGTHEN** recognition of work behind public performance. Kotone notices the costumes, praises the checked pattern, recognizes preparation and expectations, asks her peers about pressure and names her own excitement. | Ume recognizes their image colors. Saki states fear and weight. Ume’s pressure stance and the resulting performance are open. |
 
-These states preserve the distinctions among local permission, receiving practical help, initiating friendship and thanking a peer. F03/F04 and R04 provide separate comparisons. They add no extra Kotone person-part answer. [Exact guards and source locators](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#kotone-exact-guard-and-person-part-locators--2026-12-03) · [Kotone’s guarded dialogue and sonic scope](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [All twelve person-part answers](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md)
+These states preserve the distinctions among local permission, receiving practical help, initiating friendship and thanking a peer. F03/F04 and R04 provide separate comparisons. They add no extra Kotone person-part answer. [Exact guards and source locators](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#kotone-exact-guard-and-person-part-locators--2026-12-03) · [Kotone’s guarded dialogue and sonic scope](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [All twelve person-part answers](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md)
 
 
 ## Mao, Lilja and Sumika — guarded character states — 2026-12-03
@@ -1057,7 +1057,7 @@ RA China speaks fear of isolation, jokes about bottom rank and commits to idol w
 | [Q621](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q621-a-refusal-and-a-reply-to-thanks) · [Q722](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q722-looking-for-an-answer-at-chinas-house) · [Q737](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q737-friendship-in-the-present) | Hiro alternates between conjecture, asking whether a label applies, feeling embarrassed by an explicit answer and later valuing friendship in the present. | Temari’s refusal, the form of the early support visit and future-conditional L134 all retain their states. |
 | [Q484](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q484-rest-as-what-hiro-wants-from-a-bath) · [Q724](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#q724-enjoying-effort-and-inviting-company) | Desired activity depends on what a situation is for. She wants relief from a bath and values exertion in a particular attempt after a reported collapse. | Preference is separate from event authorship, medical capacity, actual return, assent or willingness to impose a cost on peers. |
 
-[Whole person and conditional profile](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO.md)
+[Whole person and conditional profile](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_ORDINARY_LIFE_DRAFT.md)
 
 ## Manifest 49 support state distinctions — 2026-12-03
 
@@ -1073,7 +1073,7 @@ At the festival Sena’s measured inspection and thanks give way to bright, eage
 | Temari Q593/Q535/Q564 | Volunteers and negotiates turns, expresses confidence in travel companions, acknowledges envy while respecting a refusal and encouraging the selected peers. | No exercise, trip outcome, completed cover or future selection verified. |
 | Temari Q485/Q486/Q487/Q496 | Difficulty greeting children, a comparable idol origin, private fear, a brief sung response and the later offer to lead China; private pleasure and a spoken check on fan address. | Uptake of praise, omitted event gaps, measured effect on children, full team live and relative E008/E011 chronology remain open. |
 
-These are support/event-local additions to the [living Temari core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI.md) and [living Misuzu core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/11_HATAYA_MISUZU/GKM_CORE_11_HATAYA_MISUZU.md), not one continuous biography. [Guarded evidence](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu’s own agency](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md).
+These are support/event-local additions to the [living Temari core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) and [living Misuzu core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/11_HATAYA_MISUZU/GKM_CORE_11_HATAYA_MISUZU.md), not one continuous biography. [Guarded evidence](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Misuzu’s own agency](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261205.md).
 
 ## Sena and Rinami received scopes — 2026-12-05
 

@@ -1,7 +1,7 @@
 ---
 series: GKM
 artifact_type: character_monograph
-status: draft_noncurrent
+status: canonical
 character: Amaya Tsubame
 scope: CHARACTER_AMAYA_TSUBAME
 generation: V2
@@ -9,8 +9,8 @@ source_lock: "1.3 / revision 93 written receiving; accepted 1.2 revision 88 audi
 source_revision: 38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 revision_date: "2026-12-06 — Event031 reported household permission and dorm-duty request qualified; earlier L422 written and revision 88 performed scopes retained"
 revision_note: "2026-12-06 — REVISE the Event031 household permission and dorm-duty request at the written layer. The preceding recipient-certainty revision retains main05 L422 as unnamed with the Producer contextually plausible. Exact prior portrait and review generations retain their dated scope."
-do_not_use_as_current_authority: true
-supersedes: []
+do_not_use_as_current_authority: false
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md]
 superseded_by: []
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md"
@@ -18,7 +18,7 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME.md"
 
 # 25. Amaya Tsubame
 
-> **Working successor · December 9.** The [Phase-10 predecessor](25_AMAYA_TSUBAME.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](25_AMAYA_TSUBAME.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 This bounded written revision receives the identified Source Lock 1.3 revision 93 findings. Its performed-voice and musical claims retain the accepted Source Lock 1.2 revision 88 recording editions and guards. The complete Unbalance, 濡羽色の薄明 and Be proud lyric TEXT witnesses receive the bounded literary paragraphs dated 2026-12-06 below. Their recordings and the other newly available objects remain uninspected here; the revision makes no new sonic, staging or expanded Gate E assertion.
 
@@ -164,7 +164,7 @@ In speech she normally refers to herself as 私. Surnames, questions that expect
 
 ## What survives the earlier reading
 
-The first reading found a comfort in second place and later saw Tsubame’s rivalry as a way of protecting someone she loves. She has earned her rank. The risk, as the Producer sees it, is that outworking Sena could give Tsubame an explanation for losing without showing her how to win. Tsubame disputes that account of her intentions. The harder test of her wish to help comes when she admits Sena could genuinely want to retire. She says she would keep being an idol either way, even as she presses Sena for an answer. By the time they wager on the winter final, Sena has chosen to continue. What Tsubame still wants is a commitment to face her again after graduation. [Original reading, L4089, L4380 and L14083–14087](../90_LEGACY_V1_ANALYSIS/Manga%20and%20anime%20discussions%20-%20Gakuen%20Idolmaster%20Deep%20Dive%20-%20Full%20Transcript.md) · [Revised claims, L233–240 and L247–253](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER.md#tsubame-v1--v2-transitions--2026-08-16)
+The first reading found a comfort in second place and later saw Tsubame’s rivalry as a way of protecting someone she loves. She has earned her rank. The risk, as the Producer sees it, is that outworking Sena could give Tsubame an explanation for losing without showing her how to win. Tsubame disputes that account of her intentions. The harder test of her wish to help comes when she admits Sena could genuinely want to retire. She says she would keep being an idol either way, even as she presses Sena for an answer. By the time they wager on the winter final, Sena has chosen to continue. What Tsubame still wants is a commitment to face her again after graduation. [Original reading, L4089, L4380 and L14083–14087](../90_LEGACY_V1_ANALYSIS/Manga%20and%20anime%20discussions%20-%20Gakuen%20Idolmaster%20Deep%20Dive%20-%20Full%20Transcript.md) · [Revised claims, L233–240 and L247–253](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER_ORDINARY_LIFE_DRAFT.md#tsubame-v1--v2-transitions--2026-08-16)
 
 ## Primary sources and their limits
 
@@ -178,7 +178,7 @@ The first reading found a comfort in second place and later saw Tsubame’s riva
 | Rank-3 card 018 part 03 L14–73 and 015 part 03 L66, L151–194 | Tsubame says the words of *クライアイ* were written for Sena and can encourage fans. On *ガラクタロード*, the Producer praises her technique and suggests looking at fans’ faces. Tsubame addresses him as “プロデューサー” before going out to enjoy herself. Both scenes give her intentions. The listeners’ response is a separate question. |
 | *ガラクタロード*, publisher game mix and SRC-0006, SRC-0007, SRC-0128 | Selected five-second passages link the staged recordings to the 144.453-second game edition. SRC-0007 runs 83.321 seconds. Those passages support a comparison of staging over shared music. The separate H.I.F Memorial Single track 14, *ガラクタロード [雨夜燕 Solo Ver.]*, still awaits exact comparison. [Game recording comparison](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md#garakuta-road-changes-the-staging-around-recorded-music) · [Track 14 edition record](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md) |
 
-[Tsubame’s evidence matrix](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME_EVIDENCE_MATRIX.md) · [Spoken performance study](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Music and performance study](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md)
+[Tsubame’s evidence matrix](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md) · [Spoken performance study](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) · [Music and performance study](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md)
 
 ### Source Lock 1.3 written evidence
 
@@ -198,7 +198,7 @@ The inherited Dear002 revision changes Misuzu's written entrustment recipient to
 
 ### Source key
 
-“Dear” refers to the numbered `adv_dear_atbm_` chapters in **Tsubame's own** continuity. Outings, the forest promotional shoot, the song communications, the support, the Sena–Tsubame event and alternative Produce endings retain their own settings. The original source table and older citations refer to physical Source Lock 1.2 scripts; the explicitly labelled R93 keys above refer to revision93 physical lines. Earlier acted and rendered observations retain their recorded editions. [Source lock](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261115.md) · [Continuity map](../02_CONTINUITY_AND_STORY_STATE/GKM_CONTINUITY_AND_STORY_STATE_MAP.md) · [Character core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME.md) · [Winter H.I.F. source study](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_TSUBAME_WINTER_HIF_SOURCE_REFRESH.md)
+“Dear” refers to the numbered `adv_dear_atbm_` chapters in **Tsubame's own** continuity. Outings, the forest promotional shoot, the song communications, the support, the Sena–Tsubame event and alternative Produce endings retain their own settings. The original source table and older citations refer to physical Source Lock 1.2 scripts; the explicitly labelled R93 keys above refer to revision93 physical lines. Earlier acted and rendered observations retain their recorded editions. [Source lock](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_REFRESH_20261115.md) · [Continuity map](../02_CONTINUITY_AND_STORY_STATE/GKM_CONTINUITY_AND_STORY_STATE_MAP.md) · [Character core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME_ORDINARY_LIFE_DRAFT.md) · [Winter H.I.F. source study](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_TSUBAME_WINTER_HIF_SOURCE_REFRESH.md)
 
 The four support recordings sharpen the differences between these encounters. The packet combines continuous audio from the matched extracts with pictures sampled roughly once a second and separate exact parent-frame checks. These observations concern the named windows. [Four Tsubame support-scene adjudications](../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_FOUR_SUPPORT_SCENE_PERCEPTUAL_ADJUDICATION_20261125.md)
 

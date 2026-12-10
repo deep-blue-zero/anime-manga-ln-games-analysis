@@ -5,13 +5,13 @@ artifact_type: audiovisual_document
 scope: CHARACTER_FUJITA_KOTONE
 character: Fujita Kotone
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_lock: "1.2 / resource revision 88"
 source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: 9d041c3822b6923cda437c59d885febfd0382d2e
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-12-03"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md]
 superseded_by: []
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md"
@@ -19,9 +19,9 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_
 
 # Fujita Kotone · Source and scope
 
-> **Working successor · December 9.** The [Phase-10 predecessor](15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-This companion locates material claims in [the Phase 7 portrait](15_FUJITA_KOTONE.md). It preserves the distinction between the text, the Japanese performance attested by native observers, sampled picture evidence and interpretive use. The sources are locked Git objects at revision 88 and separately registered renditions. The current source facing Kotone core and specialist studies remain the primary homes for the underlying readings. The [guarded dialogue and sonic adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) assesses the sufficiency of that evidence.
+This companion locates material claims in [the Phase 7 portrait](15_FUJITA_KOTONE_ORDINARY_LIFE_DRAFT.md). It preserves the distinction between the text, the Japanese performance attested by native observers, sampled picture evidence and interpretive use. The sources are locked Git objects at revision 88 and separately registered renditions. The current source facing Kotone core and specialist studies remain the primary homes for the underlying readings. The [guarded dialogue and sonic adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) assesses the sufficiency of that evidence.
 
 ## Supplementary printed repertoire
 
