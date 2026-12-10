@@ -4,7 +4,7 @@ artifact_type: corpus_map
 artifact_role: CURRENT_STATE_AND_CORPUS_MAP
 generation: V2.4
 status: active_provisional
-source_boundary: technical source lock S1E01-S3E12; historical V2 through S3E08; GPT audit/reconciliation analytically accepted through S2E09 (21/32 audits;21/36 reconciliations); prior verified publication S2E08 via merged PR847 and exact-head audits; E9 publication pending at this pre-commit rendering checkpoint
+source_boundary: technical source lock S1E01-S3E12; historical V2 through S3E08; GPT audit/reconciliation analytically accepted through S2E10 (22/32 audits and 22/36 reconciliations); prior verified publication S2E09 via merged PR850 and verified exact-head audits; E10 publication and exact-head CI pending at commit preparation
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -18,18 +18,18 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
-  next_permitted_operation: S2E10_AUDIT
+  next_permitted_operation: S2E11_AUDIT
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: S1E01
   terminal_boundary: S3E12
-  committed_high_water_mark: S2E08
-  analytically_accepted_high_water_mark: S2E09
-  next_candidate_operation: S2E10_AUDIT
+  committed_high_water_mark: S2E09
+  analytically_accepted_high_water_mark: S2E10
+  next_candidate_operation: S2E11_AUDIT
   checkpoint_publication: S1_CHECKPOINT_verified_merged_PR807
   season1_checkpoint_status: accepted_committed_and_verified_merged
-  next_reading_gate: S2E09 canonical readback, approved-author preflight, commit, non-force push, PR and successful exact-head Repository integration audit are required before S2E10_AUDIT; PR review and merge may remain pending after that verified branch checkpoint
+  next_reading_gate: Begin S2E11_AUDIT from the verified S2E10 series-branch head once its required integration audit and any generated child have passed. PR review and merge may proceed separately.
   confirmation_between_units: false
   run_state: active
 independent_av_run:
@@ -47,7 +47,7 @@ independent_av_run:
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-Current phase: **GPT audit/reconciliation analytically accepted through S2E09 (21/32 historical audits and21/36 reconciliations).** As verified on 2026-12-09 at 19:03–19:06 UTC, the S2E08 branch checkpoint `afa84c59fdd71fd64c3fbe58fa233c4d85fa81b0` passed Repository integration audit `48313411856`; PR847 merged at 14:08:12 UTC via `7f95c337627f0b4f0a3727b99d03b6b30ade19e8`. Current main `8ddfa0d38d088aca268a3c4881f5db8d458b83e1` passed exact-head audit `48370106031`. No actionable substantive review text was available; review usage-limit failures are not a clean-review certificate. S2E09 is analytically accepted after the independent GPT freeze, whole existing Gemini reading and available support review, warranted bounded follow-ups, actual whole distinct criticism, same-C successor readback, and root resolution of the six exact terminal text/destination conditions verified by independent readback. The accepted words are compiled into the twelve declared canonical destinations from verified complete original bytes and disjoint guarded splices. Independent canonical readback is required before author preflight; subsequent publication evidence is recorded at the episode exit checkpoint. At this pre-commit rendering checkpoint, E9 author preflight, commit, push, PR and exact-head audit remain separate pending gates. S2E09 canonical readback, approved-author preflight, commit, non-force push, PR and successful exact-head Repository integration audit are required before S2E10_AUDIT; PR review and merge may remain pending after that verified branch checkpoint.
+The current phase is **GPT audit/reconciliation analytically accepted through S2E10 (22/32 historical audits and 22/36 reconciliations).** The S2E09 series commit `2e2fe21` passed its exact-head integration audit and merged through [PR850](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/850) on 2026-12-09. The S2E10 audit and reconciliation are analytically accepted. The specialists first inspected Japanese text and native pictures independently, then audited the original GPT reading. Review of the completed Gemini reading then identified specific passages for bounded listening. The masked display cry, a snowy assent, blended singers and the two principal rankings retain distinct limits. The coupled application carries the episode addendum, all four character records, the Music analysis and the evidence and continuation records in this transaction. Publication and exact-head ci pending at commit preparation. Begin S2E11_AUDIT from the verified S2E10 series-branch head once its required integration audit and any generated child have passed. PR review and merge may proceed separately.
 
 Preserved independent-lane closure: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN (`S1E01–S3E12`, 36/36 independent episode units, Season 1–3 independent checkpoints, and full S1–S3 independent retrospective synthesis all frozen in the `draft_noncurrent` lane prior to any cross-run V2 comparison). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
 
@@ -75,7 +75,7 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 - Frozen Season-1 horizon: **S1E01–S1E12**. Frozen Season-2 horizon: **S1E01–S2E12**. Neither checkpoint is rewritten by this amendment.
 - **S3E09 continuation hold: ACTIVE.** Its existing backfill-plus-audit release condition remains binding.
 - **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, committed independent high-water mark `S3E12`, next unit `NONE`) completed in the noncurrent lane while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
-- **Independent AV candidate (`LLS-V24-IND-AV-01`): COMPLETED_FROZEN_AWAITING_RECONCILIATION; accepted units 36/36 (`S1E01–S3E12`); capability VERIFIED.** Candidate readings remain [draft_noncurrent](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) and are not promoted wholesale. Accepted GPT reconciliation deltas reach the five homes through S2E09. S2E08 is the prior verified branch/merged checkpoint via PR847; the 36 independent AV candidates remain frozen/noncurrent. At this pre-commit rendering checkpoint, E9 author preflight, commit, push, PR and exact-head audit remain separate pending gates. S2E09 canonical readback, approved-author preflight, commit, non-force push, PR and successful exact-head Repository integration audit are required before S2E10_AUDIT; PR review and merge may remain pending after that verified branch checkpoint.
+- **Independent AV candidate (`LLS-V24-IND-AV-01`): COMPLETED_FROZEN_AWAITING_RECONCILIATION; accepted units 36/36 (`S1E01–S3E12`); capability VERIFIED.** Candidate readings remain [draft_noncurrent](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/) and are not promoted wholesale. Accepted GPT reconciliation deltas reach the five homes through S2E10. S2E09 passed at `2e2fe21` and merged through [PR850](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/850). The independent run is frozen at 36/36. Publication and exact-head ci pending at commit preparation. Begin S2E11_AUDIT from the verified S2E10 series-branch head once its required integration audit and any generated child have passed. PR review and merge may proceed separately.
 - Newly accepted interpretations use **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN** transitions. Existing readings, checkpoints and ledgers remain recoverable; AV observations are contestable evidence rather than automatic corrections.
 
 ## Existing musical-dramaturgy backfill
@@ -314,3 +314,10 @@ This is analytical acceptance and a prepublication record. Actual application/re
 S2E09 is analytically accepted after the independent GPT freeze, whole existing Gemini reading and available support review, warranted bounded follow-ups, actual whole distinct criticism, same-C successor readback, and root resolution of the six exact terminal text/destination conditions verified by independent readback. As verified on 2026-12-09 at 19:03–19:06 UTC, the S2E08 branch checkpoint `afa84c59fdd71fd64c3fbe58fa233c4d85fa81b0` passed Repository integration audit `48313411856`; PR847 merged at 14:08:12 UTC via `7f95c337627f0b4f0a3727b99d03b6b30ade19e8`. Current main `8ddfa0d38d088aca268a3c4881f5db8d458b83e1` passed exact-head audit `48370106031`. No actionable substantive review text was available; review usage-limit failures are not a clean-review certificate.
 
 The 82 accepted source-specific records occupy `LLS-CR-2094`–`LLS-CR-2175`: 13 PRESERVE, 13 STRENGTHEN, 25 REVISE, 10 DOWNGRADE, 3 REJECT and 18 OPEN. The five physical claim parts total 2,202 rows / 2,175 unique complete primary IDs / 231 exact-primary OPEN / 1,944 non-OPEN, retaining 27 legacy supplemental duplicates. Main/Volumes02–05 contain 695/765/157/287/298 physical rows. Music Main and Volume02 remain one logical home; E9 full formal accounts are in Volume02 with the Main summary and legacy event routes preserved. The six S3E03–08 music backfills and conditional S3E09 hold remain active; the retrospective backfill frontier stays 26/32 through S3E02. Frozen historical and independent readings are not rewritten. The accepted words are compiled into the twelve declared canonical destinations from verified complete original bytes and disjoint guarded splices. Independent canonical readback is required before author preflight; subsequent publication evidence is recorded at the episode exit checkpoint. At this pre-commit rendering checkpoint, E9 author preflight, commit, push, PR and exact-head audit remain separate pending gates. S2E09 canonical readback, approved-author preflight, commit, non-force push, PR and successful exact-head Repository integration audit are required before S2E10_AUDIT; PR review and merge may remain pending after that verified branch checkpoint.
+
+
+## 2026-12-09 S2E10 reconciliation checkpoint
+
+The S2E10 audit and reconciliation are analytically accepted. The specialists first inspected Japanese text and native pictures independently, then audited the original GPT reading. Review of the completed Gemini reading then identified specific passages for bounded listening. The masked display cry, a snowy assent, blended singers and the two principal rankings retain distinct limits. The S2E09 series commit `2e2fe21` passed its exact-head integration audit and merged through [PR850](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/850) on 2026-12-09.
+
+The register adds 58 source-specific decisions (LLS-CR-2176 through LLS-CR-2233). Four existing Music event identifiers continue in Volume 02. Historical musical backfill remains at 26/32, with S3E03–S3E08 outstanding. The coupled application carries the episode addendum, all four character records, the Music analysis and the evidence and continuation records in this transaction. Publication and exact-head ci pending at commit preparation. Begin S2E11_AUDIT from the verified S2E10 series-branch head once its required integration audit and any generated child have passed. PR review and merge may proceed separately.
