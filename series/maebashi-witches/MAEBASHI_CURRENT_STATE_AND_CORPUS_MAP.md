@@ -40,6 +40,21 @@ sequential_execution:
   next_candidate_operation: NONE
   confirmation_between_units: false
   run_state: completed
+macrp_run:
+  run_id: MAEBASHI-MACRP-R-2026-12-A
+  modes: MACRP-R for the 19 qualified subjects; no MACRP-T or MACRP-F
+  pass_state: active
+  run_record: V2 Analysis/07 Audits and Manifests/MAEBASHI_MACRP_R_2026-12-A/MAEBASHI_MACRP_RUN_RECORD_2026-12-A.md
+  baseline_commit: b1eddff51081e3e24fd0ad840a9f17511b177050
+  unintegrated_dependency: PR 854 head e3c00bec6d33552ce006a4051eccdb23839d1054
+  held_artifacts:
+  - V2 Analysis/07 Audits and Manifests/MAEBASHI_MACRP_R_2026-12-A/
+  - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_*_TV_E01-E12_CHARACTER_MONOGRAPH.md
+  - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_ENSEMBLE_AND_DIRECTED_RELATIONSHIPS.md
+  - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md
+  - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md
+  - V2 Analysis/06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md
+  next_authorized_action: freeze and publish independent findings (tranche 2); drafts follow; all outputs stay provisional until the independent Codex acceptance audit; writers touching a held artifact coordinate through the run record
 ---
 
 # Maebashi Witches — current state and corpus map
@@ -102,6 +117,7 @@ Following the owner’s separate authorization for character qualification, the 
 |---|---|---|
 | Individual qualification | [Character monograph qualification](V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHARACTER_MONOGRAPH_QUALIFICATION.md) | **41 assessed: 19 qualified, 22 deferred for limited evidence.** The record gives a rationale, unresolved questions and review trigger for each person. |
 | Individual monographs | The qualification record lists the people with outstanding portraits. | **17 provisional manuscripts, 2 awaiting drafts, 0 accepted.** All 19 need a separate source-fidelity and self-containment review. |
+| Character reconstruction (MACRP-R) | [Run record](V2%20Analysis/07%20Audits%20and%20Manifests/MAEBASHI_MACRP_R_2026-12-A/MAEBASHI_MACRP_RUN_RECORD_2026-12-A.md) | **Run `MAEBASHI-MACRP-R-2026-12-A` active** for the 19 qualified subjects. It holds the portraits, the three specialist studies and the series synthesis while it revises them. Its outputs remain provisional until the independent Codex acceptance audit. |
 | Converged specialist syntheses (Magic/Customer/Ethics, Musical Dramaturgy, Visual/Acting, Language/Voice, Directed Relationships) | `V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md` (currently `EVIDENCE_POPULATED — CONVERGED_SPECIALIST_SYNTHESIS_NOT_STARTED`) and architecture-gated specialist outputs | **Conditional by domain.** Directed-relationship work can use separately evidenced conduct. Voice can use the corrected E12 crosswalk, captioned wording and attributed listening while uncertain phonemes remain open. Music and visual analysis can use verified bounded sequences. System-wide magic or customer claims require consistent encounter units and independent evidence for each transaction. See [Phase 2 correction record](V2%20Analysis/07%20Audits%20and%20Manifests/Reconciliation/MAEBASHI_V2_PHASE2_CORRECTION_RECORD.md). |
 | Final reconciled full-series synthesis | `V2 Analysis/06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md` | **Final integration on hold.** Person-by-person qualification is recorded. The outstanding monographs and specialist convergence precede final integration. Open accounts of private motives, the final balance and the moving zipper remain explicitly bounded. |
 | Optional substantive reconciled episode successor readings (only if explicitly requested) | `V2 Analysis/02 Sequential Episode Readings/MAEBASHI_V2_E##_RECONCILED_DEEP_READING.md` | **NOT_REQUESTED / NOT_STARTED** — V1 readings and frozen independent AV readings remain preserved separately alongside accepted per-episode reconciliation records |
