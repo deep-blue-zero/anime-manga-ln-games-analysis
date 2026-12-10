@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Read-only validation of the frozen PACTRIH CSV v12 / atlas v3 import.
+"""Read-only validation of PACTRIH CSV v13 / atlas v4 and its v12 lineage.
 
-Adapted from the supplied checks/verify_sources.py. This never generates PCA,
-clusters, scores, or a new trusted manifest. A successor needs a reviewed update.
+Validates the complete deterministic rebuild, release pins and the unchanged
+100-row imported prefix. Never writes or automatically accepts new pins.
 """
 
 from __future__ import annotations
@@ -25,11 +25,20 @@ from pathlib import Path
 AXES = list("PACTRIH")
 COLUMNS = ["Character", *AXES, "Type", "Humane Regard", "Moral Structure", "Unit"]
 UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
-COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
+COUNTS = {"Character": 102, "Faction": 7, "Historical Agent": 8}
+BASELINE_COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
+BASELINE_ROWS = 100
+EXPECTED_ROWS = sum(COUNTS.values())
 # Pins are intentionally independent of the editable provenance manifest.
-PINS = {
+BASELINE_PINS = {
     "data/pactrih_scores.csv": (12554, "4687d3484e6014debacb6d87a852698a2fd198be95e44a4684fc401fd1df4837"),
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
+}
+PINS = {
+    "data/pactrih_scores.csv": (14898, "0f4d1d401fd4fe57af83813506451a295020206cca7506883b953a38ed22d34a"),
+    "interactive/atlas.html": (37229, "3fd9760560b56c53947f67a70e36c2d240f5865cbec4b149468541f466974b60"),
+    "audits/projection_metadata.json": (22438, "0094e7609abfd47f744607408989d5f964ac46e39827ffa4c097d07604534e9e"),
+    "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
 SOURCE_CSV_PIN = (12658, "32d23e61134df1336af482e976e2006bb7a1321415b8b01cd13fdcf785d73f59")
 RAW_PATTERN = re.compile(r"const raw\s*=\s*(\[.*?\])\s*;\s*const data\s*=", re.S)
@@ -42,7 +51,7 @@ INLINE_NETWORK_PATTERN = re.compile(
 
 
 class ValidationError(ValueError):
-    """An input is invalid, stale, or outside the reviewed frozen baseline."""
+    """An input is invalid, stale, or outside the reviewed release."""
 
 
 def check(condition: bool, message: str) -> None:
@@ -60,15 +69,19 @@ def strict_text(data: bytes, label: str) -> str:
     return data.decode("utf-8", "strict")
 
 
-def load_csv(data: bytes) -> list[dict[str, str]]:
+def load_csv(data: bytes, *, expected_count: int | None = EXPECTED_ROWS,
+             expected_counts: dict[str, int] | None = COUNTS) -> list[dict[str, str]]:
     reader = csv.DictReader(io.StringIO(strict_text(data, "CSV"), newline=""), strict=True)
     check(reader.fieldnames == COLUMNS, f"CSV headers differ: {reader.fieldnames}")
     rows = list(reader)
-    check(len(rows) == 100, f"Expected 100 CSV records, got {len(rows)}")
+    if expected_count is not None:
+        check(len(rows) == expected_count, f"Expected {expected_count} CSV records, got {len(rows)}")
     check(all(set(row) == set(COLUMNS) and all(isinstance(v, str) and v for v in row.values())
               for row in rows), "CSV row has missing, extra, or empty fields")
-    check(len({row["Character"] for row in rows}) == 100, "Duplicate subjects")
-    check(Counter(row["Unit"] for row in rows) == COUNTS, "Unexpected unit counts")
+    check(len({row["Character"] for row in rows}) == len(rows), "Duplicate subjects")
+    if expected_counts is not None:
+        check(Counter(row["Unit"] for row in rows) == expected_counts, "Unexpected unit counts")
+    check(all(row["Unit"] in UNIT_CODES.values() for row in rows), "Unknown analysis unit")
     for row in rows:
         name = row["Character"]
         for axis in AXES:
@@ -82,6 +95,14 @@ def load_csv(data: bytes) -> list[dict[str, str]]:
             expected = (Decimal(row[left]) + Decimal(row[right])) / 2
             check(value.is_finite() and value == expected, f"{name}: {field} mismatch")
     return rows
+
+
+def baseline_prefix(csv_data: bytes) -> bytes:
+    """The adopted baseline has exactly 101 LF-terminated physical lines."""
+    prefix = b"".join(csv_data.splitlines(keepends=True)[:BASELINE_ROWS + 1])
+    check((len(prefix), sha256(prefix)) == BASELINE_PINS["data/pactrih_scores.csv"],
+          "Imported 100-row baseline prefix changed")
+    return prefix
 
 
 class ResourceCheck(HTMLParser):
@@ -159,37 +180,54 @@ def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
     csv_data = (root / "data/pactrih_scores.csv").read_bytes()
     html_data = (root / "interactive/atlas.html").read_bytes()
     rows, records, script = validate_pair(csv_data, html_data)
-    manifest = json.loads((root / "audits/source_manifest.json").read_text(encoding="utf-8"))
-    check(manifest.get("schema") == "pactrih/frozen-import/v1", "Unexpected manifest schema")
-    check(manifest.get("dataset_version") == "v12" and manifest.get("atlas_version") == "v3",
-          "Manifest version differs from frozen import")
+    manifest = json.loads((root / "audits/release_manifest.json").read_text(encoding="utf-8"))
+    check(manifest.get("schema") == "pactrih/reviewed-successor/v1", "Unexpected manifest schema")
+    check(manifest.get("dataset_version") == "v13" and manifest.get("atlas_version") == "v4",
+          "Manifest version differs from reviewed successor")
     check(manifest.get("subject_count") == len(rows) and manifest.get("unit_counts") == COUNTS,
           "Manifest counts differ from dataset")
     check(manifest.get("columns") == COLUMNS, "Manifest schema differs from CSV")
-    # The only CSV transformation is reversible BOM removal and CRLF -> LF.
-    reconstructed_source = b"\xef\xbb\xbf" + csv_data.replace(b"\n", b"\r\n")
+    # The original 100 records remain verbatim, including their encoding history.
+    prefix = baseline_prefix(csv_data)
+    reconstructed_source = b"\xef\xbb\xbf" + prefix.replace(b"\n", b"\r\n")
     check((len(reconstructed_source), sha256(reconstructed_source)) == SOURCE_CSV_PIN,
           "CSV does not reconstruct the exact supplied v12 source bytes")
-    csv_manifest = manifest.get("artifacts", {}).get("data/pactrih_scores.csv", {})
+    historical = json.loads((root / "audits/source_manifest.json").read_text(encoding="utf-8"))
+    check(historical.get("schema") == "pactrih/frozen-import/v1", "Historical import schema changed")
+    csv_manifest = historical.get("artifacts", {}).get("data/pactrih_scores.csv", {})
     check((csv_manifest.get("source_bytes"), csv_manifest.get("source_sha256")) == SOURCE_CSV_PIN,
           "Manifest original CSV source pin mismatch")
+    import build_atlas
+    rebuilt_html, rebuilt_metadata = build_atlas.build(root)
+    check(html_data == rebuilt_html, "Atlas differs from deterministic rebuild")
+    check((root / "audits/projection_metadata.json").read_bytes() == rebuilt_metadata,
+          "Projection metadata differs from deterministic rebuild")
+    check(set(PINS) == {"data/pactrih_scores.csv", "interactive/atlas.html",
+                        "audits/projection_metadata.json", "data/atlas_reference.json"},
+          "Successor release pins have not been reviewed")
     fingerprints = {}
-    for path, data in (("data/pactrih_scores.csv", csv_data), ("interactive/atlas.html", html_data)):
-        size, digest = PINS[path]
+    for path, (size, digest) in PINS.items():
+        data = (root / path).read_bytes()
         check((len(data), sha256(data)) == (size, digest),
-              f"Frozen baseline changed: {path}; reviewed successor metadata and reproducibility are required")
+              f"Reviewed release changed: {path}; successor review is required")
         source = manifest.get("artifacts", {}).get(path, {})
         check(source.get("bytes") == size and source.get("sha256") == digest,
               f"Manifest pin mismatch: {path}")
         fingerprints[path] = {"bytes": size, "sha256": digest}
+    for path, expected in manifest.get("artifacts", {}).items():
+        target = (root / path).resolve()
+        check(target.is_relative_to(root.resolve()), "Manifest artifact escapes study root")
+        data = target.read_bytes()
+        check((len(data), sha256(data)) == (expected.get("bytes"), expected.get("sha256")),
+              f"Manifest artifact fingerprint mismatch: {path}")
     embedding_digest = sha256(json.dumps(records, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
     check(manifest.get("embedding_sha256") == embedding_digest, "Manifest embedding fingerprint mismatch")
     if javascript:
         check_javascript(script)
     return {"result": "PASS", "subjects": len(rows), "unit_counts": COUNTS,
             "parity": "identity/order/PACTRIH/description/unit; derived coordinates exact",
-            "frozen_pca_clusters_priority_and_ui": "unchanged (whole HTML SHA-256)",
-            "original_csv_reconstruction": "exact source SHA-256 passed (UTF-8 BOM and CRLF restored)",
+            "projection": "exact deterministic PCA/Ward/template rebuild passed",
+            "original_csv_reconstruction": "unchanged 100-row prefix; exact v12 source SHA-256 passed",
             "javascript": "node --check passed" if javascript else "not run",
             "embedding_sha256": embedding_digest, "artifacts": fingerprints}
 
