@@ -13,7 +13,7 @@ governing_continuity: "GKM_CONTINUITY_AND_STORY_STATE_MAP.md"
 created: "2026-08-14"
 revised: "2026-11-25"
 revision_note: "Source-to-analysis audit 2026-11-15 corrections: REVISE, STRENGTHEN, DOWNGRADE and OPEN transitions with A1 locators, dated integration of numbered-event, support-story and host-track evidence into the body, and a Phase-4/5 integration pointer section. v2.2 records the 2026-11-25 written Event 023 revision."
-status: "canonical Phase-3 source-facing artifact; provisional, not a definitive monograph"
+status: superseded
 audiovisual_status: "Existing music/MV baseline and specifically received dialogue/performance scopes are integrated at their recorded evidence levels; remaining own-person requests and individual Gate E remain open."
 historical_phase3_audiovisual_status: "textual and scripted-dramaturgy analysis complete; music/MV and selected dialogue-performance evidence requested but not yet inspected"
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
@@ -24,6 +24,10 @@ source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+phase10_status: "canonical Phase-3 source-facing artifact; provisional, not a definitive monograph"
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # GKM CORE 02 — TSUKIMURA TEMARI / 月村手毬

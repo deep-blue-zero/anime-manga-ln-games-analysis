@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_AMAYA_TSUBAME_PHASE3_CORE
 character: Amaya Tsubame / 雨夜燕
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Tsubame complete character bundle (173 unique source objects / 4,407 dialogue messages), with eight high-load Dear scenes verified against A1 raw ADV scripts; legacy Gakumas analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 title: Gakuen Idolmaster V2 — Amaya Tsubame Phase-3 Character Core Deep Reading
 version: "2.3"
 revised: "2026-12-03"
@@ -34,7 +34,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMA
 
 # GKM CORE 13 — AMAYA TSUBAME / 雨夜燕
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_13_AMAYA_TSUBAME.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_13_AMAYA_TSUBAME.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Targeted corrections and integrations; the v2.0 argument and every v2.0 claim stand unless a dated note below narrows it. (1) **REVISE:** the first retirement thread of Dear 003 is added and §6 is narrowed to the post-Dear 024 stance (GKM-SAA-029); the Producer's disclosure, apology and ratification narrow §4 and OQ#6 (GKM-SAA-092); the "imposed role" in §22 is attributed to Tsubame's perception, with Sena's counter-voice (GKM-SAA-148); in §19 the word love is the Producer's gloss, which Tsubame accepts with reservation (GKM-SAA-149); §27's professional horizon is long-standing (GKM-SAA-150); §8's endpoint is scoped to the true-labelled P1 ending (GKM-SAA-151); §25's star-quality hypothesis is the Producer's theory (GKM-SAA-256); §9's "earliest" and the winner's-burden source are placed on the M-track (GKM-SAA-264); §22's "frees choice, not outcome" is limited by the winter wager (HSCA-019). Earlier wording is quoted in each dated note. (2) **REVISE, naming:** 白草月花 is romanized "Gekka" throughout (v2.0: "Tsukika"), on the A1 actor code `sgka` (GKM-SAA-261). (3) **STRENGTHEN:** the misheard burden offer (GKM-SAA-093); possessive, romance-coded attachment to the Producer, recorded as bounded with romance OPEN (GKM-SAA-094); the Shion/Gekka outcome and refusal evidence (GKM-SAA-096); cross-route Selection evidence for falsifier #6 and a Mao entry (GKM-SAA-097); register, ordinary-life, P2 and hero-origin details (GKM-SAA-257, 258, 259, 263); the care asymmetry (HSCA-111). (4) **Phase-4/5 integration (owner decision, GKM-SAA-104/108):** event and support evidence enters the sections it bears on as dated, attributed additions (§2, §3, §5, §7, §10, §16, §17, §28, §32, §33, §36, §38), indexed in the new "Phase-4/5 integration pointers" section before §44. Every addition carries A1 locators and its continuity class; no audiovisual evidence was used.
 

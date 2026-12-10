@@ -1,7 +1,7 @@
 ---
 series: GKM
 artifact_type: character_monograph
-status: canonical
+status: superseded
 character: Amaya Tsubame
 scope: CHARACTER_AMAYA_TSUBAME
 generation: V2
@@ -9,9 +9,9 @@ source_lock: "1.3 / revision 93 written receiving; accepted 1.2 revision 88 audi
 source_revision: 38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 revision_date: "2026-12-06 — Event031 reported household permission and dorm-duty request qualified; earlier L422 written and revision 88 performed scopes retained"
 revision_note: "2026-12-06 — REVISE the Event031 household permission and dorm-duty request at the written layer. The preceding recipient-certainty revision retains main05 L422 as unnamed with the Producer contextually plausible. Exact prior portrait and review generations retain their dated scope."
-do_not_use_as_current_authority: false
+do_not_use_as_current_authority: true
 supersedes: []
-superseded_by: []
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/25_AMAYA_TSUBAME_ORDINARY_LIFE_DRAFT.md]
 ---
 
 # 25. Amaya Tsubame

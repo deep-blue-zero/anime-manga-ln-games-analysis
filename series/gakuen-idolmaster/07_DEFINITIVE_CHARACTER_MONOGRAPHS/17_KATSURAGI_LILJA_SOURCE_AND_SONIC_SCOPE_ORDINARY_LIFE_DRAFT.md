@@ -4,10 +4,10 @@ series: GKM
 generation: V2
 artifact_type: audiovisual_document
 character: Katsuragi Lilja
-status: draft_noncurrent
-supersedes: []
+status: canonical
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 source_boundary: "Japanese Source Lock 1.2 revision 88 and the admitted written Event 031 dorm scene at Source Lock 1.3 revision 93. Historical supplements, registered Japanese audiovisual editions and two separately registered printed lyric texts retain their own limits."
 macrp_draft: GKM-OL-20261209
@@ -16,11 +16,11 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURC
 
 # Katsuragi Lilja · narrative sources and musical editions
 
-> **Working successor · December 9.** The [Phase-10 predecessor](17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-[The complete character portrait](17_KATSURAGI_LILJA.md) · [Lilja’s objection at the ski slope](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Guarded dialogue and sonic comparisons](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Historical audiovisual source manifest](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_PHASE3_LILJA_AUDIOVISUAL_SOURCE_MANIFEST.json)
+[The complete character portrait](17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md) · [Lilja’s objection at the ski slope](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Guarded dialogue and sonic comparisons](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Historical audiovisual source manifest](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_PHASE3_LILJA_AUDIOVISUAL_SOURCE_MANIFEST.json)
 
-The Dear sequence follows Lilja from her first encounter as a prospective idol through Dear 037. Produce outcomes and selectable replies have separate conditions. An event or support conversation can test the same point about friendship without dating another story. Event 031 part 03, at revision 93, contributes the specific written dorm scene involving Mao, Sumika, Lilja and Tsubame. It adds no hearing. [Dorm scene, L167–311](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311) · [Japanese passages and what each establishes](17_KATSURAGI_LILJA.md#source-locators)
+The Dear sequence follows Lilja from her first encounter as a prospective idol through Dear 037. Produce outcomes and selectable replies have separate conditions. An event or support conversation can test the same point about friendship without dating another story. Event 031 part 03, at revision 93, contributes the specific written dorm scene involving Mao, Sumika, Lilja and Tsubame. It adds no hearing. [Dorm scene, L167–311](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L167-L311) · [Japanese passages and what each establishes](17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md#source-locators)
 
 ## A spectator at the back of the room
 
@@ -36,7 +36,7 @@ The fixed script puts Ume’s apology at L160, Lilja’s complaint at L173, Ume�
 
 ## The cake-stall recordings
 
-The Event 009 edition `dgarz9sHAd0` supplies two guarded pairs. Q491 uses F01 and F02 and Q492 uses F03 and F04. The first pair distinguishes Lilja’s retreat and self-address from Kotone’s proposal. In the second, Ume’s effort and Lilja’s account of the two friendships have different speakers. Naming Sumika at the end of F02 does not bring her later exchange inside that guard. F04 ends before L491. The Q492 pair reuses two previously counted windows. [Four exact parent and child intervals](17_KATSURAGI_LILJA.md#av-l10--learning-to-help-at-the-cake-stall) · [Character recording index](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
+The Event 009 edition `dgarz9sHAd0` supplies two guarded pairs. Q491 uses F01 and F02 and Q492 uses F03 and F04. The first pair distinguishes Lilja’s retreat and self-address from Kotone’s proposal. In the second, Ume’s effort and Lilja’s account of the two friendships have different speakers. Naming Sumika at the end of F02 does not bring her later exchange inside that guard. F04 ends before L491. The Q492 pair reuses two previously counted windows. [Four exact parent and child intervals](17_KATSURAGI_LILJA_ORDINARY_LIFE_DRAFT.md#av-l10--learning-to-help-at-the-cake-stall) · [Character recording index](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_GUARDED_RECORDING_INDEX_20261203.json)
 
 ## Which performances test the portrait
 
