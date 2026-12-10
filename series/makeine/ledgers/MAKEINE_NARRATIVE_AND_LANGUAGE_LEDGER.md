@@ -3,17 +3,17 @@ title: "Makeine — Narrative form, language and disclosure"
 artifact_id: MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER
 artifact_type: narrative_and_language_ledger
 series: makeine
-version: "2.7"
+version: "2.8"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
-authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
-source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units): V01-V09, V08_5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 accepted (24/26 prose packages reconciled + MK-REF-ARTWORKS non-narrative + MK-REF-ANIME-GUIDE withheld = 26/26 packages accounted for)"
+authority_generation: MAKEINE-ANIME-S01-RUN-01
+source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units V01-BW_V09, reconciled V2 baseline preserved untouched) + ANIME S01 STREAM ACTIVE (MK-ANIME-S01-RUN-01: S01E01 ACCEPTED [1/12]; MK-REF-ANIME-GUIDE withheld until whole-run anime-native freeze; manga excluded)"
 canonical_home: series/makeine/ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md
 created: 2026-12-01
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -375,3 +375,20 @@ These are targeted corrections from the PR #777 reconciliation (frozen adjudicat
 **2026-12-06 — Phase VI audit corrections (VI-A6; routed VI-A3 items; SWEEP Add.7; coordinator correction B18-06) applied 2026-12-06: 6 applied, 1 adapted, 0 dissents.** Also 51 wording edits under SWEEP Addendum 7, the Phase VI residual term scan and D-04a consistency with the Riko V2 model.
 
 **2026-12-06 — Phase VI re-audit corrections (VI-R6) applied 2026-12-06: 2 applied, 0 adapted, 0 dissents.**
+
+---
+
+## Anime-Native Narrative, Language & Form Stream (`ANIME` — `MK-ANIME-S01-RUN-01`)
+
+*(All novel records `MK-NL-0001`–`MK-NL-0149` above remain preserved untouched. Records below capture anime-native speech layers, Japanese wording, focalization, onscreen text, and comic mechanics verified from `TXT`/`AO`/`FRM`.)*
+
+### `S01E01` Accepted Narrative & Language Records (`MK-NL-0150`–`MK-NL-0155`)
+
+| Record ID | Unit / Stream | Focus & Focalizer / Speaker | Verified Anchors & Locators | Formal / Linguistic / Visual Mechanism & Function | Evidence / Claims |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-NL-0150` | `S01E01` / `ANIME` | Five-layer speech architecture & ruptured ring composition (Kazuhiko / Ensemble) | `＜...＞` (`C001`–`C013`, `C368`–`C378`, `C380`); `《...》` (`C044`, `C105`, `C159`, `C171`, `C226`); `((... )` (`C014`, `C032`); proxy phone read (`C219`–`C220`); katakana mask (`C133` `ソウナンダ… スグイクネ～！`); mid-sentence rupture (`C378` -> `C379 フフフッ。` -> `C380`) | Strictly restricts `《...》` and `＜...＞` to Kazuhiko; contrasts literary frame prose against brisk colloquial tsukkomi and authority-triggered internal keigo (`生徒です` `C159`, `ウソです` `C226`), then lets Anna's diegetic chikuwa laugh physically split the closing frame sentence ahead of delayed title card (`001261` `第一話 プロ幼馴染 八奈見杏菜の負けっぷり`). | `MK-EV-000294`, `000299`, `000301`, `000308`, `000309` / `MK-CL-000168` |
+| `MK-NL-0151` | `S01E01` / `ANIME` | Verified anime `S01E01` meta-lexicon presence/absence audit | Present: `ヒロイン` (`C011`/`C376`), `ラノベの主人公` (`C012`/`C377`), `負けヒロイン` (`C105`), `幼なじみ` (Anna `C057`/`C317`/`C321` + `001261` + `000802`), `泥棒猫` (`C318`–`C321`), `展開` (`C034`), `ノーカン` (`C084`), `モテぜりふ` (`C367`). **Verified absent:** `モブ`, `背景キャラ`, `脇役`, `メインヒロイン`, `勝ちヒロイン`, `負け犬`, `ぬっくん`, spoken `マケイン`. | Establishes exact anime-native lexical horizon for `S01E01`: Kazuhiko frames himself via `ラノベの主人公` negation (`C012`) and names Anna `負けヒロイン` (`C105`) without yet deploying `モブ`/`背景キャラ`; `幼なじみ` is driven by Anna and paratext rather than Kazuhiko. | `MK-EV-000294`, `000297`, `000305`, `000309` / `MK-CL-000168`, `000169` |
+| `MK-NL-0152` | `S01E01` / `ANIME` | Pronoun, address-term & sibling-foil register matrix | Kazuhiko `俺` (`八奈見さん`/`袴田`/`綾野`/`朝雲さん`/`佳樹`); Anna `私` (`温水くん`・`君` `C266`/`草介`/`華恋ちゃん` vs `乳牛女`/`甘夏ちゃ～ん`); Lemon `あたし` (**bare `温水` `C307`**, `光希`, `八奈ちゃん`); Chihaya `光希さん`+`ます` vs Mitsuki bare `千早`/`檸檬`; Kurumi `胡桃`/`お兄ちゃん` vs Kaju `佳樹`/`お兄様`+keigo | Encodes social distance, peer warmth, and comic foils lexically: Lemon is the sole girl dropping `-くん` with Kazuhiko; Chihaya's polite `光希さん` contrasts Lemon's sporty `光希！`; Kaju's immaculate keigo (`友達すらいない お兄様に 彼女なんて！` `C255`) directly parodies fictional LN sister Kurumi (`C014`–`C018`). | `MK-EV-000294`, `000297`, `000299`, `000302`, `000304` / `MK-CL-000169`, `000172` |
+| `MK-NL-0153` | `S01E01` / `ANIME` | Parallel pragmatic misunderstanding comedy & callback architecture | Fire-escape barter (`代わりのもので返す` -> `ぬらぬら方面の話！？` `C193` -> `お弁当` `C196`); bedroom interrogation (`お金も払ってるし` -> `業者さんですか！ 弁当オプション` `C259`–`C261` -> `友達は 選ぼうな` `C263`); callbacks `助けて` (`C161` Anna -> `C171` Kazuhiko -> `C267` Anna) & bulletin reading (`C118` -> `C353`) | Builds escalating conversational misunderstandings out of elliptical politeness and evasive half-truths, then punctuates them with deadpan mundane bathos; callbacks turn shared awkwardness into emerging private rapport. | `MK-EV-000298`, `000300`, `000302`, `000303`, `000307` / `MK-CL-000174` |
+| `MK-NL-0154` | `S01E01` / `ANIME` | Diegetic onscreen Japanese prop comedy & audited prop-vs-script discrepancy | LN p. 128 politician-favor gag (`000086`); blackboard delay (`000454`–`000456`); Gusto receipt (`000728`: `2024/07/14 16:45`, `合計 3,617円`, omitting spoken `豚しゃぶサラダうどん` `C183` & differing from spoken `金曜` `C139`); club signs (`000784`, `000815`), `幼なじみと彼女の修羅場生活` (`000802`), Dazai `女生徒` (`000838`) concealing literal `三島`/`太宰` BL prose (`000839`); phone `残高` (`米 －400円`, `001087`); `豊橋名産` chikuwa (`001245`) | Onscreen Japanese text carries unspoken punchlines and Toyohashi localism independently of dialogue; preserves an audited non-blocking anime prop-vs-script discrepancy on the Gusto receipt (`000728` vs. `C139`/`C183`, both matching `¥3,617`). | `MK-EV-000294`, `000298`, `000300`, `000301`, `000306`, `000308` / `MK-CL-000175` |
+| `MK-NL-0155` | `S01E01` / `ANIME` | Primary `TXT`/`AO` fidelity vs. secondary `EN_REF` divergence log | `AO`-vs-`TXT`: `C016`–`C018` Kurumi overlap, `C025` soft `でも…`, `C098`/`C195` dual-speaker splits, `C219`–`C220` Kazuhiko voicing Komari's phone, `C280` smug karaage `"ふんっ"`, `C367` breathy chuckle. `EN_REF` errors avoided: `E049` (`お嫁にいけない`), `E090` (`コイツ`), omitted `C129`, `E294` (erased `幼なじみ`), `E327`–`E329` (erased `頭` vs `体`), `E512` (erased `負けっぷり`/`振られっぷり` echo). | Demonstrates why primary Japanese `TXT` + `AO` are mandatory analytical authorities: secondary English subtitles flatten key thematic lexemes (`幼なじみ`, `頭`/`体`, `負けっぷり`) and misattribute focalizing distance (`コイツ`). | `MK-EV-000295`, `000297`, `000301`, `000303`, `000305`, `000307`, `000309` / `MK-CL-000168`, `000170` |

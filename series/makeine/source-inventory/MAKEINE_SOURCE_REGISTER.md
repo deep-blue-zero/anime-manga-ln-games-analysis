@@ -3,14 +3,14 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "4.1"
+version: "4.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-ANIME-S01-RUN-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY PREPARED (12 episodes S01E01-S01E12, 0/12 accepted); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY ACTIVE (12 episodes S01E01-S01E12, 1/12 accepted: S01E01); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
 last_updated: 2026-12-09
@@ -123,7 +123,7 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 
 | Seq | Unit ID | Primary Witness ID | Source MKV Bytes | Source MKV `SHA-256[:12]` | Video / JP Audio Dur (`s`) | JP FLAC `SHA-256[:12]` | Primary JP AT-X SRT `SHA-256[:12]` | JP Cues / EN Ref | Clean Frames / Sheets / Shots | 3-Window Timing Peaks (`s`) | Bundle / SRT Integrity | Reading Status |
 | ---: | :--- | :--- | ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | `S01E01` | `MK-WIT-AN-S01E01-BD-JA` | 377,375,607 | `5edf23ff597f` | `1441.107` / `1441.118` | `77aaef8773d7` | `7b9e15edc7a2` | `380` / `348` | `877` / `44` / `425` | `+0.2`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
+| 1 | `S01E01` | `MK-WIT-AN-S01E01-BD-JA` | 377,375,607 | `5edf23ff597f` | `1441.107` / `1441.118` | `77aaef8773d7` | `7b9e15edc7a2` | `380` / `348` | `877` / `44` / `425` | `+0.2`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-09) |
 | 2 | `S01E02` | `MK-WIT-AN-S01E02-BD-JA` | 334,155,709 | `1c20ce1811c6` | `1441.107` / `1441.118` | `06e593820a08` | `9e62d969b85b` | `388` / `478` | `720` / `36` / `320` | `0.0`, `0.0`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
 | 3 | `S01E03` | `MK-WIT-AN-S01E03-BD-JA` | 374,746,720 | `1295b5ca81a3` | `1441.107` / `1441.118`\* | `15b13eb2f601` | `e5db3c60800d` | `372` / `357` | `833` / `42` / `378` | `0.0`, `0.0`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |
 | 4 | `S01E04` | `MK-WIT-AN-S01E04-BD-JA` | 370,994,381 | `d53080499764` | `1501.000` / `1501.008`\* | `d525b93c7cfb` | `976ca9558d9a` | `359` / `337` | `750` / `38` / `334` | `+0.1`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `PENDING` |

@@ -3,17 +3,17 @@ title: "Makeine — Directed relationships"
 artifact_id: MAKEINE_RELATIONSHIP_LEDGER
 artifact_type: relationship_ledger
 series: makeine
-version: "2.7"
+version: "2.8"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
-authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
-source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units): V01-V09, V08_5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 accepted (24/26 prose packages reconciled + MK-REF-ARTWORKS non-narrative + MK-REF-ANIME-GUIDE withheld = 26/26 packages accounted for)"
+authority_generation: MAKEINE-ANIME-S01-RUN-01
+source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units V01-BW_V09, reconciled V2 baseline preserved untouched) + ANIME S01 STREAM ACTIVE (MK-ANIME-S01-RUN-01: S01E01 ACCEPTED [1/12]; MK-REF-ANIME-GUIDE withheld until whole-run anime-native freeze; manga excluded)"
 canonical_home: series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md
 created: 2026-12-01
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -376,3 +376,24 @@ These are targeted corrections from the PR #777 reconciliation (frozen adjudicat
 **2026-12-06 — Phase VI audit corrections (VI-A6; routed VI-A3 items; SWEEP Add.7) applied 2026-12-06: 8 applied, 0 adapted, 0 dissents.** Also 49 wording edits under SWEEP Addendum 7, the Phase VI residual term scan and D-04a consistency with the Riko V2 model.
 
 **2026-12-06 — Phase VI re-audit corrections (VI-R6) applied 2026-12-06: 6 applied, 1 adapted, 0 dissents.** Also 2 wording edits from the follow-up scan of the same patterns (content boundary, claim layer). Closing re-audit corrections (VI-R8) applied 2026-12-06: 1 applied.
+
+---
+
+## Anime-Native Directed Relationship Stream (`ANIME` — `MK-ANIME-S01-RUN-01`)
+
+*(All novel directed relationship records `MK-REL-001`–`MK-REL-143` above remain preserved untouched. Every anime-stream record below tracks directionality `A -> B` separately from `B -> A` within its explicit anime episode horizon.)*
+
+### `S01E01` Accepted Directed Relationships (`MK-REL-144`–`MK-REL-153`)
+
+| Rel ID | Actor → Recipient (`ANIME`) | Public Label / Private Account | Conduct, Trust, Obligation & Change (`S01E01`) | Affect, Attachment & Competing Hypotheses | Evidence / Claims |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-REL-144` | Kazuhiko → Anna (`S01E01`) | Spoken `八奈見さん` / inner `負けヒロイン`・`コイツ` + creditor (`¥3,617 -> ¥2,867`) | Fetches rosehip tea (`C067`), covers `¥3,617` Gusto bill (`000520`, `000728`), fabricates `日直` errand (`C131`), meets her `16:02` omelette drop (`000976`–`000977`) with prompt `¥50` bump (`C289`), unpromptedly values plain rice at `¥400` (`C344`), searches rooftop with her maroon cloth (`001124`), shares calm smile (`001192`), reprises `"ヒロイン"` monologue over her (`C376`–`C380`). | `H1` (non-romantic): baseline decency, pragmatic debt routine, amused fascination, visibility relief. `H2`: nascent personal/romantic pull (`19:31`, `20:22`, `C376`). *Discriminator:* Behavior once `¥2,867` shrinks or around rival boys. | `MK-EV-000297`, `000299`, `000300`, `000303`, `000306`–`000308` / `MK-CL-000174` |
+| `MK-REL-145` | Anna → Kazuhiko (`S01E01`) | `温水くん` (initially `…だっけ` `C064`; explicitly outside `友達や知り合い` `C175`) | Commandeers his Gusto booth (`03:30`), relies on his loan and secluded stairwell lunches, vents unfiltered grief/jealousy (`C145`–`C172`, `C284`–`C286`), actively resets awkwardness via food sharing (`15:36`, `16:02` `000977`), confides raw rooftop realization (`C355`–`C365`), shares relaxed laugh (`001189`, `001259`). | `H1` (strongest `S01E01` fit): low-reputation-risk outsider confidant + barter partner + growing genuine peer comfort. `H2` (nascent romance): minimal `S01E01` support while still processing Sousuke. | `MK-EV-000297`, `000300`, `000303`, `000306`–`000308` / `MK-CL-000170`, `000174` |
+| `MK-REL-146` | Anna → Sousuke (`S01E01`) | `草介` / publicly supportive `幼なじみ` (`C041`, `C057`) | Pushes his bicycle key toward Karen (`02:15`, `000162`) then weeps (`C043`), sips his chewed straw (`000189`), clings to 12-year history & age 4–5 promise (`C058`, `C078`), dreads leaving him alone with Karen (`C334`), achieves somatic acknowledgment on rooftop (`C355`–`C365`, `001162`). | `H2` (deep unconfessed romantic attachment compounded by social pride & sunk-cost grief) directly established; `H1` (pure pride) insufficient given `001162`. | `MK-EV-000295`–`000297`, `000300`, `000306`–`000307` / `MK-CL-000170`, `000171` |
+| `MK-REL-147` | Sousuke → Anna (`S01E01`) | `杏菜` / close childhood friend | Momentary shock/guilt (`C039`–`C042`) when Anna nearly confesses, immediately bolts for Karen once granted permission; thereafter smiles calmly and obliviously during Karen's hug (`000488`). | `H1` (affectionate childhood friendship + transient guilt, no reciprocal romantic choice) fits `S01E01`. | `MK-EV-000295`, `000299` / `MK-CL-000171` |
+| `MK-REL-148` | Sousuke ↔ Karen (`S01E01`) | `華恋` / dating couple (`C145`) | Rapid progression from May transfer-day confrontation (`C032`) to dating, karaoke duets (`15:00`), and classroom snack-feeding (`001219`). | `H2` (active mutual romantic partnership) directly established. | `MK-EV-000295`, `000299`, `000308` / `MK-CL-000171` |
+| `MK-REL-149` | Karen → Anna & Anna → Karen (`S01E01`) | Karen: `杏菜` / `親友` (`C124`); Anna: public `華恋ちゃん` / private `親友` vs. `乳牛女` (`C075`, `C091`) | **Karen → Anna:** Warm hugs (`000488`) and repeated invites (`C120`, `C162`, `C332`); warm smile (`001222`) shifting to brief wide-eyed window glance (`21:51`). **Anna → Karen:** Public magnanimity (`C121`–`C122`) clashing with private envy/resentment (`C091`, `C137`, `C148`, `000488`). | **Karen → Anna:** `H1` (sincere, tactless best-friend loyalty) favored; `H2` (early noticing of unease) left open at `21:51`. **Anna → Karen:** `H2` (romantic rivalry tearing against genuine friendship). | `MK-EV-000297`, `000299`, `000308` / `MK-CL-000170`, `000171` |
+| `MK-REL-150` | Lemon → Mitsuki & Mitsuki → Lemon (`S01E01`) | `光希` / `檸檬` (`お前`); elementary classmates (`C316`) | **Lemon → Mitsuki:** Casual food invite (`C296`–`C297`), visible deflation (`001007`–`001008`), academic insecurity (`C314`), solitary vigil under trees (`21:34`–`21:38`). **Mitsuki → Lemon:** Easy teasing (`C298`, `C301`, `C305`), leaves with Chihaya without registering sting. | **Lemon → Mitsuki:** `H2` (unspoken romantic attachment + academic insecurity) strongly favored over `H1`. **Mitsuki → Lemon:** `H1` (relaxed childhood-friend warmth). | `MK-EV-000304`, `000305`, `000308` / `MK-CL-000172` |
+| `MK-REL-151` | Mitsuki ↔ Chihaya (`S01E01`) | Mitsuki: bare `千早` (`C304`); Chihaya: polite `光希さん` (`C302`) | Prompt departure together for cram school (`C302`–`C305`), warm corridor walk (`17:29`), quiet side-by-side study (`21:32`). | `H1` (harmonious `特進コース`/cram-school study partners) vs. `H2` (mutually developing romance). *Discriminator:* Status disclosure in `S01E02`+. | `MK-EV-000304`, `000308` / `MK-CL-000172` |
+| `MK-REL-152` | Komari → Koto & Unnamed Male (`S01E01`) | Literature Club 1st-year & 3rd-year VP / unnamed male clubmate | Curled on clubroom sofa (`000783`) silently watching Koto share wired earbuds closely with an unnamed male student (`21:39`–`21:45`, `001215`), then averting gaze. (Separately, Komari → Kazuhiko is duty-driven recruitment stress `C215`/`C219`, met with polite compliance.) | `H1` (shy 1st-year feeling out of place in her club refuge) vs. `H2` (unrequited romantic attachment / structural "losing heroine" parallel implied by `M10` montage). | `MK-EV-000301`, `000308` / `MK-CL-000173` |
+| `MK-REL-153` | Kazuhiko ↔ Kaju (`S01E01`) | `佳樹` / `お兄様` (formal keigo sibling pair) | **Kaju → Kazuhiko:** Unannounced bedroom appearances (`C241`), shared LN fandom (`C239`), chara-ben (`000883`), chair lunge on suspecting girlfriend (`000886`), blunt teasing (`C255`). **Kazuhiko → Kaju:** Dry patience (`C242`), evasive deflection (`C258`), earnest older-brother warning (`C263`). | `H1` (comedic devoted sibling dynamic with weak spatial boundaries) vs. `H2` (caretaker possessiveness). | `MK-EV-000302` / `MK-CL-000169`, `000175` |

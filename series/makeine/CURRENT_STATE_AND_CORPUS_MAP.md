@@ -3,14 +3,14 @@ title: "Makeine — Current state and corpus map"
 artifact_id: MAKEINE_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: makeine
-version: "2.9"
+version: "3.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-ANIME-S01-RUN-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units V01-BW_V09, reconciled V2 baseline preserved) + ACTIVE ANIME S01 BOUNDARY (MK-ANIME-S01-RUN-01: 0/12 episodes accepted, authorized finite manifest S01E01-S01E12; MK-REF-ANIME-GUIDE withheld until whole-run anime-native freeze; manga excluded)"
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units V01-BW_V09, reconciled V2 baseline preserved) + ACTIVE ANIME S01 BOUNDARY (MK-ANIME-S01-RUN-01: 1/12 episodes accepted [S01E01], authorized finite manifest S01E01-S01E12; MK-REF-ANIME-GUIDE withheld until whole-run anime-native freeze; manga excluded)"
 canonical_home: series/makeine/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-12-01
 last_updated: 2026-12-09
@@ -35,7 +35,7 @@ project_initialization:
     - ledgers/MAKEINE_ANIME_PERFORMANCE_LEDGER.md
     - integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: S01E01
+  next_permitted_operation: S01E02
 source_admission: LOCKED_FINITE_ANIME_S01_MANIFEST_12_EPISODES
 run_authorization: OWNER_AUTHORIZED_CONTINUOUS_ANIME_S01_RUN_20261209
 completed_prior_runs:
@@ -53,14 +53,14 @@ sequential_execution:
   unit_type: episode
   authorized_start: S01E01
   terminal_boundary: S01E12
-  committed_high_water_mark: NONE
-  next_candidate_operation: S01E01
+  committed_high_water_mark: S01E01
+  next_candidate_operation: S01E02
   confirmation_between_units: false
   run_state: active
 phase_sequence:
   current_phase: ANIME_NATIVE_SEQUENTIAL_READING_S01E01_TO_S01E12
   novel_phase: SEQUENTIAL_READING_AND_V2_RECONCILIATION_COMPLETED_V01_TO_BW_V09
-  anime_phase: ACTIVE_MK_ANIME_S01_RUN_01_0_OF_12_ACCEPTED
+  anime_phase: ACTIVE_MK_ANIME_S01_RUN_01_1_OF_12_ACCEPTED
   adaptation_comparison: DEFERRED_UNTIL_ANIME_NATIVE_FREEZE
   manga: EXCLUDED
 execution_profile:
@@ -101,7 +101,7 @@ The sole project root and continuing branch are `series/makeine`. The owner auth
 | Novel-boundary synthesis & reconstruction | Qualification review (`56` subjects), self-contained character monographs (`20` qualified, `0` `QUALIFIED_PENDING`), domain specialist/relationship syntheses (`3`), bounded reconstruction models & independent validations (`10` pairs), integrated novel synthesis (`PREMIUM_QUALITY_FIRST`), and final independent completion audit | **COMPLETE — ACCEPTED FOR PR PUBLICATION (2026-12-03):** `20 / 20` monographs (`COMPLETE_AT_BOUNDARY`), `3 / 3` domain syntheses, `10 / 10` validated reconstruction pairs (`PASS_WITH_BOUND`, `0` `PROMOTED_POLICY`, zero global capability grades), [Integrated novel-boundary literary synthesis](synthesis/MAKEINE_NOVEL_V01_BW_V09_INTEGRATED_SYNTHESIS.md), and [Final completion audit](audits/MAKEINE_NOVEL_BOUNDARY_COMPLETION_AUDIT.md) (`ACCEPT_FOR_PR_PUBLICATION`, `0` residual blocking findings). This is the 2026-12-03 state; the reconciliation (next row) revised the monographs in place and superseded the syntheses and models. |
 | PR #777 analytical reconciliation (`MAKEINE-NOVEL-RECONCILIATION-01`) | Crosswalk the Gemini corpus, Crew A and Crew B; adjudicate the queued disagreements and high-consequence rows at source; requalify subjects; revise, supersede or create artifacts; validate every model afresh; final semantic audit | **COMPLETE (2026-12-06):** 518 crosswalk rows; 193 adjudications, frozen after an independent review of 152, with 37 Phase IV amendments and 21 post-freeze corrections; `21 / 21` monographs accepted `COMPLETE_AT_BOUNDARY` after separate self-containment and fidelity reviews; `4 / 4` `_V2` syntheses; `10 / 10` `_V2` models with fresh validation records; independent final semantic audit (record §8.4). See the [audit package](audits/MAKEINE_PR777_RECONCILIATION/README.md). |
 | Anime preparation (`PREPARE_ANIME_RUN`) | Verify Season 1 inventory (`S01E01`–`S01E12`), BD MKVs, bundles, Japanese FLAC & AT-X captions, GPU NVDEC/NVENC backend, Principal & independent subagent `CONTINUOUS_AV`/`AO`/`FRM`/`TXT` probes, initialize `MAKEINE_ANIME_PERFORMANCE_LEDGER.md` | **COMPLETE (2026-12-09)** — see [anime preparation receipt](audits/MAKEINE_ANIME_RUN_PREPARATION_RECEIPT.md) |
-| Anime sequential pass (`MK-ANIME-S01-RUN-01`) | 12 disclosure-ordered episodes (`S01E01`–`S01E12`), multi-agent anime-native observation (Principal + 4 fresh specialists incl. full-episode `VIDEO_FULL_EPISODE_ESCALATION` AV + distinct critical reviewer), isolated from novel findings | **ACTIVE (`0 / 12` accepted; `next_permitted_operation: S01E01`)** — `MK-REF-ANIME-GUIDE` remains `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE` |
+| Anime sequential pass (`MK-ANIME-S01-RUN-01`) | 12 disclosure-ordered episodes (`S01E01`–`S01E12`), multi-agent anime-native observation (Principal + 4 fresh specialists incl. full-episode `VIDEO_FULL_EPISODE_ESCALATION` AV + distinct critical reviewer), isolated from novel findings | **ACTIVE (`1 / 12` accepted; `committed_high_water_mark: S01E01`, `next_permitted_operation: S01E02`):** [S01E01 reading](readings/anime/MAKEINE_S01_E01_DEEP_READING.md), [S01E01 pilot checkpoint & architecture review](checkpoints/MAKEINE_ANIME_S01_E01_CHECKPOINT.md) (`MK-REF-ANIME-GUIDE` remains `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`) |
 | Adaptation comparison | Compare frozen novel evidence with frozen anime-native evidence | Deferred until declared anime-native pass is frozen |
 | Manga | No acquisition, admission, reading, comparison or reconstruction responsibility | Excluded by owner instruction |
 
@@ -117,6 +117,7 @@ The locked novel boundary (`V01` through `BW_V09`) is finite and does not imply 
 | Locked 26-package inventory, work concordance and 16-unit manifest | [Source register](source-inventory/MAKEINE_SOURCE_REGISTER.md) |
 | Preparation audit, V05 defect audit, and capability-probe receipt | [Novel run preparation receipt](audits/MAKEINE_NOVEL_RUN_PREPARATION_RECEIPT.md) |
 | Anime Season 1 preparation receipt, source inventory, GPU & continuous-AV capability probes | [Anime run preparation receipt](audits/MAKEINE_ANIME_RUN_PREPARATION_RECEIPT.md) |
+| Anime Season 1 pilot checkpoint & §10 architecture review (`S01E01`) | [S01E01 pilot checkpoint](checkpoints/MAKEINE_ANIME_S01_E01_CHECKPOINT.md) |
 | Frozen novel-boundary checkpoint (`V01`–`BW_V09`, 26-package & role-gap audit) | [Novel-boundary checkpoint](checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md) |
 | PR #777 analytical reconciliation: record, crosswalk, adjudications, qualification decisions and errata to frozen records | [Reconciliation audit package](audits/MAKEINE_PR777_RECONCILIATION/README.md) |
 | Errata to the frozen readings, checkpoints, completion audit, preparation receipt and bootstrap manifest | [Reading errata](audits/MAKEINE_PR777_RECONCILIATION/MAKEINE_NOVEL_READING_ERRATA.md) |
@@ -142,7 +143,7 @@ At the 2026-12-03 closeout, the five cumulative ledgers contained complete accep
 
 ## Next operation
 
-**Active authorized run:** `MK-ANIME-S01-RUN-01` (`continuous_sequential`, `S01E01`–`S01E12`, `source_stream: ANIME`). `PREPARE_ANIME_RUN` closed on 2026-12-09 with all 12 Season 1 episodes, synchronized bundles, GPU NVDEC/NVENC backend, and Principal + independent subagent continuous audiovisual (`1.0 fps` + `48 kHz` Japanese audio) capabilities empirically verified. **`committed_high_water_mark: NONE`**, **`next_permitted_operation: S01E01`**, **`next_candidate_operation: S01E01`**. The reconciled V2 novel baseline (`V01`–`BW_V09`, `MAKEINE-NOVEL-RECONCILIATION-01`) remains preserved intact as an independently retrievable novel-only baseline; no novel monographs, romantic conclusions, or `MK-REF-ANIME-GUIDE` material may enter anime-native specialist or reviewer packets until the complete Season 1 anime-native pass is frozen. Adaptation comparison (`MAKEINE_ADAPTATION_CROSSWALK.md`) remains deferred until separate authorization after the anime-native freeze.
+**Active authorized run:** `MK-ANIME-S01-RUN-01` (`continuous_sequential`, `S01E01`–`S01E12`, `source_stream: ANIME`). `S01E01` accepted on 2026-12-09 following full multi-agent independent inspection (`4` fresh specialists + distinct critical reviewer `29b7b18d`, `0` firewall violations, `REV-S01E01-01`–`07` verified and reconciled), synchronized across all six cumulative ledgers, and formally cleared through the §10 architecture pilot review ([MAKEINE_ANIME_S01_E01_CHECKPOINT.md](checkpoints/MAKEINE_ANIME_S01_E01_CHECKPOINT.md)). **`committed_high_water_mark: S01E01`**, **`next_permitted_operation: S01E02`**, **`next_candidate_operation: S01E02`**. The reconciled V2 novel baseline (`V01`–`BW_V09`, `MAKEINE-NOVEL-RECONCILIATION-01`) remains preserved intact as an independently retrievable novel-only baseline; no novel monographs, romantic conclusions, or `MK-REF-ANIME-GUIDE` material may enter anime-native specialist or reviewer packets until the complete Season 1 anime-native pass is frozen. Adaptation comparison (`MAKEINE_ADAPTATION_CROSSWALK.md`) remains deferred until separate authorization after the anime-native freeze.
 
 ## Exposure and authority
 

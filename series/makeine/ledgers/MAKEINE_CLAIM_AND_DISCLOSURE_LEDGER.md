@@ -3,17 +3,17 @@ title: "Makeine — Claims, disclosure and revision"
 artifact_id: MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER
 artifact_type: claim_revision_ledger
 series: makeine
-version: "3.0"
+version: "3.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
-authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
-source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units): V01-V09, V08_5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 accepted (24/26 prose packages reconciled + MK-REF-ARTWORKS non-narrative + MK-REF-ANIME-GUIDE withheld = 26/26 packages accounted for)"
+authority_generation: MAKEINE-ANIME-S01-RUN-01
+source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units V01-BW_V09, reconciled V2 baseline preserved untouched) + ANIME S01 STREAM ACTIVE (MK-ANIME-S01-RUN-01: S01E01 ACCEPTED [1/12]; MK-REF-ANIME-GUIDE withheld until whole-run anime-native freeze; manga excluded)"
 canonical_home: series/makeine/ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md
 created: 2026-12-01
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -679,3 +679,33 @@ The principal/integrator owns updates during [transaction closeout](../integrati
 **2026-12-06 — Phase VI audit corrections (VI-A6; routed VI-A9 and VI-A3 items; SWEEP Add.7; coordinator correction B18-06) applied 2026-12-06: 9 applied, 4 adapted, 0 dissents.** Also 64 wording edits under SWEEP Addendum 7, the Phase VI residual term scan and D-04a consistency with the Riko V2 model.
 
 **2026-12-06 — Phase VI re-audit corrections (VI-R6) applied 2026-12-06: 3 applied, 0 adapted, 0 dissents.** Also 1 wording edit from the follow-up scan of the same patterns (content boundary). Closing re-audit corrections (VI-R8) applied 2026-12-06: 2 applied.
+
+---
+
+## Anime-Native Claim & Prospective Prediction Stream (`ANIME` — `MK-ANIME-S01-RUN-01`)
+
+*(All novel claims `MK-CL-000001`–`MK-CL-000167` and novel predictions `MK-PRED-0001`–`MK-PRED-0044` above remain preserved untouched. Every anime-stream claim and prediction below carries explicit `ANIME` stream attribution and episode-horizon boundaries.)*
+
+### Active Claim Register (`ANIME` — `S01E01` Accepted Baseline: `MK-CL-000168`–`MK-CL-000175`)
+
+| Claim ID | Epistemic Class | Subject & Statement (`ANIME` / `S01E01`) | Support / Counterevidence | Competing Alternatives & Discriminators | Confidence & Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-CL-000168` | `INFERENCE` | **Extended-Prologue Hybrid Form & Pluralization (`S01E01`):** By omitting a standard OP, staging a wordless Toyohashi heartbreak cold open (`00:08–00:53`), delaying series logo (`06:04`) and Ep1 title (`22:18`), rupturing the closing voiceover with Anna's chikuwa laugh (`C378`–`C380`), and inserting silent ensemble cutaways (`21:32–21:51`), `S01E01` builds a hybrid sincerity-plus-comedy grammar that expands `"負けヒロイン"` (`C105`) from Anna alone into a plural ensemble structure. | Support: `MK-EV-000294`, `000297`, `000308`, `000309`, `MK-AP-0001`, `0009`, `0010`. Counterevidence/limit: `21:32–21:51` vignettes are wordless and could function partly as premiere cast teasing (`H1`). | `H1` (meta-parodic genre satire + standard cast tease) vs. `H2` (hybrid emotional-comedic ensemble blueprint). Testable in `S01E02`–`S01E04`. | `HIGH` / `ACTIVE` |
+| `MK-CL-000169` | `INFERENCE` | **Kazuhiko's Defensive Solitude vs. Active Low-Drama Decency (`S01E01`):** Kazuhiko's self-reported detachment (`C008`) and friendlessness (`C255`, `C308`) are systematically pressured by his repeated practical interventions (`C067`, `000520`, `C131`, `C344`, `001124`), visible wincing at exclusion (`C155`, `C176`, `C255`), and warm unprompted peer approaches (Mitsuki `C290`, Koto `C223`, Lemon `C307`), indicating self-maintained avoidance rather than pure peer hostility. | Support: `MK-EV-000294`, `000298`, `000299`, `000302`, `000304`, `000306`, `000307`. Counterevidence: Genuine habit of conflict evasion (`C044`, `C112`–`C115`, `C166`) and institutional invisibility (`C155`, `C159`). | `H1` (ordinary conflict-avoidant introvert doing baseline favors) vs. `H2` (defensive armor concealing real desire for connection). | `HIGH` / `ACTIVE` |
+| `MK-CL-000170` | `INFERENCE` | **Anna's Front-Stage Composure, Appetitive Coping & Delayed Somatic Processing (`S01E01`):** Anna separates public generosity (`C041`, `C121`, `C284`–`C286`) from unfiltered private grief, envy, and comfort eating (`000287`, `000488`, `000728`, `001259`), reaching unperformed somatic acknowledgment (`頭` vs. `体`, `C355`–`C365`, `001162`) only on the rooftop. | Support: `MK-EV-000295`–`000297`, `000299`–`000300`, `000303`, `000305`, `000307`, `MK-AP-0003`, `0004`, `0008`. Counterevidence: Genuine warmth toward Amanatsu (`C152`), Lemon (`C328`), and active face-saving agency (`16:02` omelette `000977`). | `H1` (slapstick anime comedy exaggeration) vs. `H2` (layered emotional compartmentalization + resilient mundane coping). | `HIGH` / `ACTIVE` |
+| `MK-CL-000171` | `INFERENCE` / `HYPOTHESIS` | **Oblivious Couple Asymmetry (`Sousuke ↔ Karen` vs. `Anna`, `S01E01`):** Sousuke chooses Karen after brief guilt (`C039`–`C042`) and thereafter overlooks Anna's distress (`000488`), while Karen displays earnest best-friend warmth (`C124`, `000488`, `001219`) with zero observable malice refuting Anna's paranoia (`C148`); Karen's `21:51` wide-eyed window glance (`001222` + `CAV`) leaves early awareness open. | Support: `MK-EV-000295`, `000299`, `000308`, `MK-AP-0005`. Counterevidence: Anna's `SELF_REPORT` suspicion (`C148`) has no corroborating conduct from Karen. | `H1` (Karen sincerely oblivious) vs. `H2` (Karen beginning to sense awkwardness/absence at `21:51`). | `MEDIUM_HIGH` / `ACTIVE` |
+| `MK-CL-000172` | `HYPOTHESIS` | **Lemon–Mitsuki–Chihaya Emerging Asymmetry (`S01E01`):** Lemon's visible deflation (`001007`–`001008`), academic-insecurity trigger (`特進コース… 頭のいい子が好きなのかな？`, `C313`–`C314`), and solitary vigil (`21:34–21:38`) indicate unspoken romantic attachment to Mitsuki, while Mitsuki ↔ Chihaya's actual status (`H1` study partners vs. `H2` developing romance) remains unresolved. | Support: `MK-EV-000304`, `000305`, `000308`, `MK-AP-0007`. Counterevidence: Mitsuki's banter with Lemon is fond (`C301`, `C305`) and Chihaya addresses Mitsuki politely (`光希さん` `C302`). | `H1` (strictly `特進コース` cram-school partners; Anna's `C325` correct) vs. `H2` (emerging romantic pairing testing Lemon). | `MEDIUM` / `OPEN` |
+| `MK-CL-000173` | `HYPOTHESIS` | **Komari's Duty-Over-Anxiety & Unresolved Clubroom Tension (`S01E01`):** Komari pairs acute verbal anxiety (`000740`, `000763`, `C204`–`C220`) with real club-protective persistence; her muted sidelong gaze at Koto sharing an earbud with an unnamed male clubmate (`001215`, `21:39–21:44`) raises an unresolved interpersonal question. | Support: `MK-EV-000301`, `000308`, `MK-AP-0006`. Counterevidence: Silent 5-second cutaway provides zero spoken confirmation of motive or relationships. | `H1` (general shy alienation in her safe space) vs. `H2` (unrequited romantic attachment parallel to Anna/Lemon). | `MEDIUM` / `OPEN` |
+| `MK-CL-000174` | `INFERENCE` / `HYPOTHESIS` | **Kazuhiko ↔ Anna Asymmetric Debt-Anchored Rapport (`S01E01`):** Across `S01E01`, the `¥3,617` bento contract evolves into a low-risk backstage confidant bond (`MK-REL-144`/`145`) marked by mutual face-saving (Anna's `16:02` omelette reset `000977`; Kazuhiko's `¥50` bump `C289`, unprompted `¥400` rice appraisal `C344`, and rooftop stillness `001189`/`001192`), without establishing reciprocal romance in `S01E01`. | Support: `MK-EV-000300`, `000303`, `000306`–`000308`, `MK-AP-0008`. Counterevidence: Anna explicitly places Kazuhiko outside `友達や知り合い` (`C175`) and remains focused on Sousuke (`C334`). | `H1` (non-romantic confidant + barter camaraderie—strongest on Anna's side) vs. `H2` (early personal/romantic pull on Kazuhiko's side via `C376`–`C380`). | `HIGH` / `ACTIVE` |
+| `MK-CL-000175` | `OBSERVATION` / `INFERENCE` | **Grounded Toyohashi Materiality & Audited Prop-vs-Script Discrepancy (`S01E01`):** `S01E01` grounds high-summer (`2024年 7月`, `000843`) teen life in verifiable Toyohashi landmarks, brands, and budgets (`000037`, `000057`, `000405`, `000728`, `001087`, `001245`, `001392`), while exhibiting an audited non-blocking prop-vs-dialogue divergence on the Gusto receipt (`000728`: `2024/07/14` + Steak/Hamburg sets totaling `¥3,617` vs. spoken `金曜` `C139` & `豚しゃぶサラダうどん` `C183`). | Support: `MK-EV-000298`, `000300`, `000301`, `000302`, `000306`, `000309`, `MK-NL-0154`. | Logged cleanly as an anime production-prop Easter egg / mismatch; exact `¥3,617` arithmetic matches `001087`. | `HIGH` / `ACTIVE` |
+
+### Anime-Native Prospective Prediction Register (`MK-PRED-0045`–`MK-PRED-0048`, Registered at `S01E01` Exit)
+
+*(Exposure disclosure: Registered at `S01E01` close before inspecting `S01E02`–`S01E12`. Coordinator inherited novel knowledge is disclosed; these predictions track anime-stream narrative falsifiability and carry procedural anime-stream tracking status rather than blind-model credit.)*
+
+| Pred ID | Registered Boundary | Testable Forecast (`S01E02`+) | Competing Alternative & Observable Falsifier | Confidence & Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `MK-PRED-0045` | `S01E01` exit (`EXPOSED_COORDINATOR_NOVEL_BASE`) | Anna's social pride (`C284`–`C286`) will prevent an instant clean cutoff; stairwell/school lunches with Kazuhiko will continue alongside residual awkwardness around Sousuke and Karen even as the `¥2,867` ledger shrinks (`S01E02`–`S01E04`). | *Alternative:* Clean post-rooftop distancing and termination of lunches once `¥2,867` is repaid. | `HIGH` / `OPEN` |
+| `MK-PRED-0046` | `S01E01` exit (`EXPOSED_COORDINATOR_NOVEL_BASE`) | Lemon's feelings for Mitsuki and Mitsuki's actual relationship with Chihaya (`21:32–21:38`, `C314`) will escalate into a primary dramatic focus in `S01E02`+, testing Anna's `"just friends"` assurance (`C325`). | *Alternative:* Mitsuki and Chihaya remain purely platonic study partners with no romantic confrontation. | `HIGH` / `OPEN` |
+| `MK-PRED-0047` | `S01E01` exit (`EXPOSED_COORDINATOR_NOVEL_BASE`) | The unnamed male student sharing an earbud with Koto (`001215`) will be identified and become central to Komari's club/emotional arc alongside Student Council oversight (`C219`–`C220`). | *Alternative:* Komari's sofa withdrawal reflects general social shyness with no interpersonal triangle. | `HIGH` / `OPEN` |
+| `MK-PRED-0048` | `S01E01` exit (`EXPOSED_COORDINATOR_NOVEL_BASE`) | Mandatory Literature Club presence (`C231`) plus Kazuhiko's quiet intervention habit (`C131`, `C344`, `001124`) will draw him into Lemon's and Komari's situations even while his narration retains a reluctant, observer-framed tone. | *Alternative:* Kazuhiko remains confined to Anna's debt recovery without substantive entanglement in Lemon's or Komari's arcs. | `HIGH` / `OPEN` |

@@ -3,17 +3,17 @@ title: "Makeine — Character state and ordinary life"
 artifact_id: MAKEINE_CHARACTER_STATE_LEDGER
 artifact_type: character_state_ledger
 series: makeine
-version: "2.9"
+version: "3.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
-authority_generation: MAKEINE-NOVEL-RECONCILIATION-01
-source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units): V01-V09, V08_5, SSS, BW_V07, BW_V08, BW_V08_5, BW_ARTWORKS, BW_V09 accepted (24/26 prose packages reconciled + MK-REF-ARTWORKS non-narrative + MK-REF-ANIME-GUIDE withheld = 26/26 packages accounted for)"
+authority_generation: MAKEINE-ANIME-S01-RUN-01
+source_boundary: "MK-NOVEL-RUN-01 COMPLETE (16/16 units V01-BW_V09, reconciled V2 baseline & 21 novel monographs preserved untouched) + ANIME S01 STREAM ACTIVE (MK-ANIME-S01-RUN-01: S01E01 ACCEPTED [1/12]; MK-REF-ANIME-GUIDE withheld until whole-run anime-native freeze; manga excluded)"
 canonical_home: series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md
 created: 2026-12-01
-last_updated: 2026-12-06
+last_updated: 2026-12-09
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
 
@@ -541,3 +541,26 @@ The other `RC-ADJ-*` IDs in the reconciled qualification records are cited as th
 **2026-12-06 — Phase VI audit corrections (VI-A6; routed VI-A3 items; SWEEP Add.7; coordinator correction B18-06) applied 2026-12-06: 14 applied, 4 adapted, 0 dissents.** Also 77 wording edits under SWEEP Addendum 7, the Phase VI residual term scan and D-04a consistency with the Riko V2 model, and 2 stale-state replacements (`COMPLETE_AT_BOUNDARY` since 2026-12-06).
 
 **2026-12-06 — Phase VI re-audit corrections (VI-R6) applied 2026-12-06: 1 applied, 1 adapted, 0 dissents.** Also 4 wording edits from the follow-up scan of the same patterns (content boundary, claim layer). Closing re-audit corrections (VI-R8) applied 2026-12-06: 2 applied.
+
+---
+
+## Anime-Native Character State Stream (`ANIME` — `MK-ANIME-S01-RUN-01`)
+
+*(All novel character state rows and reconciled V2 monograph qualification records above remain preserved untouched. Anime-stream records reuse established `MK-SUBJ-*` identities cleanly while enforcing strict `ANIME` source-stream and episode-horizon boundaries. No novel monograph is rewritten, promoted, or assigned capability grades during the anime-native run; potential post-freeze reassessment triggers are tracked separately.)*
+
+### `S01E01` Accepted Character Observations (`ANIME`, Horizon: `S01E01`)
+
+| Subject ID | Name & `S01E01` Disclosure | Self-Report / Framing vs. Observable Conduct (`S01E01`) | Ordinary Life, Speech & Contextual Variation | Evidence / Claims | Novel-Monograph Trigger Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `MK-SUBJ-NUKUMIZU-KAZUHIKO` | 温水 和彦 (`温水` `C064`; `和彦` `TXT`/ED `001285`) | Claims non-expectation (`C008`) and minimal ties (`C308`); behaviorally acts with quiet practical decency (rosehip tea `C067`, `¥3,617` loan `000520`/`000728`, fabricated `日直` rescue `C131`, generous `¥400` rice appraisal `C344`, rooftop cloth return `001124`) while wincing at exclusion (`C155`, `C176`, `C255`). | `俺`; 3-band voice (`＜...＞` / `《...》` / spoken); tap-water connoisseurship (`C106`–`C110`), timed classroom entry (`C112`–`C115`), tidy LN bedroom (`000843`), phone ledger (`001087`); expressive alone with LNs, deferential with seniors/faculty (`C159`, `C225`), dryly protective with Kaju (`C263`). | `MK-EV-000294`, `000298`–`000303`, `000306`–`000307` / `MK-CL-000169`, `000174` | `DEFERRED_TO_ANIME_FREEZE` (no premature novel edit) |
+| `MK-SUBJ-YANAMI-ANNA` | 八奈見 杏菜 (`C026` thought, `001285`) | Alternates between selfless childhood-friend declarations (`C041`, `C099`–`C100`, `C121`) and raw jealousy/grief (`C043`, `C078`, `C091`, `000488`) until rooftop somatic realization (`頭` vs. `体`, `C355`–`C365`, `001162`). | `私`; intense food coping & resilience (7-item `¥3,617` Gusto meal, fry double-dip `000392`, taro stabbing, flyer sandwich `000949`, proactive omelette drop `000977`, rice brick `001069`, Yamasa chikuwa `001259`); conceals heartbreak from mother (`C274`) and classmates (`C284`–`C286`); warm with Amanatsu (`C152`) and Lemon (`C328`). | `MK-EV-000295`–`000297`, `000299`–`000300`, `000303`, `000305`–`000308` / `MK-CL-000170`, `000174` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-HAKAMADA-SOUSUKE` | 袴田 草介 (`C027` thought, `001285`) | Sincere and romantically earnest (`C035`), briefly jolted by guilt (`C039`–`C042`) before bolting for Karen; thereafter calm and oblivious to Anna's distress (`000488`, `001219`). | `俺`; bare given names (`華恋`, `杏菜`); unbuttoned open-collar uniform without tie (`01:36`, `07:09`); older sister texts Anna by default (`C168`–`C169`). | `MK-EV-000295`, `000299`, `000308` / `MK-CL-000171` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-HIMEMIYA-KAREN` | 姫宮 華恋 (`華恋` `C029`; `姫宮` ED `001285`) | Energetic, earnestly affectionate May transfer student (`C032`, `C120`, `C124`, `000488`, `001219`) with zero observable malice contradicting Anna's suspicion (`C148`); warm smile (`001222`) shifts to a brief wide-eyed window glance (`21:51`). | `私`; bare `杏菜`; enthusiastically inclusive (lunch, karaoke duet, home study `C332`). | `MK-EV-000295`, `000299`, `000308` / `MK-CL-000171` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-YAKISHIO-LEMON` | 焼塩 檸檬 (`檸檬` `C305`; `焼塩` ED `001285`) | Prefectural-placing track sprinter (`C352`), breezy and physically unguarded (`C295`–`C300`, leaning over desk `17:03`), yet poor at masking sting (`001007`–`001008`, `21:34–21:38`) and voicing academic doubt (`C314`). | `あたし`; bare `光希`, `八奈ちゃん` (`C327`), bare surname `温水` (`C307`); readily accepts Anna's `"just friends"` reassurance (`C326`). | `MK-EV-000304`, `000305`, `000308` / `MK-CL-000172` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-KOMARI-CHIKA` | 小鞠 知花 (self-intro `C209`–`C210`, `001285`) | High verbal social anxiety (deep breaths `C204`, radial-blur bow `000740`, coughing `C207`, ducking, tearful outburst `000763`, phone proxy `C219`–`C220`, curled sofa posture `000783`) paired with duty-driven persistence; watches Koto and unnamed male clubmate sidelong (`001215`). | `私`; stuttered `です/ます` cracking to plain `でしょ！` (`C215`); uses smartphone as auxiliary communication buffer. | `MK-EV-000301`, `000308` / `MK-CL-000173` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-NUKUMIZU-KAJU` | 温水 佳樹 (`C239`–`C240`, `001285`) | Hyper-attentive younger sister combining immaculate *ojōsama* keigo (`お兄様`, `佳樹`) and domestic chara-ben craft (`000883`) with zero spatial boundaries (`C241`, chair lunge `000886`), blunt teasing (`C255`), and gullible `"弁当オプション"` belief (`C259`–`C261`). | Third-person `佳樹` + keigo; shares LN fandom (`推しキャラ`/`闇堕ち` `C239`); observed solely at home in `S01E01`. | `MK-EV-000302` / `MK-CL-000169`, `000175` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-TSUKINOKI-KOTO` | 月之木 古都 (self-intro `C224`, `001285`) | Poised, pragmatic 3rd-year Literature Club VP addressing Student Council audit (`C230`–`C231`) while concealing BL books (`三島`/`太宰` prose `000839`) inside Dazai/Mishima covers (`000838`); shares earbud closely with unnamed male clubmate (`001215`). | `私`, `温水くん`/`君`, confident senpai plain (`だぞ`, `触るなよ` `C229`, `C233`). | `MK-EV-000301`, `000308` / `MK-CL-000173` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-AYANO-MITSUKI` | 綾野 光希 (`光希` `C295`; `綾野` `C312`, `001285`) | Courteous, studious `特進コース` 1st-year seeking Abe Kobo (`C290`–`C294`); casual warm banter with Lemon without noticing her deflation (`001007`–`001008`); easy familiarity with Chihaya (`C304`, `21:32`). | Navy tie; bare `温水`, `檸檬`/`お前`, `千早`; former cram-school link with Kazuhiko (`C309`). | `MK-EV-000304`, `000308` / `MK-CL-000172` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-ASAGUMO-CHIHAYA` | 朝雲 千早 (`千早` `C304`; `朝雲` `C311`, `001285`) | Polite, punctual `特進コース` cram-school companion (`C302`–`C303`); warm smile beside Mitsuki (`17:29`, `21:32`); zero observable malice toward Lemon. | Neat `です/ます` + `光希さん`; cream knit vest over blue ribbon. | `MK-EV-000304`, `000308` / `MK-CL-000172` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-AMANATSU-KONAMI` | 甘夏 古奈美 (`甘夏` `C132`; `古奈美` ED `001285`) | Energetic, clumsy World History teacher (inferred `1-C` homeroom teacher from `C131`/`C159`) who confuses 2nd-year Byzantine Empire (`C156`) with `1-C`, banters warmly with Anna (`C152`, `C160`), and blanks on her own student Kazuhiko (`C155`, `C159`). | Boisterous masculine-leaning casual faculty speech (`おいおい`, `すまん`, `ビバ ビザンティン！`). | `MK-EV-000299` / `MK-CL-000169`, `000175` | `DEFERRED_TO_ANIME_FREEZE` |
+| `MK-SUBJ-ANIME-S01E01-LITCLUB-MALE` *(provisional anime-only ID)* | Unnamed Literature Club male student (unnamed & uncredited in `S01E01`) | Silent vignette only (`21:39–21:44`, `001215`): short-haired male student leaning closely with Tsukinoki Koto sharing wired earbuds while Komari watches from the sofa. | Unspoken in `S01E01`; identity strictly withheld until anime disclosure. | `MK-EV-000308` / `MK-CL-000173` | `PROVISIONAL_UNIDENTIFIED` |
