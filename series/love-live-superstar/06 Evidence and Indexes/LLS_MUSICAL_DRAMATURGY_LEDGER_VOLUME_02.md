@@ -4,7 +4,7 @@ artifact_type: ledger
 artifact_role: MUSICAL_DRAMATURGY_LEDGER_PHYSICAL_CONTINUATION
 generation: V2.4
 status: active_provisional
-source_boundary: S1E01-S2E10
+source_boundary: S1E01-S2E11
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,7 +14,7 @@ logical_entrypoint: LLS_MUSICAL_DRAMATURGY_LEDGER.md
 
 # Musical dramaturgy ledger — Volume02
 
-This is the physical continuation of the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). The two files form one logical cumulative home. This volume contains the accepted full event analyses from S2E04 through S2E10. Original readings and earlier entries retain their history. Its current corrections are attributable to the S2E04–S2E10 audit/reconciliations and the same claim register.
+This volume continues the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). It contains the full accepted event analyses for S2E04 through S2E11, with earlier versions and the current revision ledger documenting the changes.
 
 <a id="s2e04-musical-dramaturgy"></a>
 
@@ -1554,3 +1554,167 @@ Margarete’s reason for using song to build a future, whether an external const
 #### S2E10 compact episode musical synthesis
 
 A phrase on an open working page recurs in the regional lyric. A costume proposal returns in altered but recognizable form. These continuities, the three junior-involved work reports and Keke’s invitation to finish Kanon’s emerging piece give shared authorship a material basis. The solo expands from exposed material to a heavier and larger assertion, while its vulnerable and heated language resists an ice-only doctrine. The group number sets differentiated foregrounds within returning ensemble form and enlarges a pair into a civic image. Both acts reach listeners, through differently edited street, wing and school perspectives. The board still reaches two unidentified `2nd` views without placing either main act, and the ending carries that public uncertainty into a more intimate shared world.
+
+
+<a id="s2e11-current-gpt-audit-reconciliation"></a>
+
+### S2E11 — What Kanon believes about the performance, and what she remembers about winning
+
+At the stadium, Kanon says all nine sang wanting to reach people, in the hope that they could become one. The episode shows their floral stage while she explains. Outside the café she recalls something she actually experienced: performers and supporters rejoicing together after the result. This time the pictures stay with the friends listening to her in the street. The distinction matters to the Vienna decision. Kanon can speak directly about the joy she wants more of. Her account of that joy requires no claim that she knows why the audience voted. [E47–53, E310–322, E482–515, NS0378–0395, NS0582–0587.]
+
+The original Music entry retains its `retrospective_backfill` status. This chapter’s `observation_status` is `retrospective_reaudit`. Its horizon is S1E01 through S2E11. E numbers identify current Japanese subtitle events and NS numbers identify native pictures. G denotes the earlier Japanese audiovisual publication. The targeted listening, native-timestamp picture review and measurements below have their own stated intervals. M3 identifies a change in competitive standing, judgment or choice. M2 identifies a musical event whose complete form matters to the reading.
+
+<a id="lls-md-s2e11-01"></a>
+
+#### `LLS-MD-S2E11-01` — How the nine learn they have won
+
+The recap puts making the piece before judging it. Ren and Mei appear at an upright piano with manuscript paper and pencil. Kanon appears with a guitar neck and capo. The campfire and both regional stages return. Across 00:00–00:34 the listener hears an ensemble title call, narration, Margarete’s conference declaration and Kanon’s reflective question over instrumental music. The backing gathers weight beneath the resumed narration up to the result card, then cuts away into the night venue. Neither competition performance contributes a discernible sung voice to this digest. The images recall work whose musical detail belongs to E10. Chisato invited Shiki into choreography, Ren offered Mei a musical turn, Kanon worked on lyrics with Kinako, and Keke invited the group to finish Kanon’s emerging piece. Sumire’s costume proposal and Natsumi’s media work had their own places in the production. [NS0015, NS0028–0029, NS0034–0039. E10 Music `-01` and `-04`.]
+
+E10 left its `2nd` cards unidentified. E11 shows Margarete’s portrait at second, then `Finalist`, the nine and the Liella! logo. G hears venue ambience and exposed piano give way to fuller celebration and cheers. Chisato supports Kanon’s left hand with her right. Keke embraces Sumire while Kinako wipes her eye. Mei realizes they are going to nationals. Kinako voices her pleasure, Keke begins `９人で…`, and Ren completes `勝ちました！`. Ren recognizes that they have surpassed last year’s record. **Kanon** credits the group and the school. The later headline confirms `Liella! 優勝！／決勝大会進出！！`. Its count of 47 concerns the national-final schools. [E29–53, NS0052–0063, NS0086–0092, NS0245. G ME-01/02.]
+
+Margarete interrupts that recognition. The reporter is holding the red microphone in NS0097–0098 and Margarete has it in NS0099. G hears her cry, the reporter’s startled response, the amplified rejection and feedback. A city screen extends the objection to listeners outside the venue. Tense music leads into the complete opening. Kanon’s public reply follows the song. This order fixes what the public could have heard by the time the protest was reported. Margarete’s later insult to the judging stage and its spectators occurs in private. [E54–57, E98–107, NS0097–0105, 01:36–01:51. G ME-02–04.]
+
+At the café Chisato credits the first-years, Keke calls them dependable, Mei asks if they mean it. Natsumi reports online praise for the newcomers’ work before Shiki teases Mei about crying. The angry exchange also has two speakers. Keke objects to Margarete’s conduct, then Mei rises with clenched fists and gives the rough agreement. Natsumi describes the spread of criticism. In the quieter passage that follows, **Kanon reads the anonymous exclusion post** from her orange phone. The voice, pictured reader and Kanon-associated E135 resolve G’s earlier attribution to Natsumi. Another voice reads the disappointed compliment over Shiki’s pale-green phone in a two-shot with Keke. Ren appears to read the next objection from a dark-blue phone, with less certainty in the profile view. The piano- and string-like backing recedes around Sumire’s own response. Kanon asks why Margarete said what she did. [E117–143, NS0193–0201, 04:20–04:52. G ME-05.]
+
+Kanon’s conditional wish about who should stand onstage and the anonymous writer’s `出てほしくない` have an uncomfortable resemblance. Kanon supplies the voice for the second judgment, but the judgment belongs to the commenter. Another comment, `あんなにいい歌だったのに残念`, values the losing song. The article says Margarete’s public remarks *could be taken* as abuse toward fans and reports criticism also from other entrants. None of these sources identifies a voter. E10’s different receptions of the two acts, including the wait and spreading applause after Margarete’s solo, remain evidence about listening. E11 establishes that the nine won with the work they prepared. No five-member version competed against it. [E98–107, E129–143, NS0245, NS0249–0250. E10 Music `-03` and `-04`.]
+
+The toast names all nine. Mei and Shiki piece together Aria’s split greeting, and a group photograph appears on the midnight phone. G hears the café music recede, the party cracker, a bell, and changes in crowd ambience and clapping across the shrine settings. Eight answer Kanon’s wish. Later, Ren thanks the students as council president and Liella! member. Yae calls for victory, Kokono voices confidence, and Nanami calls on the school to support Liella! together. These are particular people sharing the outcome, giving Kanon something concrete to remember when she explains her choice. [E109–185, E323–335, 04:55.49–06:19.73 and 11:32.25–12:06.55. G ME-05–07/10.]
+
+<a id="lls-md-s2e11-02"></a>
+
+#### `LLS-MD-S2E11-02` — What Margarete asks Kanon to recognize
+
+After the opening, Kanon credits those who listened with giving an answer. She says a fine live comes into being with others. `それが伝わらないなら` introduces a severe personal wish about Margarete standing on a school-idol stage. She retains the familiar `マルガレーテちゃん`. G describes a relatively bare outdoor mix and Margarete’s voiced `くっ…！ フン！` before her departure. Kanon later questions the easy explanation that Margarete was simply frustrated. Her father helps translate the posts reporting the failed application and an older sister at the academy. The stadium photograph gives her a clue, the sign confirms the place, and Margarete herself must supply the motive. [E98–107, E192–207, E220–234, NS0276, NS0280, NS0283. G ME-04/07.]
+
+**The brief *Edelstein* ring is an M1 callback within this encounter.** Just after `人違いじゃない？`, G hears a recognizable, phone-like fragment of `エーデルシュタイン` continue under Margarete’s flustered handling of the silver device. At the regional, her solo developed from an exposed opening through a heavier pulse to a golden-lit expansion. Here a few bars at close quarters undermine her attempt to evade recognition. The joke works without knowing the caller, how the excerpt was activated or why she chose it. The three subtitled `フン！` instances have different consequences. At 03:40.95 Margarete meets a public rebuke. At 08:18.96 she stays for the conversation. At 11:22.01 she adds `意味分かんない` and leaves. [E107, E229–235, E322, NS0297–0307, 08:07–08:22. G ME-08. E10 Music `-03`.]
+
+Margarete rejects Kanon’s comparison of their experiences on the grounds that their levels differ. Kanon narrows the comparison to how it felt to lose access to a dream. She then recalls enjoying practice, wanting to reach people around the world and losing the ability to sing in public. Margarete asks if she pities her. G describes Kanon stopping her by both shoulders. The winner can insist on an explanation from the loser, an asymmetry that matters even when the inquiry is sincere. [E244–295, 08:29.43–10:30. G ME-08 and the transition into ME-09.]
+
+Margarete reports that victory could permit consideration of a recommended transfer. The deciding subject is unstated. A family recommendation could improve her prospects, and admission might allow her to stand beside her older sisters. Tokyo defeat closes the victory route in this run. It gives her E10 `歌は力` a particular institutional stake while leaving intact the vulnerability, pleasure and desire heard in the earlier solo. In E10 Kanon appraised the force of the singing and dancing. Chisato credited Margarete with fully depicting her own world. Those two earlier judgments lend weight to Margarete’s appeal without settling which act deserved to win. [E281–295. G ME-08/09. E10 Music `-03`.]
+
+Margarete asks Kanon to recognize better singing and suggests that Liella! withdraw. Kanon answers `だって 私たちの方が／勝っていたと思うから｡`. There is no written hesitation at the line break after `方が`. All nine sang `みんなに歌を届けたいと思って`, hoping `一つになれたらと…`. `その想いは… あなたより強かった` compares the strength of the wish to reach listeners. The scope of the hoped-for unity stays implicit. O11’s `勝ったと思ったから` alters the result quotation, and its `一つになって 歌えた` turns hope into an accomplished state. The older Behavior and Voice records also carried the altered result quotation. The earlier Music body had already corrected both points. [E310–322, 10:49.67–11:25.31.]
+
+Floral costumes, outward palms and members facing one another return the viewer to *Sing! Shine! Smile!* while Kanon speaks. G hears developing score through the pictures, without the original group vocal. Margarete leaves and Kanon stays. Kanon can acknowledge an extraordinary rival and still defend this favorable result. Her response to a disappointing result for her own group remains open, as do individual vote shares and the original reason Margarete singled her out. [NS0378–0381, NS0387–0388, NS0391–0395. G ME-09.]
+
+<a id="lls-md-s2e11-03"></a>
+
+#### `LLS-MD-S2E11-03` — Why Kanon chooses Yuigaoka, and who hears her reasons
+
+The chairwoman reports the Vienna academy’s personal invitation to Kanon, beginning in April with tuition and living costs covered. Kanon asks about choosing and the chairwoman affirms her freedom. At the glass door the sound perspective changes. Kinako says she cannot hear, Mei asks about a microphone, and Shiki answers. Later Keke supplies the academy name. Kanon truthfully mentions researching Margarete, keeps the invitation private and gives a bright call to practice that goes unanswered. The source of the subsequent rumor remains unknown. The booklet identifies the institution, **VIENNA NATIONAL ACADEMY OF MUSIC**. Its pictures of a conductor, bowed strings and a lavender-haired performer before organ pipes supply no legible name for that performer. [E385–412, E413–444, E445–456, NS0501–0504, NS0521–0523, NS0671–0673, 13:19.52–15:31.68. G ME-12/13.]
+
+The private guitar preparation ends with the visitors’ comic intrusion. Mei’s `無理無理！` answers Sumire about lifting higher in the human tower. Kanon tells the group she intends to stay. Yuigaoka made it possible to say again that she loves singing. She wants all three years there. Recalling Tokyo, she says `何にも間違ってなかった` about her chosen path and calls the accumulation of such joy `私の目標の一つ`. The qualification preserves room for her earlier wish to reach people worldwide. E6’s Natsumi needed to participate before she could begin to name a desire. Kanon now uses a remembered experience to choose between two real opportunities. [E457–460, E464–515, 16:21.34–17:54.66. G ME-15/16.]
+
+**The memory of joy is spoken.** Across 17:35–17:57 the sampled views stay outside the café at night. Over a shoulder, in close-up and then opposite her friends, Kanon tells the people who shared the occasion what it meant to her. Warm piano and strings come forward under her account. The continuous hearing finds no competition vocal, crowd replay or stage-song insert. This gives the scene a different audience from the floral-stage recollection at the stadium. There Kanon defended the singers’ intention to Margarete. Here Chisato and the others hear Kanon explain what happened *after* they sang, and why she wants more of it. [E482–515, especially 17:38.78–17:54.66, NS0582–0587.]
+
+E514 names Kinako, Sumire, Natsumi and Mei in the shared relief. Shiki has her own reply. Kanon asks whether they were worried and Kinako answers `当たり前っすよ！`. The voice then passes to Natsumi, who delivers both `かのん先輩がいなくなったら` and the qualified joke about the other seniors’ reliability ending in `んですの`. Sumire asks `何か言った？` and Natsumi deflects with `いえいえ～`. G’s allocation of the joke survives the targeted check. O11’s attribution of an absolute trust judgment to Kinako does not. The passage gives good evidence of individual attachments and poor evidence for a failure of group leadership. [E514–524, NS0599–0603, 18:08–18:23.]
+
+**Two focus changes direct attention from Chisato to Margarete.** At native 1105.021 s Chisato is sharp near right and Ren is soft behind her. Ren becomes sharper within that composition by 1106.022–1106.355. A cut at 1107.398 gives Chisato’s closer reaction against brick. Another at 1109.900 puts Ren in front of the lit opening down the lane. Within this second setup focus passes from Ren to the opening across 1110.193–1110.693. The closer view at 1111.402 identifies Margarete among passersby. G’s compact description of three planes joined the two setups. The intervening reaction matters: Ren has time to notice Chisato before the viewer sees whom Chisato has noticed. Keke asks what is wrong. Chisato gives the drinks excuse and leaves to the sound of footsteps. [NS0604–0613, native sequence 18:25–18:42.]
+
+Margarete says she heard Kanon’s answer and knows its substance. Chisato asks how she knew about *study abroad*. G describes a wrist grab, a hold around the waist and resistance. A late sample still shows contact at the wrist or sleeve. The targeted hearing separates two short utterances whose captions share a time interval. Margarete asks `なんで…` first. Chisato follows with `教えて！`, with a brief movement sound at the handoff. A catch or gasp follows on a picture of Chisato, though its owner is less certain. Quiet piano enters before Margarete begins the family disclosure. Chisato’s insistence, like Kanon’s earlier shoulder hold, gives the inquiry a physical cost. [E535–550, NS0651–0658, NS0667–0670, 19:05–19:31.]
+
+Margarete tells Chisato that her family has permitted her to return **with Kanon if Kanon goes** and instructed her to learn singing from Kanon. Her resentment leads into an unfinished concession about what she might accept if it meant getting into the school. Chisato infers how highly Kanon is valued. Margarete’s fallback is `自分の力だけで／夢を叶えてみせる`. Her family has given conditional permission. Admission, an actual return and a teaching commitment by Kanon remain separate possibilities. Pride, changing regard and reluctant compromise are all compatible with the exchange. [E550–567, 19:21.39–20:01.55. G ME-17.]
+
+In the office Kanon returns the brochure, answers the question about regret and confirms her decision. Both listening accounts describe a dry, unscored room. Kanon turns back in a composition dominated by the globe. Her look permits gratitude, lingering ambition or unease. Her words and the returned booklet establish her answer. Footsteps and the door operation mark her exit. The chairwoman is briefly alone, breathes and turns her chair. Knocking and another door movement precede `嵐さん？` and Chisato’s `あの…`. The reports differ on the number of knocks. The sequence distinguishes the two visits without needing that count. Chisato heard Kanon’s decision and reasons at the house. The episode leaves both her hearing of the private office exchange and the content of her own visit unknown. [E568–579, NS0676–0684, 20:02–20:38.56.]
+
+On the roof the kotatsu pays off Ren’s earlier remark. Kanon now urges practice and expects Chisato’s menu. Chisato interrupts the routine, expands her address to everyone, anticipates opposition and calls the wish her honest feeling: `私、かのんちゃんに…留学してほしい`. The profile, Kanon’s capped reaction and the angled wide views put Chisato across the floor from eight listeners. The projected order changes between views. Nobody votes. Chisato can value an opportunity that would separate them and still exert pressure by speaking before their friends. Margarete’s prospects may matter to her, but Chisato gives no weighting of her reasons. Kanon answers `ちぃちゃん…`. She has heard a challenge to her decision and has given no replacement decision. [E580–619, NS0728–0732, 20:36.49–21:56.47. G ME-18/19.]
+
+<a id="lls-md-s2e11-04"></a>
+
+#### `LLS-MD-S2E11-04` — Complete opening, *WE WILL!!*
+
+Margarete cries `ありえない！`. After the reporter reacts, she uses the microphone to reject the result with `私は この結果を認めない！`. Feedback and tense strings lead into the opening’s bright collective vocal entrance. Driving drums, bass, guitar and brassy accents accompany dark running figures reaching the stairs and the open plaza. A short instrumental title figure punctuates the entrance. Three sustained `もっと` calls, separated by riffs, give the voices a common rhythmic shape before the texture thins for the verse. Shorter foreground phrases pass between contrasting voices over a more exposed backing. The pictures alternate individual members, smaller groupings and shared dance. [E54–98, G §2.1. The bounded listening begins at the feedback, 01:46.93–03:23.46.]
+
+Voices and instruments gather through the climbing pre-chorus. A fill and the short `叶えるんだ` pickup lead into a broad chorus over the birds and plaza views. The lyric moves from competitive resolve and surpassing yesterday’s self toward wanting to laugh with others and discover more of the world. At the refrain the seemingly impossible becomes something the group can bring about. `そう WE WILL！` gives the singers a final tag. Tight instrumental punctuation closes the dance, and the much quieter night stage makes room for Kanon’s call to Margarete. [E58–98, NS0150. G ME-03/04 and the complete E11 opening hearing.]
+
+The credit names Liella! and lists all nine. The changing foregrounds are audible, while the camera’s choice of center alone cannot assign a line or distinguish doubling. E10 also passed through leaner exchanges, a fuller chorus and a closing hit. E11 gives the recurring form a particular dramatic position. It opens on the force of one singer’s public objection and closes before another singer answers in the name of those who listened.
+
+<a id="lls-md-s2e11-05"></a>
+
+#### `LLS-MD-S2E11-05` — Sumire hears her earlier act played back
+
+Natsumi turns the pink phone toward the others. The costumed figure is visible on its screen. G hears a short sung `グソクムシ～` in restricted device sound overlapping Sumire’s live protest. Sumire covers her face and asks for it to stop. The whole event depends on those two audible positions: the earlier act continues from the phone while its embarrassed subject tries to interrupt the viewing in the room. Keke calls Natsumi a playmate, and Natsumi resists the label. Here Natsumi takes the initiative in teasing Sumire. One exchange establishes no permanent transfer of that role from Keke. [E340–375, NS0435–0439, 12:43.05–13:03.84. G ME-10D.]
+
+The *Edelstein* ring caught Margarete unprepared. Natsumi deliberately makes this recording audible to other people. Her reading of the backlash had helped the group understand its public reception. Sumire’s protest supplies a counterexample to any broader conclusion about Natsumi’s media judgment. The scene establishes who controls this playback. It leaves the original uploader, authorization, proceeds and exact recorded voice unassigned.
+
+Offscreen Chisato ends the chatter. Onscreen Kanon then calls for practice for the final. G’s focused review of voice, caption turns and mouth movement supports the handoff with high confidence. The episode depicts a return to the task before the visitor intervenes. It gives no completed rehearsal to evaluate. [13:03.84–13:13.75, especially 13:03.84–13:09.11. G ME-10, closing clubroom exchange.]
+
+<a id="lls-md-s2e11-06"></a>
+
+#### `LLS-MD-S2E11-06` — Kanon prepares to sing
+
+Quiet piano accompanies the brochure. A page sounds, Kanon reacts to the pictured performer, and the guitar case stands against the wall. The memory moves outdoors into daylight. A younger Kanon holds her acoustic guitar among classmates, one hand by the sound hole and the other on the fretboard. Her remembered words, `小さい頃から決めているんだ！`, have a pronounced resonance. They recall how certain she once felt about her dream. The unidentified academy portrait gives no warrant for naming the woman who prompted that memory. [NS0501–0504, NS0519–0526, ASS 15:54.81.]
+
+Back in the bedroom the guitar is already on Kanon’s lap. An orange pick is at the strings and her fingers are on the neck. She closes her eyes, changes her mouth shape and takes a breath, captioned `スー…`. Across the continuous 15:31.68–16:21.34 passage, **no distinguishable pluck, chord attack or sung phrase precedes the muffled cry from outside**. A faint rustle or handling sound remains possible. Kanon opens her eyes. Natsumi’s voice, window sounds and lighter, plucked-sounding comedy music carry attention down to the human tower. The change in accompaniment belongs to the discovery outside. [NS0529–0535, ASS 16:03.92–16:06.29. G ME-14/15 and the targeted bedroom hearing.]
+
+E10’s lodge scene had sounded guitar, a listener recognizing an emerging piece and Keke inviting its completion. In E11 the musical act consists of returning to the instrument and preparing to begin. The interruption makes Kanon’s private consideration of the invitation visible and audible without identifying a song. It also leaves open what she would have chosen to sing. Her friends’ arrival has an immediate comic cause and supplies no proof that their presence suppresses her ambition.
+
+<a id="lls-md-s2e11-07"></a>
+
+#### `LLS-MD-S2E11-07` — Complete ending, *追いかける夢の先で*
+
+The first change comes while Chisato and the eight still face one another. Outdoor air gives way to a high shimmer, then a more recognizable bell-like figure beneath the words. Kanon says `ちぃちゃん…`. A stronger drum pickup and fuller instrumental entrance accompany the held rooftop composition. The change into dressing-room pictures and the first recognizable singing follow around 22:08. G located the earliest high sound at **21:49.60**, the clearer motif around **21:50.90–21:51.00**, the full band at **21:56.47** and the vocal at **22:08.05**. The targeted hearing supports that order at its own temporal resolution. The written music mark begins at 21:56.47 and the first lyric caption at 22:08.05. Each locator refers to a different audible or written event. [E617–620, NS0731–0734, 21:46–22:09. G ME-19.]
+
+The verse narrows to a steady rhythm with one clear foreground lead as ribbon, hair and shoes are prepared. `脚本 花田十輝` beside Kanon at the mirror is the screenplay credit. The repeated `輝いてるから` and the parallel second passage carry the lead through changing portraits. Around 22:26, guitar- and string-like motion fills out the question of where the singer is going. By about 22:44 syncopated bass, accents and bright keyboard-like notes come forward with the quicker café images. A sustained pickup, the strawberry and a fork lead into a broader refrain around 22:57. [E620–656, NS0733–0734, NS0758–0761. Complete ending hearing, 21:46.00–23:35.998 exclusive.]
+
+The first sung line ends `先に`. The printed title is **「追いかける夢の先で」**, and a later lyric uses `先で 僕は`. The credit appears as Kanon offers Chisato a bite. It lists lyrics by **畑亜貴**, composition by **石黒剛 and 常楽寺澪**, arrangement by **久保田真悟（Jazzin’park）**, string arrangement by **兼松衆**, and **歌：澁谷かのん（CV. 伊達さゆり）**. The offers continue down the dessert table, followed by brick-wall pairings and sofa portraits. The foreground lead remains audible as the refrain thickens into a possibly layered or harmonized sound. The credit identifies this as Kanon’s edition. Exact backing and overdub counts remain open. [E620–656, NS0758–0761. G §§2.13, 4.1.]
+
+E8 credited the four first-years, E9 credited Keke and Sumire, and E10 credited Liella! with nine listed singers. Similar pictures accommodated each edition. E10’s heard echo and traded phrases raised a genuine question about foreground allocation even with the nine-name credit. E11 has its own evidence for a sustained Kanon foreground. Coming after the interrupted bedroom preparation, the ending lets the viewer hear Kanon sing while the pictures keep her among friends. It can give expression to the possibility of separation or to the ties that make her hesitate. It supplies no further in-story answer to Chisato.
+
+`変えようよ未来を` leads through a sustained voice into a resolved ensemble chord. Softer chime- and string-like resonance fades toward the end of the supplied interval. NS0795 at **archive-declared 1414.000 s** shows a mixture of open eyes and smiles. NS0796 at **raw-video PTS 1415.956 s** shows all nine smiling with closed eyes beneath the production credit. E656 ends at **1415.60 s**. The exclusive picture boundary is **1415.998 s**. The hearing establishes the closing shape and audible decay without locating a sample-exact last sound.
+
+#### G’s twenty music-screen entries
+
+| G entry | S2E11 passage | Consequence in Volume 02 |
+|---|---|---|
+| ME-01 | Camp, stages, narrated suspense and night arena | `-01`. Instrumental music and remembered speech carry the digest. The two competition vocals are absent from the heard recap. |
+| ME-02 | Board, piano, celebration, microphone and feedback | `-01`. The group recognizes the verdict in successive voices. The PA makes Margarete’s objection public. |
+| ME-03 | *WE WILL!!* | `-04`. Collective entrance, lighter verse, rising pre-chorus, broad return, tag and instrumental close intervene before Kanon replies. |
+| ME-04 | Outdoor rebuke and Margarete’s reaction | `-02`. The quiet setting exposes Kanon’s conditional wish and Margarete’s voiced response. |
+| ME-05 | Café praise, critical comments and party cracker | `-01`. Keke hands to Mei, Natsumi reports, and Kanon reads the anonymous exclusion post. |
+| ME-06 | Midnight phone, bell, shrine crowds and claps | `-01` and `-03`. Eight answer Kanon’s prayer. The win already has a shared life away from the stage. |
+| ME-07 | Article, translated posts, call and search | `-02`. Public reporting, the father’s translation and the location clue give Kanon different pieces of information. |
+| ME-08 | Stadium approach, *Edelstein* ring, competing accounts of failure and initial disclosure | `-02`. The M1 device quotation makes concealment difficult. G follows the encounter into the transfer explanation up to its score boundary near 10:15. |
+| ME-09 | Scored continuation of the disclosure, rival appraisals and floral-stage recall | `-02`. Developing accompaniment continues under Kanon’s comparison while the earlier performance appears in pictures. |
+| ME-10 | Assembly, student responses, clubroom playback and rehearsal call | `-01` and `-05`. Ren thanks the school in two roles. Yae, Kokono and Nanami answer differently. In ME-10D the recorded isopod song overlaps Sumire’s live protest. Chisato ends the chatter and Kanon calls practice before the eyecatch. |
+| ME-11 | Eyecatch | The brief jingle separates the clubroom sequence from the academy invitation. |
+| ME-12 | Invitation from the Vienna academy | `-03`. The offer brings a professional route within Kanon’s reach and gives her a choice. |
+| ME-13 | Glass door and courtyard | `-03`. The attempted listeners fail to hear the explanation. Kanon gives the group a partial account. |
+| ME-14 | Brochure, case, uniformed recollection and bedroom guitar | `-06`. Piano, page noise, resonant speech and breath lead to preparation without a distinguishable played or sung phrase. |
+| ME-15 | Outside cry, human tower, rumor and Kanon’s initial answer | `-06` into `-03`. The cry brings the visitors into view. Outside the café Kanon tells her friends she will stay, before the warmer scored explanation. |
+| ME-16 | Spoken Tokyo memory, relief, joke and change of attention | `-03`. Warm score accompanies the friends outside the café. Natsumi owns the whole joke. Two focus changes direct attention down the lane. |
+| ME-17 | Alley encounter, family disclosure and formal refusal in the office | `-03`. Margarete’s `なんで…` precedes Chisato’s `教えて！`. A reaction and quiet piano precede the explanation. In the dry office, Kanon confirms her decision and leaves before Chisato arrives. |
+| ME-18 | Rooftop wind and kotatsu comedy | `-03`. Wind and a lighter cue accompany the friends’ warmth under the kotatsu. Kanon expects the practice menu before Chisato interrupts the routine. |
+| ME-19 | Rooftop request, musical lead-in and complete ending | `-03` into `-07`. Shimmer, motif, band and vocal have separate entrances. A sustained lead continues through the fuller refrain and resolving chord. |
+| ME-20 | Following paratext | Outside the exclusive S2E11 picture horizon. |
+
+#### What the energy measurements establish
+
+O11 reported medians of 100 ms mixed-track RMS. The current comparison uses complete 100 ms bins anchored at the stated start of each window. Arithmetic mono averages left and right samples before calculating power. Pooled stereo averages channel powers. **Nine of O11’s ten values reproduce to the printed two decimals in arithmetic mono.** The exception is the broad formal-refusal scene, whose historical endpoints were unspecified. These are full-mix levels. A difference between scenes can include score, speech, crowd and room sound.
+
+| Broad scene window on the Japanese audio | O11 median, dBFS | Current arithmetic mono, dBFS |
+|---|---:|---:|
+| Result, 39–61 s | −31.65 | −31.65 |
+| Post-opening confrontation, 200–225 s | −36.10 | −36.10 |
+| Stadium failure and condition conversation, 505–682 s | −36.50 | −36.50 |
+| Vienna offer, 798–860 s | −32.15 | −32.15 |
+| Formal refusal, historical bounds unspecified, current approximation 1206–1223 s | −53.10 | −66.54 |
+| Rooftop request, 1285–1316 s | −42.71 | −42.71 |
+
+The current whole-refusal approximation gives **−66.08 dBFS** in pooled stereo. Its difference from O11’s **−53.10** cannot be interpreted without the original boundaries. The public result has a higher median than the rooftop window. That comparison describes their mixes and leaves the loudness of any single speaker unmeasured.
+
+| Exact Japanese ASS interval | O11 / current arithmetic mono, dBFS | Current pooled stereo, dBFS | What marks the interval |
+|---|---:|---:|---|
+| 09:59.15–10:01.26 · 2.11 s | −62.41 / −62.41 | −61.61 | Kanon’s `教えて！` ends before `条件だったの` and the co-timed `え？`. G reports a brief intervening reaction. |
+| 19:15.31–19:21.39 · 6.08 s | −58.61 / −58.61 | −57.68 | The captions for the two sequential voices end together. A catch or gasp and entering piano precede Margarete’s family disclosure. |
+| 20:01.55–20:04.23 · 2.68 s | −54.43 / −54.43 | −52.98 | The full `自分の力だけで／夢を叶えてみせる` ends before the chairwoman’s `後悔しない？`. The interval does not date the grip release or visual cut. |
+| 20:19.37–20:23.65 · 4.28 s | −68.21 / −68.21 | −67.82 | Kanon’s `…はい` ends before the **door-operation caption**. The knock is at 20:29.79 and `嵐さん？` at 20:33.66. |
+
+All four caption gaps contain nonzero digital signal. The earlier Music value of **−65.20 dBFS** for the 4.28 s hold remains unreproduced under either base convention or the tested window variations. It is 3.01 dB above the reproduced arithmetic-mono value. A gain of √2 would produce that rounded difference, but the historical Music calculation gives no basis for assigning it that gain. The dry delivery, audible room effects and later arrival are separately supported by listening. The event’s consequence rests on Kanon confirming her decision before Chisato’s visit. An energy reading cannot establish that withdrawal of music caused the decision or that Chisato heard it.
+
+#### Two continuing musical conditions
+
+**Viewer address and the junction with the city.** E8 connected stage planning to place and audience. E9 added recognition and advancement. E10 addressed Shibuya and enlarged performers on a façade. E11 adds a ranked result, a public relay of Margarete’s objection, particular student and online responses, and Kanon’s own experience of rejoicing with supporters. That last consequence can be traced into a decision because Kanon explicitly cites it when choosing Yuigaoka. The effect of any gesture, screen image or invitation on an individual listener’s vote remains unknown.
+
+**Ren’s continuing composition.** E8 reported a completed piece. E9 supplied no new composing act. E10 showed Ren offering Mei a musical turn, the two working at manuscript paper, and Mei reporting completion. E11 recalls their work and establishes that the nine won with the resulting performance. It adds no independent delivery by Ren and assigns neither particular notes nor arrangement control to her. Sustainability under another workload remains open.
+
+Margarete needed a victory that might reopen an institutional route. Kanon remembers a victory whose shared aftermath gives her a reason to stay. Chisato was among the friends who shared it and among those who heard Kanon explain it. Her request carries weight precisely because that experience can matter to both friends without dictating the same choice.

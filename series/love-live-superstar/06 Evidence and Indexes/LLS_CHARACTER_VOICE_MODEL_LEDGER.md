@@ -2721,20 +2721,22 @@ The bounded J examiner hears the ending begin instrumentally while the results d
 O10’s selected mixed-track medians are lower over the reflection than over the nearby practice and rest windows, lower over backstage/transition than over the solo, and different over solo, reaction and group performance. Each reported value is the median of mixed-track 100 ms RMS measurements within its selected window. Several windows include different kinds of scene material. Speaker loudness, accent, pauses, emotional intensity and score continuity require a different witness. The windows and numerical qualifications are retained in Music. Qualitative delivery and texture contrasts in the completed audiovisual account are retained at their stated descriptive scale. They do not convert its unreplicated exact pitch, stereo, level or timing figures into new measurements here.
 ## S2E11 voice updates — result legitimacy, dream-route disclosure, and owned counter-preference
 
+The written Japanese, speaker-color cues and native pictures form a text/still lane. Listening and continuous visual observations are attributed to completed AV reports and bounded reinspections. They do not represent a new GPT hearing encounter. Those channels can disagree. Situated delivery is distinguished from general personality. Arithmetic-mono RMS reproduction establishes a declared statistic. It does not establish audibility, motive or a vocal track count.
+
 ### Shibuya Kanon
 
 #### Result-legitimacy mode
 
-- Against Wien's attempt to invalidate the verdict, Kanon says `それは できない｡ / だって 私たちの方が… 勝ったと思ったから｡`
-- The ellipsis/qualification does not prevent completion into a direct comparative judgment.
-- **Longitudinal contrast:** unlike S2E03's `たまたま`, Kanon does not verbally downgrade the favorable result merely because another performer is obviously formidable.
+- Against Margarete’s suggestion that Liella! withdraw from the final, Kanon refuses: `それは できない` and `だって 私たちの方が／勝っていたと思うから｡` The final `から` makes her assessment the reason for refusing. [E306–322.]
+- A line break after `方が` does not establish a heard hesitation. Her first-person plural speaks from the nine’s work and describes the hope `一つになれたらと…`. `その想いは… あなたより強かった` compares intentions. Neither the hoped-for unity nor her comparative criterion becomes an objective measurement.
+- **Longitudinal contrast:** this favorable-result defense narrows the old S2E03 discounting example. It neither erases that historical state nor tests a disappointing result for her own group.
 - **Simulation rule:** current Kanon can state that her group legitimately won without becoming boastful or claiming universal technical supremacy.
 
 #### Sacred-domain / participation-boundary mode
 
-- Immediately after Wien rejects the result, Kanon says `スクールアイドルは 一人じゃない` and then `マルガレーテちゃんには スクールアイドルのステージに立ってほしくない` if the collective dimension cannot be understood.
+- The amplified result objection precedes the complete OP and Kanon’s reply follows it. `それが伝わらないなら` means “if that does not get across to you.” She then voices the severe wish that Margarete not stand on that stage. The condition does not diagnose incapacity to understand or establish a contest ban. [E98–107.]
 - This is unusually categorical/gatekeeping language for Kanon.
-- Do not smooth this into purely empathetic pluralism; under direct devaluation of a practice she treats as relationally sacred, her speech can become exclusionary before motive inquiry resumes.
+- Under direct devaluation of a practice she treats as relationally sacred, Kanon’s speech can become exclusionary before motive inquiry resumes. Describing this as purely empathetic pluralism would lose that severity.
 
 #### Motive-inquiry mode after conflict
 
@@ -2743,52 +2745,53 @@ O10’s selected mixed-track medians are lower over the reflection than over the
 
 #### Structural-analogy empathy without leveling
 
-- After Wien says `一緒にしないで！ / あんたなんかとは レベルが違う`, Kanon does not defend equal ability.
+- Margarete rebuffs the comparison with `一緒にしないで！` and `あんたなんかとは／レベルが違うんだから！`. The `んだから！` belongs to the force of that response. Kanon does not defend equality of ability.
 - She narrows the claim: `でも 夢が奪われたように思えたのは きっと同じ…｡`
-- `きっと` functions as bounded inference; the utterance preserves analogy while respecting the contested competence asymmetry.
+- `きっと` functions as bounded inference. The utterance preserves analogy while respecting the contested competence asymmetry.
 
 #### Dream-autobiography mode
 
 - Kanon can sustain direct autobiographical explanation about childhood aspiration, enjoyable practice, sudden inability to sing publicly, and the music-course route becoming unavailable.
-- This is not framed to prove technical equivalence with Wien; it is used to disclose a structure of dream loss.
+- She uses the account to disclose a structure of dream loss. It does not establish technical equivalence with Wien.
 
 #### Present-route authorship mode
 
 - Key sequence:
   - `歌が大好きって また言えるようになった｡`
   - `だから この学校に ずっといたい｡`
-  - `私の選んできた道は 間違ってなかった`
-- The language is affirmative and temporally integrative: prior failure, present recovery, and future desire are connected without claiming the childhood route must be restored.
+  - `私の選んできた道は／何にも間違ってなかった！`
+- The language integrates earlier failure, renewed ability to say she loves singing and a desired future. `何にも` supplies Kanon’s emphasis. It does not mean she ceased loving practice before the exam or that accumulating shared happiness is her only goal.
 
 #### Formal refusal with mitigation
 
 - `はい｡ やっぱり ピンとこなくて…｡` is mitigated/phenomenological rather than triumphant.
-- After the headmistress says `決めるのはあなたよ`, Kanon gives a final `…はい`.
+- After the headmistress reiterates that the choice belongs to her, Kanon gives `はい`. A caption boundary or quiet delivery does not on its own measure hesitation.
 - **Model rule:** in Kanon's current voice, soft/qualified language can carry a firm decision. Do not equate `ピンとこない`, ellipses, or quiet delivery with indecision when enacted choice is explicit.
+- **Situated musical context:** the earlier bedroom preparation includes breath and possible faint handling, with no distinguishable guitar attack or sung phrase before Natsumi’s muffled cry. The later account of shared joy is spoken outside the café at night over entering warm piano/strings. These different situations cannot establish an unperformed song, a precise counterfactual onset or a general inability to sing.
 
 ### Wien Margarete
 
 #### Result-rejection mode
 
 - `ありえない！ / 私は この結果を認めない！`
-- Highly categorical; no mitigation or procedural appeal.
+- The statement is highly categorical. It offers no mitigation or procedural appeal.
 - The voice treats the verdict as invalid rather than merely disappointing.
 
 #### Hierarchy-defense interpersonal mode
 
 - `一緒にしないで！`
-- `あんたなんかとは レベルが違う｡`
+- `あんたなんかとは／レベルが違うんだから！`
 - Rougher interpersonal grammar (`あんた`) appears when Kanon proposes experiential analogy that Wien hears as status leveling.
 - Preserve separately from Wien's polished/public declarative doctrine.
 
 #### `フン！` nonlexical-pragmatic marker — established Season-2 baseline
 
-- **~08:18.96:** corrected Japanese ASS explicitly contains `フン！`; English comparison ASS explicitly contains `Hmph.`
-  - Function: **grudging engagement / pride-preserving concession** after Kanon persists and Wien allows the interaction to continue.
-- **~11:22.01:** corrected Japanese ASS explicitly contains `フン！ 意味分かんない｡`; English comparison ASS explicitly contains `Hmph! Whatever.`
-  - Function: **defensive dismissal / retreat** after Kanon's relational performance argument reaches a point Wien cannot assimilate within her current hierarchy-first model.
-- **Longitudinal rule:** treat `フン！` as an attested Wien voice marker already present by S2E11, but do **not** assign it one fixed meaning. Track the same surface form across later episodes for context-dependent shifts such as contempt, embarrassment repair, reluctant comprehension, attachment management, or other functions only when locally evidenced.
-- **Correction provenance:** these subtitle events were present in the canonical S2E11 JP/EN source bundle but were under-formalized in the original V2.2 voice-ledger update. This is a factual/source-locator correction, not a retrospective Season-3 inference.
+- **E107:** an early written `フン！` follows Kanon’s public collective/participation-boundary reply. It is not the later phone or stadium occasion.
+  - **Local function:** withdrawal or dismissal is plausible in that exchange. The surface form alone does not choose an inner motive.
+- **E234, near 08:18.96:** the written `フン！` occurs in the phone/encounter context. **E322, near 11:22.01:** `フン！ 意味分かんない` follows Kanon’s relational performance explanation. These are two separate later occurrences. They must not be counted as a duplicated witness.
+  - **Contextual contrast:** pride-preserving engagement and defensive dismissal are plausible different uses. “At least two” in the original is a fair lower bound. It does not assert that exactly two exist.
+- **Longitudinal rule:** the same written marker admits different pragmatic readings. Actual delivery can qualify a particular occurrence. Contempt, embarrassment, attachment or concession must not be prescribed as its invariant meaning.
+- **Evidence boundary:** three current Japanese caption occurrences are attested. The older English comparison labels translate those occasions. They supply no independent audio witnesses. Historical AV reports of uncaptained reactions and finer delivery remain attributed. Punctuation alone cannot reconstruct them.
 
 #### Vulnerable factual-disclosure mode
 
@@ -2799,24 +2802,24 @@ O10’s selected mixed-track medians are lower over the reflection than over the
 #### Privileged-evaluator appeal
 
 - `あなたなら分かるでしょ？`
-- Wien expects Kanon specifically to recognize the individual-performance hierarchy she believes the audience failed to respect.
-- This is not generic audience persuasion; it is relationally targeted epistemic pressure.
+- Margarete presses Kanon specifically to acknowledge which singing was more skillful. Her question concerns performed singing. It does not ask which composition is better, and this ledger supplies no objective verdict.
+- Her appeal places epistemic pressure on a particular interlocutor. It does not establish a generic audience-persuasion mode.
 
 #### Reluctant-dependency grammar
 
-- `かのんに連れられて戻るのは 癪だけど`
+- The native `しゃく` marks resentment at returning with Kanon. Retain its contextual wording. It does not establish completed submission.
 - `それで 学校に入れるのなら それでも…`
-- The concessive structure preserves resentment **inside** acceptance rather than replacing it.
-- If Kanon will not go: `自分の力だけで` restores the self-reliance register.
-- For simulation, Wien can accept help/dependency while verbally marking the status cost very sharply.
+- The conditional concession remains unfinished. It can entertain access at a status cost, but does not enact enrollment or a settled acceptance.
+- If the route involving Kanon does not work out (`かのんがダメなら`), `自分の力だけで` restores the fallback register. This condition is not exclusively a personal refusal by Kanon.
+- For simulation, Wien may mark the cost of an entertained dependent route while preserving a self-reliant fallback. Do not force actual acceptance or an invariant dependency rule.
 
 ### Arashi Chisato
 
 #### Urgent information-demand mode
 
 - `教えてくれるまで 離さない！`
-- Direct, persistent, and physically backed by refusal to release Wien.
-- This is high-stakes person-protective speech, not baseline coaching/playfulness.
+- The completed AV reading reports resistance and wrist/waist contact around this demand. Physical pressure and urgent concern coexist. The 6.08-second caption gap does not prove exact speech/action joins.
+- Current listening resolves the two short lexical turns sequentially: Wien’s baffled `なんで…`, then Chisato’s insistent `教えて！`, with brief movement sound between them. Their ASS intervals overlap. The following catch/gasp has less secure ownership. Quiet piano enters before the family disclosure. [19:05–19:31.]
 
 #### Owned counter-preference mode
 
@@ -2826,59 +2829,77 @@ O10’s selected mixed-track medians are lower over the reflection than over the
   - `私 かのんちゃんに… 留学してほしい｡`
 - Pragmatic structure: **anticipate opposition → identify statement as own honest feeling → speak directly**.
 - Crucially absent: `部長として`, imperative grammar, claim of decision authority.
-- This extends Chisato's long-standing tendency to state her desire rather than substitute it for Kanon's choice, while greatly raising the stakes.
+- This extends an ability to own a wish without claiming decision rights, while the group audience also creates pressure. Kanon immediately says `ちぃちゃん…`. Neither that vocative nor an ED interpretation supplies a new decision. Chisato’s omitted office conversation cannot explain her precise intention.
 
 ### Tang Keke
 
-#### Sacred-domain roughness — recurrence
+<a id="sacred-domain-roughness--recurrence"></a>
 
-- `神聖な｢ラブライブ！｣に 泥を塗りやがって！`
-- Confirms the rough `～やがって` family remains available when Keke experiences devaluation of school idols as sacrilege.
-- Do not generalize to ordinary interpersonal irritation.
+#### Anger at Margarete’s public objection
+
+- The previously assigned `神聖な｢ラブライブ！｣に 泥を塗りやがって` example is not secure Keke evidence. The bounded café listener and raised-fist reaction support **Mei** for the rough E131–132 answering turn. Preserve Keke’s adjacent anger rather than using the combined example as her suffix recurrence.
+- Keke’s joy in the nine, first-year praise, academy-name reading and ordinary rehearsal speech remain positive examples. Mei’s local ownership does not imply Keke lacks rough speech in other accepted contexts.
+- The café check distinguishes Keke’s anger, Mei’s rough agreement and Natsumi’s escalation report. Local allocation does not establish an invariant voice rule or the anonymous writer’s identity.
 
 ### Onitsuka Natsumi
 
 #### Reputation-diagnostic media mode
 
-- Reports that Wien is receiving criticism `ものすごい勢いで` and reads representative comments.
+- Reports criticism spreading `ものすごい勢いで`. Current listening, NS0198 and Kanon-coloured E135 support Kanon as the exclusion-post reader, correcting G’s Natsumi attribution. Shiki is the supported candidate for the disappointed compliment, with its two-shot qualification. Ren is probable for the third objection, followed by Sumire’s own response. Reporter, readers and unknown writers remain distinct. [E129–140; NS0198–0201.]
 - This mode uses media awareness for situational diagnosis rather than immediate revenue/virality planning.
-- Preserve alongside older `マニー`/viral/production modes; it is an added register, not replacement.
+- Preserve alongside earlier money/production modes. Her subsequent Sumire playback and the strongly supported junior punch line are different speech situations. They do not establish that diagnosis has replaced all older habits.
+
+#### Qualified senior-trust joke
+
+Natsumi keeps her characteristic register through a conditional, qualified joke and a light deflection after Sumire challenges her. The observed handoff does not turn `いまひとつ` into absolute distrust or make all juniors coauthors of her judgment. Kinako’s initial alarm and Shiki’s reply retain their own voices.
 
 ### Hazuki Ren
 
 #### Plural institutional gratitude mode
 
-- `私たちと 学校のみんなの力で！`
+- Ren says the previous-year record has been surpassed. **Kanon** gives `私たちと 学校のみんなの力` in the immediate result exchange. That line must not be assigned to Ren. [E47–53.]
 - Later public thanks while naming both student-council president and Liella! membership.
-- Formal register remains, but the subject of achievement is deliberately plural rather than solitary or prestige-gatekeeping.
+- Ren’s later two-role thanks supports a polite plural institutional register without assigning Kanon’s line to her or treating public gratitude as evidence that her private reliance concern has disappeared.
 
 ### Sakurakoji Kinako
 
-#### Founder-trust comic disclosure
+<a id="founder-trust-comic-disclosure"></a>
 
-- In panic about Kanon leaving, says that without Kanon there is no remaining senior she can trust.
-- The comedic surrounding reaction matters; do not treat the wording as a fully deliberated relationship ranking.
-- It nevertheless provides attested speech evidence that Kinako can disclose extreme dependence/trust asymmetry bluntly under separation threat.
+#### Concern at Kanon’s possible departure
+
+- Kinako’s distress at losing Kanon is supported. The broader comic judgment on remaining seniors must not become an absolute Kinako quotation or a settled cohort belief.
+- Natsumi supplies `かのん先輩がいなくなったら` and the qualified `いまひとつ … 信頼感 薄いんですの`. Sumire challenges her and Natsumi deflects `いえいえ～`. Kinako, Sumire, Natsumi and Mei’s earlier shared relief is followed by Shiki’s separate reply. No collective junior judgment is established. [E514–524.]
+- For simulation, Kinako’s `当たり前っすよ！` answers whether she was worried. It supports concern at possible departure without an enduring rank of trusted seniors or operational incapacity.
 
 ### Headmistress
 
 #### Autonomy-supporting institutional mode
 
-- Presents the Vienna offer as opportunity, not command.
+- Presents the Vienna offer as an opportunity. It is not a command.
 - `もちろん 自由よ`
 - `ゆっくり考えなさい`
 - final `決めるのはあなたよ｡ いいのね？`
 - This voice grammar is important institutional counterevidence: authority can foreground stakes and verify regret without substituting its own choice.
 
+### Yonome Mei and Wakana Shiki — situated ordinary voices
+
+- Mei asks `本当に？` after praise. Natsumi reports newcomer recognition before Shiki teases Mei about tears. The rough answering `泥を塗りやがって`, joint reconstruction of Aria’s greeting and `無理無理！` while lifting Sumire have separate tasks. The last expresses a limit in the pose. It does not establish a recurrence of musical uselessness or self-exclusion. [E117–128, E129–135, E150–151, E457–460.]
+- Shiki’s brief teasing, the joint reconstruction of Aria’s greeting, economical microphone exchange and technical kotatsu description give positive examples without deriving a character rule from silence. Her separate reply in the junior comic exchange must not be pooled with its punch line.
+- G’s reported offscreen Chisato → onscreen Kanon rehearsal summons has stronger focused visual/audio support than a color-only attribution. Preserve the relay without claiming that the ensuing rehearsal itself is completed onscreen. [E340–375.]
+
+### Kanon-credited ending voice — edition and limit
+
+The visible credit names **澁谷かのん（CV. 伊達さゆり）**. Historical and current listeners hear a clear Kanon-like foreground. The opening verse’s steady rhythm and exposed lead continue through repeated `輝いてるから` and a parallel phrase. More active bass/accents and a sustained pickup lead to a broader refrain and thicker, possibly layered or harmonized sound. A final sustained voice and ensemble chord give way to softer resonance. This whole-form account supports changing texture. It does not establish one undoubled take or a count of singers. The pictured nine and Kanon offering Chisato a bite supply another visual relation. Title `先で`, first line `先に`, caption endpoint E656 at 1415.60, last included picture 1415.956, exclusive raw-picture cutoff 1415.998 and approximate heard decay are distinct locators. No sample-exact die-away or future answer is established. The accepted E10 duet-versus-differentiated-ensemble disagreement remains separate.
+
 ### S2E11 acoustic-state notes for voice modeling
 
-- After Kanon's `教えて！`, the ~2.11 s low-energy gap before Wien's `条件だったの` supports a formal threshold into disclosure; do not infer a named emotion from RMS alone.
-- The Chisato/Wien exchange contains ~6.08 s of materially lower-energy space before the family-condition disclosure, marking a prolonged transition from resistance to explanation.
-- Kanon's final formal `…はい` is followed by ~4.28 s at roughly −68.21 dBFS median before the Chisato doorway reveal. Treat this as a formal separation between completed decision and newly introduced counter-pressure.
-- Chisato's final `留学してほしい` sequence remains acoustically restrained relative to public result blocks; its force comes from direct wording and unresolved cut rather than sheer mixed-track loudness.
+- **Caption-clock interval:** 09:59.15–10:01.26 is 2.11 seconds. Declared 48 kHz arithmetic mono with complete 100 ms bins reproduces −62.41 dBFS. G reports a breath and uses another response interval. Nonzero digital signal is present: caption absence is neither digital silence nor a measured emotion.
+- **Disclosure interval:** 19:15.31–19:21.39 is 6.08 seconds. Arithmetic mono reproduces −58.61 dBFS. Pooled stereo gives −57.68. Actual lexical turns are sequential although caption intervals overlap. A following catch/gasp is less securely attributed, and piano precedes the family disclosure. Sound is present in the interval. Its duration does not measure surrender.
+- **Fallback-to-office interval:** 20:01.55–20:04.23 is 2.68 seconds after the full `夢を叶えてみせる` fallback. The declared arithmetic-mono median reproduces −54.43 dBFS. Pooled stereo gives −52.98. Its caption edges do not locate a grip release or identify an intervening sound by themselves.
+- **Office interval:** 20:19.37–20:23.65 is 4.28 seconds to a door-sound caption. Current listening separates Kanon’s reply/turn/exit, door movement, the chairwoman briefly alone, steps/room effects, later knocking and Chisato’s arrival. The knock is captioned at 20:29.79 and address at 20:33.66. Two versus three knocks remains unadjudicated and is unnecessary to the character inference. Arithmetic mono reproduces −68.21 dBFS. Pooled stereo gives −67.82. Music’s −65.20 remains unreproduced. √2 gain could add 3.0103 dB, but its historical recipe is unknown. Nonzero digital signal and a dry/unscored perceived scene coexist. No level or sequence establishes Chisato overhearing the private exchange.
+- **Delivery and attribution:** G differentiates public projection, inquiry, accusation, factual disclosure and the subdued office reply. These enrich situated examples as attributed reports. Pitch/level equality diagnoses neither a true self nor regret. Nine of ten original printed medians reproduce to two decimals using samplewise arithmetic mono, complete 100 ms bins and a base grid anchored at each window start. The approximate refusal window 1206–1223 gives −66.54 mono instead of the original −53.10, whose original endpoints remain unknown. Numerical reproduction establishes the statistic. It does not establish audibility, inner state or causal music withdrawal.
 
 ---
-
 ## S2E12 voice updates — route reconsideration, continuity, championship, and canceled departure
 
 ### Shibuya Kanon
