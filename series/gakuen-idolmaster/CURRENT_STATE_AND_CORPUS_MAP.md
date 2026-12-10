@@ -28,7 +28,7 @@ Analytical input commit `cfa310d1268710d93e4bd9d831382dfa543bb966`. This page is
 
 ## Ordinary-life reconciliation · December 9
 
-`GKM-OL-20261209` traced ordinary-life evidence across the thirteen numbered portraits. The owner-authorized governance promotion designates the following 43 reviewed successors as the preferred current editions. China, Misuzu and Sena retain their existing portraits. The Phase-10 reader map and release commits above provide the historical edition. [Run record and promotion receipt](01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_ORDINARY_LIFE_MACRP_RUN_20261209.md)
+`GKM-OL-20261209` traced ordinary-life evidence across the thirteen numbered portraits. The owner-authorized governance promotion designates the following 43 reviewed successors as the preferred current editions. China, Misuzu and Sena retain their existing portraits. The Phase-10 reader map and release commits above provide the historical edition. [Run record and promotion receipt](01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_ORDINARY_LIFE_MACRP_RUN_20261209.md#governance-promotion--december-9)
 
 | Subject | Core | Matrix | Portrait | Companion |
 | --- | --- | --- | --- | --- |
