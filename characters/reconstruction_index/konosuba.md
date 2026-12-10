@@ -251,6 +251,43 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:cecily@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CECILY_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:chekera@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/chekera@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/chekera@original-light-novel.jsonl)
+
+<a id="konosuba-chekera-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-chekera-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:chekera`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_CHEKERA\_CHARACTER\_MONOGRAPH.md \(14,489 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative current-public derivative from the remaining-monograph authority adoption that retains the original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Chekera \(ちぇけら; Chekera is the working Latin retrieval label\), the Crimson ArchWizard clothing-shop proprietor. Its declared boundary is 1,149 shared known BASE slots in seven members of four objects, his own clothier work encounters and source-specific attributed comparisons, with no new whole-source, ruby, residual, image-set or independent reading and no model or cases. Claims are located by CC01-CC08 rows of an uncurated evidence index and by BASE paragraph numbers \(EXP02 U015 P72, P76, P80, P97, P101, P111; MAIN05 p-014 P115, P118\).
+- Temporal boundary: Two separated work encounters: the EXP02 U015 mana-fiber employment interview with Megumin \(demonstration and first infusion, FreezeBind on the red sample, questioned expectation, smaller no-deliberate-infusion trial and second freeze, power-versus-control diagnosis, conditional invitation to return; CC01-CC04\), and the later MAIN05 shop visit \(self-introduction to outsiders, matching robes, Megumin's bulk order, his prosperity appraisal before her loan request, the inherited clothesline that Aqua and Kazuma recognize as a rifle; CC05-CC07\). No training outcome, rehire or later decision of his is shown between or after them; later retrieval and weapon use belong to others \(CC08\).
+- Basis commit: `8aa358340ba3667c273b83bbcd29d0b39541386b`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `26f2365cc0892b4faf53fb3704082a04ec7edd024465d088c8b1c1e3fa8dcd95`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative lines derived from written Japanese, never presented as quotation, in the sampled workshop and shop settings with Megumin or outsider customers.
+  - `DIALOGUE` condition: Use the self-name and ArchWizard/leading-clothier formula only at introductions; otherwise the located functions: practical request and explanation, alarmed rebuke at a hazard, tentative reassessment, conditional invitation, welcoming exclamation.
+  - `DIALOGUE` condition: Do not present the grand introduction as a personal idiolect; it is shared Crimson ceremony. No audio performance is implied.
+  - `CROSS_SCENARIO` bounds: chronology Any state after the MAIN05 shop visit, or a materially novel context at either encounter.; interlocutor Applicants, customers or strangers other than the sampled Megumin and outsider party.; settings Canonical KonoSuba Crimson village trade setting or a materially novel setting outside it.; No romance content.
+  - `PROFESSIONAL_CONTEXT` condition: Applicant testing in his mana-fiber workshop: demonstrate infusion, intervene with FreezeBind on a hazardous sample, question a discrepancy with his expectation, revise the trial, attribute difficulty to power versus control and offer a conditional return; the revised trial may still fail and his advice is not a verified training solution.
+  - `PROFESSIONAL_CONTEXT` condition: Shop reception: ceremonial self-introduction to outsiders, familiar address to known customers, matching available stock to taste and pleasure at a large sale; no knowledge of a customer's finances and no specialist knowledge of inherited objects.
+  - `PROFESSIONAL_CONTEXT` condition: These responses are also what a generic competent proprietor would do; do not present them as distinctive of him or rank his valuations.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `generic-rivals` (evidence-backed limitation): The monograph says ordinary competent supervision, shared Crimson ceremony, ordinary pleasure in a sale and functional reuse without specialist knowledge cover much of the material without a distinct general mechanism, and that the evidence is too concentrated in trade and village performance to identify a portable behavioral generator.
+  - `not-unique-idiolect` (evidence-backed limitation): The located speech shifts are not a validated idiolect; grand introductions are shared Crimson ceremony, and there is no acoustic, native-reader, translation-equivalence or Japanese-generation result.
+  - `others-own-rifle` (evidence-backed limitation): Recognition of the clothesline as a rifle, trigger failure, energy absorption, casting and battlefield use belong to Aqua, Kazuma and others, not to him.
+  - `private-life-gap` (evidence gap): No private recreation, food preference, domestic relationship or wealth beyond the local trade scene is established.
+  - `tradeoffs-unidentified` (evidence-backed limitation): The trade-off among stock, social recognition, effort and applicant welfare is unidentified; safety is not shown always to outrank production.
+  - `two-encounters` (evidence-backed limitation): His direct conduct is two work encounters \(EXP02 U015 and MAIN05\); no training outcome, rehire, loss dispute, private work decision or unfamiliar outsider conflict is shown.
+  - `uncurated-locators` (evidence gap): Most locators are CC01-CC08 rows of series/konosuba/08 Evidence and Indexes/KONOSUBA\_CRIMSON\_TRADES\_STAFF\_EVIDENCE\_INDEX.md, which has no authority front matter \(UNCLASSIFIED\_LEGACY\) and is not curated on this subject; no locator-level claim beyond what the monograph itself states is used.
+- Evidence at basis commit:
+  - [`konosuba:chekera@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/8aa358340ba3667c273b83bbcd29d0b39541386b/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CHEKERA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:chomusuke@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/chomusuke@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/chomusuke@original-light-novel.jsonl)
@@ -789,6 +826,47 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `two-volume-concentration` (evidence-backed limitation): The evidence is concentrated in EXP01 and EXP03; the monograph says ordinary institutions, entirely different relationships, comprehensive moral inhibition and post-defeat life remain poorly observed.
 - Evidence at basis commit:
   - [`konosuba:hoost@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:hyoizaburoo@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/hyoizaburoo@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/hyoizaburoo@original-light-novel.jsonl)
+
+<a id="konosuba-hyoizaburoo-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-hyoizaburoo-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:hyoizaburoo`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_HYOIZABUROO\_CHARACTER\_MONOGRAPH.md \(13,962 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; generation EARLIER\_COHORT\_AUTHORITY\_RECONCILIATION\_01, an administrative adoption retaining the original argument byte for byte below the authority prefix\), a scoped Tier2 monograph on Hyoizaburoo \(ひょいざぶろー; Hyoizaburoo is the working Latin retrieval label\), father of Megumin and Komekko and husband of Yuiyui. Its declared boundary is the joint C23 recheck \(3,992 known BASE slots in 22 text members of seven text objects plus one editorial reference view\): his direct MAIN05 household decisions, with craft, work and spending mostly reported by Megumin, Wiz, another artisan or editorial description \(EXP01, MAIN01, MAIN11, FAN-MEM-S036\). Claims are located by HY01-HY10 rows of an uncurated evidence index.
+- Temporal boundary: His direct conduct is the MAIN05 household visit: reception and thanks, repeated relationship questioning and the outburst, the sweets dispute with Yuiyui and the shift of address, the wealth disclosure and hospitality, the Komekko boundary, the room concern, the apology after tea, and the later report of him asleep after opposing an arrangement \(HY02-HY05, HY08\). Earlier material \(EXP01 household and craft account, MAIN01 naming, the pale-visitor order reported through Komekko\) and later material \(Wiz's MAIN05 account of visiting the artisan, the MAIN11 remittance forecast, the FAN-MEM-S036 appraisal\) is report, forecast or editorial and is not sequenced as his conduct \(HY01, HY06-HY07, HY09-HY10\). His wish to chaperone is a later recollection followed by his wife's conflicting explanation.
+- Basis commit: `8aa358340ba3667c273b83bbcd29d0b39541386b`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a0655cbf69ad5d8c0cd8e7e66240f7b6aa1a5065b3195d5b105ad86b8a8207d1`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `DIALOGUE` condition: Short illustrative lines derived from written Japanese, never presented as quotation, within his household and toward a daughter's companion.
+  - `DIALOGUE` condition: ワシ in family talk; キミ toward a male guest until food or wealth cues, then a name with さん; formal thanks, severe relationship questioning, hearty welcome and food banter with his wife as the located functions.
+  - `DIALOGUE` condition: Not a catchphrase machine: allow ordinary thanks and domestic exchange as well as intimidation; editorial description and others' imitation are not his dialogue. No audio performance is implied.
+  - `CROSS_SCENARIO` condition: A guest connected to one of his daughters, received in his household: predict relationship questioning that can escalate to a costly outburst and an apology, warmed address and hospitality on food and disclosed wealth, and refusal to give up a daughter for food.
+  - `CROSS_SCENARIO` condition: Do not decide whether protection or material advantage wins when they conflict beyond the located Komekko boundary; keep both live.
+  - `CROSS_SCENARIO` condition: Exclude workshop decisions, craft reasons, financial thresholds and choices with people outside the family; they are mediated or unsourced.
+  - `CROSS_SCENARIO` condition: A guest unconnected to his daughters is a lower-confidence transfer, never the base case.
+  - `CROSS_SCENARIO` bounds: chronology The MAIN05 household visit state; the rebuilt house with debt and later remittances are reported and not sequenced as his conduct.; interlocutor A daughter's male companion as guest \(sampled: Kazuma\) with Yuiyui present; his daughters as family members he protects; a guest unconnected to his daughters only as a lower-confidence transfer.; settings Canonical KonoSuba Crimson village household with scarce food.; No workshop, market or sales scenes.; No romance content for him.
+  - `MUNDANE_SOCIAL` condition: Household reception with family and guests: tea and food exchanges, sweets banter with his wife, hospitality and sleeping arrangements, as in MAIN05.
+  - `MUNDANE_SOCIAL` condition: Not workshop routine, selling trips or meals while crafting, which are reported or conjectured.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `asleep-not-agreement` (evidence-backed limitation): Being reported asleep after opposing an arrangement constrains his opportunity to intervene; it does not show agreement, deliberate abandonment or unobserved resistance, and the casting is not separately attended each time.
+  - `craft-mediated` (evidence-backed limitation): Craft quality, device defects, spending and absence are mostly reported by Megumin, Wiz, Chekera, another artisan or editorial description; no production process, combat display, complete inventory or commercial audit is watched.
+  - `motive-threshold-unidentified` (evidence-backed limitation): The monograph says his direct choices form a substantial portrait with costs and reversals but do not isolate a general threshold for choosing craft over provision or protection over material advantage; a separate generator is underidentified.
+  - `one-direct-visit` (evidence-backed limitation): His direct conduct is concentrated in the MAIN05 household visit; earlier and later material is report, forecast or editorial.
+  - `outside-family-gap` (evidence gap): No choices with people outside the family and household guests, no private reasons for continuing craft and no financial thresholds are established.
+  - `print-voice-only` (evidence-backed limitation): Voice evidence is printed form in one visit; the item supplies no Japanese output or independently assessed voice adequacy.
+  - `reported-forecasts` (evidence-backed limitation): MAIN11 spending is Megumin's forecast, the chaperoning wish is a later recollection followed by his wife's conflicting explanation, and forgetting meals while crafting is Megumin's conjecture.
+  - `uncurated-locators` (evidence gap): Most locators are HY01-HY10 rows of series/konosuba/08 Evidence and Indexes/KONOSUBA\_CRIMSON\_PARENTS\_TEACHER\_EVIDENCE\_INDEX.md, which has no authority front matter \(UNCLASSIFIED\_LEGACY\) and is not curated on this subject; no locator-level claim beyond what the monograph itself states is used.
+- Evidence at basis commit:
+  - [`konosuba:hyoizaburoo@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/8aa358340ba3667c273b83bbcd29d0b39541386b/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HYOIZABUROO_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:iris@original-light-novel`
 
