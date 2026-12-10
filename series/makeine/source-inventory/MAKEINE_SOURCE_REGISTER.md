@@ -3,14 +3,14 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "4.3"
+version: "4.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-ANIME-S01-RUN-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY ACTIVE (12 episodes S01E01-S01E12, 6/12 accepted: S01E01-S01E06); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY ACTIVE (12 episodes S01E01-S01E12, 7/12 accepted: S01E01-S01E07); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
 last_updated: 2026-12-10
@@ -128,8 +128,8 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 | 3 | `S01E03` | `MK-WIT-AN-S01E03-BD-JA` | 374,746,720 | `1295b5ca81a3` | `1441.107` / `1441.118`\* | `15b13eb2f601` | `e5db3c60800d` | `372` / `357` | `833` / `42` / `378` | `0.0`, `0.0`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 4 | `S01E04` | `MK-WIT-AN-S01E04-BD-JA` | 370,994,381 | `d53080499764` | `1501.000` / `1501.008`\* | `d525b93c7cfb` | `976ca9558d9a` | `359` / `337` | `750` / `38` / `334` | `+0.1`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 5 | `S01E05` | `MK-WIT-AN-S01E05-BD-JA` | 316,631,570 | `0fbbeb1c669b` | `1441.107` / `1441.118`\* | `2b3eb4669af9` | `9d2879da97e9` | `341` / `354` | `771` / `39` / `391` | `+0.2`, `+0.2`, `+0.2` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
-| 6 | `S01E06` | `MK-WIT-AN-S01E06-BD-JA` | 344,688,362 | `91d7b4efaeb8` | `1441.107` / `1441.118`\* | `25748443c042` | `df0e9ad956c4` | `352` / `350` | `728` / `37` / `330` | `0.0`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` |
-| 7 | `S01E07` | `MK-WIT-AN-S01E07-BD-JA` | 310,493,522 | `6f7e03021a40` | `1441.107` / `1441.118` | `122dc6019913` | `d5b43016d10a` | `335` / `306` | `616` / `31` / `220` | `+0.2`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 6 | `S01E06` | `MK-WIT-AN-S01E06-BD-JA` | 344,688,362 | `91d7b4efaeb8` | `1441.107` / `1441.118`\* | `25748443c042` | `df0e9ad956c4` | `352` / `350` | `728` / `37` / `330` | `0.0`, `+0.1`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
+| 7 | `S01E07` | `MK-WIT-AN-S01E07-BD-JA` | 310,493,522 | `6f7e03021a40` | `1441.107` / `1441.118` | `122dc6019913` | `d5b43016d10a` | `335` / `306` | `616` / `31` / `220` | `+0.2`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 8 | `S01E08` | `MK-WIT-AN-S01E08-BD-JA` | 285,652,559 | `0b8c6f846df5` | `1441.107` / `1441.118` | `9b64c9ebd51b` | `8d285b4e8525` | `367` / `359` | `651` / `33` / `317` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
 | 9 | `S01E09` | `MK-WIT-AN-S01E09-BD-JA` | 269,978,965 | `c8a7ee9b7a2e` | `1441.107` / `1441.118` | `3e291b19e7bb` | `f3204f3031a9` | `320` / `307` | `662` / `34` / `311` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `PENDING` |
 | 10 | `S01E10` | `MK-WIT-AN-S01E10-BD-JA` | 275,735,290 | `b48826326fe8` | `1441.107` / `1441.118` | `0d27ca276524` | `2e0006387859` | `343` / `336` | `672` / `34` / `300` | `0.0`, `0.0`, `+0.2` | `VALID` / `IDENTICAL` | `PENDING` |
