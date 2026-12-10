@@ -178,6 +178,12 @@ A plausible Misuzu response to a struggling peer often begins by reducing effort
 
 # 3. `story_0052` — China and Sumika: admiration reopens ballet as positive language
 
+<a id="sumika-ballet-festival"></a>
+
+## What China notices in Sumika
+
+China calls Swan Lake her favorite and then speaks about ballet more broadly. Sumika supplies the delighted observations about massed movement and a prima’s line. Her retreat when China notices how much she likes ballet is evidence of local self-consciousness. This support never identifies an injury as its cause. [Japanese lines, heard turns and sampled pictures](../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival)
+
 **Sources:** 20 + 19 messages  
 **Participants:** China, Sumika  
 **Functions:** flexibility, physical assistance, admiration, ballet interest, hidden continuity

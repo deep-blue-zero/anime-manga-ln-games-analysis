@@ -22,6 +22,12 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 02 PART 001–025 DEEP READING
 
+<a id="rinami-four-supports"></a>
+
+## Mao and Rinami across three different offers
+
+2-0003 part 02 locates the pre-study stretch in Rinami’s own routine. Mao asks for advice, names what she has heard and volunteers to try it. 2-0013 part 02 makes the blossoms grounds for two different desirable careers, with Rinami speaking up for change over time alongside fans. 2-0020 part 01 reverses a warning. Mao calls Rinami’s return of the warning teasing. Her protest does not decide all of Rinami’s feelings. [Japanese sources, performed changes and limits](../../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** STRENGTHEN only; no earlier wording is replaced. (1) HSCA-175: §3 adds Kotone's two inner lines (`adv_csprt-2-0001_01` L69, L78), which contradict her spoken agreement (L82), and labels the identification of Temari's unnamed friend as Misuzu a strong paired-part inference (`adv_csprt-2-0001_02` L44, L53). (2) GKM-SAA-274: §6 adds Rinami's `私はうまくできなかったから` (`adv_csprt-2-0004_02` L71) as her own report of failing the little-sister role, with the Love☆しすたぁず link marked as inference.
 
 ## 0. Scope, method, and principal finding

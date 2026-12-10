@@ -55,6 +55,10 @@ This matrix records the bounded Phase-3 claims carried by `GKM_CORE_06_KURAMOTO_
 | CHINA-C29 | The Producer is chosen teacher/confidence scaffold and strategist, but dependency/enclosure remains open. | Dear 002, 003, 008, 013, 037; P1 true ending. | High | GakumasP is also a student in Producer education, not an outside adult manager. | Test refusal/separation, disagreement, and post-school continuity. |
 | CHINA-C30 | China critiques **atomized merit**, not merit itself: she values fair comparison, acquired skill, noncoercion, and accountability while rejecting the idea that achievement can be isolated from support. | Dear 006, 011, 020, 026, 032, 036. | High | This is synthetic analytical language, not a quoted ideology. | Phase 8 should test against institutional counterexamples and resource disparities. |
 
+## Character comparison from the complete printed texts
+
+The duckling keeps her name. Seeing the world from above changes why she wants to fly for herself. Whether she ever makes that flight remains open. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L118–223](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_kcna_009.txt#L118-L223) · [ワタシカワイイアヒルノコ](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Claim-transition summary
 
 ### STRENGTHEN
@@ -148,3 +152,7 @@ The new performance predicates are inherited from three frozen media-first accou
 | CHINA-C01/C13 | **REVISE attribution** Q779: the recalled child and the present reassurance belong to China. The invitation addresses a particular family need through Kotone and her sisters. | **OPEN** who China meant by close-in-age family and how Kotone privately construed the statement. Keep separately sourced Kanae evidence and the future outing apart. |
 
 [Exact guarded evidence](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording, guard and source keys](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+## ワタシカワイイアヒルノコ — recording-edition test, 2026-12-07
+
+**REV-D-009.** The 285.000 s original publisher WAV is stereo 96 kHz/24-bit PCM. The continuous 285.000 s listening copy is 48 kHz/16-bit PCM. The D2 observers heard the four narrations withdraw. The file format and hearing identify neither a mastering chain nor a live ensemble. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d009) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/06_KURAMOTO_CHINA/GKM_CHINA_CARBON_AV_UPDATE_20261125.md).

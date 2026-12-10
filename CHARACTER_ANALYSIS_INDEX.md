@@ -56,8 +56,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`shuukura`](characters/index/shuukura.md) | 5 |
 | [`silent-witch`](characters/index/silent-witch.md) | 4 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
-| [`sound-euphonium`](characters/index/sound-euphonium.md) | 1 |
-| [`the-idolmaster`](characters/index/the-idolmaster.md) | 37 |
+| [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
+| [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
@@ -110,7 +110,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Araragi Koyomi](characters/index/monogatari-series.md#araragi-koyomi) | Monogatari Series original light novels | `monogatari-series:araragi-koyomi@original-light-novels` | — |
 | [Arashi Chisato](characters/index/love-live-superstar.md#arashi-chisato) | Love Live! Superstar!! television anime | `love-live-superstar:arashi-chisato@television-anime` | 嵐千砂都 |
 | [Arato Hisako](characters/index/shokugeki-no-soma.md#arato-hisako) | Shokugeki no Soma manga | `shokugeki-no-soma:arato-hisako@manga` | — |
-| [Arimura Mao](characters/index/the-idolmaster.md#arimura-mao) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:arimura-mao@mobile-game-phase-3-core` | 有村麻央 |
+| [Arimura Mao](characters/index/the-idolmaster.md#arimura-mao) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:arimura-mao@mobile-game-phase-3-core` | 有村麻央 |
 | [Armin Arlert](characters/index/attack-on-titan.md#armin-arlert) | Attack on Titan manga | `attack-on-titan:armin-arlert@manga` | — |
 | [Arnes](characters/index/konosuba.md#arnes) | Original light-novel continuity, scoped current monograph | `konosuba:arnes@original-light-novel` | アーネス |
 | [Arona](characters/index/blue-archive.md#arona) | Blue Archive game | `blue-archive:arona@game` | — |
@@ -121,6 +121,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Assassin (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-assassin) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-assassin@original-light-novel` | — |
 | [Asui Tsuyu](characters/index/my-hero-academia.md#asui-tsuyu) | My Hero Academia manga | `my-hero-academia:asui-tsuyu@manga` | — |
 | [Asuka Nishino](characters/index/chiramune.md#asuka-nishino) | Chiramune light novel | `chiramune:asuka-nishino@light-novel` | — |
+| [Asuka Tanaka](characters/index/sound-euphonium.md#asuka-tanaka) | Sound! Euphonium original novels | `sound-euphonium:asuka-tanaka@original-novels` | 田中あすか |
 | [Asumi Ogasawara](characters/index/kamakura-sho.md#asumi-ogasawara) | Original Japanese novel continuity | `kamakura-sho:asumi-ogasawara@original-novel` | おがさわら あすみ; 小笠原亜澄 |
 | [Atsuko](characters/index/blue-archive.md#atsuko) | Blue Archive game | `blue-archive:atsuko@game` | — |
 | [Augusta](characters/index/wuthering-waves.md#augusta) | Wuthering Waves game | `wuthering-waves:augusta@game` | — |
@@ -269,7 +270,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Harumi Kajika](characters/index/tokyo-7th-sisters.md#harumi-kajika) | Tokyo 7th Sisters game | `tokyo-7th-sisters:harumi-kajika@game` | — |
 | [Harumi Sawara](characters/index/tokyo-7th-sisters.md#harumi-sawara) | Tokyo 7th Sisters game | `tokyo-7th-sisters:harumi-sawara@game` | — |
 | [Harumi Shinju](characters/index/tokyo-7th-sisters.md#harumi-shinju) | Tokyo 7th Sisters game | `tokyo-7th-sisters:harumi-shinju@game` | — |
-| [Hataya Misuzu](characters/index/the-idolmaster.md#hataya-misuzu) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:hataya-misuzu@mobile-game-phase-3-core` | 秦谷美鈴 |
+| [Hataya Misuzu](characters/index/the-idolmaster.md#hataya-misuzu) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:hataya-misuzu@mobile-game-phase-3-core` | 秦谷美鈴 |
 | [Hawks](characters/index/my-hero-academia.md#hawks) | My Hero Academia manga | `my-hero-academia:hawks@manga` | — |
 | [Hayama Akira](characters/index/shokugeki-no-soma.md#hayama-akira) | Shokugeki no Soma manga | `shokugeki-no-soma:hayama-akira@manga` | — |
 | [Hayami Kanade](characters/index/the-idolmaster.md#hayami-kanade) | Cinderella Girls mobile games | `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | — |
@@ -282,7 +283,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Himari](characters/index/blue-archive.md#himari) | Blue Archive game | `blue-archive:himari@game` | 明星ヒマリ |
 | [Himemiya Karen](characters/index/makeine.md#himemiya-karen) | Makeine light novel | `makeine:himemiya-karen@light-novel` | 姫宮 華恋 |
 | [Himeno](characters/index/three-days-of-happiness.md#himeno) | Three Days of Happiness original novel | `three-days-of-happiness:himeno@original-novel` | ヒメノ |
-| [Himesaki Rinami](characters/index/the-idolmaster.md#himesaki-rinami) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:himesaki-rinami@mobile-game-phase-3-core` | 姫崎莉波 |
+| [Himesaki Rinami](characters/index/the-idolmaster.md#himesaki-rinami) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:himesaki-rinami@mobile-game-phase-3-core` | 姫崎莉波 |
 | [Himiko Toga](characters/index/my-hero-academia.md#himiko-toga) | My Hero Academia manga | `my-hero-academia:himiko-toga@manga` | — |
 | [Hina](characters/index/blue-archive.md#hina) | Blue Archive game | `blue-archive:hina@game` | — |
 | [Hinami](characters/index/tomozaki.md#hinami) | Bottom-Tier Character Tomozaki light novel | `tomozaki:hinami@light-novel` | — |
@@ -337,7 +338,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
 | [Juo Kunio](characters/index/the-idolmaster.md#juo-kunio) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:juo-kunio@mobile-game` | 十王邦夫 |
 | [Juo Ryuusei](characters/index/the-idolmaster.md#juo-ryuusei) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:juo-ryuusei@mobile-game` | 十王龍正 |
-| [Jūō Sena](characters/index/the-idolmaster.md#juo-sena) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:juo-sena@mobile-game-phase-3-core` | 十王星南 |
+| [Jūō Sena](characters/index/the-idolmaster.md#juo-sena) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:juo-sena@mobile-game-phase-3-core` | 十王星南 |
 | [Kagamihara Nadeshiko](characters/index/yuru-camp.md#kagamihara-nadeshiko) | Japanese manga | `yuru-camp:kagamihara-nadeshiko@manga` | 各務原なでしこ |
 | [Kairi Okayasu](characters/index/peach-girl.md#okayasu-kairi) | Japanese manga | `peach-girl:okayasu-kairi@manga` | 岡安浬; Okayasu Kairi |
 | [Kaiser director](characters/index/blue-archive.md#kaiser-director) | Blue Archive game | `blue-archive:kaiser-director@game` | — |
@@ -356,7 +357,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Karuizawa Kei](characters/index/classroom-of-the-elite.md#karuizawa-kei) | Classroom of the Elite light novel | `classroom-of-the-elite:karuizawa-kei@light-novel` | — |
 | [Kasukabe Haru](characters/index/tokyo-7th-sisters.md#kasukabe-haru) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kasukabe-haru@game` | — |
 | [Katsuhito Ichinose](characters/index/rent-a-girlfriend.md#katsuhito-ichinose) | Main manga continuity | `rent-a-girlfriend:katsuhito-ichinose@manga` | — |
-| [Katsuragi Lilja](characters/index/the-idolmaster.md#katsuragi-lilja) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:katsuragi-lilja@mobile-game-phase-3-core` | 葛城リーリヤ |
+| [Katsuragi Lilja](characters/index/the-idolmaster.md#katsuragi-lilja) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:katsuragi-lilja@mobile-game-phase-3-core` | 葛城リーリヤ |
 | [Kawaragi Momoka](characters/index/girls-band-cry.md#kawaragi-momoka) | Girls Band Cry television anime | `girls-band-cry:kawaragi-momoka@television-anime` | — |
 | [Kawasaki Sakura](characters/index/idoly-pride.md#kawasaki-sakura) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:kawasaki-sakura@v2-cross-media` | — |
 | [Kawasumi Shisara](characters/index/tokyo-7th-sisters.md#kawasumi-shisara) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kawasumi-shisara@game` | — |
@@ -387,6 +388,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
 | [Konuki Sayo](characters/index/makeine.md#konuki-sayo) | Makeine light novel | `makeine:konuki-sayo@light-novel` | 小抜 小夜 |
 | [Kujo Ume](characters/index/tokyo-7th-sisters.md#kujo-ume) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kujo-ume@game` | — |
+| [Kumiko Oumae](characters/index/sound-euphonium.md#kumiko-oumae) | Sound! Euphonium original novels | `sound-euphonium:kumiko-oumae@original-novels` | 黄前久美子 |
 | [Kuonji Shizuka](characters/index/tokyo-7th-sisters.md#kuonji-shizuka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kuonji-shizuka@game` | — |
 | [Kuramoto China](characters/index/the-idolmaster.md#kuramoto-china) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:kuramoto-china@mobile-game-phase-3-core` | 倉本千奈 |
 | [Kuranosuke Iwanami](characters/index/chiramune.md#kuranosuke-iwanami) | Chiramune light novel | `chiramune:kuranosuke-iwanami@light-novel` | — |
@@ -565,6 +567,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Regulus Corneas](characters/index/re-zero.md#regulus-corneas) | Re:Zero main light novel | `re-zero:regulus-corneas@light-novel` | — |
 | [Rei](characters/index/tokyo-7th-sisters.md#first-spirit-rei) | Tokyo 7th Sisters game | `tokyo-7th-sisters:first-spirit-rei@game` | — |
 | [Reid Astrea](characters/index/re-zero.md#reid-astrea) | Re:Zero main light novel | `re-zero:reid-astrea@light-novel` | — |
+| [Reina Kousaka](characters/index/sound-euphonium.md#reina-kousaka) | Sound! Euphonium original novels | `sound-euphonium:reina-kousaka@original-novels` | 高坂麗奈 |
 | [Reiner Braun](characters/index/attack-on-titan.md#reiner-braun) | Attack on Titan manga | `attack-on-titan:reiner-braun@manga` | — |
 | [Reinhard](characters/index/re-zero.md#reinhard) | Re:Zero main light novel | `re-zero:reinhard@light-novel` | — |
 | [Reinhard von Lohengramm](characters/index/legend-of-the-galactic-heroes.md#reinhard-von-lohengramm) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | Reinhard von Müsel; ラインハルト・フォン・ローエングラム |
@@ -641,11 +644,12 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Shiratori Tomoe](characters/index/tokyo-7th-sisters.md#shiratori-tomoe) | Tokyo 7th Sisters game | `tokyo-7th-sisters:shiratori-tomoe@game` | — |
 | [Shiro](characters/index/shiboyugi.md#shiro) | Japanese light-novel continuity | `shiboyugi:shiro@light-novel` | 蔵里士郎; 尸狼; Kurari Shirō |
 | [Shiroko](characters/index/blue-archive.md#shiroko) | Blue Archive game | `blue-archive:shiroko@game` | — |
-| [Shiun Sumika](characters/index/the-idolmaster.md#shiun-sumika) | Gakuen Idolmaster mobile-game Phase-3 core | `the-idolmaster:shiun-sumika@mobile-game-phase-3-core` | 紫雲清夏 |
+| [Shiun Sumika](characters/index/the-idolmaster.md#shiun-sumika) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:shiun-sumika@mobile-game-phase-3-core` | 紫雲清夏 |
 | [Shizuku](characters/index/project-sekai.md#shizuku) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:shizuku@game` | — |
 | [Shoji Mezo](characters/index/my-hero-academia.md#shoji-mezo) | My Hero Academia manga | `my-hero-academia:shoji-mezo@manga` | — |
 | [Shorekeeper](characters/index/wuthering-waves.md#shorekeeper) | Wuthering Waves game | `wuthering-waves:shorekeeper@game` | — |
 | [Shumel](characters/index/konosuba.md#shumel) | Original light-novel continuity, scoped cohort monograph | `konosuba:shumel@original-light-novel` | シュメール・ミード・ひゃんひゃん |
+| [Shuuichi Tsukamoto](characters/index/sound-euphonium.md#shuuichi-tsukamoto) | Sound! Euphonium original novels | `sound-euphonium:shuuichi-tsukamoto@original-novels` | 塚本秀一 |
 | [Siegwald](characters/index/konosuba.md#siegwald) | Original light-novel continuity, scoped cohort monograph | `konosuba:siegwald@original-light-novel` | ジーク; ジークヴァルト; ヴォルフガング・ジークヴァルト |
 | [Sigrika](characters/index/wuthering-waves.md#sigrika) | Wuthering Waves game | `wuthering-waves:sigrika@game` | — |
 | [Sir Nighteye](characters/index/my-hero-academia.md#sir-nighteye) | My Hero Academia manga | `my-hero-academia:sir-nighteye@manga` | — |
@@ -702,6 +706,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Tsukasa Akeuraji](characters/index/medalist.md#tsukasa-akeuraji) | Japanese manga | `medalist:tsukasa-akeuraji@manga` | 明浦路司; Akeuraji Tsukasa |
 | [Tsukasa Eishi](characters/index/shokugeki-no-soma.md#tsukasa-eishi) | Shokugeki no Soma manga | `shokugeki-no-soma:tsukasa-eishi@manga` | — |
 | [Tsukimori Kizuna](characters/index/fx-fighter-kurumi-chan.md#tsukimori-kizuna) | Japanese manga | `fx-fighter-kurumi-chan:tsukimori-kizuna@manga` | 月森きずな; Tsukimori Kizuna |
+| [Tsukimura Temari](characters/index/the-idolmaster.md#tsukimura-temari) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph | `the-idolmaster:tsukimura-temari@mobile-game` | 月村手毬 |
 | [Tsukinoki Koto](characters/index/makeine.md#tsukinoki-koto) | Makeine light novel | `makeine:tsukinoki-koto@light-novel` | 月之木 古都 |
 | [Tsunemori Akane](characters/index/psycho-pass.md#tsunemori-akane) | Psycho-Pass anime | `psycho-pass:tsunemori-akane@anime` | 常守朱 |
 | [Tsunomori Rona](characters/index/tokyo-7th-sisters.md#tsunomori-rona) | Tokyo 7th Sisters game | `tokyo-7th-sisters:tsunomori-rona@game` | — |

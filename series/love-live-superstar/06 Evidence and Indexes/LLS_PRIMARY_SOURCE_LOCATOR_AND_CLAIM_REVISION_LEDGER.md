@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-11-26'
 status: active_provisional
 scope: New attributable claim transitions and source-locator routes across the V2 corpus
-source_boundary: Existing V2 through S3E08; accepted S1E01-S1E08 audit/reconciliation deltas; later audit units pending
+source_boundary: Existing V2 through S3E08; physical main contains accepted S1E01-S1E08 deltas; accepted continuation coverage is routed below
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -895,3 +895,13 @@ The following exact shared definitions apply wherever their labels occur. They a
 ## Current physical continuation
 
 The same logical ledger continues in [Volume 02](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_02.md#s1e09-accepted-source-specific-records), beginning with LLS-CR-0669. Its accepted S1E09 tranche ends at LLS-CR-0729. The eight-column schema and global sequence are unchanged. Every earlier byte and all 695 physical historical rows (668 unique IDs, 50 exact OPEN records) in this named entrypoint are preserved. Physical continuation addresses the 1 MiB review limit.
+
+
+The accepted S2E06 continuation is [Volume 04](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_04.md#s2e06-accepted-source-specific-records), LLS-CR-1591–1877, following [Volume 03](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_03.md#s2e05-accepted-source-specific-records). Its 287 bounded decisions retain the same eight columns and global sequence; six local aliases share three decisions rather than receiving extra IDs. All earlier rows and the Volume03 S2E05 header remain preserved.
+
+The accepted S2E07 continuation is [Volume 05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records), LLS-CR-1878–1978, following Volume04. It adds 101 decisions (21 PRESERVE / 20 STRENGTHEN / 30 REVISE / eight DOWNGRADE / four REJECT / 18 OPEN). The current census is 2,005 physical / 1,978 unique / 194 exact-primary OPEN / 1,784 non-OPEN, preserving 27 legacy duplicates. Existing Main and Volumes 02–04 rows retain their original bytes.
+
+The accepted S2E08 continuation is [Volume05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e08-accepted-source-specific-records), LLS-CR-1979–2093. Its 115 bounded decisions preserve the same eight columns and global sequence. The current census is 2,120 physical / 2,093 unique / 213 exact-primary OPEN / 1,880 non-OPEN, preserving 27 legacy duplicates. Earlier Main/Volumes02–04 and the E7 rows remain byte-preserved. [Source and critical scope](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e08-source-note).
+
+
+The accepted S2E09 continuation is [Volume05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e09-accepted-source-specific-records), `LLS-CR-2094`–`LLS-CR-2175`. Its 82 bounded decisions preserve the same eight columns and global sequence. The current census is 2202 physical / 2175 unique / 231 exact-primary OPEN / 1944 non-OPEN, preserving27 legacy duplicates. Earlier Main/Volumes02–04 and E7/E8 rows remain byte-preserved. [Source and critical scope](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note).

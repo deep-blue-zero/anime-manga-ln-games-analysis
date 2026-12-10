@@ -1,4 +1,5 @@
 ---
+supplementary_lyric_text: "FANTASTIC GATHERING! · Complete printed text at the December 7 boundary."
 series: GKM
 artifact_type: audiovisual_document
 scope: CHARACTER_FUJITA_KOTONE
@@ -15,6 +16,10 @@ last_updated: "2026-12-03"
 # Fujita Kotone · Source and scope
 
 This companion locates material claims in [the Phase 7 portrait](15_FUJITA_KOTONE.md). It preserves the distinction between the text, the Japanese performance attested by native observers, sampled picture evidence and interpretive use. The sources are locked Git objects at revision 88 and separately registered renditions. The current source facing Kotone core and specialist studies remain the primary homes for the underlying readings. The [guarded dialogue and sonic adjudication](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) assesses the sufficiency of that evidence.
+
+## Supplementary printed repertoire
+
+In support 3-0013/02 L31–146 Kotone’s reply belongs to her. Printed reactions can sustain a shared pace without specifying who sings each bracket or who was the object of the reported confession. Printed bracketed replies introduce both doubt and agreement into FANTASTIC GATHERING!; the voice heard answering at one point in L6 remains disputed. The sheet prints L32 once, while listeners report a performed repeat. Persistent backing shouts and separately heard lead tags give no biographical owner to the gossip. [FANTASTIC GATHERING!](../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Continuity and access
 
@@ -67,3 +72,13 @@ In Dear 020 the Producer explains how he found her father when Kotone asks (L68�
 - **Rivalry and membership (§4–6).** K6–K9 distinguish Sena’s cash offer, nonrepayable-award proposal after acceptance in D-SENA, and the help credited in Event 022. K17 distinguishes Kotone’s private view of Saki, Saki’s delayed disclosure and Kotone’s own later words. K18–K20 show task-specific help, who perceives it, and competing interpretations of recognition.
 - **Audience, affection and self-exposure (§5–7).** K7–K11 bind direct statements and vantage differences, including her conclusion in Yellow Big Bang! part 03 that the audience enables her enjoyment and gives her energy (L186–217, new show goal L231–240), including fans’ actual cheer versus Kotone’s imagined exchange, and Kotone’s declarations versus the Producer’s undisclosed position. K13’s friend wording earns its own scope. Confession, family reconciliation and shared professional conditions make different claims.
 - **Sound and the person’s range (§7).** K10–K11 and K21 hold separate music, official video, game capture and narrative editions. The former character-core key remains a local source-facing home and its preceding publication remains recoverable. See [Kotone musical reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md), [Kotone dialogue reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_DIALOGUE_VOICE_ACTING_CLOSE_READING.md) and [Carbon edition changes](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_CARBON_AV_UPDATE_20261125.md).
+
+## 神かわいい and Kotone’s audience
+
+The supplementary wording witness `GKM-LYR13-b74e7bed50e3` covers original physical L1–109. The graphic joke and staged appeals at L1–23, the treatment of tears at L77–86 and the request for company at L103–109 support the discussion in §7 of the portrait. The studio vocal and publisher instrumental are separate objects. The lyric leaves open who performs the interjections and which sounds survive on which edition. [Complete lyric reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Wording custody and reviewed dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+[Kotone’s obligation to ticket buyers](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_024.txt#L42-L104) · [Kotone on her disappointing show](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-fktn-3-001_03.txt#L48-L118) · [Kotone sets a limit with the Producer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_037.txt#L111-L160) · [Kotone releases the Producer from her request](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_037.txt#L285-L300)
+
+## Studio and instrumental at the comic responses
+
+The L81 response in *神かわいい* has a printed and an audible role. The independent December listeners report the shout around 02:44.8 on the backing as well. Their hearing of the later voice/brass-like comic effect leaves its components open. The local alignment tests support comparison at the cited recording passage. [Recording, original intervals and limits](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007)

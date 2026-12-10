@@ -27,6 +27,21 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 ---
 
 # GKM CORE 11 — HATAYA MISUZU / 秦谷美鈴
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Two uses of Misuzu’s freedom to set the pace
+
+Misuzu’s classmates can pay for her independence in time spent finding her. In another classroom encounter, Lilja actively seeks permission to follow her. Rest becomes an opportunity to help when the other person has scope to take it up. Misuzu’s laugh deflects Lilja’s question about concern. Advance planning remains open. [Concert promise and skipped class](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Who can answer for Misuzu’s care and pleasure · December 7
+
+When direct aid feels out of place Misuzu can redesign the encounter so she need never ask the recipient. Her decision about a towel and drink leaves room for Temari, while still letting Misuzu determine how the help should reach her. Her annual chocolate comes with plans for other meals. Neither conversation supplies Temari’s consent. On the train Misuzu can speak for herself. She asks whether she may be excited and later says that making new memories with Mari-chan after making up pleases her. Temari notices how animated she looks and privately interprets her sleep. Those perceptions and Misuzu’s own explanation answer different questions. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+## What the supplementary song texts establish
+
+Dear 010 L264–299 records Misuzu’s desire for recognition. In Dear 032, Temari supplies the interpretation of seeing her friend cry. The two songs offer different models of access to another person’s attention. [海奏ララバイ](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L264–299](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_010.txt#L264-L299).
+
 ## Phase 3 source-facing character deep reading
 
 > **Source-boundary exception — 2026-11-25 (guarded Event 022 or 024).** The earlier source boundary governs the original Phase 3 reading. The separate dated recorded paragraph uses the exact edition, source part and observed scope of this review. [Guarded Event 022 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#senas-proposal-and-the-juniors-distinct-answers)
@@ -1080,7 +1095,7 @@ Owner policy, 2026-11-15: the character cores are living documents, and event an
 | Event 024 (HSCA-028) | `adv_event_024_main-04.txt` L368–L372; `adv_event_024_main-05.txt` L410–L417 | claims `ENDLESS DANCE` as hers alone; Ume counters; Sena keeps the song | §23 | `GKM_EVENTS_021_PLUS_DEEP_READING.md` §5.4–§5.5 | Phase 4 — Events 021+, Hataya Misuzu |
 | Support 2-0055 (revision 86) | `adv_csprt-2-0055_01.txt` L63–L121; `adv_csprt-2-0055_02.txt` L58–L174 | recognizes Saki's different method of rest | §2.4 | `GKM_SUPPORT_REVISION_86_DEEP_READING.md`, family row `adv_csprt-2-0055` | Source Lock 1.1 refresh: Hanami Saki row only; a Misuzu entry is pending |
 | Support 2-0057 (revision 86) | `adv_csprt-2-0057_01.txt` L25–L150; `adv_csprt-2-0057_02.txt` L21–L158 | administrative recall; Sena misreads napping as fatigue | §4 | `GKM_SUPPORT_REVISION_86_DEEP_READING.md`, family row `adv_csprt-2-0057` | Source Lock 1.1 refresh, Hataya Misuzu |
-| Support 1-0010 | `adv_csprt-1-0010_01.txt` L52–L92 | care rerouted after the rupture: drink and towel left, not handed over | §32 OPEN-MISUZU-01 | `GKM_SUPPORT_SERIES_01_DEEP_READING.md` §12.1 | Phase 5 — Support Series 1, Hataya Misuzu |
+| Support 1-0010 | `adv_csprt-1-0010_01.txt` L52–L92 | prepared drink and towel; Misuzu proposes leaving them by Temari’s things | §32 OPEN-MISUZU-01 | `GKM_SUPPORT_SERIES_01_DEEP_READING.md` §12.1 | Phase 5 — Support Series 1, Hataya Misuzu |
 | Support 3-0033 | `adv_csprt-3-0033_01.txt` L101–L137 | repair without restoration; no longer Temari's "wings" | §32 OPEN-MISUZU-08 | `GKM_SUPPORT_SERIES_03_PART_026_050_DEEP_READING.md` §9 | Phase 5 — Support Series 3 Part 026–050, Hataya Misuzu |
 | CIDOL 018_02 and 020 (Source Lock 1.1, revision 86) | `adv_cidol-hmsz-3-018_02.txt` L71–L204; `adv_cidol-hmsz-3-020_02.txt` L17–L194; `adv_cidol-hmsz-3-020_03.txt` L161–L249 | laziness as a cover for frustration; appearance doubt and an "only complex" with an unnamed referent | §3.1 | `GKM_COMMU_REVISION_86_DEEP_READING.md`, Misuzu 018 and Misuzu 020 | Source Lock 1.1 refresh, Hataya Misuzu (covers 018 only; 020 pending) |
 | Temari CIDOL 009 (cross-track) | `adv_cidol-ttmr-3-009_01.txt` L110–L159; `adv_cidol-ttmr-3-009_02.txt` L167–L198 | outside corroboration of the idol origin; Misuzu's mother's tickets | §7.1, §28.7 | Temari core (cross-track) | none for Misuzu |
@@ -1097,7 +1112,7 @@ Other Phase-5 Misuzu deltas stay indexed in the support readings and the CSL wit
 
 The childhood origin makes indispensability emotionally rewarding. Later sources must test whether she can enjoy someone's autonomy without manufacturing new dependency.
 
-*Phase-5 evidence (2026-11-15, GKM-SAA-108):* after the SyngUp! rupture Misuzu catches herself preparing Temari's extra drink and towel, then decides not to hand them over but to leave them by Temari's things (`adv_csprt-1-0010_01.txt` L52–L92; Support Series 1 §12.1). Care continues by a lower-contact route that respects a changed boundary. This is partial evidence; the question stays OPEN.
+*Phase-5 evidence (2026-11-15, GKM-SAA-108):* after the SyngUp! rupture Misuzu catches herself preparing Temari's extra drink and towel, then decides not to hand them over but to leave them by Temari's things (`adv_csprt-1-0010_01.txt` L52–L92; Support Series 1 §12.1). Misuzu changes the form of contact she contemplates. This may spare Temari an approach she would find unwelcome, or allow Misuzu to maintain a caretaking role at a distance. The scene ends before any placement or response can settle the difference. **REVISE, 2026-12-07.** [Japanese support 1-0010-01 L52–98](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0010_01.txt#L52-L98)
 
 ## OPEN-MISUZU-02 — Does “make them choose me forever” preserve fan personhood?
 

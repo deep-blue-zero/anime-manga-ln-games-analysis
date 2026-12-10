@@ -30,6 +30,14 @@ Sena's sponsorship enables Temari's access to work and mentorship across a bound
 
 The childhood memory has separate perspectives. Misuzu remembers being unable to take her eyes off Temari, with `瞳` read as `め`; Temari remembers Misuzu looking as though she might vanish (02 M037–047). Misuzu learns Temari's reason for reaching out in this scene. Sena's description of a third-year heroine going to the sea belongs to her interpretation of the campaign song (03 M013–019). The source gives a project for release after Sena graduates (04 M046–050), an at-the-time reigning Prima Stella (05 M020–022), and Temari's first-year status (04 M003). The source leaves exact placement within the Produce or Dear spines open.
 
+<a id="dec-costume-ramen"></a>
+
+## How Sena shows the costume, and which offer Misuzu accepts
+
+In the retained part 03 recording Sena holds a phone up when she shows the others her costume suggestion. The viewer can see the device in the central picture at 119 s. The costume design cannot be read in these views. Temari says the design is cute and asks Misuzu what she thinks. Misuzu answers that it is fine if Temari wants it. Sena offers to arrange a change of costume later if they need one. Temari then asks for a day of Sena’s teaching. Misuzu’s pause during that request still has no stated motive. Much later in the same conversation she explicitly answers Temari’s invitation to go out for ramen.
+
+The script assigns five pronounced cheek overrides, three to Sena (L49, L175, L209) and two to Temari (L476, L488). Temari’s invitation at L462 has a shy gesture. Her two overrides follow Misuzu’s acceptance at L467 and accompany the ensuing exchange. No message in this part is formally marked inward. The observed recording-to-script offset approaches a fraction of a second late in the scene, so these are turn-level comparisons. The official music video for the song is a separate edition. [Recording at the phone](https://www.nicovideo.jp/watch/sm46694543?from=119) · [Sena’s proposal and Temari’s lesson request](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_027_main-03.txt#L175-L328) · [Ramen invitation and replies](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_027_main-03.txt#L455-L488)
+
 ## E028 — Rinami's career choice and the school festival as a bridge to professional work
 
 | A1 object | Messages | Source observations |

@@ -22,6 +22,10 @@ do_not_use_as_current_authority: false
 
 # GKM SUPPORT SERIES 01 DEEP READING
 
+## Support 1-0010 part 01 · Misuzu’s revised offer
+
+L52–92 follow supplies already made ready through a sigh to Misuzu’s proposal to leave them by the belongings. Her final warning can be heard, within a disputed clip-edge release. This is evidence that Misuzu has found a way to act without a direct exchange. It leaves Temari’s receipt and response unobserved. Q595 belongs to Misuzu. [Misuzu’s supplies, chocolate and train journey](../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** GKM-SAA-274: §6.1 gains an inference-labelled paragraph identifying the trainer's `あなたの事情` (`adv_csprt-1-0004_01` L65) as most probably Rinami's assigned Love☆しすたぁず little-sister persona (`adv_csprt-3-0064_03` L115, L123; `adv_csprt-2-0004_02` L71). The §6.1 Rinami REVISE is reworded (STRENGTHEN, wording REVISE) so that “little-sister” names an assigned persona, not an identity; the earlier wording is kept in the transition line. No other claim changes.
 
 ## 0. Scope, method, and principal finding
@@ -672,16 +676,16 @@ She says she **no longer needs to prepare those things**. After a pause, she cha
 
 This is exceptionally dense relational evidence.
 
-A rupture has occurred strongly enough that Misuzu is trying to respect a changed boundary. But embodied care habit persists before conscious decision. Her solution is not to erase the care; it is to **reroute it through lower-contact delivery**.
+**Source clarification, 2026-12-07 (REVISE).** Misuzu already has the supplies when she catches herself. She considers what she may do with them. The wider SyngUp! history gives that hesitation a context; this conversation gives no instruction from Temari to stop helping. Misuzu’s plan could accommodate the distance between them or allow her to continue a role that still matters to her. [Japanese support 1-0010-01 L52–98](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0010_01.txt#L52-L98)
 
 This should become a major input to Phase-6 SyngUp synthesis.
 
 ### Claim transitions
 
 - **Misuzu — STRENGTHEN:** care can be habitual/automatic before it becomes deliberate.
-- **Misuzu — STRENGTHEN:** she is capable of modifying contact behavior after relational rupture rather than insisting that good intentions entitle her to closeness.
+- **Misuzu — STRENGTHEN:** she can reconsider a familiar mode of contact and propose helping at a distance.
 - **Misuzu ↔ Temari — PROMOTE:** post-rupture care residue is direct evidence; separation does not equal emotional extinction.
-- **Temari — OPEN:** Temari does not know about the indirect delivery in this scene; do not infer her reaction.
+- **Temari — OPEN:** whether Temari later sees, accepts or wants the supplies is unknown.
 
 ## 12.2 Baking is a generalized care practice, not Temari-exclusive behavior
 
@@ -1053,7 +1057,7 @@ Support-card AV is lower priority than the already identified major story/dialog
 
 1. **`adv_csprt-1-0001_02` — Temari/Saki volunteer collision.** Distinguish irritation, genuine competitive animation, and the moment Saki becomes interesting.
 2. **`adv_csprt-1-0004_01` — Rinami visual acting before/after relational reframing.** Verify whether delivery materially changes when the trainer removes “little-sister” imitation.
-3. **`adv_csprt-1-0010_01` — Misuzu leaves Temari's drink/towel indirectly.** Delivery and pauses are central to whether the scene reads primarily as grief, restraint, possessiveness, habit, or a mixture.
+3. **`adv_csprt-1-0010_01` — Misuzu proposes leaving the drink and towel near Temari’s things.** Delivery and pauses are central to whether the scene reads primarily as grief, restraint, possessiveness, habit, or a mixture.
 4. **`adv_csprt-1-0012_02` — senior quartet study scene / `泣き虫星南ちゃん`.** Useful for Tsubame–Sena private-rival register and Mao/Rinami group rhythm.
 
 ## P1

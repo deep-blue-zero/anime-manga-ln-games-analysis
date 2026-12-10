@@ -18,6 +18,16 @@ guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separ
 
 # GKM CORE 11 — HATAYA MISUZU EVIDENCE / FALSIFICATION MATRIX
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## When a missed class is and is not an act of care
+
+Q575 strengthens deliberate lesson avoidance in April and a chosen public obligation to Sena in February. Q803 revises the proposed covert intervention. Lilja initiates following, reports her own relief and never receives a definite answer about a plan. [Concert promise and skipped class](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Tests of care, consent and reserve · December 7
+
+Q595 defeats the equation of intent with effective support. The proposed indirect action lacks a recipient’s response. Q650 shows the scale of the planning Misuzu can undertake for Temari and the limits of attributing Sena’s separate professional consultation to her. Q795 challenges the inference that sleep proves indifference to reconciliation. Misuzu explicitly speaks of happiness at making new memories. Her statement can coexist with fatigue. No admission of another character’s private experience follows. [Misuzu’s supplies, chocolate and train journey](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 > **Source-boundary exception — 2026-11-25.** The Phase 3 baseline keeps its original textual scope. The separate section *Dated recorded evidence* assesses Japanese mixed audio and sampled stills from the reviewed Event 014 and 015 intervals. [Exact recording and cue scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#exertion-relief-and-friendship-across-four-windows)
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Rows MISUZU-C09, C10, C17, C20, C22, C23, C24 and C33 are revised or strengthened in place, and MISUZU-C46 (GKM-SAA-004) and MISUZU-C47 (GKM-SAA-025) are added at the end of the table. The section *Source-to-analysis audit corrections — 2026-11-15* at the end adds the revision-86 support notes and the Source Lock 1.1 communication note, and records every replaced formulation. The version key was added in this revision to match the parent core (v2.1).
@@ -73,6 +83,10 @@ This matrix is subordinate to `GKM_CORE_11_HATAYA_MISUZU.md`. It keeps high-load
 | MISUZU-C45 | Misuzu is not anti-ambition; she is anti-unowned tempo. | Dear 001→037; Produce Story; CIDOL 016 | she sometimes critiques overexertion itself | later source shows she prefers comfort even when it sacrifices personally meaningful ambition | **VERY HIGH** |
 | MISUZU-C46 | @ D-MISUZU: the founding triangle is reciprocal and ends in disclosure, with one asymmetry left open. Temari felt Misuzu "taken" by Rinha and Kei, as Misuzu felt Temari's heart "stolen" by the sun-like idol; at the endpoint Misuzu cries before Temari and tells her the origin, while the Producer stays a co-equal confidant. | Dear 010 L275–L294; Dear 032 L286, L317–L327, L339–L369, L398; Dear 034 L594–L635; Dear 036 L1047–L1056, L1240–L1276; Dear 009 L302; Dear 022 L220–L246 | Misuzu denies the crying memory (Dear 032 L226); Temari keeps the Kaya sisters special and declines to rank (Dear 034 L601–L612); tears of recognition already fall before Temari in Dear 009; U1 already shows Misuzu crying with Temari after a defeat (HSCA-001 note below) | later D-MISUZU material shows Temari's jealousy to be invented, or the origin never told to Temari | **HIGH** (added 2026-11-15, GKM-SAA-004; adopted at P1 in narrowed form, severity dissent recorded) |
 | MISUZU-C47 | Recognition of her effort is a longitudinal need; in Dear 009 the Producer is its first source and Temari most plausibly the second. | Dear 001 L116–L138; Dear 003 L50–L51; Dear 009 L141–L157, L249–L302, L378–L385; Source Lock 1.1 CIDOL 018_01 L308–L322; Dear 037 L367; P1 after-audition-mid-normal-01 choice 2 (C3) | the referent of 'ふたりめ' is inferred from the Producer's cue at L378, which points at Temari; she wants praise on her own terms, since announcing that he has guessed what she wants to hear halves its effect (Dear 009 L131–L137) | later sources show praise for effort leaves her indifferent | **HIGH** (added 2026-11-15, GKM-SAA-025) |
+
+## Character comparison from the complete printed texts
+
+The water gives tears privacy. The singer still has to ask what hurts, and the listener’s skeptical laugh survives the offer of help. The wish to choose someone and the wish to be chosen require separate acts. The final image admits that some losses cannot be gathered back. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L264–299](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hmsz_010.txt#L264-L299) · [海奏ララバイ](../../../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](../../../05_AUDIOVISUAL_ANALYSIS/GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Historical cross-track qualification — HSCA-001
 

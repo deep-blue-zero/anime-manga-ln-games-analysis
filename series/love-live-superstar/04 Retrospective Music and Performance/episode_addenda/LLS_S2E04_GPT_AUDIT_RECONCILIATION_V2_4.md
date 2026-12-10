@@ -1,3 +1,10 @@
+---
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 <a id="s2e04-accepted-reconciliation"></a>
 
 # S2E04 — GPT audit and reconciliation

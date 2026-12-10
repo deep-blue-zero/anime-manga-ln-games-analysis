@@ -4,7 +4,7 @@ artifact_type: ledger
 artifact_role: MUSICAL_DRAMATURGY_LEDGER_PHYSICAL_CONTINUATION
 generation: V2.4
 status: active_provisional
-source_boundary: S1E01-S2E05
+source_boundary: S1E01-S2E09
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,7 +14,7 @@ logical_entrypoint: LLS_MUSICAL_DRAMATURGY_LEDGER.md
 
 # Musical dramaturgy ledger — Volume02
 
-This is the physical continuation of the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). The two files form one logical cumulative home. This part contains the complete accepted S2E04 and S2E05 event analyses; it introduces no separate claim system or analytical responsibility. Original readings and earlier entries retain their history. Its current corrections are attributable to the S2E04 and S2E05 audit/reconciliations and the same claim register.
+This is the physical continuation of the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). The two files form one logical cumulative home. This part contains the complete accepted S2E04 through S2E09 event analyses; it introduces no separate claim system or analytical responsibility. Original readings and earlier entries retain their history. Its current corrections are attributable to the S2E04–S2E09 audit/reconciliations and the same claim register.
 
 <a id="s2e04-musical-dramaturgy"></a>
 
@@ -655,3 +655,716 @@ The coordinated character ledgers carry those home bodies. Required Music routes
 #### Episode backfill synthesis
 
 Performance resources, plans and performed publicity have distinct consequences. Mei's named demonstration gives peers something to assess while composition stays unassigned; Kinako’s reported word practice and Shiki’s post-step standing/near-limit account have different evidence. Reassurance is followed by comparison, while shared games make seniors approachable without removing practice's cost. Kanon, Chisato and juniors agree to try the school appearance as eight; speech carries that intention. Natsumi supplies real work and a camera form that can recast play as content. An expected audience then makes skill comparison consequential before fans judge anything. Juniors state reasons for separate summer activity, Chisato permits it, Natsumi claims division serves her. That supports qualified interested influence without an invented consultation or a false-choice verdict. OP/ED offer collective possibilities through audible form and pictured configurations, not membership decisions. The endpoint is recognized capacity, a shared-stage aim and permission to work apart; present musical form has a bounded reported account; implementation, durability/outcomes remain future tests.
+
+<a id="s2e06-musical-dramaturgy"></a>
+
+### S2E06 — continuing junior purpose, reciprocal trial and nine-person performance
+
+**Status: analytically accepted at the 2026-12-08 integration checkpoint.** This is the accepted full S2E06 continuation in Music Volume 02, part of the same logical ledger as Main. Existing Music 01–04 retain their identifiers. The twelve screened contexts distinguish performances, preparation, media encounters and imagined activity; they are not twelve performed numbers. [Source channels, local finding keys and limitations](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e06-source-note).
+
+<a id="lls-md-s2e06-01"></a>
+#### `LLS-MD-S2E06-01` — a proposed sister/unit identity meets an existing Liella! purpose
+
+**Class/function:** preparation/hybrid; M2 diagnostic is the retained proposal, with M1 dialogue-context a serious narrower alternative. Refusal occurs in conversation, not through a proved musical conversion. [D6-E02; F01/16/17.]
+
+**Scope and agency:** present E26–65 follows recap E1–25. Kinako's magazine-like aesthetic comment and the not-sister-group objection E37–38 precede Natsumi's unit-name/this-summer narrowing E41–42. Kinako names plural Liella!-directed purpose; Mei specifies her own intention, qualified at least for me; Shiki locally aligns. Natsumi retreats to one idea and privately complains that separation has not produced expected control. Current design frames F000067/F000072 differ from recap producer/document frames F000045/F000047; no fresh unit agreement is inferred.
+
+**Causal predicate:** junior purpose already existed and constrains Natsumi's proposal. This limits identity capture without reconstructing the omitted E5 consultation, measuring its necessity or pretending the entire arrangement had a pure origin. Mei's condition is not a generalized self-worth/removal rule; Me too does not independently reproduce every condition.
+
+**Result:** a separate training location remains directed toward Liella!; no ranked result, actual new group, performed song or skill parity is established. Preserve commercial questions and actual production labor alongside junior agency.
+
+<a id="lls-md-s2e06-02"></a>
+#### `LLS-MD-S2E06-02` — mediated work changes an assignment; challenge is a separate division
+
+**Class/function:** preparation/evaluation/hybrid. M3 applies to the assignment actually changing; a narrower M2 diagnostic view applies to the subsequent responsibility exchange. [D6-E06; F06/07/17.]
+
+**Scope:** Chisato's post-video judgment E318–323 and call E337–374, followed by concern/challenge E375–425. Original approximate windows remain retrieval labels, not newly calibrated sound or gesture boundaries.
+
+**Assignment:** Chisato’s video-based judgment, difficulty/pressure and promised choreography remain distinct from the phrase-level assurance. Early R03 reports a phrase-level handoff: Chisato gives the summer-effort conditional, then Kanon supplies the festival-deadline assurance and 私はそう思う. E349/E350 are co-timed with blank raw Names and the same yellow markup; those written features establish neither an owner nor a speaker change at the caption boundary. Use the reported voice/opposed coarse mouth-state evidence, not color or a whole-row attribution. The choreography promise, pressure explanation, video-based confidence and present-difficulty qualification remain Chisato’s. [F06/25; Early R03 phrase map; scoped review AV04.] Shiki’s planning rationale, the competition rationale and one っす-marked undertaking to try (E361–362) before the rebuke retain their Text/existing-report channels outside R03’s clipped tail. Raw Names are blank for the undertaking; the suffix supplies context, not three individually transcribed pledges. No receipt, mastery or optimal calibration is inferred.
+
+**Challenge:** Natsumi first addresses a projected viewing audience at E375–380. Mei objects to how the trainees will look at E382; Natsumi then addresses their stated ambition, responsibility and what filming suggested at E390–410, before announcing resumption at E412. Recording status and the precise audience of every intervening clause remain open. She explicitly calls what she has recognized wonderful (E407–408), then says effort might bring the goal within reach (E409). Her next thought about having such a dream trails off at E410, co-timed with the E411 reaction; its precise completion remains open. Mei's looking-slack account differs from Natsumi's actual-slacking accusation. Kinako's subsequent thanks is specific uptake; it does not prove all juniors had decided to quit or necessarily recommitted because of the rebuke. Encouragement, projection, concern and pressure can coexist.
+
+Early R03 reports warm accompaniment already present across its crop and a phone-speaker quality during the choreography promise. These are local attributed auditory observations, not a calibrated sound-source or whole-call measurement. The promise precedes pressure, video judgment, present difficulty and the phrase-level assurance.
+
+**Formal/dramatic limit:** the video influences a consequential judgment, but no independent readiness test, actual task receipt, mastery or optimal calibration is certified. An edited sample can inform action without becoming objective proof. Shared performance later demonstrates participation, not equality of skill. Keep practice media’s anxiety/manipulation and useful-information possibilities together; no moral property attaches permanently to mediation itself.
+
+<a id="lls-md-s2e06-03"></a>
+#### `LLS-MD-S2E06-03` — reciprocal account and practical trying, with M2/M3 dissent retained
+
+**Class/function:** rehearsal/demonstration/hybrid. Narrow M2 teaching/trying and relational M3 across the whole event remain live; diegetic position alone settles neither significance nor causal role. [D6-E08; F13–15.]
+
+**Scope:** include bear approach/reveal/partial-overhearing context E444–475, video-appearance prelude E477, invitation to try school-idol activity E481 at 16:31.00, ninth-member wording E483–484 beginning at 16:36.78, initial shared-pursuit condition E487–488 at 16:46.75, restatement E491–492 at 16:53.36 and explicit refusal E493 at 16:58.10, through E545/festival transition. The initial condition at 16:46.75 and restatement at 16:53.36 follow the earlier invitation to try; neither is its first onset. Typed retrieval coordinates are not certified AV synchronization.
+
+**Verbal agency:** Natsumi deflects, refuses and contrasts herself with people allowed to dream. Kanon supplies failed music-course aspiration and credits Keke and others with teaching mutual help. Pursuing together is not a guarantee that every ambition succeeds. The source does not announce that speech failed. Kanon’s father-related errand, father-linked costume, wish to bring refreshments for everyone and concern for Natsumi remain distinct. She asks Natsumi to keep the visit from the others in Tokyo; the group in Tokyo is not the addressee of that request.
+
+**Practical form:** separate forest clasp F1012/1014, modeled projected palm/raised hands F1065/1066 and later offered palm/gap F1110 with contact F1111/1121. Existing Gemini reports enrich being led, imitation, wobble/laughter and later initiative, with no new hearing by this editor. The G late F1105 anchor needs a namespace join before exact substitution; the earlier Japanese/English Gemini reports also compressed score/gesture order differently. Middle R06 reports piano during walking/shared pursuit; the later retained F1012/F1014 samples place the forest clasp after that onset; exact score/contact joins remain open. On the source/caption navigation clocks, R06 ends during the shared-pursuit restatement and before the explicit-refusal cue; the later refusal is not freshly covered. No gesture dates enrollment or first private commitment. Earlier camp exercise-like poses and attributed line participation prevent a categorical first-bodily-involvement claim for this lesson.
+
+The teaching exchange is concrete: Natsumi asks …なんで？, Kanon answers いいから, and じゃあ 次 introduces another example (E519–523). Questioning, instruction and another attempt support M2 teaching/trying. The broader reciprocal encounter supports the relational M3 alternative without a completed routine or achieved synchrony.
+
+**Live ideal:** Kanon proposes member coordination, supporters moving with them and a whole stage becoming one as最高の瞬間 and私たちの夢. Her pleasure question suggests rather than reports Natsumi's feeling. Dark beds versus luminous flowers/particles can support symbolic expansion; scenic, shared/individual fantasy and audience-analogy alternatives remain. Exact band count/cut/member-color mapping is not equally established across reports.
+
+**Music and causality:** Gemini reports a quiet invitation, delayed score entry and expansion toward laughter/whiteout. These are useful attributed formal observations. Narrow instruction/trying may diagnose a possibility; the extended relational event may also enact or transform participation. Do not force music into accompaniment only, or make a mixed-track peak prove completed psychological conversion. Precise onset, key, peak and private decisive instant remain unpromoted/pending.
+
+<a id="lls-md-s2e06-04"></a>
+#### `LLS-MD-S2E06-04` — recognition, nine-person live and tentative personal discovery
+
+**Class/function:** backstage ritual/recognition, formal live and aftermath are distinct subdivisions. M3 joint performance is retained; narrower M2 diagnostic interpretation of a song/response remains. The backstage count occurs among peers, not as an observed public admission procedure. [D6-E09/10; F18–21.]
+
+**Recognition:** A reassurance names Natsumi as already Liella!, but its owner remains OPEN. Frozen native/contextual and final G evidence favors Chisato; Late R07 favors a Kanon-like orange-haired voice at medium-high confidence while expressly retaining a silver-haired alternative and no lip sync. Do not choose by vote, publication or recency, or infer a Chisato-specific contract/organizational decision or Kanon-specific rule from the line. Its immediate addressee also remains open. [F18; Late R07 L30; scoped review AV08.] Late R07 specifically supports the Kinako question → Mei camp-practice evidence → Shiki enthusiasm allocation through reported voices and sampled mouth context. These remain attributed hearing rather than newly supplied raw Text labels or native lip sync. Shiki’s right hand on Natsumi’s left shoulder/back and Mei’s hand/wrist connection directed toward the circle are reported sampled states; continuous pushing/guiding and rig transfer are not verified. Enthusiasm is not skill rank or a universal price of belonging. [F19/25; Late R07 L32–43.] Late R07 reports warm support fading for an unaccompanied count and solo lead, then an electronic beat entering before the group call and coarse presentation change. Nine sequential calls are heard. Keke and Mei are absent from the sampled individual views; the intervening cuts remain unverified. Explicit written named counts and co-timed/ruby distinctions therefore remain separate from a complete auditory digit-to-face, F0 or exact 8.4-second map. [F20/25; scoped review AV08.] Preserve explicit written Sumire 3/Ren 5/Kinako 6/Mei 7/Shiki 8/Natsumi 9, unlabelled 1/2/4, ruby and co-timed 8/9.
+
+**Song witnesses:** E586–588 is music-caption lead-in, not first lyric. E589/L607 at 20:34.98 is the first written lyric; E623/L641 ends 21:42.21. The typed field divides into lead-in; acrobatics/possibility/summer/showtime; outward dance/clap/play/answer invitations; recurring co-timedヘブン around title-bearing E614; and alternating vocables. These written divisions are not certified downbeats, singer counts or musical sections. The frozen picture-order map likewise does not allocate a lyric to a face.
+
+**Existing heard/form contribution:** the historical Gemini Music/Voice/Sound reports describe a processed/instrumental opening, a three-junior relay, senior relay, Natsumi-led passage and ensemble refrain/chant. Vocal layering toward the latter part of the featured passage remains uncertain. Music gives more detailed solo/duo subdivisions than the other reports, which do not independently isolate every layer. Preserve those explicit limitations rather than repeat the whole event merely to confirm broad agreement. Exact voices, featured camera subject, lyric person and credited performer remain distinct.
+
+**Picture progression:** the music specialist’s existing-context refinement separates picture order from sung allocation. OV40–41 repeatedly foregrounds Natsumi; OV42–43 gives the three trainees and several seniors distinct views; OV44–45 alternates individual gestures and large-set views; OV46–47 brings Natsumi forward again before the exterior. This sampled focal map does not synchronize a face to a lyric or isolate a voice. [F21; CG31–32; music refinement C10–12.]
+
+**Exit:** Late R08 local 00:00–00:09 reports the closing call, stop, glint-like effect and quieter aftermath with a breath. This new bookend complements the historical internal-form account and the sampled picture sequence; it is not a new inspection of the full festival middle.
+
+**Presentation:** nine are depicted performing and Natsumi is repeatedly featured. A stylized starry/floating/large-object live follows bright backstage and precedes dusk-uniform aftermath. Reported lack of foregrounded crowd/applause does not mean the in-world festival was empty. MV convention and thematic collective experience can coexist without a verified production-resource or directorial-intent diagnosis.
+
+**Aftermath and causal argument:** E624 at 21:45.72 is aftermath; first question E625 is 21:50.52. Partial reply and a five-senior response precede positive assessment and tentative discovery. Kanon's highest-moment/our-dream ideal contrasts with Natsumi's highest-experience/possible-my-dream report. Camp work, invitation, trial, welcome, practice, live and the question can all contribute. Participation before settled desire is a credible epistemic reading, not proof of a necessary sole cause, permanent vocation or completed internal conversion before the live.
+
+**Prior public-performance consequence:** In E5, a school performance by the existing eight was still prospective. E6 depicts nine performing at a non-ranked school festival. The earlier eight-person public performance and competitive mastery remain unestablished. The present nine-person act is the strongest local M3 predicate, independent of a skill-parity or permanent-center claim.
+
+**Social and material result:** the ninth count and joint act establish social/diegetic incorporation beyond a mere symbol. They do not prove school registration, skill parity, a permanent center, exact audience response or member song/design/choreography authorship. E5 stated that remuneration was waived and video income assigned to the company under a production-expense rationale. Kanon assents because earning revenue is outside the purpose of Liella!’s activity. The limited defined-work rights fragments and her assent remain distinct from complete understanding, particular capture permissions, verified accounts or receipts, net proceeds and later terms. E6 welcome settles none of them. No particular unauthorized act is adjudicated.
+
+#### Expanded screened contexts — preserve the full field without allocating new IDs
+
+| Working context | Substantive content | Significance/limit |
+|---|---|---|
+|D6-E01 recap|E1–25 and antecedent producer/document imagery|M1 recap; no fresh contract or current membership from recap.|
+|D6-E02 present proposal|Existing 01 above|M2 diagnostic/M1 dialogue-context rival.|
+|D6-E03 complete OP|WE WILL!!;E66–69 approach,E70 first written lyric 01:49.09 through E109,E110–111 return; pictured nine/spectators/sign|M1 thematic/presentation preferred; G M0 and M2 diagnostic ensemble rivals retained. Full nine-division heard form supplied by Early R01 at coarse scope; OP nine do not rewrite starting membership.|
+|D6-E04 benchmark encounter|Kinako's earlier-stage benchmark; G identifies image/song asStarlight Prologue|M2 encounter/M1 mention rival. Early R02 reports audible female-vocal pop, but title, device-versus-general/mixed source and exact end remain OPEN; old 37 s/title claim is not promoted.|
+|D6-E05 editorial/mediated work|50 views/3,657 subscribers, provocative alternatives, normal practice item 30,127 views; other advertised medley remains a listing|M2 work, M3 only for linked actual assignment change. Counts are not payout; circulation not exact click or ethical conversion.|
+|D6-E06 assignment/challenge|Existing 02 above|M3 changed assignment and M2 challenge subdivision; no required recommitment or parity.|
+| D6-E07 preparation/camp participation | Earlier E209 practice invitation/E210–211 notation/E212 welcome, distinct from post-rebuke E413–416. Exercise-like endpoints, attributed line/running and vessel offer remain separate witnesses. R04 local 00:00–00:08 adds the four-person running composition and lively underscore resolving through a softer plucked phrase into the bath setting. | M2 diagnostic participation; notation does not identify a score, a phone does not establish active REC, and the sequence does not prove intrinsic sustained rehearsal. |
+|D6-E08 full night|Existing 03 above|M2 instruction/trying versus relational M3; keep three gestures and rival presentation readings.|
+|D6-E09 backstage|Existing 04 recognition/count division|M2 ritual/M3 social recognition facet; no public count or commercial settlement.|
+|D6-E10 festival/aftermath|Existing 04 live/response divisions|M3 joint act/M2 diagnostic rival; shared live does not prove parity or sole cause.|
+|D6-E11 complete ED|Portraits, mirrors/dressing/everyday tableaux precede dessert relay;E631–670|G M0/M2 versus M1 portrait/optionalM2 reciprocity. Complete six-division heard form and qualitative staged bridge supplied by Late R08; exact onset/layer/mix identity remains unpromoted.|
+| D6-E12 imagined takeover | Sumire’s hypothetical E296–305 within the senior conversation includes written 歓声と拍手 at E299. | M1 fantasy/M2 representational subdivision: Sumire imagines an applauding audience and a demotion. No in-world reassignment or added live follows. |
+
+The eyecatch remains a reported M0 transition. Middle R04 reports montage music resolving/fading before the first bath dialogue, leaving fire, night air and water under temperature care and thanks. R05 reports departure quiet, rustling, then discernible suspense music before the bear reveal, followed by shock/comic panic and a drop for the reveal. These newly inspected edges reject unqualified no-score-through-reveal language; the middle confession retains existing attributed coverage. No 65.4/77–78 second absence census, subthreshold-zero claim or exact onset is promoted. [F10/13; Middle R04–05; scoped review AV06.] Middle R06 reports the direct invitation without discernible music, followed by faint piano around the shared-dream continuation/walking, string-like growth and a fuller phrase. Music therefore already enters before the later forest clasp; it does not begin only after the hand/tree action. The 16:31 invitation remains distinct from the later conditional. The newly supplied clip is an onset flank, not a fresh whole-night audit. [F14/15; Middle R06; scoped review AV07.] Early R02 reports an initial light comic underscore, then a brighter female-vocal pop layer as Natsumi presents the stage image, a perceived withdrawal while the laptop remains open, and slower introspective score before and through lid closure. The lid therefore does not cut the song. Natsumi says she is considering using the material for production (E251), while Kinako uses the seniors’ stage as a benchmark. Starlight Prologue remains the historical Gemini identification by image and claimed melody/frontier memory; the new hearing does not independently confirm the title. Device playback, general score and a screen-motivated mix remain OPEN alternatives, including a muted device with audible program music. The old 08:27.5 end and new rough 08:20–21 estimate remain separate attributed reports. Only the coarse order is retained, with no exact 37-second duration, precise gap or sole ethical cause. [F04/05; CG11–12; Early R02; AV03.] Other unpromoted fine spotting claims, including initial/Tokyo scoring precision, are not silently harmonized or made load-bearing.
+
+#### OP, ED, lyric person and documentary credits
+
+Prefer M1 thematic/presentation treatment for the OP’s expanded ensemble, collective address and response model outside story chronology. Retain G’s M0 convention and M2 diagnostic-ensemble reading as argued alternatives; neither paratext nor absence of a local membership change fixes significance automatically. Early R01 supplies the full heard form below, with crowded syllables and individual/solo/duo counts unverified.
+
+Late R08 reports a staged keyboard/bell-like opening → rhythmic/soft support → fuller pop introduction beneath the aftermath, continuing into ED vocal entry. Its complete heard form comprises opening color relay; further exchanges joining multiple voices; shorter exchanges/collective build; sustained collective refrain across dessert pairs; continued refrain across brick-wall pairs/sofa trios; and final vocal release/resolving decay. Picture focus, lyric person, credited performers and heard voices remain separate. Exact first onset, isolated layer count/instrument lineup,17.6 versus 18.4 seconds, identical E5 asset, exact chorus population and microscopic post-crop tail remain unpromoted. [F23/24; Late R08; scoped review AV10.]
+
+ED opening E631先に, internal E638先で僕は and credited title 追いかける夢の先で are separate witnesses. The insert's possibility/celebration lyrics can counterpoint Natsumi's failed-dream account without becoming literal autobiography or proof of in-story authorship. Exact credit 澁谷かのん differs from normalized 渋谷 search spelling. OP/ED/insert makers, nine CVs,弦編曲/string arrangement, mother/goat voices and location cooperation remain documentary credits, not heard instrument/allocation evidence. Insert-credit overlay is not a replay of the song. [F21–24.]
+
+The frozen credit readings retain their exact documentary fields. OP/ED makers are reported P/M native-credit readings; C personally read insert F1414. This editor has not independently reread pixels.
+
+| Work | Credited makers | Song credit / native anchors |
+|---|---|---|
+|WE WILL!!|作詞宮嶋淳子; 作曲Motokiyo; 編曲山下洋介|Liella!; F000195|
+|追いかける夢の先で|作詞畑 亜貴; 作曲石黒 剛／常楽寺 澪; 編曲久保田真悟（Jazzin’park）; 弦編曲兼松 衆|Liella!; F001411–1412|
+|ビタミンSUMMER！|作詞宮嶋淳子; 作曲・編曲ヒゲドライバー|Liella!; F001414–1417|
+
+| Documentary character | CV |
+|---|---|
+|澁谷かのん|伊達さゆり|
+|唐 可可|Liyuu|
+|嵐 千砂都|岬なこ|
+|平安名すみれ|ペイトン尚未|
+|葉月 恋|青山なぎさ|
+|桜小路きな子|鈴原希実|
+|米女メイ|薮島朱音|
+|若菜四季|大熊和奏|
+|鬼塚夏美|絵森彩|
+
+<a id="s2e06-claim-transition-audit"></a>
+#### Prior-claim transitions and all eight counterreadings
+
+Preserve junior agency without pure-origin or total-control simplification; media can inform an actual task without proving optimal calibration; failed-aspiration testimony does not establish immutable incapacity; practical trial extends verbal reciprocity without certifying exact synchrony. Nine perform before possible dream, without a sole-cause or administrative-settlement inference.
+
+Keep the original eight counterreadings: no proved secret prior aspirant; money mattered and is not only defense; separation's value remains mixed; refusal does not erase steering; harder task is not equality; rebuke is not moral proof; Kanon's current insight does not verify earlier foresight or erase commercial risk; membership is materially social/performed beyond a symbol but distinct from registration/settlement. The positive act does not certify a complete constitution of equal authority. [F01/03/04/06/07/10/11/13–15/18–21/26/33.]
+
+Whether surpassing the earlier stage might later become a minimum price of legitimacy remains an open prospective question. Contrary evidence matters: Kinako chooses the comparative benchmark and names the higher hurdle herself; Mei limits the condition to her own intention; the group welcomes Natsumi before she can name a personal dream. Future competitive use is untested. Kinako’s agency in asking to restore a difficult aim is already present at S2E02 L60, and Kanon offers practical rehearsal access at S2E01 L34. E6 develops these capacities; it does not originate either one.
+
+#### Historical numbers and remaining evidence
+
+All nine original mixed-track medians remain historically attributed at their original windows:−28.43 responsibility 768.25–796.01;−57.74 reported 3.70-second caption gap;−34.76 disclosure 887.80–900.95;−30.66 complementarity 1032.45–1057.87;−46.55 reported 5.97 transition;−35.34 lesson 1063.84–1123.63;−30.50 membership-to-launch 1178.33–1216.70;−25.37 final-line window;−24.82 first roughly 6 ED seconds. No reproduced calculation or isolated voice is claimed. The 3.70 shared-caption gap is not silence; the 5.97 interval contains co-timedあ…/来て！. Gemini’s additional numbers remain attributed, not new precision acceptance.
+
+Current scoped inspection addresses the full OP/ED form, laptop audible layer/order, phrase-level summer handoff, bath edges, early-night onset and backstage count/launch properties as described. Backstage reassurance ownership remains materially OPEN; laptop title/source/end, fine joins, voice population, tiny tail and numerical precision remain qualified. AV02/05/09 use adequate limited existing observations, with only festival bookends newly inspected. AV11 promotion remains inactive. The amended prose completed its required critical readback and root analytical acceptance at the 2026-12-08 integration checkpoint; publication and CI remained separate pending duties at that checkpoint.
+
+---
+
+<a id="s2e06-op"></a>
+#### Complete OP heard form — Early R01, nine descriptive divisions
+
+The clip includes lead-in before the theme and return to dialogue after it. Approximate local R01 spans below have about 1 second uncertainty; they are not measured bar boundaries, exact singer counts or native dance/lip sync. The observer reports a thinner featured relay contrasting with layered group refrains; credits, camera focus, lyric person and audible line allocation stay separate. Collective challenge, repeated invitation and shared aspiration can support M1 presentation; M2 ensemble-model and G M0 convention remain alternatives.
+
+| R01 local span | Reported auditory organization | Coarse picture/address relation |
+|---|---|---|
+|~04–15 s|Full-band opening hook, layered female voices|Stairs/opening space/ensemble; collective僕ら challenge, not current-story nine admission.|
+|~15–25 s|Instrumental riff and three repeated calls|Ensemble/brief portraits; repeatedもっと does not establish three distinct singers.|
+|~26–37 s|Lighter featured/small-group relay|Frequent member focus changes are not an isolated solo/duo map.|
+|~38–42 s|Continued featured relay with changed voice color|Laughing together/unknown world invitations; visual close-ups remain separate.|
+|~43–53 s|Held buildup, growing voices, accelerating fill and start-break|Preparation/challenge; no exact beat-to-shot certification.|
+|~54–61 s|Rising, thicker collective ramp|Small groups expand toward ensemble.|
+|~62–64 s|Brief instrumental entry/fill|No vocal allocation inferred from featured face.|
+|~65–88 s|Layered main refrain and closing English hook|Collective belief/possibility; crowded syllables and exact population unresolved.|
+|~89–93 s|Instrumental cadence/decay|Ensemble ending; return begins~94 with door/greeting and room sound.|
+
+The source hearing confirms a performed theme with internal contrasts; it does not independently confirm every copied lyric syllable. The first written lyric remains E70 at 01:49.09, approach E66–69 and returned dialogue E110–111 their own Text witnesses.
+
+
+<a id="s2e06-ed"></a>
+#### Complete ED heard form — Late R08, six descriptive divisions
+
+The quiet aftermath precedes keyboard/bell-like entry near local 10, added pulse/support near 16–17 and fuller pop texture near 21, continuing into vocals near 28. These are coarse heard stages, not a newly measured 17.6/18.4 seconds, exactly three isolated instrumental stems or an identical E5 asset.
+
+| R08 local span | Reported auditory organization | Picture/voice/person distinction |
+|---|---|---|
+|~28–45 s|Opening solo/small-group color relay|Mirrors/dressing figures; paired pictures do not determine solo/duo boundary.|
+|~46–63 s|Further color exchanges join multiple voices|Blue/red pair, blonde and Natsumi portraits, then abstract knees/hands under heard group join.|
+|~64–76 s|Short relay/exchanges grow into collective build|Fast portraits do not establish a one-face/one-line map.|
+|~77–94 s|Sustained collective refrain, fuller accompaniment|Dessert-pair focus changes while group voices continue.|
+|~95–109 s|Collective refrain continues toward closing proposition|Brick-wall pairs/sofa trios also change independently of solo allocation.|
+|~110–115 s|Collective final phrase, vocal release, resolving decay|Final ensemble/production card; voice releases before file edge, not a materially cut sung phrase.|
+
+Opening先に, later先で僕は and collective invitations are distinct from credited title先で; no lyric is automatically Natsumi’s private confession or in-story authorship. Nine credited CVs are not nine isolated/equally mixed audible voices. The observer reports materially complete phrase/decay in the crop; microscopic post-crop residue remains unknown without requiring preview extension. M1 portrait/conventional ending and optional M2 reciprocal/integration reading remain supported alternatives, alongside G’s M0/M2 classification.
+
+<a id="s2e06-open-questions"></a>
+#### S2E06 open consequences and final review gate
+
+A reassurance names Natsumi as already Liella!, but its owner remains OPEN. Frozen native/contextual and final G evidence favors Chisato; Late R07 favors a Kanon-like orange-haired voice at medium-high confidence while expressly retaining a silver-haired alternative and no lip sync. Do not choose by vote, publication or recency, or infer a Chisato-specific contract/organizational decision or Kanon-specific rule from the line. Its immediate addressee also remains open. [F18; Late R07 L30; scoped review AV08.]
+
+Early R02 reports an initial light comic underscore, then a brighter female-vocal pop layer as Natsumi presents the stage image, a perceived withdrawal while the laptop remains open, and slower introspective score before and through lid closure. The lid therefore does not cut the song. Natsumi says she is considering using the material for production (E251), while Kinako uses the seniors’ stage as a benchmark. Starlight Prologue remains the historical Gemini identification by image and claimed melody/frontier memory; the new hearing does not independently confirm the title. Device playback, general score and a screen-motivated mix remain OPEN alternatives, including a muted device with audible program music. The old 08:27.5 end and new rough 08:20–21 estimate remain separate attributed reports. Only the coarse order is retained, with no exact 37-second duration, precise gap or sole ethical cause. [F04/05; CG11–12; Early R02; AV03.]
+
+Retain three gesture states without exact initiation/G-F1105 substitution; exact singer population, fine sync, next-sample tail and unpromoted numbers remain bounded. These retained limits do not negate the bounded qualitative findings. The amended prose is analytically accepted at the 2026-12-08 integration checkpoint; publication and CI are recorded separately.
+
+<a id="s2e06-backfill-synthesis"></a>
+#### S2E06 compact musical synthesis
+
+Existing junior purpose constrains an interested frame; viewed work changes a task before certainty about mastery. Natsumi can press another’s aspiration while denying herself one. Reciprocal account and practical trying remain cumulative with welcome and a depicted nine-person live, followed by tentative personal discovery. Musical forms can diagnose, model, accompany or enact participation at different event scopes; their significance is not settled by diegetic status or a maximum mixed-track number. The unowned reassurance and unsettled commercial terms limit what this positive endpoint proves.
+
+
+<a id="s2e07-current-gpt-audit-reconciliation"></a>
+
+### S2E07 — creative responsibility, musical attention and renewed engagement
+
+**Ren’s composing assignment survives an episode in which composing is difficult.** Chisato recommends Kanon for words and Ren for music. Kanon asks where the newcomers fit. Ren prepares the piano and later tells Mei that the harder she thinks about having to write, the more games come to mind. By the end, a lyricist’s byline, Ren’s likely appraisal and music presented from the perspective of her home piano bring her back into contact with the work. The episode gives that engagement an audible continuation into the ending theme. It leaves the preliminary song’s identity, completion and submission open.
+
+**Current classification.** Keep `LLS-MD-S2E07-01` at **M2** for planning, with **M3** applying to the production undertaking established across scenes. Keep `LLS-MD-S2E07-02` at **M2** for the reported block. Revise `LLS-MD-S2E07-03` from historical **M3** to current **M2** for the coda. Add the cold open and first piano-room discovery as M2 events and the later school piano interruption as a distinct M2 occasion linked to `-02`. The OP is M1 as an ensemble introduction and contributes to an M2 comparison of how the episode distributes attention. The coda-to-ED relation warrants **M2 in this episode**. The cooperative game remains M1 in Music, with a state-changing social reading available in the episode account.
+
+#### Volume 02 · Full episode entry
+
+<a id="lls-md-s2e07-04"></a>
+
+##### A. The cold open makes Ren a participant in idol music · M2 · `LLS-MD-S2E07-04`
+
+The first musical question is who is engaging so vigorously with this song. The interface associates `HOT PASSION!!` with Sunny Passion. G reports a selection display, a fast recorded vocal track, game inputs and a player’s effort calls. E0005 names Ren for 「まいりますよ！」 before the picture gives the viewer the same information. During the playable stretch the calls and inputs continue alongside the singing. Ren struggles to keep up, the game ends before the displayed track runs its course, and the sound foreground changes to her breathing. The headset, brightly lit room, green sofa and strawberry furnishings locate that exertion in Ren’s ordinary domestic life. [E0001–0028/L19–46; OV001–002; D01/NS0033 at 58.975 s, NS0035 at 61.749 s; G122–127, 195–196, 218–225, 321]
+
+The song gives Ren something to *do*. Its progress organizes her anticipation, effort and failure before she has to explain her pleasure to anyone. She is the represented player and listener. Her spoken calls belong to the play session. Sunny Passion is the displayed recording attribution. The episode supplies no individual recorded-vocal allocation here. The UI’s `128 BPM` is a displayed property and G’s `130.4 BPM` is an estimate on another route. Neither is needed to establish game-motivated playback. Exact input-to-beat synchrony, an exclusive listener census, the extra lyric G tentatively hears under Ren, and a diagnosis of compulsion from her breath remain unclaimed. The later acknowledgment of lost sleep has its own evidence. There is a mediated idol recording here even though S2E07 contains no new in-story Liella! stage live.
+
+<a id="lls-md-s2e07-05"></a>
+
+##### B. 「WE WILL!!」 gives the ensemble several ways to occupy the foreground · `LLS-MD-S2E07-05`
+
+**M1 as opening presentation; M2 as formal evidence in the OP–story–ED comparison.** The OP follows a solitary player’s breathing with a collective vocal entrance. The native card reads 「WE WILL!!」, 歌 Liella!, with nine character/CV pairs, lyrics by 宮嶋淳子, composition by Motokiyo and arrangement by 山下洋介. The written opening uses 「僕ら」. The performance repeatedly changes the density of the vocal foreground while the pictures alternate among individuals, small groups and the nine. It addresses the program audience. No fictional occasion at which the members listen to this OP or choose its line distribution is established. [E0029–0068/L47–86; NS0887 at 127.711 s, OV006 p10; G126–128, 197, 225; Early N01 first log B1 and focused return B–D]
+
+| N01 approximate local seconds, from source 63.9 s | Audible form and picture |
+|---|---|
+| 0–11 | A short band pickup opens into thick female ensemble singing. Uniformed legs, three backs on the stairs, white light and a single costumed Kanon precede the nine-person plaza line. The ensemble is already audible through those narrower views. |
+| 11–21 | A driving instrumental riff gives way to three rising 「もっと」 calls. The title, plaza formation, Chisato close-up and four-member sign insert share this passage. A close-up during the third call gives no solo assignment. |
+| 22–38 | The groove lightens. Thinner featured voices change timbre across phrases and portraits. Around **32–33** there is a brief thickening toward unison over the line of nine and classroom insert, then a return to lighter and firmer featured sounds. The first log already heard slight thickening on 「燃やすんだ」. The focused return locates it more clearly within the longer, comparatively thin passage. |
+| 39–49 | Held accompaniment and a thinner foreground give way to accelerating snare and thickening voices, landing on the 「スタート」 accent. Pictures move through paired focus, Ren’s close-up, a uniform insert, group formation and a duo. E0048/L66 reads 「準備はいいかな」. |
+| 50–57 | A full vocal rise carries across rapid trios and pairs before the wide plaza view. The music gathers voices before the picture gathers the nine. |
+| 58–60 | A short instrumental launch carries the nine-person line and a focused view of Kanon. |
+| 61–84 | A dense layered refrain spans doves, group dance, the singing credit, joined hands, small groups, a quiet-looking uniformed Kanon and the gathered line. An individual can hold the image while the collective remains audible. |
+| 85–89 | The voices yield to a band flourish, resolving chord and cymbal decay. Kanon’s slightly parted lips occur within this instrumental ending. The picture opens out to the group pose. |
+| 90–92 | A new bright sting and multi-voice past-episode call accompany camp pictures. Natsumi’s first-person recap follows as a different narrative voice. |
+
+This variation matters to the later question of creative authority. The OP can present nine as a performing body while giving particular voices or faces temporary prominence. The rooftop conversation then asks which members will do particular work. The OP supplies an audible and visible comparison for the viewer. It supplies no evidence of a member vote, equal writing experience or a named singer for each face. Its familiar ensemble-opening construction is a sufficient account of its production form. Its placement between Ren’s solitary game and the story of the expanded group gives that form a local use.
+
+##### C. Recap, café and unnamed humming · M0/M1
+
+G reports swing-like support for the recap, lighter comic accompaniment at the café and a stretch of exposed conversation around the competition rules. Natsumi narrates her entry into Liella! in the first person. At the café she explicitly calls school-idol activity her chosen dream and offers money and influencer knowledge. Her concern about spending and the mixed response to her offer remain part of the scene. Eight are present at Kanon’s family café. Chisato introduces Manmaru the owl. Sumire already wears the melon souvenir, Shiki identifies it as a souvenir and Natsumi explains the preference. Keke brings the announcement and complains when others get ahead of it. Ren’s absence from the previous day’s café is reported later. [E0069–0155/L87–173, E0183–0186; D02/NS0139; G128–136, 198–200, 322]
+
+The remote preliminary and free choice of song create the production problem. The previous solo/rap tasks are raised in a question, and the narrowing toward the Tokyo tournament carries a reported qualification. E0094/L112, 3:05.96–3:08.76, captions `(鼻歌)` without identifying the hummer or tune. **Retain the humming as incidental musical activity. Remove “Ren’s baseline” from the Music summary and from `-02`.** A hearing report of clearer rule dialogue also gives no basis for an exact 25.3-second scoreless interval.
+
+<a id="lls-md-s2e07-01"></a>
+
+##### D. `LLS-MD-S2E07-01` · Choosing the writers, preparing an instrument, taking on the work
+
+**Current class:** songwriting and performance preparation. **M2** for deliberation; **M3** for the adopted production undertaking across scenes. The group now has nine members who have performed together. With song choice free, the open question is who will make the material for this entry. [Accepted S2E06 L53–65; E0155–0165/L173–183; D03/NS0210 at 295.295 s for Chisato’s recommendation; NS0212 at 296.000 s during E0159 for Kanon’s question; N02 `[288.03,310.98)`, Early E2–E3; G135–139, 285, 358–359, 408]
+
+1. **Sumire** asks indoors what to do about the song. At outdoor practice, **Chisato** speaks as club president and says she thinks **Kanon** should write the words and **Ren** the music. This is a recommendation with institutional weight.
+2. **Kanon** asks 「せっかく１年生が入ったのに？」 at E0159/L177. N02’s distinct voice, solo shot with gross open-mouth evidence and matching voice in Kanon’s follow-up support this assignment. Keke’s earlier objection concerns her announcement being pre-empted.
+3. **Kinako** cites the first-years’ first Love Live! entry. **Shiki** adds “Me too.” **Natsumi** jokes that their presence itself supplies freshness. **Mei** gives no audible reply to the proposal in this exchange. Kanon concedes the point with a qualification. As her attention shifts to weary-looking Ren, the reported bouncy accompaniment gives way to a low sustained sound. The practical question has shifted from selecting the writers to the condition of one of them.
+4. Later, **Ren** asks about the announcement and **Kanon** says she wants to start making the song. A wooden cover sound, the opening of the fallboard, sheet music and Ren taking her seat give the proposed division of labor a physical consequence. Early heard no piano performance at this preparatory join. **Mei’s** question about whether Ren undertook the composition begins over the room image and leads into the walking first-years. **Natsumi** asks whether it will be all right. **Shiki** reports that Kanon apparently asked repeatedly. **Kinako** is the explicit inline speaker quoting Ren’s reassurance at E0215/L233. Ren’s earlier direct reassurance to Kanon is E0206. [E0206–0217/L224–235; OV015 p19–OV016 p3 for Mei’s question and intervening turns; E0215/L233 at 396.03–398.70 s for Kinako’s quotation; N03 `[378.62,401.71)`, Early E4–E5]
+5. Ren herself asks for help concentrating **until she finishes composing**, and describes the pressure of having to make the song. These later actions establish that the recommendation has become an undertaking. Mei’s 「作曲 引き受けたのか？」 is an inquiry. It neither depicts Ren accepting nor reports that Mei witnessed an acceptance. [E0320–0325/L338–343, E0411–0415/L429–433]
+
+The change of production state is specific enough for M3. Under the free-song-choice condition, the group initially has no named makers for its entry. Organizers permit song choice; the members decide to undertake new writing. Subsequently the pair is proposed, the instrument is prepared and Ren treats composing as her responsibility. No scene dates assent or tests junior writing skill. No junior veto, unanimous agreement, standing senior entitlement or successful delivery follows. Future opportunities for juniors remain a genuine governance question. The question is raised by a member of the proposed writing pair herself.
+
+<a id="lls-md-s2e07-06"></a>
+
+##### E. First school piano occasion · Mei hears two passages, then discovers a game · M2 · `LLS-MD-S2E07-06`
+
+A concerned-sounding piano/string-like score has already connected the practice area, courtyard and chairwoman’s office in G’s account. Ren’s muttered game tactics give the viewer information that the worried students lack. Their concern nevertheless has an object. The chairwoman recalls advising Ren to recruit a secretary and treasurer. The school calendar includes a chorus competition and autumn concert among other duties. It supplies neither Ren’s hours nor an additional performed number. [E0166–0206; NS0241, NS0426; G137–139, 201, 323]
+
+Mei returns for her notebook. N04 opens with it already in her possession. What follows changes her attention and ultimately makes her privy to Ren’s gaming. The key dramatic device is that the viewer hears an apparent musical activity before seeing what Ren’s hands are doing. [E0218–0261/L236–279, particularly E0221/L239 and E0223/L241, with E0222 co-timed; D04/NS0270, OV016 p9; N04 `[407.11,440.81)`, Middle M1; G141–143, 202–204, 305–306, 324, 445]
+
+| N04 approximate local seconds | Development, listener and source |
+|---|---|
+| 0–10 | Mei pauses with the notebook. A gentle, distant, reverberant piano phrase is heard around 2–8/9. It recedes, leaving quiet air and faint birds. The source space is outside the picture. |
+| 11–16 | At the `音楽室` sign and closed doors, a different, brisker piano passage sounds closer and drier. Footsteps accompany Mei’s approach. The passage stops as she attends to the room. |
+| 16–24 | Mei peers in. Ren is seated at the open grand with an open music book. The sounding passages have ended and the keyboard and hands are concealed. Ren’s effort sounds and request for another try lead to an electronic start sound. Mei recognizes Ren. |
+| 24–33 | Door sound and opened-door framing accompany the game audio becoming clearer. Electronic effects, Ren’s comments and a descending loss sound culminate in the horizontal phone showing `GAME OVER` above the keys. |
+
+The second passage has **positive spatial and personal association with Ren at the school piano**. The approach to the marked room, the stop, the seated figure and Mei’s recognition all bear on it. The first passage’s origin is less determinate. Playback, another source and different sources for the two portions remain possibilities created by the framing, without equivalent affirmative evidence. The phone, pictured result and change of perspective provide stronger source identification for the electronic passage. No key contact during either sounding piano passage, shared tune, original composition or deliberate musical disguise is established.
+
+Mei’s new knowledge has a consequence. Ren offers to arrange a photograph with Sunny Passion, then takes Mei’s objection as a request for carbonara bread. G reports agitated delivery turning businesslike. Mei stops her and wants an explanation. The offer makes Mei’s interest in idols relevant a second time. No photograph, bread transaction or purchase of silence occurs in the represented exchange.
+
+##### F. Household games, projected judgment and the key · M0/M1 musical support
+
+Ren enjoys showing the collection, and Mei enjoys trying it. The marked fast-forward sound and G’s reported rapid game sounds compress the increasing scale of the hobby. Ren recounts playing at Keke’s. Saya encourages recreation with qualifications and reports a reparative rationale for the father’s gifts. The household affords Ren pleasure and hospitality as well as opportunities to lose sleep. The proposed playback-speed multiplier and exact channel floor add nothing material to that reading. [E0265–0317/L283–335, particularly E0279–0281; D05/NS0335; G143–145, 204–206]
+
+Ren asks **Mei** to keep the key at E0320, **before** Mei suggests Kanon at E0326–0327. Ren expects distance from the games to help her concentrate until the composition is finished. She also believes that as president she must be someone who holds the school together. In her projection, Kanon, Keke, Sumire and Chisato judge her. G reports distorted heavy music and low, altered deliveries. Mei’s doubt about the imagined Chisato helps mark the difference between Ren’s fear and those classmates’ actual standards. Ren’s bargaining for more play time keeps enjoyment and practical self-regulation in view. The key offer, Mei’s assent and later custody support the arrangement. Its initial cause is situated in Mei’s discovery. [E0320–0355/L338–373; D06/NS0399; G145, 206, 260–262]
+
+<a id="lls-md-s2e07-02"></a>
+
+##### G. `LLS-MD-S2E07-02` · Ren’s account of the composing block · M2
+
+**Current class:** songwriting difficulty reported by the assigned composer. Here the question is what Ren says happens when she tries to direct her attention to the task, and what help Mei can offer. [E0411–0424/L429–442; N05 `[771.28,804.81)`, Middle M2–M5; G149; old Music row 268]
+
+- Mei asks whether she cannot do it. Ren assents and describes a proportional relation: the more she thinks she must make the song, the more games cross her mind. Mei assesses the problem as more serious than she expected, then says everyone has times like that. Ren regards the situation as impermissible.
+- Mei says she sometimes **wants** to watch school-idol footage while studying for tests. She supplies a comparable experience across a different obligation and a different distraction. The scene depicts neither video playback nor a remedy Mei has tested. Her averted gaze and folded arms give the disclosure a particular delivery while leaving the reason for her posture open.
+- Ren leans toward Mei and asks how she handles it. The held hands are visible. Middle reports warm, light instrumental underscore already present at entry and continuing beneath the conversation, with fuller string-like sound near Ren’s plea. Movement sound, bush rustling and brief unassigned reactions bring five watchers into view. The warmth and swell can serve both Ren’s earnest appeal and the watchers’ romantic interpretation of the contact. How much of the explanation they heard remains unknown.
+
+**Reject `silence_or_music_withdrawal` for this entry.** The soundtrack carries the encounter while the dialogue describes difficulty producing a song. Ren has a real assignment, acknowledges lost sleep elsewhere and fears judgment. Those circumstances make pressure and shame credible contributors. Her direct evidence here is the effort to concentrate and the intrusion of thoughts of games. The scene supplies no measure of lost expertise, sole psychological cause or permanent inability.
+
+The actual contact has a clear guidance-seeking purpose in the composing conversation. D07 is a **PHOTO** preview. Natsumi’s publicity pitch and actual unfinished draft follow at E0445–0452, with Shiki’s interception at NS0510. Mei then arrives at E0453. The embellished embrace is a later retelling at E0476–0482, pictured in D08, and contextual Mei protests it. The earlier draft cannot have been prompted by that later story. Across these exchanges, Sumire’s professional warning and objections to intrusion retain their respective occasions. Shiki later offers a drink said to make Mei want to talk, and Mei objects. G reports spy-like and panic accompaniment around the watchers and foregrounded voices as the questioning becomes uncomfortable. G’s reported bubbling, sharp refusal and exhalation support the change of tone. The source shows neither administration of the drink nor completed publication. This sequence is consequential for relationships, with M1 score support. [D07/NS0458, D08/NS0549, NS0510, NS0561; E0430–0499; G149–154, 207–208, 246, 325–326]
+
+<a id="lls-md-s2e07-07"></a>
+
+##### H. Second school piano occasion · The phone, the door and an offer of work · M2 · `LLS-MD-S2E07-07`
+
+After Ren’s account to Mei, the viewer again encounters her at a piano. G reports a brief phrase which breaks off. A purple phone is nearby. Ren thinks about the game, tells herself games are out of bounds, and Kanon enters with 「ゲーム？」. The short sounding passage gives Ren’s account of divided attention a concrete counterpart. It also complicates any reading in which music first becomes possible at the end of the episode. The passage could be an attempt, practice or part of work already in progress. An edit can delimit what the viewer hears. Its notes do not establish a failed original composition, exact cadence, three-second limit on Ren’s ability or private reason for stopping. [E0500–0512/L518–530; NS0584 at 927.510 s; OV031 p19–OV032 p12; G156–159, 209–210, 327]
+
+Kanon has her own reason for visiting. She has noticed council duties and spoken with Chisato, who recognizes her concern and returns words credited to Kanon. Kanon chooses to ask Ren to let her serve as vice president. She asks 「どうかな？」, Ren gives 「あ…」, and the written appointment appears in the ensuing caption gap. Kanon then reports permission already obtained and makes Ren’s willingness the final condition. She asks Ren to teach her the work. This initiative begins before disclosure. Mei later says she heard the exchange. Ren’s later hesitation and thanks have no spoken confession whose suppression could be dated or attributed to the paper. [E0375–0397, E0524–0535/L542–553; NS0606–0608, D09/NS0617; accepted S2E04 D462–463; G148, 158–159, 327]
+
+When Mei presents the key back and advises Ren to speak for herself, G’s listeners differ about the faint score. Some perceived near-absence. A reported re-listening found fine piano-like support, then more apparent string-like sound. Retain both accounts at the transition. Side-channel peaks cannot establish an uninterrupted piano part. The image of Kanon carrying files and Mei’s advice allow practical help and counsel to proceed in parallel. Mei allows possible anger. Her unfinished recollection involving Shiki supplies no completed predicate. Questions about starting rehearsal elsewhere in these scenes belong in the preparation inventory as anticipated activity. [E0453–0457, E0510–0512, E0536–0559; G159, 210, 243–244]
+
+##### I. Disclosure, cooperative play and departure · M1 in Music
+
+Seven members are already helping in the council room before Ren tells the group about gaming. Mei joins the other seven in the clubroom, making eight facing Ren. Ren confirms the games at E0572–0573. Asked about lost sleep, she apologizes at E0576 for keeping quiet. Her earlier explicit assent to that sleep connection was to Mei at E0316–0317. G reports exposed dialogue, a Kanon-like chuckle and wider laughter. Kanon recognizes something unfamiliar in Ren, Chisato expresses pleasure, and Kinako describes **her own** previous sense that Ren belonged to a distant world. Relief, interest and mild reproach have different owners. The lexical and performed contrast with the imagined condemnation, particularly Chisato’s negative and affirmative 「マル」, matters more than a laugher count. [E0560–0601/L578–619; D10/NS0676; G161–167, 211, 260–269]
+
+Kanon turns the proposed “punishment” into playing together, knows the game and says solo play is *said* to be punishing. Keke proposes cooperation and takes support. Natsumi handles smaller enemies. Ren directs the health reduction and calls to **Kanon** to circle behind. Kanon answers. The tactical words heard earlier as solitary muttering now have someone who can act on them. Natsumi, Keke, Ren and Kanon play. Chisato, Sumire, Kinako, Mei and Shiki share the occasion from behind them. Inside that arrangement, **before victory**, Mei thanks Shiki for concerning herself with **Mei**. G reports battle sound becoming less prominent around the thanks, renewed calls, a drawn-out operatic parody, an achievement sound and cheers. Sound makes room for a conversation among the spectators while the players continue their work. [E0596–0657/L614–675; D11/NS0750 at 1238.716 s; G166–170, 212, 269–275, 329]
+
+The game has major social consequences. Musically, its coordinated roles offer an analogy and its soundtrack articulates changes of attention. It is not a Liella! insert performance. The recurring knight links earlier loss to the later achievement. The badge cannot identify a decisive input or certify all trophies. Four players, nine present, eight names on a victory call, a separate six-name cheer and the Chinese-language caption are different counts. Later, 「思わせぶり」, the piggyback departure and the blame joke allow affection, embarrassment and comedy. G reports gate insects and receding company before the quieter lobby. Neither a physiological diagnosis nor a quantified four-stage descent is necessary to hear the change of setting. [E0640–0670; G170–177, 212–213, 308–310]
+
+<a id="lls-md-s2e07-03"></a>
+
+##### J. `LLS-MD-S2E07-03` · At the home piano · Current M2, historical M3
+
+The question at the return home is what Ren can choose for herself and what musical work is available to her. Saya offers to keep the key. Ren declines. Ren says her mother’s school gave wonderful encounters **to her**, and undertakes to make it more wonderful. A photograph at the home piano echoes the purple phone by the **school** piano. The two compositions put meaningful objects beside comparable instruments in different rooms. They cannot document the physical replacement of one object with the other. [E0656–0678/L674–696; NS0584 versus NS0781–0782; G172–181, 213–214, 270–273]
+
+NS0784–0785 show the horizontal 「作詞　澁谷　かの」 with a cropped final stroke consistent with ん. The assignment and byline strongly identify Kanon. NS0786 puts Ren in relation to the sheet and supplies no further legible lyric body. The unlabelled 「フフッ。いい歌。」 at E0678 is **likely Ren’s appraisal**. Her orientation and G’s reported delivery give affirmative grounds for that attribution. The picture does not date the writing, a hand delivery by Kanon, or a complete lyric manuscript. [NS0784–0786, OV042 pp3–5; E0678–0682/L696–700; G178–182, 227–236, 330, 444, 467; O405–407/1017]
+
+G’s wider account gives the ensuing piano a room perspective, then a more muffled presentation in the hall with Saya and Chibi outside the door. The sound broadens into arranged program music over the controllers and the house. This staging supports **a piano presented as sounding in Ren’s room becoming the way into the ED**. The hall view offers a represented listening position. It does not put the entire ED within hearing of the household. N06 starts later, with piano already sounding and Ren’s hands outside the crop. Its evidence strengthens the continuation and leaves G’s earlier room-and-hall observation intact.
+
+The coda brings another person’s credited contribution into Ren’s workspace. She can work individually in a story that has made company and practical help available to her. That is a positive musical outcome. Ren’s refusal of Saya’s offer, the continued presence of the controllers and an audible piano give no test of lasting self-regulation or restored compositional capacity. **Remove the current `musical_demonstration` class:** there is no learner or demonstrated technique. Preserve the historical `composition_songwriting + musical_demonstration + hybrid`, M3 designation in its own record. The supported current entry concerns renewed engagement and transition into program music.
+
+<a id="lls-md-s2e07-08"></a>
+
+##### K. 「追いかける夢の先で」 · An individual lead over pictures of the nine · M2 formal relation · `LLS-MD-S2E07-08`
+
+The coda already asks the viewer to attend to Ren alone at an instrument after a day of shared work and play. The ED extends that relation through an independently legible **Ren singing credit**, a **consistent leading vocal timbre** reported throughout the sung body, words that move from singular uncertainty toward collective invitations, and pictures that keep changing who is visible. This changes how the viewer leaves Ren’s story. It establishes no new fictional performance, audience, submission or act of songwriting. [E0679–0718/L697–736; D12/NS0814, OV043 p18; NS0825–0826, OV044 pp13–14; G180–182, 227–236, 311; Late N06 first log B1–B7 and focused return B–D]
+
+| N06 approximate local seconds, from source 1317.0 s | Audible form and picture |
+|---|---|
+| 0–4 | Piano is already sounding. Ren appears behind the stand, then four paw-pattern controllers occupy the image. The crop begins after G’s corridor perspective. |
+| 5–10 | The focused return distinguishes a soft string/pad-like swell and shimmer around 5–6, then fuller rhythm around 7 and a fill near 10. The controllers give way to the moonlit exterior. This refines the first report’s grouped arrangement entrance at one-second resolution. |
+| 11–28 | A clear female lead enters over a steady groove. Ribbon, mirrors, hair preparation, shoes and several members pass through the pictures. The opening words leave the grammatical subject implicit. |
+| 29–46 | The parallel verse and instrumental turnaround retain the leading timbre through dressing pairs, a selfie and the faceless images of scraped knees and clasped hands. The written 「僕は」 appears at E0689. The clasp brings no discernible change to a collective lead. |
+| 47–59 | More syncopated phrases build to a sustained vocal lift. Nine casual portraits, café objects and a strawberry on a fork give the eye a rapid succession of subjects. Late heard no corresponding relay of lead voices. |
+| 60–77 | The arrangement opens into the full refrain. Attention passes along the dining table and the nine members while the lead remains discernible. The theme credit appears during this sequence. Possible backing, processing or doubling on sustains remains unresolved. |
+| 78–92 | The full refrain continues through brick-wall pairs and three sofa trios. The address widens to 「みんな ほら叶えよう」. Late reports continued lead timbre through the changes of pictured company. |
+| 93–98 | The closing invitation 「変えようよ未来を」 broadens over the nine-member portrait. Late reports the vocal release around 95–96, followed by a resolving chord and chime-like decay to the permitted edge. The last caption end, 1415.48 s, and exclusive source boundary, 1415.914 s, serve different purposes. |
+
+The card credits **歌：葉月 恋 (CV. 青山なぎさ)**, **作詞：畑 亜貴**, **作曲：石黒 剛、常楽寺 澪**, **編曲：久保田真悟 (Jazzin’park)** and **弦編曲：兼松 衆**. The title ends in **先で**. The first sung line begins 「追いかける夢の先に」. The singular 「僕」 belongs to the lyric persona. Ren’s ordinary spoken self-reference elsewhere includes 「わたくし」. The refrain’s invitations to laugh, sing and go farther together can resonate with the day’s events without turning the song into a literal speech by Ren to the people pictured.
+
+**Attributed entrance estimates.** G181/232 places stereo broadening on the return to the room around 21:57 and band entries around 21:59.5–22:01.5. Late’s focused N06 starts at 21:57 with piano prominent, locating more discernible pad/shimmer around local 5–6 seconds and fuller rhythm around local 7. Both report broadening into the theme, with different thresholds and coarse clocks. Preserve both; no averaged or measured onset follows.
+
+**Interpretive disposition.** A conventional character-spotlight ED with ensemble imagery is a credible M1 reading on its own. I propose M2 for the **local relation** because the room-to-theme transition, continuing lead and rotating company sustain it across the complete event. The conventional reading also explains why the form is readily intelligible. Neither reading requires a unique production intention, a departure from series practice or a claim that every recorded vocal layer belongs to one singer. Accepted E6 has its own reported ensemble and relay form. That comparison carries its original limits on vocal allocation. No previous rotation or later outcome is needed here.
+
+#### Disposition of the historical Music target
+
+The original Music body is `LLS_MUSICAL_DRAMATURGY_LEDGER.md` L4792–4918, with summary rows 267–269. Its `COMPLETE under V2.3` describes the retrospective backfill. Preserve that operation, its S1E01–S2E07 horizon, its references to the frozen Season 1 and preceding S2 authorities, and its source record. It reports the 179,694,542-byte archive, ZIP CRC pass, 865 retained frames, 46 contact sheets, 471 normalized Japanese rows, and 28,463,393-byte 48 kHz stereo MP3. Its recorded archive SHA-256 is `13ed4318d43eae64006d647b0a00343b4ba7cafc3882a02f818cae22951753ac` and its audio SHA-256 is `c6d73fbfa99f58d33ba7d4a5ba2edf5a5b62448340c4b0c4a2503a5c1f0fb678`. These remain historical source receipts.
+
+| Old body or summary claim | Receiving decision and reason |
+|---|---|
+| Event screen, opening hum, ordinary ED and insert-song screen | **PRESERVE** the absence of a new in-story Liella! stage live. **REVISE** the inventory to include the game recording, whole OP/ED, preparation, first discovery and later piano interruption. **REJECT** named hummer and ability baseline. The first explicit ED lyric at about 22:08 dates neither the first piano note nor the beginning of the arranged introduction. |
+| `-01`, row 267, old M2 `composition_songwriting + choreography_or_performance_preparation` | **PRESERVE** M2 planning and the performance-preparation sense. **REVISE** Keke to Kanon at E0159 and allocator to president making a recommendation. No particular choreography is made here. **STRENGTHEN** with the M3 production undertaking across scenes. **DOWNGRADE** evidence-based readiness and self-reinforcing selection to, respectively, an untested assessment and a possible future risk. |
+| `-02`, row 268, old M2 `composition_songwriting + silence_or_music_withdrawal` | **PRESERVE** M2 and the task-specific report. **REVISE** the speech-act chain and include Mei’s qualified analogy. **REJECT** affirmative soundtrack withdrawal in the bench exchange. **DOWNGRADE** unsustainable infrastructure as demonstrated cause to an interpretation alongside deadline, real duties, attention, lost sleep and pleasure. |
+| `-03`, row 269, old M3 `composition_songwriting + musical_demonstration + hybrid` | **REVISE** current significance to M2. **STRENGTHEN** the room/hall/program transition and Ren-specific ED credit. **REJECT** compulsory causal recovery and a demonstration to a learner. **DOWNGRADE** O’s appraisal-alongside-continued-playing and restoration inference to the present qualified account; the current witnesses do not establish uninterrupted speaking and keyboard action. **OPEN** exact tune, work state and submission. |
+| Transition 1, E6 incorporation and E7 specialization | **PRESERVE** nine-member performance as accepted prior state. **REVISE** the claimed challenger and grounds for the choice. The current evidence establishes differentiated work and the question about newcomers. |
+| Transition 2, S1E09 workflow | **PRESERVE** accepted CR0716 on opposed assumptions about waiting for lyrics or melody and CR0715 on truth-sensitive creative work at its interpretive strength. **REVISE** the E7 application. Attention and the person doing the work matter here. The two episodes do not establish a universal production order or a single reason a song stalls. |
+| Transitions 3–4, co-bearing and solitude | **PRESERVE** support alongside continuing creative responsibility. **REVISE** the stronger causal and health claims. Ren can occupy the home-piano image alone after accepting company. A lasting workload reduction or psychological cure is still open. |
+| Transition 5, co-op as performance analogue | **PRESERVE** the M1 analogy and add the actual sound development and different playing roles. A state-changing social scene can have supportive musical significance. |
+| Transition 6 and old OPENs | **OPEN** preliminary-song identity and completion, future junior lyric/composition/choreography authority, Ren’s future creative availability and any conflict between Kanon’s office and her lyric/performance work. **PRESERVE** the old limitations on generalizing the co-op and on the semantic horizon. |
+| Historical “no mutation required” and compact synthesis | **PRESERVE** as the old operation’s conclusion. The current reconciliation has concrete consequences for Music, Voice and actor attribution because the E0159 owner, hummer, bench sound, work-state inference and ED treatment have changed. |
+
+#### Acoustic readback for Music and Score
+
+Root’s defined audit used the unchanged MP3, two complete decodes and fourteen windows per route. The 28 aggregates distinguish joint 48 kHz stereo level with individual-channel sample peak from FFmpeg default mono 16 kHz float. Windows use the decoded sample-index/rate clock without a fitted shift. Seventy saved-bin arithmetic checks gave maximum absolute discrepancy about \(7.1\times10^{-15}\). The half-open response-core interval is [1101.44,1109.0) seconds on the decoded-MP3 sample clock; response is [1101.44,1109.68) and apology [1095.63,1101.44). This checks arithmetic on the saved bins. It does not reconstruct the earlier recipe, isolate a voice or furnish another perceptual hearing.
+
+| Old acoustic family | Historical lineage and current disposition |
+|---|---|
+| O §15.1 · direct reassurance | Old mean/median/peak −21.39/−22.73/−5.85 dBFS. **PRESERVE** historically. E0206’s 2.24 seconds is a caption interval. The two current routes give different levels; G’s brisk delivery remains a perceptual observation. |
+| O §15.2 · Kanon and Chisato | Old mean/median pairs −28.83/−45.80 and −25.40/−33.38. **PRESERVE** the unequal windows and their interlocutors. A comparative voice-loudness or confidence ranking does not follow. |
+| O §15.3 · offer and document | Old pairs −26.72/−31.41 and −37.34/−37.91. **PRESERVE** the lower mixed level in the document gap. The 4.24 seconds follow Kanon’s question **and Ren’s brief response**. G’s later 3.2-second hesitation concerns a different moment. Neither dates assent or suppressed speech. |
+| O §15.4 · fear and counsel | Old fear median −33.98 and counsel mean/median −24.87/−28.54. **PRESERVE** the separate historical measures. The latter window includes multiple turns, interjections and musical context. |
+| O §15.5 · apology and response | Old pairs −24.60/−31.77 and −21.56/−22.95. **REVISE** the strong general energetic-release inference. Stereo whole RMS changes −27.12→−26.49, median 100 ms −33.19→−33.96. Mono changes −24.17→−23.51 and −30.20→−30.95. On both routes whole RMS rises slightly while the median falls. E0577’s distressed syllables continue into the response interval before the reported chuckle and laughter. Welcome has independent verbal and auditory evidence. |
+| O §15.6 · co-op | Old mean/median −21.17/−24.44, derivative peak approximately **+1.08**. **REVISE** its evidentiary use. Current mono float peaks at **+0.9283004843 dBFS** at 1242.681938 s; current stereo co-op channel peak is **−1.88116 dBFS**. Positive derivative samples are possible. The old exact value, its recipe and clipping remain unverified. |
+| O §15.7 and MD03 · reflection and following window | O reports −26.24/**−31.99** then −34.60/**−40.35**. MD03 separately reports −26.24/**−31.80** then −34.60/**−40.46**. **PRESERVE both old median lineages.** Current whole RMS is lower on both routes for 1305.78–1314.49 s than for 1283.32–1303.44 s: stereo −29.24541→−36.35942; mono −26.28726→−34.61084. The following window includes appraisal before the explicit piano caption. |
+| Extra MD02 window · 774.01–780.85 s | Backfill mean/median −23.83/−24.57. Current stereo whole RMS/median −26.79/−27.49; mono −23.86/−24.66. **PRESERVE** this eighth historical family separately. It includes Ren’s account, Mei’s assessment and underscore. |
+
+Two additional findings complete the five defined root proposals alongside the response, co-op and coda comparisons. **First**, the maximum individual-channel sample on the permitted MP3 `[0,1415.914)` is **−1.3723767618 dBFS at 832.788229 s, left**. This corroborates G243–245’s rounded −1.37 at 13:52.788 on that MP3 route. It supplies no AAC-native or true-peak measure, preview-inclusive ranking, perceived-loudness ranking or attribution of emotional force. **Second**, current `ffprobe` gives 1423.082667 s and start time 0.023021. Keep the old 1423.128 s scalar and three earlier 8 kHz alignment anchors with their historical records. The declared sample clock supports the current comparisons without a method fit or claim of exact whole-program AV sync.
+
+G’s A-major/D-minor/C-major sequence, pitch and tempo estimates, six F0 “registers,” precise scoreless durations, zero floors, 0.16-second laughter reversal, −7.48 dB intentional ducking and exact spatial attenuation figures remain attributed to G. Centered music can have little Side energy. A full-mix level change can accompany different effects and speakers. The hearing reports of an interrupted phrase, dialogue becoming prominent and piano sounding more muffled outside the room retain value independently of those numbers.
+
+#### Consequential Voice, visual and score propagation
+
+| Receiving property | Proposed formulation |
+|---|---|
+| **Voice · Ren** | Retain recurring 「わたくし」, parental address, courtesy and gaming vocabulary. Correct the office predicate to 「この学校をまとめる／存在でなければいけません」 and restoration to 「今までのわたくしに／戻れるのです！」, preserving their different modalities from the practical concentration claim. G reports a raised reassurance, loose tactical muttering, agitated photograph offer, brisk bread proposal, delighted 「まあ」, distressed apology, elongated pre-victory cry and relaxed coda appraisal. These are deliveries tied to occasions. They do not establish six physiological settings, an invariant polite syntax or an authentic “lowest voice.” |
+| **Voice · owner, quotation and performed uncertainty** | E0206 is Ren addressing Kanon. E0211 is Mei asking her companions. E0213–0214 are Shiki’s report of repeated inquiries by Kanon. E0215/L233 explicitly marks **きな子** quoting Ren, including the quotative と. Early heard one softer voice but could not independently distinguish Kinako from Shiki changing register in the distant view. Retain the textual owner and that auditory limitation. E0216/L234 names Mei for the responsibility assessment and final あっ; E0217/L235 names Shiki, Natsumi and Kinako together for ん？. N03 does not independently resolve their individual heard contributions or exact offsets. |
+| **Voice · further actor distinctions** | Preserve Kinako’s self-reference and 「っす」, Shiki’s “Me too” and short interventions, Natsumi’s 「ますの」 and publicity vocabulary, Keke’s 「デス」 and cooperative offer, Sumire’s ordinary-language objections and Mei’s direct 「やめろ」 and later thanks. The こい reading and watcher context support Shiki’s romantic interpretation without assigning each isolated token by pitch. E0653/L671 supplies `(中国語)`; G attributes 「太好了！」 to Keke. Keep the transcription as G’s hearing. |
+| **Voice · lyric and phonetic records** | E0048/L66 **準備はいいかな** governs quotation. The N01 focused return could not settle the final な/ら in the build. E0424/L442 **ご教示下さい** governs Ren’s request. Middle withdrew 教授 as an authoritative transcription; the performed final mora remains uncertain. At E0703–0706 the ED focused return heard a clipped rounded glide compatible with **笑おうってさ／歌おうってさ**, revising the first log’s rough 笑って／歌って toward compression. This was a post-exposure hearing. Preserve both log states and the primary wording. No source amendment follows. |
+| **Other audio/text flags** | Preserve G’s possible opening-lyric overlap, reported pronunciation *Onitsuka* beside raw 鬼夏美 and ruby, and unresolved 最強/最高 beside written E0092 「オニ最強～！」. Masked extra game muttering, possible 「このまま」, background voices, bubbles and departing conversation remain attributed at their own strength. Two raw piano captions and the later room-to-theme transformation are positive audiovisual enrichments. Economical captioning alone does not establish textual error. [G301–311, 465–467] |
+| **Visual · contact, instruments and objects** | Actual bench contact belongs to guidance-seeking. The later embrace belongs to a retelling. The PHOTO preview, editable draft and ED selfie are separate pictures. Fallboard preparation, hidden hands during the first sounding passages, a phone above keys at the loss, the later phone by the school piano and the photograph at the home piano are distinct states. The coda’s cropped byline and Ren’s orientation support likely appraisal without syllable-to-gesture synchronization. |
+| **Score · changes of attention** | Preserve G’s roof–courtyard–office concern bridge, distorted fantasy, spy/panic treatment, public questioning with exposed voices, disclosure and laughter, receding battle presentation, operatic delay, achievement sound and quieter gate/interior. N05 adds warm continuous underscore during the composing account and a fuller plea. Retain the faint-score disagreement during the later change from Kanon to Mei. Exposure of speech, absence of discernible score and digital silence require different evidence. |
+
+#### Source and requirements readback
+
+| Evidence record | Current use and limit |
+|---|---|
+| **Frozen GPT source and pre-G work** | The Music specialist’s firsthand route comprises current Japanese E0001–0718, physical original ASS **L = E + 18**, overview sheets, direct stills and native supplements. NS/OV/D are GPT picture locators. NS0887 and NS0825–0826 directly support the separate OP and ED credits. The Music specialist’s route includes no firsthand hearing or native-cadence motion. The repaired GPT precomparison freeze governs differences among the frozen drafts. |
+| **O7 and retrospective Music** | O7’s seven acoustic families, its mixed-track route, and V2.3’s additional MD02 window and distinct MD03 medians retain separate provenance. The old `COMPLETE` flag describes that historical backfill. At the Music draft’s earlier checkpoint, the unelided O7 interior concordance still awaited root’s documentary acceptance. Root subsequently completed that recovery and the current critic reviewed the whole original. The principal’s earlier twelve paraphrases remain distinct from the literal old headings now restored in the episode reconciliation. |
+| **Existing G7** | Whole reading reviewed after GPT freeze `1a2b313f09be0d8b9692c7cca41ab9b055e1f135ce008ff0c7f405b75a970f47`. Its scene reports draw on Japanese AV, approximately one picture per second, selected clean stills and separate MP3 analysis. Its `Frame`, `CUE` and `ASS-EXTRA` remain G locators. The completed bounded inventory located no original specialist report within its declared authored pointers and roots. Repeated G tables and its English summary are the same reporting route. |
+| **N01–N06** | Three observers froze their source logs before current-claim comparison, then produced three no-tool adjudications. N02–N05 had diagnostic re-views before comparison. N01 and N06 each subsequently received one authorized **post-exposure focused whole-clip second inspection in the same context**. Six clips, 305.214 unique seconds, ten initial/diagnostic calls and two later focused calls. The eight reports preserve the original findings and discrepancies. The reported runtime label is `gemini-4-neon-high`, with high requested and separate observed effort unknown. For the GPT Music reconciliation the request was `gpt-6.2-astra/high`; observed model/provider/effort are unknown. |
+| **Clocks and method** | Local N seconds in the phase tables are approximate to about one second. N01’s video PTS offset is +63.900334 s and its decoded audio ordinal intercept is +63.9 s. N06’s equivalents are +1317.000668 and +1317.0 s. Padding and final-picture hold add no source coverage. Re-view, clock calibration, gross picture changes, text and native credits adequately anchor the **coarse** formal properties. The five acoustic proposals have separate decoded-MP3 provenance. |
+
+**Requirements at the accepted claim level.** The eight AV families are accounted for: cold open by existing G plus text/stills; undertaking by N02/N03 and later Ren evidence; first discovery by G/N04; block and later interruption by N05 and the distinct existing G scene; coda by native evidence, G and the N06 continuation; OP and ED by their complete first and focused passes; relational delivery by existing G, native context and N05. The eight historical acoustic families are accounted for in the numerical table. Generic AV §9’s focused inspection has now been performed for both load-bearing formal readings. The earlier “pending second pass” statements remain accurate descriptions of their dates. They are superseded for the current entry.
+
+**What stronger claims would still require.** Named OP phrase ownership or a census of ED backing singers would require discriminating voice evidence beyond credits and screen focus. An exact hand–note link, subsecond cut or measured onset would require appropriately synchronized evidence. A claim of departure from production convention would require a relevant comparison. None of those stronger claims is necessary for the local M2 reading. A completed preliminary song, intentional suppression of a confession, a durable creative cure, future junior authority or an in-story audience for the ED would require different narrative evidence. Another listen to the same mixed passage could not establish those facts.
+
+**Bounded name and reference check.** Sumire asks about the song, Chisato proposes the pair, Kanon asks about the juniors, Ren undertakes composition, and Kinako quotes Ren. Keke is the announcer, earlier host and co-op supporter; “Kuku” in Middle denotes Keke. Mei is the notebook holder and adviser; Shiki is the goggled watcher and recipient of Mei’s thanks. Saya offers custody at home, Chibi is with her, and Manmaru is the café owl. Sunny Passion’s displayed recording, Liella!’s credited OP, Kanon and Ren’s fictional production roles, and Ren/Aoyama’s ED singing credit have separate referents. The current evidentiary work supports the Music entry at those distinctions. Distinct source-aware criticism, exact O7 concordance, actual repair readbacks and root analytical adjudication are complete. This entry applies the accepted repairs; canonical application/readback and publication remain separate recorded checks.
+
+<a id="s2e08-current-gpt-audit-reconciliation"></a>
+
+### S2E08 - governed visibility, distributed stage authorship and `Chance Way` as relational competition
+
+**Observation status:** accepted audited/reconciled S2E08 analysis after distinct source-aware criticism and finite repair readbacks. The original four event IDs and exact historical headings remain locators. Source-only reports retain their attribution and property-specific limits. See the [episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E08_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e08-accepted-reconciliation) and [source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e08-source-note).
+
+**Horizon:** S1E01–S2E08. No S2E09+ event resolves a current question. E8's own school-news image supplies Tokyo advancement. Rank and competitive causation remain OPEN.
+
+**Source/channel distinction:** GPT audited Japanese text and retained/detail pictures, with distinct source specialists and a critic, before the whole existing Gemini reading was reviewed. New Gemini4Neon observations use Japanese audio with1fps sampled pictures on one timeline. They are attributed observations, not GPT hearing or native-rate motion perception. Whole initial passages and actual focused returns are separately recorded. Encoded24000/1001 video, source PTS, decoded PCM ordinals, outputAAC priming/padding and the model's approximate associations are distinct clocks. The source note records their bounded mappings and the exclusive1414.955s limit.
+
+**Identification:** #08 Chance Way is the episode title; the printed insert is Chance Day, Chance Way! with lyrics宮嶋淳子, composition/arrangement津波幸平 and Liella! plus nine cast credits. The ending is 追いかける夢の先で; its printed singers are Kinako, Mei, Shiki and Natsumi. Printed credits, pictured people and heard vocal populations are different evidence. Real production bylines do not identify fictional creative labor. Raw styled Japanese events, normalized retrieval rows and retained-image totals have separate scopes.
+
+G8 original L187 separately transcribes choreography credit `石川ゆみ（STARDUST）` at G Frame001237 and dance-part storyboard/direction credit `松永浩太郎` at G Frame001299. These remain G's frame-anchored production-credit report with its own historical frame locators. They do not assign fictional creative labor or heard phrases.
+
+#### Episode musical thesis
+
+The preliminary makes attracting viewers consequential. The episode gives that problem several answers: Keke's ambitious examples and stadium plan, Natsumi's cost/vote reasoning and incentives, Chisato's symbolic-place criterion, the school's proposals, the rival community-built stage and Kanon's eventual place-based explanation. Their contributions remain attributable. A general rule that only one method is legitimate is an interpretation stronger than these acts alone.
+
+The campus choice has a different occasion: preparation is a stated aim and Nanami forecasts attention being concentrated on Liella! at other clubs' expense. The forecast is not measured audience suppression. Members' theater/play help, food experiments, interests and reactions remain positive evidence beside that debate. The final festival presentation does not simply reject spectacle.
+
+Kinako's enjoyable outing supplies companionship and a relevant account of crowds. Kanon takes it up alongside earlier inputs; the episode does not prove no local could notice the same thing or that a technical-craft succession ladder changed. Schoolmates' work, tastes and ideas matter without erasing Kanon's synthesis. The founding-site account remains Kanon's conjecture, and the exact final avenue name remains unverified.
+
+The final address and insert can locally be read as turning a location into an invitation. Tokyo advancement is established, while rank, margins, voter motives and unique efficacy of the adopted strategy are not. The complete/focused performance and ending observations now support the local formal comparison below, without an exact singer census or inferred voter response.
+
+#### Event screen
+
+| Event | Significance | Treatment |
+|---|---:|---|
+| Recap reports song completion | M1 presentation / M2 reported work-status delta | Keep reported completion byE8 and mixed retrospective sound separate from an identifiedE7 tune or a new depicted composition process. |
+| Displayed examples, planning, voting proposals and campus participation | M2 | MD01; full initial contexts and focused relevant properties; actual PART05 focused return now integrated below. |
+| Ceremony, OP and return | M2 | MD05; complete first and focused pass documented in Batch1; vocal focus distinguished from printed/pictured populations. |
+| Trusted call and community-prepared stage | M2 | MD02; complete first/focused call inspection plus targeted higher-cadence visual corroboration of the phone sequence. |
+| Inquiry, outing, school proposals, run and site explanation | M3 | MD03; connected contexts across parts05–10, including actual05focused and10tail/shared-context encounters. |
+| Practice counts, classmates' work and balance-beam montage | M2 | MD06; complete supplied contexts and focused part07/08 observations, sampled motion only. |
+| Public address, insert, reception and own-episode result | M3 | MD04; complete first/focused source observations inBatch4, with bounded property-specific limits. |
+| Ending transition and permitted tail | M2 | MD07; complete first/focused source observations inBatch4, with bounded property-specific limits. |
+
+<a id="lls-md-s2e08-01"></a>
+
+#### `LLS-MD-S2E08-01` - competitive visibility becomes task-contingent rather than a permanent claim to attention
+
+**Class/significance:** choreography_or_performance_preparation + hybrid; M2. Distributed planning and campus contexts, source 198.17–552.13, with the preceding ceremony/OP return retained as context. These are presentation, venue deliberation and participation in other campus activities; no enacted audition/evaluation is classified here. Proposed methods and displayed material remain distinct from realized actions.
+
+The projector shows individual circus/globe/golden/mushroom examples, then the #08title, then a composite. A targeted15sample visual check supports this sequence; the later composite does not disprove G's earlier individual-example ordering. The new observer reports mechanical clicks and a playful background cue, without a separately distinguished performed stage soundtrack. G's precise six-second no-BGM assertion is not thereby established; Images alone cannot establish BGM presence or absence.
+
+Keke's Gaien stadium proposal is ambitious. The venue approach fails; the returning pair report a scolding. A more specific stadium identity and the refusal grounds remain unverified. Mei's labelled anti-surrender line and Keke's assent belong to separate people. Natsumi contributes cost and viewer-interest reasoning. The replies at E0173–0174/L198–199 acknowledge an already understood problem and ask about the method; they do not praise her diagnosis. She proposes photo incentives and starts an added-money condition before Sumire interrupts the escalating pitch, without a further benefit being named. No implemented exchange, exploitation or specified rule breach follows. Natsumi's own later admiration during balance practice is retained in MD06.
+
+Chisato contextually proposes a shared symbolic place; Kanon later investigates and integrates. This preserves the criterion's owner. Nanami's audience forecast and preparation as a stated aim inform the campus no-live choice. Keke's willingness to do a live remains part of the deliberation. Subsequent help, performance-related activities and food experiments show participation rather than a moral withdrawal from visibility.
+
+The source observer reports one continuous orchestral montage cue through cosplay/drama/ballet material, without a separate stage accompaniment distinguished beneath it. This is a mixed-source judgment, not proof of a literally music-free stage. Kinako agrees to help with the music-course play and briefly hums; the agreement does not identify the ballet performer, and no hum melody identity is established. Food-stall responses are mixed, including favorable interest; no uniform failure, injury or fraud is inferred. Chisato's roundness defense and later care with the leftovers remain positive details. Shiki's terse `色…｡` is a color observation; Mei separately asks `どうやって食べるんだよ…｡` at E0259/L284. Shiki initially passes on the drink and later tastes it, finding it unexpectedly good; Mei's `マジかよ！` supplies a different reaction. The preceding `どうでもいいよ` attribution differs between G and the focused source report and is not needed to establish the later two reactions.
+
+**Consequence:** visibility is sought or withheld on different occasions; task-sensitive allocation is a bounded interpretation. Neither actual audience suppression nor a universal ethical law is proved. Useful Natsumi competence and risk coexist. Current report phrases such as no BGM/zero sound are narrowed to what was separately distinguishable in the reviewed mix.
+
+<a id="lls-md-s2e08-02"></a>
+
+#### `LLS-MD-S2E08-02` - Sunny Passion's stage preview demonstrates ecology-representing competition
+
+**Class/significance:** choreography_or_performance_preparation + hybrid; M2. Full required call context 658.83–751.93, initially observed and focused in PART06, with adjacent inquiry context shared from PART05. The object displayed is a stage design; this is preparation and display, with no sung musical demonstration or rival song performance classified here.
+
+The duo gives Liella! a trusted first look. Islanders prepared the stage while imagining the duo, linking the object to people and place. They say this may be their last local school-idol stage because later rounds are likely to use large Tokyo venues if they advance; retirement and a fixed final appearance are not established. Liella!'s response and Kanon's continuing search support adaptation of a general example, not proven copying of a design.
+
+The new observer reports filtered remote voices against drier local room voices, a stage-reveal swell, and later reflective underscoring. Wave-like sound can be mediated or cinematic; its exact source remains uncertain. No separate rival performance is heard. These are attributed coarse auditory observations with approximate clock anchors, not isolated stems or a measured acoustic geography.
+
+Natsumi's pink phone appears to be capturing the call before the stage reveal. The UI supplies affirmative evidence, while file creation remains an inference. A root postcomparison check of161 consecutive encoded delivery frames679.137–685.810 shows cup obstruction in phone POV, a cut to Natsumi/Shiki, and Natsumi lowering the phone toward lowerchest. The inspected framing does not continuously connect the cupholdinghand to Shiki's body. Contextual Shiki's 信頼関係 and Natsumi's わ…分かってますの are separate turns. No stop command, saved/deleted/uploaded file, later-stage capture or exact voice/gesture timing is certified.
+
+**Consequence:** trusted rivalry and competitive ambition coexist; local intervention and response do not establish permanent privacy anticipation or an actual leak. Keep the positive UI/obstruction/lowering evidence alongside unknown private outcomes.
+
+<a id="lls-md-s2e08-03"></a>
+
+#### `LLS-MD-S2E08-03` - junior situated knowledge and school-wide memory become load-bearing stage authorship
+
+**Class/significance:** choreography_or_performance_preparation + hybrid; M3. The earlier composition_songwriting classification is revised: the observed process chooses and explains a stage, rather than depicting new lyric/composition work. Full connected inquiry contexts 549.93–751.93 and 759.5–1150.79, adjoining shared context 1150.79–1156.36, plus earlier planning context are required. The unrequested 751.93–759.5 gap is not inspected or certified. The complete PART10tail and adjacent shared context are now observed/focused; the separately released PART05 focused return supplies its attributed coarse auditory/form check.
+
+Aria says she came to surprise Kanon and because she needs to consider her future course; she has not decided whether to sit this school's exam (E0287–0300/L312–325). Her delight in books appears after arrival in the library (E0305–0312/L330–337), rather than as a stated reason for coming. Her founding-site question and the historical research precede the SUNNY PASSION call. The available library print does not verify an archival founding motive. The later Sunday question to Kanon's own mother is a separate inquiry, followed by the walk described below.
+
+The initial B2 final reports light music during Aria's recruitment exchange (B2 L55–60). The focused PART05 return explicitly revises that auditory impression: it reports a preceding cue tail, then recruitment and the first library exchange without clearly distinguished underscore, with outdoor murmur changing to enclosed ambience and door, book-closing and reshelving sounds. The direction of the door movement differs between G and the focused return and is left unassigned. It reports comic scoring at the food cutaway, then quiet paper/room sound before gentler research underscoring continuing toward Chisato's visit. The roughly 61-second description remains a perceived report, not a precise or digital-zero measurement; instrument names remain timbral judgments. The focused observer assigns `姉妹というのは いろいろなのですね｡` to Keke and describes this as correcting an earlier impression. The first authored B2 final supplied here contains no contrary named attribution for that line. E0312/L337 is distinct from Keke's earlier sister-act pitch. Neither a breath nor a music change verifies Kanon's private realization.
+
+After the call, the Sunday exchange begins with Kanon's mother asking about her early start and practice. Kanon says she will walk first, then asks her mother's favorite place in the town (E0395–0403/L420–428); the surprised reply is that mother's. Kinako then counts in a separate park exercise and eagerly accepts Kanon's invitation. Their outing includes food pleasure, a phone aimed at a tower and a description of exciting crowds. No separately reported shutter establishes or disproves a photo. Kanon takes up 人が集まる街, while companionship remains part of the event. A planned interview or uniquely unavailable rural insight is not proved.
+
+Nanami, Kokono and Yae offer help for their own reasons. Accounts work exposes difficulty: Yae's figures do not balance, and contextual Kokono remarks on Hazuki's workload. Nanami remains the treasurer. Schoolmates conduct a stage meeting, supply preferences and survey proposals. The memo has five legible candidate headings: `原宿竹下通り`, `代々木公園ステージ`, `代々木ライブホール`, `表参道ケヤキ並木` and `代々木公園噴水池`, alongside competing comments and proposals for moving along a street (G8 original L158; B3 PART09 initial/focused; NS0472–0474 and NS0501–0505). `表参道が多い` reports many responses favoring Omotesandō, without a binding vote or a supplied count. The referent of `もう一つの…` remains unidentified; the screen does not establish a particular hidden selected item or a selection action. The keyaki candidate is not proof of the final avenue's proper name. Kanon remembers the earlier collective stage, attends to 道, runs and offers the avenue explanation qualified by 分かった気がした and なんじゃないかな.
+
+B3 reports a bouncy outing cue yielding to reflection, relatively dry café negotiation followed by warm reaction music, and an energetic practice/work montage. It reports traffic and reflective underscoring on the overpass, a cue change around Kanon's gasp, then running/panting with a swelling cue before softer and broader music at the avenue. These are attributed transitions, not proof of a private necessity, a measured physiological change or a precise instant of discovery.
+
+**Scene-specific score disagreements remain:** G8 original L152–154/281 calls the café offer and reactions a completely unscored passage lasting 62.15 seconds. B3 PART08 initial and focused observations instead distinguish relatively dry negotiation from warm underscore entering around local 39–40 seconds and continuing through the reactions (B3 L49–51/L85–89). G8 original L158 describes an unscored overpass interval lasting 29.30 seconds; B3 PART09 describes reflective music entering around local 16–17 seconds (B3 L62–65), with the later gasp and run transitions retained in its focused log (L91–95). Neither hearing is silently substituted for the other. In particular, an interpretation that these entire scenes deliberately refuse sentimental score is not established by the combined record. The classmates' reasons, work and help remain substantive evidence under either account; no new measurement was performed here.
+
+**Consequence:** the stage concept changes and others supply real inputs, while Kanon remains a central interpreter. Relevant junior contribution is established without equal technical expertise, a durable succession rule or proof that every local was blind. Founding intention, net workload and final geography remain OPEN.
+
+<a id="lls-md-s2e08-04"></a>
+
+#### `LLS-MD-S2E08-04` - `Chance Way` converts a popularity-vote stage into an invitation to intersect
+
+**Class/significance:** competition_performance + formal_live_performance + hybrid; M3. Required complete1143.65–1327.07context crosses PART10/11. The historic heading uses the short episode-title form; the actual insert is Chance Day, Chance Way!.
+
+The complete initial PART10/11 encounters and focused re-reads cover the public address, full insert and landing through the closing/result transition. The observer sees decorated lantern towers, parasols and a central float after the leaf transition; Kanon addresses the street crowd while camera operators appear. Preserve the reported paired/center-trio presentation and later joined-hand chain at coarse scope. The separately checked native anchors show one complete contact and the later chain; the five-group presentation does not itself certify every grasp trajectory or assign each soft laugh a visible owner from1fps views. Contextual Nanami/Yae camera and Kokono phone roles remain separately attributed; program camera angles do not prove a transmitted student feed.
+
+| PART10 approximate local seconds, from source1142.65 | Reported audible development and sampled form |
+|---|---|
+|8–42|Kanon's public address over warm sustained underscoring; people at the venue, camera operators and joined-hand images. The last spoken point is only approximately localized in the report.|
+|43–51|A sustained chord recedes toward quiet open-air/breeze sound over a leaf. The observer estimates roughly4–5seconds of relative quiet. This is not digitalzero, a measured duration or an exact acoustic boundary.|
+|52–66|A sharp instrumental entrance, a strong rhythmic groove and festival-associated accents accompany new sampled group poses and views of the float. Instrument labels remain the observer's mixed-track timbral judgments.|
+|66–79|Thinner changing foreground phrases, an ensemble accent and a fuller lift alternate; no phrase owner or exact harmony population is assigned.|
+|80–98|Calls and responses, thicker group sound and an exposed rising lead-focused passage accompany changing views, then swirling leaves.|
+|99–132|A fuller ensemble-centered section names encounter and joined energy, with a brief thinner pickup around127seconds before the blend returns.|
+|132–141|An approximate break region in B4's hearing accompanies float/group/closer sampled views. Its beginning overlaps E0614's lexical caption through source 1276.18 seconds before E0615's music mark; the whole region is not certified instrumental-only. No continuous step geometry is certified.|
+|141–151|A final ensemble return, closing exclamation, band hit and ring-out land in a held group finish. The raw closing vocal overlaps any broadly labelled late instrumental region; do not call the entire late portion instrumental-only.|
+|152–173|Crowd cheers/applause become prominent again, with reported close breathing, the spectator cutaway, Kanon's introduction and an ensemble Liella! sign-off. Nine pictured performers do not establish nine separately heard voices.|
+
+The observer distinguishes the polished performance mix, in which crowd is not separately apparent, from the prominent outdoor reception that follows. This supports a sound-perspective change without proving an isolated studio stem or literally zero crowd energy. Native images separately corroborate sampled staging and primary lyrics corroborate semantic phrases.
+
+**Independent report-level corroboration of coarse form:** B4's initial and focused passes are one observer's repeated encounters. The earlier G8 account at original L189–197 independently describes the broad progression from instrumental entrance and changing foreground through calls, a more exposed rise, fuller `Chance Day`/`Chance Way` material, a break region, final return and crowd landing. G's exact key scheme, fixed unison populations, one-to-one voice/camera assignments and named folk-dance subtype are not adopted. Agreement on broad order does not verify fine beat-to-step synchronization or multiply the unavailable old specialist manuscripts into independent witnesses.
+
+**Explicit lyric revision:** old Music L4968's “disregarding the prohibition” and “late imperative” are both revised. E0584–0587/L609–612 pose permission questions and then set that worry aside; they do not state a prohibition being overridden. The text moves through trying and approaching, wanting to know `君`, encounter and overlapping feeling. E0617/L642 `ひとつになろうよ` is a volitional invitation—“let's become one”—rather than an imperative. This supplies a bounded textual basis for the shared-action reading without assigning phrases to singers from camera focus.
+
+The primary wording establishes Kanon's invitation toward people present and possible remote viewers. **The nominal post-speech window overlaps the closing-wish caption:** E0582/L607 spans 1183.83–1186.83 seconds, so the old window from 1183.83 to 1194.90 seconds includes those three caption seconds and cannot be treated as wholly post-speech from caption timing alone. A caption gap is not silence; 1194.90 is a selective music marker, and the first lyric at 1208.88 is a separate textual point. Neither captions nor these window edges fix the audible speech endpoint.
+
+Old Music L4964's 100 ms mixed-track RMS-window reproduction report is retained as history: medians approximately -28.43 dBFS for 1150.79–1183.83 seconds, -45.34 dBFS (p10 -81.77 dBFS) for 1183.83–1194.90 seconds, and -21.04 dBFS for 1194.90–1215.86 seconds. This successor does not newly reproduce or certify that arithmetic. G's claims concerning 5.85 and 2.40 seconds and B4's hearing of relative quiet lasting approximately 4–5 seconds concern different proposed properties. None becomes an isolated instrument, emotion, individual voice or digital-zero finding; the historical definitions and cautions remain recoverable.
+
+Printed credits and nine-person staging do not assign every heard phrase or prove a singer census. Festival-coded staging and lyric invitations can support a local relation reading without attributing a permanent Natsumi cure or voter motive. NS0743 at1324.000positively establishes Tokyo advancement. Rank, votes, margin and the strategy's unique causal efficacy remain OPEN. Preserve the older source-boundary caution against using S2E09+ as historical hindsight.
+
+#### S2E08 claim-transition audit against prior authority
+
+Recap completion is later evidence relative to E7 and does not alter what E7 could establish at its seal. New office appointments instantiate choices without proving timeless rules. Additional help builds on existing seven-person participation; long-run staffing and workload remain open. Kinako contributes to a site concept without demonstrating succession in technical crafts. Current competitive advancement does not test earlier vulnerabilities under actual failure. Keke's family condition gains no new enforcement; Sumire's veto gains no unspoken professional rationale. A strongly contextually identified Wien spectator gains no new voiced talent verdict, vote or whole-attendance certificate.
+
+#### Open musical/performance questions after S2E08
+
+- Rank, margins, voter motives and unique effectiveness of stage/address remain unknown; advancement itself is established.
+- Technical junior authorship in lyrics, composition or choreography and durable council staffing remain OPEN.
+- Natsumi's anticipatory handling of privacy, trust and commercial boundaries, and all private phone file outcomes, remain OPEN.
+- Exact heard singer populations/allocations, isolated harmony/stems, microscopic sound boundaries and subsecond beat/gesture synchronization are not certified by credits, mixed audio or1fps pictures.
+- Shiki's raw Me too… and the observer's water-like hearing remain SUBTITLE_DIVERGENCE_SUSPECTED; no silent repair or confirmed divergence.
+- Whether the viewer-address/junction strategy changes Liella!'s later relationship to competition, audience and place remains OPEN (old Music L5009).
+- Whether Ren can sustain composition under later competitive pressure remains OPEN (old Music L5011); a reported completed piece does not test that future condition.
+- No S2E09+ evidence resolves these questions at this seal. Required assigned source observations are documented. Attributed acoustic details retain the property-specific limits stated above; publication status is recorded separately.
+
+#### S2E08 compact episode musical synthesis
+
+The episode draws a distinctive performance from people doing different things: criterion, inquiry, pleasure, proposal, calculation, work, example and interpretation. Preserving their identities makes shared contribution concrete. A competitive invitation can coexist with spectacle and ambition. The insert moves through invitation, alternating focus, fuller blend and renewed collective sound before a reception whose perspective changes. The ending again distinguishes thinner foreground from fuller blend while pictured company exceeds the printed singing-credit population. These are bounded formal observations, not exact singer counts or fictional decisions about studio allocation. Tokyo advancement is positive primary evidence, while rank and cause remain unknown.
+
+<a id="lls-md-s2e08-05"></a>
+
+#### `LLS-MD-S2E08-05` - ceremony, opening ensemble and changing foreground
+
+**Class/significance:** hybrid; M1 as opening presentation, M2 as formal evidence in the OP–story–ED comparison. Complete29.97–198.17ceremony/OP/return observed acrossPART01/02; both received an actual focused read in Batch1.
+
+B1 distinguishes reverberant public ceremony speech from nearby conversation/backstage reactions, with applause, feet and a warm underscore entering. Its complete initial and focused OP hearing describes a thick opening/call blend yielding to thinner/timbre-changing verses, a build and more exposed phrases near the later hook. Relative foreground and blend change without a forced exact unison/harmony census. These detailed internal changes remain **B1-only attributed auditory observations**; G8 original L120 supplies little independent evidence of those subdivisions. Nine-member pictures and printed cast credits separately corroborate documentary populations, not the heard population or a phrase's singer. The OP can frame the story's differentiated contributions as a local formal comparison without a depicted state-changing decision.
+
+| Approximate source seconds in B1 PART02 | B1 initial and focused auditory account; not independently corroborated subdivisions |
+|---|---|
+|106–116|Thick ensemble entrance; a tighter percussive opening expands toward a fuller band texture as individuals/running pictures yield to the costumed nine.|
+|117–127|An instrumental riff and three rising calls share the program title, group views and banner insert.|
+|128–149|Lighter groove and thinner changing vocal foreground accompany individual/small-group pictures. Camera focus does not assign the heard phrase.|
+|150–164|A build thickens the blend and accompaniment across group and paired views.|
+|165–195|The fuller later body contains two more exposed lead-focused moments around165–166 and185–187, then closes with a short instrumental cadence. Their owners and exact harmony populations remain unassigned.|
+|196–198return|The observer reports a cut to projector/mechanical sound and a playful cue before the next spoken planning passage.|
+
+These are approximate auditory associations, not frame-precise onset measurements. The printed title/byline and9cast credits have their own pictured attribution, not an acoustic census. The report's source/local timestamp for the creditcard is internally inconsistent. A targeted postcomparison GPU-extracted delivery still D-OP1 directly verifies the printed WE WILL!! / Liella! /9character-CV credit at mappedsource169.002s, with lyrics宮嶋淳子, compositionMotokiyo and arrangement山下洋介. The report's local01:11–01:15 plus96.37start maps approximately167.37–171.37, not177.4–181.4. D-OP1 is one source-mapped lossy1280×720picture, not proof of exact card onset/exit or any audible allocation.
+ Approximate cues remain attributed to the observer; exact quotations must follow the raw Japanese witness. No exact OP phrase-owner quotation is retained here. Precise key/BPM/instrument taxonomy is not required for this bounded finding.
+
+<a id="lls-md-s2e08-06"></a>
+
+#### `LLS-MD-S2E08-06` - counts, work and bodily exercise share a montage
+
+**Class/significance:** choreography_or_performance_preparation + hybrid; M2 diagnostic. Complete759.5–880.52 and883.19–983.09contexts with shared880.52–883.19observed/focused inPART07/08. The distinct park count and later practice count are not one event or one voice merely because both count.
+
+Kinako's spoken Japanese 5–8 accompanies sampled stretching before the outing. Later handclaps and an energetic English 1–7 count accompany practice, classmates' accounting and balance-beam material joined by leaves and a continuing energetic cue. Keke is pictured clapping, and the 951.66–956.63 raw count rows use yellow, associated elsewhere with Keke's turns. That supplies a contextual Keke cue; G8 original L156 also favors Keke. B3 instead reports timbral consistency with Chisato while explicitly leaving the unpictured voice unconfirmed. Preserve the differing evidence rather than assigning heard identity from color, picture or timbral resemblance alone. The separately labelled club member gives the `体幹` instruction at E0490/L515; no adult-coach identity is established. Recurring Shiki high-leg poses and her stillness joke contrast with Sumire's unstable sampled positions and reported reactions. Natsumi **expresses** admiration, E0493–0494/L518–519, rather than receiving peer praise. Unbroken stillness, a balance lasting exactly 7 seconds, mastery and subsecond beat-to-arm synchronization remain unverified. Natsumi holds a phone screen-away in café/gym views; this does not certify recording or no recording. The montage relates preparation to nonperformers' actual difficult work without flattening their tasks or proving paths between sampled frames.
+
+<a id="lls-md-s2e08-07"></a>
+
+#### `LLS-MD-S2E08-07` - ending attribution, audible focus and pictured company
+
+**Class/significance:** hybrid; M1 as ending presentation, M2 as formal evidence in the OP–story–ED comparison. Complete1315.09–1414.955closing context, including the complete sungbody and permitted tail, was initially observed and focused inPART11. The intro begins over the preceding held-group/cheer transition, carries across the classmates' hallway/news picture, then leads into the sung ending. No separate audible hallway speech is distinguished; depicted open mouths do not establish new shouted words.
+
+| PART11 approximate local seconds, from source1314.09 | Reported form and pictured company |
+|---|---|
+|1–13|Instrumental entry over fading cheers carries into the hallway/news bulletin. Tokyo advancement is independently legible in the current native picture.|
+|13–48|Four sequential thinner foreground phrases with changes of timbre, over a comparatively lighter accompaniment. Ribbon, preparation and group images change independently. This is four phrase spans, not a certified four-voice census.|
+|49–62|The vocal texture thickens toward a multi-voice blend and the accompaniment fills out; individual café/candid pictures give way to shared-table details.|
+|62–98|A fuller bright chorus continues across cake/strawberry sharing, portraits and sofa/group images; the printed four-first-year ED singers and later nine-member insert credit appear within the same visual sequence.|
+|98–exclusive limit|The final sustain resolves into the closing chord/decay and held nine-member picture. Last delivered sourcevideoPTS1414.913 and firstexcluded1414.955 separately establish the visual boundary; outputAACpadding is not extra source.|
+
+The printed title 追いかける夢の先で, four credited first-year singers, singular lyric 僕は and nine pictured members concern different populations or roles. No ED-wide census is inferred from an isolated dining shot. The actual audible population within the blend and individual phrase ownership remain unassigned. B4's complete/focused hearing and G8 original L201–202 support changing foreground and blend at coarse scope; native credits supply documentary attribution. Neither supplies first-ever priority, equal maturity or nine separate fictional narrative voices.
+
+The OP's ensemble presentation, the story's different acts of contribution and the ED's changing focus over shared company form a local formal comparison. This is no new in-story performance, songwriting act or demonstrated audience decision. Conventional OP/ED presentation remains a credible explanation; the reading does not depend on proving a departure from it.
+
+<a id="lls-md-s2e08-08"></a>
+
+#### `LLS-MD-S2E08-08` - a recap reports that the creative undertaking was completed
+
+**Class/significance:** hybrid; M1 as recap presentation, M2 as a reported change in work status relative to E7. Complete0–29.97retrospective context was initially heard and focused withinPART01. This is a report about earlier work, not a newly depicted composing session or performance.
+
+E0003–0021/L28–46 and the recap pictures connect Ren's composing obligation, difficulty, help and reported completion. The source observer distinguishes an opening group shout, narration, recalled distressed speech, Kanon's wish to help and later laughter against a warm continuing underscore. It does not separate a diegetic piano performance, game playback or a dated tune from that mixed retrospective presentation. No new instrument-to-player synchronization is certified.
+
+The later report resolves whether the song has been completed byE8. It preserves E7's already accepted adopted lyric/composition undertaking and renewed piano engagement without retroactively making every E7 instant an identified completed song. The stated relation between closeness and finishing is part of the recap account; isolated private cause, arrangement authorship, exact session, tune identity and handoff/submission remain unknown. The program's real composition/arrangement credit has a different scope from fictional Ren's task.
+
+The musical consequence is a new stated starting condition for the preliminary planning, rather than a demonstrated durable cure. Warm retrospective scoring may frame the report positively; neither that score nor later genre supplies a psychological diagnosis. Stage choice, the final performance and Tokyo advancement retain their own evidence and cannot date the earlier finishing act.
+
+
+<a id="s2e09-current-gpt-audit-reconciliation"></a>
+
+### S2E09 — performance evidence, the proposed five and an addressed offer
+
+**Status:** accepted after actual whole distinct criticism, same-C successor readback, and six exact terminal repairs verified by independent readback and root disposition; exposed audit/reconciliation, horizon S1E01–S2E09. Canonical application and publication remain separate. [Episode account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E09_GPT_AUDIT_RECONCILIATION_V2_4.md) and [source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note) define identity, attribution, clocks and limits. Main retains the three original event IDs and routes. The complete OP and ED now have positive M2 formal accounts; the original M3 preparation and shrine obligations retain their full connected context.
+
+#### Episode musical thesis
+
+E9 asks what performance evidence lets people conclude about one another. Sunny Passion can report being overwhelmed, Chisato can use footage to question readiness, and juniors can make their participation perceptible by singing to Sumire. These three occasions carry different authority. The first gives Wien’s challenge competitive weight. The second makes harder preparation credible. The third lets the people whose places are being discussed address the proposer directly. The juniors’ subsequent words specify the sacrifice. Sumire’s answer cites their work, and Keke affirms a shared stage. Those are the consequences that give the shrine encounter its M3 significance.
+
+#### Event screen
+
+| Event and source envelope | Treatment |
+|---|---|
+| Recap and public reception, 0–145 s | M1 retrospective presentation, M2 reuse and reception of the earlier stage. Sumire’s narration, school broadcast, social recognition and the discovery of an absent rival have different speakers and audiences. |
+| Complete *WE WILL!!*, with setup/return at 140–244 s | M1 recurrent opening, M2 formal comparison. The complete interior is now described by the bounded observer. |
+| Defeat testimony and later direct challenge | `LLS-MD-S2E09-01`, M2 in E9. The reported prior competition changed the duo’s state. The complete judged performance is unavailable. |
+| Players, cohort diagnosis, first menu and roster dispute | `LLS-MD-S2E09-02`, M2 diagnostic replay within an M3 decision sequence. Separate evaluation, interpretation, preparation, objection and proposal. |
+| Junior deliberation, shrine performance and consequences | `LLS-MD-S2E09-03`, M3 whole encounter. Include approach, sung interior, spoken offer, refusal, Keke’s answer, disclosure, embrace and later mobilization. |
+| Group call and complete *追いかける夢の先で* | M2 for the performed commitment and formal comparison, M1 for conventional ending placement. The transition overlap is counted once. |
+| Other scene sounds | G9 `EV-02/05/07/09/11/14/15` support situated changes in score or perspective. `EV-10/12` support episodes of exposed sound at bounded fidelity. Raw E0201/L00219, E0294/L00312 and E0422/L00440 are transition markers with no unique instrument, reprise or source established by the marks. `EV-17` lies outside the narrative horizon. |
+
+#### Recap and complete opening
+
+The recap uses Sumire’s narration and earlier performance pictures, including changing formations and paired contacts. G9 reports a bright string/piano-like accompaniment. Kokono’s broadcast and individual posts then redistribute attention from the group picture to schoolmates and particular members. The post counts are evidence of displayed social reception. The spectator’s expression and the pictured camera views do not establish a voter response or the source of a transmitted feed. Keke’s missing-champions report interrupts the celebration. The regular opening enters while the question is unresolved. [NS0027/17.851, NS0032/22.689, NS0034/25.108, NS0037, NS0054, NS0065. G9 `EV-01–03`.]
+
+The following approximate **source seconds** come from the whole and focused PART01 encounter. Its first utterance enters mid-sentence. Voice density and instrument descriptions are listening impressions.
+
+| Source seconds | Audible development and pictured context |
+|---|---|
+| 140–145 | Keke’s urgent report, a short surprised response and brief relative quiet lead into running figures and the opening attack. |
+| 145–156 | A thick ensemble hook enters almost immediately over a driving band sound. Running figures, light on steps and the costumed group open into the title. |
+| 156–167 | A riff and three repeated calls bridge the title, plaza formation and brief club-board picture. |
+| 167–189 | The texture clears for changing foreground phrases. There are local returns to thicker blend and a particularly exposed, lighter accompaniment near 184–185 s before the sound builds again. The pictures move among small groups and individuals. |
+| 189–205 | Shorter exchanges quicken across the readiness/start material. Rising voice and accompaniment and a brief instrumental lift lead to the refrain. |
+| 205–230 | Denser ensemble sound returns. Short foreground emphases remain audible within it. Paired and individual pictures give way to the final joined declaration. The observer revised confidence downward on some thickly mixed lyric syllables. The raw written lyric remains the textual witness. |
+| 229–235 | The sung close gives way to a short, sharply articulated instrumental cadence over the final group pose. |
+| 235–244 | Chisato wonders what happened, Sumire raises elimination, and Keke objects. The episode title appears during the return to the interrupted discussion. |
+
+The printed opening credit gives *WE WILL!!*, Liella! and nine character/CV entries, with lyrics by 宮嶋淳子, composition by Motokiyo and arrangement by 山下洋介. Collective language and the alternation of smaller foregrounds with ensemble passages make an episode-local comparison possible. The regular opening format also explains its placement. Camera focus, cast list and changing vocal color do not identify a phrase owner. [NS0147/210.000. G9 §2.2. PART01.]
+
+<a id="lls-md-s2e09-01"></a>
+
+#### `LLS-MD-S2E09-01` — existing defeat-testimony / mediated Wien evidence / direct challenge entry
+
+**Class and significance:** `audition_or_evaluation` + `hybrid`, M2. The earlier qualifier is reported. E9 presents its effects through the duo, an article, a short representation and a subsequent challenge to Kanon.
+
+The duo’s mediated greeting gives way to their account of the person who performed after them. G9 reports a brief low, resonant impression around 05:22–05:26, without a distinguishable winning melody. Yuna’s warning falters, then brightens as she frames it as advice. Their generosity also has a local aftermath among the children. Later, a word addressed to Kanon from a higher position on the steps leads to Wien’s promise to teach “real song.” G9 reports a sparse sound field and a right-weighted entrance. The juxtaposition gives the promise credibility as a competitive challenge. It leaves the precise musical criterion unarticulated. Neither the position of an image nor the balance of the mix fixes a physical sound-source location. [O9 L261–289, L341–359. G9 `EV-04/05/10`, `CL-01/04`. Music Main L4936–4960.]
+
+<a id="lls-md-s2e09-02"></a>
+
+#### `LLS-MD-S2E09-02` — existing performance-review / five-person proposal entry
+
+**Class and significance:** `audition_or_evaluation` + `choreography_or_performance_preparation` + `hybrid`. M2 for the replay as diagnosis, M3 for the connected decisions.
+
+A performance previously offered to an audience is now reviewed on devices. The phone comparison includes Wien and Liella!. The laptop shows the group. G9 distinguishes no recognizable player soundtrack, although a low difference signal cannot prove a muted player. Chisato’s spoken diagnosis concerns the cohorts. It is her expert assessment, not an independent measurement of execution errors. Kanon points to common steps. Sumire gives the confirmation-seeking execution/winning gloss. Ren anticipates that the juniors will worry; Keke forecasts pushing too hard and finding singing painful. Chisato consults, and Kanon entrusts the menu to Chisato and Keke. In this closed discussion, Sumire also reports that the juniors had themselves spoken of a gap. These are already reasons to review training before Sumire advances a roster argument. [NS0295, NS0314. G9 `EV-06/08`, `CUE-0172–0190`.]
+
+At the first rooftop entrance Chisato holds sheets in NS0444/0445. Keke announces the change. Sumire proposes five. Ren asks whether it is permitted. Sumire reports the ban on adding someone who did not participate in the preliminary and the allowance for an unavoidable vacancy. The juniors can hear that proposal even though they did not attend the closed diagnosis. The bounded hearing puts Kanon’s interruption, Chisato’s five-person objection and Ren’s school-wide purpose in succession. G9 reports thinning before the proposal, a deep dip after it and returning tension. PART03 hears quiet piano/string-like scoring under the later objections. PART04 distinguishes feet, clothes and voices without separately discernible score at the school entrance, followed by street ambience. These observations support local contrasts. They cannot certify G9’s proposed continuous 96.5- or 192.5-second scoreless spans. [PART02–04. G9 `EV-10–12`.]
+
+The consequential change is in what the group will allow a technical judgment to do. Footage supports further practice. Deciding to remove performers requires an additional judgment about whose victory is sought. Chisato herself rejects victory with five and Ren identifies the school’s participation in the end. The technical concern survives their objections. Strategic legality, relative probabilities, numerical workload and the future result stay open. [Music Main L4964–4992.]
+
+<a id="lls-md-s2e09-03"></a>
+
+#### `LLS-MD-S2E09-03` — the first-years sing their belonging in order to volunteer their disappearance
+
+**Class and significance:** `informal_singing` + `musical_demonstration` + `choreography_or_performance_preparation` + `hybrid`, M3 across the connected encounter.
+
+The school instruction to keep preparing precedes the juniors’ street discussion. Their reasons concern the seniors’ effort, the school’s hopes and what might help the group win. They have yet to hear Sumire’s Shanghai explanation. At the shrine, Sumire’s work, her sister’s request and the juniors’ arrival establish an ordinary setting. Kinako asks about Sumire’s clothes, Natsumi says they suit her, and Kinako asks Sumire to listen, establishing a definite addressee. Exposed environmental and movement sounds are part of G9’s account of the approach. Sumire is the listener whom the four address. No picture dates the arrival of every later witness.
+
+The two Japanese singing captions, E0495/L00513 at 1062.65–1078.44 and E0496/L00514 at 1078.44–1082.64, mark singing. G9 hears *la*-like material: a short opening near 17:43, a breath-like break around 17:47, a longer, fuller span, and a held close around 18:02. It distinguishes no instrumental backing. “Apparently unaccompanied group vocalise” is warranted at that fidelity. Rounded low-band energy, spectral peaks and a phrase-average level difference cannot establish four independent parts, a precisely shared breath or continuous crescendo. G9’s C-major-like close is a plausible hearing with reported C/E/G components. A definitive voicing, borrowed harmonic function and exact acoustic bounds remain open. The rubi `おも` belongs with the ensuing statement of feelings. It is no sung word.
+
+The inward group, sampled links, later joined outward line and bow give the address a visible change of form. NS0630 shows all three neighboring links. Every intervening clasp or release and its relation to a sound remain unverified. Kinako says the four have sent their feelings. The linked relay specifies withdrawal and asks to see the seniors win. G9 reports a return to movement and speech, piano-like scoring around Sumire’s response, and a forceful refusal. The demonstration matters because the proposed absence now has four identifiable authors and a listener who knows their work. A song-alone psychological switch would lose the work done by the words and the reply.
+
+After Keke’s nine-person answer, Sumire says she wants to see all three school-idol years through with Keke and presents the tiara. When the juniors ask what Shanghai means, she says that if they cannot win or leave a result, Keke will be taken back. Her earlier question about whether the condition still applies and her inference from the previous reprieve leave the exact family terms independently unestablished. G9 reports expanding accompaniment through the embrace, a swell near the first `大嫌い`, then recession toward `大嫌いで… 大好きデス`. Sumire’s protest is distinct from Keke’s complaint. The proposed stage has already been challenged and refused. Disclosure gives the gathered group access to Sumire’s reasons. It does not settle a family contract or confer retrospective consent. The next preparation includes all nine. [Music Main L4996–5030. G9 `EV-12–15`, `CL-06/07`. NS0616, NS0624, NS0630, NS0661, NS0677, NS0709. PART05 opening.]
+
+#### Closing preparation, call and complete ending
+
+The closing sequence starts with Ren’s question behind the tree at E0576/L00594, source 1279.54 s. Kanon calls on Chisato. Chisato responds. PART05 reports the quiet cue at the shrine subsiding across the transition. Chisato presents the sheets at practice, Natsumi exclaims, Shiki comments on the quantity and Sumire and Keke tease. E0588/L00606 captions `(２人)フフッ｡`; G9 identifies Keke and Sumire, while PART05 hears laughter without securely assigning it. Chisato asks the juniors about readiness. Kanon declares the start and purpose and leads the later call. E0594/L00612 writes `(一同)スーパースタート！`; G9 uses that rendering and PART05 heard `スーパー、スター！`. The performed final syllables and individual voice count remain open. This performed collective commitment merits M2. The two-finger signs in NS0739 point around an opening. The overhead sample is 1318.567 s, while the collective caption boundary is 1318.58. Their proximity cannot establish a palm stack, a footfall synchronized to a particular syllable or nine separately audible voices.
+
+The café picture at NS0259 associates an orange-rimmed star badge with the bag by Sumire’s chair. In NS0742 the matching badge sits on the bag neighboring the charm-bearing one. NS0746 shows the horned figure with a looped, knotted-looking cord. An ordinary tied attachment is compatible with these pictures; recurrence and a knot do not establish repair, ownership or a route between wearers. [NS0259/395.395, NS0742/1322.321, NS0746/1326.000.]
+
+| Portion | Formal account |
+|---|---|
+| Declaration through bag insert, approximately 1310–1328 s | Both reports distinguish a high, light bridge, rhythmic thickening, call, instrumental continuation over the bags and a sung entrance. PART05 hears bell-like sound near the end of Kanon’s statement and a drum/full-band entrance around her breath and call, approximately 1316–1318. G9 locates a preparatory arpeggio around 21:50, a transient near 21:58 and a **sustained** beat/bass entrance around 22:02–03. Preserve these descriptions and their differing criteria for an entrance. The 1323.02 music marker does not time every layer. |
+| Sung beginning and early body, approximately 1328–1363 s | PART05 hears a thinner foreground sing the opening `先に` before its clip ends at 1331.390. G9 describes alternating verse foreground and the returned or overlapping `輝いてるから`. For **1331.390–1363.000**, the auditory account is G9’s. The new listener did not receive this interval. |
+| Later development, approximately 1363–1377 s | PART06 enters during an instrumental link. The shorter exchanges exemplified by `できそうで／できないが／できた時は／嬉しくて` carry across this transition, with their latter part heard after 1363 s before the broader refrain around 1377 s. The observer hears a compact blend with small changes in foreground over a buoyant rhythm, a lift and an exposed connecting vocal sound. Individual café pictures give way to the strawberry. Some initial syllables remained uncertain on rehearing. |
+| First refrain span, approximately 1377–1394 s | Broader sustained sound and lighter response phrases accompany the table sequence. The singing credit appears while Kanon offers food to Chisato. Sumire offers toward Keke, and further neighbor-directed offers extend across the table. The last pictured reaction complicates a reading of a uniform, perfectly completed relay. No uninterrupted path for every fork or morsel is certified. |
+| Return and close, approximately 1395–1415.998 s exclusive | The related refrain melody returns over paired pictures and then sofa portraits in threes. PART06 hears the final vocal sustain end at approximately 1413–1414, with a resolving chord and diminishing tail at the cut. The last native nine-person portrait has raw video PTS 1415956 at time base 1/1000. The final lyric caption, visual cutoff and exact disappearance of residual sound are separate coordinates. |
+
+The E9 ending is *追いかける夢の先で*. Its printed singers are Tang Keke (Liyuu) and Heanna Sumire (ペイトン尚未). The credit gives lyrics by 畑亜貴, composition by 石黒剛 and 常楽寺澪, arrangement by 久保田真悟（Jazzin’park） and string arrangement by 兼松衆. E8 credited four first-years. In E9 the lyric’s `僕は`, the printed pair, the compact audible blend and the nine pictured people each describe a different thing. Changing foreground over shared company gives the episode a fitting formal ending. Routine ending presentation remains a credible explanation of its grammar. No first-ever priority, singer-by-bar allocation, fictional composition decision, precise common key with the shrine song, or permanent relational settlement is required. [NS0775, NS0808. E0596–0633/L00614–00651. G9 `EV-16`, `SP-06`. PART05–06. E8 Music Volume02 L1228–1242.]
+
+#### S2E09 claim-transition audit against prior authority
+
+E8 already established advancement, school participation and the distinction between effective representation and isolated voter causation. E9 gives that result consequences for the school and rival field. The school’s stake can motivate a junior offer of absence even as Ren uses the school’s stake to argue for common rejoicing. Mediated footage can support differentiated preparation, and the juniors can use performance on their own initiative to make a proposed loss of participation intelligible. The enduring effects of the viewer address, future junior technical authorship and Ren’s compositional agency under pressure remain open.
+
+#### Open musical/performance questions after S2E09
+
+Wien’s winning device and full criteria, technical improvement under the new training, the Tokyo result, the shrine song’s title or lexical text, exact vocal parts in the shrine and ending, and any fictional authorship of those arrangements remain open. Approximate heard textures and a positive account of the ending cadence can be retained now. An exact acoustic endpoint, note-to-person assignment, isolated soundtrack or beat-to-contact claim would require different evidence.
+
+#### S2E09 compact episode musical synthesis
+
+The opening lets a nine-person presentation interrupt an unresolved question about a defeated champion. Two replays then make past performance available for scrutiny. At the shrine, the juniors use performing together to address the person who proposed that they stand aside. Sumire’s refusal and Keke’s answer restore a nine-person aim before the personal stake becomes public. A collective call carries that aim into an ending with two credited singers and nine pictured members. Each change in musical form matters without measuring the group’s competitive chances.
+
+#### Distinct inherited musical forward conditions
+
+| Accepted antecedent | E9 consequence and remaining test |
+|---|---|
+| Viewer address and the junction strategy, E8 Music Volume02 L1190 | Public reception and acknowledgment of advancement do not isolate the invitation’s effect on viewers or its lasting effect on relations among competition, audience and place. |
+| Ren’s ongoing composition, E8 Music Volume02 L1191 | E8 reported completion of a song. E9 replay, ending production credits and a shared menu task supply no new evidence of Ren composing under sustained pressure, delivering another piece or controlling its arrangement. |
+
+
+#### Historical mixed-track measurements
+
+O9 reports 100 ms mixed-track RMS windows: setup 1042.30–1057.18 s, median −59.82 dBFS; its designated song window 1062.65–1087.58 s, median −25.83 dBFS. The two written singing events instead end at1082.64 s; the numerical window includes4.94 s after them and the setup ends5.47 s before them. Old Music L5009 separately reports a100 ms mono-downmix check of approximately−56.8/−22.8 dBFS, about34 dB apart, without stating both numerical time bounds there. These are attributed historical recipes/results, not a fresh reproduction or an established explanation of their approximately3 dB offset. Retain the contrast at each declared scope. It cannot certify silence, backing, timbre, emotional state, exact onset or a pure vocal level. G9's scene-specific listening gives the positive coarse vocalise/score account above. Its low-band ratios, spectral/F0 estimates, stereo correlation and side-channel floors do not independently certify exact parts, key, dry speech, physical direction or a long universal absence of score.

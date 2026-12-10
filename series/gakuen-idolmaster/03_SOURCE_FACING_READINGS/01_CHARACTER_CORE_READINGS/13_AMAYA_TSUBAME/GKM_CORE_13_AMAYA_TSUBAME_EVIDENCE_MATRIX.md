@@ -13,6 +13,12 @@ last_updated: '2026-08-16'
 version: "2.2"
 revised: "2026-12-03"
 revision_note: "v2.1, source-to-analysis audit 2026-11-15 (first explicit version key, matching parent core v2.1): REVISE of TSB-012, TSB-017, TSB-026, TSB-027, TSB-046 and TSB-062 (GKM-SAA-148, 092, 264, 149, 256); STRENGTHEN of TSB-013, TSB-032, TSB-037, TSB-040 and TSB-050 (GKM-SAA-148, 263, 093; HSCA-112); new TSB-067 (GKM-SAA-029); SL1.1 TSB-066 note (GKM-SAA-095); 'Gekka' for 白草月花 (GKM-SAA-261); TSB-047 PRESERVE 2026-12-03: add separate tests of older claim IDs from guarded exceptions and current source-specific correction."
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 13 — AMAYA TSUBAME EVIDENCE MATRIX
@@ -149,3 +155,44 @@ The rows below test the existing Phase 3 claim IDs using separately admitted Sou
 | TSB-053, TSB-054, TSB-067 | **PRESERVE WITH SCOPE** early opposition (Dear 003/010), later self-attribution of wanting continued rivalry as ego (Dear 024 L250), and allowance for a genuine decision (L305). | The allowance concerns Sena’s actual choice; its scope does not settle future action under a different retirement decision. |
 | TSB-065 | **STRENGTHEN AND QUALIFY** renewable professional rivalry: Sena’s declaration precedes Tsubame’s demand, and Sena’s later agreement makes the wager operative (Dear 027 L274/279, L285–308, L408–433). | The result depends on its owning track and does not decide an actual later professional career. |
 | TSB-066 | **STRENGTHEN** by Q474’s distinct competitive and authorization objections and Q682’s fan-rival register. | L148 affect and later enforcement retain their own limits. |
+
+
+## Source Lock 1.3 textual tests — analyzed December 5; integrated December 6, 2026
+
+These are dated tests of retained claims, based on independently reviewed, principal-adopted Japanese scripts at revision93. All earlier rows, IDs, evidence and inspection boundaries remain intact. No new listening, video inspection or Gate E/F/G acceptance is claimed. [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md); [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md). [Exact source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Acceptance and integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Existing claim | New test and disposition | Counterreading or remaining falsifier |
+| --- | --- | --- |
+| TSB-031; TSB-033 | **STRENGTHEN** relationship-specific hero disclosure (`adv_event_031_main-03.txt` L480–585) and private play/film interests (`adv_csprt-3-0116_01.txt` L39–170; `adv_cidol-amao-3-023_03.txt` L116–243). | No newly discovered first origin or established romantic confession; film interpretation is not a personal revenge ethic. |
+| TSB-042 | **STRENGTHEN**, bounded comparison: expertise does not assure another person's needed instruction, available time or audience legibility (`adv_cidol-atbm-3-020_01.txt` L27–94; `adv_cidol-atbm-3-020_03.txt` L31–89,L194–280; `adv_csprt-2-0085_01.txt` L141–193; `adv_csprt-2-0085_02.txt` L83–191). | TSB-040 remains Misuzu-specific. No Dear developmental timestamp, universal teachability or general inability to adapt follows. Sena's costume explanation and Ume's reported excitement remain counterpressure. |
+| TSB-043 | **STRENGTHEN** ordinary personhood: limited arcade opportunity, Sena photo booths, target priorities, repeated racing losses/one win in five, deferred fighting rematch and movie response (`adv_csprt-3-0116_01.txt` L39–170; `adv_csprt-3-0116_02.txt` L100–181; `adv_csprt-3-0116_03.txt` L27–113). Family-school, food and marriage-joke reports add distinct ordinary texture (`adv_event_031_main-05.txt` L64–246,L312–348; `adv_event_031_main-02.txt` L242–318). | Opportunity is not disinterest; improvement is not universal mastery. Childhood/family descriptions are attributed reports, not wealth measurements, an engagement or a current ability ranking. |
+| TSB-044; TSB-045 | **STRENGTHEN** written register distinctions: formal instructor/senior address, familiar challenge and apology (`adv_cidol-amao-3-023_02.txt` L239; `adv_cidol-atbm-3-020_02.txt` L28; `adv_cidol-atbm-3-020_03.txt` L194–267); family/instructor-role address (`adv_event_031_main-05.txt` L64–89,L312). | No acoustic softness, sarcasm or benign intent from 貴様 alone. Role relation and specific utterance govern interpretation. |
+
+### New bounded revision93 proposition
+
+| ID | Current claim | Strongest current evidence | State | Falsifier / later test |
+| --- | --- | --- | --- | --- |
+| TSB-R93-C01 | Mao-peer reciprocity includes an actual limit on Tsubame's first allocation of other people's finite time. | Tsubame intends to spare Mao, uses Producer labor instead, recognizes fatigue and apologizes before accepting acting-for-song/dance exchange (`adv_cidol-atbm-3-020_01.txt` L27–94; `adv_cidol-atbm-3-020_03.txt` L194–280). Event031 independently gives mutual admission of senior-care failures and jointly authored 乖轟 in distinct versions (`adv_event_031_main-03.txt` L342–396,L480–585; `adv_event_031_main-06.txt` L228–342,L520–560). | **STRENGTHEN**, new bounded proposition. | Mao is a same-year peer, not evidence that Misuzu taught her. Test later time-budgeting and negotiated help; no permanent conflict resolution, unified event chronology or global overwork cure. |
+
+## Official lyric TEXT tests — 2026-12-06
+
+The exact witness `GKM-LYR13-3a87805045f1` is a supplementary TEXT object. These E literary tests extend the associated Mao/Tsubame project; they do not add narrative conduct or performed evidence. Official character–work association is independently supported by the [retained official MV description](https://www.youtube.com/watch?v=kMGWOyHvOi0), logical L25/L28 (S2/B), without assigning lyrical speakers or individual lines. [Whole-text reading](../../../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Receiving and source roles](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
+| Retained claim or accepted lyric row | Dated disposition and exact test | Counterreading and remaining limit |
+| --- | --- | --- |
+| `TSB-R93-C01`; `ULT-02`, `ULT-03`, `ULT-07` | **STRENGTHEN associated-project representation.** L5–8/L15–17/L50–57 values shared direction with different rules and incomplete knowledge. The back-to-back figure L15/L38/L61 has a written-plan correspondence in Mao023 part03 L7–45. | This is no further act by Tsubame. L27–34 and the unchanged printed return L13–25/L36–48/L59–71 permit fragile trust, avoidance or theatrical persona; the dangerous boundary is not resolved by repetition. |
+| `TSB-037`, `TSB-042`; `ULT-08`, `ULT-09` | **PRESERVE** institutional and care counterpressure. Tsubame020 part03 L194–280 repairs actual labor through inquiry, apology and negotiated instruction. Event031 part04 L199–344 retains consultation objections. | A lyric preference for distance cannot create permission or erase the two separate Event031 host tracks. No universal no-talk rule, effortless reciprocity or new overwork cure follows. |
+| `TSB-044`, `TSB-045`, `TSB-047`, `TSB-062`, `TSB-066` | **NO CHANGE** to heard register, Sena-related love, the Producer's star-quality theory or the broader heroic-rivalry synthesis. | The unmarked lyric supplies no assigned Tsubame line, explicit Sena referent, canonical romance, voice-delivery observation or new individual Gate E scope. |
+
+## Solo lyric TEXT evidence and falsification — 2026-12-06
+
+| Claim | Bounded E proposition | Original physical lines | Counterreading/falsification constraint | Direct admitted S1 controls | Complete reading |
+| --- | --- | --- | --- | --- | --- |
+| `TSB-LYR13-N01` | Recognition without guaranteed cure | L18–26/L29–43; whole L1–43 | Special-sky inability/disaffection; blank and subjects unfilled; Shion refusal; wound aesthetics | Dear019 L11–39/L117–133;Dear024 L239–305;communication020 part03 L194–280 | [Whole source-facing reading](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+| `TSB-LYR13-B01` | Effort as credential and potential exclusion | L1–4/L10–13/L25–39; whole L1–39 | Inability/choice of softness; real labor not sufficient; Producer diagnosis disputed; public fan obligation | Dear002 rev93 L84–205/L240–372;communication000 part01 L49–153 and part03 L68–116;020 part03 L194–280 | [Whole source-facing reading](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.
+
+## 濡羽色の薄明 — recording-edition test, 2026-12-07
+
+**REV-D-008.** Native stereo PCM windows at [213.0,213.1), [214.7,214.8) and [214.8,214.9) rule out the proposed interval of complete silence. The last two RMS values are −57.15 and −56.81 dBFS. They leave personnel and any buried keyboard open. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d008) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/13_AMAYA_TSUBAME/GKM_TSUBAME_CARBON_PLAYBACK_SUCCESSOR.md).

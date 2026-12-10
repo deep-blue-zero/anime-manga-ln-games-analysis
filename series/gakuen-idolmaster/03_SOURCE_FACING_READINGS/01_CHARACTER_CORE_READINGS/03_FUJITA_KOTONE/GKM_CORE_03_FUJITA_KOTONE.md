@@ -14,6 +14,12 @@ av_status: requested_not_integrated
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1, source-to-analysis audit 2026-11-15: REVISE (attribution, §3.2.14 and §3.2.17 wording, §3.2.15 'reciprocal', §10.3 heading, §1.4 scope), STRENGTHEN (event, support, U1 and cross-track evidence integrated in the body as dated additions; Phase-4/5 integration pointers) and OPEN retained for romance status and institutional asymmetry; first explicit version field, the Phase-3 text being v2.0 as in the Phase-3 pass report"
+source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-06"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 03 — FUJITA KOTONE / 藤田ことね
@@ -25,6 +31,10 @@ revision_note: "v2.1, source-to-analysis audit 2026-11-15: REVISE (attribution, 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** This is the first explicit version field; the Phase-3 text, issued with the v2.0 Phase-3 pass report, and the 2026-11-12 Source Lock 1.1 pointer at the end are unchanged except where listed. Under the owner's 2026-11-15 policy that event and support evidence enters the character cores, dated additions marked `(2026-11-15, GKM-SAA-nnn)` now sit in the sections they bear on, and the new section *Phase-4/5 integration pointers* (after §19) indexes them. Transitions: **REVISE** GKM-SAA-122 (§3.2.17: the 超自信…超自信がない formula is the Producer's; earlier heading "H.I.F. anxiety returns as luck anxiety"; earlier text "Before H.I.F., Kotone worries that N.I.A. success may have been situational luck. She describes herself as both highly confident and highly unconfident."); **REVISE** GKM-SAA-009 (§3.2.14; earlier text "When the Producer brings family into the performance environment, Kotone becomes emotionally unstable in a way that pure ranking pressure does not produce."); **REVISE** GKM-SAA-185 (§3.2.15; earlier text "the route contains **strong reciprocal romantic coding and exclusivity**, while the Phase-3 corpus does not establish a formally declared canonical dating relationship."); **REVISE** GKM-SAA-010 (§10.3; earlier heading "Kotone refuses inheritance without refusing love"); **REVISE** GKM-SAA-191 (§1.4 scope narrowed; the original list is kept); **STRENGTHEN** GKM-SAA-009, 011, 050, 051, 052, 053, 054, 104, 108, 112, 156, 186, 187, 188, 189, 190, 267, 282 and HSCA-025 as dated additions; **OPEN** retained for formal romance status (owner decision 2) and for institutional asymmetry. No audiovisual evidence was used. Claim-level transitions are recorded in the evidence matrix.
 
 > **Source-boundary update — 2026-12-03.** The dated additions use Source Lock 1.2 rev 88 and retained exact native support and event guards. The historical textual baseline and count remain as recorded. The new observations stay inside their stated edition and role. [Current Kotone AV scope](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md).
+
+## What the supplementary song texts establish
+
+In support 3-0013/02 L31–146 Kotone’s reply belongs to her. Printed reactions can sustain a shared pace without specifying who sings each bracket or who was the object of the reported confession. [FANTASTIC GATHERING!](../../../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Japanese comparison, L31–146](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L146).
 
 ## 0. Executive thesis
 
@@ -1257,6 +1267,14 @@ Support 3-0070 part 03 adds a case where Kotone accepts help and has already not
 
 ---
 
+## 12.6 Valuable care left unredeemed — Source Lock 1.3, 2026-12-06
+
+In the Mao-Producer dorm construction of Event031, Kotone answers Mao's question about her daily rhythm by saying that early sleeping and rising are going well. Mao promises another Hatsumi-chan stamp, and Kotone immediately welcomes it. Mao explains to Tsubame that a full card permits calling on her when wanted, with cleaning, massage and meals offered as examples. Kotone says it is too precious to use: `もったいなくて、使えないですケドねー` ([main-03 L94–160](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_event_031_main-03.txt#L94-L160)). The reply makes the offered care valuable in her own words. No completed card, redemption or performed domestic service is shown.
+
+In the separate Mao023 part01 communication, Kotone greets the dorm head and immediately asks what is happening with Mao's appearance. Mao announces a villainous idol identity and proposes late-night sweets and juice. Kotone's next line is inward: she wonders whether Mao ate something bad (L238–261). That tentative private explanation is her response to the unexpected senior, not a diagnosis, shared knowledge of the acting exercise, or proof that the announced eating happened. The greeting, outward question and inward speculation have different audiences. [Exact communication](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L238-L261) · [Accepted communication reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md).
+
+**STRENGTHEN / COMPLICATES** the local account of receiving care and giving it a legible value. A senior's offered time can be welcomed through a reward system without cash payment, and the valued offer can remain unused. This is a specific junior–senior exchange, distinct from the Producer's debt interventions and from Kotone's care for a sick Mao in Event022. It establishes neither unlimited access to Mao nor a hidden reason for retaining the benefit, an objectively measured sleep pattern, or a permanent inability to accept gifts. The written bright greeting and emphatic response are textual register evidence, not newly heard delivery. [Full Event031 reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) · [Exact source identities and A1 routes](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) · [Integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md). The historical Phase3 corpus count and accepted Source Lock1.2 portrait and AV boundaries remain intact.
+
 # 13. Japanese textual voice and register
 
 ## 13.1 Kotone has multiple stable registers
@@ -1661,3 +1679,11 @@ Kotone gives Mao the category of older friend, drawing on years of care for youn
 ## Guarded care, chosen company and a summer photograph — 2026-11-25
 
 Kotone’s E022-01 responses move from noticing how Mao feels to giving practical directions. She describes caring for her younger siblings, and the lullaby is a spoken offer. Her earlier room suggestion and her private speculation about fatigue have different roles. The scene leaves cause, bodily measurements and unbroken transport open. [Guarded care and summer adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md#training-accepting-help-and-asking-for-one-thing)
+
+## 神かわいい and the listener’s stake
+
+The speaker exposes her sales technique and admits wanting to be liked, then stakes more than the listener has promised to return. A hair/deity pun and a sweets/classical-language joke let the listener watch her work. The speaker asks that real tears pass as pretended even as she considers what she can make of them. Near the end, wanting someone changes to wanting their company, followed by thanks.
+
+In Dear 024 Kotone hopes every person who paid for an expensive ticket leaves smiling. In the separate Yellow Big Bang！ communication she describes working hard on singing and dancing cutely yet finding the show disappointing. In Dear 037 Kotone names the Producer as the person she loves, sets retirement as a boundary and eventually releases him from her request about a partner. That precision marks a limit on interpreting the lyric’s unnamed listener. [Kotone’s obligation to ticket buyers](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_024.txt#L42-L104) · [Kotone on her disappointing show](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-fktn-3-001_03.txt#L48-L118) · [Kotone sets a limit with the Producer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_037.txt#L111-L160)
+
+[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md)

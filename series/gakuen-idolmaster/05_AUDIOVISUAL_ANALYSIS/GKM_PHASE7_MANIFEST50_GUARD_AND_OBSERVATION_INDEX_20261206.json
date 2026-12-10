@@ -1,0 +1,2300 @@
+{
+  "series": "GKM",
+  "artifact_type": "reference_index",
+  "scope": "Manifest50 three guards/four accepted own-person predicates",
+  "generation": "V2",
+  "status": "canonical",
+  "source_lock": "Japanese Source Lock1.2 revision88",
+  "narrative_git_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+  "guard_semantics": "All intervals half-open. Source clocks, rendered parent video and child clocks are distinct. No source1.3 evidence or new inspection in this public projection.",
+  "adjudication": "GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md",
+  "guards": [
+    {
+      "guard": "50/RA",
+      "physical_guard_key": "M50/RA",
+      "provider_id": "lOOEOJXCjH4",
+      "provider_url": "https://www.youtube.com/watch?v=lOOEOJXCjH4",
+      "selected_format_supplied_metadata": "137+140-1",
+      "source": {
+        "script": "Resource/adv_csprt-2-0061_01.txt",
+        "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "git_blob": "aad6553a452fe57821879190b2b568c1823165c7",
+        "sha256": "5fb50ecc46441440c744d3dcb8d8b2cfb7b1ac8368abd7317c40fc0710542420",
+        "bytes": 98165,
+        "pinned_source_physical_line_count": 172
+      },
+      "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-2-0061_01.txt",
+      "child_half_open_seconds": [
+        9.001,
+        78.094
+      ],
+      "child_bytes": 11902156,
+      "child_sha256": "c2fbe79d012e9c0f3ac63bf2d22f107e3c016ab41eceb5c678aacfce257bc7b0",
+      "parent_video_projection_half_open_seconds_exact": "[39001/1000, 54047/500)",
+      "parent_video_minus_child_seconds_exact": "30",
+      "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+      "first_last_attended_child_video_pts_seconds": [
+        9.033,
+        78.067
+      ],
+      "own_person_answers": [
+        {
+          "person": "Tsukimura Temari",
+          "Q": 677,
+          "priority": "P0",
+          "part": "adv_csprt-2-0061_01"
+        }
+      ],
+      "contextual_zero_credit": [
+        "Himesaki Rinami: zero own-person credit"
+      ],
+      "parent_identity_receipted_by_technical_verifier": {
+        "parent_bytes": 31462322,
+        "parent_sha256": "714b36a73f49fcb167df1158c8459f60e0a8570976833bf769072b65cb0d372b",
+        "parent_duration_s": 209.258
+      },
+      "original_requested_parent_half_open_seconds": [
+        39.0,
+        108.095
+      ],
+      "source_clock_receipt_sha256": "04bbc6a65a46fab9c64f6e520dd969ba9fc415115f3319d8ffb0f5a9ae540760",
+      "parent_audio_projection_half_open_seconds_exact": "[819011/21000, 11917421/110250)",
+      "audio_parent_minus_child_modal_seconds_exact": "30",
+      "audio_max_absolute_packet_pts_residual_seconds": 0.0005215419501133786
+    },
+    {
+      "guard": "50/RB",
+      "physical_guard_key": "M50/RB",
+      "provider_id": "J3XyJmzENKs",
+      "provider_url": "https://www.youtube.com/watch?v=J3XyJmzENKs",
+      "selected_format_supplied_metadata": "299+140",
+      "source": {
+        "script": "Resource/adv_csprt-3-0031_03.txt",
+        "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "git_blob": "f858cd19829d648fc39b9076553e59468fef7b26",
+        "sha256": "bc9b58da3c1dde814e2ebdd6b3a3effe78dc395d77f6058691d1102f80f53b13",
+        "bytes": 84190,
+        "pinned_source_physical_line_count": 149
+      },
+      "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0031_03.txt",
+      "child_half_open_seconds": [
+        0.018,
+        99.966
+      ],
+      "child_bytes": 26020940,
+      "child_sha256": "6205bf1b126e684cb226a305317aaed571f82984780606393651893b75c28d4f",
+      "parent_video_projection_half_open_seconds_exact": "[1/1000, 99949/1000)",
+      "parent_video_minus_child_seconds_exact": "-17/1000",
+      "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+      "first_last_attended_child_video_pts_seconds": [
+        0.034,
+        99.95
+      ],
+      "own_person_answers": [
+        {
+          "person": "Tsukimura Temari",
+          "Q": 739,
+          "priority": "P0",
+          "part": "adv_csprt-3-0031_03"
+        },
+        {
+          "person": "Katsuragi Lilja",
+          "Q": 739,
+          "priority": "P0",
+          "part": "adv_csprt-3-0031_03"
+        }
+      ],
+      "contextual_zero_credit": [],
+      "parent_identity_receipted_by_technical_verifier": {
+        "parent_bytes": 25924007,
+        "parent_sha256": "260e5fd16b87d20622ae60b5f77b718886dda5e08181fa3c813a3e3c6be1f8c4",
+        "parent_duration_s": 100.496
+      },
+      "original_requested_parent_half_open_seconds": [
+        0.0,
+        99.95
+      ],
+      "source_clock_receipt_sha256": "0ba4cdc5e1c99cf73d9be1e2c2ca6adfcc5c5a6afd0f65a71dbbe1d654360d82",
+      "parent_audio_projection_half_open_seconds_exact": "[109/220500, 3148409/31500)",
+      "audio_parent_minus_child_modal_seconds_exact": "-5/294",
+      "audio_max_absolute_packet_pts_residual_seconds": 0.0004988662131519275
+    },
+    {
+      "guard": "50/RC",
+      "physical_guard_key": "M50/RC",
+      "provider_id": "a53EFEyqIbo",
+      "provider_url": "https://www.youtube.com/watch?v=a53EFEyqIbo",
+      "selected_format_supplied_metadata": "137+140",
+      "source": {
+        "script": "Resource/adv_csprt-3-0049_02.txt",
+        "source_commit": "f8ff5ef7b243f2f7e3b2723def31072874539ca9",
+        "git_blob": "30d616e82ad965458018c447cad84358900874a9",
+        "sha256": "5b1de8d9ba1aa779bd40c4fc66e4383e23f5a28573e072d8cca6ef48f50c24d7",
+        "bytes": 114942,
+        "pinned_source_physical_line_count": 200
+      },
+      "source_url": "https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0049_02.txt",
+      "child_half_open_seconds": [
+        8.401,
+        107.727
+      ],
+      "child_bytes": 17360172,
+      "child_sha256": "1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f7",
+      "parent_video_projection_half_open_seconds_exact": "[92401/1000, 191727/1000)",
+      "parent_video_minus_child_seconds_exact": "84",
+      "audio_clock_note": "Parent audio is millisecond-quantized. The technical proof uses rational packet residual envelopes, not a sample-exact universal shift or authored-to-rendered onset equation.",
+      "first_last_attended_child_video_pts_seconds": [
+        8.433,
+        107.7
+      ],
+      "own_person_answers": [
+        {
+          "person": "Tsukimura Temari",
+          "Q": 740,
+          "priority": "P0",
+          "part": "adv_csprt-3-0049_02"
+        }
+      ],
+      "contextual_zero_credit": [
+        "Katsuragi Lilja: zero own-person credit"
+      ],
+      "parent_identity_receipted_by_technical_verifier": {
+        "parent_bytes": 41175616,
+        "parent_sha256": "76b26f233a7beab0264f513aaf8d57d655415e9ff5e38ad04bb841588901f61a",
+        "parent_duration_s": 291.526
+      },
+      "original_requested_parent_half_open_seconds": [
+        92.4,
+        191.728
+      ],
+      "source_clock_receipt_sha256": "4620bc143e9215cbadfe723e7b846698f58f11017c6a1967fb9d24737353ee32",
+      "parent_audio_projection_half_open_seconds_exact": "[40748611/441000, 4026277/21000)",
+      "audio_parent_minus_child_modal_seconds_exact": "84",
+      "audio_max_absolute_packet_pts_residual_seconds": 0.0005215419501133786
+    }
+  ],
+  "own_person_answers": [
+    {
+      "person": "Tsukimura Temari",
+      "priority": "P0",
+      "Q": 677,
+      "part": "adv_csprt-2-0061_01",
+      "guards": [
+        "50/RA"
+      ],
+      "accepted_scope": "Native-reported Japanese delivery, distinct outward modesty/gratitude/ready agreement and inner weight alarm/private delight; actual source inner flags and corrected finite pictures. Rinami contextual zero own credit.",
+      "limits": [
+        "objective weight change",
+        "clinical diagnosis",
+        "Rinami hears inner speech",
+        "isolated DSP cause",
+        "edge dissolve/cleared box",
+        "post-cap outcome",
+        "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+        "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+        "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+      ],
+      "clause_ids": [
+        "RA-C1",
+        "RA-C2",
+        "RA-C3",
+        "RA-C4",
+        "RA-C5",
+        "RA-C6",
+        "RA-C7"
+      ]
+    },
+    {
+      "person": "Tsukimura Temari",
+      "priority": "P0",
+      "Q": 739,
+      "part": "adv_csprt-3-0031_03",
+      "guards": [
+        "50/RB"
+      ],
+      "accepted_scope": "Native-reported warmth/wistfulness, nonlexical contemplation, conditional career-loss reluctance and qualified renewed resolve. Corrected upright76.000 and discrete hand endpoints; shared physical RB guard.",
+      "limits": [
+        "physical bow at76.000",
+        "off-clip career setback",
+        "unambiguous breath identity",
+        "exclusive camaraderie or pride motive",
+        "continuous closing hand trajectory",
+        "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+        "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+        "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+      ],
+      "clause_ids": [
+        "RB-TM-C1",
+        "RB-TM-C2",
+        "RB-TM-C3",
+        "RB-TM-C4"
+      ]
+    },
+    {
+      "person": "Katsuragi Lilja",
+      "priority": "P0",
+      "Q": 739,
+      "part": "adv_csprt-3-0031_03",
+      "guards": [
+        "50/RB"
+      ],
+      "accepted_scope": "Native-reported tender preference/regret, tentative vocabulary/beauty/transience/idol analogy and steady practical effort pledge; corrected single-right-fist sampled states; shared physical RB guard.",
+      "limits": [
+        "visible ember trajectory",
+        "15-second crackle cutoff",
+        "falling tears",
+        "clasped/prayer/two-handed pose at90–91",
+        "continuous nod",
+        "absolute philosophical doctrine",
+        "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+        "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+        "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+      ],
+      "clause_ids": [
+        "RB-LJ-C1",
+        "RB-LJ-C2",
+        "RB-LJ-C3"
+      ]
+    },
+    {
+      "person": "Tsukimura Temari",
+      "priority": "P0",
+      "Q": 740,
+      "part": "adv_csprt-3-0049_02",
+      "guards": [
+        "50/RC"
+      ],
+      "accepted_scope": "Native-reported defensive imputation explicitly denied, separate first-standing delight/bravado and subsequent gliding refusal/conditional aid, wonder/enjoyment/boast/closing alarm. Corrected finite states. Lilja contextual zero own credit.",
+      "limits": [
+        "visible hand contact/release",
+        "actual fall",
+        "persistent psychological dependence",
+        "continuous pan/shake",
+        "exact rendered shake onset/peak from typewriter progress",
+        "post-cap balance outcome",
+        "All native perception is attributable retained testimony, not receiver hearing. Finite JPEG stills establish sampled states only. Authored script clocks are not rendered onsets.",
+        "Six native factual errata qualify frozen04/04B. Specific03c caption/typewriter-to-shake onset/peak inference is withdrawn without rewriting03c.",
+        "Both OPEN-RB-01 and OPEN-RC-01 remain tied to their exact media clauses. No individual gate, private-body revision or source1.3 credit."
+      ],
+      "clause_ids": [
+        "RC-C1",
+        "RC-C2",
+        "RC-C3",
+        "RC-C4",
+        "RC-C5",
+        "RC-C6",
+        "RC-C7",
+        "RC-C8"
+      ]
+    }
+  ],
+  "clause_dispositions": [
+    {
+      "clause_id": "RA-C1",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q677)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "Rendered in-cap audio of PACKET_RA.mp4 is verified natively across 01a/01b/03a and Stage-2 re-audition as 100% Japanese original dialogue (format 140-1), with zero English alternate bleed.",
+      "retained_counterevidence_and_limits": "None; container format IDs (137+140-1) are supplied metadata rather than locally probed.",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L72, L79, L162 (L72-L171)"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RA-C2",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q677)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "Responding outwardly to Rinami's skill praise (L72) and invitation (L100), Temari shifts from brief flustered modesty (L79) to composed polite gratitude (L89/L96) and prompt eager agreement (L108).",
+      "retained_counterevidence_and_limits": "L79 admits embarrassment, deference, or modesty; does not prove accidental vs deliberate online search; 1 fps limits bow kinematics; anatomical left hand at 15-18 s corrected (DISAGREE-05).",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L72, L79, L89, L96, L100, L108"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RA-C3",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q677)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "After Rinami's warm fat/muscle-balance compliment (L120), Temari's outward reply drops into guarded hesitation (L126) while her private inward monologue (L132/L144) spikes into weight-gain panic with directly heard shock SFX L133 (~50.2-52.2 s).",
+      "retained_counterevidence_and_limits": "Mixed track prevents isolated stem decay check on L133; 1 fps misses continuous wince transitions; anatomical right arm grips left upper arm at 47-49 s (03a accurate; DISAGREE-05).",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L114, L120, L126, L132, L133, L144"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RA-C4",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q677)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "Subdued outward thanks contrast with private euphoric delight. Native hearing reports the final vowel resolving before the guard end approximately; caption inclusion alone proves no syllable completion. Native PTS 78.033/78.067 retain the intact L162 thought box, qualifying the inherited cleared-box/dissolve claim.",
+      "retained_counterevidence_and_limits": "Bounded to this single window; post-78.094 s outward behavior is excluded. The inherited mid-dissolve description is rejected as a current observation: exact 78.033/78.067 s pictures retain an intact thoughtbox and cheek-cupping. Preview sampling PTS is unexposed; these points do not establish the exact state at 78.000 s or a known postcap-preview explanation.",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L145, L156, L162, L171"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RA-C5",
+      "status": "MIXED / NUANCED",
+      "scope_row": "Tsukimura Temari (Q677)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "Native-reported faint inner spatial sheen under mixed BGM remains qualified; an isolated DSP cause is unproved. Source flags, omitted voice/actor binding and overlays support innerness. The running authored RA cue is L57 daily-001 after L46 stop, not earlier L9 daily-002; script time is not rendered onset.",
+      "retained_counterevidence_and_limits": "Inwardness is redundantly established by vocal contrast, vignette, parentheses, isInner flags, and omitted actorId bindings; non-substantive to character reading.",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L132/L144, L162/L171"
+      ],
+      "original_status_changed": false,
+      "current_authored_score": "L57 daily-001 after L46 stop; supersedes inherited L9 daily-002 attribution."
+    },
+    {
+      "clause_id": "RA-C6",
+      "status": "UNSUPPORTED",
+      "scope_row": "Tsukimura Temari (Q677)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "Overreach rejected: private subjective weight alarm (L132) supplies zero objective weight/body measurement, zero clinical diagnosis, and zero evidence that Rinami heard or perceived Temari's inner monologues.",
+      "retained_counterevidence_and_limits": "Rinami's cheerful 'うん！' at L145 supplies contextual counterpressure only, not access to her internal awareness. L132/L162 mark Temari's private turns; there is no evidence that Rinami heard those thoughts. Neither universal unawareness nor off-clip habits are established.",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L132, L145"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RA-C7",
+      "status": "OUT_OF_SCOPE",
+      "scope_row": "OUT_OF_SCOPE_BOUNDARY (RA)",
+      "window_id": "RA",
+      "effective_bounded_formulation": "Rinami is contextual with zero own-person credit. The physically visible L68 caption tail at 9.033/9.067 receives zero narrative credit. Pre/postguard, peripheral chrome and older wider cards remain excluded.",
+      "retained_counterevidence_and_limits": "Fixed structural attendance boundary.",
+      "source_lines": [
+        "adv_csprt-2-0061_01.txt L72, L145 (contextual); L1-L71 excluded"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-TM-C1",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "Temari calmly and warmly introduces the sparkler (L18), wistfully marks the last firework with an unprinted pre-speech exhale (L39), and voices a hushed wish for continuation (L59).",
+      "retained_counterevidence_and_limits": "L59 referent stays open between fireworks night and broader permanence until L103; earlier fireworks belong to excluded part 02.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L18, L39, L59"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-TM-C2",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "During printed 12-dot ellipsis L91 (voice L98, mouth-talk disable L92), a quiet non-lexical contemplative exhale/murmur is directly heard pre-source (not silence), followed by calm receptive agreement (L99).",
+      "retained_counterevidence_and_limits": "Low-level breath sits in mixed BGM; transcription audit noted 03a matched 12 dots verbatim while 01a over-counted and 01b added period (DISAGREE-05).",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L91, L92, L98, L99"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-TM-C3",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "Quiet, vulnerable reluctance toward a short-lived idol career is directly heard and facially supported. At 76.000 s Temari stands upright, with anatomical RIGHT hand on hip and lowered gaze; a physical bow at that point is rejected. Unsampled head lowering remains unknown.",
+      "retained_counterevidence_and_limits": "Fear of wasted effort, peer vulnerability and practical aversion remain interpretive alternatives without proof of off-clip setbacks. The inherited physical-bow assertion is rejected at inspected 76.000 s: Temari is upright, with RIGHT hand on hip and lowered gaze. Unsampled head lowering and a continuous trajectory remain unknown.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L110, L113, L117"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-TM-C4",
+      "status": "MIXED / NUANCED",
+      "scope_row": "Tsukimura Temari (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "MIXED / NUANCED: warm resolve survives while the soft exhale/half-chuckle versus inhale-sigh and its psychological weighting remain unaveraged. Discrete posture: arms down at 93.517, LEFT hand on hip at 96.517, RIGHT hand at chest at 99.934/99.950. No continuous gesture path is claimed.",
+      "retained_counterevidence_and_limits": "Soft smile (94-99 s) and quiet non-lexical cue counter hostile rivalry; post-99.966 s excluded.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L134, L141, L147, L148"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-LJ-C1",
+      "status": "SUPPORTED",
+      "scope_row": "Katsuragi Lilja (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "Lilja reacts with breathy awe and tender preference (L7, L23), gently notes the ember drop with soft disappointment (L34), and tentatively checks the expression '名残惜しい' after an unprinted sigh (L48).",
+      "retained_counterevidence_and_limits": "Ember drop at L34 is evidenced by voice/text/posture, not visual ember or ~15 s SFX cutoff; L48 mixes lexical check and emotion.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L7, L23, L34, L48, L56"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-LJ-C2",
+      "status": "SUPPORTED",
+      "scope_row": "Katsuragi Lilja (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "The hedged transience/idol analogy is tender and non-confrontational in native hearing. Luminous eyes and no visible falling tear are reported only at inspected 59.000/61.000 points; between-point absence is unproved.",
+      "retained_counterevidence_and_limits": "Explicit hedging ('かもしれません', 'のかも') and vulnerable delivery counter cold detachment. Luminous eyes show no falling tears at the two inspected points 59.000 and 61.000 s only; no between-point tear claim is established.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L69, L76, L79, L86, L103"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-LJ-C3",
+      "status": "SUPPORTED",
+      "scope_row": "Katsuragi Lilja (Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "Practical commitment, firm delivery and focused brows remain supported. At 90.000 the RIGHT fist is lowered; at 91.000 the single RIGHT fist is at chest/ribbon with left arm down. Both-hands-clasped and continuous-nod claims are rejected.",
+      "retained_counterevidence_and_limits": "Humble practical commitment rather than grand doctrine; the backing is reported unchanged. The inherited two-hand lift/nod description is rejected as current observation: RIGHT fist down at 90.000 s; single RIGHT fist at chest/ribbon and left arm down at 91.000 s. No clasp, prayer pose, two-hand lift or continuous nod trajectory is established.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L118, L119, L128, L132"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-MED-C1",
+      "status": "CONTRADICTED",
+      "scope_row": "SHARED_SCENE_MEDIA_AUDIT (RB Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "The shared initial crackle-until-roughly-15 s claim is CONTRADICTED by actual source-aware and independent native bounded hearing. Absence is perceptual under the mixed track, not mathematical zero. This counterexample to blind unanimity remains visible.",
+      "retained_counterevidence_and_limits": "Exact millisecond cessation inside ~7.0-8.5 s held separately in RB-MED-C2; does not affect Temari or Lilja character readings.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L15 (dur 7.1), L18, L23, L34"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-MED-C2",
+      "status": "INSUFFICIENT / OPEN",
+      "scope_row": "SHARED_SCENE_MEDIA_AUDIT (RB Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "OPEN: exact rendered sparkler cessation remains unresolved under speech/score. Authored cue time/duration does not establish exact extinction. One BER WAV delivered twice is one asset and not another physical witness.",
+      "retained_counterevidence_and_limits": "Irreducible mixed-stream limit; WAV delivered twice identically = ONE asset; audio hearing remains native self-attestation; zero impact on Q739 own-person rows.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L10, L15, L22, L33, L38"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-MED-C3",
+      "status": "UNSUPPORTED",
+      "scope_row": "SHARED_SCENE_MEDIA_AUDIT (RB Q739)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "A visible sparkler/ember/trajectory is not established in inspected frames; no ambient wind/water/insect effect or BGM transition is natively reported across the heard guard. No frame-complete visual absence or mathematical acoustic zero is claimed.",
+      "retained_counterevidence_and_limits": "A1 L1 identifies the authored env_2d_adv_other-river-00-night asset and L10 the evening BGM cue. Native hearing reports unchanged backing within its bounded inspection, and finite pictures supply inspected backdrop states. Authored 2D asset identity does not establish rendered staticness, frame-complete motion absence or a continuous visual trajectory.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L1, L10, L18, L34"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RB-MED-C4",
+      "status": "OUT_OF_SCOPE",
+      "scope_row": "OUT_OF_SCOPE_BOUNDARY (RB)",
+      "window_id": "RB",
+      "effective_bounded_formulation": "Quarantine guard: excluded part 02, pre-roll [0, 0.018) incl. still 00:00, post-roll >= 99.966 s, bottom playback controls, and top-left header pill carry 0 narrative credit.",
+      "retained_counterevidence_and_limits": "Fixed structural attendance boundary; single physical guard shared across Temari & Lilja Q739.",
+      "source_lines": [
+        "adv_csprt-3-0031_03.txt L18 (part 02 allusion excluded)"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C1",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "Opening in trembling fear of falling (L14), Temari projects her own defensive '雑魚' taunt (L33) onto Lilja's warm encouragement (L23), which Lilja flusteredly denies (L40).",
+      "retained_counterevidence_and_limits": "Admits insecurity, comedic hypersensitivity, or defensive bluster; '仕事のため' details out-of-cap; 01b uniquely caught 8.4-9.0 s BGM pickup (DISAGREE-05).",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L14, L23, L33, L40"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C2",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "First-standing joy is natively heard and visible at sampled 34.000/38.000 endpoints; proud bravado at 47.000 has anatomical LEFT hand on hip. No continuous between-frame expression or gesture is claimed.",
+      "retained_counterevidence_and_limits": "Caught 'あっ……' and lingering blush counter effortless calm; hands/skates off-frame; anatomical left hand on hip at 46-49 s corrected (03a slip fixed, DISAGREE-05).",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L48, L60, L72, L83"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C3",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "Panicked refusal, contextual handholding offer and shy condition are heard and supported at sampled 57.000/61.500/66.000 states. Actual joined hands/contact remain off-frame and are not proved by the pictures.",
+      "retained_counterevidence_and_limits": "Halting soft tone with furrowed brows reflects mixed embarrassment, situational fear, and trust; hand contact off-frame.",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L92, L101, L110, L123"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C4",
+      "status": "SUPPORTED",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "Native hearing supports wonder, enjoyment, boast and closing alarm. Pictures support discrete states and leftward background displacement at 76.000 to 77.500 plus later endpoint 83.000, not a continuous pan path. Lilja at 93.500 has anatomical RIGHT hand near ribbon and remains contextual with zero credit. No fall is established.",
+      "retained_counterevidence_and_limits": "The closing plea establishes alarm, not an actual fall. Examined pictures show discrete background displacement at 76.000, 77.500 and 83.000 s; an inherited continuous-pan path is unestablished. Lilja right hand near ribbon is a contextual zero-own-credit point at 93.500 s only, not a 92-95 s trajectory. The final attended picture at 107.700 s retains the closing box; unpictured intervals and postcap outcomes remain outside the evidence.",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L135, L150, L162, L169, L174, L183, L190, L198"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C5",
+      "status": "MIXED / NUANCED",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "MIXED / NUANCED: push-off and sustained glide are natively distinguishable, but the same-asset L141 to L154 retrigger seam is not independently separable under mixed voice/score. An authored cue boundary is not a measured rendered seam.",
+      "retained_counterevidence_and_limits": "Mixed audio without isolated SFX stems prevents separating the 0.2 s ease seam acoustically.",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L130, L141, L154 (with L135, L150, L162)"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C6",
+      "status": "INSUFFICIENT / OPEN",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "OPEN: sparse JPEG BER frames and finite interior/edge points cannot prove continuous 0.46 s shake, exact onset or absence of subpixel/inter-frame displacement. Hand release is off-frame; post-107.727 outcome is excluded.",
+      "retained_counterevidence_and_limits": "Mandatory 32 JPEG-alias qualification applied downstream to 03c; off-frame hands & post-107.727 s outcome permanently unobservable; zero collapse of Q740 Temari row.",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L192 (shake 0.460 s), L193-L195, L198-L199"
+      ],
+      "original_status_changed": false,
+      "additional_receiving_revision": "REVISE: withdraw frozen03c caption/typewriter-to-rendered-shake onset/peak inference and101.75–102.05 extrapolation. Only displayed caption/blink beat underway at102.200 is retained; shake existence/exact onset/peak remain unknown."
+    },
+    {
+      "clause_id": "RC-C7",
+      "status": "UNSUPPORTED",
+      "scope_row": "Tsukimura Temari (Q740)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "An actual fall or persistent psychological dependence is unsupported by examined audio, finite frames and source alternatives. This does not claim frame-complete absence; the postguard outcome remains outside scope.",
+      "retained_counterevidence_and_limits": "Bounded native hearing reports no fall SFX; an actual fall is not established by the examined finite pictures. This does not establish whole-guard visual absence, unpictured contact or a postcap outcome. L60 standing delight, L83/L190 pride and L169/L174 calm enjoyment supply counterpressure to generalized dependence without resolving it globally.",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L123, L198"
+      ],
+      "original_status_changed": false
+    },
+    {
+      "clause_id": "RC-C8",
+      "status": "OUT_OF_SCOPE",
+      "scope_row": "OUT_OF_SCOPE_BOUNDARY (RC)",
+      "window_id": "RC",
+      "effective_bounded_formulation": "Quarantine guard: Lilja carries 0 own-person credit (contextual only); pre-roll [0, 8.401) (part 01, stills 0-8 s), post-roll >= 107.727 s (excluded transition >= parent 191.733 s, stills 108-112 s), and static sidebars carry 0 credit.",
+      "retained_counterevidence_and_limits": "Fixed structural attendance boundary.",
+      "source_lines": [
+        "adv_csprt-3-0049_02.txt L23, L162 (contextual); part 01 & >= 191.733 s excluded"
+      ],
+      "original_status_changed": false
+    }
+  ],
+  "native_six_label_vector": {
+    "SUPPORTED": 14,
+    "MIXED / NUANCED": 3,
+    "UNSUPPORTED": 3,
+    "OUT_OF_SCOPE": 3,
+    "CONTRADICTED": 1,
+    "INSUFFICIENT / OPEN": 2
+  },
+  "source_observation_joins": [
+    {
+      "join_id": "RA-JOIN-01",
+      "message_line": 72,
+      "voice_line": 78,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_hrnm-005",
+      "actor_id_binding": "hrnm (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "莉波",
+      "stage_role": "Contextual senior comparison (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RA-OBS-01 [9.001, 14.0)",
+        "01b": "RA-OBS-01 [9.001, 14.0)",
+        "03a": "RA-CH1-01 [9.001, 14.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C2 (SUPPORTED)",
+        "RA-C7 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 39.0506661422,
+        "message_duration_s": 5.035,
+        "voice_start_s": 39.1506661422,
+        "voice_duration_s": 4.935
+      }
+    },
+    {
+      "join_id": "RA-JOIN-02",
+      "message_line": 79,
+      "voice_line": 88,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-004",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-02 [14.0, 19.0)",
+        "01b": "RA-OBS-02 [14.0, 19.0)",
+        "03a": "RA-CH1-02 [14.0, 19.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 44.2723328374,
+        "message_duration_s": 4.336,
+        "voice_start_s": 44.3723328374,
+        "voice_duration_s": 4.236
+      }
+    },
+    {
+      "join_id": "RA-JOIN-03",
+      "message_line": 89,
+      "voice_line": 95,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-005",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-03 [19.0, 29.0)",
+        "01b": "RA-OBS-03 [19.0, 29.0)",
+        "03a": "RA-CH1-03 [19.0, 29.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 48.8016661136,
+        "message_duration_s": 5.323,
+        "voice_start_s": 48.9016661136,
+        "voice_duration_s": 5.223
+      }
+    },
+    {
+      "join_id": "RA-JOIN-04",
+      "message_line": 96,
+      "voice_line": 99,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-006",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-03 [19.0, 29.0)",
+        "01b": "RA-OBS-03 [19.0, 29.0)",
+        "03a": "RA-CH1-03 [19.0, 29.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 54.3179992943,
+        "message_duration_s": 4.062,
+        "voice_start_s": 54.4179992943,
+        "voice_duration_s": 3.962
+      }
+    },
+    {
+      "join_id": "RA-JOIN-05",
+      "message_line": 100,
+      "voice_line": 107,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_hrnm-006",
+      "actor_id_binding": "hrnm (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "莉波",
+      "stage_role": "Contextual senior comparison (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RA-OBS-04 [29.0, 35.0)",
+        "01b": "RA-OBS-04 [29.0, 35.0)",
+        "03a": "RA-CH1-04 [29.0, 35.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C2 (SUPPORTED)",
+        "RA-C7 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 58.593332599,
+        "message_duration_s": 6.423,
+        "voice_start_s": 58.693332599,
+        "voice_duration_s": 6.323
+      }
+    },
+    {
+      "join_id": "RA-JOIN-06",
+      "message_line": 108,
+      "voice_line": 113,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-007",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-05 [35.0, 38.0)",
+        "01b": "RA-OBS-05 [35.0, 38.0)",
+        "03a": "RA-CH1-05 [35.0, 38.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 65.2163327897,
+        "message_duration_s": 1.9729908448,
+        "voice_start_s": 65.3163327897,
+        "voice_duration_s": 1.773
+      }
+    },
+    {
+      "join_id": "RA-JOIN-07",
+      "message_line": 114,
+      "voice_line": 119,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_hrnm-007",
+      "actor_id_binding": "hrnm (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "莉波",
+      "stage_role": "Contextual senior comparison (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RA-OBS-06 [38.0, 46.5)",
+        "01b": "RA-OBS-06 [38.0, 46.5)",
+        "03a": "RA-CH1-06 [38.0, 46.5)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C3 (SUPPORTED)",
+        "RA-C7 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 67.3893236583,
+        "message_duration_s": 4.199,
+        "voice_start_s": 67.4893236583,
+        "voice_duration_s": 4.099
+      }
+    },
+    {
+      "join_id": "RA-JOIN-08",
+      "message_line": 120,
+      "voice_line": 125,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_hrnm-008",
+      "actor_id_binding": "hrnm (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "莉波",
+      "stage_role": "Contextual senior comparison (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RA-OBS-06 [38.0, 46.5)",
+        "01b": "RA-OBS-06 [38.0, 46.5)",
+        "03a": "RA-CH1-06 [38.0, 46.5)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C3 (SUPPORTED)",
+        "RA-C7 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 71.7949901915,
+        "message_duration_s": 4.4313366395,
+        "voice_start_s": 71.8949901915,
+        "voice_duration_s": 4.298
+      }
+    },
+    {
+      "join_id": "RA-JOIN-09",
+      "message_line": 126,
+      "voice_line": 131,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-008",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-07 [46.5, 50.0)",
+        "01b": "RA-OBS-07 [46.5, 50.0)",
+        "03a": "RA-CH1-07 [46.5, 50.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C3 (SUPPORTED)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 76.426326831,
+        "message_duration_s": 3.6373320617,
+        "voice_start_s": 76.526326831,
+        "voice_duration_s": 3.204
+      }
+    },
+    {
+      "join_id": "RA-JOIN-10",
+      "message_line": 132,
+      "voice_line": 144,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-009",
+      "actor_id_binding": "OMITTED (no lip-sync driver on inner monologue)",
+      "is_inner_flag": true,
+      "directionality": "inward_monologue",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-08 [50.0, 58.0)",
+        "01b": "RA-OBS-08 [50.0, 58.0)",
+        "03a": "RA-CH1-08 [50.0, 58.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C3 (SUPPORTED)",
+        "RA-C5 (MIXED / NUANCED)",
+        "RA-C6 (UNSUPPORTED overreach)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 80.2636589165,
+        "message_duration_s": 7.585,
+        "voice_start_s": 80.3636589165,
+        "voice_duration_s": 7.485
+      }
+    },
+    {
+      "join_id": "RA-JOIN-11",
+      "message_line": 145,
+      "voice_line": 155,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_hrnm-009",
+      "actor_id_binding": "hrnm (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "莉波",
+      "stage_role": "Contextual senior comparison (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RA-OBS-09 [58.0, 67.0)",
+        "01b": "RA-OBS-09 [58.0, 67.0)",
+        "03a": "RA-CH1-09 [58.0, 67.0)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C4 (SUPPORTED)",
+        "RA-C6 (UNSUPPORTED overreach)",
+        "RA-C7 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 88.0619923642,
+        "message_duration_s": 8.944,
+        "voice_start_s": 88.1619923642,
+        "voice_duration_s": 8.844
+      }
+    },
+    {
+      "join_id": "RA-JOIN-12",
+      "message_line": 156,
+      "voice_line": 161,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-010",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-10 [67.0, 70.5)",
+        "01b": "RA-OBS-10 [67.0, 70.0)",
+        "03a": "RA-CH1-10 [67.0, 70.5)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C4 (SUPPORTED)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 97.2126591835,
+        "message_duration_s": 2.896,
+        "voice_start_s": 97.3126591835,
+        "voice_duration_s": 2.796
+      }
+    },
+    {
+      "join_id": "RA-JOIN-13",
+      "message_line": 162,
+      "voice_line": 171,
+      "voice_asset": "sud_vo_adv_csprt-2-0061_01_ttmr-011",
+      "actor_id_binding": "OMITTED (no lip-sync driver on inner monologue)",
+      "is_inner_flag": true,
+      "directionality": "inward_monologue",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q677)",
+      "stage1_observations": {
+        "01a": "RA-OBS-11 [70.5, 78.094)",
+        "01b": "RA-OBS-11 [70.0, 78.094)",
+        "03a": "RA-CH1-11 [70.5, 78.094)"
+      },
+      "linked_clauses": [
+        "RA-C1 (SUPPORTED)",
+        "RA-C4 (SUPPORTED)",
+        "RA-C5 (MIXED / NUANCED)",
+        "RA-C7 (OUT_OF_SCOPE post-78.094)"
+      ],
+      "guard": "50/RA",
+      "source": "adv_csprt-2-0061_01.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 100.3019925073,
+        "message_duration_s": 7.529,
+        "voice_start_s": 100.4019925073,
+        "voice_duration_s": 7.429
+      }
+    },
+    {
+      "join_id": "RB-JOIN-01",
+      "message_line": 7,
+      "voice_line": 8,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-001",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_shared_exclamation",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-01 [0.018, 3.0)",
+        "01b": "RB-OBS-01 [0.018, 3.0)",
+        "03a": "RB-CH1-01 [0.018, 3.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C1 (SUPPORTED)",
+        "RB-MED-C3 (UNSUPPORTED overreach)",
+        "RB-MED-C4 (OUT_OF_SCOPE pre-0.018/HUD)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 0.8,
+        "message_duration_s": 2.0729999761,
+        "voice_start_s": 0.9,
+        "voice_duration_s": 1.573
+      }
+    },
+    {
+      "join_id": "RB-JOIN-02",
+      "message_line": 18,
+      "voice_line": 22,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-001",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-02 [3.0, 8.0)",
+        "01b": "RB-OBS-02 [3.0, 8.0)",
+        "03a": "RB-CH1-02 [3.0, 8.0)"
+      },
+      "linked_clauses": [
+        "RB-TM-C1 (SUPPORTED)",
+        "RB-MED-C1 (CONTRADICTED)",
+        "RB-MED-C2 (INSUFFICIENT / OPEN)",
+        "RB-MED-C4 (OUT_OF_SCOPE part 02)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 3.072999988,
+        "message_duration_s": 5.232000012,
+        "voice_start_s": 3.172999988,
+        "voice_duration_s": 5.131
+      }
+    },
+    {
+      "join_id": "RB-JOIN-03",
+      "message_line": 23,
+      "voice_line": 33,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-002",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-03 [8.0, 15.0)",
+        "01b": "RB-OBS-03 [8.0, 15.0)",
+        "03a": "RB-CH1-03 [8.0, 15.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C1 (SUPPORTED)",
+        "RB-MED-C1 (CONTRADICTED)",
+        "RB-MED-C2 (INSUFFICIENT / OPEN)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 8.4973332164,
+        "message_duration_s": 6.4159998093,
+        "voice_start_s": 8.5973332164,
+        "voice_duration_s": 6.116
+      }
+    },
+    {
+      "join_id": "RB-JOIN-04",
+      "message_line": 34,
+      "voice_line": 38,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-003",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_shared_observation",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-04 [15.0, 19.0)",
+        "01b": "RB-OBS-04 [15.0, 19.0)",
+        "03a": "RB-CH1-04 [15.0, 19.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C1 (SUPPORTED)",
+        "RB-MED-C1 (CONTRADICTED)",
+        "RB-MED-C2 (INSUFFICIENT / OPEN)",
+        "RB-MED-C3 (UNSUPPORTED overreach)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 15.1066662542,
+        "message_duration_s": 3.8660337458,
+        "voice_start_s": 15.2066662542,
+        "voice_duration_s": 3.766
+      }
+    },
+    {
+      "join_id": "RB-JOIN-05",
+      "message_line": 39,
+      "voice_line": 47,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-002",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-05 [19.0, 26.0)",
+        "01b": "RB-OBS-05 [19.0, 26.0)",
+        "03a": "RB-CH1-05 [19.0, 26.0)"
+      },
+      "linked_clauses": [
+        "RB-TM-C1 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 19.1593328064,
+        "message_duration_s": 6.4201671936,
+        "voice_start_s": 19.2593328064,
+        "voice_duration_s": 6.32
+      }
+    },
+    {
+      "join_id": "RB-JOIN-06",
+      "message_line": 48,
+      "voice_line": 58,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-004",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-06 [26.0, 35.0)",
+        "01b": "RB-OBS-06 [26.0, 35.0)",
+        "03a": "RB-CH1-06 [26.0, 35.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C1 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 25.7659995017,
+        "message_duration_s": 9.6410004983,
+        "voice_start_s": 25.8659995017,
+        "voice_duration_s": 9.538
+      }
+    },
+    {
+      "join_id": "RB-JOIN-07",
+      "message_line": 59,
+      "voice_line": 68,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-003",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_with_semi_soliloquy_nuance",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-07 [35.0, 41.0)",
+        "01b": "RB-OBS-07 [35.0, 41.0)",
+        "03a": "RB-CH1-07 [35.0, 41.0)"
+      },
+      "linked_clauses": [
+        "RB-TM-C1 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 35.5973326824,
+        "message_duration_s": 5.0030030517,
+        "voice_start_s": 35.6973326824,
+        "voice_duration_s": 4.603
+      }
+    },
+    {
+      "join_id": "RB-JOIN-08",
+      "message_line": 69,
+      "voice_line": 75,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-005",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-08 [41.0, 49.0)",
+        "01b": "RB-OBS-08 [41.0, 49.0)",
+        "03a": "RB-CH1-08 [41.0, 49.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 40.7936690103,
+        "message_duration_s": 2.1343312988,
+        "voice_start_s": 40.8936690103,
+        "voice_duration_s": 1.901
+      }
+    },
+    {
+      "join_id": "RB-JOIN-09",
+      "message_line": 76,
+      "voice_line": 78,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-006",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-08 [41.0, 49.0)",
+        "01b": "RB-OBS-08 [41.0, 49.0)",
+        "03a": "RB-CH1-08 [41.0, 49.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 43.1213336805,
+        "message_duration_s": 5.6086641236,
+        "voice_start_s": 43.2213336805,
+        "voice_duration_s": 5.342
+      }
+    },
+    {
+      "join_id": "RB-JOIN-10",
+      "message_line": 79,
+      "voice_line": 85,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-007",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-09 [49.0, 62.0)",
+        "01b": "RB-OBS-09 [49.0, 62.0)",
+        "03a": "RB-CH1-09 [49.0, 62.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 48.9299978518,
+        "message_duration_s": 5.7920372617,
+        "voice_start_s": 49.0299978518,
+        "voice_duration_s": 5.692
+      }
+    },
+    {
+      "join_id": "RB-JOIN-11",
+      "message_line": 86,
+      "voice_line": 90,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-008",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-09 [49.0, 62.0)",
+        "01b": "RB-OBS-09 [49.0, 62.0)",
+        "03a": "RB-CH1-09 [49.0, 62.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 54.9086644994,
+        "message_duration_s": 7.0240406141,
+        "voice_start_s": 55.0086644994,
+        "voice_duration_s": 6.924
+      }
+    },
+    {
+      "join_id": "RB-JOIN-12",
+      "message_line": 91,
+      "voice_line": 98,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-004",
+      "actor_id_binding": "ttmr (mouth-talk suppressed by L92 actordisabletalk)",
+      "is_inner_flag": false,
+      "directionality": "outward_nonlexical_contemplation",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-10 [62.0, 67.0)",
+        "01b": "RB-OBS-10 [62.0, 67.0)",
+        "03a": "RB-CH1-10 [62.0, 67.0)"
+      },
+      "linked_clauses": [
+        "RB-TM-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 62.1259976801,
+        "message_duration_s": 2.1900404851,
+        "voice_start_s": 62.2259976801,
+        "voice_duration_s": 1.79
+      }
+    },
+    {
+      "join_id": "RB-JOIN-13",
+      "message_line": 99,
+      "voice_line": 102,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-005",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-10 [62.0, 67.0)",
+        "01b": "RB-OBS-10 [62.0, 67.0)",
+        "03a": "RB-CH1-10 [62.0, 67.0)"
+      },
+      "linked_clauses": [
+        "RB-TM-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 64.5093340317,
+        "message_duration_s": 2.4120041335,
+        "voice_start_s": 64.6093340317,
+        "voice_duration_s": 2.308
+      }
+    },
+    {
+      "join_id": "RB-JOIN-14",
+      "message_line": 103,
+      "voice_line": 109,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-009",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_with_semi_soliloquy_nuance",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-11 [67.0, 71.0)",
+        "01b": "RB-OBS-11 [67.0, 71.0)",
+        "03a": "RB-CH1-11 [67.0, 71.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 67.1240007079,
+        "message_duration_s": 3.2040374573,
+        "voice_start_s": 67.2240007079,
+        "voice_duration_s": 3.104
+      }
+    },
+    {
+      "join_id": "RB-JOIN-15",
+      "message_line": 110,
+      "voice_line": 117,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-006",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-12 [71.0, 78.0)",
+        "01b": "RB-OBS-12 [71.0, 78.0)",
+        "03a": "RB-CH1-12 [71.0, 78.0)"
+      },
+      "linked_clauses": [
+        "RB-TM-C3 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 70.5346673365,
+        "message_duration_s": 7.2159877929,
+        "voice_start_s": 70.6346673365,
+        "voice_duration_s": 6.816
+      }
+    },
+    {
+      "join_id": "RB-JOIN-16",
+      "message_line": 118,
+      "voice_line": 127,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-010",
+      "actor_id_binding": "kllj (outward lip-sync bound; L119 disables opening 2.0 s)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-13 [78.0, 92.0)",
+        "01b": "RB-OBS-13 [78.0, 85.0)",
+        "03a": "RB-CH1-13 [78.0, 92.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C3 (SUPPORTED)",
+        "RB-MED-C3 (UNSUPPORTED BGM-change overreach)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 77.9373217769,
+        "message_duration_s": 6.5600820377,
+        "voice_start_s": 78.0373217769,
+        "voice_duration_s": 6.46
+      }
+    },
+    {
+      "join_id": "RB-JOIN-17",
+      "message_line": 128,
+      "voice_line": 133,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_kllj-011",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Eligible own-person target (Katsuragi Lilja Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-13 [78.0, 92.0)",
+        "01b": "RB-OBS-14 [85.0, 92.0)",
+        "03a": "RB-CH1-13 [78.0, 92.0)"
+      },
+      "linked_clauses": [
+        "RB-LJ-C3 (SUPPORTED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 84.6973217769,
+        "message_duration_s": 7.4587507389,
+        "voice_start_s": 84.7973217769,
+        "voice_duration_s": 6.992
+      }
+    },
+    {
+      "join_id": "RB-JOIN-18",
+      "message_line": 134,
+      "voice_line": 140,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-007",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-14 [92.0, 99.966)",
+        "01b": "RB-OBS-15 [92.0, 99.966)",
+        "03a": "RB-CH1-14 [92.0, 99.966)"
+      },
+      "linked_clauses": [
+        "RB-TM-C4 (MIXED / NUANCED)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 92.3626570113,
+        "message_duration_s": 1.7086709899,
+        "voice_start_s": 92.4626570113,
+        "voice_duration_s": 1.142
+      }
+    },
+    {
+      "join_id": "RB-JOIN-19",
+      "message_line": 141,
+      "voice_line": 148,
+      "voice_asset": "sud_vo_adv_csprt-3-0031_03_ttmr-008",
+      "actor_id_binding": "ttmr (outward lip-sync bound; L147 disables opening 1.0 s)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q739)",
+      "stage1_observations": {
+        "01a": "RB-OBS-14 [92.0, 99.966)",
+        "01b": "RB-OBS-15 [92.0, 99.966)",
+        "03a": "RB-CH1-14 [92.0, 99.966)"
+      },
+      "linked_clauses": [
+        "RB-TM-C4 (MIXED / NUANCED)",
+        "RB-MED-C4 (OUT_OF_SCOPE post-99.966)"
+      ],
+      "guard": "50/RB",
+      "source": "adv_csprt-3-0031_03.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 94.2646613011,
+        "message_duration_s": 5.5043470911,
+        "voice_start_s": 94.3646613011,
+        "voice_duration_s": 5.071
+      }
+    },
+    {
+      "join_id": "RC-JOIN-01",
+      "message_line": 14,
+      "voice_line": 15,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-001",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-01 [8.401, 14.0)",
+        "01b": "RC-OBS-01 [8.401, 14.0)",
+        "03a": "RC-CH1-01 [8.401, 14.0)"
+      },
+      "linked_clauses": [
+        "RC-C1 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE pre-8.401)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 0.8,
+        "message_duration_s": 4.596,
+        "voice_start_s": 0.9,
+        "voice_duration_s": 4.496
+      }
+    },
+    {
+      "join_id": "RC-JOIN-02",
+      "message_line": 23,
+      "voice_line": 24,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-001",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-02 [14.0, 18.5)",
+        "01b": "RC-OBS-02 [14.0, 19.0)",
+        "03a": "RC-CH1-02 [14.0, 18.5)"
+      },
+      "linked_clauses": [
+        "RC-C1 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 5.5893333714,
+        "message_duration_s": 4.59,
+        "voice_start_s": 5.6893333714,
+        "voice_duration_s": 4.49
+      }
+    },
+    {
+      "join_id": "RC-JOIN-03",
+      "message_line": 33,
+      "voice_line": 34,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-002",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-03 [18.5, 23.5)",
+        "01b": "RC-OBS-03 [19.0, 24.0)",
+        "03a": "RC-CH1-03 [18.5, 23.5)"
+      },
+      "linked_clauses": [
+        "RC-C1 (SUPPORTED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 10.3926666285,
+        "message_duration_s": 4.794,
+        "voice_start_s": 10.4926666285,
+        "voice_duration_s": 4.694
+      }
+    },
+    {
+      "join_id": "RC-JOIN-04",
+      "message_line": 40,
+      "voice_line": 41,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-002",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-04 [23.5, 26.5)",
+        "01b": "RC-OBS-04 [24.0, 27.0)",
+        "03a": "RC-CH1-04 [23.5, 26.5)"
+      },
+      "linked_clauses": [
+        "RC-C1 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 15.3733333714,
+        "message_duration_s": 2.999,
+        "voice_start_s": 15.4733333714,
+        "voice_duration_s": 2.899
+      }
+    },
+    {
+      "join_id": "RC-JOIN-05",
+      "message_line": 48,
+      "voice_line": 49,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-003",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-05 [26.5, 29.0)",
+        "01b": "RC-OBS-05 [27.0, 29.5)",
+        "03a": "RC-CH1-05 [26.5, 29.0)"
+      },
+      "linked_clauses": [
+        "RC-C2 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 18.5656666953,
+        "message_duration_s": 2.499,
+        "voice_start_s": 18.6656666953,
+        "voice_duration_s": 2.399
+      }
+    },
+    {
+      "join_id": "RC-JOIN-06",
+      "message_line": 60,
+      "voice_line": 61,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-003",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-06 [29.0, 39.0)",
+        "01b": "RC-OBS-06 [29.5, 39.0)",
+        "03a": "RC-CH1-06 [29.0, 39.0)"
+      },
+      "linked_clauses": [
+        "RC-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 21.2513332951,
+        "message_duration_s": 9.4,
+        "voice_start_s": 21.3513332951,
+        "voice_duration_s": 9.3
+      }
+    },
+    {
+      "join_id": "RC-JOIN-07",
+      "message_line": 72,
+      "voice_line": 73,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-004",
+      "actor_id_binding": "kllj (outward lip-sync bound; L69 disables opening 0.8 s)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-07 [39.0, 43.5)",
+        "01b": "RC-OBS-07 [39.0, 44.0)",
+        "03a": "RC-CH1-07 [39.0, 43.5)"
+      },
+      "linked_clauses": [
+        "RC-C2 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 30.858000019,
+        "message_duration_s": 4.369,
+        "voice_start_s": 30.958000019,
+        "voice_duration_s": 4.269
+      }
+    },
+    {
+      "join_id": "RC-JOIN-08",
+      "message_line": 83,
+      "voice_line": 84,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-004",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-08 [43.5, 50.0)",
+        "01b": "RC-OBS-08 [44.0, 50.0)",
+        "03a": "RC-CH1-08 [43.5, 50.0)"
+      },
+      "linked_clauses": [
+        "RC-C2 (SUPPORTED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 35.4336666476,
+        "message_duration_s": 6.6,
+        "voice_start_s": 35.5336666476,
+        "voice_duration_s": 6.5
+      }
+    },
+    {
+      "join_id": "RC-JOIN-09",
+      "message_line": 92,
+      "voice_line": 93,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-005",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-09 [50.0, 55.0)",
+        "01b": "RC-OBS-09 [50.0, 55.0)",
+        "03a": "RC-CH1-09 [50.0, 55.0)"
+      },
+      "linked_clauses": [
+        "RC-C3 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 42.2269999237,
+        "message_duration_s": 4.599,
+        "voice_start_s": 42.3269999237,
+        "voice_duration_s": 4.499
+      }
+    },
+    {
+      "join_id": "RC-JOIN-10",
+      "message_line": 101,
+      "voice_line": 102,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-005",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-10 [55.0, 59.0)",
+        "01b": "RC-OBS-10 [55.0, 59.0)",
+        "03a": "RC-CH1-10 [55.0, 59.0)"
+      },
+      "linked_clauses": [
+        "RC-C3 (SUPPORTED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 47.0259999714,
+        "message_duration_s": 3.4,
+        "voice_start_s": 47.1259999714,
+        "voice_duration_s": 3.3
+      }
+    },
+    {
+      "join_id": "RC-JOIN-11",
+      "message_line": 110,
+      "voice_line": 111,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-006",
+      "actor_id_binding": "kllj (outward lip-sync bound; L109 disables opening 1.0 s)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-11 [59.0, 64.0)",
+        "01b": "RC-OBS-11 [59.0, 64.0)",
+        "03a": "RC-CH1-11 [59.0, 64.0)"
+      },
+      "linked_clauses": [
+        "RC-C3 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 50.6326665523,
+        "message_duration_s": 5.097,
+        "voice_start_s": 50.7326665523,
+        "voice_duration_s": 4.997
+      }
+    },
+    {
+      "join_id": "RC-JOIN-12",
+      "message_line": 123,
+      "voice_line": 124,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-006",
+      "actor_id_binding": "ttmr (outward lip-sync bound; L122 disables opening 1.923 s)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-12 [64.0, 70.0)",
+        "01b": "RC-OBS-12 [64.0, 70.0)",
+        "03a": "RC-CH1-12 [64.0, 70.0)"
+      },
+      "linked_clauses": [
+        "RC-C3 (SUPPORTED)",
+        "RC-C7 (UNSUPPORTED dependence overreach)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 55.9363330854,
+        "message_duration_s": 5.8042816162,
+        "voice_start_s": 56.0363330854,
+        "voice_duration_s": 5.675
+      }
+    },
+    {
+      "join_id": "RC-JOIN-13",
+      "message_line": 135,
+      "voice_line": 136,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-007",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-13 [70.0, 75.5)",
+        "01b": "RC-OBS-13 [70.0, 75.5)",
+        "03a": "RC-CH1-13 [70.0, 75.5)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)",
+        "RC-C5 (MIXED / NUANCED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 61.9272812539,
+        "message_duration_s": 5.3259386292,
+        "voice_start_s": 62.0272812539,
+        "voice_duration_s": 4.649
+      }
+    },
+    {
+      "join_id": "RC-JOIN-14",
+      "message_line": 150,
+      "voice_line": 151,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-007",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_shared_reaction",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-14 [75.5, 80.0)",
+        "01b": "RC-OBS-14 [75.5, 80.0)",
+        "03a": "RC-CH1-14 [75.5, 80.0)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)",
+        "RC-C5 (MIXED / NUANCED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 67.4598865117,
+        "message_duration_s": 4.192,
+        "voice_start_s": 67.5598865117,
+        "voice_duration_s": 4.092
+      }
+    },
+    {
+      "join_id": "RC-JOIN-15",
+      "message_line": 162,
+      "voice_line": 163,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-008",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-15 [80.0, 83.5)",
+        "01b": "RC-OBS-15 [80.0, 84.0)",
+        "03a": "RC-CH1-15 [80.0, 84.0)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)",
+        "RC-C5 (MIXED / NUANCED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 71.8385531115,
+        "message_duration_s": 3.35,
+        "voice_start_s": 71.9385531115,
+        "voice_duration_s": 3.25
+      }
+    },
+    {
+      "join_id": "RC-JOIN-16",
+      "message_line": 169,
+      "voice_line": 170,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-008",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-16 [83.5, 92.0)",
+        "01b": "RC-OBS-16 [84.0, 92.0)",
+        "03a": "RC-CH1-16 [84.0, 92.0)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)",
+        "RC-C5 (MIXED / NUANCED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 75.401886464,
+        "message_duration_s": 5.399,
+        "voice_start_s": 75.501886464,
+        "voice_duration_s": 5.299
+      }
+    },
+    {
+      "join_id": "RC-JOIN-17",
+      "message_line": 174,
+      "voice_line": 175,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-009",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-16 [83.5, 92.0)",
+        "01b": "RC-OBS-16 [84.0, 92.0)",
+        "03a": "RC-CH1-16 [84.0, 92.0)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 81.0075530448,
+        "message_duration_s": 2.69,
+        "voice_start_s": 81.1075530448,
+        "voice_duration_s": 2.59
+      }
+    },
+    {
+      "join_id": "RC-JOIN-18",
+      "message_line": 183,
+      "voice_line": 184,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_kllj-009",
+      "actor_id_binding": "kllj (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "リーリヤ",
+      "stage_role": "Contextual participant (0 own-person credit)",
+      "stage1_observations": {
+        "01a": "RC-OBS-17 [92.0, 97.5)",
+        "01b": "RC-OBS-17 [92.0, 98.0)",
+        "03a": "RC-CH1-17 [92.0, 98.0)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)",
+        "RC-C8 (OUT_OF_SCOPE contextual)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 83.8975530686,
+        "message_duration_s": 5.322,
+        "voice_start_s": 83.9975530686,
+        "voice_duration_s": 5.222
+      }
+    },
+    {
+      "join_id": "RC-JOIN-19",
+      "message_line": 190,
+      "voice_line": 191,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-010",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-18 [97.5, 102.0)",
+        "01b": "RC-OBS-18 [98.0, 102.0)",
+        "03a": "RC-CH1-18 [98.0, 102.0)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 89.4328864211,
+        "message_duration_s": 4.199,
+        "voice_start_s": 89.5328864211,
+        "voice_duration_s": 4.099
+      }
+    },
+    {
+      "join_id": "RC-JOIN-20",
+      "message_line": 198,
+      "voice_line": 199,
+      "voice_asset": "sud_vo_adv_csprt-3-0049_02_ttmr-011",
+      "actor_id_binding": "ttmr (outward lip-sync bound)",
+      "is_inner_flag": false,
+      "directionality": "outward_other_directed",
+      "speaker_caption": "手毬",
+      "stage_role": "Eligible own-person target (Tsukimura Temari Q740)",
+      "stage1_observations": {
+        "01a": "RC-OBS-19 [102.0, 107.727)",
+        "01b": "RC-OBS-19 [102.0, 107.727)",
+        "03a": "RC-CH1-19 [102.0, 107.727)"
+      },
+      "linked_clauses": [
+        "RC-C4 (SUPPORTED)",
+        "RC-C6 (INSUFFICIENT / OPEN)",
+        "RC-C7 (UNSUPPORTED fall/dependence overreach)",
+        "RC-C8 (OUT_OF_SCOPE post-107.727)"
+      ],
+      "guard": "50/RC",
+      "source": "adv_csprt-3-0049_02.txt",
+      "authored_clock_not_rendered_onset": {
+        "message_start_s": 93.8385530019,
+        "message_duration_s": 5.717,
+        "voice_start_s": 93.9385530019,
+        "voice_duration_s": 5.617
+      }
+    }
+  ],
+  "five_disagreements": [
+    {
+      "disagreement_id": "DISAGREE-01",
+      "clause_id": "RB-TM-C4",
+      "preserved_unaveraged": true,
+      "05P_independent_note": "05P direct audition of RB_GUARD_AUDITION.wav (~94.5-95.3 s) hears a brief soft exhaled warm half-chuckle ('ふっ') rather than a sharp inhale, while honestly preserving acoustic ambiguity margin due to softness/brevity over BGM and supporting MIXED / NUANCED preservation alongside 01b's inhale-sigh reading; both rule out hostile rivalry.",
+      "historical_classification": "COULD_CHANGE_CHARACTER_READING",
+      "current_receiving_qualification": "Historical label retained; evaluate actual material consequence. False pose, cue or motion premises are superseded by the six factual errata and explicit03c inference withdrawal."
+    },
+    {
+      "disagreement_id": "DISAGREE-02",
+      "clause_id": "RB-MED-C1 / RB-MED-C2",
+      "preserved_unaveraged": true,
+      "05P_independent_note": "05P direct audition of RB_GUARD_AUDITION.wav + BER-01 WAV (1 physical witness) independently confirms clean absence across ~8.5-16.0 s (contradicting unanimous Stage-1 ~15 s cutoff claim) while holding exact millisecond drop-off inside ~7.0-8.5 s OPEN.",
+      "historical_classification": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "current_receiving_qualification": "Historical label retained; evaluate actual material consequence. False pose, cue or motion premises are superseded by the six factual errata and explicit03c inference withdrawal."
+    },
+    {
+      "disagreement_id": "DISAGREE-03",
+      "clause_id": "RA-C5",
+      "preserved_unaveraged": true,
+      "05P_independent_note": "05P direct audition of RA_GUARD_AUDITION.wav hears subtle interior spatial sheen on both inner monologues heavily overlapped by brisk L57 daily-001 BGM; confirms 01b best calibrated and MIXED / NUANCED warranted.",
+      "historical_classification": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "current_receiving_qualification": "Historical label retained; evaluate actual material consequence. False pose, cue or motion premises are superseded by the six factual errata and explicit03c inference withdrawal."
+    },
+    {
+      "disagreement_id": "DISAGREE-04",
+      "clause_id": "RC-C5",
+      "preserved_unaveraged": true,
+      "05P_independent_note": "05P direct audition of RC_GUARD_AUDITION.wav confirms distinct L130 push-off vs L141/L154 glide while finding the ~80.24 s L141->L154 seam heavily blended under voice/BGM and unprovable as two discrete cues by ear alone.",
+      "historical_classification": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "current_receiving_qualification": "Historical label retained; evaluate actual material consequence. False pose, cue or motion premises are superseded by the six factual errata and explicit03c inference withdrawal."
+    },
+    {
+      "disagreement_id": "DISAGREE-05",
+      "clause_id": "RA-C2/C3, RB-TM-C2/C4, RB-LJ-C3, RC-C1/C2/C4",
+      "preserved_unaveraged": true,
+      "05P_independent_note": "All cataloged chirality, ellipsis-dot, background-pan, and BGM-pickup audit items verified; 05P appends ERR-05P-03 (RB 99 s anatomical RIGHT hand verified on RB_EDGE_03/04, correcting prior 'left hand' wording in 01a/01b/03a/03b/04).",
+      "historical_classification": "TOOL_SAMPLING_OR_NON_SUBSTANTIVE",
+      "current_receiving_qualification": "Historical label retained; evaluate actual material consequence. False pose, cue or motion premises are superseded by the six factual errata and explicit03c inference withdrawal."
+    }
+  ],
+  "open_bijection": [
+    {
+      "open_id": "OPEN-RB-01",
+      "clause_id": "RB-MED-C2",
+      "status": "INSUFFICIENT / OPEN",
+      "remaining_evidence": "Exact rendered SFX extinction under mixed speech/score cannot be fixed by ear/script; isolated stem or adequate independent measurement inside approved scope needed for a finer claim."
+    },
+    {
+      "open_id": "OPEN-RC-01",
+      "clause_id": "RC-C6",
+      "status": "INSUFFICIENT / OPEN",
+      "remaining_evidence": "Adequate in-cap temporal visual evidence for shake/hand release is absent; off-frame/post-cap outcomes remain unobservable. Sparse JPEG stills do not supply it."
+    }
+  ],
+  "six_native_factual_errata": [
+    {
+      "erratum_id": "ERR-05P-01",
+      "origin": "Initial 05P direct audio + rev-88 script audit (preserved)",
+      "window_id": "RA",
+      "summary": "RA running upbeat BGM across [9.001, 78.094) is rev-88 L57 sud_bgm_adv_daily-001 (started after L46 stop), correcting 04B's L9 daily-002 attribution.",
+      "historical_report_materiality": "NON_SUBSTANTIVE",
+      "current_analytical_effect": "REVISE source cue identity to L57 daily-001 after L46 stop; no new song or measured onset."
+    },
+    {
+      "erratum_id": "ERR-05P-02",
+      "origin": "Initial 05P direct edge-still audit (preserved & corroborated by RA_INTERIOR_07)",
+      "window_id": "RA",
+      "summary": "RA_EDGE_03/04 (78033/78067) show blushing cheek-cupping Temari & L162 thought box fully intact (refuting inherited 01:18 exit-dissolve note; contrasted cleanly with RA_INTERIOR_07 at 75000 where arms are still down), and RA_EDGE_01/02 (9033/9067) retain L68's visual caption tail (0 credit).",
+      "historical_report_materiality": "NON_SUBSTANTIVE",
+      "current_analytical_effect": "REJECT cleared-box/exit-dissolve claim at the exact two edge points; preserve intact thoughtbox and cheek-cupping."
+    },
+    {
+      "erratum_id": "ERR-05P-03",
+      "origin": "Initial 05P direct edge-still audit (preserved & paired with ERR-05P-05)",
+      "window_id": "RB",
+      "summary": "RB_EDGE_03/04 (99934/99950) chest/heart hand is Temari's anatomical RIGHT hand, correcting inherited 'left hand' wording in 01a/01b/03a/03b/04.",
+      "historical_report_materiality": "NON_SUBSTANTIVE",
+      "current_analytical_effect": "REVISE anatomical side to RIGHT; reject an interpretation requiring the false left-hand picture."
+    },
+    {
+      "erratum_id": "ERR-05P-04",
+      "origin": "NEW first-hand catch from 12B interior still RB_INTERIOR_07 (PTS 76000)",
+      "window_id": "RB",
+      "affected_clause": "RB-TM-C3",
+      "summary": "Inherited Stage-1/04 summaries described RB 76-77 s as a physically 'bowed' posture. Exact native-PTS RB_INTERIOR_07 (76.000 s) directly proves Temari stands UPRIGHT with her anatomical RIGHT hand akimbo on her hip, subdued knitted brows, and subtly lowered gaze (single instant at 76.000 s cannot rule out head-lowering at unsampled instants such as 77 s). RB-TM-C3 remains SUPPORTED.",
+      "historical_report_materiality": "NON_SUBSTANTIVE",
+      "current_analytical_effect": "REJECT physical bow at76.000; preserve upright/right-hip/lowered-gaze state and unsampled uncertainty."
+    },
+    {
+      "erratum_id": "ERR-05P-05",
+      "origin": "NEW first-hand catch from 12B interior still RB_INTERIOR_11 (PTS 96517)",
+      "window_id": "RB",
+      "affected_clause": "RB-TM-C4",
+      "summary": "Refines closing posture progression for L141: at 96.517 s (RB_INTERIOR_11), Temari smiles resolutely with her anatomical LEFT hand akimbo on her hip (green wrist bracelet visible at viewer's right; right arm down), whereas by 99.934/99.950 s (RB_EDGE_03/04), her anatomical RIGHT hand is raised over her chest/heart (ERR-05P-03). RB-TM-C4 remains MIXED / NUANCED with DISAGREE-01 preserved.",
+      "historical_report_materiality": "NON_SUBSTANTIVE",
+      "current_analytical_effect": "REVISE closing endpoints as96.517 LEFT hip then99.934/99.950 RIGHT chest; reject continuous-gesture proof."
+    },
+    {
+      "erratum_id": "ERR-05P-06",
+      "origin": "NEW first-hand catch from 12B interior stills RB_INTERIOR_08/09 (PTS 90000 & 91000)",
+      "window_id": "RB",
+      "affected_clause": "RB-LJ-C3",
+      "summary": "Refines inherited '90 s hands' phrasing: at 90.000 s (RB_INTERIOR_08), Lilja's anatomical RIGHT fist is lowered at bottom-left margin (left arm off bottom edge; neither hand at chest), and at 91.000 s (RB_INTERIOR_09), her single anatomical RIGHT fist is raised firmly over her upper chest/ribbon (left arm down; NOT both hands clasped together; no continuous nod trajectory claimed). RB-LJ-C3 remains SUPPORTED.",
+      "historical_report_materiality": "NON_SUBSTANTIVE",
+      "current_analytical_effect": "REJECT clasped/prayer/two-hand-lift or continuous-nod interpretation at these points; preserve single RIGHT-fist states."
+    }
+  ],
+  "additional_interpretive_revision": {
+    "tag": "REVISE",
+    "origin": "frozen03c §3.2",
+    "action": "Withdraw caption/typewriter-to-rendered-shake onset/peak inference and numeric101.75–102.05 onset band. Preserve03c bytes and observed caption/blink beat underway at102.200; actual shake/exact onset/peak remain unknown, RC-C6 OPEN.",
+    "new_native_inspection_required_solely_for_withdrawal": false
+  },
+  "governed_claim_transitions": [
+    {
+      "claims": [
+        "TMR-C02"
+      ],
+      "tag": "PRESERVE",
+      "source_local_evidence_operation": "Add ordinary support-local contrast between restrained outward presentation and reactive private feeling, plus caught RC bravado following genuine delight.",
+      "counterpressure": "Neither a universally false mask nor fully integrated persona follows. Any derivative statement that all outward restraint means inward coldness requires REVISE. Music/performance identity remains outside these guards."
+    },
+    {
+      "claims": [
+        "TMR-C05"
+      ],
+      "tag": "STRENGTHEN",
+      "scope": "Only the qualified peer-rival possibility and the existing non-rival-care counterpressure: warm renewed competition in RB and ordinary assistance accepted in RA/RC.",
+      "counterpressure": "Preserve the claim's existing confidence and exceptions. An absolute necessity claim that care must always pass through rivalry requires REVISE. Camaraderie/pride weighting remains qualified."
+    },
+    {
+      "claims": [
+        "TMR-C06"
+      ],
+      "tag": "STRENGTHEN",
+      "scope": "Only the ordinary support-local evidence base: distinct aid from Rinami and Lilja and Temari's own responses.",
+      "counterpressure": "No lasting redistribution of crisis labor, caretaker replacement or chronological developmental progress is established."
+    },
+    {
+      "claims": [
+        "TMR-C03",
+        "TMR-P04"
+      ],
+      "tag": "PRESERVE",
+      "source_local_evidence_operation": "Add RC novice aid, own standing success, pride and enjoyment as counterpressure against overgeneralized dependence.",
+      "counterpressure": "Neither global dependency diagnosis nor resolution of Producer dependence follows."
+    },
+    {
+      "claims": [
+        "TMR-B02"
+      ],
+      "tag": "PRESERVE",
+      "source_local_evidence_operation": "Register neighboring body-comment sensitivity and Temari's own uncertain weight belief.",
+      "counterpressure": "No witnessed eating choice, food-permission transaction, objective weight result or clinical diagnosis occurs in RA."
+    },
+    {
+      "claims": [
+        "LILJA-C26"
+      ],
+      "tag": "STRENGTHEN",
+      "scope": "Source-local shared leisure, felt beauty and tentative analogy to idol life.",
+      "counterpressure": "The scene reconnects leisure to idol effort, so complete independence of ordinary life from work is unproved."
+    },
+    {
+      "claims": [
+        "LILJA-C01",
+        "LILJA-C30"
+      ],
+      "tag": "PRESERVE",
+      "source_local_evidence_operation": "Add the bounded practical effort pledge and native-reported quiet firmness as a neighboring resolve witness.",
+      "counterpressure": "This is no direct fear test, sustainable-rest result, self-harm resolution, final autonomy or closed arc."
+    }
+  ],
+  "technical_identity_erratum": {
+    "guard": "50/RC",
+    "historical_digest_length": 63,
+    "historical_digest": "1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f",
+    "operative_digest": "1e53998a975a97850609422f897dc33356b4d1fcad7b6854ae90d5a7d67379f7",
+    "original_reports_preserved": true,
+    "historical_codex_verified_label_for_malformed_string": "DISQUALIFIED"
+  },
+  "inspection_accounting": {
+    "native_initial_route": "Two fresh independent observers and a preserved source-aware challenger; continuous mixed Japanese hearing with approximately one-picture-per-second previews. Actual default preview sampling PTS unexposed.",
+    "distinct_native_verifier": "696b3f9a-4f12-4ae6-98f2-09c9626b0117; observed gemini-4-neon-xhigh; separate effort unexposed",
+    "later_native_verifier_scope": "Four unique WAV assets from three child streams; eighteen initial plus33 interior finite points; actual55 deliveries were4 byte-identical WAV aliases and51 JPEG aliases.",
+    "picture_delivery": "Actual JPEG encoding parameters unknown. RB1080x1920 portrait, RA/RC1920x1080 landscape. Local PNG pixel equality is not a lossless model-perception certificate.",
+    "temporal_limits": "Finite states only; no continuous nod/pan/shake, between-point absence, exact syllable decay or off-frame hand contact/release.",
+    "duplicate_wav": "RB5–16s asset delivered twice; one source-derived asset, zero additional physical witnesses.",
+    "integrator_fresh_hearing_or_picture_credit": 0
+  },
+  "integrity_history": {
+    "original_path_05P_immutability": "FAILED historically; preserved altered original-path counterversions",
+    "operative_initial": "Exact initial bytes recovered and separately sealed under recovery17; direct findings, initial3 errata and26 states preserved",
+    "later_supplements": "RC identity and finite-visual supplements separately retained",
+    "no_false_history": "No original-path restoration or blanket unchanged-since15 assertion"
+  },
+  "receipt_sha256": {
+    "operating_R2_2": "f90e9f7d9b46872632f00fd9bc21675f1bc1a007e7eb0be9b4fab88098e42058",
+    "combined05_json": "b7e63a3877d8c2f44e1776d44d65fe01ec36edd53c9f35ec110895a2a77d1264",
+    "combined05_md": "92362d3bb982531e1360aaa560d0c49cff9d3a211339c46faf0dcf9f955ddd86",
+    "actual_distinct06_json": "19d00b4265f68f2ca57eedf850d8ca7aab658797d015a24b4d18ab639fd12586",
+    "independent_source_aware_receiving": "8c11b1f1d9cc0fe4579bf9cdce1712be9bacea11515872abbb60ccf28b21a5b5",
+    "principal_four_scope_adoption": "c1500ec84d8d591dbf5075d67f9bdddd6fc92cce385093ed5deea29578a56d30",
+    "formal_M50": "889ed6cc688849fa37edec2baac95d0f7c35ca3d37749ceed535b0a7b38a829c",
+    "recovered_initial_json": "acf9182fa2d5e8cfb218a06379823962a41270588275dd1932d268a6a2b5b45e",
+    "preserved_original_path_counterversion_json": "01c546ccece511f15b98687212d9d4093d6fc61d22db7e1aa9e84bf6cb029016",
+    "finite_visual_supplement_json": "5af52d2ac9af307bc0704da7b9318e2aef6534125e2caaa6bc60ffa30285f685"
+  },
+  "dated_receiving": {
+    "prior_public_guards": 158,
+    "prior_public_own_answers": 203,
+    "principal_local_adopted_guards": 161,
+    "principal_local_adopted_own_answers": 207,
+    "own_P0_pending": 17,
+    "central_P1_pending": 13,
+    "individual_gate_passed": 6,
+    "individual_gate_OPEN": 7,
+    "new_public_filing_delta_guards": 3,
+    "new_public_filing_delta_own_answers": 4,
+    "new_source1_3_credit": 0,
+    "new_inspection_credit_by_public_projection": 0
+  },
+  "gate_E": "OPEN for Temari and Lilja; no promotion",
+  "private_monographs": "Separate exact-body receiving and review not certified here"
+}

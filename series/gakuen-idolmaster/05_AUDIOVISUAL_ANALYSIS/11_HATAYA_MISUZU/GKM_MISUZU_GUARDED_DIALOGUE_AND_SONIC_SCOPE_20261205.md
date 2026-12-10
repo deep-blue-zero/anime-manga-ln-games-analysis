@@ -13,6 +13,16 @@ last_updated: "2026-12-05"
 
 # Hataya Misuzu — guarded dialogue and sonic scope
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Where the two closing answers stop
+
+In Q575 the words explaining evasion are intelligible, while the following phrase about being found extends beyond the final focused excerpt. In Q803 the whole equivocal reply is audible after a laugh and a pause. The question it leaves open concerns intention, not missing words in Misuzu’s final reply. [Concert promise and skipped class](GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+## Three individually received P0 recordings · December 7
+
+The L78 sigh and the plan at L82/L90 identify a reconsideration. They cannot confirm a delivered gift. Practical explanations in the chocolate scene belong to Misuzu, the nutritionist decision to Sena. On the train the listeners heard Misuzu’s complete expression of joy in this renewed friendship. Distinct rail rumble and a rendered coast in part 01 are withdrawn. [Misuzu’s supplies, chocolate and train journey](GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
 This document supplies the current character-local account of three already accepted own-person support answers. Earlier event, moon-viewing and five-support findings retain their linked scopes in the [current file map](README.md). The [recording index](GKM_MISUZU_GUARDED_RECORDING_INDEX_20261205.json) gives the exact parents, children, half-open caps, pinned source objects and unchanged independent clause qualifications. The author receives preserved observations and Japanese source evidence, with zero new listening or continuous-motion inspection. Individual Gate E remains **OPEN**.
 
 ## Q762 — company and a spoken pretext
@@ -41,4 +51,8 @@ Spatial coloring is a heard observation, whereas source framing establishes the 
 
 U01, U03 and U04 give three Misuzu own-person P0 answers already held locally. These guards are shared with Temari and have one physical identity each. Their first public projection is counted once by the principal. U02 supplies zero Misuzu own answer. Q577 in China’s CX1 is already public and is preserved, with no repeated credit. Q573’s separate source-applicability retirement remains in force; Misuzu’s recalled reconciliation there is a different predicate and earns no substitute answer.
 
-P0 Q595, Q650 and Q795 and P1 Q575 and Q803 remain pending own-person work. Technically prepared windows and inherited song findings retain their stated evidence levels. No decision on individual Gate E, the other six open individual obligations, or corpus Gates F and G is made here.
+On December 5 P0 Q595/Q650/Q795 and P1 Q575/Q803 were pending. The December 7 decisions above receive the three P0s. Q575/Q803 remain open at the later checkpoint. Technically prepared windows and inherited song findings retain their stated evidence levels. The seven then-open individual obligations named in this December 5 assessment belong to that date. At the December 7 five-scene checkpoint, ten of the historical thirteen portraits have individual acceptance. Misuzu, Mao and Rinami retain their individual gates, and corpus Gates F and G remain open.
+
+## Q595 — hearing a decision, 2026-12-07
+
+Misuzu’s words at L58–92 distinguish her prepared supplies from what she is considering doing with them. The December A2 support specialist and independent critic describe a pause and a shift in delivery when she catches herself, followed by a gentler statement of her plan (original recording Q595/MU1, child 00:29–01:01). Their once-per-second picture accounts show no placement. The present **REVISE** concerns the scope of the claim: neither Temari’s permission nor the outcome is established here. The reported delivery can support more than one motive. Q595’s own-person performance adjudication remains open. [Japanese support 1-0010-01 L52–98](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0010_01.txt#L52-L98)

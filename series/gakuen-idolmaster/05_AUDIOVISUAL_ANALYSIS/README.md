@@ -9,17 +9,79 @@ source_boundary: "Navigation of 13 historical Phase 3 packages, supplementary Ka
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded dialogue for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded dialogue and individual sufficiency; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-07"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Audiovisual analysis
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu · Final event and support recordings
+
+The complete numbered portrait now joins Misuzu’s final two central P1 scopes to the guarded dialogue and musical studies in her own audiovisual package. The historical technical rebuild retains its original inspection methods and date. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Arimura Mao · School film and fever memory
+
+Two later event studies resolve Mao’s own school-film and fever questions. The reader-facing sources preserve the respective speakers, time windows and limits. [School film and fever memory](04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## Himesaki Rinami’s four support exchanges
+
+[Four person-specific readings](08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) connect the study routine, career comparison, beach warning and riverbank pledge to their original gameplay guards. [Rinami’s source and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md) joins those decisions to the staged repertoire, character history and unresolved questions.
+
+## December 7 · Five support-scene decisions
+
+Read the two Mao supports for the dorm head’s allowance for practical help and the limits she sets on a junior’s prince compliment. The three Misuzu supports distinguish proposed care from delivery, private diet planning from consent, and Temari’s interpretation from Misuzu’s voiced pleasure in renewed friendship. Each document identifies the original edition and the limits of what was seen and heard. [Mao’s dorm duty and junior counsel](04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+<a id="sumika-ballet-festival"></a>
+
+## Shiun Sumika
+
+[Character audiovisual package](09_SHIUN_SUMIKA/README.md) · [Ballet enthusiasm and festival thanks](09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md) · [Full portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md) · [Narrative and musical editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md)
+
+<a id="lilja-q658"></a>
+
+## Katsuragi Lilja
+
+[Full character portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA.md) · [Source and musical scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md) · [Ski-slope dialogue with Ume](05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md) · [Character audiovisual package](05_KATSURAGI_LILJA/README.md)
+
+## Complete supplementary lyric texts · December 7
+
+Three solo studies and four multi-performer studies complete the twenty registered supplementary Japanese lyric sheets. The new studies are [ワタシカワイイアヒルノコ](06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [め](07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [海奏ララバイ](11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [クロスファイア](GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [FANTASTIC GATHERING!](GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
+## Temari, Sena and two complete lyric readings — 2026-12-07
+
+[Temari’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) each passed individual audiovisual sufficiency. Their listening and source companions identify the specific recordings that sustain the character models. [Temari’s editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s editions](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md) · [Two complete supplementary lyrics and their limits](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_TEMARI_SENA_LYRIC_AND_PORTRAIT_RECEIVING_20261207.md)
+
+## Hanami sisters and Kotone checkpoint — eleven complete readings, 2026-12-07
+
+At the Hanami sisters and Kotone checkpoint, eleven of twenty supplementary lyric texts had complete readings. At that point nine remained. Start with the character studies for the lyrics and speaker positions. Each character’s AV home distinguishes the new written reading from the studio vocal and official instrumental. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+<a id="current-supplementary-lyric-text-scope--eight-whole-readings-2026-12-06"></a>
+
+## December 6 checkpoint — eight complete lyric readings
+
+The latest receiving adds [いつかのわたし — complete TEXT reading](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md). Their complete, independently criticized arguments retain the admitted Japanese narrative countercases, hypothetical overreadings and open persona/performance questions. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) identifies all three exact wording witnesses and twenty bounded decisions. At that checkpoint, **eight of the twenty whole TEXT units had been accepted**, with twelve then undispatched. Earlier two- and five-unit paragraphs below retain their dated checkpoints.
+
+These are supplementary written readings, not new listening, motion or sung-edition inspection. The three character-local operative AV wrappers, READMEs, living cores, evidence matrices and song ledger receive the bounded representation findings; original music papers and release maps retain their historical generation. No new guard, own-person answer or gate closure follows. [Song ledger](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SONG_AND_MUSICAL_IDENTITY_LEDGER.md).
 
 Start with the character's home for current findings and the original analytical deliveries. The numbered historical Phase 3 cohort has thirteen packages. Hiwatari Kanae is a later supplementary addition at Source Lock 1.2. Kaya Rinha has a distributed-character package.
 
 - [Voice acting and dialogue](GKM_VOICE_ACTING_INDEX.md)
 - [Music, MVs and visual performance](GKM_MUSIC_AND_PERFORMANCE_INDEX.md)
 - [Complete audiovisual file index](GKM_AUDIOVISUAL_FILE_INDEX.md)
+
+## Complete supplementary lyric TEXT readings — 2026-12-06
+
+Two source-facing literary readings now have current homes: [Unbalance — Mao and Tsubame](GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Metamorphose — Kanae](14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md). The joint Unbalance text has one analytical home linked from both individual character directories; Kanae's reading is linked from her supplementary home. These are complete printed-text readings, separate from their performed editions and from the thirteen historical Phase3 packages.
+
+Unbalance strengthens partnership as shared direction without complete knowledge while retaining fragile intimacy and avoidance as counterreadings. Metamorphose adds iterative readiness and first-person purpose compatible with received support and continued service. Exact wording is descriptive supplementary TEXT; character interpretation is E, with admitted S1 narrative tests. Official S2/B metadata concerns independently established carrier/title/association only. [Source identities, acceptance and all twenty dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). Two of twenty lyric texts are accepted, eighteen not read here, and all 54 newly retained recordings remain uninspected; no recorded answer, hearing, guard or Gate E/F/G is added.
 
 | Character | Character home |
 | --- | --- |
@@ -144,3 +206,30 @@ Eight public Hiro answers use five new recording guards and three previously fil
 ## Manifest 49 support dialogue — 2026-12-03
 
 Manifest 49 files three distinct physical guards and four own-person P0 answers. Sena receives Q622, Q680 and Q715. Rinami receives a separate Q715 on the shared corridor guard. The public subtotal moves from 139 guards and 166 answers to 142 guards and 170 answers. Local receiving already includes all four answers at 158 guards and 203 answers. Read the festival, SR park and shared corridor on their actual editions. The character entries describe the individual dialogue and scope. [Sena’s current findings](12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#three-distinct-sena-turns-in-the-guarded-supports--2026-12-03) · [Rinami’s current findings](08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#an-optional-next-step-and-a-distinct-surprised-reply--2026-12-03) · [Guarded Manifest 49 adjudication](GKM_PHASE7_MANIFEST49_SUPPORT_PERCEPTUAL_ADJUDICATION_20261203.md)
+
+
+## Manifest50: Temari and Lilja's ordinary care and shared leisure — 2026-12-06
+
+Three guarded support recordings now file four already received own-person answers: TemariQ677/Q739/Q740 and LiljaQ739. The public predecessor158guards/203answers becomes161/207, matching the adopted local total; no new listening credit is created by publication. Current own pending totals are17P0 and13centralP1. Six individual passes/sevenOPEN and GatesF/G retain their decisions. Source1.3 textual/performance referrals remain separate. [Substantive adjudication](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Exact source/guard/observation index](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [Temari current home](02_TSUKIMURA_TEMARI/README.md) · [Lilja current home](05_KATSURAGI_LILJA/README.md). Six corrected cue/picture facts, five disagreements, both media OPENs and the withdrawn caption-derived shake onset remain operative. Earlier subtotal paragraphs are historical transaction checkpoints.
+
+## Three further complete lyric TEXT readings — 2026-12-06
+
+[L’Espoir — unfinished guiding](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [濡羽色の薄明 — recognition and carried wounds](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Be proud — earned distinction and exclusion](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+The complete readings and current individual-package wrappers carry substantive E interpretations with actual story countercases. These are TEXT files, not new AV inspections. [Three-unit receiving /27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) distinguishes five locally accepted texts, the prior two-text publication and this three-text placement. Fifteen remain undispatched and54 recordings uninspected in this intake; no voice, motion, edition or gate expansion follows.
+
+## Manifest 51 — three guards and six individual responses, 2026-12-06
+
+The received support dialogue gives distinct responses for Lilja, Rinami and Sumika and files three exact recording guards. Use the three current character packages for active voice claims and the registered historical releases for their original scopes.
+
+[Katsuragi Lilja](05_KATSURAGI_LILJA/README.md) · [Himesaki Rinami](08_HIMESAKI_RINAMI/README.md) · [Shiun Sumika](09_SHIUN_SUMIKA/README.md) · [Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Hiroshima staging and two Rinami support scenes — 2026-12-07
+
+The current dialogue additions cover Lilja P1 Q523 and Rinami P0 Q736/Q797. Mao 023 also has four original picture checks in its existing revision 93 communications analysis.
+
+[Lilja’s Hiroshima staging decision](GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)
+
+## Previously inspected December targets
+
+The December handoff reused eighteen Rinha scene decisions, eleven earlier character claims and six Kanae targets. The eleven include recommendations and decisions of different weights. [Find each earlier scene and its actual authority](GKM_DECEMBER_REUSE_OF_THIRTY_FIVE_PRIOR_TARGETS_20261207.md).

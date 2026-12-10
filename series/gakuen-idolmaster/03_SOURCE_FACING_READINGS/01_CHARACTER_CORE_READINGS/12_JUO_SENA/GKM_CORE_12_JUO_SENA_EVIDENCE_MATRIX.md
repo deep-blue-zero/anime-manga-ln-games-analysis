@@ -93,6 +93,14 @@ This matrix is subordinate to `GKM_CORE_12_JUO_SENA.md`. It keeps high-load Phas
 - **SENA-C05 (GKM-SAA-091, STRENGTHEN).** v2.0 counterpressure: “some values are partly comic or approximate”. The claim and its status are unchanged.
 - **SENA-C03 (GKM-SAA-026, cross-reference only).** C03 keeps its D-SENA scope. D-SAKI 024 realizes the displacement risk as a cross-route counter-state; see the core's cross-route defeat counter-track.
 
+## Character comparison from the complete printed texts
+
+Questions, objections and unfinished gossip make a private room into a shared runway. The duet leaves the reported confession unnamed. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L31–146](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0013_02.txt#L31-L146) · [FANTASTIC GATHERING!](../../../05_AUDIOVISUAL_ANALYSIS/GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
+## Individual source-fidelity decision — 2026-12-07
+
+[Sena’s complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) passed the individual review at the stated boundary. Q711 and Q738 retain the counterexamples concerning a recruit’s reception and a limit placed on care. [Roar](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) leaves the public challenge open to an answer without identifying which person must supply it.
+
 ## Matrix use rule
 
 Claims labeled **TEXT / AV PENDING** may guide acquisition but must not be converted into acoustic, choreographic or visual findings until the relevant source has been directly inspected. Claims labeled **RECIPIENT SIDE OPEN** must be retested in the relevant character, event, support-card and relationship phases rather than repeated as settled truths from Sena's route alone.
@@ -155,3 +163,12 @@ The new performance predicates are inherited from three frozen media-first accou
 | DEC05-SENA-P1-Q775 | REVISE edge / STRENGTHEN | Audible gratitude, surprise and teasing retain Sena’s viewpoint. | Late picture impressions rebutted; L154 excluded; private feelings OPEN. |
 
 [Source-aware character findings](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
+
+## December focused tests of persuasion and care
+
+| Question | Decision | Alternative or limit |
+| --- | --- | --- |
+| Sena Q711, P0 | **STRENGTHEN.** She articulates why she wants to develop Kotone, then loses her composure when Kotone appraises the pitch. | Kotone retained Sena’s title and questioned the claim of partnership. Conviction does not ensure successful recruitment. |
+| Sena Q738, P0 | **STRENGTHEN.** Sena accepts tea, explicitly locates her ease in Rinami’s company and then declines a shoulder massage. | The scene leaves room for self-discipline and embarrassment. It supplies no general aversion to touch, exclusive caregiver or romantic outcome. |
+
+[Recordings and live interpretive alternatives](../../../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) · [Living core](GKM_CORE_12_JUO_SENA.md#five-sena-model)

@@ -15,6 +15,14 @@ authority_note: "Authority quartet completed 2026-12-03 from this file's earlier
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
+source_lock_13_further_receiving_date: "2026-12-06"
+source_lock_13_further_receiving_scope: "Additional bounded written ordinary-conduct/history witnesses; existing source13 metadata and all earlier recorded/portrait/readiness scopes preserved"
 ---
 
 # GKM CORE 01 — HANAMI SAKI EVIDENCE MATRIX
@@ -58,6 +66,10 @@ This matrix separates stable source observations from interpretation and identif
 | SAKI-C33 | *(v2.1)* The nightmare accurately anticipates Ume’s de-totalization (a self-authored dream, Begrazia belonging, rivals beyond Saki) but wrongly infers relational abandonment | strong inference | `04_13` versus `04_07`, `04_14`, `04_19`, `04_21`, `04_23` | Saki does lose exclusivity: `あたしのライバルは、お姉ちゃんだけじゃなくなって` (`04_21`) | none within U1; test against other tracks without merging them | high within U1 |
 | SAKI-C34 | *(v2.1)* In U1, Re;IRIS peers and the Producer support Saki’s continuation without requiring recovery, concealment of breakage, or acceptance of a non-competitive identity | strong inference | `04_09`–`04_13`; `04_15`; `04_20` | Saki refuses part of that support (the “world’s best supporter” consolation, `04_13`); Kotone frames her help as self-interested | track-bound; do not import into D-SAKI | high within U1 |
 | SAKI-C35 | *(2026-11-15, GKM-SAA-037, GKM-SAA-114, HSCA-131)* H-SAKI-05 partial tests: witnesses are plural and track-specific; in Saki's own D-SAKI model the Producer is necessary for the competitive outcome but not for the indomitable response | strong inference (tests); the causal claim stays OPEN | D-SAKI `adv_dear_hski_021` L443–L481; `adv_dear_hski_033` L258–L307 (isInner); U1 `adv_unit_01-04_07` L765–L824 (the Producer as sole witness at the defeat); P2 `after-audition-final-failure-01` L40–L54 and P3 `final-failure-01` L29–L40 (grief negotiated with the Producer, C3) | U1 `04_24` L268–L451: after asking the Producer's permission, Saki breaks down in front of Temari and Kotone, so the Producer has no exclusive access; U1 `04_15` Kotone keeps the night watch; Dear 023–027 show heavy practical reliance; the Dear 033 monologue may be self-idealization and the Dear 021 answer may reassure a doubting Producer | any track showing continuation without the Producer; D-UME counter-track (core §19, HSCA-002) | moderate; H-SAKI-05 **OPEN** |
+
+## Character comparison from the complete printed texts
+
+The boast teaches a crowd the response and then turns challenge into a repeatable game. The audience can join without deciding the result. A courteous performance of asking becomes a refusal to pretend that all is well. The closing appeal leaves the desired response unanswered. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L49–164](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0117_03.txt#L49-L164) · [クロスファイア](../../../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Matrix use rule
 
@@ -138,3 +150,38 @@ Saki speaks a lyric about an unseen future, then sets an audience goal and asks 
 | Q718 | SAKI-C20 | **STRENGTHEN** within the guard. Saki's startled reaction becomes a defense of applying the friend label, then a self-declared lunch plan. | Temari's response and Kotone's tease precede the declaration. Attendance and inner assent remain open. |
 
 [Exact editions, script spans and guards](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)
+
+
+## Source Lock 1.3 textual tests — analyzed December 5; integrated December 6, 2026
+
+These are dated tests of retained claims, based on independently reviewed, principal-adopted Japanese scripts at revision93. All earlier rows, IDs, evidence and inspection boundaries remain intact. No new listening, video inspection or Gate E/F/G acceptance is claimed. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md). [Exact source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Acceptance and integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
+| --- | --- | --- | --- | --- |
+| SAKI-C11 | **STRENGTHEN** recipient-specific adaptation. | Saki admits menu-recipient uncertainty and accepts Mao's imagined-recipient advice (`adv_csprt-3-0117_02.txt` L99–144). Independently, Saki attributes taste revision to a survey and Rinami praises rice texture (`adv_csprt-3-0117_01.txt` L12–33). | C4 support; recalled council request within part02. | No advice→survey causal inference, named imagined recipient, global Dear chronology or closure of core §9.5's snake/consent counterexample. |
+| SAKI-C10 | **PRESERVE** the risk that care universalizes her model. | Nutrient design remains distinct from knowing another person's enjoyment (`adv_csprt-3-0117_02.txt` L74–104). | Same bounded support state. | This is not a new claim that every meal violates preference. Success and praise do not remove unasked-preference risks. |
+
+
+### Source Lock 1.3 — reported game competence (2026-12-06)
+
+**PRESERVE SAKI-C28's distinction between genuine hobbies and their instrumental use; STRENGTHEN only the ordinary-life evidence base.** In [support3-0116 part03 L122–131](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0116_03.txt#L122-L131), Mao reports Saki's proficiency and `ぞうさんランク`; Tsubame cannot evaluate the rank. This is attributed third-person testimony, not a Saki utterance, independently observed match or confirmed identity of the later unnamed expert. It neither tests the original pleasure-instrumentalization hypothesis decisively nor changes a global claim, source count, recorded scope or Gate E decision. The [accepted arcade reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) and [31-row delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) preserve the exact source binding.
+
+## nazonazo — supplementary lyric and narrative controls, 2026-12-07
+
+[Complete nazonazo reading](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) tests the printed persona against separate revision 88 scenes. The ranges below count original physical lines. REJECT concerns hypothetical extensions. The final OPEN row preserves the boundary of written evidence. [Wording identity and all 21 decisions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+| Claim | Original lyric lines | Decision and scope | Japanese narrative control or edition limit |
+| --- | --- | --- | --- |
+| `LYR13-SAKI-01` | L1–15 | PRESERVE — Readiness precedes the maze. The speaker wants others to let her discover the answer. | A request for an opportunity leaves room for others to set the problem and assist elsewhere. dear_hski_003 91–159; dear_hski_025 576–618. |
+| `LYR13-SAKI-02` | L17–35, 52–69, 77–92 | STRENGTHEN — Closures keep generating another request. The final return praises difficulty itself. | The one-second proof is bravado; a spoken boast would not measure time taken. dear_hski_003 126–159. |
+| `LYR13-SAKI-03` | L38–42, 71–75, 99–103 | STRENGTHEN — The recognition cry occupies the position previously filled by twenty-one; the next row restores it. The reader can anticipate a missing term. | Participation is an affordance of the page. An actual performed response would need identified listeners and edition. No narrative identity transfer. |
+| `LYR13-SAKI-04` | L45–49, 82–97 | STRENGTHEN — Imaginary contests against famous intellects and explicit persistence offer competing ways to claim mastery. | A general promise of knowability survives; no proof of scientific expertise or universal resilience follows. dear_hski_008 238–277. |
+| `LYR13-SAKI-05` | L28–35, 62–69, 85–97 | REVISE — The repertoire reading becomes relational in Saki's own story: other people teach her and help identify her particular talent. | Saki's early account of a plateau is equally material. Sena encourages her to use the cards well, rather than certifying any final victory. dear_hski_003 91–159; dear_hski_025 576–618. |
+| `LYR13-SAKI-06` | L82–109 | REJECT — Unqualified extrapolation that Saki invariably welcomes not knowing or expects to solve everything alone. | Fear of losing to Ume is explicit; her resolution not to flee is action despite fear. No unique final solved question is specified by the refrain. dear_hski_008 238–277. |
+| `LYR13-SAKI-07` | L1–5, 17–25, 38–42, 106–109 | OPEN — Arrangement, opening instrumentation, exact clock offsets and vocal performances on the number rows are independent questions. | REV-D-005 contains attributed hearing and a separate instrumental offset. Textual resolution does not determine its rendering. No new hearing of either registered recording. |
+
+[Saki’s ceiling](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_003.txt#L91-L159) · [Saki considers losing to Ume](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_008.txt#L238-L277) · [Rinha’s observation and Sena’s advice](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hski_025.txt#L576-L618)
+
+## nazonazo — recording-edition test, 2026-12-07
+
+**REV-D-005.** A two-second excerpt on each channel returned the same +48,000 samples at 48 kHz at three anchors (studio minus instrumental). The exposed opening is attributed to the D1 listeners. The number-game voices, editorial intent and origins of the short sounds have separate evidence. [Exact method and clocks](../../../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005) · [Character interpretation](../../../05_AUDIOVISUAL_ANALYSIS/01_HANAMI_SAKI/GKM_SAKI_CARBON_PLAYBACK_SUCCESSOR.md).

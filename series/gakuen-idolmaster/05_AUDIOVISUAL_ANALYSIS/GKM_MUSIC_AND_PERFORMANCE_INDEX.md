@@ -9,13 +9,79 @@ source_boundary: "Navigation of existing Phase-3 audiovisual analyses; no new so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-07 · twenty complete lyric TEXT readings of twenty registered sheets. Recorded editions retain their individual scopes."
 created: "2026-09-09"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded scene scores for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s performed and prospective repertoire; 2026-12-02 — bounded Shuka portrait and source routing; 2026-12-03 — Manifest 41 scoped support receiving"
+last_updated: "2026-12-07"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Music, MVs and visual performance
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Misuzu’s repertoire and the music inside two scenes
+
+Misuzu’s solo and duet chapters compare complete written texts, studio and instrumental counterparts and the illustrated or staged evidence that belongs to each work. In the Shibuya send-off Ume names ENDLESS DANCE. The scene contributes Misuzu’s promise, with no new concert singing. In Lilja’s support the authored pretty-001 cue accompanies the resting sequence. [Concert promise and skipped class](11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Mao’s performed image across works
+
+The two supplementary song texts, vocal and instrumental comparisons, and two *アンバランス* bridge pictures are treated by edition in Mao’s full portrait. Her commercial jingle appears as sung speech within a separate care scene. [School film and fever memory](04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## Musical evidence around Rinami’s four spoken supports
+
+Q633 bears on when a backing cue is present under conversation. The mixed recording and two presentations contradict the exact hard-cut account at child 58 s. Q745’s indistinct transients cannot identify individual fireworks. The speaker portraits add no song to Rinami’s repertoire. [Beach evidence](08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#beach) · [Separate stage, duet, studio and instrumental witnesses](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="sumika-ballet-festival"></a>
+
+## Shiun Sumika’s musical coverage in her full portrait
+
+[Individual musical sufficiency](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e) · [Recorded solos, shared songs and common stages](09_SHIUN_SUMIKA/GKM_SUMIKA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) · [Complete Private Glitter sheet](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+<a id="lilja-q658"></a>
+
+## Lilja’s repertoire in her full portrait
+
+The solo, shared songs and staged design proposal test distinct ways Lilja can address an audience. [Which musical editions support the portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md) · [Historical performances](05_KATSURAGI_LILJA/GKM_LILJA_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) · [Solo sheet](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Trio sheet](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+## Complete supplementary lyric texts · December 7
+
+Three solo studies and four multi-performer studies complete the twenty registered supplementary Japanese lyric sheets. The new studies are [ワタシカワイイアヒルノコ](06_KURAMOTO_CHINA/GKM_CHINA_DUCKLING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [め](07_SHINOSAWA_HIRO/GKM_HIRO_ME_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [海奏ララバイ](11_HATAYA_MISUZU/GKM_MISUZU_KAISOU_LULLABY_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [クロスファイア](GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [FANTASTIC GATHERING!](GKM_KOTONE_SENA_FANTASTIC_GATHERING_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [慟哭のコンチェルト](GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md). [Twenty complete readings and fixed source rows](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md).
+
+## Temari, Sena and two complete lyric readings — 2026-12-07
+
+[ORDER FAKE](02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) weighs redrawing a losing position against closing the gap to an opponent. [Roar](12_JUO_SENA/GKM_SENA_ROAR_OFFICIAL_LYRIC_TEXT_READING_20261207.md) stages a competitive call that increasingly allows someone else to answer. The specific heard versions and performance editions retain their own limits. [Temari’s recorded repertoire](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s recorded repertoire](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md)
+
+## Five December recording comparisons
+
+Saki’s exposed opening, Tsubame’s ringing pause, China’s narrated fable and Hiro’s sustained climax each change what a listener can follow when the backing is heard separately. The official ensemble video supplies a different test because its sound can end while its closing image remains. [Saki · nazonazo](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005) · [Tsubame · 濡羽色の薄明](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d008) · [China · ワタシカワイイアヒルノコ](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d009) · [Hiro · め](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d012) · [Temari, Sena and Misuzu · 「ねえ、言っちゃうよ。」](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018).
+
+## December performance and edition comparisons
+
+[December recording and performance comparison](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md) identifies the bridge staging in two *Unbalance* editions, tests the repeated passages in Lilja's and Sumika's instrumentals and compares three sections of Sena's two *Roar* instrumentals. It also locates Sumika's exchange with Saki, Sena's reaction to Kotone and Kanae's printed refrain. Its numerical results and sampled frames have separate scopes from the original listeners' judgments.
+
+## Hanami sisters and Kotone checkpoint — eleven complete readings, 2026-12-07
+
+At the Hanami sisters and Kotone checkpoint, eleven of twenty supplementary lyric texts had complete readings. At that point nine remained. The three solo texts offer a group to join, a puzzle to solve and a public pitch whose speaker discloses the risk she is taking. Their performance realization remains an edition-specific question. [春と光](10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [nazonazo](01_HANAMI_SAKI/GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [神かわいい](03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Three-song receiving and twenty-one decisions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+<a id="current-supplementary-lyric-text-scope--eight-whole-readings-2026-12-06"></a>
+
+## December 6 checkpoint — eight complete lyric readings
+
+The latest receiving adds [いつかのわたし — complete TEXT reading](05_KATSURAGI_LILJA/GKM_LILJA_ITSUKA_NO_WATASHI_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [重なる夜空の痕跡に — complete TEXT reading](08_HIMESAKI_RINAMI/GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md), [Private Glitter — complete TEXT reading](09_SHIUN_SUMIKA/GKM_SUMIKA_PRIVATE_GLITTER_OFFICIAL_LYRIC_TEXT_READING_20261206.md). Their complete, independently criticized arguments retain the admitted Japanese narrative countercases, hypothetical overreadings and open persona/performance questions. [three-work receiving and twenty bounded dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) identifies all three exact wording witnesses and twenty bounded decisions. At that checkpoint, **eight of the twenty whole TEXT units had been accepted**, with twelve then undispatched. Earlier two- and five-unit paragraphs below retain their dated checkpoints.
+
+These are supplementary written readings, not new listening, motion or sung-edition inspection. The three character-local operative AV wrappers, READMEs, living cores, evidence matrices and song ledger receive the bounded representation findings; original music papers and release maps retain their historical generation. No new guard, own-person answer or gate closure follows. [Song ledger](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SONG_AND_MUSICAL_IDENTITY_LEDGER.md).
+
 Songs, authored MVs, rendered performances, choreography and visual presentation. These links reach the specialist in each character's AV home. Use the integrated baseline and evidence/source records for the scope and limits of each reading.
+
+## Complete supplementary lyric TEXT readings — 2026-12-06
+
+Two source-facing literary readings now have current homes: [Unbalance — Mao and Tsubame](GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) and [Metamorphose — Kanae](14_HIWATARI_KANAE/GKM_KANAE_METAMORPHOSE_OFFICIAL_LYRIC_TEXT_READING_20261206.md). The joint Unbalance text has one analytical home linked from both individual character directories; Kanae's reading is linked from her supplementary home. These are complete printed-text readings, separate from their performed editions and from the thirteen historical Phase3 packages.
+
+Unbalance strengthens partnership as shared direction without complete knowledge while retaining fragile intimacy and avoidance as counterreadings. Metamorphose adds iterative readiness and first-person purpose compatible with received support and continued service. Exact wording is descriptive supplementary TEXT; character interpretation is E, with admitted S1 narrative tests. Official S2/B metadata concerns independently established carrier/title/association only. [Source identities, acceptance and all twenty dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md). Two of twenty lyric texts are accepted, eighteen not read here, and all 54 newly retained recordings remain uninspected; no recorded answer, hearing, guard or Gate E/F/G is added.
 
 | Character | Specialist | Character home |
 | --- | --- | --- |
@@ -101,3 +167,28 @@ The excerpts compare Mao’s score change near the Dear 022 shout, the stop and 
 Eleven new recording guards and eleven separately scoped person-part answers bring the dated public subtotal from 120 guards and 144 answers to 131 guards and 155 answers. China receives ten new own-person answers. Misuzu receives a separate Q577 answer in the same CX1 guard as China. Event 011 H08 was already filed for Mao. China’s Q497 adds her answer there without a new physical guard. The separate local matrix recorded 148 guards and 192 own-person answers at the Manifest 45 checkpoint. Individual Gate E, source fidelity and standalone use passed for China at Source Lock 1.2 revision 88. Five numbered monographs and thirty person-level portraits are complete at their declared boundaries. The thirteen historical Phase 3 assignments and separate Gates F and G retain their scopes. [Definitive portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA.md) · [Source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/18_KURAMOTO_CHINA_SOURCE_AND_SCOPE.md) · [Guarded dialogue and sonic scope](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md)
 
 [Exact recording index](06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_RECORDING_INDEX_20261203.json)
+
+
+## Manifest50: dialogue score and sound-effect limits — 2026-12-06
+
+RA's current authored backing is daily-001 atL57 after theL46stop, correcting daily-002 attribution. Heard behavior and cue identity retain separate warrant. RB's reflective-to-firmer pledge occurs over unchanged score; no new music transition or song is established. Later bounded hearing refutes the initial shared near15-second crackle placement, but exact extinction under the mix remains OPEN-RB-01. RC distinguishes push-off and glide while the same-asset retrigger seam remains MIXED; neither an authored command nor caption progress measures a rendered shake onset. [Current two-character musical and picture qualifications](GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Sources/editions and all media clauses](GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). These three dialogue guards supply no new singing, repertoire edition, isolated stem or continuous choreography. Existing historical song studies retain their source-specific claims; individual GateE remains OPEN for Temari and Lilja.
+
+## Three complete solo TEXT readings — 2026-12-06
+
+[L’Espoir — unfinished guiding](04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [濡羽色の薄明 — recognition and carried wounds](13_AMAYA_TSUBAME/GKM_TSUBAME_NUREBAIRO_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Be proud — earned distinction and exclusion](13_AMAYA_TSUBAME/GKM_TSUBAME_BE_PROUD_OFFICIAL_LYRIC_TEXT_READING_20261206.md)
+
+The complete readings and current individual-package wrappers carry substantive E interpretations with actual story countercases. These are TEXT files, not new AV inspections. [Three-unit receiving /27 dispositions](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_THREE_SOLO_LYRIC_TEXT_RECEIVING_20261206.md) distinguishes five locally accepted texts, the prior two-text publication and this three-text placement. Fifteen remain undispatched and54 recordings uninspected in this intake; no voice, motion, edition or gate expansion follows.
+
+## Manifest 51 — spoken invitation over disputed accompaniment, 2026-12-06
+
+The focused native replay reports a fade and approximately unaccompanied spoken tail in 51/LA. Three blind reports and the final observer’s neutral impression hear continuing piano. The accounts are retained with their respective exposure. No song identity, acoustic zero or performance of the recalled live follows. Other support cue IDs and guards preserve their scope.
+
+[Full adjudication](GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
+## Visual authorship and the timing of words
+
+*Agitato* names its visual artists and MV producer on screen. In 「ねえ、言っちゃうよ。」 a request continues across seven pale-yellow and seven cyan frames. The credited singers appear in two different orders on the end card and in the provider description. [Original images, personnel and frame times](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)
+
+## Five December solo recordings
+
+[Mao · L’Espoir](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d001) · [Rinami · 重なる夜空の痕跡に](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d003) · [Ume · 春と光](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d004) · [Kotone · 神かわいい](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d007) · [Tsubame · Be proud](GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#solo-edition-d019). The studies distinguish repeated studio calls, instrumental answers, audible breaks and an exactly measured ending.

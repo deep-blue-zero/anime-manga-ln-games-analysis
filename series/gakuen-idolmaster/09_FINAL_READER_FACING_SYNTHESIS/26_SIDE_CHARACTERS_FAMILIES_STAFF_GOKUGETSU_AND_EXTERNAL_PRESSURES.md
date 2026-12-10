@@ -6,14 +6,15 @@ artifact_type: specialist_synthesis
 analytical_role: reader_facing_side_character_synthesis
 scope: "Comparative side-character synthesis at Source Lock 1.2"
 generation: V2
-version: "1.0"
+version: "1.2"
 created: "2026-12-03"
+last_updated: "2026-12-06 — Event031 deputy written portrait route; original chapter/inspection acceptance unchanged"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 source_lock: "GAKUMAS V2 Source Lock 1.2"
-source_boundary: "Japanese revision 88 at f8ff5ef7b243f2f7e3b2723def31072874539ca9; named Dear, support, event and other written tracks; prior recorded evidence at its cited bounds"
+source_boundary: "Japanese revision 88 at f8ff5ef7b243f2f7e3b2723def31072874539ca9; named Dear, support, event and other written tracks; prior recorded evidence at its cited bounds; dated1.3 written reading/qualification routing is supplementary, not expanded acceptance of the original1.2 comparative chapter"
 source_commit: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 source_revision: 88
 governing_method: "GAKUEN_IDOLMASTER_FULL_CORPUS_ANALYTICAL_METHOD_V2.md v2.3"
@@ -160,3 +161,8 @@ The conflicts often turn on whether someone can do something with an answer that
 ### Reading further
 
 The [sources and scope](26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md) identify the Japanese scenes and speakers behind the chapter's citations. They also route the accepted portraits, including the distributed Kaya Rinha dossier and the later focal study of Hiwatari Kanae, and the assessed cases whose evidence supports more limited claims. The [Phase 6 side-character synthesis](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md) provides the source-facing analyses of relationships, institutions and public pressures.
+
+
+### Later written evidence — Source Lock 1.3
+
+The chapter above remains the reviewed Source Lock1.2 comparison. The later [communication reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) adds an explicitly two-years-earlier rehearsal-room dispute and distinct unnamed industry witnesses. The [Event031 reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) adds the Amaya family's overlapping household and teaching roles, distinguishing direct exchanges from Tsubame's reports. Their material side-character consequences are integrated in the dated sections of the [living Phase6 analysis](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_SIDE_CHARACTERS_FAMILIES_STAFF_GOKUGETSU_AND_EXTERNAL_PRESSURES.md#210a-the-amaya-family-school--source-lock-13-addition-2026-12-06). These are separately bounded extensions, with source and attribution limits in [the companion](26_SIDE_CHARACTERS_SOURCE_AND_SCOPE.md#source-lock-13--later-written-extension-and-qualification-limits). They neither alter the earlier chapter's inspection accounting nor enlarge an accepted portrait or recorded comparison by implication. The separately accepted [Event031 deputy/uncle portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_KENDO_DEPUTY_INSTRUCTOR.md) now gives the differentiated written account of that instructor. Its [individual acceptance and AV limits](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_KENDO_DEPUTY_INSTRUCTOR_SOURCE_AND_SCOPE.md#acceptance-at-this-boundary) keep the overlapping performed request open; this later supplementary completion is not expanded audiovisual acceptance of the chapter above.

@@ -16,6 +16,10 @@ last_updated: "2026-11-25"
 
 Use the following source and interval qualifications alongside the baseline and close readings. Times are seconds on the named recording unless written as minutes and seconds. The signed clause register separates the historical source from the edition a reviewer could inspect. [Carbon receiver reconciliation](../GKM_CARBON_LOCAL_PLAYBACK_RECONCILIATION.md).
 
+## Printed address and the recorded editions
+
+クロスファイア gives the audience words and controller-like directions it can repeat. The recorded impact near 03:18.5 persists in the instrumental. Neither that survivor nor a high decoded peak identifies a performing sister. In Agitato a beep persists across the compared mixes; the sigh around 01:24 was reported in the vocal-bearing presentation. Neither event assigns the final plea. [クロスファイア](../GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
+
 ## Saki’s nightmare and her sister’s separate reply
 
 SRC-0094 places Dream-Ume inside Saki’s nightmare at 476–508.5 s. The eyes remain available in the cited opening at 488–490.5 s. Ume has no part in the 510–670 s stretch of this window. The later exchange with the real Ume and the later confession have separate scene boundaries. The initial bright, familiar approach gives way to a cooler, flatter withdrawal. Saki’s dream turns that contrast into a feared loss of her sister’s interest. The real Ume’s motives require her own scene.
@@ -91,3 +95,23 @@ Saki projects her call and criticizes the inefficiency she has been watching as 
 ## Care, peer planning and repertoire in speech — 2026-12-02
 
 The seven-scene report **STRENGTHENS** the current character model through different performed responses. Saki's flattered answer to Kotone's rehearsal tease differs from her startled cry and insistence on friendship in the lunch scene. She makes a food-rule exception for Ume, receives Rinami's report eagerly, assesses Temari's endurance and addresses Sena with a role-specific judgment. The trainer controls turn allocation in the lesson. Saki's short pitched quotation and final dorm-room call put her view of inherited repertoire into dialogue. These scopes preserve each speaker's initiative and leave the proposed plans' implementation open. [Exact scenes and limits](GKM_PHASE7_SAKI_SEVEN_RECORDED_SCOPES_ADJUDICATION_20261130.md)
+
+## What Saki calls Mao, 2026-12-07
+
+At support 3-0117 part 03 L89–91 the sisters greet Mao together. The C2 specialist and independent critic hear Saki use Mao’s surname (有村先輩) where Ume uses her given name. The single 一同 caption prints the surname. Both versions preserve the senior address. This is one instance of Saki’s usage in this play scene. [Corresponding cue and edition](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_JAPANESE_VOICE_AND_REGISTER_LEDGER.md#saki-and-ume-greet-mao-in-the-same-caption)
+
+## nazonazo — supplementary wording, 2026-12-07
+
+The puzzle is one the reader can solve. In each number game the middle line substitutes an exclamation for the expected 21 and the next line restores the number. The persona gets to recognize the answer herself while making room for another solver. Closing a proof furnishes an occasion to ask for a new one. [Complete lyric study](GKM_SAKI_NAZONAZO_OFFICIAL_LYRIC_TEXT_READING_20261207.md)
+
+Dear 003 makes quick uptake the beginning of a difficulty for Saki. Once her early gains stop, another attempt may expose a ceiling. Saki fears a decisive loss to Ume in Dear 008 and stays despite that fear. In Dear 025 Rinha notices how fast Saki understands. Sena values the range of moves teaching can put in her hand and asks her to think how to use them. [Evidence and limits](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/01_HANAMI_SAKI/GKM_CORE_01_HANAMI_SAKI_EVIDENCE_MATRIX.md)
+
+Arrangement, opening instrumentation, exact clock offsets and vocal performances on the number rows are independent questions. The listening claims in the earlier Carbon work retain their individual observers and editions. [Three-song receiving record](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+## nazonazo — the opening discovery
+
+In *nazonazo*, a cry of discovery gets the first word. The D1 listeners hear the voice begin before the backing on the studio record. They report that the published instrumental omits that opening cry. Later, its [7,9), [95,97) and [185,187) s passages appear exactly one second later on the studio clock. Saki’s associated persona can take the pleasure of proclaiming a solution before offering the listener the next problem. The measured offset and printed number game leave the editor and the singers of individual sounds unknown. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d005) · [Studio release](https://www.youtube.com/watch?v=2EDobJKhch4)
+
+## The trio’s official music video
+
+Saki shares the address in *Agitato* with Lilja and Ume. The official video names visual artists and an MV producer. The exchange of sung parts still cannot be assigned from these cards. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

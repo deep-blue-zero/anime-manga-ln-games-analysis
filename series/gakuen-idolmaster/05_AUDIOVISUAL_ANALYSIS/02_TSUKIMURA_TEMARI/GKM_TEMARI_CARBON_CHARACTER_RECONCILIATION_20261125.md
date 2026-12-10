@@ -9,9 +9,14 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: "2026-11-25"
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # Tsukimura Temari — current audiovisual findings
+
+## Printed address and the recorded editions
+
+In 慟哭のコンチェルト the first sung pairing of desires reaches an impasse in hearing; the last reaches an image of incomplete recovery. Listeners reported a change in who was prominent across the choruses. Their unresolved division of the whispered lines and the canon lead prevents that larger formal change from becoming a line-by-line cast. [慟哭のコンチェルト](../GKM_TEMARI_MISUZU_CONCERTO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## When Temari's listener changes the scene
 
@@ -48,3 +53,32 @@ Temari thanks Misuzu for the blanket and tea offer, admits embarrassment and lat
 ## Five guarded SyngUp support scenes
 
 The recordings preserve Temari’s outward invitation and competitive answer, the inward statements explicit in the source, her changed delivery over thunder, and her voice as represented inside Misuzu’s dream. The matched scope is Q766/A, Q788/B, Q789/C, Q713/D and Q714/E. [Guarded SyngUp adjudication](../GKM_PHASE7_SYNGUP_FIVE_SUPPORT_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+
+## Ordinary appreciation and finite shared time — Manifest50, 2026-12-06
+
+RA's distinct praises elicit distinct Temari replies: knowledge recognition leads to modesty and thanks, body-balance praise to inward alarm, and stage/dance clarification to private delight. This is neither measured weight loss nor proof that every courteous answer is a false mask. RB adds receptive contemplation and qualified renewed resolve beside Lilja's tentative finite-time analogy. RC's first-standing pleasure and subsequent gliding difficulty distinguish novice success from the aid she accepts. Ordinary help broadens the local care network without proving a durable redistribution of crisis labor or resolved Producer dependence.
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN the qualified local support for TMR-C05/C06.** The received picture at76.000 is upright/right-hip/lowered-gaze, the late chest hand is RIGHT, and96.517 LEFT-hip/99.934 RIGHT-chest are separate points. RA's intact thoughtbox remains at the edge and its running authored cue is daily-001 fromL57. A bow/dissolve/continuous-hand interpretation is rejected where it needs those false facts. RC's caption-derived101.75–102.05 shake band is withdrawn; exact crackle extinction, actual shake/release and excluded aftermath remain open.
+
+[Current character-local argument and all qualifications](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Source and observation identity](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Three Temari own answers leave P0Q794/P1Q747 pending. The two characters' four received answers do not close individual GateE or promote a portrait. All earlier Carbon/replay and measurement accounting remains historical.
+
+## 「ねえ、言っちゃうよ。」 — the image after the chord
+
+The official *「ねえ、言っちゃうよ。」* video lets the closing chord decay before it leaves the image without sound. In the first decoded audio stream the last 3.767958 seconds contain zeros in both channels. Temari’s association with the trio gives her an ensemble work in which the image can outlast a collective address. The faceless final solo several seconds earlier supplies no secure Temari line or new evidence about how she would make a private declaration. [Source editions, measurements and limits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#december-music-d018) · [Official music video](https://www.youtube.com/watch?v=ebTsJRw7e0c&t=235s)
+
+<a id="dec-temari-peer-recordings"></a>
+
+## How three peers answer Temari
+
+With Rinami, Temari judges her own attempt at food reporting long before the conversation turns to leaving idol work. The six formally inward messages belong to Temari in part 01. The cheek setting at L156 accompanies her exclamation over the food. Her reflection at L110 has a different expression. In part 03 Temari says she has often considered quitting and that she loves being an idol. Then the junior asks her senior whether she shares that love, and Rinami answers yes. [The two directions of the mentoring exchange](../08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#dec-food-report)
+
+With Mao, Temari invokes Rinha when she is frightened. Rinha has no speaking turn here. Later Temari tells Mao that walking ahead despite being afraid is what makes her look cool. Temari proposes singing a childhood commercial song together, and Mao accepts. At 195 s the central figures both have open, smiling mouths under their own shared caption. The song lets them do something together while still afraid. Gemini’s principal described Temari as beaming in the closing duet. The critic confirmed her smile and corrected the principal’s description of Mao as mortified. [Mao and Temari on the night walk](../04_ARIMURA_MAO/GKM_MAO_CARBON_AV_UPDATE_20261125.md#dec-courage-song)
+
+In Event 027 Temari’s invitation to eat ramen comes before the two pronounced cheek changes. Misuzu accepts, Temari celebrates and Misuzu reminds her to keep to their diet until then. The first blush override is L476 after Misuzu’s answer, and the second is L488 at Temari’s renewed agreement. L462 is the invitation. The order matters because a glad response to acceptance differs from already knowing Misuzu will say yes. [The costume proposal, the lesson and the invitation](../../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENTS_027_028_030_TRANSCRIPT_REFRESH.md#dec-costume-ramen)
+
+Event 004 offers a different sort of assent. When Temari says she will go to the festival, the 160.5 s central image gives her a dark upper-face shadow with short blue strokes under one eye. Sumika treats the agreement as the success of her appeal. Lilja still calls the premise a misunderstanding. [Temari’s expression in the festival control](../../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENTS_001_005_DEEP_READING.md#dec-festival-control)
+
+## The trio’s official music video
+
+Temari appears first on the end card and in the description of 「ねえ、言っちゃうよ。」. The two-line request holds across a cut from yellow to cyan. Its insistence belongs to the staging of the trio’s address. The available images leave its singer unidentified. [Original pictures and credits](../GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md#source-rate-credit-and-type)

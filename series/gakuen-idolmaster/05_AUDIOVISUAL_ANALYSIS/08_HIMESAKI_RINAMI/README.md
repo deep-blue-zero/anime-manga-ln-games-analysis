@@ -9,11 +9,34 @@ source_boundary: "Navigation to existing analytical and provenance artifacts; so
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
+supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 created: "2026-09-09"
 last_updated: "2026-12-02; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 ---
 
 # Himesaki Rinami — audiovisual analysis
+
+<a id="rinami-four-supports"></a>
+
+## Rinami with Mao and China
+
+The four central P1 recordings now have person-specific decisions. Begin with the [classroom, blossoms, beach and riverbank exchanges](GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md) for original video links, intervals and rejected observations, and use the [character and sonic evidence guide](../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/20_HIMESAKI_RINAMI_SOURCE_AND_SONIC_SCOPE.md) for the relation between those scenes, the tasting and sports festival, the four historical stages and her solo.
+
+## Recipient-specific care and an interrupted recollection — 2026-12-07
+
+At the two-P0 checkpoint, central P1 Q629/Q631/Q633/Q745 were pending. The subsequent four-support decision appears above. Q736 separates tender speech from the edit suggesting Mao. Q797 distinguishes visible welling and the audible interruption from Mao’s interpretation.
+
+[Rinami’s two support-scene decisions](GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md)
+
+
+## Complete supplementary lyric TEXT — 2026-12-06
+
+[重なる夜空の痕跡に — complete TEXT reading](GKM_RINAMI_KASANARU_YOZORA_OFFICIAL_LYRIC_TEXT_READING_20261206.md) adds a complete source-facing reading, with separately admitted Japanese narrative tests and all persona/performance uncertainties retained. Its current local integration is in [the operative character wrapper](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md) and [the living core](../../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI.md); [three-work receiving and twenty bounded dispositions](../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_LILJA_RINAMI_SUMIKA_LYRIC_TEXT_RECEIVING_20261206.md) records the exact wording identity and bounded decisions. The original music specialist and `00_README_AND_DOCUMENT_MAP.md` remain historical deliveries. This later written evidence neither adds heard performance nor closes Gate E.
+
+## Manifest 51 scope — 2026-12-06
+
+Manifest 51 receives Himesaki Rinami’s own P0 Q763 and Q769, on two shared physical guards. Own P0 Q736/Q797 and central P1 Q629/Q631/Q633/Q745 remain open. Individual Gate E stays open. Earlier dated request counts in this package record their own checkpoints. [Current dialogue and performance evidence](GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#manifest-51-recorded-responses--2026-12-06) · [Full adjudication](../GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json)
+
 
 The [recorded first-year classroom intervention](GKM_RINAMI_EVENT013_CLASSROOM_PERCEPTUAL_ADJUDICATION_20261202.md) answers Rinami's Q515 through her inward concern, hesitant appeal, forceful command and calmer explanation. The score's entrance during the shout and the final acknowledgment have exact scope. Psychological cause and the broader class effect remain open. Individual monograph readiness retains its separate assessment.
 

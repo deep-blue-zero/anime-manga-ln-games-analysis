@@ -11,7 +11,8 @@ revised: '2026-11-25 — Carbon write-through'
 revision_note: "Source-to-analysis audit 2026-11-15 corrections: REVISE of the Dear 035–037 address attribution in §6 and REVISE (qualification) of the self-love evidence in §10; no new AV observation."
 status: "canonical revision layer; original textual core remains preserved"
 revises: "GKM_CORE_02_TSUKIMURA_TEMARI.md"
-guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 50. Historical evidence and measurement boundaries retain their own scope."
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — AV REVISION ADDENDUM
@@ -335,3 +336,14 @@ The recordings preserve Temari’s outward invitation and competitive answer, th
 Sixteen Temari own-person answers enter dated body additions in §§7, 9, 11 and 12 and the Phase-4/5 pointer index. STRENGTHEN the local delivery findings; REVISE the Q619 zero-acknowledgment implication, Q764 participant attribution and Q762 score-absence account; REJECT inferred friendship-label assent in Q621 and present-room mutual advice in Q710. Preserve the earlier Q489 answer and all clause-specific OPEN states.
 
 The [substantive guarded adjudication](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) and [exact source, recording, receipt and clause index](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json) own the evidence. The parent cores now place the consequences in their existing analytical sections. Superseded request registers, Phase 3 completion/accounting records, original matrices and seals retain their bytes. This receiving adds no fresh author hearing, continuous-motion review, local answer credit or gate decision. Individual Gate E and corpus Gates F/G remain open.
+
+
+## Manifest50 ordinary care and conditional peer resolve — 2026-12-06
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN C05/C06 only at the bounded local scope.** The living core now treats Rinami's differently framed praises and Temari's outward/inward answers in§7.6, the sparkler and skating relationships in§12.7, and their delivered registers in§14.9. Standing success and pleasure accompany novice aid; body-comment sensitivity is no eating-permission or measured-weight finding. The four answers across two people do not change either individual GateE.
+
+The current picture corrections remove a bow at76.000, left-hand chest attribution, merged left-hip/right-chest gesture, RA edge dissolve and clasped/prayer Lilja pose. The current authored RA cue is L57 daily-001. The frozen03c typewriter-derived shake-onset band is withdrawn, with exact crackle extinction and actual shake/release unresolved. [Current local evidence](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Source/edition/guard index](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). This updates mutable receiving layers, preserving all historical measurements, seals and source counts. Private monograph-body integration remains separate.
+
+## December support-dialogue evidence for Temari
+
+The cat scene gives the performed-voice model a counterexample to an absolute inner/private division. Temari expresses pleasure aloud after the two inward turns. Her second support scene distinguishes regret over a manner of refusal from revoking the refusal. These are Temari’s own P0 Q794 and P1 Q747 answers. [Living core](GKM_CORE_02_TSUKIMURA_TEMARI.md#five-temari-model) · [Sources and unresolved details](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari)

@@ -13,6 +13,12 @@ last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"
 revision_note: "v2.1 source-to-analysis audit 2026-11-15 corrections (REVISE UME-C19 wording and UME-C25 speaker and quotation; STRENGTHEN UME-C06, C07, C13, C29, C34 and C35 with OPEN kept; new rows UME-C41–C44; event and support integration markers on thirteen claims), paired with parent core v2.1"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # GKM CORE 10 — HANAMI UME EVIDENCE / FALSIFICATION MATRIX
@@ -69,6 +75,10 @@ This matrix is subordinate to `GKM_CORE_10_HANAMI_UME.md`. It keeps high-load Ph
 | UME-C42 | Ume initiated the production relationship by intuition and treats intuition as decisive at hinges; the Producer comes to adopt it; her agency runs from quick intuitive commitment to reasoned elaboration. | Dear 001 L191–L228; U1 `adv_unit_01-01_01.txt` L308–L320; P1 `ending-true-01` L125–L143 (C3); `school_003` choice 1 L63 (C3); Dear 010 L95–L97; Dear 018 L23; Dear 025 L300; Dear 031 choice 1 L332; Dear 030 L507–L508; Dear 035 L218–L275 | Dear 035 shows deliberate reasoning; Hiro says her intuition fails in romance (CIDOL 009_02 L293); 'intuition' may be a catchphrase | evidence that her hinge decisions are consistently deliberative without any intuitive commitment | **HIGH** · new 2026-11-15 (GKM-SAA-080); STRENGTHEN 2026-11-15 (support 3-0011_03; revision table) |
 | UME-C43 | Ume has a recurring, mostly comic exclusivity reflex toward the Producer and Saki that coexists with a plural social world. Romance-coded beats are coding only; any romance conclusion stays OPEN. | CIDOL 009_03 L75–L99; CIDOL 012_02 L34–L86; Dear 002 L162–L167; Dear 017 L134–L142; Dear 027 L73–L83; Dear 010-01 L43–L76; `activity_021` choice 3 L81–L93 (C3); `activity_018-02` condition 1 L61–L69; support `adv_csprt-3-0097_03.txt` L51–L92 (HSCA-139); coding-only cluster: CIDOL 009_02 L469–L519, CIDOL 012_02 L266–L272, CIDOL 018_03 L84–L94, P1 `ending-true-01` L148–L158 (C3) | tone is consistently comic; P3-C `selection-normal-02` L11–L22 folds `大好き` into fan address; CIDOL 009_02 starts from Ume misreading Saki's meetings with the Producer; she widens her world without enclosure (core §12) | evidence that the reflex restricts her social world, or an explicit resolution of the coded beats (which would be recorded, not presumed) | **CODING ONLY / OPEN** · new 2026-11-15 (GKM-SAA-082) |
 | UME-C44 | Ume carries a series of privately voiced relational fears of failing other people: being the lesser choice, having disappointed Saki, lowering Saki's standing, and betraying her parents. | Dear 003 L194–L228; Dear 008 L256–L276 (Saki's unheard answer, Dear 012 L245–L254); CIDOL 006_01 L38–L44; Dear 026 L714–L760; P1 `after-audition-mid-normal-03` choice 3 L124–L133 (C3); P2 `after-audition-final-failure-01` L46 (C3) | each fear is answered quickly (no regret; no disappointment; the father 'supports'); none is a sustained crisis | a source showing these fears as performed rather than held, or as sustained without reassurance | **HIGH** · new 2026-11-15 (GKM-SAA-083) |
+
+## Character comparison from the complete printed texts
+
+The boast teaches a crowd the response and then turns challenge into a repeatable game. The audience can join without deciding the result. A courteous performance of asking becomes a refusal to pretend that all is well. The closing appeal leaves the desired response unanswered. The Japanese narrative comparison has its own speaker and story state. [Japanese comparison, L49–164](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0117_03.txt#L49-L164) · [クロスファイア](../../../05_AUDIOVISUAL_ANALYSIS/GKM_HANAMI_SISTERS_CROSSFIRE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Agitato](../../../05_AUDIOVISUAL_ANALYSIS/GKM_AGITATO_OFFICIAL_LYRIC_TEXT_READING_20261207.md).
 
 ## Raw A1 spot-checks completed in this pass
 
@@ -130,3 +140,28 @@ Ume says an idol should answer her own expectations and addresses herself by her
 ## Ume’s proposals, relationship labels and terms of approach
 
 **UME-C03 and UME-C16, STRENGTHEN within the guarded evidence.** Support 2-0000 part 01 L30–118 tests one change of terms. Event 006 part 03 L322–423 tests retaining one’s work under agreed checking. Support 2-0047 part 02 L93–164 distinguishes an explicit wish for friendship, Saki’s distinct answer and a request to compete. Motive and contact remain open. [Guarded Ume adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_UME_INITIATIVE_RELATIONSHIP_AND_BOUNDARIES_PERCEPTUAL_ADJUDICATION_20261126.md).
+
+
+## Source Lock 1.3 textual tests — analyzed December 5; integrated December 6, 2026
+
+These are dated tests of retained claims, based on independently reviewed, principal-adopted Japanese scripts at revision93. All earlier rows, IDs, evidence and inspection boundaries remain intact. No new listening, video inspection or Gate E/F/G acceptance is claimed. [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md). [Exact source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Acceptance and integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| ID | provisional claim | principal evidence / exact locator | counterpressure | falsification / narrowing condition | status |
+| --- | --- | --- | --- | --- | --- |
+| UME-C36 | Bodily directness coexists with perception and errors of force/pace; this is a new test of the retained claim, not a replacement for either historical C36 row. | Competitive hero practice, Tsubame's child-audience diagnosis and Ume's agreement (`adv_csprt-2-0085_01.txt` L141–193); near-instant public ending and admission of overdoing (`adv_csprt-2-0085_02.txt` L121–156). | Ume reports excitement; Tsubame questions whether the adult comment was praise (`adv_csprt-2-0085_02.txt` L95–115). Sena explains the costume constraint. | No quantified combat hierarchy, onset date for audience learning, measured general inability to adapt, or actual delivery finding. C03/C05/C16 are preserved without new status change. | **STRENGTHEN** (COMPLICATES), Source Lock 1.3 textual scope. |
+
+## 春と光 — supplementary lyric and narrative controls, 2026-12-07
+
+[Complete 春と光 reading](../../../05_AUDIOVISUAL_ANALYSIS/10_HANAMI_UME/GKM_UME_HARU_TO_HIKARI_OFFICIAL_LYRIC_TEXT_READING_20261207.md) tests the printed persona against separate revision 88 scenes. The ranges below count original physical lines. REJECT concerns hypothetical extensions. The final OPEN row preserves the boundary of written evidence. [Wording identity and all 21 decisions](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_HANAMI_SISTERS_KOTONE_LYRIC_TEXT_RECEIVING_20261207.md)
+
+| Claim | Original lyric lines | Decision and scope | Japanese narrative control or edition limit |
+| --- | --- | --- | --- |
+| `LYR13-UME-01` | L1–9 | PRESERVE — The closing signal and failed retest introduce a contest over what one result measures. | Opening boast of unprecedented promise also remains unverified in the world of the song. pevent_001_hume_school_001 21–37. |
+| `LYR13-UME-02` | L11–27 | STRENGTHEN — Arithmetic, a chemical mnemonic and study aids become materials for curiosity and a shared departure. | Resistance to textbook answers may sound impatient with class. Optional study and training scenes supply concrete counterpressure. pevent_001_hume_school_001 38–69/70–95/96–118 (alternative branches); csprt-1-0009_01 24–82. |
+| `LYR13-UME-03` | L29–43 | STRENGTHEN — The speaker retains full marks as a scale for energy, expects an answer after action and inhabits the present progressive. | Answer is hoped for; the sheet does not endorse limitless skill in every real field. csprt-1-0009_01 24–82; dear_hume_023 87–158. |
+| `LYR13-UME-04` | L45–56 | STRENGTHEN — The call to companions grows into a decision to answer a voice and a wish for good fortune for the singing “we.” | The voice is unnamed. A recipient's needs can call for a very different form of encouragement. event_014_main-03 331–413 (Hiro reports and recalls). |
+| `LYR13-UME-05` | L58–66 | STRENGTHEN — Late flowering permits the speaker to remain competitive; the final blossom spelling carries growth into the journey. | Comparative claim is an aspiration or boast. Specific handoff to Saki, score, title or kanji reading is open. dear_hume_023 186–211; dear_hume_026 426–489. |
+| `LYR13-UME-06` | L6–9, 18, 29–37 | REJECT — Treating the retest as a particular Produce result or the notebook as proof Ume refuses instruction overstates a lyric image. | The common school opening supplies her poor-scholastics self-report; the three options remain distinct and the named retest is not staged there. pevent_001_hume_school_001 21–118; csprt-1-0009_01 24–82. |
+| `LYR13-UME-07` | L9, 40, 60, 66 | OPEN — Precise syllables, word reading, performer allocation and MV or musical delivery need edition-specific evidence. | Existing private REV-D-004 has a disputed reading of 花弁 and an attributed hearing at L9; the literary interpretation requires neither. No scene can determine the specific recorded syllables. |
+
+[Hiro and Ume read the training plan](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-1-0009_01.txt#L24-L82) · [Hiro recalls Ume’s encouragement](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_event_014_main-03.txt#L331-L413) · [Ume refuses the counterfactual route](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_hume_023.txt#L87-L211)

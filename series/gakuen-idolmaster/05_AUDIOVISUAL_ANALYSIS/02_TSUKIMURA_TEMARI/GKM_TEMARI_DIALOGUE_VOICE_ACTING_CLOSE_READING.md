@@ -10,7 +10,8 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 correction: REVISE of the Dear 035–037 address attribution in §0, §6.1 and §8 from the A1 text (the Producer initiates the given name); no audiovisual observation or metric changes."
 status: "canonical Phase-3 specialist AV reading"
 evidence_boundary: "four complete affection-story compilations, fourteen isolated Dear Idol episodes, seven complete song commus, exact Japanese dialogue sources, rendered expression/staging, and conservative scene-level audio proxies"
-guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
+guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 50. Historical evidence and measurement boundaries retain their own scope."
+manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
 ---
 
 # TSUKIMURA TEMARI — DIALOGUE AND VOICE-ACTING CLOSE READING
@@ -377,3 +378,12 @@ The accepted delivery comparisons distinguish quiet nostalgia and conditional in
 The three TT guards preserve Temari’s competing stances. Complaint becomes defense of an absent unnamed friend; pleasure in a bun remains private beside a public calorie objection; and an embedded earlier rebuke gives way to an embarrassed present denial around Kotone’s report. No private motive is settled by the performance. Q593 adds initiative and mediated turn-taking without affection or exercise credit. TA/TB add peer confidence and admitted envy with the original precision and intent clauses open. H01–H06 retain the distinction between player-only fear or delight and speech a peer receives; only H04 supplies the brief sung example. Authored stop/start commands are not measured acoustic edges, and pictures sampled about once per second establish points rather than continuous action.
 
 [Full guarded adjudication](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Exact recording and clause identities](GKM_TEMARI_GUARDED_RECORDING_INDEX_20261203.json). P0 Q677/Q739/Q740/Q794 and P1 Q747 remain open. Individual Gate E remains open.
+
+
+## Manifest50 current receiving — 2026-12-06
+
+Modesty, polite thanks and inward body-comment alarm answer different RA stimuli. RB's nonlexical contemplative turn and conditional career reluctance differ from its renewed competitive answer; the closing breath's half-chuckle versus gather-resolve alternatives remain disputed. RC separates defensive imputation, standing joy, caught bravado, gliding refusal and accepted assistance. The contrasts are retained native mixed-sound observations, not isolated measurements or fresh author hearing.
+
+**PRESERVE TMR-C02/C03/P04/B02; STRENGTHEN C05/C06 only within those local predicates.** The six factual errata correct RA's cue/intact edge box, RB's upright76 posture, right-chest hand and distinct96.517 left-hip/99.934 right-chest endpoints, and Lilja's single-right-fist states. False bow/dissolve/clasped-hands/continuous-gesture readings are rejected where dependent on them. Withdraw the caption/typewriter-derived101.75–102.05 shake-onset/peak band; actual shake/release and exact crackle extinction remain OPEN. All historical measurements, release manifests and native clause states retain their identity.
+
+[Current detailed character scope](GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#manifest50-appreciation-shared-leisure-and-novice-help--2026-12-06) · [Exact guard/observation index](../GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). The earlier Q677/Q739/Q740 pending lists are historical checkpoints. Current Temari pending is P0Q794/P1Q747. GateE and corpus GatesF/G remain OPEN; this adds no song rendition, source1.3 or private-body acceptance.

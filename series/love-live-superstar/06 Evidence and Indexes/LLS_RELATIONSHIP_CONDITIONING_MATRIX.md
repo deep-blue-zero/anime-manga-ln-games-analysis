@@ -1984,429 +1984,310 @@ Continued access is compatible with divergent judgments. It establishes neither 
 > **Eight members become more familiar through shared play while experience and anticipated public comparison remain consequential. Chisato exercises the office accepted in E4; Kanon and other members retain practical initiative. The juniors can articulate a request and accept a bounded permission while Natsumi seeks advantage through an omitted consultation and claims division as success. The degree of influence, actual future control, developmental benefit, durable integration and planned festival outcome remain open.**
 
 ---
-## S2E06 directional updates — reclaimed separation, dream rescue, and ninth-member integration
+<a id="s2e06-relationship"></a>
+
+## S2E06 directional updates — existing junior purpose, reciprocal trial and ninth-member incorporation
+
+**Status: analytically accepted at the 2026-12-08 integration checkpoint.** [Source channels, local finding keys and limitations](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e06-source-note).
 
 ### First-year cohort → Natsumi @ S2E06
 
-- **Starting relation:** peer/producer who had engineered their physical separation for her own advantage.
-- **Boundary-setting:** Kinako/Mei/Shiki reject the implied separate/sister-group identity. Their work is explicitly for Liella!, not a new Natsumi-controlled unit.
-- **Transition:** they continue accepting her production presence but do not grant her authorship over group identity.
-- **Later relation:** after Natsumi's challenge, she becomes entangled in their development effort rather than remaining only external camera/operator.
-- **Confidence:** high.
+- **Starting relation:** same-year peers with an already articulated Liella!-directed training purpose, alongside a still-external producer who values their separation commercially. The omitted consultation limits reconstruction of her influence.
+- **Boundary:** different responses constrain a proposed sister/unit identity. Kinako names plural purpose, Mei limits her own intention and Shiki aligns. Objection precedes Natsumi's narrowing; they do not merely accept then reclaim a goal she invented. [E26–65; F01/16/17.]
+- **Continuation:** production presence, shared camp work and later welcome coexist with resistance to identity capture. No pure-origin claim, complete trust or erased commercial question follows.
 
 ### Natsumi → first-year cohort @ S2E06
 
-- **Early state:** still attempts to exploit physical distance and manage them as content.
-- **Disconfirmation:** juniors are more resistant to identity capture than expected (`強情`).
-- **Exposure effect:** filming their sustained training makes their dream legible to Natsumi as potentially reachable.
-- **Behavioral transition:** moves from manipulation toward forceful protection of their stated dream; harshness remains a relational risk.
-- **Important limit:** later care does not erase the earlier manipulation or prove transparent incentives.
-- **Confidence:** high for transition sequence.
+- **Control expectation:** proposes identities and privately complains that physical distance did not make them as manageable as expected. This supports intended steering and a limit, not achieved total control.
+- **Aspiration:** invokes their previously stated goal and what filming suggested, judging it possibly reachable while denying herself an equivalent future. The junior call exchange already contains one っす-marked undertaking to try (E361–362), alongside Shiki’s planning and the competition rationale; it does not transcribe three individual pledges. This precedes the rebuke.
+- **Interaction:** encouragement, projection, pressure and real work can coexist. Kinako's thanks is specific uptake, not proof of every junior's reaction or necessary rescue from quitting. [F04/07/11.]
+- **Participation:** sampled exercise-like poses and attributed tripod/line/running observations put bodily involvement before the night lesson, without certifying first commitment or intrinsic sustained rehearsal. [F08/09.]
 
 ### Kinako → Natsumi @ S2E06
 
-- **State:** peer relation develops from target of manipulation toward contributor-recognizer.
-- **What Natsumi activates:** Kinako's generous motive-reading first over-ascribes healthy aspiration; after more evidence, Kinako remains willing to engage rather than condemn.
-- **Festival repair:** when Natsumi asks whether inclusion is really acceptable, Kinako cites observed effort as evidence of belonging.
-- **Model significance:** Kinako begins giving a peer the evidence-based inclusion correction once given to her by seniors.
-- **Confidence:** medium-high/high locally.
+- **Direct acts:** welcomes, asks about a dream, thanks Natsumi, checks bath temperature and infers a goal from CEO activity. She first reads denial as modesty; Natsumi corrects her and Kinako acknowledges the request for space.
+- **Welcome:** Late R07 attributes the question about still questioning inclusion to Kinako, the practice evidence to Mei, and the enthusiasm clause to Shiki, through reported voices and coarse sampled mouth context. Raw written Names are blank; this is attributed hearing rather than written speaker-label or native lip-sync verification. Kinako’s later labelled laugh remains its own turn.
+- **Limit:** no demonstrated transmission of a learned senior anti-removal rule, pure innocence or necessary therapeutic persistence. Care and misinterpretation coexist. [F05/10/19/28.]
 
 ### Natsumi → Kinako @ S2E06
 
-- **State:** manipulation target becomes person whose sincere dream is difficult to dismiss.
-- **Behavior:** Natsumi challenges Kinako/peers to take responsibility for the dream they voiced rather than abandon it when the target rises.
-- **Relational asymmetry:** the challenge is both genuinely dream-protective and colored by Natsumi's own unresolved dream history.
-- **Confidence:** high locally.
+- **Asymmetry:** recognizes a possibly reachable aspiration in another while reporting little available to herself. Her dismissal's object remains unexpressed; the thumbnail change does not certify guilt or a sole Kinako cause.
+- **Boundary:** accepts care/thanks, then rejects a goal inference and asks for solitude. This is not a verified complete confession forced by praise.
+- **Continuing relation:** challenge, gratitude and later welcome support a changed interaction without proving permanent intimacy or moral reform. [F04/05/10/11.]
+
+### Mei and Shiki → Natsumi @ S2E06
+
+- **Mei:** states her Liella!-specific own intention, asks after exhaustion and says the food looks good (うまそう！, E216). Meal pleasure remains an attributed historical Gemini observation. Late R07 specifically identifies her with the camp-practice clause and a hand/wrist connection toward the circle, without native continuous-leading proof. Local bluntness is compatible with attachment.
+- **Shiki:** locally aligns and identifies planning value. Shiki is reported replaying Natsumi’s recorded pledge on the device. Natsumi then qualifies her earlier wording in person (E170–173). Shiki is reported offering a vessel and shoulder support. Natsumi’s 止めて at E190 limits any reading of the apparatus exchange as uniformly welcome. Late R07 specifically attributes the most-eager clause and shoulder/back contact to her; exact sync and a continuous push remain unverified.
+- **Limits:** sampled holder progression differs from continuous same-vessel custody/ingestion; touch differs from a verified push/speech join. Enthusiasm is not technical rank or a universal effort condition for belonging. [F03/09/16/17/19.]
 
 ### Kanon → Natsumi @ S2E06
 
-- **Starting state:** Kanon remains concerned about Natsumi before she belongs to Liella! and travels to Hokkaido without turning the visit into an order to end the cohort experiment.
-- **Invitation:** explicitly invites Natsumi to try school idols and later to pursue the group's dream even if Natsumi lacks a unique individual dream.
-- **Response to refusal:** uses autobiographical failed-dream evidence and complementarity rather than declaring Natsumi secretly talented/suited.
-- **Embodied support:** offers a concrete shared movement trial after verbal counterargument.
-- **Relational principle:** concern is not contingent on pre-existing membership; belonging can be offered before self-certainty.
-- **Open issue:** commercial accountability remains separate from relational acceptance.
-- **Confidence:** high.
+- **Concern before membership:** names Natsumi as a concern alongside the juniors. Her visit has father-related errand/costume, a group-directed refreshments wish and a request that Natsumi keep the visit from the others in Tokyo, not a certified single rescue purpose.
+- **Invitation:** redirects a video-appearance proposal into an invitation to try school-idol activity at 16:31.00 (E481). The ninth-member wording begins at 16:36.78 (E483–484). After Natsumi objects to the conversational leap (E485), Kanon offers shared pursuit at 16:46.75 (E487–488) and restates the condition at 16:53.36 (E491–492). Natsumi’s explicit refusal follows at 16:58.10 (E493), then her comparison with Kanon (E495–498).
+- **Reciprocity:** cites failed music-course aspiration and credits Keke/others. She offers ability to pursue together, not secret talent diagnosis, guaranteed success or proof of earlier hidden knowledge.
+- **Trial:** existing Gemini reports supply leading, imitation and laughter; preserve forest clasp, modeled palm and later offered-hand response. No declaration that speech failed, first-ever touch or exact enrollment moment.
+- **Limit:** concern and commercial accountability remain different. [F13–15/18; CG22–28.]
 
 ### Natsumi → Kanon @ S2E06
 
-- **Starting perception:** distinguishes Kanon as the kind of person who is allowed to dream, unlike herself.
-- **Pressure:** Kanon's own failed-dream history directly challenges that idealized asymmetry.
-- **Behavior:** initially refuses, then discloses deeper dream history; accepts bounded embodied participation and later sustained group practice.
-- **Endpoint:** membership and performance precede `見つけたかも…私の…夢！`.
-- **Confidence:** high for episode-local transition; durability OPEN.
+- **Perception:** contrasts Kanon with herself as a person allowed to dream; initially deflects toward filming, then refuses and supplies her failed-dream account.
+- **Response:** participates in the reported practical trial and later offered-hand exchange. Kanon's pleasure question does not directly report Natsumi's sensation; laughter and music cannot locate a complete private conversion.
+- **Endpoint:** social recognition and live precede her positive, possible personal dream. Private content and durability remain open. Earlier bodily participation prevents a categorical first-participation claim for this pair's lesson. [F08/14/15/20.]
+
+### Keke and others → Kanon @ S2E06
+
+Keke cues the childhood friend to help and is explicitly credited, with others, in Kanon's account of learning mutual support. Chisato's comfort and Ren's additional-duty statement are different present acts. This preserves a reciprocal history rather than making Kanon the independent origin of all support. [F02/14.]
 
 ### Chisato → first-year cohort @ S2E06
 
-- **State:** formal president/choreography authority governing juniors at distance.
-- **Behavior:** respects approved separation, watches progress, and raises the assignment after evidence suggests greater capacity; explicitly acknowledges difficulty and remaining time.
-- **Relation function:** does not equate autonomy with abandonment or identical expectations from the outset.
-- **Risk:** reliance on mediated evidence is an OPEN governance issue.
-- **Confidence:** high.
+- **Action:** observes an edited practice item, changes assessment and gives a same-step target with present difficulty, pressure/confidence context and festival horizon. Early in the call, Chisato promises to send the choreography later (E339–340).
+- **Positive relation:** distance need not mean abandonment and prior task need not be immutable. The change is consequential without proving independent readiness verification or optimal calibration.
+- **Limit:** Early R03 reports Chisato’s summer conditional followed by Kanon’s festival assurance/私はそう思う; successful later staging does not validate every prior governing decision. [F06/21; AV04.]
 
 ### First-year cohort → Chisato @ S2E06
 
-- **State:** juniors operating under delegated autonomy while still accepting Liella!'s formal/choreographic authority.
-- **Behavior:** receive the raised hurdle as a legitimate challenge, complain/question feasibility, then continue rather than treating it as evidence they do not belong.
-- **Implication:** separate practice has not become institutional secession.
-- **Confidence:** high locally.
+The junior call exchange contains planning/competition reasoning and one undertaking to try before the later concern about abrupt difficulty. These turns do not establish three individual pledges, a decision to quit or a declaration of secession. The call supplies Shiki’s planning rationale, the competition rationale and one っす-marked undertaking to try (E361–362), followed by concern about the higher hurdle. It does not transcribe three individual pledges. Kinako’s later gratitude is directed to Natsumi for the daytime exchange (E420–425), not to Chisato. Continued work does not establish skill parity or unanimous private endorsement of the task. [F06/07/17.]
 
 ### Senior cohort → first-year cohort @ S2E06
 
-- **New seniority behavior:** concern coexists with intentional restraint. Keke and others frame giving juniors room as a responsibility rather than neglect.
-- **System effect:** seniors can remain available/supportive without immediately reclaiming the juniors' development problem.
-- **Confidence:** high episode-locally.
+Ren explicitly names waiting as an additional senior duty; Keke's childhood-friend cue, advocacy and teasing differ; Sumire keeps commercial scrutiny alive; Chisato changes a task; Kanon later visits. Preserve intentional room and fallible intervention without an absolute prohibition or a perfect jointly executed plan. Five seniors present on a call are not five transcribed votes on every term. [F02/06/13/33.]
+
+### Sumire and Ren → Natsumi @ S2E06
+
+Sumire’s imagined takeover is hypothetical. Existing Gemini reports contextually attribute suspicion to Sumire and the proposal to hear an account to Ren; E309–316 supplies no inline personal owner for those turns. The latter is no completed inquiry or endorsement of guilt. Late R07 local 00:04–00:06 specifically supports Sumire’s later contract question through reported voice and sampled mouth-state contrast; the next reassurance remains unowned. Shared staging/smiles can coexist with scrutiny without proving forgiveness or settlement. [F18/33.]
 
 ### Mei → Liella! @ S2E06
 
-- **Commitment:** `力になれないなら…スクールアイドル やるつもりはない` reveals strong group-directed attachment filtered through utility.
-- **Risk:** belonging is currently conditional in Mei's own model on becoming a meaningful contributor.
-- **Confidence:** high for stated belief; failure response OPEN.
+Her at-least-for-me condition concerns whether she intends school-idol activity in a proposed alternative identity. Preserve strong Liella!-specific attachment without generalizing to utility-conditioned self-worth, failure-triggered removal or the disappearance of every earlier boundary. [F16.]
 
 ### Natsumi → Liella! @ S2E06
 
-- **Transition:** external monetizing producer/manipulator → physically involved camp participant → invited prospective member → uncertain accepter → ninth performer/member.
-- **Important non-collapse:** production competence, commercial incentive, dream vulnerability, and school-idol belonging coexist; membership does not erase the need to govern the first two.
-- **Confidence:** high.
+An interested peer/producer participates bodily before Kanon's invitation; refusal and trial then precede backstage uncertainty, explicit ninth count, depicted live and possible personal dream. Production and commercial interests continue. The sequence is cumulative, with no certified sole conversion instant or observed full joining procedure. [F08/14/15/18–21.]
 
 ### Liella! → Natsumi @ S2E06
 
-- **Group response:** prior suspicion does not disappear—Sumire explicitly resurfaces the contract question—but the group accepts Natsumi as member based on present participation/contribution rather than requiring complete internal certainty first.
-- **Kanon's formulation:** `夏美ちゃんも｢Liella！｣なんだから！`
-- **Kinako's evidence:** effort during the camp is cited as grounds for legitimacy.
-- **Open issue:** social inclusion and commercial settlement are analytically distinct; the latter remains unresolved.
-- **Confidence:** high.
+- **Recognition:** A reassurance names Natsumi as already Liella!, but its owner remains OPEN. Frozen native/contextual and final G evidence favors Chisato; Late R07 favors a Kanon-like orange-haired voice at medium-high confidence while expressly retaining a silver-haired alternative and no lip sync. Do not choose by vote, publication or recency, or infer a Chisato-specific contract/organizational decision or Kanon-specific rule from the line. Its immediate addressee also remains open. [F18; Late R07 L30; scoped review AV08.]
+- **Differentiated welcome:** Late R07 specifically supports the Kinako question → Mei camp-practice evidence → Shiki enthusiasm allocation through reported voices and sampled mouth context. These remain attributed hearing rather than newly supplied raw Text labels or native lip sync. Shiki’s right hand on Natsumi’s left shoulder/back and Mei’s hand/wrist connection directed toward the circle are reported sampled states; continuous pushing/guiding and rig transfer are not verified. Enthusiasm is not skill rank or a universal price of belonging. [F19/25; Late R07 L32–43.] The ninth count and depicted live incorporate Natsumi before self-certainty.
+- **Governance:** E5 stated that remuneration was waived and video income assigned to the company under a production-expense rationale. Kanon assents because earning revenue is outside the purpose of Liella!’s activity. The limited defined-work rights fragments and her assent remain distinct from complete understanding, particular capture permissions, verified accounts or receipts, net proceeds and later terms. E6 welcome settles none of them. Neither welcome nor lack of shown cancellation adjudicates legal effect or a particular unauthorized capture. [F18–20/26.]
 
-### Nine-member Liella! → school audience @ S2E06
+### Nine-member Liella! → festival/public performance field @ S2E06
 
-- **Performance state:** nine-member count, costume/formation, and `ビタミンSUMMER！` enact the new membership publicly.
-- **Dramatic function:** Natsumi experiences collective performance before identifying a stable individual dream.
-- **Confidence:** high.
+The count, costume and depicted ビタミンSUMMER！ enact nine-person participation in the school-festival context. Existing Gemini reports add qualitative internal relays and Natsumi prominence with layered-voice limits. No spectators foregrounded in the reported presentation does not prove an empty festival; stylized night stage and later dusk uniforms do not cancel the diegetic act. Shared experience precedes tentative self-report without proving skill parity, permanent center or a settled vocation. [F20/21/23; scoped review AV09.]
 
 ### S2E06 relation-system endpoint
 
-> **The first-year cohort remains a meaningful internal unit without becoming a separate identity; Chisato's presidency reaches across distance without cancelling junior agency; Kanon's concern crosses membership boundaries without reclaiming formal office; and Natsumi moves from monetizing observer to ninth participant through a relation in which belonging and trial precede certainty. The major unresolved governance issue is whether relational integration can coexist with explicit repair and boundary-setting around Natsumi's prior commercial conduct.**
-
-
-
----
+The continuing junior unit remains directed toward Liella!, constraining an interested frame. Different seniors offer room, challenge, advocacy, personal concern and scrutiny; reciprocal help precedes and accompanies the new member's own tentative account. Social incorporation is positive and material. It does not certify a complete constitution of equal authority, settled commercial terms, all private trust or permanent independence. M2 trying/instruction and relational M3 remain live formal alternatives.
 
 ## S2E07 directional updates — vice-presidential co-bearing, disclosure, and cooperative authority
 
+<a id="s2e07-relationship"></a>
+
+*The directions below specify actor, recipient and available knowledge through S2E07. They use the frozen Japanese events and native pictures, the frozen GPT precomparison findings and the postcomparison adjudication. E + 18 gives the original ASS line. G7 and N01–N06 are attributed audiovisual reports with coarse picture sampling. A person appearing in the room establishes presence; hearing every preceding word, agreeing, laughing or acting requires further evidence.*
+
 ### Kanon → Ren @ S2E07
 
-- **State:** close groupmate/friend → formal institutional support partner.
-- **What Ren activates:** concern about overwork and a desire to share stewardship of Yuigaoka rather than merely tell Ren to rest.
-- **Behavior:** obtains headmistress permission, asks privately to become vice president, states that she wants to help with the school Ren inherited from her mother, and leaves final consent to Ren.
-- **Authority effect:** Kanon adds institutional capacity without redefining Ren as unfit for presidency.
-- **Confidence:** high.
+Kanon wants to share work at the school Ren inherited from her mother. Before knowing the full gaming problem she asks Ren to let **Kanon** serve as vice president. At E0524–0525 she asks 「どうかな？」 and Ren answers 「あ…」. The school’s written appointment naming Kanon appears in the following 4.24-second caption gap. Kanon then reports the chairwoman’s already-obtained permission at E0526, conditions the proposal on Ren’s willingness at E0527, and asks Ren to teach her. It is a direct address that Mei hears. The paper gives the offer institutional substance. Its preparer, precise moment of assent and later allocation of hours remain unknown. Kanon also helps as lyricist and experienced player, in each case with Ren retaining a different responsibility. [E0207–0210, E0513–0545/L531–563, E0606–0628; NS0606–0608, NS0784–0786; G158–162, 167]
 
 ### Ren → Kanon @ S2E07
 
-- **Starting conflict:** Ren hides gaming partly because Kanon's concern/opinion matters and Ren predicts disappointment or anger.
-- **Office response:** accepts Kanon's vice-presidential offer and thanks her.
-- **Disclosure response:** after Mei's counsel, chooses to expose the gaming problem rather than continue role-purity concealment.
-- **Relation significance:** Kanon becomes both administrative co-bearer and person before whom Ren can survive ordinary imperfection.
-- **Confidence:** high.
+Ren directly reassures Kanon in the corridor. Later she resists Mei’s suggestion of Kanon as key custodian and imagines Kanon judging her. She receives the office offer, hesitates, and thanks Kanon. Embarrassment, gratitude and a wish to explain are credible readings of the later hesitation; its object stays unspoken. Ren eventually confirms the gaming problem to the assembled group including Kanon. During play she addresses Kanon by name and gives her a tactical instruction. These exchanges are consistent with trust across different tasks. Gratitude, group disclosure after Mei’s counsel and reliance on an experienced player also explain the acts individually. [E0206, E0326–0345, E0524–0535, E0572–0598, E0620–0628; D09–D11; G145, 158, 164–170]
 
 ### Chisato → Kanon @ S2E07
 
-- **State:** president/friend returning a learned rule to its originator.
-- **Behavior:** cites her own club-presidency challenge and explicitly returns Kanon's `思い込んでるだけ` principle when Kanon says `私なんて`.
-- **Relation function:** mentorship is reciprocal rather than fixed; Chisato can now contradict Kanon's premature self-exclusion using evidence Kanon helped create.
-- **Confidence:** high.
+Speaking as club president, Chisato recommends Kanon for lyrics. After Kanon says she wants to help, Chisato invites her to try. Kanon begins 「私なんて… あ…」. Chisato then cites her own attempt at club leadership and returns Kanon’s words to her. The antecedent is supported by accepted S2E04 D462–463. Her encouragement leaves the choice of office to Kanon. [E0155–0165, E0375–0397; N02; G148, 285]
 
 ### Kanon → Chisato @ S2E07
 
-- **State:** accepts Chisato's challenge rather than defending the `私なんて` self-description.
-- **Behavioral consequence:** turns reflection into concrete student-council action.
-- **Implication:** Chisato's formal/relational authority over Kanon is behaviorally consequential, not ornamental.
-- **Confidence:** high locally.
+As one of the proposed writers Kanon asks Chisato about the first-years and listens to their different replies. She later recognizes Chisato’s club work and seeks a different office. That action is consistent with taking Chisato’s advice seriously; Kanon’s concern and wish to help already preceded it. Their E4 and E7 exchanges support reciprocal influence across particular decisions. They do not confer general authority on either friend to choose for the other. [E0159–0165, E0375–0397, E0513–0527; N02; G148]
 
 ### Mei → Ren @ S2E07
 
-- **State:** accidental discoverer/confidante → upward relational advisor.
-- **Behavior:** initially holds the key/secret, then tells Ren to disclose honestly once Kanon's vice-presidential support makes concealment relationally costly.
-- **Core counsel:** friendship can include learning embarrassing sides, anger, and occasional conflict without ending.
-- **Autobiographical basis:** invokes unfinished Shiki history (`私も昔 四季と…`).
-- **Confidence:** high for present function; historical specifics OPEN.
+After fetching her notebook Mei discovers the phone game, asks Ren to explain, accepts her hospitality and keeps her confidence. She accepts temporary key custody. At the bench she first assesses the difficulty, then says anyone can have such moments and describes sometimes wanting idol footage while studying. Later she tells Ren she heard Kanon, presents the key back, and recommends that Ren speak for herself. Possible anger is allowed. Her unfinished reference to Shiki leaves open the personal experience behind the advice. She gives a senior both discretion and candid counsel. [E0218–0260, E0265–0355, E0411–0424, E0536–0559; N04–N05; G142–145, 159]
 
 ### Ren → Mei @ S2E07
 
-- **State:** senior entrusting a junior with a shame-laden ordinary secret.
-- **Behavior:** asks Mei to hold the key and keep the matter private, then listens to Mei's advice on how to handle Kanon/the group.
-- **Asymmetry:** formal seniority does not prevent Ren from depending on Mei's relationship knowledge.
-- **Confidence:** high.
+Ren first tries favors, mistakenly treating Mei’s objection as a request for bread. She then shares games that both enjoy. Ren asks Mei to keep the key **before** Mei proposes Kanon. The custody has an end condition tied to composition. Later Ren tells Mei how game thoughts intrude and holds her hands while asking what she does in a comparable situation. N05 reports warm music under the explanation, comparison and plea. Hand contact is represented. The embrace belongs to the retelling that Mei disputes. Ren’s reliance on this particular junior is well evidenced without a preference for juniors as confidantes. [E0248–0260, E0265–0355, E0411–0424, E0465–0483; D06–D08; N05]
 
 ### Mei → Shiki @ S2E07
 
-- **State:** established dyad after S2E04 entry and S2E06 integration.
-- **Behavior:** explicitly thanks Shiki for genuinely worrying about her.
-- **Relational effect:** direct appreciation visibly destabilizes Shiki's composure.
-- **Confidence:** high.
+Mei keeps Ren’s confidence under Shiki’s questioning, disputes the exaggeration and says 「やめろ」 to the proposed drink. **During the game and before the victory**, Mei thanks Shiki for genuinely caring about **Mei herself**. Recognition of care can coexist with objection to how Shiki pursued an answer. Mei later carries Shiki and protests the joking attribution of blame. Earlier accepted history establishes their connection but cannot finish Mei’s 「私も昔 四季と…」 for her. [E0472–0499, E0553–0559, E0626–0665; G153–159, 169–176]
 
 ### Shiki → Mei @ S2E07
 
-- **Behavior:** flustered response `メイ… 思わせぶり…`; later physical/embarrassed dysregulation is played comically.
-- **Interpretive boundary:** establishes sensitivity to Mei's explicit relational appreciation; romance motive remains OPEN.
-- **Confidence:** high for behavior, low/OPEN for stronger motive.
+Shiki notices Mei behaving differently, watches her with Ren and presses her to explain. Five others are present during the clubroom questioning. Her drink is offered with a claimed talk-promoting effect. Administration and efficacy are unshown. Shiki later receives the thanks, calls Mei suggestive and says it is Mei’s fault during the piggyback departure. Concern, embarrassment, hurt, frustration and affectionate teasing remain available readings of different moments. A diagnosed bodily reaction, settled romance, definite rupture and subsequent repair exceed those observations. [E0398–0409, E0430–0499, E0626–0665; NS0561; N05; G149–154, 169–176]
 
 ### Natsumi → Liella! @ S2E07
 
-- **State:** ninth member with newly explicit school-idol dream.
-- **Support behavior:** says she will mobilize money and influencer knowledge for Liella!.
-- **Risk behavior:** apparent romance rumor still triggers sensationalist content instinct.
-- **Relation transition:** from external producer requiring admission decisions to internal contributor whose methods require ongoing peer governance.
-- **Confidence:** high.
+Already a member, Natsumi explicitly offers money and influencer knowledge to the group whose activity she now calls her dream. At the council she suggests video record management; in the game she takes a concrete combat role. In the rumor scene her writing also makes two members’ supposed relationship into enticing copy addressed to 「アナタ」. The editable draft, a proposed council use and the later ED selfie have different subjects and purposes. No completed distribution or settlement of earlier commercial terms follows. [E0115–0129, E0445–0452, E0566–0567, E0610–0628; NS0510, D12/NS0814; G152, 162]
 
 ### Liella! → Natsumi @ S2E07
 
-- **Governance mode:** Shiki immediately vetoes the rumor-content idea rather than treating it as harmless or expelling Natsumi.
-- **System significance:** the group now governs a member's risky professional/media competence from inside the relationship.
-- **Confidence:** high locally.
+The café pledge meets a mixed response, including pleasure and apprehension. **Shiki** specifically intercepts the draft and says 「禁止」. **Sumire** supplies a professional warning and objections to intrusion. Natsumi asks for the device back. These are identifiable peer responses inside an existing membership. There is no group vote, demonstrated willing compliance, expulsion decision or uniform privacy policy. [E0115–0129, E0430–0499; NS0510 at 838.337 s; G149–154]
 
 ### Kinako → Ren @ S2E07
 
-- **Status relation:** Ren's disclosure reduces the junior's perceived social distance (`遠い世界の人`).
-- **System significance:** ordinary vulnerability makes senior personhood more legible without erasing status or competence.
-- **Confidence:** high.
+Kinako quotes Ren’s formal reassurance to her companions at E0215/L233. At disclosure she reports that Ren had seemed to **her** like someone from a distant world. Greater present approachability is a persuasive inference from the timing of that retrospective comment. Earlier, E0360–0365 already records her concern about whether Ren is feeling better; concern therefore predates disclosure. The words leave other juniors’ earlier attitudes and Ren’s technical standing intact. [E0213–0215, E0360–0365, E0588–0592; N03; D10; G164, 444]
 
 ### Ren → Liella! @ S2E07
 
-- **Before disclosure:** models peers as likely to condemn gaming and institutional imperfection.
-- **After disclosure:** receives relief/teasing and accepts shared gaming/help.
-- **Co-op role:** retains tactical leadership inside group assistance.
-- **Updated relation:** peers become people who can know an ordinary weakness and still treat Ren as leader/member.
-- **Confidence:** high.
+Ren anticipates rejection from the imagined Kanon, Keke, Sumire and Chisato. Later she responds to questions about games and sleep, apologizes for concealment, and accepts company in the game room. Her former gaming fragments become coordinated instructions to the players. She can be known in this group as a president, a composer with a difficulty and a knowledgeable player at the same time. The confession is neither the cause of Kanon’s prior offer nor the price charged for the sorting already underway. [E0333–0345, E0560–0598, E0620–0628; D06, D10–D11; G145, 162–170]
 
 ### Liella! → Ren @ S2E07
 
-- **Actual response:** rejects Ren's predicted role-disqualification; treats the hobby as humanizing while still recognizing need for reset/balance.
-- **Action:** converts stuck solo boss into cooperative play.
-- **Authority effect:** assistance does not strip Ren's competence; the group follows her tactical calls.
-- **Confidence:** high.
+Seven members sort council materials at Kanon’s request before disclosure. G identifies Shiki with the laptop, Keke with a box, Sumire with files and Natsumi with her phone. In the clubroom Mei joins the other seven, making eight facing Ren. G reports a Kanon-like chuckle and broader laughter. Kanon recognizes an unfamiliar side, Chisato expresses pleasure, Kinako recalls distance and Keke welcomes Ren’s enthusiasm. There is also mild reproach. Kanon’s playful “punishment” leads to the home visit. Shiki helps bring up the obstacle, Kanon reports that solo play is *said* to be punishing, and Keke proposes co-op. The welcome is clear without assigning a laugh to each listener or treating loss of sleep as harmless. [E0560–0628; D10–D11; G161–168]
 
 ### Ren → school / maternal legacy @ S2E07
 
-- **Prior:** inherited duty and school survival had historically supported solitary responsibility.
-- **New relation:** Yuigaoka is explicitly the school that gave Ren `ステキな出会い`; she wants to make it still more wonderful.
-- **Transition:** stewardship becomes reciprocally relational rather than only sacrificial/inherited.
-- **Confidence:** high.
+Ren says the school her mother made gave wonderful encounters **to Ren**. Ren is the agent of the promise to make the school more wonderful. Kanon’s 「お母さん」 in her address to Ren and Ren’s own 「お母様」 have different speakers. The photograph by the home piano recalls a similarly framed phone at school. That visual relation adds to the reading of stewardship and private life without implying a physical exchange on one instrument. [E0517–0523, E0670–0678; NS0584, NS0781–0786; G177–181]
+
+### Household, school and the wider circle @ S2E07
+
+- **Saya → Ren; father → Ren through the household account.** Saya says Ren appears to have worked hard and suggests recreation. She relays the reparative explanation for the father’s gifts. Ren’s delight and the games’ attraction are affirmative evidence. At the end Saya, with Chibi, offers key custody; Ren declines. The household’s hearing position by the door supports the coda’s room perspective. The relationship’s longer-term meaning remains open. [E0265–0317, E0666–0682; G144, 176–181]
+- **Chairwoman → Ren; chairwoman → Kanon.** The chairwoman recalls advice on a secretary and treasurer. Separately, Kanon reports receiving permission to serve as vice president. Advice, reported permission, the school’s written appointment and Ren’s willingness are distinct. [E0189–0206, E0524–0529; NS0426, NS0606–0608]
+- **Keke → Ren; café company.** Ren recalls playing at Keke’s home. At Kanon’s family café Chisato introduces Manmaru the owl, Shiki identifies the souvenir already worn by Sumire, and Natsumi explains the preference she heard about. Keke brings news and objects to being pre-empted. Two ordinary pupils’ Angel Bread exchange elsewhere has its own participants. Neither it nor Ren’s pictured lunch pouch establishes what Ren ate. [E0103–0155, E0183–0200, E0265–0290; G132–144]
+- **Watchers → Mei and Ren.** Kinako, Natsumi, Keke, Sumire and the goggled Shiki see the hand contact. The extent of their hearing remains unknown. Their later interpretation does not recover the guidance-seeking purpose Ren gave on the bench. D07 is a PHOTO preview; NS0510 is the later interrupted draft, followed by D08’s embellished retelling after Mei arrives. D12 is an ED selfie. Contextual Mei objects to the invention of an embrace. Each object supports a different claim about what these people saw, said or contemplated sharing. [E0398–0499; N05; D07–D08, NS0510, D12]
 
 ### Nine-member Liella! relation-system endpoint @ S2E07
 
-> **The nine-member group can now absorb an ordinary shame disclosure without converting it into membership or authority loss. Kanon formalizes administrative co-bearing without replacing Ren; Mei contributes junior-to-senior relationship knowledge; Natsumi's producer skill is treated as governable internal capability rather than grounds for either blind trust or exclusion; and Ren's private hobby becomes a cooperative space in which dependence and expertise coexist.**
+Ren discloses an ordinary difficulty and remains welcome and able to direct others. The four players are Natsumi, Keke, Ren and Kanon. Chisato, Sumire, Kinako, Mei and Shiki share the occasion as spectators. Eight names in the victory caption at E0648–0649, a Chinese-language caption at E0653, and a separate six-name cheer at E0654–0655 have different scopes. Practical support, first-year advice, concern about publicity and shared pleasure all have identifiable participants. The episode leaves open durable workload sharing, later disclosure pressure, lasting change in cohort distance and future junior creative authority. [E0560–0665; D10–D11; G161–176]
 
+Current revision: [S2E07 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E07_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e07-accepted-reconciliation) and [101 material dispositions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e07-accepted-source-specific-records). Earlier formulations remain recoverable at the pre-revision commit.
 
 ---
+
+<a id="s2e08-relationship"></a>
 
 ## S2E08 directional updates — task-contingent visibility, institutional co-authorship, and situated knowledge
 
+Accepted S2E08 audit/reconciliation at its stated source horizon. Earlier formulations remain in the pre-revision Git witness; source and channel limits are recorded in the [episode addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E08_GPT_AUDIT_RECONCILIATION_V2_4.md#s2e08-accepted-reconciliation) and [source note](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e08-source-note). Historical headings and IDs retain their referents; the qualified current text governs. GPT inspection here supplies Japanese text/still evidence; later AV findings remain attributed reports.
+
 ### Kanon → Kinako @ S2E08
 
-- **State:** senior mentor/integrative leader toward first-year who now also holds institutional responsibility.
-- **What Kinako activates:** access to a newcomer perspective on Tokyo/Yuigaoka's surrounding city that long-term residents may have normalized.
-- **Behavior:** explicitly names Kinako's recent arrival as relevant, invites her to walk, listens to her rural/urban comparison, and uses the observation as evidence in the stage-concept search.
-- **Authority effect:** Kanon does not convert seniority into total epistemic priority; she deliberately solicits junior knowledge where biography makes it more relevant.
-- **Confidence:** high.
+Kanon invites Kinako on a walk, leaves room for her schedule and listens to her enjoyment of crowds. Her later repetition takes up a junior's experience as useful evidence. This is situated receptiveness and companionship, rather than a demonstrated plan to extract information unavailable to every local. Kanon's seniority does not prevent uptake; one interaction does not establish a permanent authority ladder.
 
 ### Kinako → Kanon @ S2E08
 
-- **State:** junior/member/secretary toward trusted senior.
-- **Behavior:** enthusiastically accepts the walk and openly articulates what the crowded city means to someone from a sparsely populated upbringing.
-- **Relational contribution:** does not merely receive mentoring; supplies perspective that changes Kanon's model.
-- **Confidence:** high.
+Kinako eagerly accepts, enjoys crepes and strawberries, and explains why a crowded lively city excites her. Her contribution changes what Kanon attends to. Preserve both pleasure in the outing and consequential contribution; she is more than an instrument for a concept search. Her practice, secretary role and agreement to help with the music-course play are distinct acts.
 
 ### Ren → student council @ S2E08
 
-- **State:** president toward increasingly distributed governing team.
-- **Institutional design:** supports inclusion of non-music-course students and publicly frames Yuigaoka as something all present should create together.
-- **Support tension:** worries that relying on peers for a prolonged Love Live! run would become `甘える`.
-- **Repair:** accepts their first-person desire to help/share the eventual joy rather than insisting on solitary control.
-- **Confidence:** high.
+Ren publicly invites those present to make a school all can be proud of; Mei reports her cross-course inclusion rationale. Later contextual Ren raises prolonged reliance and thanks the volunteers. Concern about imposing, practical workload, affection and courtesy remain viable; 甘える alone does not diagnose shame. Whether the concern continues to narrow is a longitudinal question, not an established trend. Cross-course material/prestige differences and long-run workload remain open beyond the concrete inclusion.
 
 ### Student council → Ren/Kanon @ S2E08
 
-- **State:** co-governors/support network toward president and vice president who are also competition performers.
-- **Behavior:** proactively offers to absorb council work during Love Live! preparation; frames help as their own desired participation and anti-regret choice.
-- **System effect:** distributes institutional burden beyond the Ren/Kanon dyad rather than merely transferring overload from president to vice president.
-- **Confidence:** high.
+Nanami, Kokono and Yae offer work because they want to help, share joy and avoid regret. Nanami is the incumbent treasurer among the helpers. Yae's figures fail to balance, and contextual Kokono remarks about Hazuki's workload. Their practical effort adds to a wider help network already present in E7, not a first dyad-to-team transition or complete transfer of all offices. Contextual Kanon's national-run conditional and Ren's prolonged-reliance concern are different turns; the offer to help until Love Live! ends is not a tested durable staffing arrangement.
 
 ### Ren → Kinako @ S2E08
 
-- **State:** president/senior toward first-year secretary and ordinary-course member.
-- **Behavior:** entrusts institutional office and asks Kinako to help with a music-course play.
-- **Transition significance:** cross-course inclusion is enacted through both governance and practical collaboration.
-- **Confidence:** high.
+Kinako's secretary appointment and Ren's request for help with a music-course play enact collaboration across courses. Kinako agrees; this does not identify her as the pictured ballet performer. Inclusion is a current institutional act, not proof that prestige hierarchy or every earlier grievance vanished.
 
 ### Liella! → Yuigaoka/open campus @ S2E08
 
-- **State:** highly visible school-idol group inside a plural school institution.
-- **Behavior:** accepts that another live would concentrate too much attention and chooses to support other activities instead.
-- **Relation principle:** success/prestige does not entitle Liella! to permanent institutional center stage.
-- **Confidence:** high.
+The group forgoes another live, citing preparation and Nanami's attention forecast, while members help other activities. Keke's initial willingness to do a live remains part of the deliberation. No measured suppression or prevented harm is established. A task-sensitive visibility reading is useful without turning it into a universal law against spectacle.
 
 ### Yuigaoka/student body → Liella! @ S2E08
 
-- **State:** school ecology toward representative competition group.
-- **Behavior:** supplies labor, stage-location ideas, prior stage memory, and institutional space/history.
-- **Relation effect:** Liella!'s representative identity is co-produced by people who are not themselves performers.
-- **Confidence:** high.
+Schoolmates supply labor, calculations, preferences, a stage meeting and competing proposals; the earlier collective stage is remembered. G8 contextually identifies Nanami and Yae at two cameras and Kokono with the phone at the performance. Recording provision does not identify a transmitted feed. These contributions help shape the adopted representation without making everyone a performer, erasing Kanon's synthesis or verifying conjectural school history.
 
 ### Sunny Passion → Liella! @ S2E08
 
-- **State:** trusted admired rivals.
-- **Behavior:** shares a preliminary-stage preview because Liella! is the school-idol group they trust most; explains island/community authorship and their desire to promote the island/school.
-- **Competitive boundary:** trust/information sharing coexists with explicit intention that both groups make strong performances.
-- **Confidence:** high.
+SUNNY PASSION gives Liella! a trusted first look at a community-prepared stage. The islanders prepared it imagining the duo, not the island or an explicitly specified performance. Mao credits the island companions, and Yūna wants people to visit. The possibility of their last local school-idol stage gives that invitation its own stakes; later large Tokyo venues are described as likely if they advance. This is not an already performed concert, retirement or specified formal embargo. The reported mediated voices and presentation remain attributed AV observations, and durability of trusted sharing under direct elimination pressure remains open.
 
 ### Liella! → Sunny Passion @ S2E08
 
-- **State:** rivals/peers receiving privileged information.
-- **Behavior:** treats the preview as confidential and as conceptual evidence rather than material to copy literally.
-- **Governance:** stops Natsumi's posting impulse and invokes trust.
-- **Confidence:** high.
+The group responds to the stage and its communal meaning. Contextual Shiki invokes trust when Natsumi is apparently capturing the call before the reveal; Natsumi replies and lowers the phone. This local intervention does not establish deletion, no saved file, an actual leak or demonstrated capture of the later design. The example is used in conceptual inquiry, not a proven literal copy of the rival stage.
 
 ### Natsumi → Liella! @ S2E08
 
-- **State:** ninth member / media-capable internal contributor.
-- **What group success activates:** transactional and viral optimization reflexes in service of a genuinely shared competitive goal.
-- **Behavior:** proposes voter/private-photo incentives and begins extra-money tier; later tries to convert trusted rival preview into online attention.
-- **Current repair condition:** direct peer veto/trust framing stops the behavior.
-- **Uncertainty:** whether Natsumi will internalize the boundary before acting remains OPEN.
-- **Confidence:** high.
+Natsumi supplies cost and voting reasoning; replies acknowledge a known constraint and ask about method. She proposes photos and starts an added-money condition before Sumire interrupts the escalating pitch. No approval of the initial tier follows. During balance practice Natsumi herself expresses admiration, すご～いですの～！. In the earlier call, apparent capture draws a separate trust reminder. Useful participation and risky methods coexist; no completed transaction or private file outcome is proved. Her trying the food product and its mixed reception remain ordinary membership evidence.
 
 ### Liella! → Natsumi @ S2E08
 
-- **State:** peers governing a risky internal competence rather than deciding whether Natsumi belongs.
-- **Behavior:** Sumire immediately vetoes the vote/private-photo scheme; group stops the trusted-preview posting idea; no membership threat is attached to correction.
-- **System effect:** boundary enforcement and inclusion coexist.
-- **Confidence:** high.
+Sumire's interruption of the escalating pitch and contextual Shiki's trust reminder are different interventions. No membership threat accompanies either. Reported cup obstruction and phone lowering support local response, not a continuously shown cup-hand-to-Shiki-body trajectory. Durable anticipation of privacy, trust and commercial boundaries, private file outcomes and every peer's private reason remain unestablished.
 
 ### Aria → Yuigaoka/Liella! inquiry @ S2E08
 
-- **State:** prospective student / Kanon's sister, not yet committed to enrollment.
-- **Behavior:** asks why the school was created in this particular place, exposing an institutional-history question even Ren cannot fully answer.
-- **Relation function:** outsider/prospective-student curiosity becomes a productive prompt for current members.
-- **Confidence:** high locally.
+Aria says she came to surprise Kanon and consider her future. She delights in books once in the library, but that pleasure is not a stated arrival motive. Whether to sit this school's exam is still undecided. Her founding-site question helps Kanon's inquiry; Ren's unfinished answer, Kanon's not-yet-found clue and the mother's favorite-place response concern different occasions. Her own pleasure and decision remain part of the relation rather than only a useful prompt.
 
 ### Kanon/Liella! → viewer @ S2E08
 
-- **State:** performers in a popularity-vote competition toward an unseen remote electorate/audience.
-- **Behavior:** final address reframes the viewer from raw vote metric into a person whose `道` may intersect with Liella!/Yuigaoka; `Chance Way` invites mutual knowledge, encounter, and joined feeling.
-- **Competitive function:** seek distinctiveness through representative invitation rather than transactional capture.
-- **Outcome boundary:** actual ranking remains unknown within S2E08.
-- **Confidence:** high for communicative strategy; competitive effectiveness OPEN.
+Kanon addresses people present and those who may watch remotely, presenting Liella!'s and Yuigaoka's roads as potentially crossing with the addressee. The song is Chance Day, Chance Way!; Chance Way is the episode title. Tokyo advancement is subsequently established, while actual rank and competitive causation remain unknown. The invitation is an interpretation of the chosen communication, not a measured voter response.
 
 ### Nine-member Liella! relation-system endpoint @ S2E08
 
-> **The nine-member group now operates inside a broader distributed ecology: Ren and Kanon hold formal school offices without monopolizing council labor; Kinako's junior/newcomer standpoint can change senior creative synthesis; Liella! can deliberately recede when its prestige would crowd out other school actors and deliberately stand out when competitive representation requires it; Sunny Passion can remain a trusted rival; and Natsumi's risky media instincts are corrected from inside membership rather than ignored or used as grounds for exclusion. The final viewer relation is therefore an invitation into an already plural network, not merely a request for a vote.**
-
+The group participates in a wider ecology whose members have their own work and preferences. Chisato supplies the symbolic-place criterion; Kanon later connects inputs and speaks; Kinako contributes through an enjoyable outing; schoolmates work and propose; trusted rivals share a stage example. Distinguishing these acts gives the network more substance than flat co-authorship. The campus choice and competition performance support task-sensitive visibility without proof of suppressed audiences or an absolute rule. Tokyo advancement is positive; durable staffing, personal failure tests, hidden motives and voter causation remain OPEN. Contextually identified Wien is a spectator, with no new spoken verdict or shown acknowledgment.
 
 ---
+<a id="s2e09-relationship"></a>
 
 ## S2E09 directional updates — protective secrecy, cohort self-removal, and nine-member repair
 
+Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E09_GPT_AUDIT_RECONCILIATION_V2_4.md), [source/clock limits](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e09-source-note) and [source-specific decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e09-accepted-source-specific-records). Horizon: S1E01–S2E09; accepted after actual whole distinct criticism, same-C successor readback, and six exact terminal repairs verified by independent readback and root disposition. Canonical application and publication remain separate.
+
 ### Keke → Sumire @ S2E09
 
-- **State:** close conflict partner / sole confidant for the active Shanghai-result condition.
-- **What Sumire activates:** both trust-through-confidentiality and frustration when Sumire converts that knowledge into unilateral protection.
-- **Behavior:** refuses that the hidden condition is Sumire's business, resists broader disclosure, later asks to be the one who goes to Sumire for repair.
-- **Speech:** high-intensity anger and attachment coexist; ends with `大嫌いで… 大好きデス`.
-- **Governance tension:** Keke wants to preserve joyful self-authorship for the group, but concentrating the secret in Sumire makes Sumire bear the rescue problem alone.
-- **Confidence:** high.
+Keke tells Sumire to leave the matter alone and refuses the proposal to tell everyone. Later she asks to go to Sumire, affirms the nine, names Sumire’s meddling, and expresses attachment while embracing her. The complaint remains intelligible within that attachment. Keke’s reaction to living with wider disclosure remains open.
 
 ### Sumire → Keke @ S2E09
 
-- **State:** confidant / rival-friend whose own future is now emotionally entangled with Keke's ability to remain.
-- **What Keke activates:** protective planning strong enough to override Sumire's desire to be favorably understood.
-- **Behavior:** researches/infers the continuing result condition, proposes a five-member roster, accepts villain framing, rejects Keke's demand that she stay out of it, and ultimately discloses the stake publicly.
-- **Deep relational statement:** wants to remain with Keke and complete all three school-idol years together.
-- **Material continuity:** the S1 tiara remains a recognized symbol of having been “saved” by Keke; Sumire frames current action partly as repayment.
-- **Risk:** confidentiality breach is real; do not idealize the protective motive into flawless behavior.
-- **Confidence:** high.
+Sumire knows enough to ask about Shanghai. She acts without Keke’s authorization, wants their three years together, and explains repayment through the tiara she actively took up in S1E10. Presenting it gives the group a way to understand her actions. Its continued grasp and her broken protest preserve vulnerability and disagreement. No sole-knower census or completed return gift is established.
 
 ### Second-years → first-years @ S2E09
 
-- **State:** experienced cohort toward less experienced equal members.
-- **Pressure:** Chisato identifies a real skill gap; Keke/Ren fear explicit disclosure will cause harmful overwork.
-- **Initial behavior:** withhold the full performance judgment and alter training quietly.
-- **System problem:** protection reduces juniors' information while decisions about their workload/competition role are already becoming consequential.
-- **End-state repair:** after the crisis, first-years are explicitly asked to accept harder training while remaining on the nine-member route.
-- **Confidence:** high.
+Chisato assesses the remaining gap while acknowledging progress and consults her peers. Ren anticipates that the juniors will worry; Keke forecasts overwork and finding singing painful. Kanon entrusts the menu to Chisato and Keke. Their closed deliberation has this preparation rationale before Sumire’s roster proposal. Kanon objects, Chisato rejects the value of a five-person victory, and Ren names joy with the school. The juniors are told to prepare. At the end Chisato asks about readiness and Kanon declares the common aim. Real differences in authority persist through practical inclusion.
 
 ### First-years → second-years @ S2E09
 
-- **State:** cohesive junior cohort under high-stakes comparison.
-- **Behavior:** independently offers to withdraw from the Tokyo regional stage so second-years can maximize victory probability.
-- **Relational meaning:** this is not rejection of the seniors; it is prosocial self-removal aimed at supporting them.
-- **Failure mode:** admiration/solidarity can turn hierarchy into a sacrifice norm.
-- **Repair:** accept the seniors' refusal of exclusion and recommit to the harder shared route.
-- **Confidence:** high.
+Mei questions simply waiting. Natsumi names the students, Shiki recalls the work and Kinako asks Sumire to listen. The four first sing as a group, then offer to miss one stage and ask to see the seniors win. Sumire, their addressee and the original proposer, answers in terms of their own labor. This is initiative shaped by loyalty and pressure.
 
 ### Kanon → Wien @ S2E09
 
-- **State:** targeted rival relation becomes more direct.
-- **What Wien activates:** defense of Love Live! and the shared stage/community model rather than self-discounting.
-- **Behavior:** immediately rejects `くだらない` and asserts Love Live! as `最高の場所`.
-- **Unresolved:** reaction after direct competitive defeat remains untested.
-- **Confidence:** high.
+Kanon answers a personal challenge by defending the stage the group shares and naming Love Live!. A later report to peers is absent from the depicted action. The disclosure history outside those scenes and her response to a later defeat remain open.
 
 ### Wien → Kanon @ S2E09
 
-- **State:** targeted competitor with demonstrated ability to eliminate Sunny Passion.
-- **Behavior:** deliberately approaches/provokes Kanon and frames the coming contest as instruction in `本当の歌`.
-- **Relational asymmetry:** Wien currently claims evaluative authority over Kanon's stage without explaining the underlying standard.
-- **Unresolved:** why Kanon specifically matters to Wien.
-- **Confidence:** high for observed targeting; motive OPEN.
+Aria reports the earlier visit. Wien’s subsequent full-name address and promised demonstration are direct. Her reason for the visit, criterion for “real song” and personal motive remain open.
 
 ### Kanon → Sumire @ S2E09
 
-- **State:** group integrator confronting a proposal that violates Kanon's constitutive membership model.
-- **Behavior:** becomes categorical/angry in defense of all nine, then later recognizes Sumire may have hidden circumstances and apologizes for yelling.
-- **Leadership transition:** does not insist on personally resolving the dyad once Keke asks to go.
-- **Implication:** Kanon's integrative centrality can include yielding repair to the relationship with the most relevant evidence.
-- **Confidence:** high.
+Kanon objects to Sumire’s proposal because everyone present constitutes Liella!. Later, while Chisato proposes hearing Sumire’s circumstances, Kanon acknowledges her own loudness and receives reassurance. Keke requests the visit. Kanon’s integrative role includes considering an absent teammate’s reasons and making room for the person who requests the repair; it does not make her the sole author of that repair.
 
 ### Chisato → first-years @ S2E09
 
-- **State:** president/dance specialist toward junior members.
-- **Behavior:** privately diagnoses gap; initially protects them from the diagnosis; later asks for readiness and initiates special training for all nine.
-- **Conditioning:** autonomy-respecting coaching remains vulnerable to paternalism when Chisato predicts that information itself may be harmful.
-- **Current correction:** explicit stakes + consent before load escalation.
-- **Confidence:** high.
+Chisato’s assessment includes progress and a remaining gap. She consults peers and shares the preparation task with Keke. Her readiness question addresses the juniors, while Kanon declares the start and nine-person aim. Practical inclusion and collective mobilization are depicted; each junior’s individual informed consent, safe workload and future improvement remain OPEN.
 
 ### Sunny Passion → Liella! @ S2E09
 
-- **State:** admired senior rival/mentor after their own elimination.
-- **Behavior:** proactively congratulates Liella!, gives candid self-analysis, identifies Wien as the person who beat them, and urges Liella! to treat each annual chance as potentially final.
-- **Relational meaning:** competitive loss does not destroy generosity, trust, or mentorship.
-- **Confidence:** high.
+Mao attributes the contact initiative to Yuna. The duo offers congratulations, a qualified account of loss and finite-opportunity advice. Keke retains `サニパ様`. Remote speech, the represented stage and local children’s thanks have different audiences. Generosity after elimination deepens the rivalry without settling sensitive sharing under direct mutual elimination.
 
 ### Liella! → current membership @ S2E09
 
-- **State:** nine-member group forced to decide whether membership is constitutive or probability-contingent.
-- **Conflict:** both a senior and the juniors themselves generate five-member-stage logic for protective reasons.
-- **Resolution:** group restores `９人` as the competition unit and chooses more difficult shared training.
-- **Current relation rule:** membership can constrain optimization; less experienced members are not merely performance inputs removable whenever the expected score rises.
-- **Confidence:** high.
+The juniors offer a cost they themselves would bear. Sumire refuses, Keke affirms all nine, and only afterward does the Shanghai concern circulate more widely. The nine prepare together while incomplete information, distinct reasons for competing and Chisato’s assessment of a remaining performance gap persist. The replay gives her an object of expert review; it does not independently measure execution errors.
 
 ### Liella! → competition @ S2E09
 
-- **State:** advanced to Tokyo regional; reigning champion Sunny Passion eliminated by Wien.
-- **Meaning:** victory becomes more urgent and uncertain.
-- **Observed governance response:** ambition increases effort but does not ultimately authorize silent roster sacrifice.
-- **Current formulation:** **winning matters enough to increase the shared cost of effort, not enough to unilaterally redefine who belongs.**
-- **Confidence:** high.
+Liella!’s advancement was already known at E8. Sunny Passion’s newly reported elimination and Wien’s challenge make the competitive prospect more demanding. Sumire proposes five as advantageous, but relative winning probabilities and the full applicability of the reported vacancy provision are not demonstrated. The group prepares as nine; its Tokyo result remains OPEN.
 
 ### Keke's private stake → group governance @ S2E09
 
-- **Prior state:** selective nondisclosure was compatible with close cohesion.
-- **New condition:** the hidden stake becomes a reason another member proposes removing third parties from the competition stage.
-- **Transition:** secrecy crosses from private asymmetry into collective governance.
-- **Current rule:** disclosure pressure increases when uninformed members are asked to bear material costs or lose participation because decisions are being made around the concealed fact.
-- **Limitation:** this is not a blanket rule that all secrets must be disclosed.
-- **Confidence:** high.
+Keke refuses the recommendation to tell everyone and describes the joyful singing she wishes to preserve. Sumire acts on what she knows without Keke authorizing the five-person strategy. The proposal puts the juniors’ stage places in question and bears on their deliberation, making an explanation relevant. They retain their places throughout. Sumire’s refusal and Keke’s nine-person affirmation precede disclosure. No sole-knower census, blanket duty of disclosure or necessary-disclosure cause for the membership defense follows.
+
+### Chisato ↔ Kanon / senior repair @ S2E09
+
+Chisato proposes listening to Sumire alone and makes room for her circumstances. Kanon acknowledges her own loudness. Chisato’s reassurance concerns the care she hears in Kanon’s objection. Ren adds qualified support. Keke requests the visit. Kanon remains active in defense and mobilization while different relationships contribute different parts of the repair.
+
+### Ren ↔ school helpers / Liella! ↔ school @ S2E09
+
+Ren expresses thanks and concern about reliance. Yae responds and Kokono claims the school for everyone. Later Ren expressly includes the school in the purpose of winning. The helpers’ own work and hopes matter. No particular helper is established as the cause of advancement or a permanent substitute officeholder.
+
+### Liella! ↔ Natsumi / junior peers @ S2E09
+
+Congratulation, Shiki’s like on the post picturing Mei, Mei’s embarrassed resistance and Natsumi’s pleasure are distinct social acts. So are Shiki’s vial, Mei’s objections, Sumire’s intervention and Natsumi’s later support of the seniors. The group continues to include Natsumi while contesting particular suggestions.
+
+### Liella! → Sunny Passion @ S2E09
+
+Keke retains `サニパ様` after learning of the duo’s defeat. Continued admiration and reception of advice coexist with the competitive shock. This reverse direction is distinct from Sunny Passion’s decision to contact and encourage Liella!; future sensitive sharing under direct mutual elimination remains untested.
 
 ---
 

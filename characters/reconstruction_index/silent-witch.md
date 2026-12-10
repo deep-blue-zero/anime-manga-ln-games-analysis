@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 
 #### Assessment `silent-witch-cyril-ashley-ln-v01-v12-monograph-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `silent-witch:cyril-ashley`
 - Scope: continuity `silent-witch-japanese-light-novels`
 - Source boundary: Only silent-witch:cyril-ashley@light-novel\#v1-character-monograph \(the canonical V1 character monograph, version 1.1\) at basis\_commit, read in full as reviewed repository analysis of the Japanese light novels V01-V12 with the companions IV -after- \(AFTER04\) and IX -extra- \(EXTRA09\) and the two -another- prequel volumes, as closed at snapshot 60b21a7 \(sixteen units\). Cyril Ashley has viewpoint scenes in every numbered unit and companion except V03; the prequels bear on him only retrospectively and paratext is cited only as paratext. The monograph was written by a fresh-context analyst and checked mechanically and for knowledge boundaries by the integrator; neither reread the Japanese source, and owner semantic acceptance is not claimed. The master ledger, the readings, the relationship arguments and the project's own reconstruction-readiness assessment are not curated evidence on this subject, and nothing is borrowed from them; the readiness entries are known here only as the monograph reports them. No web serial, adaptation, translation or Codex G2 material is used, and the evaluator inspected no primary source. The declared scope excludes Cyril Ashley's feelings toward Monica Everett and his private reasoning about her identity before V09.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 - Basis commit: `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `86d6fc711aec7887612f1ae00548c08d1bca066d905dcf3b95f12fede306aef5`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative only, never quotation, and in a selected state: the shouting register by default toward juniors, the gentle register only in the bounded situations recorded, hyperbolic oaths for the prince before V08.
   - `DIALOGUE` condition: Address follows the recorded ledger for the selected state: Monica Everett by contemptuous pronoun, then 'Treasurer Norton', 'Lady' once, the magic count at the V09 reveal, 'Treasurer Norton' again and 'Monica' in their work after V09; 'Highness' for Felix and still for Isaac Walker; 'Lord Roseburg' and then Raul's name from V11.
@@ -56,6 +56,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
   - `written-speech-no-forms` (evidence-backed limitation): All speech evidence is printed prose described in English; no Japanese is quoted and his first-person pronoun is not named, so no form, sentence ending or lexicon is available, and there is no voice evidence.
 - Evidence at basis commit:
   - [`silent-witch:cyril-ashley@light-novel#v1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e6f79b7ae8e86c2b0c04ebda19f756486a13e87e/series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_CYRIL_ASHLEY.md)
+- Stale reason: reconstruction\_status.py currentness at main 8e753e6f45c1bf86b78945f6e3bfff008851f762 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#820 \(character discovery, merged at 8e753e6f45c1bf86b78945f6e3bfff008851f762\) added the reviewed evidence items v13-close-reading-father-and-unread-heart and v13-character-development from series/silent-witch/02 Sequential Readings/SW\_V13\_DEEP\_READING.md to the discovery row of silent-witch:cyril-ashley@light-novel and added the coverage entry v13-deep-reading. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `silent-witch:isaac-walker@light-novel`
 
@@ -65,7 +66,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 
 #### Assessment `silent-witch-isaac-walker-ln-v01-v12-monograph-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `silent-witch:isaac-walker`
 - Scope: continuity `silent-witch-japanese-light-novels`
 - Source boundary: Only silent-witch:isaac-walker@light-novel\#v1-character-monograph \(the canonical V1 character monograph, version 1.0\) at basis\_commit, read in full as reviewed repository analysis of the Japanese light novels V01-V12 with the companions IV -after- \(AFTER04\) and IX -extra- \(EXTRA09\) and the two -another- prequel volumes, as closed at snapshot 60b21a7 \(sixteen units\). Isaac Walker is presented as the second prince Felix until V08 discloses the substitution, and the real prince \(Arc\) is a separate person never merged with him. The prequels are used only as marked retrospection, and paratext is cited only as paratext. The monograph was written by a fresh-context analyst and checked mechanically and for knowledge boundaries by the integrator; neither reread the Japanese source, and owner semantic acceptance is not claimed. The master ledger, the readings, the relationship arguments and the project's own reconstruction-readiness assessment are not curated evidence on this subject, and nothing is borrowed from them. No web serial, adaptation, translation or Codex G2 material is used, and the evaluator inspected no primary source.
@@ -73,7 +74,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 - Basis commit: `e6f79b7ae8e86c2b0c04ebda19f756486a13e87e`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `5e1603d66852a79d0e09e7c50278541cb82d9db8d1c9e184b44b91c0edf9f4c7`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative only, never quotation, and in a selected state and mask: public watashi with a gentle, interrogative, softened register; private boku with Wildianu, as Ike, privately with Monica Everett from V04, and as apprentice after V09.
   - `DIALOGUE` condition: Before V09, the pet lexicon for Monica Everett and third-person self-naming as Felix Arc Ridill where the evidence places them; after V09, master address in reverent and playful forms.
@@ -110,6 +111,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
   - `written-speech-pronouns-only` (evidence-backed limitation): All speech evidence is printed prose described in English; only the pronouns watashi and boku are cited, so no sentence ending or lexicon is available, and there is no voice evidence.
 - Evidence at basis commit:
   - [`silent-witch:isaac-walker@light-novel#v1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e6f79b7ae8e86c2b0c04ebda19f756486a13e87e/series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_ISAAC_WALKER.md)
+- Stale reason: reconstruction\_status.py currentness at main 8e753e6f45c1bf86b78945f6e3bfff008851f762 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#820 \(character discovery, merged at 8e753e6f45c1bf86b78945f6e3bfff008851f762\) added the reviewed evidence items v13-close-reading-prophecy-and-decision and v13-character-development from series/silent-witch/02 Sequential Readings/SW\_V13\_DEEP\_READING.md to the discovery row of silent-witch:isaac-walker@light-novel and added the coverage entry v13-deep-reading. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `silent-witch:louis-miller@light-novel`
 
@@ -119,7 +121,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 
 #### Assessment `silent-witch-louis-miller-ln-v01-v12-monograph-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `silent-witch:louis-miller`
 - Scope: continuity `silent-witch-japanese-light-novels`
 - Source boundary: Only silent-witch:louis-miller@light-novel\#v1-character-monograph \(the canonical V1 character monograph SW\_CHARACTER\_LOUIS\_MILLER.md, version 1.0\) at basis\_commit, read in full as reviewed repository analysis of the Japanese light novels V01-V12 with the companions IV -after- \(AFTER04\) and IX -extra- \(EXTRA09\) and the two -another- prequel volumes, as closed at snapshot 60b21a7 \(sixteen units\). Louis is seen mostly from outside in the numbered track, through short strategic secret episodes, and from inside in the prequels, which were admitted and read last; the monograph marks prequel evidence as retrospective and does not use it to revise a frozen numbered reading. Paratext is cited only as paratext. The monograph was written by a fresh-context analyst from name-filtered retrieval \(V05-V08 and V10 read only in part\) and checked mechanically and for knowledge boundaries by the integrator; neither reread the Japanese source, and owner semantic acceptance is not claimed. The master ledger, the readings, the relationship arguments, the project's reconstruction-readiness assessment and the Codex G2 material are not curated on this subject and nothing is borrowed from them. No web serial, adaptation or translation is used, and the evaluator inspected no primary source.
@@ -127,7 +129,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 - Basis commit: `bd3cf48ffe9720fd54551166a5321439c937e62b`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `80bbad8717d88c518e8e94ddf0b6d93924aad10c4e1bc6d5b5f88340fcf67756`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Output is illustrative and labelled noncanonical, never presented as a quotation.
   - `DIALOGUE` condition: Output is in English or another rendering that describes register; no Japanese pronoun, ending or lexical claim is made.
@@ -165,6 +167,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
   - `written-speech-only` (evidence-backed limitation): Accent, register and address rest on written prose; nothing about voice or delivery is claimed.
 - Evidence at basis commit:
   - [`silent-witch:louis-miller@light-novel#v1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/bd3cf48ffe9720fd54551166a5321439c937e62b/series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_LOUIS_MILLER.md)
+- Stale reason: reconstruction\_status.py currentness at main 187888be19066e5ddb410ba432364d65520603e9 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#824 \(character discovery\) added three reviewed evidence items to this subject's row \(the master longitudinal ledger's SW-S and SW-R sections and the claims-and-revisions ledger's section 5\) with a new longitudinal-ledgers coverage entry through V13. The record's claims, basis and digest are unchanged.
 
 ### Subject `silent-witch:monica-everett@light-novel`
 
@@ -174,7 +177,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 
 #### Assessment `silent-witch-monica-everett-ln-v01-v12-monograph-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `silent-witch:monica-everett`
 - Scope: continuity `silent-witch-japanese-light-novels`
 - Source boundary: Only silent-witch:monica-everett@light-novel\#v1-character-monograph \(the canonical V1 character monograph, version 1.0\) at basis\_commit, read in full as reviewed repository analysis of the Japanese light novels V01-V12 with the companions IV -after- \(AFTER04\) and IX -extra- \(EXTRA09\) and the two -another- prequel volumes, as closed at snapshot 60b21a7 \(sixteen units\). The prequels are used only as marked retrospection, and paratext is cited only as paratext. The monograph was written by a fresh-context analyst and checked mechanically and for knowledge boundaries by the integrator; neither reread the Japanese source, and owner semantic acceptance is not claimed. The master ledger, the readings and their observation registers, the specialist and relationship arguments, and the project's own reconstruction-readiness assessment are not curated evidence on this subject, and nothing is borrowed from them. No web serial, adaptation, translation or Codex G2 material is used, and the evaluator inspected no primary source.
@@ -182,7 +185,7 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
 - Basis commit: `2737dd7629ad709ad10b117715984f84b2cc0aa7`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `382462771b82ffa8e5a8f10ae384d89e45d37f11f04b2538ea566db39133c5cb`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative only, never quotation, and in a selected state: stammer marks when she speaks for herself or a body is close; fluent when explaining a calculation or proof, correcting a fact, defending another person or speaking to Nero.
   - `DIALOGUE` condition: Polite register to humans except Nero \(plain throughout\) and Lana Colette \(plain from V01's epilogue\); habitual apology before V08 and thanks thereafter where the evidence places them; address forms as recorded.
@@ -216,3 +219,4 @@ Recorded assessments of subjects in the `silent-witch` namespace of the [Charact
   - `written-speech-no-forms` (evidence-backed limitation): All speech evidence is printed prose described in English; the monograph quotes no Japanese, so no first-person form, sentence ending or lexicon is available, and there is no voice evidence.
 - Evidence at basis commit:
   - [`silent-witch:monica-everett@light-novel#v1-character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2737dd7629ad709ad10b117715984f84b2cc0aa7/series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_MONICA_EVERETT.md)
+- Stale reason: reconstruction\_status.py currentness at main 8e753e6f45c1bf86b78945f6e3bfff008851f762 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#820 \(character discovery, merged at 8e753e6f45c1bf86b78945f6e3bfff008851f762\) added the reviewed evidence items v13-close-reading-feeling-named and v13-character-development from series/silent-witch/02 Sequential Readings/SW\_V13\_DEEP\_READING.md to the discovery row of silent-witch:monica-everett@light-novel and added the coverage entry v13-deep-reading. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.

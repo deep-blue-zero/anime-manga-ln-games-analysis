@@ -2,20 +2,62 @@
 title: "Gakuen Idolmaster V2 - Voice Performance State Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.9"
-source_lock: "GAKUMAS V2 Source Locks 1.0–1.2"
+version: "2.11"
+source_lock: "GAKUMAS V2 Source Locks1.0–1.2 perceptual scopes;1.3 availability referral only"
 initialized: "2026-08-13"
-last_updated: "2026-12-03 — China definitive portrait and guarded scope; 2026-12-03 — guarded delivery for Mao, Lilja and Sumika; 2026-12-03 — Kotone’s guarded and audience-specific voice evidence; 2026-12-03 — Manifest 41 guarded delivery; 2026-12-02 — bounded Shuka portrait and source routing"
-revised: "2026-11-25"
-revision_note: "Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
-status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13)"
+last_updated: "2026-12-07"
+revised: "2026-12-06 — availability-only extension; prior 2026-11-25"
+revision_note: "2026-12-06. Adds independently reviewed availability/edition/referral scope without new listening, performance rows, priorities, answers or gates. Earlier: Adds the independently adjudicated support 3-0086 spoken register with its separate audio, picture and script clocks."
+status: "active; cumulative through complete Phase-3 character audiovisual integration (13/13);1.3 retained availability only"
 ---
 
 # VOICE PERFORMANCE STATE LEDGER
 
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Two laughs with different conversational consequences
+
+Misuzu’s quiet laugh follows an admission to Sena that she meant to escape a lesson. With Lilja, a laugh precedes her complete refusal to settle whether she was looking out for her. The source determines position and wording. Playfulness, sheepishness and privacy still depend on the exchange. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
+
+<a id="mao-school-film-and-fever"></a>
+
+## Camera voice, sung jingle and a wordless reply
+
+Mao’s public morning line catches in a cough. In the fever memory her short jingle gives way to much quieter spoken thanks. The present-day apology has words; her later response to being loved has a sound without another apology. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+<a id="rinami-four-supports"></a>
+
+## The intimacy and limits of Rinami’s reported voice
+
+The Q629 advice warms when Rinami describes what she actually does. Q631 moves from assurance to embarrassment and a second distinct bashful answer. Q633 turns a lighter question into an emphatic address, followed by Mao’s objection. In Q745 the recollection uses Rinami’s voice, including the senior’s remembered offer. Her lengthened きっと precedes a confidential request and China’s outspoken reply. [Inspection scope](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md#inspection) · [Original recordings and exact source passages](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_STUDY_SEASONS_BEACH_AND_RIVERBANK_20261208.md).
+
+## Mao and Misuzu · December 7 role and delivery corrections
+
+Q651 and Q709 give listeners a chance to hear Mao regain assurance, then elsewhere receive a compliment with warmth that allows a reflective inflection. Q595 and Q650 distinguish Misuzu’s sigh and reconsideration from patient practical explanation, then private-sounding concern and amusement after Sena leaves. Q795 includes her audible yawn and her complete final expression of pleasure. A precise last release in Q595 and a distinct rail rumble in Q795 receive no affirmative credit. All listening claims identify the native reader’s scope. [Mao’s dorm duty and junior counsel](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md) · [Misuzu’s supplies, chocolate and train journey](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARE_CHOCOLATE_AND_TRAIN_Q595_Q650_Q795_20261207.md)
+
+<a id="sumika-ballet-festival"></a>
+
+## From a flatter question to delight, and from thanks to teasing
+
+The ballet listener heard Sumika’s short flatter reply give way to extended enthusiasm. At the festival a short pause precedes the quiet thanks, whereas a separate breathy catch precedes her later chuckle. The recordings support that temporal distinction without establishing a fixed motive. [Script and focal hearings](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#ballet-and-festival) · [Sampling limits](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_BALLET_AND_FESTIVAL_Q674_Q471_20261207.md#inspection)
+
+<a id="lilja-q658"></a>
+
+## Two different replies to Ume
+
+The stress of Lilja’s objection and the gentler chiding at the end serve different purposes. They distinguish complaint from response to an explanation. A listener heard an exhalation before the last words, while the Japanese text itself supplies no sigh. [Hearing and sampled end state](../05_AUDIOVISUAL_ANALYSIS/05_KATSURAGI_LILJA/GKM_LILJA_UME_SKI_SLOPE_Q658_20261207.md#objection-and-reply) · [Lilja’s source and musical scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/17_KATSURAGI_LILJA_SOURCE_AND_SONIC_SCOPE.md)
+
 > **Revision record — v2.6, 2026-11-15 (source-to-analysis audit corrections).** GKM-SAA-006, REVISE: the Temari T-DIA-04 Dear 035 row read "surname-to-given-name distance shift". A1 shows Temari asking only to drop `さん` (`adv_dear_ttmr_035.txt` L632–643), the Producer answering with the bare surname `月村` (single option, L647) and a plain imperative (L650), and the given name `手毬` arriving in Dear 037 on the Producer's initiative (`adv_dear_ttmr_037.txt` L417, single option L428). Her request remains her agency. Residual ambiguity: `呼び捨て` could in principle cover the given name, but A1 shows her naming only the honorific. The Dear 037 row gains the reception test. The earlier `last_updated` value read "2026-09-11 — RINHA-AV-20260911 bounded evidence integrated; perceptual review open".
 
 This is a cumulative V2 project ledger. It is initialized in Phase 0 and must be updated rather than recreated as later phases add evidence.
+
+## The seven printed studies and performed attribution
+
+The three new solo texts and four group texts now have complete written readings. Quoted narration in China’s song, the graphic extension in Hiro’s and the final printed vocables in Misuzu’s supply precise questions for comparison. A printed exchange or parenthetical in the duets and trio cannot allocate contested rapid entries, breaths, backing shouts, whispers or final tags. [Registered texts and individual studies](GKM_SUPPLEMENTARY_LYRIC_TEXT_COMPLETION_20261207.md) · [Scoped recorded findings](../05_AUDIOVISUAL_ANALYSIS/GKM_DECEMBER_RECORDING_EDITION_AND_PERFORMANCE_RECONCILIATION_20261207.md).
+
+## Individual portrait receiving — 2026-12-07
+
+The [Temari](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) and [Sena](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) portraits preserve the individual performed-voice findings, including the distinction between an inward line and audible outward delight, and between a work-list exhalation and one following accepted tea. [Temari’s source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md) · [Sena’s source and scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA_SOURCE_AND_SONIC_SCOPE.md)
 
 ## Recorded speech and performance at Source Lock 1.2, 2026-11-25
 
@@ -636,3 +678,58 @@ Sena’s interview remains public speech; Q516 distinguishes the answered childh
 [Sena character findings](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Rinami character findings](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CARBON_CHARACTER_RECONCILIATION_20261125.md#further-received-own-dialogue--2026-12-05). Source Lock1.2 revision88 only.
 
 M44 operative precision retains A-C2’s heard sigh followed by the question without proving causal embarrassment. C-C8’s 49.233 child timestamp locates an excluded empty-box picture; actual L154 voice onset is unmeasured. Historical native labels/literals remain recoverable, with normalized accepted receiving governing current use.
+
+## Source Lock 1.3 availability referral; no new performed-state evidence — 2026-12-06
+
+The newly retained sources are **AVAILABLE_UNINSPECTED**. [Typed availability and edition record](GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md) · [scoped request overlay](GKM_AUDIOVISUAL_VERIFICATION_QUEUE.md#source-lock-13-availability-and-scoped-request-overlay--2026-12-06). This filing adds no actual listening, picture or continuous-motion observation and therefore adds **no new voice-state row or revision of an accepted performed-state finding**.
+
+Mao’s written villain/dialect play, Tsubame’s quoted acted lines, Event031 rehearsal roles and the authored short-act→song plan identify questions for source-directed sonic reassessment before a1.3 monograph claims integration. They do not establish timbre, prosody, emotional delivery, a performer identity or song-part allocation. The six わたし/私 orthographic revisions do not establish a new spoken word, and a `hski` voice-asset stem under an unknown display supplies script attribution rather than heard recognition. The authored `sud_bgm_adv_inst-unit-006` commands remain script evidence, not a heard composition or onset.
+
+Preserve every old recording’s admitted edition and guard. Accepted1.2 Tsubame Gate E and other individual decisions keep their original boundaries; no new or reopened Gate E follows merely from retained availability. Rinha selected-scene evidence, Kanae accepted early scopes and the exact-CD/native-UI/C073 residuals retain their separate routes. No performer acoustic metric or readiness promotion is added.
+
+## Manifest 50 — four received local delivery predicates, 2026-12-06
+
+These entries receive qualified native witness reports at **Source Lock 1.2 / revision 88**. The ledger author performed no hearing or native picture inspection. [M50 source-aware adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_TEMARI_LILJA_PERCEPTUAL_ADJUDICATION_20261206.md) · [exact guard, source and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST50_GUARD_AND_OBSERVATION_INDEX_20261206.json). Each row is a support-local contrast, not a universal voice class or chronological development claim.
+
+| character | AV_source_id | text_source_id | voice_state_class | interlocutor | delivery_feature | story_state | confidence | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tsukimura Temari — P0 Q677 | M50/RA; lOOEOJXCjH4 | adv_csprt-2-0061_01 L79–108/L126–171 | local outward/private variation | Rinami; private thoughts presented to the player | Native-reported brief flustered modesty→composed polite gratitude/ready agreement; guarded reply→private weight alarm; subdued thanks→private delight | C4; child [9.001,78.094) | SUPPORTED contrasts; RA-C5 inner spatial sheen MIXED | STRENGTHEN source-local peer/care variation. A1 L132/L162 are inner; omitted actorId on their voice commands does not reassign the ttmr stems. Native edge points 78.033/78.067 retain intact thought box and cheek-cupping, correcting the inherited dissolve. No objective body result, clinical diagnosis, Rinami mind-reading or isolated DSP mechanism. Rinami earns zero own-person credit. |
+| Tsukimura Temari — P0 Q739 | M50/RB; J3XyJmzENKs | adv_csprt-3-0031_03 L18/L39/L59/L91–110/L134–148 | local wistfulness, contemplation and qualified resolve | Lilja | Native-reported warm introduction, wistfulness, nonlexical contemplation during printed ellipsis, conditional reluctance and warm competitive reply | C4; child [0.018,99.966) | SUPPORTED through RB-TM-C3; RB-TM-C4 MIXED | STRENGTHEN qualified peer-rival possibility; closing soft exhale/half-chuckle versus inhale-sigh and camaraderie/pride weighting remain unaveraged. REJECT a physical bow at 76.000: sampled state is upright, right hand on hip, gaze lowered. Distinguish left hand at hip 96.517 from right hand at chest 99.934/99.950. These points establish no continuous gesture path or unique motive. |
+| Katsuragi Lilja — P0 Q739 | Same M50/RB; no second physical guard | adv_csprt-3-0031_03 L7/L23/L34/L48/L69–86/L103/L118–133 | local tender preference and practical effort pledge | Temari | Native-reported breathy awe/preference, soft regret and tentative lexical check; hedged analogy gives way to firmer practical commitment | C4; same child [0.018,99.966) | RB-LJ-C1–C3 SUPPORTED within exact guard | STRENGTHEN shared-leisure evidence, PRESERVE wider fear/rest/autonomy claims. Corrected samples have right fist down at 90.000 and single right fist at chest at 91.000; the left arm is down at 91.000. REJECT clasped/prayer/two-hand lift and continuous-nod readings. Luminous eyes at selected points do not prove falling tears or their frame-complete absence. |
+| Tsukimura Temari — P0 Q740 | M50/RC; a53EFEyqIbo | adv_csprt-3-0049_02 L14–40/L60–124/L169–199 | local defensive imputation, success, aid and alarm | Lilja; Lilja contextual with zero own credit | Native-reported fearful imputation denied by Lilja; distinct first-standing delight/bravado; later gliding refusal, conditional aid, wonder/enjoyment, boast and alarm | C4; child [8.401,107.727) | RC-C1–C4 SUPPORTED; effect seam MIXED; RC-C6 OPEN | PRESERVE broader dependence questions; no persistent dependency or resolved autonomy follows. REVISE by withdrawing 03c’s caption/typewriter-derived shake onset/peak and 101.75–102.05 band; the 102.200 displayed beat does not locate a shake. Discrete background/gesture states do not prove continuous pan, joined hands, release or fall. Outcome after 107.727 is excluded. |
+
+RA score attribution is corrected to authored L57 daily-001 after L46 stop. The two media OPENs and all five disagreements remain as specified in the adjudication/index; neither script cue timing nor a majority of same-recording reports closes them. Factual pose corrections above can change an interpretation built on the false pose, even where the narrower delivery predicate survives.
+
+These four own answers use three physical guards; the shared RB guard is counted once. They do not modify the 1.3 availability-only referral, add lyric/duet inspection, reopen a whole corpus, revise any private monograph or grant an individual Gate E/F/G. Temari and Lilja’s individual gates remain OPEN at this receiving boundary.
+
+## Manifest 51 — six qualified speaking responses, 2026-12-06
+
+| Speaker / person-specific answer | Qualified audible contrast | Scope |
+| --- | --- | --- |
+| Sumika Q735, LA | Lively café recall, hesitant personal wish, tender question, emphatic reassurance and spoken invitation, returning to wry self-critique. | Her reassurance and invitation follow Lilja’s stated wish. The focused unaccompanied-tail report retains contrary neutral and blind hearings. No hidden guilt or singing. |
+| Lilja Q735, LA | Warm assurance about Sumika, startled hesitation and quieter own wish, then firm gentle refusal of regret. | No certainty about private feelings or absent prior desire. LA142 has hide=true without measured rendered clearance. |
+| Sumika Q763, LB | Bright greeting, quick denial, weaker second denial, vulnerable disclosure and trailing weak laugh, then surprise, comfort and flustered retraction. | Her exact retraction referent is implicit. Her fear remains stated and no recovery or clinical state follows. |
+| Rinami Q763, LB | Quiet inquiry and conditional invitation, warm thanks and careful qualification, then reported past fear and distinctly startled/warm closing responses. | This is her judgment and history. No stated injury or persona adoption. |
+| Lilja Q769, LC | Heard sigh, warmer account of ordinary home memories, quieter longing and brighter willingness to ask. | Punctuation cannot establish a sigh. The softly heard tap is a later focused correction. No actual call. |
+| Rinami Q769, LC | Warm photo appraisal and careful support, quieter personal parallel, later chuckle and playful hypothetical. | Parents’ feelings are her inference. The past daily calls are narrated. No exact seam continuity or new kinship. |
+
+[Full adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_LILJA_RINAMI_SUMIKA_PERCEPTUAL_ADJUDICATION_20261206.md) · [Guard and observation index](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST51_GUARD_AND_OBSERVATION_INDEX_20261206.json) · [LA Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0042_03.txt#L1-L147) · [LB Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0064_03.txt#L1-L160) · [LC Japanese ADV](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_csprt-3-0074_03.txt#L1-L148)
+
+<a id="five-voiced-exchanges"></a>
+
+## What the focused support recordings let a listener distinguish
+
+| Source and speaker | Performed finding | What remains open |
+| --- | --- | --- |
+| Q794, Temari | Excitement in the author-marked inner turns gives way to formal preparation and halting coaxing. She then says aloud, softly, how the animal feels. | Exact processing of the inner voice, breath sequence and final small sound. [Cat scene](../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) |
+| Q747, Temari and Sumika | The native reviewer heard Sumika soften her invitation and answer the refusal lightly. Temari pauses, reconsiders her wording inwardly, explains herself aloud and later protests. | The printed ellipsis, audible nonlexical sound and marked private turn are distinct. Sumika’s awareness of the pause remains open. The cue onset has competing estimates of about 39 s and 43–44 s. [Two individual answers](../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) |
+| Q711, Sena | The pauses in her explanation of why Kotone is special precede a sharp question, broken phrases and a louder cry after Kotone criticizes the approach. | The memory’s precise acoustic treatment and the last vowel’s endpoint. [Scouting scene](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) |
+| Q738, Sena | The focused reviewer distinguishes a short exhale during the unfinished to-do list and a fuller one after tea is accepted. The closing refusal hesitates audibly. | Duration and exact end of the refusal, treatment after the cap and the private motive for refusing. [Council room](../05_AUDIOVISUAL_ANALYSIS/12_JUO_SENA/GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena) |
+
+These are attributed hearings of the mixed program audio over the listed cue intervals. No stem, calibrated breath measurement or continuous facial track was examined for these answers. [Exact windows](GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings)
+
+## Three guarded speech contrasts — 2026-12-07
+
+Lilja’s softer address becomes steadier as she identifies a back-row spectator. Rinami’s Q736 description is hushed and voiced; the Ume turns have no heard matching voice in this capture. In Q797 Rinami shifts from remembering to a caught question. The later short breath cannot safely be assigned to her. Tsubame’s sob-like Mao 023 delivery comes from the prior listener; the new two original pictures supply expressions only.
+
+[Lilja’s Hiroshima staging decision](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MANIFEST52_LILJA_STAGING_ADJUDICATION_20261207.md) · [Rinami’s two support-scene decisions](../05_AUDIOVISUAL_ANALYSIS/08_HIMESAKI_RINAMI/GKM_RINAMI_CHOCOLATE_AND_FINAL_SPORTS_FESTIVAL_20261207.md) · [Mao 023 original-frame controls](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md)

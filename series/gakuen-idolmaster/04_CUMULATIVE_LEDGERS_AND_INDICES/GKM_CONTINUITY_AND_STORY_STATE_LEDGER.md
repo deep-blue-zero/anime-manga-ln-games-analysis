@@ -2,14 +2,20 @@
 title: "Gakuen Idolmaster V2 - Continuity and Story-State Ledger"
 project: "Gakuen Idolmaster"
 document_type: "persistent ledger"
-version: "2.3"
-source_lock: "GAKUMAS V2 Source Lock 1.0"
+version: "2.4"
+source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
-last_updated: "2026-11-15 — source-to-analysis audit corrections"
-status: "active; cumulative through Phase 3 Shiun Sumika textual core pass"
+last_updated: "2026-12-06 — Source Lock1.3 dated continuity and affiliation controls; 2026-11-15 — source-to-analysis audit corrections"
+status: "active; cumulative; dated entries retain their source boundaries"
 ---
 
 # CONTINUITY AND STORY-STATE LEDGER
+
+<a id="misuzu-concert-promise-and-rest"></a>
+
+## Event 024 part 01 · February shown before April
+
+The concert send-off is shown first. Following Sena’s inward appraisal, a written transition rewinds to April and the senior’s encounter with the absent pupil. The February date comes from the written opening outside Q575’s guarded pictures. The recorded comparison supplies two states rather than an account of the intervening year. [Concert promise and skipped class](../05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CONCERT_PROMISE_AND_CLASSROOM_REST_Q575_Q803_20261208.md) · [Hataya Misuzu](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/23_HATAYA_MISUZU_SOURCE_AND_SONIC_SCOPE.md#individual-gate-e).
 
 ## Governing fields
 
@@ -553,3 +559,21 @@ The one-night thunder exchange occurs within an ongoing quarrel. The later wakin
 ## Events 017 and 018 recording follow-up — 2026-11-30
 
 The cut before Rinami’s closing interview separates the proposed subsequent week of filming from what the guard shows. Hiro’s account to Mao and Sumika has an elapsed-time transition. The later sleeping tableau narrows the depicted addressee and leaves Mao’s earshot unverified. These are local scene boundaries and support no new calendar ordering. [Scoped recording adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md)
+
+
+## Source Lock 1.3 — new communications, Event031 and supports (admitted 2026-12-05; integrated 2026-12-06)
+
+This is a dated extension at revision93 / commit `38aa158b2709c0602d375b2dc3fc56f1ba8b887e`. Earlier source-lock rows, absence statements and historical corpus counts retain their original scope. Reading-group IDs route the original source identities; they do not add evidence objects. The [31-row delta](../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv) binds original names, old/new hashes, blobs and raw A1 paths. This section accounts for the 21 new objects, not the separately adjudicated ten inherited modifications. No AV inspection or Gate E/F/G credit is added.
+
+| state ID | track | bounded state | principal evidence | continuity status | analytical use |
+| --- | --- | --- | --- | --- | --- |
+| GKM-R93-01-MAO-C023 | M-MAO communication023 | Three-part present preparation with an embedded two-years-earlier rehearsal-room confrontation in part02 L117–313; return to present at L316–321 | GKM-R93-01: `adv_cidol-amao-3-023_01/02/03.txt`; [reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | C1 within the communication, including explicit retrospective boundary; C2 against other current partnership sources | Compare real craft and earlier peer protection without narrating the flashback as current senior-office enforcement or fixing an Event031 appointment |
+| GKM-R93-02-TSUBAME-C020 | M-TSUBAME communication020 | Preparation with Producer, peer criticism, visible labor cost and accepted acting/song/dance exchange | GKM-R93-02: `adv_cidol-atbm-3-020_01/02/03.txt`; _01 L62–85; _03 L194–280; [reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | C1 internal; C2 across the separate communication and Event031 constructions | Preserve the changed labor arrangement, not an achieved live outcome or shown recovery |
+| GKM-R93-03-HERO | support2-0085 | Children's hero-show preparation and act; recalled/relayed audience judgments remain attributed; Sena identifies the costume constraint | GKM-R93-03: `adv_csprt-2-0085_01/02.txt`; _01 L166–193; _02 L95–156; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | Local preparation/show order; C4 against communications, Event031 and Dear routes | No general combat ranking, independently confirmed audience response or universal lesson retained |
+| GKM-R93-04-ARCADE | support3-0116 | Limited opportunity to play, new games, observed learning and a time-bounded end to rematches | GKM-R93-04: `adv_csprt-3-0116_01/02/03.txt`; _02 L100–181; _03 L84–113; [reading](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md) | Local game progression; C4 outside the support | Counterexample to instant mastery and inability ever to stop before winning; not necessarily after the communication partnership |
+| GKM-R93-05-CARE | support3-0117 | Survey-attributed flavor improvement in part01; distinct council recall/advice/unnamed imagined recipient in part02; childhood recollection and present sister play in part03 | GKM-R93-05: `adv_csprt-3-0117_01/02/03.txt`; _01 L12–33; _02 L36–144; _03 L6–53, L68–164; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C4 between scenes and other families; explicit recollections remain earlier than their enclosing present scene; advice-to-tasting causality OPEN | Use independent witnesses for responsiveness and ordinary conduct, not a demonstrated causal or universal developmental sequence |
+| GKM-R93-06-MAO | E031-MAO / parts01–03 | Mao-Producer construction: own recruitment, a week in Mao's dorm room, local cooperation and disclosure | GKM-R93-06: `adv_event_031_main-01/02/03.txt`; _01 L85–120, L263–285; _02 L67–138; _03 L480–585; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C1 internally; C3-like separation from E031-TSUBAME by affiliation; technical selector OPEN; exact cross-track placement OPEN | Do not concatenate this recruitment/stay with parts04–06 into one confirmed biography |
+| GKM-R93-06-TSUBAME | E031-TSUBAME / parts04–06 | Tsubame-Producer construction: separate recruitment, several days in Amaya home, family testimony and its own naming episode | GKM-R93-06: `adv_event_031_main-04/05/06.txt`; _04 L182–213, L275–344; _05 L19–56; _06 L43–80; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C1 internally; C3-like affiliation restriction; no explicit source branch/choice selector established | Keep childhood reports, current action and next-day bear rumor separate; no literal bear feat or identified unnamed Juo pupil |
+| GKM-R93-07-INTRO | separate unit-activity introduction | Asari asks for the next plan and whether members are chosen; Producer begins an introduction, then object ends | GKM-R93-07: `adv_event_unit_introduction-01.txt` L7–19; [reading](../03_SOURCE_FACING_READINGS/02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md) | C4 / institutional opening; no named members or Event031 join | No unit identity, Event031 prerequisite or new calendar era follows |
+
+The drink-bar memory's first-year wording in Event031 part01 and two-years-earlier wording in part04 are compatible descriptions, not an independent dispatch or chronology certificate. Keep both original sources and all previous branch families. Sonic and motion realization remain separate evidence questions; the new written observations do not relabel revision88 AV inspections as revision93 work.
