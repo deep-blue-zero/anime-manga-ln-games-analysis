@@ -10,7 +10,7 @@ do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 macrp_protocol_version: "1.0"
 created: '2026-12-09'
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 
 # Maebashi Witches MACRP run MAEBASHI-MACRP-R-2026-12-A
@@ -20,11 +20,12 @@ This is operational provenance for one Multi-Agent Character Reconstruction Pass
 ## 1. Start here
 
 **Current stage and state:**
-- Stage 1 (configuration and baseline): `IN_PROGRESS` with this tranche. Configuration, baseline, eligibility, diagnosis, roster and packets are recorded here. Independent participants were dispatched on 2026-12-09 before this record was published; their dispatch is recorded in Section 6 and their outputs stay in the local working plane until frozen.
-- Stage 2 (independent findings): `IN_PROGRESS` locally. No finding has been read by the principal.
-- Stages 3–4: `PLANNED`.
+- Stage 1 (configuration and baseline): `COMPLETED`. Tranche 1 (`4092a49db62fa369545e697be4c82841ce24868f`) passed the exact-head repository audit.
+- Stage 2 (independent findings): `COMPLETED` with this tranche. All seven specialist finding records are frozen and published under `findings/` (Section 7); the sealed probe digest is recorded before any revision (Section 10).
+- Stage 3 (drafts): `IN_PROGRESS` locally. The principal's reconciliation rulings are drafted; revised portraits, models and studies follow.
+- Stage 4: `PLANNED`.
 
-**Next authorized action:** wait for the exact-head repository audit of this tranche; meanwhile receive and freeze the specialist findings and the sealed probe digest, then publish them as tranche 2.
+**Next authorized action:** wait for the exact-head repository audit of this tranche; meanwhile reconcile the findings and draft the revised portraits, models and studies (tranche 3).
 
 **Open blockers and holds:**
 - **Integration dependency.** The baseline is frozen on `main`. The Phase 2 corrections, the qualification record and the 17 provisional manuscripts are in the unintegrated delta of PR #854 (Section 3). No subject can be accepted until that delta is integrated or the run is refrozen on a `main` that contains it, with the drift check of Protocol Section 2.1 repeated.
@@ -37,7 +38,7 @@ macrp_run:
     all_in_scope_subjects: MACRP-R   # retrospective reconciliation with bounded verification; no MACRP-T or MACRP-F
   pass_state: active
   accepted_subjects: []
-  next_stage: 2 independent findings frozen
+  next_stage: 3 drafts
   project_root: series/maebashi-witches
   canonical_entrypoint: series/maebashi-witches/MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md
   run_record_path: series/maebashi-witches/V2 Analysis/07 Audits and Manifests/MAEBASHI_MACRP_R_2026-12-A/MAEBASHI_MACRP_RUN_RECORD_2026-12-A.md
@@ -55,8 +56,8 @@ macrp_run:
   unintegrated_dependency: PR #854 head e3c00bec6d33552ce006a4051eccdb23839d1054 (70 title files over main)
   publication_branch: series/maebashi-witches
   pull_request: 854
-  last_audited_head: e3c00bec6d33552ce006a4051eccdb23839d1054   # handoff commit; exact-head repository audit passed before this run
-  last_verified_checkpoint: handoff commit e3c00bec6d33552ce006a4051eccdb23839d1054
+  last_audited_head: 4092a49db62fa369545e697be4c82841ce24868f   # tranche 1; exact-head repository audit passed
+  last_verified_checkpoint: tranche 1 (4092a49db62fa369545e697be4c82841ce24868f)
 ```
 
 ## 2. Authorization and scope
@@ -217,9 +218,24 @@ Working-plane tools used by the principal: `scripts/align_atx.py` (`3a543c3f0737
 
 **Dispatch (2026-12-09):** PD (probe designer), S1–S7 (specialists), and two study-drafting contexts (ST-AV for the audiovisual-form and musical-dramaturgy study; ST-ME for the magic, customer and ethics argument). The study-drafting contexts are not MACRP roles and are excluded from reviewing or judging.
 
-**Participation receipts:** recorded at tranche 2 from each participant's own receipt section.
+**Participation receipts** (from each participant's own receipt section; facts as reported, model identity as stated by each context's system prompt, not independently observed):
 
-**Exposure incidents:** none so far.
+| Participant | Context separation | Material actually inspected | Saw baseline, draft or probe material? | Auto-loaded instructions | Latent knowledge | Frozen findings (path, SHA-256 of the frozen local record) | Observed model |
+|---|---|---|---|---|---|---|---|
+| S1 | Fresh subagent; compacted once (own notes) | All twelve caption joins; 527 frames in bounded windows | Baseline and the two provisional portraits after the source pass; no probes | Root routing `AGENTS.md` | Title, premise and cast names; no recalled detail used | `findings/S1_FINDINGS.md`, `5d061780…29800` | claude-opus-5-5 |
+| S2 | Fresh subagent; compacted once | Eight full caption joins, four grepped; about 70 frame intervals | Correction record and drafts after source; ledgers grepped; no probes | Routing notes | Title and cast names | `findings/S2_FINDINGS.md`, `02810e02…f0b5b` | claude-opus-5-5 |
+| S3 | Fresh subagent; compacted once | Caption joins; bounded frame windows; follow-ups after baseline listed in its receipt | Baseline after decisive passages; no probes | Routing notes | Title and principal names | `findings/S3_FINDINGS.md`, `ab6d224a…161d6c` | claude-opus-5-5 |
+| S4 | Fresh subagent; compacted once | Caption joins; bounded frame windows | Baseline after source; no probes | Routing notes | Premise only | `findings/S4_FINDINGS.md`, `29096e20…109c6d` | claude-opus-5-5 |
+| S5 | Fresh subagent; compacted once | Caption joins; fine frame windows (E02 coda, E05 song) | Baseline after source; no probes | Routing notes | Title and premise; no Mai or Yua events | `findings/S5_FINDINGS.md`, `40bc787a…6c920` | claude-opus-5-5 |
+| S6 | Fresh subagent; compacted once | Caption joins; bounded frame windows incl. E12 coda | Baseline after source; no probes | Routing notes | Title and premise | `findings/S6_FINDINGS.md`, `7645282b…607d6` | claude-opus-5-5 |
+| S7 | Fresh subagent; compacted once | Caption joins; bounded frame windows incl. E11 03:19–06:14, E12 09:07–09:31 | Baseline after source; no probes | Routing notes | Title and cast names | `findings/S7_FINDINGS.md`, `d2e99036…6296d` | claude-opus-5-5 |
+| PD | Fresh subagent; compacted once | All twelve caption joins in full before any baseline; seeded cue draws; bounded frames | Correction record, qualification record and provisional portraits after the source read, used only to find tempting misreadings; never read findings | Routing notes | Premise only | Sealed probe file (Section 10) | claude-opus-5-5 |
+
+Published copies under `findings/` differ from the frozen local records only by replacing absolute local paths with neutral route labels (working-plane script `sanitize_findings.py`, SHA-256 `5ab0e7ea10ab63cc4696028134eec49be346ce96164d3f5006d4c27ac0af343a`). Published SHA-256: S1 `48a321721b8c12ec547493d01a0cae149fba59392caa629b2d4a51ae9b9c046e`; S2 `b5efe850ecbb3b2fb2abdd030d09b180ab856f93f187da7353072b81d466851c`; S3 `81c05a49157f1b3180a6642aa725e61c14f1682044418277c968199f108e2d14`; S4 `1fb90cd405584f9c6f2ee5e47acae1d5e6cec84a9db9b617be512c1b0340270f`; S5 `111d2ed67894200aa0a9c180ffa8f6b40581ce495aaf372dc8e1a4b0c51d9386`; S6 `4c983bc59bc80dcdd474b4ecde365918f408a82178222b0e9c21a7103a544ebf`; S7 `794c0d083e60f0b588187dc1c4f97228300d9f36e43bbdf3d105b9635d43564f`.
+
+Study-drafting contexts (not MACRP roles): ST-ME returned `drafts/studies/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md` (`5dd3df6e…7cf4d`); ST-AV returned `drafts/studies/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md` (`a3d62642…7aa4`). Both stay in the working plane until the principal's revision (tranche 3). ST-AV reported one permitted grep of the 583 KB independent state file that returned wider rows than needed.
+
+**Exposure incidents:** none. Every participant's context was compacted once by the runtime; each reports that only its own earlier work was summarised. Participants report that a shared scratch contact-sheet script changed on disk during the run (the principal's switch of the frame extractor to GPU decoding; outputs verified byte-identical); S1 used its own copy.
 
 ## 7. Observations, occurrences and frozen findings
 
@@ -231,7 +247,77 @@ Working-plane tools used by the principal: `scripts/align_atx.py` (`3a543c3f0737
 | PC-2 E07, Yuina's appearance at the Mitsumata dinner | 15:08–15:54; cues 320–341 | The picture keeps Yuina's own appearance; the family addresses and treats her as Choko; Keroppe tells the watching Choko that Yuina is Choko now and they cannot see her (cues 334–335) | Portraits may say the family takes Yuina for Choko; not that she appears as Choko on screen |
 | PC-3 E06, staging of Kyoka's disclosure | 09:48–11:40; cues 520–559 | Kyoka speaks to Yuina in the dusk shopping arcade (LOC-E06_0005); bedroom images at 10:52–11:16 are cutaway illustration without Yuina | Kyoka portrait's "In bed with Yuina…" is wrong; corrected in revision. Baseline reading and location ledger were already correct |
 
-Specialist finding records and the occurrence register: tranche 2.
+**Frozen findings** (published copies; record counts as reported by each specialist):
+
+| Record | Subjects (rows; rows wholly uncited by the baseline) |
+|---|---|
+| [S1](findings/S1_FINDINGS.md) | Yuina 53 (12); Yuina's mother 14 (4) |
+| [S2](findings/S2_FINDINGS.md) | Azu 57 (14); Rinko 20 (6) |
+| [S3](findings/S3_FINDINGS.md) | Kyoka 58 (12); Kyoka's mother 16 (4); Mogutan 18 (5) |
+| [S4](findings/S4_FINDINGS.md) | Choko 53 (14); Choko's mother 16 (5); Choko's grandmother 15 (4); Yayoi 19 (4); Tsubaki 15 (3) |
+| [S5](findings/S5_FINDINGS.md) | Mai 60 (14); Yua 22 (6) |
+| [S6](findings/S6_FINDINGS.md) | Keroppe 47 (13); Tokyo proprietor 20 (5) |
+| [S7](findings/S7_FINDINGS.md) | Eiko 52 (16, whole or part); Eiko's mother 16 (5); 寧音 13 (3) |
+
+Every specialist met the uncited-source quota (at least one fifth). Independent convergence on the three author-flagged passages: S2 confirms PC-1, S1 and S4 confirm PC-2 (S1 adds the 14:08 mirror), S3 confirms PC-3.
+
+**Occurrence register.** Built mechanically (working-plane script `occurrences.py`, SHA-256 `d15f1c43510e90117a9a27e92ce08089d89f2a4e7e520e6e5e34c30c649d4d88`) from 564 located observation rows: each row is normalised to an episode and a set of WebRip cues (clock-only locators mapped to the nearest cue within 4 s); rows sharing a cue form one occurrence, named by its lowest cue. 346 occurrences; the 52 met by more than one specialist are listed below. Baseline citations are mapped in each finding row's "Baseline cites it?" column.
+
+| Canonical occurrence ID | Episode | Cue span | Specialists | Specialist-local row IDs |
+|---|---|---|---|---|
+| OCC-E01-c035 | E01 | c35–c71 | S1, S6 | S1-SUBJ-0001-003, S1-SUBJ-0001-004, S6-KER-001, S6-KER-002, S6-KER-003, S6-KER-047 |
+| OCC-E01-c151 | E01 | c143–c154 | S1, S6 | S1-SUBJ-0001-005, S6-KER-004 |
+| OCC-E01-c293 | E01 | c283–c315 | S2, S6, S7 | S2-AZU-002, S6-KER-006, S7-EIKO-008, S7-EIKO-009 |
+| OCC-E01-c353 | E01 | c347–c357 | S2, S5 | S2-AZU-003, S5-MAI-003 |
+| OCC-E02-c138 | E02 | c127–c143 | S3, S6 | S3-KYOKA-002, S6-KER-011 |
+| OCC-E02-c191 | E02 | c184–c229 | S2, S4, S6 | S2-AZU-007, S4-CHOKO-003, S4-CHOKO-006, S6-KER-012 |
+| OCC-E02-c373 | E02 | c373–c402 | S2, S5, S6 | S2-AZU-010, S5-MAI-006, S5-MAI-007, S6-KER-014 |
+| OCC-E02-c454 | E02 | c449–c461 | S2, S5, S6 | S2-RIN-003, S5-MAI-008, S6-KER-015 |
+| OCC-E02-c536 | E02 | c512–c537 | S2, S5 | S2-AZU-012, S2-AZU-013, S2-RIN-005, S5-MAI-012 |
+| OCC-E03-c007 | E03 | c1–c20 | S2, S6 | S2-AZU-014, S6-KER-016 |
+| OCC-E03-c181 | E03 | c178–c205 | S1, S2, S5 | S1-SUBJ-0001-012, S2-AZU-017, S5-MAI-013, S5-MAI-014 |
+| OCC-E03-c404 | E03 | c381–c416 | S3, S4, S6 | S3-KYOKA-008, S4-CHOKO-007, S6-KER-017 |
+| OCC-E04-c191 | E04 | c191–c248 | S5, S6 | S5-MAI-019, S6-KER-019 |
+| OCC-E04-c319 | E04 | c319–c321 | S4, S6 | S4-CHOKO-008, S6-KER-020 |
+| OCC-E05-c185 | E05 | c185–c213 | S3, S6 | S3-KYOKA-013, S6-KER-021, S6-KER-022 |
+| OCC-E05-c321 | E05 | c314–c326 | S3, S5 | S3-KYOKA-014, S5-MAI-033 |
+| OCC-E06-c794 | E06 | c790–c794 | S3, S4 | S3-KYOKA-027, S4-CHOKO-016, S4-TSUBAKI-001, S4-TSUBAKI-002 |
+| OCC-E07-c117 | E07 | c88–c132 | S3, S4 | S3-KYOKA-029, S4-CHOKO-020 |
+| OCC-E07-c090 | E07 | c90–c103 | S3, S4, S5 | S3-KYOKA-028, S4-CHOKO-019, S5-MAI-046 |
+| OCC-E07-c145 | E07 | c144–c177 | S3, S6 | S3-KYOKA-030, S6-KER-025, S6-KER-047 |
+| OCC-E07-c290 | E07 | c283–c318 | S1, S4, S6 | S1-SUBJ-0001-018, S1-SUBJ-0001-019, S4-CHOKO-023, S4-GRANDMOTHER-001, S4-GRANDMOTHER-002, S4-GRANDMOTHER-003, S4-GRANDMOTHER-004, S4-GRANDMOTHER-005, S4-MOTHER-003, S6-KER-026 |
+| OCC-E07-c319 | E07 | c319–c320 | S1, S4 | S1-SUBJ-0001-020, S4-YAYOI-001 |
+| OCC-E07-c332 | E07 | c329–c340 | S1, S4 | S1-SUBJ-0001-021, S4-CHOKO-024, S4-GRANDMOTHER-008, S4-YAYOI-004, S4-YAYOI-005, S4-YAYOI-006, S4-YAYOI-007 |
+| OCC-E07-c368 | E07 | c364–c371 | S1, S4, S6 | S1-SUBJ-0001-022, S4-CHOKO-027, S4-GRANDMOTHER-009, S4-YAYOI-008, S4-YAYOI-011, S6-KER-029 |
+| OCC-E07-c417 | E07 | c417–c425 | S1, S3, S6 | S1-SUBJ-0001-024, S3-KYOKA-033, S3-MOGUTAN-007, S6-KER-027 |
+| OCC-E08-c111 | E08 | c100–c153 | S1, S3 | S1-SUBJ-0001-026, S3-KYOKA-038 |
+| OCC-E08-c137 | E08 | c118–c138 | S3, S4 | S3-KYOKA-037, S4-CHOKO-031, S4-GRANDMOTHER-010, S4-GRANDMOTHER-011, S4-GRANDMOTHER-012, S4-MOTHER-008, S4-MOTHER-009 |
+| OCC-E08-c156 | E08 | c156–c184 | S2, S3, S5 | S2-AZU-033, S3-MOGUTAN-013, S3-MOGUTAN-014, S5-MAI-048 |
+| OCC-E08-c328 | E08 | c309–c355 | S1, S3, S4, S5 | S1-SUBJ-0001-028, S1-SUBJ-0001-029, S1-SUBJ-0001-053, S3-KYOKA-041, S4-CHOKO-035, S4-YAYOI-012, S5-MAI-049 |
+| OCC-E08-c461 | E08 | c454–c465 | S1, S3 | S1-SUBJ-0001-030, S3-KYOKA-044 |
+| OCC-E09-c178 | E09 | c137–c198 | S1, S7 | S1-SUBJ-0001-031, S7-EIKO-017 |
+| OCC-E09-c206 | E09 | c203–c226 | S1, S6, S7 | S1-SUBJ-0001-032, S6-KER-033, S7-EIKO-018, S7-EIKO-019 |
+| OCC-E09-c239 | E09 | c239–c256 | S1, S3, S7 | S1-SUBJ-0001-033, S3-KYOKA-048, S7-EIKO-020 |
+| OCC-E09-c296 | E09 | c294–c296 | S1, S7 | S1-SUBJ-0001-052, S7-EIKO-023 |
+| OCC-E09-c367 | E09 | c367–c378 | S2, S6 | S2-AZU-038, S6-KER-034 |
+| OCC-E10-c016 | E10 | c1–c25 | S5, S6 | S5-MAI-052, S6-KER-037 |
+| OCC-E10-c083 | E10 | c80–c108 | S6, S7 | S6-KER-038, S6-KER-047, S7-EIKO-029, S7-EIKO-030 |
+| OCC-E10-c199 | E10 | c177–c206 | S1, S7 | S1-SUBJ-0001-036, S1-SUBJ-0001-049, S7-EIKO-032 |
+| OCC-E10-c249 | E10 | c246–c256 | S2, S3 | S2-AZU-044, S3-KYOKA-049 |
+| OCC-E10-c289 | E10 | c275–c289 | S2, S4 | S2-AZU-045, S4-CHOKO-042 |
+| OCC-E10-c424 | E10 | c394–c424 | S1, S5 | S1-SUBJ-0001-037, S5-MAI-055 |
+| OCC-E11-c115 | E11 | c72–c120 | S6, S7 | S6-KER-039, S6-KER-047, S7-EIKO-035, S7-EIKO-036, S7-EIKO-037, S7-S0023-008, S7-S0023-009, S7-S0023-010, S7-S0023-012 |
+| OCC-E11-c184 | E11 | c184–c186 | S1, S6 | S1-SUBJ-0001-040, S6-TKY-005 |
+| OCC-E11-c281 | E11 | c277–c301 | S1, S2 | S1-SUBJ-0001-041, S2-AZU-050 |
+| OCC-E11-c302 | E11 | c288–c302 | S2, S6 | S2-AZU-051, S6-TKY-013 |
+| OCC-E11-c359 | E11 | c335–c385 | S2, S6, S7 | S2-AZU-052, S6-KER-041, S7-EIKO-040 |
+| OCC-E11-c352 | E11 | c350–c352 | S1, S4 | S1-SUBJ-0001-051, S4-CHOKO-049 |
+| OCC-E12-c037 | E12 | c37–c40 | S2, S6 | S2-AZU-053, S6-TKY-020 |
+| OCC-E12-c055 | E12 | c47–c57 | S1, S7 | S1-SUBJ-0001-042, S7-EIKO-043 |
+| OCC-E12-c190 | E12 | c168–c482 | S4, S6 | S4-CHOKO-051, S6-KER-044, S6-KER-046, S6-KER-047 |
+| OCC-E12-c251 | E12 | c211–c413 | S1, S5 | S1-SUBJ-0020-014, S5-MAI-059, S5-MAI-060, S5-YUA-022 |
+| OCC-E12-c346 | E12 | c339–c359 | S1, S3 | S1-SUBJ-0001-046, S3-KYOKA-057, S3-MOGUTAN-016 |
+
 
 ## 8. Reconciliation register
 
@@ -254,7 +340,7 @@ Tranche 3.
 
 **Strategy.** Per full subject: A (counterfactual decision, 7 full + 2 bounded subjects), B (ensemble discrimination across the five apprentices), C (two shared scenarios answered by six subjects), D (one longitudinal-state probe), E (two voice/register probes per full subject, one per bounded subject where speech evidence allows), F (eight known-outcome or masked probes per full subject; five for Rinko, Yua, Choko's mother and Eiko's mother), G (two abstention probes each), and at least six untargeted probes. Control arms: monograph-only, provisional-baseline (the 9 December portrait), revised model, and a no-artifact control for a sample. Outcome exposure is recorded per probe; because the run is retrospective and participants are one model family, most probes are `SOURCE_KNOWN_RETROSPECTIVE` with latent knowledge `CANNOT_BE_EXCLUDED`.
 
-**Probe set:** designer PD; custodian: the principal holds the sealed file in the local working plane unopened; sealed digest recorded at tranche 2 before revision; full set committed after the revised artifacts are frozen.
+**Probe set:** designer PD; custodian: the principal holds the sealed file in the local working plane, unopened. Sealed `2026-12-10T01:39:11Z` as `MAEBASHI_MACRP_R_2026-12-A_PROBES.json`: SHA-256 `a82e0738399a8e0a63fc05f41f2755973e2a3525d9488736cd57d899e7c4cfad`, 255,850 bytes, 165 probes (A 9, B 5, C 2 with six answers each, D 1, E 26, F 76, G 38, untargeted 8), recorded in this tranche before any revision. The principal recomputed the digest from the file bytes without opening it. The full set is committed after the revised artifacts are frozen. Probe exposure: `SEALED_FROM_REVISERS`.
 
 ## 11. Baseline comparison
 
@@ -272,8 +358,8 @@ Pending.
 
 | Stage | Stage state | Commit | Audit (head and result) | Verified by | Next authorized action |
 |---|---|---|---|---|---|
-| 1 Configuration and baseline | IN_PROGRESS | this tranche | pending | — | Freeze and publish findings |
-| 2 Independent findings frozen | PLANNED | | | | |
+| 1 Configuration and baseline | COMPLETED | `4092a49db62fa369545e697be4c82841ce24868f` | `4092a49d` passed | GitHub `Repository integration audit` | Freeze and publish findings |
+| 2 Independent findings frozen | COMPLETED | this tranche | pending | — | Reconcile and draft |
 | 3 Drafts | PLANNED | | | | |
 | 4 Submission for acceptance audit | PLANNED | | | | |
 

@@ -54,7 +54,7 @@ macrp_run:
   - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md
   - V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md
   - V2 Analysis/06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md
-  next_authorized_action: freeze and publish independent findings (tranche 2); drafts follow; all outputs stay provisional until the independent Codex acceptance audit; writers touching a held artifact coordinate through the run record
+  next_authorized_action: independent findings are frozen and published (tranche 2); reconcile and draft revised portraits, models and studies (tranche 3); all outputs stay provisional until the independent Codex acceptance audit; writers touching a held artifact coordinate through the run record
 ---
 
 # Maebashi Witches — current state and corpus map
