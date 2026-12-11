@@ -3,11 +3,11 @@ series: GKM
 artifact_type: evidence_matrix
 scope: CHARACTER_04_ARIMURA_MAO
 generation: V2
-status: draft_noncurrent
+status: active_provisional
 source_boundary: GAKUMAS V2 Source Lock 1.0 Mao-owned textual corpus; AV pending
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 document_id: GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX
 project: Gakuen Idolmaster V2 Full-Corpus Synthesis
 phase: 3
@@ -28,7 +28,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARI
 
 # ARIMURA MAO — EVIDENCE AND FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="mao-school-film-and-fever"></a>
 
@@ -37,7 +37,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARI
 
 The direct taste witness for MAO-C03 is Mao speaking to her Producer in D-MAO. The first-year order in 3-0051 and the separate break in 2-0027 each establish a local choice. Rinami’s reply to the order and her stated reason for wanting to swap are her own. Mao leaves her reason for accepting the swap private, and the exchange of lines gives no visible handoff. [Support 3-0051 part 02, M014–020, L137–195](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-3-0051_02.txt#L137-L195) · [Support 2-0027 part 01, M011–020, L95–153](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_csprt-2-0027_01.txt#L95-L153)
 
-Q530 supports practical aid and a cultivated public role together. Rinami’s narration about milk and sugar is distinct from Mao’s self-report. Q571 separates an explicit apology, spoken thanks and a final nonlexical response. A concealed preference, the cause of a cough and exact private affect remain open. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+Q530 supports practical aid and a cultivated public role together. Rinami’s narration about milk and sugar is distinct from Mao’s self-report. Q571 separates an explicit apology, spoken thanks and a final nonlexical response. A concealed preference, the cause of a cough and exact private affect remain open. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md).
 
 ## Tests of public steadiness and dependence · December 7
 
@@ -125,7 +125,7 @@ Continuity warning: `P1[MAO]`, `P2[MAO]`, `P3-C[MAO]`, `D-MAO`, `C-MAO`, `PE-MAO
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_04_ARIMURA_MAO.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
+These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_04_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
 
 | Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
 | --- | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_04_ARIM
 
 ## Source-to-analysis audit claim revisions — 2026-11-15
 
-These dispositions apply findings of the source-to-analysis audit of 2026-11-15 (`GKM-SAA-nnn`) and residual historical-audit findings (`HSCA-nnn`). The rows of §1–§3 above keep the earlier formulations; where a claim's wording changes, the revised wording is given here. The [parent core](GKM_CORE_04_ARIMURA_MAO.md) v2.1 gives the observations and interpretations in the sections named. `L` is a physical line of the raw A1 script under `transcripts_raw/`; D-MAO chapters are cited as "Dear nnn". A1 was re-read for every locator below.
+These dispositions apply findings of the source-to-analysis audit of 2026-11-15 (`GKM-SAA-nnn`) and residual historical-audit findings (`HSCA-nnn`). The rows of §1–§3 above keep the earlier formulations; where a claim's wording changes, the revised wording is given here. The [parent core](GKM_CORE_04_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md) v2.1 gives the observations and interpretations in the sections named. `L` is a physical line of the raw A1 script under `transcripts_raw/`; D-MAO chapters are cited as "Dear nnn". A1 was re-read for every locator below.
 
 | Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
 | --- | --- | --- | --- | --- |

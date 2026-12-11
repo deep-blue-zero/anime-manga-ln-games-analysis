@@ -64,13 +64,15 @@ Reviewed analysis subjects in the `86-eighty-six` namespace of the [Character An
 - Series: `86-eighty-six`
 - Continuity: `86-eighty-six-original-light-novels`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `ernst-zimmerman-reviewed-corpus`: LIGHT_NOVEL VOLUME: Canonical character reference profile over the locked original-Japanese Volumes 1-14, with Alter.1 used where the profile admits it and Alter.2 excluded from mainline characterization.; continuity `86-eighty-six-original-light-novels`
+  - `pactrih-v13-ethical-assessment`: LIGHT_NOVEL VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of Ernst Zimmerman, original-Japanese LN V01–V14 at the V14 boundary (Alter.1 only where the V2 profile admits it). It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `86-eighty-six-original-light-novels`
 - Reviewed current evidence:
   - [`86-ernst-zimmermann-character-reference-profile` — 86 ERNST ZIMMERMANN CHARACTER REFERENCE PROFILE](../../series/86-eighty-six/V2%20Analysis/04%20Evidence%20and%20Indexes/Character%20Modeling%20Reference/86_ERNST_ZIMMERMANN_CHARACTER_REFERENCE_PROFILE.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Ernst Zimmerman (LN through V14)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_CARE_AND_AGENCY.md#1-ernst-zimmerman-ln-through-v14) — **active provisional authority**
 
 <a id="erwin-marcel"></a>
 

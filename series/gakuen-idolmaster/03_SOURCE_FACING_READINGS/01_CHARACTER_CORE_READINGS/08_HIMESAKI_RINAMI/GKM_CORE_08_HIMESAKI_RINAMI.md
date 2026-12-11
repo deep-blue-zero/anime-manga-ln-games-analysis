@@ -4,14 +4,14 @@ artifact_type: deep_reading
 scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
-status: canonical
+status: superseded
 source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion. Current textual scope additionally includes the bounded, independently reviewed Source Lock 1.3 revision 93 additions analyzed on 2026-12-05 and integrated on 2026-12-06; the preceding revision 88 recorded scopes and OPEN Gate E remain unchanged."
 historical_source_boundary: GAKUMAS V2 Source Lock 1.0 — Rinami complete character bundle (210 source objects / 6,057 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 individual_gate_e: OPEN
 source_revision: 88
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[RINAMI]

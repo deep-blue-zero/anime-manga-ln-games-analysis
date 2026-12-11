@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_SHIUN_SUMIKA_PHASE3_CORE
 character: Shiun Sumika / 紫雲清夏
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Sumika complete character bundle (204 source objects / 5,682 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/09_SHIUN_SUMIKA/GKM_CORE_09_SHIUN_SUMIKA_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 continuity_tracks:
 - P1[SUMIKA]

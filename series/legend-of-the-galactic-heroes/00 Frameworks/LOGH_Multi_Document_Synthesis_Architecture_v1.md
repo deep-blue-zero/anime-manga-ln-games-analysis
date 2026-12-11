@@ -4,10 +4,11 @@ subtitle: Document map, primary-home rules, production order, and delivery stand
 version: '1.0'
 date: '2026-08-10'
 source_status_label: Paired architecture for LOGH_Full_Series_Analytical_Method_v1.md
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by:
+  - series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md
+do_not_use_as_current_authority: true
 primary_corpus: 田中芳樹『銀河英雄伝説』本伝1–10・外伝1–5
 ---
 

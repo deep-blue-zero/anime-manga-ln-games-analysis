@@ -4,12 +4,12 @@ series: GKM
 artifact_type: audiovisual_document
 scope: CHARACTER_SHINOSAWA_HIRO
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Source Lock 1.2 revision 88 with separately registered Japanese playback editions and supplementary め printed TEXT"
 source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: b68f7186de6bf0dd523d032a7075352fb6c63877
-do_not_use_as_current_authority: true
-supersedes: []
+do_not_use_as_current_authority: false
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md]
 superseded_by: []
 last_updated: "2026-12-03"
 macrp_draft: GKM-OL-20261209
@@ -18,9 +18,9 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE
 
 # Shinosawa Hiro · source and scope
 
-> **Working successor · December 9.** The [Phase-10 predecessor](19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-[Complete portrait](19_SHINOSAWA_HIRO.md) · [Guarded dialogue and musical controls](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording and source index](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
+[Complete portrait](19_SHINOSAWA_HIRO_ORDINARY_LIFE_DRAFT.md) · [Guarded dialogue and musical controls](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Recording and source index](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_RECORDING_INDEX_20261203.json)
 
 The source lock is 1.2, Japanese resource revision 88. Use the exact Git objects and physical lines. An authored voice line, a rendered sample, a timed mixed audio excerpt and a character’s account of a performance establish different facts. The declarative, player-facing and quoted voices retain their original audience and story function.
 
