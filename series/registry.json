@@ -235,6 +235,22 @@
       "catalog_note": "Japanese アオのハコ main manga project with separate Interlude and Prologue prose supplement witnesses; medium-specific narration and cross-source continuity remain explicitly distinguished."
     },
     {
+      "series_id": "bocchi-the-rock",
+      "stable_slug": "bocchi-the-rock",
+      "canonical_title": "Bocchi the Rock! / ぼっち・ざ・ろっく！",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/bocchi-the-rock/",
+      "canonical_entrypoint": "series/bocchi-the-rock/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOCCHI_THE_ROCK_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for ぼっち・ざ・ろっく！ and its spin-off 廣井きくりの深酒日記, analyzing character development, directed band relationships, short-form comic strip form and depicted music as page/text evidence without importing the anime adaptation or assuming a supplied audio performance."
+    },
+    {
       "series_id": "boku-no-kanojo-wa-dekkawaii",
       "stable_slug": "boku-no-kanojo-wa-dekkawaii",
       "canonical_title": "Boku no Kanojo wa Dekkawaii",
@@ -296,6 +312,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "confessions-manga",
+      "stable_slug": "confessions-manga",
+      "canonical_title": "Confessions (manga) / 告白",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/confessions-manga/",
+      "canonical_entrypoint": "series/confessions-manga/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_CONFESSIONS_MANGA_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese standalone manga adaptation of 告白, analyzing confessional narration and testimony, story-time events reconstructed from competing accounts, character knowledge and responsibility, directed relationships and page rendering of narrated accounts, without importing the source novel or the film adaptation."
+    },
+    {
       "series_id": "cornered-mouse",
       "stable_slug": "cornered-mouse",
       "canonical_title": "The Cornered Mouse Dreams of Cheese / 窮鼠はチーズの夢を見る",
@@ -326,6 +358,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Single Japanese animated feature: narrative, character and directed relationships, cinematic form and musical dramaturgy, with independent continuous-AV reading and bundle-mediated reconciliation."
+    },
+    {
+      "series_id": "daijoubu-no-uta",
+      "stable_slug": "daijoubu-no-uta",
+      "canonical_title": "Daijoubu no Uta / 大丈夫の唄",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/daijoubu-no-uta/",
+      "canonical_entrypoint": "series/daijoubu-no-uta/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_DAIJOUBU_NO_UTA_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 大丈夫の唄 (creator metadata 日下直子, publisher metadata マンガボックス), analyzing character development, directed relationships, Japanese expression and edition-specific page form, with the release format, colour and the title's reading and sense treated as questions for the pages rather than assumptions."
     },
     {
       "series_id": "delicious-in-dungeon",
@@ -390,6 +438,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese manga project for Dr.STONE, with numbered main volumes and the separately scoped 科学王国事典 official fanbook; fictional explanation, depicted capability and external reference remain distinct evidence classes."
+    },
+    {
+      "series_id": "even-if-you-dont-do-it",
+      "stable_slug": "even-if-you-dont-do-it",
+      "canonical_title": "Even If You Don't Do It / あなたがしてくれなくても",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/even-if-you-dont-do-it/",
+      "canonical_entrypoint": "series/even-if-you-dont-do-it/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_EVEN_IF_YOU_DONT_DO_IT_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for あなたがしてくれなくても, with its numbered Another Story volume held as a separately gated lane, analyzing character development, marriage and directed relationships, knowledge and concealment, intimacy and consent as depicted, Japanese address and register, and viewpoint, monologue and page form as edition evidence without importing the live-action television adaptation."
     },
     {
       "series_id": "fx-fighter-kurumi-chan",
@@ -576,6 +640,22 @@
       "catalog_note": "Independent versioned Honkai: Star Rail game project with source-, state-, language- and continuity-bounded analytical responsibilities; distinct from the HoYoverse source-library umbrella."
     },
     {
+      "series_id": "idol-x-idol-story",
+      "stable_slug": "idol-x-idol-story",
+      "canonical_title": "IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/idol-x-idol-story/",
+      "canonical_entrypoint": "series/idol-x-idol-story/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_IDOL_X_IDOL_STORY_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ analyzing character development, directed relationships within and around idol work, stage persona and offstage conduct, Japanese register, short-form comic form, and depicted performance and idol work as page/text evidence without importing adaptations, recordings or other idol franchises."
+    },
+    {
       "series_id": "idoly-pride",
       "stable_slug": "idoly-pride",
       "canonical_title": "IDOLY PRIDE",
@@ -604,6 +684,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese detective novels by Kyōichi Narukami, with source-grounded analysis of investigations, mystery disclosure, character and relationship development, and literary form."
+    },
+    {
+      "series_id": "kamikakushi-no-eden",
+      "stable_slug": "kamikakushi-no-eden",
+      "canonical_title": "Kamikakushi no Eden / 神隠しの楽園",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/kamikakushi-no-eden/",
+      "canonical_entrypoint": "series/kamikakushi-no-eden/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_KAMIKAKUSHI_NO_EDEN_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 神隠しの楽園 analyzing character development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, Japanese register and page form as edition evidence, without treating folklore, genre expectation or outside summaries as source evidence."
     },
     {
       "series_id": "kimishinu",
@@ -773,6 +869,22 @@
       "catalog_note": "Owner-approved Japanese manga-primary foundation; seven ledgers and one frozen reading per closed volume. EVOLVING architecture, OPEN project gate. Owner-authorized continuous run V02–V15 completed 2026-10-13 at the publication ceiling fixed 2026-10-12 (V15 / Score 61); Official Fanbooks 01 and 02 audited; provisional syntheses at that boundary; series ONGOING; adaptation unadmitted. The entrypoint owns current state."
     },
     {
+      "series_id": "misumisou",
+      "stable_slug": "misumisou",
+      "canonical_title": "Misumisou / ミスミソウ",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/misumisou/",
+      "canonical_entrypoint": "series/misumisou/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MISUMISOU_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for the complete edition (完全版) of ミスミソウ analyzing character decisions and development, directed relationships, knowledge, and, where the pages depict them, acts of harm, their causes and consequences and the responses of peers, families and institutions, with Japanese register and page form as edition evidence, under minimal non-graphic content-handling rules for harm involving minors and without treating earlier editions, adaptations, outside summaries or real cases as source evidence."
+    },
+    {
       "series_id": "monogatari-series",
       "stable_slug": "monogatari-series",
       "canonical_title": "Monogatari Series",
@@ -929,6 +1041,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "otaku-doryo-to-giso-kekkon",
+      "stable_slug": "otaku-doryo-to-giso-kekkon",
+      "canonical_title": "Otaku Doryo to Giso Kekkon shita Kekka, Mainichi ga Metcha Tanoshii n da kedo! / オタク同僚と偽装結婚した結果、毎日がメッチャ楽しいんだけど！",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/otaku-doryo-to-giso-kekkon/",
+      "canonical_entrypoint": "series/otaku-doryo-to-giso-kekkon/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_OTAKU_DORYO_TO_GISO_KEKKON_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for オタク同僚と偽装結婚した結果、毎日がメッチャ楽しいんだけど！, analyzing character development, directed relationships, the terms, public performance and disclosure of a pretended marriage, otaku hobby culture, workplace and household life, Japanese expression and page form from the supplied collected volumes, without importing the prose original or treating the title's premise as established."
+    },
+    {
       "series_id": "overlord",
       "stable_slug": "overlord",
       "canonical_title": "Overlord",
@@ -959,6 +1087,22 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Original Japanese manga analysis of character development, directional relationships, information and reputation, and manga form; architecture supports longitudinal synthesis and time-bounded character reconstruction. Primary and derived evidence remain in Drive."
+    },
+    {
+      "series_id": "playful-relationships",
+      "stable_slug": "playful-relationships",
+      "canonical_title": "Playful Relationships / あそびのかんけい",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/playful-relationships/",
+      "canonical_entrypoint": "series/playful-relationships/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_PLAYFUL_RELATIONSHIPS_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light novel project for あそびのかんけい, analyzing character development, directed relationships, narration, focalization and interiority, Japanese register and wordplay, and illustrations as bounded paratext, without importing adaptations, translations or the author's other works."
     },
     {
       "series_id": "project-sekai",
