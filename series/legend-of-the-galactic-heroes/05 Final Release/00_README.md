@@ -4,6 +4,7 @@ subtitle: Corpus guide, mature thesis, document map, source policy, and reuse in
 version: '1.0'
 date: '2026-08-11'
 source_status_label: Definitive second-pass synthesis complete
+governing_architecture: series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md
 status: canonical
 supersedes: []
 superseded_by: []
