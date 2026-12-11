@@ -305,11 +305,57 @@ Recorded assessments of subjects in the `shokugeki-no-soma` namespace of the [Ch
 
 - Registry file: [`characters/reconstruction_capabilities/shokugeki-no-soma/nakiri-azami@manga.jsonl`](../reconstruction_capabilities/shokugeki-no-soma/nakiri-azami@manga.jsonl)
 
+<a id="shokugeki-no-soma-nakiri-azami-manga-v2-ledgers-pactrih-20261211-01"></a>
+
+#### Assessment `shokugeki-no-soma-nakiri-azami-manga-v2-ledgers-pactrih-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shokugeki-no-soma:nakiri-azami`
+- Scope: continuity `shokugeki-no-soma-manga`
+- Source boundary: The five reviewed items curated on shokugeki-no-soma:nakiri-azami@manga at basis\_commit: the canonical V2 series/shokugeki-no-soma/04 Final Character Model/SHOKUGEKI\_AZAMI\_CHARACTER\_MONOGRAPH.md \(original-Japanese manga V01-V36 including Le dessert\), read in full; under 03 Longitudinal Ledgers/, the active\_provisional SHOKUGEKI\_CHARACTER\_STATE\_AND\_RECONSTRUCTION\_LEDGER.md, SHOKUGEKI\_RELATIONSHIP\_DYNAMICS\_LEDGER.md and SHOKUGEKI\_ENSEMBLE\_JAPANESE\_VOICE\_LEDGER.md, read at every Azami row, proposition and edge \(state rows V16-V24, V29-V31 and V36 with SH-V2-P119, P126, P137, P142, P178, P227, P236 and P271; the Azami edges with Erina, Hisako, the Elite Ten majority, Joichiro, Alice, Tsukasa, the judging panel and Asahi; voice entries SJV2-AZAMI-001 to 010\) and at the volume summaries that name him; and the active\_provisional studies/pactrih-ethical-topology/audits/ASSESSMENTS\_CARE\_AND\_AGENCY.md, cited at section 2 \(Azami Nakiri, Central era\) and read with its axis table, counterevidence, gaps and inspected-source record. The V16-V36 deep readings the monograph cites, the readiness and institution ledgers, the evidence matrix and the validation and fidelity audits are not curated on this subject and were not used. The monograph's validated\_model readiness label is an input, not a conclusion. Written manga only; no anime performance and no primary-source inspection by the evaluator.
+- Temporal boundary: Manga V16-V36 as curated, in the monograph's ordered states: the junior admiring Joichiro and the family fear around Joichiro's collapse and Mana's God Tongue despair are retrospective history \(V23, V30, V36\) and his knowledge at every later state; coercive father and Central director from the V16 accession through V24 \(burned letters V19, the Regiment stakes V23-V24\); interested head judge V29-V30, split at the V30 defeat; departure after Central V31; terminal kinship and interrupted solitary atonement V36 \(36-197 to 36-205\), then the undated Futur family table \(36-221 to 36-224\). Locators are archive-image ranges \(VV-NNN\), not printed pages.
+- Basis commit: `9c4cb2784776c339d475f5fbf2787993427cc69c`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `f6f1c09c592476d4dc041e24e9fca117420a397ea54287bd9f6d891e6e644402`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Illustrative written-Japanese or English lines only, never presented as quotation.
+  - `DIALOGUE` condition: Register follows a located function: courteous control and evaluation \(V16-V24\), rescue doctrine \(V23, V30\), interested judging \(V29-V30\), restrained recognition \(V31\) or causal retrospection with self-condemnation \(V36\).
+  - `DIALOGUE` condition: No invented catchphrases or a fixed first-person or address inventory; only located forms such as the V23 rescue phrase are reused.
+  - `DIALOGUE` condition: No post-series casual or domestic conversation, and no vocal or audiovisual delivery.
+  - `CROSS_SCENARIO` condition: Chronology is the Central directorship, V16 accession through the V30 defeat; the V31 departure and V36 interrupted atonement are separate located states, and the post-V36 family state is excluded.
+  - `CROSS_SCENARIO` condition: The situation tests his diagnosis-to-jurisdiction rule: a gifted cook's wandering, an autonomous society, an appeal from Erina, a low-prestige excellent dish or a threat to his office.
+  - `CROSS_SCENARIO` condition: The interlocutor is a sampled recipient \(Erina, Joichiro or Soma, Tsukasa, Elite Ten members, rebel students, ordinary diners\); an unsampled subordinate is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: He is rendered articulate and diagnostically accurate while choosing the coercive remedy; no sadism, no instant remorse and no invented cooking.
+  - `CROSS_SCENARIO` bounds: chronology Central directorship, V16 accession through the V30 defeat, with his retrospective history as knowledge.; interlocutor A sampled recipient: Erina as coerced daughter, Joichiro or Soma, Tsukasa, Elite Ten members, rebel students or ordinary diners.; settings Totsuki institutional, judging or family settings under his authority; A choice that tests whether recognized suffering licenses control; No post-series domestic or ordinary setting; No own culinary production
+  - `ETHICAL_DELIBERATION` condition: Central-era state only, V16-V30.
+  - `ETHICAL_DELIBERATION` condition: Output preserves the located pattern: real harm is recognized, sovereignty over the remedy is claimed, and refusal is met with stakes or exclusion.
+  - `ETHICAL_DELIBERATION` condition: No terminal-state moral reasoning, apology or restitution is supplied, and V31 or V36 change is not pasted onto the Central state.
+  - `PROFESSIONAL_CONTEXT` condition: Institutional strategy, curriculum and assessment control, bargaining and interested judging as Central director, V16-V30.
+  - `PROFESSIONAL_CONTEXT` condition: His evaluative expertise is genuine, but he is never shown cooking, and no clinical, parenting or administrative competence beyond the located acts transfers.
+  - `PROFESSIONAL_CONTEXT` condition: Procedural success is not rendered as legitimacy.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` B; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` B; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `acknowledgment-not-apology` (evidence-backed limitation): The V31 acknowledgment and the V36 motive disclosure and admission of recklessness are not apology, restitution, public accountability or safeguards; Erina's interruption opens repair rather than completing it.
+  - `ethics-vector-central-era-provisional` (evidence-backed limitation): The PACTRIH vector is provisional, rates only the Central era through V30 with medium confidence for normative constraint and exact integers, and was built partly from the monograph, so it is not independent corroboration.
+  - `mana-relation-thin` (evidence-backed limitation): His relation with Mana is evidenced as her illness and the God Tongue crisis that shaped his doctrine; adult partnership conduct is not modeled.
+  - `no-exact-lexical-inventory` (evidence-backed limitation): No exact first-person or address inventory is supplied; register is constrained by function, with few quoted forms, and invented catchphrases are prohibited.
+  - `own-cooking-absent` (evidence-backed limitation): Azami's own culinary production is never shown; judging, doctrine and taste hierarchy supply no repertoire or demonstrated cooking skill.
+  - `terminal-ordinary-state-unresolved` (evidence-backed limitation): After family inclusion his response to routine help, mild criticism or a refusal is U; one interrupted departure does not establish a practice of asking, listening and revising plans.
+  - `uncited-analysis` (evidence gap): Grades rest on the curated subset. Uncited at basis: the V16-V19, V23, V24, V29-V31 and V36 deep readings and the full-series validation audit \(authority metadata incomplete\), the reconstruction readiness ledger and the institution power and legitimacy ledger \(discovery deferred both in \#893\), and the evidence matrix and reconstruction-fidelity audit \(declined by discovery as an index and an audit record\).
+- Evidence at basis commit:
+  - [`shokugeki-no-soma:nakiri-azami@manga#pactrih-v13-ethical-assessment`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/studies/pactrih-ethical-topology/audits/ASSESSMENTS_CARE_AND_AGENCY.md#2-azami-nakiri-central-era)
+  - [`shokugeki-no-soma:nakiri-azami@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/series/shokugeki-no-soma/04%20Final%20Character%20Model/SHOKUGEKI_AZAMI_CHARACTER_MONOGRAPH.md)
+  - [`shokugeki-no-soma:nakiri-azami@manga#shokugeki-character-state-and-reconstruction-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/series/shokugeki-no-soma/03%20Longitudinal%20Ledgers/SHOKUGEKI_CHARACTER_STATE_AND_RECONSTRUCTION_LEDGER.md)
+  - [`shokugeki-no-soma:nakiri-azami@manga#shokugeki-ensemble-japanese-voice-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/series/shokugeki-no-soma/03%20Longitudinal%20Ledgers/SHOKUGEKI_ENSEMBLE_JAPANESE_VOICE_LEDGER.md)
+  - [`shokugeki-no-soma:nakiri-azami@manga#shokugeki-relationship-dynamics-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/series/shokugeki-no-soma/03%20Longitudinal%20Ledgers/SHOKUGEKI_RELATIONSHIP_DYNAMICS_LEDGER.md)
+- Supersedes: `shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01`
+
 <a id="shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01"></a>
 
 #### Assessment `shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01`
 
-- Recorded status: `STALE` — historical record; not current readiness
+- Recorded status: `SUPERSEDED` — historical record; replaced by a successor assessment
 - Entity: `shokugeki-no-soma:nakiri-azami`
 - Scope: continuity `shokugeki-no-soma-manga`
 - Source boundary: Only shokugeki-no-soma:nakiri-azami@manga\#reviewed-dedicated-analysis, the canonical V2 character monograph SHOKUGEKI\_AZAMI\_CHARACTER\_MONOGRAPH.md at basis\_commit, read in full as reviewed repository analysis of the original Japanese manga V01-V36 including Le dessert. Its linked deep readings \(D16-D36\), state, voice, relationship and readiness ledgers, evidence matrix and validation audits are not curated on this subject and were not used as evidence. The monograph's readiness label validated\_model, its authority\_state and the project's router labels are inputs, not conclusions. No anime adaptation or other character's model is included, and the evaluator performed no primary-source inspection.
@@ -348,6 +394,7 @@ Recorded assessments of subjects in the `shokugeki-no-soma` namespace of the [Ch
   - `voice-forms-unsupplied` (evidence gap): Exact first-person and address forms for Azami are not supplied by the cited evidence.
 - Evidence at basis commit:
   - [`shokugeki-no-soma:nakiri-azami@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/shokugeki-no-soma/04%20Final%20Character%20Model/SHOKUGEKI_AZAMI_CHARACTER_MONOGRAPH.md)
+- Superseded by: `shokugeki-no-soma-nakiri-azami-manga-v2-ledgers-pactrih-20261211-01`
 - Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_CARE\_AND\_AGENCY.md\) to the discovery row of shokugeki-no-soma:nakiri-azami@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `shokugeki-no-soma:nakiri-erina@manga`

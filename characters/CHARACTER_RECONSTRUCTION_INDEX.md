@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 330; `STALE` 22; `SUPERSEDED` 49
+- Recorded totals: `CANDIDATE` 332; `STALE` 21; `SUPERSEDED` 50
 
 ## Namespaces
 
@@ -38,7 +38,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 59 | 59 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 60 | 60 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 2 | 3 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -57,7 +57,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
 | [`shiboyugi`](reconstruction_index/shiboyugi.md) | 10 | 10 |
 | [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
-| [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 17 |
+| [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 18 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
 | [`solo-leveling`](reconstruction_index/solo-leveling.md) | 3 | 4 |
@@ -193,6 +193,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:rouzeri@original-light-novel` | [`konosuba-rouzeri-original-light-novel-expanded-model-20261202-02`](reconstruction_index/konosuba.md#konosuba-rouzeri-original-light-novel-expanded-model-20261202-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:satou-kazuma@original-light-novel` | [`konosuba-satou-kazuma-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-satou-kazuma-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:sena@original-light-novel` | [`konosuba-sena-original-light-novel-monograph-20261201-02`](reconstruction_index/konosuba.md#konosuba-sena-original-light-novel-monograph-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `konosuba:siegwald@original-light-novel` | [`konosuba-siegwald-original-light-novel-monograph-20261211-01`](reconstruction_index/konosuba.md#konosuba-siegwald-original-light-novel-monograph-20261211-01) | `CANDIDATE` | `E` | `9c4cb2784776c339d475f5fbf2787993427cc69c` |
 | `konosuba:stella@original-light-novel` | [`konosuba-stella-original-light-novel-monograph-20261211-01`](reconstruction_index/konosuba.md#konosuba-stella-original-light-novel-monograph-20261211-01) | `CANDIDATE` | `E` | `423f968311a2c8bd1a641f413220ade6ba6b6843` |
 | `konosuba:sylvia@original-light-novel` | [`konosuba-sylvia-original-light-novel-current-monograph-20261202-01`](reconstruction_index/konosuba.md#konosuba-sylvia-original-light-novel-current-monograph-20261202-01) | `CANDIDATE` | `D` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:taylor@original-light-novel` | [`konosuba-taylor-original-light-novel-monograph-20261130-02`](reconstruction_index/konosuba.md#konosuba-taylor-original-light-novel-monograph-20261130-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
@@ -378,7 +379,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `shokugeki-no-soma:kobayashi-rindo@manga` | [`shokugeki-no-soma-kobayashi-rindo-manga-v2-model-20261119-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-kobayashi-rindo-manga-v2-model-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `shokugeki-no-soma:kurokiba-ryo@manga` | [`shokugeki-no-soma-kurokiba-ryo-manga-bounded-model-20261115-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-kurokiba-ryo-manga-bounded-model-20261115-01) | `CANDIDATE` | `C` | `d0019f2f149d57a9f817238a899dff9248a2ca9f` |
 | `shokugeki-no-soma:nakiri-alice@manga` | [`shokugeki-no-soma-nakiri-alice-manga-v2-model-20261119-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-alice-manga-v2-model-20261119-01) | `CANDIDATE` | `B` | `75f290763feaa7bfef41770ed3991e4245358905` |
-| `shokugeki-no-soma:nakiri-azami@manga` | [`shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01) | `STALE` | `B` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
+| `shokugeki-no-soma:nakiri-azami@manga` | [`shokugeki-no-soma-nakiri-azami-manga-v2-ledgers-pactrih-20261211-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-azami-manga-v2-ledgers-pactrih-20261211-01) | `CANDIDATE` | `B` | `9c4cb2784776c339d475f5fbf2787993427cc69c` |
+| `shokugeki-no-soma:nakiri-azami@manga` | [`shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01) | `SUPERSEDED` | `B` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `shokugeki-no-soma:nakiri-erina@manga` | [`shokugeki-no-soma-nakiri-erina-manga-v2-monograph-20261114-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-erina-manga-v2-monograph-20261114-01) | `CANDIDATE` | `B` | `f4b3164218ddeacb5b94fbe9678d315beed44972` |
 | `shokugeki-no-soma:nakiri-mana@manga` | [`shokugeki-no-soma-nakiri-mana-manga-v2-model-20261121-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-mana-manga-v2-model-20261121-01) | `CANDIDATE` | `C` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `shokugeki-no-soma:nakiri-senzaemon@manga` | [`shokugeki-no-soma-nakiri-senzaemon-manga-v2-model-20261121-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-nakiri-senzaemon-manga-v2-model-20261121-01) | `CANDIDATE` | `C` | `ceaf6e27f4ab956a72e9f59ffcfc9085b2b0aa9a` |

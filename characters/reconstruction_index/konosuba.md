@@ -2086,6 +2086,36 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:sena@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_SENA_QUALIFIED_CURRENT_MONOGRAPH_01.md)
 
+### Subject `konosuba:siegwald@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/siegwald@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/siegwald@original-light-novel.jsonl)
+
+<a id="konosuba-siegwald-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-siegwald-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:siegwald`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:siegwald@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_SIEGWALD\_CHARACTER\_MONOGRAPH.md, read in full, a bounded synthesis of the Japanese YORI-02 U018 paragraph and ruby projection \(331 paragraph slots\), with no fresh image inspection. The uncited 09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md is an authority adoption record that states it supplies no new primary reading; it was not used.
+- Temporal boundary: YORI-02 U018 only, in the monograph's phases: weakness under Aqua's healing \(P144-157\), guild-counter cries and the abandoned sale \(P187-209\), household recovery, attempted training, garment play and play with Chomusuke \(P235-258\), toileting incidents and garment bedding \(P261-285\), and the farewell and return to the mother \(P292-318\). Nothing after P318; final residence and later growth are unknown.
+- Basis commit: `9c4cb2784776c339d475f5fbf2787993427cc69c`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b1bdb64e7ae49f752aee3f916dfa334fda5d9f75a830022d77df713f85db7f8a`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-02 U018, from the weak cub's healing to the return to the mother \(P144-318\); nothing later.; interlocutor Aqua as caretaker, with Kazuma, Megumin, Darkness and Chomusuke in the household; the refusal applies to any counterpart.; settings The guild and the party's household during U018 only; No future military use, growth, marriage or residence; No identification with Wolfgang Crow or Wolbach
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `after-u018-unknown` (evidence-backed limitation): Where the cub lives after P318, how the journey ends and whether any training or toileting plan succeeds are not shown.
+  - `comprehension-untested` (evidence-backed limitation): No comprehension test occurs, so non-compliance with commands and the farewell instruction cannot be read as deliberate refusal.
+  - `generic-juvenile-rival` (evidence-backed limitation): Ordinary juvenile behavior, familiar smell, warmth, energy recovery, comfort seeking and chase reinforcement remain unseparated rivals for the garment attachment and play.
+  - `human-projections-attributed` (evidence-backed limitation): Military usefulness, future strength, loneliness readings and the proposed marriage belong to Aqua, Kazuma and Megumin and are not the cub's traits.
+  - `no-human-speech` (evidence-backed limitation): Meows and physical actions are its only expressive means; no generative voice, accent or acoustic performance is supported.
+  - `recovery-cause-open` (evidence-backed limitation): Aqua's divine-energy account is challenged by Kazuma, and the recovery does not isolate one cause.
+- Evidence at basis commit:
+  - [`konosuba:siegwald@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_SIEGWALD_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:stella@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/stella@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/stella@original-light-novel.jsonl)
