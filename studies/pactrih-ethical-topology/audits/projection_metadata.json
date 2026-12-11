@@ -1,0 +1,1281 @@
+{
+  "schema": "pactrih/projection/v1",
+  "generator_version": 1,
+  "dataset_version": "v13",
+  "atlas_version": "v4",
+  "subjects": 117,
+  "pca": {
+    "method": "sample covariance eigendecomposition; deterministic maximum-pivot Jacobi",
+    "axes": [
+      "P",
+      "A",
+      "C",
+      "T",
+      "R",
+      "I",
+      "H"
+    ],
+    "centered": true,
+    "scaled": false,
+    "axes_inverted": false,
+    "means": [
+      6.358974358974,
+      5.008547008547,
+      7.153846153846,
+      6.589743589744,
+      6.264957264957,
+      5.17094017094,
+      5.940170940171
+    ],
+    "eigenvalues": [
+      35.175197058769,
+      15.753237180475,
+      2.817924569123,
+      1.989989074293,
+      0.873496123413,
+      0.466389430678,
+      0.366884747746
+    ],
+    "components": [
+      [
+        0.455799142942,
+        0.520208637932,
+        0.105676543448,
+        -0.010567894354,
+        0.340329446374,
+        -0.46688191056,
+        -0.420176214952
+      ],
+      [
+        0.099311812174,
+        -0.001220464029,
+        0.525009797074,
+        0.732874407259,
+        0.245670076639,
+        0.076910068644,
+        0.333356483928
+      ]
+    ],
+    "explained_variance_ratios": [
+      0.612348322488,
+      0.274240634533,
+      0.049055912321,
+      0.03464277597,
+      0.015206279725,
+      0.008119152397,
+      0.006386922565
+    ],
+    "sign_convention": "largest absolute loading positive; axis-order tie break",
+    "coordinate_decimal_places": 6,
+    "metadata_decimal_places": 12,
+    "convergence_absolute_off_diagonal": 1e-14
+  },
+  "ward": {
+    "distance": "Euclidean, raw equally weighted unstandardized seven axes",
+    "objective": "minimum increase in within-cluster sum of squared errors",
+    "cost_arithmetic": "exact fractions of integer sums and member counts",
+    "merge_ties": "lexicographic sorted Unicode subject tuples",
+    "cut_rule": "stop at exactly k active clusters; k = 8, 10, 12",
+    "label_rule": "maximum total overlap with v3 IDs; lexicographically smallest assignment on ties",
+    "palette": "unchanged v3 clusterColors indexed by aligned cluster ID",
+    "alignment": {
+      "8": {
+        "reference_matches": 80,
+        "reference_subjects": 100,
+        "group_to_legacy_label": [
+          6,
+          2,
+          1,
+          8,
+          3,
+          7,
+          5,
+          4
+        ],
+        "changed_reference_subjects": [
+          "Bang / Silver Fang",
+          "Kureha Claret",
+          "Tanya Degurechaff",
+          "Garou",
+          "Ayanokōji Kiyotaka",
+          "Kōenji Rokusuke",
+          "Umaru Doma",
+          "Maomao",
+          "Kaori Miyazono",
+          "Gendo Ikari (NGE/EoE)",
+          "kana (IDOLY PRIDE)",
+          "Adrian Rubinsky",
+          "Psykos",
+          "Schugel",
+          "Dean (To Be Hero X)",
+          "Daiba Nana (loop-era)",
+          "Black Legion / Long War (Chaos Space Marines)",
+          "Necron Dynasties — generalized",
+          "Yan Mo",
+          "Shinichi Okazaki"
+        ]
+      },
+      "10": {
+        "reference_matches": 80,
+        "reference_subjects": 100,
+        "group_to_legacy_label": [
+          6,
+          2,
+          5,
+          1,
+          10,
+          3,
+          8,
+          7,
+          9,
+          4
+        ],
+        "changed_reference_subjects": [
+          "Bang / Silver Fang",
+          "Kureha Claret",
+          "Queen (To Be Hero X)",
+          "Reinhard von Lohengramm",
+          "Tanya Degurechaff",
+          "Garou",
+          "Renegade Shepard",
+          "Ayanokōji Kiyotaka",
+          "Kōenji Rokusuke",
+          "Yani Neko (Yani Neko)",
+          "Umaru Doma",
+          "Maomao",
+          "Kaori Miyazono",
+          "kana (IDOLY PRIDE)",
+          "Job Trunicht",
+          "Dean (To Be Hero X)",
+          "Daiba Nana (loop-era)",
+          "Shinichi Okazaki",
+          "Abraham Lincoln",
+          "Lyndon B. Johnson"
+        ]
+      },
+      "12": {
+        "reference_matches": 91,
+        "reference_subjects": 100,
+        "group_to_legacy_label": [
+          6,
+          2,
+          3,
+          1,
+          12,
+          8,
+          11,
+          5,
+          9,
+          7,
+          4,
+          10
+        ],
+        "changed_reference_subjects": [
+          "Bang / Silver Fang",
+          "Kureha Claret",
+          "Tanya Degurechaff",
+          "Garou",
+          "Ghostblade",
+          "Kushida Kikyō",
+          "Reira Serizawa",
+          "Abraham Lincoln",
+          "Lyndon B. Johnson"
+        ]
+      }
+    },
+    "merges_through_k8": [
+      {
+        "left": 94,
+        "right": 38,
+        "node": 117,
+        "size": 2,
+        "sse_increment": [
+          1,
+          2
+        ]
+      },
+      {
+        "left": 40,
+        "right": 107,
+        "node": 118,
+        "size": 2,
+        "sse_increment": [
+          1,
+          2
+        ]
+      },
+      {
+        "left": 55,
+        "right": 53,
+        "node": 119,
+        "size": 2,
+        "sse_increment": [
+          1,
+          2
+        ]
+      },
+      {
+        "left": 117,
+        "right": 39,
+        "node": 120,
+        "size": 3,
+        "sse_increment": [
+          5,
+          6
+        ]
+      },
+      {
+        "left": 7,
+        "right": 1,
+        "node": 121,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 2,
+        "right": 6,
+        "node": 122,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 101,
+        "right": 17,
+        "node": 123,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 100,
+        "right": 105,
+        "node": 124,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 18,
+        "right": 19,
+        "node": 125,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 82,
+        "right": 0,
+        "node": 126,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 104,
+        "right": 110,
+        "node": 127,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 22,
+        "right": 88,
+        "node": 128,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 5,
+        "right": 4,
+        "node": 129,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 23,
+        "right": 28,
+        "node": 130,
+        "size": 2,
+        "sse_increment": [
+          1,
+          1
+        ]
+      },
+      {
+        "left": 11,
+        "right": 114,
+        "node": 131,
+        "size": 2,
+        "sse_increment": [
+          3,
+          2
+        ]
+      },
+      {
+        "left": 37,
+        "right": 36,
+        "node": 132,
+        "size": 2,
+        "sse_increment": [
+          3,
+          2
+        ]
+      },
+      {
+        "left": 57,
+        "right": 106,
+        "node": 133,
+        "size": 2,
+        "sse_increment": [
+          3,
+          2
+        ]
+      },
+      {
+        "left": 29,
+        "right": 30,
+        "node": 134,
+        "size": 2,
+        "sse_increment": [
+          3,
+          2
+        ]
+      },
+      {
+        "left": 84,
+        "right": 86,
+        "node": 135,
+        "size": 2,
+        "sse_increment": [
+          3,
+          2
+        ]
+      },
+      {
+        "left": 123,
+        "right": 16,
+        "node": 136,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 124,
+        "right": 98,
+        "node": 137,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 125,
+        "right": 20,
+        "node": 138,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 126,
+        "right": 8,
+        "node": 139,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 92,
+        "right": 103,
+        "node": 140,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 26,
+        "right": 25,
+        "node": 141,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 78,
+        "right": 93,
+        "node": 142,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 116,
+        "right": 60,
+        "node": 143,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 80,
+        "right": 74,
+        "node": 144,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 115,
+        "right": 46,
+        "node": 145,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 44,
+        "right": 112,
+        "node": 146,
+        "size": 2,
+        "sse_increment": [
+          2,
+          1
+        ]
+      },
+      {
+        "left": 118,
+        "right": 43,
+        "node": 147,
+        "size": 3,
+        "sse_increment": [
+          13,
+          6
+        ]
+      },
+      {
+        "left": 139,
+        "right": 3,
+        "node": 148,
+        "size": 4,
+        "sse_increment": [
+          7,
+          3
+        ]
+      },
+      {
+        "left": 128,
+        "right": 89,
+        "node": 149,
+        "size": 3,
+        "sse_increment": [
+          7,
+          3
+        ]
+      },
+      {
+        "left": 129,
+        "right": 13,
+        "node": 150,
+        "size": 3,
+        "sse_increment": [
+          7,
+          3
+        ]
+      },
+      {
+        "left": 131,
+        "right": 12,
+        "node": 151,
+        "size": 3,
+        "sse_increment": [
+          5,
+          2
+        ]
+      },
+      {
+        "left": 99,
+        "right": 97,
+        "node": 152,
+        "size": 2,
+        "sse_increment": [
+          5,
+          2
+        ]
+      },
+      {
+        "left": 70,
+        "right": 69,
+        "node": 153,
+        "size": 2,
+        "sse_increment": [
+          5,
+          2
+        ]
+      },
+      {
+        "left": 50,
+        "right": 33,
+        "node": 154,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 61,
+        "right": 15,
+        "node": 155,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 77,
+        "right": 65,
+        "node": 156,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 95,
+        "right": 102,
+        "node": 157,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 32,
+        "right": 113,
+        "node": 158,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 56,
+        "right": 59,
+        "node": 159,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 34,
+        "right": 87,
+        "node": 160,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 54,
+        "right": 91,
+        "node": 161,
+        "size": 2,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 21,
+        "right": 130,
+        "node": 162,
+        "size": 3,
+        "sse_increment": [
+          3,
+          1
+        ]
+      },
+      {
+        "left": 132,
+        "right": 73,
+        "node": 163,
+        "size": 3,
+        "sse_increment": [
+          19,
+          6
+        ]
+      },
+      {
+        "left": 145,
+        "right": 90,
+        "node": 164,
+        "size": 3,
+        "sse_increment": [
+          10,
+          3
+        ]
+      },
+      {
+        "left": 109,
+        "right": 79,
+        "node": 165,
+        "size": 2,
+        "sse_increment": [
+          7,
+          2
+        ]
+      },
+      {
+        "left": 49,
+        "right": 58,
+        "node": 166,
+        "size": 2,
+        "sse_increment": [
+          7,
+          2
+        ]
+      },
+      {
+        "left": 137,
+        "right": 127,
+        "node": 167,
+        "size": 5,
+        "sse_increment": [
+          53,
+          15
+        ]
+      },
+      {
+        "left": 136,
+        "right": 108,
+        "node": 168,
+        "size": 4,
+        "sse_increment": [
+          43,
+          12
+        ]
+      },
+      {
+        "left": 144,
+        "right": 76,
+        "node": 169,
+        "size": 3,
+        "sse_increment": [
+          4,
+          1
+        ]
+      },
+      {
+        "left": 121,
+        "right": 122,
+        "node": 170,
+        "size": 4,
+        "sse_increment": [
+          9,
+          2
+        ]
+      },
+      {
+        "left": 148,
+        "right": 14,
+        "node": 171,
+        "size": 5,
+        "sse_increment": [
+          23,
+          5
+        ]
+      },
+      {
+        "left": 41,
+        "right": 142,
+        "node": 172,
+        "size": 3,
+        "sse_increment": [
+          14,
+          3
+        ]
+      },
+      {
+        "left": 149,
+        "right": 85,
+        "node": 173,
+        "size": 4,
+        "sse_increment": [
+          14,
+          3
+        ]
+      },
+      {
+        "left": 119,
+        "right": 51,
+        "node": 174,
+        "size": 3,
+        "sse_increment": [
+          29,
+          6
+        ]
+      },
+      {
+        "left": 153,
+        "right": 72,
+        "node": 175,
+        "size": 3,
+        "sse_increment": [
+          29,
+          6
+        ]
+      },
+      {
+        "left": 150,
+        "right": 9,
+        "node": 176,
+        "size": 4,
+        "sse_increment": [
+          59,
+          12
+        ]
+      },
+      {
+        "left": 154,
+        "right": 160,
+        "node": 177,
+        "size": 4,
+        "sse_increment": [
+          11,
+          2
+        ]
+      },
+      {
+        "left": 10,
+        "right": 47,
+        "node": 178,
+        "size": 2,
+        "sse_increment": [
+          11,
+          2
+        ]
+      },
+      {
+        "left": 138,
+        "right": 96,
+        "node": 179,
+        "size": 4,
+        "sse_increment": [
+          67,
+          12
+        ]
+      },
+      {
+        "left": 156,
+        "right": 111,
+        "node": 180,
+        "size": 3,
+        "sse_increment": [
+          17,
+          3
+        ]
+      },
+      {
+        "left": 157,
+        "right": 24,
+        "node": 181,
+        "size": 3,
+        "sse_increment": [
+          17,
+          3
+        ]
+      },
+      {
+        "left": 146,
+        "right": 135,
+        "node": 182,
+        "size": 4,
+        "sse_increment": [
+          23,
+          4
+        ]
+      },
+      {
+        "left": 166,
+        "right": 173,
+        "node": 183,
+        "size": 6,
+        "sse_increment": [
+          6,
+          1
+        ]
+      },
+      {
+        "left": 140,
+        "right": 167,
+        "node": 184,
+        "size": 7,
+        "sse_increment": [
+          218,
+          35
+        ]
+      },
+      {
+        "left": 180,
+        "right": 83,
+        "node": 185,
+        "size": 4,
+        "sse_increment": [
+          19,
+          3
+        ]
+      },
+      {
+        "left": 45,
+        "right": 52,
+        "node": 186,
+        "size": 2,
+        "sse_increment": [
+          13,
+          2
+        ]
+      },
+      {
+        "left": 151,
+        "right": 168,
+        "node": 187,
+        "size": 7,
+        "sse_increment": [
+          185,
+          28
+        ]
+      },
+      {
+        "left": 155,
+        "right": 143,
+        "node": 188,
+        "size": 4,
+        "sse_increment": [
+          7,
+          1
+        ]
+      },
+      {
+        "left": 68,
+        "right": 67,
+        "node": 189,
+        "size": 2,
+        "sse_increment": [
+          7,
+          1
+        ]
+      },
+      {
+        "left": 120,
+        "right": 163,
+        "node": 190,
+        "size": 6,
+        "sse_increment": [
+          15,
+          2
+        ]
+      },
+      {
+        "left": 165,
+        "right": 66,
+        "node": 191,
+        "size": 3,
+        "sse_increment": [
+          47,
+          6
+        ]
+      },
+      {
+        "left": 174,
+        "right": 71,
+        "node": 192,
+        "size": 4,
+        "sse_increment": [
+          95,
+          12
+        ]
+      },
+      {
+        "left": 141,
+        "right": 152,
+        "node": 193,
+        "size": 4,
+        "sse_increment": [
+          33,
+          4
+        ]
+      },
+      {
+        "left": 159,
+        "right": 161,
+        "node": 194,
+        "size": 4,
+        "sse_increment": [
+          17,
+          2
+        ]
+      },
+      {
+        "left": 172,
+        "right": 62,
+        "node": 195,
+        "size": 4,
+        "sse_increment": [
+          53,
+          6
+        ]
+      },
+      {
+        "left": 64,
+        "right": 133,
+        "node": 196,
+        "size": 3,
+        "sse_increment": [
+          55,
+          6
+        ]
+      },
+      {
+        "left": 184,
+        "right": 162,
+        "node": 197,
+        "size": 10,
+        "sse_increment": [
+          155,
+          14
+        ]
+      },
+      {
+        "left": 27,
+        "right": 35,
+        "node": 198,
+        "size": 2,
+        "sse_increment": [
+          23,
+          2
+        ]
+      },
+      {
+        "left": 193,
+        "right": 81,
+        "node": 199,
+        "size": 5,
+        "sse_increment": [
+          249,
+          20
+        ]
+      },
+      {
+        "left": 158,
+        "right": 182,
+        "node": 200,
+        "size": 6,
+        "sse_increment": [
+          151,
+          12
+        ]
+      },
+      {
+        "left": 181,
+        "right": 134,
+        "node": 201,
+        "size": 5,
+        "sse_increment": [
+          391,
+          30
+        ]
+      },
+      {
+        "left": 194,
+        "right": 186,
+        "node": 202,
+        "size": 6,
+        "sse_increment": [
+          85,
+          6
+        ]
+      },
+      {
+        "left": 42,
+        "right": 75,
+        "node": 203,
+        "size": 2,
+        "sse_increment": [
+          29,
+          2
+        ]
+      },
+      {
+        "left": 191,
+        "right": 185,
+        "node": 204,
+        "size": 7,
+        "sse_increment": [
+          305,
+          21
+        ]
+      },
+      {
+        "left": 31,
+        "right": 189,
+        "node": 205,
+        "size": 3,
+        "sse_increment": [
+          15,
+          1
+        ]
+      },
+      {
+        "left": 188,
+        "right": 183,
+        "node": 206,
+        "size": 10,
+        "sse_increment": [
+          79,
+          5
+        ]
+      },
+      {
+        "left": 187,
+        "right": 179,
+        "node": 207,
+        "size": 11,
+        "sse_increment": [
+          4923,
+          308
+        ]
+      },
+      {
+        "left": 177,
+        "right": 199,
+        "node": 208,
+        "size": 9,
+        "sse_increment": [
+          1597,
+          90
+        ]
+      },
+      {
+        "left": 63,
+        "right": 48,
+        "node": 209,
+        "size": 2,
+        "sse_increment": [
+          19,
+          1
+        ]
+      },
+      {
+        "left": 207,
+        "right": 178,
+        "node": 210,
+        "size": 13,
+        "sse_increment": [
+          5507,
+          286
+        ]
+      },
+      {
+        "left": 170,
+        "right": 171,
+        "node": 211,
+        "size": 9,
+        "sse_increment": [
+          1751,
+          90
+        ]
+      },
+      {
+        "left": 147,
+        "right": 203,
+        "node": 212,
+        "size": 5,
+        "sse_increment": [
+          637,
+          30
+        ]
+      },
+      {
+        "left": 212,
+        "right": 195,
+        "node": 213,
+        "size": 9,
+        "sse_increment": [
+          2429,
+          90
+        ]
+      },
+      {
+        "left": 196,
+        "right": 204,
+        "node": 214,
+        "size": 10,
+        "sse_increment": [
+          5749,
+          210
+        ]
+      },
+      {
+        "left": 208,
+        "right": 198,
+        "node": 215,
+        "size": 11,
+        "sse_increment": [
+          5591,
+          198
+        ]
+      },
+      {
+        "left": 202,
+        "right": 164,
+        "node": 216,
+        "size": 9,
+        "sse_increment": [
+          511,
+          18
+        ]
+      },
+      {
+        "left": 206,
+        "right": 192,
+        "node": 217,
+        "size": 14,
+        "sse_increment": [
+          789,
+          20
+        ]
+      },
+      {
+        "left": 210,
+        "right": 200,
+        "node": 218,
+        "size": 19,
+        "sse_increment": [
+          62017,
+          1482
+        ]
+      },
+      {
+        "left": 211,
+        "right": 176,
+        "node": 219,
+        "size": 13,
+        "sse_increment": [
+          20467,
+          468
+        ]
+      },
+      {
+        "left": 215,
+        "right": 169,
+        "node": 220,
+        "size": 14,
+        "sse_increment": [
+          3418,
+          77
+        ]
+      },
+      {
+        "left": 220,
+        "right": 201,
+        "node": 221,
+        "size": 19,
+        "sse_increment": [
+          36342,
+          665
+        ]
+      },
+      {
+        "left": 221,
+        "right": 205,
+        "node": 222,
+        "size": 22,
+        "sse_increment": [
+          13896,
+          209
+        ]
+      },
+      {
+        "left": 209,
+        "right": 175,
+        "node": 223,
+        "size": 5,
+        "sse_increment": [
+          1117,
+          15
+        ]
+      },
+      {
+        "left": 197,
+        "right": 218,
+        "node": 224,
+        "size": 29,
+        "sse_increment": [
+          90753,
+          1102
+        ]
+      },
+      {
+        "left": 190,
+        "right": 214,
+        "node": 225,
+        "size": 16,
+        "sse_increment": [
+          478,
+          5
+        ]
+      }
+    ]
+  },
+  "priority_labels": "v3 flags preserved by exact identity; new subjects default to 0",
+  "dependencies": "Python 3.10+ standard library; no NumPy/SciPy required"
+}
