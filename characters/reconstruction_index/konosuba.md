@@ -469,6 +469,36 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:claire@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CLAIRE_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:crank@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/crank@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/crank@original-light-novel.jsonl)
+
+<a id="konosuba-crank-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-crank-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:crank`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:crank@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_CRANK\_CHARACTER\_MONOGRAPH.md, read in full, a bounded synthesis of the Japanese YORI-03 U014 paragraph and ruby projection \(P275-315 within the complete 629-paragraph member\), with no fresh image inspection. The uncited 09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md is an authority adoption record that states it supplies no new primary reading; it was read at the Crank row and not used.
+- Temporal boundary: YORI-03 U014 P275-315, the surprise inspection of his residence, split at the discovery of contraband \(P307-308\) between his defenses and protest and his kneeling reaction; no earlier or later state.
+- Basis commit: `4becb0cb5eccac324b2df3152de028be08923aee`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a2fe49f3f4ba4151cc53ed1014721f4b7fc6a660986ca8c710a9b607e3d64deb`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology The YORI-03 U014 inspection, before and after the discovery of contraband at P307-308; nothing earlier or later.; interlocutor Darkness as the inspecting superior house, with her soldiers, Kazuma and Chris present; the refusal applies equally to his patron, the maids or any other counterpart.; settings His surrounded residence during the inspection only; No invented arrest, trial, sentence, reform or later appearance; No identification of his patron with Shumel or of Crank with another noble
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` D; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `contested-allegations` (evidence-backed limitation): The monster business is admitted in his own description while its alleged sexual purpose is not demonstrated; the found goods are prohibited extracts and tonics, not live captives; and his patron is unnamed and not identified with Shumel.
+  - `identity-separation` (evidence-backed limitation): He is separate from Prelude, Calpas, Primo and Shumel in this sequence; similar rank, property or suspected misconduct does not identify him with another noble.
+  - `other-appearances-unknown` (evidence gap): The curated evidence does not establish whether Crank appears outside U014; any later conduct, consequence or relationship is unassessed.
+  - `overlapping-motives` (evidence-backed limitation): Generic self-preservation, shame, exposure risk and rank-sensitive defense overlap, and his wider conduct and private priorities are unknown, so the project declines a generative model.
+  - `single-confrontation` (evidence-backed limitation): All evidence comes from one inspection scene, YORI-03 U014 P275-315; no arrest, trial, sentence, confiscation or later reform is shown.
+  - `text-projection-only` (evidence-backed limitation): The analysis works from the U014 paragraph and ruby projection with no fresh image inspection and makes no private-interiority claim.
+- Evidence at basis commit:
+  - [`konosuba:crank@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/4becb0cb5eccac324b2df3152de028be08923aee/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CRANK_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:darkness@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/darkness@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/darkness@original-light-novel.jsonl)

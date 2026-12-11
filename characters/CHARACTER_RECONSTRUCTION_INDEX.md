@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 328; `STALE` 23; `SUPERSEDED` 48
+- Recorded totals: `CANDIDATE` 330; `STALE` 22; `SUPERSEDED` 49
 
 ## Namespaces
 
@@ -24,7 +24,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 17 |
 | [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
-| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 4 |
+| [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 5 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 5 | 5 |
@@ -38,7 +38,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 58 | 58 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 59 | 59 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 2 | 3 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -95,7 +95,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `a-sisters-all-you-need:itsuki-hashima@original-light-novels` | [`a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01`](reconstruction_index/a-sisters-all-you-need.md#a-sisters-all-you-need-itsuki-hashima-original-light-novels-monograph-model-readings-20261205-01) | `CANDIDATE` | `B` | `d141989da13162e13d53a68b87a405e82837dfde` |
 | `ascendance-of-a-bookworm:benno@light-novel` | [`ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-benno-light-novel-v02-v03-distributed-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
 | `ascendance-of-a-bookworm:frieda@light-novel` | [`ascendance-of-a-bookworm-frieda-light-novel-v02-v03-distributed-20261209-01`](reconstruction_index/ascendance-of-a-bookworm.md#ascendance-of-a-bookworm-frieda-light-novel-v02-v03-distributed-20261209-01) | `CANDIDATE` | `E` | `7b816be6bcb46277895c1b32064d951527bc2313` |
-| `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01) | `STALE` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
+| `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-pactrih-20261211-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-pactrih-20261211-01) | `CANDIDATE` | `B` | `4becb0cb5eccac324b2df3152de028be08923aee` |
+| `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-command-synthesis-holdout-20261206-01) | `SUPERSEDED` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
 | `attack-on-titan:erwin-smith@manga` | [`attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-erwin-smith-manga-v2-shared-ledgers-20261115-01) | `SUPERSEDED` | `C` | `e9f6fda08bd880fbfdc248355bae75d167519627` |
 | `attack-on-titan:hange-zoe@manga` | [`attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-hange-zoe-manga-command-ledgers-holdout-register-20261206-01) | `STALE` | `B` | `8e753e6f45c1bf86b78945f6e3bfff008851f762` |
 | `attack-on-titan:levi-ackerman@manga` | [`attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-register-20261206-01`](reconstruction_index/attack-on-titan.md#attack-on-titan-levi-ackerman-manga-command-ledgers-holdout-register-20261206-01) | `STALE` | `B` | `3850800a290f325b41ad906c1944fbdb0ef5668e` |
@@ -155,6 +156,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:chomusuke@original-light-novel` | [`konosuba-chomusuke-original-light-novel-current-monograph-20261203-01`](reconstruction_index/konosuba.md#konosuba-chomusuke-original-light-novel-current-monograph-20261203-01) | `CANDIDATE` | `D` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:chris-eris@original-light-novel` | [`konosuba-chris-eris-original-light-novel-expanded-model-20261121-01`](reconstruction_index/konosuba.md#konosuba-chris-eris-original-light-novel-expanded-model-20261121-01) | `CANDIDATE` | `B` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `konosuba:claire@original-light-novel` | [`konosuba-claire-original-light-novel-monograph-20261129-02`](reconstruction_index/konosuba.md#konosuba-claire-original-light-novel-monograph-20261129-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `konosuba:crank@original-light-novel` | [`konosuba-crank-original-light-novel-monograph-20261211-01`](reconstruction_index/konosuba.md#konosuba-crank-original-light-novel-monograph-20261211-01) | `CANDIDATE` | `E` | `4becb0cb5eccac324b2df3152de028be08923aee` |
 | `konosuba:darkness@original-light-novel` | [`konosuba-darkness-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-darkness-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:demon-king@original-light-novel` | [`konosuba-demon-king-ln-main17-u013-u014-monograph-20261026-01`](reconstruction_index/konosuba.md#konosuba-demon-king-ln-main17-u013-u014-monograph-20261026-01) | `CANDIDATE` | `E` | `c1ce63553e42527cebd7e6e4a665429c69619c88` |
 | `konosuba:doreck@original-light-novel` | [`konosuba-doreck-original-light-novel-expanded-model-20261201-02`](reconstruction_index/konosuba.md#konosuba-doreck-original-light-novel-expanded-model-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
