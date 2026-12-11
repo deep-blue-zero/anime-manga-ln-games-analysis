@@ -47,6 +47,7 @@ This is the Git-side navigation index derived from the historical Drive hierarch
 - [Honkai: Star Rail](../series/honkai-star-rail/) — `series/honkai-star-rail/` — Independent versioned Honkai: Star Rail game project with source-, state-, language- and continuity-bounded analytical responsibilities; distinct from the HoYoverse source-library umbrella.
 - [IDOLY PRIDE](../series/idoly-pride/) — `series/idoly-pride/`
 - [Kamakura Police Station: The Case Files of Asumi Ogasawara / 鎌倉署・小笠原亜澄の事件簿](../series/kamakura-sho/) — `series/kamakura-sho/` — Japanese detective novels by Kyōichi Narukami, with source-grounded analysis of investigations, mystery disclosure, character and relationship development, and literary form.
+- [Kamikakushi no Eden / 神隠しの楽園](../series/kamikakushi-no-eden/) — `series/kamikakushi-no-eden/` — Japanese manga project for 神隠しの楽園 analyzing character development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, Japanese register and page form as edition evidence, without treating folklore, genre expectation or outside summaries as source evidence.
 - [KimiShinu](../series/kimishinu/) — `series/kimishinu/`
 - [KonoSuba](../series/konosuba/) — `series/konosuba/`
 - [Legend of the Galactic Heroes](../series/legend-of-the-galactic-heroes/) — `series/legend-of-the-galactic-heroes/`
