@@ -1,0 +1,16 @@
+{
+  "series_id": "artemis-under-the-same-roof",
+  "stable_slug": "artemis-under-the-same-roof",
+  "canonical_title": "Artemis Under the Same Roof / 屋根の下のアルテミス",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/artemis-under-the-same-roof/",
+  "canonical_entrypoint": "series/artemis-under-the-same-roof/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_ARTEMIS_UNDER_THE_SAME_ROOF_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for 屋根の下のアルテミス, analyzing character development, directed relationships, Japanese expression and page form from the supplied collected volumes, treating the title's cohabitation and mythological-allusion cues as hypotheses to test rather than evidence."
+}
