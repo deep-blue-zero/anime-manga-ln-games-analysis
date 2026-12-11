@@ -1,8 +1,8 @@
 ---
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: study_entrypoint
-scope: CSV_V12_AND_ATLAS_V3_VERIFIED_IMPORT
-generation: V0.2
+scope: CSV_V13_AND_ATLAS_V4_CHARACTER_ADDITIONS
+generation: V0.3
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ do_not_use_as_current_authority: false
 
 # PACTRIH Ethical Topology
 
-This study root holds the PACTRIH ethical-topology framework, canonical machine-readable data, a verified interactive atlas, validation tooling, and audit material. The imported v12/v3 snapshot contains 100 subjects: 85 characters/entities, 7 factions, and 8 historical agents.
+This study root holds the PACTRIH ethical-topology framework, canonical machine-readable data, a reproducible interactive atlas, validation tooling, and audit material. CSV v13 / atlas v4 contains 117 subjects: 102 characters/entities, 7 factions, and 8 historical agents. The 17 additions are scoped character assessments from the owner's two requested batches; Psycho-Pass is deferred. All 100 inherited records remain verbatim.
 
 ## Intended layout
 
@@ -22,26 +22,34 @@ This study root holds the PACTRIH ethical-topology framework, canonical machine-
 - `audits/` — manifests, validation reports, and reproducibility checks.
 - `CHANGELOG.md` — study-level version and milestone history.
 
-## Materialized snapshot
+## Current release and retained baseline
 
-- [Canonical CSV v12](data/pactrih_scores.csv) — all 100 supplied rows, scores, descriptions, classifications, and Unicode labels, unchanged. Only the encoding is converted from UTF-8 BOM/CRLF to repository-required UTF-8/LF; the validator reverses this conversion to verify the original source hash.
-- [Interactive Ethical Atlas v3](interactive/atlas.html) — the supplied standalone HTML, unchanged. Download it and open the local file in a modern browser; GitHub's source viewer does not execute it. Initial use needs no server or network. Hosting is outside this import.
-- [Source manifest](audits/source_manifest.json) and [import receipt](audits/IMPORT_RECEIPT.md) — versions, hashes, acceptance boundary, checks, and limitations.
+- [Canonical CSV v13](data/pactrih_scores.csv) — the 100-row v12 prefix is preserved byte-for-byte and 17 new assessments are appended. The original prefix's encoding conversion remains reversible to the supplied v12 source hash.
+- [Interactive Ethical Atlas v4](interactive/atlas.html) — standalone HTML rebuilt from the CSV with documented PCA and Ward conventions. Download it and open the local file in a modern browser; GitHub's source viewer does not execute it. Initial use needs no server or network. Hosting is outside this release.
+- [Scoring protocol](methodology/SCORING_PROTOCOL.md) and [addition review](audits/ADDITION_REVIEW.md) — source/era boundaries, per-axis evidence, counterevidence, confidence, independent review and final dispositions.
+- [Release manifest](audits/release_manifest.json) and [projection metadata](audits/projection_metadata.json) — current versions, artifact hashes, PCA parameters and cluster continuity.
+- [Historical source manifest](audits/source_manifest.json) and [import receipt](audits/IMPORT_RECEIPT.md) — unchanged records of the v12/v3 import. The original artifacts remain recoverable at the recorded Git basis.
 
-This is the supplied historical v12/v3 boundary, not a claim that no later assessments exist. Interpretive scores remain provisional; the import verifies preservation and consistency, not independent evidentiary support for every assessment.
+Interpretive scores remain provisional. The new dossiers assess 17 defined profiles; they do not independently revalidate the 100 inherited interpretations. A successful build establishes numerical consistency and reproducibility, not the truth of an ethical judgment. Current source boundaries belong to the linked dossiers, not to an unqualified whole-franchise claim.
+
+**Candidate acceptance:** analytical review and deterministic/DOM checks are
+complete. Real-browser smoke verification remains pending, so the v13/v4 PR
+must remain draft until that gate is completed. See the
+[validation report](audits/VALIDATION_REPORT.md) for the exact boundary.
 
 ## Validation and future changes
 
 From the repository root, run:
 
 ```sh
+python studies/pactrih-ethical-topology/scripts/build_atlas.py
 python studies/pactrih-ethical-topology/scripts/validate_scores.py
 python -m unittest discover -s studies/pactrih-ethical-topology/scripts/tests -p 'test_*.py'
 ```
 
-Python 3.10+ and Node.js are required. The read-only validator checks schema, counts, integer ranges, derived coordinates, exact CSV/HTML identity/order/score/description/unit parity, JavaScript syntax, and source/committed-byte pins and exact reconstruction of the original CSV bytes. Mutation tests demonstrate rejection of stale data and modified derived metadata. The repository's current global audit does not discover study-local tests; run these commands explicitly before every study update.
+Python 3.10+ and Node.js are required; the generator needs no third-party Python packages. The read-only validator checks schema, counts, integer ranges, derived coordinates, exact CSV/HTML identity/order/score/description/unit parity, JavaScript syntax, independent release pins, exact deterministic rebuild, and reconstruction of the original v12 CSV from the preserved prefix. Tests cover stale data, mutated metadata, numerical identities, tie handling and all original PCA/cluster values. The repository's current global audit does not discover study-local tests; run these commands explicitly before every study update.
 
-The CSV is the sole numerical authority for P/A/C/T/R/I/H and ethics-map coordinates. Atlas v3 is a **frozen verified projection**, with supplied PCA coordinates, Ward k=8/10/12 IDs, priority labels, and color mapping retained. The producer's exact PCA/Ward generator and dependency versions are absent, so this import does not claim a CSV-only rebuild. Any baseline edit fails validation, including matching CSV/HTML edits, until a reviewed successor establishes its provenance and metadata. See the [update procedure](scripts/README.md).
+The CSV is the sole numerical authority for P/A/C/T/R/I/H and ethics-map coordinates. Atlas v4 is a **deterministically generated successor**. Its generator reproduces the supplied v3 PCA coordinates at their four-decimal precision and all three legacy Ward partitions on the original 100 rows. This establishes a tested successor implementation, not recovery of the absent original producer. The expanded cohort changes the fitted projection and can change memberships; an explicit maximum-overlap assignment retains legacy cluster IDs/colors where possible. Existing priority flags are preserved, with new rows unprioritized by default. See the [build and update procedure](scripts/README.md).
 
 ## Authority and versioning
 

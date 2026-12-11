@@ -1,0 +1,157 @@
+{
+  "schema": "pactrih/reviewed-successor/v1",
+  "dataset_version": "v13",
+  "atlas_version": "v4",
+  "assessment_date": "2026-12-10",
+  "analytical_basis_commit": "c687af41a421cd91de8c62032ebd0387fab97a9a",
+  "subject_count": 117,
+  "unit_counts": {
+    "Character": 102,
+    "Faction": 7,
+    "Historical Agent": 8
+  },
+  "columns": [
+    "Character",
+    "P",
+    "A",
+    "C",
+    "T",
+    "R",
+    "I",
+    "H",
+    "Type",
+    "Humane Regard",
+    "Moral Structure",
+    "Unit"
+  ],
+  "added_characters": 17,
+  "preserved_prefix": {
+    "rows": 100,
+    "bytes": 12554,
+    "sha256": "4687d3484e6014debacb6d87a852698a2fd198be95e44a4684fc401fd1df4837"
+  },
+  "historical_import_manifest": "audits/source_manifest.json",
+  "generator": "scripts/build_atlas.py",
+  "review_receipt": "audits/ADDITION_REVIEW.md",
+  "validation_report": "audits/VALIDATION_REPORT.md",
+  "browser_acceptance": "pending; draft PR only",
+  "embedding_sha256": "8d7f54eb6e1d25d178f671119f12f1e80a485e91d8126a06d85aeb9ab282e6aa",
+  "artifacts": {
+    ".repository/study-registry.json": {
+      "bytes": 601,
+      "sha256": "eae67519f4acce5a2ea02180fafb5399b7f60a4ff3abcb86a7c46dc946e1c88b"
+    },
+    "CHANGELOG.md": {
+      "bytes": 2239,
+      "sha256": "8720bc1ac13388cc9b04a9fc5a861633988694ffb14c6fc0c0a25523826a12dd"
+    },
+    "README.md": {
+      "bytes": 6009,
+      "sha256": "ebf9497f1cad70c53286c954958e2636dc33f5998b25dbdf68bff92967a59bac"
+    },
+    "audits/ADDITION_REVIEW.md": {
+      "bytes": 12695,
+      "sha256": "4bf66123179845c4aac76a627bdd5e320e881ac1298886e26c67552f5d5879f2"
+    },
+    "audits/ASSESSMENTS_CARE_AND_AGENCY.md": {
+      "bytes": 58219,
+      "sha256": "a400638095f63c4db597d1d7624751c77cd5598696a75a524819218b0a77532f"
+    },
+    "audits/ASSESSMENTS_COMMAND_AND_HEROES.md": {
+      "bytes": 54624,
+      "sha256": "92f5c5f1f3e83e0133e449ac049d9572f4958a0fcef8305e12ca0137858274a5"
+    },
+    "audits/ASSESSMENTS_REZERO_AND_MUSHOKU.md": {
+      "bytes": 55878,
+      "sha256": "f43a497435fe64ed9ba138f6fd53e1224f7d872c349547cd74f2dda3d143d4dd"
+    },
+    "audits/CROSS_REVIEW.md": {
+      "bytes": 52572,
+      "sha256": "286a3015739eeb5dca067505941dc397f9617ba9a5e80b661f22a61cec03e335"
+    },
+    "audits/DOM_VERIFICATION.md": {
+      "bytes": 10271,
+      "sha256": "3b9abff8b6e60ad845588fc07aa53cec7fd890110f603eabd741e9d1552c6fb8"
+    },
+    "audits/IMPORT_RECEIPT.md": {
+      "bytes": 6206,
+      "sha256": "ba85ca8ef8d3d4dfe8d0c94ce9f67d0cc7e1b2bece2b3b3a53ff6a28e8bab975"
+    },
+    "audits/README.md": {
+      "bytes": 1825,
+      "sha256": "8c73b9174ce490c92c4790b1cfefc5596454c0e4a35ee34cc874f4dcb290fd73"
+    },
+    "audits/TECHNICAL_REVIEW.md": {
+      "bytes": 12708,
+      "sha256": "b5a7d671a04861b30efc39c01efef5610e2c5172a7d426f38ce4beaeeb4d285e"
+    },
+    "audits/VALIDATION_REPORT.md": {
+      "bytes": 3969,
+      "sha256": "dc23ada92a74d0002c9729748fbb0bb8cc6a73650b222252bf279205d44f1566"
+    },
+    "audits/projection_metadata.json": {
+      "bytes": 22438,
+      "sha256": "0094e7609abfd47f744607408989d5f964ac46e39827ffa4c097d07604534e9e"
+    },
+    "audits/source_manifest.json": {
+      "bytes": 3349,
+      "sha256": "e5f10a32d3d73edb06f3023d5d3f222ba859204865f8e676980d9083af01f241"
+    },
+    "data/README.md": {
+      "bytes": 1530,
+      "sha256": "50f9d962fb2694aa3c8a75cb927b295120638e53d133c8aa2ced9af9c776c8d9"
+    },
+    "data/atlas_reference.json": {
+      "bytes": 10689,
+      "sha256": "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"
+    },
+    "data/pactrih_scores.csv": {
+      "bytes": 14898,
+      "sha256": "0f4d1d401fd4fe57af83813506451a295020206cca7506883b953a38ed22d34a"
+    },
+    "interactive/README.md": {
+      "bytes": 1262,
+      "sha256": "42539cea50c043b8911e7cc2e9789d258f1dbbccd8c0dbb19179c80bc5a87a1f"
+    },
+    "interactive/atlas.html": {
+      "bytes": 37229,
+      "sha256": "3fd9760560b56c53947f67a70e36c2d240f5865cbec4b149468541f466974b60"
+    },
+    "methodology/README.md": {
+      "bytes": 490,
+      "sha256": "040ff72d560d6358b84329c38322fa2f25923484dc675c077ebe3da9d4305077"
+    },
+    "methodology/SCORING_PROTOCOL.md": {
+      "bytes": 6504,
+      "sha256": "154391d6049d8c997b91fcbd54c311327b9c9243d2cd8d380c04743710c1dcec"
+    },
+    "scripts/README.md": {
+      "bytes": 7499,
+      "sha256": "19c2466fcead6a876f9059f858ba7cca4f2c454f8ba50dee1a708fc65eb6bb83"
+    },
+    "scripts/atlas_template.html": {
+      "bytes": 20529,
+      "sha256": "e7ac482e54bebd7a9252d36b3b79b0818a41ec5cabf33c4fb9d5ba76906d8b54"
+    },
+    "scripts/build_atlas.py": {
+      "bytes": 12503,
+      "sha256": "237a1188a978f8c50fa0ea21491b6faf049fc14c1d4ab23c0784061dfc2a806e"
+    },
+    "scripts/test_atlas_dom.js": {
+      "bytes": 23621,
+      "sha256": "b6d95962ef963059ea995e7ab2624dd329cc485d23567154367de145f35f85e6"
+    },
+    "scripts/tests/test_build_atlas.py": {
+      "bytes": 5896,
+      "sha256": "e63d7bf3ae2be3eb59e578f2475caa2d13e5661d43df7f2fa2cd4ce6f3b6883b"
+    },
+    "scripts/tests/test_validate_scores.py": {
+      "bytes": 8554,
+      "sha256": "f6ffd25b96751ad5487d925899828d2461df15cea7b8bf4c50a9bd47a8f67ffa"
+    },
+    "scripts/validate_scores.py": {
+      "bytes": 12955,
+      "sha256": "bf9cb6b4f63f410fbaa8d966d7866d6a8c69478d3207be50606c538291c09568"
+    }
+  }
+}
