@@ -189,12 +189,14 @@ Reviewed analysis subjects in the `my-hero-academia` namespace of the [Character
 - Series: `my-hero-academia`
 - Continuity: `my-hero-academia-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of operational Hassaikai project in V14–V18, with V32/V42 as later contrasts only. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `my-hero-academia-manga`
   - `reviewed-dedicated-corpus`: MANGA VOLUME: Reviewed dedicated V2 dossier within the Japanese main-manga V01–V42 analytical corpus, including Chapter 431 where applicable. Preserve each dossier's chronology, knowledge, bodily ability and terminal-life-state restrictions; later legacy or adult evidence is not transferred to earlier or deceased states. This is not an assertion of character evidence in every volume or of supplementary-media coverage.; continuity `my-hero-academia-manga`
 - Reviewed current evidence:
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Chisaki Kai / Overhaul (Hassaikai project)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_COMMAND_AND_HEROES.md#4-chisaki-kai--overhaul-hassaikai-project) — **active provisional authority**
   - [`reviewed-dedicated-analysis` — Chisaki / Overhaul dedicated analysis](../../series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_CHISAKI_OVERHAUL_CHARACTER_RECONSTRUCTION_MODEL.md)
 
 <a id="todoroki-toya"></a>
@@ -238,17 +240,19 @@ Reviewed analysis subjects in the `my-hero-academia` namespace of the [Character
 - Series: `my-hero-academia`
 - Continuity: `my-hero-academia-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `endeavor-reviewed-corpus`: MANGA VOLUME: Distributed substantial V2 analysis for a subject explicitly marked specialist_ready in the canonical character-model readiness index, supported by the applicable character-state, relationship, and Japanese-vocabulary ledgers through the per-subject boundary recorded in those artifacts.; continuity `my-hero-academia-manga`
+  - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of postwar accountability in V42, supported by the V26–V42 trajectory and admitted Ultra Age updates. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `my-hero-academia-manga`
   - `reviewed-dedicated-corpus`: MANGA VOLUME: Reviewed dedicated V2 dossier within the Japanese main-manga V01–V42 analytical corpus, including Chapter 431 where applicable. Preserve each dossier's chronology, knowledge, bodily ability and terminal-life-state restrictions; later legacy or adult evidence is not transferred to earlier or deceased states. This is not an assertion of character evidence in every volume or of supplementary-media coverage.; continuity `my-hero-academia-manga`
 - Reviewed current evidence:
   - [`mha-sp2-character-model-readiness-index` — MHA SP2 CHARACTER MODEL READINESS INDEX](../../series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_CHARACTER_MODEL_READINESS_INDEX.md)
   - [`mha-sp2-japanese-vocabulary-ledger` — MHA SP2 JAPANESE VOCABULARY LEDGER](../../series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/MHA_SP2_JAPANESE_VOCABULARY_LEDGER.md)
   - [`mha-sp2-pro-hero-character-state-ledger` — MHA SP2 PRO HERO CHARACTER STATE LEDGER](../../series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/Character%20Group%20Ledgers/MHA_SP2_PRO_HERO_CHARACTER_STATE_LEDGER.md)
   - [`mha-sp2-relationship-state-ledger` — MHA SP2 RELATIONSHIP STATE LEDGER](../../series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/MHA_SP2_RELATIONSHIP_STATE_LEDGER.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Endeavor (postwar accountability)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_COMMAND_AND_HEROES.md#1-endeavor-postwar-accountability) — **active provisional authority**
   - [`reviewed-dedicated-analysis` — Endeavor V2 dedicated dossier](../../series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_ENDEAVOR_CHARACTER_RECONSTRUCTION_MODEL.md)
 
 <a id="eri"></a>
@@ -309,17 +313,19 @@ Reviewed analysis subjects in the `my-hero-academia` namespace of the [Character
 - Series: `my-hero-academia`
 - Continuity: `my-hero-academia-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `hawks-reviewed-corpus`: MANGA VOLUME: Distributed substantial V2 analysis for a subject explicitly marked specialist_ready in the canonical character-model readiness index, supported by the applicable character-state, relationship, and Japanese-vocabulary ledgers through the per-subject boundary recorded in those artifacts.; continuity `my-hero-academia-manga`
+  - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of late operative and postwar institutional state through V42, with admitted Ultra Age follow-through. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `my-hero-academia-manga`
   - `reviewed-dedicated-corpus`: MANGA VOLUME: Reviewed dedicated V2 dossier within the Japanese main-manga V01–V42 analytical corpus, including Chapter 431 where applicable. Preserve each dossier's chronology, knowledge, bodily ability and terminal-life-state restrictions; later legacy or adult evidence is not transferred to earlier or deceased states. This is not an assertion of character evidence in every volume or of supplementary-media coverage.; continuity `my-hero-academia-manga`
 - Reviewed current evidence:
   - [`mha-sp2-character-model-readiness-index` — MHA SP2 CHARACTER MODEL READINESS INDEX](../../series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_CHARACTER_MODEL_READINESS_INDEX.md)
   - [`mha-sp2-japanese-vocabulary-ledger` — MHA SP2 JAPANESE VOCABULARY LEDGER](../../series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/MHA_SP2_JAPANESE_VOCABULARY_LEDGER.md)
   - [`mha-sp2-pro-hero-character-state-ledger` — MHA SP2 PRO HERO CHARACTER STATE LEDGER](../../series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/Character%20Group%20Ledgers/MHA_SP2_PRO_HERO_CHARACTER_STATE_LEDGER.md)
   - [`mha-sp2-relationship-state-ledger` — MHA SP2 RELATIONSHIP STATE LEDGER](../../series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/MHA_SP2_RELATIONSHIP_STATE_LEDGER.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Hawks (war and postwar)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_COMMAND_AND_HEROES.md#2-hawks-war-and-postwar) — **active provisional authority**
   - [`reviewed-dedicated-analysis` — Hawks V2 dedicated dossier](../../series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_HAWKS_CHARACTER_RECONSTRUCTION_MODEL.md)
 
 <a id="himiko-toga"></a>
@@ -434,12 +440,14 @@ Reviewed analysis subjects in the `my-hero-academia` namespace of the [Character
 - Series: `my-hero-academia`
 - Continuity: `my-hero-academia-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of chosen protective state after the V32 defection through V38/V42, qualified by admitted Ultra Age release. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `my-hero-academia-manga`
   - `reviewed-dedicated-corpus`: MANGA VOLUME: Reviewed dedicated V2 dossier within the Japanese main-manga V01–V42 analytical corpus, including Chapter 431 where applicable. Preserve each dossier's chronology, knowledge, bodily ability and terminal-life-state restrictions; later legacy or adult evidence is not transferred to earlier or deceased states. This is not an assertion of character evidence in every volume or of supplementary-media coverage.; continuity `my-hero-academia-manga`
 - Reviewed current evidence:
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Lady Nagant (post-defection)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_COMMAND_AND_HEROES.md#3-lady-nagant-post-defection) — **active provisional authority**
   - [`reviewed-dedicated-analysis` — Lady Nagant / Tsutsumi Kaina dedicated analysis](../../series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_LADY_NAGANT_CHARACTER_RECONSTRUCTION_MODEL.md)
 
 <a id="midoriya-izuku"></a>
