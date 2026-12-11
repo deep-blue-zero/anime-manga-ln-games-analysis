@@ -946,6 +946,23 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "no-game-no-life",
+      "stable_slug": "no-game-no-life",
+      "canonical_title": "No Game No Life / ノーゲーム・ノーライフ",
+      "media": [
+        "LIGHT_NOVEL",
+        "MANGA"
+      ],
+      "repository_path": "series/no-game-no-life/",
+      "canonical_entrypoint": "series/no-game-no-life/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_NO_GAME_NO_LIFE_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for ノーゲーム・ノーライフ, with its Practical War Game side story and a manga adaptation held as separately gated lanes, analyzing character development, the sibling pair and directed relationships, games, wagers and rules as the prose establishes them, deception and strategic disclosure, narration, ruby and typography, and Japanese register as edition evidence without importing the anime or film adaptations."
+    },
+    {
       "series_id": "ntr-netsuzou-trap",
       "stable_slug": "ntr-netsuzou-trap",
       "canonical_title": "NTR: Netsuzou Trap",
