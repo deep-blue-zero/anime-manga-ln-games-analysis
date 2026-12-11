@@ -25,6 +25,7 @@ This is the Git-side navigation index derived from the historical Drive hierarch
 - [Azur Lane](../series/azur-lane/) — `series/azur-lane/`
 - [BLUE ARCHIVE](../series/blue-archive/) — `series/blue-archive/`
 - [Blue Box](../series/blue-box/) — `series/blue-box/` — Japanese アオのハコ main manga project with separate Interlude and Prologue prose supplement witnesses; medium-specific narration and cross-source continuity remain explicitly distinguished.
+- [Bocchi the Rock! / ぼっち・ざ・ろっく！](../series/bocchi-the-rock/) — `series/bocchi-the-rock/` — Japanese manga project for ぼっち・ざ・ろっく！ and its spin-off 廣井きくりの深酒日記, analyzing character development, directed band relationships, short-form comic strip form and depicted music as page/text evidence without importing the anime adaptation or assuming a supplied audio performance.
 - [Boku no Kanojo wa Dekkawaii](../series/boku-no-kanojo-wa-dekkawaii/) — `series/boku-no-kanojo-wa-dekkawaii/` — sanorin's Japanese school romantic-comedy manga 僕の彼女はデッカワイイ. Collected-page study of scale, visibility, comic timing and relationship change.
 - [Bottom-Tier Character Tomozaki](../series/tomozaki/) — `series/tomozaki/` — post-cutover Git-native analytical root; Japanese light-novel sources remain in the governed Drive evidence plane.
 - [Chainsaw Man](../series/chainsaw-man/) — `series/chainsaw-man/` — Japanese manga project for チェンソーマン; numbered main manga witnesses form the source lane, with adaptations and other works by the creator kept separate.
