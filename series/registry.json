@@ -392,6 +392,22 @@
       "catalog_note": "Japanese manga project for Dr.STONE, with numbered main volumes and the separately scoped 科学王国事典 official fanbook; fictional explanation, depicted capability and external reference remain distinct evidence classes."
     },
     {
+      "series_id": "even-if-you-dont-do-it",
+      "stable_slug": "even-if-you-dont-do-it",
+      "canonical_title": "Even If You Don't Do It / あなたがしてくれなくても",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/even-if-you-dont-do-it/",
+      "canonical_entrypoint": "series/even-if-you-dont-do-it/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_EVEN_IF_YOU_DONT_DO_IT_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for あなたがしてくれなくても, with its numbered Another Story volume held as a separately gated lane, analyzing character development, marriage and directed relationships, knowledge and concealment, intimacy and consent as depicted, Japanese address and register, and viewpoint, monologue and page form as edition evidence without importing the live-action television adaptation."
+    },
+    {
       "series_id": "fx-fighter-kurumi-chan",
       "stable_slug": "fx-fighter-kurumi-chan",
       "canonical_title": "FX Fighter Kurumi-chan",
