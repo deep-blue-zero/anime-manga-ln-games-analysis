@@ -3,14 +3,14 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "4.8"
+version: "4.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 authority_generation: MAKEINE-ANIME-S01-RUN-01
-source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY ACTIVE (12 episodes S01E01-S01E12, 11/12 accepted: S01E01-S01E11); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
+source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY COMPLETE (12 episodes S01E01-S01E12, 12/12 accepted: S01E01-S01E12); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
 last_updated: 2026-12-11
@@ -34,7 +34,7 @@ The package count (26 EPUBs) does not equal the narrative work count:
 - **2 companion books outside prose narrative admission:** `MK-REF-ARTWORKS` (126 fixed-layout image pages; directly verified via TOC and colophon/Special Talk inspection to contain **zero embedded prose fiction** — gallery, design sheets, and creator talk only, classified `PARATEXT_CLASSIFIED_NON_NARRATIVE`) and `MK-REF-ANIME-GUIDE` (131 fixed-layout image pages; content uninspected, classified `WITHHELD_UNTIL_ANIME_NATIVE_FREEZE`).
 - **Post-colophon publisher advertisements (`ガ報`):** Directly verified via visual inspection of `MK-LN-V01` spine 42 (`ガ報 No. 171`) and positional verification across all numbered volumes and `SSS`. Every post-colophon `ガ報` ad spine/image is excluded from admitted narrative bundles to prevent forward exposure.
 
-**The manga adaptation remains `EXCLUDED`.** The anime phase remains deferred until the novel-boundary checkpoint (`checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md`) is accepted and frozen. Future novel releases and unacquired promotional stories are outside `MK-NOVEL-RUN-01`.
+**The manga adaptation remains `EXCLUDED`.** Following the frozen novel-boundary checkpoint (`checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md`) and V2 reconciliation (`MAKEINE-NOVEL-RECONCILIATION-01`), the Season 1 anime-native pass (`MK-ANIME-S01-RUN-01`, `S01E01`–`S01E12`, `12 / 12` episodes) is now complete and frozen (`checkpoints/MAKEINE_ANIME_S01_BOUNDARY_CHECKPOINT.md`). Comparative adaptation reconciliation (`MAKEINE_ADAPTATION_CROSSWALK.md`) and `MK-REF-ANIME-GUIDE` admission remain deferred until separate owner authorization. Future novel releases and unacquired promotional stories remain outside the locked runs.
 
 ## Verified 26-package witness inventory
 
@@ -134,7 +134,7 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 | 9 | `S01E09` | `MK-WIT-AN-S01E09-BD-JA` | 269,978,965 | `c8a7ee9b7a2e` | `1441.107` / `1441.118` | `3e291b19e7bb` | `f3204f3031a9` | `320` / `307` | `662` / `34` / `311` | `0.0`, `+0.1`, `+0.1` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 10 | `S01E10` | `MK-WIT-AN-S01E10-BD-JA` | 275,735,290 | `b48826326fe8` | `1441.107` / `1441.118` | `0d27ca276524` | `2e0006387859` | `343` / `336` | `672` / `34` / `300` | `0.0`, `0.0`, `+0.2` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-10) |
 | 11 | `S01E11` | `MK-WIT-AN-S01E11-BD-JA` | 219,122,535 | `6a2131ec5e2f` | `1440.981` / `1440.993` | `1e8a88909129` | `4836a0582355` | `350` / `326` | `550` / `28` / `231` | `0.0`, `0.0`, `0.0` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-11) |
-| 12 | `S01E12` | `MK-WIT-AN-S01E12-BD-JA` | 270,166,039 | `983dfc5b5ad8` | `1441.107` / `1441.118` | `24bad308c303` | `3ce82f156444` | `380` / `360` | `650` / `33` / `265` | `0.0`, `-0.1`, `-0.1` | `VALID` / `IDENTICAL` | `PENDING` |
+| 12 | `S01E12` | `MK-WIT-AN-S01E12-BD-JA` | 270,166,039 | `983dfc5b5ad8` | `1441.107` / `1441.118` | `24bad308c303` | `3ce82f156444` | `380` / `360` | `650` / `33` / `265` | `0.0`, `-0.1`, `-0.1` | `VALID` / `IDENTICAL` | `ACCEPTED` (2026-12-11) |
 
 *\*Container-header vs. stream duration note (`S01E03`–`S01E06`):* Container format duration tags report `1441.750 s` (`E03`), `1502.020 s` (`E04`, extended 25-minute episode), `1442.960 s` (`E05`), and `1443.000 s` (`E06`) due to MKV mux/subtitle tail padding; video stream #0 and Japanese audio stream #2 durations agree within `0.008–0.012 s` across all 12 episodes (`0.000 s` timing offset applied). On `E04`–`E06`, bundle frame extraction logged 1–2 trailing-frame single-pass mismatches (`1163→1162`, `1272→1270`, `1157→1155`) and automatically completed via `cuda` `seek-per-frame` with `0` corrupt images. `S01E08`'s 8 Japanese subtitle cues at `>=23:30` were directly inspected and verified as part of a genuine post-credits narrative C-part inside `生徒会室` (`22:24`–`24:00`, `C340`–`C367`; zero next-episode preview).
 
@@ -143,7 +143,7 @@ All prose locators follow the deterministic witness-qualified grammar paired wit
 All anime-native locators pair a verified witness prefix with calibrated episode-bundle coordinates and explicit evidence-channel tags:
 
 - **Continuous AV / Audio locator:** `MK-WIT-AN-S01E<NN>-BD-JA@<SHA256[:12]>::t:<HH:MM:SS.ss>-<HH:MM:SS.ss>` (with continuous working derivative `CAV [1.0 fps]` and/or PCM FLAC `AO`, calibrated at `0.000 s` offset).
-- **Japanese Subtitle (`TXT`) locator:** `MK-WIT-AN-S01E<NN>-ATX-JA-SUB@<SHA256[:12]>::C<NNN>::<HH:MM:SS.ss>-<HH:MM:SS.ss>` (distinguishing spoken dialogue, `＜...＞` voiceover/monologue, and `((...))` offscreen/embedded dialogue; secondary Blu-ray English `ASS` always marked `EN_REF`).
+- **Japanese Subtitle (`TXT`) locator:** `MK-WIT-AN-S01E<NN>-ATX-JA-SUB@<SHA256[:12]>::C<NNN>::<HH:MM:SS.ss>-<HH:MM:SS.ss>` (distinguishing spoken dialogue, `《...》` in-scene internal monologue, `＜...＞` extradiegetic voiceover/sent-text reading, and `((...))` offscreen/embedded dialogue; secondary Blu-ray English `ASS` always marked `EN_REF`).
 - **Clean Frame (`FRM`) locator:** `MK-BND-AN-S01E<NN>::<exact_bundle_frame_filename.jpg>` (`1920x1080` unoverlaid JPEG, with contact sheet used for overview navigation only).
 - **Deterministic Measurement (`AM`) locator:** `MK-BND-AN-S01E<NN>::AM::<metric>@<HH:MM:SS.ss>`.
 
