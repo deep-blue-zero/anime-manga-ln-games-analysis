@@ -1273,6 +1273,38 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - [`konosuba:levi@original-light-novel#evidence-index`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_LEVI_EVIDENCE_INDEX.md)
   - [`konosuba:levi@original-light-novel#reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LEVI_RECONSTRUCTION_MODEL.md)
 
+### Subject `konosuba:lilac-lalatine@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/lilac-lalatine@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/lilac-lalatine@original-light-novel.jsonl)
+
+<a id="konosuba-lilac-lalatine-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-lilac-lalatine-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:lilac-lalatine`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_LILAC\_LALATINA\_CHARACTER\_MONOGRAPH.md \(10,669 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on ライラック・ロッド・ララティーナ of the Lilac viscount house, renamed ララティーヌ \(Lalatine\) at her wedding. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) through Kazuma's diary narration, located by paragraph \(P82 as Vice's intended addressee; P257-268 duel, childhood account, possession claim and drawn duel; P306-311 court, exposure and threat; P330-336 wedding and rename\). It claims no private focalization, current image-based portrait or independent reading. The only uncited file the evidence-gaps report lists for her at basis\_commit is KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The Vice and Tia monographs and the cohort 45 evidence index treat the same events but are not curated on this subject and were not used.
+- Temporal boundary: YORI-03 U018 only, split at the wedding rename: as Lilac's Lalatina, from Vice's repudiation and her winning duel at the Pins-hosted party \(P257-261\) through her childhood-romance account, possession claim and drawn duel with Tia \(P263-268\), the court submission, the exposure of her account and Darkness's threat \(P306-311\) to the wedding \(P330-331\); as Lalatine, only the rename itself \(P334-335\) and Darkness's unexplained smile \(P336\). The first party's mistaken repudiation of Darkness \(P38-89\) is not her encounter. No state before the Pins party or after the wedding is assessed.
+- Basis commit: `9afdb255ecea20df78fd6e28dffdd1cd3b34650d`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a35b7b2606695cbe983f4074342183c2b157fd76adbf4f12c5c0f3658312e5d5`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from the Pins-hosted party to the wedding and rename; nothing before or after.; interlocutor Vice as repudiating fiancé and later husband, Tia as rival claimant, and Darkness as witness and superior authority, as the monograph samples them; the refusal applies equally to any other counterpart.; settings The party duel, the drawn duel and the court of YORI-03 only; No true childhood romance, design of the two-wife compromise or settled married life may be granted; No use of the uncurated companion monographs or evidence index
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `claim-not-right` (evidence-backed limitation): Her declaration that winning makes Vice hers and the narration's 'prize' framing are not his assent and not a legitimate property right; one won duel does not establish the legal force of her terms or wider martial mastery.
+  - `companion-analysis-uncited` (evidence gap): series/konosuba/05 Specialist Synthesis/KONOSUBA\_VICE\_CHARACTER\_MONOGRAPH.md, KONOSUBA\_TIA\_CHARACTER\_MONOGRAPH.md and 08 Evidence and Indexes/KONOSUBA\_YORIMICHI03\_CAST\_COHORT45\_EVIDENCE\_INDEX.md treat the same events but are not curated on this subject; the grades rest on her monograph alone.
+  - `false-past` (evidence-backed limitation): Her childhood-romance account is exposed as false at court; a model must not use childhood love as an established cause, nor treat her earlier alleged bullying of Tia as separately proven.
+  - `identity-distinct` (evidence-backed limitation): She is not Darkness and not Megumin's pupil Liliantine; Vice's first-party repudiation of Darkness is not her encounter.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `rename-not-caused` (evidence-backed limitation): The rename to Lalatine is joined to her and located at the wedding, but neither her earlier irritation at the shared name nor Darkness's smile proves she caused it, and it does not imply a changed identity.
+  - `settlement-under-threat` (evidence-backed limitation): The settlement follows Darkness's threat and its negotiation is unvoiced; no compromise term or cunning two-wife design can be credited to her, and the agreement is not an unconstrained preference.
+  - `wealth-motive-qualified` (evidence-backed limitation): That both women approached Vice for his wealth is Kazuma's qualified inference; it neither excludes nor establishes attraction, pride or anxiety about position.
+- Evidence at basis commit:
+  - [`konosuba:lilac-lalatine@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9afdb255ecea20df78fd6e28dffdd1cd3b34650d/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LILAC_LALATINA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:liliantine@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/liliantine@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/liliantine@original-light-novel.jsonl)
@@ -2117,6 +2149,39 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `transfer-weak-domains` (evidence-backed limitation): The monograph says transfer to unfamiliar institutions, private romance, medical decisions and solitary long-term planning remains weak.
 - Evidence at basis commit:
   - [`konosuba:taylor@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_TAYLOR_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:tia@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/tia@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/tia@original-light-novel.jsonl)
+
+<a id="konosuba-tia-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-tia-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:tia`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_TIA\_CHARACTER\_MONOGRAPH.md \(10,269 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Tia \(ティア; Tia is the working retrieval rendering\) of the ドルトリン baron house. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) through Kazuma's diary narration, located by paragraph \(P43 and P60 in Vice's allegation; P256-267 forgiveness, challenge and draw; P306-311 court and threat; P330-333 wedding\). It claims no private focalization, independently received personal account or independent reading. The only uncited file the evidence-gaps report lists for her at basis\_commit is KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The Vice and Lilac's Lalatina monographs and the cohort 45 evidence index treat the same events but are not curated on this subject and were not used.
+- Temporal boundary: YORI-03 U018 only: the harassment claim advanced in her name in Vice's first public allegation \(P43, P60\), where her own participation is not yet shown; the later encounter in which she is narrated as forgiving Lilac's Lalatina and then challenges her to a drawn duel \(P256-267\); the court argument made by her side, the exposure of her claim as staged and Darkness's threat \(P306-311\); and the wedding in which she becomes one of two wives \(P330-333\). No state before Vice's allegation or after the wedding is assessed.
+- Basis commit: `9afdb255ecea20df78fd6e28dffdd1cd3b34650d`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `00e1fc38979de0908dbcba15af2ccce087c04aed53b41c04a70a6daaf7789fa6`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from Vice's first allegation to the wedding; nothing before or after.; interlocutor Vice as advocate and later husband, Lilac's Lalatina as rival, and Darkness as superior authority, as the monograph samples them; the refusal applies equally to any other counterpart.; settings Noble parties, the duel and the court of YORI-03 only; No free preference for plural marriage, design of the compromise or settled married life may be granted; No use of the uncurated companion monographs or evidence index
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `companion-analysis-uncited` (evidence gap): series/konosuba/05 Specialist Synthesis/KONOSUBA\_VICE\_CHARACTER\_MONOGRAPH.md, KONOSUBA\_LILAC\_LALATINA\_CHARACTER\_MONOGRAPH.md and 08 Evidence and Indexes/KONOSUBA\_YORIMICHI03\_CAST\_COHORT45\_EVIDENCE\_INDEX.md treat the same events but are not curated on this subject; the grades rest on her monograph alone.
+  - `draw-not-ranking` (evidence-backed limitation): The drawn duel supplies no choreography, levels or equipment and does not certify superior training, equal general strength or a fighter's identity.
+  - `forgiveness-not-withdrawal` (evidence-backed limitation): Her narrated forgiveness of Lilac's Lalatina does not establish withdrawal from the dispute, agreement to the rival's claim or surrender of Vice; she challenges immediately afterward.
+  - `identity-distinct` (evidence-backed limitation): She is neither the Lilac house's Lalatina nor Darkness.
+  - `no-borrowed-voice` (evidence-backed limitation): Vice's accusation, Lilac's Lalatina's possession claim and Vice's romantic slogans are not her speech, and other speakers' descriptions of her as delicate or beautiful are interested evaluations, not traits.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `settlement-under-threat` (evidence-backed limitation): The settlement follows Darkness's threat of removal from the nobility and its negotiation is unvoiced; no compromise term, free preference for plural marriage or total loss can be credited to her.
+  - `staged-claim` (evidence-backed limitation): The harassment claim advanced in her name is exposed as staged; a model must neither treat her as an innocent victim nor supply the preparation, assistance or persuasion of Vice that the source does not expose.
+  - `wealth-motive-qualified` (evidence-backed limitation): That both women approached Vice for his wealth is Kazuma's qualified inference, not her confession; attraction, rank, rivalry and a promised future are not excluded or established.
+- Evidence at basis commit:
+  - [`konosuba:tia@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9afdb255ecea20df78fd6e28dffdd1cd3b34650d/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_TIA_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:vanir@original-light-novel`
 
