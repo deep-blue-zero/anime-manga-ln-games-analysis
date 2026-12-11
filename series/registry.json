@@ -773,6 +773,22 @@
       "catalog_note": "Owner-approved Japanese manga-primary foundation; seven ledgers and one frozen reading per closed volume. EVOLVING architecture, OPEN project gate. Owner-authorized continuous run V02–V15 completed 2026-10-13 at the publication ceiling fixed 2026-10-12 (V15 / Score 61); Official Fanbooks 01 and 02 audited; provisional syntheses at that boundary; series ONGOING; adaptation unadmitted. The entrypoint owns current state."
     },
     {
+      "series_id": "misumisou",
+      "stable_slug": "misumisou",
+      "canonical_title": "Misumisou / ミスミソウ",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/misumisou/",
+      "canonical_entrypoint": "series/misumisou/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MISUMISOU_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for the complete edition (完全版) of ミスミソウ analyzing character decisions and development, directed relationships, knowledge, and, where the pages depict them, acts of harm, their causes and consequences and the responses of peers, families and institutions, with Japanese register and page form as edition evidence, under minimal non-graphic content-handling rules for harm involving minors and without treating earlier editions, adaptations, outside summaries or real cases as source evidence."
+    },
+    {
       "series_id": "monogatari-series",
       "stable_slug": "monogatari-series",
       "canonical_title": "Monogatari Series",
