@@ -822,6 +822,22 @@
       "catalog_note": "Japanese TV anime analysis with audiovisual, character, musical, and ethical inquiry, preserving prior readings and traceable claim reconciliation."
     },
     {
+      "series_id": "mahouka-koukou-no-rettousei",
+      "stable_slug": "mahouka-koukou-no-rettousei",
+      "canonical_title": "The Irregular at Magic High School / 魔法科高校の劣等生",
+      "media": [
+        "LIGHT_NOVEL"
+      ],
+      "repository_path": "series/mahouka-koukou-no-rettousei/",
+      "canonical_entrypoint": "series/mahouka-koukou-no-rettousei/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MAHOUKA_KOUKOU_NO_RETTOUSEI_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for the original 魔法科高校の劣等生 sequence, with its SS collection and two Appendix volumes held as separately placed strands, analyzing character development, the central sibling pair and directed relationships, institutional assessment against demonstrated ability, concealment and disclosure, magic as rule statement versus demonstrated effect, factions and operations, expository narration, ruby on technical terms and Japanese register, kept apart from the Yoru no Tobari and Maidens of Cygnus spin-off roots and without importing the anime, manga or other adaptations."
+    },
+    {
       "series_id": "mahouka-yoru-no-tobari",
       "stable_slug": "mahouka-yoru-no-tobari",
       "canonical_title": "The Irregular at Magic High School - Yoru no Tobari ni Yami wa Hirameku",
