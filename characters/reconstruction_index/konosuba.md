@@ -2056,6 +2056,38 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:sena@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_SENA_QUALIFIED_CURRENT_MONOGRAPH_01.md)
 
+### Subject `konosuba:stella@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/stella@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/stella@original-light-novel.jsonl)
+
+<a id="konosuba-stella-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-stella-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:stella`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_STELLA\_CHARACTER\_MONOGRAPH.md \(9,352 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 48 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Stella, an adventurer and the first-person focalizer of MAIN16 U012 P138-249 \(the monograph quotes no original-script form of her name\). It reports reading the whole chapter, its predecessor and the surrounding Aqua interludes at paragraph and ruby scope, with Vanir's earlier offer to Kazuma \(P132\) as a separated comparison; it claims no image, residual or whole-edition reading and no independent credit, and it states that no behavioral model is earned. The only uncited file the evidence-gaps report lists for her at basis\_commit is series/konosuba/09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The project's cohort audits and evidence indexes are uncurated and were not used, and the evaluator inspected no primary source.
+- Temporal boundary: Her one present episode, MAIN16 U012 P138-249, in the monograph's located order: pursuit with the last Flash scroll already spent \(P141\), lighting the route \(P147\), remembered mapping and the overconfidence after floor 12 \(P149-155\), the floor-boundary appraisal and the losses of barrier tool and food \(P159-176\), Gain's wound and her corrected reproach \(P179-182\), the call to ready magic interrupted by footsteps \(P186-195\), her warning to the stranger \(P204\), Vanir's handling of the pursuer and her revised identification of him \(P205-219\), the purchase \(P220-239\), the divine explanation \(P234-238\) and her thanks after he leaves \(P244-249\). Earlier life is only her own recollection within the episode; no state after P249 is assessed, and the party's return and Gain's recovery are not narrated.
+- Basis commit: `423f968311a2c8bd1a641f413220ade6ba6b6843`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `98a9d27431fb4d8ac440f641a9abac09d0a35db4236935110c8b4d8d8cd97a93`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology Within MAIN16 U012 P138-249 only, before the party's narrated return; nothing after P249.; interlocutor Gil, Gain and her unnamed younger sister as working-party members, and Vanir as an unknown rescuer; the refusal applies to every counterpart.; settings The dungeon floors of the failed descent only; No named class, cast spell, age or personal history may be supplied; No use of the uncurated cohort audits or evidence indexes
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` C; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `competing-explanations` (evidence-backed limitation): The monograph states that the episode does not distinguish enduring conscientiousness, recent shock, group norms and narrative contrast, and that no behavioral model is earned.
+  - `focalized-but-fallible` (evidence-backed limitation): Her narration gives access to appraisal but not to verified world knowledge: her reading of Vanir as divine is wrong, and the floor-boundary hope and the guideline she reports are not tested rules.
+  - `no-class-or-history` (evidence-backed limitation): Her age, formal class, profession and history outside the expedition are not supplied; the call to ready magic certifies neither a profession nor a cast spell.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading by the same informed author with no independent validation, and the evaluator performed no primary-source inspection.
+  - `one-episode` (evidence gap): Nothing outside MAIN16 U012 P138-249 is evidenced as her conduct: no ordinary speech corpus, no second encounter and no witnessed past.
+  - `party-acts-unassigned` (evidence-backed limitation): The purchases are made by her companions without itemized prices or payer assignment, and the requests cannot be distributed among Gil, Gain and her sister.
+  - `return-not-narrated` (evidence-backed limitation): The safe return is a buyer's hope and Gain's recovery is not shown; no state after the episode is evidenced.
+  - `sister-is-separate` (evidence-backed limitation): Her younger sister is unnamed with no age or class; nothing about the sister may be supplied from Stella's narration.
+- Evidence at basis commit:
+  - [`konosuba:stella@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/423f968311a2c8bd1a641f413220ade6ba6b6843/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_STELLA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:sylvia@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/sylvia@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/sylvia@original-light-novel.jsonl)

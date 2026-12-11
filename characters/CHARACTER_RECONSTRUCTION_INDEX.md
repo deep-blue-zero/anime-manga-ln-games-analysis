@@ -15,13 +15,13 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 326; `STALE` 24; `SUPERSEDED` 47
+- Recorded totals: `CANDIDATE` 328; `STALE` 23; `SUPERSEDED` 48
 
 ## Namespaces
 
 | Namespace | Subjects | Assessments |
 | --- | ---: | ---: |
-| [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 16 |
+| [`86-eighty-six`](reconstruction_index/86-eighty-six.md) | 16 | 17 |
 | [`a-sisters-all-you-need`](reconstruction_index/a-sisters-all-you-need.md) | 1 | 1 |
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 4 |
@@ -38,7 +38,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 57 | 57 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 58 | 58 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 2 | 3 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
@@ -77,7 +77,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | --- | --- | --- | --- | --- |
 | `86-eighty-six:anju-emma@original-light-novels` | [`86-eighty-six-anju-emma-ln-cmr-profile-20261118-02`](reconstruction_index/86-eighty-six.md#86-eighty-six-anju-emma-ln-cmr-profile-20261118-02) | `CANDIDATE` | `B` | `442bd3967061332ca915e5d16377c6315b22a1e6` |
 | `86-eighty-six:annette-penrose@original-light-novels` | [`86-eighty-six-annette-penrose-ln-cmr-profile-20261118-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-annette-penrose-ln-cmr-profile-20261118-01) | `CANDIDATE` | `B` | `95f33c918143000bba547f96289e4ad9d164e60b` |
-| `86-eighty-six:ernst-zimmerman@original-light-novels` | [`86-eighty-six-ernst-zimmerman-ln-cmr-profile-20261118-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-ernst-zimmerman-ln-cmr-profile-20261118-01) | `STALE` | `B` | `95f33c918143000bba547f96289e4ad9d164e60b` |
+| `86-eighty-six:ernst-zimmerman@original-light-novels` | [`86-eighty-six-ernst-zimmerman-ln-cmr-profile-pactrih-20261211-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-ernst-zimmerman-ln-cmr-profile-pactrih-20261211-01) | `CANDIDATE` | `B` | `423f968311a2c8bd1a641f413220ade6ba6b6843` |
+| `86-eighty-six:ernst-zimmerman@original-light-novels` | [`86-eighty-six-ernst-zimmerman-ln-cmr-profile-20261118-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-ernst-zimmerman-ln-cmr-profile-20261118-01) | `SUPERSEDED` | `B` | `95f33c918143000bba547f96289e4ad9d164e60b` |
 | `86-eighty-six:erwin-marcel@original-light-novels` | [`86-eighty-six-erwin-marcel-ln-cmr-profile-20261118-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-erwin-marcel-ln-cmr-profile-20261118-01) | `CANDIDATE` | `B` | `3fe7c1f414e92b3555444bd1342cc3bb13fe0b26` |
 | `86-eighty-six:fido@original-light-novels` | [`86-eighty-six-fido-ln-cmr-profile-20261119-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-fido-ln-cmr-profile-20261119-01) | `CANDIDATE` | `B` | `d970f85e940160938343d27cdcbc2826d1199885` |
 | `86-eighty-six:frederica-rosenfort@original-light-novels` | [`86-eighty-six-frederica-rosenfort-ln-cmr-profile-20261118-01`](reconstruction_index/86-eighty-six.md#86-eighty-six-frederica-rosenfort-ln-cmr-profile-20261118-01) | `CANDIDATE` | `B` | `b9ff988fda60b9d9ceb6b96dcc403ce6e96fcc41` |
@@ -190,6 +191,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:rouzeri@original-light-novel` | [`konosuba-rouzeri-original-light-novel-expanded-model-20261202-02`](reconstruction_index/konosuba.md#konosuba-rouzeri-original-light-novel-expanded-model-20261202-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:satou-kazuma@original-light-novel` | [`konosuba-satou-kazuma-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-satou-kazuma-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `B` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:sena@original-light-novel` | [`konosuba-sena-original-light-novel-monograph-20261201-02`](reconstruction_index/konosuba.md#konosuba-sena-original-light-novel-monograph-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
+| `konosuba:stella@original-light-novel` | [`konosuba-stella-original-light-novel-monograph-20261211-01`](reconstruction_index/konosuba.md#konosuba-stella-original-light-novel-monograph-20261211-01) | `CANDIDATE` | `E` | `423f968311a2c8bd1a641f413220ade6ba6b6843` |
 | `konosuba:sylvia@original-light-novel` | [`konosuba-sylvia-original-light-novel-current-monograph-20261202-01`](reconstruction_index/konosuba.md#konosuba-sylvia-original-light-novel-current-monograph-20261202-01) | `CANDIDATE` | `D` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:taylor@original-light-novel` | [`konosuba-taylor-original-light-novel-monograph-20261130-02`](reconstruction_index/konosuba.md#konosuba-taylor-original-light-novel-monograph-20261130-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:tia@original-light-novel` | [`konosuba-tia-original-light-novel-monograph-20261211-01`](reconstruction_index/konosuba.md#konosuba-tia-original-light-novel-monograph-20261211-01) | `CANDIDATE` | `D` | `9afdb255ecea20df78fd6e28dffdd1cd3b34650d` |
