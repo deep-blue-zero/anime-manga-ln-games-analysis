@@ -174,12 +174,14 @@ Reviewed analysis subjects in the `shokugeki-no-soma` namespace of the [Characte
 - Series: `shokugeki-no-soma`
 - Continuity: `shokugeki-no-soma-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of historical Central-era Azami through the V30 defeat, with V31 and V36 kept as later counterevidence. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `shokugeki-no-soma-manga`
   - `reviewed-dedicated-corpus`: MANGA VOLUME: Reviewed V2 dedicated analysis drawing on the original-Japanese V01–V36 corpus, including Le dessert, within the document's character-specific evidence gaps and ordered school, retrospective and endpoint states. This does not assert evidence in every volume.; continuity `shokugeki-no-soma-manga`
 - Reviewed current evidence:
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Azami Nakiri (Central era)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_CARE_AND_AGENCY.md#2-azami-nakiri-central-era) — **active provisional authority**
   - [`reviewed-dedicated-analysis` — Nakiri Azami dedicated analysis](../../series/shokugeki-no-soma/04%20Final%20Character%20Model/SHOKUGEKI_AZAMI_CHARACTER_MONOGRAPH.md)
 
 <a id="nakiri-erina"></a>
