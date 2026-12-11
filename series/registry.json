@@ -686,6 +686,22 @@
       "catalog_note": "Japanese detective novels by Kyōichi Narukami, with source-grounded analysis of investigations, mystery disclosure, character and relationship development, and literary form."
     },
     {
+      "series_id": "kamikakushi-no-eden",
+      "stable_slug": "kamikakushi-no-eden",
+      "canonical_title": "Kamikakushi no Eden / 神隠しの楽園",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/kamikakushi-no-eden/",
+      "canonical_entrypoint": "series/kamikakushi-no-eden/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_KAMIKAKUSHI_NO_EDEN_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for 神隠しの楽園 analyzing character development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, Japanese register and page form as edition evidence, without treating folklore, genre expectation or outside summaries as source evidence."
+    },
+    {
       "series_id": "kimishinu",
       "stable_slug": "kimishinu",
       "canonical_title": "KimiShinu",

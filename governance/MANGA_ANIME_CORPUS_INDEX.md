@@ -52,6 +52,7 @@ This is the Git-side navigation index derived from the historical Drive hierarch
 - [IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！](../series/idol-x-idol-story/) — `series/idol-x-idol-story/` — Japanese manga project for ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ analyzing character development, directed relationships within and around idol work, stage persona and offstage conduct, Japanese register, short-form comic form, and depicted performance and idol work as page/text evidence without importing adaptations, recordings or other idol franchises.
 - [IDOLY PRIDE](../series/idoly-pride/) — `series/idoly-pride/`
 - [Kamakura Police Station: The Case Files of Asumi Ogasawara / 鎌倉署・小笠原亜澄の事件簿](../series/kamakura-sho/) — `series/kamakura-sho/` — Japanese detective novels by Kyōichi Narukami, with source-grounded analysis of investigations, mystery disclosure, character and relationship development, and literary form.
+- [Kamikakushi no Eden / 神隠しの楽園](../series/kamikakushi-no-eden/) — `series/kamikakushi-no-eden/` — Japanese manga project for 神隠しの楽園 analyzing character development, directed relationships, knowledge and disclosure, the setting's claimed and demonstrated rules, Japanese register and page form as edition evidence, without treating folklore, genre expectation or outside summaries as source evidence.
 - [KimiShinu](../series/kimishinu/) — `series/kimishinu/`
 - [KonoSuba](../series/konosuba/) — `series/konosuba/`
 - [Legend of the Galactic Heroes](../series/legend-of-the-galactic-heroes/) — `series/legend-of-the-galactic-heroes/`
