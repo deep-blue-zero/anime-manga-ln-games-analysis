@@ -2,7 +2,7 @@
 title: "Wandering Witch — Evidence, Argument and Revision Register"
 artifact_id: WW_ARGUMENT_REGISTER
 artifact_type: evidence_argument_revision_register
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
 source_boundary: "Metadata reconnaissance: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; no narrative admitted"
 created: 2026-11-07
-last_updated: 2026-11-07
+last_updated: 2026-12-11
 ---
 
 # Evidence, argument and revision register
@@ -38,6 +38,8 @@ Dispute causes include WITNESS_IDENTITY, AUDIT_METADATA, EDITION_REVISION, CHRON
 
 ## Update and analytical preservation
 
+*Amendment of 2026-12-11.* Under [architecture section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout), `WW-E` rows and every claim that rests on one unit are written in full in the volume register annex and frozen with the reading. This register keeps in full every claim that rests on more than one unit, the full row of every revised claim version, and all `WW-R`, `WW-D` and `WW-F` rows, with one index line for each annex claim and a route by volume to each annex's evidence table. Where the paragraphs below say to store evidence or claims here, that now means: store unit-local rows in the annex and their routes here.
+
 Develop the full argument in the reading or study before reducing its retrieval route to a row. Store exact evidence and retrieve central anchors in the locked witness. A broken locator remains a debt. A corrected extraction has a documented mapping; it does not silently redefine the source.
 
 New evidence creates or revises claim versions. Preserve old formulations, reasons and full arguments, including rejected and low-confidence readings. Current pointers can change after acceptance; frozen source-facing prose cannot be overwritten. Notify every linked recurrence edge, subject state and specialist/model dependency.
@@ -58,3 +60,4 @@ Freeze forecasts before opening the test material. If exposure has occurred, mar
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | WW-EH-001 | 2026-11-07 | Initialized evidence, argument, revision, dispute and forecast schemas | No invented literary thesis, source excerpt or prediction |
+| WW-EH-002 | 2026-12-11 | Added the routing amendment for the volume register annex | Physical home of unit-local rows changed; schemas' fields unchanged; still no claim, evidence or forecast row |

@@ -2,7 +2,7 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
 source_boundary: "Metadata reconnaissance: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; no narrative admitted"
 created: 2026-11-07
-last_updated: 2026-11-07
+last_updated: 2026-12-11
 ---
 
 # Story, disclosure and recurrence atlas
@@ -45,6 +45,8 @@ Chronological constraints retain unknowns; do not manufacture dates or one total
 
 ## Update and review
 
+*Amendment of 2026-12-11.* Under [architecture section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout), the full rows of `WW-U`, `WW-K`, `WW-LW` and `WW-OE` are written in the volume register annex and frozen with the reading. This atlas keeps one index line for each unit, rule and endpoint, the full `WW-T` and `WW-X` rows, and a route to each annex. Where the paragraphs below say to append local records here, that now means: write the full row in the annex and its index line here. An index line carries routes only; wider scope for a rule, or a later identity disclosure, is never written into one as free text.
+
 Create unit keys only after actual segmentation and inspection. At unit/volume closeout, append local records, sequence and knowledge changes, local rules and candidate recurrence edges. Record a scoped no-change finding where a dimension was inspected but yielded no supported change. Add link versions; retain earlier edges and reasons when revised.
 
 At checkpoint, retrieve the full local arguments behind central cross-unit claims. Test identity, chronology and scope separately. Review low-stakes/ordinary material and counterinstances, not only memorable conclusions. A material revision triggers the claim/dependency register and affected persona/specialist outputs.
@@ -59,3 +61,4 @@ At checkpoint, retrieve the full local arguments behind central cross-unit claim
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | WW-AH-001 | 2026-11-07 | Initialized atlas schemas and segmentation/recurrence gaps | Full local arguments required; zero narrative or recurrence rows |
+| WW-AH-002 | 2026-12-11 | Added the routing amendment for the volume register annex | Physical home of unit-local rows changed; schemas' fields unchanged; still zero narrative or recurrence rows |

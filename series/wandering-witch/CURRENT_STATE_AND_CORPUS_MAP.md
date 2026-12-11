@@ -2,16 +2,16 @@
 title: "Wandering Witch — Current State and Corpus Map"
 artifact_id: WW_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; no narrative admitted"
+authority_scope: "Current routing, lock and run state for the INITIAL architecture; literary findings live in the readings and registers, not here"
+source_boundary: "Japanese main volumes 01–25 byte-verified and structurally mapped; run WW-RUN-20261211-A active with committed high-water mark NONE; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-11
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -28,16 +28,27 @@ project_initialization:
     - PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md
     - EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md
     - READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: WW-MAIN-V01
+sequential_execution:
+  run_id: WW-RUN-20261211-A
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: WW-MAIN-V01
+  terminal_boundary: WW-MAIN-V25
+  committed_high_water_mark: NONE
+  next_candidate_operation: WW-MAIN-V01
+  confirmation_between_units: false
+  run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
+do_not_use_as_literary_evidence: true
 ---
 
 # Wandering Witch: current entrypoint
 
-The canonical project is **Wandering Witch: The Journey of Elaina / 魔女の旅々**, also routed from the evidence-library alias **Elaina**, at `series/wandering-witch/`. The manifest attributes the work to **白石 定規 / Jougi Shiraishi**. This INITIAL foundation establishes prospective method and routing, not findings about the story or its characters.
+The canonical project is **Wandering Witch: The Journey of Elaina / 魔女の旅々**, also routed from the evidence-library alias **Elaina**, at `series/wandering-witch/`. The manifest attributes the work to **白石 定規 / Jougi Shiraishi**. The architecture lifecycle is INITIAL. Findings about the story and its characters live in the readings and registers routed below, never in this entrypoint.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No narrative run, owner architecture approval, literary synthesis acceptance or reconstruction readiness is claimed. The next permitted narrative operation is **NONE_AWAITING_RUN_AUTHORIZATION**. Metadata reconciliation and foundation review may proceed while closed.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **NONE**. The next permitted operation is **WW-MAIN-V01**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 ## Current authority and corpus route
 
@@ -45,32 +56,62 @@ Begin here, then read the [analytical method](WW_ANALYTICAL_METHOD.md) and [synt
 
 | Initialized artifact | Responsibility |
 |---|---|
-| [Source and edition register](SOURCE_AND_EDITION_REGISTER.md) | Twenty-seven reported primary witnesses; contradictory audit history; main/original/archived-copy partition |
+| [Source and edition register](SOURCE_AND_EDITION_REGISTER.md) | Verified receipts for twenty-seven primary witnesses and five archived copies; retained audit-history contradiction; main/original/archived-copy partition; locator grammar |
 | [Story, disclosure and recurrence atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS.md) | Local narrative boundaries, chronology, knowledge, local rule systems and cautiously evidenced recurrence |
 | [Persona, relationship and voice ledger](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md) | Named subjects as discovered, self-presentation, directed ties, Japanese expression and ordinary-life controls |
 | [Evidence, argument and revision register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md) | Deterministic evidence, competing local/cross-series arguments, revision and forecast history |
 | [Reading boundary and synthesis register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md) | Unit transactions, freezes, role gaps, convergence, independent evaluation and full-output handoff |
 
-There are no sequential readings, character studies, specialist outputs, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+Each completed volume adds three further artifacts under the homes that [architecture section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout) defines: the full reading at `readings/WW_MAIN_Vnn_READING.md`, the volume register annex at `registers/WW_MAIN_Vnn_REGISTER_ANNEX.md`, and the transaction dossier at `transactions/WW-TX-00nn/`. The five registers above stay the cumulative current views: they route to every annex row, hold in full every record that rests on more than one unit, and own all revisions.
 
-## Reconnaissance actually achieved
+No volume reading has been committed yet. There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
 
-Current campaign metadata reconciliation supports **main Japanese V01–25 plus separate 2014 original Upper and Lower editions**, twenty-seven current EPUB witnesses. The historical manifest is dated **2026-08-31**. It reports twenty-seven primary files, thirty-two audited files including five archived lower-resolution-cover alternatives, and the supplied main range with no listed gaps. These facts describe evidence inventory, not official publication completeness or narrative equivalence.
+## Run authorization and scope
 
-The same manifest retains stale `audit_notes` describing **nineteen** EPUBs, missing V01/V12/V13/V14 in a 1–17 range, and a missing original Upper part. Other notes and summary fields disagree. Current listing and summary support the twenty-seven-witness inventory; they do **not** erase or resolve the inconsistent historical audit text. The discrepancy remains open in the source register. No complete fresh audit is claimed.
+On 2026-12-11 the owner authorized run `WW-RUN-20261211-A` under the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). The instruction is recoverable from this section and from gate decision `WW-GR-0002` in the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions).
 
-The 2014 Upper/Lower parts are separate edition witnesses. In particular, original Lower is not main GA Novel V01. They are neither substitute main volumes nor extra V26/V27, and no prose equivalence, narrative ordering relation or shared continuity has been established.
+| Term | Authorized value |
+|---|---|
+| Mode | `continuous_sequential`, no confirmation between units |
+| Unit | One numbered Japanese main volume per atomic transaction |
+| Permitted units | `WW-MAIN-V01` through `WW-MAIN-V25`, in verified numeric order |
+| Excluded | The 2014 Upper and Lower editions, the five archived copies, adaptations and every external source. Their comparison needs separate authorization |
+| After the terminal boundary | The completion, role-gap, stabilization, specialist, convergence and synthesis stages the architecture defines, on the admitted main boundary only |
+| Repository writes | Local commits on `series/wandering-witch`, each made only after author preflight passes on the staged index, with the single exception stated below for the terminal commit. No push, pull request, merge or remote change without later owner authorization |
+| Stop | Terminal boundary reached, owner interruption, exhausted inference allowance, or a genuine blocker under continuation section 9 |
 
-`source_reconnaissance_complete: true` means the metadata is sufficient to design a scoped foundation. Live-byte identity, exact chapter/spine mapping, source lock, narrative/illustration inspection and publication completeness remain unverified. No primary narrative was read for this bootstrap. Japanese metadata and a historical quick scan are not full language/content certification by this project.
+The authorization was conditional on source admission, foundation verification and the initiation gate. It is not acceptance of future findings, not reconstruction readiness and not promotion of the architecture to STABILIZED. The owner's words are quoted in `WW-GR-0002`, which also marks the terms that are the coordinator's own readings.
 
-For a future authorized main-lane reading, [architecture section 5.1](WW_SYNTHESIS_ARCHITECTURE.md#51-reading-the-local-story-before-comparing-it) assigns independent Japanese source work on local narrative and review of candidate recurrence claims. The reading boundary register carries the principal’s reconciliation.
+Checkpoint cadence, set before reading under [architecture section 5](WW_SYNTHESIS_ARCHITECTURE.md#5-sequential-accumulation-local-volume-checkpoint): a method and architecture review after `WW-MAIN-V02`; full checkpoints after `WW-MAIN-V05`, `V10`, `V15`, `V20` and `V25`; and an immediate checkpoint on a major recurrence, a narrator reclassification or a source identity problem. Each is a condition of the next admission: `WW-MAIN-V03`, `V06`, `V11`, `V16` and `V21` are not admitted until the review or checkpoint before them is committed. The review after V02 is made by the coordinating session with an independent reviewer and is recorded as a gate decision. A full checkpoint is written by a separately commissioned analyst, tested by an independent evaluator, and recorded as a `WW-CP` row and a frozen document; it assesses monograph qualification and reviews the method and architecture.
 
-## Required next work
+At the terminal boundary, the closeout of `WW-MAIN-V25` records `run_state: completed`, both next-operation fields `NONE` and the high-water mark `WW-MAIN-V25`, and leaves the lock OPEN. How that state passes validation depends on publication. If the owner authorizes publication before V25 closes, the run is published while still active and then closes by the ordinary route. Otherwise the run exists only on a local branch, and the commit that first records `completed` is the one commit of the run expected to fail author preflight, on the single message that a completed run cannot admit a reading; the next commit adds the portable completion proof that the initiation policy describes, and preflight must then pass in full. The stages after the terminal boundary admit no source.
 
-Foundation review should test the local-story/series distinction, edition firewall, source discrepancy handling, all sixteen architecture duties and avoidance of analytical compression. No authority promotion or run authorization is inferred from document existence.
+## Source state
 
-Before any reading run, bind selected main witnesses to exact immutable receipts, verify language/spine/illustration access, map the actual chapter structure, confirm the intended numbered order and establish a bounded owner-authorized start/terminal scope under the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). Original-edition comparison requires its own scope and alignment work. Source gaps WW-SG-001 through WW-SG-005 remain open.
+A fresh bounded verification on 2026-12-11 found all twenty-seven primary EPUB witnesses and all five archived copies present, intact and identical in bytes to the digests the 2026-08-31 manifest lists. The twenty-five main witnesses carry Japanese-language metadata, an unnumbered embedded title for V01 and titles numbered 2 through 25 for V02 to V25, and non-decreasing publication dates where a date is present. Each was mapped to spine members, navigation entries, text blocks and image members without extraction error. The [source register](SOURCE_AND_EDITION_REGISTER.md#fresh-bounded-verification-2026-12-11) holds the receipts, the locator grammar and what remains unverified.
 
-Architecture review and high-impact synthesis use `PREMIUM_QUALITY_FIRST` to reduce propagation of false recurrence, merged edition identities and erased local arguments. Future sequential interpretation uses `SUBSTANTIVE_ANALYSIS`; checkpoints, specialists, monographs and reconstruction use `DEEP_SYNTHESIS`; stable mapping uses `BOUNDED_STANDARD`; hashes use `ROUTINE_FAST`. Actual model settings are recorded only if observed.
+The manifest's stale `audit_notes` (nineteen files, missing volumes, missing original Upper) are retained as a historical contradiction. The fresh verification supersedes them operationally and does not rewrite them. Publication completeness beyond the supplied range is not claimed.
 
-Preferred execution is source-capable local readings and synchronized state, fresh fully supplied synthesis sessions, independent evaluation, and designated integration. This bootstrap has metadata/local document access only; source transport, extraction, TEXT and STILL_IMAGE inspection remain task-specific requirements. Written voice is not vocal performance. Resume from the complete linked corpus and register state, never a summary alone. Git holds analysis and sanitized routing; private evidence identifiers, primary EPUBs and extraction caches stay in their governed planes. The [local registry descriptor](.repository/series-registry.json) supplies routing identity; housekeeping owns global indexes.
+The 2014 Upper and Lower parts are separate edition witnesses and remain unadmitted. Original Lower is not main GA Novel V01. They are neither substitute main volumes nor extra V26/V27, and no prose equivalence, narrative ordering relation or shared continuity has been established.
+
+Byte identity and structure are verified for all twenty-five main witnesses, whose spine members were walked by script to count blocks without displaying text. Narrative admission happens one volume at a time: a witness is ADMITTED only when its own transaction opens, and a readable working text reaches analysts only then. The few displays made before admission, during capability and rendering checks, are listed by spine member and block in the source register.
+
+## Multi-agent reading configuration
+
+Every volume reading follows [architecture section 5.1](WW_SYNTHESIS_ARCHITECTURE.md#51-reading-the-local-story-before-comparing-it) and the standing configuration in [section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout): an accountable principal analyst who is also the analytical integrator, independent source-aware specialists, and a distinct independent critical reviewer, each in a separately initialized context. The `WW-TX` record and the transaction dossier preserve every contribution and its reconciliation. No full volume is eligible for the reduced configuration. The run's coordinating session is not an analytical participant: it admits, assigns, verifies mechanically, validates, commits and advances this entrypoint.
+
+## Execution profile
+
+| Field | Recorded state |
+|---|---|
+| Arrangement | `LOCAL_ONLY`: owner-controlled workstation, with independent agent sessions for specialists and review |
+| Inspection lanes | `TEXT` and `STILL_IMAGE`, both tested on the real source on 2026-12-11 |
+| How TEXT was tested | Japanese text with ruby read from `WW-MAIN-V01` by script and by the file-reading tool, in the coordinating context and in two independent contexts |
+| How STILL_IMAGE was tested | Two image members of `WW-MAIN-V01` opened with the file-reading tool and described, including their lettering: one in the coordinating context, one in each of two independent contexts. No audio or continuous-video lane is needed or tested |
+| Filesystem read and write | Source directory read-only use verified; working directory write verified |
+| Source transport | Local files, read-only; deterministic extraction to an untracked cache |
+| Git write | Approved identity configured; the gate commit is the first local commit; remote publication not assigned |
+| Reasoning classes | Readings and interpretive register updates `SUBSTANTIVE_ANALYSIS`; checkpoints, monographs and specialist studies `DEEP_SYNTHESIS`; architecture review and continuous synthesis `PREMIUM_QUALITY_FIRST`; locator mapping `BOUNDED_STANDARD`; hashing and extraction `ROUTINE_FAST` by script |
+| Model and effort | Recorded per participant in each transaction record, only as observed |
+
+Written voice is not vocal performance. Resume from the complete linked corpus and register state, never a summary alone. Git holds analysis and sanitized routing; private evidence identifiers, primary EPUBs and extraction caches stay in their governed planes. The [local registry descriptor](.repository/series-registry.json) supplies routing identity; housekeeping owns global indexes.

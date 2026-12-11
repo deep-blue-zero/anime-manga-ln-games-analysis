@@ -2,7 +2,7 @@
 title: "Wandering Witch — Persona, Relationship and Voice Ledger"
 artifact_id: WW_PERSONA_LEDGER
 artifact_type: persona_relationship_voice_ledger
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
 source_boundary: "Metadata reconnaissance: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; no narrative admitted"
 created: 2026-11-07
-last_updated: 2026-11-18
+last_updated: 2026-12-11
 ---
 
 # Persona, relationship and voice ledger
@@ -52,6 +52,8 @@ The architecture specifies twelve descriptive coverage dimensions and six scenar
 
 ## Update and history
 
+*Amendment of 2026-12-11.* Under [architecture section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout), the full rows of `WW-PS`, `WW-REL`, `WW-V` and `WW-OP` are written in the volume register annex and frozen with the reading. This ledger keeps the full `WW-SUB` identity row for every subject with any annex row, a subject state route for each subject, one index line for each directed tie, and the monograph qualification register. A subject state route is an append-only, dated list of routed rows and state boundaries; it contains no trait wording and is not a portrait. Writing an existing subject identifier against a person in a new unit is an identity claim and needs a recorded basis from that unit's own text. Where the paragraph below says to append records here, that now means: write the full row in the annex and its route here.
+
 The active sequential owner creates identities only from admitted evidence, appends state/tie/voice/opportunity records at each accepted reading, and links their full arguments. Maintain explicit scoped no-change observations and gaps. Never erase source-required anonymity or earlier self-presentation when a later unit changes its interpretation.
 
 Checkpoint review asks whether coverage overrepresents one narrator mode, dramatic event, recipient, or memorable phrase. Test central generalizations against mundane and contrary examples. Revisions propagate to claims, recurrence edges, studies and future models through the boundary register.
@@ -66,3 +68,4 @@ Checkpoint review asks whether coverage overrepresents one narrator mode, dramat
 |---|---|---|---|
 | WW-PH-001 | 2026-11-07 | Initialized subject/persona/tie/voice/opportunity schemas | No literary characterization or reconstruction readiness asserted |
 | WW-PH-002 | 2026-11-18 | Added the monograph qualification register schema | No subject assessed; no qualification outcome recorded |
+| WW-PH-003 | 2026-12-11 | Added the routing amendment for the volume register annex and the subject state route | Physical home of unit-local rows changed; schemas' fields unchanged; still no subject recorded |

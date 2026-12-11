@@ -2,23 +2,23 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; no narrative admitted"
+authority_scope: "Transaction, gate, dependency, role-gap and handoff records; literary findings live in the readings and other registers"
+source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; no transaction opened and no unit closed; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-11
 ---
 
 # Reading boundary and synthesis register
 
 ## Responsibility
 
-This surface records actual source-facing transactions, preserved local arguments, downstream roles and integration gates. It must not turn the count of read volumes into a claim of synthesis readiness. No run or source frontier exists at INITIAL; no source admission is authorized.
+This surface records actual source-facing transactions, preserved local arguments, downstream roles and integration gates. It must not turn the count of read volumes into a claim of synthesis readiness. Lock, run and frontier state are recorded in the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md); this register records what each gate decision and transaction actually examined and did.
 
 ## Operational schemas
 
@@ -39,7 +39,11 @@ No source acceptance, hash, exposure status or model setting may be fabricated t
 
 A future reading closes only with its full text and synchronized registers. Verify actual source coverage, local-unit boundary rationale, central retrieval, modality debts, claim versions, recurrence identity and directed relationship state. Inspect the bounded name/reference sample required by method §9. A summary and a set of updated rows cannot replace a missing local argument.
 
+*Amendment of 2026-12-11.* The `WW-TX` field "local-unit coverage" is a table in the transaction record: one row per local unit and one column per element of the full local argument in method section 9, each cell routing into the reading. Acceptance checks that table for empty cells, and the independent reviewer tests at least one low-salience unit in full, so that a unit every participant treated thinly is caught. Closeout also advances the entrypoint in the same commit: the committed high-water mark and both next-operation fields.
+
 A checkpoint preserves full readings and a frozen state at the admitted boundary. It separately audits local integrity, recurrence/generalization, chronology/knowledge and character/voice coverage. Source-complete never bypasses role-gap review or specialist convergence.
+
+*Amendment of 2026-12-11.* A scheduled checkpoint is a condition of admitting the next volume. A separately commissioned analyst writes it, an independent evaluator tests it, and it is recorded as a `WW-CP` row here and a frozen document under `checkpoints/`. Each full checkpoint also records monograph qualification under architecture section 8 and reviews the method and architecture.
 
 A receiving synthesis session gets full governing documents, complete local/volume readings and relevant ledgers. The returning candidate provides full substantive outputs and limitations. Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md): compare the base, candidate and live target; preserve concurrent changes; retrieve consequential evidence; reject loss of causal steps, ordinary material, language ambiguity or competing arguments. One owner mutates this register.
 
@@ -61,6 +65,14 @@ A receiving synthesis session gets full governing documents, complete local/volu
 | W11 final validation | NOT_ASSESSED | Actual-file source, authority, depth, name/reference and limitation checks |
 | W12 release/freeze | NOT_ASSESSED | Defined immutable set, current routing, preserved history and integration acceptance |
 
+The table above is the initialized state of 2026-11-07 and is kept as written. Gate state after the decisions of 2026-12-11; gates not listed are unchanged:
+
+| Gate | State after 2026-12-11 | Record |
+|---|---|---|
+| W0 foundation | REVIEWED; bounded acceptance for run start; owner architecture approval unclaimed | `WW-GR-0001` |
+| W1 admission | OPEN for run `WW-RUN-20261211-A` | `WW-GR-0002` |
+| W2 sequential completion | NOT_STARTED; 0 of 25 units closed; no transaction opened | — |
+
 ## Open initialized dependencies
 
 | ID | Upstream gap | Affected work | State / closure |
@@ -71,6 +83,165 @@ A receiving synthesis session gets full governing documents, complete local/volu
 | WW-DEP-A004 | No narrative/ordinary/voice/recurrence coverage | Specialists, monographs, synthesis and models | OPEN; staged evidence, role-gap and readiness review |
 | WW-DEP-A005 | WW-SG-004/005 variant and image limitations | Equivalence, visual and complete-source claims | OPEN; actual required witness/component inspection |
 
+The table above is the initialized state and is kept as written. Dependency state after the 2026-12-11 verification:
+
+| ID | State after 2026-12-11 | Reason |
+|---|---|---|
+| WW-DEP-A001 | RESOLVED_WITH_ROUTE for byte, spine and locator identity; OPEN per volume for component mapping | Witness versions `WW-WV-0001` to `WW-WV-0025` and `WW-WV-0901` to `WW-WV-0902`, and locator grammar WW-LOC-1, in the source register; each annex closes its own volume's component mapping |
+| WW-DEP-A002 | ACCEPTED_LIMITATION | The inventory is confirmed by new verification; the manifest's stale notes stay unexplained and unrewritten |
+| WW-DEP-A003 | OPEN | No edition comparison is authorized; the main lane proceeds without it |
+| WW-DEP-A004 | OPEN | Closes progressively as volumes are read and reviewed |
+| WW-DEP-A005 | OPEN | Text equivalence of archived copies shown; image inspection and completeness proceed per volume |
+
+## Gate decisions
+
+### WW-GR-0001 — W0 foundation review
+
+| Field | Record |
+|---|---|
+| Gate and date | W0, 2026-12-11 |
+| Boundary and inputs | The eight foundation documents and the routing descriptor as committed before this change, and the candidate change itself: method 1.3, architecture 1.4, entrypoint 1.2, source register 1.1, this register 1.2, the atlas, persona ledger and argument register at 1.1 each, and the new project changelog |
+| Governing texts applied | Initiation policy sections 3, 5, 6, 7, 11 and 15; topology policy sections 4.1, 5, 8 and 9; continuation policy; handoff contract sections 3, 4, 11 and 15; archive authority policy; the generic novel method; the repository validator's lock and run-state checks |
+| Reviewers and independence | Two reviews, of different standing. (1) The run's coordinating session read every input in full. It did not write the original foundation, but it wrote every amendment of 2026-12-11, so its review is not independent for those amendments. (2) A separately initialized reviewer, given only the task, the file list and the questions, examined the candidate against the governing texts. It read no narrative, was not given and did not open the coordinator's reasoning or working files, and edited nothing. Only the second review is independent for the amendments |
+| What each pass examined | The independent review examined the candidate as it stood before the repairs. A confirmation pass by the same reviewer then examined the repaired files and recorded their digests. The five corrections that pass asked for (C-01 to C-05) and the confirmation record below were made after it and were not independently re-checked |
+| Independent review record | Held in the run's private working files, 80,081 bytes, SHA-256 `11a4b6e9b001d634e292680598e4c31e820e52416e20258e856b3f7734b4cd99`. It is not committed because it cites local paths. Every finding and its disposition is reproduced below |
+| Confirmation record | Held in the same place, 26,041 bytes, SHA-256 `aaa054cdd294a6aacb399edb055fe4b775bb205fd4fb8e03424462e83ac21410`. Its findings and their dispositions are reproduced below |
+| Independent reviewer's verdict | Review: `OPEN_AFTER_LISTED_FIXES`, with 1 blocking finding, 27 to fix in this change and 9 notes. Confirmation: `OPEN_AFTER_LISTED_FIXES`, with no blocking finding, 5 to fix and 7 notes; no further pass requested if the changes are limited to those five |
+| Decision | Bounded acceptance, made after every finding below was disposed of: adequate to begin the authorized run. Not owner approval of the architecture, and not promotion beyond INITIAL |
+| Next permitted operation | W1 admission review |
+
+**What the independent review found sound.** All sixteen initiation duties are discharged in substance. The edition firewall holds in every operative rule. The lock and run fields are consistent and pass the validator's admission check for an active run. Every figure in the witness table matches the verification output. The targeted-edit discipline was kept: unaffected prose, tables, identifiers and history are byte-identical.
+
+**Findings of the independent review, with disposition.** Severity is the reviewer's. "Accepted" means the candidate was changed as the finding asked.
+
+| ID | Severity | Finding in brief | Disposition and change |
+|---|---|---|---|
+| F-01 | BLOCKING | This record asserted a completed independent review and an acceptance before the review existed, and called the coordinating session a non-author although it wrote the amendments | Accepted. This record was rewritten after the review, lists every finding, binds the review by digest, and states who wrote what. The initialized W0 row is restored |
+| F-02 | SHOULD_FIX | Three files gave three admission states for V01 | Accepted. `WW-TX-0001` is `NOT_OPENED`, W2 is `NOT_STARTED`, V01 is `AUTHORIZED_NOT_ADMITTED`. Opening the transaction is the first act of the reading. The entrypoint no longer says extraction happens only at admission |
+| F-03 | SHOULD_FIX | Statements of what was not read were inaccurate or incomplete; the coordinator's role was unstated | Accepted. The source register now lists every pre-admission display by spine member and block, states that the coordinating session is not an analytical participant, and qualifies "no narrative was read" |
+| F-04 | SHOULD_FIX | "Local commits verified" and "validator run to a passing baseline" said more than was done; probe scope was missing | Accepted. `WW-GR-0002` and the execution profile now state what was done and how each capability was probed |
+| F-05 | SHOULD_FIX | Stale run-state text in the architecture ("absent now"; "nowhere else") | Accepted. Both corrected |
+| F-06 | SHOULD_FIX | Archived copies described inconsistently; relation rows lacked schema fields | Accepted. Dated notes in method section 8 and architecture section 2; confidence, independent verification and admission state added to `WW-ER-0001` to `0005`; "cover" and "lower resolution" marked as inherited labels |
+| F-07 | SHOULD_FIX | One sentence let a stated comparative claim backfill the main lane; other rules forbade only silent use | Accepted. The firewall is unconditional in architecture sections 2, 6 and 9 and method section 8 |
+| F-08 | SHOULD_FIX | The 2014 editions were numbered directly after the main witnesses | Accepted. They are `WW-WV-0901` and `0902`; archived copies are `0911` to `0915`; witness numbers are declared allocation identifiers |
+| F-09 | SHOULD_FIX | "Index every annex row" was contradicted by the mapping table for five families | Accepted. Routing is complete by rule: every subject with any annex row has an identity row and a route entry per volume |
+| F-10 | SHOULD_FIX | "Current-state summary" had no schema, history or reload rule and would become a flattened portrait | Accepted. Replaced by the subject state route: append-only, routes and state boundaries only, no trait wording, with a rule to reopen the routed rows before writing about a subject again |
+| F-11 | SHOULD_FIX | The mapping omitted five record families and left seven cases without a home | Accepted. Families added and the seven cases settled in architecture section 5.2 |
+| F-12 | SHOULD_FIX | Three registers still told the writer to append full rows to themselves; "nothing changed" was overstated | Accepted. Each of the three carries a dated routing amendment; the claims now say that the physical home of rows changed and two record forms were added |
+| F-13 | SHOULD_FIX | No rule governed the acts through which a false recurrence enters the record | Accepted. Five rules in architecture section 5.2: identifier reuse, edge promotion, scope widening, merge and split, and their extension to later gates |
+| F-14 | SHOULD_FIX | The local-story and recurrence roles could be dropped for "a reason" | Accepted. Those two and the reviewer are never dropped for a full volume |
+| F-15 | SHOULD_FIX | Identifier blocks overlapped, differed by family and had no overflow rule | Accepted. One formula for every family, 300 per volume, with foundation, overflow, non-volume and checkpoint ranges and a stop rule |
+| F-16 | SHOULD_FIX | Artifact type and authority status of the new artifacts were unspecified | Accepted. Authority metadata table in architecture section 5.2; contributions are `draft_noncurrent`; committed artifacts carry no local paths |
+| F-17 | SHOULD_FIX | Closeout omitted entrypoint advancement; checkpoints were not a condition of admission and had no performer or record | Accepted. Architecture section 5 and the entrypoint now state all three, and that monograph qualification is assessed at each full checkpoint |
+| F-18 | SHOULD_FIX | No file said what is recorded when V25 closes | Accepted. The entrypoint states the terminal state and the publication-proof route |
+| F-19 | SHOULD_FIX | The language amendment limited the ambiguity safeguard to English glosses | Accepted. The safeguard applies to Japanese paraphrase; "gloss alternatives" is defined for Japanese prose |
+| F-20 | SHOULD_FIX | The quotation grammar could not be checked mechanically | Accepted. Quotation brackets are reserved for source quotations, terms use `〈…〉`, the outer pair is a wrapper, and both dash forms are accepted |
+| F-21 | SHOULD_FIX | Two overstatements: "titles numbered 1 through 25" and "main-lane prose" | Accepted. Both corrected |
+| F-22 | SHOULD_FIX | ZIP entry counts differed from the manifest for 25 files | Accepted, and explained. Checked: the manifest counts directory entries and the verification did not; on the same basis all thirty-two agree. Recorded as a note under the witness table, not as a discrepancy |
+| F-23 | SHOULD_FIX | New witness and gate rows omitted required fields | Accepted. Publisher, language status, verifier and date added; `WW-GR-0002` has reviewer, independence and defects |
+| F-24 | SHOULD_FIX | The owner's instruction was recorded only in paraphrase | Accepted. `WW-GR-0002` quotes it and marks the coordinator's own readings |
+| F-25 | SHOULD_FIX | Some earlier text was overwritten without being preserved | Accepted. The initialized gate rows are restored with a dated state table beneath; earlier inventory values are recorded; every replaced sentence is in the project changelog |
+| F-26 | SHOULD_FIX | "Owner architecture approval unclaimed" had been dropped | Accepted. Restored in the entrypoint and architecture section 1 |
+| F-27 | SHOULD_FIX | Acceptance had no check that every local unit received a full argument | Accepted. The transaction record carries a local-unit coverage table, and the reviewer tests at least one low-salience unit in full |
+| F-28 | SHOULD_FIX | The exposure declaration invited lists of recalled facts | Accepted. It is limited to the kind and extent of familiarity and forbids stating specific outside facts |
+| F-29 | NOTE | Gate order differs slightly from initiation section 9; no later architecture review scheduled | Accepted in part. Every checkpoint, including the one after V25, reviews the method and architecture. The order of W4 and W5 is left as designed; no stage is missing |
+| F-30 | NOTE | Several metadata facts unrecorded | Accepted. Notes added under the witness table |
+| F-31 | NOTE | A long local-only run has no remote copy and no exact-head audit | Recorded for the owner. Author preflight runs before every local commit, and a local bundle is written after each volume. A remote copy needs owner authorization |
+| F-32 | NOTE | Assignment files for V01 existed before the gate decisions | Confirmed harmless. They are assignment templates. No analytical participant was started and no reading was written before these decisions |
+| F-33 | NOTE | No relation type for confirmed non-identity or for continuation | Deferred to the review after V02, as the reviewer proposed |
+| F-34 | NOTE | Row-keeping load may crowd out prose depth | Deferred to the review after V02, with the ratio of reading prose to rows as evidence |
+| F-35 | NOTE | The 2014 lane has no locator token, gate or reading rule | Left as is. The absence protects the firewall until a comparison is authorized |
+| F-36 | NOTE | Revision rows incomplete; duty table did not cite section 5.2; changelog untracked | Accepted. Rows completed, citations added, the changelog is committed with the entrypoint. Older identifier forms are left as initialized |
+| F-37 | NOTE | Four points to watch: confinement by instruction, quotation volume, digest prefixes, character specialist's remit | Accepted in part. Files given to each participant are recorded in the transaction record; a quotation limit is in section 5.2; the remit is extended. Publishing digest prefixes is flagged for the owner before any push |
+
+**Findings of the confirmation pass, with disposition.** The pass confirmed twenty-six of the twenty-seven fixes as made, F-22 as made in another form, and F-08 as partly made (C-01 is what remained). It found the lock and run fields passing the validator's admission check, every link resolving, the identifier ranges free of overlap and every cell of the witness table matching the verification output.
+
+| ID | Severity | Finding in brief | Disposition and change |
+|---|---|---|---|
+| C-01 | SHOULD_FIX | A witness range from before the renumbering remained in the `WW-DEP-A001` state row | Accepted. Corrected |
+| C-02 | SHOULD_FIX | This record omitted three amended registers from its inputs, said the reviewer "had no access" to working files that were merely not given or opened, and did not say which candidate each pass examined | Accepted. All three corrected in the table above |
+| C-03 | SHOULD_FIX | The terminal-boundary paragraph and the rule that every commit follows a passing preflight cannot both be followed at V25 | Accepted. The entrypoint now states both routes: publication while the run is active if the owner authorizes it first; otherwise one named commit that fails on one named message, followed by the proof commit |
+| C-04 | SHOULD_FIX | "Exactly" was claimed for a list that contained an approximation | Accepted. The exact blocks are given and the word is no longer used loosely |
+| C-05 | SHOULD_FIX | The changelog lacked one replaced architecture sentence, misdescribed front-matter changes for three files, and had no final newline | Accepted. All three corrected |
+| C-06 | NOTE | The quoted instruction contains unbracketed ellipses and is a set of excerpts | Deferred to the review after V02. The blocks are excerpts, and the unbracketed ellipses in the second block join three separate lines of the instruction |
+| C-07 | NOTE | Two older phrases in architecture sections 1 and 11 no longer fit | Deferred to the review after V02 |
+| C-08 | NOTE | Seven small ambiguities inside architecture section 5.2 | Deferred to the review after V02. For V01 the coordinator applies two of them now by instruction: an edge to an earlier volume is copied into the later volume's annex, and overflow numbers are assigned only by the coordinator and recorded in the transaction record |
+| C-09 | NOTE | Three statements in these records are slightly rounder than the facts | Deferred to the review after V02. Stated here plainly: the targeted-edit discipline was kept for unaffected text while some replaced passages needed restoring (F-25, F-26); the local bundle is the coordinator's practice, not a governed rule; and F-32 was confirmed, not repaired |
+| C-10 | NOTE | The entry-count explanation had no readable receipt | Accepted outside the repository. The count of directory entries per file is now saved in the run's private validation files; all thirty-two agree with the manifest on that basis |
+| C-11 | NOTE | The language rule does not name the transaction record or cumulative register rows; the creator string of the 2014 editions is unrecorded | Deferred to the review after V02. In practice both are written in Japanese, with identifiers and controlled vocabulary in their defined forms |
+| C-12 | NOTE | The per-role assignment files were unchanged in size after the repairs | Confirmed. The amended rules are carried by the common brief and the output specification that every participant reads, and by the reviewer's second-phase instructions |
+
+**Findings of the coordinating session, with disposition.** These were made before the independent review. Where the independent review corrected one, the correction is stated.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The sixteen duties are each discharged in substance. Duty 5.3 lacked a concrete, mechanically checkable locator grammar | Repaired: method section 3 amendment and locator grammar WW-LOC-1 in the source register, tightened by F-20 |
+| 2 | The edition firewall is consistent in every document | Corrected by F-07: one architecture sentence and three "silently" qualifiers weakened it. They are now unconditional |
+| 3 | Section 5.1 named the principal, an independent reader and a reviewer but not the standing specialist responsibilities that initiation section 3.7 asks a project to record | Repaired: architecture section 5.2 roles table |
+| 4 | Measured scale would make the five cumulative registers too large to load whole long before V25, which would push later readers toward summaries | Repaired: volume register annex, corrected by F-09 to F-12 |
+| 5 | No home was named for complete independent contributions | Repaired: transaction dossier |
+| 6 | The project method relied on the generic method for exposure disclosure without stating it | Repaired: method section 11, corrected by F-28 |
+| 7 | The analytical language was not stated | Repaired: Japanese analytical prose, following the owner's stated preference quoted in `WW-GR-0002`; corrected by F-19 |
+| 8 | Lock statements were repeated in the method and the architecture, where they would go stale | Repaired: the entrypoint is the only authority for lock and run state; other files hold receipts (wording corrected by F-05) |
+| 9 | Checkpoint cadence must be set in the run before reading | Set in the entrypoint, and bound to admission by F-17 |
+| 10 | Recurrence rules and relation types are adequate as prohibitions | Corrected by F-13: rules were added for the acts that create recurrence |
+| 11 | Monograph qualification is defined by W5 at the latest; nothing forbids earlier assessment | Stated in architecture section 5 and the entrypoint: assessed at each full checkpoint (F-17) |
+
+### WW-GR-0002 — W1 admission and run authorization
+
+| Field | Record |
+|---|---|
+| Gate and date | W1, 2026-12-11 |
+| Boundary and inputs | The owner's instruction of 2026-12-11; witness versions `WW-WV-0001` to `WW-WV-0025`; the capability tests listed below; the foundation as accepted in `WW-GR-0001` |
+| Reviewer and independence | The run's coordinating session. This gate decision is self-administered: no independent reviewer was commissioned for W1. The independent foundation review examined the lock and run-state fields, the truthfulness of the verification claims and the admission state, and its findings F-02, F-03, F-04, F-18, F-23, F-24 and F-32 bear on this gate |
+| Defects found and their state | The defects in those seven findings, all repaired in this change as recorded under `WW-GR-0001` |
+| Witnesses verified | `WW-WV-0001` to `WW-WV-0025`: bytes, package, spine, navigation and numbered order |
+| Capabilities tested, and how | TEXT: Japanese text with ruby read from the real source by script and by the file-reading tool, in the coordinating context and in two independent contexts. STILL_IMAGE: two image members of `WW-MAIN-V01` opened and described, one in the coordinating context and one each in the two independent contexts. Independent execution contexts: two contexts started in parallel could see neither the coordinator's context nor each other's private token, and each read the source and wrote a file on its own. Git: an approved author and committer identity is configured; no commit existed before the gate commit. Validator: author preflight passed on the unmodified tree; the gate commit is made only if author preflight also passes on the exact staged candidate, so the existence of that commit records the pass |
+| Initiation checklist | Root resolved; reconnaissance sufficient; canonical method and architecture present and identified by the entrypoint; day-one registers initialized; responsibility matrix present; character synthesis homes named; contradiction, extension and completion-gate rules present; reasoning classes assigned; multi-agent configuration recorded; lock OPEN |
+| Work before this decision | Assignment templates for `WW-TX-0001` were prepared. No analytical participant was started and no reading was written |
+| Decision | PASS. `SEQUENTIAL_ANALYSIS_LOCK = OPEN`; run `WW-RUN-20261211-A` active |
+| Next permitted operation | `WW-MAIN-V01` |
+
+**The owner's instruction, quoted.** Dated 2026-12-11. Square brackets mark an elision; the two elided clauses concern the owner's inference allowance.
+
+> This is an authorized continuous sequential analytical campaign, not a single-volume assignment. Continue autonomously through successive volumes until the authorized corpus is complete, […] or a genuine blocker prevents further execution.
+
+> Execution mode: `continuous_sequential` … Authorized main-series range: V01–V25 … Confirmation between volumes: false
+
+> This instruction constitutes owner authorization to initiate a continuous main-series reading campaign through V25, conditional upon successful source admission, foundation verification and satisfaction of the governing initiation gate.
+
+> Record the authorization and perform the required consistent transition of the sequential analysis lock to OPEN. Do not represent this authorization as acceptance of future analytical findings, reconstruction readiness or promotion of the architecture to STABILIZED.
+
+> The 2014 original Upper and Lower editions remain separate witnesses. They must not be treated as main-series V01, substitute volumes, V26/V27 or automatically admitted supplementary material. Their substantive comparative reading is outside this main-series campaign.
+
+> The authorized narrative sequence is the numbered Japanese main-series V01–V25, in verified order.
+
+> Every substantive volume reading must involve genuine independent multi-agent participation under repository governance and Section 5.1 of the Wandering Witch synthesis architecture.
+
+> Default to the repository's governing analytical language and artifact conventions. Where these leave discretion, prefer Japanese analytical prose with faithful Japanese quotations and appropriate source locators.
+
+> Do not stop after completing V01 or any subsequent ordinary volume. Do not request confirmation between volumes.
+
+> Make durable local commits at governed transaction boundaries. Do not push commits, open pull requests, modify remote branches or merge changes into `main` without subsequent explicit authorization.
+
+> If the entire authorized corpus is completed […], undertake the required terminal synthesis, mature character monographs and independent analytical evaluation permitted by the existing architecture. Do not expand into unauthorized source editions or unrelated series.
+
+**The coordinator's own readings and decisions**, which the owner did not state in these words:
+
+| Matter | Basis |
+|---|---|
+| The five archived copies are excluded from reading | They are provenance copies of numbered volumes, not numbered volumes. The owner's instruction names only the numbered main series and the 2014 editions |
+| A separately commissioned principal analyst for each volume | The owner's per-volume step reads "Commission the principal and independent source-aware specialists". The coordinating session therefore coordinates and validates and does not analyze |
+| Six standing specialist roles | A mapping of the responsibilities the owner listed: character psychology, agency and directed relationships; narrative voice, focalization, disclosure and unreliable interpretation; ethics, moral ambiguity and competing interpretations; Japanese language, register, pragmatics and stylistic construction; local world rules, institutional behavior and causal consistency; recurrence, thematic development and continuity; illustration, typography and other source-form evidence. Ethics and local rules are joined in the local-story role |
+| Japanese for all analytical prose | The repository states no governing analytical language, so the owner's stated preference applies |
+| Checkpoint cadence, the volume register annex, identifier blocks and the transaction dossier | Coordinator decisions under architecture sections 5 and 12, reviewed in `WW-GR-0001` |
+
+## Reading transactions
+
+| Transaction | Unit and witness | State | Entry frontier | Exit frontier | Dossier |
+|---|---|---|---|---|---|
+| WW-TX-0001 | `WW-MAIN-V01`, `WW-WV-0001` | NOT_OPENED | When it opens: no narrative admitted in any lane; no prior claims, forecasts or frozen expectations. Displays made before admission are listed in the source register under "Exposure before admission". Each participant declares the kind and extent of its outside familiarity under method section 11 | Not reached | Written at closeout under `transactions/WW-TX-0001/` |
+
 ## History
 
 Append operation results with their actual input boundary. Preserve earlier holds when later work resolves them. Keep volatile Git/publication facts in their execution/audit receipts rather than duplicating them in the entrypoint. A closed metadata foundation is not a completed source run and needs no invented run-closure record.
@@ -78,3 +249,4 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | WW-BH-001 | 2026-11-07 | Initialized transactions, freezes, roles, dependency and gate schemas | CLOSED bootstrap; all narrative/synthesis/evaluation gates unstarted |
+| WW-BH-002 | 2026-12-11 | Recorded gate decisions WW-GR-0001 (W0, with the independent review's thirty-seven findings and their dispositions) and WW-GR-0002 (W1), gate and dependency states after source verification, two closeout amendments, and WW-TX-0001 as NOT_OPENED | Run WW-RUN-20261211-A active; lock OPEN; no transaction opened; no unit closed |
