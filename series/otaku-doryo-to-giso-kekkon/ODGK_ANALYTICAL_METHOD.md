@@ -54,7 +54,9 @@ If the pages establish an arranged or pretended marriage, keep four layers separ
 - **Legal or administrative status** — what the pages show or state about registration, documents, names, workplace paperwork or other formal steps.
 - **Social presentation** — what particular people are told or shown, and by whom.
 - **Private terms** — what the two parties agree between themselves: who proposed, each party's stated motive, rules, limits, duration and exit terms, and later amendments.
-- **Felt relation** — each person's directed attitude toward the other, inferred from conduct, thought and speech, recorded as directed edges, not as arrangement facts.
+- **Household** — the living arrangement as drawn or stated: residence, shared and private space, chores, money and schedules, recorded as household records without assuming routine beyond the pages.
+
+Felt relation — each person's directed attitude toward the other, inferred from conduct, thought and speech — is not an arrangement layer. It is recorded as directed edges in the person ledger, not as arrangement facts.
 
 Each party's stated reason for the arrangement is SELF_REPORT; the other party's understanding of it is a separate knowledge state. Record what the agreement leaves unstated rather than filling it from genre convention.
 
