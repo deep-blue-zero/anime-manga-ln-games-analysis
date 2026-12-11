@@ -1312,6 +1312,22 @@
       "catalog_note": "Japanese-anime analysis with character, directed-relationship, music and performance responsibilities; preserves the earlier V1 corpus."
     },
     {
+      "series_id": "shoegazer-no-kanojo",
+      "stable_slug": "shoegazer-no-kanojo",
+      "canonical_title": "Shoegazer no Kanojo / シューゲイザーの彼女",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/shoegazer-no-kanojo/",
+      "canonical_entrypoint": "series/shoegazer-no-kanojo/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_SHOEGAZER_NO_KANOJO_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for シューゲイザーの彼女 analyzing character development, directed relationships and how they are framed, Japanese register, page or scroll form and any depicted music as page and text evidence, without treating the title's genre suggestion, real-world shoegaze recordings or outside summaries as source evidence."
+    },
+    {
       "series_id": "shokugeki-no-soma",
       "stable_slug": "shokugeki-no-soma",
       "canonical_title": "Shokugeki no Soma",
