@@ -913,7 +913,7 @@ Recorded assessments of subjects in the `re-zero` namespace of the [Character Re
 
 #### Assessment `re-zero-regulus-corneas-ln-v01-v19-model-20261027-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `re-zero:regulus-corneas`
 - Scope: continuity `re-zero-main-light-novels`
 - Source boundary: Only re-zero:regulus-corneas@light-novel\#character-model, the canonical generation V1.0 Regulus Corneas V01-V19 source-bounded character model at basis\_commit, read in full as reviewed repository analysis of the admitted Japanese main light novels; the model declares that it integrates actual appearances and attributed retrospects from targeted revisits of already consumed V09, V14 and V16-V19, that the V14 forest encounter is a represented trial and that the V01-V19 label is a horizon, not an appearance in every volume. The project's current-state entrypoint was read for method, authority order, gate state and scope only. The frozen volume readings, the five specialist ledgers and master ledger, the source lock, the reconstruction protocol, the separate Regulus fidelity review, the V20 reading and the Japanese EPUBs are not curated evidence on this subject and nothing is borrowed from them; web-novel, IF, supplement and adaptation material is excluded.
@@ -921,7 +921,7 @@ Recorded assessments of subjects in the `re-zero` namespace of the [Character Re
 - Basis commit: `70efdcaf6ace3fd53fd94fb9c082c4abe9808fd1`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `550e70830fb169228538afecb1a915f4bd6daf174ad3e659cbfd34572f7d6456`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
   - `DIALOGUE` condition: A living historical selector H1-H7 is chosen with all seven coordinates; the D0 terminal default yields analytical description or abstention, never a new current or postmortem reply.
   - `DIALOGUE` condition: Output reproduces the conditioned strategies of section 6 in paraphrase; exact Japanese is cited only from a located passage and any new wording is labeled NONCANONICAL\_PROBE, not canonical voice.
@@ -951,6 +951,7 @@ Recorded assessments of subjects in the `re-zero` namespace of the [Character Re
   - `uncurated-readings-ledgers-review-and-primary-sources` (evidence gap): The frozen V09, V14 and V16-V19 deep readings, the event, knowledge, mechanics, institution and relationship ledgers, the master ledger, the source lock, the reconstruction protocol, the separate Regulus fidelity review, the V20 reading and the Japanese EPUBs are not curated evidence on this subject, so the model's block locators and viewed images were not rechecked here and no independent reconstruction test is in the evidence set. Missing support is not evidence of absence.
 - Evidence at basis commit:
   - [`re-zero:regulus-corneas@light-novel#character-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/70efdcaf6ace3fd53fd94fb9c082c4abe9808fd1/series/re-zero/05%20Character%20Analysis/REZERO_REGULUS_V01_V19_CHARACTER_MODEL.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_REZERO\_AND\_MUSHOKU.md\) to the discovery row of re-zero:regulus-corneas@light-novel and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `re-zero:reid-astrea@light-novel`
 
@@ -1148,7 +1149,7 @@ Recorded assessments of subjects in the `re-zero` namespace of the [Character Re
 
 #### Assessment `re-zero-subaru-ln-v01-v25-model-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `re-zero:subaru`
 - Scope: continuity `re-zero-main-light-novels`
 - Source boundary: Only re-zero:subaru@light-novel\#v01-v25-character-model, the canonical generation V1.0 derived-use model REZERO\_NATSUKI\_SUBARU\_V01\_V25\_CHARACTER\_MODEL.md at basis\_commit \(103,400 bytes\), read in full as reviewed repository analysis of the admitted original Japanese numbered main light novels V01-V25, with its phase, event-state, bundle \(B01-B55\), rule \(RZ-SUB25-R001-R037\), volume, member and block locators as the model states them. The row's other reviewed items \(the V01-V10 model with its terminal E013 default, the estate-story checkpoint and the master longitudinal ledger\) were not used; the V25 model maps every V01-V10 rule onto its own rules in section 9 and governs current use. The separate V01-V25 fidelity review, the V25 claim register, the Arc 6 checkpoint, the five owner ledgers, the source lock and the Japanese originals are not curated as evidence here and were not used. The model header's MONOGRAPH\_READY readiness, local PASS\_WITH\_BOUND fidelity state and PENDING\_THIS\_OPERATION\_FULL\_GATE value are inputs, not conclusions; the project character-analysis router, read for gate state only, records the model's full publication and integration gate as closed through PR \#622. The evaluator performed no primary-source inspection.
@@ -1156,7 +1157,7 @@ Recorded assessments of subjects in the `re-zero` namespace of the [Character Re
 - Basis commit: `bd3cf48ffe9720fd54551166a5321439c937e62b`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `166d099631a631a89eff91e876341aff53503b44795ff5de43b3d06dbefe0438`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Output is illustrative and labeled noncanonical, never presented as a quotation.
   - `DIALOGUE` condition: Phase, event state, knowledge, remembered history, recipient, role and resources are selected from section 2 before wording is chosen.
@@ -1191,6 +1192,7 @@ Recorded assessments of subjects in the `re-zero` namespace of the [Character Re
   - `uncurated-review-and-ledgers` (evidence gap): The separate V01-V25 fidelity review, the V25 claim register, the Arc 6 checkpoint, the five owner ledgers, the source lock and the primary Japanese sources are not curated as evidence here, and the row's V01-V10 model, estate checkpoint and master ledger were not used, so no locator was rechecked and no independent probe result is in this evidence set. Missing support is not evidence of absence.
 - Evidence at basis commit:
   - [`re-zero:subaru@light-novel#v01-v25-character-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/bd3cf48ffe9720fd54551166a5321439c937e62b/series/re-zero/05%20Character%20Analysis/REZERO_NATSUKI_SUBARU_V01_V25_CHARACTER_MODEL.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_REZERO\_AND\_MUSHOKU.md\) to the discovery row of re-zero:subaru@light-novel and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `re-zero:theresia-van-astrea@light-novel`
 

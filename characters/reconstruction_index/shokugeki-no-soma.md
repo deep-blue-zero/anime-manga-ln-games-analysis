@@ -309,7 +309,7 @@ Recorded assessments of subjects in the `shokugeki-no-soma` namespace of the [Ch
 
 #### Assessment `shokugeki-no-soma-nakiri-azami-manga-v2-monograph-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `shokugeki-no-soma:nakiri-azami`
 - Scope: continuity `shokugeki-no-soma-manga`
 - Source boundary: Only shokugeki-no-soma:nakiri-azami@manga\#reviewed-dedicated-analysis, the canonical V2 character monograph SHOKUGEKI\_AZAMI\_CHARACTER\_MONOGRAPH.md at basis\_commit, read in full as reviewed repository analysis of the original Japanese manga V01-V36 including Le dessert. Its linked deep readings \(D16-D36\), state, voice, relationship and readiness ledgers, evidence matrix and validation audits are not curated on this subject and were not used as evidence. The monograph's readiness label validated\_model, its authority\_state and the project's router labels are inputs, not conclusions. No anime adaptation or other character's model is included, and the evaluator performed no primary-source inspection.
@@ -317,7 +317,7 @@ Recorded assessments of subjects in the `shokugeki-no-soma` namespace of the [Ch
 - Basis commit: `92f1c00e429f2da8672403dd3afd8187d375381a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `f8b77835b7228d0646604141cd0fdd7de27f1623e5f0944bb0d25342f8ca92a8`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Translated illustrative lines only, never presented as quotation, in the Central-era states or the located V31 and V36 scenes.
   - `DIALOGUE` condition: The register follows the monograph's pragmatic model: polished courtesy, cultural analogy, evaluative confidence and paternal language that allocate worth, narrow alternatives or speak for the beneficiary; under threatened authority the surface stays elegant rather than crude.
@@ -348,6 +348,7 @@ Recorded assessments of subjects in the `shokugeki-no-soma` namespace of the [Ch
   - `voice-forms-unsupplied` (evidence gap): Exact first-person and address forms for Azami are not supplied by the cited evidence.
 - Evidence at basis commit:
   - [`shokugeki-no-soma:nakiri-azami@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/92f1c00e429f2da8672403dd3afd8187d375381a/series/shokugeki-no-soma/04%20Final%20Character%20Model/SHOKUGEKI_AZAMI_CHARACTER_MONOGRAPH.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_CARE\_AND\_AGENCY.md\) to the discovery row of shokugeki-no-soma:nakiri-azami@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `shokugeki-no-soma:nakiri-erina@manga`
 

@@ -116,7 +116,7 @@ Recorded assessments of subjects in the `86-eighty-six` namespace of the [Charac
 
 #### Assessment `86-eighty-six-ernst-zimmerman-ln-cmr-profile-20261118-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `86-eighty-six:ernst-zimmerman`
 - Scope: continuity `86-eighty-six-original-light-novels`
 - Source boundary: Only 86-eighty-six:ernst-zimmerman@original-light-novels\#86-ernst-zimmermann-character-reference-profile, the canonical CMR-5 Ernst Zimmerman character reference profile \(version 1.2, release 86-V2-V01-V14-1.0\) at basis\_commit, read in full as reviewed repository analysis of the locked original-Japanese light novels, in which he is attested from V02 to V14, with Alter.1 as audited supplemental evidence and Alter.2 excluded. Row counts come only from the profile's own diagnostic scene bank \(232 rows, ERN-001 to ERN-232\), every row routed to volume, XHTML file and paragraph; the bank does not mark which rows carry a Phase-5 locator, so no Phase-5 or LOCATOR\_GAP split is claimed. The shared CMR locator index, the CMR-9 promotion audit and ledger, the profile's validation report, the relationship register matrix, other characters' profiles, the ledgers L01, L02, L03, L08 and L09, Documents 06 and 09, the T09 and T10 tracks, the Phase-5 and Phase-8 artifacts and the Japanese EPUBs are not curated evidence on this subject, and nothing is borrowed from them. The profile's CMR-9 verdict and its HIGH, MODERATE-to-HIGH and OPEN labels are inputs, not conclusions. No anime adaptation, V15+ volume, Alter.2 scene or other character's profile is included, and the evaluator inspected no primary source.
@@ -124,7 +124,7 @@ Recorded assessments of subjects in the `86-eighty-six` namespace of the [Charac
 - Basis commit: `95f33c918143000bba547f96289e4ad9d164e60b`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `aba44821a5aa8278c1bdbb0868316ce7161fafae45880664052e349771ec48da`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative textual Japanese only, never quotation, with 僕 and casual だよ, だろう, ね and かな as the baseline in household, political and private speech; 私 only in a marked public context.
   - `DIALOGUE` condition: Command speech is terse and role-dense after a visible switch; dangerous moral anger is cold and quiet rather than shouted; private despair is plain and short; father-language is joking before V13 and charged after it.
@@ -157,6 +157,7 @@ Recorded assessments of subjects in the `86-eighty-six` namespace of the [Charac
   - `v14-boundary-political-future-open` (evidence-backed limitation): The source boundary is locked original-Japanese V02-V14 for Ernst \(Ernst Zimmerman\), with Alter.1 supplemental and Alter.2 excluded. V13 leaves him formally president without effective authority and V14 under house arrest; his political future, the postwar household, his self-worth and whether family partiality can endanger the polity are OPEN, and constitutional questions are routed to OQ1-OQ4.
 - Evidence at basis commit:
   - [`86-eighty-six:ernst-zimmerman@original-light-novels#86-ernst-zimmermann-character-reference-profile`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/95f33c918143000bba547f96289e4ad9d164e60b/series/86-eighty-six/V2%20Analysis/04%20Evidence%20and%20Indexes/Character%20Modeling%20Reference/86_ERNST_ZIMMERMANN_CHARACTER_REFERENCE_PROFILE.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_CARE\_AND\_AGENCY.md\) to the discovery row of 86-eighty-six:ernst-zimmerman@original-light-novels and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `86-eighty-six:erwin-marcel@original-light-novels`
 

@@ -549,7 +549,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 
 #### Assessment `my-hero-academia-chisaki-manga-v2-model-20261109-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `my-hero-academia:chisaki`
 - Scope: continuity `my-hero-academia-manga`
 - Source boundary: Only the subject's single curated item, reviewed-dedicated-analysis: the canonical V2 character reconstruction model MHA\_SP2\_CHISAKI\_OVERHAUL\_CHARACTER\_RECONSTRUCTION\_MODEL.md at basis\_commit, read in full as reviewed repository analysis of the Japanese main manga V01-V42 with the source-labeled Ultra Archive, Ultra Analysis and Ultra Age claims its CO-SUP-01 to CO-SUP-03 sections admit. The deep readings, readiness index, modeling schema, supplemental reconciliation ledger and audit it links are not curated evidence on this subject and nothing is borrowed from them. The model's strong readiness label and its retrospective holdout probe are inputs, not conclusions. No original manga page, anime adaptation, V1 material or other character's model is included, and the evaluator performed no primary-source inspection.
@@ -557,7 +557,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 - Basis commit: `5413a3571bea0467d1bc9a5d4e27940dac9c81ce`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `4832749e04b057e594ca75a3ab709376d118436d0968a9ce4d5ea411e05f5ad1`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `CROSS_SCENARIO` condition: Chronology is one named snapshot: V14-V17 Hassaikai planner, V17-V18 raid combatant, V32 disabled captive or V42 postwar listener, never blended; no V19-V31 or V33-V41 behavior is invented.
   - `CROSS_SCENARIO` condition: The situation carries organizational or relational stakes the policy covers: authority, leverage, the Eri project, or access to the boss.
@@ -581,6 +581,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
   - `supplemental-claims-not-enacted` (evidence-backed limitation): Supplement profile facts and editorial summaries \(CO-SUP-01 to CO-SUP-03\) constrain reconstruction without becoming enacted manga observations; the hospital-payment mechanism is unknown and the Quirk-modification claim is unresolved.
 - Evidence at basis commit:
   - [`my-hero-academia:chisaki@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5413a3571bea0467d1bc9a5d4e27940dac9c81ce/series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_CHISAKI_OVERHAUL_CHARACTER_RECONSTRUCTION_MODEL.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_COMMAND\_AND\_HEROES.md\) to the discovery row of my-hero-academia:chisaki@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `my-hero-academia:endeavor@manga`
 
@@ -590,7 +591,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 
 #### Assessment `my-hero-academia-endeavor-manga-v2-model-ledgers-20261113-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `my-hero-academia:endeavor`
 - Scope: continuity `my-hero-academia-manga`
 - Source boundary: Only the subject's five curated REVIEWED items at basis\_commit: the canonical V2 reconstruction model MHA\_SP2\_ENDEAVOR\_CHARACTER\_RECONSTRUCTION\_MODEL.md \(read in full, including its EN01-EN07 atoms, the V42 conditional reconstruction, the EN-V01 probe and the source-labeled Ultra Analysis and Ultra Age claims its EN-SUP-01 to EN-SUP-03 sections admit\), and the Endeavor sections of the professional-heroes character-state ledger, the relationship-state ledger, the Japanese vocabulary ledger and the character-model readiness index, each read for every Endeavor entry together with its front matter and current admissibility corrections. All five are repository analysis of the Japanese main manga V01-V42, in which Endeavor's located evidence begins at the V03 evidence gate and V04; between the predecessor's basis and this basis 9d0defd7 only the relationship-state and Japanese vocabulary ledgers changed among these items, each solely by adding the SR11-SR12 current corrections on Bakugo's address to Midoriya and the V42 epilogue time gap \(\#548\); no Endeavor entry changed, and the model and the readiness index are byte-identical, and every claim below was re-derived against that delta without change. The readiness index's specialist\_ready label and the model's retrospective probe are inputs, not conclusions, and the index's declared malformed historical rows include no Endeavor row. The deep readings the model links, the supplemental reconciliation ledger and audit, the source-reverification audit, other characters' models and any anime or V1 material are not curated on this subject and nothing is borrowed from them; the evaluator performed no primary-source inspection.
@@ -598,7 +599,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 - Basis commit: `9d0defd71c4005d98aad30c99a2af09bbbcca190`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `8d7d6ca06f5e95e8e60446cd19d669e0d047eeeb591a4a928e4bee5d605c4178`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits and relationship-transfer safeguards\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Use is illustrative reconstruction of a named snapshot, never attributed quotation; any line presented as canon is retrieved from a located page.
   - `DIALOGUE` condition: Register follows the model's rules for the snapshot and partner: 俺, blunt declaratives, compressed commands and comparative vocabulary in professional and pre-reform speech; a distinct register when he acknowledges responsibility or listens \(V18:p173, V26:p087, V39:p060, V42:p059-065\); apologies addressed to a named individual; no generally softened vocabulary, and no late line written as an apology by default.
@@ -635,6 +636,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
   - [`my-hero-academia:endeavor@manga#mha-sp2-relationship-state-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9d0defd71c4005d98aad30c99a2af09bbbcca190/series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/MHA_SP2_RELATIONSHIP_STATE_LEDGER.md)
   - [`my-hero-academia:endeavor@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9d0defd71c4005d98aad30c99a2af09bbbcca190/series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_ENDEAVOR_CHARACTER_RECONSTRUCTION_MODEL.md)
 - Supersedes: `my-hero-academia-endeavor-manga-v2-model-ledgers-20261111-01`
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_COMMAND\_AND\_HEROES.md\) to the discovery row of my-hero-academia:endeavor@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 <a id="my-hero-academia-endeavor-manga-v2-model-ledgers-20261111-01"></a>
 
@@ -772,7 +774,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 
 #### Assessment `my-hero-academia-hawks-manga-v2-model-ledgers-20261114-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `my-hero-academia:hawks`
 - Scope: continuity `my-hero-academia-manga`
 - Source boundary: Only the subject's five curated REVIEWED items at basis\_commit: the canonical V2 reconstruction model MHA\_SP2\_HAWKS\_CHARACTER\_RECONSTRUCTION\_MODEL.md \(read in full, including HK01-HK07, the source-labeled HK-SUP-01 to HK-SUP-03 supplemental qualifications and the corrected retrospective HK-V01 probe\), and the Hawks entries of the pro-hero character-state ledger \(V20, V21, V24-V28, V31, V32, V36-V38 and V42 entries with their current locator and chronology corrections\), the relationship-state ledger, the Japanese vocabulary ledger and the character-model readiness index, each read for every Hawks entry together with its front matter. All five are repository analysis of the Japanese main manga V01-V42 with source-labeled Ultra Archive, Ultra Analysis and Ultra Age claims admitted by the model. Re-derived independently at this basis after the predecessor became stale on \#548; the \#548 changes to the vocabulary and relationship ledgers add Bakugo-address and V42 time-gap corrections that contain no Hawks entry. The model's and readiness index's specialist\_ready label and the HK-V01 probe are inputs, not conclusions. The deep readings, the supplemental reconciliation ledger and audit, the source-reverification audit, other characters' models and capability records and any anime material are not curated on this subject and nothing is borrowed from them.
@@ -780,7 +782,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 - Basis commit: `6238b9e49be575ab682092ce353940d194b9c6c3`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `8ae9d013b31214b4cb4aa8434d35ee158593bbd56bae96efd0256a79101c6e4f`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Use is illustrative reconstruction of one named state, never attributed quotation; a line presented as canon is retrieved from a located page.
   - `DIALOGUE` condition: State what each listener knows and whether he is under surveillance before generating double-audience or cover speech; cover language is not literal defection or simple falsehood.
@@ -811,6 +813,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
   - [`my-hero-academia:hawks@manga#mha-sp2-relationship-state-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6238b9e49be575ab682092ce353940d194b9c6c3/series/my-hero-academia/V2%20Analysis/03%20Longitudinal%20Ledgers/MHA_SP2_RELATIONSHIP_STATE_LEDGER.md)
   - [`my-hero-academia:hawks@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6238b9e49be575ab682092ce353940d194b9c6c3/series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_HAWKS_CHARACTER_RECONSTRUCTION_MODEL.md)
 - Supersedes: `my-hero-academia-hawks-manga-v2-model-ledgers-20261111-01`
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_COMMAND\_AND\_HEROES.md\) to the discovery row of my-hero-academia:hawks@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 <a id="my-hero-academia-hawks-manga-v2-model-ledgers-20261111-01"></a>
 
@@ -1213,7 +1216,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 
 #### Assessment `my-hero-academia-lady-nagant-manga-v2-model-20261109-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `my-hero-academia:lady-nagant`
 - Scope: continuity `my-hero-academia-manga`
 - Source boundary: Only my-hero-academia:lady-nagant@manga\#reviewed-dedicated-analysis, the canonical V2 character reconstruction model MHA\_SP2\_LADY\_NAGANT\_CHARACTER\_RECONSTRUCTION\_MODEL.md at basis\_commit, read in full as reviewed repository analysis of the Japanese main manga V01-V42 with the source-labeled Ultra Age claims its LN-SUP-01 to LN-SUP-03 sections admit. The MHA character modeling schema and the current-state corpus map were consulted for method and boundary only; the readiness index, supplemental reconciliation ledger and audit, aggregate validation report and the V32, V38 and V42 deep readings are not curated evidence on this subject and nothing is borrowed from them. The model's strong readiness label and its retrospective holdout probe are inputs, not conclusions. No original manga page, anime adaptation, V1 material or other character's model is included, and the evaluator performed no primary-source inspection.
@@ -1221,7 +1224,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
 - Basis commit: `5aa25a60a918015bb973776732340cf205f9d39e`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `9642a26710775789ef5a0bb355179478f8e6a35fc793e712187497828cc25ae0`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `CROSS_SCENARIO` condition: Chronology is one named state: contract-era V32, post-defection V38 with persisting injury, V42 custodial, or the later released state with no invented specifics; states are never blended.
   - `CROSS_SCENARIO` condition: The situation is a request for help, recruitment, a demand from an institution or a concrete opportunity to use her skill.
@@ -1245,6 +1248,7 @@ Recorded assessments of subjects in the `my-hero-academia` namespace of the [Cha
   - `retrospective-probe-not-blind` (evidence-backed limitation): The single formal probe LN-V01 is a retrospective chronological evidence holdout by an analyst who had read later manga, not a blind experiment; supported axes are qualitative comparisons and the action and emotional-trajectory axes are only partial.
 - Evidence at basis commit:
   - [`my-hero-academia:lady-nagant@manga#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5aa25a60a918015bb973776732340cf205f9d39e/series/my-hero-academia/V2%20Analysis/04%20Character%20Modeling%20and%20Reconstruction/MHA_SP2_LADY_NAGANT_CHARACTER_RECONSTRUCTION_MODEL.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_COMMAND\_AND\_HEROES.md\) to the discovery row of my-hero-academia:lady-nagant@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `my-hero-academia:midoriya-izuku@manga`
 
