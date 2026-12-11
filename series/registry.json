@@ -204,6 +204,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "birdie-wing",
+      "stable_slug": "birdie-wing",
+      "canonical_title": "BIRDIE WING -Golf Girls' Story-",
+      "media": [
+        "ANIME"
+      ],
+      "repository_path": "series/birdie-wing/",
+      "canonical_entrypoint": "series/birdie-wing/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_UNREVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Original television anime about Eve and Aoi Amawashi, with analysis of competitive golf, access to the sport, relationships and audiovisual form."
+    },
+    {
       "series_id": "blue-archive",
       "stable_slug": "blue-archive",
       "canonical_title": "BLUE ARCHIVE",
