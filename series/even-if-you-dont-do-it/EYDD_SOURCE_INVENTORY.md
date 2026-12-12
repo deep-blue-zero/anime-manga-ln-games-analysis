@@ -44,6 +44,8 @@ The package records carry no publisher field and no publication dates, although 
 
 Volume 14 is the latest supplied main-lane volume. Whether the main lane ends there, and whether further volumes, side stories or extras exist outside the supplied set, was not checked. The Another Story volume keeps its publisher volume number in its alias, but its lane is separate: its continuity relationship to the main lane (continuation, retelling, side story, alternative course of events or something else) is unknown until its own pages and apparatus are inspected.
 
+External catalog note (2026-12-12; routing only). [Futabasha](https://fr.futabasha.co.jp/anataga/) lists volume 15 as *Another story*. [BOOK☆WALKER's digital listing](https://bookwalker.jp/deb384d840-5005-4234-aec2-1860cc917e8b/) describes a special installment about what happens afterward. This is an afterstory lead, not evidence for any scene, its chronology, the supplied package's identity or cross-lane continuity. Keep the main-lane freeze through volume 14 and test each component independently on authorized inspection.
+
 ## Excluded and related material
 
 The live-action television adaptation, its performances and music are not supplied and are excluded. Remembered adaptation events, casting, staging, merged or added people and endings cannot fill or "correct" manga evidence; that risk is disclosed and tested at each unit and checkpoint. English or other translations, magazine or web serialization, other print or digital editions, and the creator's other works are also excluded. Each would need a new witness row and an explicit comparison scope.
@@ -57,7 +59,7 @@ Private source IDs, hashes, paths and receipts stay in the governed evidence pla
 | EYDD-SRC-01 | Fifteen packages listed, content unreviewed | No narrative or completeness claim |
 | EYDD-SRC-02 | Immutable witness binding, image order and chapter maps pending | Bind each alias, actual spine order and chapter crosswalk |
 | EYDD-SRC-03 | Publisher and edition lineage unverified; no publisher field in package records | Record publisher, dates and relation to print editions only from inspected apparatus or a separately admitted bibliographic source |
-| EYDD-SRC-04 | Another Story continuity relationship unknown | Continuity-placement gate before any cross-lane merge; separate lane horizon and quarantine |
+| EYDD-SRC-04 | Catalog suggests an afterstory; continuity unverified | Keep lanes separate; require an accepted, supported link for each cross-lane use |
 | EYDD-SRC-05 | Second-person or alternating-viewpoint frame is an unverified expectation | Verify whether and how an addressed frame, alternating viewpoints, monologue and diegetic messages appear before any form claim |
 | EYDD-SRC-06 | Apparatus unclassified | Separate covers, colour inserts, tables of contents, author's notes, afterwords and publisher material, with spoiler horizons |
 | EYDD-SRC-07 | Colour pages, spreads and reading order unverified | Verify layout, facing pages and colour before any page-turn, spread or colour claim |
@@ -75,5 +77,6 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | Event | Date | Transition | Basis |
 |---|---|---|---|
 | EYDD-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-17 import record, Calibre import manifest, propagation manifest and live folder listings |
+| EYDD-SRC-E02 | 2026-12-12 | EYDD-SRC-04: no catalog lead recorded → afterstory lead only; continuity and inspection unchanged | External listings above; no package inspected |
 
 No source lock, page map or reading exists.
