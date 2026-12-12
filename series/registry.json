@@ -903,6 +903,23 @@
       "catalog_note": "Japanese TV anime analysis with audiovisual, character, musical, and ethical inquiry, preserving prior readings and traceable claim reconciliation."
     },
     {
+      "series_id": "magical-revolution-reincarnated-princess",
+      "stable_slug": "magical-revolution-reincarnated-princess",
+      "canonical_title": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady / 転生王女と天才令嬢の魔法革命",
+      "media": [
+        "LIGHT_NOVEL",
+        "MANGA"
+      ],
+      "repository_path": "series/magical-revolution-reincarnated-princess/",
+      "canonical_entrypoint": "series/magical-revolution-reincarnated-princess/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MAGICAL_REVOLUTION_REINCARNATED_PRINCESS_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 転生王女と天才令嬢の魔法革命, with its 王宮秘話 side story and a manga adaptation held as separately gated lanes, analyzing character development, the princess and the young lady the title names and other directed relationships, reincarnation and past-life knowledge, magic, spirits and invention as the prose establishes them, the crown, succession, nobility and faith as institutions, narration, ruby and typography, and Japanese register and address as edition evidence without importing the anime adaptation, translations or fan reference material."
+    },
+    {
       "series_id": "mahouka-koukou-no-rettousei",
       "stable_slug": "mahouka-koukou-no-rettousei",
       "canonical_title": "The Irregular at Magic High School / 魔法科高校の劣等生",
@@ -917,23 +934,6 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese light-novel project for the original 魔法科高校の劣等生 sequence, with its SS collection and two Appendix volumes held as separately placed strands, analyzing character development, the central sibling pair and directed relationships, institutional assessment against demonstrated ability, concealment and disclosure, magic as rule statement versus demonstrated effect, factions and operations, expository narration, ruby on technical terms and Japanese register, kept apart from the Yoru no Tobari and Maidens of Cygnus spin-off roots and without importing the anime, manga or other adaptations."
-    },
-    {
-      "series_id": "mahouka-maidens-of-cygnus",
-      "stable_slug": "mahouka-maidens-of-cygnus",
-      "canonical_title": "The Irregular at Magic High School: Maidens of Cygnus / 新・魔法科高校の劣等生 キグナスの乙女たち",
-      "media": [
-        "LIGHT_NOVEL",
-        "MANGA"
-      ],
-      "repository_path": "series/mahouka-maidens-of-cygnus/",
-      "canonical_entrypoint": "series/mahouka-maidens-of-cygnus/CURRENT_STATE_AND_CORPUS_MAP.md",
-      "canonical_entrypoint_status": "PRESENT_VERIFIED",
-      "materialization_status": "PRESENT_REVIEWED",
-      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MAHOUKA_MAIDENS_OF_CYGNUS_BOOTSTRAP_20261211",
-      "authority_status": "GIT_PRIMARY",
-      "project_initiation_gate": "REQUIRED",
-      "catalog_note": "Japanese light-novel project for 新・魔法科高校の劣等生 キグナスの乙女たち, with its manga adaptation held as a separately gated lane, analyzing character development and directed relationships, magic, school and institutional rules as the prose establishes them, technical and explanatory narration, ruby and typography, and Japanese register as edition evidence; it stays separate from the related Mahouka project roots behind a documented cross-project gate and does not import the anime or other adaptations."
     },
     {
       "series_id": "mahouka-yoru-no-tobari",
