@@ -1,0 +1,16 @@
+{
+  "series_id": "idol-x-idol-story",
+  "stable_slug": "idol-x-idol-story",
+  "canonical_title": "IDOL x IDOL STORY! / ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/idol-x-idol-story/",
+  "canonical_entrypoint": "series/idol-x-idol-story/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_IDOL_X_IDOL_STORY_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ analyzing character development, directed relationships within and around idol work, stage persona and offstage conduct, Japanese register, page composition and narrative pacing, and depicted performance and idol work as page/text evidence without importing adaptations, recordings or other idol franchises."
+}
