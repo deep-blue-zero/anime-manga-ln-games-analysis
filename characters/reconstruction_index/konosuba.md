@@ -112,6 +112,39 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:angie@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ANGIE_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:anna-filante-esteroid@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/anna-filante-esteroid@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/anna-filante-esteroid@original-light-novel.jsonl)
+
+<a id="konosuba-anna-filante-esteroid-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-anna-filante-esteroid-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:anna-filante-esteroid`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_ANNA\_CHARACTER\_MONOGRAPH.md \(12,892 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 46 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Anna Filante Esteroid \(アンナ＝フィランテ＝エステロイド\), the child ghost resident in the party's mansion. Its evidence is source-known returns to the Japanese EPUBs: bounded MAIN02 U016 \(P200-530: Aqua's naming and reported biography, the hostile dolls, the exorcism, the grave and its inscription\) and U017 P312, complete YORI01 U012 \(Aqua's reported teasing, admitted false blame, the story condition and the privacy disclosures\), complete MAIN16 U011 and the U013 interlude \(Aqua's first-person account of the final-story request\), and complete YORI04 fiction bodies \(U018 P46-51 and P671-678, the adventure book's printed author name; U020 P509-522, the waiting audience\), located by unit and paragraph. It claims no image, residual or independent reading. The only uncited file the evidence-gaps report lists for her at basis\_commit is series/konosuba/09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record whose treatment of her is one table row, read only as such. The KonoSuba V16 deep reading, V16 voice comparison register and V16-V17 checkpoint discuss her MAIN16 request from Aqua's side below the report threshold; they are not curated on this subject and were not used.
+- Temporal boundary: The monograph's four source contexts, kept separate and each paragraph-located: MAIN02 U016-U017 \(naming, the exorcism night, the grave and household arrangement\); YORI01 U012 \(Aqua's report of teasing, the false-blame exchange and the story condition\); MAIN16 U011 and U013 \(the final-story request before Aqua leaves, and its consequence\); and YORI04 U018 and U020 \(the book's author attribution and her waiting for the adventure account\). The monograph does not place the YORI01 and YORI04 episodes relative to the main-volume sequence, and nothing about her life before death beyond Aqua's report and the grave inscription is assessed.
+- Basis commit: `c687af41a421cd91de8c62032ebd0387fab97a9a`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `35de5d60d65a79bb17eaf0106b2f6d1dc373a6d8573ecd9a6cea4d47f2cea0b4`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology The four located contexts from MAIN02 U016 to YORI04 U020, with the Yorimichi episodes unplaced; nothing before her death beyond the reported biography and grave inscription.; interlocutor Aqua as the one who perceives and mediates her, Kazuma as the household member who cannot, Wiz and the YORI04 party as the monograph samples them; the refusal applies equally to any other counterpart.; settings The party's mansion and its garden grave only; No unmediated speech, physical departure from the mansion or authorship act may be granted; No use of the uncurated Aqua-centered V16 readings
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `aqua-side-analysis-uncited` (evidence gap): series/konosuba/02 Sequential Readings/KONOSUBA\_V16\_DEEP\_READING.md, 03 Longitudinal Ledgers/KONOSUBA\_V16\_VOICE\_COMPARISON\_REGISTER.md and 04 Checkpoints and Model Validation/KONOSUBA\_V16-V17\_FINAL\_SEQUENTIAL\_CHECKPOINT.md discuss her MAIN16 request from Aqua's side but are not curated on this subject; the grades rest on her monograph alone.
+  - `authorship-attribution-only` (evidence-backed limitation): The adventure book carries her full name as author, but no writing, manuscript, publication or placement act is observed.
+  - `biography-reported` (evidence-backed limitation): Her noble parentage, the maid mother's disappearance, illness, early death and abandonment are Aqua's account; the grave verifies the full name at the mansion and nothing else.
+  - `child-subject` (evidence-backed limitation): She is a child; any use must remain age-appropriate and nonsexual, and the adults' comic language around her supplies no mature motive.
+  - `final-request-not-strategic` (evidence-backed limitation): The final-story request delays Aqua and she misses the carriage, but the monograph refuses to read it as a plan to obstruct the campaign or knowledge of its outcome.
+  - `hostile-dolls-excluded` (evidence-backed limitation): The moving dolls, pursuit and window dolls of the exorcism night are expressly attributed to wandering ghosts, and the frightening red-eyed girl is Megumin; her liking for dolls does not make them her acts.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no image or residual evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `privacy-intrusion-unresolved` (evidence-backed limitation): The private-practice disclosures have real effects on Kazuma, but neither harmless play nor a malicious surveillance policy is established, and the reach of her observation is unknown.
+  - `voice-mediated` (evidence-backed limitation): Nearly all wording attributed to her is Aqua's mediation or translation; no independent Japanese or English voice is established.
+- Evidence at basis commit:
+  - [`konosuba:anna-filante-esteroid@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c687af41a421cd91de8c62032ebd0387fab97a9a/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ANNA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:aqua@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/aqua@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/aqua@original-light-novel.jsonl)
@@ -147,6 +180,87 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - [`konosuba:aqua@original-light-novel#expanded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_AQUA_EXPANDED_CHARACTER_MONOGRAPH_V1.md)
   - [`konosuba:aqua@original-light-novel#main-principal-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_AQUA_CHARACTER_MONOGRAPH.md)
   - [`konosuba:aqua@original-light-novel#stage-d-principal-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_AQUA_POST_VALIDATION_RECONSTRUCTION_MODEL_V1.md)
+
+### Subject `konosuba:arnes@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/arnes@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/arnes@original-light-novel.jsonl)
+
+<a id="konosuba-arnes-original-light-novel-qualified-monograph-20261209-01"></a>
+
+#### Assessment `konosuba-arnes-original-light-novel-qualified-monograph-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:arnes`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_ARNES\_QUALIFIED\_CURRENT\_MONOGRAPH\_01.md \(21,532 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; generation EARLIER\_COHORT\_AUTHORITY\_RECONCILIATION\_01\), a separately authored qualified current interpretation of Arnes \(アーネス\), the self-named loyal servant who pursues Chomusuke as Wolbach-sama. Its declared boundary is the known EXP02 extended pursuit plus explicitly qualified EXP03 recollections, in 26 Arnes evidence rows \(A01-A26\) drawn from 3,275 known BASE context slots across fifteen members and four native objects; the monograph says the slots include Sena, other actors, blanks and repeated accounts, are not a count of Arnes's independent choices and are not a new whole-source, ruby, image or independent pass. Its claims are located mainly by those A-row numbers and by scene \(first visit, return visit, Arcanretia, caravan\), with a few paragraph locators \(EXP02 U023 P15-16, P37\); the A-rows resolve only in the uncurated evidence index. The preserved original monograph \(KONOSUBA\_ARNES\_CHARACTER\_MONOGRAPH.md\), the tested reconstruction model \(KONOSUBA\_ARNES\_RECONSTRUCTION\_MODEL.md\), the evidence index \(KONOSUBA\_ARNES\_EVIDENCE\_INDEX.md\) and the ARNES\_EXPANDED\_V1\_EVIDENCE diagnostics are retained by the project as historical artifacts, listed by evidence-gaps as UNCLASSIFIED\_LEGACY, and not curated on this subject; no claim rests on them. KONOSUBA\_EARLIER\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, the one eligible uncited file, was read only as an adoption record. Encounters are narrated largely through Megumin, whose interpretations are kept as hers. Every claim inherits the active\_provisional label. No primary source was inspected for this assessment.
+- Temporal boundary: EXP02 pursuit in the monograph's order: the first visit \(ceremonial service offer, correction of Megumin, payment and postponement; A01-A03\), the return visit through horn exposure, the warning shot, the caught throw, the Crimson wound, the false accusation and flight \(A04-A09\), Arcanretia with Zesta and Cecily \(A10-A12\), and the caravan from the killed horse through hostage leverage, the caught throw, the offered retreat and apology, the attempted spell and her defeat \(A13-A21\). Concealment before horn exposure and concession before reinterpretation are kept as separate states. Later EXP03 mentions are recollection, comparison and attributed claims \(A21-A26\), not new conduct. Nothing after the manifested defeat is sequenced; permanent extinction is not established.
+- Basis commit: `ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `26a88b2eea9ffaf2acef97da59266f6d8f28643dfc139ce76667a8ee95215df3`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines only, never presented as quotation.
+  - `DIALOGUE` condition: Deference with 貴方様, 我が主 and ウォルバク様 toward the master and in a concealed, ceremonial approach; あたし, 貴様, imperatives and taunts once exposed or in conflict; the same encounter may hold both registers for different recipients.
+  - `DIALOGUE` condition: Keep pressure, anger, ridicule and errors; do not reduce her to repeated honorifics, villainous laughter or smooth courtesy, and do not turn a local apology under threat into reform.
+  - `DIALOGUE` condition: No audio performance, ruby-level reading or native-reader adequacy is implied.
+  - `CROSS_SCENARIO` condition: Name the state: concealed first approach, after horn exposure, or the caravan state after repeated failures; do not carry later means or knowledge into an earlier state.
+  - `CROSS_SCENARIO` condition: Predict retrieval of the master as the deciding priority: material offers and a limited concession on first contact with its resistance, then reinterpretation of resistance and continued pursuit after a failed attempt. Repayment or compensation does not end the objective.
+  - `CROSS_SCENARIO` condition: Predict rescue of the master from immediate physical harm even mid-fight, with visible relief at its safety.
+  - `CROSS_SCENARIO` condition: Predict escalation of means with protectors present after failure \(observation, exhaustion, disabling, leverage over bystanders\) and fear, retreat or an offered withdrawal before credible superior power.
+  - `CROSS_SCENARIO` condition: Predict fallible appraisal: possible underestimation of an unfamiliar opponent, and generalization from observed non-use to inability; do not grant her the reader's explanation.
+  - `CROSS_SCENARIO` condition: Megumin, Yunyun and Zesta are the sampled counterparts. With another protector or obstacle, these outcomes are lower-confidence alternatives, never the base case; generic loyal-subordinate and coercive-pursuer accounts remain rivals.
+  - `CROSS_SCENARIO` condition: Exclude acceptance of a clear current refusal without reinterpretation, any completion of threats the source leaves unperformed, her knowledge of the master's state or contract, and any survival or continuity after the manifested defeat.
+  - `CROSS_SCENARIO` bounds: chronology The EXP02 pursuit, with the state named \(before or after horn exposure, or the caravan state\); never after the manifested defeat.; interlocutor Chomusuke as the master she seeks to retrieve; Megumin and Yunyun as its protectors and her opponents; a priest or other actor of credible superior power as an obstacle; any other counterpart is a lower-confidence transfer.; settings Canonical KonoSuba with devils, Crimson Demon magic and Explosion, and her located means \(flight, electrical and fire magic, monster herding\) with their finite limits.; No imported contract mechanics, master memory content or devil-survival rules beyond the located evidence.; No romance content.
+  - `ETHICAL_DELIBERATION` condition: Located positions only: invoking the master's will while overriding its present resistance; treating undelivered payment as a grievance that does not settle the objective; leverage over bystanders against escape; a local apology under threat.
+  - `ETHICAL_DELIBERATION` condition: Keep her harms attributable beside the injustice done to her; do not resolve a new dilemma from an inferred moral code or reform.
+  - `PROFESSIONAL_CONTEXT` condition: Her retrieval mission as a self-named servant only: negotiation, payment, repeated approaches, observation, monster herding, coercion and retreat, with the located means and limits.
+  - `PROFESSIONAL_CONTEXT` condition: No command structure, assigned office or ordinary job; Hoost's colleague relation and his contract account do not transfer to her.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` D; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `generic-rivals` (evidence-backed limitation): Generic loyal-subordinate, coercive-pursuer, loss-aversion and tactical-adaptation accounts remain substantial rivals; the monograph says conditional plausibility does not distinguish Arnes from every loyal or coercive pursuer.
+  - `master-knowledge-gap` (evidence gap): What she knows of the master's memory, contract and present interests is unresolved.
+  - `narrator-readings` (evidence-backed limitation): Megumin's interpretations of Arnes's hurt and of her release under pressure are Megumin's; the catches and visible relief are the stronger anchors.
+  - `ordinary-life-gap` (evidence gap): No unpressured recreation, domestic routine, ordinary work or preference outside the retrieval objective is established.
+  - `outcome-open` (evidence-backed limitation): The manifested defeat is established, but Megumin leaves demon death uncertain; Hoost's remaining lives and contract statements concern him, and the speaking Wolbach's later statements are not Arnes's biography.
+  - `print-voice-only` (evidence-backed limitation): The native recheck is BASE text with rt/rp removed; ruby, voice plane, delivery and native-reader adequacy are not certified.
+  - `refusal-acceptance-untested` (evidence-backed limitation): No scene tests whether she would freely accept an equally clear current refusal without reinterpretation; the monograph names such a scene as a falsifier of the retrieval-over-preference reading.
+  - `single-arc` (evidence-backed limitation): Her conduct is concentrated in the EXP02 extended pursuit; EXP03 mentions are recollection, comparison and attributed claims.
+  - `uncurated-locators-and-model` (evidence gap): Most locators are A-rows of series/konosuba/08 Evidence and Indexes/KONOSUBA\_ARNES\_EVIDENCE\_INDEX.md, which with the original monograph KONOSUBA\_ARNES\_CHARACTER\_MONOGRAPH.md, the tested model KONOSUBA\_ARNES\_RECONSTRUCTION\_MODEL.md and the ARNES\_EXPANDED\_V1\_EVIDENCE diagnostics is retained historical, UNCLASSIFIED\_LEGACY and not curated on this subject; no rule-level or locator-level claim from them is used.
+  - `unperformed-acts` (evidence-backed limitation): The threat to finish passengers is not a completed massacre, the large fireball is interrupted, and Zesta's account of deliberate grazing is a later report, not watched conduct.
+- Evidence at basis commit:
+  - [`konosuba:arnes@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ARNES_QUALIFIED_CURRENT_MONOGRAPH_01.md)
+
+### Subject `konosuba:aulip@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/aulip@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/aulip@original-light-novel.jsonl)
+
+<a id="konosuba-aulip-original-light-novel-monograph-20261212-01"></a>
+
+#### Assessment `konosuba-aulip-original-light-novel-monograph-20261212-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:aulip`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:aulip@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_AULIP\_CHARACTER\_MONOGRAPH.md, read in full, a scoped Tier 2 monograph of the MASK U015 encounter and later reports that cites the cohort index rows AU28-01 and AU28-02 and claims no independent primary-media reading. The uncited 09 Audits and Manifests/KONOSUBA\_EARLIER\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, the only file evidence-gaps lists, is an authority adoption record that adds no primary reading; it was not used. The linked 08 Evidence and Indexes/KONOSUBA\_ALDERP\_MAXWELL\_RAGCRAFT\_COHORT28\_EVIDENCE\_INDEX.md has no authority metadata and was not used. The monograph's Tier 2 label and its decision against a reconstruction model are inputs, not conclusions.
+- Temporal boundary: MASK U015 only, in the monograph's sequence: the retainer's approach and its rejection, his kick of the retainer and execution threat \(AU28-01\); the summons, claimed illness, blocked departure and street-magic order, the knights' objection and upward casting, his fear at the royal party and the reported flight to the police \(AU28-02\); with Vanir's later recollection and Rain's and Iris's reports. Nothing before the encounter \(his financial office\) or after it \(legal outcome, correction, recurrences\) is evidenced.
+- Basis commit: `eeb6e531779c007706886300d9a85b16c96d03e6`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `41e87d6371a4d42de360b22af7ec56f50af9acd7c16c314edda5aade3cbc3642`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology MASK U015, from the retainer's approach to the reported flight to the police; nothing earlier or later.; interlocutor His retainer, commoner adventurers and bystanders, his knights, the household's authority and the royal party, as sampled; the refusal applies to any counterpart.; settings The single street encounter and its reported aftermath; No administrative, domestic or courtly setting; No inferred criminal history or kinship conduct
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `comic-function` (evidence-backed limitation): The comic reversals \(an unimpressive noble benefit, a threatening figure seeking protection\) are narrative function, not his own humor.
+  - `knights-restraint-not-his` (evidence-backed limitation): The knights' objection and upward casting limited the street-magic order; the absence of civilian injury is neither his restraint nor proof of kind intent.
+  - `no-interior-access` (evidence gap): No thought or feeling of his is narrated from inside; fear and pallor are visible states.
+  - `one-encounter-no-model` (evidence-backed limitation): The monograph treats the encounter as warranting a Tier 2 monograph but not an independent generative model; genuine illness is unexamined and the evasion reading is an interpretation.
+  - `outside-encounter` (evidence gap): His administrative record, the legal outcome, any durable correction and anonymous recurrences are outside the evidence.
+  - `reported-and-suspected-planes` (evidence-backed limitation): His kinship with Alderp, suspected crimes and desperation are Rain's report or inference, his flight to the police is Iris's report, and the legal danger is Vanir's explanation; none is a witnessed fact about him.
+  - `retainer-offer-attribution` (evidence-backed limitation): The monetary mistress offer belongs to the retainer's speech; the historical census phrase assigning it to him is corrected. His own acts are the kick, the threat, the evasion and the magic order.
+  - `uncurated-index` (evidence gap): The cohort index KONOSUBA\_ALDERP\_MAXWELL\_RAGCRAFT\_COHORT28\_EVIDENCE\_INDEX.md, which owns the U015 paragraph locators \(AU28-01 P250-293; AU28-02 P297-344, P388-406\), has no authority metadata and is not curated; the adoption record adds no reading. Grades rest on the monograph.
+- Evidence at basis commit:
+  - [`konosuba:aulip@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/eeb6e531779c007706886300d9a85b16c96d03e6/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_AULIP_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:cecily@original-light-novel`
 
@@ -201,6 +315,43 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `retrospective-not-census` (evidence-backed limitation): The monograph is a retrospective scoped reconstruction by an author who knew the outcomes and is not an all-appearance census; EXP03, DUST continuation/DUST05, FD and YORI04 remain at earlier scopes.
 - Evidence at basis commit:
   - [`konosuba:cecily@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CECILY_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:chekera@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/chekera@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/chekera@original-light-novel.jsonl)
+
+<a id="konosuba-chekera-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-chekera-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:chekera`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_CHEKERA\_CHARACTER\_MONOGRAPH.md \(14,489 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative current-public derivative from the remaining-monograph authority adoption that retains the original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Chekera \(ちぇけら; Chekera is the working Latin retrieval label\), the Crimson ArchWizard clothing-shop proprietor. Its declared boundary is 1,149 shared known BASE slots in seven members of four objects, his own clothier work encounters and source-specific attributed comparisons, with no new whole-source, ruby, residual, image-set or independent reading and no model or cases. Claims are located by CC01-CC08 rows of an uncurated evidence index and by BASE paragraph numbers \(EXP02 U015 P72, P76, P80, P97, P101, P111; MAIN05 p-014 P115, P118\).
+- Temporal boundary: Two separated work encounters: the EXP02 U015 mana-fiber employment interview with Megumin \(demonstration and first infusion, FreezeBind on the red sample, questioned expectation, smaller no-deliberate-infusion trial and second freeze, power-versus-control diagnosis, conditional invitation to return; CC01-CC04\), and the later MAIN05 shop visit \(self-introduction to outsiders, matching robes, Megumin's bulk order, his prosperity appraisal before her loan request, the inherited clothesline that Aqua and Kazuma recognize as a rifle; CC05-CC07\). No training outcome, rehire or later decision of his is shown between or after them; later retrieval and weapon use belong to others \(CC08\).
+- Basis commit: `8aa358340ba3667c273b83bbcd29d0b39541386b`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `26f2365cc0892b4faf53fb3704082a04ec7edd024465d088c8b1c1e3fa8dcd95`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative lines derived from written Japanese, never presented as quotation, in the sampled workshop and shop settings with Megumin or outsider customers.
+  - `DIALOGUE` condition: Use the self-name and ArchWizard/leading-clothier formula only at introductions; otherwise the located functions: practical request and explanation, alarmed rebuke at a hazard, tentative reassessment, conditional invitation, welcoming exclamation.
+  - `DIALOGUE` condition: Do not present the grand introduction as a personal idiolect; it is shared Crimson ceremony. No audio performance is implied.
+  - `CROSS_SCENARIO` bounds: chronology Any state after the MAIN05 shop visit, or a materially novel context at either encounter.; interlocutor Applicants, customers or strangers other than the sampled Megumin and outsider party.; settings Canonical KonoSuba Crimson village trade setting or a materially novel setting outside it.; No romance content.
+  - `PROFESSIONAL_CONTEXT` condition: Applicant testing in his mana-fiber workshop: demonstrate infusion, intervene with FreezeBind on a hazardous sample, question a discrepancy with his expectation, revise the trial, attribute difficulty to power versus control and offer a conditional return; the revised trial may still fail and his advice is not a verified training solution.
+  - `PROFESSIONAL_CONTEXT` condition: Shop reception: ceremonial self-introduction to outsiders, familiar address to known customers, matching available stock to taste and pleasure at a large sale; no knowledge of a customer's finances and no specialist knowledge of inherited objects.
+  - `PROFESSIONAL_CONTEXT` condition: These responses are also what a generic competent proprietor would do; do not present them as distinctive of him or rank his valuations.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `generic-rivals` (evidence-backed limitation): The monograph says ordinary competent supervision, shared Crimson ceremony, ordinary pleasure in a sale and functional reuse without specialist knowledge cover much of the material without a distinct general mechanism, and that the evidence is too concentrated in trade and village performance to identify a portable behavioral generator.
+  - `not-unique-idiolect` (evidence-backed limitation): The located speech shifts are not a validated idiolect; grand introductions are shared Crimson ceremony, and there is no acoustic, native-reader, translation-equivalence or Japanese-generation result.
+  - `others-own-rifle` (evidence-backed limitation): Recognition of the clothesline as a rifle, trigger failure, energy absorption, casting and battlefield use belong to Aqua, Kazuma and others, not to him.
+  - `private-life-gap` (evidence gap): No private recreation, food preference, domestic relationship or wealth beyond the local trade scene is established.
+  - `tradeoffs-unidentified` (evidence-backed limitation): The trade-off among stock, social recognition, effort and applicant welfare is unidentified; safety is not shown always to outrank production.
+  - `two-encounters` (evidence-backed limitation): His direct conduct is two work encounters \(EXP02 U015 and MAIN05\); no training outcome, rehire, loss dispute, private work decision or unfamiliar outsider conflict is shown.
+  - `uncurated-locators` (evidence gap): Most locators are CC01-CC08 rows of series/konosuba/08 Evidence and Indexes/KONOSUBA\_CRIMSON\_TRADES\_STAFF\_EVIDENCE\_INDEX.md, which has no authority front matter \(UNCLASSIFIED\_LEGACY\) and is not curated on this subject; no locator-level claim beyond what the monograph itself states is used.
+- Evidence at basis commit:
+  - [`konosuba:chekera@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/8aa358340ba3667c273b83bbcd29d0b39541386b/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CHEKERA_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:chomusuke@original-light-novel`
 
@@ -349,6 +500,36 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `retrospective-not-census` (evidence-backed limitation): The monograph is an informed retrospective consolidation that adds no whole-source, ruby, image or prospective-test credit and does not close the full individual census, expanded synthesis or Stage D successor obligations.
 - Evidence at basis commit:
   - [`konosuba:claire@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CLAIRE_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:crank@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/crank@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/crank@original-light-novel.jsonl)
+
+<a id="konosuba-crank-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-crank-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:crank`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:crank@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_CRANK\_CHARACTER\_MONOGRAPH.md, read in full, a bounded synthesis of the Japanese YORI-03 U014 paragraph and ruby projection \(P275-315 within the complete 629-paragraph member\), with no fresh image inspection. The uncited 09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md is an authority adoption record that states it supplies no new primary reading; it was read at the Crank row and not used.
+- Temporal boundary: YORI-03 U014 P275-315, the surprise inspection of his residence, split at the discovery of contraband \(P307-308\) between his defenses and protest and his kneeling reaction; no earlier or later state.
+- Basis commit: `4becb0cb5eccac324b2df3152de028be08923aee`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a2fe49f3f4ba4151cc53ed1014721f4b7fc6a660986ca8c710a9b607e3d64deb`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology The YORI-03 U014 inspection, before and after the discovery of contraband at P307-308; nothing earlier or later.; interlocutor Darkness as the inspecting superior house, with her soldiers, Kazuma and Chris present; the refusal applies equally to his patron, the maids or any other counterpart.; settings His surrounded residence during the inspection only; No invented arrest, trial, sentence, reform or later appearance; No identification of his patron with Shumel or of Crank with another noble
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` D; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `contested-allegations` (evidence-backed limitation): The monster business is admitted in his own description while its alleged sexual purpose is not demonstrated; the found goods are prohibited extracts and tonics, not live captives; and his patron is unnamed and not identified with Shumel.
+  - `identity-separation` (evidence-backed limitation): He is separate from Prelude, Calpas, Primo and Shumel in this sequence; similar rank, property or suspected misconduct does not identify him with another noble.
+  - `other-appearances-unknown` (evidence gap): The curated evidence does not establish whether Crank appears outside U014; any later conduct, consequence or relationship is unassessed.
+  - `overlapping-motives` (evidence-backed limitation): Generic self-preservation, shame, exposure risk and rank-sensitive defense overlap, and his wider conduct and private priorities are unknown, so the project declines a generative model.
+  - `single-confrontation` (evidence-backed limitation): All evidence comes from one inspection scene, YORI-03 U014 P275-315; no arrest, trial, sentence, confiscation or later reform is shown.
+  - `text-projection-only` (evidence-backed limitation): The analysis works from the U014 paragraph and ruby projection with no fresh image inspection and makes no private-interiority claim.
+- Evidence at basis commit:
+  - [`konosuba:crank@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/4becb0cb5eccac324b2df3152de028be08923aee/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_CRANK_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:darkness@original-light-novel`
 
@@ -687,6 +868,48 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:heidel@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/81ec13bbdce71fdbb44d6bbad45f680925781f84/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HEIDEL_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:helmeted-noble@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/helmeted-noble@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/helmeted-noble@original-light-novel.jsonl)
+
+<a id="konosuba-helmeted-noble-original-light-novel-expanded-model-20261210-01"></a>
+
+#### Assessment `konosuba-helmeted-noble-original-light-novel-expanded-model-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:helmeted-noble`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_HELMETED\_NOBLE\_CHARACTER\_MONOGRAPH.md \(13,756 bytes\), series/konosuba/06 Character Modeling and Reconstruction/KONOSUBA\_HELMETED\_NOBLE\_RECONSTRUCTION\_MODEL.md \(7,735 bytes; one rule, HNO-R01\) and the helmeted-noble section \(anchor helmeted-noble--existing-row-88, rows HNO39-01 to HNO39-06\) of series/konosuba/08 Evidence and Indexes/KONOSUBA\_ROUZERI\_STORE\_NOBLE\_COHORT39\_EVIDENCE\_INDEX.md \(10,395 bytes; its Rouzeri and store-owner sections are not curated here and were not used\), all status active\_provisional with empty supersession arrays and do\_not\_use\_as\_current\_authority false \(scope HELMETED\_NOBLE\_EXPANDED\_V1 and COHORT39\_ROUZERI\_STORE\_NOBLE\). They concern the unnamed noble who asks to be called the person in the helmet, joined across Dust 1, Dust 3 and Dust 7 by explicit recurrence and the former Dust helmet; the MAIN07 photograph-seeking noble, Andain and Aigis stay unjoined and excluded. Direct core: the complete 52-paragraph DUST01 U016 first-person interlude, the DUST01 U015 inspection, the DUST01 U017-U018 rescue, the DUST03 U014 loan and the DUST07 U013 help; DUST05 U012 P241-260 is an untagged crowd rumor only. The items claim no current image or acoustic inspection, and the evaluator inspected no primary source.
+- Temporal boundary: The joined route in the items' order, split at located changes: the DUST01 U015 shop inspection with Small, the detector statements and the held hand and continued approach after Dust's stop requests ended by police \(P86-104, P210-227, P231-303\); the DUST01 U016 interlude, whose photograph, reports, jealousy and flirtation readings \(P3-23\) precede his recognition and purchase of the helmet \(P24-52\); the DUST01 U017-U018 rescue with horses, escort, spear, trap help and explanation to Dust's companions; the DUST03 U014 public invitation, accepted one-day loan, added armor, no-cleaning request and substitute face bag \(P244-260, P314-324\); and the DUST07 U013 child transport and care, house-battle reply and separate horse loan \(P30-42, P151-155, P183-186\). The items do not state the story-time order of the U015 inspection relative to the U016 purchase, and no interval between volumes is dated; nothing after DUST07 U013.
+- Basis commit: `a2369b975db9d4bd36599f22207c01a32280f3ba`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a3d4ce120805c91ef2fab12c6f6fd3f135189b2f8da8707d36b4d4e8b85cf4ab`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `DIALOGUE` condition: Illustrative English lines only, never presented as quotation, in a sampled function: a request to be addressed by the helmet role, an eager declaration of readiness to help Dust, a practical route or risk question, an emphatic preservation request about a valued object, an explanation of a rescue to Dust's companions, or private jealous self-talk ending in self-instruction to stay composed.
+  - `DIALOGUE` condition: Choose the register by setting: courteous 僕-framed private narration versus polite public speech; no breath marks as a catchphrase, no recited model terms and no Japanese or acoustic fidelity claim.
+  - `DIALOGUE` condition: No line may assert reciprocal attraction from Dust, a personal name, a joined MAIN07, Andain or Aigis identity, or a completed act behind a fantasy.
+  - `CROSS_SCENARIO` condition: Before predicting, fix whether Dust is involved, the actual provenance of any object and what he knows of it, what he knows about reciprocity, who requests what and on what terms, whether return or cleaning is at stake, the risk to his concealment and the means he actually has; invent no prior Dust contact, scented object or hidden observer to trigger the rule.
+  - `CROSS_SCENARIO` condition: HNO-R01 acquisition and role branch: given a plausible, known connection to Dust, expect readiness to acquire the associated object or undertake a useful role at cost beyond ordinary value; sampled as the helmet purchase \(DUST01 U016 P24-52\), the volunteered rescue \(U017\) and the DUST03 and DUST07 help. The amount he will pay or risk is not predicted.
+  - `CROSS_SCENARIO` condition: HNO-R01 preservation branch: when a favor threatens a valued aspect of the object or his concealment, a finite term, preservation request or substitute means is a possibility, not a default; sampled once \(DUST03 U014 P314-324\), where Dust proposed the one-day term. Whether he would refuse, cede or impose terms himself is not predicted.
+  - `CROSS_SCENARIO` condition: His response to Dust's refusal or a stop request is not predicted: the one sample \(DUST01 U015\) is a continued approach ended by police, so a new scene may neither assume respect for limits nor require harassment; preserve the other person's refusal as fact.
+  - `CROSS_SCENARIO` condition: Child care and adult attraction stay distinct: help to a child is practical help only, and no sexual role or act involving a child may be written.
+  - `CROSS_SCENARIO` condition: Transfer to a person other than Dust, a Dust-unrelated request or a mundane setting is a separate, lower-confidence case that needs a supplied analogue for the valued association; abstain on an unrelated stranger's request, a high-cost demand on his household, exposure of his identity with no substitute, and any state after DUST07 U013.
+  - `CROSS_SCENARIO` bounds: chronology After his DUST01 U016 helmet purchase, at a located state of the joined route: the DUST01 U017-U018 rescue, the DUST03 U014 loan, or the DUST07 U013 help, keeping each state's knowledge \(Dust's prior misreadings, the loan terms already agreed\); nothing after DUST07 U013. His interlude wishes and the purchase belong to him throughout as memory.; interlocutor Dust as the desired person who does not reciprocate and often misreads his help; Small as a recruiter who knows more of the arrangement; Dust's companions as people he explains a rescue to; Feit as a child he transports and cares for at Dust's request; the store owner and Kazuma as rivals only in his private reading. Anyone else only as a separate, lower-confidence case.; settings Canonical-comic Axel world with his demonstrated means only: riding, two household horses, lent armor, spear use as shown and terrain cooperation; no unlimited money, confirmed magic truth inverter, known occupation or tactical command.; The contact violation and surveillance stay adverse facts of his history; comic framing does not make them reciprocal or harmless.; A mundane or foreign setting grants no magic, must supply ordinary resources and consent facts, and tests a weaker analogy for the treasured association.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `anonymous-open-joins` (evidence-backed limitation): His personal name is unknown, and the MAIN07 photograph-seeking noble, Andain and Aigis remain unjoined; their evidence is excluded and the items certify neither identity nor distinctness.
+  - `consent-behavior-unmodeled` (evidence-backed limitation): The source shows him continuing contact after Dust's stop requests until police separate them; HNO-R01 is explicitly not a consent-respecting policy, and nothing predicts when he would respect or override a refusal.
+  - `open-cases` (evidence gap): Exact age, occupation, household history, his response to an explicit refusal of his help, a favor requiring exposure of his identity without a substitute, a costly Dust-unrelated request and any state after DUST07 U013 are not established.
+  - `preservation-branch-single-sample` (evidence-backed limitation): The preservation branch rests on one loan whose one-day term Dust proposed; the model says a finite loan alone does not isolate object association and that generic attachment, generosity, ownership and shyness remain unweighted rivals.
+  - `same-root-diagnostics-only` (evidence-backed limitation): The model was frozen before any exact scenario input or first output existed; the index reports that the later firsts were authored and assessed by the same informed root with contrasts visible, retains a defect in HNO-A2, and claims no independent accuracy, grade or confidence gain.
+  - `uncurated-diagnostics-and-audit` (evidence gap): The HELMETED\_NOBLE\_EXPANDED\_V1\_EVIDENCE diagnostic assessment \(UNCLASSIFIED\_LEGACY, no authority quartet\) and its JSON rule inventory, inputs, outputs and annotations, the native provenance file, the secondary character coverage audit \(authority metadata debt\) and the index's Rouzeri and store-owner sections are not curated on this subject and were not used as evidence.
+  - `written-voice-only` (evidence-backed limitation): Voice evidence is written Japanese text with a muffled-voice narration; no acoustic, accent or native-speaker adequacy is established, and English output certifies nothing about Japanese.
+- Evidence at basis commit:
+  - [`konosuba:helmeted-noble@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a2369b975db9d4bd36599f22207c01a32280f3ba/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HELMETED_NOBLE_CHARACTER_MONOGRAPH.md)
+  - [`konosuba:helmeted-noble@original-light-novel#cohort39-helmeted-noble-evidence-index`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a2369b975db9d4bd36599f22207c01a32280f3ba/series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md#helmeted-noble--existing-row-88)
+  - [`konosuba:helmeted-noble@original-light-novel#helmeted-noble-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a2369b975db9d4bd36599f22207c01a32280f3ba/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_HELMETED_NOBLE_RECONSTRUCTION_MODEL.md)
+
 ### Subject `konosuba:hoost@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/hoost@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/hoost@original-light-novel.jsonl)
@@ -740,6 +963,47 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `two-volume-concentration` (evidence-backed limitation): The evidence is concentrated in EXP01 and EXP03; the monograph says ordinary institutions, entirely different relationships, comprehensive moral inhibition and post-defeat life remain poorly observed.
 - Evidence at basis commit:
   - [`konosuba:hoost@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HOOST_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:hyoizaburoo@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/hyoizaburoo@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/hyoizaburoo@original-light-novel.jsonl)
+
+<a id="konosuba-hyoizaburoo-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-hyoizaburoo-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:hyoizaburoo`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_HYOIZABUROO\_CHARACTER\_MONOGRAPH.md \(13,962 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; generation EARLIER\_COHORT\_AUTHORITY\_RECONCILIATION\_01, an administrative adoption retaining the original argument byte for byte below the authority prefix\), a scoped Tier2 monograph on Hyoizaburoo \(ひょいざぶろー; Hyoizaburoo is the working Latin retrieval label\), father of Megumin and Komekko and husband of Yuiyui. Its declared boundary is the joint C23 recheck \(3,992 known BASE slots in 22 text members of seven text objects plus one editorial reference view\): his direct MAIN05 household decisions, with craft, work and spending mostly reported by Megumin, Wiz, another artisan or editorial description \(EXP01, MAIN01, MAIN11, FAN-MEM-S036\). Claims are located by HY01-HY10 rows of an uncurated evidence index.
+- Temporal boundary: His direct conduct is the MAIN05 household visit: reception and thanks, repeated relationship questioning and the outburst, the sweets dispute with Yuiyui and the shift of address, the wealth disclosure and hospitality, the Komekko boundary, the room concern, the apology after tea, and the later report of him asleep after opposing an arrangement \(HY02-HY05, HY08\). Earlier material \(EXP01 household and craft account, MAIN01 naming, the pale-visitor order reported through Komekko\) and later material \(Wiz's MAIN05 account of visiting the artisan, the MAIN11 remittance forecast, the FAN-MEM-S036 appraisal\) is report, forecast or editorial and is not sequenced as his conduct \(HY01, HY06-HY07, HY09-HY10\). His wish to chaperone is a later recollection followed by his wife's conflicting explanation.
+- Basis commit: `8aa358340ba3667c273b83bbcd29d0b39541386b`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a0655cbf69ad5d8c0cd8e7e66240f7b6aa1a5065b3195d5b105ad86b8a8207d1`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `DIALOGUE` condition: Short illustrative lines derived from written Japanese, never presented as quotation, within his household and toward a daughter's companion.
+  - `DIALOGUE` condition: ワシ in family talk; キミ toward a male guest until food or wealth cues, then a name with さん; formal thanks, severe relationship questioning, hearty welcome and food banter with his wife as the located functions.
+  - `DIALOGUE` condition: Not a catchphrase machine: allow ordinary thanks and domestic exchange as well as intimidation; editorial description and others' imitation are not his dialogue. No audio performance is implied.
+  - `CROSS_SCENARIO` condition: A guest connected to one of his daughters, received in his household: predict relationship questioning that can escalate to a costly outburst and an apology, warmed address and hospitality on food and disclosed wealth, and refusal to give up a daughter for food.
+  - `CROSS_SCENARIO` condition: Do not decide whether protection or material advantage wins when they conflict beyond the located Komekko boundary; keep both live.
+  - `CROSS_SCENARIO` condition: Exclude workshop decisions, craft reasons, financial thresholds and choices with people outside the family; they are mediated or unsourced.
+  - `CROSS_SCENARIO` condition: A guest unconnected to his daughters is a lower-confidence transfer, never the base case.
+  - `CROSS_SCENARIO` bounds: chronology The MAIN05 household visit state; the rebuilt house with debt and later remittances are reported and not sequenced as his conduct.; interlocutor A daughter's male companion as guest \(sampled: Kazuma\) with Yuiyui present; his daughters as family members he protects; a guest unconnected to his daughters only as a lower-confidence transfer.; settings Canonical KonoSuba Crimson village household with scarce food.; No workshop, market or sales scenes.; No romance content for him.
+  - `MUNDANE_SOCIAL` condition: Household reception with family and guests: tea and food exchanges, sweets banter with his wife, hospitality and sleeping arrangements, as in MAIN05.
+  - `MUNDANE_SOCIAL` condition: Not workshop routine, selling trips or meals while crafting, which are reported or conjectured.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `asleep-not-agreement` (evidence-backed limitation): Being reported asleep after opposing an arrangement constrains his opportunity to intervene; it does not show agreement, deliberate abandonment or unobserved resistance, and the casting is not separately attended each time.
+  - `craft-mediated` (evidence-backed limitation): Craft quality, device defects, spending and absence are mostly reported by Megumin, Wiz, Chekera, another artisan or editorial description; no production process, combat display, complete inventory or commercial audit is watched.
+  - `motive-threshold-unidentified` (evidence-backed limitation): The monograph says his direct choices form a substantial portrait with costs and reversals but do not isolate a general threshold for choosing craft over provision or protection over material advantage; a separate generator is underidentified.
+  - `one-direct-visit` (evidence-backed limitation): His direct conduct is concentrated in the MAIN05 household visit; earlier and later material is report, forecast or editorial.
+  - `outside-family-gap` (evidence gap): No choices with people outside the family and household guests, no private reasons for continuing craft and no financial thresholds are established.
+  - `print-voice-only` (evidence-backed limitation): Voice evidence is printed form in one visit; the item supplies no Japanese output or independently assessed voice adequacy.
+  - `reported-forecasts` (evidence-backed limitation): MAIN11 spending is Megumin's forecast, the chaperoning wish is a later recollection followed by his wife's conflicting explanation, and forgetting meals while crafting is Megumin's conjecture.
+  - `uncurated-locators` (evidence gap): Most locators are HY01-HY10 rows of series/konosuba/08 Evidence and Indexes/KONOSUBA\_CRIMSON\_PARENTS\_TEACHER\_EVIDENCE\_INDEX.md, which has no authority front matter \(UNCLASSIFIED\_LEGACY\) and is not curated on this subject; no locator-level claim beyond what the monograph itself states is used.
+- Evidence at basis commit:
+  - [`konosuba:hyoizaburoo@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/8aa358340ba3667c273b83bbcd29d0b39541386b/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HYOIZABUROO_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:iris@original-light-novel`
 
@@ -837,6 +1101,39 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:karen-donnelly@original-light-novel#expanded-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/f979bbe513c5013ec494c6268aca5168ff39296b/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_KAREN_DONNELLY_CHARACTER_MONOGRAPH.md)
   - [`konosuba:karen-donnelly@original-light-novel#expanded-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/f979bbe513c5013ec494c6268aca5168ff39296b/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_KAREN_DONNELLY_RECONSTRUCTION_MODEL.md)
+
+### Subject `konosuba:keele@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/keele@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/keele@original-light-novel.jsonl)
+
+<a id="konosuba-keele-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-keele-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:keele`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_KEELE\_CHARACTER\_MONOGRAPH.md \(11,698 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 47 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Keele \(キール in the project's cohort audit; the monograph quotes no original-script form\), the lich who built Axel's beginner dungeon. Its evidence is MAIN02 U015 and the preceding chapter's public legend \(P51-70\), located by paragraph \(U015 P272-356, P398-401\), with bounded later references \(MAIN03 U022, DUST01 U017, DUST03 U013, MAIN11 U015\) that name only the dungeon or recall his request. The monograph claims no new primary, image, residual or independent reading and states that no broader behavioral model is earned. The only uncited file the evidence-gaps report lists for him at basis\_commit is KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The project's cohort 47 dimension audit and evidence index are uncurated and were not used as evidence.
+- Temporal boundary: His one present encounter, MAIN02 U015 in the monograph's located order: the opened wall and greeting \(P272-289\), the self-account of request, abduction, accepted proposal, flight, wound and transformation into a lich \(P289-329\), the purification request, ritual and disappearance \(P315-341\), and the reported gift and aftermath \(P350-356, P398-401\). His earlier life is evidenced only as the public legend and his retrospective testimony. No state after the disappearance is assessed; later references name the dungeon, not his conduct.
+- Basis commit: `fad2de903c396c8c3ed0539ac9056616526d9164`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `653f672094376eab2414ed1627324584e7cdd5fe89dfd6f378f3f7827864a491`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology The MAIN02 U015 encounter, after the woman's death and before purification, or his living past as told; nothing after the disappearance.; interlocutor Kazuma and Aqua as visitors, Aqua as the priest he asks for release; the refusal applies equally to his beloved, the court or any other counterpart.; settings The dungeon room of the beginner dungeon only; No reunion, afterlife audience with Eris or revived residence may be granted; No use of the uncurated cohort audit or evidence index
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` D; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `beloved-is-separate` (evidence-backed limitation): His beloved is a distinct subject: her acceptance is his report, her peace is Aqua's report and her happiness is Darkness's interpretation; none gives access to her mind.
+  - `disappearance-not-reunion` (evidence-backed limitation): Disappearance after Sacred Turn Undead is the observed result; an audience with Eris, reincarnation or reunion is not shown, and Aqua's later answer is less certain.
+  - `doubt-unresolved` (evidence-backed limitation): He remembers her smiling and still doubts that he made her happy; the evidence does not settle the question for him or for a model.
+  - `dungeon-not-keele` (evidence-backed limitation): Later references \(MAIN03, DUST01, DUST03, MAIN11\) name the dungeon or recall his request; they do not show him active or responsible for later occupants.
+  - `gift-not-fortune` (evidence-backed limitation): The gift of property is Kazuma's report without an itemized handover or valuation; it does not establish a fortune or a spending rule.
+  - `no-generator` (evidence-backed limitation): The monograph states that devotion, retrospective self-presentation, the present need for release and the genre's sympathetic reversal remain overlapping explanations and that no broader behavioral model is earned.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading by the same informed author with no independent validation, and the evaluator performed no primary-source inspection.
+  - `one-encounter` (evidence gap): Nothing outside the single MAIN02 U015 encounter is evidenced as his conduct: no ordinary speech corpus, no conduct toward unrelated dependents and no witnessed past.
+  - `testimony-not-witnessed` (evidence-backed limitation): The request, abduction, accepted proposal, battles, wound, transformation and the woman's smiles are his retrospective testimony or the public legend; a model must not treat them as witnessed scenes or supply names for the king, the woman or her parents.
+- Evidence at basis commit:
+  - [`konosuba:keele@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/fad2de903c396c8c3ed0539ac9056616526d9164/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_KEELE_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:keith@original-light-novel`
 
@@ -1038,6 +1335,118 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - [`konosuba:levi@original-light-novel#evidence-index`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_LEVI_EVIDENCE_INDEX.md)
   - [`konosuba:levi@original-light-novel#reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dc7af9d70563cee14c257405cd51de4b65ad7a88/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LEVI_RECONSTRUCTION_MODEL.md)
 
+### Subject `konosuba:lilac-lalatine@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/lilac-lalatine@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/lilac-lalatine@original-light-novel.jsonl)
+
+<a id="konosuba-lilac-lalatine-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-lilac-lalatine-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:lilac-lalatine`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_LILAC\_LALATINA\_CHARACTER\_MONOGRAPH.md \(10,669 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on ライラック・ロッド・ララティーナ of the Lilac viscount house, renamed ララティーヌ \(Lalatine\) at her wedding. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) through Kazuma's diary narration, located by paragraph \(P82 as Vice's intended addressee; P257-268 duel, childhood account, possession claim and drawn duel; P306-311 court, exposure and threat; P330-336 wedding and rename\). It claims no private focalization, current image-based portrait or independent reading. The only uncited file the evidence-gaps report lists for her at basis\_commit is KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The Vice and Tia monographs and the cohort 45 evidence index treat the same events but are not curated on this subject and were not used.
+- Temporal boundary: YORI-03 U018 only, split at the wedding rename: as Lilac's Lalatina, from Vice's repudiation and her winning duel at the Pins-hosted party \(P257-261\) through her childhood-romance account, possession claim and drawn duel with Tia \(P263-268\), the court submission, the exposure of her account and Darkness's threat \(P306-311\) to the wedding \(P330-331\); as Lalatine, only the rename itself \(P334-335\) and Darkness's unexplained smile \(P336\). The first party's mistaken repudiation of Darkness \(P38-89\) is not her encounter. No state before the Pins party or after the wedding is assessed.
+- Basis commit: `9afdb255ecea20df78fd6e28dffdd1cd3b34650d`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a35b7b2606695cbe983f4074342183c2b157fd76adbf4f12c5c0f3658312e5d5`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from the Pins-hosted party to the wedding and rename; nothing before or after.; interlocutor Vice as repudiating fiancé and later husband, Tia as rival claimant, and Darkness as witness and superior authority, as the monograph samples them; the refusal applies equally to any other counterpart.; settings The party duel, the drawn duel and the court of YORI-03 only; No true childhood romance, design of the two-wife compromise or settled married life may be granted; No use of the uncurated companion monographs or evidence index
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `claim-not-right` (evidence-backed limitation): Her declaration that winning makes Vice hers and the narration's 'prize' framing are not his assent and not a legitimate property right; one won duel does not establish the legal force of her terms or wider martial mastery.
+  - `companion-analysis-uncited` (evidence gap): series/konosuba/05 Specialist Synthesis/KONOSUBA\_VICE\_CHARACTER\_MONOGRAPH.md, KONOSUBA\_TIA\_CHARACTER\_MONOGRAPH.md and 08 Evidence and Indexes/KONOSUBA\_YORIMICHI03\_CAST\_COHORT45\_EVIDENCE\_INDEX.md treat the same events but are not curated on this subject; the grades rest on her monograph alone.
+  - `false-past` (evidence-backed limitation): Her childhood-romance account is exposed as false at court; a model must not use childhood love as an established cause, nor treat her earlier alleged bullying of Tia as separately proven.
+  - `identity-distinct` (evidence-backed limitation): She is not Darkness and not Megumin's pupil Liliantine; Vice's first-party repudiation of Darkness is not her encounter.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `rename-not-caused` (evidence-backed limitation): The rename to Lalatine is joined to her and located at the wedding, but neither her earlier irritation at the shared name nor Darkness's smile proves she caused it, and it does not imply a changed identity.
+  - `settlement-under-threat` (evidence-backed limitation): The settlement follows Darkness's threat and its negotiation is unvoiced; no compromise term or cunning two-wife design can be credited to her, and the agreement is not an unconstrained preference.
+  - `wealth-motive-qualified` (evidence-backed limitation): That both women approached Vice for his wealth is Kazuma's qualified inference; it neither excludes nor establishes attraction, pride or anxiety about position.
+- Evidence at basis commit:
+  - [`konosuba:lilac-lalatine@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9afdb255ecea20df78fd6e28dffdd1cd3b34650d/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LILAC_LALATINA_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:liliantine@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/liliantine@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/liliantine@original-light-novel.jsonl)
+
+<a id="konosuba-liliantine-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-liliantine-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:liliantine`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_LILIANTINE\_CHARACTER\_MONOGRAPH.md \(11,915 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Liliantine \(リリアンティーヌ; Liliantine is the working retrieval spelling\), a noble pupil distantly related to Darkness and tutored by Megumin. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) in four interleaved diary frames, located by paragraph \(P118-145, P209-223, P280-287, P313-319\), with a declared bounded EXP03 identity return. It claims no fresh image or private-focalization evidence. The only uncited file the evidence-gaps report lists for her at basis\_commit is series/konosuba/09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record whose treatment of her is one table row, read only as such.
+- Temporal boundary: YORI-03 U018 only, in the monograph's four teaching frames: the arrangement and the crater-city lesson \(P118-145\), the mana lesson and announced history lesson \(P209-223\), the accumulating invented Crimson history and the adults' worry \(P280-287\), and the closing report of her understanding, grades, imitated poses and the end of the job \(P313-319\). The frames are parts of one narrated relationship, not independent trials. Nothing before the arrangement or after the job ends is assessed.
+- Basis commit: `c687af41a421cd91de8c62032ebd0387fab97a9a`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b9190fba2359c3b956dfca320154ab28ba635fdfe1c0889746479f09306e2ad4`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from the arrangement to the end of the tutoring job; nothing before or after.; interlocutor Megumin as her preferred teacher, with Darkness, Kazuma and her guardians as observing adults, as the monograph samples them; the refusal applies equally to any other counterpart.; settings Lessons in her noble household only; Age-appropriate use only; No response to the job's end, challenge by a teacher or guardian, or conduct outside lessons may be granted
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` NOT_ASSESSED; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `adult-concerns-are-theirs` (evidence-backed limitation): Kazuma's and Darkness's worries about overconfidence and corrupting influence are the observers' concerns, not evidence of her confusion.
+  - `child-subject` (evidence-backed limitation): She is a child; any use must remain age-appropriate, and no adult motive may be supplied.
+  - `distinct-from-lalatine` (evidence-backed limitation): Liliantine is not Lalatina, later Lalatine, the adult marriage claimant; the similar name creates no shared identity or plot.
+  - `job-end-mediated` (evidence-backed limitation): The link between her imitated poses and the end of the job is Kazuma's counterfactual; no dismissal meeting, guardian judgment or her own response is shown.
+  - `no-generator` (evidence-backed limitation): Bright-pupil curiosity, admiration of a teacher, ordinary imitation and enjoyment of fantastic stories remain substantial rivals; the monograph identifies no behavioral generator.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `understanding-is-reported` (evidence-backed limitation): That she enjoyed the invented history as stories rather than believing it is Kazuma's closing report, not a contemporaneous test of each belief, and it does not establish general critical skill.
+- Evidence at basis commit:
+  - [`konosuba:liliantine@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c687af41a421cd91de8c62032ebd0387fab97a9a/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LILIANTINE_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:lolisa@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/lolisa@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/lolisa@original-light-novel.jsonl)
+
+<a id="konosuba-lolisa-original-light-novel-expanded-model-20261210-01"></a>
+
+#### Assessment `konosuba-lolisa-original-light-novel-expanded-model-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:lolisa`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_LOLISA\_CHARACTER\_MONOGRAPH.md \(18,579 bytes\), series/konosuba/06 Character Modeling and Reconstruction/KONOSUBA\_LOLISA\_RECONSTRUCTION\_MODEL.md \(17,753 bytes; three rules, LOLISA-R01 to R03\) and series/konosuba/08 Evidence and Indexes/KONOSUBA\_LOLISA\_EVIDENCE\_INDEX.md \(7,931 bytes; 29 locator rows\), all status active\_provisional with empty supersession arrays and do\_not\_use\_as\_current\_authority false \(scope LOLISA\_EXPANDED\_V1\). They concern Lolisa \(ロリーサ, an alias she explicitly invented that morning, DUST02 C02 P542-545\), the small succubus dream-service worker of Axel; her true name and exact age are unknown, the unnamed MASK U019 small succubus is an unresolved join excluded from rule support, and the MASK leader is a different person. The items' route runs through DUST02, DUST03, DUST04, DUST05, DUST07 and the continuation \(CONT U010-U015\); they describe seven later preparation receipts with 2,902 known BASE context slots that are not individual observations or a new full-source, ruby or image pass. Most close views come through Dust's narration; Leen's continuation viewpoint is a separate social view. The evaluator inspected no primary source.
+- Temporal boundary: The joined route in source order, split at located changes: DUST02 \(cautious first conversations and self-introduction under the invented alias, C02 P260-289 and P532-545; Sleep aid in the novice expedition, P630-659; Vanir-ticket suspicion then acceptance and the rigged draw, C03 P184-216 and P303-370; Final P162-189, P365-379, P512-523\); DUST03 U011 \(customer problem, coworkers and advance, P505-573; client recognition, P660-739\); DUST04 \(branch-scouting travel, U012 P164-239; prison aid and the refusal to Zesta, U013 P255-350; captivity, the fabricated abuse story and the dragged-in wager, U014 P41-329\); DUST05 \(pride-tactic refusal, the Vanir job plan and the failed Duke approach, U010 P345-410; carrying Wiz, the doorway refusal, Cecily's restraint and flight, U011 P925-1139\); DUST07 \(refusal, false inducement, task assent, real exit and renewed choice before praise, U011 P550-620; information elicitation, P635-705; Keith's removal, U012 P299-305\); and the continuation \(work-travel and wedding-learning aims, U010 P410-418 and U011 P192; map inquiry, U012 P478-480; handkerchief and guard diversion, U013 P130-209; refused help during the forced experiment and note-taking, U014 P83-104 and U015 P65-67\). Nothing after CONT U015; intervals between volumes are undated, and apparent learning between volumes is Dust's appraisal.
+- Basis commit: `a2369b975db9d4bd36599f22207c01a32280f3ba`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `3a95fa9bbec931c6b8e9d5935717485ce75ff96353b3d11cdf67bca9c91fc5d8`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Illustrative English lines only, never presented as quotation, in a sampled function: a polite refusal, a pointed correction of Dust's assumption, naming a manipulation tactic, a professional explanation of her work or method, a short plain no under danger, an urgent appeal for protection, a question about a task's details, or eager talk about her work or Vanir.
+  - `DIALOGUE` condition: Choose register by addressee and state: polite clauses with ダストさん or バニル様 as local relation markers, not obedience; confidence may collapse when a premise breaks or her identity is noticed.
+  - `DIALOGUE` condition: No devotion slogan, constant stammer, sexual offer or catchphrase, no recited rule terms, and no Japanese, accent or acoustic fidelity claim.
+  - `CROSS_SCENARIO` condition: Before predicting, fix who is present, what she actually knows, her current aim, available means, any credible danger, the particular person or object valued, the audience, any expressed refusal and the last completed action; keep Dust's private plans, item attributions and reported orders apart from what she knows.
+  - `CROSS_SCENARIO` condition: LOLISA-R01: a concrete opportunity tied to her work, learning, customers or access to Vanir can redirect her effort after she refused a cheaper appeal; she may also accept prematurely, revise the task to her own aim or abandon a coalition for a preferred person. Generic praise or an unexplained gift is not equivalent, and no fixed price is predicted.
+  - `CROSS_SCENARIO` condition: LOLISA-R02: she can use practiced social means, gather details and adapt a presentation, and can also misclassify a powerful target, use an unpersuasive cover or join a misleading account that serves her side; invent no Charm cast, omniscience or unshown offensive magic.
+  - `CROSS_SCENARIO` condition: LOLISA-R03: credible danger or an unwanted act can produce withdrawal, a plain refusal, a request for protection or flight, coexisting with chosen help elsewhere; her own boundaries do not imply protecting others, and another person's refusal and cost stay facts.
+  - `CROSS_SCENARIO` condition: Excluded: risky aid to Dust when no valued access or aim of hers is at stake, which the evidence does not decide \(DUST04 U013 prison aid versus CONT U014 P83-88 refusal\); motive weights and thresholds; unfamiliar institutions such as medicine or law, prolonged isolation and long-term management.
+  - `CROSS_SCENARIO` condition: Transfer to a person outside the sampled relationships is a separate, lower-confidence case; no sexual or romantic content, no human childhood or exact age, and any realistic adult analogue is a disclosed hypothetical as the model requires.
+  - `CROSS_SCENARIO` bounds: chronology A located state of the joined route, using only what she knows then: from her DUST02 introduction under the invented alias through CONT U015. After DUST07 U011 she remembers Dust's earlier unfulfilled promises; a scene set before DUST07 must not use that suspicion history. Nothing after CONT U015 and no developmental arc between volumes.; interlocutor Dust as an often-deceptive client, collaborator and occasional rescuer whom she criticizes; Vanir as an admired, influential figure whose requests do not override her boundaries; dream-service coworkers with shared material interest; Yunyun as an ally who respects her refusals; Leen as ordinary company and coagent; Zesta and Cecily as threats. Anyone else only as a separate, lower-confidence case.; settings Canonical-comic Axel world: her dream-service work, Sleep aid as shown, an identity endangered when Axis followers or others recognize her as a demon \(Zesta, DUST04 U013; Duke, DUST05 U010\), and finite resources; no unlimited influence, invented spell, completed dream or payment beyond what is supplied.; Her work, particular attachment, knowledge limits and consequences must be retained in any transfer; a demon-specific annihilation threat is not an ordinary institutional fact.; Medicine, legal institutions, prolonged isolation and long-term management are outside the supported transfer.
+  - `MUNDANE_SOCIAL` condition: Only ordinary work and work-travel interactions like the sampled ones: customer and coworker business, shopping or carrying goods, travel with the party, learning from an event, taking notes, ordinary company with Leen or Yunyun.
+  - `MUNDANE_SOCIAL` condition: Keep her aims, curiosity and finite means; she may be intrusive or self-serving; no invented domestic routine, income, ownership share or completed business success.
+  - `MUNDANE_SOCIAL` condition: Unfamiliar ordinary institutions and solitary long-term life are outside the evidence.
+  - `PROFESSIONAL_CONTEXT` condition: Only her dream-service work and work-derived skills as sampled: customer recovery with coworkers and inducements, recognizing regular clients, a conditional dream reward that recruits help, information elicitation by approach and presentation, a diversion, branch scouting and learning from an event.
+  - `PROFESSIONAL_CONTEXT` condition: Keep stages distinct \(an offer, an approach, a received object and a completed result\); she may overgeneralize a service formula or misread a target; no complete dream transcript, universal control or newly cast spell.
+  - `PROFESSIONAL_CONTEXT` condition: No sexual content is generated; the work is represented at the level of its located business and social acts.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `alias-and-open-join` (evidence-backed limitation): Lolisa is an alias she invented; her true name and exact age are unknown, the items refuse a human-child age finding from Dust's descriptions, and the unnamed MASK U019 small succubus is an unresolved join excluded from rule support.
+  - `narrated-access` (evidence-backed limitation): Most views come through Dust's narration, whose appraisals of her learning, motives, age and competence are his; she is never focalized.
+  - `open-cases` (evidence gap): Her domestic routine, income, ownership share, romantic status, long-term career outcome and any state after CONT U015 are not established.
+  - `same-root-internal-examination` (evidence-backed limitation): The model was authored after the sources and outcomes were known; its exact inputs, first outputs and internal assessment come from the same informed root, probe few claims, and give no held-out, blinded, independent or Japanese-adequacy validation or confidence gain.
+  - `uncurated-exercise-artifacts` (evidence gap): The LOLISA\_EXPANDED\_V1\_EVIDENCE rule inventory, scenario inputs, first outputs and internal assessment and the shared native provenance file are JSON artifacts not curated on this subject; they were not used as evidence.
+  - `unvalued-risky-aid-undecided` (evidence-backed limitation): Dangerous prison aid for Dust \(DUST04 U013\) and refused help with withdrawal during Rionor's forced experiment \(CONT U014 P83-88\) are not reconciled by any located deciding factor, so risky aid without a valued aim of hers is outside the record's scope.
+  - `weak-transfer-domains` (evidence-backed limitation): Transfer to medicine, legal institutions, prolonged isolation and long-term management is weak, and a realistic adult analogue is a disclosed hypothetical, not evidence about her canonical age.
+  - `weights-and-thresholds-unidentified` (evidence-backed limitation): Generic occupational role, familiar-group reciprocity, admiration, scarcity and comic escalation explain much of the same material; no controlled comparison isolates admiration, price or praise, and the model rates motive weights and decision thresholds low.
+- Evidence at basis commit:
+  - [`konosuba:lolisa@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a2369b975db9d4bd36599f22207c01a32280f3ba/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_LOLISA_CHARACTER_MONOGRAPH.md)
+  - [`konosuba:lolisa@original-light-novel#evidence-index`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a2369b975db9d4bd36599f22207c01a32280f3ba/series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_LOLISA_EVIDENCE_INDEX.md)
+  - [`konosuba:lolisa@original-light-novel#reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a2369b975db9d4bd36599f22207c01a32280f3ba/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_LOLISA_RECONSTRUCTION_MODEL.md)
+
 ### Subject `konosuba:lucy@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/lucy@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/lucy@original-light-novel.jsonl)
@@ -1171,6 +1580,49 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:mammon@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c1ce63553e42527cebd7e6e4a665429c69619c88/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MAMMON_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:maxwell@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/maxwell@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/maxwell@original-light-novel.jsonl)
+
+<a id="konosuba-maxwell-original-light-novel-monograph-20261209-01"></a>
+
+#### Assessment `konosuba-maxwell-original-light-novel-monograph-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:maxwell`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_MAXWELL\_CHARACTER\_MONOGRAPH.md \(11,101 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; generation EARLIER\_COHORT\_AUTHORITY\_RECONCILIATION\_01, an administrative adoption retaining the original argument byte for byte below the authority prefix\), a monograph on Maxwell \(Maks / マクス, joined as マクスウェル by Vanir at MAIN07 I P73-80\), the devil contracted to Alderp. Its declared boundary is the concentrated MAIN06/07 linked private encounters plus later MAIN16/YORI04 attributed reports; the monograph treats the encounters as linked phases, not independent observations. Claims are located mainly by MX28 rows \(MX28-01 to MX28-06\) and one IG28 row of the cohort-28 evidence index, which resolve only in that uncurated index. The cohort-28 evidence index \(KONOSUBA\_ALDERP\_MAXWELL\_RAGCRAFT\_COHORT28\_EVIDENCE\_INDEX.md\), the tested reconstruction model \(KONOSUBA\_MAXWELL\_RECONSTRUCTION\_MODEL.md\) and the MAXWELL\_EXPANDED\_V1\_EVIDENCE diagnostics are listed by evidence-gaps as UNCLASSIFIED\_LEGACY and, under the project's adoption record, remain historical tested artifacts; they are not curated on this subject and no claim rests on them. KONOSUBA\_EARLIER\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, the one eligible uncited file, was read only as an adoption record. Physical description, memory failures, past service and rank come largely from Alderp and Vanir and are kept as their accounts. Every claim inherits the active\_provisional label. No primary source was inspected for this assessment.
+- Temporal boundary: The MAIN06/07 private interludes in two contract states: bound service under abuse \(stated limits, requests for work and reward, praise of Alderp's cruelty; MX28-01 to MX28-02\), and the release that follows the apparent arrival of Darkness, through his refusal of the fellow-devil killing order, collection of payment and the arm breaking \(MX28-03 to MX28-04\). The name join is MAIN07 I P73-80. The curse removal is a separate scene with Aqua and Ignis that he reports afterwards \(IG28-03\). Later MAIN16/YORI04 material is attributed report \(Vanir's account of hell and wellbeing; YORI04 upper-devil discussion\) and is not sequenced as his conduct. Promised transport and torment are not watched.
+- Basis commit: `ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `103526a715ee29d5028e1b7cc08e5a9225a3493460088f84d1f8a65311807682`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Short illustrative written-Japanese-derived lines addressed to Alderp only, never presented as quotation.
+  - `DIALOGUE` condition: Short clauses, 僕, the repeated Alderp vocative; requests for work and reward and stated limits while bound; affectionate wording with harmful intent after release.
+  - `DIALOGUE` condition: Use the ヒュー notation sparingly or not at all; it is a printed marker, not audio, and must not stand in for content. No audio performance is implied.
+  - `CROSS_SCENARIO` condition: State the contract terms and whether he is bound or released; do not invent a loophole when a preferred action is unavailable.
+  - `CROSS_SCENARIO` condition: Bound: predict concrete stated limits together with continued solicitation of work or reward and praise of the counterpart's cruelty, not helpless obedience and not solved impossible tasks.
+  - `CROSS_SCENARIO` condition: Released: predict refusal of the specific sampled order \(killing a fellow devil\), pursuit of payment owed through harm, and affection directed at the counterpart's despair; do not decide which of release, payment, audience or accumulated frustration drives the turn.
+  - `CROSS_SCENARIO` condition: With a contracted master other than Alderp, these outcomes are lower-confidence alternatives, never the base case.
+  - `CROSS_SCENARIO` condition: Exclude his memory mechanism, the scope of memory alteration, hell treatment, unseen powers and any general moral code.
+  - `CROSS_SCENARIO` bounds: chronology The MAIN06/07 encounters, with the contract state named: bound service before the release, or the state after release; nothing after the departure is sequenced.; interlocutor Alderp as the contracted master who exploits and abuses him; Vanir as recognizer and interpreter; any other master is a lower-confidence transfer.; settings Canonical KonoSuba with devil contracts and Maxwell's reported memory and consistency-correction capabilities kept as reported, with stated environmental limits such as church weakening and excessive light.; No ordinary human setting without counterparts for the contract and the devil body.; No romance content.
+  - `PROFESSIONAL_CONTEXT` condition: Contracted service to Alderp only: requests for work and reward, stated access and environmental limits, and memory alteration and consistency correction as capabilities reported by Alderp and explained by Vanir.
+  - `PROFESSIONAL_CONTEXT` condition: No unlimited range, no certainty about every target's susceptibility and no responsibility for every legal mistake; reported capabilities stay reported.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `capability-reports` (evidence-backed limitation): His stated limits are access and environmental limits, not watched failed casts; memory alteration and consistency correction are described by Alderp and Vanir, without established range.
+  - `linked-phases-only` (evidence-backed limitation): His direct encounters are concentrated in two linked MAIN06/07 private interludes, which the monograph treats as linked phases rather than independent observations.
+  - `memory-mechanism-open` (evidence-backed limitation): Forgetting could be broad impairment, selective failure, instability under summons, hostile description or a mixture; no controlled memory assessment distinguishes them, and his recognition of a fellow devil and payment pursuit make total forgetting too strong.
+  - `ordinary-life-gap` (evidence gap): No independent mundane life, diet, leisure or network of relationships is established.
+  - `print-voice-only` (evidence-backed limitation): Voice evidence is printed form; the ヒュー notation is not an audio recording or a diagnosis.
+  - `refusal-local` (evidence-backed limitation): His refusal to kill a fellow devil is a boundary at a particular contract state, not a general vow or demonstrated moral solidarity.
+  - `reported-continuity` (evidence-backed limitation): Future transport, unending torment, hell treatment and later wellbeing are promised or Vanir's accounts; no continuous journey or treatment is watched.
+  - `turn-factors-unmeasured` (evidence-backed limitation): The monograph says the sequence supports a contract-enabled change of action but does not measure the relative contribution of release, payment claim, audience or accumulated frustration.
+  - `uncurated-locators-and-model` (evidence gap): Most locators are MX28 rows of series/konosuba/08 Evidence and Indexes/KONOSUBA\_ALDERP\_MAXWELL\_RAGCRAFT\_COHORT28\_EVIDENCE\_INDEX.md, which with the tested model KONOSUBA\_MAXWELL\_RECONSTRUCTION\_MODEL.md and the MAXWELL\_EXPANDED\_V1\_EVIDENCE diagnostics is UNCLASSIFIED\_LEGACY, retained historical and not curated on this subject; no rule-level or locator-level claim from them is used.
+- Evidence at basis commit:
+  - [`konosuba:maxwell@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MAXWELL_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:megumin@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/megumin@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/megumin@original-light-novel.jsonl)
@@ -1227,6 +1679,36 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - [`konosuba:megumin@original-light-novel#expanded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MEGUMIN_EXPANDED_CHARACTER_MONOGRAPH_V1.md)
   - [`konosuba:megumin@original-light-novel#main-principal-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MEGUMIN_CHARACTER_MONOGRAPH.md)
   - [`konosuba:megumin@original-light-novel#stage-d-principal-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_MEGUMIN_POST_VALIDATION_RECONSTRUCTION_MODEL_V1.md)
+
+### Subject `konosuba:melvirei@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/melvirei@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/melvirei@original-light-novel.jsonl)
+
+<a id="konosuba-melvirei-original-light-novel-monograph-20261212-01"></a>
+
+#### Assessment `konosuba-melvirei-original-light-novel-monograph-20261212-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:melvirei`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:melvirei@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_MELVIREI\_CHARACTER\_MONOGRAPH.md, read in full, a bounded synthesis of the Japanese YORI-03 U018 paragraph and ruby projection \(461 paragraph slots\), with no fresh image or acoustic inspection. The uncited 09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, the only file evidence-gaps lists, is an authority adoption record that states it supplies no new primary reading; it was not used. The monograph's Tier 2 grade and its decision against a reconstruction model are inputs, not conclusions.
+- Temporal boundary: YORI-03 U018 only, in the monograph's sequence: collection in the rain and naming \(P28-36, P91-100, P149-150\), resistance to Kazuma's grab and approach to Aqua \(P102-113\), sprays at Megumin \(P152-161\), growth from jar to pond and the knife encounter \(P272-302, P327, P344-350\), the delayed release discussion \(P357-376\), the four-frog fight \(P381-403\), the healing \(P406-422\) and the prompted departure toward the sea \(P425-437\). Nothing after P437; later life, any return and the offshore leviathan's relation to it are unknown.
+- Basis commit: `1af40d293764d210f1d73dcbc8d3fbcbd478d84e`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2c2cd03a595e7b834bf7e2d80dc53d28a5dbc2ada844096959193ac3d1ced4cd`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018, from collection in the rain to the departure toward the sea \(P28-437\); nothing later.; interlocutor Aqua as caretaker, with Kazuma, Megumin and Darkness in the household; the refusal applies to any counterpart.; settings The party's household, pond and release journey during U018 only; No military service, return visit or identification with the offshore leviathan; No weather control beyond the located correlations
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `after-u018-unknown` (evidence gap): Nothing after P437 is analyzed: later growth, residence, any relation to the offshore leviathan and future use of its abilities are unknown.
+  - `defensive-and-projection-rivals` (evidence-backed limitation): Generic defensive behavior, response to voice or movement, and human projection remain unseparated rivals for the sprays, jets and approach; fluent comprehension is not established.
+  - `no-human-speech` (evidence-backed limitation): Cries, head movement, swimming and water control are its only expressive means; no generative voice, translation or acoustic performance is supported.
+  - `prompted-departure` (evidence-backed limitation): It leaves toward the sea after Aqua urges it away from Kazuma's offer; its own desire is not separately expressed, and permanent independence, return visits or obedience to a summons are not shown.
+  - `tactical-healing-hypothesis` (evidence-backed limitation): The healing \(P406-411\) is located, but Kazuma's reading that it understood the conversation and healed tactically \(P421-422\) and Megumin's imitation account \(P413\) are hypotheses; congenital ability or a local response is not excluded.
+  - `weather-correlation-only` (evidence-backed limitation): Rain follows its skyward gaze and stops after departure, but no weather-casting procedure is observed and its causal role is not isolated.
+- Evidence at basis commit:
+  - [`konosuba:melvirei@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1af40d293764d210f1d73dcbc8d3fbcbd478d84e/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MELVIREI_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:metal-mora@trpg-advanced-supplied-scenario`
 
@@ -1666,6 +2148,68 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:sena@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_SENA_QUALIFIED_CURRENT_MONOGRAPH_01.md)
 
+### Subject `konosuba:siegwald@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/siegwald@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/siegwald@original-light-novel.jsonl)
+
+<a id="konosuba-siegwald-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-siegwald-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:siegwald`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:siegwald@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_SIEGWALD\_CHARACTER\_MONOGRAPH.md, read in full, a bounded synthesis of the Japanese YORI-02 U018 paragraph and ruby projection \(331 paragraph slots\), with no fresh image inspection. The uncited 09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md is an authority adoption record that states it supplies no new primary reading; it was not used.
+- Temporal boundary: YORI-02 U018 only, in the monograph's phases: weakness under Aqua's healing \(P144-157\), guild-counter cries and the abandoned sale \(P187-209\), household recovery, attempted training, garment play and play with Chomusuke \(P235-258\), toileting incidents and garment bedding \(P261-285\), and the farewell and return to the mother \(P292-318\). Nothing after P318; final residence and later growth are unknown.
+- Basis commit: `9c4cb2784776c339d475f5fbf2787993427cc69c`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b1bdb64e7ae49f752aee3f916dfa334fda5d9f75a830022d77df713f85db7f8a`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-02 U018, from the weak cub's healing to the return to the mother \(P144-318\); nothing later.; interlocutor Aqua as caretaker, with Kazuma, Megumin, Darkness and Chomusuke in the household; the refusal applies to any counterpart.; settings The guild and the party's household during U018 only; No future military use, growth, marriage or residence; No identification with Wolfgang Crow or Wolbach
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `after-u018-unknown` (evidence-backed limitation): Where the cub lives after P318, how the journey ends and whether any training or toileting plan succeeds are not shown.
+  - `comprehension-untested` (evidence-backed limitation): No comprehension test occurs, so non-compliance with commands and the farewell instruction cannot be read as deliberate refusal.
+  - `generic-juvenile-rival` (evidence-backed limitation): Ordinary juvenile behavior, familiar smell, warmth, energy recovery, comfort seeking and chase reinforcement remain unseparated rivals for the garment attachment and play.
+  - `human-projections-attributed` (evidence-backed limitation): Military usefulness, future strength, loneliness readings and the proposed marriage belong to Aqua, Kazuma and Megumin and are not the cub's traits.
+  - `no-human-speech` (evidence-backed limitation): Meows and physical actions are its only expressive means; no generative voice, accent or acoustic performance is supported.
+  - `recovery-cause-open` (evidence-backed limitation): Aqua's divine-energy account is challenged by Kazuma, and the recovery does not isolate one cause.
+- Evidence at basis commit:
+  - [`konosuba:siegwald@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9c4cb2784776c339d475f5fbf2787993427cc69c/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_SIEGWALD_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:stella@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/stella@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/stella@original-light-novel.jsonl)
+
+<a id="konosuba-stella-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-stella-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:stella`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_STELLA\_CHARACTER\_MONOGRAPH.md \(9,352 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 48 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Stella, an adventurer and the first-person focalizer of MAIN16 U012 P138-249 \(the monograph quotes no original-script form of her name\). It reports reading the whole chapter, its predecessor and the surrounding Aqua interludes at paragraph and ruby scope, with Vanir's earlier offer to Kazuma \(P132\) as a separated comparison; it claims no image, residual or whole-edition reading and no independent credit, and it states that no behavioral model is earned. The only uncited file the evidence-gaps report lists for her at basis\_commit is series/konosuba/09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The project's cohort audits and evidence indexes are uncurated and were not used, and the evaluator inspected no primary source.
+- Temporal boundary: Her one present episode, MAIN16 U012 P138-249, in the monograph's located order: pursuit with the last Flash scroll already spent \(P141\), lighting the route \(P147\), remembered mapping and the overconfidence after floor 12 \(P149-155\), the floor-boundary appraisal and the losses of barrier tool and food \(P159-176\), Gain's wound and her corrected reproach \(P179-182\), the call to ready magic interrupted by footsteps \(P186-195\), her warning to the stranger \(P204\), Vanir's handling of the pursuer and her revised identification of him \(P205-219\), the purchase \(P220-239\), the divine explanation \(P234-238\) and her thanks after he leaves \(P244-249\). Earlier life is only her own recollection within the episode; no state after P249 is assessed, and the party's return and Gain's recovery are not narrated.
+- Basis commit: `423f968311a2c8bd1a641f413220ade6ba6b6843`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `98a9d27431fb4d8ac440f641a9abac09d0a35db4236935110c8b4d8d8cd97a93`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology Within MAIN16 U012 P138-249 only, before the party's narrated return; nothing after P249.; interlocutor Gil, Gain and her unnamed younger sister as working-party members, and Vanir as an unknown rescuer; the refusal applies to every counterpart.; settings The dungeon floors of the failed descent only; No named class, cast spell, age or personal history may be supplied; No use of the uncurated cohort audits or evidence indexes
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` C; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `competing-explanations` (evidence-backed limitation): The monograph states that the episode does not distinguish enduring conscientiousness, recent shock, group norms and narrative contrast, and that no behavioral model is earned.
+  - `focalized-but-fallible` (evidence-backed limitation): Her narration gives access to appraisal but not to verified world knowledge: her reading of Vanir as divine is wrong, and the floor-boundary hope and the guideline she reports are not tested rules.
+  - `no-class-or-history` (evidence-backed limitation): Her age, formal class, profession and history outside the expedition are not supplied; the call to ready magic certifies neither a profession nor a cast spell.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading by the same informed author with no independent validation, and the evaluator performed no primary-source inspection.
+  - `one-episode` (evidence gap): Nothing outside MAIN16 U012 P138-249 is evidenced as her conduct: no ordinary speech corpus, no second encounter and no witnessed past.
+  - `party-acts-unassigned` (evidence-backed limitation): The purchases are made by her companions without itemized prices or payer assignment, and the requests cannot be distributed among Gil, Gain and her sister.
+  - `return-not-narrated` (evidence-backed limitation): The safe return is a buyer's hope and Gain's recovery is not shown; no state after the episode is evidenced.
+  - `sister-is-separate` (evidence-backed limitation): Her younger sister is unnamed with no age or class; nothing about the sister may be supplied from Stella's narration.
+- Evidence at basis commit:
+  - [`konosuba:stella@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/423f968311a2c8bd1a641f413220ade6ba6b6843/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_STELLA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:sylvia@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/sylvia@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/sylvia@original-light-novel.jsonl)
@@ -1760,6 +2304,39 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:taylor@original-light-novel#bounded-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08da738a70cc3207b6727a82d766e3c61c433ccc/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_TAYLOR_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:tia@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/tia@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/tia@original-light-novel.jsonl)
+
+<a id="konosuba-tia-original-light-novel-monograph-20261211-01"></a>
+
+#### Assessment `konosuba-tia-original-light-novel-monograph-20261211-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:tia`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_TIA\_CHARACTER\_MONOGRAPH.md \(10,269 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Tia \(ティア; Tia is the working retrieval rendering\) of the ドルトリン baron house. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) through Kazuma's diary narration, located by paragraph \(P43 and P60 in Vice's allegation; P256-267 forgiveness, challenge and draw; P306-311 court and threat; P330-333 wedding\). It claims no private focalization, independently received personal account or independent reading. The only uncited file the evidence-gaps report lists for her at basis\_commit is KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The Vice and Lilac's Lalatina monographs and the cohort 45 evidence index treat the same events but are not curated on this subject and were not used.
+- Temporal boundary: YORI-03 U018 only: the harassment claim advanced in her name in Vice's first public allegation \(P43, P60\), where her own participation is not yet shown; the later encounter in which she is narrated as forgiving Lilac's Lalatina and then challenges her to a drawn duel \(P256-267\); the court argument made by her side, the exposure of her claim as staged and Darkness's threat \(P306-311\); and the wedding in which she becomes one of two wives \(P330-333\). No state before Vice's allegation or after the wedding is assessed.
+- Basis commit: `9afdb255ecea20df78fd6e28dffdd1cd3b34650d`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `00e1fc38979de0908dbcba15af2ccce087c04aed53b41c04a70a6daaf7789fa6`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from Vice's first allegation to the wedding; nothing before or after.; interlocutor Vice as advocate and later husband, Lilac's Lalatina as rival, and Darkness as superior authority, as the monograph samples them; the refusal applies equally to any other counterpart.; settings Noble parties, the duel and the court of YORI-03 only; No free preference for plural marriage, design of the compromise or settled married life may be granted; No use of the uncurated companion monographs or evidence index
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `companion-analysis-uncited` (evidence gap): series/konosuba/05 Specialist Synthesis/KONOSUBA\_VICE\_CHARACTER\_MONOGRAPH.md, KONOSUBA\_LILAC\_LALATINA\_CHARACTER\_MONOGRAPH.md and 08 Evidence and Indexes/KONOSUBA\_YORIMICHI03\_CAST\_COHORT45\_EVIDENCE\_INDEX.md treat the same events but are not curated on this subject; the grades rest on her monograph alone.
+  - `draw-not-ranking` (evidence-backed limitation): The drawn duel supplies no choreography, levels or equipment and does not certify superior training, equal general strength or a fighter's identity.
+  - `forgiveness-not-withdrawal` (evidence-backed limitation): Her narrated forgiveness of Lilac's Lalatina does not establish withdrawal from the dispute, agreement to the rival's claim or surrender of Vice; she challenges immediately afterward.
+  - `identity-distinct` (evidence-backed limitation): She is neither the Lilac house's Lalatina nor Darkness.
+  - `no-borrowed-voice` (evidence-backed limitation): Vice's accusation, Lilac's Lalatina's possession claim and Vice's romantic slogans are not her speech, and other speakers' descriptions of her as delicate or beautiful are interested evaluations, not traits.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `settlement-under-threat` (evidence-backed limitation): The settlement follows Darkness's threat of removal from the nobility and its negotiation is unvoiced; no compromise term, free preference for plural marriage or total loss can be credited to her.
+  - `staged-claim` (evidence-backed limitation): The harassment claim advanced in her name is exposed as staged; a model must neither treat her as an innocent victim nor supply the preparation, assistance or persuasion of Vice that the source does not expose.
+  - `wealth-motive-qualified` (evidence-backed limitation): That both women approached Vice for his wealth is Kazuma's qualified inference, not her confession; attraction, rank, rivalry and a promised future are not excluded or established.
+- Evidence at basis commit:
+  - [`konosuba:tia@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9afdb255ecea20df78fd6e28dffdd1cd3b34650d/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_TIA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:vanir@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/vanir@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/vanir@original-light-novel.jsonl)
@@ -1795,6 +2372,42 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - `uncurated-model-index-and-corpus` (evidence gap): The linked reconstruction model, the Vanir evidence index, readings, ledgers and the Japanese source are not curated on this subject and were not assessed; missing support is not evidence that any trait or capacity is absent.
 - Evidence at basis commit:
   - [`konosuba:vanir@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_VANIR_CHARACTER_MONOGRAPH.md)
+
+### Subject `konosuba:vice@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/vice@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/vice@original-light-novel.jsonl)
+
+<a id="konosuba-vice-original-light-novel-monograph-20261210-01"></a>
+
+#### Assessment `konosuba-vice-original-light-novel-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:vice`
+- Scope: continuity `original-light-novel`
+- Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: series/konosuba/05 Specialist Synthesis/KONOSUBA\_VICE\_CHARACTER\_MONOGRAPH.md \(11,700 bytes; status active\_provisional, empty supersession arrays, do\_not\_use\_as\_current\_authority false; an administrative adoption under the deferred-monograph authority adoption that retains the cohort 45 original argument byte for byte below the adoption notice\), a scoped Tier2 monograph on Vice \(バイス; Vice is the working retrieval spelling\), heir of the Pins earl house. Its evidence is YORI-03 U018 \(complete paragraph and ruby projection\) in three separated diary frames, located by paragraph \(P38-89 first denunciation; P256-269 duels; P304-312 court; P329-337 wedding\), with a declared bounded EXP03 identity return. It claims no fresh image or private-focalization evidence. The only uncited file the evidence-gaps report lists for him at basis\_commit is KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, an authority adoption record read only as such. The Tia and Lilac's Lalatina monographs and the cohort 45 evidence index treat the same events but are not curated on this subject and were not used.
+- Temporal boundary: YORI-03 U018 only, in the monograph's three separated frames: the mistaken public repudiation addressed to Darkness and his collapse once her rank is identified \(P38-89\); the correct fiancée's duel, her childhood story and the contest between her and Tia \(P256-269\); and the court exposure, threat and wedding \(P304-337\). The intervening diary entries are not a continuous negotiation. No state before the first party or after the wedding is assessed.
+- Basis commit: `fad2de903c396c8c3ed0539ac9056616526d9164`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `b9adc889e7fde3d5e13a258efacd593ea627df0585e6726b72a6d12af766cca0`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Short illustrative English lines, never presented as quotation, in a public repudiation or accusation setting like the first YORI-03 party, before or at the point his addressee's rank is made explicit.
+  - `DIALOGUE` condition: Use the located functions: self-assertive first person, appeal to true love and to the alleged wrongdoing, insistence on holding proof, then confusion and a compressed apology once rank and threat are explicit.
+  - `DIALOGUE` condition: No courtroom, negotiation or domestic speech, no completion of the sentences Darkness interrupts, and no Japanese generation or audio performance.
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018 from the first party to the wedding; nothing before or after.; interlocutor Darkness as the mistaken addressee, Lilac's Lalatina, Tia, the surrounding nobles and Kazuma's party as the monograph samples them; the refusal applies equally to any other counterpart.; settings Noble parties, the duel and the court of YORI-03 only; No settled married life, financial control or free assent to the settlement may be granted; No use of the uncurated companion monographs or evidence index
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `accusation-unverified` (evidence-backed limitation): His first accusation rests on a story later exposed as staged and on proof never shown; a model must neither adopt his certainty nor claim he knowingly fabricated it.
+  - `affect-is-narrated` (evidence-backed limitation): That he is drawn to Lalatina's story, approaches distrust and has dead eyes at the wedding are Kazuma's narration, not his own account.
+  - `companion-analysis-uncited` (evidence gap): series/konosuba/05 Specialist Synthesis/KONOSUBA\_TIA\_CHARACTER\_MONOGRAPH.md, KONOSUBA\_LILAC\_LALATINA\_CHARACTER\_MONOGRAPH.md and 08 Evidence and Indexes/KONOSUBA\_YORIMICHI03\_CAST\_COHORT45\_EVIDENCE\_INDEX.md treat the same events but are not curated on this subject; the grades rest on his monograph alone.
+  - `future-unshown` (evidence-backed limitation): The wedding shows neither domestic happiness nor continued hostility, and noble position does not establish that he manages a fortune.
+  - `mistaken-addressee` (evidence-backed limitation): Darkness is not and was not his fiancée; the shared given name causes the error and does not join the two Lalatinas.
+  - `negotiation-unvoiced` (evidence-backed limitation): The final three-way negotiation is unvoiced; no compromise term, the name change or the reason for Darkness's smile can be credited to him.
+  - `no-generator` (evidence-backed limitation): Gullibility, face-saving, rank fear, aesthetic preference, momentary attraction and coercion remain entangled; the monograph identifies no distinctive generator for unfamiliar behavior.
+  - `no-independent-reading` (evidence gap): The monograph is a source-known reading with no private-focalization or image evidence and no independent validation, and the evaluator performed no primary-source inspection.
+  - `violence-not-excused` (evidence-backed limitation): Darkness's strangling, punching and slapping are not made harmless or consensual by his mistake or rudeness.
+- Evidence at basis commit:
+  - [`konosuba:vice@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/fad2de903c396c8c3ed0539ac9056616526d9164/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_VICE_CHARACTER_MONOGRAPH.md)
 
 ### Subject `konosuba:wiz@original-light-novel`
 

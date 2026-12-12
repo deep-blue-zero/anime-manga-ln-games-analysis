@@ -339,7 +339,7 @@ Recorded assessments of subjects in the `mushoku-tensei` namespace of the [Chara
 
 #### Assessment `mushoku-tensei-rudeus-ln-v01-v15-model-20261109-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `mushoku-tensei:rudeus`
 - Scope: continuity `light-novel`
 - Source boundary: Only mushoku-tensei:rudeus@light-novel\#character-model \(MT\_RUDEUS\_RECONSTRUCTION\_MODEL revision 1.12, canonical, BOUNDED\_PROVISIONAL\), \#monograph-v01-v10 and \#monograph-v01-v15 \(the two canonical Rudeus monographs, version 1.0\) at basis\_commit, read in full as reviewed repository analysis of the locked Japanese light novels V01-V15. The model and monographs route source observations to an evidence index, a shared state ledger, sequential readings and checkpoints, none of which is curated on this subject or used as evidence here. The model's own readiness label is a method input, not a conclusion adopted here. Diary, elder testimony and Orsted's reincarnation account are attributed accounts. No web novel, later light-novel volume, adaptation, performed voice, reception or remembered franchise biography is in scope.
@@ -347,7 +347,7 @@ Recorded assessments of subjects in the `mushoku-tensei` namespace of the [Chara
 - Basis commit: `b6d39758903ce4d35f3dab527875a3f1efa70cd3`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `cfbd91e1a220befbf067db7eae446e6b929f67b70271021b880cda2512331eaf`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `CROSS_SCENARIO` condition: One named selector from MT-RM-ST01 to ST55, with only that selector's knowledge; diary, elder testimony and Orsted's reincarnation account remain attributed and never supply later knowledge or powers.
   - `CROSS_SCENARIO` condition: Only the model's BOUNDED\_PROVISIONAL domains: practical learning and coordination, familiar-party interaction and written public/private register; high-stakes judgment, sustained boundary respect, adult relationships, unfamiliar politics, prophecy and audiovisual delivery require abstention.
@@ -381,6 +381,7 @@ Recorded assessments of subjects in the `mushoku-tensei` namespace of the [Chara
   - [`mushoku-tensei:rudeus@light-novel#monograph-v01-v10`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b6d39758903ce4d35f3dab527875a3f1efa70cd3/series/mushoku-tensei/04%20Character%20Analysis/rudeus/CHARACTER_MONOGRAPH.md)
   - [`mushoku-tensei:rudeus@light-novel#monograph-v01-v15`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b6d39758903ce4d35f3dab527875a3f1efa70cd3/series/mushoku-tensei/04%20Character%20Analysis/rudeus/CHARACTER_MONOGRAPH_V01_V15.md)
 - Supersedes: `mushoku-tensei-rudeus-ln-v01-v15-monographs-20261108-01`
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_REZERO\_AND\_MUSHOKU.md\) to the discovery row of mushoku-tensei:rudeus@light-novel and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 <a id="mushoku-tensei-rudeus-ln-v01-v15-monographs-20261108-01"></a>
 
@@ -424,7 +425,7 @@ Recorded assessments of subjects in the `mushoku-tensei` namespace of the [Chara
 
 #### Assessment `mushoku-tensei-ruijerd-ln-v03-v10-model-20261108-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `mushoku-tensei:ruijerd`
 - Scope: continuity `light-novel`
 - Source boundary: Only mushoku-tensei:ruijerd@light-novel\#character-model, the canonical Ruijerd bounded reconstruction model \(generation V1, revision 1.2\) at basis\_commit, read in full as reviewed repository analysis of the locked Japanese light novels V01-V10, with direct Ruijerd grounds in V03-V06 and V10. The model routes its observations to an evidence index, shared state ledger sections, per-volume deep readings and checkpoint syntheses, none of which is curated on this subject or used as evidence here. The project's current-state entrypoint was read for method and gate state only; it records that Ruijerd 1.2 retains its earlier ceiling after the V11-V15 review. His reported war history is his testimony, not verified history. No web novel, later light-novel volume, adaptation, performed voice, reception or remembered franchise biography is in scope.
@@ -432,7 +433,7 @@ Recorded assessments of subjects in the `mushoku-tensei` namespace of the [Chara
 - Basis commit: `b0d1294fa93ff1aa0b2df0e03de16db3a7d45106`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `f9fd7c3bfc3fd574e68a974cee93c1141b2b7e2f1e2988b2c1a8f81903748422`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `CROSS_SCENARIO` bounds: chronology Any single named selector MT-JM-ST01 to ST08 in V03-V06 or V10, with that state's knowledge only; no state for V01-V02 or V07-V09, nothing after V10 and no verified version of his war history.; interlocutor Only attested recipients in their state-specific relation: Rudeus as protected companion and recognized warrior, Eris as learner and child, Norn as escorted dependent, the Gash friend, beastfolk and old beneficiaries, captives and feared strangers, and the tense old acquaintance at the V10 reunion.; settings The demon-continent travel, port, village, reunion, V06 and V10 escort settings of the Japanese light novels; His approval is not proof of another's motive, warrior recognition is not adult invulnerability and opponents are not proven villains by his classification; No political forecasting, institutional strategy or complete Superd history; Near-analog situations only; materially novel contexts end in abstention
   - `PROFESSIONAL_CONTEXT` condition: Only protective escort, rescue and embodied combat instruction in attested Japanese light-novel settings, as near analogs.
@@ -456,6 +457,7 @@ Recorded assessments of subjects in the `mushoku-tensei` namespace of the [Chara
   - `warrior-status-not-invulnerability` (evidence-backed limitation): Recognizing someone as a warrior can lead him to expect self-sufficiency and supply less care than needed; recognition does not mean adult invulnerability, and care remains possible alongside respect.
 - Evidence at basis commit:
   - [`mushoku-tensei:ruijerd@light-novel#character-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b0d1294fa93ff1aa0b2df0e03de16db3a7d45106/series/mushoku-tensei/04%20Character%20Analysis/ruijerd/RECONSTRUCTION_MODEL.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_REZERO\_AND\_MUSHOKU.md\) to the discovery row of mushoku-tensei:ruijerd@light-novel and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `mushoku-tensei:sara@light-novel`
 

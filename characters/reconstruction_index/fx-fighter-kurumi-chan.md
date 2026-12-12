@@ -185,7 +185,7 @@ Recorded assessments of subjects in the `fx-fighter-kurumi-chan` namespace of th
 
 #### Assessment `fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-20261124-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `fx-fighter-kurumi-chan:kogane-mochiko`
 - Scope: continuity `fx-fighter-kurumi-chan-japanese-manga`
 - Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read end to end with its front matter: the canonical character monograph series/fx-fighter-kurumi-chan/characters/kogane-mochiko-manga.md \(FXK-P005, version 1.0, 99,753 bytes, status canonical\), a self-contained portrait of the Japanese collected manga main narrative V01-V10 to V10 i0156 \(24 April 2017\), located by volume and page occurrence \(Vnn iNNNN\) and by the project's observation, claim and open-question IDs \(FXK-Vnn-Ennn, FXK-Vnn-Cnnn, FXK-SYN-Cnnn, Vnn-Unn\), with brief Japanese quotations. Its publication note records an independent self-containment PASS, a fidelity PASS after revision, a monograph-only retrieval probe and forty-one re-opened pages. Paratext, later volumes and adaptations are excluded by the monograph itself. The volume readings, the decision and evidence ledger, Studies B and C and the audits it cites are not curated on this subject, and no claim rests on them directly. No primary source page was inspected for this assessment.
@@ -193,7 +193,7 @@ Recorded assessments of subjects in the `fx-fighter-kurumi-chan` namespace of th
 - Basis commit: `d62c10a8f7dc216a0cb1ad1576e5cced9af81074`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `18be7c86ce7122d31d4c77eda9885bdc789b1d0b468ba652d5f2740f1116d912`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Output is illustrative written Japanese, never quotation; her voice is lettering, so no pitch, tempo or performed delivery is claimed \(section 6.5\).
   - `DIALOGUE` condition: Self-reference is 私; address forms follow the section 6.1 table for the sampled listener and date, including 芽吹ちゃん before V07 i0017 and 芽吹 after, and さん to 2017 staff.
@@ -236,6 +236,7 @@ Recorded assessments of subjects in the `fx-fighter-kurumi-chan` namespace of th
   - `unprompted-action-untested` (evidence-backed limitation): Her V08 action followed Mebuki's naming of her inaction \(V08 i0107-i0110\); whether she would now act without a prompt, or what she would do if Kurumi traded again, is an abstention in the profile \(section 12\).
 - Evidence at basis commit:
   - [`fx-fighter-kurumi-chan:kogane-mochiko@manga#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d62c10a8f7dc216a0cb1ad1576e5cced9af81074/series/fx-fighter-kurumi-chan/characters/kogane-mochiko-manga.md)
+- Stale reason: reconstruction\_status.py currentness at main 423f968311a2c8bd1a641f413220ade6ba6b6843 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#867 \(character discovery, merged at 423f968311a2c8bd1a641f413220ade6ba6b6843\) added the reviewed evidence item pactrih-v13-ethical-assessment \(studies/pactrih-ethical-topology/audits/ASSESSMENTS\_CARE\_AND\_AGENCY.md\) to the discovery row of fx-fighter-kurumi-chan:kogane-mochiko@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `fx-fighter-kurumi-chan:takane-yasuko@manga`
 
