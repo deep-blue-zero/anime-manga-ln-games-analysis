@@ -919,6 +919,23 @@
       "catalog_note": "Japanese light-novel project for the original 魔法科高校の劣等生 sequence, with its SS collection and two Appendix volumes held as separately placed strands, analyzing character development, the central sibling pair and directed relationships, institutional assessment against demonstrated ability, concealment and disclosure, magic as rule statement versus demonstrated effect, factions and operations, expository narration, ruby on technical terms and Japanese register, kept apart from the Yoru no Tobari and Maidens of Cygnus spin-off roots and without importing the anime, manga or other adaptations."
     },
     {
+      "series_id": "mahouka-maidens-of-cygnus",
+      "stable_slug": "mahouka-maidens-of-cygnus",
+      "canonical_title": "The Irregular at Magic High School: Maidens of Cygnus / 新・魔法科高校の劣等生 キグナスの乙女たち",
+      "media": [
+        "LIGHT_NOVEL",
+        "MANGA"
+      ],
+      "repository_path": "series/mahouka-maidens-of-cygnus/",
+      "canonical_entrypoint": "series/mahouka-maidens-of-cygnus/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MAHOUKA_MAIDENS_OF_CYGNUS_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 新・魔法科高校の劣等生 キグナスの乙女たち, with its manga adaptation held as a separately gated lane, analyzing character development and directed relationships, magic, school and institutional rules as the prose establishes them, technical and explanatory narration, ruby and typography, and Japanese register as edition evidence; it stays separate from the related Mahouka project roots behind a documented cross-project gate and does not import the anime or other adaptations."
+    },
+    {
       "series_id": "mahouka-yoru-no-tobari",
       "stable_slug": "mahouka-yoru-no-tobari",
       "canonical_title": "The Irregular at Magic High School - Yoru no Tobari ni Yami wa Hirameku",
