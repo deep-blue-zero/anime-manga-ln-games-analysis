@@ -35,7 +35,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`love-live-superstar`](characters/index/love-live-superstar.md) | 11 |
 | [`lycoris-recoil`](characters/index/lycoris-recoil.md) | 21 |
 | [`maebashi-witches`](characters/index/maebashi-witches.md) | 7 |
-| [`makeine`](characters/index/makeine.md) | 21 |
+| [`makeine`](characters/index/makeine.md) | 25 |
 | [`mass-effect`](characters/index/mass-effect.md) | 2 |
 | [`medalist`](characters/index/medalist.md) | 2 |
 | [`monogatari-series`](characters/index/monogatari-series.md) | 5 |
@@ -383,6 +383,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kokuriko](characters/index/blue-archive.md#kokuriko) | Blue Archive game | `blue-archive:kokuriko@game` | — |
 | [Kokutō](characters/index/shiboyugi.md#kokutou) | Japanese light-novel continuity | `shiboyugi:kokutou@light-novel` | 黒糖 |
 | [Komari Chika](characters/index/makeine.md#komari-chika) | Makeine light novel | `makeine:komari-chika@light-novel` | 小鞠 知花 |
+| [Komari Chika](characters/index/makeine.md#komari-chika) | Makeine television anime | `makeine:komari-chika@anime` | 小鞠 知花 |
 | [Komekko](characters/index/konosuba.md#komekko) | Original light-novel continuity, bounded character study | `konosuba:komekko@original-light-novel` | こめっこ |
 | [Komiyama Ai](characters/index/idoly-pride.md#komiyama-ai) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:komiyama-ai@v2-cross-media` | — |
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
@@ -528,6 +529,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nuaza](characters/index/harmony.md#nuaza) | Original novel, bounded comparative ethics | `harmony:nuaza@original-novel` | — |
 | [Nukumizu Kaju](characters/index/makeine.md#nukumizu-kaju) | Makeine light novel | `makeine:nukumizu-kaju@light-novel` | 温水 佳樹 |
 | [Nukumizu Kazuhiko](characters/index/makeine.md#nukumizu-kazuhiko) | Makeine light novel | `makeine:nukumizu-kazuhiko@light-novel` | 温水 和彦 |
+| [Nukumizu Kazuhiko](characters/index/makeine.md#nukumizu-kazuhiko) | Makeine television anime | `makeine:nukumizu-kazuhiko@anime` | 温水 和彦 |
 | [Number 21](characters/index/konosuba.md#number21) | Edited TRPG replay continuity, bounded character study | `konosuba:number21@trpg-edited-replay` | 21番 |
 | [Okamura Tamaki](characters/index/cornered-mouse.md#okamura-tamaki) | Japanese manga continuity | `cornered-mouse:okamura-tamaki@manga` | 岡村たまき |
 | [Okina](characters/index/konosuba.md#okina) | Authored TRPG component, unplayed source-specific scope | `konosuba:okina@trpg-core-supplied-scenario` | オキナ |
@@ -737,9 +739,11 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [X](characters/index/to-be-hero-x.md#x) | To Be Hero X first season | `to-be-hero-x:x@animated-series` | — |
 | [Xiao Yueqing](characters/index/to-be-hero-x.md#xiao-yueqing-moon) | To Be Hero X animated series | `to-be-hero-x:xiao-yueqing-moon@animated-series` | Moon |
 | [Yakishio Lemon](characters/index/makeine.md#yakishio-lemon) | Makeine light novel | `makeine:yakishio-lemon@light-novel` | 焼塩 檸檬 |
+| [Yakishio Lemon](characters/index/makeine.md#yakishio-lemon) | Makeine television anime | `makeine:yakishio-lemon@anime` | 焼塩 檸檬 |
 | [Yamai Saori](characters/index/tokyo-7th-sisters.md#yamai-saori) | Tokyo 7th Sisters game | `tokyo-7th-sisters:yamai-saori@game` | — |
 | [Yamashi Mebuki](characters/index/fx-fighter-kurumi-chan.md#yamashi-mebuki) | Japanese manga | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | 山師芽吹; Yamashi Mebuki; 若葉 |
 | [Yanami Anna](characters/index/makeine.md#yanami-anna) | Makeine light novel | `makeine:yanami-anna@light-novel` | 八奈見 杏菜 |
+| [Yanami Anna](characters/index/makeine.md#yanami-anna) | Makeine television anime | `makeine:yanami-anna@anime` | 八奈見 杏菜 |
 | [Yang Cheng](characters/index/to-be-hero-x.md#yang-cheng-e-soul) | To Be Hero X animated series | `to-be-hero-x:yang-cheng-e-soul@animated-series` | E-Soul |
 | [Yang Wen-li](characters/index/legend-of-the-galactic-heroes.md#yang-wen-li) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | ヤン・ウェンリー |
 | [Yano Mitsuki](characters/index/watayuri.md#yano-mitsuki) | Japanese manga | `watayuri:yano-mitsuki@manga` | — |
