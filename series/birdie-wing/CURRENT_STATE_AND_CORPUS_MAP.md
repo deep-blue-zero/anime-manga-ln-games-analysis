@@ -7,7 +7,7 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Canonical project routing, initiation state and admitted-source boundary"
-source_boundary: "No episodes admitted"
+source_boundary: "BW-E01 (S01E01) admitted"
 created: 2026-12-11
 last_updated: 2026-12-11
 supersedes: []
@@ -30,19 +30,19 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: open
-  next_permitted_operation: BW-E01
+  next_permitted_operation: BW-E02
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: BW-E01
   terminal_boundary: BW-E25
-  committed_high_water_mark: NONE
-  next_candidate_operation: BW-E01
+  committed_high_water_mark: BW-E01
+  next_candidate_operation: BW-E02
   confirmation_between_units: false
   run_state: active
 ```
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint at the `BW-E13` season break, and separate authorization required for remote publication. No episodes are committed yet (`committed_high_water_mark: NONE`). The existing private E01 analysis is historical and outside this generation's admitted evidence; the active principal analyst and freshly spawned episode specialists and reviewers have zero exposure to it or to unadmitted episodes.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint at the `BW-E13` season break, and separate authorization required for remote publication. `BW-E01` (`S01E01`) is admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E01`); next permitted and candidate operation is `BW-E02` (`S01E02`). The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
 
 ## Shared execution profile
 
@@ -63,6 +63,12 @@ sequential_execution:
 
 Source and locator administration uses `BOUNDED_STANDARD`. Episode reading, specialist examination and critical review use `SUBSTANTIVE_ANALYSIS`. Cross-season convergence and substantial monographs use `DEEP_SYNTHESIS`.
 
+## Admitted episodes
+
+| Episode | Season alias | Entering freeze | Deep reading | Checkpoint |
+| --- | --- | --- | --- | --- |
+| `BW-E01` | `S01E01` | [Entering freeze](episodes/e01/BW_E01_ENTERING_FREEZE.md) | [Deep reading](episodes/e01/BW_E01_DEEP_READING.md) | [Checkpoint](episodes/e01/BW_E01_CHECKPOINT.md) |
+
 ## Active candidate operation
 
-The active run's next candidate is `BW-E01` (`S01E01`), opening the authorized `BW-E01`–`BW-E25` continuous sequential range. The INITIAL foundation, day-one ledgers, source register, and multi-agent configuration are verified. Before admitting `BW-E01`, bind its exact witness, prepared derivatives, main Japanese stereo stream, shared clock, and pre-exposure entering freeze, then run the full three-role episode transaction before advancing.
+The active run's next candidate is `BW-E02` (`S01E02`), continuing directly from the accepted `BW-E01` high-water mark under `continuous_sequential` execution (`BW-E01`–`BW-E25`). Before exposing any participant to `BW-E02` narrative material, bind `BW-E02-W01` technical metadata and freeze `episodes/e02/BW_E02_ENTERING_FREEZE.md`, then execute the full three-role episode transaction before advancing.

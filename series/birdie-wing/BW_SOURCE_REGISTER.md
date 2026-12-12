@@ -7,7 +7,7 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Candidate inventory, witness identities and pre-admission evidence checks"
-source_boundary: "No episodes admitted"
+source_boundary: "BW-E01 (S01E01) admitted"
 created: 2026-12-11
 last_updated: 2026-12-11
 supersedes: []
@@ -24,7 +24,8 @@ The candidate boundary is the original Japanese television anime's 25 numbered r
 
 | Canonical episode IDs | Local season IDs | Local source family | Japanese text candidate | Admission |
 | --- | --- | --- | --- | --- |
-| `BW-E01`–`BW-E13` | `S01E01`–`S01E13` | IrizaRaws Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
+| `BW-E01` | `S01E01` | IrizaRaws Blu-ray-derived encode (`BW-E01-W01`) | Jimaku Japanese SRT (entry `6978`, `322` cues, `0.0 s` offset; OCR/bracket defects documented) | `ADMITTED` ([E01 Checkpoint](episodes/e01/BW_E01_CHECKPOINT.md)) |
+| `BW-E02`–`BW-E13` | `S01E02`–`S01E13` | IrizaRaws Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
 | `BW-E14`–`BW-E22` | `S02E01`–`S02E09` | Moozzi2 Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
 | `BW-E23` | `S02E10` | Moozzi2 Blu-ray-derived encode | Unreviewed Japanese machine transcription | NONE |
 | `BW-E24`–`BW-E25` | `S02E11`–`S02E12` | Moozzi2 Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
@@ -40,6 +41,12 @@ The Jimaku witnesses preserve provided speaker labels in derivatives where prese
 - Identify the exact candidate input and main-feature components through the private inventory. Bind its digest, selected audio stream, working-copy identity and bundle/clock version in the admission receipt. Record any mismatch between season labels, source clocks, title cards or component coverage before using the witness. Distinguish in-episode material from separately packaged extras and future exposure in previews.
 - Use witness IDs of the form `BW-ENN-W01`, where `NN` is the canonical overall episode number. Within that episode, register replacement encodes or materially changed files under distinct witness or derivative IDs. Record parent digest, selected tracks, retained intervals, effective sampling, and transforms to the locked source clock. Every analytical locator must be resolvable through those receipts.
 - Open the required visual and text layers, verify relevant Japanese audio delivery where claims depend on listening, and map material cues, frames and short escalation clips back to the witness. Keep measurements distinct from listening. Inspect the actual package with the intended runtime and transport before relying on it. Identifiers and safe locators belong in Git. Media, archives, raw subtitle text, private locations and raw provenance receipts stay in the source workspace.
+
+## Admitted witness receipts
+
+| Witness / derivative ID | Episode / alias | Verified stream & clock binding | Documented witness / derivative defects & bounds |
+| --- | --- | --- | --- |
+| `BW-E01-W01` / `BW-E01-B01` | `BW-E01` / `S01E01` | Stream-copied MKV (`1431.055 s`, H.264 `1920x1080` `23.976 fps` `SHA256=75ef21c4…`, Japanese `Main FLAC 2.0` `48000 Hz` `SHA256=1af58d9e…`, commentary excluded); bundle `605` kept frames (`shot_change_count: 0`), `31` contact sheets, `322` cues at `0.0 s` offset (5-window Whisper check). | Narrative `00:00:00`–`00:22:13.5`; ED credits `00:22:13.5`–`00:23:36` (non-E01 OP/series montage paratext-quarantined); copyright slate `00:23:37`–`00:23:39`; `次回予告` `00:23:40`–`00:23:51.055` excluded. Jimaku SRT defects: `ヴ`→`ェ` (`イヴ`→`イェ` 10/10, `ケヴィン`→`ケェィン` 4/4), dropped kanji (`C0114` `装し`→`装填し`), erroneous `《》` on aloud shouts (`C0117, C0243`), comma spacing (`C0072, C0073, C0142, C0169`), minor interjections (`C0186, C0207`), uniform `私` flattening spoken `あたし`/`わたし`. |
 
 ## Historical E01 reading
 
