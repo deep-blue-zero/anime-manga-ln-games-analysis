@@ -3,13 +3,13 @@ title: "Re:Creators — Current State and Corpus Map"
 artifact_id: RC_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
 series: re-creators
-version: "1.0"
+version: "1.2"
 status: canonical
 authority_generation: RC-INITIAL
 authority_scope: "Canonical foundation navigation, admission and execution state"
-source_boundary: "NONE admitted; foundation metadata only"
+source_boundary: "Completed independent provisional sequential run RC-GEMINI-NEON over RC-BD-ENC01 E01-E22 (draft_noncurrent candidate lane under series/re-creators/independent/RC-GEMINI-NEON/; canonical RC-INITIAL foundation retained unchanged pending comparative evaluation)"
 created: 2026-11-18
-last_updated: 2026-11-19
+last_updated: 2026-12-11
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -28,10 +28,20 @@ project_initialization:
     - RC_CHARACTER_AND_WORLD_LEDGER.md
     - RC_EVIDENCE_AND_CLAIM_LEDGER.md
     - RC_AV_EXECUTION_AND_RECONCILIATION_PLAN.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
-source_admission: NONE
-run_authorization: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: NONE
+sequential_execution:
+  run_id: RC-GEMINI-NEON
+  mode: continuous_sequential
+  unit_type: episode
+  authorized_start: E01
+  terminal_boundary: E22
+  committed_high_water_mark: E22
+  next_candidate_operation: NONE
+  confirmation_between_units: false
+  run_state: completed
+source_admission: "Completed independent provisional sequential run RC-GEMINI-NEON over RC-BD-ENC01 E01-E22 (draft_noncurrent candidate lane; no further units authorized)"
+run_authorization: "Owner-authorized continuous_sequential E01-E22 (RC-GEMINI-NEON, PREMIUM_QUALITY_FIRST, confirmation_between_units: false)"
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 
@@ -39,7 +49,16 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 This is the canonical entrypoint for the self-contained anime project at `series/re-creators/`, maintained on `series/re-creators`. Supplemental works require independently verified identity and a separate admission decision.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** Source admission is **NONE**. The next permitted sequential operation is **NONE_AWAITING_RUN_AUTHORIZATION**. No active analytical run, completed episode reading, prospective freeze, evidence interpretation or narrative high-water mark exists.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized independent provisional run **`RC-GEMINI-NEON`** (`continuous_sequential`, `E01`–`E22`, `PREMIUM_QUALITY_FIRST`, `confirmation_between_units: false`) is **completed** (`committed_high_water_mark: E22`, `next_permitted_operation: NONE`, `next_candidate_operation: NONE`) and published in its isolated `draft_noncurrent` candidate lane at `series/re-creators/independent/RC-GEMINI-NEON/` pending comparative evaluation. All six canonical `RC-INITIAL` foundation documents in `series/re-creators/` remain preserved unchanged; no `RC-GEMINI-NEON` artifact is promoted to current canonical authority by this publication.
+
+## Independent provisional run candidate (`RC-GEMINI-NEON`, `draft_noncurrent`)
+
+| Candidate Route | Scope & Status (`draft_noncurrent`) |
+| --- | --- |
+| [Publication README](independent/RC-GEMINI-NEON/PUBLICATION_README.md) | Envelope overview, `106`-file inventory, and mechanical public-Git normalization record |
+| [Run corpus map](independent/RC-GEMINI-NEON/RC_GEMINI_NEON_CURRENT_STATE_AND_CORPUS_MAP.md) | Complete index of `22/22` sequential readings, `22/22` checkpoints, `22/22` character monographs, `4/4` specialist syntheses, `1/1` integrated synthesis, and `27/27` independent Initiation §5.5.1 dual-finding reviews |
+| [Integrated full-series synthesis](independent/RC-GEMINI-NEON/05%20Integrated%20Synthesis/RC_FULL_SERIES_INTEGRATED_SYNTHESIS_E22.md) | Flagship `E01`–`E22` narrative, audiovisual, ontological, relational, and dialectical synthesis (Usability `PASS`, Source Fidelity `PASS`) |
+| [Artifact manifest (Markdown)](independent/RC-GEMINI-NEON/RC_GEMINI_NEON_ARTIFACT_MANIFEST.md) / [(JSON)](independent/RC-GEMINI-NEON/PUBLICATION_MANIFEST.json) | Complete original-freeze vs. published SHA-256 digests, `RC-GAP-0001`, `9` irreducible post-series uncertainties, and `12`-item non-mutating upstream errata registry |
 
 ## Retrieval route
 

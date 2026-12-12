@@ -1,0 +1,16 @@
+{
+  "series_id": "the-color-of-the-end",
+  "stable_slug": "the-color-of-the-end",
+  "canonical_title": "The Color of the End: Mission in the Apocalypse / ウスズミの果て",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/the-color-of-the-end/",
+  "canonical_entrypoint": "series/the-color-of-the-end/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_COLOR_OF_THE_END_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for ウスズミの果て analyzing character development and decisions, directed relationships, knowledge and disclosure, the world's claimed and demonstrated condition, any undertaking or mission the pages establish, place and route, Japanese register and script, and page form and tone as edition evidence, without treating genre expectation, the title's connotations or outside summaries as source evidence."
+}
