@@ -3,13 +3,13 @@ title: "Birdie Wing — Synthesis and Corpus Architecture"
 artifact_id: BW_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 series: birdie-wing
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_generation: BW-INITIAL
-authority_scope: "INITIAL corpus organization, analytical ownership and synthesis gates"
-source_boundary: "No episodes admitted"
+authority_scope: "INITIAL corpus organization, analytical ownership and synthesis gates (Season 1 checkpoint revision)"
+source_boundary: "BW-E01–BW-E13 (S01E01–S01E13) admitted"
 created: 2026-12-11
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -44,7 +44,7 @@ Use `BOUNDED_STANDARD` for reproducible inventory and deterministic locator join
 
 ## Synthesis and completion
 
-Anticipate two specialist workstreams. Competitive access and golf dramaturgy will ask how rules, resources, bodily limits and audiovisual presentation make play possible or foreclose it. The Eve–Aoi study will test how rivalry, attachment, mutual influence and asymmetrical options develop across settings and disclosures. In both cases record examples that cut against the dominant pattern. Review whether voice, music, stylized shot sequences or another formal dimension has independent weight at the season boundary. If independently recurrent, the required specialist convergence moves from the evidence ledger to a dedicated study.
+Anticipate three specialist workstreams entering Season 2 (expanded from two at the `BW-E13` Season 1 Architecture Review Checkpoint): (1) **Competitive access and golf dramaturgy** will ask how rules, resources, bodily limits and audiovisual presentation make play possible or foreclose it; (2) **The Eve–Aoi study** will test how rivalry, attachment, mutual influence and asymmetrical options develop across settings and disclosures; and (3) **Audiovisual form, stylized shot staging, and Japanese speech/register** — elevated to an independent specialist workstream after Season 1 (`BW-E01`–`BW-E13`) demonstrated recurrent, load-bearing formal patterning across all 13 episodes (pronoun code-switching, three-tier Rainbow Bullet acoustic/lip-sync staging, `📱`/`⚟` POV flips, uncaptioned background counterpoint, and recurring visual/brand motifs such as `[lion crest] Arios`). In all workstreams, record examples that cut against the dominant pattern.
 
 Person-level synthesis is in scope. Use evidence of choices under differing constraints, ordinary conduct, Japanese address/speech, directed relationships, embodied performance and meaningful counterexamples from the episode reads and character ledger. At specialist readiness assess all evidenced subjects under [initiation Section 5.5.1](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard). Record the assessment boundary, outcome, rationale, gaps and review trigger in the character ledger's qualification section. Qualified subjects get a self-contained `synthesis/characters/BW_<SUBJECT_KEY>_CHARACTER_MONOGRAPH.md` with separate recorded self-containment and fidelity acceptance. A relationship receives an independent home when an evidenced sequence of reciprocal or asymmetric changes raises a question beyond the individual portraits. Formal reconstruction models and capability evaluation are deferred to separately scoped work.
 
@@ -56,3 +56,10 @@ Person-level synthesis is in scope. Use evidence of choices under differing cons
 6. **Frozen release.** Record the accepted boundaries and release contents, ready for byte-preserving retrieval. Correct accepted frozen checkpoints through errata or successors. Update mutable ledgers and the current map through targeted changes with traceable history.
 
 Review this design when the first authorized run closes, at the season boundary and before specialist dispatch. Add a responsibility when recurring evidence or separate retrieval justifies it. Record a material amendment through a versioned architecture revision and the corpus map. Backfill only material gaps that existing readings and retained evidence cannot repair.
+
+## Season 1 architecture review checkpoint (`BW-E13`, 2026-12-12)
+
+- **Scope reviewed:** Committed Season 1 corpus (`BW-E01`–`BW-E13`, `13/13` episodes reconciled across three independent roles with `blind_order_achieved: true`).
+- **Ledger sufficiency decision:** The three cumulative ledgers (`Competitive State`, `Character & Relationship`, `Evidence & Claims`) plus the `Source Register` reliably support cross-episode retrieval across all `13` episodes without opening a separate evidence matrix. Longitudinal counters (`[lion crest] Arios = 13`, `5/7` Rainbow Bullets, `48`-inch driver, Kinue's sling, and `Kimishima = Eve Aleon` firewall) remain anchored inside the existing ledgers.
+- **Method & synthesis amendments (`v1.1`):** Codified five recurring Season 1 verification rules in [BW_ANALYTICAL_METHOD.md](BW_ANALYTICAL_METHOD.md) (`4`–`12 fps` collision/parallax arbitration, `100%` continuous audio + lossless WAV + pronoun-census & channel taxonomy, programmatic preview/shared-sheet quarantine, golf-rules vs. studio-anomaly separation, and Season 2 HEVC 10-bit / `BW-E23` unreviewed-transcript handling); promoted **Audiovisual Form, Stylized Shot Staging & Japanese Speech/Register** to a third dedicated specialist synthesis workstream; and recorded the Season 1 interim per-subject monograph qualification assessment in [BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md](BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md).
+- **Backfill determination:** **Zero retroactive Season 1 backfill required.** All `BW-E01`–`BW-E13` readings, checkpoints, and ledgers already preserve lossless acoustic, high-FPS, pronoun, and paratext receipts. Proceed directly to Season 2 (`BW-E14`–`BW-E25`).
