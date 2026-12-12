@@ -392,6 +392,22 @@
       "catalog_note": "Japanese manga project for 大丈夫の唄 (creator metadata 日下直子, publisher metadata マンガボックス), analyzing character development, directed relationships, Japanese expression and edition-specific page form, with the release format, colour and the title's reading and sense treated as questions for the pages rather than assumptions."
     },
     {
+      "series_id": "dear-brother",
+      "stable_slug": "dear-brother",
+      "canonical_title": "Dear Brother / おにいさまへ…",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/dear-brother/",
+      "canonical_entrypoint": "series/dear-brother/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_DEAR_BROTHER_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for おにいさまへ… analyzing character development, directed relationships, disclosure and knowledge, Japanese address and register, and addressed narration, monologue and shōjo page form as edition evidence without importing the anime adaptation."
+    },
+    {
       "series_id": "delicious-in-dungeon",
       "stable_slug": "delicious-in-dungeon",
       "canonical_title": "Delicious in Dungeon",
