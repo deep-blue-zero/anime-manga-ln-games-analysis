@@ -174,15 +174,19 @@ Reviewed analysis subjects in the `shokugeki-no-soma` namespace of the [Characte
 - Series: `shokugeki-no-soma`
 - Continuity: `shokugeki-no-soma-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `ensemble-ledgers-distributed-v16-v36`: MANGA VOLUME: Distributed located entries for Azami in the V2 ensemble state, relationship and Japanese-voice ledgers: the V16 accession and Erina's coerced isolation, Central policy, the V29–V30 final judging and defeat, the V31 departure and the V36 motive disclosure and interrupted departure. This does not assert evidence in every volume, and his own cooking remains absent.; continuity `shokugeki-no-soma-manga`
   - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of historical Central-era Azami through the V30 defeat, with V31 and V36 kept as later counterevidence. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `shokugeki-no-soma-manga`
   - `reviewed-dedicated-corpus`: MANGA VOLUME: Reviewed V2 dedicated analysis drawing on the original-Japanese V01–V36 corpus, including Le dessert, within the document's character-specific evidence gaps and ordered school, retrospective and endpoint states. This does not assert evidence in every volume.; continuity `shokugeki-no-soma-manga`
 - Reviewed current evidence:
   - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Azami Nakiri (Central era)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_CARE_AND_AGENCY.md#2-azami-nakiri-central-era) — **active provisional authority**
   - [`reviewed-dedicated-analysis` — Nakiri Azami dedicated analysis](../../series/shokugeki-no-soma/04%20Final%20Character%20Model/SHOKUGEKI_AZAMI_CHARACTER_MONOGRAPH.md)
+  - [`shokugeki-character-state-and-reconstruction-ledger` — Ensemble character-state and reconstruction ledger: Nakiri Azami state rows (V16–V36)](../../series/shokugeki-no-soma/03%20Longitudinal%20Ledgers/SHOKUGEKI_CHARACTER_STATE_AND_RECONSTRUCTION_LEDGER.md) — **active provisional authority**
+  - [`shokugeki-ensemble-japanese-voice-ledger` — Ensemble Japanese voice ledger: Nakiri Azami register entries SJV2-AZAMI-001–010](../../series/shokugeki-no-soma/03%20Longitudinal%20Ledgers/SHOKUGEKI_ENSEMBLE_JAPANESE_VOICE_LEDGER.md) — **active provisional authority**
+  - [`shokugeki-relationship-dynamics-ledger` — Ensemble relationship-dynamics ledger: Nakiri Azami edges (V16–V36)](../../series/shokugeki-no-soma/03%20Longitudinal%20Ledgers/SHOKUGEKI_RELATIONSHIP_DYNAMICS_LEDGER.md) — **active provisional authority**
 
 <a id="nakiri-erina"></a>
 
