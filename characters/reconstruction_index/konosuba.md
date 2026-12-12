@@ -50,6 +50,38 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:aigis@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/00c4aa0ac283557ee56948ff2a71363562a2c345/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_AIGIS_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:aloerina@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/aloerina@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/aloerina@original-light-novel.jsonl)
+
+<a id="konosuba-aloerina-original-light-novel-monograph-20261212-01"></a>
+
+#### Assessment `konosuba-aloerina-original-light-novel-monograph-20261212-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:aloerina`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:aloerina@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_ALOERINA\_CHARACTER\_MONOGRAPH.md, read in full, a scoped Tier 2 monograph of the two linked MAIN15 detention phases that cites the cohort index rows AO27-01 to AO27-03 and claims no independent primary-media reading. Of the two files evidence-gaps lists, 09 Audits and Manifests/KONOSUBA\_EARLIER\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md is an authority adoption record that adds no reading, and 08 Evidence and Indexes/KONOSUBA\_BELDIA\_HANS\_SERENA\_COHORT27\_EVIDENCE\_INDEX.md, which owns the AO27 paragraph locators, has no authority metadata; neither was used. The monograph's Tier 2 label and its decision against a reconstruction model are inputs, not conclusions.
+- Temporal boundary: MAIN15 only, in the monograph's two linked detention phases: the first questioning of Kazuma after the Serena incident, with pressure, a proposed truth device and Darkness's intervention and release \(AO27-01\); and the later detention on a real complaint, in which she names herself and reports her age and single status, states her partner criteria and admiration for Darkness, and changes demeanor before Claire's letter, the joint guarantee and Rain's reported delivery \(AO27-02, AO27-03\). Nothing before or after MAIN15 is evidenced; the deputy chief Lolierina and the prosecutor Sena are distinct actors.
+- Basis commit: `6cc550a9d5b9a83a037dfe4a428a06bdd4112213`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `95754769b7507cbc43cd391c86413ff8d98b93cfc14bc5234541225282a6fd82`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology MAIN15, from the first detention to the release on Claire's letter and the joint guarantee; nothing earlier or later.; interlocutor Kazuma as suspect, Darkness as admired noble intervener, Claire and Rain as royal guarantors and the officer reporting Rain's delivery, as sampled; the refusal applies to any counterpart.; settings The two linked detention phases at the police station; No other case, unsupported low-status complainant or legal system; No domestic or romantic setting
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `comic-function` (evidence-backed limitation): The comic reversals \(accumulating excuses, an official's personal preferences, a sudden change before elite patrons\) are narrative function; neither the joke nor the release resolves the complainant's objection.
+  - `distinct-officials` (evidence-backed limitation): The named chief is distinct from the deputy chief Lolierina and the prosecutor Sena; occupational continuity across the detention sequence is a scoped inference, not a license to rename other officers.
+  - `kazuma-threat-attribution` (evidence-backed limitation): Kazuma's threatened fabricated sexual accusation is his tactical claim, not a witnessed act by her; her real coercive handling is attributed without inventing sexual misconduct.
+  - `one-case-no-model` (evidence-backed limitation): The monograph treats the MAIN15 case as warranting a Tier 2 monograph but not a reconstruction model, and says recurrent prediction needs further evidence rather than a uniform trigger threshold.
+  - `outside-case` (evidence gap): Later occupational behavior, treatment of unsupported victims, responses to failed patronage and any durable correction are outside the evidence.
+  - `preferences-not-life` (evidence-backed limitation): Her age, single status and partner criteria are self-report and stated preference, not evidence of a partner, pregnancy, domestic routine or clinical condition.
+  - `procedure-versus-preference-unresolved` (evidence-backed limitation): Authority-weighted credibility and routine guarantee practice both explain part of the sequence; without a comparable case involving a truthful, unsupported low-status complainant their relative contribution is uncertain.
+  - `uncurated-index` (evidence gap): The cohort index KONOSUBA\_BELDIA\_HANS\_SERENA\_COHORT27\_EVIDENCE\_INDEX.md, which owns the MAIN15 paragraph locators for AO27-01 to AO27-03, has no authority metadata and is not curated; the adoption record adds no reading. Grades rest on the monograph.
+- Evidence at basis commit:
+  - [`konosuba:aloerina@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6cc550a9d5b9a83a037dfe4a428a06bdd4112213/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ALOERINA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:amaryllis@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/amaryllis@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/amaryllis@original-light-novel.jsonl)
