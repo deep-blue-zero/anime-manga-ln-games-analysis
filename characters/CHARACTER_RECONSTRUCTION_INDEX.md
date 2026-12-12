@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 332; `STALE` 21; `SUPERSEDED` 50
+- Recorded totals: `CANDIDATE` 334; `STALE` 20; `SUPERSEDED` 51
 
 ## Namespaces
 
@@ -38,14 +38,14 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 1 | 1 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 60 | 60 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 61 | 61 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 2 | 3 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
 | [`monogatari-series`](reconstruction_index/monogatari-series.md) | 2 | 2 |
 | [`mushoku-tensei`](reconstruction_index/mushoku-tensei.md) | 13 | 14 |
-| [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 42 |
+| [`my-hero-academia`](reconstruction_index/my-hero-academia.md) | 30 | 43 |
 | [`ntr-netsuzou-trap`](reconstruction_index/ntr-netsuzou-trap.md) | 3 | 3 |
 | [`one-punch-man`](reconstruction_index/one-punch-man.md) | 4 | 4 |
 | [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
@@ -183,6 +183,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:mammon@original-light-novel` | [`konosuba-mammon-ln-main17-u012-monograph-20261026-01`](reconstruction_index/konosuba.md#konosuba-mammon-ln-main17-u012-monograph-20261026-01) | `CANDIDATE` | `E` | `c1ce63553e42527cebd7e6e4a665429c69619c88` |
 | `konosuba:maxwell@original-light-novel` | [`konosuba-maxwell-original-light-novel-monograph-20261209-01`](reconstruction_index/konosuba.md#konosuba-maxwell-original-light-novel-monograph-20261209-01) | `CANDIDATE` | `C` | `ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2` |
 | `konosuba:megumin@original-light-novel` | [`konosuba-megumin-ln-main17-expanded-staged-20261027-01`](reconstruction_index/konosuba.md#konosuba-megumin-ln-main17-expanded-staged-20261027-01) | `CANDIDATE` | `C` | `e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da` |
+| `konosuba:melvirei@original-light-novel` | [`konosuba-melvirei-original-light-novel-monograph-20261212-01`](reconstruction_index/konosuba.md#konosuba-melvirei-original-light-novel-monograph-20261212-01) | `CANDIDATE` | `E` | `1af40d293764d210f1d73dcbc8d3fbcbd478d84e` |
 | `konosuba:metal-mora@trpg-advanced-supplied-scenario` | [`konosuba-metal-mora-trpg-advanced-supplied-scenario-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-metal-mora-trpg-advanced-supplied-scenario-calibration-20261027-01) | `CANDIDATE` | `E` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:mitsurugi-kyouya@original-light-novel` | [`konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-03`](reconstruction_index/konosuba.md#konosuba-mitsurugi-kyouya-original-light-novel-monograph-20261128-03) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:ozuma@original-light-novel` | [`konosuba-ozuma-ln-yori01-u024-monograph-20261025-01`](reconstruction_index/konosuba.md#konosuba-ozuma-ln-yori01-u024-monograph-20261025-01) | `CANDIDATE` | `E` | `2f77b3877760403413fd45de6564ce018cedaf66` |
@@ -268,8 +269,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `my-hero-academia:endeavor@manga` | [`my-hero-academia-endeavor-manga-v2-model-ledgers-20261111-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-endeavor-manga-v2-model-ledgers-20261111-01) | `SUPERSEDED` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
 | `my-hero-academia:eri@manga` | [`my-hero-academia-eri-manga-v2-model-20261109-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-eri-manga-v2-model-20261109-01) | `CANDIDATE` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
 | `my-hero-academia:gentle-criminal@manga` | [`my-hero-academia-gentle-criminal-manga-v2-model-20261110-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-gentle-criminal-manga-v2-model-20261110-01) | `CANDIDATE` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
-| `my-hero-academia:hawks@manga` | [`my-hero-academia-hawks-manga-v2-model-ledgers-20261114-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-hawks-manga-v2-model-ledgers-20261114-01) | `STALE` | `B` | `6238b9e49be575ab682092ce353940d194b9c6c3` |
+| `my-hero-academia:hawks@manga` | [`my-hero-academia-hawks-manga-v2-model-ledgers-pactrih-20261212-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-hawks-manga-v2-model-ledgers-pactrih-20261212-01) | `CANDIDATE` | `B` | `1af40d293764d210f1d73dcbc8d3fbcbd478d84e` |
 | `my-hero-academia:hawks@manga` | [`my-hero-academia-hawks-manga-v2-model-ledgers-20261111-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-hawks-manga-v2-model-ledgers-20261111-01) | `SUPERSEDED` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
+| `my-hero-academia:hawks@manga` | [`my-hero-academia-hawks-manga-v2-model-ledgers-20261114-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-hawks-manga-v2-model-ledgers-20261114-01) | `SUPERSEDED` | `B` | `6238b9e49be575ab682092ce353940d194b9c6c3` |
 | `my-hero-academia:himiko-toga@manga` | [`my-hero-academia-himiko-toga-manga-v2-model-ledgers-20261113-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-himiko-toga-manga-v2-model-ledgers-20261113-01) | `CANDIDATE` | `C` | `9d0defd71c4005d98aad30c99a2af09bbbcca190` |
 | `my-hero-academia:himiko-toga@manga` | [`my-hero-academia-himiko-toga-manga-v2-model-ledgers-20261111-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-himiko-toga-manga-v2-model-ledgers-20261111-01) | `SUPERSEDED` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |
 | `my-hero-academia:iguchi-shuichi@manga` | [`my-hero-academia-iguchi-shuichi-manga-v2-model-20261110-01`](reconstruction_index/my-hero-academia.md#my-hero-academia-iguchi-shuichi-manga-v2-model-20261110-01) | `CANDIDATE` | `C` | `5413a3571bea0467d1bc9a5d4e27940dac9c81ce` |

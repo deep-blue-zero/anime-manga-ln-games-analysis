@@ -1648,6 +1648,36 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
   - [`konosuba:megumin@original-light-novel#main-principal-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MEGUMIN_CHARACTER_MONOGRAPH.md)
   - [`konosuba:megumin@original-light-novel#stage-d-principal-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da/series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_MEGUMIN_POST_VALIDATION_RECONSTRUCTION_MODEL_V1.md)
 
+### Subject `konosuba:melvirei@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/melvirei@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/melvirei@original-light-novel.jsonl)
+
+<a id="konosuba-melvirei-original-light-novel-monograph-20261212-01"></a>
+
+#### Assessment `konosuba-melvirei-original-light-novel-monograph-20261212-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:melvirei`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:melvirei@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_MELVIREI\_CHARACTER\_MONOGRAPH.md, read in full, a bounded synthesis of the Japanese YORI-03 U018 paragraph and ruby projection \(461 paragraph slots\), with no fresh image or acoustic inspection. The uncited 09 Audits and Manifests/KONOSUBA\_DEFERRED\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, the only file evidence-gaps lists, is an authority adoption record that states it supplies no new primary reading; it was not used. The monograph's Tier 2 grade and its decision against a reconstruction model are inputs, not conclusions.
+- Temporal boundary: YORI-03 U018 only, in the monograph's sequence: collection in the rain and naming \(P28-36, P91-100, P149-150\), resistance to Kazuma's grab and approach to Aqua \(P102-113\), sprays at Megumin \(P152-161\), growth from jar to pond and the knife encounter \(P272-302, P327, P344-350\), the delayed release discussion \(P357-376\), the four-frog fight \(P381-403\), the healing \(P406-422\) and the prompted departure toward the sea \(P425-437\). Nothing after P437; later life, any return and the offshore leviathan's relation to it are unknown.
+- Basis commit: `1af40d293764d210f1d73dcbc8d3fbcbd478d84e`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2c2cd03a595e7b834bf7e2d80dc53d28a5dbc2ada844096959193ac3d1ced4cd`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology YORI-03 U018, from collection in the rain to the departure toward the sea \(P28-437\); nothing later.; interlocutor Aqua as caretaker, with Kazuma, Megumin and Darkness in the household; the refusal applies to any counterpart.; settings The party's household, pond and release journey during U018 only; No military service, return visit or identification with the offshore leviathan; No weather control beyond the located correlations
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `after-u018-unknown` (evidence gap): Nothing after P437 is analyzed: later growth, residence, any relation to the offshore leviathan and future use of its abilities are unknown.
+  - `defensive-and-projection-rivals` (evidence-backed limitation): Generic defensive behavior, response to voice or movement, and human projection remain unseparated rivals for the sprays, jets and approach; fluent comprehension is not established.
+  - `no-human-speech` (evidence-backed limitation): Cries, head movement, swimming and water control are its only expressive means; no generative voice, translation or acoustic performance is supported.
+  - `prompted-departure` (evidence-backed limitation): It leaves toward the sea after Aqua urges it away from Kazuma's offer; its own desire is not separately expressed, and permanent independence, return visits or obedience to a summons are not shown.
+  - `tactical-healing-hypothesis` (evidence-backed limitation): The healing \(P406-411\) is located, but Kazuma's reading that it understood the conversation and healed tactically \(P421-422\) and Megumin's imitation account \(P413\) are hypotheses; congenital ability or a local response is not excluded.
+  - `weather-correlation-only` (evidence-backed limitation): Rain follows its skyward gaze and stops after departure, but no weather-casting procedure is observed and its causal role is not isolated.
+- Evidence at basis commit:
+  - [`konosuba:melvirei@original-light-novel#scoped-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1af40d293764d210f1d73dcbc8d3fbcbd478d84e/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MELVIREI_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:metal-mora@trpg-advanced-supplied-scenario`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/metal-mora@trpg-advanced-supplied-scenario.jsonl`](../reconstruction_capabilities/konosuba/metal-mora@trpg-advanced-supplied-scenario.jsonl)
