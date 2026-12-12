@@ -7,9 +7,9 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Candidate inventory, witness identities and pre-admission evidence checks"
-source_boundary: "BW-E01–BW-E02 (S01E01–S01E02) admitted"
+source_boundary: "BW-E01–BW-E03 (S01E01–S01E03) admitted"
 created: 2026-12-11
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -26,7 +26,8 @@ The candidate boundary is the original Japanese television anime's 25 numbered r
 | --- | --- | --- | --- | --- |
 | `BW-E01` | `S01E01` | IrizaRaws Blu-ray-derived encode (`BW-E01-W01`) | Jimaku Japanese SRT (entry `6978`, `322` cues, `0.0 s` offset; OCR/bracket defects documented) | `ADMITTED` ([E01 Checkpoint](episodes/e01/BW_E01_CHECKPOINT.md)) |
 | `BW-E02` | `S01E02` | IrizaRaws Blu-ray-derived encode (`BW-E02-W01`, H.264 High 10 `yuv420p10le`) | Jimaku Japanese SRT (entry `6978`, `341` cues, piecewise `0.0 s` `< 165.632 s`, `-10.0 s` `>= 165.632 s`; bracket/split/omission audit documented) | `ADMITTED` ([E02 Checkpoint](episodes/e02/BW_E02_CHECKPOINT.md)) |
-| `BW-E03`–`BW-E13` | `S01E03`–`S01E13` | IrizaRaws Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
+| `BW-E03` | `S01E03` | IrizaRaws Blu-ray-derived encode (`BW-E03-W01`, H.264 High 10 `yuv420p10le`) | Jimaku Japanese SRT (entry `6978`, `334` cues, piecewise `0.0 s` `< 251.985 s`, `-10.0 s` `>= 251.985 s`; `C0332`–`C0334` `次回予告` quarantined; split/speaker/orthography audit documented) | `ADMITTED` ([E03 Checkpoint](episodes/e03/BW_E03_CHECKPOINT.md)) |
+| `BW-E04`–`BW-E13` | `S01E04`–`S01E13` | IrizaRaws Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
 | `BW-E14`–`BW-E22` | `S02E01`–`S02E09` | Moozzi2 Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
 | `BW-E23` | `S02E10` | Moozzi2 Blu-ray-derived encode | Unreviewed Japanese machine transcription | NONE |
 | `BW-E24`–`BW-E25` | `S02E11`–`S02E12` | Moozzi2 Blu-ray-derived encode | Jimaku Japanese SRT, with aligned working derivatives | NONE |
@@ -49,6 +50,7 @@ The Jimaku witnesses preserve provided speaker labels in derivatives where prese
 | --- | --- | --- | --- |
 | `BW-E01-W01` / `BW-E01-B01` | `BW-E01` / `S01E01` | Stream-copied MKV (`1431.055 s`, H.264 `1920x1080` `23.976 fps` `SHA256=75ef21c4…`, Japanese `Main FLAC 2.0` `48000 Hz` `SHA256=1af58d9e…`, commentary excluded); bundle `605` kept frames (`shot_change_count: 0`), `31` contact sheets, `322` cues at `0.0 s` offset (5-window Whisper check). | Narrative `00:00:00`–`00:22:13.5`; ED credits `00:22:13.5`–`00:23:36` (non-E01 OP/series montage paratext-quarantined); copyright slate `00:23:37`–`00:23:39`; `次回予告` `00:23:40`–`00:23:51.055` excluded. Jimaku SRT defects: `ヴ`→`ェ` (`イヴ`→`イェ` 10/10, `ケヴィン`→`ケェィン` 4/4), dropped kanji (`C0114` `装し`→`装填し`), erroneous `《》` on aloud shouts (`C0117, C0243`), comma spacing (`C0072, C0073, C0142, C0169`), minor interjections (`C0186, C0207`), uniform `私` flattening spoken `あたし`/`わたし`. |
 | `BW-E02-W01` / `BW-E02-B01` | `BW-E02` / `S01E02` | Stream-copied MKV (`Birdie Wing - S01E02.mkv`, `1421.090 s`, H.264 High 10 `yuv420p10le` `1920x1080` `23.976 fps` `SHA256=425d8390…`, Japanese `Main FLAC 2.0` `48000 Hz` `SHA256=0b0385cc…`, commentary excluded); bundle `587` kept frames (`shot_change_count: 0`), `30` contact sheets, `341` cues piecewise aligned (`0.0 s` `< 165.632 s`, `-10.0 s` `>= 165.632 s`, 7-window Whisper check). | Cold open `00:00:00`–`~00:01:02`; quarantined OP `~00:01:02`–`~00:02:32`; Part A/B `00:02:35`–`~00:20:53` (delayed title card `00:05:09`–`00:05:11.5`); quarantined ED `ヨダカ` `~00:20:53`–`~00:22:22` (copyright slate `~00:22:18`–`00:22:22`); post-ED coda `~00:22:22`–`~00:23:40`; black to `00:23:41.090`; **zero `次回予告`**. H.264 High 10 triggers RTX 3080 Ti NVDEC CPU-decode fallback (`h264_nvenc` still encodes GPU previews). SRT audit: zero `イェ` OCR errors (`イヴ` 7/7 clean); erroneous `＜＞` on aloud shouts (`C0110, C0173, C0224`); omitted Eve `うん` (`00:19:57, 00:23:15`), Lily (`00:03:49`), Aoi (`00:13:35`); `21` multi-speaker split cues (`C0311, C0233, C0234` [missing `＜＞`], `C0216, C0169, C0315` + 15 minor); `（アンリ）` credits/SRT-only; verbatim audio `7アンダー` (`C0329`). |
+| `BW-E03-W01` / `BW-E03-B01` | `BW-E03` / `S01E03` | Stream-copied MKV (`Birdie Wing - S01E03.mkv`, `1431.100 s`, H.264 High 10 `yuv420p10le` `1920x1080` `23.976 fps` `SHA256=8b0b8697…`, Japanese `Main FLAC 2.0` `48000 Hz` `SHA256=aaed7fd4…`, commentary excluded); bundle `571` kept frames (`shot_change_count: 0`), `29` contact sheets, `334` cues piecewise aligned (`0.0 s` `< 251.985 s`, `-10.0 s` `>= 251.985 s`, 5-window Whisper check). | Cold open `00:00:00.0`–`00:02:26.9`; quarantined OP `Venus Line` `00:02:27.0`–`00:03:56.9`; Part A/B `00:03:57.0`–`00:22:09.9` (delayed title card `『２人だけの試合』` `00:05:21.0`–`00:05:23.5` & `雷凰女子学園` `00:12:04.5`–`00:12:07.0` recovered between `4 s` bundle frames); quarantined ED `ヨダカ` `00:22:10.0`–`00:23:39.9` (copyright slate ends `00:23:39.9`); **excluded `次回予告` `00:23:40.000`–`00:23:51.100` (`C0332`–`C0334`, `contact_sheet_029.jpg` frames `000786`–`000792`)**. H.264 High 10 triggers RTX 3080 Ti NVDEC CPU-decode fallback (`h264_nvenc` encodes GPU clips). SRT audit: `5/5` `＜＞` Bullet calls acoustically verified internal reverb + closed lips; uniform `私` hides `C0164` `あたし` vs. `わたし`; untagged speaker traps (`C0267` Eve, `C0300` Amuro, `C0287` Klein→Eve); `27` multi-speaker single cues (incl. 3-voice `C0274`) + `2` dual-register cues (`C0167, C0176`); unsubtitled Haruka `うん！` (`00:12:51.9`); ED `エミリィ` vs. SRT `エミリー` orthography drift; production continuity notes (`Julia Wells` reusing `Rachel Anderson` portrait `F:000127`; `420Y` on H3/H4; `356Y` on H9/H18; `BW-E02` `-7` vs. `BW-E03` `-9` 2-stroke seam). |
 
 ## Historical E01 reading
 
