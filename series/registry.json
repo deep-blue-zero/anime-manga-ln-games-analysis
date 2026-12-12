@@ -128,6 +128,23 @@
       "catalog_note": "Japanese light-novel cycle 春夏秋冬代行者; seasonal offices, protection and obligation, focalized disclosure and the distinct Dance and Archer books."
     },
     {
+      "series_id": "all-you-need-is-kill",
+      "stable_slug": "all-you-need-is-kill",
+      "canonical_title": "All You Need Is Kill",
+      "media": [
+        "LIGHT_NOVEL",
+        "MANGA"
+      ],
+      "repository_path": "series/all-you-need-is-kill/",
+      "canonical_entrypoint": "series/all-you-need-is-kill/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_ALL_YOU_NEED_IS_KILL_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for All You Need Is Kill, with its manga adaptation held as a separately gated lane, analyzing character development and directed relationships, any repetition of events through death and reset as the text establishes it, memory, foreknowledge and skill carried across repetitions, divergence, battle, war and military institutions, narration, Latin-script, loanword and military-term typography, and Japanese register as edition evidence without importing the live-action film or any other adaptation, translation or fan reference material."
+    },
+    {
       "series_id": "aobuta",
       "stable_slug": "aobuta",
       "canonical_title": "AoButa",
@@ -718,6 +735,38 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "immoral",
+      "stable_slug": "immoral",
+      "canonical_title": "Immoral",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/immoral/",
+      "canonical_entrypoint": "series/immoral/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_IMMORAL_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for Immoral analyzing character development, directed relationships, secrecy and disclosure, consent, power and in-story norms, Japanese address and register, and page form as edition evidence, under non-explicit content-handling rules and without importing outside synopses or genre expectations."
+    },
+    {
+      "series_id": "kaidanto",
+      "stable_slug": "kaidanto",
+      "canonical_title": "Kaidanto / いなくなれ、群青",
+      "media": [
+        "NOVEL"
+      ],
+      "repository_path": "series/kaidanto/",
+      "canonical_entrypoint": "series/kaidanto/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_KAIDANTO_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese prose-novel project for 河野裕's six 新潮文庫 volumes beginning with いなくなれ、群青, analyzing character decisions and development, directed relationships, presence and absence, knowledge and disclosure, the setting's claimed and demonstrated rules, narration and focalization, colour and recurring imagery, and Japanese register, without treating the series label, title wording, genre expectation, adaptations or outside summaries as source evidence."
+    },
+    {
       "series_id": "kamakura-sho",
       "stable_slug": "kamakura-sho",
       "canonical_title": "Kamakura Police Station: The Case Files of Asumi Ogasawara / 鎌倉署・小笠原亜澄の事件簿",
@@ -852,6 +901,23 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese TV anime analysis with audiovisual, character, musical, and ethical inquiry, preserving prior readings and traceable claim reconciliation."
+    },
+    {
+      "series_id": "magical-revolution-reincarnated-princess",
+      "stable_slug": "magical-revolution-reincarnated-princess",
+      "canonical_title": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady / 転生王女と天才令嬢の魔法革命",
+      "media": [
+        "LIGHT_NOVEL",
+        "MANGA"
+      ],
+      "repository_path": "series/magical-revolution-reincarnated-princess/",
+      "canonical_entrypoint": "series/magical-revolution-reincarnated-princess/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MAGICAL_REVOLUTION_REINCARNATED_PRINCESS_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese light-novel project for 転生王女と天才令嬢の魔法革命, with its 王宮秘話 side story and a manga adaptation held as separately gated lanes, analyzing character development, the princess and the young lady the title names and other directed relationships, reincarnation and past-life knowledge, magic, spirits and invention as the prose establishes them, the crown, succession, nobility and faith as institutions, narration, ruby and typography, and Japanese register and address as edition evidence without importing the anime adaptation, translations or fan reference material."
     },
     {
       "series_id": "mahouka-koukou-no-rettousei",
@@ -1639,6 +1705,38 @@
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
       "catalog_note": "Japanese full-colour tankobon analysis of character development, directed relationships, source-language expression and edition-specific visual form, with bounded reconstruction."
+    },
+    {
+      "series_id": "the-rose-of-versailles",
+      "stable_slug": "the-rose-of-versailles",
+      "canonical_title": "The Rose of Versailles / ベルサイユのばら",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/the-rose-of-versailles/",
+      "canonical_entrypoint": "series/the-rose-of-versailles/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_ROSE_OF_VERSAILLES_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for ベルサイユのばら, a historical shōjo work whose anime, film and stage adaptations are not supplied, analyzing character decisions and development, directed relationships, knowledge and disclosure, rank, title and court office, gender role and presentation, the history, people and events the pages depict and how the work frames court, monarchy, revolution and class, Japanese court, military and period register with French names in katakana, and shōjo page form, treating named history as page evidence never checked against the historical record, keeping adaptations, general historical knowledge and reception out of source evidence, and staying neutral about the work's politics."
+    },
+    {
+      "series_id": "the-window-of-orpheus",
+      "stable_slug": "the-window-of-orpheus",
+      "canonical_title": "The Window of Orpheus / オルフェウスの窓",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/the-window-of-orpheus/",
+      "canonical_entrypoint": "series/the-window-of-orpheus/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_WINDOW_OF_ORPHEUS_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for オルフェウスの窓 in eighteen collected volumes, analyzing character decisions and development, directed relationships, knowledge, presented and concealed identity and disclosure, social position, whereabouts and loss, the places, periods and political events the pages depict and how the work frames them, depicted music as page evidence without sound, Japanese address and register for characters the pages may present as speaking European languages, and shōjo page form, treating named history and music as page evidence never checked against the historical or musical record, keeping general history, outside summaries and the creator's other works out of source evidence, and staying neutral about the politics the work depicts."
     },
     {
       "series_id": "three-days-of-happiness",
