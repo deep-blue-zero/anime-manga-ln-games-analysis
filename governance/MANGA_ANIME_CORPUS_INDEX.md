@@ -23,6 +23,7 @@ This is the Git-side navigation index derived from the historical Drive hierarch
 - [Astra Lost in Space / 彼方のアストラ](../series/astra-lost-in-space/) — `series/astra-lost-in-space/` — Japanese manga analysis from an omnibus witness with explicit internal-unit mapping, prospective knowledge boundaries, longitudinal interpretation and bounded character reconstruction.
 - [Attack on Titan](../series/attack-on-titan/) — `series/attack-on-titan/`
 - [Azur Lane](../series/azur-lane/) — `series/azur-lane/`
+- [BIRDIE WING -Golf Girls' Story-](../series/birdie-wing/) — `series/birdie-wing/` — Original television anime about Eve and Aoi Amawashi, with analysis of competitive golf, access to the sport, relationships and audiovisual form.
 - [BLUE ARCHIVE](../series/blue-archive/) — `series/blue-archive/`
 - [Blue Box](../series/blue-box/) — `series/blue-box/` — Japanese アオのハコ main manga project with separate Interlude and Prologue prose supplement witnesses; medium-specific narration and cross-source continuity remain explicitly distinguished.
 - [Bocchi the Rock! / ぼっち・ざ・ろっく！](../series/bocchi-the-rock/) — `series/bocchi-the-rock/` — Japanese manga project for ぼっち・ざ・ろっく！ and its spin-off 廣井きくりの深酒日記, analyzing character development, directed band relationships, short-form comic strip form and depicted music as page/text evidence without importing the anime adaptation or assuming a supplied audio performance.
