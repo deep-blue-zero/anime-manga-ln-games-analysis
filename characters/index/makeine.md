@@ -293,6 +293,36 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - [`reconstruction-model-v2` — Komari Chika novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_KOMARI_CHIKA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
   - [`relationship-ledger` — Makeine directed relationship ledger: Komari Chika's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
+#### Subject: Makeine television anime
+
+- Analysis subject ID: `makeine:komari-chika@anime`
+- Series: `makeine`
+- Continuity: `makeine-anime`
+- Incarnation: `television-anime`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `anime-s01-e01-e12`: ANIME EPISODE S01E01–S01E12 (inclusive); continuity `makeine-anime`
+- Reviewed current evidence:
+  - [`anime-s01-character-state-ledger` — Makeine character state ledger, anime-native stream: Komari Chika's per-episode state records (S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md#anime-native-character-state-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-performance-ledger` — Makeine anime performance and audiovisual form ledger: Komari Chika's vocal-delivery, microacting and blocking records (MK-AP-0001–MK-AP-0099, S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_ANIME_PERFORMANCE_LEDGER.md#anime-performance--audiovisual-form-records-mk-ap-0001)
+  - [`anime-s01-psychology-synthesis` — Makeine anime S01 character psychology and directed relationships synthesis: Komari Chika (§2.4)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_DIRECTED_RELATIONSHIPS_AND_CHARACTER_PSYCHOLOGY_SYNTHESIS.md#24-komari-chika-mk-subj-komari-chika)
+  - [`anime-s01-relationship-ledger` — Makeine directed relationship ledger, anime-native stream: Komari Chika's directed records (MK-REL-144–MK-REL-254)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md#anime-native-directed-relationship-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-voice-and-language-synthesis` — Makeine anime S01 audiovisual, performance and language synthesis: longitudinal vocal characterization (§2)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_AUDIOVISUAL_PERFORMANCE_AND_LANGUAGE_SYNTHESIS.md#2-longitudinal-vocal-characterization--prosodic-architecture-ao)
+  - [`anime-s01e01-deep-reading` — Makeine anime S01E01 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E01_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e01-horizon-only)
+  - [`anime-s01e02-deep-reading` — Makeine anime S01E02 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E02_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e02-delta)
+  - [`anime-s01e03-deep-reading` — Makeine anime S01E03 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E03_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e04-deep-reading` — Makeine anime S01E04 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E04_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e05-deep-reading` — Makeine anime S01E05 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E05_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e06-deep-reading` — Makeine anime S01E06 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E06_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e08-deep-reading` — Makeine anime S01E08 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E08_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e09-deep-reading` — Makeine anime S01E09 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E09_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e10-deep-reading` — Makeine anime S01E10 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E10_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e11-deep-reading` — Makeine anime S01E11 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E11_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e12-deep-reading` — Makeine anime S01E12 deep reading: Komari Chika in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E12_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+
 <a id="konuki-sayo"></a>
 
 ### Konuki Sayo
@@ -406,6 +436,37 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - [`novel-boundary-monograph` — Nukumizu Kazuhiko novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/nukumizu-kazuhiko/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
   - [`reconstruction-model-v2` — Nukumizu Kazuhiko novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_NUKUMIZU_KAZUHIKO_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
   - [`relationship-ledger` — Makeine directed relationship ledger: Nukumizu Kazuhiko's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
+
+#### Subject: Makeine television anime
+
+- Analysis subject ID: `makeine:nukumizu-kazuhiko@anime`
+- Series: `makeine`
+- Continuity: `makeine-anime`
+- Incarnation: `television-anime`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `anime-s01-e01-e12`: ANIME EPISODE S01E01–S01E12 (inclusive); continuity `makeine-anime`
+- Reviewed current evidence:
+  - [`anime-s01-character-state-ledger` — Makeine character state ledger, anime-native stream: Nukumizu Kazuhiko's per-episode state records (S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md#anime-native-character-state-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-performance-ledger` — Makeine anime performance and audiovisual form ledger: Nukumizu Kazuhiko's vocal-delivery, microacting and blocking records (MK-AP-0001–MK-AP-0099, S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_ANIME_PERFORMANCE_LEDGER.md#anime-performance--audiovisual-form-records-mk-ap-0001)
+  - [`anime-s01-psychology-synthesis` — Makeine anime S01 character psychology and directed relationships synthesis: Nukumizu Kazuhiko (§2.1)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_DIRECTED_RELATIONSHIPS_AND_CHARACTER_PSYCHOLOGY_SYNTHESIS.md#21-nukumizu-kazuhiko-mk-subj-nukumizu-kazuhiko)
+  - [`anime-s01-relationship-ledger` — Makeine directed relationship ledger, anime-native stream: Nukumizu Kazuhiko's directed records (MK-REL-144–MK-REL-254)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md#anime-native-directed-relationship-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-voice-and-language-synthesis` — Makeine anime S01 audiovisual, performance and language synthesis: longitudinal vocal characterization (§2)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_AUDIOVISUAL_PERFORMANCE_AND_LANGUAGE_SYNTHESIS.md#2-longitudinal-vocal-characterization--prosodic-architecture-ao)
+  - [`anime-s01e01-deep-reading` — Makeine anime S01E01 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E01_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e01-horizon-only)
+  - [`anime-s01e02-deep-reading` — Makeine anime S01E02 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E02_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e02-delta)
+  - [`anime-s01e03-deep-reading` — Makeine anime S01E03 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E03_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e04-deep-reading` — Makeine anime S01E04 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E04_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e05-deep-reading` — Makeine anime S01E05 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E05_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e06-deep-reading` — Makeine anime S01E06 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E06_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e07-deep-reading` — Makeine anime S01E07 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E07_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e08-deep-reading` — Makeine anime S01E08 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E08_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e09-deep-reading` — Makeine anime S01E09 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E09_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e10-deep-reading` — Makeine anime S01E10 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E10_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e11-deep-reading` — Makeine anime S01E11 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E11_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e12-deep-reading` — Makeine anime S01E12 deep reading: Nukumizu Kazuhiko in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E12_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
 
 <a id="sakurai-hiroto"></a>
 
@@ -583,6 +644,37 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - [`reconstruction-model-v2` — Yakishio Lemon novel-boundary character reconstruction model v2.0 (V01–V08_5, with BW_V08_5–BW_V09 recorded separately as post-state observations)](../../series/makeine/reconstruction/MAKEINE_YAKISHIO_LEMON_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
   - [`relationship-ledger` — Makeine directed relationship ledger: Yakishio Lemon's directed relationship records (V01–V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
+#### Subject: Makeine television anime
+
+- Analysis subject ID: `makeine:yakishio-lemon@anime`
+- Series: `makeine`
+- Continuity: `makeine-anime`
+- Incarnation: `television-anime`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `anime-s01-e01-e12`: ANIME EPISODE S01E01–S01E12 (inclusive); continuity `makeine-anime`
+- Reviewed current evidence:
+  - [`anime-s01-character-state-ledger` — Makeine character state ledger, anime-native stream: Yakishio Lemon's per-episode state records (S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md#anime-native-character-state-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-performance-ledger` — Makeine anime performance and audiovisual form ledger: Yakishio Lemon's vocal-delivery, microacting and blocking records (MK-AP-0001–MK-AP-0099, S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_ANIME_PERFORMANCE_LEDGER.md#anime-performance--audiovisual-form-records-mk-ap-0001)
+  - [`anime-s01-psychology-synthesis` — Makeine anime S01 character psychology and directed relationships synthesis: Yakishio Lemon (§2.3)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_DIRECTED_RELATIONSHIPS_AND_CHARACTER_PSYCHOLOGY_SYNTHESIS.md#23-yakishio-lemon-mk-subj-yakishio-lemon)
+  - [`anime-s01-relationship-ledger` — Makeine directed relationship ledger, anime-native stream: Yakishio Lemon's directed records (MK-REL-144–MK-REL-254)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md#anime-native-directed-relationship-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-voice-and-language-synthesis` — Makeine anime S01 audiovisual, performance and language synthesis: longitudinal vocal characterization (§2)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_AUDIOVISUAL_PERFORMANCE_AND_LANGUAGE_SYNTHESIS.md#2-longitudinal-vocal-characterization--prosodic-architecture-ao)
+  - [`anime-s01e01-deep-reading` — Makeine anime S01E01 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E01_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e01-horizon-only)
+  - [`anime-s01e02-deep-reading` — Makeine anime S01E02 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E02_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e02-delta)
+  - [`anime-s01e03-deep-reading` — Makeine anime S01E03 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E03_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e04-deep-reading` — Makeine anime S01E04 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E04_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e05-deep-reading` — Makeine anime S01E05 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E05_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e06-deep-reading` — Makeine anime S01E06 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E06_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e07-deep-reading` — Makeine anime S01E07 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E07_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e08-deep-reading` — Makeine anime S01E08 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E08_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e09-deep-reading` — Makeine anime S01E09 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E09_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e10-deep-reading` — Makeine anime S01E10 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E10_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e11-deep-reading` — Makeine anime S01E11 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E11_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e12-deep-reading` — Makeine anime S01E12 deep reading: Yakishio Lemon in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E12_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+
 <a id="yanami-anna"></a>
 
 ### Yanami Anna
@@ -612,3 +704,34 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - [`novel-boundary-monograph` — Yanami Anna novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/yanami-anna/MAKEINE_YANAMI_ANNA_NOVEL_V09_CHARACTER_MONOGRAPH.md)
   - [`reconstruction-model-v2` — Yanami Anna novel-boundary character reconstruction model v2.0 (V01–BW_V09)](../../series/makeine/reconstruction/MAKEINE_YANAMI_ANNA_NOVEL_V09_RECONSTRUCTION_MODEL_V2.md)
   - [`relationship-ledger` — Makeine directed relationship ledger: Yanami Anna's directed relationship records (V01–BW_V09)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
+
+#### Subject: Makeine television anime
+
+- Analysis subject ID: `makeine:yanami-anna@anime`
+- Series: `makeine`
+- Continuity: `makeine-anime`
+- Incarnation: `television-anime`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `anime-s01-e01-e12`: ANIME EPISODE S01E01–S01E12 (inclusive); continuity `makeine-anime`
+- Reviewed current evidence:
+  - [`anime-s01-character-state-ledger` — Makeine character state ledger, anime-native stream: Yanami Anna's per-episode state records (S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md#anime-native-character-state-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-performance-ledger` — Makeine anime performance and audiovisual form ledger: Yanami Anna's vocal-delivery, microacting and blocking records (MK-AP-0001–MK-AP-0099, S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_ANIME_PERFORMANCE_LEDGER.md#anime-performance--audiovisual-form-records-mk-ap-0001)
+  - [`anime-s01-psychology-synthesis` — Makeine anime S01 character psychology and directed relationships synthesis: Yanami Anna (§2.2)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_DIRECTED_RELATIONSHIPS_AND_CHARACTER_PSYCHOLOGY_SYNTHESIS.md#22-yanami-anna-mk-subj-yanami-anna)
+  - [`anime-s01-relationship-ledger` — Makeine directed relationship ledger, anime-native stream: Yanami Anna's directed records (MK-REL-144–MK-REL-254)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md#anime-native-directed-relationship-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-voice-and-language-synthesis` — Makeine anime S01 audiovisual, performance and language synthesis: longitudinal vocal characterization (§2)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_AUDIOVISUAL_PERFORMANCE_AND_LANGUAGE_SYNTHESIS.md#2-longitudinal-vocal-characterization--prosodic-architecture-ao)
+  - [`anime-s01e01-deep-reading` — Makeine anime S01E01 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E01_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e01-horizon-only)
+  - [`anime-s01e02-deep-reading` — Makeine anime S01E02 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E02_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e02-delta)
+  - [`anime-s01e03-deep-reading` — Makeine anime S01E03 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E03_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e04-deep-reading` — Makeine anime S01E04 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E04_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e05-deep-reading` — Makeine anime S01E05 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E05_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e06-deep-reading` — Makeine anime S01E06 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E06_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e07-deep-reading` — Makeine anime S01E07 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E07_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e08-deep-reading` — Makeine anime S01E08 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E08_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e09-deep-reading` — Makeine anime S01E09 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E09_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e10-deep-reading` — Makeine anime S01E10 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E10_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e11-deep-reading` — Makeine anime S01E11 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E11_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e12-deep-reading` — Makeine anime S01E12 deep reading: Yanami Anna in the character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E12_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
