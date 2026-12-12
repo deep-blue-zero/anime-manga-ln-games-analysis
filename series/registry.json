@@ -735,6 +735,22 @@
       "authority_status": "GIT_PRIMARY"
     },
     {
+      "series_id": "immoral",
+      "stable_slug": "immoral",
+      "canonical_title": "Immoral",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/immoral/",
+      "canonical_entrypoint": "series/immoral/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_IMMORAL_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for Immoral analyzing character development, directed relationships, secrecy and disclosure, consent, power and in-story norms, Japanese address and register, and page form as edition evidence, under non-explicit content-handling rules and without importing outside synopses or genre expectations."
+    },
+    {
       "series_id": "kaidanto",
       "stable_slug": "kaidanto",
       "canonical_title": "Kaidanto / いなくなれ、群青",
