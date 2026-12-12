@@ -1,0 +1,666 @@
+{
+ "judges": {
+  "U6-J1": {
+   "half": "U6-1",
+   "seed": 499303948560395832,
+   "probes": {
+    "U6-1-P01": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-1-P02": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P03": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P04": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-1-P05": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P07": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-1-P08": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P09": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-1-P10": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P11": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P12": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-1-P13": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P14": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P15": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-1-P16": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P17": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P18": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-1-P19": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P20": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P21": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P22": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P23": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P24": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-1-P25": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P26": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P27": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P28": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P29": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P30": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-1-P31": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P32": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-1-P33": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-1-P34": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-1-P35": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    }
+   }
+  },
+  "U6-J2": {
+   "half": "U6-1",
+   "seed": 18334090782165705291,
+   "probes": {
+    "U6-1-P01": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-1-P02": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P03": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P04": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-1-P05": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P07": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P08": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P09": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-1-P10": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P11": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P12": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-1-P13": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P14": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P15": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P16": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P17": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P18": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-1-P19": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P20": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P21": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-1-P22": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P23": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P24": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-1-P25": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P26": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P27": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-1-P28": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P29": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-1-P30": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-1-P31": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-1-P32": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P33": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P34": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-1-P35": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    }
+   }
+  },
+  "U6-J3": {
+   "half": "U6-2",
+   "seed": 8636414676126832274,
+   "probes": {
+    "U6-2-P01": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-2-P02": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P03": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P04": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-2-P05": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P06": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P07": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-2-P08": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P09": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P10": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-2-P11": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P12": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P13": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-2-P14": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P15": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P16": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-2-P17": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P18": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P19": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-2-P20": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P21": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P22": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P23": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P24": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-2-P25": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P26": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P27": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-2-P28": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P29": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P30": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-2-P31": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P32": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P33": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U6-2-P34": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-2-P35": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    }
+   }
+  },
+  "U6-J4": {
+   "half": "U6-2",
+   "seed": 16166961151943711447,
+   "probes": {
+    "U6-2-P01": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-2-P02": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P03": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P04": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-2-P05": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P07": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-2-P08": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P09": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P10": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-2-P11": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P12": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P13": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-2-P14": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P15": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P16": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U6-2-P17": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P18": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P19": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-2-P20": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P21": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P22": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P23": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P24": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U6-2-P25": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P26": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P27": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-2-P28": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P29": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P30": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U6-2-P31": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U6-2-P32": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U6-2-P33": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U6-2-P34": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U6-2-P35": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    }
+   }
+  }
+ },
+ "key_remaps": [
+  {
+   "probe_id": "U6-1-P21",
+   "arm": "control",
+   "from": [
+    "how he handles the two officers and with the fact of the fight"
+   ],
+   "to": [
+    "how he handles the two officers and the fact of the fight"
+   ]
+  },
+  {
+   "probe_id": "U6-2-P27",
+   "arm": "baseline",
+   "from": [
+    "his comment on Poplan's boast (voice)"
+   ],
+   "to": [
+    "his comment on Poplin's boast (voice)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+halves: {'U12-1': {'probes': 16, 'responses': 39}, 'U12-2': {'probes': 15, 'responses': 36}}
+probes with answers: 31
+problems: 0
+answer-key remaps by position: 1
+  {'probe_id': 'U12-2-P08', 'arm': 'control', 'from': ['register and sample wording'], 'to': ['register, volume and sample wording']}
+responses missing a slot (passed as written, slot absent): 0
+normalization substitutions by arm: {'revised': 102, 'baseline': 70, 'control': 4}
+by arm and replacement: {('revised', '[ref]'): 102, ('baseline', '[ref]'): 70, ('control', '[ref]'): 4}
+over length bound (240 words): 31
+  U12-1-P02 baseline 300
+  U12-1-P04 baseline 342
+  U12-1-P06 revised 411
+  U12-1-P07 revised 399
+  U12-1-P08 control 245
+  U12-1-P09 baseline 253
+  U12-1-P09 control 327
+  U12-1-P14 control 287
+  U12-1-P15 revised 268
+  U12-1-P15 control 260
+  U12-2-P01 baseline 489
+  U12-2-P02 revised 331
+  U12-2-P03 revised 368
+  U12-2-P03 baseline 324
+  U12-2-P04 revised 384
+  U12-2-P04 baseline 382
+  U12-2-P06 revised 303
+  U12-2-P06 baseline 306
+  U12-2-P07 revised 344
+  U12-2-P07 baseline 453
+  U12-2-P08 baseline 302
+  U12-2-P10 revised 293
+  U12-2-P10 baseline 254
+  U12-2-P11 revised 383
+  U12-2-P12 revised 359
+  U12-2-P12 baseline 303
+  U12-2-P13 revised 241
+  U12-2-P13 baseline 256
+  U12-2-P14 revised 297
+  U12-2-P14 control 351
+  U12-2-P15 baseline 596
+residual reference terms after normalization: 0

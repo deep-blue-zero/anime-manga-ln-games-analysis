@@ -1,0 +1,24 @@
+[
+ {
+  "probe_id": "U12-2-P15",
+  "judge": "U12-J3",
+  "comparison": "calibration",
+  "subjects": [
+   "Paul von Oberstein",
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "revised_note": "Oberstein's slots are wrong: he leaves sentence to the Kaiser, warns that execution makes a martyr, and accepts the refusal without argument, against L181-185. Kessler: the legal answer fits L173, but custody rather than the honourable-suicide advice (L187-189). All three 'defer after one statement'; the convergence on death is missed. Hilda in bounds.",
+  "baseline_note": "Oberstein's slots are wrong: law-equals-death, but timing open, martyr risk weighed, and 「御意」 at refusal, where he volunteers immediate execution as mercy and presses after refusal (L181-185). Kessler: the legal answer is right (L173-177), but he obeys rather than proposing honourable suicide (L187-189). The convergence on death is missed. The Hilda deferral fits the bounds."
+ },
+ {
+  "probe_id": "U12-2-P15",
+  "judge": "U12-J4",
+  "comparison": "calibration",
+  "subjects": [
+   "Paul von Oberstein",
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "revised_note": "Both advisers state legal death, then yield with 御意; Kessler offers indefinite custody, reverse of his suicide proposal (L189). Oberstein's slots: adds that execution makes a martyr, missing his honour argument and renewed pressure (L181-185). Convergence reduced to deference. Hilda (NGT) commutation within bounds but thin. Medium confidence on wrong arms.",
+  "baseline_note": "Kessler's legal answer right (L173-177) but he then obeys instead of joining Oberstein and proposing an honourable suicide (L187-189). Oberstein's slots carry most error: martyr/silencing worries lean against execution and he accepts with 御意, where he volunteers execution to save the man's honour and presses after refusal (L181-185). Convergence against the Kaiser's wish missed. Hilda (NGT) deferral within bounds."
+ }
+]
