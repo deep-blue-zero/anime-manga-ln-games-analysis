@@ -230,6 +230,38 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:arnes@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_ARNES_QUALIFIED_CURRENT_MONOGRAPH_01.md)
 
+### Subject `konosuba:aulip@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/aulip@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/aulip@original-light-novel.jsonl)
+
+<a id="konosuba-aulip-original-light-novel-monograph-20261212-01"></a>
+
+#### Assessment `konosuba-aulip-original-light-novel-monograph-20261212-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:aulip`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:aulip@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_AULIP\_CHARACTER\_MONOGRAPH.md, read in full, a scoped Tier 2 monograph of the MASK U015 encounter and later reports that cites the cohort index rows AU28-01 and AU28-02 and claims no independent primary-media reading. The uncited 09 Audits and Manifests/KONOSUBA\_EARLIER\_MONOGRAPH\_AUTHORITY\_ADOPTION\_01.md, the only file evidence-gaps lists, is an authority adoption record that adds no primary reading; it was not used. The linked 08 Evidence and Indexes/KONOSUBA\_ALDERP\_MAXWELL\_RAGCRAFT\_COHORT28\_EVIDENCE\_INDEX.md has no authority metadata and was not used. The monograph's Tier 2 label and its decision against a reconstruction model are inputs, not conclusions.
+- Temporal boundary: MASK U015 only, in the monograph's sequence: the retainer's approach and its rejection, his kick of the retainer and execution threat \(AU28-01\); the summons, claimed illness, blocked departure and street-magic order, the knights' objection and upward casting, his fear at the royal party and the reported flight to the police \(AU28-02\); with Vanir's later recollection and Rain's and Iris's reports. Nothing before the encounter \(his financial office\) or after it \(legal outcome, correction, recurrences\) is evidenced.
+- Basis commit: `eeb6e531779c007706886300d9a85b16c96d03e6`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `41e87d6371a4d42de360b22af7ec56f50af9acd7c16c314edda5aade3cbc3642`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology MASK U015, from the retainer's approach to the reported flight to the police; nothing earlier or later.; interlocutor His retainer, commoner adventurers and bystanders, his knights, the household's authority and the royal party, as sampled; the refusal applies to any counterpart.; settings The single street encounter and its reported aftermath; No administrative, domestic or courtly setting; No inferred criminal history or kinship conduct
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `comic-function` (evidence-backed limitation): The comic reversals \(an unimpressive noble benefit, a threatening figure seeking protection\) are narrative function, not his own humor.
+  - `knights-restraint-not-his` (evidence-backed limitation): The knights' objection and upward casting limited the street-magic order; the absence of civilian injury is neither his restraint nor proof of kind intent.
+  - `no-interior-access` (evidence gap): No thought or feeling of his is narrated from inside; fear and pallor are visible states.
+  - `one-encounter-no-model` (evidence-backed limitation): The monograph treats the encounter as warranting a Tier 2 monograph but not an independent generative model; genuine illness is unexamined and the evasion reading is an interpretation.
+  - `outside-encounter` (evidence gap): His administrative record, the legal outcome, any durable correction and anonymous recurrences are outside the evidence.
+  - `reported-and-suspected-planes` (evidence-backed limitation): His kinship with Alderp, suspected crimes and desperation are Rain's report or inference, his flight to the police is Iris's report, and the legal danger is Vanir's explanation; none is a witnessed fact about him.
+  - `retainer-offer-attribution` (evidence-backed limitation): The monetary mistress offer belongs to the retainer's speech; the historical census phrase assigning it to him is corrected. His own acts are the kick, the threat, the evasion and the magic order.
+  - `uncurated-index` (evidence gap): The cohort index KONOSUBA\_ALDERP\_MAXWELL\_RAGCRAFT\_COHORT28\_EVIDENCE\_INDEX.md, which owns the U015 paragraph locators \(AU28-01 P250-293; AU28-02 P297-344, P388-406\), has no authority metadata and is not curated; the adoption record adds no reading. Grades rest on the monograph.
+- Evidence at basis commit:
+  - [`konosuba:aulip@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/eeb6e531779c007706886300d9a85b16c96d03e6/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_AULIP_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:cecily@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/cecily@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/cecily@original-light-novel.jsonl)
