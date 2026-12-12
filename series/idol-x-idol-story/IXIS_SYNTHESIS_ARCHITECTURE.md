@@ -4,9 +4,9 @@ series: idol-x-idol-story
 artifact_id: IXIS_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
-authority_scope: "INITIAL one-lane short-form idol-manga longitudinal architecture and derived-use contract"
+authority_scope: "INITIAL one-lane idol-manga longitudinal architecture and derived-use contract"
 source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
 canonical_home: series/idol-x-idol-story/IXIS_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
@@ -23,7 +23,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 IXIS-G1 is the single project at `series/idol-x-idol-story/`, routed by [the current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). It pairs [the analytical method](IXIS_ANALYTICAL_METHOD.md) with this architecture; no earlier architecture exists or is superseded. The corpus's other idol projects keep their own roots and architectures; this project neither inherits from them nor feeds them, and comparison belongs in a separate study.
 
-The source is the Japanese collected edition of ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12, creator metadata 得能正太郎. None has been inspected. The intended corpus explains character development, directed relationships within and around idol work, stage persona and offstage conduct, ordinary, school and working life, Japanese expression, short-form comic form, and depicted performance and idol work, without importing any adaptation, recording or other idol franchise.
+The source is the Japanese collected edition of ＩＤＯＬ×ＩＤＯＬ ＳＴＯＲＹ！ volumes 1–12, creator metadata 得能正太郎. None has been inspected. The intended corpus explains character development, directed relationships within and around idol work, stage persona and offstage conduct, ordinary, school and working life, Japanese expression, page composition and narrative pacing, and depicted performance and idol work, without importing any adaptation, recording or other idol franchise.
 
 Canonical authority is INITIAL procedure only. No literary finding, character model, owner run or independent review approval is claimed.
 
@@ -31,7 +31,7 @@ Canonical authority is INITIAL procedure only. No literary finding, character mo
 
 The [source inventory](IXIS_SOURCE_INVENTORY.md) owns twelve witness aliases in one lane, witness verification and source gaps. The twelve volumes are prospective primary witnesses after authorized admission. Apparatus (covers, colour inserts, character or unit profiles, afterwords, bonus strips, guest pages, previews) stays component-specific. Adaptations, recordings, voice dramas, translations, serialization and the creator's other works are excluded; a second edition or lane would need new witness rows and a comparison gate before any merged claim.
 
-Day-one homes: method, architecture, source inventory, [person/relationship ledger](IXIS_PERSON_RELATIONSHIP_LEDGER.md), [strip-form and performance ledger](IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md), [claim ledger](IXIS_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](IXIS_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, persona, expression and qualification schemas; persona records exist because the title makes idol work the declared subject and a public role distinct from private conduct is expected to recur. The form/performance ledger exists because strip structure, depicted performance and idol-work events are expected to recur in every volume and need their own retrieval. If inspection shows no strip format, the ledger continues as a page-form ledger. Neither ledger replaces full prose.
+Day-one homes: method, architecture, source inventory, [person/relationship ledger](IXIS_PERSON_RELATIONSHIP_LEDGER.md), [strip-form and performance ledger](IXIS_STRIP_FORM_AND_PERFORMANCE_LEDGER.md), [claim ledger](IXIS_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](IXIS_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, persona, expression and qualification schemas; persona records exist because the title makes idol work the declared subject and a public role distinct from private conduct is expected to recur. The form/performance ledger tracks page composition, depicted performance and idol-work events where present. If inspection shows no strip format, the ledger continues as a page-form ledger. Neither ledger replaces full prose.
 
 Future `readings/` holds each volume's full argument. `checkpoints/` freezes actual tranches; `studies/` holds earned character, relationship and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
 
@@ -44,8 +44,8 @@ Future `readings/` holds each volume's full argument. `checkpoints/` freezes act
 | 5.3 Sequential output | Method complete-volume contract; full prose plus every cumulative home; required [current-unit story synopsis](IXIS_ANALYTICAL_METHOD.md#current-unit-story-synopsis) |
 | 5.4 Infrastructure | Person, form/performance and claim ledgers with typed schemas and history |
 | 5.5 Character/relationships | §5 and reconstruction §7 |
-| 5.6 Specialists | §4–5; relationship/unit, persona, comedy/form and depicted-performance/idol-work duties, earned homes |
-| 5.7 Source route | Claim → reading/study anchor → volume/image/strip/panel/balloon |
+| 5.6 Specialists | §4–5; relationship/unit, persona, page form (including any comic timing) and depicted-performance/idol-work duties, earned homes |
+| 5.7 Source route | Claim → reading/study anchor → volume/image/optional strip/panel/balloon |
 | 5.8 Revision | Claim ledger; earlier arguments, freezes and dependent work retained |
 | 5.9 Time/knowledge/continuity | Person ledger knowledge and persona-awareness fields, prospective method and REVEALED_NOT_NEW |
 | 5.10 Contradiction | §6; witness, layer, persona and attribution checks precede reconciliation |
@@ -66,7 +66,7 @@ Future `readings/` holds each volume's full argument. `checkpoints/` freezes act
 | Stage persona and offstage conduct | Persona records plus expression samples | Public role versus private conduct, and who knows the gap | initialized |
 | Ordinary, school and working life | Contextual samples | Baseline and counterexample coverage | initialized |
 | Japanese speech/thought/register | Source-verified expression samples | Written-expression interpretation, stage and offstage; no performed voice | initialized |
-| Strip structure and comic timing | Form/performance ledger plus full prose | Edition-qualified formal account mandatory | initialized |
+| Page composition and pacing, with strip form and comic timing where evidenced | Form/performance ledger plus full prose | Edition-qualified formal account mandatory | initialized |
 | Depicted performance, lyrics and audience | Form/performance ledger plus full prose | Page-based performance account; no heard-sound or continuous-movement claim | initialized |
 | Idol work: lessons, auditions, jobs, units, fans, rankings | Idol-work event records plus INSTITUTION claims | Account of the story's idol institutions from its pages | initialized |
 | Running gags and motifs | Linked exact instances and counterexamples | Patterns justified, not assumed | deferred to recurrence |
@@ -80,7 +80,7 @@ Future `readings/` holds each volume's full argument. `checkpoints/` freezes act
 
 For each future authorized reading of a volume, the principal verifies the locked witness and the Japanese page-inspection route, reads the full unit and owns its single source-facing interpretation. The principal also acts as analytical integrator.
 
-The independent specialist receives the same witness and full page context and works in a separate context before seeing the principal's draft. The default specialist assignment is the volume's most consequential strip-form, depicted-performance or stage-persona sequence: compare how the strip structure, performance pages, reaction panels or the shift between stage and offstage presentation produce their effect against routine rendering, and tie the proposed effect and its strongest rival to exact pages and a named person's action, knowledge or response. If adequate inspection finds no consequential sequence of that kind, the specialist records that result with the pages inspected and takes another dimension the volume warrants, such as directed relationships, idol work, ordinary conduct or Japanese expression; the transaction records the reason.
+The independent specialist receives the same witness and full page context and works in a separate context before seeing the principal's draft. The default specialist assignment is the volume's most consequential page-form, depicted-performance or stage-persona sequence: compare how the panel sequence, performance pages, reaction panels or the shift between stage and offstage presentation produce their effect against routine rendering, and tie the proposed effect and its strongest rival to exact pages and a named person's action, knowledge or response. If adequate inspection finds no consequential sequence of that kind, the specialist records that result with the pages inspected and takes another dimension the volume warrants, such as directed relationships, idol work, ordinary conduct or Japanese expression; the transaction records the reason.
 
 A separate critical reviewer reopens the marked sequence and a diagnostic comparison. The reviewer tests whether comic exaggeration is being read as literal state, whether a depicted performance claim exceeds what the page shows, whether a persona is being read as private disposition or the reverse, whether another idol franchise, real-world industry knowledge or any adaptation has entered the reading, and whether Japanese wording or another character's conduct limits the inference. Beyond that sequence, the reviewer challenges representative material claims across the reading: attribution, locators, horizons, knowledge states, character states, missing counterexamples and substance lost during integration. Where practicable the reviewer inspects the evidence before seeing either account. Record prior exposure, freeze predictions before revealing outcomes and identify findings that lose independent or prospective credit after exposure.
 
@@ -92,7 +92,7 @@ A reduced configuration is not pre-approved for any unit type. Interpretive role
 
 Assess individual portraits at the qualification gate below. A directed relationship study needs independent evidence for each side, consequential change and an explanatory question. An idol unit or group may earn its own study if group-level dynamics recur independently of the individual edges. A small case may remain a bounded section.
 
-The mature corpus must account for character and causality, directed relationships, stage persona and offstage conduct, ordinary, school and working life, Japanese expression, strip form, and depicted performance and idol work. The form, performance and persona responsibilities are mandatory because the supplied comic is the only evidence of performance and the title makes idol work its subject; they do not require isolated documents if substantial integrated sections explain them. A role-gap review records the carrying sections and a reason when separate specialists are unnecessary.
+The mature corpus must account for character and causality, directed relationships, stage persona and offstage conduct, ordinary, school and working life, Japanese expression, page form (including verified strips), and depicted performance and idol work. The form, performance and persona responsibilities are mandatory because the supplied comic is the only evidence of performance and the title makes idol work its subject; they do not require isolated documents if substantial integrated sections explain them. A role-gap review records the carrying sections and a reason when separate specialists are unnecessary.
 
 The character argument retains self-report versus conduct, stage presentation versus private conduct, comic presentation versus persisting state, ordinary versus performance context, actual development versus new disclosure, and counterexamples.
 
@@ -124,7 +124,7 @@ Production order: source binding and authorized OPEN run → ordered volume read
 
 The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY; no subject or model exists.
 
-Capture per subject and state: volume/witness/strip horizon, situation and stakes, interlocutor or audience, stage or offstage context, speech, behavior, inner presentation, report, observer role and inference, knowledge state, locator, reading and claim route, Japanese status, counterevidence and limits. Comic rendering and stage presentation are observation channels, not direct mind access. Ordinary contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
+Capture per subject and state: volume/witness/scene or strip horizon, situation and stakes, interlocutor or audience, stage or offstage context, speech, behavior, inner presentation, report, observer role and inference, knowledge state, locator, reading and claim route, Japanese status, counterevidence and limits. Comic rendering and stage presentation are observation channels, not direct mind access. Ordinary contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
 
 Keep evidence map, operational model and validation artifacts separate; monographs remain literary interpretation. Bind exact evidence-base commit, source and temporal boundary, exclusions and version. Separate disposition, developmental state and temporary condition, with change-cause tags including REVEALED_NOT_NEW.
 
@@ -138,7 +138,7 @@ Generated dialogue, lyrics, scenes and predictions remain synthetic outputs, nev
 
 ## 8. Lifecycle and preserved history
 
-INITIAL. Review after the first accepted volume, at source-earned structural boundaries, on any new source or edition, at sequential completion, before specialists and synthesis, and before release.
+INITIAL. At the first-volume checkpoint, before admitting volume 02, record how the observed layout and pacing affect locators, ledger fields and specialist assignments. Recheck at source-earned structural boundaries, on any new source or edition, at sequential completion, before specialists and synthesis, and before release.
 
 Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry.
 
@@ -147,6 +147,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL one-lane short-form idol-manga architecture; adaptations, recordings and other idol works excluded; no narrative claims |
+| 1.1 | 2026-12-12 | Made strip and comedy analysis conditional on page evidence; clarified the first-volume format review. No source admission. |
 
 ## 9. Execution and retrieval
 
