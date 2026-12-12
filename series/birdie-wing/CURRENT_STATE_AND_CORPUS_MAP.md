@@ -29,11 +29,26 @@ project_initialization:
   method_status: canonical
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: open
+  next_permitted_operation: BW-E01
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: episode
+  authorized_start: BW-E01
+  terminal_boundary: BW-E25
+  committed_high_water_mark: NONE
+  next_candidate_operation: BW-E01
+  confirmation_between_units: false
+  run_state: active
 ```
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** Source admission is NONE. No sequential run is active and there is no committed episode high-water mark. The existing private E01 analysis is historical and outside this generation's admitted evidence. Anyone who has inspected it records that exposure before taking a prospective or independent role.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint at the `BW-E13` season break, and separate authorization required for remote publication. No episodes are committed yet (`committed_high_water_mark: NONE`). The existing private E01 analysis is historical and outside this generation's admitted evidence; the active principal analyst and freshly spawned episode specialists and reviewers have zero exposure to it or to unadmitted episodes.
+
+## Shared execution profile
+
+- **Principal analyst and analytical integrator:** Gemini 4 Neon with Extra High reasoning (observed via Antigravity session setting `Gemini 4 Neon (XHigh)`), running on the local owner Windows workstation.
+- **Independent multi-agent configuration (topology §4.1):** Per episode, two freshly spawned subagent contexts (`bw_independent_specialist` and `bw_critical_reviewer`) inheriting the parent model (`Model: inherit`; per-subagent reasoning control not separately exposed by runtime), operating read-only on the Git worktree with direct witness inspection and two-stage blind-first critical review.
+- **Media processing and inspection:** Local GPU hardware decoding and preview encoding verified on NVIDIA GeForce RTX 3080 Ti (`ffmpeg -hwaccel cuda` and `h264_nvenc`). Standing lane is `BUNDLE_MEDIATED`, with direct multimodal frame, Japanese audio, and targeted continuous clip inspection verified per episode.
 
 ## Start here
 
@@ -48,6 +63,6 @@ project_initialization:
 
 Source and locator administration uses `BOUNDED_STANDARD`. Episode reading, specialist examination and critical review use `SUBSTANTIVE_ANALYSIS`. Cross-season convergence and substantial monographs use `DEEP_SYNTHESIS`.
 
-## First candidate operation
+## Active candidate operation
 
-The first candidate is `BW-E01` (`S01E01`). Before opening the lock, verify the INITIAL foundation under the [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), recover owner authorization and record the start and terminal unit under the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). Verify the E01 witness, episode components, private package bindings, shared clock and required inspection capabilities. Assign independent source-aware roles and record exposure, including any historical review exposure, before the prospective capture. Once the preconditions hold, record the consistent OPEN state and bounded run before admitting the unit.
+The active run's next candidate is `BW-E01` (`S01E01`), opening the authorized `BW-E01`–`BW-E25` continuous sequential range. The INITIAL foundation, day-one ledgers, source register, and multi-agent configuration are verified. Before admitting `BW-E01`, bind its exact witness, prepared derivatives, main Japanese stereo stream, shared clock, and pre-exposure entering freeze, then run the full three-role episode transaction before advancing.
