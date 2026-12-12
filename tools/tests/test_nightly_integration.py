@@ -180,6 +180,29 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(row['outcome'], 'merge_requested')
         self.assertEqual(api.writes, [])
 
+    def test_final_reads_that_spend_the_verification_budget_send_no_merge(self):
+        api = FakeAPI()
+        clock = [1000.0]
+        clean = api.request
+
+        def request(method, path, payload=None):
+            if method == 'GET' and path == f'rulesets/{MAIN_RULESET_ID}':
+                # The final protection read is slow enough to cross the threshold.
+                clock[0] += 150
+            return clean(method, path, payload)
+
+        api.request = request
+        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
+                mock.patch('nightly_integration.time.sleep') as sleep:
+            worker = self.worker(api)
+            worker.deadline = clock[0] + 1900
+            row = {}
+            with self.assertRaisesRegex(Deferred, 'Too little time remains'):
+                worker.process('series/a', S, B, row)
+        sleep.assert_not_called()
+        self.assertEqual(row['outcome'], 'merge_requested')
+        self.assertEqual(api.writes, [])
+
     def test_merge_stays_blocked_when_readiness_never_clears(self):
         for mergeable, state in ((True, 'blocked'), (False, 'dirty'), (True, 'behind')):
             api = FakeAPI()

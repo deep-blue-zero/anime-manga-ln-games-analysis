@@ -613,8 +613,6 @@ class Integrator:
         self.save()
         self.guard_mutation(branch, final, base)
         pr = self.ready_pr(branch, pr["number"], final)
-        # Readiness polling can consume time, so recheck the post-merge budget.
-        self.require_verification_budget()
         latest = self.api.status(final)
         if not latest or latest["state"] != "success" or not self.api.audit_run(final, latest):
             raise Blocked("Final exact-head audit is no longer successful")
@@ -622,6 +620,9 @@ class Integrator:
         # so confirm it still holds after any wait.
         protection_method(self.api.request("GET", f"rulesets/{MAIN_RULESET_ID}"), self.api.request("GET", ""))
         self.same_heads(branch, final, base)
+        # Readiness polling and the final reads take time, so recheck the
+        # post-merge budget as the last step before the merge request.
+        self.require_verification_budget()
         try:
             result = self.api.request("PUT", f"pulls/{pr['number']}/merge", {"sha": final, "merge_method": "merge"})
         except (ApiError, OSError) as exc:
