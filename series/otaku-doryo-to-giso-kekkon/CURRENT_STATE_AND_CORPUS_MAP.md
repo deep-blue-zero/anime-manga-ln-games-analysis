@@ -45,7 +45,7 @@ Four Japanese EPUBs (main series V01–04) are metadata-verified, unadmitted and
 | [Architecture](ODGK_SYNTHESIS_ARCHITECTURE.md) | Sixteen duties, one lane, distinct gates, reconstruction §7 and ownership |
 | [Source inventory](ODGK_SOURCE_INVENTORY.md) | Four witness rows, exclusion and prose-original controls, gaps |
 | [People/relationships](ODGK_PERSON_RELATIONSHIP_LEDGER.md) | Typed state, knowledge, directed-edge, expression and qualification schemas; zero findings |
-| [Arrangement and disclosure](ODGK_ARRANGEMENT_AND_DISCLOSURE_LEDGER.md) | Marriage-layer, terms, knowledge-of-pretense, hobby-disclosure, staged-performance and household schemas; zero observations |
+| [Arrangement and disclosure](ODGK_ARRANGEMENT_AND_DISCLOSURE_LEDGER.md) | Marriage-layer, terms, per-person knowledge of pretense and hobby identities, hobby-disclosure, staged-performance and household schemas; zero observations |
 | [Page form and fandom](ODGK_PAGE_FORM_AND_FANDOM_LEDGER.md) | Page-form, lettering, in-world media reference and pattern schemas; zero observations |
 | [Claims/revisions](ODGK_CLAIM_REVISION_LEDGER.md) | History, question and prediction schemas; zero claims |
 | [Producer review](ODGK_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |

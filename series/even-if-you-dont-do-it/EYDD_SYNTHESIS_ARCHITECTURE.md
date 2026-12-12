@@ -4,7 +4,7 @@ series: even-if-you-dont-do-it
 artifact_id: EYDD_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: EYDD-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL two-lane adult-drama manga longitudinal architecture and derived-use contract"
 source_boundary: "Japanese volumes 01-14 and Another Story volume 15 metadata verified; no narrative admission or inspection"
@@ -115,7 +115,7 @@ Production order: source binding and authorized OPEN run → ordered main-lane v
 | Admission | Exact witness and ordered map, adequate image/Japanese route, owner scope and OPEN state |
 | Unit completion | Full causal and counterreading prose, page coverage, required updates and exit freeze |
 | Sequential completion | Actual authorized coverage per lane; fifteen supplied volumes are not by themselves a completeness claim |
-| Continuity placement | Explicit accepted account, from the Another Story volume's own pages and apparatus, of how it relates to the main lane before any merged claim |
+| Continuity placement | Accepted [component placement](EYDD_CLAIM_REVISION_LEDGER.md) grounded in the volume's pages and apparatus; cross-lane use limited to the supported links and horizons recorded there |
 | Disclosure reconciliation | Knowledge events, REVEALED_NOT_NEW tags and earlier claims checked against later disclosures without hindsight rewriting |
 | Longitudinal reconciliation | Person, knowledge, edges, union, intimacy, address, expression, viewpoint/page-form patterns and claims align to one horizon per lane |
 | Specialist readiness | Role-gap and evidence audit; ordinary-context and channel limits stated |
@@ -129,7 +129,7 @@ Production order: source binding and authorized OPEN run → ordered main-lane v
 
 The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY; no subject or model exists.
 
-Capture per subject and state: lane/volume/witness/scene horizon, situation and stakes, interlocutor or addressee, speech, message voice, behavior, inner presentation, report, observer role and inference, knowledge state, union state, locator, reading and claim route, Japanese status, counterevidence and limits. Monologue, message text and heightened rendering are observation channels, not direct mind access. Ordinary contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps. Another Story states are modeled separately until the continuity-placement gate passes.
+Capture per subject and state: lane/volume/witness/scene horizon, situation and stakes, interlocutor or addressee, speech, message voice, behavior, inner presentation, report, observer role and inference, knowledge state, union state, locator, reading and claim route, Japanese status, counterevidence and limits. Monologue, message text and heightened rendering are observation channels, not direct mind access. Ordinary contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps. Keep Another Story states separate except for specific cross-lane links supported at the continuity-placement gate. A common identity alone does not transfer a state.
 
 Keep evidence map, operational model and validation artifacts separate; monographs remain literary interpretation. Bind exact evidence-base commit, source and temporal boundary, exclusions and version. Separate disposition, developmental state and temporary condition, with change-cause tags including REVEALED_NOT_NEW.
 
@@ -152,6 +152,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL two-lane adult-drama manga architecture; adaptation excluded; no narrative claims |
+| 1.1 | 2026-12-12 | Require component-specific support for cross-lane use; no placement or source admission |
 
 ## 9. Execution and retrieval
 
