@@ -19,6 +19,7 @@ This is the Git-side navigation index derived from the historical Drive hierarch
 - [A Sister's All You Need](../series/a-sisters-all-you-need/) — `series/a-sisters-all-you-need/`
 - [Agents of the Four Seasons](../series/agents-of-the-four-seasons/) — `series/agents-of-the-four-seasons/` — Japanese light-novel cycle 春夏秋冬代行者; seasonal offices, protection and obligation, focalized disclosure and the distinct Dance and Archer books.
 - [AoButa](../series/aobuta/) — `series/aobuta/`
+- [Artemis Under the Same Roof / 屋根の下のアルテミス](../series/artemis-under-the-same-roof/) — `series/artemis-under-the-same-roof/` — Japanese manga project for 屋根の下のアルテミス, analyzing character development, directed relationships, Japanese expression and page form from the supplied collected volumes, treating the title's cohabitation and mythological-allusion cues as hypotheses to test rather than evidence.
 - [Ascendance of a Bookworm](../series/ascendance-of-a-bookworm/) — `series/ascendance-of-a-bookworm/` — post-cutover Git-native analytical root; Japanese light-novel sources remain in the governed Drive evidence plane.
 - [Astra Lost in Space / 彼方のアストラ](../series/astra-lost-in-space/) — `series/astra-lost-in-space/` — Japanese manga analysis from an omnibus witness with explicit internal-unit mapping, prospective knowledge boundaries, longitudinal interpretation and bounded character reconstruction.
 - [Attack on Titan](../series/attack-on-titan/) — `series/attack-on-titan/`
