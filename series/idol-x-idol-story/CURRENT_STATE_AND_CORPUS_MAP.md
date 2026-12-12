@@ -4,7 +4,7 @@ series: idol-x-idol-story
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: IXIS-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Single INITIAL one-lane manga route; no narrative or run authority"
 source_boundary: "Japanese volumes 01-12 metadata verified; no narrative admission or inspection"
@@ -38,11 +38,11 @@ Canonical root `series/idol-x-idol-story/`; identity IDOL x IDOL STORY! / ＩＤ
 
 This is a separate work with its own root. The corpus's other idol projects (for example Gakuen Idolmaster, IDOLY PRIDE and the Cinderella Girls roots) are neither sources nor templates for it; any comparison belongs in a study under `studies/`.
 
-Twelve Japanese EPUBs (volumes 01–12) are metadata-verified and all unadmitted and uninspected. A four-panel strip format, the cause of volume 02's higher image count, colour pages and the reading order are unverified expectations. Witness binding, image and strip mapping, layout and Japanese inspection capability remain pending. The latest supplied volume is not a claim of series completion.
+Twelve Japanese EPUBs (volumes 01–12) are metadata-verified and all unadmitted and uninspected. A four-panel strip format, the cause of volume 02's higher image count, colour pages and the reading order are unverified expectations. Witness binding, image and chapter mapping, layout and Japanese inspection capability remain pending. The latest supplied volume is not a claim of series completion.
 
 | Home | Responsibility |
 |---|---|
-| [Method](IXIS_ANALYTICAL_METHOD.md) | Prospective short-form manga reading, comedy and causality, stage persona, depicted performance and idol work, Japanese register |
+| [Method](IXIS_ANALYTICAL_METHOD.md) | Prospective manga reading, causality, page form and any verified strip sequences, stage persona, depicted performance and idol work, Japanese register |
 | [Architecture](IXIS_SYNTHESIS_ARCHITECTURE.md) | Sixteen duties, one lane, distinct gates, reconstruction §7 and ownership |
 | [Source inventory](IXIS_SOURCE_INVENTORY.md) | Twelve witness rows, exclusion controls, gaps |
 | [People/relationships](IXIS_PERSON_RELATIONSHIP_LEDGER.md) | Typed state, knowledge, directed-edge, persona, expression and qualification schemas; zero findings |
