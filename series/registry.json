@@ -1674,6 +1674,22 @@
       "catalog_note": "Japanese full-colour tankobon analysis of character development, directed relationships, source-language expression and edition-specific visual form, with bounded reconstruction."
     },
     {
+      "series_id": "the-rose-of-versailles",
+      "stable_slug": "the-rose-of-versailles",
+      "canonical_title": "The Rose of Versailles / ベルサイユのばら",
+      "media": [
+        "MANGA"
+      ],
+      "repository_path": "series/the-rose-of-versailles/",
+      "canonical_entrypoint": "series/the-rose-of-versailles/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_REVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_ROSE_OF_VERSAILLES_BOOTSTRAP_20261211",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese manga project for ベルサイユのばら, a historical shōjo work whose anime, film and stage adaptations are not supplied, analyzing character decisions and development, directed relationships, knowledge and disclosure, rank, title and court office, gender role and presentation, the history, people and events the pages depict and how the work frames court, monarchy, revolution and class, Japanese court, military and period register with French names in katakana, and shōjo page form, treating named history as page evidence never checked against the historical record, keeping adaptations, general historical knowledge and reception out of source evidence, and staying neutral about the work's politics."
+    },
+    {
       "series_id": "the-window-of-orpheus",
       "stable_slug": "the-window-of-orpheus",
       "canonical_title": "The Window of Orpheus / オルフェウスの窓",
