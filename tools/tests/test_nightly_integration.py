@@ -129,6 +129,92 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(row['outcome'], 'merged_verified')
         self.assertEqual(worker.api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
+    def test_merge_waits_for_github_to_recompute_mergeability(self):
+        api = FakeAPI()
+        states = iter([(None, 'unknown'), (True, 'blocked')])
+        clean = api.request
+
+        def request(method, path, payload=None):
+            if method == 'GET' and path == 'pulls/8':
+                mergeable, state = next(states, (True, 'clean'))
+                api.pr = dict(pull(), mergeable=mergeable, mergeable_state=state)
+            return clean(method, path, payload)
+
+        api.request = request
+        worker = self.worker(api)
+        row = {}
+        with mock.patch('nightly_integration.time.sleep') as sleep:
+            self.assertEqual(worker.process('series/a', S, B, row), M)
+        self.assertEqual(row['outcome'], 'merged_verified')
+        self.assertGreaterEqual(sleep.call_count, 2)
+        self.assertEqual(api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
+
+    def test_readiness_wait_that_spends_the_verification_budget_sends_no_merge(self):
+        api = FakeAPI()
+        reads = {'count': 0}
+        clean = api.request
+
+        def request(method, path, payload=None):
+            if method == 'GET' and path == 'pulls/8':
+                reads['count'] += 1
+                state = 'clean' if reads['count'] >= 8 else 'blocked'
+                api.pr = dict(pull(), mergeable_state=state)
+            return clean(method, path, payload)
+
+        api.request = request
+        clock = [1000.0]
+
+        def sleep(seconds):
+            clock[0] += seconds
+
+        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
+                mock.patch('nightly_integration.time.sleep', side_effect=sleep):
+            worker = self.worker(api)
+            # The early check passes with 1,900 seconds left; seven 15-second
+            # readiness waits leave 1,795 when the PR turns clean.
+            worker.deadline = clock[0] + 1900
+            row = {}
+            with self.assertRaisesRegex(Deferred, 'Too little time remains'):
+                worker.process('series/a', S, B, row)
+        self.assertEqual(reads['count'], 8)
+        self.assertEqual(row['outcome'], 'merge_requested')
+        self.assertEqual(api.writes, [])
+
+    def test_final_reads_that_spend_the_verification_budget_send_no_merge(self):
+        api = FakeAPI()
+        clock = [1000.0]
+        clean = api.request
+
+        def request(method, path, payload=None):
+            if method == 'GET' and path == f'rulesets/{MAIN_RULESET_ID}':
+                # The final protection read is slow enough to cross the threshold.
+                clock[0] += 150
+            return clean(method, path, payload)
+
+        api.request = request
+        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
+                mock.patch('nightly_integration.time.sleep') as sleep:
+            worker = self.worker(api)
+            worker.deadline = clock[0] + 1900
+            row = {}
+            with self.assertRaisesRegex(Deferred, 'Too little time remains'):
+                worker.process('series/a', S, B, row)
+        sleep.assert_not_called()
+        self.assertEqual(row['outcome'], 'merge_requested')
+        self.assertEqual(api.writes, [])
+
+    def test_merge_stays_blocked_when_readiness_never_clears(self):
+        for mergeable, state in ((True, 'blocked'), (False, 'dirty'), (True, 'behind')):
+            api = FakeAPI()
+            api.pr = dict(pull(), mergeable=mergeable, mergeable_state=state)
+            worker = self.worker(api)
+            with mock.patch('nightly_integration.time.sleep'):
+                with self.assertRaisesRegex(Blocked, 'readiness'):
+                    worker.process('series/a', S, B, {})
+            self.assertEqual(api.writes, [])
+            polls = sum(1 for method, path, _ in api.requests if method == 'GET' and path == 'pulls/8')
+            self.assertEqual(polls, 12 if state == 'blocked' else 1)
+
     def test_preview_never_pushes_creates_pr_or_merges(self):
         worker = self.worker(preview=True)
         row = {}
