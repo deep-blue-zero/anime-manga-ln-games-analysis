@@ -1,0 +1,92 @@
+---
+title: "The Rose of Versailles — source inventory"
+series: the-rose-of-versailles
+artifact_id: ROV_SOURCE_INVENTORY
+artifact_type: source_inventory
+generation: ROV-G1
+version: "1.0"
+status: canonical
+authority_scope: "Bibliographic/witness controls and source gaps only"
+source_boundary: "Japanese volumes 01-09 metadata verified; no narrative admission or inspection"
+canonical_home: series/the-rose-of-versailles/ROV_SOURCE_INVENTORY.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
+# Source inventory
+
+The 2026-12-11 bootstrap read the 2026-11-22 Calibre import record (group 2 of that import), the Calibre import manifest and the Drive propagation manifest in the series' primary-source folder, and the live listings of that folder and its main-series subfolder. No EPUB was opened. The manifests report that each EPUB matched its Calibre source by SHA-256 and that the Drive listing held exactly one entry at each expected filename and byte size under the recorded parent; those are import claims, not a narrative inspection rerun here. The live listing shows the same nine filenames under the main-series subfolder with byte sizes equal to the recorded ones. The folder holds no separate audit manifest or audit report.
+
+One lane is present: nine Japanese EPUBs, creator metadata 池田理代子, publisher metadata フェアベル, language metadata `ja`, import medium `manga`. Each package carries a UUID identifier, no ISBN and no publication date. The manifest reports passed ZIP CRC and manifest-resource checks and no packaging warnings for each package, and these embedded titles and spine image counts:
+
+| Volume | Embedded title | Spine images | Package size group |
+|---|---|---|---|
+| V01 | ベルサイユのばら 1巻 | 198 | Smaller (about 32 MB) |
+| V02 | ベルサイユのばら 2巻 | 194 | Smaller (about 32 MB) |
+| V03 | ベルサイユのばら（３） | 211 | Larger (about 103 MB) |
+| V04 | ベルサイユのばら（４） | 199 | Larger (about 98 MB) |
+| V05 | ベルサイユのばら（５） | 205 | Larger (about 106 MB) |
+| V06 | ベルサイユのばら（６） | 165 | Larger (about 86 MB) |
+| V07 | ベルサイユのばら（７） | 193 | Larger (about 107 MB) |
+| V08 | ベルサイユのばら（８） | 199 | Larger (about 106 MB) |
+| V09 | ベルサイユのばら 9巻 | 210 | Smaller (about 37 MB) |
+
+The nine packages fall into two groups that agree on both measures: volumes 01, 02 and 09 use the title form `N巻` and are between about a third and under half the byte size of volumes 03–08, which use full-width parenthesized numerals, although the image counts are similar. That pattern suggests two packagings, possibly two digital releases or two image resolutions. Whether all nine belong to one edition with continuous volume breaks, the same apparatus and adequate resolution for lettering and ruby has **not** been verified. Volume 06 holds 28 to 46 fewer images than the others; the reason was not checked.
+
+The image counts suggest fixed-layout comic volumes, but page completeness, apparatus, colour pages, chapter structure and reading order are unverified. General bibliographic knowledge describes the work as a 1970s shōjo manga by this creator, collected in several print editions whose volume counts differ, with side stories and later episode chapters that some editions collect with or after the main story; the supplied files are a later digital release, and which print edition (if any) they reproduce, and whether any side story or later episode chapter is inside volume 09 or elsewhere in the set, is unverified. The English title The Rose of Versailles is the Drive and import label; it does not indicate a supplied English edition.
+
+## Witness rows
+
+| Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
+|---|---|---|---|---|---|
+| ROV-JP-V01-W01 | Main | V01 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V02-W01 | Main | V02 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V03-W01 | Main | V03 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V04-W01 | Main | V04 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V05-W01 | Main | V05 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V06-W01 | Main | V06 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V07-W01 | Main | V07 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V08-W01 | Main | V08 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+| ROV-JP-V09-W01 | Main | V09 | Japanese collected-volume EPUB | LISTED | NONE / NONE |
+
+Volume 09 is the latest supplied volume. Whether nine volumes are the complete main story in this edition, and whether side stories or later episode chapters are among them, was not checked.
+
+## Excluded and related material
+
+The television anime, live-action and animated films, stage productions (the work is widely known through musical stage adaptations), their scripts, soundtracks, voice and stage performances, translations, magazine serialization, other print or digital editions, separately published side-story and episode collections, guidebooks, interviews, reviews and outside synopses are not supplied and are excluded. The adaptations are widely understood to add, cut, reorder and restage material, so remembered adaptation events, lines, people, costumes or staging are the main contamination risk and cannot fill or "correct" manga evidence. General history of eighteenth-century France, its court, its revolution and its real people, popular anecdotes attached to those people, and the work's reception and critical readings are outside knowledge that may frame a question but never supply an event, motive, outcome, context or correction.
+
+`series/dear-brother/` is a related project whose source carries the same creator and publisher metadata. It is a separate project: no evidence, finding or model crosses between the two roots. The creator's other works are excluded here.
+
+If the owner supplies a separate side-story or episode collection, it needs its own lane (for example `ROV-EP-` aliases), witness rows and the cross-lane gate the architecture defines. Each other excluded source would need a new witness row and an explicit comparison scope.
+
+Private source IDs, hashes, paths and receipts stay in the governed evidence plane. An authorized operator binds each alias to an actual immutable witness before use.
+
+## Control/gap rows
+
+| ID | Present state | Acceptance duty / consequence |
+|---|---|---|
+| ROV-SRC-01 | Nine packages listed, content unreviewed | No narrative or completeness claim |
+| ROV-SRC-02 | Immutable witness binding, image order and chapter maps pending | Bind each alias, actual spine order and chapter crosswalk |
+| ROV-SRC-03 | Two packaging groups (V01, V02, V09 against V03–V08) by title form and byte size | Verify edition identity, volume-break continuity, apparatus and resolution across the groups before admitting V03 and again before V09; record a discontinuity as a witness finding, not a narrative one |
+| ROV-SRC-04 | Edition lineage, side-story and episode-chapter content unverified | Record the supplied edition's relation to print editions and classify any side story or later episode chapter only from inspected apparatus or a separately admitted bibliographic source |
+| ROV-SRC-05 | French court and revolutionary setting, real people on the page, historical narration captions and the gender-role theme are unverified expectations | First-volume architecture review confirms, revises or simplifies the affiliation, presentation, chronology, historical-narration and action homes |
+| ROV-SRC-06 | What ばら names in the work is unverified | Establish its referent, if any, from inspected pages; never from the adaptations or outside association |
+| ROV-SRC-07 | Apparatus unclassified; volume 06's smaller image count unexplained | Separate covers, colour inserts, tables of contents, maps, genealogies, character introductions, author's notes, afterwords, publisher material and previews, with spoiler horizons |
+| ROV-SRC-08 | Colour pages, spreads and reading order unverified | Verify layout, facing pages and colour before any spread, page-turn or colour claim |
+| ROV-SRC-09 | Anime, films, stage, translations, serialization, other editions, outside summaries, reception and general history excluded | New lane or witness and comparison scope required; contamination and boundary checks at every checkpoint |
+| ROV-SRC-10 | Historical accuracy | OUT_OF_SCOPE; named history is page evidence of the depiction only |
+| ROV-SRC-11 | Image and Japanese inspection capability unprobed; smaller packages may have lower resolution | Verify adequate STILL_IMAGE page, lettering, handwritten-text, ruby and katakana inspection for each packaging group |
+| ROV-SRC-12 | No owner run; lock CLOSED | NONE_AWAITING_RUN_AUTHORIZATION |
+
+## Update and history
+
+Required witness fields: alias, lane, unit, language/edition/publisher, packaging group, immutable private binding, integrity/transport, ordered image map with chapter labels, layout/colour verification, apparatus classification, side-story or episode classification, authorization and actual inspection. Progress LISTED → IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED → ADMITTED → INSPECTED_FOR_DECLARED_SCOPE requires separate evidence and authorization. PENDING/BLOCKED records the exact unresolved cause.
+
+Append `event_id | date | witness/control | old/new_state | evidence_basis | role` before updating current cells. New bytes or editions get new aliases and preserved crosswalks.
+
+| Event | Date | Transition | Basis |
+|---|---|---|---|
+| ROV-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-11-22 import record (group 2), Calibre import manifest, propagation manifest and live folder listings |
+
+No source lock, page map or reading exists.
