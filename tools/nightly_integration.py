@@ -608,12 +608,13 @@ class Integrator:
             })
         row.update(pr=pr["number"], final_source_sha=final)
         self.check_time()
-        if self.deadline - time.monotonic() < 1800:
-            raise Deferred("Too little time remains to verify main after a merge; remaining candidates wait for the next run")
+        self.require_verification_budget()
         row["outcome"] = "merge_requested"
         self.save()
         self.guard_mutation(branch, final, base)
         pr = self.ready_pr(branch, pr["number"], final)
+        # Readiness polling can consume time, so recheck the post-merge budget.
+        self.require_verification_budget()
         latest = self.api.status(final)
         if not latest or latest["state"] != "success" or not self.api.audit_run(final, latest):
             raise Blocked("Final exact-head audit is no longer successful")
@@ -650,6 +651,10 @@ class Integrator:
         row["outcome"] = "merged_verified"
         self.save()
         return merged
+
+    def require_verification_budget(self) -> None:
+        if self.deadline - time.monotonic() < 1800:
+            raise Deferred("Too little time remains to verify main after a merge; remaining candidates wait for the next run")
 
     def ready_pr(self, branch: str, number: int, final: str) -> dict:
         # GitHub recomputes mergeability asynchronously, so a PR read right after

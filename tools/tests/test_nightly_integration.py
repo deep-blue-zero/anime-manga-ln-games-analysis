@@ -149,6 +149,37 @@ class ControllerTests(unittest.TestCase):
         self.assertGreaterEqual(sleep.call_count, 2)
         self.assertEqual(api.writes, [('PUT', 'pulls/8/merge', {'sha': S, 'merge_method': 'merge'})])
 
+    def test_readiness_wait_that_spends_the_verification_budget_sends_no_merge(self):
+        api = FakeAPI()
+        reads = {'count': 0}
+        clean = api.request
+
+        def request(method, path, payload=None):
+            if method == 'GET' and path == 'pulls/8':
+                reads['count'] += 1
+                state = 'clean' if reads['count'] >= 8 else 'blocked'
+                api.pr = dict(pull(), mergeable_state=state)
+            return clean(method, path, payload)
+
+        api.request = request
+        clock = [1000.0]
+
+        def sleep(seconds):
+            clock[0] += seconds
+
+        with mock.patch('nightly_integration.time.monotonic', side_effect=lambda: clock[0]), \
+                mock.patch('nightly_integration.time.sleep', side_effect=sleep):
+            worker = self.worker(api)
+            # The early check passes with 1,900 seconds left; seven 15-second
+            # readiness waits leave 1,795 when the PR turns clean.
+            worker.deadline = clock[0] + 1900
+            row = {}
+            with self.assertRaisesRegex(Deferred, 'Too little time remains'):
+                worker.process('series/a', S, B, row)
+        self.assertEqual(reads['count'], 8)
+        self.assertEqual(row['outcome'], 'merge_requested')
+        self.assertEqual(api.writes, [])
+
     def test_merge_stays_blocked_when_readiness_never_clears(self):
         for mergeable, state in ((True, 'blocked'), (False, 'dirty'), (True, 'behind')):
             api = FakeAPI()
