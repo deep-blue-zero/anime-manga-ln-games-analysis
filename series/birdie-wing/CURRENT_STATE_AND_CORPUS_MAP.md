@@ -7,7 +7,7 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Canonical project routing, initiation state and admitted-source boundary"
-source_boundary: "BW-E01 (S01E01) admitted"
+source_boundary: "BW-E01–BW-E02 (S01E01–S01E02) admitted"
 created: 2026-12-11
 last_updated: 2026-12-11
 supersedes: []
@@ -30,25 +30,25 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: open
-  next_permitted_operation: BW-E02
+  next_permitted_operation: BW-E03
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: BW-E01
   terminal_boundary: BW-E25
-  committed_high_water_mark: BW-E01
-  next_candidate_operation: BW-E02
+  committed_high_water_mark: BW-E02
+  next_candidate_operation: BW-E03
   confirmation_between_units: false
   run_state: active
 ```
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint at the `BW-E13` season break, and separate authorization required for remote publication. `BW-E01` (`S01E01`) is admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E01`); next permitted and candidate operation is `BW-E02` (`S01E02`). The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint at the `BW-E13` season break, and separate authorization required for remote publication. `BW-E01`–`BW-E02` (`S01E01`–`S01E02`) are admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E02`); next permitted and candidate operation is `BW-E03` (`S01E03`). The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
 
 ## Shared execution profile
 
 - **Principal analyst and analytical integrator:** Gemini 4 Neon with Extra High reasoning (observed via Antigravity session setting `Gemini 4 Neon (XHigh)`), running on the local owner Windows workstation.
 - **Independent multi-agent configuration (topology §4.1):** Per episode, two freshly spawned subagent contexts (`bw_independent_specialist` and `bw_critical_reviewer`) inheriting the parent model (`Model: inherit`; per-subagent reasoning control not separately exposed by runtime), operating read-only on the Git worktree with direct witness inspection and two-stage blind-first critical review.
-- **Media processing and inspection:** Local GPU hardware decoding and preview encoding verified on NVIDIA GeForce RTX 3080 Ti (`ffmpeg -hwaccel cuda` and `h264_nvenc`). Standing lane is `BUNDLE_MEDIATED`, with direct multimodal frame, Japanese audio, and targeted continuous clip inspection verified per episode.
+- **Media processing and inspection:** Preview encoding runs on NVIDIA GeForce RTX 3080 Ti GPU (`h264_nvenc`). Hardware decode (`-hwaccel cuda`) is attempted first on every video decode; Season 1 IrizaRaws H.264 `High 10` (`yuv420p10le`, 10-bit) witnesses exceed NVDEC H.264 8-bit capability and explicitly fall back to CPU decode (logged per episode), while HEVC 10-bit / H.264 8-bit witnesses decode on NVDEC. Standing lane is `BUNDLE_MEDIATED`, with direct multimodal frame, Japanese audio, and targeted continuous clip/high-fps burst inspection verified per episode.
 
 ## Start here
 
@@ -68,7 +68,8 @@ Source and locator administration uses `BOUNDED_STANDARD`. Episode reading, spec
 | Episode | Season alias | Entering freeze | Deep reading | Checkpoint |
 | --- | --- | --- | --- | --- |
 | `BW-E01` | `S01E01` | [Entering freeze](episodes/e01/BW_E01_ENTERING_FREEZE.md) | [Deep reading](episodes/e01/BW_E01_DEEP_READING.md) | [Checkpoint](episodes/e01/BW_E01_CHECKPOINT.md) |
+| `BW-E02` | `S01E02` | [Entering freeze](episodes/e02/BW_E02_ENTERING_FREEZE.md) | [Deep reading](episodes/e02/BW_E02_DEEP_READING.md) | [Checkpoint](episodes/e02/BW_E02_CHECKPOINT.md) |
 
 ## Active candidate operation
 
-The active run's next candidate is `BW-E02` (`S01E02`), continuing directly from the accepted `BW-E01` high-water mark under `continuous_sequential` execution (`BW-E01`–`BW-E25`). Before exposing any participant to `BW-E02` narrative material, bind `BW-E02-W01` technical metadata and freeze `episodes/e02/BW_E02_ENTERING_FREEZE.md`, then execute the full three-role episode transaction before advancing.
+The active run's next candidate is `BW-E03` (`S01E03`), continuing directly from the accepted `BW-E02` high-water mark under `continuous_sequential` execution (`BW-E01`–`BW-E25`). Before exposing any participant to `BW-E03` narrative material, bind `BW-E03-W01` technical metadata and freeze `episodes/e03/BW_E03_ENTERING_FREEZE.md`, then execute the full three-role episode transaction before advancing.
