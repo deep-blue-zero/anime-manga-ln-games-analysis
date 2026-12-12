@@ -1,0 +1,16 @@
+{
+  "series_id": "the-eternal-zero",
+  "stable_slug": "the-eternal-zero",
+  "canonical_title": "The Eternal Zero / 永遠の0",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/the-eternal-zero/",
+  "canonical_entrypoint": "series/the-eternal-zero/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_THE_ETERNAL_ZERO_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for 永遠の0, a work that also exists as a prose novel and a film (neither supplied), analyzing character decisions and development, directed relationships, knowledge, survival and loss, time layers and accounts of the past as the pages present them, the war, units, people and events the pages depict and how the work frames them, Japanese military and period register, and page form, treating named history as page evidence never checked against the historical record, keeping the novel, the film, general historical knowledge and reception debates out of source evidence, and staying neutral about the work's politics."
+}
