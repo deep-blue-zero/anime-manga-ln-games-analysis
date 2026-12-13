@@ -13,7 +13,7 @@ governing_continuity: "GKM_CONTINUITY_AND_STORY_STATE_MAP.md"
 created: "2026-08-14"
 revised: "2026-11-25"
 revision_note: "Source-to-analysis audit 2026-11-15 corrections: REVISE, STRENGTHEN, DOWNGRADE and OPEN transitions with A1 locators, dated integration of numbered-event, support-story and host-track evidence into the body, and a Phase-4/5 integration pointer section. v2.2 records the 2026-11-25 written Event 023 revision."
-status: draft_noncurrent
+status: canonical
 audiovisual_status: "Existing music/MV baseline and specifically received dialogue/performance scopes are integrated at their recorded evidence levels; remaining own-person requests and individual Gate E remain open."
 historical_phase3_audiovisual_status: "textual and scripted-dramaturgy analysis complete; music/MV and selected dialogue-performance evidence requested but not yet inspected"
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
@@ -24,16 +24,16 @@ source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI.md"
 ---
 
 # GKM CORE 02 — TSUKIMURA TEMARI / 月村手毬
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_02_TSUKIMURA_TEMARI.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_02_TSUKIMURA_TEMARI.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **REVISE — v2.2, 2026-11-25. Temari’s birthday gift for Misuzu.** The earlier birthday-gift account treated the studio booking as completed. Temari says she needs to secure a studio, proposes recording her singing, and later says she made the single copy for Misuzu. Hiro gives the one-copy formulation and supports the choice. The previous wording is preserved in v2.1.
 
@@ -49,7 +49,7 @@ Dear 032 L286–398 attributes jealousy and the wish to move Misuzu by singing t
 
 ## Definitive portrait at the admitted boundary
 
-[The Temari monograph](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) joins this living source reading to her relationships, ordinary conduct, voice, musical repertoire and alternate story outcomes. The complete text of [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) contributes the comparison with the speaker’s former self. [Sources and performance editions](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE.md)
+[The Temari monograph](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) joins this living source reading to her relationships, ordinary conduct, voice, musical repertoire and alternate story outcomes. The complete text of [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) contributes the comparison with the speaker’s former self. [Sources and performance editions](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md)
 
 ## 0. Executive thesis
 
@@ -1008,7 +1008,7 @@ The relationship includes authority over:
 
 Several decisions are taken without Temari’s advance consent; the clearest is the 961/Gokugetsu transfer stake. Success does not retroactively erase that issue.
 
-**Audit correction (2026-11-15, GKM-SAA-044) — STRENGTHEN (located pattern).** v2.0 read: "At least one later strategy involving 961/Gokugetsu stakes is arranged without Temari’s advance consent." The sources give a pattern. (1) The Producer uses footage Temari explicitly asked him to cut; his aside is "（……絶対使おう）" (`adv_cidol-ttmr-3-002_02` L91–L98), and she protests afterwards that she told him to cut it (`adv_cidol-ttmr-3-002_03` L22–L38, where she also judges that her cool image survived). (2) He reports after the fact that he promised to transfer Temari and Misuzu to 961 Pro after graduation if their side lost to Rinha’s side. Temari objects to the promise and says `事後報告やめてください！！`. He says he already promised. Temari accepts the training and says she will win (`adv_dear_ttmr_025` L376–397, L428–454). (3) Temari says she was not told about the successive bouts. The Producer invokes the plural of his earlier wording. That plural identifies multiple opponents and leaves the format unstated (`adv_dear_ttmr_026` L23–40 and §6.2). (4) He vetoes the SyngUp! dissolution live but gives reasons and gains her assent; she agrees to defer it until everything is over (`adv_dear_ttmr_023` L468–L514). (5) In two P1 endings meals with disliked vegetables serve as a substitute penalty (`adv_pstory_001_ttmr_ending-normal-04` L39–L48; `adv_pstory_001_ttmr_ending-normal-05` L19–L53, choice 1). The earlier audit read these responses as `protest → ratification`. The current comparison limits that reading. After the bouts Misuzu criticizes the risk and Temari interprets it as his trust in her and says the experience was worthwhile (`adv_dear_ttmr_027` L182–221). The scene leaves Temari’s acceptance of the transfer terms, Misuzu’s assent and the enforceability of the reported promise open. Dear 023 shows explicit agreement after reasons in a separate decision. In a Produce choice she also accepts a trainer’s authority (`adv_pevent_001_ttmr_activity_010` L48–61, choice 2). See the [current institutional disposition](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER.md#hatsuboshi-and-its-counterinstitution).
+**Audit correction (2026-11-15, GKM-SAA-044) — STRENGTHEN (located pattern).** v2.0 read: "At least one later strategy involving 961/Gokugetsu stakes is arranged without Temari’s advance consent." The sources give a pattern. (1) The Producer uses footage Temari explicitly asked him to cut; his aside is "（……絶対使おう）" (`adv_cidol-ttmr-3-002_02` L91–L98), and she protests afterwards that she told him to cut it (`adv_cidol-ttmr-3-002_03` L22–L38, where she also judges that her cool image survived). (2) He reports after the fact that he promised to transfer Temari and Misuzu to 961 Pro after graduation if their side lost to Rinha’s side. Temari objects to the promise and says `事後報告やめてください！！`. He says he already promised. Temari accepts the training and says she will win (`adv_dear_ttmr_025` L376–397, L428–454). (3) Temari says she was not told about the successive bouts. The Producer invokes the plural of his earlier wording. That plural identifies multiple opponents and leaves the format unstated (`adv_dear_ttmr_026` L23–40 and §6.2). (4) He vetoes the SyngUp! dissolution live but gives reasons and gains her assent; she agrees to defer it until everything is over (`adv_dear_ttmr_023` L468–L514). (5) In two P1 endings meals with disliked vegetables serve as a substitute penalty (`adv_pstory_001_ttmr_ending-normal-04` L39–L48; `adv_pstory_001_ttmr_ending-normal-05` L19–L53, choice 1). The earlier audit read these responses as `protest → ratification`. The current comparison limits that reading. After the bouts Misuzu criticizes the risk and Temari interprets it as his trust in her and says the experience was worthwhile (`adv_dear_ttmr_027` L182–221). The scene leaves Temari’s acceptance of the transfer terms, Misuzu’s assent and the enforceability of the reported promise open. Dear 023 shows explicit agreement after reasons in a separate decision. In a Produce choice she also accepts a trainer’s authority (`adv_pevent_001_ttmr_activity_010` L48–61, choice 2). See the [current institutional disposition](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER_ORDINARY_LIFE_DRAFT.md#hatsuboshi-and-its-counterinstitution).
 
 ## 10.3 Reciprocal interpretation is real
 
@@ -1918,7 +1918,7 @@ That achievement is real. Whether it can become a life rather than an endlessly 
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
+The claims below use revision 86 A1. The earlier sections document the Source Lock 1.0 reading. The companion [evidence matrix](GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) records the claim dispositions. The [source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261112.tsv) resolves original filenames to archive paths and hashes. L indicates a physical A1 line. M indicates the ordinal of an A1 message command.
 
 ### Receiving praise becomes a professional task
 

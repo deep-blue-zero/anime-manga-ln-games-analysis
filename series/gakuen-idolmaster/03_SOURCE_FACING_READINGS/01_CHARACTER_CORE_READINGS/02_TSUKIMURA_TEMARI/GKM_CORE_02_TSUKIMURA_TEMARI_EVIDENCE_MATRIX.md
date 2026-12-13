@@ -10,7 +10,7 @@ source_lock: "GAKUMAS V2 Source Lock 1.0"
 created: "2026-08-14"
 revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 claim revisions: REVISE, STRENGTHEN, DOWNGRADE and ADD transitions for existing TMR claims, with four new revision-86 support rows (TMR-R86-C03 to TMR-R86-C06)."
-status: "active provisional matrix; must be revised after events, support cards, Misuzu/Rinha passes, and AV inspection"
+status: superseded
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
 source_lock_13_revision: 93
@@ -19,6 +19,10 @@ source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
+phase10_status: "active provisional matrix; must be revised after events, support cards, Misuzu/Rinha passes, and AV inspection"
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # TSUKIMURA TEMARI — EVIDENCE AND FALSIFICATION MATRIX

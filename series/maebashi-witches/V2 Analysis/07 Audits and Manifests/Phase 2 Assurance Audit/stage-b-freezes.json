@@ -1,0 +1,18 @@
+{
+  "NEUTRAL_OBSERVATION_LOG_E01_E06.md": {
+    "frozen_sha256": "c7e6e60f5667cd370756a86abb1e932972b05d6474b18562fc824b01a52e498a",
+    "recomputed_sha256": "c7e6e60f5667cd370756a86abb1e932972b05d6474b18562fc824b01a52e498a",
+    "trace_sha256": "23a2c316da9833151b5aaf7efb1e66491328eb344d946e2e51fd06946a7b7a48",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ]
+  },
+  "NEUTRAL_OBSERVATION_LOG_E07_E12.md": {
+    "frozen_sha256": "7f084256e67e455129d159b7a2f1ba92c0cbf5d2697aee9dcfe444c00ff13669",
+    "recomputed_sha256": "7f084256e67e455129d159b7a2f1ba92c0cbf5d2697aee9dcfe444c00ff13669",
+    "trace_sha256": "69eb8c384e82b02d74439df8b8365badbaac85ec846421c82b4a96a0b62770da",
+    "models": [
+      "gemini-4-neon-xhigh"
+    ]
+  }
+}

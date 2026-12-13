@@ -3,7 +3,7 @@ series: GKM
 artifact_type: deep_reading
 scope: SUPPORT_SERIES_03_PART_001_025
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — analysis bundle support_series_3_part_001-025.dialogue.txt; 78 unique support-card scripts / 1,534 messages, covering story_0000 through story_0025 inclusive (26 three-part support stories despite bundle filename 001-025)
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
@@ -15,16 +15,16 @@ created: '2026-08-24'
 version: '1.2'
 revised: '2026-12-03 — Manifest 41 scoped support reception'
 revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031); STRENGTHEN of §13 with an inference-labelled reading of Misuzu's two unnamed estranged friends, dissent recorded (GKM-SAA-158); REVISE of the §25 enrolment-reason locator (HSCA-128) and of the §26 prediction and part-order wording (HSCA-115). 2026-12-03 Manifest 41: Q708 adds separate China and Rinami answers and distinguishes their two audiences in 3-0006 part 03."
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_001_025_DEEP_READING.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_001_025_DEEP_READING.md"
 ---
 
 # GKM SUPPORT SERIES 03 PART 001–025 DEEP READING
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_SUPPORT_SERIES_03_PART_001_025_DEEP_READING.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_SUPPORT_SERIES_03_PART_001_025_DEEP_READING.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 ## Support 3-0007 part 03 · A junior answers her adviser
 

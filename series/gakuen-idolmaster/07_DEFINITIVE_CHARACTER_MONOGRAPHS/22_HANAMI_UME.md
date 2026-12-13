@@ -5,11 +5,11 @@ subject: Hanami Ume / 花海佑芽
 artifact_type: character_monograph
 scope: Hanami Ume through Dear 037 and the admitted Produce, Unit Story, event, support, communication and performance states
 generation: V2
-status: canonical
+status: superseded
 source_boundary: "Source Lock 1.3 revision 93 at 38aa158b2709c0602d375b2dc3fc56f1ba8b887e for identified written additions; inherited narrative coordinates and accepted audiovisual claims remain at Source Lock 1.2 revision 88 f8ff5ef7b243f2f7e3b2723def31072874539ca9 and their named recording editions. New catalog performances are excluded from sonic-completion claims."
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/22_HANAMI_UME_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: "2026-12-07"
 source13_receiving_stage: "Bounded written revision after independent textual receiving and principal review; accepted revision 88 performance scope retained; no expanded catalog sonic acceptance"
 source13_audiovisual_scope: "Complete supplementary 春と光, クロスファイア、Agitato · printed TEXT received 2026-12-07. Performed findings retain their named editions."

@@ -3,7 +3,7 @@ series: GKM
 artifact_type: deep_reading
 scope: SUPPORT_SERIES_03_PART_051_075
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — analysis bundle support_series_3_part_051-075.dialogue.txt; 75 unique support-card scripts / 1,494 messages, covering story_0051 through story_0075 inclusive (25 three-part support stories)
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
@@ -15,16 +15,16 @@ created: '2026-08-24'
 version: '1.2'
 revised: '2026-12-03 — Manifest 41 scoped support reception'
 revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE (qualified) of the §26 'age-near family' reading (GKM-SAA-161); REVISE by narrowing of the §31 Lilja register model (GKM-SAA-107); locator and provenance REVISE in §22 (HSCA-123) and §15 (HSCA-168, to inference). 2026-12-03 Manifest 41: Q765 adds separate Sena and Hiro answers, distinguishes the reported live from the guarded appraisal, and keeps council support prospective."
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING.md"
 ---
 
 # GKM SUPPORT SERIES 03 PART 051–075 DEEP READING
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, wording only, GKM-SAA-013 / GKM-SAA-031: all 15 masculine pronouns for Mao, on 10 lines in §2, §4, §12, §22, §23 and §27.2, now read she/her, or name Mao or the other participant where a pronoun would be ambiguous; a pronoun method note is added to §0. (2) REVISE (qualified), GKM-SAA-161: §26 notes the emphasis-tagged `家族` (`adv_csprt-3-0075_02` L108) and Kotone's silence (L117), anchors the household-member reading on `adv_cidol-kcna-3-009_02` L122, L236, and keeps Kanae's name as inference; the earlier sentence is kept. (3) REVISE by narrowing, GKM-SAA-107 (P2, A1 re-read): §31 adds an addressee speech-level note for Lilja. (4) REVISE, HSCA-123: the reader-section illustration detail in §22 is tagged to `adv_csprt-3-0074_01` L133. (5) REVISE, HSCA-168: §15 marks the injury cause of Sumika's fear as an off-page summary and an inference (`adv_csprt-3-0064_03` L62).
 

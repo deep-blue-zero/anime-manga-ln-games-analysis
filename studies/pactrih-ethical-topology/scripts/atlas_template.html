@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PACTRIH Interactive Ethical Atlas v4</title>
+<style>
+:root {
+  --bg:#f7f7f8; --panel:#ffffff; --text:#171717; --muted:#6b7280; --border:#d6d8dc;
+  --accent:#2563eb; --s1:#2563eb; --s2:#7c3aed; --s3:#059669; --s4:#dc2626; --s5:#d97706; --s6:#0891b2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:#111214; --panel:#1b1c1f; --text:#f4f4f5; --muted:#a1a1aa; --border:#383a40;
+    --accent:#60a5fa; --s1:#60a5fa; --s2:#a78bfa; --s3:#34d399; --s4:#f87171; --s5:#fbbf24; --s6:#22d3ee;
+  }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+main { max-width:1500px; margin:0 auto; padding:20px; }
+h1 { margin:0 0 4px; font-size:24px; font-weight:650; }
+.sub { color:var(--muted); margin-bottom:16px; }
+.metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin-bottom:12px; }
+.metric,.card { background:var(--panel); border:1px solid var(--border); border-radius:14px; }
+.metric { padding:12px 14px; }
+.metric .label { color:var(--muted); font-size:12px; }
+.metric .value { font-size:21px; font-weight:650; margin-top:2px; }
+.card { padding:14px; }
+.controls { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.controls2 { display:grid; grid-template-columns:minmax(220px,1fr) minmax(180px,.45fr) auto; gap:12px; align-items:end; margin-top:12px; }
+label { display:block; font-size:12px; color:var(--muted); }
+select,input,button {
+  width:100%; border:1px solid var(--border); background:var(--panel); color:var(--text);
+  border-radius:10px; padding:9px 10px; font:inherit;
+}
+button { cursor:pointer; width:auto; }
+.buttonrow { display:flex; gap:8px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+.chip { padding:6px 9px; font-size:12px; }
+.layout { display:grid; grid-template-columns:minmax(0,2.2fr) minmax(280px,.8fr); gap:14px; margin-top:14px; }
+.lower { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(280px,1fr); gap:14px; margin-top:14px; }
+.plotbox { position:relative; }
+svg { width:100%; height:auto; display:block; }
+.tooltip {
+  position:absolute; display:none; pointer-events:none; max-width:330px; padding:9px 10px;
+  border:1px solid var(--border); background:var(--panel); border-radius:10px; font-size:12px;
+  box-shadow:0 4px 16px rgba(0,0,0,.12); z-index:5;
+}
+.muted { color:var(--muted); }
+.scoregrid { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; margin-top:10px; text-align:center; }
+.score { border:1px solid var(--border); border-radius:8px; padding:6px 2px; }
+.score span { display:block; font-size:11px; color:var(--muted); }
+.neighbor { width:100%; text-align:left; margin-top:6px; }
+.legend { font-size:12px; color:var(--muted); margin-top:7px; }
+.key { display:grid; grid-template-columns:26px 1fr; gap:8px 10px; font-size:13px; }
+.callout { margin-top:12px; padding:10px; border-left:3px solid var(--accent); background:color-mix(in srgb,var(--accent) 8%,var(--panel)); border-radius:8px; font-size:12px; }
+.gridline { stroke:var(--border); stroke-width:1; opacity:.75; }
+.midline { stroke:var(--accent); stroke-width:1.5; opacity:.8; }
+.axis { fill:var(--muted); font-size:12px; }
+.plabel { fill:var(--text); font-size:10px; paint-order:stroke; stroke:var(--panel); stroke-width:3px; stroke-linejoin:round; }
+.quad { fill:var(--muted); opacity:.48; font-size:14px; font-weight:600; }
+.radar-title { font-size:12px; fill:var(--text); }
+.section-title { font-size:15px; font-weight:650; margin:0 0 8px; }
+@media (max-width:900px) {
+  .metrics { grid-template-columns:repeat(2,1fr); }
+  .controls { grid-template-columns:repeat(2,1fr); }
+  .controls2,.layout,.lower { grid-template-columns:1fr; }
+}
+@media (max-width:520px) {
+  main { padding:10px; }
+  .metrics,.controls { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>PACTRIH Interactive Ethical Atlas v4</h1>
+  <div class="sub">@@COUNT@@-entry ethics matrix · fictional characters/entities, factions, and historical agents · interactive 2D ethics map, PCA view, Ward clusters, selection radar, and seven-dimensional nearest neighbors.</div>
+
+  <div class="metrics">
+    <div class="metric"><div class="label">Dataset</div><div class="value" id="mCount">@@COUNT@@</div></div>
+    <div class="metric"><div class="label">Selected</div><div class="value" id="mSelected">0 / 4</div></div>
+    <div class="metric"><div class="label">Projection</div><div class="value" id="mProjection">Ethics map</div></div>
+    <div class="metric"><div class="label">Cluster model</div><div class="value" id="mCluster">k = 10</div></div>
+  </div>
+
+  <div class="card">
+    <div class="controls">
+      <label>Projection
+        <select id="projection">
+          <option value="ethics">Humane regard × moral structure</option>
+          <option value="pca">PCA of all seven axes</option>
+        </select>
+      </label>
+      <label>Color by
+        <select id="colorBy">
+          <option value="R">Moral reflexivity (R)</option>
+          <option value="cluster">Ward cluster</option>
+        </select>
+      </label>
+      <label>Cluster solution
+        <select id="clusterK">
+          <option value="8">k = 8</option>
+          <option value="10" selected>k = 10</option>
+          <option value="12">k = 12</option>
+        </select>
+      </label>
+      <label>Labels
+        <select id="labelsMode">
+          <option value="selected" selected>Selected only</option>
+          <option value="priority">Priority labels</option>
+          <option value="all">All labels</option>
+          <option value="none">No labels</option>
+        </select>
+      </label>
+    </div>
+    <div class="controls2">
+      <label>Find a subject
+        <input id="searchInput" list="subjectList" placeholder="Lincoln, Yang, NANA, Stain…">
+        <datalist id="subjectList"></datalist>
+      </label>
+      <label>Analysis unit
+        <select id="unitFilter">
+          <option value="All">All units</option>
+          <option value="Character">Characters / entities</option>
+          <option value="Faction">Factions</option>
+          <option value="Historical Agent">Historical agents</option>
+        </select>
+      </label>
+      <div class="buttonrow">
+        <button id="selectSearch" type="button">Select</button>
+        <button id="clearSelection" type="button">Clear</button>
+      </div>
+    </div>
+    <div id="chips" class="chips"></div>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div id="plotWrap" class="plotbox">
+        <svg id="scatter" viewBox="0 0 820 590" role="img" aria-label="Interactive PACTRIH scatter plot"></svg>
+        <div id="tooltip" class="tooltip"></div>
+      </div>
+      <div id="plotLegend" class="legend"></div>
+    </div>
+
+    <div>
+      <div class="card">
+        <div class="section-title">Primary selection</div>
+        <div id="primaryName">Select a point to inspect it.</div>
+        <div id="primaryType" class="muted" style="font-size:12px;margin-top:4px"></div>
+        <div id="primaryScores" class="scoregrid"></div>
+        <div id="primaryMeta" class="muted" style="font-size:12px;margin-top:8px"></div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <div class="section-title">Nearest PACTRIH neighbors</div>
+        <div id="neighbors" class="muted" style="font-size:12px">Select a subject to compute seven-dimensional Euclidean neighbors.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lower">
+    <div>
+      <div class="section-title">Selected profile comparison</div>
+      <svg id="radar" viewBox="0 0 720 520" role="img" aria-label="PACTRIH radar comparison"></svg>
+      <div class="legend">Higher I and H indicate more instrumentality and harm permissiveness. C and T are structurally descriptive, not automatically good.</div>
+    </div>
+    <div class="card">
+      <div class="section-title">PACTRIH key</div>
+      <div class="key">
+        <b>P</b><div>Personhood recognition</div>
+        <b>A</b><div>Autonomy respect</div>
+        <b>C</b><div>Normative constraint</div>
+        <b>T</b><div>Transpersonal telos</div>
+        <b>R</b><div>Moral reflexivity</div>
+        <b>I</b><div>Instrumentality</div>
+        <b>H</b><div>Harm permissiveness</div>
+      </div>
+      <div class="callout">
+        PCA and Ward clustering use the full seven-axis vectors. The ethics-map coordinates are Humane Regard = (P+A)/2 and Moral Structure = (C+T)/2. Scores are provisional ordinal interpretations; adjacent values are approximate. v4 adds 17 explicitly scoped character profiles and recomputes PCA and Ward clusters using a documented deterministic generator. Cluster IDs/colors preserve as much v3 membership as possible; they are not moral ranks. Earlier scores are unchanged. Psycho-Pass remains deferred. Historical agents are shown as triangles, factions as diamonds, and fictional characters/entities as circles. The historical scores are provisional broad-period agent profiles rather than doctrine-only scores.
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+const raw=@@RAW@@;
+const data=raw.map(r=>({
+  Character:r[0],P:r[1],A:r[2],C:r[3],T:r[4],R:r[5],I:r[6],H:r[7],Type:r[8],
+  pc1:r[9],pc2:r[10],cluster8:"C"+r[11],cluster10:"C"+r[12],cluster12:"C"+r[13],
+  unit:r[14]===2?"Historical Agent":(r[14]===1?"Faction":"Character"),priority:!!r[15],
+  humane:(r[1]+r[2])/2,structure:(r[3]+r[4])/2
+}));
+const AX=["P","A","C","T","R","I","H"];
+const state={projection:"ethics",colorBy:"R",clusterK:"10",labels:"selected",unit:"All",selected:[],primary:null};
+const $=id=>document.getElementById(id);
+const svg=$("scatter"),radar=$("radar"),tip=$("tooltip"),wrap=$("plotWrap");
+const NS="http://www.w3.org/2000/svg",W=820,H=590,M={l:70,r:24,t:28,b:66};
+const selColors=["var(--s1)","var(--s2)","var(--s3)","var(--s5)"];
+const clusterColors=["var(--s1)","var(--s2)","var(--s3)","var(--s4)","var(--s5)","var(--s6)",
+"color-mix(in srgb,var(--s1) 55%,var(--s2))","color-mix(in srgb,var(--s2) 55%,var(--s3))",
+"color-mix(in srgb,var(--s3) 55%,var(--s5))","color-mix(in srgb,var(--s4) 55%,var(--s6))",
+"color-mix(in srgb,var(--s5) 55%,var(--s1))","color-mix(in srgb,var(--s6) 55%,var(--s2))"];
+
+function E(tag,a={}){const e=document.createElementNS(NS,tag);Object.entries(a).forEach(([k,v])=>e.setAttribute(k,v));return e}
+function clear(e){while(e.firstChild)e.removeChild(e.firstChild)}
+function ext(a){return [Math.min(...a),Math.max(...a)]}
+function lin(v,a,b,c,d){return c+(v-a)/(b-a)*(d-c)}
+function vis(d){return state.unit==="All"||d.unit===state.unit}
+function cl(d){return d["cluster"+state.clusterK]}
+function rColor(r){return r<=2?"var(--s4)":r<=4?"var(--s5)":r<=6?"var(--s3)":r<=8?"var(--s2)":"var(--s1)"}
+function cColor(c){return clusterColors[(parseInt(c.slice(1))-1)%clusterColors.length]}
+function color(d){return state.colorBy==="R"?rColor(d.R):cColor(cl(d))}
+function radius(d){return 5+d.H*.76}
+function vals(d){return state.projection==="ethics"?[d.humane,d.structure]:[d.pc1,d.pc2]}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
+
+function drawScatter(){
+  clear(svg); const shown=data.filter(vis);
+  let xd,yd;
+  if(state.projection==="ethics"){xd=[0,10];yd=[0,10]}
+  else{xd=ext(shown.map(d=>d.pc1));yd=ext(shown.map(d=>d.pc2));const xp=(xd[1]-xd[0])*.08,yp=(yd[1]-yd[0])*.08;xd=[xd[0]-xp,xd[1]+xp];yd=[yd[0]-yp,yd[1]+yp]}
+  const sx=v=>lin(v,xd[0],xd[1],M.l,W-M.r),sy=v=>lin(v,yd[0],yd[1],H-M.b,M.t);
+  const xt=state.projection==="ethics"?[0,2,4,6,8,10]:Array.from({length:6},(_,i)=>xd[0]+i*(xd[1]-xd[0])/5);
+  const yt=state.projection==="ethics"?[0,2,4,6,8,10]:Array.from({length:6},(_,i)=>yd[0]+i*(yd[1]-yd[0])/5);
+  xt.forEach(t=>{let x=sx(t);svg.appendChild(E("line",{x1:x,y1:M.t,x2:x,y2:H-M.b,class:"gridline"}));let z=E("text",{x,y:H-M.b+20,"text-anchor":"middle",class:"axis"});z.textContent=state.projection==="ethics"?t:t.toFixed(1);svg.appendChild(z)});
+  yt.forEach(t=>{let y=sy(t);svg.appendChild(E("line",{x1:M.l,y1:y,x2:W-M.r,y2:y,class:"gridline"}));let z=E("text",{x:M.l-10,y:y+4,"text-anchor":"end",class:"axis"});z.textContent=state.projection==="ethics"?t:t.toFixed(1);svg.appendChild(z)});
+  if(state.projection==="ethics"){
+    svg.appendChild(E("line",{x1:sx(5),y1:M.t,x2:sx(5),y2:H-M.b,class:"midline"}));
+    svg.appendChild(E("line",{x1:M.l,y1:sy(5),x2:W-M.r,y2:sy(5),class:"midline"}));
+    [[2.5,9.35,"Ideological / totalitarian moralism"],[7.5,9.35,"Person-centered principle"],[2.5,.5,"Amoral predation / domination"],[7.5,.5,"Relational / everyday humanism"]].forEach(([x,y,t])=>{let z=E("text",{x:sx(x),y:sy(y),"text-anchor":"middle",class:"quad"});z.textContent=t;svg.appendChild(z)})
+  }
+  let xl=E("text",{x:(M.l+W-M.r)/2,y:H-15,"text-anchor":"middle",class:"axis"});xl.textContent=state.projection==="ethics"?"Humane regard = (P + A) / 2":"PC1 (@@PC1_VARIANCE@@% variance)";svg.appendChild(xl);
+  let yl=E("text",{x:17,y:(M.t+H-M.b)/2,transform:`rotate(-90 17 ${(M.t+H-M.b)/2})`,"text-anchor":"middle",class:"axis"});yl.textContent=state.projection==="ethics"?"Moral structure = (C + T) / 2":"PC2 (@@PC2_VARIANCE@@% variance)";svg.appendChild(yl);
+
+  shown.forEach(d=>{
+    const [vx,vy]=vals(d),x=sx(vx),y=sy(vy),r=radius(d),si=state.selected.indexOf(d.Character);
+    let m;
+    if(d.unit==="Faction"){const p=[[x,y-r],[x+r,y],[x,y+r],[x-r,y]].map(q=>q.join(",")).join(" ");m=E("polygon",{points:p,fill:color(d),opacity:si>=0?1:.82,stroke:si>=0?selColors[si]:"var(--text)","stroke-width":si>=0?3:1})}
+    else if(d.unit==="Historical Agent"){const p=[[x,y-r*1.18],[x+r*1.04,y+r*.84],[x-r*1.04,y+r*.84]].map(q=>q.join(",")).join(" ");m=E("polygon",{points:p,fill:color(d),opacity:si>=0?1:.88,stroke:si>=0?selColors[si]:"var(--text)","stroke-width":si>=0?3:1})}
+    else m=E("circle",{cx:x,cy:y,r,fill:color(d),opacity:si>=0?1:.82,stroke:si>=0?selColors[si]:"var(--text)","stroke-width":si>=0?3:1});
+    m.style.cursor="pointer";m.addEventListener("mouseenter",e=>showTip(e,d));m.addEventListener("mousemove",moveTip);m.addEventListener("mouseleave",()=>tip.style.display="none");m.addEventListener("click",()=>toggle(d.Character));svg.appendChild(m);
+    const label=state.labels==="all"||(state.labels==="priority"&&d.priority)||(state.labels==="selected"&&si>=0);
+    if(label){let z=E("text",{x:x+r+4,y:y-4,class:"plabel"});z.textContent=d.Character;svg.appendChild(z)}
+  });
+  $("mProjection").textContent=state.projection==="ethics"?"Ethics map":"PCA";$("mCluster").textContent="k = "+state.clusterK;
+  $("plotLegend").textContent=state.colorBy==="R"?"Color = moral reflexivity (R) · bubble size = H · circles = fictional characters/entities · diamonds = factions · triangles = historical agents.":`Color = Ward cluster (${state.clusterK}-cluster solution) · bubble size = H · circles = fictional characters/entities · diamonds = factions · triangles = historical agents.`;
+}
+function showTip(e,d){tip.innerHTML=`<b>${escapeHtml(d.Character)}</b><div class="muted">${escapeHtml(d.Type)}</div><div style="margin-top:4px">P${d.P} A${d.A} C${d.C} T${d.T} R${d.R} I${d.I} H${d.H}</div><div class="muted">Humane ${d.humane.toFixed(1)} · Structure ${d.structure.toFixed(1)} · ${cl(d)}</div>`;tip.style.display="block";moveTip(e)}
+function moveTip(e){const r=wrap.getBoundingClientRect();tip.style.left=Math.min(e.clientX-r.left+12,r.width-330)+"px";tip.style.top=Math.max(6,e.clientY-r.top+12)+"px"}
+function toggle(n){let i=state.selected.indexOf(n);if(i>=0){state.selected.splice(i,1);if(state.primary===n)state.primary=state.selected.at(-1)||null}else{if(state.selected.length>=4)state.selected.shift();state.selected.push(n);state.primary=n}update()}
+function select(n){if(!state.selected.includes(n)){if(state.selected.length>=4)state.selected.shift();state.selected.push(n)}state.primary=n;update()}
+function update(){
+  $("mCount").textContent=data.length;
+  $("mSelected").textContent=state.selected.length+" / 4";$("chips").innerHTML="";
+  state.selected.forEach((n,i)=>{let b=document.createElement("button");b.className="chip";b.textContent=(state.primary===n?"● ":"")+n;b.style.borderColor=selColors[i];b.addEventListener("click",()=>{state.primary=n;update()});$("chips").appendChild(b)});
+  drawScatter();drawRadar();drawPrimary();
+}
+function drawPrimary(){
+  if(!state.primary){$("primaryName").textContent="Select a point to inspect it.";$("primaryType").textContent="";$("primaryScores").innerHTML="";$("primaryMeta").textContent="";$("neighbors").textContent="Select a subject to compute seven-dimensional Euclidean neighbors.";return}
+  const d=data.find(x=>x.Character===state.primary);$("primaryName").innerHTML=`<b>${escapeHtml(d.Character)}</b> <span class="muted">· ${d.unit}</span>`;$("primaryType").textContent=d.Type;
+  $("primaryScores").innerHTML=AX.map(a=>`<div class="score"><span>${a}</span><b>${d[a]}</b></div>`).join("");
+  $("primaryMeta").textContent=`Humane ${d.humane.toFixed(1)} · Structure ${d.structure.toFixed(1)} · k8 ${d.cluster8} · k10 ${d.cluster10} · k12 ${d.cluster12}`;
+  const dist=(a,b)=>Math.sqrt(AX.reduce((s,k)=>s+(a[k]-b[k])**2,0));
+  const nn=data.filter(x=>x!==d).map(x=>[x,dist(d,x)]).sort((a,b)=>a[1]-b[1]).slice(0,5);$("neighbors").innerHTML="";
+  nn.forEach(([n,v])=>{let b=document.createElement("button");b.className="neighbor";b.innerHTML=`<b>${escapeHtml(n.Character)}</b> <span class="muted">· distance ${v.toFixed(2)}</span>`;b.addEventListener("click",()=>select(n.Character));$("neighbors").appendChild(b)})
+}
+function drawRadar(){
+  clear(radar);const cx=285,cy=252,RR=182,ang=AX.map((_,i)=>-Math.PI/2+i*2*Math.PI/AX.length);
+  [2,4,6,8,10].forEach(v=>{let rr=RR*v/10,p=ang.map(a=>`${cx+Math.cos(a)*rr},${cy+Math.sin(a)*rr}`).join(" ");radar.appendChild(E("polygon",{points:p,fill:"none",stroke:"var(--border)"}))});
+  ang.forEach((a,i)=>{let x=cx+Math.cos(a)*RR,y=cy+Math.sin(a)*RR;radar.appendChild(E("line",{x1:cx,y1:cy,x2:x,y2:y,stroke:"var(--border)"}));let t=E("text",{x:cx+Math.cos(a)*(RR+28),y:cy+Math.sin(a)*(RR+28)+4,"text-anchor":"middle",class:"axis"});t.textContent=AX[i];radar.appendChild(t)});
+  state.selected.forEach((n,i)=>{const d=data.find(x=>x.Character===n),c=selColors[i],p=AX.map((k,j)=>{let rr=RR*d[k]/10,a=ang[j];return `${cx+Math.cos(a)*rr},${cy+Math.sin(a)*rr}`}).join(" ");radar.appendChild(E("polygon",{points:p,fill:c,"fill-opacity":.08,stroke:c,"stroke-width":2.5}));AX.forEach((k,j)=>{let rr=RR*d[k]/10,a=ang[j];radar.appendChild(E("circle",{cx:cx+Math.cos(a)*rr,cy:cy+Math.sin(a)*rr,r:3.2,fill:c}))})});
+  if(!state.selected.length){let t=E("text",{x:cx,y:cy,"text-anchor":"middle",class:"axis"});t.textContent="Select up to four subjects";radar.appendChild(t)}
+  state.selected.forEach((n,i)=>{let y=48+i*95;radar.appendChild(E("line",{x1:500,y1:y-4,x2:520,y2:y-4,stroke:selColors[i],"stroke-width":4}));let t=E("text",{x:528,y,class:"radar-title"});let lines=[""];n.split(" ").forEach(word=>{let last=lines.length-1;if(lines[last]&&(lines[last]+" "+word).length>26)lines.push(word);else lines[last]+=(lines[last]?" ":"")+word});lines.forEach((line,j)=>{let span=E("tspan",{x:528,dy:j?15:0});span.textContent=line;t.appendChild(span)});radar.appendChild(t)})
+}
+data.forEach(d=>{let o=document.createElement("option");o.value=d.Character;$("subjectList").appendChild(o)});
+function pickSearch(){let q=$("searchInput").value.trim().toLowerCase();if(!q)return;let d=data.find(x=>x.Character.toLowerCase()===q)||data.find(x=>x.Character.toLowerCase().includes(q));if(d){$("searchInput").value=d.Character;select(d.Character)}}
+$("projection").addEventListener("change",e=>{state.projection=e.target.value;drawScatter()});
+$("colorBy").addEventListener("change",e=>{state.colorBy=e.target.value;drawScatter()});
+$("clusterK").addEventListener("change",e=>{state.clusterK=e.target.value;drawScatter();drawPrimary()});
+$("labelsMode").addEventListener("change",e=>{state.labels=e.target.value;drawScatter()});
+$("unitFilter").addEventListener("change",e=>{state.unit=e.target.value;drawScatter()});
+$("selectSearch").addEventListener("click",pickSearch);
+$("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")pickSearch()});
+$("clearSelection").addEventListener("click",()=>{state.selected=[];state.primary=null;update()});
+update();
+})();
+</script>
+</body>
+</html>

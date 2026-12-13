@@ -3,11 +3,11 @@ series: GKM
 artifact_type: evidence_matrix
 scope: CHARACTER_04_ARIMURA_MAO
 generation: V2
-status: active_provisional
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 Mao-owned textual corpus; AV pending
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 document_id: GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX
 project: Gakuen Idolmaster V2 Full-Corpus Synthesis
 phase: 3

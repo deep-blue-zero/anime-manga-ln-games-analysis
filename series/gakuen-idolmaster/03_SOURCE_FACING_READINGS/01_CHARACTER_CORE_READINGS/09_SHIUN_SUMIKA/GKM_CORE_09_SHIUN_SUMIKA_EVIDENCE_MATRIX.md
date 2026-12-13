@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_SHIUN_SUMIKA_PHASE3_CORE
 character: Shiun Sumika / 紫雲清夏
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Sumika character-owned textual corpus; AV pending
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/09_SHIUN_SUMIKA/GKM_CORE_09_SHIUN_SUMIKA_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-12-07"
 version: "2.1"

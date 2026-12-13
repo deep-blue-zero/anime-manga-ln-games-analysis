@@ -4,14 +4,14 @@ artifact_type: evidence_matrix
 scope: CHARACTER_HIMESAKI_RINAMI_PHASE3_CORE
 character: Himesaki Rinami / 姫崎莉波
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Current dated additions at Source Lock 1.2 Japanese revision 88 reuse independently accepted mixed-dialogue hearing and sampled-picture findings, including three further own-person answers Q676, Q644 and Q681 filed on2026-12-05. Earlier Phase3 textual, Source Lock1.1 refresh and separately dated AV scopes retain their own boundaries. Individual Gate E remains OPEN; this is not universal AV completion."
 historical_source_boundary: GAKUMAS V2 Source Lock 1.0; textual evidence only; AV pending
 predecessor_individual_gate_e: OPEN
 source_revision: 88
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIMESAKI_RINAMI/GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-08-15; 2026-12-03 — Manifest 41 guarded support evidence; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 version: "2.1"
@@ -23,7 +23,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/08_HIM
 
 # GKM CORE 08 — HIMESAKI RINAMI EVIDENCE / FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_08_HIMESAKI_RINAMI_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="rinami-four-supports"></a>
 
@@ -93,7 +93,7 @@ The textual pass does **not** decide:
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_08_HIMESAKI_RINAMI.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
+These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_08_HIMESAKI_RINAMI_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
 
 | Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
 | --- | --- | --- | --- | --- |
@@ -103,7 +103,7 @@ These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_08_HIME
 
 ## Source-to-analysis audit claim revisions — 2026-11-15
 
-These rows record the 2026-11-15 transitions. Each earlier claim text remains in its row above, and the dated addition follows it. The [parent core](GKM_CORE_08_HIMESAKI_RINAMI.md) gives the A1 discussion.
+These rows record the 2026-11-15 transitions. Each earlier claim text remains in its row above, and the dated addition follows it. The [parent core](GKM_CORE_08_HIMESAKI_RINAMI_ORDINARY_LIFE_DRAFT.md) gives the A1 discussion.
 
 | Claim ID | Transition | Audit ID | Change | Earlier formulation kept |
 | --- | --- | --- | --- | --- |

@@ -460,8 +460,10 @@ Reviewed analysis subjects in the `re-zero` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `character-model`: LIGHT_NOVEL VOLUME: Dedicated source-bounded model of Regulus Corneas across the original Japanese main light novels V01–V19, integrating actual appearances and attributed retrospects from targeted revisits of already-consumed V09, V14 and V16–V19 (including the V14 represented forest trial and the full V19 interior); the horizon label does not assert an appearance in every volume. Default is V19 E021 after narrated terminal drowning, with no current living reply; Subaru's discarded branches are not his memories. No V20 or later, web-novel, IF, supplement or adaptation coverage is claimed.; continuity `re-zero-main-light-novels`
+  - `pactrih-v13-ethical-assessment`: LIGHT_NOVEL VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of Japanese main light novels V01–V19, retrospective through the narrated terminal drowning in E021. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `re-zero-main-light-novels`
 - Reviewed current evidence:
   - [`character-model` — Regulus Corneas: V01–V19 source-bounded character model](../../series/re-zero/05%20Character%20Analysis/REZERO_REGULUS_V01_V19_CHARACTER_MODEL.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Regulus Corneas (Re:Zero LN V19)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_REZERO_AND_MUSHOKU.md#2-regulus-corneas-rezero-ln-v19) — **active provisional authority**
 
 <a id="reid-astrea"></a>
 
@@ -573,11 +575,13 @@ Reviewed analysis subjects in the `re-zero` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `character-model`: LIGHT_NOVEL VOLUME: Dedicated source-bounded model of Roswaal across the original Japanese main light novels V01–V15, defaulting to living E018 at the month-later party. Represented historical Roswaal A and current Roswaal L are separately selected; soul continuity does not supply others' memories or consent. No V16 or later, web-novel, IF, supplement or adaptation coverage is claimed.; continuity `re-zero-main-light-novels`
+  - `pactrih-v13-ethical-assessment`: LIGHT_NOVEL VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of Japanese main light novels V01–V15, terminal living Roswaal L in E018. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `re-zero-main-light-novels`
   - `reviewed-bounded-analysis`: LIGHT_NOVEL VOLUME: Reviewed V02–V03 estate-story analysis in the original Japanese main light novels, with V01 retained only as explicitly labeled predecessor context. Preserve each event-state, recollection and knower boundary; the active endpoint is V03-E1 at the first fifth-day morning. This is one continuity with historically distinct states, not a fusion of mutually remembered timelines. This entry claims no V04 or later, web-novel, IF/alternate-route, supplemental or adaptation coverage is claimed; no formal arc ID is asserted.; continuity `re-zero-main-light-novels`
 - Reviewed current evidence:
   - [`character-model` — Roswaal L. Mathers: V01–V15 source-bounded character model](../../series/re-zero/05%20Character%20Analysis/REZERO_ROSWAAL_L_MATHERS_V01_V15_CHARACTER_MODEL.md)
   - [`estate-story-checkpoint` — V02–V03 estate-story character and relationship synthesis](../../series/re-zero/02%20Sequential%20Readings/REZERO_ARC_ESTATE_STORY_CHECKPOINT.md)
   - [`master-longitudinal-ledger` — Cumulative character, information and relationship states (cited here for V02–V03)](../../series/re-zero/04%20Longitudinal%20Ledgers/REZERO_MASTER_LONGITUDINAL_LEDGER.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Roswaal L. Mathers (Re:Zero LN V15)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_REZERO_AND_MUSHOKU.md#1-roswaal-l-mathers-rezero-ln-v15) — **active provisional authority**
 
 <a id="scarf-echidna"></a>
 
@@ -647,12 +651,14 @@ Reviewed analysis subjects in the `re-zero` namespace of the [Character Analysis
   - _None._
 - Analytical coverage:
   - `character-model`: LIGHT_NOVEL VOLUME: Dedicated source-bounded model of Subaru across the original Japanese main light novels V01–V10, defaulting to the terminal V10 E013 state. Event-states, discarded-loop memories and knowers remain separate; the V10 trial's generated parents are not a received Earth conversation. No V11 or later, web-novel, IF, supplement or adaptation coverage is claimed.; continuity `re-zero-main-light-novels`
+  - `pactrih-v13-ethical-assessment`: LIGHT_NOVEL VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of Japanese main light novels V01–V25 on the V01–V25 successor model, endpoint integrated E046. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `re-zero-main-light-novels`
   - `reviewed-bounded-analysis`: LIGHT_NOVEL VOLUME: Reviewed V02–V03 estate-story analysis in the original Japanese main light novels, with V01 retained only as explicitly labeled predecessor context. Preserve each event-state, recollection and knower boundary; the active endpoint is V03-E1 at the first fifth-day morning. This is one continuity with historically distinct states, not a fusion of mutually remembered timelines. This entry claims no V04 or later, web-novel, IF/alternate-route, supplemental or adaptation coverage is claimed; no formal arc ID is asserted.; continuity `re-zero-main-light-novels`
   - `v01-v25-character-model`: LIGHT_NOVEL VOLUME: Dedicated successor model of Subaru across the original Japanese main light novels V01–V25, built on the frozen readings and owner ledgers with targeted original reinspection (no new numbered source consumed). Beyond the V10 horizon it covers Sanctuary and the tea and trial history, Otto's friendship and Beatrice's chosen contract, the Pristella knighthood, metia address and coalition work, the Pleiades Watchtower concealment choices, memory loss and the two experiential histories, the Meili and Patrasche episodes and his rush at Ram, V25 integration, the encounters with participating and physical Louis, and the survived shadow displacement ending at E046 with awake Rem. Event-states, discarded-loop memories, bodies and knowers remain separate, and hidden agency in the memory-loss interval is left open. No V26 or later, web-novel, IF, supplement, translation or adaptation coverage is claimed.; continuity `re-zero-main-light-novels`
 - Reviewed current evidence:
   - [`character-model` — Natsuki Subaru: V01–V10 source-bounded character model](../../series/re-zero/05%20Character%20Analysis/REZERO_NATSUKI_SUBARU_V01_V10_CHARACTER_MODEL.md)
   - [`estate-story-checkpoint` — V02–V03 estate-story character and relationship synthesis](../../series/re-zero/02%20Sequential%20Readings/REZERO_ARC_ESTATE_STORY_CHECKPOINT.md)
   - [`master-longitudinal-ledger` — Cumulative character, information and relationship states (cited here for V02–V03)](../../series/re-zero/04%20Longitudinal%20Ledgers/REZERO_MASTER_LONGITUDINAL_LEDGER.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Natsuki Subaru (Re:Zero LN V25)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_REZERO_AND_MUSHOKU.md#3-natsuki-subaru-rezero-ln-v25) — **active provisional authority**
   - [`v01-v25-character-model` — Natsuki Subaru: V01–V25 successor character reconstruction model](../../series/re-zero/05%20Character%20Analysis/REZERO_NATSUKI_SUBARU_V01_V25_CHARACTER_MODEL.md)
 
 <a id="theresia-van-astrea"></a>

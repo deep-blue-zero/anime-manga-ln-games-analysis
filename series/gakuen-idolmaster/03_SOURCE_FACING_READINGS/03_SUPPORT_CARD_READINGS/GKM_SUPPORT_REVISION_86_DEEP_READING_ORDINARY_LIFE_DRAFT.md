@@ -8,17 +8,17 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15: REVISE of the 3-0106 row's account of Temari's answer (GKM-SAA-275) and a STRENGTHEN status note in Core and ledger integration recording the owner's core-integration policy and completed revision-86 routing (GKM-SAA-108)."
 phase: "5 - Support-Card Stories"
 source_lock: "GAKUMAS V2 Source Lock 1.1 (revision 86)"
-status: draft_noncurrent
-supersedes: []
+status: canonical
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING.md"
 ---
 
 # Revision 86 support-card readings
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_SUPPORT_REVISION_86_DEEP_READING.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_SUPPORT_REVISION_86_DEEP_READING.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Revision record — v1.1, 2026-11-15 (source-to-analysis audit corrections).** (1) REVISE, GKM-SAA-275: the `adv_csprt-3-0106` row no longer summarizes Temari's answer as "her own hardship"; it records her specific self-account from `_03` L129–L147 and leaves the referent of `仲間` unassigned. Earlier wording: "Temari answers Rinami's question about quitting with her own hardship, then `でも、アイドル、好きだから` (`_03` L93–159)." (2) STRENGTHEN, GKM-SAA-108: a dated owner-policy note under *Core and ledger integration* records that durable support-story deltas now enter the character cores and that the revision-86 routing has been completed for the families the original table left unexecuted. The original routing table is preserved unchanged.
 

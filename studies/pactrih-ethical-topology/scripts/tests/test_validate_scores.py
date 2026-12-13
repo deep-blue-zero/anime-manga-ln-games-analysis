@@ -1,4 +1,4 @@
-"""Mutation tests for stale-atlas and frozen-metadata safeguards (stdlib only)."""
+"""Mutation tests for successor integrity, rebuild and imported-row safeguards."""
 
 import copy
 import csv
@@ -37,11 +37,11 @@ class SnapshotValidationTests(unittest.TestCase):
 
     def test_baseline_pins_parity_and_manifest(self):
         result = validator.validate_snapshot(ROOT, javascript=False)
-        self.assertEqual(result["subjects"], 100)
+        self.assertEqual(result["subjects"], 117)
         self.assertEqual(result["unit_counts"], validator.COUNTS)
 
     def test_original_csv_bytes_are_recoverable(self):
-        source = b"\xef\xbb\xbf" + self.csv_data.replace(b"\n", b"\r\n")
+        source = b"\xef\xbb\xbf" + validator.baseline_prefix(self.csv_data).replace(b"\n", b"\r\n")
         self.assertEqual((len(source), validator.sha256(source)), validator.SOURCE_CSV_PIN)
 
     def test_schema_and_integer_range(self):
@@ -59,7 +59,7 @@ class SnapshotValidationTests(unittest.TestCase):
         rows[1]["Character"] = rows[0]["Character"]
         with self.assertRaisesRegex(validator.ValidationError, "Duplicate subjects"):
             validator.load_csv(self.csv_bytes(rows))
-        with self.assertRaisesRegex(validator.ValidationError, "Expected 100"):
+        with self.assertRaisesRegex(validator.ValidationError, "Expected 117"):
             validator.load_csv(self.csv_bytes(self.rows + [self.rows[0]]))
 
     def test_derived_fields_and_unit_counts(self):
@@ -104,16 +104,25 @@ class SnapshotValidationTests(unittest.TestCase):
         validator.validate_pair(self.csv_data, changed_html)  # parity alone cannot detect this
         with tempfile.TemporaryDirectory(prefix="pactrih-test-") as directory:
             root = Path(directory)
-            for name in ("data", "interactive", "audits"):
+            for name in ("data", "interactive", "audits", "scripts"):
                 (root / name).mkdir()
+            for name in ("data/atlas_reference.json", "scripts/atlas_template.html",
+                         "audits/source_manifest.json", "audits/projection_metadata.json"):
+                (root / name).write_bytes((ROOT / name).read_bytes())
             (root / "data/pactrih_scores.csv").write_bytes(self.csv_data)
             (root / "interactive/atlas.html").write_bytes(changed_html)
-            manifest = json.loads((ROOT / "audits/source_manifest.json").read_text(encoding="utf-8"))
+            manifest = json.loads((ROOT / "audits/release_manifest.json").read_text(encoding="utf-8"))
             manifest["artifacts"]["interactive/atlas.html"].update(
                 bytes=len(changed_html), sha256=validator.sha256(changed_html))
-            (root / "audits/source_manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
-            with self.assertRaisesRegex(validator.ValidationError, "Frozen baseline changed"):
+            (root / "audits/release_manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaisesRegex(validator.ValidationError, "deterministic rebuild"):
                 validator.validate_snapshot(root, javascript=False)
+
+    def test_imported_rows_cannot_be_rescored(self):
+        rows = copy.deepcopy(self.rows)
+        rows[0]["R"] = "8"
+        with self.assertRaisesRegex(validator.ValidationError, "baseline prefix changed"):
+            validator.baseline_prefix(self.csv_bytes(rows))
 
     def test_external_resources_and_corrupt_encoding_fail(self):
         for data in (b"\xef\xbb\xbf" + self.csv_data, self.csv_data.replace(b"\n", b"\r\n"), b"\xff" + self.csv_data):

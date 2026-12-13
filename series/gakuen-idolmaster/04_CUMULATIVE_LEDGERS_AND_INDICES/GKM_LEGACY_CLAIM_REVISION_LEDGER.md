@@ -6,7 +6,11 @@ version: "2.15"
 source_lock: "GAKUMAS V2 Source Locks1.0–1.3; audiovisual editions remain separate"
 initialized: "2026-08-13"
 last_updated: "2026-12-08 — Phase 10 reconciliation at the admitted Source Lock 1.3 boundary"
-status: "active; cumulative; historical source, phase and recording scopes preserved"
+status: superseded
+phase10_status: "active; cumulative; historical source, phase and recording scopes preserved"
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # LEGACY CLAIM REVISION LEDGER

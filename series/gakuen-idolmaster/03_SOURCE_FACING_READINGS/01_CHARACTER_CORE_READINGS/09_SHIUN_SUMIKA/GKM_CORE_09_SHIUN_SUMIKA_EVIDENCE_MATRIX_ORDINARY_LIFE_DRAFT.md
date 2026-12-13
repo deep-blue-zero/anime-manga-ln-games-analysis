@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_SHIUN_SUMIKA_PHASE3_CORE
 character: Shiun Sumika / 紫雲清夏
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Sumika character-owned textual corpus; AV pending
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/09_SHIUN_SUMIKA/GKM_CORE_09_SHIUN_SUMIKA_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-12-07"
 version: "2.1"
@@ -26,7 +26,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/09_SHI
 
 # GKM CORE 09 — SHIUN SUMIKA EVIDENCE / FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_09_SHIUN_SUMIKA_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_09_SHIUN_SUMIKA_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="sumika-ballet-festival"></a>
 
@@ -172,4 +172,4 @@ No new observed voice, habitual behavior, date, branch outcome, privacy virtue o
 | --- | --- | --- |
 | P1 Q747, support 3-0036 part 02 | **STRENGTHEN.** Sumika moves from a practical shopping need to an explicitly personal invitation, then offers to teach Temari how to enjoy the preparations. | A light outward response to the refusal cannot establish immunity to hurt. Temari’s final protest tests whether Sumika has recognized the limit of the invitation. |
 
-[Independent listening and exact source](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) · [Implications for Sumika’s ordinary conduct](GKM_CORE_09_SHIUN_SUMIKA.md#five-sumika-model)
+[Independent listening and exact source](../../../05_AUDIOVISUAL_ANALYSIS/09_SHIUN_SUMIKA/GKM_SUMIKA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-sumika) · [Implications for Sumika’s ordinary conduct](GKM_CORE_09_SHIUN_SUMIKA_ORDINARY_LIFE_DRAFT.md#five-sumika-model)

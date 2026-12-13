@@ -2,7 +2,14 @@
 
 ## Unreleased
 
-- No further data additions or rescoring are authorized by this import.
+- No additional source admission or rescoring of inherited subjects is included.
+
+## 2026-12-10 — CSV v13 / Interactive Atlas v4 character additions
+
+- Append 17 evidence-bounded character profiles from the owner's two candidate batches; defer all three Psycho-Pass candidates. Preserve the complete 100-row v12 prefix, including names, scores, descriptions and order.
+- Add a public scoring protocol and per-axis assessment dossiers with temporal boundaries, counterevidence, confidence and cross-review dispositions. Retain original import provenance unchanged.
+- Establish a deterministic standard-library PCA/Ward generator, verified against all original supplied coordinates and cluster memberships. Recompute the full expanded projection and document cluster-ID continuity and exact tie handling.
+- Generate the standalone v4 atlas from a maintained template; retain existing views and interactions and wrap long scoped names in the radar legend. Add successor pins, release/projection metadata and regression/mutation tests.
 
 ## 2026-10-24 — CSV v12 / Interactive Atlas v3 import
 

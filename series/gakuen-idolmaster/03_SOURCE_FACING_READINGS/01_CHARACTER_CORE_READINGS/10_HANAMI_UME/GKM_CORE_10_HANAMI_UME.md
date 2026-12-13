@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_HANAMI_UME_PHASE3_CORE
 character: Hanami Ume / 花海佑芽
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Ume complete character bundle (204 unique source objects / 5,841 dialogue messages), with legacy Gakumas analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 title: Gakuen Idolmaster V2 — Hanami Ume Phase-3 Character Core Deep Reading
 version: '2.1'
 phase: 3 — Character-Core Readings

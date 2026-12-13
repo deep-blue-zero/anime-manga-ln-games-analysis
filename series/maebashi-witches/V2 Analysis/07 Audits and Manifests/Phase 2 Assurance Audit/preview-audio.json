@@ -1,0 +1,292 @@
+{
+  "baseline": "5354ece8ec2a8867d1d997ee372157c6ee70eb9f",
+  "method": "At each measured visual boundary seek on the locked MKV master eight seconds before the declared cutoff, decode 13 seconds of 0:a:0 as stereo 44.1 kHz float32. Check that both channels cover the entire interval. For each sample use the greater absolute channel value. Find the contiguous range around the cutoff with no nonzero float samples and, separately, the range with no sample peak above -60 dBFS. Null endpoints denote limits of the 13-second window. Relative times are local PCM-seek times, with approximately 19 ms clock tolerance for raw/standalone comparisons. Positive controls are maxima over the first six and last three seconds in the same decode. This tests soundtrack content around the actual cut, not unrelated prior material in the episode.",
+  "units": [
+    {
+      "unit": "E01",
+      "source_cutoff_seconds": 1414.95,
+      "source_pcm_trial_seconds": [
+        1406.95,
+        1419.95
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573307,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.418571,
+        0.64229
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -1.06415,
+        0.647143
+      ],
+      "peak_normalized_first_6s": 0.3322843909263611,
+      "peak_normalized_last_3s": 0.42855924367904663,
+      "segment_end_minus_cutoff_ms": 14.042
+    },
+    {
+      "unit": "E02",
+      "source_cutoff_seconds": 1414.91,
+      "source_pcm_trial_seconds": [
+        1406.91,
+        1419.91
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573329,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.400862,
+        0.63678
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.631882,
+        0.642517
+      ],
+      "peak_normalized_first_6s": 0.335967481136322,
+      "peak_normalized_last_3s": 0.4850159287452698,
+      "segment_end_minus_cutoff_ms": 12.333
+    },
+    {
+      "unit": "E03",
+      "source_cutoff_seconds": 1414.95,
+      "source_pcm_trial_seconds": [
+        1406.95,
+        1419.95
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573329,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.394853,
+        0.580385
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.465397,
+        0.614739
+      ],
+      "peak_normalized_first_6s": 0.4709029793739319,
+      "peak_normalized_last_3s": 0.4117452800273895,
+      "segment_end_minus_cutoff_ms": 14.042
+    },
+    {
+      "unit": "E04",
+      "source_cutoff_seconds": 1414.95,
+      "source_pcm_trial_seconds": [
+        1406.95,
+        1419.95
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573339,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.417846,
+        0.580612
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.450952,
+        0.614966
+      ],
+      "peak_normalized_first_6s": 0.323199063539505,
+      "peak_normalized_last_3s": 0.265013724565506,
+      "segment_end_minus_cutoff_ms": 14.042
+    },
+    {
+      "unit": "E05",
+      "source_cutoff_seconds": 1414.99,
+      "source_pcm_trial_seconds": [
+        1406.99,
+        1419.99
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573283,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.388912,
+        0.610998
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.494649,
+        0.615941
+      ],
+      "peak_normalized_first_6s": 0.4531923830509186,
+      "peak_normalized_last_3s": 0.4301835596561432,
+      "segment_end_minus_cutoff_ms": 15.75
+    },
+    {
+      "unit": "E06",
+      "source_cutoff_seconds": 1415.03,
+      "source_pcm_trial_seconds": [
+        1407.03,
+        1420.03
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573292,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.405692,
+        0.614535
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.643741,
+        0.619184
+      ],
+      "peak_normalized_first_6s": 0.4984976649284363,
+      "peak_normalized_last_3s": 0.5544109344482422,
+      "segment_end_minus_cutoff_ms": 17.458
+    },
+    {
+      "unit": "E07",
+      "source_cutoff_seconds": 1414.99,
+      "source_pcm_trial_seconds": [
+        1406.99,
+        1419.99
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573264,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.389342,
+        0.613469
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.490862,
+        0.618639
+      ],
+      "peak_normalized_first_6s": 1.0179961919784546,
+      "peak_normalized_last_3s": 0.4987025558948517,
+      "segment_end_minus_cutoff_ms": 15.75
+    },
+    {
+      "unit": "E08",
+      "source_cutoff_seconds": 1414.99,
+      "source_pcm_trial_seconds": [
+        1406.99,
+        1419.99
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573264,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.412562,
+        0.585896
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.448435,
+        0.621202
+      ],
+      "peak_normalized_first_6s": 0.1433323472738266,
+      "peak_normalized_last_3s": 0.42146986722946167,
+      "segment_end_minus_cutoff_ms": 15.75
+    },
+    {
+      "unit": "E09",
+      "source_cutoff_seconds": 1415.03,
+      "source_pcm_trial_seconds": [
+        1407.03,
+        1420.03
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573292,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.405692,
+        0.63195
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.789569,
+        0.634671
+      ],
+      "peak_normalized_first_6s": 0.3621472716331482,
+      "peak_normalized_last_3s": 0.3902653455734253,
+      "segment_end_minus_cutoff_ms": 17.458
+    },
+    {
+      "unit": "E10",
+      "source_cutoff_seconds": 1414.95,
+      "source_pcm_trial_seconds": [
+        1406.95,
+        1419.95
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573339,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.417846,
+        0.766372
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.886825,
+        0.832585
+      ],
+      "peak_normalized_first_6s": 0.3508445918560028,
+      "peak_normalized_last_3s": 0.4146495759487152,
+      "segment_end_minus_cutoff_ms": 14.042
+    },
+    {
+      "unit": "E11",
+      "source_cutoff_seconds": 1415.03,
+      "source_pcm_trial_seconds": [
+        1407.03,
+        1420.03
+      ],
+      "sample_rate_hz": 44100,
+      "stereo_samples_per_channel": 573307,
+      "critical_window_s_relative": [
+        -0.35,
+        0.25
+      ],
+      "peak_absolute_normalized_float_critical": 0.0,
+      "boundary_range_without_float_nonzero_relative_s": [
+        -0.382132,
+        0.617778
+      ],
+      "boundary_range_below_minus_60_dbfs_sample_peak_relative_s": [
+        -0.779116,
+        0.621678
+      ],
+      "peak_normalized_first_6s": 0.3596862852573395,
+      "peak_normalized_last_3s": 0.5867428183555603,
+      "segment_end_minus_cutoff_ms": 17.458
+    }
+  ]
+}

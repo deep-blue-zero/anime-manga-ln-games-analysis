@@ -6,18 +6,18 @@ version: "2.19"
 source_lock: "GAKUMAS V2 Source Locks 1.0–1.3"
 initialized: "2026-08-13"
 last_updated: "2026-12-07"
-status: draft_noncurrent
+status: active_provisional
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_RELATIONSHIP_STATE_LEDGER.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_RELATIONSHIP_STATE_LEDGER.md"
 ---
 
 # RELATIONSHIP STATE LEDGER
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_RELATIONSHIP_STATE_LEDGER.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_RELATIONSHIP_STATE_LEDGER.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 <a id="misuzu-concert-promise-and-rest"></a>
 
@@ -29,7 +29,7 @@ Sena has to ask for the absent pupil and can later rely on the idol’s commitme
 
 ## Mao with Rinami and Kotone
 
-Rinami can puncture the dorm head’s composure and still describe her warmly as a prince. Kotone can both worry about her voice and make her listen to how other residents value her. Neither friend speaks for Mao’s private motive. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+Rinami can puncture the dorm head’s composure and still describe her warmly as a prince. Kotone can both worry about her voice and make her listen to how other residents value her. Neither friend speaks for Mao’s private motive. [School film and fever memory](../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md) · [Sources and sonic scope](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md).
 
 <a id="rinami-four-supports"></a>
 
@@ -63,7 +63,7 @@ Three duet sheets stage different kinds of reciprocity. In クロスファイア
 
 ## Temari and Sena at the portrait boundary — 2026-12-07
 
-[Temari’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) retains different consequences for Hiro’s prompting, the cat owner’s permission and Sumika’s offer of companionship. [Sena’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) distinguishes the title Kotone keeps in criticizing the scouting pitch from the ease Sena herself acknowledges with Rinami. Neither exchange turns a proposal into mutual consent.
+[Temari’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) retains different consequences for Hiro’s prompting, the cat owner’s permission and Sumika’s offer of companionship. [Sena’s portrait](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/24_JUO_SENA.md) distinguishes the title Kotone keeps in criticizing the scouting pitch from the ease Sena herself acknowledges with Rinami. Neither exchange turns a proposal into mutual consent.
 
 ## Trying, inviting and answering · Source Lock 1.1 support supplement
 
@@ -925,7 +925,7 @@ Rows above that carried a demonstrated error, or a question the audit closed, no
 | Temari ↔ Producer | P1 early route (C3 by branch) | P1 locators for "trust begins as debt" and the sequence "only using you" → "stay with me" → "our dream", with an order caveat | `adv_pstory_001_ttmr_ending-true-01` L177–L201 | GKM-SAA-179; CORE-Temari §3.2.3 |
 | Sena ↔ Temari | C1 @ U1 | Sena apologises for having underestimated Temari and for accepting at face value other producers' judgement that Temari brings a large minus to any unit; Temari answers that no apology is due, since her reputation was bad | `adv_unit_01-04_17` L710–L798 | GKM-SAA-281, A1 checked by X15 and the ledger editor; register entry (the shared deflection register is a voice-ledger item) |
 | Kotone ↔ Sena | support 3-0113 (SL1.1, C4) | Kotone privately considers accepting Sena's production and invites her to the aquarium; Sena, in a dream, imagines rejection; the restaurant plan ends without acceptance after the "proposal" joke; `デート` is Sena's framing. Willingness, projection and discussion are separate events, and no agreement is reached | `adv_csprt-3-0113_02` L18–L36; `_01` L83–L182; `_03` L149–L220 | GKM-SAA-108; CORE-Kotone §2.4; CORE-Sena §19 |
-| Kotone ↔ family; Kotone ↔ Producer | C1 @ D-KOTONE 010–020; separate C-KOTONE lookbacks | **2026-12-03 REVISE.** Kotone agrees to leave the trip's purpose unexplained in her conversation with the Producer and asks Sena anyway. The Producer uses a clue in the household accounts to find Kotone's father, then brings her family to the N.I.A. final without giving her a prior say. He declares that he removed the causes of her distress. Kotone protests, then turns to the show after his apology. In Dear 020 he explains on request, and Kotone protests and thanks him. In the separate communications Kotone credits him with clearing her worries and making special fanservice easier while continuing to object to the surprise. The search and surprise remain the core's clearest case of invasive care. | `adv_dear_fktn_012` L384–L422; `_013` L5, L63; `_018` L106–L183, L221–L231; `_020` L68–L97, L113–L150; `adv_cidol-fktn-3-011_03` L88–L91; `adv_cidol-fktn-3-007_03` L34–L62 | GKM-SAA-009; CORE-Kotone §3.2.14, §9.3, §11.2. [Reunion attribution revision](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md#reunion-attribution-revision) |
+| Kotone ↔ family; Kotone ↔ Producer | C1 @ D-KOTONE 010–020; separate C-KOTONE lookbacks | **2026-12-03 REVISE.** Kotone agrees to leave the trip's purpose unexplained in her conversation with the Producer and asks Sena anyway. The Producer uses a clue in the household accounts to find Kotone's father, then brings her family to the N.I.A. final without giving her a prior say. He declares that he removed the causes of her distress. Kotone protests, then turns to the show after his apology. In Dear 020 he explains on request, and Kotone protests and thanks him. In the separate communications Kotone credits him with clearing her worries and making special fanservice easier while continuing to object to the surprise. The search and surprise remain the core's clearest case of invasive care. | `adv_dear_fktn_012` L384–L422; `_013` L5, L63; `_018` L106–L183, L221–L231; `_020` L68–L97, L113–L150; `adv_cidol-fktn-3-011_03` L88–L91; `adv_cidol-fktn-3-007_03` L34–L62 | GKM-SAA-009; CORE-Kotone §3.2.14, §9.3, §11.2. [Reunion attribution revision](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md#reunion-attribution-revision) |
 | Kotone ↔ Sena | C1 @ D-KOTONE; E022 | admiration of Sena is one of two text-stated origins of Kotone's idol ambition, alongside family rescue; E022 fuses Sena as model with the money goal | `adv_dear_fktn_031` L403; `_033` L260; `_037` L180; `adv_event_022_main-02` L118–L132 | GKM-SAA-050; CORE-Kotone §2.1, §3.2.9, §10.1 |
 | Kotone ↔ Sena | C1 @ D-SENA (comparative) | after a failed possessive scout Sena revises her method; Kotone accepts her as producer; Sena offers a non-repayable scholarship route tied to an N.I.A. win | `adv_dear_jsna_003` L253–L397; `_013` L30, L296, L328; `_016` L383–L425 | GKM-SAA-051; CORE-Kotone §10.2, §18.5 |
 | Kotone ↔ Sena | C1 @ U1 | Sena found Kotone during spring break and scouted her repeatedly at her workplace, which Kotone took as jokes; Sena resents the Producer for taking "my Kotone", calls herself a poor scout and, after H.I.F., calls Kotone her rival; Kotone's thought that Sena would have been her saviour is her own counterfactual | `adv_unit_01-04_22` L149, L240–L252, L351, L391, L439–L446, L468; `adv_unit_01-04_02` L371 | GKM-SAA-112; CORE-Kotone §3.6; RS-II §8.6 |
@@ -1098,7 +1098,7 @@ Sena is the school victor whom Shuka would rather avoid in an audition and the n
 | China and Rinami, Q708 | China chooses Rinami as an idol model and insists that Rinami holds her own beside Sena in China's eyes. Rinami receives the greeting warmly, deflects the comparison, then says aloud she ought to answer China's belief. Her own later self-exhortation is inward. | **STRENGTHEN** China's chosen admiration and Rinami's separately evidenced reception. China's comparison and imagined fan agreement remain hers. The private resolve establishes no agreement with her ranking, heard promise to China or follow-through. |
 | Sena and Hiro, Q765 | Sena expresses unsettled evaluation and rejects Hiro's first jokily dismissive question. Sena says the earlier live barely held together, says Hiro's singing moved her and separately calls Hiro an appealing idol. Hiro borrows Sena's later actual wording and asks to consult after citing China's account of responsibility. | **STRENGTHEN** both local contributions. Hiro proposes the scouting comparison and Sena expressly rejects it. Sena is still considering support through the student council. The earlier live, durable appraisal, motive, definitive compliance and a completed arrangement remain open. China and Ume enter through Hiro's speech. |
 
-The accepted person scopes are China in Q645, China and Rinami in Q708, and Sena and Hiro in Q765. The written study of China returning acting help and the earlier ordinary council relationship each retain their own locators. [Character-state account](GKM_CHARACTER_STATE_LEDGER.md#manifest-41-support-state-distinctions--2026-12-03) · [Exact locators](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#manifest-41-exact-support-locators--2026-12-03) · [Guarded China, Rinami, Sena and Hiro adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
+The accepted person scopes are China in Q645, China and Rinami in Q708, and Sena and Hiro in Q765. The written study of China returning acting help and the earlier ordinary council relationship each retain their own locators. [Character-state account](GKM_CHARACTER_STATE_LEDGER_ORDINARY_LIFE_DRAFT.md#manifest-41-support-state-distinctions--2026-12-03) · [Exact locators](GKM_PRIMARY_SOURCE_LOCATOR_LEDGER.md#manifest-41-exact-support-locators--2026-12-03) · [Guarded China, Rinami, Sena and Hiro adjudication](../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_CHINA_RINAMI_SENA_HIRO_THREE_SUPPORT_ADJUDICATION_20261203.md)
 
 ## Kotone relationship and recipient controls — 2026-12-03
 
@@ -1150,7 +1150,7 @@ China and Hiro’s friendship starts with a difference in how they experience po
 
 ## Hiro’s reciprocal comparisons and unaccepted labels — 2026-12-03
 
-Q466 shows how China, Hiro and Ume can share an initial predicament without promising a permanent unit. Q679 identifies Hiro’s pretend proposal and China’s chosen response. Q792 distinguishes an imagined internal model from a friend’s own words. In Q621 Temari answers thanks and earlier refuses the label. In Q722 Ume says what Hiro is uncertain about, and China speaks to what she likes in Hiro. Q737 makes Hiro’s later present-tense affection available without an actual future reunion. The scenes differ in state and recording edition. Q484 gives a practical need to other planners. Q724 gives Hiro’s invitation and Misuzu’s independent bodily concern, with later assent unknown. [Scoped person and relationship tests](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Distinct early and later links](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE.md)
+Q466 shows how China, Hiro and Ume can share an initial predicament without promising a permanent unit. Q679 identifies Hiro’s pretend proposal and China’s chosen response. Q792 distinguishes an imagined internal model from a friend’s own words. In Q621 Temari answers thanks and earlier refuses the label. In Q722 Ume says what Hiro is uncertain about, and China speaks to what she likes in Hiro. Q737 makes Hiro’s later present-tense affection available without an actual future reunion. The scenes differ in state and recording edition. Q484 gives a practical need to other planners. Q724 gives Hiro’s invitation and Misuzu’s independent bodily concern, with later assent unknown. [Scoped person and relationship tests](../05_AUDIOVISUAL_ANALYSIS/07_SHINOSAWA_HIRO/GKM_HIRO_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) · [Distinct early and later links](../07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md)
 
 ## Temari reads the growing audience with Saki and Kotone — 2026-12-03
 

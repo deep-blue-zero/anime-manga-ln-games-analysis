@@ -1,7 +1,7 @@
 ---
 series: GKM
 artifact_type: character_monograph
-status: draft_noncurrent
+status: canonical
 character: Fujita Kotone
 scope: CHARACTER_FUJITA_KOTONE
 generation: V2
@@ -12,8 +12,8 @@ source_revision: 38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 inherited_source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: 9d041c3822b6923cda437c59d885febfd0382d2e
 inherited_manuscript_base: bf571a7d5d47cf845f6ead633eb41b568b6e9659
-do_not_use_as_current_authority: true
-supersedes: []
+do_not_use_as_current_authority: false
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md]
 superseded_by: []
 last_updated: "2026-12-07"
 source13_receiving_stage: "Bounded written revision after independent textual receiving and principal review; accepted revision 88 performance scope retained; no expanded catalog sonic acceptance"
@@ -24,9 +24,9 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/15_FUJITA_KOTONE.md"
 
 # 15. Fujita Kotone
 
-> **Working successor · December 9.** The [Phase-10 predecessor](15_FUJITA_KOTONE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](15_FUJITA_KOTONE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
-Full-story spoilers through the admitted Source Lock1.3 revision93 written frontier. This bounded written revision retains the accepted revision 88 narrative and audiovisual account while receiving the specifically identified new TEXT witnesses; no expanded performance acceptance is claimed. This portrait follows Kotone’s own Dear Idol story for the long arc from entry to the late H.I.F. outcome. Produce outcomes are alternatives conditioned by the run. Re;IRIS’s unit story supplies a shared-Producer setting, Sena’s Dear story supplies a different representational outcome, and events, communications and support stories establish conduct in their own circumstances. Those sources can illuminate each other without supplying intermediate steps in one biography. Inherited Japanese citations identify revision88 physical lines; K23–K24 and the identified source-revision note use revision93 physical lines. The [continuity map](../02_CONTINUITY_AND_STORY_STATE/GKM_CONTINUITY_AND_STORY_STATE_MAP.md) and [source and scope companion](15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md) give the underlying revision88 placements and recorded editions. The separate revision93 coordinates below identify the new written scope.
+Full-story spoilers through the admitted Source Lock1.3 revision93 written frontier. This bounded written revision retains the accepted revision 88 narrative and audiovisual account while receiving the specifically identified new TEXT witnesses; no expanded performance acceptance is claimed. This portrait follows Kotone’s own Dear Idol story for the long arc from entry to the late H.I.F. outcome. Produce outcomes are alternatives conditioned by the run. Re;IRIS’s unit story supplies a shared-Producer setting, Sena’s Dear story supplies a different representational outcome, and events, communications and support stories establish conduct in their own circumstances. Those sources can illuminate each other without supplying intermediate steps in one biography. Inherited Japanese citations identify revision88 physical lines; K23–K24 and the identified source-revision note use revision93 physical lines. The [continuity map](../02_CONTINUITY_AND_STORY_STATE/GKM_CONTINUITY_AND_STORY_STATE_MAP.md) and [source and scope companion](15_FUJITA_KOTONE_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md) give the underlying revision88 placements and recorded editions. The separate revision93 coordinates below identify the new written scope.
 
 ## 1. What Fujita Kotone wants
 
@@ -183,7 +183,7 @@ The portrait should accommodate a competitive idol enjoying a bank deposit, a si
 
 At the beginning, Kotone wants to earn enough that the next unexpected cost will stop governing the household. The early branch in which a failure could end her work and the family story in which she blames herself for her father’s departure make that urgency intelligible. Later relief gives her enough time and security to feel disappointment as a rival, take pride in a balance as an idol and decide what she asks from the Producer before going onstage. Different sorts of care allow different degrees of choice. She accepts a friend’s portion when asked, returns a senior’s help with thanks after objecting to how it began, and names an older friend during an outing she was invited to after declining repayment. Sometimes she anticipates other people accurately. Sometimes the price of her quickness is that she has yet to hear the answer. She can also welcome a senior's time as a precious offer and leave its use undecided. That is another possible relation to value, alongside earning, repayment and accepting a specific request.
 
-There is plenty she does for others before she accepts an impulse to be helped. Her first defense can be a joke, a price or more effort. In the most developed Dear account, those resources become ways to enjoy the work she can now keep choosing. The show should repay the trouble of coming, and she wants the pleasure to pass between the stage and the people watching. The open questions are particular ones, including the undisclosed terms of several kinds of help, the Producer’s own feelings, Kotone’s longer-term finances and the exact playable *ガラクタロード* choice. The [source and scope companion](15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md) traces the guarded performances, the portrait’s source and acceptance boundary and the limits of those claims.
+There is plenty she does for others before she accepts an impulse to be helped. Her first defense can be a joke, a price or more effort. In the most developed Dear account, those resources become ways to enjoy the work she can now keep choosing. The show should repay the trouble of coming, and she wants the pleasure to pass between the stage and the people watching. The open questions are particular ones, including the undisclosed terms of several kinds of help, the Producer’s own feelings, Kotone’s longer-term finances and the exact playable *ガラクタロード* choice. The [source and scope companion](15_FUJITA_KOTONE_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md) traces the guarded performances, the portrait’s source and acceptance boundary and the limits of those claims.
 
 ### Earlier readings of money, cuteness and ambition
 
@@ -191,7 +191,7 @@ The earlier account rightly traced Kotone’s attention to money to household in
 
 ## Source coordinates
 
-The Japanese identifiers are relative to the locked `Resource/` tree. Source IDs refer to their registered editions and parent clocks. The [source-facing core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE.md) remains available for evidence-matrix and claim-revision history.
+The Japanese identifiers are relative to the locked `Resource/` tree. Source IDs refer to their registered editions and parent clocks. The [source-facing core](../03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_ORDINARY_LIFE_DRAFT.md) remains available for evidence-matrix and claim-revision history.
 
 | Key | Evidence |
 |---|---|
@@ -222,7 +222,7 @@ Private retained source Q572, provider `0GYf2Vyyr-Q`, Event 022 part 04 L491–5
 | K18 | Event 009 part 04, `adv_event_009_main-04.txt` L222–353, L364–515 and L523–611, Q491/F01 and F02. Separate part 05, `adv_event_009_main-05.txt` L207–483, F03/F04 comparative for Kotone. |
 | K19 | Event 008 part 04, `adv_event_008_main-04.txt` L207–481, Q490/R01. Part 05, `adv_event_008_main-05.txt` L291–458, Q490/R02. |
 | K20 | Event 026 part 02, `adv_event_026_main-02.txt` L113–324, Q579/R03. Kotone identifies 765 Pro and comments on the checked pattern at L186/215, Saki names respect for predecessors at L226, and Ume recognizes their image colors at L230. Part 03, `adv_event_026_main-03.txt` L204–307, Q580/R04 comparative for Kotone. |
-| K21 | The inspected musical baseline, selected contrasts and exact-edition controls are traced in the [Kotone music reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) and the [source and scope companion](15_FUJITA_KOTONE_SOURCE_AND_SCOPE.md). |
+| K21 | The inspected musical baseline, selected contrasts and exact-edition controls are traced in the [Kotone music reading](../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_MUSIC_MV_AND_PERFORMANCE_CLOSE_READING.md) and the [source and scope companion](15_FUJITA_KOTONE_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md). |
 | K22 | Event 016, `adv_event_016_main-02.txt` L195–238 (the unnamed eldest younger sister’s request, Kotone’s hesitation, and Temari’s offer), `adv_event_016_main-05.txt` L130–190 and L196–263 (Saki’s prompt, Kotone’s decision and Temari’s answer). These claims use written dialogue. |
 | K23 | Source Lock1.3 revision93 `adv_event_031_main-03.txt` L94–160, especially Kotone's report L119, welcome L133 and precious-to-use appraisal L160; Mao's rule and examples L147–155. Mao-Producer/dorm construction, separate from Event031 parts04–06. No redeemed service or independent sleep measurement. |
 | K24 | Source Lock1.3 revision93 `adv_cidol-amao-3-023_01.txt` L238–262. Kotone's greeting and outward appearance question L238; Mao's role announcements L251/256; Kotone's tentative formally inward food explanation L261. No shown knowledge of acting instructions or completed eating. |

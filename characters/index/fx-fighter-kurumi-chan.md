@@ -90,13 +90,15 @@ Reviewed analysis subjects in the `fx-fighter-kurumi-chan` namespace of the [Cha
 - Series: `fx-fighter-kurumi-chan`
 - Continuity: `fx-fighter-kurumi-chan-japanese-manga`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - ともこ (ja, ALTERNATIVE) — False name under which she posts a comment on the blogger's page (V02 i0011).
 - Analytical coverage:
+  - `pactrih-v13-ethical-assessment`: MANGA VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of late collected-manga state V08–V10 (ending V10 i0156), with V01–V07 as developmental baseline. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `fx-fighter-kurumi-chan-japanese-manga`
   - `v01-v10`: MANGA VOLUME: Present in every volume: the public and private voices of V01–V04, the V05 childhood biography (第21話), silent witness in V06–V07, the V08 intervention, employer and friend in V09 and two office scenes in V10. Directed ties are dated by volume. Japanese collected manga main narrative V01–V10 to V10 i0156 (24 April 2017); paratext, later volumes and adaptations are excluded.; continuity `fx-fighter-kurumi-chan-japanese-manga`
 - Reviewed current evidence:
   - [`character-monograph` — Kogane Mochiko: character monograph, manga V01–V10](../../series/fx-fighter-kurumi-chan/characters/kogane-mochiko-manga.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Kogane Mochiko (manga V08–V10)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_CARE_AND_AGENCY.md#3-kogane-mochiko-manga-v08v10) — **active provisional authority**
 
 <a id="takane-yasuko"></a>
 

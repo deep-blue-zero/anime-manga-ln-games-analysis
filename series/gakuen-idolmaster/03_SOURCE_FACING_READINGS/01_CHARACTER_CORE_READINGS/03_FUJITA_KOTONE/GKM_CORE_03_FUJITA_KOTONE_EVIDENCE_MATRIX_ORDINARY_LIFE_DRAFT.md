@@ -4,7 +4,7 @@ project: Gakuen Idolmaster V2 Full-Corpus Synthesis
 phase: 3
 character_code: fktn
 artifact_type: evidence_falsification_matrix
-status: draft_noncurrent
+status: active_provisional
 source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
 version: "2.1"
 revised: "2026-11-15"
@@ -15,16 +15,16 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md"
 ---
 
 # FUJITA KOTONE — EVIDENCE AND FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** This is the first explicit version field; the Phase-3 matrix (v2.0) and the 2026-11-12 Source Lock 1.1 note are unchanged except for three cells edited in place: the KOTO-C09 evidence cell, the KOTO-C13 claim cell and the KOTO-C23 claim cell. Their earlier wording, every transition, the new claim `KOTO-C31` and the A1 basis appear in the section *Source-to-analysis audit claim revisions — 2026-11-15* at the end. Dated notes are added under §3.3 and §4. The parent core is v2.1. No audiovisual evidence was used.
 

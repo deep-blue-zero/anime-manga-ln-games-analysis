@@ -10,7 +10,7 @@ source_lock: "GAKUMAS V2 Source Lock 1.0"
 created: "2026-08-14"
 revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15 claim revisions: REVISE, STRENGTHEN, DOWNGRADE and ADD transitions for existing TMR claims, with four new revision-86 support rows (TMR-R86-C03 to TMR-R86-C06)."
-status: draft_noncurrent
+status: active_provisional
 guarded_supplement_source_boundary: "Japanese Source Lock 1.2 revision 88; separately received event/support recordings through Manifest 47. Historical evidence and measurement boundaries retain their own scope."
 source_lock_13_textual_extension: "Bounded written own-conduct/history and source-version receiving; original source lock/counts and baseline-generation metadata retain their historical scope"
 source_lock_13_revision: 93
@@ -19,16 +19,16 @@ source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
 manifest50_receiving_boundary: "2026-12-06; Source Lock1.2 revision88; three guards/four own-person predicates; historical source and release accounting preserved"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/02_TSUKIMURA_TEMARI/GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX.md"
 ---
 
 # TSUKIMURA TEMARI — EVIDENCE AND FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_02_TSUKIMURA_TEMARI_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Claim revisions from the source-to-analysis audit (GKM-SAA findings) are recorded in the new section "Source-to-analysis audit claim revisions — 2026-11-15" at the end. Rows it revises carry a dated marker in place; their v2.0 wording is otherwise unchanged and recoverable. `TMR-S03` support wording is revised in place (GKM-SAA-121), with the earlier wording quoted in the revision table. New rows `TMR-R86-C03` (support 3-0106), `TMR-R86-C04` (support 3-0112), `TMR-R86-C05` (support 2-0078) and `TMR-R86-C06` (support 3-0114) execute the revision-86 core routing (GKM-SAA-108, GKM-SAA-275). `TMR-P03` support wording "first-name request" is corrected in place (GKM-SAA-006).
 
@@ -38,7 +38,7 @@ The wish to choose someone and the wish to be chosen require separate acts. The 
 
 ## Individual source-fidelity decision — 2026-12-07
 
-[Temari’s complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI.md) passed the individual review at the stated boundary. The Q794 and Q747 counterexamples continue to govern the character’s outward affect and response to an invitation. [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) adds a supplementary textual comparison for self-assessment rather than identifying a particular rival.
+[Temari’s complete portrait](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) passed the individual review at the stated boundary. The Q794 and Q747 counterexamples continue to govern the character’s outward affect and response to an invitation. [ORDER FAKE](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_ORDER_FAKE_OFFICIAL_LYRIC_TEXT_READING_20261207.md) adds a supplementary textual comparison for self-assessment rather than identifying a particular rival.
 
 ## 0. Use of this document
 
@@ -94,7 +94,7 @@ This matrix prevents the core reading from becoming a self-confirming interpreta
 | TMR-P02 | The relationship contains real reciprocal interpretation. | `雨上がりのアイリス` commu: Temari invites all worries, reassures singular assignment, listens; late Dear Idol she stabilizes his affect. | Reciprocity may be emotionally real but structurally subordinate to his authority. | high | direct AV; episodes where she changes his plan; post-victory relation |
 | TMR-P03 | Exclusivity is a constitutive feature, not incidental teasing. *[2026-11-15: later test partly met in host tracks, GKM-SAA-048, GKM-SAA-006 — see audit claim revisions]* | “only assigned idol,” “never wanted another,” dream-self jealousy, life-worth language, honorific-free send-off request answered later by the Producer's own `手毬` (corrected 2026-11-15, GKM-SAA-006; v2.0 read "first-name request"), first blown kiss. | Some lines are comedy or franchise romance coding without durable practical exclusion. | high for coding; moderate for operational effect | multi-idol Producer contexts; future assignment changes; support cards |
 | TMR-P04 | Dependency may be transferred from SyngUp! to the Producer rather than resolved. *[2026-11-15: STRENGTHEN, GKM-SAA-044, 045, 048, 181 — see audit claim revisions]* | comprehensive body/schedule/publicity authority; Temari’s reliance; exclusivity; unauthorized risk wager. | Wider peer/rival network and Temari’s increasing reciprocal care may genuinely distribute dependence. | moderate | map actual crisis labor across later corpus; separation/refusal tests |
-| TMR-P05 | The Producer’s decisions without consultation remain ethically significant even if Temari values the result. **REVISE (2026-11-26).** | He retains footage she asked him to cut. In Dear 025 she challenges his late disclosure of a conditional 961 transfer promise. In Dear 027 she values the trial and reads it as trust. | Dear 023 shows her agreeing to defer a different proposal after hearing reasons. Whether his promise would have bound either idol remains open, as does their assent. | moderate-high within cited scopes | Dear 025 L376–397, L428–454 and Dear 027 L182–221. [Current transfer-promise evidence](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER.md#hatsuboshi-and-its-counterinstitution) |
+| TMR-P05 | The Producer’s decisions without consultation remain ethically significant even if Temari values the result. **REVISE (2026-11-26).** | He retains footage she asked him to cut. In Dear 025 she challenges his late disclosure of a conditional 961 transfer promise. In Dear 027 she values the trial and reads it as trust. | Dear 023 shows her agreeing to defer a different proposal after hearing reasons. Whether his promise would have bound either idol remains open, as does their assent. | moderate-high within cited scopes | Dear 025 L376–397, L428–454 and Dear 027 L182–221. [Current transfer-promise evidence](../../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_LEGACY_CLAIM_REVISION_LEDGER_ORDINARY_LIFE_DRAFT.md#hatsuboshi-and-its-counterinstitution) |
 | TMR-P06 | Their strongest trust achievement is accurate negative knowledge without abandonment. *[2026-11-15: REVISE (qualify), GKM-SAA-184 — see audit claim revisions]* | he selects known “problem,” gives harsh diagnosis, she later discloses weakness and expects relation to continue. | The bond may become conditional on continued exceptional performance. | high-moderate | prolonged poor performance; non-performance conflict |
 
 ---
@@ -198,7 +198,7 @@ Until those tests are complete, the main document should be read as a strong pro
 
 ## Source Lock 1.1 supplement — 2026-11-12
 
-These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_02_TSUKIMURA_TEMARI.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
+These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
 
 | Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
 | --- | --- | --- | --- | --- |
@@ -207,7 +207,7 @@ These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_02_TSUK
 
 ## Source-to-analysis audit claim revisions — 2026-11-15
 
-These rows record the claim transitions applied from the 2026-11-15 source-to-analysis audit. The [core](GKM_CORE_02_TSUKIMURA_TEMARI.md) carries the observations in dated notes beside the sections named here. Rows above keep their v2.0 wording except where a marker says otherwise. A1 objects are cited by original name and physical line. Host-track states are labelled `C1 @ D-[host]` and are never added to D-TEMARI.
+These rows record the claim transitions applied from the 2026-11-15 source-to-analysis audit. The [core](GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md) carries the observations in dated notes beside the sections named here. Rows above keep their v2.0 wording except where a marker says otherwise. A1 objects are cited by original name and physical line. Host-track states are labelled `C1 @ D-[host]` and are never added to D-TEMARI.
 
 | Claim ID | Transition and prior formulation | Revised or added finding and A1 locator | Story state | Counterevidence and limits | Audit ID |
 | --- | --- | --- | --- | --- | --- |
@@ -278,7 +278,7 @@ This dated addition uses revision93 at `38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 
 | Source / story state | Written increment and body route | Disposition / counterevidence |
 | --- | --- | --- |
-| `adv_cidol-amao-3-023_01.txt` L153, L187, L206; C1 within M-MAO023, externally unplaced against D-TEMARI | Temari’s interrupted greeting/exclamation, question about what happened, and appraisal of Mao as normally diligent give her own reading of the apparent change. [Core §12.6](GKM_CORE_02_TSUKIMURA_TEMARI.md#126-a-seniors-apparent-change--source-lock-13-2026-12-06) · [Pinned A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226) | **PRESERVE** existing broad character claims and confidence; receive one bounded own-behavior witness without a new global claim ID. Mao’s acting brief and L226 inner apology are not Temari’s established knowledge. Her three acts do not establish global timidity, hostility, permanent change in Mao or heard affect. |
+| `adv_cidol-amao-3-023_01.txt` L153, L187, L206; C1 within M-MAO023, externally unplaced against D-TEMARI | Temari’s interrupted greeting/exclamation, question about what happened, and appraisal of Mao as normally diligent give her own reading of the apparent change. [Core §12.6](GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md#126-a-seniors-apparent-change--source-lock-13-2026-12-06) · [Pinned A1](https://github.com/DreamGallery/Campus-adv-txts/blob/38aa158b2709c0602d375b2dc3fc56f1ba8b887e/Resource/adv_cidol-amao-3-023_01.txt#L153-L226) | **PRESERVE** existing broad character claims and confidence; receive one bounded own-behavior witness without a new global claim ID. Mao’s acting brief and L226 inner apology are not Temari’s established knowledge. Her three acts do not establish global timidity, hostility, permanent change in Mao or heard affect. |
 
 This is written source receiving only. Existing revision88 audiovisual evidence, portrait declarations, individual Gate E and the open questions above are unchanged.
 
@@ -303,4 +303,4 @@ The rows below receive revision88 recordings without replacing historical claim 
 | Temari Q794, P0 | **STRENGTHEN** conditional openness. After permission and preparation, delight that began inwardly becomes audible in the outward fur comment. | Temari initially deflects, then explicitly raises the animal’s welfare after Hiro asks the girl. Strong inner affect does not entail purely reserved outward conduct. No visible contact or definite addressee of the thanks. |
 | Temari Q747, P1 | **STRENGTHEN** the distinction between revising a manner of delivery and revoking a decision. Temari discloses what aiming for the top cost her. | The private qualification is followed by explanation and a later objection. Sumika cannot be assumed to know the private thought. |
 
-[Audible and sampled evidence](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Consequence for reconstruction](GKM_CORE_02_TSUKIMURA_TEMARI.md#five-temari-model)
+[Audible and sampled evidence](../../../05_AUDIOVISUAL_ANALYSIS/02_TSUKIMURA_TEMARI/GKM_TEMARI_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md#five-temari) · [Consequence for reconstruction](GKM_CORE_02_TSUKIMURA_TEMARI_ORDINARY_LIFE_DRAFT.md#five-temari-model)

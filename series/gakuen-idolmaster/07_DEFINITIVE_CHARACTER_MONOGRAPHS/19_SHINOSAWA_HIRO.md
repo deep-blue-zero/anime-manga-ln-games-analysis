@@ -2,7 +2,7 @@
 supplementary_lyric_text: "め · Complete printed text at the December 7 boundary."
 series: GKM
 artifact_type: character_monograph
-status: canonical
+status: superseded
 character: Shinosawa Hiro
 scope: CHARACTER_SHINOSAWA_HIRO
 generation: V2
@@ -11,9 +11,9 @@ last_updated: "2026-12-03"
 source_lock: "1.2 / resource revision 88"
 source_revision: f8ff5ef7b243f2f7e3b2723def31072874539ca9
 analytical_base: b68f7186de6bf0dd523d032a7075352fb6c63877
-do_not_use_as_current_authority: false
+do_not_use_as_current_authority: true
 supersedes: []
-superseded_by: []
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/19_SHINOSAWA_HIRO_ORDINARY_LIFE_DRAFT.md]
 ---
 
 # 19. Shinosawa Hiro

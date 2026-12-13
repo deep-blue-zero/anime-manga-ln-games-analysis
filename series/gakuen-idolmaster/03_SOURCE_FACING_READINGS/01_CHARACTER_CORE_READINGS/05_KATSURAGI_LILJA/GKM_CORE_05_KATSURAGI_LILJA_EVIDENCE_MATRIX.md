@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_KATSURAGI_LILJA_PHASE3_CORE
 character: Katsuragi Lilja / 葛城リーリヤ
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Lilja complete character bundle; AV not yet inspected
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/05_KATSURAGI_LILJA/GKM_CORE_05_KATSURAGI_LILJA_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 supplementary_lyric_text_receiving: "2026-12-06; complete qualified TEXT argument only; separately dated baseline and perceptual scopes preserved; no gate promotion"
 last_updated: "2026-12-07"
 version: "2.1"

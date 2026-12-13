@@ -1217,6 +1217,8 @@ Reviewed analysis subjects in the `konosuba` namespace of the [Character Analysi
   - `bounded-source-study`: LIGHT_NOVEL OTHER: Particular DUST01/03/07 helmet-owner, transaction and assistance route, including own ordinary interests and first-person access. This describes bounded monograph analysis, without renewed whole-source or independent-validation credit.; continuity `original-light-novel`
 - Reviewed current evidence:
   - [`bounded-monograph` — Helmeted noble: bounded character monograph](../../series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_HELMETED_NOBLE_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`cohort39-helmeted-noble-evidence-index` — Cohort 39 evidence index: helmeted noble locator rows](../../series/konosuba/08%20Evidence%20and%20Indexes/KONOSUBA_ROUZERI_STORE_NOBLE_COHORT39_EVIDENCE_INDEX.md#helmeted-noble--existing-row-88) — **active provisional authority**
+  - [`helmeted-noble-reconstruction-model` — Helmeted noble: bounded expanded reconstruction model](../../series/konosuba/06%20Character%20Modeling%20and%20Reconstruction/KONOSUBA_HELMETED_NOBLE_RECONSTRUCTION_MODEL.md) — **active provisional authority**
 
 <a id="hoost"></a>
 

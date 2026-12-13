@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_HANAMI_UME_PHASE3_CORE
 character: Hanami Ume / 花海佑芽
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Ume character-owned textual corpus; AV pending
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"

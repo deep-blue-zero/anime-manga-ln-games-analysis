@@ -3,10 +3,10 @@ title: "Tsukimura Temari · source and musical editions"
 series: GKM
 generation: V2
 artifact_type: audiovisual_document
-status: canonical
+status: superseded
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/14_TSUKIMURA_TEMARI_SOURCE_AND_SONIC_SCOPE_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: "2026-12-07"
 character: Tsukimura Temari
 source_boundary: "Japanese Source Lock 1.2 revision 88, Mao 023 part 01 at Source Lock 1.3 revision 93, separately registered supplementary sheets for ORDER FAKE and 慟哭のコンチェルト and edition-specific audiovisual evidence"

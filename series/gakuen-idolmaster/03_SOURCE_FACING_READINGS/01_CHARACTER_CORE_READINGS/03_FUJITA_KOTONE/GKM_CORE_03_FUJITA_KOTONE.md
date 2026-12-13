@@ -6,7 +6,7 @@ character_code: fktn
 character_name_ja: 藤田ことね
 character_name_en: Fujita Kotone
 artifact_type: source_facing_character_core
-status: provisional_phase3_core
+status: superseded
 source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
 source_lock_generated: 2026-08-02T22:21:04Z
 continuity_policy: track_scoped_non_additive
@@ -20,6 +20,10 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
+phase10_status: provisional_phase3_core
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # GKM CORE 03 — FUJITA KOTONE / 藤田ことね

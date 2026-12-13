@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_HANAMI_UME_PHASE3_CORE
 character: Hanami Ume / 花海佑芽
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Ume character-owned textual corpus; AV pending
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HANAMI_UME/GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-11-12 — Source Lock 1.0 historical corrections"
 version: "2.1"
 revised: "2026-11-15"
@@ -25,7 +25,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/10_HAN
 
 # GKM CORE 10 — HANAMI UME EVIDENCE / FALSIFICATION MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_10_HANAMI_UME_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Source-boundary exception — 2026-11-25.** The Phase 3 baseline keeps its original textual scope. The separate section *Dated recorded evidence* assesses Japanese mixed audio and sampled stills from the reviewed Event 014 and 015 intervals. [Exact recording and cue scope](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_SPORTS_DAY_AND_HIROSHIMA_PERCEPTUAL_ADJUDICATION_20261125.md#hiro-and-ume-distinguish-choosing-a-challenge-from-deciding-who-pays-for-it)
 

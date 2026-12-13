@@ -4,11 +4,11 @@ artifact_type: deep_reading
 scope: CHARACTER_SHINOSAWA_HIRO_PHASE3_CORE
 character: Shinosawa Hiro / 篠澤広
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — Hiro complete character bundle (207 source objects / 5,653 messages), with V1 legacy analysis used only for claim-revision comparison; audiovisual evidence not yet inspected
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/07_SHINOSAWA_HIRO/GKM_CORE_07_SHINOSAWA_HIRO_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 continuity_tracks:
 - P1[HIRO]
 - P2[HIRO]

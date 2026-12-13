@@ -4,11 +4,11 @@ artifact_type: evidence_matrix
 scope: CHARACTER_AMAYA_TSUBAME_PHASE3_CORE
 character: Amaya Tsubame / 雨夜燕
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: GAKUMAS V2 Source Lock 1.0 — 173 unique Tsubame source objects / 4,407 dialogue messages; raw ADV spot-checks for Dear 002, 006, 010, 018, 019, 023, 024, 027
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMAYA_TSUBAME/GKM_CORE_13_AMAYA_TSUBAME_EVIDENCE_MATRIX.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: '2026-08-16'
 version: "2.2"
 revised: "2026-12-03"
@@ -25,7 +25,7 @@ frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/13_AMA
 
 # GKM CORE 13 — AMAYA TSUBAME EVIDENCE MATRIX
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_13_AMAYA_TSUBAME_EVIDENCE_MATRIX.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_13_AMAYA_TSUBAME_EVIDENCE_MATRIX.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** Parent core `GKM_CORE_13_AMAYA_TSUBAME.md` v2.1. Rows TSB-012, TSB-013, TSB-017, TSB-026, TSB-027, TSB-032, TSB-037, TSB-040, TSB-046, TSB-050 and TSB-062 carry dated amendments; TSB-067 is new and sits after TSB-054 because it qualifies TSB-053/054; the SL1.1 section gains a TSB-066 note. 白草月花 is romanized "Gekka" (v2.0: "Tsukika"; GKM-SAA-261). Earlier formulations are kept in "Claim revisions — 2026-11-15" at the end. No other row changed.
 

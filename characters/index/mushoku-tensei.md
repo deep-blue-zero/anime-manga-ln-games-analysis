@@ -201,11 +201,13 @@ Reviewed analysis subjects in the `mushoku-tensei` namespace of the [Character A
   - _None._
 - Analytical coverage:
   - `historical-v01-v10`: LIGHT_NOVEL VOLUME: Japanese light-novel V01–V10 cumulative monograph. The SPEECH dimension is limited to written narration and self-presentation within this historical scope.; continuity `light-novel`
+  - `pactrih-v13-ethical-assessment`: LIGHT_NOVEL VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of Japanese light novels V01–V15, lived timeline through the V15 household reunion. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `light-novel`
   - `reviewed-scope`: LIGHT_NOVEL VOLUME: Published Japanese light novels V01–V15; cumulative analysis with the V01–V10 argument preserved at its historical scope. Diary and elder testimony remain attributed alternatives, not accomplished chronology.; continuity `light-novel`
 - Reviewed current evidence:
   - [`character-model` — Bounded character analysis through V15](../../series/mushoku-tensei/04%20Character%20Analysis/rudeus/RECONSTRUCTION_MODEL.md)
   - [`monograph-v01-v10` — Character monograph through V10](../../series/mushoku-tensei/04%20Character%20Analysis/rudeus/CHARACTER_MONOGRAPH.md)
   - [`monograph-v01-v15` — Character monograph through V15](../../series/mushoku-tensei/04%20Character%20Analysis/rudeus/CHARACTER_MONOGRAPH_V01_V15.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Rudeus Greyrat (Mushoku Tensei LN V15)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_REZERO_AND_MUSHOKU.md#5-rudeus-greyrat-mushoku-tensei-ln-v15) — **active provisional authority**
 
 <a id="ruijerd"></a>
 
@@ -225,9 +227,11 @@ Reviewed analysis subjects in the `mushoku-tensei` namespace of the [Character A
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `pactrih-v13-ethical-assessment`: LIGHT_NOVEL VOLUME: Scoped PACTRIH ethical assessment (ETHICS only) of Japanese light novels V03–V06 and V10 direct and retrospective escort evidence. It is a bounded, provisional ordinal judgment for that selected state, not a lifetime average, a canonical series claim or a reconstruction grade.; continuity `light-novel`
   - `reviewed-scope`: LIGHT_NOVEL VOLUME: Japanese light novels V03–V06 protection, work, instruction, disagreement and farewell, plus V10 escort and reunion including retrospectively revealed conduct. Historical war accounts remain testimony.; continuity `light-novel`
 - Reviewed current evidence:
   - [`character-model` — Bounded character analysis through V10](../../series/mushoku-tensei/04%20Character%20Analysis/ruijerd/RECONSTRUCTION_MODEL.md)
+  - [`pactrih-v13-ethical-assessment` — PACTRIH v13 ethical assessment: Ruijerd Superdia (Mushoku Tensei LN V10)](../../studies/pactrih-ethical-topology/audits/ASSESSMENTS_REZERO_AND_MUSHOKU.md#4-ruijerd-superdia-mushoku-tensei-ln-v10) — **active provisional authority**
 
 <a id="sara"></a>
 

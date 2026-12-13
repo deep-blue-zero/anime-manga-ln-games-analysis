@@ -1,0 +1,40 @@
+---
+title: "The Irregular at Magic High School: Maidens of Cygnus — producer review"
+series: mahouka-maidens-of-cygnus
+artifact_id: MMC_BOOTSTRAP_REVIEW
+artifact_type: bootstrap_review
+generation: MMC-G1
+version: "1.0"
+status: canonical
+authority_scope: "Producer scope and transfer record only"
+source_boundary: "Japanese light-novel volumes 01-07 and manga-adaptation volumes 01-06 metadata verified; no narrative admission or inspection"
+canonical_home: series/mahouka-maidens-of-cygnus/MMC_BOOTSTRAP_REVIEW.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
+# Bootstrap producer review
+
+Target `series/mahouka-maidens-of-cygnus/` on its continuing series branch. Producer: a single cloud agent session acting on the owner's 2026-12-11 request to bootstrap analytical scaffolding for Drive series that had none. Receiver: the CI agent and an independent auditor. Design baseline `423f968311a2c8bd1a641f413220ade6ba6b6843`. The owner's request covers bootstrap only, not any narrative run.
+
+Inputs: for the light-novel folder and the manga folder in the primary-source root, the 2026-12-07 Calibre import records, the Calibre import manifests with package metadata, the Drive propagation manifests, and the live listings of both folders and both main-series subfolders. No audit manifest or audit report exists, and no other subfolder exists. No EPUB was opened and no narrative page or text was inspected. Root resolution checked the corpus index, both registries, the series catalog, every series directory, a repository-wide search for the Japanese title, its subtitle and the English label, the two Drive folder IDs and the remote branch names; no existing root or alias for this title was found. The existing related root `series/mahouka-yoru-no-tobari/` was read (descriptor, entrypoint and source register) for conventions; it names no slug convention for other spin-offs, and its slug pairs the franchise prefix with a romanized subtitle where this one pairs it with the English subtitle. Source inspection is NOT_APPLICABLE to this assignment and PENDING for any future authorized reading.
+
+Scope decision: the two folders carry the same Japanese work title and share creator names, so they hold one work supplied as a light novel and as a manga, presumed to be an adaptation, not separate works. Both lanes are bootstrapped in one root; nothing in either folder is out of scope. The main light-novel series 魔法科高校の劣等生 and the prose spin-off 魔法科高校の劣等生 夜の帳に闇は閃く are separate projects (`series/mahouka-koukou-no-rettousei/`, a sibling bootstrap prepared at the same time, and `series/mahouka-yoru-no-tobari/`, existing) and are named as related projects behind a cross-project boundary, not as lanes. Neither related root was edited.
+
+Delivered: entrypoint, method, architecture, source inventory, person/relationship ledger, magic, school and world ledger, narration, text and page-form ledger, claim ledger, this review and the routing descriptor. The descriptor lists `LIGHT_NOVEL` first as the governing medium and `MANGA` for the adaptation lane, following the existing light-novel-plus-manga precedent.
+
+Distinct design choices:
+
+- The novel lane governs. Its seven volumes are read in number order; volume 01's package title is unnumbered, so V01 is a project slot to confirm from the witness's own apparatus. No package title announces bonus material; any extra found at inspection is a separate component joined to the main sequence only through a component-placement record. Semantic checkpoints fall after novel volume 01, after volume 04 and at completion of volume 07, proportional to a seven-volume prose run.
+- The manga lane holds six volumes against seven supplied novel volumes, so it may cover only part of the novel span, expand or reorder it, or add material. An adaptation-correspondence gate maps manga chapters to novel passages from both sources' own text and marks chapters with no supplied novel counterpart; such material stays manga-only and never extends, supplies, corrects or overrides the novel lane. Manga checkpoints fall after volume 01 and at volume 06.
+- The cross-project boundary is the main design feature. The title's 新・ prefix places this work under the 魔法科高校の劣等生 name, and the text may name or assume people, families, institutions, magic and events a reader knows from the earlier works. Every such name is recorded as what this text establishes, with an UNBRIDGED status; a reference the text does not explain is held as an unexplained reference and never filled from outside. A cross-project bridge record, requiring admitted evidence in both roots and owner authority for the comparison, is the only route for a comparison, and even an accepted bridge yields a labeled comparison, not a merged state. Nothing is written in the related roots.
+- A magic, school and world ledger records magic, techniques and devices, institutions and rules, contests and examinations, lineage and status, chronology anchors and shared-name references. Each rule record states its source layer (authoritative narration, a character's explanation, one demonstration or assumption), because the setting is expected to involve explained rules, and an institutional grade or rank is kept as the institution's judgment rather than a measurement of ability. Contest records exist conditionally; whether contests occur is unknown.
+- Narration records carry a section mode (scene, exposition, recollection, summary) so that explanatory narration is tracked as a source layer. Ruby base and reading are separate layers, with technique and device names expected to carry readings; the inspection route must preserve ruby before any wording claim.
+- The subtitle's plural 乙女たち suggests several central figures; directed edges are per direction and group membership is recorded separately so that a shared team or class never makes relationships symmetrical. Gender is recorded only from the text; neither the subtitle nor the English label is evidence of anyone's gender.
+- Sensitive framing has its own minimal record covering combat, injury, danger, coercion and romantic or fan-service framing among students: ages only as the text states them, minimum non-explicit description, no moral verdict as thesis, explicit material in the evidence plane.
+- The anime and other adaptations, translations, unsupplied franchise works and fan reference material are named as contamination risks, with an exposure disclosure (including prior reading of the earlier works) and a checkpoint test.
+
+Receiver checks: full files and bytes, current governance drift, source, lane, component and edition boundary, related-project boundary, authority and initiation fields, links and exact author preflight. The auditor should test for franchise, adaptation and fan-reference contamination in the design, overreach from the title or the English label to story facts, any people, families, institutions, magic or events of the earlier works asserted as present in this work, explanations treated as established rules, manga or extra-material leakage into the novel main sequence, use of the manga to continue the novel, any write or claim reaching a related root, explicitness beyond need, loss of substantial argument in ledgers, and any story people or plot asserted. None are asserted beyond the title's wording recorded as paratext, creator roles labeled as unverified general knowledge, and the package metadata.
+
+Pending: independent semantic review of this foundation, immutable source binding, spine classification (including the novel spine-image counts, the larger volume 05 and 07 packages and possible image-rendered text or diagrams), confirmation that the unnumbered volume 01 is the opening volume, creator roles, imprint, illustration credit and edition verification, component placement for any extras, the adaptation correspondence including the covered span and any manga-only material, any cross-project bridge an owner may later authorize, any owner-authorized run, actual model or testing evidence, and the repository audit and integration.

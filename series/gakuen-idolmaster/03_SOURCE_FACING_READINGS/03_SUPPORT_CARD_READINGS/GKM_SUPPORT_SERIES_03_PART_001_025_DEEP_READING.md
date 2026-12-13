@@ -3,7 +3,7 @@ series: GKM
 artifact_type: deep_reading
 scope: SUPPORT_SERIES_03_PART_001_025
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — analysis bundle support_series_3_part_001-025.dialogue.txt; 78 unique support-card scripts / 1,534 messages, covering story_0000 through story_0025 inclusive (26 three-part support stories despite bundle filename 001-025)
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
@@ -16,8 +16,8 @@ version: '1.2'
 revised: '2026-12-03 — Manifest 41 scoped support reception'
 revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao to she/her with a pronoun method note (GKM-SAA-013/031); STRENGTHEN of §13 with an inference-labelled reading of Misuzu's two unnamed estranged friends, dissent recorded (GKM-SAA-158); REVISE of the §25 enrolment-reason locator (HSCA-128) and of the §26 prediction and part-order wording (HSCA-115). 2026-12-03 Manifest 41: Q708 adds separate China and Rinami answers and distinguishes their two audiences in 3-0006 part 03."
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_001_025_DEEP_READING_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # GKM SUPPORT SERIES 03 PART 001–025 DEEP READING

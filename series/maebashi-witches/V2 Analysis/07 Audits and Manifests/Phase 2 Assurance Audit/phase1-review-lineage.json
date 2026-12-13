@@ -1,0 +1,1400 @@
+{
+  "baseline_sha": "5354ece8ec2a8867d1d997ee372157c6ee70eb9f",
+  "scope": "Phase 2 local trace inventory, based on observed calls and returns. Delivery proves an observation route only. Private transcript bodies and machine-specific paths excluded.",
+  "barrier_summary": [
+    {
+      "unit": "E01",
+      "first_context_utc": "2026-12-05T05:16:24Z",
+      "freeze_utc": "2026-12-05T05:45:51Z",
+      "first_principal_peer_read_utc": "2026-12-05T05:46:44Z",
+      "critic_postfreeze_release_utc": "2026-12-05T06:00:09Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E02",
+      "first_context_utc": "2026-12-05T06:32:15Z",
+      "freeze_utc": "2026-12-05T06:55:00Z",
+      "first_principal_peer_read_utc": "2026-12-05T06:55:21Z",
+      "critic_postfreeze_release_utc": "2026-12-05T07:04:30Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E03",
+      "first_context_utc": "2026-12-05T07:25:19Z",
+      "freeze_utc": "2026-12-05T07:45:06Z",
+      "first_principal_peer_read_utc": "2026-12-05T07:45:20Z",
+      "critic_postfreeze_release_utc": "2026-12-05T07:53:41Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E04",
+      "first_context_utc": "2026-12-05T08:22:23Z",
+      "freeze_utc": "2026-12-05T09:06:38Z",
+      "first_principal_peer_read_utc": "2026-12-05T09:06:53Z",
+      "critic_postfreeze_release_utc": "2026-12-05T09:15:02Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E05",
+      "first_context_utc": "2026-12-05T09:44:00Z",
+      "freeze_utc": "2026-12-05T10:11:55Z",
+      "first_principal_peer_read_utc": "2026-12-05T10:12:10Z",
+      "critic_postfreeze_release_utc": "2026-12-05T10:20:25Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E06",
+      "first_context_utc": "2026-12-05T10:46:30Z",
+      "freeze_utc": "2026-12-05T13:21:21Z",
+      "first_principal_peer_read_utc": "2026-12-05T13:21:46Z",
+      "critic_postfreeze_release_utc": "2026-12-05T13:29:29Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E07",
+      "first_context_utc": "2026-12-05T14:10:10Z",
+      "freeze_utc": "2026-12-05T14:42:14Z",
+      "first_principal_peer_read_utc": "2026-12-05T14:42:42Z",
+      "critic_postfreeze_release_utc": "2026-12-05T14:51:30Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E08",
+      "first_context_utc": "2026-12-05T15:23:33Z",
+      "freeze_utc": "2026-12-05T15:46:14Z",
+      "first_principal_peer_read_utc": "2026-12-05T15:46:34Z",
+      "critic_postfreeze_release_utc": "2026-12-05T15:57:39Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E09",
+      "first_context_utc": "2026-12-05T16:27:21Z",
+      "freeze_utc": "2026-12-05T17:01:38Z",
+      "first_principal_peer_read_utc": "2026-12-05T17:01:59Z",
+      "critic_postfreeze_release_utc": "2026-12-05T17:15:59Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E10",
+      "first_context_utc": "2026-12-05T17:45:27Z",
+      "freeze_utc": "2026-12-05T18:17:21Z",
+      "first_principal_peer_read_utc": "2026-12-05T18:17:50Z",
+      "critic_postfreeze_release_utc": "2026-12-05T18:31:10Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E11",
+      "first_context_utc": "2026-12-05T19:02:53Z",
+      "freeze_utc": "2026-12-05T19:33:48Z",
+      "first_principal_peer_read_utc": "2026-12-05T19:34:10Z",
+      "critic_postfreeze_release_utc": "2026-12-05T19:52:08Z",
+      "exit_digest_in_next_transaction": true,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    },
+    {
+      "unit": "E12",
+      "first_context_utc": "2026-12-05T20:23:20Z",
+      "freeze_utc": "2026-12-05T20:55:21Z",
+      "first_principal_peer_read_utc": "2026-12-05T20:55:46Z",
+      "critic_postfreeze_release_utc": "2026-12-05T21:12:42Z",
+      "exit_digest_in_next_transaction": null,
+      "workers_with_text_truncation": 5,
+      "prefreeze_named_peer_reads": 0,
+      "prefreeze_noncoordinator_peer_senders": 0
+    }
+  ],
+  "review_roles": {
+    "retrospective-principal": {
+      "trace_sha256": "2eda607e2b52c89708fa7fcfb37b87342bb9302ea88e46717619b2df64e434cd",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {},
+      "positive_media_returns": {}
+    },
+    "retrospective-critic": {
+      "trace_sha256": "b09ccebd38f619f452c1f50d73705d39572cdd0e7fc9d275dc49fabd3fc61b63",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {},
+      "positive_media_returns": {}
+    },
+    "stageB-first": {
+      "trace_sha256": "23a2c316da9833151b5aaf7efb1e66491328eb344d946e2e51fd06946a7b7a48",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {
+        ".mp4": 14,
+        ".png": 18,
+        ".wav": 6
+      },
+      "positive_media_returns": {
+        ".mp4": 14,
+        ".png": 18,
+        ".wav": 6
+      },
+      "stage_b_question_deliveries": {
+        "NQ-E02-01": [
+          {
+            "request_step": 6,
+            "result_step": 7,
+            "delivered": true,
+            "material": "NQ-E02-01.mp4"
+          }
+        ],
+        "NQ-E02-02": [
+          {
+            "request_step": 6,
+            "result_step": 8,
+            "delivered": true,
+            "material": "NQ-E02-02.mp4"
+          }
+        ],
+        "NQ-E02-03": [
+          {
+            "request_step": 17,
+            "result_step": 18,
+            "delivered": true,
+            "material": "NQ-E02-03.mp4"
+          }
+        ],
+        "NQ-E03-01": [
+          {
+            "request_step": 17,
+            "result_step": 19,
+            "delivered": true,
+            "material": "NQ-E03-01.mp4"
+          }
+        ],
+        "NQ-E04-01": [
+          {
+            "request_step": 23,
+            "result_step": 25,
+            "delivered": true,
+            "material": "NQ-E04-01.mp4"
+          }
+        ],
+        "NQ-E04-02": [
+          {
+            "request_step": 23,
+            "result_step": 26,
+            "delivered": true,
+            "material": "NQ-E04-02.mp4"
+          }
+        ],
+        "NQ-E04-03": [
+          {
+            "request_step": 23,
+            "result_step": 27,
+            "delivered": true,
+            "material": "NQ-E04-03.mp4"
+          }
+        ],
+        "NQ-E01-01": [
+          {
+            "request_step": 28,
+            "result_step": 29,
+            "delivered": true,
+            "material": "NQ-E01-01_c1.mp4"
+          },
+          {
+            "request_step": 28,
+            "result_step": 30,
+            "delivered": true,
+            "material": "NQ-E01-01_c2.mp4"
+          },
+          {
+            "request_step": 28,
+            "result_step": 31,
+            "delivered": true,
+            "material": "NQ-E01-01_c3.mp4"
+          },
+          {
+            "request_step": 28,
+            "result_step": 32,
+            "delivered": true,
+            "material": "NQ-E01-01_c4.mp4"
+          }
+        ],
+        "NQ-E05-01": [
+          {
+            "request_step": 33,
+            "result_step": 34,
+            "delivered": true,
+            "material": "NQ-E05-01.mp4"
+          }
+        ],
+        "NQ-E06-01": [
+          {
+            "request_step": 33,
+            "result_step": 35,
+            "delivered": true,
+            "material": "NQ-E06-01.mp4"
+          }
+        ],
+        "NQ-E06-02": [
+          {
+            "request_step": 33,
+            "result_step": 36,
+            "delivered": true,
+            "material": "NQ-E06-02.mp4"
+          }
+        ]
+      }
+    },
+    "stageB-second": {
+      "trace_sha256": "69eb8c384e82b02d74439df8b8365badbaac85ec846421c82b4a96a0b62770da",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {
+        ".mp4": 21,
+        ".png": 17,
+        ".wav": 38,
+        ".jpg": 13
+      },
+      "positive_media_returns": {
+        ".mp4": 21,
+        ".png": 17,
+        ".wav": 38,
+        ".jpg": 13
+      },
+      "stage_b_question_deliveries": {
+        "NQ-E07-01": [
+          {
+            "request_step": 6,
+            "result_step": 7,
+            "delivered": true,
+            "material": "NQ-E07-01.mp4"
+          }
+        ],
+        "NQ-E07-02": [
+          {
+            "request_step": 6,
+            "result_step": 8,
+            "delivered": true,
+            "material": "NQ-E07-02.mp4"
+          }
+        ],
+        "NQ-E08-01": [
+          {
+            "request_step": 9,
+            "result_step": 11,
+            "delivered": true,
+            "material": "NQ-E08-01.mp4"
+          }
+        ],
+        "NQ-E08-02": [
+          {
+            "request_step": 9,
+            "result_step": 12,
+            "delivered": true,
+            "material": "NQ-E08-02.mp4"
+          }
+        ],
+        "NQ-E08-03": [
+          {
+            "request_step": 20,
+            "result_step": 21,
+            "delivered": true,
+            "material": "NQ-E08-03.mp4"
+          }
+        ],
+        "NQ-E08-04": [
+          {
+            "request_step": 20,
+            "result_step": 22,
+            "delivered": true,
+            "material": "NQ-E08-04.mp4"
+          }
+        ],
+        "NQ-E10-01": [
+          {
+            "request_step": 23,
+            "result_step": 24,
+            "delivered": true,
+            "material": "NQ-E10-01.mp4"
+          }
+        ],
+        "NQ-E11-01": [
+          {
+            "request_step": 23,
+            "result_step": 25,
+            "delivered": true,
+            "material": "NQ-E11-01.mp4"
+          }
+        ],
+        "NQ-E11-02": [
+          {
+            "request_step": 26,
+            "result_step": 27,
+            "delivered": true,
+            "material": "NQ-E11-02.mp4"
+          }
+        ],
+        "NQ-E12-01": [
+          {
+            "request_step": 26,
+            "result_step": 28,
+            "delivered": true,
+            "material": "NQ-E12-01.mp4"
+          }
+        ],
+        "NQ-E09-01": [
+          {
+            "request_step": 29,
+            "result_step": 31,
+            "delivered": true,
+            "material": "NQ-E09-01_part1.mp4"
+          },
+          {
+            "request_step": 29,
+            "result_step": 32,
+            "delivered": true,
+            "material": "NQ-E09-01_part3.mp4"
+          },
+          {
+            "request_step": 33,
+            "result_step": 34,
+            "delivered": true,
+            "material": "NQ-E09-01_part2a.mp4"
+          },
+          {
+            "request_step": 33,
+            "result_step": 35,
+            "delivered": true,
+            "material": "NQ-E09-01_part2b.mp4"
+          }
+        ],
+        "NQ-E09-02": [
+          {
+            "request_step": 37,
+            "result_step": 38,
+            "delivered": true,
+            "material": "NQ-E09-02_part1.mp4"
+          },
+          {
+            "request_step": 37,
+            "result_step": 39,
+            "delivered": true,
+            "material": "NQ-E09-02_part2a.mp4"
+          },
+          {
+            "request_step": 37,
+            "result_step": 40,
+            "delivered": true,
+            "material": "NQ-E09-02_part2b.mp4"
+          }
+        ],
+        "NQ-E10-02": [
+          {
+            "request_step": 41,
+            "result_step": 42,
+            "delivered": true,
+            "material": "NQ-E10-02_part1.mp4"
+          },
+          {
+            "request_step": 41,
+            "result_step": 43,
+            "delivered": true,
+            "material": "NQ-E10-02_part2a.mp4"
+          },
+          {
+            "request_step": 44,
+            "result_step": 45,
+            "delivered": true,
+            "material": "NQ-E10-02_part2b.mp4"
+          },
+          {
+            "request_step": 44,
+            "result_step": 46,
+            "delivered": true,
+            "material": "NQ-E10-02_part3.mp4"
+          }
+        ]
+      }
+    },
+    "stageC-first": {
+      "trace_sha256": "314c79e38d6ec95b72d26c3584ab7216ebbb0cc5b52b9459947ecf66a775dc3f",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {
+        ".wav": 10,
+        ".png": 8
+      },
+      "positive_media_returns": {
+        ".wav": 10,
+        ".png": 8
+      }
+    },
+    "stageC-second": {
+      "trace_sha256": "98ea4faabfecc735ce27e19ca9e2bd88ce99ac0e194d066471a2649e40eede2a",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {
+        ".jpg": 5,
+        ".wav": 2
+      },
+      "positive_media_returns": {
+        ".jpg": 2,
+        ".wav": 2
+      }
+    },
+    "stageE": {
+      "trace_sha256": "1e7f30046e3efd2525393c5717ad50cbfd19e7c171fed18f736bc95247cad8eb",
+      "observed_models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "read_file_media_requests": {},
+      "positive_media_returns": {}
+    }
+  },
+  "stage_b_clip_instances": [
+    {
+      "question_id": "NQ-E01-01",
+      "unit": "E01",
+      "raw_start_seconds": 1139.0,
+      "raw_end_seconds": 1243.0,
+      "declared_size_match": true,
+      "sha256_now": "95c7b650205198c5837d1e9b4ffbce98aba073078abb734009af0cb7a709a639"
+    },
+    {
+      "question_id": "NQ-E02-01",
+      "unit": "E02",
+      "raw_start_seconds": 1387.0,
+      "raw_end_seconds": 1404.0,
+      "declared_size_match": true,
+      "sha256_now": "ae33cf2a34a80434db9746f5ca7c58ad4e6d87951d889507b30105d5bbed9841"
+    },
+    {
+      "question_id": "NQ-E02-02",
+      "unit": "E02",
+      "raw_start_seconds": 1394.0,
+      "raw_end_seconds": 1414.922,
+      "declared_size_match": true,
+      "sha256_now": "9e20a5ffa8e84d4922ae02e36084826cd68651ac889a9684f09de2365b5c0c5f"
+    },
+    {
+      "question_id": "NQ-E02-03",
+      "unit": "E02",
+      "raw_start_seconds": 1246.0,
+      "raw_end_seconds": 1303.0,
+      "declared_size_match": true,
+      "sha256_now": "68095703cd8862211c774b7ca66f218ff1ec2459e68e8738d683b8ddbb5f11f5"
+    },
+    {
+      "question_id": "NQ-E03-01",
+      "unit": "E03",
+      "raw_start_seconds": 966.0,
+      "raw_end_seconds": 1006.0,
+      "declared_size_match": true,
+      "sha256_now": "849e7e895194d37d2d9a7d45ec003a48fed9d818e33053bea718d454faeec470"
+    },
+    {
+      "question_id": "NQ-E04-01",
+      "unit": "E04",
+      "raw_start_seconds": 824.0,
+      "raw_end_seconds": 866.0,
+      "declared_size_match": true,
+      "sha256_now": "995ed71b1d18dcbaeddf27487d94238b78cc91edef2721047d8fff1807bb2da7"
+    },
+    {
+      "question_id": "NQ-E04-02",
+      "unit": "E04",
+      "raw_start_seconds": 1224.0,
+      "raw_end_seconds": 1256.0,
+      "declared_size_match": true,
+      "sha256_now": "c06df09e477f5c3b6ceba75c6a87657bdc2c38ce39094baf3d3d07d3332de859"
+    },
+    {
+      "question_id": "NQ-E04-03",
+      "unit": "E04",
+      "raw_start_seconds": 1389.0,
+      "raw_end_seconds": 1414.964,
+      "declared_size_match": true,
+      "sha256_now": "b3afa00d4dbc41f59dfd0d89b8accb2dccd60a6364675af65d94cf9e4e0a8a73"
+    },
+    {
+      "question_id": "NQ-E05-01",
+      "unit": "E05",
+      "raw_start_seconds": 1124.0,
+      "raw_end_seconds": 1176.0,
+      "declared_size_match": true,
+      "sha256_now": "5fa1bc556691f5c32e2aab51318dc89ddaef7881de83d29531e0ec060b1ed687"
+    },
+    {
+      "question_id": "NQ-E06-01",
+      "unit": "E06",
+      "raw_start_seconds": 1159.0,
+      "raw_end_seconds": 1211.0,
+      "declared_size_match": true,
+      "sha256_now": "a16849712c471b5b723857fce5c9ec489d3a5d9a3bd76ca4d5f371e172354895"
+    },
+    {
+      "question_id": "NQ-E06-02",
+      "unit": "E06",
+      "raw_start_seconds": 1234.0,
+      "raw_end_seconds": 1303.0,
+      "declared_size_match": true,
+      "sha256_now": "72c98b6de196836d60bcf487d85621c4081d7ff4ab7e209eb8ddbb8cddcfe356"
+    },
+    {
+      "question_id": "NQ-E07-01",
+      "unit": "E07",
+      "raw_start_seconds": 7.0,
+      "raw_end_seconds": 31.0,
+      "declared_size_match": true,
+      "sha256_now": "e1bcc6a02f08f154d1d8558b8a5b6da04f1df3109cac38055a3fd4a7065d126d"
+    },
+    {
+      "question_id": "NQ-E07-02",
+      "unit": "E07",
+      "raw_start_seconds": 247.0,
+      "raw_end_seconds": 332.0,
+      "declared_size_match": true,
+      "sha256_now": "36b04b63b5ff15d63798eb2c02aefc97a4dcc243d3bffc329dfacbe05fb9e96f"
+    },
+    {
+      "question_id": "NQ-E08-01",
+      "unit": "E08",
+      "raw_start_seconds": 672.0,
+      "raw_end_seconds": 701.0,
+      "declared_size_match": true,
+      "sha256_now": "01ceff93d96b7f8fc6cc8ac90941e9d2140d43249d91472c143e996786f12064"
+    },
+    {
+      "question_id": "NQ-E08-02",
+      "unit": "E08",
+      "raw_start_seconds": 859.0,
+      "raw_end_seconds": 903.0,
+      "declared_size_match": true,
+      "sha256_now": "5d4d068d8ae52b5bf607532b748dda7577fccfe8fe596b0ab81ca65e423e8767"
+    },
+    {
+      "question_id": "NQ-E08-03",
+      "unit": "E08",
+      "raw_start_seconds": 984.0,
+      "raw_end_seconds": 1024.0,
+      "declared_size_match": true,
+      "sha256_now": "bf5ae2a250bf33e4932a00492024d52931102a8372a651c4f315a0da2aa91f27"
+    },
+    {
+      "question_id": "NQ-E08-04",
+      "unit": "E08",
+      "raw_start_seconds": 1237.0,
+      "raw_end_seconds": 1266.0,
+      "declared_size_match": true,
+      "sha256_now": "a8986d31bc6b3df5bb6186c15630f1a840a51b6301fb8f3d0c3082df6c5ce03f"
+    },
+    {
+      "question_id": "NQ-E09-01",
+      "unit": "E09",
+      "raw_start_seconds": 383.0,
+      "raw_end_seconds": 561.0,
+      "declared_size_match": true,
+      "sha256_now": "959251a197b7fe0ffd2a0410072ea67eb7c9f4b75b044b7396b357eec7a78d23"
+    },
+    {
+      "question_id": "NQ-E09-02",
+      "unit": "E09",
+      "raw_start_seconds": 1214.0,
+      "raw_end_seconds": 1276.0,
+      "declared_size_match": true,
+      "sha256_now": "ec1ecb5b503b27d7e50addc08c94cf4802873082405a3d5b67aa169a01bd855f"
+    },
+    {
+      "question_id": "NQ-E10-01",
+      "unit": "E10",
+      "raw_start_seconds": 734.0,
+      "raw_end_seconds": 776.0,
+      "declared_size_match": true,
+      "sha256_now": "351b1743b89ee1d3eb7dfca30b350629673ab3615926d8cbd0b003f4ec21ea1d"
+    },
+    {
+      "question_id": "NQ-E10-02",
+      "unit": "E10",
+      "raw_start_seconds": 1124.0,
+      "raw_end_seconds": 1327.0,
+      "declared_size_match": true,
+      "sha256_now": "c3b3d4a68b384e97bd5a839e02ed058d41f3dce63e55fa8402e8fdd5dcb03b28"
+    },
+    {
+      "question_id": "NQ-E11-01",
+      "unit": "E11",
+      "raw_start_seconds": 974.0,
+      "raw_end_seconds": 1019.0,
+      "declared_size_match": true,
+      "sha256_now": "6f545534494c37a555060bb2454f0e95a88e5ffb0fa82baf80770a085caaa1a0"
+    },
+    {
+      "question_id": "NQ-E11-02",
+      "unit": "E11",
+      "raw_start_seconds": 1084.0,
+      "raw_end_seconds": 1131.0,
+      "declared_size_match": true,
+      "sha256_now": "fcd61c35684208bc868fe5524ced25ba7bc591b7700b0143c07b040b01930915"
+    },
+    {
+      "question_id": "NQ-E12-01",
+      "unit": "E12",
+      "raw_start_seconds": 1217.0,
+      "raw_end_seconds": 1237.0,
+      "declared_size_match": true,
+      "sha256_now": "5c4b5a6fa2d5e86c3f1d04403ea0069ba2bbbcf743c30f64e3831b921300c78d"
+    }
+  ],
+  "retrospective": {
+    "candidate_independent_retrospective.md": "672344a4cbb3f6346373c9940e65f3d53a1923565b72cd9585edcf5ede0cd482",
+    "critic_review_retrospective.md": "88a7b4072c27cd3ea8b2817dcdf6453dfd2480e3f78eb8ae632605f55869d565",
+    "MAEBASHI_V2_INDEPENDENT_RETROSPECTIVE.md": "3f9b2ade4e1248e4d50d1afc41d47937d18eaf9d4fa7480fa67df13486791b7a"
+  },
+  "stage_c_reviews": {
+    "REVIEW_E01_E06.md": "2e870f0c90ef32ebbbe2162e01a1c87420f2f94e5636c3b561397ce1d2db0111",
+    "REVIEW_E07_E12_DOWNSTREAM.md": "6f1794d69cf2b93c17261355eabb2051f02d1b8685fd652d14b732299ca66572"
+  },
+  "stage_e_final_report": "59f16c86ca4cea37100bb1b3c58a13e302be86849628c94fad187432191c5a4b",
+  "prefreeze_git": {
+    "pull_requests": {
+      "797": {
+        "content": "ea1f466b",
+        "head": "ab5934325b2cf459a72c6ad34e04053fa8c5d42c",
+        "merge": "ad726817ac928152e58de190d472e20b47d39e03",
+        "merged_at": "2026-12-05T06:48:49Z"
+      },
+      "802": {
+        "content": "0d2f64f8",
+        "head": "61eb063e992068c988092c02f1cac6299816e8e3",
+        "merge": "22fffc9459b8b57a2673c6ecd07c8980dc1b36de",
+        "merged_at": "2026-12-05T16:26:54Z"
+      }
+    },
+    "files": [
+      {
+        "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E01_INDEPENDENT_AV_READING.md",
+        "pr": 797,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E01_UNIT_TRANSACTION.md",
+        "pr": 797,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E02_INDEPENDENT_AV_READING.md",
+        "pr": 802,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E02_UNIT_TRANSACTION.md",
+        "pr": 802,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E03_INDEPENDENT_AV_READING.md",
+        "pr": 802,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E03_UNIT_TRANSACTION.md",
+        "pr": 802,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/02 Sequential Episode Readings/Independent AV/MAEBASHI_V2_E04_INDEPENDENT_AV_READING.md",
+        "pr": 802,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      },
+      {
+        "path": "series/maebashi-witches/V2 Analysis/07 Audits and Manifests/Independent AV/MAEBASHI_V2_E04_UNIT_TRANSACTION.md",
+        "pr": 802,
+        "match": {
+          "content": true,
+          "head": true,
+          "merge": true
+        }
+      }
+    ]
+  },
+  "canonical_home_lineage": [
+    {
+      "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md",
+      "stage_d_sha256": "0f3e58f2ef93545a7e641e702fdd3004f9e8da142ab7203c2f2b66c2155b8dcc",
+      "at_21cd96b2": "db43771ee5df640035b103eeeb4c102fe0e4559a6a3786230ad7136977648e1e",
+      "in_21cd96b2_index": true,
+      "at_baseline": "a05d8a92c5f0f548eb7b001f960497f730938790218e4a71dd4ee27f0ae37bfb",
+      "in_baseline_index": true
+    },
+    {
+      "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md",
+      "stage_d_sha256": "765b542faaadf8e2e1882b952589526d8d344b12833f5ec49e37a5cb45fae90f",
+      "at_21cd96b2": "765b542faaadf8e2e1882b952589526d8d344b12833f5ec49e37a5cb45fae90f",
+      "in_21cd96b2_index": true,
+      "at_baseline": "765b542faaadf8e2e1882b952589526d8d344b12833f5ec49e37a5cb45fae90f",
+      "in_baseline_index": true
+    },
+    {
+      "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md",
+      "stage_d_sha256": "295a0a8cae18f60b04e517ef5942c7ad5d094f27a6f04e99a6e6abf1002e3747",
+      "at_21cd96b2": "295a0a8cae18f60b04e517ef5942c7ad5d094f27a6f04e99a6e6abf1002e3747",
+      "in_21cd96b2_index": true,
+      "at_baseline": "295a0a8cae18f60b04e517ef5942c7ad5d094f27a6f04e99a6e6abf1002e3747",
+      "in_baseline_index": true
+    },
+    {
+      "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md",
+      "stage_d_sha256": "b4fc84cc90a26fd70293293ca34394a8428944e95bc7b7885bb1eaacd986c8c3",
+      "at_21cd96b2": "b4fc84cc90a26fd70293293ca34394a8428944e95bc7b7885bb1eaacd986c8c3",
+      "in_21cd96b2_index": true,
+      "at_baseline": "b4fc84cc90a26fd70293293ca34394a8428944e95bc7b7885bb1eaacd986c8c3",
+      "in_baseline_index": true
+    },
+    {
+      "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md",
+      "stage_d_sha256": "ae937677b2f3f07a96cee4661c183c5c506139765a23a3fd249c71d7bf65c306",
+      "at_21cd96b2": "ad21c68db100e1cd231490886cc8753df7d0b8f49d1ab93aab1120740b510246",
+      "in_21cd96b2_index": true,
+      "at_baseline": "5c1e972712601030345ad1d38f4522eb1b9e9b469afde72affb920e85fd823db",
+      "in_baseline_index": true
+    },
+    {
+      "path": "series/maebashi-witches/V2 Analysis/03 Longitudinal Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md",
+      "stage_d_sha256": "b98d6ae7bbcd3ea85a4aab2705077f83cc54c7d0ceae8ac78c2deca795ac7ff0",
+      "at_21cd96b2": "b98d6ae7bbcd3ea85a4aab2705077f83cc54c7d0ceae8ac78c2deca795ac7ff0",
+      "in_21cd96b2_index": true,
+      "at_baseline": "b98d6ae7bbcd3ea85a4aab2705077f83cc54c7d0ceae8ac78c2deca795ac7ff0",
+      "in_baseline_index": true
+    },
+    {
+      "path": "series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md",
+      "stage_d_sha256": "4d60b0da1361f070e9b485a6dc6b67890520bc4d7d65d9e7e1a0a4b84a7a648a",
+      "at_21cd96b2": "4d60b0da1361f070e9b485a6dc6b67890520bc4d7d65d9e7e1a0a4b84a7a648a",
+      "in_21cd96b2_index": true,
+      "at_baseline": "4d60b0da1361f070e9b485a6dc6b67890520bc4d7d65d9e7e1a0a4b84a7a648a",
+      "in_baseline_index": true
+    }
+  ],
+  "entering_probe_order": [
+    {
+      "unit": "E01",
+      "role": "principal",
+      "probe_request": 3,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": [
+        [
+          6,
+          "write_file",
+          "probe_principal.md"
+        ],
+        [
+          11,
+          "send_message",
+          ""
+        ]
+      ]
+    },
+    {
+      "unit": "E01",
+      "role": "jp_voice_char",
+      "probe_request": 3,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": [
+        [
+          7,
+          "write_file",
+          "probe_jp_voice_char.md"
+        ],
+        [
+          11,
+          "send_message",
+          ""
+        ]
+      ]
+    },
+    {
+      "unit": "E01",
+      "role": "music_sound",
+      "probe_request": 3,
+      "first_narrative_seg_request": 16,
+      "record_types_in_between": [
+        [
+          7,
+          "write_file",
+          "probe_music_sound.md"
+        ],
+        [
+          12,
+          "send_message",
+          ""
+        ]
+      ]
+    },
+    {
+      "unit": "E01",
+      "role": "visual_acting",
+      "probe_request": 3,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": [
+        [
+          6,
+          "write_file",
+          "probe_visual_acting.md"
+        ],
+        [
+          11,
+          "send_message",
+          ""
+        ]
+      ]
+    },
+    {
+      "unit": "E01",
+      "role": "critic",
+      "probe_request": 1,
+      "first_narrative_seg_request": 16,
+      "record_types_in_between": [
+        [
+          6,
+          "write_file",
+          "probe_critic.md"
+        ],
+        [
+          12,
+          "send_message",
+          ""
+        ]
+      ]
+    },
+    {
+      "unit": "E02",
+      "role": "principal",
+      "probe_request": 4,
+      "first_narrative_seg_request": 6,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E02",
+      "role": "jp_voice_char",
+      "probe_request": 4,
+      "first_narrative_seg_request": 6,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E02",
+      "role": "music_sound",
+      "probe_request": 4,
+      "first_narrative_seg_request": 6,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E02",
+      "role": "visual_acting",
+      "probe_request": 4,
+      "first_narrative_seg_request": 6,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E02",
+      "role": "critic",
+      "probe_request": 4,
+      "first_narrative_seg_request": 6,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E03",
+      "role": "principal",
+      "probe_request": 7,
+      "first_narrative_seg_request": 9,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E03",
+      "role": "jp_voice_char",
+      "probe_request": 4,
+      "first_narrative_seg_request": 7,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E03",
+      "role": "music_sound",
+      "probe_request": 1,
+      "first_narrative_seg_request": 5,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E03",
+      "role": "visual_acting",
+      "probe_request": 1,
+      "first_narrative_seg_request": 5,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E03",
+      "role": "critic",
+      "probe_request": 1,
+      "first_narrative_seg_request": 8,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E04",
+      "role": "principal",
+      "probe_request": 8,
+      "first_narrative_seg_request": 10,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E04",
+      "role": "jp_voice_char",
+      "probe_request": 4,
+      "first_narrative_seg_request": 7,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E04",
+      "role": "music_sound",
+      "probe_request": 7,
+      "first_narrative_seg_request": 9,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E04",
+      "role": "visual_acting",
+      "probe_request": 7,
+      "first_narrative_seg_request": 9,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E04",
+      "role": "critic",
+      "probe_request": 1,
+      "first_narrative_seg_request": 9,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E05",
+      "role": "principal",
+      "probe_request": 11,
+      "first_narrative_seg_request": 13,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E05",
+      "role": "jp_voice_char",
+      "probe_request": 8,
+      "first_narrative_seg_request": 10,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E05",
+      "role": "music_sound",
+      "probe_request": 1,
+      "first_narrative_seg_request": 9,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E05",
+      "role": "visual_acting",
+      "probe_request": 8,
+      "first_narrative_seg_request": 10,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E05",
+      "role": "critic",
+      "probe_request": 4,
+      "first_narrative_seg_request": 9,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E06",
+      "role": "principal",
+      "probe_request": 10,
+      "first_narrative_seg_request": 12,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E06",
+      "role": "jp_voice_char",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E06",
+      "role": "music_sound",
+      "probe_request": 10,
+      "first_narrative_seg_request": 12,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E06",
+      "role": "visual_acting",
+      "probe_request": 10,
+      "first_narrative_seg_request": 12,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E06",
+      "role": "critic",
+      "probe_request": 10,
+      "first_narrative_seg_request": 12,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E07",
+      "role": "principal",
+      "probe_request": 14,
+      "first_narrative_seg_request": 17,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E07",
+      "role": "jp_voice_char",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E07",
+      "role": "music_sound",
+      "probe_request": 12,
+      "first_narrative_seg_request": 14,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E07",
+      "role": "visual_acting",
+      "probe_request": 11,
+      "first_narrative_seg_request": 13,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E07",
+      "role": "critic",
+      "probe_request": 11,
+      "first_narrative_seg_request": 13,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E08",
+      "role": "principal",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E08",
+      "role": "jp_voice_char",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E08",
+      "role": "music_sound",
+      "probe_request": 11,
+      "first_narrative_seg_request": 13,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E08",
+      "role": "visual_acting",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E08",
+      "role": "critic",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E09",
+      "role": "principal",
+      "probe_request": 14,
+      "first_narrative_seg_request": 16,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E09",
+      "role": "jp_voice_char",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E09",
+      "role": "music_sound",
+      "probe_request": 10,
+      "first_narrative_seg_request": 12,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E09",
+      "role": "visual_acting",
+      "probe_request": 12,
+      "first_narrative_seg_request": 14,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E09",
+      "role": "critic",
+      "probe_request": 18,
+      "first_narrative_seg_request": 20,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E10",
+      "role": "principal",
+      "probe_request": 17,
+      "first_narrative_seg_request": 19,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E10",
+      "role": "jp_voice_char",
+      "probe_request": 16,
+      "first_narrative_seg_request": 18,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E10",
+      "role": "music_sound",
+      "probe_request": 12,
+      "first_narrative_seg_request": 14,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E10",
+      "role": "visual_acting",
+      "probe_request": 12,
+      "first_narrative_seg_request": 14,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E10",
+      "role": "critic",
+      "probe_request": 20,
+      "first_narrative_seg_request": 22,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E11",
+      "role": "principal",
+      "probe_request": 19,
+      "first_narrative_seg_request": 21,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E11",
+      "role": "jp_voice_char",
+      "probe_request": 18,
+      "first_narrative_seg_request": 20,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E11",
+      "role": "music_sound",
+      "probe_request": 10,
+      "first_narrative_seg_request": 13,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E11",
+      "role": "visual_acting",
+      "probe_request": 13,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E11",
+      "role": "critic",
+      "probe_request": 19,
+      "first_narrative_seg_request": 21,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E12",
+      "role": "principal",
+      "probe_request": 13,
+      "first_narrative_seg_request": 16,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E12",
+      "role": "jp_voice_char",
+      "probe_request": 15,
+      "first_narrative_seg_request": 17,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E12",
+      "role": "music_sound",
+      "probe_request": 10,
+      "first_narrative_seg_request": 12,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E12",
+      "role": "visual_acting",
+      "probe_request": 12,
+      "first_narrative_seg_request": 15,
+      "record_types_in_between": []
+    },
+    {
+      "unit": "E12",
+      "role": "critic",
+      "probe_request": 19,
+      "first_narrative_seg_request": 21,
+      "record_types_in_between": []
+    }
+  ],
+  "independent_probe_spotchecks": {
+    "E05": {
+      "media": {
+        "probe_sha256": "323351a329ed01f3b150a59a7f077286760fe2f6479c1b126e5a5fd2a578c637",
+        "first_charm_closeup_raw_pts": 31.531,
+        "last_preceding_raw_pts": 31.49,
+        "opening_shot_paired_mae": [
+          {
+            "request_sec": 9,
+            "raw_pts": 9.009,
+            "probe_pts": 9.009,
+            "downsampled_luma_8bit_mae": 1.02
+          },
+          {
+            "request_sec": 12,
+            "raw_pts": 12.012,
+            "probe_pts": 12.012,
+            "downsampled_luma_8bit_mae": 1.123
+          },
+          {
+            "request_sec": 13.8,
+            "raw_pts": 13.805,
+            "probe_pts": 13.805458,
+            "downsampled_luma_8bit_mae": 0.995
+          },
+          {
+            "request_sec": 15,
+            "raw_pts": 15.015,
+            "probe_pts": 15.015,
+            "downsampled_luma_8bit_mae": 0.985
+          },
+          {
+            "request_sec": 17,
+            "raw_pts": 17.017,
+            "probe_pts": 17.017,
+            "downsampled_luma_8bit_mae": 0.775
+          },
+          {
+            "request_sec": 21,
+            "raw_pts": 21.021,
+            "probe_pts": 21.021,
+            "downsampled_luma_8bit_mae": 0.782
+          },
+          {
+            "request_sec": 24,
+            "raw_pts": 24.024,
+            "probe_pts": 24.024,
+            "downsampled_luma_8bit_mae": 1.065
+          }
+        ]
+      },
+      "principal_probe_return_step": 12,
+      "first_narrative_request_step": 13,
+      "full_observation_write_step": 145,
+      "first_source_interval": "00:06–00:07",
+      "first_source_observation": "Frontal medium view of Yua and the laptop/ring light, different from the claimed pan across the floor.",
+      "second_source_interval": "00:09–00:15",
+      "second_source_observation": "Yua holds a drinking glass and reacts; the bear-charm close-up is outside the probe at raw 31.531s.",
+      "source_of_interpretation": "Phase 2 direct frame inspection and fan-derived TSV timing; no independent acoustic transcription in this check."
+    },
+    "E10": {
+      "raw_visual_samples_sec": [
+        1,
+        3,
+        10,
+        13,
+        17,
+        24
+      ],
+      "source_observation": "Keroppe with both hands raised at 1s and 3s. Fansub cue rows 1–2 supply the apprentice/ordinary-schoolgirl wording."
+    },
+    "E11": {
+      "raw_visual_samples_sec": [
+        1,
+        3,
+        10,
+        13,
+        17,
+        24
+      ],
+      "source_observation": "Yuina next to a microphone with headphones at 10s/13s; four glitched figures flank her at 17s. Fansub cues 1–3 cover the request and her address to the group."
+    }
+  }
+}

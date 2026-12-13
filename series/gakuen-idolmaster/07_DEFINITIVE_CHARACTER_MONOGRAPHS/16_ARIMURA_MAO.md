@@ -5,13 +5,13 @@ subject: Arimura Mao / 有村麻央
 artifact_type: character_monograph
 scope: Mao across admitted Dear, Produce, unit, communications, support and event sources with edition-scoped audiovisual evidence
 generation: V2
-status: canonical
+status: superseded
 source_boundary: "Japanese stories through Source Lock 1.3 revision 93, earlier edition-scoped dialogue, the Unbalance and L’Espoir printed texts, L’Espoir studio vocal and instrumental editions, and the separate illustrated and game stagings of Unbalance."
 source_revision: 38aa158b2709c0602d375b2dc3fc56f1ba8b887e
 last_updated: "2026-12-08"
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # Arimura Mao

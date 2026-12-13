@@ -3,7 +3,7 @@ series: GKM
 artifact_type: deep_reading
 scope: SUPPORT_SERIES_03_PART_051_075
 generation: V2
-status: canonical
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 — analysis bundle support_series_3_part_051-075.dialogue.txt; 75 unique support-card scripts / 1,494 messages, covering story_0051 through story_0075 inclusive (25 three-part support stories)
 source_lock: GAKUMAS V2 Source Lock 1.0
 source_commit: 00d150a069a3ffa723a1ff264752ba242024caad
@@ -16,8 +16,8 @@ version: '1.2'
 revised: '2026-12-03 — Manifest 41 scoped support reception'
 revision_note: "Source-to-analysis audit 2026-11-15: REVISE (wording only) of every masculine pronoun for Mao with a pronoun method note (GKM-SAA-013/031); REVISE (qualified) of the §26 'age-near family' reading (GKM-SAA-161); REVISE by narrowing of the §31 Lilja register model (GKM-SAA-107); locator and provenance REVISE in §22 (HSCA-123) and §15 (HSCA-168, to inference). 2026-12-03 Manifest 41: Q765 adds separate Sena and Hiro answers, distinguishes the reported live from the guarded appraisal, and keeps council support prospective."
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_SERIES_03_PART_051_075_DEEP_READING_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # GKM SUPPORT SERIES 03 PART 051–075 DEEP READING

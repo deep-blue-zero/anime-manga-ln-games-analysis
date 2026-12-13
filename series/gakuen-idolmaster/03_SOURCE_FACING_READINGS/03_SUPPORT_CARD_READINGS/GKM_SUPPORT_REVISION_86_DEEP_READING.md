@@ -8,7 +8,10 @@ revised: "2026-11-15"
 revision_note: "Source-to-analysis audit 2026-11-15: REVISE of the 3-0106 row's account of Temari's answer (GKM-SAA-275) and a STRENGTHEN status note in Core and ledger integration recording the owner's core-integration policy and completed revision-86 routing (GKM-SAA-108)."
 phase: "5 - Support-Card Stories"
 source_lock: "GAKUMAS V2 Source Lock 1.1 (revision 86)"
-status: "canonical"
+status: superseded
+supersedes: []
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/03_SUPPORT_CARD_READINGS/GKM_SUPPORT_REVISION_86_DEEP_READING_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 ---
 
 # Revision 86 support-card readings

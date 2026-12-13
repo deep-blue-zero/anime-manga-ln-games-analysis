@@ -4,10 +4,10 @@ series: GKM
 generation: V2
 artifact_type: character_monograph
 character: Shiun Sumika
-status: draft_noncurrent
-supersedes: []
+status: canonical
+supersedes: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 last_updated: "2026-12-07"
 source_boundary: "Japanese Source Lock 1.2 revision 88, with the bounded Event 031 written witness at Source Lock 1.3 revision 93, separately identified earlier text, Japanese audiovisual editions and the registered Private Glitter lyric sheet."
 predecessor_individual_gate_e: COMPLETE_AT_BOUNDARY
@@ -17,7 +17,7 @@ frozen_predecessor: "07_DEFINITIVE_CHARACTER_MONOGRAPHS/21_SHIUN_SUMIKA.md"
 
 # 21. Shiun Sumika
 
-> **Working successor · December 9.** The [Phase-10 predecessor](21_SHIUN_SUMIKA.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](21_SHIUN_SUMIKA.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 Shiun Sumika knows how to make people relax. She can turn a class worry into an outing, help a friend find a look or make a dance game possible for someone who tires easily. She has also used that skill to make it seem that she wants less than she does. A knee injury interrupted the ballet future she expected. She says her knee healed but returning felt too late and her enthusiasm did not come back. She became excited about a different future with Lilja. When serious dance practice revived the fear, she also had to face the possibility that even giving everything would leave their promise unkept. Her new way of dressing, joking and moving gave her pleasures worth keeping. It also gave her somewhere to hide. Sumika’s change is visible when she decides what she is willing to ask for, what a friend is entitled to know, and what parts of her life an audience should be allowed to see.
 

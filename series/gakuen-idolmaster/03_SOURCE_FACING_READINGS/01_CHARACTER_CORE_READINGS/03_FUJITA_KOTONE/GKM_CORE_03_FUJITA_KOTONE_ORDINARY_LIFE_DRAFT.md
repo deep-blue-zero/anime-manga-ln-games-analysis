@@ -6,7 +6,7 @@ character_code: fktn
 character_name_ja: 藤田ことね
 character_name_en: Fujita Kotone
 artifact_type: source_facing_character_core
-status: draft_noncurrent
+status: active_provisional
 source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
 source_lock_generated: 2026-08-02T22:21:04Z
 continuity_policy: track_scoped_non_additive
@@ -20,16 +20,16 @@ source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
 source_lock_13_analysis_date: "2026-12-06"
 source_lock_13_integration_date: "2026-12-06"
 source_lock_13_authority_scope: "Dated textual extension only; baseline AV-pending/not-yet wording describes the initial textual generation, while later recorded findings retain their own exact guards. No expanded definitive portrait or Gate E/F/G acceptance"
-supersedes: []
+supersedes: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE.md]
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 macrp_draft: GKM-OL-20261209
 frozen_predecessor: "03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/03_FUJITA_KOTONE/GKM_CORE_03_FUJITA_KOTONE.md"
 ---
 
 # GKM CORE 03 — FUJITA KOTONE / 藤田ことね
 
-> **Working successor · December 9.** The [Phase-10 predecessor](GKM_CORE_03_FUJITA_KOTONE.md) retains current authority. The historical dates, qualifications and audiovisual decisions quoted below belong to that edition. The proposed changes concern written ordinary-life evidence.
+> **Current ordinary-life edition.** This edition supersedes the [Phase-10 predecessor](GKM_CORE_03_FUJITA_KOTONE.md) for current retrieval. Historical dates, qualifications and audiovisual decisions cited here retain their original scope. The reviewed amendments concern written ordinary-life evidence.
 
 > **Source-boundary exception — 2026-11-25 (guarded Event 022 or 024).** The earlier source boundary governs the original Phase 3 reading. The separate dated recorded paragraph uses the exact edition, source part and observed scope of this review. [Guarded Event 022 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#kotone-describes-an-older-friend)
 
@@ -1697,4 +1697,4 @@ The speaker exposes her sales technique and admits wanting to be liked, then sta
 
 In Dear 024 Kotone hopes every person who paid for an expensive ticket leaves smiling. In the separate Yellow Big Bang！ communication she describes working hard on singing and dancing cutely yet finding the show disappointing. In Dear 037 Kotone names the Producer as the person she loves, sets retirement as a boundary and eventually releases him from her request about a partner. That precision marks a limit on interpreting the lyric’s unnamed listener. [Kotone’s obligation to ticket buyers](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_024.txt#L42-L104) · [Kotone on her disappointing show](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_cidol-fktn-3-001_03.txt#L48-L118) · [Kotone sets a limit with the Producer](https://github.com/DreamGallery/Campus-adv-txts/blob/f8ff5ef7b243f2f7e3b2723def31072874539ca9/Resource/adv_dear_fktn_037.txt#L111-L160)
 
-[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX.md)
+[Complete supplementary lyric reading](../../../05_AUDIOVISUAL_ANALYSIS/03_FUJITA_KOTONE/GKM_KOTONE_KAMI_KAWAII_OFFICIAL_LYRIC_TEXT_READING_20261207.md) · [Claim limits and narrative tests](GKM_CORE_03_FUJITA_KOTONE_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md)

@@ -5,11 +5,11 @@ subject: "Amaya Tsubame / 雨夜燕"
 artifact_type: "audiovisual_documentation"
 scope: "Primary anchors, competing readings and individual Gate E boundary for Tsubame's definitive portrait"
 generation: "V2"
-status: "canonical"
+status: superseded
 source_boundary: "Source Lock 1.2 revision 88 at f8ff5ef7b243f2f7e3b2723def31072874539ca9, with separately identified audiovisual editions"
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/07_DEFINITIVE_CHARACTER_MONOGRAPHS/GKM_AMAYA_TSUBAME_SOURCE_AND_SCOPE_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 last_updated: "2026-12-06 — bounded supplementary lyric TEXT receiving; previous performed boundary retained; 2026-12-03"
 ---
 

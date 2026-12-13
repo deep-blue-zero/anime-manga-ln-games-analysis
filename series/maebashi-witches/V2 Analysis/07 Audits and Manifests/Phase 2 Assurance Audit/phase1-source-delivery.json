@@ -1,0 +1,678 @@
+[
+  {
+    "unit": "E01",
+    "manifest_sha256": "0b75f33c41344fdc382b51bb3763fbbb32fbb63ca08419fe8a23f67e152f5b79",
+    "cutoff": 1414.95,
+    "main_end": 1414.95,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1414.964042,
+    "last_video_end": 1414.964042,
+    "last_pcm_end": 1414.951,
+    "admitted_cue_max_start": 1409.06,
+    "admitted_cue_max_end": 1412.42,
+    "admitted_jpeg_max_t": 1414.0,
+    "quarantined_cues": 2,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": -0.167,
+        "correlation": 0.97267,
+        "wav_lag_ms": 18.25,
+        "wav_correlation": 0.95298
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.99861,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.98194
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99657,
+        "wav_lag_ms": 18.75,
+        "wav_correlation": 0.97511
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.922334,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1414.997,
+      "previous_raw_frame_pts_sec": 1414.955,
+      "after_declared_cutoff_ms": 47.0,
+      "raw_first_preview_luma_transition_mae_8bit": 80.091,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E02",
+    "manifest_sha256": "422d9df2e7777d1adb4e6959d0b49efb958855929f7a39e5fdcdf5a9b42c91ab",
+    "cutoff": 1414.91,
+    "main_end": 1414.91,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1414.922333,
+    "last_video_end": 1414.922333,
+    "last_pcm_end": 1414.908,
+    "admitted_cue_max_start": 1408.18,
+    "admitted_cue_max_end": 1410.35,
+    "admitted_jpeg_max_t": 1413.579,
+    "quarantined_cues": 2,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": -0.25,
+        "correlation": 0.99937,
+        "wav_lag_ms": 18.833,
+        "wav_correlation": 0.99856
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.99825,
+        "wav_lag_ms": 18.917,
+        "wav_correlation": 0.99791
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99516,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.9991
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.880625,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1414.955,
+      "previous_raw_frame_pts_sec": 1414.913,
+      "after_declared_cutoff_ms": 45.0,
+      "raw_first_preview_luma_transition_mae_8bit": 78.547,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E03",
+    "manifest_sha256": "aa88a6df1ab8c21446ba881efbbe341b2862dab1ba9237a6b53af8e476001ce6",
+    "cutoff": 1414.95,
+    "main_end": 1414.95,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1414.964042,
+    "last_video_end": 1414.964042,
+    "last_pcm_end": 1414.931,
+    "admitted_cue_max_start": 1411.6,
+    "admitted_cue_max_end": 1414.01,
+    "admitted_jpeg_max_t": 1411.494,
+    "quarantined_cues": 1,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 0.0,
+        "correlation": 0.9638,
+        "wav_lag_ms": 18.333,
+        "wav_correlation": 0.99148
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": 0.0,
+        "correlation": 0.96837,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.98018
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99211,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.9988
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.922334,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1414.997,
+      "previous_raw_frame_pts_sec": 1414.955,
+      "after_declared_cutoff_ms": 47.0,
+      "raw_first_preview_luma_transition_mae_8bit": 54.568,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E04",
+    "manifest_sha256": "c6163613f086547bfb28b45b3cf2c3eb98275c2e968b48ecc4d23b2cc168bd45",
+    "cutoff": 1414.95,
+    "main_end": 1414.95,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1414.964042,
+    "last_video_end": 1414.964042,
+    "last_pcm_end": 1414.952,
+    "admitted_cue_max_start": 1412.77,
+    "admitted_cue_max_end": 1413.98,
+    "admitted_jpeg_max_t": 1411.994,
+    "quarantined_cues": 2,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 1.0,
+        "correlation": 0.98434,
+        "wav_lag_ms": 19.25,
+        "wav_correlation": 0.99989
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.99834,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.98619
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": 0.75,
+        "correlation": 0.99617,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.9992
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.922334,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1414.997,
+      "previous_raw_frame_pts_sec": 1414.955,
+      "after_declared_cutoff_ms": 47.0,
+      "raw_first_preview_luma_transition_mae_8bit": 120.118,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E05",
+    "manifest_sha256": "1d1eceef9b3aefc19961b444359e184a5e568e31b51ca886db9e4633fd514e94",
+    "cutoff": 1414.99,
+    "main_end": 1414.99,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1415.00575,
+    "last_video_end": 1415.00575,
+    "last_pcm_end": 1414.978,
+    "admitted_cue_max_start": 1412.92,
+    "admitted_cue_max_end": 1414.39,
+    "admitted_jpeg_max_t": 1412.92,
+    "quarantined_cues": 1,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 0.0,
+        "correlation": 0.98279,
+        "wav_lag_ms": 18.333,
+        "wav_correlation": 0.99597
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.98398,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.95315
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99233,
+        "wav_lag_ms": 19.0,
+        "wav_correlation": 0.99994
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.964042,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1415.039,
+      "previous_raw_frame_pts_sec": 1414.997,
+      "after_declared_cutoff_ms": 49.0,
+      "raw_first_preview_luma_transition_mae_8bit": 111.765,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E06",
+    "manifest_sha256": "c7ee667e667978206de394942e88ceb572dcdba935dc3d058d1571296c40d836",
+    "cutoff": 1415.03,
+    "main_end": 1415.03,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1415.047458,
+    "last_video_end": 1415.047458,
+    "last_pcm_end": 1415.024,
+    "admitted_cue_max_start": 1412.47,
+    "admitted_cue_max_end": 1414.47,
+    "admitted_jpeg_max_t": 1412.47,
+    "quarantined_cues": 2,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 1.0,
+        "correlation": 0.97031,
+        "wav_lag_ms": 18.333,
+        "wav_correlation": 0.99492
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": 0.0,
+        "correlation": 0.99294,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.99592
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99875,
+        "wav_lag_ms": 18.75,
+        "wav_correlation": 0.99221
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1415.00575,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1415.08,
+      "previous_raw_frame_pts_sec": 1415.039,
+      "after_declared_cutoff_ms": 50.0,
+      "raw_first_preview_luma_transition_mae_8bit": 120.077,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E07",
+    "manifest_sha256": "36f7162cb91f0ab1477584a8665ca6c2ecf4f038d0136d19b9a0b57ae5911991",
+    "cutoff": 1414.99,
+    "main_end": 1414.99,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1415.00575,
+    "last_video_end": 1415.00575,
+    "last_pcm_end": 1414.978,
+    "admitted_cue_max_start": 1402.29,
+    "admitted_cue_max_end": 1404.38,
+    "admitted_jpeg_max_t": 1413.63,
+    "quarantined_cues": 1,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 1.0,
+        "correlation": 0.9658,
+        "wav_lag_ms": 18.333,
+        "wav_correlation": 0.99347
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.99909,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.99257
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": 0.917,
+        "correlation": 0.97611,
+        "wav_lag_ms": 19.083,
+        "wav_correlation": 0.99646
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.964042,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1415.039,
+      "previous_raw_frame_pts_sec": 1414.997,
+      "after_declared_cutoff_ms": 49.0,
+      "raw_first_preview_luma_transition_mae_8bit": 36.248,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E08",
+    "manifest_sha256": "12490e3ee6b3f9cc7f09137ff54a3664f1cf6dd3d5912c039ab91f557edd0714",
+    "cutoff": 1414.99,
+    "main_end": 1414.99,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1415.00575,
+    "last_video_end": 1415.00575,
+    "last_pcm_end": 1414.978,
+    "admitted_cue_max_start": 1396.78,
+    "admitted_cue_max_end": 1398.39,
+    "admitted_jpeg_max_t": 1414.0,
+    "quarantined_cues": 2,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 0.0,
+        "correlation": 0.99578,
+        "wav_lag_ms": 18.333,
+        "wav_correlation": 0.99909
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": 1.0,
+        "correlation": 0.99866,
+        "wav_lag_ms": 19.0,
+        "wav_correlation": 0.99976
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.97639,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.9962
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.964042,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1415.039,
+      "previous_raw_frame_pts_sec": 1414.997,
+      "after_declared_cutoff_ms": 49.0,
+      "raw_first_preview_luma_transition_mae_8bit": 76.829,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E09",
+    "manifest_sha256": "9da6410e8a9afcdbf2fef800874a6cee32cc6522721b66f4ffc27ffc3a1fc2df",
+    "cutoff": 1415.03,
+    "main_end": 1415.03,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1415.047458,
+    "last_video_end": 1415.047458,
+    "last_pcm_end": 1415.024,
+    "admitted_cue_max_start": 1399.88,
+    "admitted_cue_max_end": 1411.93,
+    "admitted_jpeg_max_t": 1411.702,
+    "quarantined_cues": 1,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": -0.25,
+        "correlation": 0.98313,
+        "wav_lag_ms": 19.083,
+        "wav_correlation": 0.96256
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": 0.0,
+        "correlation": 0.98056,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.98801
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99485,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.99902
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1415.00575,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1415.08,
+      "previous_raw_frame_pts_sec": 1415.039,
+      "after_declared_cutoff_ms": 50.0,
+      "raw_first_preview_luma_transition_mae_8bit": 68.66,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E10",
+    "manifest_sha256": "8165d66607383637750a455b1199e9d03831a0ed88db8799eb33144e5817d0c1",
+    "cutoff": 1414.95,
+    "main_end": 1414.95,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1414.964042,
+    "last_video_end": 1414.964042,
+    "last_pcm_end": 1414.951,
+    "admitted_cue_max_start": 1285.72,
+    "admitted_cue_max_end": 1290.73,
+    "admitted_jpeg_max_t": 1411.619,
+    "quarantined_cues": 1,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": 0.0,
+        "correlation": 0.97781,
+        "wav_lag_ms": 18.333,
+        "wav_correlation": 0.99465
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.96721,
+        "wav_lag_ms": 18.667,
+        "wav_correlation": 0.90263
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99784,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.99966
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1414.922334,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1414.997,
+      "previous_raw_frame_pts_sec": 1414.955,
+      "after_declared_cutoff_ms": 47.0,
+      "raw_first_preview_luma_transition_mae_8bit": 55.852,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E11",
+    "manifest_sha256": "ce74b93002874e43df58300a96a97806a541f8b919bba5a90df69853a227678c",
+    "cutoff": 1415.03,
+    "main_end": 1415.03,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1415.047458,
+    "last_video_end": 1415.047458,
+    "last_pcm_end": 1415.024,
+    "admitted_cue_max_start": 1399.88,
+    "admitted_cue_max_end": 1411.93,
+    "admitted_jpeg_max_t": 1411.702,
+    "quarantined_cues": 2,
+    "quarantined_frame_rows": 2,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": -0.167,
+        "correlation": 0.98913,
+        "wav_lag_ms": 18.25,
+        "wav_correlation": 0.98382
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.98558,
+        "wav_lag_ms": 18.667,
+        "wav_correlation": 0.96009
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.25,
+        "correlation": 0.99474,
+        "wav_lag_ms": 18.083,
+        "wav_correlation": 0.99902
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1415.00575,
+    "raw_audio_first_pts": 0.019,
+    "preview_transition": {
+      "raw_preview_cut_pts_sec": 1415.08,
+      "previous_raw_frame_pts_sec": 1415.039,
+      "after_declared_cutoff_ms": 50.0,
+      "raw_first_preview_luma_transition_mae_8bit": 91.585,
+      "detector": "Largest adjacent-frame mean absolute luma difference within 250 ms after the historical cutoff; 160x90 grayscale. Audit visually checked the two shots against each final segment frame.",
+      "segment_last_visually_matches_prepreview_shot": true
+    }
+  },
+  {
+    "unit": "E12",
+    "manifest_sha256": "9ec63fbcefee23761ea93110b512675cb3b4de368c322eaaf5a614bf8d8282b4",
+    "cutoff": null,
+    "main_end": 1420.963,
+    "segment_hash_matches": 6,
+    "declared_source_hash_match": true,
+    "probe_hash_match": true,
+    "pcm_hash_match": true,
+    "text_hash_match": true,
+    "frame_index_hash_match": true,
+    "last_av_end": 1420.970042,
+    "last_video_end": 1420.970042,
+    "last_pcm_end": 1420.945,
+    "admitted_cue_max_start": 1414.05,
+    "admitted_cue_max_end": 1414.6,
+    "admitted_jpeg_max_t": 1419.96,
+    "quarantined_cues": 0,
+    "quarantined_frame_rows": 0,
+    "audio_alignment": [
+      {
+        "raw_reference_sec": 20.0,
+        "segment": 1,
+        "lag_ms": -0.167,
+        "correlation": 0.98932,
+        "wav_lag_ms": 18.25,
+        "wav_correlation": 0.98238
+      },
+      {
+        "raw_reference_sec": 615.0,
+        "segment": 3,
+        "lag_ms": -0.25,
+        "correlation": 0.99815,
+        "wav_lag_ms": 18.0,
+        "wav_correlation": 0.98957
+      },
+      {
+        "raw_reference_sec": 1328.0,
+        "segment": 6,
+        "lag_ms": -0.5,
+        "correlation": 0.99319,
+        "wav_lag_ms": 18.25,
+        "wav_correlation": 0.9926
+      }
+    ],
+    "last_video_start": 1200.041,
+    "last_frame_start_estimate": 1420.928334,
+    "raw_audio_first_pts": 0.019
+  }
+]

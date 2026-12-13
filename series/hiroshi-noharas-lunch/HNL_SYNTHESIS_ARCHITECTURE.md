@@ -1,0 +1,165 @@
+---
+title: "Style of Hiroshi Nohara's Lunch — synthesis architecture"
+series: hiroshi-noharas-lunch
+artifact_id: HNL_SYNTHESIS_ARCHITECTURE
+artifact_type: synthesis_architecture
+generation: HNL-G1
+version: "1.0"
+status: canonical
+authority_scope: "INITIAL one-lane episodic food-manga longitudinal architecture and derived-use contract"
+source_boundary: "Japanese volumes 01-15 metadata verified; no narrative admission or inspection"
+canonical_home: series/hiroshi-noharas-lunch/HNL_SYNTHESIS_ARCHITECTURE.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+architecture_lifecycle: INITIAL
+governing_method: HNL_ANALYTICAL_METHOD.md
+recommended_reasoning_class: DEEP_SYNTHESIS
+---
+
+# Synthesis architecture
+
+## 1. Purpose and authority
+
+HNL-G1 is the single project at `series/hiroshi-noharas-lunch/`, routed by [the current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). It pairs [the analytical method](HNL_ANALYTICAL_METHOD.md) with this architecture; no earlier architecture exists or is superseded.
+
+The source is the Japanese collected edition of 野原ひろし 昼メシの流儀 volumes 1–15. None has been inspected. The intended corpus explains character and choice, ordinary working life, directed relationships, any stated code of eating out against actual conduct, Japanese expression and monologue, depicted food and venues, and episodic page form, without importing the parent work クレヨンしんちゃん, its adaptations, any adaptation of this work, or outside information about real restaurants and foods.
+
+Canonical authority is INITIAL procedure only. No literary finding, character model, owner run or independent review approval is claimed.
+
+## 2. Evidence topology and artifact homes
+
+The [source inventory](HNL_SOURCE_INVENTORY.md) owns fifteen witness aliases in one lane, witness verification and source gaps. Volumes are prospective primary witnesses after authorized admission. Apparatus (covers, colour inserts, tables of contents, character introductions, printed menus or maps, author's notes, afterwords, bonus pages, previews) stays component-specific. The parent work, its anime and films, other spin-offs, any adaptation of this work, translations, serialization and outside restaurant information are excluded.
+
+The parent work is a boundary, not a second lane. This repository holds no クレヨンしんちゃん root; one created later would be related context only. On-page references to parent-work people, places or events are evidence of what this work shows and are recorded as INTERTEXT claims; they never import the parent work's facts beyond the page. A comparison with the parent work would need a new witness lane, an owner-defined comparison scope and the parent-work boundary gate below.
+
+Day-one homes: method, architecture, source inventory, [person/relationship ledger](HNL_PERSON_RELATIONSHIP_LEDGER.md), [meal, venue and page-form ledger](HNL_MEAL_VENUE_AND_PAGE_FORM_LEDGER.md), [claim ledger](HNL_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](HNL_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas. The meal/venue/page-form ledger exists because, on the title's premise, every chapter is expected to carry a choice, a venue, a dish, taste assertions and food-centred page devices that need their own retrieval; it also holds stated principles so they can be tested against conduct across chapters. Neither replaces full prose.
+
+Future `readings/` holds each volume's full argument. `checkpoints/` freezes actual tranches; `studies/` holds earned character, relationship, code-of-conduct and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
+
+## 3. Sixteen-duty contract
+
+| Duty | Implementation |
+|---|---|
+| 5.1 Scope/authority | §1 and entrypoint; no narrative or run authority inferred |
+| 5.2 Source model | §2 and source inventory; one lane, apparatus classes, parent-work boundary, excluded adaptations, translations and outside restaurant data |
+| 5.3 Sequential output | Method complete-volume contract; full prose plus every cumulative home; required [current-unit story synopsis](HNL_ANALYTICAL_METHOD.md#current-unit-story-synopsis) |
+| 5.4 Infrastructure | Person, meal/venue/page-form and claim ledgers with typed schemas and history |
+| 5.5 Character/relationships | §5 and reconstruction §7 |
+| 5.6 Specialists | §4–5; character and working-life, code-of-conduct, food/venue and page-form duties, earned homes |
+| 5.7 Source route | Claim → reading/study anchor → volume/chapter/image/panel |
+| 5.8 Revision | Claim ledger; earlier arguments, freezes and dependent work retained |
+| 5.9 Time/knowledge/continuity | Person ledger, prospective method and volume horizons; parent-work facts never fill knowledge or chronology |
+| 5.10 Contradiction | §6; witness, layer and attribution checks precede reconciliation |
+| 5.11 Dependencies | §6; evidence stabilization and specialists precede full integration |
+| 5.12 Extension | §8; recurring independent evidence earns a new home |
+| 5.13 Gates | §6; admission, reading, first-volume review, reconciliation, readiness, validation and freeze distinct |
+| 5.14 Reasoning | §9 roles and classes |
+| 5.15 Mutable/frozen state | §8; source, forecast and model history preserved |
+| 5.16 Retrieval | Sole entrypoint and exact evidence chain, §9 |
+
+## 4. Responsibility matrix
+
+| Dimension | Capture / cumulative home | Mature duty | Initialization |
+|---|---|---|---|
+| Decisions and development | Full causal reading; person states | Named-person interpretation of choices, constraints and change mandatory | initialized |
+| Knowledge and chronology | Knowledge-event fields | Separate development from reader disclosure; no parent-work fill | initialized |
+| Directed relationships | Independent edge events | Relational change and asymmetry mandatory, including workplace hierarchy | initialized |
+| Ordinary working life, time and money | Contextual samples; price/time records | Baseline and counterexample coverage of the working day around each meal | initialized |
+| Stated code versus conduct | Stated-principle records plus full prose | Demonstrated, bent and broken principles tested across chapters | initialized; confirmed, narrowed or retired at first-volume review |
+| Meal episodes and choice process | Meal-episode records plus full prose | Account of how choices are made and what follows | initialized |
+| Depicted food and taste assertions | Depicted-food and taste-assertion records | Page-based account; no certification of real taste or value | initialized |
+| Venues and real-world references | Venue records with page-presented reference status | Page-based account; no outside verification, review or recommendation | initialized |
+| Japanese speech, monologue and register | Source-verified expression samples | Written-expression interpretation; monologue tested against conduct; no performed voice | initialized |
+| Episode structure and page form | Page-form and lettering records plus full prose | Edition-qualified formal account mandatory | initialized |
+| Running gags and motifs | Linked exact instances and counterexamples | Patterns justified, not assumed | deferred to recurrence |
+| Eating, alcohol, health, money and workplace ethics | Material CONTEXT/ETHICS claims | Specialist only if independent recurring work emerges; no advice or diagnosis | deferred |
+| Parent-work intertext | Claim ledger INTERTEXT claims | Account of on-page references within this work; comparison only under a new lane | deferred to first occurrence |
+| Reconstruction | Prospective coverage plus §7 | Derived models only when evidence is adequate | NOT_READY |
+| Parent work, adaptations, translations, outside restaurant data | Excluded | Not applicable without a separate source and assignment | N/A |
+| Incidental detail | Local reading only | No persistent class without retrieval need | local-only |
+
+### Independent meal and page reading
+
+For each future authorized reading of a volume, the principal verifies the locked witness and the Japanese page-inspection route, reads the full unit and owns its single source-facing interpretation. The principal also acts as analytical integrator.
+
+The independent specialist receives the same witness and full page context and works in a separate context before seeing the principal's draft. The default specialist assignment is the volume's most consequential meal sequence: compare how the choice, the arrival of the dish, the monologue and the reaction panels produce their effect against the volume's routine rendering, and tie the proposed effect and its strongest rival to exact pages and a named person's choice or response. If adequate inspection finds no consequential sequence of that kind, the specialist records that result with the pages inspected and takes another dimension the volume warrants, such as a stated principle against conduct, a directed relationship, the working day or Japanese expression; the transaction records the reason.
+
+A separate critical reviewer reopens the marked sequence and a diagnostic comparison. The reviewer tests whether comic exaggeration is being read as literal state or as proof of the food's quality, whether a taste or value claim exceeds what the page shows, whether memory of the parent work or an adaptation has entered the reading, whether outside knowledge of a real restaurant, product or dish has entered it, and whether Japanese wording, the monologue's reliability or another character's conduct limits the inference. Beyond that sequence, the reviewer challenges representative material claims across the reading: attribution, locators, horizons, character states, missing counterexamples and substance lost during integration. Where practicable the reviewer inspects the evidence before seeing either account. Record prior exposure, freeze predictions before revealing outcomes and identify findings that lose independent or prospective credit after exposure.
+
+The volume's ledger-update manifest is the transaction record. It lists participants, assignments, the actual separation of their contexts, access and horizon, pages each participant inspected, located observations, alternatives, review challenges and each participant's open obligations. The principal records whether each material finding is adopted, qualified, rejected or left open and reconciles the shared records once.
+
+A reduced configuration is not pre-approved for any unit type, including chapters that appear routine. Interpretive roles start at `SUBSTANTIVE_ANALYSIS` and escalate individually for difficult or propagation-sensitive judgments. If the required access or independence is unavailable, record a capability blocker at the entrypoint and hold acceptance and frontier advance. [Source-reading policy](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)
+
+## 5. Substantive studies
+
+Assess individual portraits at the qualification gate below. The title character is the evident subject on the title's evidence alone; that is a reason to assess that character first, not a qualification. A directed relationship study needs independent evidence for each side, consequential change and an explanatory question. The stated code may earn its own study if principles recur and conduct tests them across volumes. A small case may remain a bounded section.
+
+The mature corpus must account for character and choice, directed relationships, ordinary working life, any stated code against conduct, Japanese expression and monologue, depicted food and venues, and episodic page form. The food, venue and page-form responsibilities are mandatory because the supplied comic is the only evidence of the meals; they do not require isolated documents if substantial integrated sections explain them. A role-gap review records the carrying sections and a reason when separate specialists are unnecessary.
+
+The character argument retains monologue versus conduct, comic presentation versus persisting state, stated principle versus practice, meal versus working context, actual development versus new disclosure, and counterexamples. Nothing known about a character from the parent work enters synthesis unless the supplied pages establish it.
+
+No universal word cap applies. Depth is judged by preserved causal mechanisms, warrants, significant evidence, competing explanations, names, directionality, temporal state and limits. Ledgers are retrieval apparatus, not miniature substitutes for prose.
+
+At character and specialist readiness, record each assessed person as a Qualification record in the person/relationship ledger, including supporting characters. Record identity, source boundary, outcome, rationale, gaps, next review trigger and the portrait path once it exists. A qualified subject earns a standalone `studies/HNL_<subject>_MONOGRAPH.md`. Carry outstanding portraits through synthesis and release reviews, and reassess on material evidence changes. Check the portrait alone for a usable account of the person, then test fidelity separately against diagnostic source evidence, and reference both results from the qualification record. [Individual monograph standard](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard)
+
+## 6. Reconciliation and completion gates
+
+Check witness, edition and render basis before interpreting a discrepancy. Then verify source layer (speech, thought, monologue caption, narration, menu or sign text), wording, attribution, chronology and frame. Distinguish comic exaggeration, different context, reader disclosure, self-presentation in monologue, a stated principle bent by circumstance, and genuine inconsistency. Never "correct" manga analysis from the parent work, an adaptation, or outside knowledge of a restaurant, product or dish.
+
+Production order: source binding and authorized OPEN run → volume 01 reading with synchronized person, meal/venue/page-form and claim state → first-volume architecture review → ordered readings of volumes 02–15, with the volume 07 image-count check before volume 07 is admitted → semantic checkpoints after volumes 05 and 10 and at the end of the supplied volumes → source completion audit → longitudinal reconciliation, including a code-of-conduct audit that rereads stated principles against all checked conduct at their own horizons → role-gap and specialist readiness → studies → convergence → declared-scope synthesis → validation → freeze.
+
+| Gate | Acceptance condition |
+|---|---|
+| Bootstrap | Source-specific pair, controls and schemas; CLOSED, no run |
+| Admission | Exact witness and ordered map, adequate image/Japanese route, owner scope and OPEN state |
+| Unit completion | Full causal and counterreading prose, page coverage, required updates and exit freeze |
+| First-volume architecture review | Episodic format, chapter grammar, monologue weight and the lunch premise checked against volume 01; stated-principle, venue and price/time homes confirmed, narrowed or retired with a recorded reason |
+| Sequential completion | Actual authorized coverage; volume 15 as the latest supplied volume is not a series-completion claim |
+| Parent-work boundary | No parent-work fact in any accepted record; intertext limited to what the pages show; any comparison only under an admitted parent-work lane and owner-defined scope |
+| Code-of-conduct reconciliation | Stated principles reread against all checked conduct and exceptions at their own horizons; patterns supported, contested or abandoned explicitly |
+| Longitudinal reconciliation | Person, knowledge, edges, expression, meal/venue/page-form patterns and claims align to one horizon |
+| Specialist readiness | Role-gap and evidence audit; working-life context and channel limits stated |
+| Specialist convergence | Conflicting person/relationship/code/formal claims compared; absent specialists explained |
+| Integrated-synthesis readiness | Required arguments complete; debts resolved or legitimately bounded |
+| Final validation | Witness, causal/counterreading, parent-work and outside-restaurant contamination, edition, referential and repository checks |
+| Release/freeze | Accepted exact scope and immutable history through the proper integration route |
+| Model acceptance | Separate bounded model and independent testing; evaluator alone grades |
+
+## 7. Reconstruction pathway and evaluation
+
+The [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) §§9–12 and 14–18 are adopted for model structure, dimension crosswalk and validation. Local constraints below are additional. The present state is NOT_READY; no subject or model exists.
+
+Capture per subject and state: volume/witness/chapter horizon, situation and stakes (including time, money and company), interlocutor, speech, behavior, monologue, report, observer role and inference, locator, reading and claim route, Japanese status, counterevidence and limits. Comic rendering is an observation channel, not direct mind access, and monologue is self-presentation to be tested against conduct. Ordinary working contexts, negative-evidence opportunity and directional conditioning are represented or identified as gaps.
+
+Keep evidence map, operational model and validation artifacts separate; monographs remain literary interpretation. Bind exact evidence-base commit, source and temporal boundary, exclusions and version. Separate disposition, developmental state and temporary condition, with change-cause tags including REVEALED_NOT_NEW.
+
+Rules use trigger + perceived stakes + current state → response family, with inhibitors, overrides, exceptions, rival explanations and falsifiers. Stated principles enter a model only as tested patterns with their exceptions. Appraisal leads to objective, speech act, relationship filter, Japanese register and wording. No acoustic voice is modeled; an anime voice performance is excluded.
+
+Confidence is HIGH/MODERATE/LOW/OPEN; distance D0 attested, D1 near variant, D2 new in-world or state, D3 cross-scenario with explicit assumptions. Abstain where evidence cannot constrain the response. The parent work and any adaptation cannot supply missing psychology, history or relationships.
+
+Genuine held-out evaluation requires evidence withheld from the model author before fitting, with prior exposure disclosed. Freeze predictions before test release. Material already seen, or known from the parent work or an adaptation, is a RETROSPECTIVE_CONSISTENCY_TEST. An independent reviewer records diagnostic opportunity, observed evidence and SUPPORTED/PARTLY_SUPPORTED/CONTRADICTED/NO_DIAGNOSTIC_OPPORTUNITY/CONFOUNDED/UNRESOLVED with reasoning.
+
+Generated dialogue, scenes and predictions remain synthetic outputs, never source observations. No simulation is authorized. Discovery and capability registries remain the designated agents' responsibilities.
+
+## 8. Lifecycle and preserved history
+
+INITIAL. Review after the first accepted volume (the mandatory first-volume architecture review), at the volume 07 image-count check, at source-earned structural boundaries, on any new source or edition, at sequential completion, before specialists and synthesis, and before release.
+
+Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry.
+
+The entrypoint, method, architecture and current indexes change by targeted edits with history. Witness bindings, observation events, forecasts and prospective freezes are append-preserving. Frozen readings receive errata and revisions, not rewrites. No fictitious run closure is created.
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | 2026-12-11 | INITIAL one-lane episodic food-manga architecture; parent work, adaptations and outside restaurant data excluded; no narrative claims |
+
+## 9. Execution and retrieval
+
+Source and edition mapping uses BOUNDED_STANDARD. Readings and interpretive state use SUBSTANTIVE_ANALYSIS. Architecture, checkpoints, monographs, relationship, code-of-conduct and formal studies and models use DEEP_SYNTHESIS. Final propagation-sensitive convergence or adversarial review may use PREMIUM_QUALITY_FIRST with a stated rationale.
+
+A local executor with verified STILL_IMAGE and Japanese TEXT access owns readings and cumulative state. Fresh grounded synthesis is preferred for major retrospective work, and the local integrator verifies source completion and preserves full arguments. Housekeeping, discovery and evaluator agents keep their separate authority. The bootstrap used metadata access only.
+
+Transfers carry full artifacts with exact base and hashes, source horizon, actual inspection state, open debts, canonical paths and preservation instructions, under the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md). Semantic acceptance, tests, publication and integration remain distinct.
+
+Resume at entrypoint → method, architecture and source inventory → person, meal/venue/page-form and claim records → full reading → exact source. Apply [initiation](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [archive](../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md), [reasoning](../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md), [topology](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md) and [long-series](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) governance.
