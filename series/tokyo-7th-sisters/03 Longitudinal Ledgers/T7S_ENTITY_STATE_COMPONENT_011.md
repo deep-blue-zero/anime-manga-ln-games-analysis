@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_COMPONENT_011
 artifact_type: entity_state_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.9"
+version: "1.10"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -911,4 +911,27 @@ Apply to `201000001` at P0–194 only. [B0001 audit](../09%20Audits%20and%20Mani
 **Access to information.** For KNOW-0003 read “private” as an aside after the exit. The recipient, audibility to PLAYER and comprehension of the familiar address remain distinct uncertainties. The written question mark and Coney's deflection do not settle them. The name clue is deliberately stopped. A prior meeting, a name association and a hidden identity have different burdens of proof. Retain KNOW-0004 as audience presentation with no demonstrated transfer to PLAYER. No categorical ignorance follows. Later disclosure does not become earlier recognition.
 
 **Performance limits.** Three Nicole, 63 incumbent, 33 Coney and two joint speech occurrences were heard across both paths. P114 and P125 reuse one take. Keep the compound labels at P47 and P160. A low hum and a high cry respectively carry one prominent vocal line each. The 81 solo PLAYER and eight audience lines have no assigned takes. Their speech patterns are textual. For Coney the familiar, admonitory, formal and mechanical registers have contrasts within this encounter, including a gentle P180 followed by the bright dismissal at P182. The incumbent's civic pitch and sudden low diagnosis contrast inside one speech. Do not use either as a stable baseline across recipients. The reconstructed stills and isolated takes supply no motion, interaction latency, cast attribution or device mix.
+
+## B0002 work and recognition · 2026-12-13
+
+These interval corrections accompany the [Haru audit](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md) and REV-0070–REV-0087. S2–S10 are 201000101–109 in order. P is zero-based primary page and native log. Preserve the later state rows and both directions of each relationship.
+
+### What the adults can hear
+
+- **REL-0007.** PLAYER takes part in the recruitment, asks for song before the appeal to the contract and calls cleaning a waste of talent (S3 P42, S4 P2). The same employee objects to the pressure, starts to explain his own purpose at S8 P6 and holds a cleaning place open at P24–28. At S10 P35–36 his warning specifies the uncertainty of satisfying work. No evidence here of review of the whole agreement. His P44 double title does something his early compliment failed to do. It grants cleaning a place in his account of her value.
+- **REL-0008.** Haru tells PLAYER how to address her and he complies immediately (S2 P81–82). Singing while under a perceived obligation is weak evidence of trust. Her positive request to continue on defined terms, the goodbye to both and the return to ask both for help are better evidence. Neither manager is shown hearing her private limit at S7 P72, her inward answer at S9 P28–29 or the exchange with Yūki. Hearing the later application does not grant access to its whole history.
+- **REL-0009.** Coney infers experience and a desire to sing. Haru confirms much of that perception. Coney gets the job she wants for Haru wrong as a description of what Haru has agreed to do. She presses her through a contract clause, offers company, tells a story even if the answer would be no, demands an answer, then leaves the decision to her in an exchange with PLAYER. She calls Haru a first intake member before assent and claims to have brought the judge. Haru's surprise supports lack of warning. Exact arrangements and a completed joint performance are unseen.
+- **REL-0010 and KNOW-0005.** Haru admires, starts to identify, laughs, discloses a past and compares herself unfavorably. Her S5 P57 acceptance of the stated version can end a conversational difficulty. Compare Coney letting PLAYER's claim of coincidence stand at S7 P65. Haru asks about Nicole by full name at P48. Treat her as actively entertaining the identification. Withhold settled knowledge, receipt of a confession and an explicit agreement to maintain a disguise. The identification remains a powerful invitation to the audience. The lexical question of who is addressed, the dramatic identity, the displayed name and a machine mapping have different tests. Keep CHAR-0003, UNIT-0001 and KNOW-0002 at their own later horizons.
+
+### What siblings can answer for
+
+- **REL-0011 and KNOW-0006.** Haru objects to her brother submitting the application on his own, later takes responsibility for his trouble, credits him with resuming school and fears renewed harm. She asks to audition before she knows he is judging. Her broken objection at S10 P18 still assigns blame to herself. She hears his contrary account and pass. Her reaction at P23 and thanks at P28 show him what his support means. They supply no explicit retraction of her own account. The objection no longer prevents her acceptance.
+- **REL-0012 and CHAR-0005.** He can be right that she loves singing and still presume to decide for her. His earlier rebuff leaves her out of his problem. His present answer uses much of the same wording to give her room to act. He asks why she quit, calls himself her biggest fan in the past tense, predicts success and passes her. His current encouragement is direct. A first place in time, full knowledge of her reasons and corroboration of school history remain unearned. Keep IDENTITY-0005 a role. There is no matched spoken performance from him here.
+- **The people at the park.** Yūki has already claimed a first and second fan. The other girl offers support before Haru intervenes. The boy's taunt changes from what is fashionable to what this child can do. Haru enters the argument by voice while three children remain pictured. The first respondent at S9 P43 has the generic child label. Yūki, who thanks a stranger, can know the encouragement and promise. She gets no account of the prior job, guilty withdrawal or audition. No identification of a standing Haru fan or a later acquaintance follows.
+
+### Which role lasts
+
+In CHAR-0004 and IDENTITY-0004 retain the local self-introduction, Haru's requested name and the distinction between the narrator and the applicant. At S4 P19 she supplies her own double title. At S10 P44 PLAYER keeps her first job and changes the second. At P48 she volunteers. UNIT-0002 has gained a performer who can still call a manager's attention to dust. The distinction between an initial hire, a test, an audition and membership survives. CHAR-0001 gains a practice of asking after a warning in this case only.
+
+The historical Haru readiness interval retains its original evidence status. Supplement its Japanese and performance notes with AV-0229–AV-0243, especially competing deliveries of agreement, the two answers about pleasure and the mixed response to praise. The broader stage, embodied behavior, private life, vocal range, music and safeguarding requirements remain open. No character, relationship or machine identity is promoted.
 <!-- T7S ENTITY STATE PAYLOAD END -->

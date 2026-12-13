@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.108"
+version: "1.109"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -127,7 +127,7 @@ av_reconciliation:
 
 ### Sequential review through B0001
 
-**2026-12-13 · B0001 passed with limits. Next is B0002.** The [prologue audit](T7S_B0001_FIDELITY_AUDIT.md) covers 201000001 P0–194, both answers to the menu and the rejoined ending. The principal and two independent readers each heard the 101 assigned speech occurrences in 100 original files and inspected all 42 distinct static arrangements. The principal's total includes the earlier calibration. The film at P13 received 43 picture samples. Neither the game mix, effects, music nor continuous animation received sensory review. The original partial modality flag stays in force. The operational review can advance because the retained claims do not require those missing observations.
+**2026-12-13 · B0001 passed with limits.** The [prologue audit](T7S_B0001_FIDELITY_AUDIT.md) covers 201000001 P0–194, both answers to the menu and the rejoined ending. The principal and two independent readers each heard the 101 assigned speech occurrences in 100 original files and inspected all 42 distinct static arrangements. The principal's total includes the earlier calibration. The film at P13 received 43 picture samples. Neither the game mix, effects, music nor continuous animation received sensory review. The original partial modality flag stays in force. The operational review can advance because the retained claims do not require those missing observations.
 
 Of nine prior claims, four stand, two gain support, two change and one remains open. Four further excerpt corrections change the attribution or the reach of a statement. Four new local findings concern address, the changing pair who answer together, the timing of the HoloCom emblem relative to the explanation and Coney's last change of subject. See [the claims](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#what-changes-hands-in-the-prologue) and the corresponding limits in B09 and B10. The EPISODE 1.0 synthesis and reading and the EPISODE 0.7 comparison carry the corrections. The original source horizon and the later dating evidence remain separate.
 
@@ -161,6 +161,43 @@ av_reconciliation:
 | B09 story | 11.163 | `8ad58889e05f2fdb07ea0c1a5734064839f3582338fa73323244f74e3b5b3e38` |
 | B10 entity | 11.165 | `29a3989aee8ce1849f8fada768bf478fb0cd18987d252e02280ccc17b52de93e` |
 | B11 claims | 11.167 | `fa433ea7e63cecd68580f5870e1097cd206e4fec103bf529b9160f21b992f09e` |
+
+### Sequential review through B0002
+
+**2026-12-13 · B0002 passed with limits. Next is B0003.** Apply the [Haru audit](T7S_B0002_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). All three readers covered S2–10, 515 primary pages including 488 text records and both S10 choices. The principal heard 341 placements in 331 original recordings and inspected 123 pages of reconstructed stage pictures. Independent readers I and D heard 205 and 194 placements and saw 65 and 74 pages respectively. There are 17 missing cues and nine available placements left unheard, including song. The audit retains the exact rows. Only the principal's verified subsets enter B08.
+
+Of nine prior claims, two stand, one gains support, four change, one loses confidence and one remains open. Eight passage qualifications and a visual row repair complete the 18 decisions. Six new claims concern two offers, three acceptances of work, the brother's repeated wording, reused breathing, family memory and praise that answers a different question. The two Episode 1.0 readings reflect the corrections. No new evidence for earlier prediction authorship, mature character readiness, a continuous scene or a musical performance is claimed.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED"
+  av_object: "T7S_B0002_FIDELITY_AUDIT, S2 through S10, both authored paths"
+  aligned_object: null
+  clock_offset_seconds: null
+  calibration_anchors: "Native occurrences with verified voice and picture bindings. No time alignment."
+  alignment_precision_seconds: null
+  effective_visual_sampling: "125 principal preview deliveries on 123 pages, 104 distinct digests. Four closer face checks."
+  blind_order_achieved: true
+  blind_scope: "I and D source records before the comparison packet. Principal previously exposed. Additional checks separately recorded."
+  queue_items: 18
+  transitions: {PRESERVE: 2, STRENGTHEN: 1, REVISE: 12, DOWNGRADE: 2, REJECT: 0, OPEN: 1}
+  new_findings_accepted: 6
+  contested_items: []
+  verification_routes: [native_page, both_choice_paths, matched_take, reused_wave, stage_layers, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["CL-B0002-009, whether the injunction against crying binds Haru herself", "AV-0004, sung performance and picture timing remain unreviewed"]
+```
+
+**Resulting records.** SourceLock 12.173 retains B0260 and the 201 historical integrity entries. Nine B08 rows preserve their prior status in the decision history and qualify only the inspected evidence. The remaining 1,581 effective records are unchanged. Whole-record packing moved 24 records between physical shards and none in logical order. B09 and B10 add interval qualifications with stable IDs and all 29 readiness decisions preserved. B11 adds CL-B0002-010–015, AV-0229–0243 and REV-0070–0087. Totals are 3,551 claims, 243 AV records, 87 revisions and seven predictions. The 73 Event and 26,622 supplemental obligations, partial calibration passages at B0008, B0009 and B0042 and all release limits retain their own status.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.173 | `514135e50190cfd6dc26fba79cd2474103a5feef8d2241355b121302ac17c842` |
+| B08 effective | 2.167 | `011d4027f11b0d3bacfafd222beb279f999d0159e7485a9c5dbddc5638cab85b` |
+| B09 story | 11.164 | `0083fd969c2e412819ab5a7453e0d3844b5cb3c02a91108a88b4d15d125c1f80` |
+| B10 entity | 11.166 | `374450ba44887431b71e6e68c0de9175f2eb42a6344fab35dbfa71c08ca83604` |
+| B11 claims | 11.168 | `632f3424672e0437cef2f0f683c4f8cba5dc77a568c16af2635fd63717239b40` |
 
 ## Release requirements and proof
 
