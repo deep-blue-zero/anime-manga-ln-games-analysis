@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_AND_EVIDENCE_LEDGER
 artifact_type: claim_evidence_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.167"
+version: "11.168"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -32,9 +32,11 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 
 `last_closed_block = T7S_B0260`
 
-`claims = 3545`; `revisions = 69`; `predictions = 7`; `AV_reviews = 228`; `literary_findings = 3545`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
+`claims = 3551`; `revisions = 87`; `predictions = 7`; `AV_reviews = 243`; `literary_findings = 3551`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
 
 Four solo-stage claims compare conditional text in a distinct supplemental scope.
+
+2026-12-13 · [B0002 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do). Nine inherited claims retested. Apply REV-0070 through REV-0087 to Haru's first chapter, including the qualification to REV-0001 at B0002 only.
 
 ## Claim record contract
 
@@ -1956,3 +1958,143 @@ The complete current claim ledger is the manifest-bound logical prefix plus ever
 <a id="additional-findings-for-the-prologue"></a>
 
 [Additional findings for the prologue](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#additional-findings-for-the-prologue)
+
+<a id="the-work-haru-agrees-to-do"></a>
+
+[The work Haru agrees to do](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do)
+
+<a id="av-0229--a-question-above-an-empty-sky"></a>
+
+[AV-0229 · A question above an empty sky](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0229--a-question-above-an-empty-sky)
+
+<a id="av-0230--a-refusal-before-the-outburst"></a>
+
+[AV-0230 · A refusal before the outburst](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0230--a-refusal-before-the-outburst)
+
+<a id="av-0231--a-worker-changes-the-picture"></a>
+
+[AV-0231 · A worker changes the picture](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0231--a-worker-changes-the-picture)
+
+<a id="av-0232--how-a-tune-gets-past-a-failure-of-playback"></a>
+
+[AV-0232 · How a tune gets past a failure of playback](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0232--how-a-tune-gets-past-a-failure-of-playback)
+
+<a id="av-0233--two-jobs-and-a-conjunction"></a>
+
+[AV-0233 · Two jobs and a conjunction](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0233--two-jobs-and-a-conjunction)
+
+<a id="av-0234--three-ways-of-saying-yes-to-work"></a>
+
+[AV-0234 · Three ways of saying yes to work](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0234--three-ways-of-saying-yes-to-work)
+
+<a id="av-0235--a-crowd-arrives-second"></a>
+
+[AV-0235 · A crowd arrives second](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0235--a-crowd-arrives-second)
+
+<a id="av-0236--which-pleasure-is-in-question"></a>
+
+[AV-0236 · Which pleasure is in question](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0236--which-pleasure-is-in-question)
+
+<a id="av-0237--a-report-that-nearly-stops-sounding-like-one"></a>
+
+[AV-0237 · A report that nearly stops sounding like one](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0237--a-report-that-nearly-stops-sounding-like-one)
+
+<a id="av-0238--a-compliment-answers-the-wrong-question"></a>
+
+[AV-0238 · A compliment answers the wrong question](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0238--a-compliment-answers-the-wrong-question)
+
+<a id="av-0239--a-comparison-instead-of-an-answer"></a>
+
+[AV-0239 · A comparison instead of an answer](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0239--a-comparison-instead-of-an-answer)
+
+<a id="av-0240--memory-changes-the-answer"></a>
+
+[AV-0240 · Memory changes the answer](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0240--memory-changes-the-answer)
+
+<a id="av-0241--an-answer-heard-before-its-speaker-is-seen-again"></a>
+
+[AV-0241 · An answer heard before its speaker is seen again](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0241--an-answer-heard-before-its-speaker-is-seen-again)
+
+<a id="av-0242--what-a-breath-cannot-tell-us"></a>
+
+[AV-0242 · What a breath cannot tell us](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0242--what-a-breath-cannot-tell-us)
+
+<a id="av-0243--the-judge-who-had-once-entered-her-name"></a>
+
+[AV-0243 · The judge who had once entered her name](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0243--the-judge-who-had-once-entered-her-name)
+
+<a id="rev-0070--revise--cl-b0002-001"></a>
+
+[REV-0070 · REVISE · CL-B0002-001](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0070--revise--cl-b0002-001)
+
+<a id="rev-0071--strengthen--cl-b0002-002"></a>
+
+[REV-0071 · STRENGTHEN · CL-B0002-002](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0071--strengthen--cl-b0002-002)
+
+<a id="rev-0072--preserve--cl-b0002-003"></a>
+
+[REV-0072 · PRESERVE · CL-B0002-003](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0072--preserve--cl-b0002-003)
+
+<a id="rev-0073--revise--cl-b0002-004"></a>
+
+[REV-0073 · REVISE · CL-B0002-004](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0073--revise--cl-b0002-004)
+
+<a id="rev-0074--preserve--cl-b0002-005"></a>
+
+[REV-0074 · PRESERVE · CL-B0002-005](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0074--preserve--cl-b0002-005)
+
+<a id="rev-0075--downgrade--cl-b0002-006-and-rev-0001-at-b0002"></a>
+
+[REV-0075 · DOWNGRADE · CL-B0002-006 and REV-0001 at B0002](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0075--downgrade--cl-b0002-006-and-rev-0001-at-b0002)
+
+<a id="rev-0076--revise--cl-b0002-007"></a>
+
+[REV-0076 · REVISE · CL-B0002-007](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0076--revise--cl-b0002-007)
+
+<a id="rev-0077--revise--cl-b0002-008"></a>
+
+[REV-0077 · REVISE · CL-B0002-008](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0077--revise--cl-b0002-008)
+
+<a id="rev-0078--open--cl-b0002-009"></a>
+
+[REV-0078 · OPEN · CL-B0002-009](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0078--open--cl-b0002-009)
+
+<a id="rev-0079--revise--b0002-1112"></a>
+
+[REV-0079 · REVISE · B0002 `1.1–1.2](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0079--revise--b0002-1112)
+
+<a id="rev-0080--revise--b0002-13"></a>
+
+[REV-0080 · REVISE · B0002 §1.3](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0080--revise--b0002-13)
+
+<a id="rev-0081--revise--b0002-14"></a>
+
+[REV-0081 · REVISE · B0002 §1.4](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0081--revise--b0002-14)
+
+<a id="rev-0082--revise--b0002-15"></a>
+
+[REV-0082 · REVISE · B0002 §1.5](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0082--revise--b0002-15)
+
+<a id="rev-0083--revise--b0002-16-and-22"></a>
+
+[REV-0083 · REVISE · B0002 `1.6 and 2.2](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0083--revise--b0002-16-and-22)
+
+<a id="rev-0084--revise--b0002-17"></a>
+
+[REV-0084 · REVISE · B0002 §1.7](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0084--revise--b0002-17)
+
+<a id="rev-0085--downgrade--b0002-2425"></a>
+
+[REV-0085 · DOWNGRADE · B0002 `2.4–2.5](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0085--downgrade--b0002-2425)
+
+<a id="rev-0086--revise--b0002-17-and-31"></a>
+
+[REV-0086 · REVISE · B0002 `1.7 and 3.1](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0086--revise--b0002-17-and-31)
+
+<a id="rev-0087--revise--av-0003-and-b0002-27"></a>
+
+[REV-0087 · REVISE · AV-0003 and B0002 §2.7](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0087--revise--av-0003-and-b0002-27)
+
+<a id="additional-findings-for-harus-first-chapter"></a>
+
+[Additional findings for Haru's first chapter](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#additional-findings-for-harus-first-chapter)

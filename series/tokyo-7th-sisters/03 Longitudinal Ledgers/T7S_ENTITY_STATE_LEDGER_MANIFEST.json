@@ -4,7 +4,7 @@
   "artifact_type": "logical_entity_state_ledger_manifest",
   "series": "Tokyo 7th Sisters",
   "generation": "V1",
-  "version": "1.88",
+  "version": "1.89",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
@@ -15,10 +15,10 @@
   "source_boundary": "c20260909-r484; complete native Main through EPISODE NANASUTA / T7S_B0001–T7S_B0079 / 235 primary episode documents plus 87 attached inline movie-transcript occurrences across 86 unique source documents, and first 280 complete i-n-g primary documents / T7S_B0080–T7S_B0181; complete 349 Intimacy primary documents across 49 family portfolios / T7S_B0182–T7S_B0230; all45 complete independent Short messages / T7S_B0231–T7S_B0232 (first3known-exposure, remaining42prospective);12whole LegendBoss documents/6paired chapters throughT7S_B0233, with retained first3native-heading exposure and ordered dialogue freezes;9whole ManyMerryParty201510documents throughT7S_B0234 with actual prospective whole-consumer/entering gate and ordered complete case freezes;3whole independent Birthday portfolios throughT7S_B0235 with genuine prospective consumers/entering and ordered complete text/native/static case freezes;12additional whole independent Birthday portfolios throughT7S_B0236 with genuine prospective complete consumers/entering and actual ordered text/native/static freezes;12additional whole independent Birthday portfolios throughT7S_B0237 under the genuine prospective42image complete-consumer contract and actual ordered case freezes;12additional whole Birthday portfolios throughT7S_B0238 under actual prospective complete consumers and ordered freezes;9additional whole Birthday portfolios throughT7S_B0239 under actual prospective complete consumers and ordered freezes;2whole Event portfolios throughT7S_B0240 under actual prospective complete consumers and ordered freezes;2whole Event portfolios throughT7S_B0241 under actual prospective complete consumers and ordered freezes; complete3chapter Event family200240 throughT7S_B0242 under actual prospective consumers and ordered freezes; fifteen complete Event documents in three original five-chapter families200250/200260/200270 throughT7S_B0243 under genuine prospective complete consumers and ordered case/family freezes; fourteen complete Event documents in three original families200280/200290/200300 in5/4/5chapters throughT7S_B0244 under genuine prospective complete consumers and ordered case/family freezes; fifteen complete Event documents in original families200310/200320/200330 in5/5/5chapters throughT7S_B0245 under genuine prospective complete consumers and ordered case/family freezes; fifteen complete Event documents in original families200340/200350/200360 in5/5/5chapters throughT7S_B0246 under genuine prospective complete consumers and ordered case/family freezes; eleven complete Event documents in original families200370/200380/200390 in2/5/4chapters throughT7S_B0247 under genuine prospective complete consumers and ordered case/family freezes; fifteen complete Event documents in original families200400/200410/200420 in5/4/6chapters throughT7S_B0248 under genuine prospective complete consumers and ordered case/family freezes; seven complete Event documents in original families200430/200440/200450 in2/1/4chapters throughT7S_B0249 under genuine prospective complete consumers and ordered case/family freezes; five complete Event documents in original families200460/200470/200480 in1/2/2chapters throughT7S_B0250 under genuine prospective complete consumers and ordered case/family freezes; eight complete Event documents in original families200490/200500/200510 in2/2/4chapters throughT7S_B0251 under genuine prospective complete consumers and ordered case/family freezes; three complete Event documents in original single-document families200520/200530/200540 throughT7S_B0252 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200550 throughT7S_B0253 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200560 throughT7S_B0254 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200570 throughT7S_B0255 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200580 throughT7S_B0256 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200590 throughT7S_B0257 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200600 throughT7S_B0258 under genuine prospective complete consumers and ordered case/family freezes; the complete six-chapter Event family200610 throughT7S_B0259 under genuine prospective complete consumers and ordered case/family freezes; one complete original Event family200620 throughT7S_B0260 under genuine prospective complete consumers and ordered case/family freezes; all further non-Main/additional story and2053 semantic sources remain outside; manifest-bound physical entity representation",
   "owner": {
     "path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_LEDGER.md",
-    "physical_bytes": 114535,
-    "physical_sha256": "09adbc1a631aa5ea6d7028f49d0085c81428886e2cbfb3bdce437ecff9a4d84a",
-    "logical_prefix_bytes": 31081,
-    "logical_prefix_sha256": "21938310c08057888fee8b78be6457d2ec77f8485454609479c978346057367a",
+    "physical_bytes": 115502,
+    "physical_sha256": "526087879d034033e1a33963a8b594752538554143cc552a95639d51fe0ad629",
+    "logical_prefix_bytes": 31287,
+    "logical_prefix_sha256": "845a085b3600f826ed117dfdcb25b7b41fefd6bfd5b016970ecdeebea5c83e9f",
     "route_marker": "<!-- T7S ENTITY STATE COMPONENT ROUTES -->"
   },
   "assembly_rule": "Read the exact owner prefix before the unique route marker, then append every ordered component payload byte range. Validate all full-file and payload byte lengths/hashes, paths, intervals, owner IDs, LF/UTF8 and complete ordering before treating the result as the logical ledger. Component terminators are metadata outside the declared payload range; original final blank lines remain inside that exact payload.",
@@ -172,11 +172,11 @@
     {
       "path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
       "artifact_id": "T7S_ENTITY_STATE_COMPONENT_011",
-      "physical_bytes": 428441,
-      "physical_sha256": "59ad09cd8815a129a148f4365a0a2a89d73357547e200a58044c1cbf92667226",
-      "payload_offset_bytes": 711,
-      "payload_bytes": 427692,
-      "payload_sha256": "15190c1ccf59bb93019e5e6ceadecee8e6e64917eb05b97b90a054817868add1",
+      "physical_bytes": 433811,
+      "physical_sha256": "1586b167c1f161a94155131f7019fc130b3a86220dea8bd773fb423f604f8d10",
+      "payload_offset_bytes": 712,
+      "payload_bytes": 433061,
+      "payload_sha256": "557959df0389a3011ef8c65eb5f302fa31636ebf3cb2544a4cc52eeb0863e4f2",
       "first_heading": "## B0253 particular character, knowledge and relationship intervals",
       "authority": "Canonical delegated component of one logical entity ledger; no duplicated owner or independent interpretation",
       "payload_terminator": "<!-- T7S ENTITY STATE PAYLOAD END -->",
@@ -185,8 +185,8 @@
     }
   ],
   "parts_count": 11,
-  "logical_bytes": 4305402,
-  "logical_sha256": "29a3989aee8ce1849f8fada768bf478fb0cd18987d252e02280ccc17b52de93e",
+  "logical_bytes": 4310977,
+  "logical_sha256": "374450ba44887431b71e6e68c0de9175f2eb42a6344fab35dbfa71c08ca83604",
   "complete": true,
   "disjoint_payload_intervals": true,
   "last_source_high_water": "T7S_B0260",
@@ -2152,17 +2152,41 @@
       "component_path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
       "component_anchor": "b0001-address-and-reception--2026-12-13",
       "heading": "B0001 address and reception · 2026-12-13"
+    },
+    {
+      "original_anchor": "b0002-work-and-recognition--2026-12-13",
+      "component_path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
+      "component_anchor": "b0002-work-and-recognition--2026-12-13",
+      "heading": "B0002 work and recognition · 2026-12-13"
+    },
+    {
+      "original_anchor": "what-the-adults-can-hear",
+      "component_path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
+      "component_anchor": "what-the-adults-can-hear",
+      "heading": "What the adults can hear"
+    },
+    {
+      "original_anchor": "what-siblings-can-answer-for",
+      "component_path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
+      "component_anchor": "what-siblings-can-answer-for",
+      "heading": "What siblings can answer for"
+    },
+    {
+      "original_anchor": "which-role-lasts",
+      "component_path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
+      "component_anchor": "which-role-lasts",
+      "heading": "Which role lasts"
     }
   ],
   "publication_scope": "This proposed representation has no effect until separately reviewed/applied/committed/published. Private proposal receipts remain noncurrent.",
   "latest_logical_append": {
     "source_high_water": "T7S_B0260",
     "date": "2026-12-13",
-    "logical_before_sha256": "485fe7986fec904a74cf3287f63092eb561dd52f0ad15adf480c67875d85ada3",
-    "logical_after_sha256": "29a3989aee8ce1849f8fada768bf478fb0cd18987d252e02280ccc17b52de93e",
-    "addition_bytes": 3907,
-    "addition_sha256": "c217d6f2afa255b5d0f048ac07e092abd317a219a0087c9cdef3f69d959cead9",
-    "unchanged_older_body_sha256": "21c4a7df0b9718bd6a5777c03f3788d78229a485abd94d8ee9fb18e3f2d8ae04",
+    "logical_before_sha256": "29a3989aee8ce1849f8fada768bf478fb0cd18987d252e02280ccc17b52de93e",
+    "logical_after_sha256": "374450ba44887431b71e6e68c0de9175f2eb42a6344fab35dbfa71c08ca83604",
+    "addition_bytes": 5369,
+    "addition_sha256": "4ab463e44231be25f878a88a1a3f35cd80044a8201432bfd6a5920c2a0aa0833",
+    "unchanged_older_body_sha256": "cd7207853eaa2e7a5fdeedfc61417022c75b676c1aba0ab5070b09e127c06440",
     "active_component": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md",
     "sealed_older_components_byte_exact": true
   },
