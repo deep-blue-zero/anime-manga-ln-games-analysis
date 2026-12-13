@@ -1669,7 +1669,7 @@ D0449/L467 already writes `誰でも始められるようになったよ～！` 
 - `フフッ できないの？` frames the absence of an immediate demonstration after surprise as possible inability. It does not establish noncompliance, a deliberate refusal or a failed singing attempt.
 - Later abbreviated/joined row excerpts: `これなら 問題なく勝てそう｡` (D/E0466) and `少なくとも` / `今日 聴いた中では` / `あなたには才能があった｡` / `歌のね｡` (0478–0481).
 - Distinguish settings: playground `なんでしょう` (0321) is not part of the later speech. Later `聞いていたけど` (0462), `みたいね｡` (0465) and `勝てそう｡` (0466) qualify Wien’s contest inference. Wien invokes the favorite premise to disparage the contest; **Kanon** says `優勝候補じゃない｡` (0470). Wien then limits her positive appraisal through the separate rows `少なくとも` / `今日 聴いた中では` / `あなたには才能があった｡` / `歌のね｡` (0478–0481). Concise pointed delivery and restricted modality coexist; no complete census or innate-talent doctrine follows.
-- Do not infer a universal accent/personality or deeper worldview beyond these attested competition interactions.
+- Do not infer a universal accent/personality or deeper worldview beyond these attested competition interactions. At the café exterior she is alone on screen as a short nasal huff cuts through the fading wind. She dips her head and blinks, lips together, before the cut to the eyecatch (E0333–0334, 10:40–10:53, F000538/541/544 around the sound). The picture and Japanese mix strongly associate it with her. The broadcast and disc captions leave her unnamed here. Mei’s explicitly tagged フン in E1 E0175 gives a comparison. The sound alone identifies neither speaker nor attitude.
 
 ### Heanna Sumire
 
@@ -1974,7 +1974,7 @@ The frozen GPT audit supplied Japanese text and retained stills. This accepted r
 - Existing admitted G-J153 identifies Shiki rising and presenting `実は 私も調べた／このままいくと 将来的な収益は…`, joined to the frozen scene/device configuration. That is explanatory, investigative participation beyond one-word answers; raw Name/inline rows remain untagged and this compiler makes no new hearing claim. Ren’s qualification of Sumire’s account is separate and supplies no exact briefing contents, forecast amount or accounting verification. [D0561–0562,0579–0580; G-J/CUE0370–0371.]
 - `先輩たち／怒ってない` is named written reassurance. The right worried bubble/sticker remains anonymous; ND S03 positively sees an outlined blue envelope-shaped glyph, without a legend certifying actual receipt/read semantics. Neither layout nor a putative shift away from `っす` assigns that writing to Kinako. [F000985–000987; ND S03.]
 - AV-M R05 reports the blue-haired Shiki’s brief `ヘビー…` during the workload discussion and `ミー・トゥー` as a distinct assent after Kinako. These are local multilingual responses and participation, not a numeric confidence scale or proof of uniform private agreement. [AV-M R05 turns3/14.]
-- Do not equate low word count with low attention or emotion. Accepted E4 also records extended narration; brevity does not itself prove deadpan delivery.
+- Do not equate low word count with low attention or emotion. Accepted E4 also records extended narration; brevity does not itself prove deadpan delivery. In the E5 recap, Shiki narrates over returns to the previous episode (independent episode reading L112). E0008 identifies Shiki. Brackets resume at E0012 and E0019–0020 around replayed dialogue. She calls herself 幼なじみの私 and breaks off at 私もスクールアイドルへの興味が…. The gap leaves the predicate open.
 
 ### Onitsuka Natsumi
 
@@ -2510,7 +2510,7 @@ Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Mus
 - Her later `たぶん` qualifies her supposition about agreement with Kanon. It is her view, not nine independent declarations.
 - Feasibility questions, reassurance and the question behind the tree are different contributions. None makes Ren the proposer of five or the sole author of repair.
 
-### Yonome Mei / Wakana Shiki
+### Yoneme Mei / Wakana Shiki
 
 #### Ordinary attention, objections and cohort initiative
 
@@ -2611,7 +2611,7 @@ Chisato opens. Kanon supplies the school-club identification, the group gives it
 
 At the conference Chisato opens; Kanon supplies the school-club identification, the group gives its name, and Chisato’s hesitation leaves Kanon to carry the substantive statement. Chisato later thanks her. In the loft, both `すごいと思うよ｡` and `自分の世界を完全に描けてる｡` belong to Chisato’s response to Kanon about Margarete. Her appraisal credits an artist’s achievement without endorsing the teaching claim. [E294–319, E372–373/L390–391.] The bounded D examiner supports the alternating ownership: Kanon’s weighted skill appraisal and searching question precede Chisato’s calm answer and gentle smile; Kanon then continues with her inference of love. Sparse piano thins around the handoff and strings rise with Kanon’s continuation. These reported changes support different occasions of reflection rather than one speaker delivering both appraisals.
 
-### Yonome Mei
+### Yoneme Mei
 
 #### Rough competence-minimization mode
 
@@ -2790,7 +2790,7 @@ The written Japanese, speaker-color cues and native pictures form a text/still l
   - **Local function:** withdrawal or dismissal is plausible in that exchange. The surface form alone does not choose an inner motive.
 - **E234, near 08:18.96:** the written `フン！` occurs in the phone/encounter context. **E322, near 11:22.01:** `フン！ 意味分かんない` follows Kanon’s relational performance explanation. These are two separate later occurrences. They must not be counted as a duplicated witness.
   - **Contextual contrast:** pride-preserving engagement and defensive dismissal are plausible different uses. “At least two” in the original is a fair lower bound. It does not assert that exactly two exist.
-- **Longitudinal rule:** the same written marker admits different pragmatic readings. Actual delivery can qualify a particular occurrence. Contempt, embarrassment, attachment or concession must not be prescribed as its invariant meaning.
+- **Longitudinal rule:** the same written marker admits different pragmatic readings. Actual delivery can qualify a particular occurrence. Contempt, embarrassment, attachment or concession must not be prescribed as its invariant meaning. Compare the earlier café exterior (E3 E0334). The picture and sound support an attribution to Margarete there, though that caption gives no name. The three E11 occasions carry their own contexts.
 - **Evidence boundary:** three current Japanese caption occurrences are attested. The older English comparison labels translate those occasions. They supply no independent audio witnesses. Historical AV reports of uncaptained reactions and finer delivery remain attributed. Punctuation alone cannot reconstruct them.
 
 #### Vulnerable factual-disclosure mode
@@ -2881,7 +2881,7 @@ Natsumi keeps her characteristic register through a conditional, qualified joke 
 - final `決めるのはあなたよ｡ いいのね？`
 - This voice grammar is important institutional counterevidence: authority can foreground stakes and verify regret without substituting its own choice.
 
-### Yonome Mei and Wakana Shiki — situated ordinary voices
+### Yoneme Mei and Wakana Shiki — situated ordinary voices
 
 - Mei asks `本当に？` after praise. Natsumi reports newcomer recognition before Shiki teases Mei about tears. The rough answering `泥を塗りやがって`, joint reconstruction of Aria’s greeting and `無理無理！` while lifting Sumire have separate tasks. The last expresses a limit in the pose. It does not establish a recurrence of musical uselessness or self-exclusion. [E117–128, E129–135, E150–151, E457–460.]
 - Shiki’s brief teasing, the joint reconstruction of Aria’s greeting, economical microphone exchange and technical kotatsu description give positive examples without deriving a character rule from silence. Her separate reply in the junior comic exchange must not be pooled with its punch line.
@@ -2984,7 +2984,7 @@ The visible credit names **澁谷かのん（CV. 伊達さゆり）**. Historica
 #### Transparent instrumental mode
 
 - `勘違いしないでね｡ 私は ウィーンに戻れたら それでいいの｡`
-- Margarete confidently predicts wider attention for Yuigaoka. She qualifies possible applicants with `かもしれない`. Stating her own motive leaves room for genuine regard. She relays Chisato’s praise of Kanon and her family’s instruction that Margarete learn from Kanon (E0216–0234). The earlier victory condition concerned consideration of a recommended transfer. Family permission to return with Kanon was separate. Pursuing an independent return was the fallback if the broader arrangement failed. Kanon gives no teaching agreement.
+- Margarete confidently predicts wider attention for Yuigaoka. She qualifies possible applicants with `かもしれない` (E0248–0264). Stating her own motive leaves room for genuine regard. She relays Chisato’s praise of Kanon and her family’s instruction that Margarete learn from Kanon (E0216–0234). The earlier victory condition concerned consideration of a recommended transfer. Family permission to return with Kanon was separate. Pursuing an independent return was the fallback if the broader arrangement failed. Kanon gives no teaching agreement.
 
 #### Cancellation announcement
 
@@ -3037,7 +3037,7 @@ The visible credit names **澁谷かのん（CV. 伊達さゆり）**. Historica
 #### Two English replies with separate evidence
 
 - **First occurrence** — The owner’s direct playback identifies Kinako affirming the earlier statements by Keke, Sumire and Ren, then Mei saying `私も`, Shiki replying “Me too.” in English on the Japanese track and Natsumi following. The screenshot’s “I did, too!” is a localization. NHK E220/221 locate separate short turns at BD 11:33.01/11:34.95 without speaker names. The playback identifies the first sequence without timing the earlier senior turns.
-- **Later occurrence** — E0381 / NHK E258 at BD 13:34.20 follows Mei’s excited remark. G12 assigns this “Me too.” to Shiki and describes Mei laughing underneath. The owner checked the first occurrence only. G12’s repeated references to the later reply belong to the same listening account.
+- **Later occurrence** — E0380–0381 share BD 13:34.20–13:37.44 (compare NHK E258). G12 hears Mei’s excited remark, then Shiki’s “Me too.” with Mei laughing underneath. The shared caption time cannot fix the second entry. The owner checked the first occurrence only. G12’s repeated references to the later reply belong to the same listening account. Between the two English replies, the measured Japanese `でも` and the recollection that Kanon `背中を押してくれた` follow Mei’s question. Shiki articulates both parts before the cut to Kinako (E0371–0373). The words name Kanon and leave the beneficiary implicit.
 
 ### Hazuki Ren
 
@@ -3076,16 +3076,16 @@ The visible credit names **澁谷かのん（CV. 伊達さゆり）**. Historica
 #### Jurisdictional rough restraint
 
 - `私らが どうこう言える話じゃないだろ｡`
-- Mei uses a rough register while drawing a boundary around Kanon’s right to decide. Elsewhere she questions whether the opportunity must be taken now. Both contributions show engagement with Kanon’s choice.
+- Mei uses a rough register while drawing a boundary around Kanon’s right to decide. Elsewhere she questions whether the opportunity must be taken now. Both contributions show engagement with Kanon’s choice. Her quieter, suspended `できるかな…` (E0371) leaves the subject open. Her mouth moves in the two-shot with Shiki, then stops before Shiki answers.
 - The owner identifies Mei’s first `私も` before Shiki’s English reply. G12 separately describes Mei’s later emotional outburst and laughter around the second English reply. The backstage words and pictures, together with G12’s report of wordless panic, show another register under performance pressure. How Mei responds when she feels unable to contribute remains open.
 
 ### Sakurakoji Kinako
 
-#### Uncertain-action pair
+#### Imagining an absence and offering to try
 
-- `できるかな…`
+- `でも 考えられないっす｡` She breaks off over the thought of Liella! without Kanon (E0350–0351).
 - `きな子 やるっす！ やってみるっす！`
-- Kinako chooses to act while still uncertain. The second line gains its force from the doubt she has just voiced.
+- Kinako gives her name and two emphatic endings in っす, first declaring she will act and then that she will try (E0373). Her hands come up and she repeats the effort with a second burst of voice. Mei’s question and Shiki’s reply precede her. See the [S2E12 corrections](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#s2e12-corrections).
 
 ### Shibuya household — support and bounded speaker attribution
 
