@@ -287,7 +287,7 @@ The following table records **historical Phase 1 acceptance and counts** for the
 | [03 Longitudinal Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md) | 164 | 83,143 | `275` screened `MUS` cues (`4 M0/159 M1/104 M2/8 M3` post-`MUS-E03_0018` withdrawal), `49` events, `10` motifs, `5` Stage B music fixes | `b98d6ae7bbcd3ea85a4aab2705077f83cc54c7d0ceae8ac78c2deca795ac7ff0` |
 | [04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md) | 223 | 102,125 | `53` `RULE`, `10` onscreen depicted encounters (`ENC`, in-story `[UNK]`), `48` `ETH`; **`CONVERGED_SPECIALIST_SYNTHESIS_NOT_STARTED`** | `4d60b0da1361f070e9b485a6dc6b67890520bc4d7d65d9e7e1a0a4b84a7a648a` |
 
-### Current Phase 2 canonical home digests
+### Phase 2 canonical home digests at the December 9 handoff
 
 SHA-256 is calculated on each home’s UTF-8 Git content with LF line endings. The preceding table remains the historical Phase 1 receipt.
 
@@ -300,6 +300,20 @@ SHA-256 is calculated on each home’s UTF-8 Git content with LF line endings. T
 | [03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md](../03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md) | 134 | 64,621 | `3596b7f726550f25c891560dd877b8e9a4b579ef8af99608e16144c9a5af903d` |
 | [03 Longitudinal Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md) | 166 | 84,755 | `37d54833b7f53dd1a476db8835624e6e0282e338fe541bf63ce4bff68caa1c91` |
 | [04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md) | 225 | 103,649 | `e6966ecba9d9df4f509cc19db27e670d60fe9726563fabee56c19d85dee0e965` |
+
+### Current canonical home digests after reconstruction review
+
+December 13, 2026. The earlier digest tables record earlier states. These values cover the six current ledgers and the integrated specialist and register document in UTF-8 with LF endings. For reviewer scope see the [acceptance record](MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md).
+
+| Canonical home | Lines | Bytes | SHA-256 |
+|---|---:|---:|---|
+| [03 Longitudinal Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) | 177 | 83,863 | `7ae572e803a7672c58f094e4f1e0e3351b1b43746063c901409642857aad3c1c` |
+| [03 Longitudinal Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md) | 212 | 103,016 | `42ac34532a9d557018b4494bdea3630f59fb2334694c4fcd182c2a08da2a6536` |
+| [03 Longitudinal Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md](../03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md) | 142 | 65,668 | `5f22a4f5f083fe42a82689983dfb8d423a3081005b13cc3a241906856485d390` |
+| [03 Longitudinal Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md) | 159 | 73,183 | `bb96481bf6f27cc2c9c8a15248230a378b8e058dfaf8121735ba421ba98390b2` |
+| [03 Longitudinal Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_MUSICAL_DRAMATURGY_LEDGER.md) | 174 | 85,818 | `09371e1257e58c46cdcec66c8947a94ff6dfd2580320046b5a210693790726f7` |
+| [03 Longitudinal Ledgers/MAEBASHI_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md](../03%20Longitudinal%20Ledgers/MAEBASHI_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) | 923 | 898,244 | `f696d7b8505475f2256225e5e54dd145d0552a50af208cb3c94504ab1582cb24` |
+| [04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md) | 531 | 169,819 | `d53f4a983c8c0b8fe8b8d51553ecf204223e5ee360e17d4766f3bad1d78b8f1d` |
 
 ### Calibration and preview boundary verified in Phase 2
 
