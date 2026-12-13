@@ -67,3 +67,7 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 **Bodies and sound.** Q04-02 places the chuckle under the bowed head. Q08-01 shows a held and lowered fist. Q08-03 puts Nina’s hand on Momoka’s before silence. Q11-02 resolves the shared grip and the two background comments. Q11-03 places the vocal tail across the red cut. Q12-04 preserves cuts in the voting order. Q12-06 gives first contact at 19:30.461. Q12-07 separates the small display, eye, enlargement and musical cutoff.
 
 **The closing argument.** Q13-01 distinguishes an eye cut with a delayed impact from a direct cut to the shrine. Q13-03/04 separate a qualification, an embrace, a corporate bow and an individual apology. Q13-07 places the microphone accident after the first thanks. Q13-08 and Q13-09 separate white lettering, the red transition and a reused graphic sequence. The ending study times the moving overlays and held panels against E12. A panel replacement does not supply missing movement inside an event.
+
+### E09 attribution erratum
+
+E09 12:25–12:55, frames 683, 686, 689, 695, 705, 711 and 715. The effaced drummer leaves. The bass player, keyboardist and effaced guitarist remain. Rupa opens her mouth on a short attempted intervention. She is a listener during the attack on Tomo’s standard. Preserve the color and costume break into the present. The old players’ obscured faces convey a point of view and limit lip attribution. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).

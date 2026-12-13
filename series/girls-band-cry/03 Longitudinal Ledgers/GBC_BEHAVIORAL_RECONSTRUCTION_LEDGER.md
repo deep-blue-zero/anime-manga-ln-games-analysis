@@ -119,3 +119,7 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 **Rupa and Tomo.** Q07-02 revises the public correction above. Give Rupa both phrases, including the impatient first one. A polite form can stop Nina in public and leave her room to start singing. The E09 test of TOMO-CP3-R01 now rests on different evidence. Rupa elicits the goal and Tomo attacks after a long pause (Q09-01). When Tomo calls the song dull, she addresses Momoka and gets agreement (Q09-02). These cases distinguish refusing an approach from refusing a future.
 
 **Hina and Momoka.** Q12-04 belongs to Nina’s estimate of a particular former friend. Q13-02 permits testing Hina’s reported offer alongside the sound of her public success. Q13-04 establishes who accepts liability and who offers a conditional future. Neither the offer nor continuing music settles the speaker’s private motives. Q13-06 preserves three distinct theories of what a rival can do for Nina.
+
+### E09 attribution erratum
+
+TOMO-CP3-R04 and CP2 P21 retain support from the E09 walk and E11’s rehearsal. Remove the supposed present-band test at E09 12:29–40. The remembered objection from a departing member explains the risk of criticizing again. Rupa is interrupted there. Her later appeal to evidence of practice is independent. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).

@@ -88,3 +88,11 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 **Confession and reception.** Q05-02 supplies an earlier reason-giving address to Momoka. Q08-03/04 adds a delay between hand contact and the horn ending, an intervening reply, an explicit self-classification and no further clear verbal answer. Never assign the sung track to Momoka as a spoken return of the confession. In Q12-06 contact precedes Rupa’s wishes. The two-person exchange is legible before the reset to five.
 
 **Families and rivals.** Rupa addresses Nina from her own history in Q10-01. Her story and the father’s response to music in Q10-02 make contact possible without certifying its future. Q13-02, Q13-06 and Q13-07 distinguish what Hina tells Nina, what friends propose about Hina, and what Nina recognizes while performing. Each changes a different person’s evidence.
+
+### E09 attribution erratum
+
+In the Tomo–Rupa row withdraw the plain contradiction derived from E09 §4.11. The remembered drummer challenges Tomo and shuts Rupa down. Rupa’s later walk changes the exchange by making audible work available to Tomo. The E11 thanks in plain speech and Tomo’s offer of her own presence remain strong evidence of mutual reliance. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+### Hina’s first question
+
+At E13 00:04–00:34 the remembered Hina asks about Nina’s intention. She offers a different explanation of the glance. The opening reading’s reference to asking what was said goes beyond the exchange. Treat this as disagreement about how much can be inferred, alongside an independent warning about the risk of acting. See [GBC-AV-S13-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).

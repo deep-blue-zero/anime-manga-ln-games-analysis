@@ -218,3 +218,7 @@ These are retrospective amendments to the named claims. The original checkpoint 
 - **STRENGTHEN the speech distinction.** Q08-04 separates Nina’s classification from Momoka’s response and the playback. C060 retains its limit on conventional status. Q13-07 supports a recognition available to the viewer, with room access unresolved.
 - **DOWNGRADE any technical proof from analogy alone.** C038 may describe Subaru’s social and musical vantage. Q07-01 cannot establish who dragged. Q12-05 supplies a transposed bass suggestion but withholds a claim about a specific concert arrangement.
 - **OPEN component outcomes.** Q13-04 and Q13-09 distinguish proposals from completed settlement and reused art from a future dated record. Keep the causal and economic inferences in C082–C083 qualified. The crosswalk gives the disposition of all baseline targets.
+
+### E09 attribution erratum
+
+C049 and C051 REVISE the basis at E09 §4.11. Remove the plain correction from Rupa. For reciprocity keep the walk and E11 06:35–07:17. For pressure inside polite speech use E06 §4.7 and E07 Q07-02. For CP2 P21 separate the remembered rupture from the new group testing a disagreement in E11 §4.2. CP3’s historical count stands. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).

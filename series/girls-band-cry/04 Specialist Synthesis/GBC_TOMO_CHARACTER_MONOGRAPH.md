@@ -1,0 +1,79 @@
+---
+series: GBC
+artifact_type: character_monograph
+scope: "Ebizuka Tomo in Girls Band Cry, Japanese television anime through the E13 ending"
+analysis_generation: V2
+status: draft_noncurrent
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+created: 2026-12-13
+updated: 2026-12-13
+---
+
+# Ebizuka Tomo — The risk of asking for her opinion
+
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+
+Ebizuka Tomo is dangerous to flatter. Tell the keyboard player you share her dream and she may believe you. Then you may find out how many demands she thinks she has a right to make of a person who is as serious as she is.
+
+Her second mistake almost undoes that first one. Having learned what a promise can be worth, she can treat a real beginner as though she has already seen the whole unpromising career. She can also decide to say almost nothing. The key to the character is the possibility of all three responses from a musician whose ear is working perfectly well.
+
+## Starting early
+
+There is a history of piano achievement behind her. The person who invokes the prizes is a former bandmate in the middle of a quarrel, an interested witness to a real disparity of training. We have no adjudicated list of competitions. On the road to Suwa, asked by Nina why she left school, Tomo offers an arithmetic of time. Even at eighteen or twenty a singer will have plenty of contemporaries. If you are going to start, start early. Expecting to be on her own after school anyway, she went to Tokyo and found players. She had no time to waste.
+
+The explanation at E07 10:54–11:43 includes seeing her mother with an unfamiliar man. Tomo describes her as almost another creature. She calls the parents as good as absent and treats that sight as the moment a switch flipped. These are claims about her experience. We lack the mother’s account, the full history of the household and any reason to turn estrangement into literal orphanhood. The ordinary difference between trusting a person and being able to list a guarantor on a form comes home later. A young person who will have no contact with her parents cannot simply declare herself financially separate and rent a home on those terms (E09 17:15–17:38, GBC-AV-E09-05).
+
+A later memory supplies the price of recruiting people on the assumption of shared standards. A phone fills with departures. Somebody calls her センセー, teacher, with the sting of a person who has had enough of being taught. In the old rehearsal room Tomo is the one with the clear face, along with her bassist Rupa. A drummer, her face crossed out, objects to the way Tomo takes her own experience as a measure of everyone else. Rupa starts to say something and is stopped. The drummer leaves. The remaining guitarist begins talking about a conversation the others have already had (E09 00:44–01:08 and 12:25–12:51, GBC-AV-S09-01). What makes the old room so painful is the short distance from something Tomo thinks should be self-evident to the discovery that her partners have been arriving at their own conclusion without her.
+
+Rupa later says that believing in the others’ seriousness made Tomo increasingly demanding and that she thinks Tomo now fears saying what she thinks. It is a friend’s reading. It has unusually good independent support in the order of E09’s cuts. Momoka asks about a piece, the old messages intervene, and only then do we get Tomo’s evasive answer. Her apparent indifference takes work.
+
+## What she likes enough to risk again
+
+Tomo and Rupa share a home, do wage work at the beef-bowl shop and make music as beni-shouga. They have an audience without showing their faces and experience of opportunities that did not turn into the career they want. Tomo’s Budokan ambition is already there before Nina comes to the apartment. She gets defensive when it is noticed. What she expects to be mocked for Nina finds impressive (E06 §§4.10–11). Nina is acquiring a concrete destination. Tomo is finding out that another person might actually want to go.
+
+At the computer Tomo notices a compositional problem before the band exists. A line made with a software voice can be gratuitously hard for a person to sing. The guide we hear is instrumental. There is an intake of breath, a siren, then her explanation of the tool (E06 00:26–00:51, Q06-01). Rupa hears a virtue in the writing and proposes finding a person who can sing it. Tomo rebuffs her, then calls her back to ask whether *she* wants to try. A decision that looks finished opens again because Tomo cares about the other musician’s desire. Keeping that difficulty and finding the right partners are two sides of the same artistic preference.
+
+Rupa describes their joint search for people with whom opinions can collide. When the trio misunderstand the approach, she spells out scouting, then makes clear they want all three. She can be much less patient when the existing musicians’ relationship problems eat rehearsal time. At the shop she tells Nina that she and Rupa will quit if the mess continues (E08 11:28–11:42). Grant her a credible exit. Neither fierce desire for a band nor the way she eventually supports Nina commits her to participate indefinitely under any conditions.
+
+### An inconvenient fan and a pet owner
+
+The road game identifies her as a dog person (E07 09:47–09:53). The pet she actually keeps is a snake. Broken cooling is a problem for a creature in her care as well as for the people hoping to borrow a comfortable room (E09 04:01–04:48, §4.6). Her offended defense of the household equipment and the band’s trouble containing the visitor make for a better guide to ordinary irritability than a theory in which she is secretly the snake. Rupa describes her watching Tendo repeatedly and crying over an ending. Tomo’s objection to the indiscretion comes much more readily than a disavowal of the pleasure (E06 §4.13). She has room for sentimental entertainment and very little patience for being made an exhibit of it. At work she will finish the last shift after a new career becomes plausible, receive a message of thanks and move from restaurant duties to studio ones (E12 01:58–02:10, 04:37–05:32). A favorite dish cannot be inferred from a place of employment.
+
+## The difference between a bad part and a bad future
+
+Tomo has a short route to three quite different outcomes.
+
+1. **Keep the answer small.** If a request resembles the question that once cost her a group, expect a delay, a vague endorsement and an attempt to leave it there. E09’s opening gives the listener access to the remembered rebuke. Her present colleagues have much less information.
+2. **Make the answer final.** Nina insists on hearing what is wrong. After 別に fails to end the exchange, the first description of playacting at guitar sounds recessed and reverberant. The louder lifetime judgment lands visibly in Tomo’s mouth (E09 11:45–12:04, Q09-01). A subjective preview of the first phrase remains possible. The second is quite sufficient to do the damage. Her professional objection has independent support from other players. The leap to 一生 has none.
+3. **Return to the part.** On the walk Tomo says she told the truth about a bad performance. Rupa asks why she allowed Nina to play at all, and they hear her practicing. Tomo can call across to her that she is awful and get a vow of improvement back. In the room again she addresses Momoka and says the song as it stands is boring. The judgment has an object and a condition. The episode gives us a decision to revisit it, no demonstrable corrected take (E09 §§4.17–21, Q09-02).
+
+A prediction frozen before E09 assumed that a shortage of time could make her hard on someone without producing a permanent sentence. It failed. The reminder about time at E11 02:20 is real too. Repeated experience of surviving correction increases the range of what Tomo can say. It does not guarantee she will never again mistake a disappointed expectation for knowledge of a person’s ceiling.
+
+## People she will answer
+
+**Rupa** has seen a collaboration fail and stayed. They share a home, an animal, shifts and an earlier musical project. The terms of the tenancy and exact division of bills are unknown. Rupa can see a discrepancy between Tomo’s private judgment and what she volunteers at practice. She can also make her ludicrously self-conscious by revealing what she watches. Tomo in turn checks what Rupa wants, punctures the idea that her friend will have only a little to drink at the festival, and will not let her finish an account of her dead loved ones without naming someone still here. 私がいるでしょ is a claim on Rupa’s attention and an offer of herself at once (E11 06:35–07:17, 10:18–10:42). She has just rejected the idea that she can forgive her own family. Giving comfort does not require conceding that argument. The household and mutual dependence are unusually intimate. The series gives us no agreed romantic status, sexual history or license to treat one woman as the other’s parent.
+
+**Nina** is the source of an infuriating discrepancy. A player can be far below the standard and the voice can already be indispensable to Tomo. In the last episode Tomo agrees with Hina’s practical judgment, repeats the turn toward a qualification and finally admits what she loves about hearing Nina sing. She thinks that the very quality that makes Nina wrong attracted her. She resists the resulting hug, and Rupa joins it (E13 12:43–13:13, Q13-03). Take that objection to being grabbed seriously even in a scene of affection. By the show she has a short permission to offer when Nina asks to play. Others have noticed the practice and improvement too (17:25–17:39, Q13-05). There is a history between the first verdict and this one.
+
+**Momoka** is somebody whose unfinished song can occupy Tomo’s attention long after she has apparently let it go. She can address her by name without an honorific, take the risk of telling her that a song is dull, and participate while the senior changes an arrangement (E09 close, E11 §4.2). **Subaru** makes a good control for Nina. She suspects Tomo has things to say to her too. She has the sense, as she puts it, to refrain from asking. Their relative peace tells us less about Tomo’s opinion of the drummer than might first appear (E09 14:40–15:15). The actress Tomo loves watching is Subaru’s grandmother. That gives the drummer a source of comic leverage without conferring musical authority on her.
+
+**A paying audience and the people trying to reach it** bring out another kind of skepticism. Tomo thinks people selling a sound cling to what already sells. Rupa qualifies the generalization on the spot (E06 14:08–14:17). At work Tomo can correct a rookie server over a greeting. On the train she can deflate Nina’s assumption that a record made with care must meet a listener. She votes against the proposed contest and eventually participates in a collective decision to play under the original disadvantage (E08 10:29–10:51, E12 10:42–11:07 and 13:27–14:28, E13 13:33 onward). Her appetite for a large audience coexists with a finely developed suspicion of shortcuts. Neither predicts the terms of a future contract.
+
+## Voice, face and hands
+
+The rhythm is often that of somebody cutting off an unnecessary inference. A bare なに, a flat 別に or the closure それだけ can spare her a disclosure. A stretched syllabic ス・カ・ウ・ト can be a joke about how slowly somebody understands (E06 §4.10). She uses 私, plain names and あんた, moves easily through でしょ, のよ and わよ, and can double down by repeating the point with a stronger quantifier. A sentence can break at the prospect of being admired. Listen for the false start around her ambition rather than giving her uninterrupted verbal command of every meeting. E13’s でもね followed by でも… makes room for a preference which the preceding logic could never predict. 多分 marks the move from her own liking to what she thinks the others feel. She never becomes their omniscient narrator.
+
+Embarrassment, compressed irritation and technical concentration are easy to confuse if all one has is the small figure at the keyboard, a lowered face or a short answer. Watch what comes before it, whether the hands are still working and who gets the next turn. The remembered figure at the keys falls silent while other players occupy the foreground. The current musician eventually initiates a fresh exchange. In the shrine scene the sequence is evaluation, hesitation, disclosure, then bodily recoil at contact. In service she can keep doing her job alongside abrupt familiar corrections. Her voice can carry over a distance to another player. The recessed and forward criticism in E09 is partly a construction of the mix. A constant sneer, a clinical account of her fear or an exact pitch range would all exceed the evidence.
+
+## Three tests for a future scene
+
+* **A skilled guest hears a crowded bridge and asks for a second take.** Expect a quick plain judgment or a finger ready over the keys to test a change. A concrete alternative and limited studio time should favor work. If the guest treats her as the sole arbiter she might wave off the decision to avoid the old teacher position. Moderate confidence (E09 opening and close, E11 §4.2).
+* **A new player declares a professional ambition and repeatedly arrives unprepared.** Expect visible restraint or a short correction before a much harder statement about seriousness. Asking for a candid forecast could elicit an unjustifiably absolute one. Hearing the person work at the problem later gives her a reason to come back. She might cut contact if the cost to the others continues. High confidence on the pressure, moderate on which response comes first (E08 §4.11, E09 §§4.10–20).
+* **Rupa plays down a disappointment and starts to leave.** Expect the name, a familiar question about what Rupa wanted, perhaps a movement to keep her in the conversation. An insistence that nobody has to care may bring an impatient statement of who is already there. A real request for space could end in a postponed conversation or a practical errand instead. Moderate confidence in this dyad only (E06 00:51–01:18, E11 §4.7).
+
+**Confidence by use.** High for her investment in standards, skepticism of verbal commitments, working musicianship, familiar Japanese and the existence of different stress responses. Moderate for the conditions selecting one response, private routines, vocal and physical patterns beyond the scenes described, and wider beliefs about loyalty. High for attachment to Rupa and developing trust in Nina within the band, low for unshown intimacy or a prediction of family reconciliation. A new technical exchange is easier to predict than the course of a new friendship.
+
+**Evidence routes** · [E06](../02%20Sequential%20Readings/GBC_E06_DEEP_READING.md) · [E07](../02%20Sequential%20Readings/GBC_E07_DEEP_READING.md) · [E08](../02%20Sequential%20Readings/GBC_E08_DEEP_READING.md) · [E09](../02%20Sequential%20Readings/GBC_E09_DEEP_READING.md) · [E11](../02%20Sequential%20Readings/GBC_E11_DEEP_READING.md) · [E12](../02%20Sequential%20Readings/GBC_E12_DEEP_READING.md) · [E13](../02%20Sequential%20Readings/GBC_E13_DEEP_READING.md) · [listening decisions](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [matrix P04](../06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) · [TOMO-CP3-R01–05](../03%20Longitudinal%20Ledgers/GBC_BEHAVIORAL_RECONSTRUCTION_LEDGER.md) · [the failed CP2 P20 prediction](../02%20Sequential%20Readings/GBC_E09-E11_CHECKPOINT.md) · [validation](../08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md).

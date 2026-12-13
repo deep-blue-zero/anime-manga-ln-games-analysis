@@ -108,6 +108,24 @@ These eighteen limits cover sixteen questions. Thirteen details arose inside req
 
 **Consequences for the corpus.** Apply Q07-02 to individual behavior and Q08-04 to dyadic evidence even where an earlier file attributes the correction differently or assimilates a recorded voice to a live answer. For Q11-04 and Q13-07 retain the subtitle variants alongside the preferred hearing. Q12-04 and Q13-06 assign an assessment to a particular speaker without transferring that speaker’s judgment into Hina’s interior. Q13-09 limits the temporal claims available to the ending study. The seven mutable ledgers carry these decisions. Frozen episodes, checkpoint predictions and their event scores remain historical observations at the time of writing.
 
+## Portrait-stage source correction
+
+### GBC-AV-S09-01 · REVISE
+
+**E09 12:25.110–12:50.9, especially 12:29.320–12:40.** This is a targeted check prompted by a dependence of two portraits on a speaker identification. It is separate from the original 49 prompt IDs. No new source version or broad inspection round was admitted.
+
+The E09 reading §4.11, its sound/register evidence, the E09–11 checkpoint and the earlier voice row treat 智の物差し as Rupa’s plain correction of Tomo in the current band. The AT-X double-parenthesis span from 12:35.188 through the passage beginning 12:58.711 raises a problem of time level. The corresponding Blu-ray text runs from Tomo’s 何度も at 12:25.11 through the later 昨日 at 12:49.55. The subtitle alone does not assign the intervening speaker.
+
+**Primary test.** Rechecked the locked Japanese cues, bundle images 683, 686, 689, 695, 705, 711 and 715, and the aligned same-episode hardsub picture and Japanese program sound in a short 23.976 fps viewing derivative starting at 12:25.000. Sampled frames at one per second across the passage with an additional two per second around Rupa’s turn, listening to the exchange through 12:50.7. A clatter cuts off Tomo. The person standing at the kit is visually effaced, as is the later guitarist. The objection starts over the first of these players and continues across Tomo’s lowered face. Rupa’s mouth is closed under the end of the objection, opens for a different, hesitant あの around 12:38.9–39.5 and closes as the harsher voice tells her to be quiet. The player leaves from the kit. The wide view at 12:44.847 shows Rupa with bass, Tomo at keys and a different player with guitar. After the guitarist’s turn the palette and Tomo’s clothes change.
+
+**Ruling.** This is the earlier band. Reject the attribution of the measuring-stick protest to Rupa with high confidence. The drummer is the strongly supported speaker by blocking, voice continuity and order of exit. The obscured face precludes a lip match on that person. The former colleague invokes Tomo’s childhood piano awards. This supplies testimony about unequal preparation, with no independent list of prizes. The exchange is evidence of a rupture that haunts a later attempt at criticism. It cannot itself show Tomo receiving that same pushback from her present band and staying.
+
+Apply this erratum to the frozen E09 and CP3 formulations, CP2 P21’s E09 basis, TOMO-CP3-R04 and uses of C049/C051. Preserve the earlier record and tallies. Keep P21 supported more narrowly by later questions on the walk and the trial of competing versions in E11 §4.2. Rupa’s own distinction of commitment from proficiency is heard in E09 §§4.17–20. Her E11 familiar thanks remains a separate instance of plain speech. The December 49-row disposition counts do not absorb this additional finding.
+
+### GBC-AV-S13-01 · REVISE
+
+**E13 00:04.95–00:34.27, Q13-01.** The opening section of the frozen E13 reading paraphrases Hina as asking what the other girl said. In the locked Japanese text, the matched AT-X school passage and the logged performance, Hina’s opening question concerns whether Nina really intends to go and help. At 00:19–00:26 Nina reads the glance as a plea. Hina answers that they were the only ones there. She neither quotes a request nor explicitly asks Nina to supply its words. The disagreement over interpreting a look is real. The demand for verbal proof was the reader’s inference. This narrows HINA-CP3-R01’s application without changing the forecast outcome.
+
 ## First-pass record
 
 The material below retains the successive knowledge states. Words such as “open”, “next” and “unsent” inside those dated records describe that pass. The decisions above govern current use.

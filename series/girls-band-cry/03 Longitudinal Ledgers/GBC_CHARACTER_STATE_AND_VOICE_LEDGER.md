@@ -100,3 +100,7 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 | Q10-01, Q11-01/04 | Rupa tells the family story. Subaru voices the denial before the chime. Prefer Rupa’s 今、生きてる and plain thanks. | The Blu-ray particle is a subtitle variant. The analysis does not depend on a contrastive は. |
 | Q12-01/02/04/06/07 | Nina delivers all four rival abbreviations and the qualified Hina assessment. Momoka voices the title idea and the wish to win. Nakata separates personal approval from Miura’s forecast. | Preserve the shifts of speaker over reaction images. |
 | Q13-01–08 | Compare Nina’s dialect, polite account, apology and cry. Tomo qualifies the other members’ feelings. Hina’s own voice differs from the friends’ game analogy. Prefer ならなかった at cue 453. | Nina’s close recognition phrases have no proven public recipient. The late sweep has no secure voice owner. |
+
+### E09 attribution erratum
+
+The E09 §4.11 row above conflates two voices and two periods. Assign the objection about 智の物差し to the former band’s drummer, with the caveat that her face is obscured. Rupa begins あの and is silenced. Withdraw that example of plain rebuke from Rupa’s register. Use E09 19:24–20:50 for her own framing of commitment and Q11-04 for a familiar plain reply. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).

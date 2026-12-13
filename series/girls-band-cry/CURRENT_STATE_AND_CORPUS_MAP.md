@@ -43,6 +43,8 @@ The [December listening decisions](08%20Audits%20and%20Manifests/GBC_INDEPENDENT
 
 The independent first pass adjudicated 53 existing claim components (18 PRESERVE, 26 STRENGTHEN, 5 REVISE, 1 DOWNGRADE, 1 REJECT, 2 OPEN), accepts 10 new observations and holds one new grouped attribution disputed. Three unsuccessful matches received no transition. All 13 episodes had meaningful, bounded evidence comparisons. E08–E11 also had separable blind diagnostic notes. The other nine lacked equivalent verbal observation logs.
 
+The [E09 speaker erratum](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#portrait-stage-source-correction) governs over E09 §4.11 and CP3. A former bandmate objects to measuring everyone by Tomo’s standard. Rupa attempts to intervene. Her own argument about seriousness comes later on the walk.
+
 Use the E10 erratum wherever earlier text or checkpoints place Nina’s father at work. Her mother visits the restaurant; Nina sees her father separately outside. The E10 phone shows a titled draft. E07’s individual corrective speaker, E08’s distinction between cabin playback and spoken assent, E11’s two email directions, and the E13 two-stage title transition have distinct rulings in the report and applicable ledgers.
 
 ### Character and specialist readiness
