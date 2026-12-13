@@ -51,10 +51,12 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
 - Analytical coverage:
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Bernie Jones across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary with the 2026-12-13 corrections. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Bernie Jones across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Bernie Jones across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`master-ledger-character-state` — Bernie Jones: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
   - [`master-ledger-relationships` — Bernie Jones: master longitudinal ledger, directional relationships and obligations (SW-R, §2)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#2-directional-relationships-and-obligations--sw-r)
   - [`v1-character-monograph` — Bernie Jones: character monograph (V13 boundary, version 1.0)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_BERNIE_JONES.md)
+  - [`v2-relationship-argument-monica-bernie` — Bernie Jones: relationship arguments, Monica ↔ Bernie (§7)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#7-monica--bernie)
 
 <a id="bridget-greyham"></a>
 
@@ -102,6 +104,7 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Cyril Ashley across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary. No web-serial, adaptation, translation, Codex G2 or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Cyril Ashley across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v13-deep-reading`: LIGHT_NOVEL VOLUME V13; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Cyril Ashley across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`claims-ledger-load-bearing-claims` — Cyril Ashley: claims and revisions ledger, load-bearing claims and revision history (SW-C/SW-CR, §5)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md#5-load-bearing-claims-and-revision-history--sw-c--sw-cr)
   - [`master-ledger-character-state` — Cyril Ashley: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
@@ -109,6 +112,7 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
   - [`v1-character-monograph` — Cyril Ashley: character monograph (V13 boundary, version 2.0)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_CYRIL_ASHLEY.md)
   - [`v13-character-development` — Cyril Ashley: V13 character development (§7.3)](../../series/silent-witch/02%20Sequential%20Readings/SW_V13_DEEP_READING.md#73-cyril-ashley)
   - [`v13-close-reading-father-and-unread-heart` — Cyril Ashley: V13 close reading, the father's name and the unread heart (§6.5)](../../series/silent-witch/02%20Sequential%20Readings/SW_V13_DEEP_READING.md#65-cyril-the-fathers-name-and-the-unread-heart)
+  - [`v2-relationship-argument-monica-cyril` — Cyril Ashley: relationship arguments, Monica ↔ Cyril (§4)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#4-monica--cyril)
 
 <a id="duke-clockford"></a>
 
@@ -235,6 +239,7 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Isaac Walker across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary. No web-serial, adaptation, translation, Codex G2 or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Isaac Walker across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v13-deep-reading`: LIGHT_NOVEL VOLUME V13; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Isaac Walker across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`claims-ledger-load-bearing-claims` — Isaac Walker: claims and revisions ledger, load-bearing claims and revision history (SW-C/SW-CR, §5)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md#5-load-bearing-claims-and-revision-history--sw-c--sw-cr)
   - [`master-ledger-character-state` — Isaac Walker: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
@@ -242,6 +247,7 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
   - [`v1-character-monograph` — Isaac Walker: character monograph (V13 boundary, version 2.0)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_ISAAC_WALKER.md)
   - [`v13-character-development` — Isaac Walker: V13 character development (§7.2)](../../series/silent-witch/02%20Sequential%20Readings/SW_V13_DEEP_READING.md#72-isaac-walker-the-present-felix)
   - [`v13-close-reading-prophecy-and-decision` — Isaac Walker: V13 close reading, the prince's appetite, the prophecy read and the decision to act (§6.4)](../../series/silent-witch/02%20Sequential%20Readings/SW_V13_DEEP_READING.md#64-isaac-the-princes-appetite-the-prophecy-read-and-the-decision-to-act)
+  - [`v2-relationship-argument-monica-isaac` — Isaac Walker: relationship arguments, Monica ↔ Isaac (§2)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#2-monica--isaac)
 
 <a id="isabelle-norton"></a>
 
@@ -288,10 +294,12 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
 - Analytical coverage:
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Lana Colette across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary with the 2026-12-13 corrections. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Lana Colette across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Lana Colette across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`master-ledger-character-state` — Lana Colette: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
   - [`master-ledger-relationships` — Lana Colette: master longitudinal ledger, directional relationships and obligations (SW-R, §2)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#2-directional-relationships-and-obligations--sw-r)
   - [`v1-character-monograph` — Lana Colette: character monograph (V13 boundary, version 1.0)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_LANA_COLETTE.md)
+  - [`v2-relationship-argument-monica-lana` — Lana Colette: relationship arguments, Monica ↔ Lana (§6)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#6-monica--lana)
 
 <a id="louis-miller"></a>
 
@@ -314,11 +322,14 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
 - Analytical coverage:
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Louis Miller across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary. No web-serial, adaptation, translation, Codex G2 or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Louis Miller across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Louis Miller across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`claims-ledger-load-bearing-claims` — Louis Miller: claims and revisions ledger, load-bearing claims and revision history (SW-C/SW-CR, §5)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md#5-load-bearing-claims-and-revision-history--sw-c--sw-cr)
   - [`master-ledger-character-state` — Louis Miller: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
   - [`master-ledger-relationships` — Louis Miller: master longitudinal ledger, directional relationships and obligations (SW-R, §2)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#2-directional-relationships-and-obligations--sw-r)
   - [`v1-character-monograph` — Louis Miller: character monograph (V13 boundary, version 1.1)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_LOUIS_MILLER.md)
+  - [`v2-relationship-argument-louis-rosalie` — Louis Miller: relationship arguments, Louis ↔ Rosalie, with Birdland (§5)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#5-louis--rosalie-with-birdland)
+  - [`v2-relationship-argument-monica-louis` — Louis Miller: relationship arguments, Monica ↔ Louis (§3)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#3-monica--louis)
 
 <a id="mary-harvey"></a>
 
@@ -368,6 +379,7 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Monica Everett across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary. No web-serial, adaptation, translation, Codex G2 or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Monica Everett across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v13-deep-reading`: LIGHT_NOVEL VOLUME V13; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Monica Everett across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`claims-ledger-load-bearing-claims` — Monica Everett: claims and revisions ledger, load-bearing claims and revision history (SW-C/SW-CR, §5)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md#5-load-bearing-claims-and-revision-history--sw-c--sw-cr)
   - [`master-ledger-character-state` — Monica Everett: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
@@ -375,6 +387,7 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
   - [`v1-character-monograph` — Monica Everett: character monograph (V13 boundary, version 2.0)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_MONICA_EVERETT.md)
   - [`v13-character-development` — Monica Everett: V13 character development (§7.1)](../../series/silent-witch/02%20Sequential%20Readings/SW_V13_DEEP_READING.md#71-monica-everett)
   - [`v13-close-reading-feeling-named` — Monica Everett: V13 close reading, her feeling from problem to name to concealment (§6.3)](../../series/silent-witch/02%20Sequential%20Readings/SW_V13_DEEP_READING.md#63-monicas-feeling-from-problem-to-name-to-concealment)
+  - [`v2-relationship-arguments` — Monica Everett: relationship arguments, the five dyads with Isaac, Louis, Cyril, Lana and Bernie (§§2–4, 6–7) and the affiliation-and-romance domain (§9)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md)
 
 <a id="nero"></a>
 
@@ -471,10 +484,12 @@ Reviewed analysis subjects in the `silent-witch` namespace of the [Character Ana
 - Analytical coverage:
   - `longitudinal-ledgers`: LIGHT_NOVEL VOLUME: Cumulative ledger entries for Rosalie Miller across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as closed and reconciled at the V13 boundary with the 2026-12-13 corrections. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
   - `v1-character-monograph`: LIGHT_NOVEL VOLUME: Dedicated monograph on Rosalie Miller across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes (seventeen units), as accepted at the V13 boundary on 2026-12-13; the -another- prequels are read as marked retrospection. Withheld identities stay withheld. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
+  - `v2-relationship-arguments`: LIGHT_NOVEL VOLUME: Directional relationship arguments involving Rosalie Miller across the Japanese light novels V01–V13 with the companions IV -after-, IX -extra- and the two -another- prequel volumes, at the V13 boundary (version 2.0, 2026-12-13); prequel evidence is marked retrospective. No web-serial, adaptation, translation or comparison coverage is claimed.; continuity `silent-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`master-ledger-character-state` — Rosalie Miller: master longitudinal ledger, character state and speech (SW-S, §1)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1-character-state-and-speech--sw-s)
   - [`master-ledger-relationships` — Rosalie Miller: master longitudinal ledger, directional relationships and obligations (SW-R, §2)](../../series/silent-witch/03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#2-directional-relationships-and-obligations--sw-r)
   - [`v1-character-monograph` — Rosalie Miller: character monograph (V13 boundary, version 1.0)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_CHARACTER_ROSALIE_MILLER.md)
+  - [`v2-relationship-argument-louis-rosalie` — Rosalie Miller: relationship arguments, Louis ↔ Rosalie, with Birdland (§5)](../../series/silent-witch/06%20Character%20and%20Relationship%20Arguments/SW_RELATIONSHIP_ARGUMENTS.md#5-louis--rosalie-with-birdland)
 
 <a id="wildianu"></a>
 
