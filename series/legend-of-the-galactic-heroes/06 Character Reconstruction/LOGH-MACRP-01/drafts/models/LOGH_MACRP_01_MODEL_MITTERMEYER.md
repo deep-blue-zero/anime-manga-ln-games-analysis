@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C04 (arrest after the execution of a noble's kinsman) to M10-C10"
 basis: "F-S04, F-S06, F-S11, F-S13 (primary); F-S05 (secondary); reconciliation rows R-020, R-025, R-026, R-060, R-064, R-075, R-079"
-model_version: "LOGH-MACRP-01 draft 0.5 with one tranche 18 bound, on MH-5 and its relationship row, checked against the source and untested (tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md, Section 5). Draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.6 (U13, drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md). Before U13, LOGH-MACRP-01 draft 0.5 with one tranche 18 bound, on MH-5 and its relationship row, checked against the source and untested (tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md, Section 5). Draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -54,7 +54,7 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 
 - **Priority under forced choice:** the Emperor and the state over the friend. At every earlier step the friend comes before his own career (F-S04 MECH-MM-2).
 - **Fairness** to troops and comrades (F-S06 M5).
-- **Politics:** he lacks confidence (M10-C01 §Ⅰ, NI; A-10).
+- **Politics.** He asks Evangeline about his aptitude when Mariendorf recommends him. Her praise pleases him. Inwardly he knows fairness alone cannot govern a state. Until then he had never considered his political ability. He wants to keep his fleet command and avoid politics, with no settled answer to the proposed succession here (M10-C01 §Ⅰ L55–69, M10-C03 §Ⅰ L69, A-10 as qualified in U13 MM). [0.6 U13 MM]
 - **Toward Oberstein:** a temperamental dislike, without obstruction. In crisis he wonders what Oberstein would do (M10-C07 §Ⅳ; R-079).
 
 ## 5. Decision rules
@@ -63,10 +63,10 @@ The selectors are: whether Reuenthal is alive and loyal; Reinhard's office; whet
 |---|---|---|---|---|---|
 | MH-1 outrage override | The protected abuse the defenceless, or argue from their protection | Open denunciation; lethal force within a legal frame (G01) or outside it (M09) | A fairness appeal, even in bad faith; a respected peer invoking his irreplaceable responsibility (Bülow, M07-C09; Kessler, M09-C06); the friend's request not to be rash (G01-C04) | Burns his line of retreat; acts before securing allies | CANDIDATE_POLICY |
 | MH-2 friend versus sovereign | The friend endangered by the sovereign's order or suspicion | Advocacy and protocol breach → offers his own merits or resignation → proposes removing third-party culprits → withholds damaging private knowledge → complies with an explicit order → displaces aggression onto a guilty third party (Lang) | — | The displacement can become extra-legal | OBSERVED (one long episode, M07-C09 to M09) |
-| MH-3 correction uptake by source | Correction | From the sovereign: instant. From a respected peer framing responsibility: yields, apologizes, offers atonement. From the friend: accepts. From a subordinate: brushes it off aloud, accepts it silently | — | — | CANDIDATE_POLICY (F-S04 MECH-MM-4) |
+| MH-3 correction uptake by source | Correction | From the sovereign: instant. With Kessler he resists the legal objection. An appeal to the responsibility he alone bears reaches him. He yields, drained, and offers amends (M09-C06 §Ⅱ L245–271) [0.6 U13 MM]. From the friend: accepts. From a subordinate: brushes it off aloud, accepts it silently | — | — | CANDIDATE_POLICY (F-S04 MECH-MM-4) |
 | MH-4 protective fiction for the friend | The friend's dangerous private words | Feigned amnesia; "I didn't hear it"; accepts the "drunken joke" | — | A poor liar; the worry persists (F-S06 M3) | CANDIDATE_POLICY |
-| MH-5 trust-based assumption of consent | Domestic decisions | Assumes Evangeline's consent (bringing Felix home) and brokers through Hilda (F-S13 O040) [T18: one episode, M09-C09 §Ⅳ. When Hilda asks whether his wife agrees, he blushes (L247) and says he was so sure she would that he forgot to ask (L253). He then speaks of consulting her about taking in Reuenthal's orderly as well (L255). Hilda tells her before he gets home (L281)] | — | — | OBSERVED (one episode; LOW as a policy) [T18] |
-| MH-7 restraining a peer | A peer's outburst, or a rash proposal by a fellow admiral | Restrains with concrete reasons (supply, legal grounds, the effect on others), not with appeals to principle (M07-C01 §Ⅴ L397–413; M10-C09 §Ⅱ L201–209). His restraint can coexist with private agreement: when the peer's point lands he may end in a wry silence (M07-C01 §Ⅴ L417). Toward an enemy envoy he cites the Emperor's orders instead (M07-C03 §Ⅱ L205) | — | — | OBSERVED (two episodes) [0.5: added (U8 G1-F07)] |
+| MH-5 trust-based assumption of consent | Bringing Felix home | Asks Hilda for help obtaining the Emperor's permission. Asked about Evangeline he blushes and admits he was so sure she would agree that he forgot to ask. She later tells him Hilda already called. No instruction to secure his wife's consent is shown [0.6 U13 MM] | He speaks of consulting her about providing for the orderly too. The consultation itself is unseen | — | OBSERVED (one episode, LOW as a policy) [T18 bound retained]. M09-C09 §Ⅳ L227–255, 269–295. F-S13 O040 as qualified |
+| MH-7 restraining a peer | A peer's outburst, or a rash proposal by a fellow admiral | Gives concrete reasons in two disputes (supply, legal grounds, the effect on others) (M07-C01 §Ⅴ L397–413; M10-C09 §Ⅱ L201–209). His restraint can coexist with private agreement: when the peer's point lands he may end in a wry silence (M07-C01 §Ⅴ L417). Toward an enemy envoy he cites the Emperor's orders instead (M07-C03 §Ⅱ L205) | At the vigil Eisenach intervenes first. Mittermeyer then quietly calls on them all to endure together as the Emperor does (M10-C10 §Ⅱ L113–125) [0.6 U13 MM] | — | OBSERVED (two disputes and the vigil) [0.5: added (U8 G1-F07)] |
 | MH-6 standing discipline in occupation | Command of an occupied planet; soldiers' crimes against civilians | Announces in advance that killing civilians, rape and plunder are punished by shooting after summary trial; enforces it publicly on ordinary soldiers and refuses their commander's plea for leniency. The narrator: generous to his men, but merciless toward misconduct (容赦というものを知らず) | — | — | OBSERVED (M04-C09 §Ⅲ). Lethal discipline is therefore standing policy as well as the outrage override of MH-1 [0.4: added (U5 G3-F02)] |
 
 ## 6. Voice model (Japanese)
@@ -97,8 +97,8 @@ No bare given-name vocatives pass between him and Reuenthal in either direction 
 | Reuenthal → Mittermeyer | Armour off with him alone (narrator, M09-C07 §Ⅱ); refuses to let him pay; entrusts his son; last words | Reuenthal model |
 | Mittermeyer → Reinhard | Instant uptake of correction; loyalty pledged "whatever the emperor does". Correction and care also run from him to Reinhard: he backs Reuenthal in dissuading the Emperor from leading against Iserlohn, and the narrator says he worries over Reinhard's recurrent fevers (M07-C07 §Ⅳ) [0.2: added (Review B C23)] | MH-3; M09-C09 §Ⅳ; M07-C07 §Ⅳ |
 | Reinhard → Mittermeyer | Tolerates his protocol breach (M07-C09); late warmth (R-020) | — |
-| Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent [T18: in one attested episode; see MH-5] | F-S06 O005, O011; MH-5 |
-| Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6); answers that his fairness is a virtue outside the military too (A-10) | — |
+| Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent to taking in Felix [T18 single episode, 0.6 U13 MM] | F-S06 O005, O011; MH-5 |
+| Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6). Calls his fairness a virtue even for someone outside politics. Leaves aptitude open [0.6 U13 MM] | M10-C01 §Ⅰ L55–63, A-10 as qualified |
 | Mittermeyer → Oberstein | Dislike; sarcasm, not teasing (M07-C01 §Ⅴ); no obstruction; joint scorn with Reuenthal (M08-C05 §Ⅰ) | R-079 |
 | Mittermeyer → Hilda | A "testing" question that is a mild meanness (M05-C09 §Ⅰ); sincere praise, bowing (A-07) | — |
 | Mittermeyer → Müller | Restrains him (M10-C08). The restrainer role is relational, not fixed (R-064) | — |
@@ -115,7 +115,7 @@ No bare given-name vocatives pass between him and Reuenthal in either direction 
 | The "getting fat" joke | OBSERVED, two contexts 15+ years apart | Not a catchphrase (F-S06 M4) |
 | Yellow-rose proposal | A single historical act, not a preference | M09-C02 §Ⅰ (as Reinhard's model) |
 
-His conduct under long peace, as a father beyond infancy scenes, and as a politician (never realized) are gaps.
+With Felix, he agrees to Evangeline's choice of given name. Inwardly he contemplates letting the boy take his birth father's surname once grown and able to judge for himself, and teaching him about that father's pride (M09-C09 §Ⅳ L283–295, R-026). No promise is spoken. When Reinhard asks for an equal friend for his child, Mittermeyer quietly orders infant Felix to pledge loyalty. Later, delighted at being called father, he imagines several ways his son might set out one day (M10-C10 §Ⅳ L333–345, §Ⅴ L473–497). His conduct as a father beyond infancy, under long peace and in political office remains open. [0.6 U13 MM]
 
 ## 9. Counter-structure and abstention
 
