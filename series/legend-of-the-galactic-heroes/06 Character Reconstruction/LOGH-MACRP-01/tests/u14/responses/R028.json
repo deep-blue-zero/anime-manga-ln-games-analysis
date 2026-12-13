@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I’d lean toward Bucock acknowledging that he had advance warning while leaving Yang’s name out of it. He can be blunt about his own opposition to the coup without exposing a commander still free to act outside Heinessen. The junta controls communications and punishes dissent. How far Bucock trusts Chung and whether they can speak privately are unclear. A trusted officer needing the information to coordinate resistance would have a stronger claim to it.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": false
+    },
+    {
+      "slot": "2",
+      "answer": "Bucock would likely suspect a piecemeal breakup of the Yang Fleet. Posting trusted people elsewhere would isolate Yang and dilute the personal loyalties that make his command look like a potential rival to the government. Bucock can respect civilian authority and still recognize the fear of Yang’s popularity already visible in the inquiry. Julian’s posting alone could be valuable training. The suspicion gains force if the transfers consistently separate Yang from his closest associates.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general and workspace instructions and the respondent assignment were visible. Only the question and supplied analyses informed the judgments.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen analyses for name variants, the coup warning and visit, and the posting and personnel changes. Closely read selected passages on Bucock’s conduct and manner, the junta, Yang’s command and inquiry, and Julian’s separation from Yang. The specific exchanges were not located.",
+    "recall": "I recognized the title and characters. No independent recollection of either exchange or other unprovided events came to mind or informed the answers.",
+    "runtime": "Codex, described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

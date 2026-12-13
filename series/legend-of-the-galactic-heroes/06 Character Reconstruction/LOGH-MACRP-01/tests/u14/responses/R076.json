@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Müller",
+      "answer": "The bloodless handover explains Müller’s gain but says little about whose interests Cochrane served. Reinhard retained Müller after Geiersburg because he showed courage and took responsibility. At Vermilion Müller repaid that trust. He would have reason to ask whether Cochrane bargained for personal safety or spared those in his charge a futile defense. The strongest test would be whether Müller later relied on Cochrane when doing so carried risks on Heinessen. I can’t establish how he actually treated him then.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general and workspace instructions and the assignment were visible. No other respondent’s work was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read both instructions and question in full. Searched all thirteen analytical files for Müller and Cochrane, name variants, depot terms, surrender and Heinessen. Read selected passages closely on recognition after defeat, Müller’s service and command, Vermilion, judgments of survival, retrospective bias and the later Heinessen crisis. No direct account of their dealings surfaced.",
+    "recall": "Recognized the title and character names. No unprovided events from this episode or remembered answer came to mind or informed the response.",
+    "runtime": "GPT-6 as described in the session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

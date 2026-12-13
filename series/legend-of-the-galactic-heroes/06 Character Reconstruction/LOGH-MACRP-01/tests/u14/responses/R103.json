@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "slot": "Attenborough",
+      "answer": "I'd expect Attenborough to answer in terms of how much he studied, leaving Dawson to decide whether that counts. His immediate aim would be to get his paper back without supplying either of the openings Dawson has used on the others. In class a short, straight-faced reply would give the instructor less to challenge. Telling Julian years later, he could draw out the two predictable exchanges and deliver his own answer with dry amusement. The setup suggests that tactic but doesn't establish his actual reply.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic session and workspace instructions and an isolation assignment were visible. No other responses or analysis were supplied.",
+    "access": [
+      "PACKET.md",
+      "question.json"
+    ],
+    "inspection": "Read both files in full. The material directory was absent, so no analytical documents were available to search or read. Used the question alone.",
+    "recall": "Recognized the title and character names. No specific unprovided event or answer came to mind or informed the inference.",
+    "runtime": "Codex, described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

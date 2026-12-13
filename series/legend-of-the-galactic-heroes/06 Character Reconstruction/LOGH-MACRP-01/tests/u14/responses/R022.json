@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Dwight Greenhill",
+      "answer": "That reading fits poorly. Whatever his part in keeping Yang on staff, Greenhill values the colonel’s intelligence yet distrusts his judgment enough to reject his advice whenever they disagree. Looking around for help as the fighting shifts away from the fortress, he finds Yang apparently asleep. Greenhill keeps his temper, but the appearance alone convinces him he has overestimated Yang. It takes him more than a year to revise that assessment.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic general instructions and local workspace guidance were visible. No other analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_DWIGHT_GREENHILL.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched for Dwight, Greenhill, ranks, Yang and the battle, then closely read the full supplied character account, focusing on the staff officer episode and the relationship with Yang.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or influenced the judgment.",
+    "runtime": "GPT-6 as identified in instructions. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

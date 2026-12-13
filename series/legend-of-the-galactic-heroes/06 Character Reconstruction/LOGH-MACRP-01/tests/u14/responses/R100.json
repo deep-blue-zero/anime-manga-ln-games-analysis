@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "The change from warrant officer to ensign establishes that Mashengo advanced sometime between those appearances. His work protecting Julian involved judgment and practical help, qualities that could have earned recognition. Nothing ties the promotion to a particular act on the return from Fezzan, or distinguishes a reward for that service from ordinary advancement.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Poplin's taste for theatrical banter makes the romance sound like an invitation to play along. Mashengo's watchfulness in protecting Julian offers little guidance about his sense of humor among companions. A dry objection to the plot and an amused contribution would both fit. Even whether he spoke or kept silent is uncertain.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general operating and workspace instructions and a detached assignment. No other responses or evaluations were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for Mashengo and name variants, ranks and promotion, Poplin and spelling variants, the fictional romance and the Fezzan and Earth journeys. Closely read the ensemble profiles and table, nearby passages about Julian and the journeys, and discussions of humor and group interaction.",
+    "recall": "Recognized the title and some character names. No unprovided event or answer came to mind or affected the response.",
+    "runtime": "Identified as Codex based on GPT-6 in automatic instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

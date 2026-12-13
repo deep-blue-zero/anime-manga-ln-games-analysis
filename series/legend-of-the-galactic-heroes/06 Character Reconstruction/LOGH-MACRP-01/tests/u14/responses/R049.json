@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Annerose",
+      "answer": "Annerose would lay her hand on his forehead, ask softly how he felt and reassure him that he could stay in bed while she made lunch. I would expect her to come back at noon, feel his forehead again and offer him something to eat. She supplies much of the comfort in that household. Even if she guessed why he lingered, she would likely let her hand rest there a little longer without teasing him. His comfort and recovery would come first.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general, workspace and role instructions were visible. No other respondent material or outside analysis was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for Annerose, spelling and title variants, sibling terms, fever, bedside care and meal references. Closely read the household and sibling discussion in 02, childhood relationships and family guidance in 04 and 05, and pertinent passages in 12 and 13. The fever references concerned a later period.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or informed the response.",
+    "runtime": "Codex, described as based on GPT-6. Exact runtime model and effort unknown.",
+    "limits": "none"
+  }
+}

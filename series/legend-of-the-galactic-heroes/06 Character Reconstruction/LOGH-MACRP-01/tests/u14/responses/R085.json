@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Eisenach",
+      "answer": "The gap shows how hard Marino pressed Eisenach, but it is weak evidence of a collapse in command. Eisenach accepted his staff’s advice to withdraw under fire and sealed the breach as his force pulled clear. The formation recovered cohesion despite the escort losses and danger to the flagship. That left Yang only a brief opportunity to exploit the opening. Whether he tried to do so or pursued the withdrawing force afterward is unclear.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic general instructions, workspace rules and the assignment were visible. No other analytical context was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_EISENACH.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched the supplied analysis by surname, spelling stem, Japanese spelling, epithet and battle terms. Read the full analysis closely, including the scope of the observations under fire.",
+    "recall": "Recognized the title and names. No unprovided episode details or events came to mind or informed the answer.",
+    "runtime": "Identified in instructions as Codex based on GPT-6. Exact model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

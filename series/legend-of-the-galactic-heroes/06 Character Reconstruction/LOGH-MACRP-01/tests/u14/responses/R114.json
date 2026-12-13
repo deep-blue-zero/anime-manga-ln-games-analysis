@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "Attenborough",
+      "answer": "Attenborough would probably ask the senior officer to pair people from opposite crews and let them work out the handover. He shared responsibility after Yang died and appreciated how much coordination the fleet lost with Fischer. A polished single-crew performance would waste their one chance to discover where cooperation breaks down. In private he might poke fun at the chase for marks, then invite practical objections. He would likely leave the officer in charge unless a specific difficulty called for his help.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    },
+    {
+      "slot": "Mittermeyer",
+      "answer": "Mittermeyer would likely order a mixed watch promptly, put the senior officer in charge of the transfer and insist on one standard for both crews. He earns loyalty through fairness and has enforced discipline even at personal cost when rank sheltered an offender. Sidelining qualified people for a mark carrying no penalty risks confirming their distrust. His private correction would likely be brisk and professional, without treating the suggestion as misconduct. Personal supervision seems likelier if either crew disputes who has authority.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic exposure included general operating and workspace instructions and the isolated assignment. No other respondent answers or outside analysis were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for names, variants, epithets and handover terms. Closely read selected passages on chronology, command, relationships, discipline, voice and comparative judgments, especially the two ensemble treatments and command profiles.",
+    "recall": "I recognize the title and character names. No unprovided episode or answer came to mind or influenced these predictions.",
+    "runtime": "Model described as GPT-6. Exact runtime variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}
