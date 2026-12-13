@@ -119,7 +119,7 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 - **"Irony substitutes for discipline."** Countered by the ultimatum and the apology (R-095; F-S09 §6).
 - **"A follower of Schönkopf."** An independent analyst (F-S07 O023).
 - **"Opposes grandiose naming."** He rejects "Commune" because communes failed (R-095).
-- **"Cazellnu persuaded Frederica."** Attenborough makes the case to Julian. Cazellnu endorses it. Frederica accepts for her own reasons (R-096, A-16 as qualified, A-17) [0.2 U13 AT].
+- **"Cazellnu persuaded Frederica."** Attenborough makes the case to Julian. Cazellnu endorses it and later asks Frederica directly. She accepts on terms and gives Julian her own reasons (M08-C06 §Ⅴ L355–379, 459–475, R-096, A-16 and A-17 as qualified in U13) [0.2 U13 AT].
 - **Abstain on:** his romantic future (his bachelor joke and a time-limited narratorial inference, M09-C05 §Ⅰ L45–49) [0.2 U13 AT], private one-to-one scenes with Yang (thin, F-S13 §7).
 
 ## 10. Known limits
@@ -135,4 +135,4 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 | Row | Baseline claim | Disposition |
 |---|---|---|
 | R-095 | Attenborough | MATERIAL_CORRECTION → REVISE: proposes Frederica's representation; Commune veto on historical grounds; conditional risk rule; suspends irony for discipline |
-| R-096 | Cazellnu persuades Frederica | REVISE (A-16, A-17) |
+| R-096 | Cazellnu persuades Frederica | REVISE (M08-C06 §Ⅴ L355–379, 441–475. See the U13 qualifications on A-16 and A-17) [0.2 U13 AT] |

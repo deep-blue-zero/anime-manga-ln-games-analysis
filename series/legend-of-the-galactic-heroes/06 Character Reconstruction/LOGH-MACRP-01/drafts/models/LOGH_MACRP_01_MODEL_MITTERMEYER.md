@@ -115,7 +115,7 @@ No bare given-name vocatives pass between him and Reuenthal in either direction 
 | The "getting fat" joke | OBSERVED, two contexts 15+ years apart | Not a catchphrase (F-S06 M4) |
 | Yellow-rose proposal | A single historical act, not a preference | M09-C02 §Ⅰ (as Reinhard's model) |
 
-With Felix, he agrees to Evangeline's choice of given name. Inwardly he contemplates letting the boy take his birth father's surname once grown and able to judge for himself, and teaching him about that father's pride (M09-C09 §Ⅳ L283–295, R-026). No promise is spoken. When Reinhard asks for an equal friend for his child, Mittermeyer quietly orders infant Felix to pledge loyalty. Later, delighted at being called father, he imagines several ways his son might set out one day (M10-C10 §Ⅳ L333–345, §Ⅴ L473–497). His conduct as a father beyond infancy, under long peace and in political office remains open. [0.6 U13 MM]
+With Felix, he agrees to Evangeline's choice of given name. Inwardly he contemplates letting the boy take his birth father's surname once grown and able to judge for himself, and teaching him about that father's pride (M09-C09 §Ⅳ L283–295, R-026). No promise is spoken. When Reinhard asks for an equal friend for his child, Mittermeyer quietly orders infant Felix to pledge loyalty. Later, being called father brings surprise close to joy. He imagines several ways his son might set out one day (M10-C10 §Ⅳ L333–345, §Ⅴ L473–497). His conduct as a father beyond infancy, under long peace and in political office remains open. [0.6 U13 MM]
 
 ## 9. Counter-structure and abstention
 
