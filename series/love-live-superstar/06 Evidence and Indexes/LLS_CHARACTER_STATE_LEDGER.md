@@ -1687,7 +1687,7 @@ Evidence scope: the accepted reconciliation integrates specified authored AV obs
 - **Concern:** retain `ちょっと心配` without a certified complement. Heat, workload, junior demeanor or filming are live contexts. Her later reported inquiry and presentation provide stronger evidence of scrutiny than this isolated line. [D0418–0425/L00436–00443.]
 - **Commercial contribution:** admitted existing G-J153 explicitly reports Shiki rising and presenting `実は 私も調べた／このままいくと 将来的な収益は…`; the frozen presenter/device configuration supports that reported owner while raw Name/inline ownership remains absent. Sumire has separately checked views; Ren later qualifies Sumire’s account, without supplying the exact later briefing. F000914 has no readable forecast amount. Neither amount, accuracy, receipt nor net proceeds is established. This is specific investigative participation, not a general quantitative-authority trait. [D0545–0580; F000903–000919; G-J/CUE0370–0371.]
 - **Written and spoken relay:** Shiki’s labelled message says the seniors are unangered; the separate worried bubble/sticker remains anonymous. ND S03 positively sees a blue outlined envelope-shaped glyph, without a legend establishing read/receipt semantics. Her later invitation corroboration remains a spoken contribution. Keep named text, anonymous UI, Kinako’s reported read status and spoken relay distinct. [F000985–000987; D0605–0611,0625; ND S03.]
-- **Developmental implication and OPEN:** independent inquiry, social observations, affiliation and specific judgments support a junior with several purposes. Depth of idol aspiration, practice history, precise heard ownership and long-term role remain open. None can be derived solely from Mei's wishes.
+- **Developmental implication and OPEN:** independent inquiry, social observations, affiliation and specific judgments support a junior with several purposes. Depth of idol aspiration, practice history, precise heard ownership and long-term role remain open. None can be derived solely from Mei's wishes. The E5 recap gives Shiki a way of naming her own interest while crediting Mei’s influence (E0008–0020). The clause breaks off before she tells us how strong that interest was or when it began.
 - **Confidence:** strong for labelled text, several distinct scene contributions and the specific reviewed G-J investigator report; attribution remains report-based rather than this compiler’s personal hearing. Fine timing, full projection contents and private knowledge remain bounded.
 
 ### Onitsuka Natsumi @ S2E05
@@ -1988,7 +1988,7 @@ Current bounded E9 reconciliation: [episode account](../04%20Retrospective%20Mus
 - **Current state:** Kinako notices Chisato’s distraction, asks what the proposed absence would mean, and later asks Sumire to listen. She describes the four’s feelings, asks to see the seniors win and notices Sumire’s changed position. Her participation is a prospective, stage-specific offer made with peers. No actual Liella! qualifying loss has been attributed to her here.
 - **Written/action qualifications:** Her serious request to be heard and request to see the seniors win retain their `っす` register. A prospective cohort offer does not establish how she responds after a failure attributed to her.
 
-### Yonome Mei @ S2E09
+### Yoneme Mei @ S2E09
 
 - **Current state:** Mei distinguishes preliminary success from the larger competition, resists the attention to her cuteness, objects to both proposed rival tactics and questions the consequences of a loss. She initiates the juniors’ reconsideration of waiting for the seniors. G9 attributes the spoken next-stage refusal to her. This is evidence that she will consider a task-specific sacrifice. It leaves her earlier self-type and usefulness conditions, especially after actual failure, distinct and open.
 - **Written/action qualifications:** The one-stage refusal is distinct from quitting Liella! or school idols. E4 entry/self-classification and E6 usefulness are separate prior conditions; no first-manifestation or longitudinal durability ranking follows.
@@ -2048,7 +2048,7 @@ Kinako offers her family’s pension, gives practical advice about snow and help
 
 The bounded audiovisual examiner associates the earlier short 始まった at E287/L305 with braided Kinako from pictured mouth/breath and voice continuity, despite the caption color. This reaction precedes Chisato’s formal introduction; it is a different public turn. (G10 L262 concurs.)
 
-### Yonome Mei @ S2E10
+### Yoneme Mei @ S2E10
 
 Mei calls for Natsumi in the storm, teases Shiki’s comment about someone else’s expression and protests from the skating chair. She reminds Ren of their composing task. Her account of childhood piano emphasizes parental insistence. `私に期待すんなよ？` coexists with shared work. Ren offers Mei the next musical turn. Their later staff-page scene and Mei’s `曲も完成したぞ` establish consequential involvement while individual notes and directly visible hand-to-key actions remain unassigned. The bounded audiovisual sequence supports an inference of Ren first and Mei afterward, from the invitation, mirrored gesture and gentler, muffled piano in the exterior view. No visible hand/key contact establishes either assignment. E4’s self-type at entry, E6’s usefulness condition, E9’s offer to miss one stage and a future membership decision following actual failure retain separate antecedents. [E183–208, E325–342, E389–397, E417–425, E472, E492, NS0471–0474.] The audiovisual account contrasts her rough warning about piano with the more alarmed ice-chair reaction. That alarm is local to the experience; rough speech and cooperative work remain available on their own occasions. (G10 L135, L215.)
 
@@ -2110,11 +2110,11 @@ The state boundary combines current Japanese text and native stills with attribu
 
 ### Wien Margarete @ S2E11
 
-- **Ranked result:** second place at the Tokyo regional. Rejects the verdict with `私は この結果を認めない`.
+- **Ranked result:** second place at the Tokyo regional. Rejects the verdict with `私は この結果を認めない`. The article shows a first-year at an international school, entered in 今年９月, September as reckoned by the article (E11 F000409, BD 385.051). E3 E0451–0455 described a third-year middle-school student at the earlier appearance. Interest in another competition appearance leaves her eligibility open.
 - **Institutional history:** reports failing the entrance examination to the Vienna school attended by an older sister. Her later plural wish to stand beside her sisters is a distinct statement. The pictured academy performer is unnamed. [E244–295.]
-- **Family context:** comes from a musical family. Family recommendation could improve admission prospects. Standing beside older sisters is explicitly important.
+- **Family context:** comes from a musical family. In her account, a family recommendation raises her chance of admission. She might then stand beside her older sisters (E0291–0294).
 - **Love Live! motive resolved at the reported level:** winning Love Live! was a condition under which a recommended transfer could be considered after her failed exam. The Japanese leaves the deciding subject unstated. Neither an institution’s guaranteed commitment nor a completed admission is established.
-- **Dream-route model:** competition victory serves as an **eligibility instrument** intended to reopen a blocked institutional route. Prestige is part of its significance.
+- **Why compete?** Margarete understood that a win might reopen a route she thought closed (E0281–0288). Being considered for a transfer by recommendation still leaves her short of admission. The school’s independent ruling remains unknown.
 - **Post-loss defense:** Wien treats a verdict placing Liella! above her as evidence that the audience/stage itself is worthless. She expects Kanon specifically to understand which performance was superior.
 - **Kanon relation:** tells Kanon that Liella!'s victory stole Wien's dream. Kanon becomes both the rival who closes the contest route and a privileged evaluator whose recognition matters.
 - **Conditional dependency revealed:** Margarete reports that her family permits return with Kanon if Kanon goes and instructs **Margarete** to study under her. Family permission and instruction are the reported facts. Kanon’s agreement to teach and the academy’s completed admission decision remain unconfirmed. [E550–563.]
@@ -2147,10 +2147,10 @@ The state boundary combines current Japanese text and native stills with attribu
 - **Current succession formulation:** junior participation survives a favorable ranked consequence, and attachment to Kanon is visible. The joke leaves operational founder-dependence and an enduring trust hierarchy unestablished. Both older Kinako006 occasions retain their separate destinations.
 - **Confidence:** high for participation/result and the now-supported local speaker relay. No broader founder-dependence claim follows.
 
-### Yonome Mei @ S2E11
+### Yoneme Mei @ S2E11
 
 - **Contribution evidence:** S2E10's music co-authorship is carried into the winning Tokyo performance. First-year/new-member effort receives public recognition.
-- **Utility-conditioned belonging:** the episode supplies positive contribution evidence. An adverse uselessness test and the old withdrawal trigger remain untested.
+- **What Mei can contribute.** Mei has said she has no intention of being a school idol if she cannot help Liella! She was rejecting a different project and expressly speaking for herself (E6 E0053–0058, E7 E0078–0081). Here she has contributed and can ask whether the praise is meant. How she would respond to a genuine setback remains open.
 - **Current transition:** **PRESERVE / STRENGTHEN contribution state; adverse trigger OPEN**.
 - **Ordinary positive evidence:** Mei asks `本当に？` in response to praise, later tears up and joins Shiki in reconstructing Aria’s greeting. Her rough answering turn after Keke’s anger includes `泥を塗りやがって`. Her `無理無理！` concerns lifting Sumire higher in the human tower. Dance or membership incapacity requires a different trigger. [E117–128, E129–135, E150–151, E457–460.]
 - **Confidence:** high for group-level consequence. Individual examples have the stated local scopes.
@@ -2254,7 +2254,7 @@ The state boundary combines current Japanese text and native stills with attribu
 - **Margarete catches her own contradiction.** After insisting she would return to Vienna by her own power, she acknowledges what she is willing to accept with `私ってば 口先ばっかり`.
 - **She still dislikes depending on Kanon.** Being brought back by Kanon irritates her, yet she says `自分の夢のためだから どんな方法でも 条件でも 私は かまわない`. Independence matters to her pride. Her dream can take priority.
 - **The conditions have different sources.** In the accepted E11 account (E244–295, E550–567), a reported victory condition concerned consideration of a recommended transfer. Separately, Margarete’s family permitted her to return with Kanon and instructed Margarete to learn from her. Pursuing an independent return was Margarete’s fallback if the broader arrangement failed. Her account leaves open which part of the arrangement might fail.
-- **She forecasts a benefit for Yuigaoka.** Margarete confidently predicts wider attention for the school if Kanon studies in Vienna. She qualifies the possibility of applicants with `かもしれない`, then adds `勘違いしないでね｡ 私は ウィーンに戻れたら それでいいの`. Being candid about her own interest leaves room for genuine regard.
+- **She forecasts a benefit for Yuigaoka.** Margarete confidently predicts wider attention for the school if Kanon studies in Vienna. She qualifies the possibility of applicants with `かもしれない`, then adds `勘違いしないでね｡ 私は ウィーンに戻れたら それでいいの`. Being candid about her own interest leaves room for genuine regard. [E0248–0264.]
 - **Rivalry now allows unusually candid exchange.** Margarete explains what she stands to gain. Kanon tells her about fearing separation. The conversation adds another role to Margarete’s earlier evaluations of Kanon.
 - **Margarete relays Chisato’s praise of Kanon.** She explains what she earlier told Chisato and reports the family’s instruction that she learn from Kanon (E0216–0234/L00234–00252). E12 establishes willingness to accept the arrangement. Permission to return, consideration of a transfer, an academy place, a completed return and Kanon’s consent to teach remain distinct.
 - **She enters Kanon’s home courteously and enjoys the hot takoyaki.** Kanon says she bought it. Kanon’s strained smile and the food offer an ordinary setting for a difficult exchange. G12 reports sounds of cooling and eating, then words continuing across the cut. The seller and any reheating remain unknown. These actions qualify a picture of constant antagonism without establishing purely altruistic motives.
@@ -2264,18 +2264,18 @@ The state boundary combines current Japanese text and native stills with attribu
 
 ### Sakurakoji Kinako @ S2E12
 
-- **Kinako doubts she can manage without Kanon.** She asks `できるかな…` and stays involved.
-- **She chooses to try.** Kinako recalls that Kanon once pushed her to take a chance and declares `きな子 やるっす！ やってみるっす！`.
+- **At first Kinako cannot imagine Liella! without Kanon.** She says so at E0350–0351. Kanon replies that imagining her friends singing at school would give her courage.
+- **She chooses to try.** After a challenge over center, a question from Mei and an answer from Shiki, Kinako declares `きな子 やるっす！ やってみるっす！` (E0373). See the [S2E12 corrections](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#s2e12-corrections).
 - **Her role has changed since S2E01.** The student whom Kanon helped join is now willing to carry the group forward if Kanon leaves.
 - **She wins as one of the nine.** Kinako describes the warmth she receives from people who come to practice. She expresses no renewed fear of being a burden after victory.
 - **The earlier risk remains open.** Victory leaves unanswered whether Kinako would blame herself if she thought she had caused a setback.
-- **STRENGTHEN** Kinako’s willingness to try while uncertain. **PRESERVE** the risk of feeling like a burden under its earlier trigger.
-- **Confidence is high.**
+- **STRENGTHEN** willingness to try after voicing difficulty imagining the group. **PRESERVE** the question of feeling like a burden after a setback.
+- **Confidence is high for the turns.** What Kinako expects to do and how she feels when she offers remain less certain.
 
 ### Yoneme Mei @ S2E12
 
 - **Mei distinguishes a stake in the outcome from authority over it.** When the first-years discuss Kanon leaving, she says `私らが どうこう言える話じゃないだろ`. The choice belongs to Kanon.
-- **She stays involved in practice and plans for continuity.** She proposes neither withdrawing nor treating Kanon’s possible absence as proof that the first-years are useless.
+- **She stays involved in practice and plans for continuity.** She proposes neither withdrawing nor treating Kanon’s possible absence as proof that the first-years are useless. Mei asks `できるかな…` at E0371. She can question what might prove possible without claiming the right to decide for Kanon. The subject is unstated.
 - **Mei performs as a full member of the national champions.**
 - **Her S2E06 concern remains OPEN.** The words `｢Liella！｣の力になれないなら` concern belonging when she feels unable to help. This campaign gives her a place to contribute. It leaves the adverse case untested.
 - **Confidence is high.**
@@ -2283,7 +2283,7 @@ The state boundary combines current Japanese text and native stills with attribu
 ### Wakana Shiki @ S2E12
 
 - **Shiki gives a possible absence a number.** She says `８人の｢Liella！｣…`. No plan for how eight would operate follows from that thought.
-- **Shiki’s English replies have different witnesses.** In the first round of affirmations, the owner’s direct playback identifies Shiki saying “Me too.” after Mei’s `私も` and before Natsumi. At E0381 / NHK E258 around BD 13:34.20, G12 separately assigns a later “Me too.” after Mei’s excited remark to Shiki and describes Mei laughing underneath. The owner verified only the first occurrence.
+- **Shiki’s English replies have different witnesses.** In the first round of affirmations, the owner’s direct playback identifies Shiki saying “Me too.” after Mei’s `私も` and before Natsumi. In the shared 13:34.20–13:37.44 interval of E0380–0381 (see NHK E258), G12 separately assigns a later “Me too.” after Mei’s excited remark to Shiki and describes Mei laughing underneath. The owner verified only the first occurrence. Between those replies Shiki answers Mei in Japanese at E0372. She credits Kanon with giving encouragement and leaves the recipient and occasion implicit.
 - **Shiki credits everyone’s effort.** The Japanese-track reviewer hears Chisato notice her, a catch and Shiki’s reply `違う｡ これは汗｡`. In a closer listening check the coordinator hears a break between `みんな` and `頑張った`, Chisato’s buoyant question, a quick breath and a clipped `違う` with an instrumental accent. The sound falls away during the pause, leaving `これは汗` almost bare. Pictured moisture allows an emotional reading alongside Shiki’s own explanation. The breath’s source and Shiki’s private intent remain uncertain.
 - **The two song cards distinguish production work from the students’ work.** The ending card at NS0711 and the insert card at NS0713–0714 name Liella! and give separate writing and arrangement credits. Neither assigns the national song or its choreography to particular students.
 - **Shiki wins as one of the nine.** Her S2E10 choreography credit stands. The national-final choreography remains unassigned in S2E12.
@@ -2335,7 +2335,7 @@ The state boundary combines current Japanese text and native stills with attribu
 - **The nine win Love Live! nationally.**
 - **The juniors did not have to be excluded for this victory.** The outcome answers that part of the S2E09 dispute. It gives no comparative chance of winning for a lineup of five or eight.
 - **Kanon speaks for her own sense of the present formation.** She shares the feeling that `この９人で｢Liella！｣`. Shiki’s image of eight and the others’ responses show how much the prospect of change matters without giving each member identical words.
-- **The promise to continue and the undertaking to win have different speakers.** Chisato voices a group answer (E0324–0327), then Ren, Sumire and Keke encourage Kanon. Kanon asks for continuity (E0341) and says imagining her friends singing would give her courage (E0355–0360). Chisato recalls her expectation of dissolution. Natsumi and Sumire discuss competing for center. Kinako says she will try. Chisato makes the promise. Kanon proposes victory and Natsumi specifies `この９人で！` (E0374–0378). The nine rally to win together. Kinako makes no bid for center, and Kanon leaves her friends’ future to them.
+- **The promise to continue and the undertaking to win have different speakers.** Chisato voices a group answer (E0324–0327), then Ren, Sumire and Keke encourage Kanon. Kanon asks for continuity (E0341) and says imagining her friends singing would give her courage (E0355–0360). Chisato recalls her expectation of dissolution. Natsumi and Sumire discuss competing for center. After Keke’s retort, Mei wonders aloud and Shiki points to Kanon’s encouragement. Kinako says she will try. Chisato makes the promise. Kanon proposes victory and Natsumi specifies `この９人で！` (E0374–0378). The nine rally to win together. Kinako makes no explicit bid for center, and Kanon leaves her friends’ future to them.
 - **A group defined by these nine can still imagine a future with different members.** Cancellation prevents an actual trial of eight-member operation.
 - **The members still depend on Kanon emotionally.** They can nevertheless consider carrying on together even as they face the possibility of her leaving.
 - **The school helps the group prepare and cheer.** Students support practice, make materials and offer help. Kokono credits practical cooperation, Yae volunteers more and Nanami leads the cheering. Yuna offers Mao a penlight. After Mao’s reply, the two lights Yuna held become one in each person’s hand (NS0436–0440). Mao can miss the stage and still cheer. Mother and Aria attend. Margarete watches separately in the balcony composition with the chairwoman and another woman. The image reveals no private negotiation, office for the other woman or judgment from Margarete.

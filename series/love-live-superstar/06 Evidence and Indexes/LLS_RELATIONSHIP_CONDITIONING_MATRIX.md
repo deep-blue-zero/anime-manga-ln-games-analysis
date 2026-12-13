@@ -1900,7 +1900,7 @@ Evidence scope: independent GPT text/still findings, the preserved source-only n
 - **About Mei to the peers present:** `でも メイは／それだけじゃない` introduces another ability, and her account of Mei's love for music/idols invites recognition. This is not all direct address to Mei. Mei qualifies the extent and rejects the leap to composition. [D0128–0140.]
 - **Reciprocal limits:** disclosure can help peers notice a real resource while exposing more than Mei wants publicly attributed. Shiki's statement is evidence of her account, not an exhaustive biography or a granted right to speak for Mei.
 - **Specific response to Mei:** `到底 無理` answers Mei's one-year benchmark question. The unexpressed object of `ちょっと心配` is not certified as Mei or Natsumi, nor its effect on a decision measured. [D0164–0168,0420.]
-- **Broader role:** the inquiry/presentation specifically attributed to Shiki in existing Japanese/Voice reports and her social observation show purposes beyond facilitating Mei’s entry. They do not alone determine independent idol ambition. [G5-CL-18.]
+- **Broader role:** the inquiry/presentation specifically attributed to Shiki in existing Japanese/Voice reports and her social observation show purposes beyond facilitating Mei’s entry. They do not alone determine independent idol ambition. [G5-CL-18.] Shiki calls herself a childhood friend in the E5 recap and places her interest in school idols alongside Mei’s influence. Keep both that familiarity and her E4 account of meeting in middle school. The unfinished sentence fixes neither onset nor a sole motive (E4 E0368–0370, E5 E0008–0020).
 - **Confidence:** strong for the directed words and bounded recognition; future effects remain open.
 
 ### Natsumi → Liella! whole group @ S2E05
@@ -2231,7 +2231,7 @@ Keke tells Sumire to leave the matter alone and refuses the proposal to tell eve
 
 ### Sumire → Keke @ S2E09
 
-Sumire knows enough to ask about Shanghai. She acts without Keke’s authorization, wants their three years together, and explains repayment through the tiara she actively took up in S1E10. Presenting it gives the group a way to understand her actions. Its continued grasp and her broken protest preserve vulnerability and disagreement. No sole-knower census or completed return gift is established.
+Sumire knows enough to ask about Shanghai. She acts without any sign of permission from Keke, wants their three years together, and explains repayment through the tiara she actively took up in S1E10. Presenting it gives the group a way to understand her actions. Its continued grasp and her broken protest preserve vulnerability and disagreement. No sole-knower census or completed return gift is established. Sumire’s arms are down while Keke is already embracing her. Later they are around Keke and she still has the tiara (E0559–0575, F001111/1122, Japanese picture and sound around 20:53–21:15). Sumire answers with an embrace of her own. That response cannot establish Keke’s prior permission to disclose her circumstances.
 
 ### Second-years → first-years @ S2E09
 
@@ -2569,7 +2569,7 @@ Kanon gives her visitor hot takoyaki. Explaining where she has been brings Chisa
 
 ### Wien Margarete → Kanon @ S2E12
 
-Margarete makes clear why she wants Kanon to go. Her family expects Margarete to learn singing from Kanon. Going back with Kanon offers a route Margarete dislikes and is willing to take. She relays Chisato’s admiration for how highly Kanon is regarded and gives Kanon a reason she can use for herself. Attention abroad could benefit Yuigaoka, and prospective students *might* apply. Kanon takes up the school’s visibility in explaining her choice. Enrollment, Kanon’s agreement to teach and the number of future applicants remain open. At the end Margarete brings Kanon the cancellation news at the school gate. [E0216–0234, E0307–0313, G12 §§2.8–2.10, 7 R-2.]
+Margarete makes clear why she wants Kanon to go. Her family expects Margarete to learn singing from Kanon. Going back with Kanon offers a route Margarete dislikes and is willing to take. She relays Chisato’s admiration for how highly Kanon is regarded and gives Kanon a reason she can use for herself. Attention abroad could benefit Yuigaoka, and prospective students *might* apply. Kanon takes up the school’s visibility in explaining her choice. Enrollment, Kanon’s agreement to teach and the number of future applicants remain open. At the end Margarete brings Kanon the cancellation news at the school gate. [E0216–0234, E0248–0264, E0307–0313, G12 §§2.8–2.10, 7 R-2.]
 
 ### Kanon → Liella! @ S2E12
 
@@ -2591,7 +2591,7 @@ Chisato admits she can hardly imagine daily life without Kanon. In the same exch
 
 ### First-year cohort → Kanon / Liella! future @ S2E12
 
-On the practice bench, Kinako sighs and Natsumi asks how the seniors are getting on. Mei responds that the juniors have no business deciding the matter for Kanon. The Japanese name tag and the native-resolution view of Natsumi speaking resolve that division. Mei questions the timing of the opportunity and also asks what right the first-years have to tell Kanon what to do. Shiki names the prospect of eight. Natsumi calls the break over, giving the juniors a decision they can act on. Kinako draws on an earlier gift of encouragement from Kanon when she says she will try. Her answer is broader than a bid for center. In the night-school exchange, Kinako affirms the statements from Keke, Sumire and Ren. Mei adds 「私も」, Shiki says “Me too” in English, and Natsumi follows. The owner's direct playback establishes this order. Aligned NHK E cues 220–221 place the replies around BD 11:33–11:37 and group them without individual names. A later “Me too” follows a different remark from Mei at 13:34.20. G12 attributes that reply to Shiki as well. [G12 §§2.5, 2.11, 5.1.]
+On the practice bench, Kinako sighs and Natsumi asks how the seniors are getting on. Mei responds that the juniors have no business deciding the matter for Kanon. The Japanese name tag and the native-resolution view of Natsumi speaking resolve that division. Mei questions the timing of the opportunity and also asks what right the first-years have to tell Kanon what to do. Shiki names the prospect of eight. Natsumi calls the break over, giving the juniors a decision they can act on. That evening at school, Kinako affirms the statements from Keke, Sumire and Ren. Mei adds 「私も」, Shiki says “Me too” in English, and Natsumi follows. The owner's direct playback establishes this order. Aligned NHK E cues 220–221 place the replies around BD 11:33–11:37 and group them without individual names. Kinako says she has trouble imagining the group without Kanon (E0350–0351). After two bids for center, Mei asks if it can be done. Shiki recalls Kanon’s encouragement. Kinako offers to try. This is an exchange among juniors, with no third explicit bid (E0366–0373). During the rally after Chisato’s promise, G12 hears Shiki answer a different remark from Mei with a second “Me too” in the shared E0380–0381 interval (13:34.20–13:37.44). [G12 §§2.5, 2.11, 5.1.]
 
 ### Mei and Ren at the piano @ S2E12
 

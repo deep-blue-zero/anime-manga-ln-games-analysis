@@ -2749,7 +2749,7 @@ Liella! wins the national championship and celebrates a goal the nine have worke
 
 ### Frozen non-immutable formation claim — STRENGTHEN / EXPAND PROSPECTIVELY
 
-Kanon affirms `この９人で｢Liella！｣` and asks her friends to continue after she leaves. Chisato had expected the group to disband. She now promises to go on. Kinako says she will try despite her doubts. Natsumi and Sumire discuss competing for center. **These nine define Liella! as it is now, and the members can still plan for a different lineup.** Kanon explains how much courage imagining the others singing would give her. Her friends decide for themselves. Whether the group can operate without her remains OPEN.
+Kanon asks her friends to continue. She shares their feeling that it takes these nine to make Liella! and renews her request (E0341–0349). Kinako cannot picture the group without her. Kanon explains how much courage imagining the others singing would give her. Chisato recalls having expected them to disband. Natsumi and Sumire discuss competing for center. Keke teases Sumire. Mei asks if it can be done, Shiki recalls Kanon’s encouragement and Kinako says she will try. Then Chisato promises to go on. **These nine define Liella! as it is now, and the members can still plan for a different lineup.** Whether the group can operate without Kanon remains OPEN.
 
 ### S2E01 access/succession model — STRENGTHEN / MOVE TO CONTINUITY TEST
 
@@ -2816,7 +2816,7 @@ The seven rules in the original S2E12 reading (O12 §13) apply to the following 
 - **LLS-BHV-KANON-S2-012** — In the opening exchange Kanon defends her decision. At the café she names her fear of loss. At school she gives positive reasons for choosing Vienna and dates the choice to before the meeting (E0307). The Japanese-track reviewer hears Chisato interrupt. The coordinator’s later check hears Kanon end on `に` and Chisato begin almost immediately. Neither establishes simultaneous intelligible words or who made the first gasp. Kanon alone delivers the declaration after an intake and a faint sustained sound. Piano-like notes join as the music grows. The orchestration and exact onset remain uncertain. Neither the welcome Kanon receives nor her later request for continuity invalidates the earlier refusal.
 - **LLS-BHV-CHISATO-S2-011** — Fearing a rare opportunity may close for someone she loves, Chisato argues for it, worries she has overstepped and later checks Kanon’s own answer. Care and possible pressure through guilt coexist. Kanon offers no renewed refusal. Chisato herself describes her earlier expectation of dissolution at E0362–0364 and promises to continue at E0374. Sumire speaks separately.
 - **LLS-BHV-LIELLA-S2-013** — Chisato voices the group’s answer at E0324–0327. Ren and Sumire encourage Kanon at E0328–0329, followed by Keke. Kanon asks the others to carry on (E0341) and explains the courage it would give her (E0355–0360). Chisato promises to continue. The others respond in different ways. Kanon proposes victory, Natsumi specifies `この９人で！` and all nine rally to win. There is no record of a prior eight-person vote to disband. Cancellation leaves the group’s ability to perform without Kanon untested. In the ritual (E0382–0385), the Japanese-track reviewer hears a lead call, a sustained group shout and band-like music as preparations begin. The coordinator’s pictures show nine arms with a mixture of apparent contacts, near contacts and gaps. Those pictures cannot count individual voices, and the brief sound cannot identify whose hands might have met.
-- **LLS-BHV-KINAKO-S2-007** — Imagining Liella! without Kanon, Kinako asks `できるかな…` and then says `きな子 やるっす！ やってみるっす！`. Her willingness coexists with doubt. She makes no bid for center here. How she would respond if she blamed herself for failure remains open.
+- **LLS-BHV-KINAKO-S2-007** — Kinako has trouble imagining Liella! without Kanon. After Kanon describes what their continued singing would give her and Shiki recalls Kanon’s encouragement, Kinako says she’ll try. The short question just before Shiki’s reply belongs to Mei. Kinako makes no explicit bid for center. How she would respond if she blamed herself for failure remains open. See the [S2E12 corrections](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#s2e12-corrections).
 - **LLS-BHV-NATSUMI-S2-009** — Natsumi boasts, discloses the personal meaning of first place and deflects when Sumire notices. The Japanese-track reviewer hears the change in delivery and Sumire’s response. Ranking can matter to Natsumi personally alongside money and attention. The exchange gives no isolated voice level, access to private intent or test of her conduct around consent, proceeds or exploitation.
 - **LLS-BHV-REN-S2-006** — After a national campaign supported by the school, Ren holds the locket and credits the school’s growth to `みんなの力`. Her gratitude qualifies a reading of duty carried entirely alone. Finances, staffing, sustained output and her response to renewed demands remain open. The Japanese-track reviewer hears piano-like music continue across school work. A broader accompaniment after the chairwoman’s sendoff carries through the later portrait scene. With the keys obscured, the pictures establish neither a four-hand duet nor student authorship.
 - **LLS-BHV-WIEN-S2-006** — Margarete acknowledges `私ってば 口先ばっかり`. She dislikes depending on Kanon yet would accept that condition for her dream. She admits what she stands to gain. Her account of the family arrangement leaves its institutional outcome open.
@@ -2839,7 +2839,7 @@ The six E11 rules keep their respective triggers — `LLS-BHV-KANON-S2-011`, `LL
 | 10. Natsumi’s contract/proceeds | No settlement or accounting for proceeds appears. |
 | 11. Keke’s family condition | Sumire inferred a result requirement and proposed a lineup of five. Keke declined general disclosure. Neither victory nor Keke’s sendoff supplies a family ruling or a release from the return condition. |
 | 12. Margarete’s targeting and evaluation | Margarete expresses willingness to return with Kanon. Her original targeting and the judging criteria remain open. |
-| 13. Resources and forecasts | The funded offer gives Kanon a specific resource. Margarete predicts attention for the school and describes international applicants as a possibility. |
+| 13. Resources and forecasts | The funded offer gives Kanon a specific resource. Margarete predicts attention for the school and describes international applicants as a possibility (E0248–0264). |
 | 14. Aria’s future route | Aria reminds Kanon of her dream. Aria’s own enrollment decision remains unknown. |
 | 15. Sharing under ongoing mutual elimination | Yuna and Mao cheer after elimination. That support leaves sensitive sharing untested while both sides can still eliminate each other. |
 | 16. Music — viewer address and place | Named supporters, the audience and the final appeal to a listener’s smile give the performance a setting and addressee. The effect on votes remains unknown. |
@@ -2875,15 +2875,15 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 - **Confidence:** high.
 - **Revision state:** OPEN/STRENGTHEN candidate.
 
-### LLS-BHV-CHISATO-S2-011 — Relational challenge can preserve agency through answer-verification
+### LLS-BHV-CHISATO-S2-011 — Chisato presses a friend to reconsider and later asks for her answer again
 
 - **Character/state:** Chisato @ S2E12.
 - **Trigger.** Kanon has chosen Yuigaoka. Chisato worries that Kanon might lose a rare opportunity and that the others might come to regret their part in it.
 - **Observed response.** Chisato gives reasons for wanting Kanon to go. Later she apologizes, says `もう一度 確かめたくて` and repeats her preference. She accepts Kanon’s new answer. She never has to respond to a second refusal.
-- **Rule:** **challenge the answer strongly enough to make the chooser re-test it, while leaving the chooser responsible for the final route.**
-- **Risk:** strong intimacy/history can still make pressure excessive; general paternalism risk remains OPEN.
-- **Evidence:** 00:49–01:04; 10:14–11:22.
-- **Confidence:** high.
+- **Pattern.** Chisato presses Kanon to reconsider when a rare chance might close and the group might regret its part. Later Chisato apologizes, repeats her preference and asks again. Kanon arrives having chosen to go.
+- **Risk.** Love and shared history can make it costly to disagree with Chisato. An answer she welcomes leaves open how she would receive another refusal.
+- **Evidence.** E0023–0037 at 00:32.52–01:03.62 and E0290–0313 at 10:19.44–11:22.83.
+- **Confidence.** High for the two encounters. Her share in changing Kanon’s mind remains uncertain.
 - **Revision state:** OPEN.
 
 ### LLS-BHV-LIELLA-S2-013 — Constitutive formation can coexist with prospective continuity after separation
@@ -2893,19 +2893,19 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 - **Observed response.** Chisato voices the group’s answer about a Liella! without Kanon. Kanon affirms the importance of the nine and asks her friends to continue. Chisato promises to do so. The others respond in different ways. All nine rally to win together (E0324–0385).
 - **Rule:** **current formation identity and longitudinal continuity need not be mutually exclusive.**
 - **Limitation:** no actual post-Kanon operation occurs because Vienna is canceled before departure.
-- **Evidence:** 11:26–13:20.
+- **Evidence.** E0324–0385 at 11:40.55–13:53.25, including the promise and the rally.
 - **Confidence:** high for commitment / OPEN for enacted durability.
 - **Revision state:** OPEN.
 
-### LLS-BHV-KINAKO-S2-007 — Succession uncertainty can produce try-language rather than categorical refusal
+### LLS-BHV-KINAKO-S2-007 — Kinako offers to try after saying how hard it is to picture the group without Kanon
 
 - **Character/state:** Kinako @ S2E12.
 - **Trigger:** founder absence makes future Liella! difficult to imagine.
-- **Observed response:** `できるかな…` → `やるっす！ やってみるっす！`.
-- **Rule:** uncertainty about successor capability can remain explicit while action is still chosen.
-- **Evidence:** 13:14–13:20.
-- **Confidence:** high locally.
-- **Revision state:** OPEN.
+- **Observed response.** `考えられないっす` precedes Kanon’s explanation of what imagining them singing would mean to her. After Keke teases Sumire about her challenge, Mei wonders whether it can be done and Shiki recalls Kanon’s encouragement. Kinako says `きな子 やるっす！ やってみるっす！`.
+- **Rule.** A future that is hard to imagine can become one Kinako is willing to attempt. She gives no job description.
+- **Evidence.** E0350–0360, 12:33.31–12:53.06 and E0362–0374, 12:56.80–13:24.39. See the [S2E12 corrections](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#s2e12-corrections).
+- **Confidence.** High for the sequence. Her precise motive and confidence at the end remain uncertain.
+- **Revision state.** REVISE the warrant. OPEN under a setback attributed to Kinako.
 
 ### LLS-BHV-NATSUMI-S2-009 — Shared competitive achievement can acquire private value beyond monetized metrics
 
@@ -2936,7 +2936,7 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 - **Trigger:** contradiction becomes explicit between self-reliance rhetoric and willingness to use Kanon-mediated re-entry.
 - **Observed response.** Margarete says `私ってば 口先ばっかり`. She dislikes depending on Kanon and is willing to accept that condition for her dream. Her family’s instruction to learn from Kanon leaves both Kanon’s consent and the institutional outcome open.
 - **Rule:** Wien can lower pride constraints after recognizing inconsistency while keeping the underlying aspiration fixed.
-- **Evidence:** 07:42–08:04.
+- **Evidence.** E0216–0234 at 07:15.49–08:04.50, from the condition to Margarete’s willingness to accept it.
 - **Confidence:** high.
 - **Revision state:** OPEN.
 
