@@ -1,0 +1,43 @@
+---
+series: GBC
+artifact_type: final_audit
+scope: "Readiness, independent synthesis boundary, comparison and acceptance for the thirteen television episodes"
+analysis_generation: V2
+status: draft_noncurrent
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+created: 2026-12-13
+updated: 2026-12-13
+---
+
+# Girls Band Cry V2 — Evidence, disagreements and release decision
+
+## The decision before the integrated reading
+
+On 13 December 2026 the owner authorized retrospective synthesis, comparison after a fixed independent version, validation and release review. The sole entrypoint is [the series map](../CURRENT_STATE_AND_CORPUS_MAP.md) on `series/girls-band-cry`. Main at `aa0c5eb80c1757b20d3b3414d80765ead7ff8a47` supplied the initial Git base. The sequential freeze is `ba568fc0`. The restricted AV comparison is `f22fa9c9`. The owner’s returns, construction exclusions and qualification record entered at `82474f81`, the individual drafts at `dcf839aa` and the converged specialist and index material at `6e785b4f688c4dc6b2213fd24f95969e52f3833e`. Prior local listening amendments were preserved in the first transaction. The local Codex integrator owns evidence checks, writing, review and publication. The locked bundles, prior drafts and exact source locators are available in this workspace. There was no handoff to a separate prose author or independent new reading team.
+
+**Eligible for an independent integrated reading.** The endpoint is the Japanese television series under [GBC-V2-SOURCE-LOCK-1.0](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_LOCK.md). All thirteen episodes have readings. Four checkpoints close successive blocks without resetting earlier predictions. There is no open sequential admission. The original E12 and E13 bundle readings used Japanese text, sampled pictures and acoustic measurements with owner-authorized deferral of delivery. The later checks resolve particular questions. They do not establish that every line has been heard or that every movement has been followed continuously. AT-X text helps identify certain turns with a variable clock. V1 is a bank of hypotheses. Its absent E13 main reading stays absent. No sequel, interview, fan commentary, unadmitted video or expanded song edition supplies a story event.
+
+### Role and evidence check
+
+| Responsibility | What the available work can sustain | What to withhold |
+|---|---|---|
+| Chronology and revision | [CP1](../02%20Sequential%20Readings/GBC_E01-E04_CHECKPOINT.md) through [CP4](../02%20Sequential%20Readings/GBC_E12-E13_CHECKPOINT.md) and seven ledgers cover conduct, speech, relationships, musical work, direction, institutions and claim change. [The revision history](../03%20Longitudinal%20Ledgers/GBC_V1_TO_V2_CLAIM_REVISION_LEDGER.md) and [84 decisions](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) preserve the old tests alongside present scope. | Retroactive success for CP2 P20 or reliance on the old Rupa attribution for CP2 P21. |
+| Scene and language retrieval | [202 windows and source fingerprints](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md) and [187 checked cue fragments](../06%20Evidence%20and%20Indexes/GBC_JAPANESE_KEY_LINE_AND_TERMINOLOGY_INDEX.md) locate primary evidence and consequential wording differences. The bundle and local video fingerprints identify versions. | Counting repeated subtitle renderings as speakers, treating an in-point as a voiced onset, or using broadcast times on the Blu-ray. |
+| Independent AV observations and owner returns | [The reconciled evidence](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) identifies the earlier limited independent observations, 49 original questions, 18 bounded details and separate targeted corrections. The last six S decisions cover tickets twice, the earlier drummer, Rupa’s postscript, the festival gate and Hina’s question. | Unheard words, exclusive instrumental assignments and unearned psychological consequences. These limitations affect individual claims. None prevents the argument within the stated scope. |
+| Reconstructive responsibility | The [matrix](../06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) considers principals, supporting players and uncertain cases. Six principal and eight supporting portraits are written. [Six fixed probes](../08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md) distinguish construction from later testing. | Full acceptance until self-containment and fidelity are each assessed. The earlier exposure to outcomes limits the weight of the probes. |
+| Collectives | [Togenashi Togeari](../04%20Specialist%20Synthesis/GBC_TOGENASHI_TOGEARI_ENSEMBLE_SYNTHESIS.md) tests initiative, refusal, distributed work and decision rights. [Diamond Dust](../04%20Specialist%20Synthesis/GBC_DIAMOND_DUST_ENSEMBLE_SYNTHESIS.md) distinguishes the old pledge, individual testimony, public performance and competing survival strategy. | Reading either group through one woman’s intentions, assigning uniform motives to the three original members who stayed or assuming a stable constitution for the five. |
+| Dyads | [Nina with Momoka](../04%20Specialist%20Synthesis/GBC_NINA_MOMOKA_RELATIONSHIP_SYNTHESIS.md) separates affection, projection, control and a change in authorship. [Nina with Hina](../04%20Specialist%20Synthesis/GBC_NINA_HINA_RELATIONSHIP_SYNTHESIS.md) distinguishes access to history from access to the friend’s motives. | A mutual romantic contract, a settled motive for provocation or an exchanged reconciliation. |
+| Four specialist questions | [Speech](../04%20Specialist%20Synthesis/GBC_JAPANESE_VOICE_SPEECH_AND_VOCAL_PERFORMANCE.md) compares sound, grammar and listener. [Music](../04%20Specialist%20Synthesis/GBC_MUSIC_PERFORMANCE_AND_COLLECTIVE_AUTHORSHIP.md) distinguishes writer, arranger, performer and the mix. [Direction](../04%20Specialist%20Synthesis/GBC_VISUAL_DIRECTION_CG_ACTING_AND_PERFORMANCE_FORM.md) tests movement and staging against timing. [Labor](../04%20Specialist%20Synthesis/GBC_INDUSTRY_LABOR_ARTISTIC_AUTONOMY_AND_FAILURE.md) separates incompatible measures of success. | A diagnostic use of accent, a documented final modulation, continuity inferred from a still or a balance sheet inferred from the size of an audience. |
+| Ending | [Live close and 29 paired panels](../06%20Evidence%20and%20Indexes/GBC_ENDING_EPILOGUE_AV_ANALYSIS.md) distinguishes ordinary continuation from implication, symbolic transfer and unanswered questions. | A calendar for the trip, a change in educational status, final family resolution or commercial recovery. |
+
+### Decisions where the studies meet
+
+1. **Two refusals and a voice.** E02 §4.5 demonstrates Momoka’s capacity to let Nina decline. E10 §§4.10–12 demonstrates restriction of her choices. Retain both in the relationship and individual accounts. Distinguish the professional concern, the use of access to the flat and the quality of the subsequent visit.
+2. **Who can speak for a group.** Nina’s E07 interruption by Rupa, Rupa’s E10 application of the phrase to herself and Nina’s E13 request to Rupa form a sequence. Withdraw Tomo from both misassigned interventions. Preserve her direct E09 and E13 judgments separately. The right to address a room never supplies proof of authorization to speak for five.
+3. **Credit and sound.** The E10 working text, E11 change of possessive and instrumental handoff, and E12 title idea and bass trial support different kinds of authorship. The music, visual and voice studies agree on these limits. A conflict can determine what the musicians try and leave the fate of an individual figure unresolved.
+4. **What an outcome can decide.** The distinction between a first display, a forecast, advance sales and an audience response is binding on any reading of the finale. The likely mother at the festival and the drawn action with the cigarette can suggest involvement without establishing contact or changed habits.
+
+The remaining obligation at this decision point was an integrated argument answering the [architecture’s §§12–15](../00%20Frameworks%20and%20Methods/GBC_SYNTHESIS_ARCHITECTURE_V2.md), then a fixed independent version, comparison with the existing second interpretation, a character audit and a release decision. The independent evidence-stage selection in the AV report remains the record of what was available before that version. Subsequent exposure belongs here.
