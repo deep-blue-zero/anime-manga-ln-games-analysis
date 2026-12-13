@@ -4,16 +4,16 @@ artifact_id: T7S_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.12"
+version: "1.13"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "c20260909-r484; governing architecture through closed T7S_B0230 and checked claim/story/entity/source-lock/coverage physical representations; no new semantic source or2053 admission"
+source_boundary: "c20260909-r484 through T7S_B0260. Retrospective review and character responsibilities at unchanged source membership. Further admissions remain separately governed."
 architecture_lifecycle: EVOLVING
 created: 2026-09-09
-last_updated: 2026-11-17
+last_updated: 2026-12-13
 ---
 
 # Tokyo 7th Sisters synthesis architecture
@@ -63,6 +63,7 @@ Authority status (`canonical`, `active_provisional`, `draft_noncurrent`, `supers
 | Conditional reconstruction | Entity readiness and bounded rules | Character reconstruction model with model version and horizon |
 | Relationship mechanism / collective identity | Typed relationship/unit rows | Relationship or unit synthesis |
 | Voice, visuals, performance findings | Claim rows with modality provenance and review status | Character monograph integrates character-identity findings; a specialist synthesis is promoted only for independent analytical/retrieval responsibility |
+| Retrospective review of sealed work | Execution record and scoped fidelity audits document the test. B11 owns current claims and evidence | Integrated findings follow the affected responsibility above. The era audit still checks the completed release |
 | Sustained literary/formal interpretation of one completed arc | Bounded readings and claim rows | Optional arc deep reading for that exact horizon; it does not acquire state ownership |
 | One major story structure as a complete narrative and literary object | Arc syntheses, ledgers, character/relationship/unit/specialist homes | Major-story-structure narrative reconstruction and separate literary synthesis, certified by its era-completion audit |
 | Cross-era/generational causality | Evidence-typed event links and completed major-story-structure reconstructions | Compact full-series narrative integration after both structures close |
@@ -84,7 +85,7 @@ The 2034 release gate requires all of the following:
 2. The declared 2034-eligible Sub, Event, additional-script, supplemental, and audiovisual pools have been completely inventoried and semantically screened; every substantive narrative, ordinary-life, character, relationship, unit, institutional, or formal obligation is reconstructed and integrated at the warranted depth, while exclusions and unresolved source identity remain explicit.
 3. `T7S_2034_ERA_NARRATIVE_RECONSTRUCTION.md` provides the complete 2034 causal/state reconstruction across its arc syntheses, preserves chronology alternatives and open endings, and routes rather than duplicates local factual homes.
 4. `T7S_2034_ERA_LITERARY_SYNTHESIS.md` provides the independent 2034-wide literary/formal argument, with counterreadings, claim revisions, and material audiovisual limits. It is not the franchise-wide synthesis.
-5. A declared 2034 character roster classifies every in-scope subject as principal, secondary, incidental, unresolved, or outside the release. Every principal subject has a canonical character monograph at `MONOGRAPH_MATURE`, including representative visual and actually listened-to performed-voice review, integrated multimodal identity, and a passing scoped fidelity audit. Secondary subjects receive the warranted bounded document or an explicit evidence-insufficiency finding; silence is not completion. Character reconstruction/model readiness remains independently declared and cannot substitute for the monograph.
+5. A declared 2034 character roster classifies every in-scope subject as principal, secondary, incidental, unresolved, or outside the release. Every principal subject has a canonical character monograph at `MONOGRAPH_MATURE`, including representative visual and actually listened-to performed-voice review, integrated multimodal identity, and a passing scoped fidelity audit. Every other subject who [qualifies for a monograph](#who-receives-a-monograph) also requires an accepted portrait within the stated boundary and at the declared maturity. Give the remaining subjects a proportional home and explain any evidence insufficiency. Character reconstruction/model readiness remains independently declared and cannot substitute for the monograph.
 6. Nanasta, Seven Sisters, 4U, KARAKURI, AXiS, SOL, and every other relationship, unit, institutional, or specialist responsibility that has become independently longitudinal receives its promoted synthesis. A native unit label alone does not force a document, but a demonstrated independent responsibility cannot be left dispersed merely to cross the gate.
 7. Cross-arc chronology, identity, knowledge, relationship, unit, institutional, claim, and audiovisual state is reconciled. Every load-bearing performance or character-identity claim meets its modality requirement; unavailable evidence narrows the release rather than becoming an implicit pass.
 8. `T7S_2034_ERA_COMPLETION_AUDIT.md` distinguishes deliberately open narrative outcomes from missing analysis, checks exact coverage and routes, verifies that no 2053 semantic knowledge contaminated the release, records every bounded exception, and returns `PASS` or an expressly scoped `PASS_WITH_BOUND` whose bounds do not negate a mandatory item above.
@@ -153,6 +154,27 @@ Entity-state record types stay logically separate even when housed together:
 The story ledger answers what changed in the world; entity rows give the reusable conditioned state; claim rows explain what the analyst thinks it means. State deltas cross-reference event IDs rather than reproduce event prose.
 
 Keep thematic, AV-review, voice/performance, and readiness records in these homes initially. Promote a dedicated ledger only when independent queries/ownership, repeated use across blocks, or persistent retrieval/size problems warrant the split. Document the transfer and preserve IDs; do not maintain two live copies.
+
+### Retrospective audit of sealed readings
+
+Use the [scene method and inspection rules](T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) for evidence completion within an admitted horizon. A calibration checks selected passages and the review process. A block audit accounts for the entire block under X. A new substantive reread or major reanalysis also requires the [independent reading team](#independent-source-reading-within-an-admitted-block) and complete primary inspection by the principal. None of these operations confers era release.
+
+For sealed blocks, leave the reading, prediction, original review status and closeout evidence intact. The [2034 execution record](../09%20Audits%20and%20Manifests/T7S_2034_COMPLETION_EXECUTION_RECORD.md) tracks the review separately from source admission. It points to scoped `T7S_<SCOPE>_FIDELITY_AUDIT.md` reports in `09 Audits and Manifests` when the assessment needs its own space. Record the tested version and boundary, assignments and actual exposure, inspected intervals and channels, preserved observations, challenges, reasons for decisions and unresolved work. Keep files, private delivery receipts and raw media outside Git. For a retrospective team, place the participation and reconciliation record in the execution record or in that scoped audit, even where the original block instructions called for a receipt inside the reading. A reviewer reports observations. The principal alone integrates changes.
+
+| If review changes… | Integrator action |
+| --- | --- |
+| A statement in a frozen reading | Issue an attributable erratum or a linked revision. Route the qualification from the corpus map and any current guide that carries the error |
+| Support or meaning of a claim | Append each AV outcome, including `PRESERVE`, through B11's verified active component. Preserve sealed components. Link an accepted revision by stable ID to its predecessor, old and current wording, grounds, rival, scope and consequences. The latest applicable decision governs that scope. Retain earlier versions and give genuinely new claims new IDs |
+| Action, knowledge, identity or relationships | Check B09 events and dependencies and B10 state intervals, including each direction of the relationship. Correct only affected homes. Explain a consequential decision to leave them unchanged |
+| A longitudinal argument | Trace the result through affected arcs, people, units, specialist studies and era work. Reopen readiness or fidelity review wherever the prior basis fails. Preserve earlier release boundaries |
+
+Reassemble all affected logical views. Publish revisions, necessary manifest bindings and downstream changes together. A revised ledger binding keeps the same narrative high-water when the evidence comes from an already admitted block. A sampled result belongs to the exact reviewed occurrences. Change B08 only to the extent its source-level status is warranted. Retain a visible qualification and an outstanding repair wherever integration remains incomplete.
+
+### Who receives a monograph
+
+By specialist-synthesis readiness, assess everyone for whom the evidence supports a differentiated portrait, including secondary characters. Look for converging evidence, variation with circumstances or interlocutors, and limits that distinguish this person from a generic role. A concentrated sequence can suffice. Reassess after material changes to history, behavior, relationships or speech. Follow the [self-contained monograph standard](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#551-self-contained-character-monograph-standard).
+
+In B10's existing `READINESS` records, give the identity, boundary, result, evidence, largest gap, next review trigger and path once a document exists. Use `QUALIFIED_PENDING` for an outstanding portrait, `COMPLETE_AT_BOUNDARY` after acceptance, `DEFERRED_EVIDENCE` for an insufficient basis and `REASSESS_AFTER_REVISION` when new evidence puts an earlier decision in question. Carry the previous assessment through reassessment. Qualification creates a production obligation. For `COMPLETE_AT_BOUNDARY`, link both the self-containment and fidelity results from B10. Record monograph maturity and R0–R5 readiness separately.
 
 ## Monograph maturity and promotion
 
@@ -305,7 +327,7 @@ Non-Markdown authority/schema metadata must be explicit in the source lock or go
 | `T7S_<STACK>_ERA_COMPLETION_AUDIT.md` | `major_story_structure_completion_audit`; one stack and exact release tree | G audit of A claims; frozen result | Exact stack coverage, required character/AV and promoted responsibilities, open-versus-missing classification, contamination check, and release fidelity all pass |
 | `T7S_FULL_SERIES_NARRATIVE_RECONSTRUCTION.md` | `full_series_narrative_reconstruction`; admitted series scope; cross-era/line integration | A; frozen release, later witness editions explicit | Complete scoped narrative layer and reconciled chronology limits |
 | `T7S_FULL_SERIES_LITERARY_SYNTHESIS.md` | `full_series_literary_synthesis`; admitted series scope; final thematic/formal argument | A; frozen release, explicit revisions | Narrative maturity, specialists, counterreading and X's completion criteria |
-| `T7S_<SCOPE>_FIDELITY_AUDIT.md` | `fidelity_audit`; model/monograph/era/release; independent failure-seeking assessment | G audit of A claims; frozen result with reviewed hashes/versions | First mature model, promotion to `MONOGRAPH_MATURE`, material revision, and release closeout; use X's applicable checks |
+| `T7S_<SCOPE>_FIDELITY_AUDIT.md` | `fidelity_audit`; passage/block/model/monograph/era/release; independent failure-seeking assessment | G audit of A claims; frozen result with reviewed hashes/versions | Calibration, retrospective block review, first mature model, promotion to `MONOGRAPH_MATURE`, material revision, and release closeout; use X's applicable checks |
 
 Subject/spine tokens are stable local identifiers assigned from evidence, not guessed English spellings or filename hashes. A reserved pattern is not a commitment to create all instances. A compiled machine model, if later needed, is a validated derivative of the reconstruction model and receives its own schema/version then; no unneeded JSON model registry is proposed now.
 
@@ -342,6 +364,8 @@ Review proportionality after the first completed causal block and first meaningf
 
 For each block, review **all load-bearing narrative and causal claims** against its bounded source and validate all cited locators. At major closeouts, add a failure-seeking sample across ordinary-life, uncertain chronology, identity ambiguity, inline/no-dialogue content, and AV-sensitive cases. Machine checks support the review; they do not certify interpretation.
 
+For a retrospective block audit, give the expected and inspected episodes, routes and attachments, tested claims, locator checks, relevant omissions, distribution of all six decisions, new findings and downstream verification. Distinguish retrieval, actual observation, adjudication and integration. Record the last contiguous block checked and any out-of-order samples separately. A spot check never closes its parent block. An unresolved required observation prevents completion of the dependent claim. Carry its precise limit, owner and test forward.
+
 ### Multimodal monograph fidelity audit
 
 Before `MONOGRAPH_MATURE`, test the character interpretation against the representative evidence, not merely whether images/audio were opened. Reuse the existing fidelity-audit artifact and record the monograph version, source/state horizon, sample rationale, locators/assets, counterexamples, claim revisions, remaining bounds and outcome.
@@ -361,7 +385,7 @@ Use `PASS` or `PASS_WITH_BOUND` only when both representative modality reviews a
 | Character reconstruction | For each declared target subject/state/domain, source and ordinary-life coverage are assessed; rules and rivals exist; required modality evidence and fidelity tests pass with named bounds; unsupported subjects/domains are explicitly incomplete or out of scope |
 | Character textual interpretation | May complete at `MONOGRAPH_READY_TEXTUAL` for an explicitly textual/narrative scope; audiovisual identity remains visibly `PENDING_MULTIMODAL_MATURITY`, with its outstanding obligations and source limits stated |
 | Mature character monograph | Requires `MONOGRAPH_MATURE` for every character declared mature in the project/release scope: textual foundation plus representative visual/illustrative and performed-voice review, integrated interpretation and passing multimodal fidelity audit |
-| Major-story-structure release | All in-scope Main and routed non-Main obligations have factual homes; the era narrative reconstruction and literary synthesis are complete; the declared principal-character roster is mature; independently warranted relationship/unit/specialist work is promoted; chronology, claims, and AV state reconcile; and the era-completion audit passes |
+| Major-story-structure release | All in-scope Main and routed non-Main obligations have factual homes; the era narrative reconstruction and literary synthesis are complete; the declared principal-character roster is mature and all other qualified portraits have passed acceptance at their declared scope; independently warranted relationship/unit/specialist work is promoted; chronology, claims, and AV state reconcile; and the era-completion audit passes |
 | Full-series literary synthesis | Narrative layer mature for its declared source boundary; themes/form/characters/relationships/units are integrated with counterreadings and claim revisions; specialist dependencies and load-bearing AV questions are resolved or bounded |
 | Project release | Declared witness/source horizon fixed; all declared endpoint and monograph-maturity requirements meet their scoped criteria; evidence is recoverable, coverage holes and exceptions disclosed, authority/routes consistent, and final release/integration audit passes |
 
@@ -488,3 +512,4 @@ SourceLock12.138 is administrative at unchanged B0230. Fresh consumers must expl
 
 - 2026-10-31 — 1.11: specify lossless B0230 claim/evidence representation and complete-view consumer gate; preserve analytical responsibilities and all earlier freezes.
 - 2026-11-17 — 1.12. Adopt independent source reading and reconciliation within each future authorized block.
+- 2026-12-13 — 1.13. Assign retrospective review and propagation after a reading is sealed. Record monograph qualification independently of prominence, maturity and model readiness.
