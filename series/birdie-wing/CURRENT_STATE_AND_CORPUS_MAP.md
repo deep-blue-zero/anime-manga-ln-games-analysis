@@ -7,7 +7,7 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Canonical project routing, initiation state and admitted-source boundary"
-source_boundary: "BW-E01–BW-E16 (S01E01–S02E03) admitted"
+source_boundary: "BW-E01–BW-E17 (S01E01–S02E04) admitted"
 created: 2026-12-11
 last_updated: 2026-12-13
 supersedes: []
@@ -30,19 +30,19 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: open
-  next_permitted_operation: BW-E17
+  next_permitted_operation: BW-E18
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: BW-E01
   terminal_boundary: BW-E25
-  committed_high_water_mark: BW-E16
-  next_candidate_operation: BW-E17
+  committed_high_water_mark: BW-E17
+  next_candidate_operation: BW-E18
   confirmation_between_units: false
   run_state: active
 ```
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint completed at the `BW-E13` season break (`v1.1`), and separate authorization required for remote publication. Season 1 (`BW-E01`–`BW-E13`, `S01E01`–`S01E13`) and Season 2 Episodes `BW-E14`–`BW-E16` (`S02E01`–`S02E03`) are completely admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E16`, native RTX 3080 Ti NVDEC HEVC 10-bit verified). Next permitted and candidate operation is **`BW-E17` (`S02E04`)**. The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint completed at the `BW-E13` season break (`v1.1`), and separate authorization required for remote publication. Season 1 (`BW-E01`–`BW-E13`, `S01E01`–`S01E13`) and Season 2 Episodes `BW-E14`–`BW-E17` (`S02E01`–`S02E04`) are completely admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E17`, native RTX 3080 Ti NVDEC HEVC 10-bit verified). Next permitted and candidate operation is **`BW-E18` (`S02E05`)**. The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
 
 ## Shared execution profile
 
@@ -83,7 +83,8 @@ Source and locator administration uses `BOUNDED_STANDARD`. Episode reading, spec
 | `BW-E14` | `S02E01` | [Entering freeze](episodes/e14/BW_E14_ENTERING_FREEZE.md) | [Deep reading](episodes/e14/BW_E14_DEEP_READING.md) | [Checkpoint](episodes/e14/BW_E14_CHECKPOINT.md) |
 | `BW-E15` | `S02E02` | [Entering freeze](episodes/e15/BW_E15_ENTERING_FREEZE.md) | [Deep reading](episodes/e15/BW_E15_DEEP_READING.md) | [Checkpoint](episodes/e15/BW_E15_CHECKPOINT.md) |
 | `BW-E16` | `S02E03` | [Entering freeze](episodes/e16/BW_E16_ENTERING_FREEZE.md) | [Deep reading](episodes/e16/BW_E16_DEEP_READING.md) | [Checkpoint](episodes/e16/BW_E16_CHECKPOINT.md) |
+| `BW-E17` | `S02E04` | [Entering freeze](episodes/e17/BW_E17_ENTERING_FREEZE.md) | [Deep reading](episodes/e17/BW_E17_DEEP_READING.md) | [Checkpoint](episodes/e17/BW_E17_CHECKPOINT.md) |
 
 ## Active candidate operation
 
-Season 1 (`BW-E01`–`BW-E13`), the **Season 1 Architecture Review Checkpoint (`v1.1`)**, and Season 2 Episodes **`BW-E14`–`BW-E16` (`S02E01`–`S02E03`)** are complete (`committed_high_water_mark: BW-E16`). The active run's next candidate is **`BW-E17` (`S02E04`)**, continuing directly under `continuous_sequential` execution (`BW-E01`–`BW-E25`, `confirmation_between_units: false`). Before exposing any participant to `BW-E17` narrative material, resolve `BW-E17-W01` (`Moozzi2` HEVC 10-bit NVDEC probe + masked technical metadata + blind tail-preview check) and freeze `episodes/e17/BW_E17_ENTERING_FREEZE.md`.
+Season 1 (`BW-E01`–`BW-E13`), the **Season 1 Architecture Review Checkpoint (`v1.1`)**, and Season 2 Episodes **`BW-E14`–`BW-E17` (`S02E01`–`S02E04`)** are complete (`committed_high_water_mark: BW-E17`). The active run's next candidate is **`BW-E18` (`S02E05`)**, continuing directly under `continuous_sequential` execution (`BW-E01`–`BW-E25`, `confirmation_between_units: false`). Before exposing any participant to `BW-E18` narrative material, resolve `BW-E18-W01` (`Moozzi2` HEVC 10-bit NVDEC probe + masked technical metadata + blind tail-preview check) and freeze `episodes/e18/BW_E18_ENTERING_FREEZE.md`.
