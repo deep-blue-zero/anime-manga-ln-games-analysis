@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.105"
+version: "1.109"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -12,7 +12,7 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 source_boundary: "c20260909-r484; remaining eligible 2034 source obligations and the complete 2034 analytical release; no 2053 or crossover semantics; B0240 closes two complete Event portfolios501010101and501010201; all previous source/chronology qualifications retained; B0241 closes two complete Event portfolios502010301and502010401; all previous source/chronology qualifications retained; B0242 closes complete three-chapter Event family200240/502010501-503; all previous source/chronology qualifications retained; B0243 closes fifteen complete Event documents in three original five-chapter families200250/200260/200270; all original chronology, exposure and modality qualifications retained; B0244 closes fourteen complete Event documents in separate original families200280/200290/200300 (5/4/5); all prior chronology, exposure and modality qualifications retained; B0245 closes fifteen complete Event documents in original families200310/200320/200330 (5/5/5), with explicit camp front/back continuity and all prior chronology/exposure/modality limits retained; B0246 closes fifteen complete Event documents in original families200340/200350/200360 (5/5/5); prior source, chronology and modality limits retained; B0247 closes eleven complete Event documents in original families200370/200380/200390 (2/5/4); prior source, chronology and modality limits retained; B0248 closes fifteen complete Event documents in original families200400/200410/200420 (5/4/6); prior source, chronology and modality limits retained; B0249 closes seven complete Event documents in original families200430/200440/200450 (2/1/4); prior source, chronology and modality limits retained; B0250 closes five complete Event documents in original families200460/200470/200480 (1/2/2); prior source, chronology and modality limits retained; B0251 closes eight complete Event documents in original families200490/200500/200510 (2/2/4); prior source, chronology, modality and erratum limits retained; B0252 closes three complete single-document Event families200520/200530/200540; prior source, chronology, modality and erratum limits retained; B0253 closes original Event family200550/all6chapters; prior source, chronology, modality and erratum limits retained; B0254 closes complete original Event family200560/all6chapters; prior source,chronology,modality and erratum limits retained; B0255 closes complete original Event family200570/all6chapters; prior source,chronology,modality and erratum limits retained; B0256 closes complete original Event family200580/all6chapters; prior source,chronology,modality and erratum limits retained; B0257 closes complete original Event family200590/all6chapters; prior source,chronology,modality and erratum limits retained; B0258 closes complete original Event family200600/all6chapters; prior source,chronology,modality and erratum limits retained; B0259 closes complete original Event family200610/all6chapters; prior source,chronology,modality and erratum limits retained; B0260 closes the single original Event family NM-EVENT-200620, episode 519026601 through P243 under the 2034 source boundary"
 created: 2026-10-11
-last_updated: 2026-11-14
+last_updated: 2026-12-13
 ---
 
 # Remaining 2034 completion execution record
@@ -63,6 +63,141 @@ Local Codex owns sequential source verification, readings, cumulative ledger int
 Inherited workload: `SUBSTANTIVE_ANALYSIS` for bounded readings and interpretive state updates; `DEEP_SYNTHESIS` for mature character, relationship, unit and specialist arguments; release-wide adversarial reconciliation is classified by its actual propagation risk. Product surface is Codex desktop with owner-workstation tool access. Model/effort settings are not independently observed. Filesystem and Git retrieval are verified; source-channel inspection is recorded per operation. Performed voice has not been listened to at entry and cannot be inferred from text or WAV availability.
 
 Audio capability probe, 2026-10-11, after B0160 publication: native C:P173 `/Pages/173/Sound/VoiceFileName` resolves `vo_ing3_019_01_01_243` to the preserved float32 WAV with SHA-256 `5e4418bcbf82d31eda3ff2b5f390e9a8d2d3f2523f62d3fc448e7a3a5bc37a74` (114,520 bytes; 0.6489569161 seconds). The existing source was hash-checked and converted only in memory to an MP3 playback derivative; no source file was changed, new media file written or public repository media added. The audio-return channel explicitly reported that content was omitted because this analysis session does not support audio input. Asset resolution/conversion succeeded, but listening did not occur. This is `AUDIO_INPUT_UNSUPPORTED`, not a performed-voice review or a waiver of multimodal maturity. Independent source reconstruction continues; character release still requires an actually capable, verified listening route.
+
+## Audiovisual review of the published 2034 story
+
+**Separate review boundary.** Start with the sealed B0001–B0260 story at SourceLock 12.170, 1,136 primary episodes and 87 attached occurrences. The source and coverage digests at that close match the review selection. Later evidence changes have their own bindings. Later editorial changes including [Honoka Nishizono's corrected reading](T7S_NISHIZONO_HONOKA_IDENTITY_ERRATUM_01.md) govern comparison with that selection. Follow the [scene method](../00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) and [sealed-reading route](../00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings). The original closeouts retain their historical evidence limits.
+
+### Calibration plan
+
+| Test | Required distinction | Failure to catch |
+| --- | --- | --- |
+| B0001, episode 201000001, P10–14, P114 and P125, P151–159 | Command-only and movie handoff, repeated performance in two contexts, both answers through rejoin | Treating a preview as device behavior, a reused take as independent corroboration or an unchosen reply as shared history |
+| B0008, 201000706 P44 and surrounding dialogue | Spoken turn, addressed person and actors present | Carrying another person's line into a vocal or relational portrait |
+| B0009, 201000801 P0–3 | What the Japanese establishes and what a listener can add about phrasing | Reading the interval between pages into a character's hesitation |
+| B0042, 711100101 P224, carrier log 237 and child logs 238–241 | Film, embedded sound, separate voice and untimed text | Counting a duplicate performance twice or assigning exact speech times to ordered text |
+
+For each passage, freeze an independent source log before releasing earlier interpretations. Test a rival, seek a finding missed by the original question and check that unchanged conclusions survive scrutiny. Revisit a decisive occurrence and compare the scoped result with the published argument. Record changes to the procedure before applying it in block order from B0001. Keep the untouched remainder of each sample block pending.
+
+### Execution profile and starting position
+
+On 2026-12-13 the local Codex integrator could read Japanese, inspect the assembled stage and hear the hash-matched original Japanese take at 201000801 P1, cue `vo_008_00_01_002` on `scout_008`, SHA-256 `8a8bbce7771bfbf10e4dd9cf428b52dcdb0d39f0b1c69fdde7c1eaa3334d80fa`. The initial delivery used a 960 × 540 image and the full 231,339-frame recording at 44.1 kHz. This verifies separate image and audio inspection in this context. Continuous synchronized inspection and device timing remain unverified. Earlier exposure to published arguments, sample exchanges and prior review flags excludes the integrator from a blind role. Each independent participant checks the channels they use.
+
+The published viewer reported an RTX 3080 Ti with OpenGL for eligible full-size stages. Small previews, exact byte comparisons and metadata checks use CPU where GPU setup would add overhead. Use hardware video decoding for film inspection and record the actual sample and backend. Budget four scene studies with independent inspection and time for targeted rechecks before deciding how far to extend each block. Account allowance and cost per block are unknown.
+
+At adoption, no block has passed this audit. The published narrative remains at B0260. For further Events and conditional records, verify each proposed selection against current membership and the entering state before enabling it. A working selection can supply evidence before a reading closes. Its registration confers no consumption or publication credit. Test a real authorized example in each new channel before relying on sample fixtures at scale.
+
+### Calibration result and review position
+
+**2026-12-13 · Passage review complete.** No contiguous block had yet passed. B0001 in its entirety, including both paths, came next. The out-of-order inspections at B0008, B0009 and B0042 and the prologue samples are exact starting evidence. Carry their remaining work into the block reviews. The [scoped fidelity audit](T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) records the two independent readers, the exposed principal, observations before claim release, later controls, clocks, decisions, omitted evidence and tests still due.
+
+The principal heard 60 placements from 59 distinct WAVs, compared one with its embedded movie audio, inspected 39 stage projections and sampled two original films. The B0042 window includes four attached pages in one speech recording. Only the indicated takes and passages receive review credit. The 33-file AXiS check established present availability alone outside that film.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED with sampled original film and separate stream comparison"
+  av_object: "T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT, original speech, reconstructed stills and film registers"
+  aligned_object: "711100101 P224 83fac31b0c26100d2b0b78055e9849bc0046bd5929d76b1663b5411b13ece883"
+  clock_offset_seconds: 0.0
+  calibration_anchors: "Four speech windows, whole-stream comparison and four adjacent-frame caption changes. No device offset inferred."
+  alignment_precision_seconds: 0.033334
+  effective_visual_sampling: "P13 every 89 frames plus last. P224 every 15 frames plus last and 12 caption crops. Both at 30 fps."
+  blind_order_achieved: true
+  blind_scope: "Two readers for the original A–J observations. V film addendum before disclosure. C film check after disclosure. Principal previously exposed."
+  queue_items: 10
+  transitions: {PRESERVE: 3, STRENGTHEN: 2, REVISE: 2, DOWNGRADE: 1, REJECT: 1, OPEN: 1}
+  additional_checks: {K: REVISE}
+  new_findings_accepted: 4
+  contested_items: []
+  verification_routes: [native_page, matched_take, stage_layers, film_samples, stream_comparison, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["J / CL-B0042-005, mechanism, geometry, light motion and performance"]
+```
+
+**Integration.** SourceLock 12.171 stays at B0260. The 201 integrity entries and all memberships survive. B08 adds histories to four primaries and the exact `inline_movie_transcripts/2` child. The other 1,585 records are unchanged after defaults expand. B10 qualifies speaker use without changing any of its 29 readiness decisions. B11 adds four claims, eleven AV records and eleven revision decisions, for 3,541 claims, 218 AV records, 56 revisions and seven predictions. B09 retains the same events and edges. Read the earlier AXiS availability statements in light of REV-0054. Method 1.8.1 applies the results before sequential review. The narrative, 73 Event documents, 26,622 supplemental obligations and release work retain their earlier scope.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.171 | `aa7242fdb9da473e165f3c2acee1d44321af5ba034b32634d948f6b78f52cf41` |
+| B08 effective | 2.165 | `b57b202c3927a283b13305e98408e8f6b1a0eb73b7d8ee97b441893b9075925e` |
+| B09 story | 11.162 | `f4ba951c751af33a8187fb29ad07a2e7bceef341f1ee9af86d815fb805941b0c` |
+| B10 entity | 11.164 | `485fe7986fec904a74cf3287f63092eb561dd52f0ad15adf480c67875d85ada3` |
+| B11 claims | 11.166 | `2683d50e5d9fc026e5e78dc733056cd2cafddaf3d95b0670007b5fe540b21fe9` |
+
+### Sequential review through B0001
+
+**2026-12-13 · B0001 passed with limits.** The [prologue audit](T7S_B0001_FIDELITY_AUDIT.md) covers 201000001 P0–194, both answers to the menu and the rejoined ending. The principal and two independent readers each heard the 101 assigned speech occurrences in 100 original files and inspected all 42 distinct static arrangements. The principal's total includes the earlier calibration. The film at P13 received 43 picture samples. Neither the game mix, effects, music nor continuous animation received sensory review. The original partial modality flag stays in force. The operational review can advance because the retained claims do not require those missing observations.
+
+Of nine prior claims, four stand, two gain support, two change and one remains open. Four further excerpt corrections change the attribution or the reach of a statement. Four new local findings concern address, the changing pair who answer together, the timing of the HoloCom emblem relative to the explanation and Coney's last change of subject. See [the claims](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#what-changes-hands-in-the-prologue) and the corresponding limits in B09 and B10. The EPISODE 1.0 synthesis and reading and the EPISODE 0.7 comparison carry the corrections. The original source horizon and the later dating evidence remain separate.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED with sampled original film"
+  av_object: "T7S_B0001_FIDELITY_AUDIT, voice and stage registers, P13 sample grid"
+  aligned_object: null
+  clock_offset_seconds: null
+  calibration_anchors: "Native log and command bindings only. No device clock or paired soundtrack alignment."
+  alignment_precision_seconds: null
+  effective_visual_sampling: "55 principal previews on 54 nonmovie pages, P159 twice. P13 every 89 frames plus last, at 30 fps."
+  blind_order_achieved: true
+  blind_scope: "I and D before claim release. Principal previously exposed."
+  queue_items: 13
+  transitions: {PRESERVE: 4, STRENGTHEN: 2, REVISE: 6, DOWNGRADE: 0, REJECT: 0, OPEN: 1}
+  new_findings_accepted: 4
+  contested_items: []
+  verification_routes: [native_page, both_choice_paths, matched_take, stage_layers, film_samples, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["CL-B0001-008, whether the lesson about appearances applies to selection of an idol"]
+```
+
+**Bindings.** B0260 remains the story boundary. All 201 integrity entries survive. B08 updates the one prologue record and preserves the other 1,589 effective records. B09 preserves the events and edges. B10 retains all 29 readiness decisions. B11 adds CL-B0001-010–013, AV-0219–0228 and REV-0057–0069, bringing the totals to 3,545 claims, 228 AV records, 69 revisions and seven predictions. No new narrative or supplemental sources enter these views. The 73 remaining Event documents and 26,622 supplemental obligations retain their earlier accounting. B0008, B0009 and B0042 retain passage credit only.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.172 | `f1dcce29e3233b2f40afa0085abf29d2bea4083680339a97ba1333f22af92184` |
+| B08 effective | 2.166 | `ffc6d8248d56f3c7912f9445f875cd657e6e46c3e6a4af80340895e80ffd4491` |
+| B09 story | 11.163 | `8ad58889e05f2fdb07ea0c1a5734064839f3582338fa73323244f74e3b5b3e38` |
+| B10 entity | 11.165 | `29a3989aee8ce1849f8fada768bf478fb0cd18987d252e02280ccc17b52de93e` |
+| B11 claims | 11.167 | `fa433ea7e63cecd68580f5870e1097cd206e4fec103bf529b9160f21b992f09e` |
+
+### Sequential review through B0002
+
+**2026-12-13 · B0002 passed with limits. Next is B0003.** Apply the [Haru audit](T7S_B0002_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). All three readers covered S2–10, 515 primary pages including 488 text records and both S10 choices. The principal heard 341 placements in 331 original recordings and inspected 123 pages of reconstructed stage pictures. Independent readers I and D heard 205 and 194 placements and saw 65 and 74 pages respectively. There are 17 missing cues and nine available placements left unheard, including song. The audit retains the exact rows. Only the principal's verified subsets enter B08.
+
+Of nine prior claims, two stand, one gains support, four change, one loses confidence and one remains open. Eight passage qualifications and a visual row repair complete the 18 decisions. Six new claims concern two offers, three acceptances of work, the brother's repeated wording, reused breathing, family memory and praise that answers a different question. The two Episode 1.0 readings reflect the corrections. No new evidence for earlier prediction authorship, mature character readiness, a continuous scene or a musical performance is claimed.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED"
+  av_object: "T7S_B0002_FIDELITY_AUDIT, S2 through S10, both authored paths"
+  aligned_object: null
+  clock_offset_seconds: null
+  calibration_anchors: "Native occurrences with verified voice and picture bindings. No time alignment."
+  alignment_precision_seconds: null
+  effective_visual_sampling: "125 principal preview deliveries on 123 pages, 104 distinct digests. Four closer face checks."
+  blind_order_achieved: true
+  blind_scope: "I and D source records before the comparison packet. Principal previously exposed. Additional checks separately recorded."
+  queue_items: 18
+  transitions: {PRESERVE: 2, STRENGTHEN: 1, REVISE: 12, DOWNGRADE: 2, REJECT: 0, OPEN: 1}
+  new_findings_accepted: 6
+  contested_items: []
+  verification_routes: [native_page, both_choice_paths, matched_take, reused_wave, stage_layers, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["CL-B0002-009, whether the injunction against crying binds Haru herself", "AV-0004, sung performance and picture timing remain unreviewed"]
+```
+
+**Resulting records.** SourceLock 12.173 retains B0260 and the 201 historical integrity entries. Nine B08 rows preserve their prior status in the decision history and qualify only the inspected evidence. The remaining 1,581 effective records are unchanged. Whole-record packing moved 24 records between physical shards and none in logical order. B09 and B10 add interval qualifications with stable IDs and all 29 readiness decisions preserved. B11 adds CL-B0002-010–015, AV-0229–0243 and REV-0070–0087. Totals are 3,551 claims, 243 AV records, 87 revisions and seven predictions. The 73 Event and 26,622 supplemental obligations, partial calibration passages at B0008, B0009 and B0042 and all release limits retain their own status.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.173 | `514135e50190cfd6dc26fba79cd2474103a5feef8d2241355b121302ac17c842` |
+| B08 effective | 2.167 | `011d4027f11b0d3bacfafd222beb279f999d0159e7485a9c5dbddc5638cab85b` |
+| B09 story | 11.164 | `0083fd969c2e412819ab5a7453e0d3844b5cb3c02a91108a88b4d15d125c1f80` |
+| B10 entity | 11.166 | `374450ba44887431b71e6e68c0de9175f2eb42a6344fab35dbfa71c08ca83604` |
+| B11 claims | 11.168 | `632f3424672e0437cef2f0f683c4f8cba5dc77a568c16af2635fd63717239b40` |
 
 ## Release requirements and proof
 

@@ -1,0 +1,17 @@
+{
+  "series_id": "return-from-death",
+  "stable_slug": "return-from-death",
+  "canonical_title": "Return from Death / 死に戻りの魔法学校生活を、元恋人とプロローグから（※ただし好感度はゼロ）",
+  "media": [
+    "LIGHT_NOVEL",
+    "MANGA"
+  ],
+  "repository_path": "series/return-from-death/",
+  "canonical_entrypoint": "series/return-from-death/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_RETURN_FROM_DEATH_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light-novel project for 死に戻りの魔法学校生活を、元恋人とプロローグから（※ただし好感度はゼロ）, with its manga adaptation held as a separately gated lane, analyzing character development and directed relationships across a remembered earlier course and a re-lived course, death and return, memory asymmetry and foreknowledge, divergence between courses, magic-school institutions, narration, ruby and typography, and Japanese register as edition evidence without importing other adaptations, translations or fan reference material."
+}

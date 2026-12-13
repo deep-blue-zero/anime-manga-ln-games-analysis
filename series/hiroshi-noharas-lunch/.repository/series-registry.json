@@ -1,0 +1,16 @@
+{
+  "series_id": "hiroshi-noharas-lunch",
+  "stable_slug": "hiroshi-noharas-lunch",
+  "canonical_title": "Style of Hiroshi Nohara's Lunch / 野原ひろし 昼メシの流儀",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/hiroshi-noharas-lunch/",
+  "canonical_entrypoint": "series/hiroshi-noharas-lunch/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_HIROSHI_NOHARAS_LUNCH_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for 野原ひろし 昼メシの流儀, a spin-off of クレヨンしんちゃん, analyzing character, ordinary working life, directed relationships, a stated code of eating out against actual conduct, depicted food and venues as page evidence, Japanese register and episodic page form, without importing the parent work, its adaptations or outside restaurant information."
+}

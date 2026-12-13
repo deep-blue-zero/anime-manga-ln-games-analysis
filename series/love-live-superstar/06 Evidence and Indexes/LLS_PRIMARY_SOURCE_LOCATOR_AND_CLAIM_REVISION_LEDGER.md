@@ -911,3 +911,8 @@ The accepted S2E10 continuation is [Volume05](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLA
 
 
 The [S2E11 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e11-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2234`–`LLS-CR-2288`. The register contains 2315 physical rows, 2288 distinct primary IDs, 252 exact-primary OPEN and 2036 non-OPEN, including 27 legacy duplicate residuals. [S2E11 source and review](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e11-source-note).
+
+
+The [S2E12 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s2e12-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2289`–`LLS-CR-2373`. The register contains 2400 physical rows, 2373 distinct primary IDs, 262 exact-primary OPEN and 2111 non-OPEN, including 27 legacy duplicate residuals. [S2E12 source and review](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e12-source-note).
+
+The [Season 2 checkpoint decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#season-2-checkpoint-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2374`–`LLS-CR-2545`. The register has 2572 physical rows, 2545 distinct primary IDs, 273 exact-primary OPEN and 2272 non-OPEN, including 27 legacy duplicate residuals. [Season 2 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#season-2-checkpoint-source-note).
