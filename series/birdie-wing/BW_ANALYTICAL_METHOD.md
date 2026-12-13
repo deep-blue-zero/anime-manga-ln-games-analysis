@@ -3,13 +3,13 @@ title: "Birdie Wing — Analytical Method"
 artifact_id: BW_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: birdie-wing
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Governing procedure for bounded readings of the original television anime"
-source_boundary: "No episodes admitted"
+source_boundary: "BW-E01–BW-E13 (S01E01–S01E13) admitted"
 created: 2026-12-11
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -46,3 +46,13 @@ Continuous motion, the ordering of quick cuts, delivery, a sound bridge or audio
 For escalated claims, record the question, interval, witness clock and derivative transform, significance and required channels in the [evidence and claim ledger](BW_EVIDENCE_AND_CLAIM_LEDGER.md). Route review and merge dispositions through the [audiovisual reconciliation protocol](../../governance/source-policies/MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md). Keep a load-bearing observation unresolved while its required channel is unavailable. Advisory formal questions can remain open with their effect bounded.
 
 Every material assertion receives a stable evidence or claim reference. Mark its status as depicted observation, attributed account, supported inference, hypothesis or open question. When the particulars conflict, test edition/clock, Japanese wording, attribution and perspective before treating a discrepancy as a story inconsistency. A later explanation updates the current claim record and leaves the earlier freeze recoverable.
+
+## Season 1 architecture review amendments (`v1.1`, post-`BW-E13`)
+
+Season 1 (`BW-E01`–`BW-E13`) exposed five recurring verification requirements now standardized for Season 2 (`BW-E14`–`BW-E25`):
+
+1. **Sub-second motion, collision, chirality, and 2D-parallax arbitration:** Whenever a load-bearing claim depends on ball proximity/ricochet, lip-sync, club selection, anatomical chirality, or physical contact geometry (e.g., `BW-E01` boxcar clearance, `BW-E07` Rose's right prosthesis, `BW-E11` YB #3 non-collision, `BW-E13` `7H` overhanging-lip rollback and `01:31.33` 2D-parallax cheek-kiss trap), escalate to targeted **`4`–`12 fps` high-rate bursts plus `1080p` coordinate verification** rather than relying on `4 s` bundle frames or `~1 fps` summaries.
+2. **Japanese audio, pronoun census, channel taxonomy, and uncaptioned speech:** Because Jimaku SRT systematically flattens `あたし`/`わたし`/`わたしら` under uniform kanji `私`, misapplies or omits `＜＞`/`📱` markers, and leaves key background audio uncaptioned (`BW-E12` BG Aoi pronoun, `BW-E13` `Match 16` TV PA and live Amane–Ichina argument), every episode transaction requires **100% continuous spoken Japanese audio inspection + targeted lossless `48 kHz` stereo WAV verification**, a **complete episode-wide first-person pronoun census**, explicit separation of the **three-tier acoustic/lip-sync taxonomy** (dry open-mouth aloud / clenched-teeth or hybrid power-reverb / quiet internal), and verification of `📱`/`⚟` POV flips and uncaptioned background speech.
+3. **Strict preview, metadata, and shared-sheet quarantine:** Programmatically mask non-ASCII metadata before writing each pre-exposure freeze; strip live or orphaned `次回予告` cues; generate cropped safe contact sheets whenever preview frames spill onto a narrative contact sheet (`BW-E12` `CS030`); and verify closing slates cautiously for season teasers.
+4. **Golf-rules and studio continuity-anomaly separation:** Distinguish explicitly between diegetic rules/outcomes, uncalled novice errors, and verified production/script continuity or arithmetic errors (e.g., `BW-E13` Kōran `14H`/`5&3` Rule 3.2 math error and Raiō `7H` Rule 22.3 odd/even tee-order violation).
+5. **Season 2 decode and `BW-E23` unreviewed-transcript protocol:** Probe `-hwaccel cuda` first on Season 2 Moozzi2 HEVC 10-bit witnesses (logging any fallback explicitly before CPU decode). At `BW-E23` (`S02E10`), use the unreviewed Japanese machine transcript strictly to locate passages, verify all material wording and attribution through lossless `48 kHz` Japanese audio listening, and keep claims requiring independent text strictly `OPEN`.
