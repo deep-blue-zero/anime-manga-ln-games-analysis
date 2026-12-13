@@ -4,16 +4,16 @@ artifact_type: longitudinal_ledger
 scope: "Music, performance and authorship; E01–E13"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 materialization_authorized_at: CP2 / E08
 first_materialized_at: CP3 / E11
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
@@ -60,3 +60,13 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E08 and E09, learning an instrument | The E08 listener reports three chord names absent from the selected cue index. E09’s final tuning plucks measure about 245.91–246.28 Hz against B3 at 246.94 Hz. Only sampled moments have been tested. Exact fingerings, the full tuning trajectory and a broad judgment of skill remain open. GBC-AV-E08-08, GBC-AV-E09-06. |
 | E10–E12, who wrote what | At 20:30.2–20:33 in E10 the train writing app visibly contains 空白とカタルシス and multiple lines. The phone’s 12:55 is an interface clock. This licenses comparison with E11, without authenticating a whole final draft or dating each line. The E11 broadcast credit separates credited performing act, lyricist, composer and arranger from the story’s attribution to Nina. E12’s similarly legible 運命の華 studio draft belongs to Momoka’s distinct process. GBC-AV-E10-03, GBC-AV-E11-08, GBC-AV-E12-02. E10 separately credits household and plaza renditions of 空の箱 to Diamond Dust and Nina. GBC-AV-E10-06. |
 | E13, final concert and credit music | Shared earphones become part of Nina’s account of what Momoka’s song did for more than one person. In the credit design an earlier 空の箱 / ダイヤモンドダスト player gives way to the five-person portrait playing 誰にもなれない私だから / トゲナシトゲアリ. Neither credits a new sale nor dates a future release. GBC-AV-E13-03, GBC-AV-E13-05. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Source and mix.** Q01-02 corrects the old ambient marker. Singing at 21:59 and guitars around 22:01 already have the polish the owner identified. The drummer expands the field around 22:12. Compare the gradual additions in Q02-01 and the extra bass and keyboard parts in Q03-02. The earlier pedal demonstration cannot identify a later unseen trigger. Q06-01 supplies a difficult instrumental guide. Q06-03 and Q07-01 share a stretch of ending music without a demonstrable player error.
+
+**A recording as a participant.** The earlier Momoka recording crosses the school edit around 17:05, reappears beneath the exchange in the truck and is heard through the partition at home (Q08-04/06 and Q10-02). E13 instead puts Hina’s speaking voice over her own band’s recording (Q13-02). No assignment of either title call, the E08 rhythmic pulse or the initial guitar voicing depends on a guessed performer (Q08-05/07 and Q09-03).
+
+**What survives editing.** The E09 stop does not supply a corrected take (Q09-02). Momoka changes the possessive before physically receiving the guitar (Q11-02). Shout, short lead and singing are distinct (Q11-03). One electric passage bridges the E12 workplaces (Q12-03). The bass demonstration transposes a pattern by about a minor third. A finished modulation and its use in the last performance remain unverified (Q12-05). Nina’s wordless cry overlaps guitar. The ending theme continues while the phone title changes (Q13-08/09).

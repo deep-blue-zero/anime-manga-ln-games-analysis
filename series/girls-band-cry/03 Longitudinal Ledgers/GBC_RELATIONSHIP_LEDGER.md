@@ -6,14 +6,15 @@ status: active_provisional
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 bootstrap_evidence: canonical V2 E01-E11 readings and frozen E01-E04, E05-E08, and E09-E11 checkpoints
-mutable_state: "CP4 frozen, first-pass AV reconciliation active"
+mutable_state: "CP4 frozen, December decisions govern earlier affected rows"
+updated: 2026-12-13
 update_pattern: append or revise after E12, E13, and the final checkpoint, retaining material revisions
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
@@ -77,3 +78,13 @@ These updates apply to the earlier entries wherever they identify the same scene
 | Nina’s family ↔ band | Yasue is the parent who visits Tomo and Rupa at the restaurant in E10. Nina sights her father on a Kawasaki street at 06:06.3–06:11.7. His later listening belongs to a different encounter. Each family member must retain that episode’s own route to Nina. GBC-AV-E10-06, GBC-AV-E10-08. |
 | Subaru ↔ Tendo | At 06:13.5 the audition message comes from Tendo. At 11:33.680 Subaru reports sending mail herself. The late Tendo and Miura audience insert establishes presence. The grandmother’s approval remains open. GBC-AV-E11-03. |
 | Nina ↔ Hina and her father in the E13 credit design | Two uniformed friends share earphones. Hina and her band attend the show. The epilogue’s handset reprises the old song before displaying TogeToge’s player. In a separate, matched local check at 23:05.000–23:05.780 the illustrated father raises a lighter, turns, and a cigarette and pack are set down. E10’s request to smoke less makes a connection possible. Permanent abstinence, motivation and a postconcert date are OPEN. GBC-AV-E13-03, GBC-AV-E13-05. GBC-LOCAL-13-01 / C082. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Who can interrupt whom.** The correction in E07 belongs to Rupa on both clauses (Q07-02). It changes what Nina does next without ending her turn as front woman. Contrast Q09-01, where Rupa’s question gives Nina a way into a request and Tomo’s answer threatens the activity itself. Q13-03 keeps Tomo’s favorable statement about Nina’s voice separate from her qualified attribution to the rest.
+
+**Confession and reception.** Q05-02 supplies an earlier reason-giving address to Momoka. Q08-03/04 adds a delay between hand contact and the horn ending, an intervening reply, an explicit self-classification and no further clear verbal answer. Never assign the sung track to Momoka as a spoken return of the confession. In Q12-06 contact precedes Rupa’s wishes. The two-person exchange is legible before the reset to five.
+
+**Families and rivals.** Rupa addresses Nina from her own history in Q10-01. Her story and the father’s response to music in Q10-02 make contact possible without certifying its future. Q13-02, Q13-06 and Q13-07 distinguish what Hina tells Nina, what friends propose about Hina, and what Nina recognizes while performing. Each changes a different person’s evidence.

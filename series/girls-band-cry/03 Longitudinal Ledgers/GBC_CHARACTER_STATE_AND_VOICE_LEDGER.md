@@ -6,14 +6,15 @@ status: active_provisional
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 bootstrap_evidence: canonical V2 E01-E11 readings and frozen E01-E04, E05-E08, and E09-E11 checkpoints
-mutable_state: "CP4 frozen, first-pass AV reconciliation active"
+mutable_state: "CP4 frozen, December decisions govern earlier affected rows"
+updated: 2026-12-13
 update_pattern: append or revise after E12, E13, and the final checkpoint, retaining material revisions
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
@@ -85,3 +86,17 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E08, 21:01.920–21:37 | Nina names her confession. After a reach to the dashboard the mix rises and Momoka visibly cries. This adds an action and a sound transition to the response. No reciprocal verbal confession is observed. For Rupa’s differently placed workplace line, the permitted late coda listening report supplies no matched delivery observation. GBC-AV-E08-02, GBC-AV-E08-04. |
 | E09–E11 | Nina’s last measured tuning plucks sit just below B3. E10 household and plaza uses of 空の箱 belong to differently credited renditions. A father is visibly listening in the house. In E11 Rupa’s plain ありがとう is supported across report and Japanese text. The question of an audible は earlier in the exchange remains open. GBC-AV-E09-06, GBC-AV-E10-06, GBC-AV-E11-06. |
 | E13, 19:53–20:02 / 22:05–22:12 | The comparatively quiet recollection and louder collective thanks are supported by two waveform analyses. Mixed energy does not establish a breath, the number of voices or an individual’s emotion. GBC-AV-E13-06. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+| Source | Audible decision | Modeling limit |
+|---|---|---|
+| Q02-02, Q03-01, Q06-02 | Subaru’s warmth meets an awkward Nina. Nina’s later excitement yields to hoarseness, heard again across bath and sauna before the cleaner dressing-room ending. | Neither strained phonation nor newcomer hesitation defines Nina’s baseline. |
+| Q04-01/02, Q08-01 | Subaru’s sharp aside differs from voiced text. Nina calls her gently before the laugh. Subaru projects the diners’ explanation and Nina drops into a private challenge. | An image of the speaker does not guarantee public audibility. |
+| Q05-01/02/03 | Nina can interrupt to request time, intensify a polite refusal, then continue a tearful address across an image of Momoka. The close pre-song list differs from the venue call. | Do not use every close phrase as public testimony. |
+| Q07-02/03, Q08-02, Q09-01/02 | Rupa corrects Nina twice on stage, changes register while remaining polite at work and asks about the stage in the park. Subaru supplies the prep-school reaction. Nina asks the rehearsal question. | The first Rupa correction is a voice attribution with owner confirmation. The first of Tomo’s echoed criticisms has uncertain audience access. |
+| Q10-01, Q11-01/04 | Rupa tells the family story. Subaru voices the denial before the chime. Prefer Rupa’s 今、生きてる and plain thanks. | The Blu-ray particle is a subtitle variant. The analysis does not depend on a contrastive は. |
+| Q12-01/02/04/06/07 | Nina delivers all four rival abbreviations and the qualified Hina assessment. Momoka voices the title idea and the wish to win. Nakata separates personal approval from Miura’s forecast. | Preserve the shifts of speaker over reaction images. |
+| Q13-01–08 | Compare Nina’s dialect, polite account, apology and cry. Tomo qualifies the other members’ feelings. Hina’s own voice differs from the friends’ game analogy. Prefer ならなかった at cue 453. | Nina’s close recognition phrases have no proven public recipient. The late sweep has no secure voice owner. |

@@ -4,13 +4,13 @@ artifact_type: corpus_map
 scope: project_current_state
 analysis_generation: V2
 status: canonical
-source_boundary: Girls Band Cry TV anime E01-E13 under GBC-V2-SOURCE-LOCK-1.0; Phase 0 closed; Phase 1 active with E01-E13 sequential readings accepted; CP1-4 frozen; first-pass observation reconciliation complete with required AV obligations open; seven ledgers current through that pass
+source_boundary: "TV E01–E13 under GBC-V2-SOURCE-LOCK-1.0. Sequential run complete, CP1–4 frozen, December AV limits binding for retrospective analysis."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-updated: 2026-11-22
-phase: Final episode accepted / checkpoints 1-4 frozen / seven ledgers through the provisional AV reconciliation / unsent return packet ready
+updated: 2026-12-13
+phase: Retrospective synthesis authorized after the December AV return
 project_initialization:
   sequential_analysis_lock: OPEN
   next_permitted_operation: NONE
@@ -37,11 +37,19 @@ This is the canonical current entrypoint for the *Girls Band Cry* analytical pro
 
 ## Current handoff and governing corrections
 
-The [first-pass AV reconciliation](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) governs later use of the corrected passages in the frozen readings and checkpoints. Its status is **active_provisional**. The [49-question observation packet](08%20Audits%20and%20Manifests/GBC_GEMINI_REINSPECTION_QUEUE.md) is ready for a separate Gemini session. It has 35 required and 14 optional items.
+The [December listening decisions](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) govern over the first pass, the subtitle addendum and affected passages of the frozen corpus. The [unsent prompts](08%20Audits%20and%20Manifests/GBC_GEMINI_REINSPECTION_QUEUE.md) preserve their earlier wording. Four early owner answers and 45 targeted checks account for the 49 original IDs. Eighteen smaller uncertainties remain bounded. Claims that need them remain provisional. A proposed rehearsal error, an offscreen source or a permanent outcome cannot be made certain by repeating the earlier attribution.
 
-The report adjudicates 53 existing claim components (18 PRESERVE, 26 STRENGTHEN, 5 REVISE, 1 DOWNGRADE, 1 REJECT, 2 OPEN), accepts 10 new observations and holds one new grouped attribution disputed. Three unsuccessful matches received no transition. All 13 episodes had meaningful, bounded evidence comparisons. E08–E11 also had separable blind diagnostic notes. The other nine lacked equivalent verbal observation logs.
+**Authorization and source state.** On 13 December the owner authorized retrospective stages 1–8 through release review on this thirteen-episode boundary. The completed sequential run and its inspection profile above describe the original readings. The later targeted listening and picture review has its own coverage and does not reopen sequential admission. The local integrator uses the verified series tree, the logged Japanese checks and the primary-source routes for deep synthesis. The independent version must be fixed before admitting the other analyst’s synthesis. Holdouts exclude selected scenes from direct portrait construction, with prior exposure disclosed.
+
+The independent first pass adjudicated 53 existing claim components (18 PRESERVE, 26 STRENGTHEN, 5 REVISE, 1 DOWNGRADE, 1 REJECT, 2 OPEN), accepts 10 new observations and holds one new grouped attribution disputed. Three unsuccessful matches received no transition. All 13 episodes had meaningful, bounded evidence comparisons. E08–E11 also had separable blind diagnostic notes. The other nine lacked equivalent verbal observation logs.
 
 Use the E10 erratum wherever earlier text or checkpoints place Nina’s father at work. Her mother visits the restaurant; Nina sees her father separately outside. The E10 phone shows a titled draft. E07’s individual corrective speaker, E08’s distinction between cabin playback and spoken assent, E11’s two email directions, and the E13 two-stage title transition have distinct rulings in the report and applicable ledgers.
+
+### Character and specialist readiness
+
+The [qualification and evidence matrix](06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) is the project’s person-level index. It extends the six required portraits to eight additional supported cases in `04 Specialist Synthesis/` under the current individual-portrait standard. The [validation audit](08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md) records six retrospective scene reservations, predictions and review conditions. Historical exposure is disclosed there. The matrix carries each production obligation until both self-containment and fidelity have been checked. Distributed registry and capability records are maintained separately.
+
+The sequential corpus covers the required thirteen units and the seven ledgers include the later evidence rulings. That is sufficient for retrospective synthesis within these limits. No remaining small sound or picture detail is a premise of a required character model. A claim that would depend on one must remain narrower or return to the specific source. No general reinspection round is pending.
 
 ### Independent sequential freeze
 
@@ -1051,9 +1059,9 @@ V2 files remain under `02 Sequential Readings/`. Historical V1 episode files are
 | V2 source lock | **PASS - Source Lock 1.0** |
 | V1 -> V2 baseline claim set | **Complete - 84 revision targets** |
 | Phase 0 | **CLOSED** |
-| V2 sequential readings | **13/13 complete, with qualitative delivery in E12–E13 deferred to reconciliation** |
+| V2 sequential readings | **13/13 complete.** Later selected delivery checks are recorded separately from the original bundle readings. |
 | V2 checkpoints | **Checkpoints 1-4 canonical/frozen. CP1 E05-E08 event tally: 36 / 10 / 0 / 34; CP1 unique transitions: 11 STRENGTHEN / 3 REVISE / 1 PRESERVE-FULFILLED / 5 OPEN. CP2 E09-E11 event tally: 33 / 8 / 1 / 39; CP2 unique transitions: 16 STRENGTHEN / 2 REVISE / 2 PRESERVE-FULFILLED / 7 OPEN. Checkpoint 3 froze 27 CP3 predictions for E12-E13. Checkpoint 4 closed them at 14 STRENGTHEN / 4 REVISE / 1 PRESERVE-FULFILLED / 8 OPEN.** |
-| V2 longitudinal ledgers | **Seven materialized at the E11 boundary**, following the E08 authorization and E11 reset. All seven carry the E12, E13, checkpoint 4 and accepted first-pass AV deltas. |
+| V2 longitudinal ledgers | **Seven materialized at the E11 boundary**, following the E08 authorization and E11 reset. All seven carry the E12, E13, checkpoint 4 and first-pass and December AV decisions. |
 | V2 character monographs | Not yet started |
 | V2 specialist synthesis | Not yet started |
 | V2 full-series synthesis | Not yet started |
@@ -1083,4 +1091,4 @@ The 2026-11-22 owner instruction authorizes two consecutive atomic bundle-mediat
 
 The owner authorized closure of the bundle lane using text, frames and acoustic measurements, with unverified delivery explicitly deferred to reconciliation. Japanese cues establish indexed wording and approximate locations. Sampled frames support visible states at their timestamps. Mixed-track measurements support reported signal properties within the measured windows. Subjective hearing, speaker-specific voice quality, motion between samples, and audiovisual synchronization require channel-appropriate evidence. Record each outstanding obligation with its interval and the affected claim.
 
-E12 is complete in the authorized bundle lane. Its 27 CP3 tests yield 10 CONFIRM / 9 PARTIAL / 0 CONTRADICT / 8 NON-DIAGNOSTIC. E13 subsequently closed with 16 CONFIRM / 4 PARTIAL / 0 CONTRADICT / 7 NON-DIAGNOSTIC. The final checkpoint was committed before any Gemini inventory. The retrospective pass used the documented observation-only allowlist. Its exposure register, adjudications and unsent return packet are linked at the top of this map. Synthesis requires separate authorization.
+E12 is complete in the authorized bundle lane. Its 27 CP3 tests yield 10 CONFIRM / 9 PARTIAL / 0 CONTRADICT / 8 NON-DIAGNOSTIC. E13 subsequently closed with 16 CONFIRM / 4 PARTIAL / 0 CONTRADICT / 7 NON-DIAGNOSTIC. The final checkpoint was committed before any Gemini inventory. The retrospective pass used the documented observation-only allowlist. Its exposure register, adjudications and unsent return packet are linked at the top of this map. The separate retrospective authorization is recorded at the top of this map.

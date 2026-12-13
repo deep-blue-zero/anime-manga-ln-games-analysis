@@ -4,16 +4,16 @@ artifact_type: longitudinal_ledger
 scope: "Industry, labor and autonomy; E01–E13"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 materialization_authorized_at: CP2 / E08
 first_materialized_at: CP3 / E11
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
@@ -60,3 +60,11 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E11, audition | Tendo sends Subaru an audition-related message. Subaru later says she has written to her grandmother. The two directions of communication can coexist, and the audience cut supplies no explicit verdict about her working choices. GBC-AV-E11-03. |
 | E12–E13, money and what images can establish | ¥79,200 is the visible guitar price, 1,300 is the proposal’s attendance figure, and 103 is the release display’s play count. E13’s weak presale and actual appearance before an audience do not settle the gate or final account. GBC-AV-E12-01, GBC-AV-E12-03, GBC-AV-E12-05, GBC-AV-E13-03. |
 | E13, C083 | In a separately matched local encode at 23:09.900–23:10.150, an illustrated smaller van has a white plume at its nose beside a crossed-arm figure. The van below the panels continues. Vehicle trouble is STRONGLY_IMPLIED inside the inset. Actual touring costs, repair bills and a dated post-agency journey remain OPEN. GBC-LOCAL-13-02. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Professional speech and actual uptake.** Q12-07 puts Nakata’s personal assessment before Miura’s prediction and the release screen. The number is audible to nobody as an announcement. It is a pictured interim play count. Q13-02 separates Miura’s admission, Hina’s account of the approach and live sales, and recorded evidence that a rival song occupies public sound space. That sound cannot establish unit sales.
+
+**Who assumes what.** Q13-03/04 distinguishes asking about liability from proposing to take it on. Momoka offers repayment without timing, Nina thanks and apologizes, and Nakata makes his future work conditional. Q13-05 distinguishes wanting the five to continue from an executed financial agreement. Q13-09 supplies no expense statement or chronology for the van. A future cost is a practical exposure, not an observed loss.

@@ -6,14 +6,15 @@ status: active_provisional
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 bootstrap_evidence: canonical V2 E01-E11 readings and frozen E01-E04, E05-E08, and E09-E11 checkpoints
-mutable_state: "CP4 frozen, first-pass AV reconciliation active"
+mutable_state: "CP4 frozen, December decisions govern earlier affected rows"
+updated: 2026-12-13
 update_pattern: append or revise after E12, E13, and the final checkpoint, retaining material revisions
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
@@ -108,3 +109,13 @@ These updates apply to the earlier entries wherever they identify the same scene
 | Nina’s response to bodily confrontation, E08 | The food-court collar grab, raised fist, flinch and withdrawal form a different action from the later loading-area slap. At the roadway Nina spreads her arms before the vehicle turns. An eight-second horn occurs later at the steering wheel. GBC-AV-E08-01, GBC-AV-E08-03, GBC-AV-E08-05. | Judge the threat, actual contact and later intervention separately. Speed, exact motivation and general willingness to take similar risks remain open. |
 | Family encounter and chosen disclosure, E10–E11 | Yasue visits the restaurant while Tomo and Rupa are there. Nina’s father appears outside separately at 06:06.3–06:11.7. Subaru reports writing to Tendo. The visible incoming E11 message is Tendo’s audition communication. GBC-AV-E10-08, GBC-AV-E11-03. | Revise the circumstance for Nina’s father-directed fear. Subaru’s chosen timing survives. Approval by Tendo does not follow from the inbox or her presence. |
 | Nina and Hina in E13 | Two schoolgirls share earphones. The four current rivals later watch the show. The images strengthen the claim that Nina recognizes another listener’s history with the song. GBC-AV-E13-03. | Recognition and attendance do not establish Hina’s private intention. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Nina and Subaru.** Q01-01 and Q04-02 separate completing a request from eliciting an action. Nina can sustain an appeal through its demand. In E04 she need only say Subaru’s name. The first chuckle precedes the reveal. It would be unsafe to predict that Nina always wins by outlasting a refusal, or that Subaru can fake any distress without feeling it.
+
+**Rupa and Tomo.** Q07-02 revises the public correction above. Give Rupa both phrases, including the impatient first one. A polite form can stop Nina in public and leave her room to start singing. The E09 test of TOMO-CP3-R01 now rests on different evidence. Rupa elicits the goal and Tomo attacks after a long pause (Q09-01). When Tomo calls the song dull, she addresses Momoka and gets agreement (Q09-02). These cases distinguish refusing an approach from refusing a future.
+
+**Hina and Momoka.** Q12-04 belongs to Nina’s estimate of a particular former friend. Q13-02 permits testing Hina’s reported offer alongside the sound of her public success. Q13-04 establishes who accepts liability and who offers a conditional future. Neither the offer nor continuing music settles the speaker’s private motives. Q13-06 preserves three distinct theories of what a rival can do for Nina.

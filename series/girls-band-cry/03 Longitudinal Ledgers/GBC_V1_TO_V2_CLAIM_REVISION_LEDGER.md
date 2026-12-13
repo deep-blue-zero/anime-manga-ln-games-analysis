@@ -4,17 +4,17 @@ artifact_type: longitudinal_ledger
 scope: E01-E13
 analysis_generation: V2
 status: active_provisional
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 materialization_base_commit: e3571eb717f06a2fbe17b02c4a3f508a79573ede
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
@@ -207,3 +207,14 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E10 family and authorship | REJECT the father as restaurant visitor: Yasue is at the counter with Tomo and Rupa. The father appears separately outside at 06:06.3–06:11.7 (GBC-AV-E10-08). REVISE any assertion that E10 offers no lyric text. Several lines and the title 空白とカタルシス are legible on the train at 20:30.2–20:33. Timing of composition and a complete final version remain OPEN (GBC-AV-E10-03). STRENGTHEN the distinction between the school apology and the reflection sheet (GBC-AV-E10-02). |
 | E11 communication and credits | REVISE identification of the displayed message: Tendo → Subaru is directly visible. Subaru → Tendo is reported separately. Approval remains OPEN (GBC-AV-E11-03). Fictional and real production music credits keep their distinct scopes (GBC-AV-E11-08). |
 | E12–E13 ending, C082–C083 | REVISE the E13 boundary to a white title already overlapping the stage before the red-on-white card. STRENGTHEN the final player graphic and the distinction between the two song titles (GBC-AV-E13-04, GBC-AV-E13-05). A privately matched encode supports the illustrated cigarette deferral and the small smoking van. C082/C083 remain OPEN on family motivation, persistent smoking cessation, dated travel, breakdown costs and commercial outcome. These are separately identified local findings GBC-LOCAL-13-01 and GBC-LOCAL-13-02, outside the independent-comparator transition count. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+These are retrospective amendments to the named claims. The original checkpoint tests keep their original scores.
+
+- **REVISE agency of correction.** Q07-02 assigns both clauses to Rupa. Preserve the branching evidence for Tomo in C040 through E09 and E13, without the borrowed E07 intervention.
+- **STRENGTHEN the speech distinction.** Q08-04 separates Nina’s classification from Momoka’s response and the playback. C060 retains its limit on conventional status. Q13-07 supports a recognition available to the viewer, with room access unresolved.
+- **DOWNGRADE any technical proof from analogy alone.** C038 may describe Subaru’s social and musical vantage. Q07-01 cannot establish who dragged. Q12-05 supplies a transposed bass suggestion but withholds a claim about a specific concert arrangement.
+- **OPEN component outcomes.** Q13-04 and Q13-09 distinguish proposals from completed settlement and reused art from a future dated record. Keep the causal and economic inferences in C082–C083 qualified. The crosswalk gives the disposition of all baseline targets.

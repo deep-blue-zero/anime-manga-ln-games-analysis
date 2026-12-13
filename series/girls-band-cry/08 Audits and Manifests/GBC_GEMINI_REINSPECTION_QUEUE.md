@@ -8,54 +8,41 @@ source_boundary: "GBC television episodes 01–13 under GBC-V2-SOURCE-LOCK-1.0"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-stage_state: READY_FOR_HANDOFF
+stage_state: INSPECTION_RECORD
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Girls Band Cry · Observation requests for Gemini
 
+**Archived questionnaire · 13 December 2026.** The 9 December questions and their OPEN labels below preserve the unprimed prompts as issued locally. No dispatch or blanket replay is pending. The owner and targeted local review have addressed this set. See the [decision record](GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) separately for current findings and exclusions.
+
 **Unsent observation packet.** Work from this document and the identified media. Freeze a dated observational log before obtaining the companion adjudication context. That context stays with the integrator. The return should give each question ID, media identifier, elapsed interval, direct observations, channel and effective resolution, confidence and remaining uncertainty. Name a pictured listener separately from a speaker you can identify. For uncertain sound sources, give alternatives and the evidence for distinguishing them.
 
-First verify actual motion and Japanese-audio access on this session and report the effective frame sampling interval. Identify the reviewed media with filename, hash or provider revision, runtime and streams. Anchor three separated points per episode against the table below. Report offsets, drift and attainable precision. Use ±0.5 seconds only for ordinary navigation; test timing claims to the precision they require. If a channel or clock cannot support a question, mark the item BLOCKED and specify what is missing. Return the frozen observation log separately from subsequent interpretation. The single bounded reinspection pass remains available.
+First verify actual motion and Japanese-audio access on this session and report the effective frame sampling interval. Identify the reviewed media with filename, hash or provider revision, runtime and streams. Anchor three separated points per episode against the table below. Report offsets, drift and attainable precision. Use ±0.5 seconds only for ordinary navigation; test timing claims to the precision they require. If a channel or clock cannot support a question, mark the item BLOCKED and specify what is missing. Return the frozen observation log separately from subsequent interpretation. The packet was narrowed on 2026-12-09 using the owner’s E01–E03 viewing observations and dialogue-matched AT-X captions.
 
-49 questions remain, including 35 required for the named future claims and 14 optional. All are presently OPEN. Requests use VIDEO_TARGETED_ESCALATION. Times are elapsed locked-bundle episode time from program start. Respond to each interval when an item spans multiple passages.
+45 questions remain, including 32 required for the named future claims and 13 optional. All listed questions are OPEN. Requests use VIDEO_TARGETED_ESCALATION. Times use the Blu-ray-aligned locked-bundle clock from episode start, with the opening included. Respond to each interval when an item spans multiple passages.
 
 ## Critical priority
 
 ### GBC-AV-Q13-07 · E13 · 18:43–20:32
 
-**What interrupts the opening address? What is said at 19:39–19:43? At 19:53–20:09 which words are amplified in the venue and which have a different sound perspective?**
+**What occurs between the unfinished opening and the thanks? Confirm the audible wording at 19:39–19:43. At 19:53–20:09 which words are amplified in the venue and which have a different sound perspective?**
 
-voice, editing and sound perspective. Locator cues 435–468, frames 1176–1186. Reason for return — Attribution uncertainty; missing AV inspection. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Report cue 453’s audible wording, on/off-microphone boundaries, crowd/other voices, pauses and aligned pictures.. REQUIRED · OPEN.
+voice, editing and sound perspective. Locator cues 435–468, frames 1176–1186. Reason for return — The editions differ at cue 453. Nearby AT-X reaction captions add context for the interrupted address. The triggering sound and the microphone boundary remain open. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Record the audible wording and the ordered actions, crowd/other voices, pauses and changes in sound perspective. REQUIRED · OPEN.
 
 ## High priority
 
-### GBC-AV-Q01-01 · E01 · 21:29.270–21:54.720
+### GBC-AV-Q04-01 · E04 · 11:25–11:34
 
-**What can be heard during the two short phrases, the longer request, and the response? Record audible or visible actions between them, with times and speakers where identifiable.**
+**At the rough line and the following phone notification, which words are voiced in the room, on the device or as voice-over? Which characters can be seen responding?**
 
-voice, gesture, timing. Locator §§4.9, 9.3; cues 429–433, frames 1113, 1117, 1138. Reason for return — Temporal uncertainty. Cue boundaries leave the intervening sound and gesture timing unrecorded.. Required capability — Japanese listening plus synchronized video with short-step replay. Resolution criterion — A timestamped turn-by-turn sequence distinguishes speech onset and offset, action and intervening sound; flag any uncertain speaker or offscreen action.. REQUIRED · OPEN.
-### GBC-AV-Q02-01 · E02 · 12:20.190–12:58.080
+speech, device/text, performance register. Locator §§4.7, 9.3; cues 221–230, frames 600, 611, 632. Reason for return — The subtitle exchange and the return to the acted exercise are anchored. The rough line’s audible presentation remains open. Required capability — Synchronized Japanese listening and inspection of phone/text images. Resolution criterion — Time the rough line and notification. Distinguish what the viewer hears from any evidence that the people in the room hear it. REQUIRED · OPEN.
+### GBC-AV-Q04-02 · E04 · 21:44–21:54
 
-**Between 12:20.190 and 12:58.080, locate the vocal entrance and any changes in singing source or spatial mix. What can the listener be heard saying, if anything, and how does that timing relate to the pictured farewell?**
+**Who says “Subaru-chan”? What is audible before the laugh, and when does the laugh begin relative to Subaru lifting her head?**
 
-singing, spatial sound, response timing. Locator §9.1, cues 249–256, frames 606, 609, 635. Reason for return — Attribution uncertainty. The source and continuity of a sung passage across two settings require listening.. Required capability — Japanese listening, source localization where possible and continuous picture. Resolution criterion — Distinguish voice entrance, source changes, listener visibility, and any identifiable response; mark cuts outside the listener’s view.. REQUIRED · OPEN.
-### GBC-AV-Q03-01 · E03 · 18:12.200–18:50.490
-
-**Compare Nina’s audible speaking voice in the rehearsal and meal portions. At which lines, if any, does it change, what is perceptible, and when do other speakers comment on it?**
-
-voice quality, editing, vocal attribution. Locator §§4.10, 9.4; cues 357–372, frames 849, 862, 865. Reason for return — Missing AV inspection. Comparable speech samples are needed on either side of a scene change.. Required capability — Direct Japanese listening to contiguous mixed program and identifying who is speaking. Resolution criterion — Report at least one located comparison on each side of the scene change. Separate words about the voice from audible observations and from clinical diagnosis.. REQUIRED · OPEN.
-### GBC-AV-Q04-01 · E04 · 11:17.040–11:49.830
-
-**For each intervening instruction and reply, identify whether it is spoken aloud, shown on a phone, supplied as voice-over, or presented through multiple channels. When does the acted exchange resume?**
-
-speech, device/text, performance register. Locator §§4.7, 9.3; cues 221–230, frames 600, 611, 632. Reason for return — Attribution uncertainty. Speech, a possible mediated message and the surrounding room require distinct source assignments.. Required capability — Synchronized Japanese listening and inspection of phone/text images. Resolution criterion — Distinguish vocal source and within-scene audibility at cues 222–225, then time the return to the etude. Report any graphic text whose reading is uncertain.. REQUIRED · OPEN.
-### GBC-AV-Q04-02 · E04 · 21:40.330–21:57.190
-
-**From 21:40.330 through 21:57.190, identify each audible speaker and the first sound of the acting-reveal line. What is audible during the intervening pause, and when does that line begin relative to the change in Subaru’s posture?**
-
-vocal delivery, motion, interruption, room sound. Locator §§4.11, 7.3, 9.4; cues 445–449, frames 1134 and 1148. Reason for return — Temporal uncertainty. Subtitle onset and speech onset need independent timing against the visible action.. Required capability — Continuous Japanese AV with subsecond inspection of changes where possible. Resolution criterion — Provide the order and approximate timings of the vocal and visible changes, indicating cuts and any unsampled part. Keep the character’s actual feelings outside this observation.. REQUIRED · OPEN.
+vocal delivery, motion, interruption, room sound. Locator §§4.11, 7.3, 9.4; cues 445–449, frames 1134 and 1148. Reason for return — The visible smile precedes the captioned acting reveal. The speaker and the alignment of the first audible laugh with the movement still need checking. Required capability — Continuous Japanese AV with subsecond inspection of changes where possible. Resolution criterion — Anchor the name, any intervening sound, the first audible laugh and the head movement separately. REQUIRED · OPEN.
 ### GBC-AV-Q05-01 · E05 · 09:09.910–10:59.520
 
 **Which sources of music and voice span the cut from Hina’s arena appearance to Nina leaving, and how does Nina organize her next utterance?**
@@ -78,9 +65,9 @@ speech, song and audience. Locator §4.11; cues 424–439; frames 1127, 1134, 11
 ensemble performance and mix. Locator §§4.14–4.15; count-in cue 432/frame 1071, lyric 436/frame 1092, offer cue 440/frame 1119. Reason for return — Attribution uncertainty. The mixed recording does not isolate instrumental parts.. Required capability — Music listener or arranger with the original mixed track. Source needed: Synchronized ensemble performance; optional stems if part of source.. Resolution criterion — Identify individual audible events against pictured hands; flag instruments the mix cannot separate.. REQUIRED · OPEN.
 ### GBC-AV-Q07-01 · E07 · 12:10.930–13:08.000
 
-**What is heard in rehearsal, and how do the playing and reactions support or resist the opposed evaluations immediately afterward?**
+**What can be heard during the rehearsal itself? Where are the players in or out of time relative to each other?**
 
-rehearsal and speech. Locator §4.8; cue 262/frame 643, cues 273–274/frames 680–681. Reason for return — Missing AV inspection. The performance and the following exchange need separate sound and picture descriptions.. Required capability — Listener able to assess ensemble timing. Source needed: Original rehearsal excerpt aligned to the criticism.. Resolution criterion — Name a specific audible/visible example or explain where the soundtrack prevents assessment.. REQUIRED · OPEN.
+rehearsal and speech. Locator §4.8; cue 262/frame 643, cues 273–274/frames 680–681. Reason for return — The four speakers in the subsequent exchange are caption-labeled. Performance timing remains open. Required capability — Listener able to assess ensemble timing. Source needed: Original rehearsal excerpt aligned to the criticism.. Resolution criterion — Give a timecoded example for any claimed mismatch or state what the mix prevents you from distinguishing. REQUIRED · OPEN.
 ### GBC-AV-Q07-02 · E07 · 21:06.800–21:33.700
 
 **Who supplies the corrective lines, who acts physically, and how do timing and delivery connect Nina’s unfinished speech to the ensemble entrance?**
@@ -88,9 +75,9 @@ rehearsal and speech. Locator §4.8; cue 262/frame 643, cues 273–274/frames 68
 speech attribution and stage action. Locator §§4.16–4.17; cues 440–450; frames 1052, 1065, 1067, 1074. Reason for return — Attribution uncertainty across a cut with several participants in view.. Required capability — Japanese listener with motion-picture lip and gesture alignment. Source needed: Aligned audio and continuous stage motion.. Resolution criterion — Locate the speaker of the two corrections separately from the figure leaning in; check whether voices overlap.. REQUIRED · OPEN.
 ### GBC-AV-Q08-03 · E08 · 18:23.090–19:22.800
 
-**How are footfalls, engine, rain, braking, calls and the later sustained sound at the wheel ordered against the roadway gesture, stopping and subsequent hand contact?**
+**How are footfalls, engine, rain, braking, calls and the later sustained sound at the wheel ordered with the roadway gesture, stopping and hand contact?**
 
-movement and sound effects. Locator §4.18; cues 384–403; #1029, #1058–1059, #1080 and wheel-contact sequence. Reason for return — Temporal uncertainty. The onsets of several sounds and movements are close together.. Required capability — Synchronized motion and source audio, with effects attribution. Source needed: Continuous synchronized road sequence.. Resolution criterion — Distinguish onset sequence and uncertain overlaps without inferring actual speed.. REQUIRED · OPEN.
+movement and sound effects. Locator §4.18; cues 384–403; #1029, #1058–1059, #1080 and wheel-contact sequence. Reason for return — AT-X identifies several calls and effects. Their placement against movement on the Blu-ray still needs checking. Required capability — Synchronized motion and source audio, with effects attribution. Source needed: Continuous synchronized road sequence.. Resolution criterion — Report audible and visible onsets independently, including any simultaneous or obscured events. REQUIRED · OPEN.
 ### GBC-AV-Q08-04 · E08 · 20:53.000–21:25.610
 
 **How do Nina’s 好きです and 告白です, Momoka’s audible response and the lyrics of 空の箱 occupy the mix and screen, and which material can be assigned to whom?**
@@ -98,9 +85,9 @@ movement and sound effects. Locator §4.18; cues 384–403; #1029, #1058–1059,
 speech, song and response. Locator §§4.21, 13.2; cues 439–448; frames 1200, 1203, 1208, 1215. Reason for return — Attribution uncertainty where music, speech and nonverbal sounds overlap.. Required capability — Japanese listener with original synchronized music and dialogue. Source needed: Original full mix with overlapping spoken and lyric layers.. Resolution criterion — Identify overlap, speech, nonverbal vocalizations and song source with distinct timestamp anchors.. REQUIRED · OPEN.
 ### GBC-AV-Q08-05 · E08 · 09:37.500–09:46.950; comparison at 16:15.960
 
-**Transcribe every audible spoken syllable during Nina’s riverside practice, separately name only clearly identifiable sounded strings/chords and note their order; give a timecode for each. At the stage announcement, transcribe the pronounced band name independently of captions.**
+**During riverside practice, which notes or chords are audibly played and in what order? Report any voiced syllables the captions miss. At the stage announcement, transcribe the pronounced band name separately from the captions.**
 
-Japanese voice, instrument and text. Locator E08 §4.9; cues 201–202, #536–546; #912/16:15.960. Reason for return — Insufficient corroboration. An uncued interval and a later proper name need independent transcription.. Required capability — Japanese-proficient listener with music ear and original synchronized mix, replay or isolated channel if already available.. Resolution criterion — Return positive and indeterminate transcriptions, time anchors, cue coverage and any source masking.. REQUIRED · OPEN.
+Japanese voice, instrument and text. Locator E08 §4.9; cues 201–202, #536–546; #912/16:15.960. Reason for return — AT-X supplies speaker attribution and chord names. The actual sounded chords and the pronunciation of the later band name require hearing. Required capability — Japanese-proficient listener with music ear and original synchronized mix, replay or isolated channel if already available.. Resolution criterion — Return timecodes for the spoken labels and sounding strings separately. Flag any note or syllable obscured by the mix. REQUIRED · OPEN.
 ### GBC-AV-Q09-01 · E09 · 11:25–12:04
 
 **How do the request, answer and next response sound, and who has the floor after each pause?**
@@ -126,11 +113,11 @@ speaker and delivery. Locator §§4.6–4.7. Reason for return — Attribution u
 **Describe the boundary between the final spoken address and the first played or sung phrase. Which sounds continue over the cut?**
 
 music and synchronization. Locator §§4.20–4.21. Reason for return — Missing AV inspection. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Anchor changes in sound and picture independently and state their timing precision.. REQUIRED · OPEN.
-### GBC-AV-Q11-04 · E11 · 07:03–07:18
+### GBC-AV-Q11-04 · E11 · 07:03–07:06; 07:15–07:18
 
-**Transcribe the two short turns at 07:04.37 and 07:16.72 and describe the form of address before and after.**
+**Listen at 07:04.37 and report the exact phrase, including whether a particle follows 今. Around 07:16.72 and nearby turns, how does the form of address change?**
 
-Japanese speech, music or source attribution. Locator §4.7, cues 144 and 148. Reason for return — Observation conflict between auditory and text witnesses.. Required capability — Repeated Japanese listening in the original mix with picture, optional isolated tracks if genuinely source-available.. Resolution criterion — Report the particle and ending separately at full and reduced speed. Mark any masked phoneme uncertain.. REQUIRED · OPEN.
+Japanese speech, music or source attribution. Locator §4.7, cues 144 and 148. Reason for return — The two subtitle editions differ on a particle in the first phrase and agree on the second. Required capability — Repeated Japanese listening in the original mix with picture, optional isolated tracks if genuinely source-available.. Resolution criterion — Record the first phrase without relying on either caption track, and describe the adjacent register endings. REQUIRED · OPEN.
 ### GBC-AV-Q12-01 · E12 · 03:43–04:29
 
 **Identify the turns in the discussion of the festival. How does the speaker say each recurrence of the rival’s abbreviated name?**
@@ -138,9 +125,9 @@ Japanese speech, music or source attribution. Locator §4.7, cues 144 and 148. R
 delivery. Locator festival exchange. Reason for return — Missing AV inspection. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Log speaker, pace, level and interruptions for each recurrence.. REQUIRED · OPEN.
 ### GBC-AV-Q12-02 · E12 · 06:19–08:45
 
-**Track the voices around the kitchen answer, the first mention of the new song and the transition into the studio. Who is pictured when a voice continues?**
+**Which voices carry the kitchen reply and the first discussion of the new song? Where are the speakers off camera or overlapped during the transition into the studio?**
 
-voice and position. Locator kitchen, hot pot and first draft. Reason for return — Attribution uncertainty. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Separate who speaks, who handles the phone, and who presents the draft, with cue times.. REQUIRED · OPEN.
+voice and position. Locator kitchen, hot pot and first draft. Reason for return — Several turns and the title announcement already have caption attributions. The remaining issue is audible speaker continuity and overlap. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Anchor any unlabeled or overlapping turns to sound and picture. REQUIRED · OPEN.
 ### GBC-AV-Q12-04 · E12 · 13:29–14:13
 
 **Who voices the assessment of Hina? When does each hand go up relative to the call for a decision?**
@@ -148,14 +135,14 @@ voice and position. Locator kitchen, hot pot and first draft. Reason for return 
 attribution and motion. Locator cues 308–312 and vote. Reason for return — Attribution uncertainty. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Identify each turn and hand from synchronized evidence; mark cutaways and any ambiguity.. REQUIRED · OPEN.
 ### GBC-AV-Q12-05 · E12 · 15:41–16:18
 
-**What is proposed, played, repeated or dropped during the exchange? Identify the source of any audible examples.**
+**What is proposed, played, repeated or dropped? What pitches or rhythmic changes can you hear in the example around 15:50?**
 
-music and delivery. Locator rehearsal, cues 351–372. Reason for return — Missing AV inspection. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Compare the demonstrated phrase with the released version if traceable. Give the audible relationship and confidence.. REQUIRED · OPEN.
+music and delivery. Locator rehearsal, cues 351–372. Reason for return — The subtitle names the instrument in the example. The musical content and whether it survives the revision remain open. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Time the proposal and the audible demonstration. If the revision can be compared, identify which musical figure is retained or changed. REQUIRED · OPEN.
 ### GBC-AV-Q12-06 · E12 · 18:24–19:54
 
-**Who speaks on and off camera, what is audible in the gaps, and when do the hands meet relative to the last clauses?**
+**Who speaks on and off camera before the ensuing wishes, what is audible in the gaps, and when do the hands meet relative to the spoken clauses?**
 
-delivery, motion and synchronization. Locator shrine, frames 1004/1013/1014. Reason for return — Attribution and temporal uncertainty. The exact voiced turn and the gesture-to-speech alignment need hearing.. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Time each vocal turn and gap independently from the first two-person and subsequent group gestures. Include uncertainty for unseen or overlapping speech.. REQUIRED · OPEN.
+delivery, motion and synchronization. Locator shrine, frames 1004/1013/1014. Reason for return — The AT-X labels identify the later wish to win. Unlabeled earlier responses and gesture alignment remain open. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Give separate audible and visual timing. Locate any earlier uncertain turn or reaction without inferring its speaker from a reaction shot. REQUIRED · OPEN.
 ### GBC-AV-Q12-07 · E12 · 20:13–22:10
 
 **How are the engineer’s evaluation, the manager’s prediction and the release-day response delivered? What is heard before and after the screen appears?**
@@ -178,37 +165,32 @@ delivery and attribution. Locator agency report and Hina, cues 57–116, 136–1
 delivery, motion and speaker. Locator rehearsal, cues 215–257, 284–300. Reason for return — Temporal uncertainty; missing AV inspection. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Timestamp cost attribution, plea, qualification and embrace, separating pictured listener from speaker.. REQUIRED · OPEN.
 ### GBC-AV-Q13-04 · E13 · 13:33–15:26
 
-**Who offers what in each speaking turn, when do the bows occur, and how does the engineer deliver the invitation?**
+**Which unlabeled turns contain offers, when do the bows occur, and how does the engineer deliver the invitation?**
 
-attribution and delivery. Locator agency bow and engineer, cues 309–357. Reason for return — Attribution uncertainty. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Identify speaker, addressee, bow direction and the conditional phrase.. REQUIRED · OPEN.
-### GBC-AV-Q13-06 · E13 · 17:49–18:26
+attribution and delivery. Locator agency bow and engineer, cues 309–357. Reason for return — Several speakers in the refusal and resignation exchange are now caption-labeled. The remaining offers, bows and delivery require direct inspection. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Anchor the remaining offers and each bow, and describe the delivery of the conditional invitation. REQUIRED · OPEN.
+### GBC-AV-Q13-06 · E13 · 17:49–18:22
 
-**Who reads the notes, who offers the tentative explanation, and who develops the game comparison?**
+**Who reads the notes, offers the tentative explanation, and develops the game comparison?**
 
-attribution. Locator backstage notes, cues 418–434. Reason for return — Attribution uncertainty. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Identify voices independently of reaction shots; mark inaudible or uncertain turns.. REQUIRED · OPEN.
+attribution. Locator backstage notes, cues 418–434. Reason for return — The caption identifies the final reply. Earlier lines in the game comparison remain unlabeled. Required capability — Replay of Japanese program audio with synchronized picture and fine seeking. Resolution criterion — Identify speakers from audio and available picture anchors. Flag any offscreen turn that remains uncertain. REQUIRED · OPEN.
 ### GBC-AV-Q13-08 · E13 · 20:28–22:17
 
-**Identify the audible song entry, the parts heard after the last lyric, and the sources of the count, thanks and music under the two title treatments. Where do the audio transitions occur?**
+**Where does the song enter, which parts are audible after the last lyric, and when does the sound change beneath the two title treatments?**
 
-music, motion, sound and synchronization. Locator cues 468–485, frames 1341–1346. Reason for return — Temporal uncertainty. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Log the source, stage action and precise cut/entry independently; state effective sampling resolution.. REQUIRED · OPEN.
+music, motion, sound and synchronization. Locator cues 468–485, frames 1341–1346. Reason for return — The count-in and thanks have collective caption labels. The song entry, post-lyric parts and transition audio remain open. Required capability — Synchronized near-native frame stepping with program sound. Resolution criterion — Give the boundaries for individual audible sources and align them to the performance and title changes. REQUIRED · OPEN.
 
 ## Medium priority
 
 ### GBC-AV-Q01-02 · E01 · 21:53.970–22:45.520
 
-**Who is visibly playing and audibly singing as the performance starts? Timestamp changes in vocal source, image setting and crowd sound, and say which can be synchronized reliably.**
+**Which visible actions coincide with the changes in vocal, instrumental and crowd sound? Identify any further audible source changes after 22:10.**
 
-singing, accompaniment, editing. Locator §§4.10, 9.2; cues 433–443, frames 1146 and 1188. Reason for return — Attribution uncertainty. Several sound and image layers overlap in the public performance.. Required capability — Synchronized sound and picture with enough visual samples for shot boundaries. Resolution criterion — Identify visible and heard performers separately; identify the earliest demonstrable shift in presentation and any interval where the mix obscures attribution.. OPTIONAL · OPEN.
-### GBC-AV-Q02-02 · E02 · 15:37.480–15:43.190
+singing, accompaniment, editing. Locator §§4.10, 9.2; cues 433–443, frames 1146 and 1188. Reason for return — The return observer has already located the entrance of the expanded mix; exact sound–image alignment and any later crowd change remain open. Required capability — Synchronized sound and picture with enough visual samples for shot boundaries. Resolution criterion — Time visible and audible changes independently. Mark any instrumental source that cannot be identified. OPTIONAL · OPEN.
+### GBC-AV-Q03-02 · E03 · 21:47.710–22:18
 
-**Describe the audible introductions in order. How do the speakers’ phrase lengths, contour and pauses compare, and what else is audible under each?**
+**Which audible instrumental layers can you match to a visible action or an identifiable device? Check the entrances around 21:54, 22:05 and 22:16.**
 
-speech, vocal delivery, turn timing. Locator §§2, 7 and Subaru introduction; cues 301–303, frames 800, 802. Reason for return — Insufficient corroboration. Mixed-track levels alone cannot resolve vocal contours.. Required capability — Japanese auditory inspection with short-window replay. Resolution criterion — Identify both vocal turns, note overlap and background, and describe audible differences or their absence without assigning motives.. OPTIONAL · OPEN.
-### GBC-AV-Q03-02 · E03 · 21:47.710–22:09.940
-
-**Which sound layers enter as the trio starts performing? Which, if any, can be associated with visible instrumental action or an identifiable device, and where does attribution remain indeterminate?**
-
-music, instrumentation, synchronization. Locator §§4.12, 9.5; cues 420–424; compare planning cues 280–283, frames 634 and 637. Reason for return — Attribution uncertainty. Equipment visible in one passage cannot identify each sounding part in another.. Required capability — Synchronized music and video, with replay of instrument and device shots. Resolution criterion — A layer-by-layer account distinguishes audible layers, visible players and device activation; leave mixed or offscreen layers unattributed.. OPTIONAL · OPEN.
+music, instrumentation, synchronization. Locator §§4.12, 9.5; cues 420–424; compare planning cues 280–283, frames 634 and 637. Reason for return — Instrument entrances have been reported. Device activation and the source of the additional parts remain open. Required capability — Synchronized music and video, with replay of instrument and device shots. Resolution criterion — Anchor visible playing and device use. Identify any layers whose source remains indeterminate. OPTIONAL · OPEN.
 ### GBC-AV-Q06-01 · E06 · 00:13.880–01:17.610
 
 **What makes the demo perceptibly difficult, if anything, and is the heard line synthesized, sung live, hummed, or only discussed here?**
