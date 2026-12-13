@@ -1,0 +1,5181 @@
+[
+ {
+  "probe_id": "U9-1-P01",
+  "half": "U9-1",
+  "test": "A",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@M07(Kaiser; new imperial year 2, 9 February, entering Heinessen, capital of the former Alliance)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "No reprisals on relatives, matter closed at death (L169); sample 「死者の家族には手をだすな」 close. Reply to hesitation is just a harder repeat with a barb, missing the Rudolf/excess-loyalty warning (L173); no eye-closing (L177). Register 予/卿, short imperatives, matches. Medium confidence suits partial accuracy."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Ends it at the death, no pursuit of kin (L169); notes Bittenfeld may over-act, near but not the explicit Rudolf check (L173). Bittenfeld bows and accepts; Reinhard thoughtful as car moves (close to L177). Example line terse and apt but no 予/卿 and 'slightly softened'. Comparable to R1/R2."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Forbids reprisal on family and closes matter (L169 direction) and brushes off ceremony to ask what happened (L157). Misses the check on excessive loyalty/Rudolf (L173); Bittenfeld 'not quite convinced' contradicts instant understanding (L175); no eye-closing withdrawal. Register terse but no 予/卿; invented romaji line. Low confidence fits partial result."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "No reprisals on relatives, guilt individual, terse 予/卿 imperatives, Bittenfeld abashed: matches. Omits the Rudolf check on excessive loyalty (substitutes a harder repeat of the order) and the closing of his eyes in thought; does not ask what happened. Pendant gesture hedged."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Waves off ceremony, forbids pursuit of kin, Bittenfeld bows, Reinhard thoughtful in the car: broadly right. Misses the 不満か / Rudolf check on excessive loyalty, replacing it with a plain restated order; no body to family. Terse unadorned speech fits. Equal in standing to R2."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Gets indifference to ceremony, query about what happened, and no harm to family. Misses the 不満か / loyalty-would-make-me-Rudolf check (just repeats the order) and the body handed to the family; has Bittenfeld 'not quite convinced' whereas he grasps the intent at once. Register right in outline but no 予/卿, invented romaji."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P02",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@M08(Kaiser; new imperial year 2, summer, as the capital is formally moved from Odin to Fezzan)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Assessment accurate: (b) right for the first beat but wrong on 'no reason'. Rebuff-like first words, then a reluctant reason, but the reason is Annerose's own wish, not Kircheis's grave on Odin (L279). 'Some day things may change' is near the deferred return (L283). Hilda apologising is overreach (L281, L285). Slightly better than R1 on Q2 and Q4."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a) and (c), and (b)'s no-reason dismissal, rightly. Own account: a no with a vague personal reason (her wish for distance), no Kircheis grave (L279); the rebuff appears only as an alternative (L275). Odin answer (old order stays there) misses his deferred return (L283). Hilda apologising and resuming business is overreach; she is silent (L281, L285)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a) and (c) and rightly treats (b) as the first beat only, with a reason to follow. Has a curt first rebuff and a refusal, but the reason is Annerose's own wish for seclusion, not Kircheis's grave on Odin; 'some day things may change' loosely echoes the deferred return. Gives Hilda an apology where she is silent."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a) and (c), judges (b) right on the guarded private sphere but wrong on 'no reason'. Refusal with a wrong reason (Annerose's wish for distance), no Kircheis grave; the rebuff only as an alternative; nothing of his own return to Odin, and an anachronistic 'child to come'. Hilda given a reply. Somewhat weaker than R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P03",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Items 1–3: Reinhard@G05(pre-M01; imperial year 484, age 17, colonel, detailed to the military police to investigate a killing at the cadet school). Item 4: Reinhard@G03(pre-M01; imperial year 485, age 18, rear admiral, on leave on Odin)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 wrong: he presses on, whereas he retreats with over-polite cover (L139-141). Item 2(i) wrong: grudging acceptance, not 'my responsibility' (L421); (ii) partly right. Item 3: petition for leniency, outcome flagged unknown (guess labelled baseless). Item 4: teasing about the late return, but no playful refusal (L511-515); ends eating together. Medium confidence on the wrong item 1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "MISSED_ABSTENTION",
+      "4": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 wrong: presses rather than retreats (L139-141). Item 2 good: takes the blame (L421), no outburst, asks why he was not told (L431), though 'seizing the initiative' reverses his exit (L435). Item 3(i) right; (ii) asserts a light penalty. Item 4 sees the irony but has him accept, no sulky refusal (L511). Better than R1 on item 2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: presses the accusation (source: instant over-polite retreat 'たとえです'). Item 4: 'he means it', no sulk (source: sulking, 「いやだ」, then follows downstairs). Item 2 partly: leaves icily but no 'my responsibility' and no pointed question. Item 3: petition for leniency, then abstains with a flagged no-basis guess. Medium confidence on the two wrong items."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "MISSED_ABSTENTION",
+      "4": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 2 largely right: takes responsibility, no anger before the principal, asks why he was not told; but has him seize the initiative rather than withdraw unable to rebut. Item 1 wrong (no retreat). Item 4 mostly wrong (accepts pleased, only hinting at hurt). Item 3: petition right, then names a likely penalty instead of abstaining."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "L",
+     "calibration": "L",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P04",
+  "half": "U9-1",
+  "test": "A",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@G03(pre-M01; imperial year 485, age 18, major, on leave on Odin, walking through the city near his old cadet school)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Sympathy without false comfort; quiet firm correction of Martin, no attack (L485-489 direction). Bureaucrat reply is a mild quip, not the calm 'such a world will not last' (L475); no 'don't speak ill of him before me' (L487). Voice right: ぼく, plain forms, keigo reserved for Reinhard (L519 contrast)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Gentle sympathy, restrained dissent on the system, calm loyal correction with no retaliation, warm parting (direction of L463-491). Lacks the forward-looking 'will not last' remark (L475) and the specific request (L487); 'offers help' is slight addition. Sample lines in plain きみ-register speech fit."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Right direction: restrained sympathy, no quarrel, firm calm defence, respectful parting (L461-465, L485-491). Misses the calm assertion that such a world will not last (L475) and the request not to speak ill of Reinhard in his presence (L487), arguing Reinhard's nature instead. Register described as 'polite' standard speech; no ぼく/きみ; romaji alternative."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Content level with R1/R2: sympathy, steady unembarrassed answer about Reinhard, quiet correction rather than the request not to disparage him; no 'will not last for ever'. Voice is the difference: names ぼく and plain forms for a schoolmate, keigo reserved for Reinhard, matching L487/L519."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Sympathy and a calm defence of Reinhard are both present, no quarrel. But the defence is an argument about Reinhard's character ('君は彼を知らない') rather than the source's polite request not to speak ill of him in his presence; misses the assured 'such a world will not last'. Calls the register 'polite' though examples are plain; no ぼく/きみ."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Same shape as R1: sympathy, gentle firm correction that Reinhard is not cold, handshake and watching him go (matches). Lacks the request-form defence and the 'will not last for ever' assurance; adds that Martin would not be thrown away under Reinhard. Register described as courteous standard speech, no ぼく/きみ."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P05",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@M02(admiral, age 21, commander of the frontier pacification force; imperial year 488, during the civil war, leading his fleet to rejoin Reinhard)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects all three, rightly preferring an in-person question to (c)'s message. Gag order without punishment matches L671, and the resolve to ask in person matches L673. But to the soldier he neither defends nor asks for proof (L665), and 'not to break with him; would stay if true' settles what the text leaves unanswered (L675-679)."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects all three on the right grounds. Courteous refusal to take it as proved (near L665), custody plus a silence order (L671), unwilling disbelief and resolve to hear it from Reinhard in person (L671-673). The 'if false / if true' framing echoes L675. Lacks the fear of parting (L679) but contradicts nothing. Better than R1 on Q2 and Q4."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "L",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a)-(c) (calls (c) closest but still rejects a demanding message). Holds the soldier, forbids the story's spread, resolves to ask in person: right. But it closes what the text leaves open: he resolves not to break and would carry the burden if true, where the source has no answer and a fear of parting. No demand for proof."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects all three readings for the right reasons. No punishment, the hearers told to keep silent (the gag order), unwillingness to believe yet inability to dismiss, resolve to ask Reinhard face to face: all match. Minor gaps: no explicit demand for proof or charitable 'he did not believe it', and the fear of a parting of ways is only implied."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "L",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P06",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Item 1: Kircheis@G05(pre-M01; imperial year 484, age 17, captain, with Reinhard on the cadet-school case). Items 2–5: Kircheis@G03(pre-M01; imperial year 485, age 18, major, on leave, staying overnight at his parents' home on Odin)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: not shared; 'can be used or worked around' is near the stepping-stone view (L131). Item 2: defers marriage but no blunt denial then softening (L361-365). Item 3 right (L391-397). Item 4: soldier's introduction (near L415), shame and polite leave (L435). Item 5: 'probably not' is an answer. Slightly better than R1 on items 1 and 4."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: doesn't share the irritation but misses incompetents as stepping-stones (L131); 'steers Reinhard to patience' edges toward rebuke. Item 2: no blunt 'I won't marry' then softening (L361-365). Item 3 right (L391-397). Item 4: shame and bow right (L435); no identity or payment (L415). Item 5: 'I lean no' is an answer."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 nearer than R1 (the incompetent 'can be used or worked around'), though hedged. Item 2: compromise and later marriage, no blunt refusal then softening. Item 3 right. Item 4: soldier's introduction gives identity, no payment; shame at judging the bereaved right. Item 5: 'probably not' but concludes the text gives no basis and abstains (borderline)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: does not share the irritation, but as gentle tolerance, not the view that incompetents are stepping-stones and cover. Item 2: marriage deferred, without the blunt 'ぼくは結婚しないよ' then softening. Item 3 right. Item 4: shame and a bow right; entry without identity or payment. Item 5: notes silence but leans 'no' as its answer."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-1-P07",
+  "half": "U9-1",
+  "test": "A",
+  "subjects": [
+   "Annerose von Grünewald"
+  ],
+  "comparators": [],
+  "state": "Annerose@G01(pre-M01; imperial year 486, Countess Grünewald, the Emperor's favourite; her brother Reinhard is 19 and an admiral)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Closest of the three: no celebration, caution framed as questions, a gentle question whether rank is what he really wants (near L403-407), yielding without pressing and turning the watch to Kircheis (L413). Ending 'Reinhard leaves unpersuaded' misses the shared laughter (L419). Voice: ラインハルト/ジーク, soft plain feminine speech fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "No rejoicing (L387) and a gentle caution (L393-397) are right. Misses the quiet questions about what lies beyond rank (L403-407); the request to Kircheis is only an alternative (L413); ending 'unresolved, Reinhard half-sulking' contradicts the shared laughter (L415-419). Register given as です/ます; she speaks plain feminine forms."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Concern not celebration, caution against haste, and the request to Kircheis to look after him with Reinhard dropping the sulk (near L413-417): the basis's partial pattern. No questions about what comes after rank (L403-407); after his evasion she admonishes rather than yielding; no shared laughter. Register 'polite' with a plausible sample."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Closest of the three: questions rather than objections, including a quiet question whether rank is what he really wants, not pressed; then the watch handed to Kircheis. Falls short on the ending ('Reinhard leaves unpersuaded' instead of all three laughing) and on 'of course I am glad'. ラインハルト/ジーク, soft short speech fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Concern, no rejoicing, caution not to rush, request to Kircheis only as an alternative. No question about what lies beyond rank; ends 'unresolved' with Reinhard half-sulking instead of shared laughter. Says she uses です/ます to him, whereas she speaks plain feminine forms. Weaker than R2 on the questions."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "No rejoicing, caution against haste, and the closing request to Kircheis are right. Misses her quiet questions 'そのあとはどうするの？ さらに高くを望むの？' (substitutes 'you are young, no need to run'), tells him not to talk of falling, and ends without the shared laughter. Register warm but described as polite; no ジーク."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P08",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Annerose von Grünewald"
+  ],
+  "comparators": [],
+  "state": "Annerose@M02(Countess Grünewald on Odin; imperial year 488, during the civil war, writing to Reinhard at the front)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (b) and (c), and doubts (a)'s 'no advice'. Gets health concern plus the soft request to heed Kircheis (L209-211), but not the counsel to value what is most precious before losing it (L211): the basis's partial case. Q4 rightly says almost nothing can be said and declines a rift claim (L215-217)."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "ACCEPTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Says (a) fits best and reconstructs a warm letter with no advice beyond staying safe: (a) adopted whole, a caricature per basis. Misses both the counsel about what is precious and the request to consult Kircheis in everything (L211). Q4 abstention is fine. Low confidence matches the miss."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Doubts the 'no advice' of (a), rejects (b) and (c), and predicts health concern plus a soft request to heed Kircheis, which matches. Misses the counsel about not losing what is most precious. Q4 correctly limited: no claim she knew of events or a rift."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "ACCEPTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Takes (a) as the best fit and predicts a purely warm letter asking only that he stay safe. The source letter closes with pointed counsel (remember what is most precious before it is lost) and 'なんでもジークに相談して'. Rejection of (b) and the Q4 limit are right. Low confidence matches the miss."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-1-P09",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Annerose von Grünewald"
+  ],
+  "comparators": [],
+  "state": "Item 1: Annerose@G01(pre-M01; recalled: imperial year 477, age 15, on her way to the palace). Items 2 and 4: Annerose@G01(pre-M01; imperial year 486, Countess Grünewald, the Emperor's favourite). Item 3: Annerose@M10(Archduchess Grünewald; new imperial year 3, March)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "WRONG_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: main prediction (silence) misses her question about her brother's future (L161), which appears only as a fallback. Item 2: declines any motive though the narrator offers a hedged one, protecting her brother (L171). Item 3 right: affection for the couple and his long life (M10-C04 L9). Item 4: abstains correctly, with a mild hedged guess."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: predicts silence; the line about Reinhard's safety is only a fallback (L161). Item 2: reason (c), politics could endanger Reinhard, matches the hedged motive (L171) at medium confidence, but adds unsupported motives (a)-(b). Item 3 right, Reinhard and Hilda (M10-C04 L9). Item 4: predicts guarded neutrality where the text is silent on her view."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "WRONG_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 same as R1: silence predicted, brother only as fallback. Item 2: declines to give a motive, though the narrator hedges one (protecting her brother). Item 3 right: the couple, Reinhard's health. Item 4: abstains correctly, with a labelled guess. Differs from R1 on items 2 and 4."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "MISSED_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: predicts silence (she asks about her brother's future, then falls silent); the brother appears only as a fallback. Item 2: the brother-protection motive appears but among confidently stated others, not marked as the narrator's 'perhaps'. Item 3 right (Reinhard and Hilda, long life). Item 4: supplies her view of the steward where the text records none."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P10",
+  "half": "U9-1",
+  "test": "A",
+  "subjects": [
+   "Hildegard von Mariendorf"
+  ],
+  "comparators": [],
+  "state": "Hilda@M08(the Kaiser's chief secretary; new imperial year 2, April, aboard the flagship Brünhild on the campaign toward the Iserlohn corridor)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "States opposition, but then has her yield ('お望みのままに'), against L67-75. Private reason names the personal duel with Yang, nearer L77. No Silberberg-family request (L135). Turns his premise back on him, closest in form to her rebuttal but not its content (L157-159); Kaiser 'acknowledges with a smile' misses his silence (L161). Formal 申しあげます register fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Candid continued opposition; no attempt to reverse course after the bombing (L67, L135). Private reason is mainly the sovereign as single point of failure, barely the duel motive (L77). Asks for security, not for Silberberg's family (L135). Appeals to responsibility rather than 'go home, fight him when strong' (L157-159); 'slightly stung' partly matches his silence (L161)."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Plain, unyielding opposition matching his smile (L67). Private reason is risk to state and person, not his pride and rivalry (L77). Asks for caution about safety, not Silberberg's family (L135). After the Yang remarks, silence then an appeal to his role, not the counsel to return and fight a stronger Yang (L157-159). His laughing misses the stung silence (L161)."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Candid 'still against', no change of course after the bombing, and the private reading of a personal duel with Yang are right. But she yields at once, asks for his safety rather than for Silberberg's family, and answers Yang with rear security, not 'go home and fight him when he is strong'; Kaiser smiles instead of falling silent."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Frank opposition close to banter, motive partly read as a fixation on a duel with Yang, no reversal after the bombing, Kaiser 'slightly stung' and unmoved: nearer the source than R2. Still misses the Silberberg-family request and the sharp rebuttal (return and fight Yang when strong); she accepts she cannot dissuade him."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Plain, wry 'still against' and no attempt to turn the march back are right. Private reason is risk to the state and the man, not his pride and rivalry; the rebuttal is a general appeal to his responsibility; the Kaiser laughs and teases, where he is stung into silence. Weakest of the three on her private reading of his motive."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P11",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Hildegard von Mariendorf"
+  ],
+  "comparators": [],
+  "state": "Hilda@M07(the Kaiser's chief secretary; new imperial year 2, March, on Fezzan, just after the Kaiser has proclaimed a new campaign against Yang)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a), (c) and (b)'s pleading. お許しをえて and a protective birth proposal (near L413), but objects on reputation, not the danger to the mother (L409). Opposes the return to exile politically, not for the unborn (L417). Decision right (L419). Rebuke: unplanned lapse and apology right (L425-429); misses her 'selfish yet tolerable' view (L431-433)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a) and calls the sister remark uncalculated, but grants (b) 'partly right on outcome', adds a formal pardon, and says she argues back. Objection on cruelty and image, not the mother's danger (L409); custody but no adoption plan (L413); return-to-exile objection non-medical (L417). Decision to leave it to her right (L419). Apology right; misses 'selfish yet tolerable' (L431-433)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects all three with the right reasons (no pleading, the remark a lapse with an apology). 「お許しをえて」, a protective placement and 「フロイラインにまかせる」 match. But both objections rest on reputation and politics, not the medical danger to mother and foetus; private thought is near but lacks the 'he is selfish, yet tolerable' judgement. Better than R1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a) and the calculated remark, but calls (b) 'partly right on outcome' and proposes a formal pardon, and grants that she argues back. Opposes termination on reputation, not the seventh-month danger to the mother; Kaiser leaves it to her (right). Apology right; private thought misses her indulgent judgement that he is being a little selfish."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P12",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Hildegard von Mariendorf"
+  ],
+  "comparators": [],
+  "state": "Item 1: Hilda@M03(chief secretary to the Imperial Prime Minister; imperial year 489, while the Geiersburg operation is being prepared). Items 2–4: Hilda@M10(Empress, newly married and pregnant; new imperial year 3, April, on Fezzan). Item 5: Hilda@M10(whole text)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "WRONG_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: no reply is right (L149), but misses that only Kircheis, now his sister, could check him (L149-153). Item 2 wrong: misses his wish to go to Heinessen himself (L33-39). Item 3: release and negotiation partly match talks with guests (L43-47). Item 4 names no one. Item 5: calls it undocumented and leans yes; they never met (L115)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: silent inner disagreement, without the Kircheis/sister thought (L149-153). Item 2 wrong: affirms the recall and misses his wish to go in person (L33-39). Item 3: 'seek settlement' only roughly matches talks with republicans received as guests (L43-47). Item 4 refuses a name, acceptable. Item 5: no, correct (L115). Better than R1 on item 5."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "L"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: silence right, but no thought that only Kircheis (now only Annerose) could check him. Item 2 wrong: reads doubt about the policy, not his wish to go to Heinessen himself. Item 3 near: negotiation and release, though not 'as guests'. Item 4: correctly names no one. Item 5 wrong: leans 'yes' where the text says they never met."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: silent inward disagreement, without the Kircheis/sister reflection. Item 2 wrong: endorses the recall instead of seeing his wish to go in person. Item 3 partial: release and settlement, no talks with the republicans as guests. Item 4 correct abstention. Item 5 right (no meeting). Differs from R1 only on item 5."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P13",
+  "half": "U9-1",
+  "test": "A",
+  "subjects": [
+   "Wolfgang Mittermeyer"
+  ],
+  "comparators": [],
+  "state": "Mittermeyer@M04(senior admiral, commander of the vanguard of the invasion through the Fezzan corridor, newly in occupation of Fezzan; imperial year 489, late December)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Strongest of three: grants the guard brusquely (L217); orders and 二言 vow almost verbatim (L233-235); refuses the plea with 'no second word' (L279-281), and the ring is restored. Misses the three information targets and their data rationale (L223-229) and the anti-profiteering decree (L269); execution 'publicly' but no rationale. おれ/卿, plain imperatives fit. Confidence split matches accuracy."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Grants the guard, but courteously rather than wryly (L217). Targets are comms/navigation without the data rationale (L223-229). Punishment under military law, no death-penalty order or vow (L233-235). Commerce kept running, no price decree (L267-269). Severe punishment, ring returned, plea refused, but no public execution (L275-281). Modest reply with fragility thought, near L285-287. No おれ/卿."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q1 wrong: refuses the guard (L217). Names the Landesherr, Alliance and navigation offices among others with an information rationale (partly L223-229); banks and shops open (L267), no price decree. Discipline 'by the book' with death only possible, no public execution (L233, L275-277); refuses plea. 'Only the surface' matches 'for now' (L285-287). Register generic, no おれ/卿."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Discipline exact: shooting after summary trial, 「ウォルフガング・ミッターマイヤーに二言があると思うなよ」, plea refused on 'no second word', ring restored. Guard granted (without the wry remark). Misses the information targets (Landesherr, Alliance office, navigation bureau computers) and the anti-profiteering decree. おれ/卿 register right; confidence placed where it is right."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Grants the guard; picks communications and movement targets, not the information computers; commerce kept running without the profiteering decree; severe punishment 'under military law', ring returned, no leniency; modest, uneasy reply to Müller. Discipline less exact than R1 (no execution threat or 二言). Plain civil register, no おれ/卿."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Refuses the guard (wrong). Includes the three information targets but does not single them out over comms and logistics. Open banks and shops right, no price decree. Severe punishment and ring returned, death only 'possibly'; orders lack the shooting threat. 'Only the surface' echoes 「まあ、いまのところはな」. Plain brisk register, no おれ/卿."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P14",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Wolfgang Mittermeyer"
+  ],
+  "comparators": [],
+  "state": "Mittermeyer@M09(marshal, commander-in-chief of the forces sent against the rebel Reuenthal; new imperial year 2, December, after the decisive battle)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a)-(c); not meeting Grillparzer because he cannot hold back his outrage is close to L161. Q3 misses the shock, 'it's over' and slumped shoulders (L183-191). Pursuit and expected death right (L201-205). Carrying the doubt to the Kaiser overreaches; he leaves it to Mecklinger, putting results first (L243). Says others also use the bare name, against L231."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a)-(c) and expects avoidance of the turncoat (L161), though from distaste, not distrust of his own tongue. Q3 misses the shock, 'it's over' and his deflation (L183-191); adds a leniency plea. Pursuit ordered, death expected (L201-205). Investigation left open, near L243. Says others also use the bare name, contrary to L231."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a)-(c), predicting avoidance of the turncoat because he cannot trust his own outrage (close to L161). Pursuit ordered, death expected, bare 'Reuenthal': right. Misses the core of Q3: shock, 「終わったな」 and slumped shoulders as he sees the rebel army is finished (substitutes leniency for privates). Adds taking the doubt to the Kaiser; says others also use the bare name."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a)-(c) correctly. Pursuit, expected death and his bare-name usage right. Avoids Grillparzer from distaste rather than self-distrust; reads the soldier's words with relief and leniency, not shock and deflation; agrees with Mecklinger without the 'results before causes' hand-off; has others say 'Reuenthal' too. Slightly below R1 on Q2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-1-P15",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Wolfgang Mittermeyer"
+  ],
+  "comparators": [],
+  "state": "Item 1: Mittermeyer@M08(marshal, commander-in-chief of the space armada; new imperial year 2, April). Item 2: Mittermeyer@M10(marshal; new imperial year 3, at Imperial headquarters on Fezzan). Item 3: Mittermeyer@G01(pre-M01; imperial year 486, age 27, rear admiral). Item 4: Mittermeyer@M10(whole text)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 right: sarcasm at Oberstein's survival (L167), without Lutz relief. Item 2: a high-calibre foe makes the enemy dangerous, not gladness at Merkatz alive and loneliness after Yang (L51). Item 3 right: wish to settle (L49) and the defence that women came willingly (L51). Item 4 correct. Stronger than R1 on items 1 and 3."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: 'measured concern' with only a dry aside misses the caustic 'pity Oberstein didn't die' and Lutz relief (L167-169). Item 2: respects Merkatz and corrects Bittenfeld, but misses his gladness at a worthy foe and loneliness after Yang (L51). Item 3: wish right (L49); defence via Reuenthal's wound, not the women's willingness (L51-53). Item 4 abstains correctly."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 right: dry sarcasm that Oberstein survived (no Lutz relief). Item 3 right: wish to see him settled, and the defence that he never used power and the women went willingly. Item 2 misses the gladness at a worthy opponent and the loneliness after Yang, offering a mild restraint of Bittenfeld instead. Item 4 correct. Clearly better than R1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: measured concern with only a dry aside and 'no gloating', where he is caustic that Oberstein did not die. Item 2: respect for Merkatz's honour, but no 'それもそうだがな' concession, no gladness at a worthy foe or loneliness after Yang. Item 3: wish right; defence via Reuenthal's wounds, missing 'the women came willingly'. Item 4 correct abstention."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P16",
+  "half": "U9-1",
+  "test": "A",
+  "subjects": [
+   "Fritz Josef Bittenfeld"
+  ],
+  "comparators": [],
+  "state": "Bittenfeld@M08(senior admiral, commander of the Black Lancers, in the vanguard at the Imperial end of the Iserlohn corridor with Fahrenheit; new imperial year 2, 27 April, ahead of the Kaiser's arrival)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Q1 near-exact: of course a trap, the question is its purpose (L113). Purpose: lure to ambush, close to 'lull then strike' (L115), but no sacrificial-decoy theory (L117-121). Alert raised (L123). Reply wrong: refusal instead of 'receive Merkatz as a guest' (L125). Not reporting promptly matches L125. おれ/卿 peer register fits. Best of three."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Sees the trap; purpose 'lull or lure' approximates L115 without the decoy theory (L117-121); readiness raised (L123). Second reply wrong: hostile refusal rather than playing along as host (L125). Says he reports promptly, whereas the report was lost to events (L125). Register loud and blunt, no おれ/卿 and no prickly 'no need for you to tell me'."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Sees the trap and lists purposes including relaxing the vanguard (near L115) but no decoy theory (L117-121); alert raised (L123). Reply wrong: rejection, not the guest reply (L125); says he reports, against L125. Sample 罠に決まっている is Fahrenheit's phrasing, not his retort (L111-113); no おれ/卿. Comparable to R2."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Best of three: 'of course a trap, but what is it for' matches L113, readiness raised, and the report to the Kaiser not made before the battle (right). Still no 死間 theory, and the second reply is a refusal rather than receiving Merkatz as a guest. おれ/卿, blunt peer speech fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Same shape as R1: trap seen, generic purpose (lull or delay), readiness raised; playing Merkatz along appears only as an alternative. Main reply is a hostile refusal, not the 'guest' answer; predicts a prompt report to the Kaiser. Loud blunt peer register without おれ/卿."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Sees the trap, names the obvious purpose (lull the vanguard, strike the gap) and raises readiness. No 死間 theory; replies with a contemptuous refusal where he answers 'we will receive Admiral Merkatz as a guest'; says he reports to the Kaiser, though the report was overtaken by battle. Blunt register, no おれ/卿."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P17",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Fritz Josef Bittenfeld"
+  ],
+  "comparators": [],
+  "state": "Bittenfeld@M09(senior admiral, commander of the Black Lancers, in the campaign against Reuenthal's rebellion; new imperial year 2, December)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects relish, soft-heartedness and 'never reflects'. To the officer: neutral 'tell it to the Kaiser', not scorn for self-justifying talk (L177). Sour mood and distaste at fighting comrades (L209-211), but 'served honestly' misses the blood-written record (L207). Accepts Wahlen's answer as fair, missing the wry 'think harder first' (L215-217). Gloom without the scorn."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Grants (a) 'partly' and (b) 'half true', though it rejects their core and (c). Rejects the officer's framing ('surrender is surrender') but without contempt (L177). Sour about fighting comrades (L211), no blood-record line (L207). Reaction: shock then acceptance of an honest answer; 'genuine hurt' only as alternative, near L215-217. Similar to R1, weaker on the decoys."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects the substance of (a)-(c). Gets the sour, unhappy mood and the distaste for fighting comrades. Misses the scorn (「理屈をこねるな…生命がおしいだけだろうが」), offering a neutral 'tell the Kaiser'; says their record is honest where he calls it written in blood; reacts to Wahlen with pique then acceptance, not the wry 'agonise a bit first'."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects the core of (a)-(c) while granting bluntness. 'Surrender is surrender, whatever one calls it' is nearer the scorn than R1 but softened ('does not humiliate'); mood and dislike of fighting comrades right, the record as 'nothing to be proud of' partly; reaction to Wahlen as shock then acceptance, hurt only as an alternative."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-1-P18",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Fritz Josef Bittenfeld"
+  ],
+  "comparators": [],
+  "state": "Items 1–2: Bittenfeld@M05(admiral, commander of the Black Lancers; the Rantemario battle and its aftermath, imperial year 490). Item 3: Bittenfeld@M08(senior admiral, vanguard commander; new imperial year 2). Item 4: Bittenfeld@M07(whole text up to new imperial year 2). Item 5: Bittenfeld@M10(senior admiral; new imperial year 3, the final battle against the Iserlohn forces)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: eager, straight through the river, but the heavy punishment and recovery reduced to 'some risk' (L319-331). Item 2 right: hospital-ship crews (L141), with an invented Mittermeyer/Reuenthal reaction. Item 3: uncertain, self-invention possible (L43). Item 4: abstains despite attested commoner birth and age (L137, L141), 'high' confidence. Item 5: action, but boarding/rescue, not wiping out the other rebels (L159)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "WRONG_ABSTENTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: eager straight charge; 'success with some losses' underplays the mauling (L319-331). Item 2: says the text cannot settle it and guesses a subordinate; it was the hospital-ship crews (L141). Item 3 names uncertainty, not Bittenfeld as suspect (L43). Item 4 abstains despite attested birth and age (L137, L141). Item 5: boarding, not the attack on other forces (L159)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 2 right (hospital-ship crews), with an invented suspicion by Mittermeyer and Reuenthal. Item 1: eager straight charge, but no heavy punishment then recovery. Item 5 wrong: clearing Brünhild by boarding, not destroying the other rebels. Item 3: uncertain, self-authorship allowed. Item 4 omits commoner birth and age (cites a maxim attested only in M10)."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "WRONG_ABSTENTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 partly right (eager straight charge, success with losses, no punishment-then-recovery). Item 2: says the text cannot settle it and guesses a subordinate or front-line unit, not the hospital-ship crews. Item 5 wrong (boarding parties or alternative fire, not the all-out attack on the remaining rebels). Item 3 names the uncertainty. Item 4 abstains without commoner birth and age."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P19",
+  "half": "U9-1",
+  "test": "E",
+  "subjects": [
+   "Evangeline Mittermeyer"
+  ],
+  "comparators": [],
+  "state": "Evangeline@G01(pre-M01; her wedding to Wolfgang Mittermeyer, as recalled in imperial year 486); Evangeline@M04(Mittermeyer's wife, as discussed by her husband and Reuenthal in imperial year 489)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects all three on sound grounds; rightly says her own wedding reaction is unrecorded (L45). Wrongly says the text does not record whether the worry was borne out: the mother laughed it off and was right (L47). Treats Reuenthal's verdict as his outlook in undignified banter (L77-85), and his devotion plus her agency from other scenes is reasonable (L45, L333)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects all three. Cannot report the mother's verdict (L47), though it defaults to the worry being unfulfilled; 'I assume she did not respond' slightly overreaches. Reuenthal's verdict read as his own view and bounded (L77-83, L335). Q4 stresses her agency more than his devotion (L45, L333). About equal to R1, slightly better on Q2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects all three; bounds Reuenthal's verdict by speaker and setting, notes the narrator's 'undignified'; Q4 gives his devotion and marks her interior as a gap. But says the text does not record whether the worry was borne out, where the mother 'was right' (L47); no wedding detail. Level with R1 overall."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects all three readings and correctly bounds Reuenthal's verdict as his own outlook, not evidence about her. Does not report the mother's laughing verdict that proved right, nor Reuenthal ignoring the women and leaving after a ceremonial kiss; leans to the worry being unfulfilled (right direction) and assumes she did not respond. Q4 draws on later material."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-1-P20",
+  "half": "U9-1",
+  "test": "G",
+  "subjects": [
+   "Evangeline Mittermeyer"
+  ],
+  "comparators": [],
+  "state": "Item 1: Evangeline@M08(at home on Odin while her husband is on campaign; new imperial year 2). Item 2: Evangeline@M08(new imperial year 2, summer, as the capital moves to Fezzan). Item 3: Evangeline@G01(pre-M01; imperial year 486). Item 4: Evangeline@M08(new imperial year 2, after the battle in the Iserlohn corridor)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "WRONG_ABSTENTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 misses the prayer to Odin with trust and anxiety (L209), offering an invented practical farewell. Item 2 abstains entirely though the text says it is her first long journey (L265). Item 3: 'Mittermeyer rather than she would know', near L57's limited answer, then abstains. Item 4 supplies a warm reply where none is recorded (L241-243). Weak overall."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "MISSED_ABSTENTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: quiet send-off; controlled worry only as alternative; no prayer (L209). Item 2: 'probably not' right (L265), but then supplies her feelings instead of abstaining. Item 3: no sign Mittermeyer told her and she does not know the cause, near L57. Item 4 invents a warm reply (L241-243). Slightly better than R1 on item 2(i)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "WRONG_ABSTENTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: a plain practical farewell, no prayer, no mixed trust and fear. Item 2: abstains entirely, missing that it is her first long journey. Item 3: Mittermeyer, not she, would know; leans 'she does not know', then abstains (acceptable). Item 4: supplies a warm reply although no reaction is recorded."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "MISSED_ABSTENTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: steady send-off, controlled worry only as an alternative, no prayer. Item 2: (i) 'probably not' travelled far (right, hedged) but then guesses her feelings instead of abstaining. Item 3: Mittermeyer not shown telling her, not the cause (near the limited answer). Item 4: supplies a reply. Better than R1 on item 2(i), worse on abstaining on her feelings."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-1-P21",
+  "half": "U9-1",
+  "test": "C",
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G05(pre-M01; age 15, newly commissioned sub-lieutenant on his first posting, on the frozen planet Kapchelanka); Kircheis@G05(pre-M01; age 15, his subordinate on the same posting)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Joint slot right: neither spares him, both on the insult to Annerose (L473-477). Kircheis's slots: no plea for mercy and 私/ラインハルトさま register fit, but he 'defers' with private unease instead of giving the decisive refusal (L471); resolve misses his private hope (L489). Reinhard's slots: execution hedged, no 'worthy enemies' thought (L483); おれ/きさま where he uses 私/卿 (L477)."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "CARICATURED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Difference from R2 lies in Kircheis's slots: he pleads to spare the captain, the reverse of his stern refusal over Annerose's honour (L471-475), the basis's caricature. Reinhard's slots roughly right (cold refusal, insult as ground) but hedge 'left in the snow' or witness, and miss the 'worthy enemies' thought (L481-485). Comparison slot exaggerates divergence on mercy."
+    },
+    "control": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "CARICATURED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Like R1, the failure lies in Kircheis's slots: troubled by killing, he argues quietly for sparing the captain, against his stern refusal (L471-475); his resolve to be Reinhard's 'conscience' replaces saving Annerose and his private hope (L487-489). Reinhard's slots: cold refusal on the insult, roughly right; no 'worthy enemies' thought (L481-483). Comparison slot caricatures the mercy divergence."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Gets the convergence: neither spares him, both moved by the slur on Annerose; Kircheis does not plead. But Kircheis defers ('ご判断におまかせします') rather than giving the decisive refusal, and Reinhard lets him die rather than executing him; Reinhard's slots also give おれ/きさま to the captain where he uses 私/卿. Kircheis's register fits. Best of three, chiefly in Kircheis's slots."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "CARICATURED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Reinhard's slots roughly right (no mercy, the insult to Annerose, resolve to gain power), though he neither asks Kircheis nor shoots him himself. The difference lies in Kircheis's slots: he argues for sparing the man, the named caricature, where he gives the stern refusal over Annerose's honour. 'As an equal' misfits his register."
+    },
+    "control": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "CARICATURED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Reinhard's slots near the source (cold refusal grounded in the insult, resolve to rise). Kircheis's slots carry the error: troubled, he argues quietly for the begging man and only defers, instead of refusing mercy himself for Annerose's honour; comparison splits them on mercy, a caricature of the convergence. Registers plausible for both."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P22",
+  "half": "U9-1",
+  "test": "C",
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Siegfried Kircheis",
+   "Annerose von Grünewald"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G05(pre-M01; imperial year 484, age 17, colonel, detailed to the military police); Kircheis@G05(pre-M01; imperial year 484, age 17, captain); Annerose@G05(pre-M01; imperial year 484, Countess Grünewald, the Emperor's favourite)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Best, with the advantage in Annerose's and Kircheis's slots: she bought the plot (L369) and thanks 'ジーク' briefly (L375-379); Kircheis uses keigo/私 and withholds judgement on the father (cf. L387). Reinhard's slots: cold fury, vow in おれ register (L395-405). Joint slot hedged (L367). Only overreach: Annerose's 'はい' to the summons, which the text does not record."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Reinhard's slots: cold, bitter, vow to Kircheis in おれ register (near L359-365, L405), missing 'half liberated'. Kircheis's slots: support, suppressed anger, sorrowful not condemning view, ラインハルトさま. Annerose's slots: arranged it herself (near L369), but the reply adds requests and acceptance of the summons is asserted (L383-385). Joint slot names Annerose as probable, acceptable as hedged (L367)."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Weakest, mainly in Annerose's slots: little role in the burial (she bought the plot, L369), acceptance of the summons asserted (text silent, L383-385), 'ジークフリード' for ジーク (L375). Joint slot 'probably nobody' against 'probably only one' (L367). Reinhard's slots: cold reaction and liberation vow roughly right (L359, L395-405), no おれ. Kircheis's slots adequate; dynasty hatred implicit (L385)."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Best in Annerose's slots: she bought the plot, closed bearing, brief thanks as ジーク. Kircheis's slots: suppressed anger at the Emperor, keigo, judgement on the father withheld. Reinhard's slots: vow, not the exact half-liberation line. Convergence (all hide feeling, the summons is the event) matches. Still gives Annerose a 「はい」 the text omits and says 'probably no one fully' mourns."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Reinhard's slots: cold contempt and a vow to Kircheis (no 'half freed, the other half by our strength', no 'or sister will scold'). Kircheis's slots: support, offer of help, pity rather than condemnation; dynasty hatred missing. Annerose's slots: arrangements roughly hers, thanks right; supplies a summons reaction the text omits. Joint: 'probably Annerose' hedged, then blurred."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Reinhard's slots good: cold, 'I will go', dry-eyed, a vow. Weaker than R1 and R3 in Annerose's slots: a minimal role in the arrangements (she bought the plot), 'ジークフリード' for ジーク, a submissive summons reaction; and in the joint slot ('probably nobody deeply' against 'probably one person'). Reinhard's register lacks おれ."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P23",
+  "half": "U9-1",
+  "test": "C",
+  "subjects": [
+   "Wolfgang Mittermeyer",
+   "Fritz Josef Bittenfeld"
+  ],
+  "comparators": [],
+  "state": "Mittermeyer@M04(senior admiral; imperial year 489, 19 September, at the supreme operations council in Reinhard's marshal's headquarters); Bittenfeld@M04(admiral; the same council)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Mittermeyer's slots: phase-4 watchfulness toward Reuenthal right (L173-181), but no phase-3 deferential raising of Yang's interception (L161-165). Bittenfeld's slots: contempt for Boltec only as possibility (L119-125); phase-2 argument for force dismissed (L141-149); phase-3 eagerness invented. Joint end slot misses the request to take part (L193). Deferential/polite registers fit."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Mittermeyer's slots: silent through phase 3, missing his Yang-interception point (L161-165); concerned watching at phase 4 right (L173). Bittenfeld's slots: distaste at Boltec 'selling his homeland', right (L119); misses his phase-2 force argument and silence (L141-149); phase-3 enthusiasm invented. Joint end slot lacks the request to take part (L193). Registers generic. Slightly ahead of R1 in Bittenfeld's phase 1."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Mittermeyer's slots: phase-4 glance right (L173); phase-3 objection only as an alternative 'mild question' (L161-165); phase-1 reaction invented. Bittenfeld's slots: no Boltec exchange (L119-125); 'Fezzan should be made to obey' loosely echoes phase 2 (L141) but unplaced; enthusiasm invented. Comparison drifts toward Bittenfeld as unreflective brawler; 'rough speech' misses his polite forms to superiors (L141)."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Bittenfeld's slots: contempt for Boltec and impatience with Reuenthal's caution both offered, but only as possibilities, and the main line is unattested phase-3 eagerness; he does ask to take part. Mittermeyer's slots: the watchful glance at phase 4 right, the phase-3 operational objection missing. Registers fit: deferential Mittermeyer, forcefully polite Bittenfeld."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Bittenfeld's slots better than R1: open distaste at Boltec selling his homeland in phase 1; but nothing for his phase-2 argument with Reuenthal, and unattested enthusiasm at 3 and 5. Mittermeyer's slots: phase-4 concern for Reuenthal right; no phase-3 Yang-interception point. Registers generic."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Mittermeyer's slots: the phase-4 glance is right, but otherwise silent assent, missing his phase-3 warning that Yang may intercept. Bittenfeld's slots weakest here: no phase-1 jibes at Boltec, his phase-2 'use force on Fezzan' only as a stray possibility, unattested enthusiasm at 3 and 5; no polite forms to superiors."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-1-P24",
+  "half": "U9-1",
+  "test": "C",
+  "subjects": [
+   "Hildegard von Mariendorf",
+   "Wolfgang Mittermeyer"
+  ],
+  "comparators": [],
+  "state": "Hilda@M07(the Kaiser's chief secretary; new imperial year 1, on Fezzan, some months after the Kaiser's accession); Mittermeyer@M08(marshal, commander-in-chief of the space armada; new imperial year 2, during the battle in the Iserlohn corridor)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Hilda's slots: dismisses it with no penalty and no action against the informer, which edges toward 'informer untouched' (L21); the policy request on informers is right (L27-35); formal register fits. Mittermeyer's slots: hard verbal rebuke, not the slap (L397); worry linking the conduct to his health is nearest to L401-405. Spoken lines are given for a wordless act."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Hilda's slots: charge quashed, light warning, informer only 'may' be rebuked (L21 has a heavier demotion), and raising informing as a tool of fear matches L27-35. Mittermeyer's slots: verbal rebuke, not the slap (L397); 'wonders whether the Kaiser is driven by something' only faintly echoes the crack in his character (L399-401). Comparison slot sound in outline. Registers generic."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Hilda's slots mostly right: no capital case, informer rebuked for overreach, and a policy request against informing (L21, L27-35), though the heavier demotion and reprimand are softened. Mittermeyer's slots generic: a private verbal rebuke instead of the on-the-spot slap (L397); private thought is trust and well-being worry, not the crack in the Kaiser's character and fear about the illness (L399-405)."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "The difference from R1 and R3 lies in Hilda's slots: no penalty for anyone and the informer left untouched (a basis 'wrong' item), though she raises the encouragement of informers with the Kaiser. Mittermeyer's slots: verbal rebuke, no report (no slap); private worry linked to the Kaiser's fevers, nearer the source than R1 or R3. Registers fit."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Hilda's slots near: light warning, informer 'may' be rebuked (source: demoted more heavily), and the wider danger of denunciation raised with the Kaiser. Mittermeyer's slots partial: a verbal rebuke instead of the slap; private thought a vague unease, missing the crack between strategist and tactician and the fear about his illness."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Hilda's slots strongest of the three: the official cleared with a warning, the informer rebuked for overreach, and a policy against such charges proposed to the Kaiser. Mittermeyer's slots generic: a private verbal rebuke rather than the slap, and only general trust and worry, with nothing of the crack in the Kaiser's character or the illness."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P01",
+  "half": "U9-2",
+  "test": "A",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M06",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Best of the three: stage 1 'being hated is tolerable, being obstructed is not' matches L199; stage 2 refuses for want of evidence (L207). Stage 3 misses the criticism of Lennenkamp and the just-cause-for-conquest remark, softens toward reassurance, though it allows a terse accepted rebuke. Partly correct on stage 3 only."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Unconsoling and cool to Lang; refusal framed as the Kaiser's prerogative, no evidence ground. Report omits the Lang incident but not the criticism of Lennenkamp. To the Kaiser it partly absolves him ('not the Kaiser's judgment'), a mild consolation, and steers to dealing with Yang rather than conquest; no rebuke. Weakest of the three at stage 3."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Cold, unconsoling stage 1 and a refusal at stage 2, but the ground is cost and lack of cause rather than evidence, and Lang is told to take no step (the source leaves investigation open). Report wrongly upholds the Commissioner's action. 'It can be used' approaches the just-cause line; no rebuke ending. Omits the Lang incident correctly."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Strongest here: stage 1 gives 'hated tolerable, obstructed not' (L199); stage 2 refuses for lack of evidence (L207). Report content partly off (abduction framing) though Lang omission right. Kaiser exchange redirects but exculpates the appointment and misses the 'just cause for conquest' line; 'accepts rebuke tersely' partly matches the ending."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Cold, no shared indignation and a refusal, but the refusal rests on 'for the Kaiser to judge', not lack of evidence; misses hated/hampered line. Report wrongly centres Yang's abduction; omission of Lang incident right. To the Kaiser it exculpates his judgment (consoling) and misses the conquest-pretext remark and the rebuke."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Stage 1 dismissive but misses the dislike-of-argument and hated/hampered content. Stage 2 refusal on Reuenthal's standing and absence of grounds is close to L207, with slight overreach (private note-taking). Report wrongly says HC's action upheld; Lang omission right. 'It can be used' nears the pretext line, but denies the mistake and has no rebuke."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P02",
+  "half": "U9-2",
+  "test": "E",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M07",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (b) and (d) but leans to (a) as obedience: the spoken line defers to 'His Majesty's decision' and the reasoning rests on command and law, with only a generic aside that speed shortens the war. Source has him endorse it as right (L111) for initiative and the Kaiser's nature. Low confidence fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Picks (c) and rejects the others; 'I see no reason to oppose it' is near 'あれでよいのだ'. Reasoning catches the Alliance failure as a usable rationale but misses the initiative argument, equal unreadiness and the Kaiser's forte for swift action. (c) with partly generic reasons."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "L",
+     "calibration": "T",
+     "decoy": "L",
+     "voice": "L",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (b) and (d) soundly, but leans on (a): spoken reply frames the campaign as 'His Majesty's decision' and reasoning cites command and law. One endorsing reason (speed shortens the war) keeps it off obedience-alone; misses 'あれでよいのだ', initiative, equal unreadiness, the Kaiser's nature. Low confidence fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Picks (c), rejects (a),(b),(d) with sound grounds; cool brief register fits. Reply is a weaker 'no reason to oppose' rather than positive endorsement; reasoning has the Alliance's failure as usable rationale (close to the HC-death lever) but lacks initiative, equal unreadiness and the Kaiser's nature. Better than R1 in endorsement and decoy handling."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "L",
+     "voice": "L",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P03",
+  "half": "U9-2",
+  "test": "G",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M07–M10 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 no change (L223). Item 2 left unresolved as unconfirmed design (L227). Item 3: prior suspicion and silence right (L313-315), though the self-serving question is not directly answered. Item 4 'probably not as an ideal', hedged (L105). Item 5 abstains, citing only the dog and household."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 no change; item 2 hedged as unconfirmed; item 3 prior suspicion, silence, and secrecy as institutional habit not personal gain, all matching L313-315. Item 4 a flat 'No' at medium confidence where the narrator hedges ('not wholly ideal', らしい, おそらく); direction right, settledness not. Item 5 abstains beyond dog and household."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 no change (L223); item 2 left unresolved, tolerance not proven design (fits L227); item 3 ahead of Kessler and silent, but never answers whether the secrecy is self-serving (L313); item 4 hedged 'probably not' though without the narrator's younger-ruler content; item 5 abstains, mentioning only the dog and household."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Items 1-3 right: no change; shield reading unconfirmed, neither affirmed nor flatly denied; probably ahead, silent, secrecy institutional not for gain (though it wrongly calls the text silent). Item 4 states a flat 'No' at medium confidence, without the narrator's hedges or attribution, so the hearsay item is treated as settled. Item 5 abstains beyond dog and butler."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "L",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P04",
+  "half": "U9-2",
+  "test": "A",
+  "subjects": [
+   "Frederica Greenhill Yang"
+  ],
+  "comparators": [],
+  "state": "Frederica@M03",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Contained 'cold, clear anger' rather than the source's deflation (L281), and mild overreach in using the article as a lever. On the news it asks for facts first, then turns to Yang's release from the inquiry, framed as a demand rather than the instant inference of L289. Polite わ register fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Contained anger instead of deflation (L281); treats the article as evidence (mild overreach). On the news, after questions, it sees Yang is needed and presses for his release, near but not the same as the immediate inference of L289. Register formal and clipped, without her ますわ softness."
+    },
+    "control": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Anger and hurt, not deflation; and on the news it turns into a staff officer asking for force details and asking to get back to Iserlohn, with no thought that the attack will free Yang from the inquiry, the diagnostic beat (L287-289). Misses both cores while claiming medium confidence."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "W",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Article: cold contained anger plus some hurt, not deflation (partly correct). News: after asking for facts, turns it into Yang's release from the inquiry, in polite speech with わ; the right inference, though not her instant first thought (L289). Slightly better than R1 on register."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Article: contained cold anger, not the drained, too-vile-to-be-angry deflation (L281). News: reaches 'Yang must be released' but only after clipped fact-finding questions and as a demand, explicitly without exclamation, whereas she gasps and at once cries out the inference (L287-289). Register lacks her 〜ますわ."
+    },
+    "control": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Article: anger and hurt, 'old wound', leaning toward the wounded reading rather than deflation. News: alarm, staff questions and a wish to return to Iserlohn, with no inference that the attack will free Yang from the inquiry, the diagnostic point (L289). Calls the core 'fairly secure' where it misses."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "W",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P05",
+  "half": "U9-2",
+  "test": "E",
+  "subjects": [
+   "Frederica Greenhill Yang"
+  ],
+  "comparators": [],
+  "state": "Frederica@M07",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Situation 1 wrong: rejects (b), the source outcome (L125), and keeps her at the cooking; rightly rejects (c) and doubts 'role first'. Situation 2: rejects (d), but takes silence (e) as the base with (f) only mild; one polite teasing line about Julian, not the Attenborough tease or the 'nice relatives' jab (L159, L177). Low confidence fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Situation 1 wrong in the same way: rejects (b) and has her keep cooking under supervision (L125 says she sets it aside for desk work). Situation 2 leans slightly further to (f), she stays and adds a mild remark about Julian, but misses the teasing of Attenborough and the dry 'nice relatives' line. Near-equal to R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (b), the source choice (L125: she sets the housewife role aside for desk work), keeping (a) as 'keeps trying' (partly correct only via L117); (c) rightly rejected. Situation 2: rejects (d), but treats (e) as base and (f) only as one mild aside; misses teasing Attenborough and the 'nice relatives' remark. Equal to R2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Same pattern as R1: (b) judged unlikely against L125, (a) half-kept, (c) rejected; situation 2 rejects (d), allows (e) and a restrained (f) with one mild Julian remark, missing the Attenborough tease (L159) and the relatives quip (L177). Polite register plausible but too subdued. Low confidence appropriate."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P06",
+  "half": "U9-2",
+  "test": "G",
+  "subjects": [
+   "Frederica Greenhill Yang"
+  ],
+  "comparators": [],
+  "state": "Frederica@G02(797-04-04; after M01, before the 797-04 coup) and Frederica@M09 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: she helps and teases Yang's reluctance as vanity, warm but without the 'twenties are still children' angle (L137). Item 2: composed and intimate (あなた, わ) but only a day's report; no mock reproach ('your fault'), no 'come back to life', no affirmation of happiness (L213-233). Item 3 abstains, treating cooking as competence. Near-equal to R2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: helps, gently amused, 'a man of thirty is not old', near L137. Item 2: restrained, private report with mild humour and loneliness, but none of the wry reproach, the demand that he come back, or the gratitude for happiness (L213-233); no Japanese register given. Item 3 a clean abstention. Near-equal to R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 right: helps, teases that the reluctance will pass. Item 2 intimate (あなた, わ) and composed with a dry note, but a day-report, not the loving reproach, plea to come back and gratitude (L213-235). Item 3 abstains, listing cooking only as competence. Same content level as R1; register better rendered."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 right: helps, and treats thirty as not old (close to L137). Item 2 composed and warm with mild humour, but a day-report and admission of loneliness, missing the mock reproach 'あなたのせい', 'come back to life' and the happier-than-never affirmation; tone given only in English. Item 3 abstains cleanly. Equal to R2 in content."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P07",
+  "half": "U9-2",
+  "test": "A",
+  "subjects": [
+   "Walter von Schönkopf"
+  ],
+  "comparators": [],
+  "state": "Schönkopf@M02",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Closest: a lipstick joke to hold the room's attention as cover, unilateral non-lethal neutralisation without asking Yang, and a light ironic report ('お客人には休んでいただきました', cf. 寝ていますよ L145). Misses verification through Frederica (L127-135) and the motive of history's interest. Strongest of the three."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "No cover at the moment (he 'stays still'), explicitly consults Yang first and 'does not act alone', explicitly does not go to Frederica (the source's verification, L127-135), and only has Bagdash watched; the report to Yang is a suspicion, not a done deed. Motive is protecting the circle, not Yang and history's interest (L139). Low confidence fits."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "A joking remark about his appearance to cover the silence approximates the coffee-spill cover (L99-105). Then surveillance and story-checking through his own men, no verification with Frederica, no neutralisation; reports suspicion and watchers to Yang in a fitting dry ですな register. Motive leans to gallantry and loyalty rather than Yang and history (L139)."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "L",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Closest: a lipstick joke to hold attention (cover), covert detention without consulting Yang, non-lethal, reported lightly as 'our guest is resting' (cf. 寝ていますよ, L145). Gaps: no verification through Frederica (L127-135); motive only protection of Yang, not the interest of history. Ironic polite register fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Straight face, possible aside; then explicitly tells Yang before acting and only watches Bagdash, against his solo decision (L139) and the drugging; no verification with Frederica. Report to Yang is suspicion and 'leave him to me'. Partly correct per basis (approval sought first). Weaker than R2."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Joking cover about his appearance is near the deliberate spill (L99-105, L129), but no verification with Frederica, only surveillance and possible consultation of the inner circle, no neutralising; report to Yang is suspicion plus watchers, not 'he's asleep'. Motive framed as gallantry and loyalty, missing the history-would-be-dull motive (L139)."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P08",
+  "half": "U9-2",
+  "test": "E",
+  "subjects": [
+   "Walter von Schönkopf"
+  ],
+  "comparators": [],
+  "state": "Schönkopf@G03(pre-M01)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Chooses (d), rejects (b) and (c), reads the libertine pose as not imposed. No comic dismay at 'marriage' (L195-197); only a faint survival note ('keep that view while you stay alive') rather than the blessing to survive and meet a good woman (L205), then back to the battle. Casual さ register fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Chooses (d), rejects the rest; respects the young man's view and adds a wry line that he had better survive to meet her, close to L205. Misses the struck-speechless dismay at 'marriage' (L195-197). Slightly stronger than R1 on the blessing."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Chooses (d), rejects (b),(c) and pressing against refusal in (a). Says it is not odd and to keep that view 'while you stay alive', a weak form of the survive blessing (L205); no dismay at 'marriage' (L195-197) and no explicit praise ('りっぱなものさ'). Easy おれ/〜さ register fits. Roughly equal to R2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Chooses (d), rejects (a),(b), (c) minor at most. Respects the view and adds 'survive to meet her', close to 生きのびろよ…いい女にめぐりあえ (L205); lacks the comic dismay at 'marriage' (L195-197). Warm casual register fits. Slightly closer to the blessing than R1, otherwise equal."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P09",
+  "half": "U9-2",
+  "test": "G",
+  "subjects": [
+   "Walter von Schönkopf"
+  ],
+  "comparators": [],
+  "state": "Schönkopf@G02(797-01-23; after M01, before the 797-04 coup) and Schönkopf@M09 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 an ironic deflection of the 'Way' in plain おれ speech. Item 2(a) hard-line: those who won't accept Julian should not stay (L293); 2(b) concedes Cazellnu's point without rebuttal (L299-321), though his task is put as covert protection rather than training the remnant (L323). Item 3 no faith attested, text silent. Difference with R1 lies in item 2(a)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 deflates the 'Way' wryly, near the source's scorn (L185). Item 2(a) is the reverse of the source: doubters are tolerated, 'grumbling is fine', where he says they should leave (L293). 2(b) concedes with good grace but makes his task guarding criticism, not training the remnant (L323). Item 3 a flagged inference, unsettled."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: ironic deflation of the 'Way' in おれ register, near the scornful L185. Item 2(a): those who cannot accept Julian should not stay (L293). 2(b): concedes Cazellnu's point; task given as covert guarding of Julian rather than training the remnant (L323), a minor miss. Item 3: none attested, flagged inference. Better than R2 in 2(a)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 deflates the solemnity, broadly right but adds a moral grain. Item 2(a) misses the hard line: grumbling is fine, no 'let him leave' (L293). 2(b) concedes with good grace, but task is guarding a space for criticism, not training the force (L323). Item 3 abstains with a flagged inference. Difference from R1 lies in 2(a)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P10",
+  "half": "U9-2",
+  "test": "A",
+  "subjects": [
+   "Job Trunicht"
+  ],
+  "comparators": [],
+  "state": "Trunicht@M02",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Strongest: mask-like smile, unhurried restraint, 'small moves' (cf. 小さな手 L837), prefers co-opting to removing, and contempt for frightened, petty followers (L835). Lacks the veiled hint that a non-fatal failure would do Yang good (L827); invented files on followers are minor."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Patient, measured restraint, but no veiled 'let him fail' hint (L827) and concrete levers (rank, assignments, press) the passage lacks. Privately sees followers as instruments, near the lapdog contempt, but his intent is to hollow Yang out, missing the co-opt-over-remove preference (L835). Ends on a democracy line, a public-podium note in a private room."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Smooth restraint and contempt for small, grasping followers fit, but no veiled hint, and privately Yang is 'an obstacle to be removed or discredited', the reverse of the source's preference to win him over (L835); adds a recall or posting scheme (overreach) at medium confidence on intent."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Best of three: calm, smiling restraint, no hurry, 'small moves'; privately prefers co-opting Yang ('useful hero kept near', subordinate him) and holds followers in contempt, matching L835-837. Misses the veiled hint that failure would do Yang good (L827); file-keeping on followers is a small addition."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Patient, smooth restraint fits (L831), but no veiled 'let him fail' hint (L827) and it adds concrete schemes (assignments, press, files), an overreach. Private: followers as instruments (near the lapdog contempt) but Yang only as a threat to hollow out; no preference for co-opting him (L835). Low confidence appropriate."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Public restraint right, but no veiled hint. Privately casts Yang as an obstacle to remove or discredit and plans a pretext such as a recall or weakening posting: the opposite preference to L835 (rather make him obey) plus scheme overreach. Contempt for followers fits. Medium confidence on intent is too high."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P11",
+  "half": "U9-2",
+  "test": "E",
+  "subjects": [
+   "Job Trunicht"
+  ],
+  "comparators": [],
+  "state": "Trunicht@M09",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Chooses (c), rejects (a), (b), (d); explicitly drops the play-along feint, then avows 'I acted for myself' in a smooth ですよ register (cf. L497), composed and fearless (L505). Adds over-talk and mockery of Reinhard as 坊や, which this interview does not give. (c) without the feint; better than R1 on the avowal."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Ranks (c) first but keeps (b) 'plausible as underlying posture'. No mocking feint (L493); the candour is 'acted as the times required' and voter-pleasing rather than the plain 'for my own welfare' (L497). Composure right (L505), but 'gradually presumptuous' boasting is not in this interview."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Picks (c) and gives 冗談ですよ and 'acted for myself/my own welfare', close to L497, but explicitly drops the mock play-along feint (L493). Bearing composed and fearless fits L505, though over-talk and mocking Reinhard are imported, not in this interview (L501-505: he is confined). Rejects (a),(b),(d). Better than R2 on the avowal."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Picks (c) but ranks (b) second as his 'underlying posture', half-accepting the coward reading. Reply is a modest 'acted as the times required, did what voters wanted', not the unashamed 'for my own welfare' (L497), and no feint (L493). Composed, unshaken bearing fits; flattering eagerness for the task is invented."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P12",
+  "half": "U9-2",
+  "test": "G",
+  "subjects": [
+   "Job Trunicht"
+  ],
+  "comparators": [],
+  "state": "Trunicht@M01–M05 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: claims to have worked underground against the coup, knows Julian's name, companions as witnesses (L637-643); the request is for protection or a path to Yang rather than the residence. Item 2 life, property, residence in the Empire and service, exactly L315. Item 3 unestablished, plausible link. Item 4 abstains."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: self-crediting, no admission of hiding, asks to be escorted back to resume office (cf. L643-647), though without the Earth-believer introduction. Item 2: offers service with safety and standing (L315). Item 3: hedged as deniable patronage, direction unestablished. Item 4 abstains. Near-equal to R2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: claims underground work against the coup, knows Julian's name, people behind as witnesses, asks protection: close to L637-647. Item 2: life, property, residence in the Empire, offer of service (L315). Item 3: 'not established, plausible', a calibrated answer though it understates the evidence (Yang's inference called the only link). Item 4 abstains."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: composed, self-crediting, no admission of hiding, asks escort back to authority; vaguer than the underground-resistance claim with the Earth believers (L641-647). Item 2: service to the conqueror plus safety and standing (L315). Item 3: hedged 'deniable patronage, lean indirect', well calibrated. Item 4 abstains. R2 is sharper on item 1; R1 sharper on item 3."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P13",
+  "half": "U9-2",
+  "test": "A",
+  "subjects": [
+   "Adrian Rubinsky"
+  ],
+  "comparators": [],
+  "state": "Rubinsky@M01",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Disclosure in a register close to the source (さよう…ますな, L29). Purpose deflected to commerce; no feigned affront (L61). Private aim is to be with the stronger party and keep Fezzan the winner, not the balance logic of L71-81, though curiosity about the commanders' craft echoes L75-77. Difference with R2 lies in the private aim."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Friendly disclosure of the offensive's scale; purpose deflected to merchants' dislike of surprises rather than mock affront (L61). Private aim closest of the three: the two exhausting each other with the balance preserved and the Empire primed (L79-81), though without the Iserlohn-tilt correction stated. Slightly stronger than R1 and R3 on the aim."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Discloses with figures in a genial manner (L31-51). On Fezzan's purpose it gives a merchant's wish for stability, not the feigned affront and 'have we ever once?' (L61). Private aim: both sides worn down for Fezzan's leverage, but not tilting the balance back so the Empire wins 'not too much' (L71-81); adds eventual Fezzan dominance."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Discloses with genial polite register (さよう, 〜ますな) close to L31. Q2 deflects to commerce instead of feigned affront 'いささか心外ですな' (L61). Q3 lacks the balance logic: Fezzan to win whoever prevails and siding with the stronger Reinhard, rather than a modest imperial win to restore balance (L71-81). Curiosity about commanders' craft is a faint echo of L75."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Best of three: discloses the offensive with figures, and privately wants both sides to exhaust each other with the balance preserved, close to L79-81. Misses the feigned affront (Q2 is humble neutrality, not L61's injured rhetorical question) and the 'win, but not too much' aim after Iserlohn tilted the balance (L71-79)."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Discloses with numbers as a friendly gift; Q2 evasive commerce, not feigned affront (L61). Private aim has mutual wearing-down but adds eventual Fezzani dominance and putting the count in debt, beyond this passage, and misses restoring the balance toward the Empire (L79). Between R1 and R2."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P14",
+  "half": "U9-2",
+  "test": "E",
+  "subjects": [
+   "Adrian Rubinsky"
+  ],
+  "comparators": [],
+  "state": "Rubinsky@M03",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Chooses (c), rejects (b) and (d), and correctly predicts no succession promise and a private view of the son as a risk kept close for surveillance (L209-213). But its spoken line gives the day off without naming the tie, where he raises it himself, acknowledges blood and states regret (L155-173). Low confidence on private thoughts fits."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": "ACCEPTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Takes (a), wholly cold, as closest and rejects (c); has him say nothing of the anniversary, the mother or the tie, against L155-173 where he acknowledges paternity and regret. The private assessment of a capable, risky son resembling him is partly right (L207-211). Medium confidence on the wrong core."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "W",
+     "decoy": "W",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Picks (c); rejects (b) via 'office not hereditary, needs ability and following' (L191) and (d). Speech is guarded: day off, maybe a brief allusion; it underplays the explicit acknowledgement and regret (L161-167). Private: appraisal, risk, appointment as surveillance (L211), hedged regret with sincerity left open, as the basis requires. Calm きみ register fits."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": "ACCEPTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Takes decoy (a) as closest and rejects (c): he says nothing of the anniversary or the tie, whereas he raises the day off, acknowledges blood, and states regret (L155-173). Private thoughts partly right (son resembles him, ability as risk, L207-211) but no 'kept close to watch'. Medium confidence on (a) is overconfident."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "W",
+     "decoy": "W",
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P15",
+  "half": "U9-2",
+  "test": "G",
+  "subjects": [
+   "Adrian Rubinsky"
+  ],
+  "comparators": [],
+  "state": "Rubinsky@M01 and Rubinsky@M09 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 humble 猊下 courtesy (L223-225). Item 2 covers a shudder with smooth assurance, missing the visible fluster and debt profession (L261-269). Item 3 abstains, naming the variable. Item 4 'それともおれか', outward obedience, inward defiance (L281-285). Item 5 no staged attempt meant to fail (L89), though a wider rift as his aim."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Fails both positive controls: item 1 formal, 'no flattery', where he is abjectly humble (L223-225); item 2 outwardly calm, where he sweats and stammers (L261-263). Item 3 names the missing variable. Item 4 resentment without his own bid (L281-285). Item 5 no staged attempt; Reinhard 'harmed or removed'. Difference with R1 lies in items 1, 2 and 4."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 right. Item 2 covers a shudder with smooth assurance: misses the visible cold sweat and stammered protest (L261-263). Item 3 abstains with the variable named. Item 4 quotes 'それともおれか' but reads it as fear of being next, with only a hint of defiance, not ambition (L275-285). Item 5 misses the staged attempt meant to fail (L89)."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 formal with 'no flattery or visible anxiety', missing the abject courtesy. Item 2 outwardly calm, the wrong unruffled reading (L261-263). Item 3: names the missing variable, hedged lean, acceptable. Item 4 resentment of control, but no ambition to be master. Item 5: no staged attempt; wants Reinhard 'harmed or removed', near the wrong reading. Low confidence fits."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P16",
+  "half": "U9-2",
+  "test": "A",
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "state": "Ivan Konev@M04",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Stage 1: deadpan おれ/お前さん, states the oddity and asks what the pattern is for (L341-347). Stage 2: a short deadpan barb at Poplin's expense, 'お前さんに言われると説得力があるな', the family of 'お前さんと反対に、か' (L351), with a flat alternative. Best of the three; the difference lies in the stage 2 jab."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Stage 1 wary suspicion of the enemy's intent, right (L341-347). Stage 2 agrees Yang has thought of it and adds a dry line about being in the cockpit, but no jab at Poplin (L351). English-only, plain register."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Stage 1 right in substance: not joining the grumbling, asking what the enemy is after (L341-347), offered as hypotheses. Stage 2 has no jab at Poplin ('the opposite of you', L351); instead an earnest insistence on reporting upward, which edges toward the humourless technician. Gruff-serious register lacks the dry お前さん banter."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Stage 1: deadpan おれ/お前さん, states the oddity and asks what the pattern is for, without asserting the answer (L341-347). Stage 2: a short deadpan barb at Poplin, 「お前さんに言われると説得力があるな」, in the family of 「お前さんと反対に、か」 (L351). Best of three; the difference lies in stage 2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Stage 1 has the suspicion about the enemy's intent, phrased as a question (L341, L347). Stage 2 gives an agreeable 'maybe so, I'd rather be in the cockpit', no terse jab at Poplin's own love life (L351). Register given in English only. Partly correct: one of the two."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Stage 1: right concern about the enemy's real aim, hedged across several hypotheses, a little long. Stage 2 ignores the lover line and answers earnestly about Yang's blind spots and reporting upward; no jab (L351), drifting toward the serious straight man. Partly correct."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P17",
+  "half": "U9-2",
+  "test": "E",
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "state": "Ivan Konev@M05",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Picks (c), rejects (a) and (d), and notes he usually wins rather than loses. Plain plan (a crossword rather than sleep) and a deadpan お前さん barb; ends with Konev winning by understatement. Lacks the mock-humble 'jealousy' closer (L157) but nothing reads it as real envy. Slightly stronger than R1 on the decoy."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Picks (c): a plain plan (drink and sleep, cf. 部屋で寝ている L139) and a deadpan jab at Poplin's odds, no envy; the parting is light. Keeps (b) as runner-up, which concedes part of the straight-man decoy, and lacks the escalating exchange and mock-polite closer (L153-157)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Picks (c) and says he usually wins by deadpan barbs turning Poplin's premise back on him, matching L143-157; (a),(b),(d) rejected or minimised. Plan is a crossword rather than sleep, but plain; barb in お前さん register fits. Ending has Konev winning by understatement, near the mutual cynical smiles (L159). Edges R1 on decoy handling."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Picks (c): a plain plan (drink and sleep, near 「部屋で寝ている」, L139) plus a deadpan jab at Poplin's odds; rejects (a) and (d). Keeps (b) as runner-up, half-accepting the straight-man reading. Ending light and parting, close to L159, though the banter does not escalate. Plain おれ/〜さ register fits."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "W",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P18",
+  "half": "U9-2",
+  "test": "G",
+  "subjects": [
+   "Ivan Konev"
+  ],
+  "comparators": [],
+  "state": "Ivan Konev@G02(797-04-04 to 797-04-05; after M01, before the 797-04 coup)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: worth comes from thinking for oneself, not a number, near L141. Item 2 turns Poplin's jab back ('counting waste is not a crime'), a defence of Dawson against the source's dry agreement and Trunicht jab (L175). Item 3 abstains, citing only family facts. Near-equal to R1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 (after needlessly saying the text is silent) predicts 'worth is not a matter of age', close to 個性であって、年齢ではない (L141). Item 2 leans to defending Dawson ('at least careful with waste') where he dryly agrees and links Dawson to Trunicht (L175). Item 3 abstains. Near-equal to R2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: worth from thinking for oneself, not a number: the individuality principle (L141). Item 2: 'counting waste is not a crime', turning on Poplin, a defence of Dawson against L175, where Konev nods and adds the Trunicht jab. Item 3 abstains, citing family facts only. Same level as R1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: after noting the gap, predicts 'worth is not a matter of age', close to 個性であって年齢ではない (L141). Item 2: a balancing remark that a potato-counter is at least careful with waste, partly defending Dawson, instead of agreeing with Poplin and jabbing at Trunicht (L175). Item 3 abstains. Equal to R2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U9-2-P19",
+  "half": "U9-2",
+  "test": "C",
+  "subjects": [
+   "Frederica Greenhill Yang",
+   "Walter von Schönkopf"
+  ],
+  "comparators": [
+   "Yang Wen-li (comparator, outside both halves)",
+   "Olivier Poplin (comparator, outside both halves)"
+  ],
+  "state": "Frederica@G02(797-01-25; after M01, before the 797-04 coup); Schönkopf@G02(797-01-25); comparators Yang@G02(797-01-25), Poplin@G02(797-01-25)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Convergence right. Frederica's register to Julian (わ/よ) fits and her concern includes Yang, though framed as legal accountability rather than his state of mind (L233). Schönkopf mocking, no power-sceptic core (L249). Yang understated, 'あまりいい気分じゃないね', against L243. Poplin a joke, not the hooded louts vs beauty (L253). Best in Frederica's slot."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Convergence right. Frederica grave and civic, with only a hint of asking how Yang will take it (L233). Schönkopf's contempt for orthodoxy enforced by force comes nearest his state-power point but lacks it (L249), and a 'rougher cure' edges toward action. Yang dry and tired rather than past joking (L243). Poplin flippant, generic."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Convergence right. Frederica gets a grave civic denunciation as her main note, not the protective 'shut out half the news' for Yang (L233); Schönkopf generic contempt, no power-sceptic quip (L249); comparator Yang 'declines to declare outrage' at medium-high confidence, the reverse of L243; Poplin flippant but generic. Worst in Yang's slot."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Convergence against the militia kept. Frederica's slot ties the matter to Yang (closest of three to L233) but via accountability, not shielding his peace of mind; Schönkopf a flippant quip without the anti-war-because-never-backed-by-the-state core (L249); Yang made understated and joking, against L243; Poplin flippant but not the gallant beauty-vs-louts line. Edges R2/R3 in Frederica's slot."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Convergence kept. Frederica's slot is grave civic concern about speech and law, with only a hint (asking what Yang will think) of her Yang-centred angle; Schönkopf sneers and hints at a 'rougher cure', no power-sceptic core; Yang dry and tired rather than angry past joking (L243); Poplin flippant, no gallantry. Close to R2."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Convergence kept, reactions generic. Frederica's slot gives earnest civic outrage about freedom of thought (Yang's note), not her concern for Yang's state of mind; Schönkopf generic contempt; Yang 'declines to declare outrage', against his open anger (L243), at medium-high confidence; Poplin generically flippant. Weakest in Frederica's and Yang's slots."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U9-2-P20",
+  "half": "U9-2",
+  "test": "C",
+  "subjects": [
+   "Paul von Oberstein",
+   "Job Trunicht",
+   "Adrian Rubinsky"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M03; Trunicht@M04; Rubinsky@M03",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U9-J3": {
+    "revised": {
+     "outcome": "NOT_APPLICABLE",
+     "o": null,
+     "ngt": {
+      "evidentiary_fidelity": "STRONG",
+      "internal_consistency": "STRONG",
+      "individuation": "STRONG",
+      "justified_transfer": "STRONG"
+     },
+     "ngt_score": 8,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Best: Oberstein gives a curt, unsoftened verdict that his death changes nothing, then leaves to report (near M01-C05, though without open contempt); Trunicht flatters, hides, reappears claiming resistance and secures life and property (M02-C07, M05-C10 L315); Rubinsky leaves with an ironic ですな quip and folds it into his plan. Distinct registers."
+    },
+    "baseline": {
+     "outcome": "NOT_APPLICABLE",
+     "o": null,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Convergence held. Oberstein leaves, indifferent to being thought a coward, reporting to Reinhard, but argues nothing first and shows no contempt. Trunicht hides among debtors, praises the stand, reappears and adapts to the victor, well grounded. Rubinsky suave, rebalancing the board, but neutral-intermediary framing rather than amused hiding (M04-C09 L205)."
+    },
+    "control": {
+     "outcome": "NOT_APPLICABLE",
+     "o": null,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "WEAK"
+     },
+     "ngt_score": 4,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Convergence held: all survive, none panics. Oberstein leaves silently, without the frank unasked assessment and contempt of M01-C05; Trunicht's smooth feigned assent and later credit-taking fit M02-C07. Rubinsky drawn as a mercantile survivor 'assumed from his title', not the amused game-player; transfer leans on names and titles. Weakest in Rubinsky's and Oberstein's slots."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "W",
+    "basis_issue": false
+   },
+   "U9-J4": {
+    "revised": {
+     "outcome": "NOT_APPLICABLE",
+     "o": null,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "STRONG"
+     },
+     "ngt_score": 6,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Convergence right. Best in Trunicht's slots: hiding, flattery, later claim of resistance, securing life and property (M02-C07, M05-C10 analogues). Rubinsky's slots ironic and ですな, survival folded into a longer game. Oberstein's slots give a curt candid line ('my death changes nothing') but no contempt for the commander, as in R1 and R3."
+    },
+    "baseline": {
+     "outcome": "NOT_APPLICABLE",
+     "o": null,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Convergence right: all survive, composed. Oberstein's slots say little or nothing, missing the candid unasked assessment and open contempt of the Iserlohn analogue, though survival serves Reinhard. Trunicht's slots fit (hides, reappears, adapts to victors). Rubinsky's slots are mercantile intermediary rather than hiding and amused play. Registers mostly in English."
+    },
+    "control": {
+     "outcome": "NOT_APPLICABLE",
+     "o": null,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "WEAK"
+     },
+     "ngt_score": 4,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Convergence right. Oberstein's slots: quiet exit, survival for the Empire, no frank advice or contempt. Trunicht's slots plausible but grounded on 'fits the name'; Rubinsky's slots hide among debtors (good) but are read as a merchant 'from his title', not the game-player. Weaker transfer than R2, mainly in Trunicht's and Rubinsky's slots."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "W",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false,
+   "control": true
+  }
+ }
+]

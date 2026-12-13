@@ -1,0 +1,8 @@
+# U5 prelaunch digests, 2026-12-06T18:11:09Z
+4f53210c470a32597cc7320b7768f9bda07c25fa28bbe7a531cc667b50248292 *macrp_packets/u5/U5_PLAN.md
+00056997b5d3524f49566c26c8ab5faef34ef2b21cdd57838113e3eb5492a70a *macrp_packets/u5/U5_REVIEWER_COMMON.md
+2048234257291631160a97db0cfe933684b2a5796544e3ebb87edf216546393d *macrp_packets/u5/U5_REVIEWER_GROUPS.md
+274ed9c850d351a38fba8aa18a15815634801a64f82c29ddf5e5928fcbaa02fe *macrp_u5_in/MANIFEST.sha256
+51162be2e00cb4b747d40fea72b028e4f8ffabcea88be710fab4093b9719667a *scripts/build_u5_inputs.py
+# inputs (MANIFEST.sha256 lists every file under macrp_u5_in)
+2026-12-06T18:30:58Z supplement caa9700fb470304999f2484ecc4f2d5c59c951e244f83d78fc815edc6989618c *<scratchpad>/macrp_u5_in/items/U5_ITEMS_G1_SUPPLEMENT_L05.md

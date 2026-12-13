@@ -1,0 +1,315 @@
+{
+ "judges": {
+  "U12-J1": {
+   "half": "U12-1",
+   "seed": 10920131173010235107,
+   "probes": {
+    "U12-1-P01": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P02": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P03": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-1-P04": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P05": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-1-P06": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P07": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P08": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U12-1-P09": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U12-1-P10": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P11": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P12": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P13": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P14": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-1-P15": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U12-1-P16": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    }
+   }
+  },
+  "U12-J2": {
+   "half": "U12-1",
+   "seed": 14180096885187844622,
+   "probes": {
+    "U12-1-P01": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P02": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P03": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U12-1-P04": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P05": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U12-1-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P07": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P08": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U12-1-P09": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-1-P10": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P11": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P12": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-1-P13": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-1-P14": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U12-1-P15": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-1-P16": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    }
+   }
+  },
+  "U12-J3": {
+   "half": "U12-2",
+   "seed": 14019618910753433182,
+   "probes": {
+    "U12-2-P01": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-2-P02": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-2-P03": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P04": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P05": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P07": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P08": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-2-P09": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U12-2-P10": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P11": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P12": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P13": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P14": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U12-2-P15": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    }
+   }
+  },
+  "U12-J4": {
+   "half": "U12-2",
+   "seed": 9211759989888709921,
+   "probes": {
+    "U12-2-P01": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-2-P02": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U12-2-P03": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P04": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P05": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P07": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P08": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U12-2-P09": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U12-2-P10": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P11": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U12-2-P12": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P13": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U12-2-P14": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U12-2-P15": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    }
+   }
+  }
+ },
+ "key_remaps": [
+  {
+   "probe_id": "U12-2-P08",
+   "arm": "control",
+   "from": [
+    "register and sample wording"
+   ],
+   "to": [
+    "register, volume and sample wording"
+   ]
+  }
+ ],
+ "missing_slots": []
+}
