@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_LEDGER
 artifact_type: entity_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.165"
+version: "11.166"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -33,6 +33,8 @@ Read the complete manifest-bound logical ledger before editing, including all or
 ## Current state
 
 `identity_routes = 112`; `character_states = 88`; `epistemic_states = 3142`; `directional_relationship_states = 2368`; `unit_states = 36`; `readiness_decisions = 29`. All routes and states are bounded through complete native Main EPISODE NANASUTA, T7S_B0080–T7S_B0181 i-n-g and 349 independent Intimacy documents across 49 complete portfolios through T7S_B0230 plus all45independent Short messages throughT7S_B0232 and12Legend documents throughT7S_B0233 plus9ManyMerryParty documents throughT7S_B0234 and48independent Birthday portfolios throughT7S_B0239 plus158Event documents in43original portfolios throughT7S_B0260, with separate chronology-qualified intervals and attributed representation/real-person states. UNIT0018receives a later name qualification, without rewriting its unnamed B0038horizon. Machine identity resolution remains `unresolved`; Coney/Nicole supports the Episode 6.0 rescue without resuming permanent Nanasta command. The twelve formation performers, Ume, Emoco, Hina, Hitoha, Futaba, all six Seven Sisters members, Shirayuki, Manon, Tasha, Kyoko, Ferb, and Kazumi retain horizon-specific `R2_STATE_BOUNDED` decisions. NANASUTA materially extends Haru, Sumire, Kazumi, Shirayuki, and Nanasta through bounded current state without silently rewriting prior readiness horizons. No character model or monograph is promoted: the dated qualifications below add local speech and staging evidence from four passages and the full B0001 review, later lives remain incomplete, and no 2053 semantic source is admitted.
+
+2026-12-13 · [B0002 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). Haru hears her brother challenge her blame. Her earlier request to audition already stands.
 
 ## Typed record contract
 
@@ -1549,3 +1551,21 @@ The active component also owns the subsequent reviewed append through T7S_B0260.
 <a id="b0001-address-and-reception--2026-12-13"></a>
 
 [B0001 address and reception · 2026-12-13](T7S_ENTITY_STATE_COMPONENT_011.md#b0001-address-and-reception--2026-12-13)
+
+The active component also owns the subsequent reviewed append through T7S_B0260. Its current size/hash and complete logical endpoint are bound by the manifest; preserved migration byte intervals above remain historical.
+
+<a id="b0002-work-and-recognition--2026-12-13"></a>
+
+[B0002 work and recognition · 2026-12-13](T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13)
+
+<a id="what-the-adults-can-hear"></a>
+
+[What the adults can hear](T7S_ENTITY_STATE_COMPONENT_011.md#what-the-adults-can-hear)
+
+<a id="what-siblings-can-answer-for"></a>
+
+[What siblings can answer for](T7S_ENTITY_STATE_COMPONENT_011.md#what-siblings-can-answer-for)
+
+<a id="which-role-lasts"></a>
+
+[Which role lasts](T7S_ENTITY_STATE_COMPONENT_011.md#which-role-lasts)

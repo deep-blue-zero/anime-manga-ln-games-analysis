@@ -4,20 +4,22 @@ artifact_type: longitudinal_ledger
 scope: "Industry, labor and autonomy; E01–E13"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 materialization_authorized_at: CP2 / E08
 first_materialized_at: CP3 / E11
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
 # Industry, labor and autonomy
+
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
 
 The entries below were first assembled at the E11 boundary from all eleven episode readings and the E01–E04, E05–E08 and E09–E11 checkpoints. CP2 authorized the ledger. CP3 supplies its initial reconciled state. Each route identifies the episode-local section that supports the entry. Later observations append to this mutable history.
 
@@ -27,7 +29,7 @@ The entries below were first assembled at the E11 boundary from all eleven episo
 | INDUSTRY-02 | [E02 §§4,11](../02%20Sequential%20Readings/GBC_E02_DEEP_READING.md) | Prep school, isolation and access to domestic space | A socially recognized educational route supplies a timetable while Nina can still spend a week barely speaking to anyone. Help in her apartment depends on access she does not fully control. |
 | INDUSTRY-03 | [E03 §§4,9,11](../02%20Sequential%20Readings/GBC_E03_DEEP_READING.md) | Study hours, software, rehearsal and live equipment | Hours of composition displace preparation for school. A loop setup and programmed parts allow a trio to perform with missing instrumentation. The stage appearance packages work already done before anyone can applaud. |
 | INDUSTRY-04 | [E04 §11](../02%20Sequential%20Readings/GBC_E04_DEEP_READING.md) | Film and recording schedules | Subaru’s access to professional acting brings opportunity, family pressure and time away from the band. Each additional take also costs other members time. A favorable opportunity can still carry a choice somebody else has made. |
-| INDUSTRY-05 | [E05 §12](../02%20Sequential%20Readings/GBC_E05_DEEP_READING.md) | Ticket quota and costume budget | Momoka absorbs cost before the younger musicians understand who pays. Nina gives tickets away, then invents a discount explanation. Audience access and revenue concern different people until someone explains the subsidy. |
+| INDUSTRY-05 | [E05 §12](../02%20Sequential%20Readings/GBC_E05_DEEP_READING.md) | Ticket quota and costume budget | Momoka absorbs cost before the younger musicians understand who pays. Nina gives tickets away, then quotes the cost. Subaru invents a pitch for her to try. Audience access and revenue concern different people until someone explains the subsidy. |
 | INDUSTRY-06 | [E06 §13](../02%20Sequential%20Readings/GBC_E06_DEEP_READING.md) | Followers, agency offers, festival access and photo consent | A larger audience can improve access to work. The promotional value of Subaru’s picture cannot settle her right to control disclosure to her acting family. Tomo and Rupa have already encountered proposals about how to package their work. |
 | INDUSTRY-07 | [E07 §13](../02%20Sequential%20Readings/GBC_E07_DEEP_READING.md) | Merchandise, vehicle, packing, travel and schooling | Suwa requires people to sell goods and move equipment. Nina’s lost study time reaches her family through attendance and grades. Tomo expects less parental support, which changes the actual cost of a superficially similar educational choice. |
 | INDUSTRY-08 | [E08 §14](../02%20Sequential%20Readings/GBC_E08_DEEP_READING.md) | Wages and family remittances | Nina takes her first job. Refusing a family-supported path creates work obligations. Diamond Dust’s changed working conditions explain why different people could accept professional adaptation without agreeing on its artistic value. |
@@ -60,3 +62,27 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E11, audition | Tendo sends Subaru an audition-related message. Subaru later says she has written to her grandmother. The two directions of communication can coexist, and the audience cut supplies no explicit verdict about her working choices. GBC-AV-E11-03. |
 | E12–E13, money and what images can establish | ¥79,200 is the visible guitar price, 1,300 is the proposal’s attendance figure, and 103 is the release display’s play count. E13’s weak presale and actual appearance before an audience do not settle the gate or final account. GBC-AV-E12-01, GBC-AV-E12-03, GBC-AV-E12-05, GBC-AV-E13-03. |
 | E13, C083 | In a separately matched local encode at 23:09.900–23:10.150, an illustrated smaller van has a white plume at its nose beside a crossed-arm figure. The van below the panels continues. Vehicle trouble is STRONGLY_IMPLIED inside the inset. Actual touring costs, repair bills and a dated post-agency journey remain OPEN. GBC-LOCAL-13-02. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Professional speech and actual uptake.** Q12-07 puts Nakata’s personal assessment before Miura’s prediction and the release screen. The number is audible to nobody as an announcement. It is a pictured interim play count. Q13-02 separates Miura’s admission, Hina’s account of the approach and live sales, and recorded evidence that a rival song occupies public sound space. That sound cannot establish unit sales.
+
+**Who assumes what.** Q13-03/04 distinguishes asking about liability from proposing to take it on. Momoka offers repayment without timing, Nina thanks and apologizes, and Nakata makes his future work conditional. Q13-05 distinguishes wanting the five to continue from an executed financial agreement. Q13-09 supplies no expense statement or chronology for the van. A future cost is a practical exposure, not an observed loss.
+
+**Who initiates the terms, E05.** Momoka asks Hayashi to omit the Diamond Dust connection (03:47–55). A campaign story is Subaru’s hypothetical solution outside the hall (08:14–29). The actual sale and an official price cut remain unproved. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
+
+## After the independent synthesis
+
+| Work or document | Updated inference |
+|---|---|
+| E03 18:50–19:13 and E05 05:49–06:09 | T14. A contact withheld pending a hearing, about ¥5,000 by the tickets and one printed ¥2,500 place plus a drink. A likely two-ticket purchase before the two groups join. The picture cannot allocate the payment between listeners. |
+| E10 03:11–04:33 | T17 corrects §4.4. The festival question belongs to Miura. Nina, Momoka and Subaru jointly make the stakes explicit on the steps. The musicians can reason about a label’s incentives themselves. |
+| E10 13:16–54 | T15. An institutional document can acknowledge preventable harm while protecting an account of what was known. Distinguish this from an admission of all the liability Muneo raises. |
+| E12 13:58–14:09 and 16:27–17:21 | T07. Two different voices conduct the poll. A later proposal to defer to the most exposed member changes the means of allocating responsibility. |
+| E12 02:40 and E13 16:22–17:44 | T06 and T13. A profile reduces lives to a few marketable facts. Spectators display identities the players once gave themselves. Flowers credit Diamond Dust and very likely Hayashi’s circle. No measure of final sales follows from any of these images. |
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** The guarantor argument at 11:22–54 rests on actual family assistance. The key supplied through Suzune comes from Muneo. No statement gives the band legal or financial power over the apartment. Differentiate the failure of Nina’s key from a host’s refusal to offer shelter.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_INDUSTRY_LABOR_ARTISTIC_AUTONOMY_AND_FAILURE.md)

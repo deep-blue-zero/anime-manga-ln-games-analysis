@@ -4,7 +4,7 @@ artifact_id: T7S_EPISODE_1_0_NARRATIVE_SYNTHESIS
 artifact_type: arc_era_narrative_synthesis
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: "Native Main family layer 200030 / EPISODE 1.0"
 block_ids:
@@ -61,9 +61,9 @@ This distinction becomes the line's regulating principle. The old unit remains a
 
 ### 1.2 Haru separates loved practice from the institution that harmed her
 
-Haru arrives as a cleaner who says she hates idols. Her prior history explains why: an unauthorized audition application, intense work, a failed debut, and her belief that the aftermath harmed her younger brother. Coney deceives her into singing and stages identity pressure around Nicole. The Player, however, objects to fraud, makes the cleaner-only offer real, discloses the situation, and asks what Haru wants. Her brother later says his school withdrawal was his own problem and urges her to sing. Haru chooses Nanasta while retaining cleaner identity. [`EV-B0002-001`–`009`; `THREAD-0004`]
+Haru wants a cleaning job. She knows what it is to have a career chosen for her. Her brother entered her for an audition without permission. After a failed debut she believes she has brought trouble on him. Now the Player asks her to sing and Coney invokes the contract. The Player objects to the pressure, but it is Haru who gives her two duties a name and sets a limit on what the job can mean. She declines recruitment and leaves with a cleaning place still open. In the park she puts her wish into words, supports a child already defending a wish of her own and promises to keep trying too. Haru comes back to apply. Her brother appears after the audition to dispute her blame and pass her. She accepts the Player's invitation after he has warned her how little work they may have. There is one job she can already see needs doing. She volunteers to clean. [B0002, both paths and the limits of the testimony](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md) · `EV-B0002-001`–`009` and `THREAD-0004`.
 
-The first recruitment establishes a pattern that later chapters repeatedly test: desire can survive an exploitative institution, but later consent does not authorize the method that exposed it.
+A desire can survive the institution that put it to use. Haru's yes matters because she has been allowed to say no and go. It cannot authorize the earlier pressure.
 
 ### 1.3 Musubi moves from approval-managed perfection to chosen plurality
 

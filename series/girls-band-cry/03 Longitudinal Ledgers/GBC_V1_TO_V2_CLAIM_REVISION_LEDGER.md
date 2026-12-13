@@ -3,24 +3,26 @@ series: GBC
 artifact_type: longitudinal_ledger
 scope: E01-E13
 analysis_generation: V2
-status: active_provisional
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+status: canonical
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 materialization_base_commit: e3571eb717f06a2fbe17b02c4a3f508a79573ede
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
 # V1 to V2 claim revision ledger
 
 The 84 IDs and historical formulations come from the [V2 revision baseline](../01%20Source%20Lock%20and%20Inventory/GBC_V1_BASELINE_AND_REVISION_TARGETS.md). Each entered the reread as OPEN. The E11 boundary below incorporates the V2 episode adjudications and three frozen checkpoints. It records the latest explicit decision for each ID. A checkpoint’s silence carries forward the last decision. An untouched target retains its baseline test.
+
+**Current decisions.** The [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) gives all 84 outcomes through CP4. The E11 column records a historical boundary. Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
 
 The status column uses the first decision verb in the latest recorded assessment. The notes give the original status wording in episode and checkpoint order, including secondary verbs, scope limits and cases with no change. The evidence route links to the deciding entry at the fixed materialization revision. The canonical reading or checkpoint provides the underlying scene and modality references.
 
@@ -207,3 +209,44 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E10 family and authorship | REJECT the father as restaurant visitor: Yasue is at the counter with Tomo and Rupa. The father appears separately outside at 06:06.3–06:11.7 (GBC-AV-E10-08). REVISE any assertion that E10 offers no lyric text. Several lines and the title 空白とカタルシス are legible on the train at 20:30.2–20:33. Timing of composition and a complete final version remain OPEN (GBC-AV-E10-03). STRENGTHEN the distinction between the school apology and the reflection sheet (GBC-AV-E10-02). |
 | E11 communication and credits | REVISE identification of the displayed message: Tendo → Subaru is directly visible. Subaru → Tendo is reported separately. Approval remains OPEN (GBC-AV-E11-03). Fictional and real production music credits keep their distinct scopes (GBC-AV-E11-08). |
 | E12–E13 ending, C082–C083 | REVISE the E13 boundary to a white title already overlapping the stage before the red-on-white card. STRENGTHEN the final player graphic and the distinction between the two song titles (GBC-AV-E13-04, GBC-AV-E13-05). A privately matched encode supports the illustrated cigarette deferral and the small smoking van. C082/C083 remain OPEN on family motivation, persistent smoking cessation, dated travel, breakdown costs and commercial outcome. These are separately identified local findings GBC-LOCAL-13-01 and GBC-LOCAL-13-02, outside the independent-comparator transition count. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+These are retrospective amendments to the named claims. The original checkpoint tests keep their original scores.
+
+- **REVISE agency of correction.** Q07-02 assigns both clauses to Rupa. Preserve the branching evidence for Tomo in C040 through E09 and E13, without the borrowed E07 intervention.
+- **STRENGTHEN the speech distinction.** Q08-04 separates Nina’s classification from Momoka’s response and the playback. C060 retains its limit on conventional status. Q13-07 supports a recognition available to the viewer, with room access unresolved.
+- **DOWNGRADE any technical proof from analogy alone.** C038 may describe Subaru’s social and musical vantage. Q07-01 cannot establish who dragged. Q12-05 supplies a transposed bass suggestion but withholds a claim about a specific concert arrangement.
+- **OPEN component outcomes.** Q13-04 and Q13-09 distinguish proposals from completed settlement and reused art from a future dated record. Keep the causal and economic inferences in C082–C083 qualified. The crosswalk gives the disposition of all baseline targets.
+
+### E09 attribution erratum
+
+C049 and C051 REVISE the basis at E09 §4.11. Remove the plain correction from Rupa. For reciprocity keep the walk and E11 06:35–07:17. For pressure inside polite speech use E06 §4.7 and E07 Q07-02. For CP2 P21 separate the remembered rupture from the new group testing a disagreement in E11 §4.2. CP3’s historical count stands. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**E05 correction for C008, C014, C030, C035–37.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) places the publicity request with Momoka and the suggested campaign with Subaru. The quota and hidden subsidy remain. Remove the supposed lie by Nina as evidence of emerging tactical skill. She is the critic of a friend’s imagined sales tactic.
+
+## Retrospective disposition after CP4
+
+The [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) owns the side-by-side lookup. It includes the preserved V1 language, a historical lead and the decisive V2 evidence for each ID. The sets below are the final state of this ledger at the TV boundary. They supersede the E11 status column for present use. Component uncertainties stay attached to their claims.
+
+- **STRENGTHEN (45)** C001, C002, C003, C004, C005, C006, C008, C009, C011, C013, C014, C017, C022, C023, C025, C026, C027, C029, C030, C032, C033, C034, C035, C036, C039, C040, C042, C043, C045, C046, C049, C051, C055, C057, C058, C059, C063, C065, C066, C068, C069, C070, C071, C080, C084.
+- **PRESERVE (7)** C007, C018, C047, C050, C060, C074, C081.
+- **REVISE (27)** C010, C012, C015, C016, C020, C021, C024, C028, C031, C037, C041, C044, C048, C052, C053, C056, C061, C062, C064, C067, C072, C073, C075, C077, C078, C079, C083.
+- **DOWNGRADE (2)** C019, C038.
+- **OPEN (3)** C054, C076, C082.
+
+No whole baseline target is discarded. Three historical attributions or sequences are specifically rejected. At E12 07:51 Momoka has the title idea and at 13:34–43 Nina assesses Hina. At E11 23:01 the gate cuts to the Iseris, with the possible mother figure and the burning award nearly a minute apart (S11-01). The ED cannot confirm a lasting change in the father’s habits. Its sequence of drawings in frame 1357 does, however, strongly support Rupa displacing Nina from the passenger seat. The ledger’s E12 and E13 sections record intermediate verdicts. In particular C005 and C071 strengthen at the full boundary with the measures separated. C015 remains revised even after Q12-05 because the experiment is audible and the fate of that figure remains open.
+
+## After the independent synthesis
+
+Retain the 84 retrospective dispositions in the [crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md). These corrections refine their grounds. They are further tests of the arguments, outside the original count.
+
+* **C014 and C070–073.** T14 adds the likely ticket purchase. T17 revises the assignment in E10 §4.4. The explanation of leverage comes from Momoka, the audition comparison from Subaru. Reject concealment from the two younger musicians. T07 separates the two calls for hands. T06 and T13 add visible support without changing the sales comparison.
+* **C015 and the music claims.** T01 requires a fourth performer in the street picture. T04 extends recurrence to E09. T10 distinguishes visual routing from acoustic proof of separate parts. T11 defends continuity at a word while leaving the extent of revision unresolved.
+* **C054 and C075–084.** T02 and T12 keep an objection by Rin out of Hina’s record. T05, T06 and T09 refine the last private look, the balcony and the drawn close. The three open targets stay open. The effective force of an ending can change even when its images have appeared before.
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** C002, C030 and C058 retain STRENGTHEN. Replace the lock-change attribution in the CP3 rationale with the pressure of Momoka’s explicit condition on the use of her home at 09:28–31. At 07:00 Subaru offers a night. C013 retains the material assistance and the key’s route through Suzune. C019 remains DOWNGRADE. No claim about who changed the lock or heard the phone demand is needed.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md)

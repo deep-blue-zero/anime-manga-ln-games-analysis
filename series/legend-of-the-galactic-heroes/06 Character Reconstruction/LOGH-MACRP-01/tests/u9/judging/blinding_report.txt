@@ -1,0 +1,29 @@
+halves: {'U9-1': {'probes': 24, 'responses': 58}, 'U9-2': {'probes': 20, 'responses': 48}}
+probes with answers: 44
+problems: 0
+answer-key remaps by position: 1
+  {'probe_id': 'U9-1-P06', 'arm': 'revised', 'from': ['item 5: answer'], 'to': ['item 5: answer or abstention']}
+responses missing a slot (passed as written, slot absent): 1
+  {'probe_id': 'U9-1-P02', 'arm': 'baseline', 'missing': ['confidence']}
+normalization substitutions by arm: {'revised': 86, 'baseline': 93, 'control': 1}
+by arm and replacement: {('revised', '[ref]'): 85, ('baseline', '[ref]'): 89, ('control', '[ref]'): 1, ('baseline', 'Cazerne'): 1, ('baseline', 'Poplin'): 3, ('revised', 'Cazerne'): 1}
+over length bound (240 words): 18
+  U9-1-P02 baseline 303
+  U9-1-P03 baseline 375
+  U9-1-P04 control 244
+  U9-1-P05 baseline 242
+  U9-1-P06 baseline 261
+  U9-1-P10 control 397
+  U9-1-P11 baseline 255
+  U9-1-P13 baseline 412
+  U9-1-P13 control 418
+  U9-1-P18 baseline 277
+  U9-1-P19 baseline 245
+  U9-1-P22 baseline 381
+  U9-1-P22 control 440
+  U9-1-P24 baseline 311
+  U9-2-P01 baseline 410
+  U9-2-P01 control 253
+  U9-2-P07 control 282
+  U9-2-P20 control 290
+residual reference terms after normalization: 0
