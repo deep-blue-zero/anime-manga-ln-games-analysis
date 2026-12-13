@@ -2,16 +2,16 @@
 title: "Wandering Witch — Analytical Method"
 artifact_id: WW_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; no narrative admitted"
+authority_scope: "INITIAL method rules and attributed source metadata only; no literary findings"
+source_boundary: "Design boundary: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; this document admits no narrative and records no findings"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-11
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -23,7 +23,7 @@ This project must be able to analyze a local narrative on its own terms while al
 
 The supplied metadata establishes main Japanese volumes 01–25 and separate 2014 Upper/Lower witnesses. It does not establish chapter contents, narrator identity in each section, continuity across editions, or a roster of characters. The title's reference to Elaina is bibliographic identity, not permission to invent characterization.
 
-The [generic novel method](../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md) governs prose fundamentals; this method adapts it to local-unit integrity, disclosure order, recurring-persona claims, and separate edition history. The [architecture](WW_SYNTHESIS_ARCHITECTURE.md) owns accumulation and convergence. Current source, initiation, handoff and authority policies take precedence. No narrative work is authorized now.
+The [generic novel method](../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md) governs prose fundamentals; this method adapts it to local-unit integrity, disclosure order, recurring-persona claims, and separate edition history. The [architecture](WW_SYNTHESIS_ARCHITECTURE.md) owns accumulation and convergence. Current source, initiation, handoff and authority policies take precedence. Narrative work proceeds only under the lock and run recorded in the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md).
 
 ## 2. Source lock, order and segmentation
 
@@ -44,6 +44,16 @@ Image evidence adds manifest/member identity, ordinal, placement, inspection rou
 Use `EXACT_VERIFIED`, `WORKING_TRANSCRIPTION` or `PARAPHRASE` for quotations. Distinguish exact wording from a working English gloss and explain consequential ambiguity. Preserve narration versus dialogue, politeness, address, tense/aspect, modality, omission of subjects, irony cues, base/ruby and represented thought. A fluent gloss must not erase ambiguity over who speaks, knows, judges or acts.
 
 Retrieve load-bearing evidence a second time from the locked witness. Report `RETRIEVAL_UNRESOLVED` if the route fails. An extract or OCR output is a derivative requiring mapping and error checks, not an independent corroborating witness. No audio, acting or vocal-prosody claim can be inferred from written Japanese.
+
+### Locator grammar and analytical language
+
+*Amendment of 2026-12-11, made before any narrative reading.*
+
+The deterministic route of this section is written in one fixed grammar, defined with the extraction version in the [source register](SOURCE_AND_EDITION_REGISTER.md#locator-grammar-ww-loc-1). A locator names the volume, the spine member by index and the block by number, for example `〔V01 s009.b0012〕`, or a range inside one spine member, `〔V01 s009.b0012–0015〕`, written with an en dash or a hyphen. The human-readable counterpart names the chapter and local unit in the surrounding prose.
+
+In analytical prose the brackets `「…」` and `『…』` are reserved for quotations from the source, and every such span is immediately followed by its locator. Terms, concepts, emphasis and titles use `〈…〉`, so that a quotation whose locator is missing can be found mechanically. The outer bracket pair is the analyst's wrapper and is not part of the matched text. The sentence that introduces a quotation says whether the words are narration, a person's speech or a person's thought, and whose. `（中略）` marks an omission. A locator without a quotation is a paraphrase pointer. A quotation is `EXACT_VERIFIED` only after a mechanical second retrieval finds it in the cited blocks of the locked witness; until then it is a `WORKING_TRANSCRIPTION`. An image is cited by its member path and, where relevant, the block where it is placed.
+
+Analytical prose for this project is written in Japanese: readings, annex rows, contributions, checkpoints, studies and monographs. The safeguards of this section apply to a Japanese paraphrase exactly as they apply to an English gloss. A paraphrase must not erase ambiguity over who speaks, knows, judges or acts: whenever the analyst supplies a subject, agent, speaker or thinker that the Japanese leaves unstated, the paraphrase marks it as supplied and gives the competing parse where one exists. Where a schema asks for gloss alternatives, the equivalent in Japanese prose is the set of alternative readings of the cited wording. An English gloss, if one is ever used for a bounded purpose, stays distinguished from exact wording as before. Controlled vocabulary, record identifiers, front-matter keys and the governing documents themselves stay in their defined English forms so that validators and later readers find them.
 
 ## 4. First read the local narrative in depth
 
@@ -89,9 +99,9 @@ Written voice follows appraisal → objective → speech act → recipient filte
 
 The 2014 Upper/Lower witnesses occupy a separate editorial-history lane. Only an authorized comparative operation can establish aligned sections, expansion, omission, rewriting, reordered disclosure or unchanged passage. Similar titles and authorship metadata do not prove textual equivalence. The original Lower is never a substitute for main V01.
 
-A future comparison records exact witness pairs, alignment confidence, unmatched material and effect on narration, causality, characterization, form and language. It does not silently repair or reinterpret the main prospective reading with earlier-edition material. Shared and divergent continuities remain explicit hypotheses until evidence supports them.
+A future comparison records exact witness pairs, alignment confidence, unmatched material and effect on narration, causality, characterization, form and language. It never repairs, completes or reinterprets the main prospective reading with earlier-edition material; a difference is recorded as an edition-comparative finding beside the unchanged main-lane state. Shared and divergent continuities remain explicit hypotheses until evidence supports them.
 
-The manifest's five archived cover variants are historically reported to have matching publication-content entries apart from package metadata and cover images. That assertion remains attributed; present-day equivalence is not independently established. A changed image matters to image claims even where prose bytes match.
+The manifest's five archived cover variants are historically reported to have matching publication-content entries apart from package metadata and cover images. That assertion remains attributed; present-day equivalence is not independently established. *(Dated note, 2026-12-11: a member-by-member byte comparison has since been made and is recorded as `WW-ER-0001` to `WW-ER-0005` in the source register. It shows every text member identical and one image member differing in each pair. "Cover" and "lower resolution" are labels taken from the manifest and the file names: the comparison measured no resolution, inspected no image, and did not establish that the differing image in the V08 pair is a cover.)* A changed image matters to image claims even where prose bytes match.
 
 Illustrations require actual STILL_IMAGE inspection, with placement and spoiler boundary. A text-only reader can acknowledge the debt but cannot certify appearance, composition or image/prose agreement. Covers, insert art and afterwords have distinct roles and may use different representational conventions. Adaptations and secondary summaries are excluded; they cannot fill unknown local outcomes, identities or performed voices.
 
@@ -125,7 +135,7 @@ Each completed plot-bearing reading includes a clearly labeled **Current-unit st
 
 Use connected, accessible prose to explain the opening situations, named participants and stakes, consequential actions and decisions, causal turns, disclosures and state at the current boundary. Preserve concrete scene and physical-event mechanics where established, including what remains unresolved when a local narrative ends. Distinguish inherited context from events newly presented here; distinguish narrated or witnessed events from focalized belief, testimony, conjecture and unknown outcomes. Preserve source-required anonymity and the point at which an identity becomes available. Material event claims need retrievable source locators or stable observation references; those references support the prose rather than replacing it with a table. Scale detail to the actual units without a fixed word count.
 
-This is unit-end, spoiler-bearing orientation: compose or finalize it only after all applicable entering and within-unit prospective captures are frozen, and shield it and the completed reading from earlier-horizon analysts. It may recount any outcome disclosed inside the authorized unit, but must not import later unadmitted units or the separate 2014 Upper/Lower witnesses to complete a main-lane account. Publication ancestry does not supply missing fictional chronology. The synopsis supplements every existing full local causal, linguistic, formal, character, ethical, counterreading and synchronized-register obligation in this section. Acceptance requires both; no existing frozen reading is rewritten and the CLOSED analysis lock remains governing.
+This is unit-end, spoiler-bearing orientation: compose or finalize it only after all applicable entering and within-unit prospective captures are frozen, and shield it and the completed reading from earlier-horizon analysts. It may recount any outcome disclosed inside the authorized unit, but must not import later unadmitted units or the separate 2014 Upper/Lower witnesses to complete a main-lane account. Publication ancestry does not supply missing fictional chronology. The synopsis supplements every existing full local causal, linguistic, formal, character, ethical, counterreading and synchronized-register obligation in this section. Acceptance requires both; no existing frozen reading is rewritten and the lock recorded in the current entrypoint remains governing.
 
 ## 10. Later reconstruction and historical preservation
 
@@ -134,3 +144,18 @@ Reconstruction is a future derived responsibility, not the purpose of every loca
 Never feed synthetic speech or scenario outcomes back as canonical characterization. The architecture defines coverage, conditional policies, exception handling, uncertainty and independent evaluation. No subject dossier, readiness grade or behavioral simulation is authorized now.
 
 Accepted prospective readings and frozen checkpoints retain their historical boundaries. Later evidence produces linked revisions or errata, not quiet rewriting. Follow the [archive authority policy](../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md) and [full-output handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md); preserve complete local analyses, counterarguments and edition distinctions across sessions.
+
+## 11. Exposure declaration
+
+*Amendment of 2026-12-11, made before any narrative reading.*
+
+Every analyst who reads an admitted unit is a model or person who may already know something about this work, its adaptations or its reception. Before reading, each participant records in its own contribution the kind and extent of that familiarity only: for example which adaptations or summaries it believes it has encountered, and whether it recalls events beyond the admitted frontier. It states no specific fact, name, event or outcome from outside the admitted source, because a contribution is preserved and read by others. It then excludes that knowledge from its analysis. A forecast made by such a participant is labeled with this limit: it is frozen before exposure to the admitted text, but it is not a genuinely held-out prediction. A reviewer who finds outside or later knowledge in a claim records the leak without elaborating it, and the claim loses prospective credit for whatever the leak touched.
+
+## 12. Revision history
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0 | 2026-11-07 | Initial method |
+| 1.1 | 2026-11-13, metadata synchronized 2026-11-14 | Current-unit story synopsis contract in section 9 |
+| 1.2 | 2026-11-17 | Independent reading and challenge responsibility in section 9 |
+| 1.3 | 2026-12-11 | Section 3: locator grammar, quotation brackets reserved for source quotations, and Japanese as the analytical language, with the ambiguity safeguard extended to Japanese paraphrase. Section 8: the edition rule made unconditional and a dated note on the archived copies. Section 11: the exposure declaration. Lock statements moved to the entrypoint. Assertion classes and output responsibilities are unchanged. Replaced sentences are kept verbatim in the project changelog |
