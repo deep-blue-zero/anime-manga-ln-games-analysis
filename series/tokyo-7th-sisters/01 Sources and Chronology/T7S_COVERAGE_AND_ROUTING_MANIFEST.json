@@ -4,7 +4,7 @@
   "artifact_type": "analytical_coverage_ledger_manifest",
   "series": "Tokyo 7th Sisters",
   "generation": "V1",
-  "version": "2.168",
+  "version": "2.169",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
@@ -27,79 +27,79 @@
     {
       "path": "T7S_COVERAGE_AND_ROUTING.jsonl",
       "role": "CURRENT_OR_CONSUMED",
-      "data_records": 267,
-      "bytes": 394210,
-      "sha256": "51c4c227012a5608e3b9227ce472fa74e62eae226581c456c49fe70bda5a6370",
-      "membership_sha256": "113c776a08d416c13cdf73dcacb6e54870f71b58e2520f0b41faa467e106151b",
+      "data_records": 264,
+      "bytes": 395485,
+      "sha256": "ab2842e5493f06bdbbd20d6164640e931a17f31e3d19165f821e74d1f1db0e45",
+      "membership_sha256": "4783cbcd39bbb2ff1feb64427de3227ad630999212c3e78ca4d02c95d9f4e3b1",
       "logical_part": 1,
-      "payload_bytes": 391454,
-      "payload_sha256": "7dbbbac930b4706456d9a07da7b9b71a82bb9eaa96ae04deee1dad435dc80a4a"
+      "payload_bytes": 392729,
+      "payload_sha256": "57b69aba0494baff487b483f6cd370f21d7bae00832cdb2db12b1712efd6c516"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_CURRENT_002.jsonl",
       "role": "CURRENT_OR_CONSUMED",
       "data_records": 212,
-      "bytes": 395545,
-      "sha256": "0d28cd37d59adb51d8b5799e62f721c411fb984381f5ce0cb628d32d4e9d1173",
-      "membership_sha256": "721c2fbfad3a97789aa05d01a3e853827a4224bf7f7d367a6b0513b3fea2ae3a",
+      "bytes": 395439,
+      "sha256": "4fb7d15d52dba94119df550d8ed8cb3ec3a79867d69ac37d96238474f9058ccf",
+      "membership_sha256": "0173d99aa7193cd2ccd79a705e3ec4be3e2f5f2c2289557b848e1bfd59c789aa",
       "logical_part": 2,
-      "payload_bytes": 392771,
-      "payload_sha256": "822c71ab17439aee42b3b06752c42e86140eb8aea854d9c0ef1945f6c0b6bf70"
+      "payload_bytes": 392665,
+      "payload_sha256": "ef1ce0b5c1483416ed130a57e03230fb5fb8ec0be6b4f35a80a1cd6a648621ef"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_CURRENT_003.jsonl",
       "role": "CURRENT_OR_CONSUMED",
       "logical_part": 3,
       "data_records": 190,
-      "bytes": 395313,
-      "sha256": "417d3cace537170bc315dfc14f5e0c161e359cd1593241e8d720c43b780526b1",
-      "membership_sha256": "c573787caaf17c86a74628ccbd4a58985e6de6be05d4d9cf1dc11a64e2fe07f0",
-      "payload_bytes": 392539,
-      "payload_sha256": "fa383112e9433ff3b578cee7edbc67de2a53db459b9f4c590255ded5459e0fc1"
+      "bytes": 394988,
+      "sha256": "831392c96d8b6feb0be9a3adb86a866076c8e0ba62236332108edbc8c07de64e",
+      "membership_sha256": "07780b5c3cb167d14adfced483086210ab4ae23e09e71322e11328d858c3d48d",
+      "payload_bytes": 392214,
+      "payload_sha256": "3e2f3901b9deba101196f08f3faefe33352c3503d29cd2e478e970ad71a4f98c"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_CURRENT_004.jsonl",
       "role": "CURRENT_OR_CONSUMED",
       "logical_part": 4,
       "data_records": 186,
-      "bytes": 394577,
-      "sha256": "601060ef5dbbfcd0423dea244e5a28a8f8315e2d8b8bbe48690c1e843e71d61a",
-      "membership_sha256": "c6749d704cef2da8d2d8d4272de8b963b89f25bb88d4039ef791e3e4a3fb3524",
-      "payload_bytes": 391803,
-      "payload_sha256": "d405f1fc3bfc2aead97c20962cd75568c1b8da06d9260d1057603d4f815b446a"
+      "bytes": 394771,
+      "sha256": "cf053eeb86f054edaba33778e0c2eccad5fad9f9400b124e4591263fc2b36d69",
+      "membership_sha256": "c8a825a756e2a64b1ee36981523ece5626bec0fd02cd5801112b14f0db535ca9",
+      "payload_bytes": 391997,
+      "payload_sha256": "b8ffe97b9cd071d8441680a77768187bba69382ddacd9f185c3869bdfcddd455"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_CURRENT_005.jsonl",
       "role": "CURRENT_OR_CONSUMED",
       "logical_part": 5,
       "data_records": 188,
-      "bytes": 395636,
-      "sha256": "fe53e0b0baad9b57af78bac9ed6c2e7a985bd00cf9d2685d0af2dabd9742bb37",
-      "membership_sha256": "981f3035ebce795b2240c660a4e35a140df4814d3cbf8cb8f5dd1d3dad69eac4",
-      "payload_bytes": 392862,
-      "payload_sha256": "985ecaa6bc34b65065539793dc368abba086ac53a5ad020b968a81f79799ea64"
+      "bytes": 394913,
+      "sha256": "1be909728615f0b6cae85d952a4ce1c9ca55d7cc0fa32980ecdae3f13f4bc10a",
+      "membership_sha256": "8a221a489eff01a548b52dbb5831879d72340e5994980a008c67580f26e0306d",
+      "payload_bytes": 392139,
+      "payload_sha256": "b6102c265e19a309fcfa42eedb822303ec94bd1129a6958a8ac2e2916df6929d"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_CURRENT_006.jsonl",
       "role": "CURRENT_OR_CONSUMED",
       "logical_part": 6,
-      "data_records": 151,
-      "bytes": 393321,
-      "sha256": "052a74523ec55c0471e66ab9959753873e3905e6a675dfbd6ff622bd5f0fa037",
-      "membership_sha256": "82030b7273e56cd86c3228c84c17c38f5ef588250819ea2209358b89e29fcb00",
-      "payload_bytes": 390547,
-      "payload_sha256": "4554662deee5eb01996d7452fc14b36201974f5cb9a8923ceda57714d07bee47"
+      "data_records": 152,
+      "bytes": 394278,
+      "sha256": "be1b7a2c04157c48f5959c290ed913c7efec565f7c90662fd7502a911f661155",
+      "membership_sha256": "c31855b13179ea77d0fa1d5bfe8670ec1ba1a3fe33632fff17b518d63005d1c0",
+      "payload_bytes": 391504,
+      "payload_sha256": "fd70b5a42770be6767d735e947b69f784987aef250694928359d666aa175563a"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_CURRENT_007.jsonl",
       "role": "CURRENT_OR_CONSUMED",
       "logical_part": 7,
-      "data_records": 29,
-      "bytes": 70854,
-      "sha256": "04a08b61c69583932be79ea39c3e87828c59d95e56902e86085e42efbcb9c09f",
-      "membership_sha256": "c0a301bba164693225fc5db6db5748be91dba013eb46d78e15da3b8f9ba3191e",
-      "payload_bytes": 68081,
-      "payload_sha256": "f5f7412187b5a19f9c760171c66da01bc93cf7a161ccb56c04b302180a8fbc09"
+      "data_records": 31,
+      "bytes": 76749,
+      "sha256": "07ab8e1bfec60f52b0a904d51464d907ce7aae6e8f3a7881b089bb2b8c9926b3",
+      "membership_sha256": "8d9f4aaad1cb8d0a71c9363a0c1cde4d99e6f7a98e455865c7a215954fa16e1f",
+      "payload_bytes": 73976,
+      "payload_sha256": "bef93f45229f97062adf8bbd62a2d7960786872143f104ff56983a6b588481a6"
     },
     {
       "path": "T7S_COVERAGE_AND_ROUTING_ROUTED.jsonl",
@@ -107,7 +107,7 @@
       "logical_part": 1,
       "data_records": 367,
       "bytes": 221519,
-      "sha256": "c7f4622780d3a9b390ad22ed8bcec8a38bd5be7cf6da144d8bb8cecbee7613cc",
+      "sha256": "c1c9fd3244dbac8ee8bcb5bb31312d65c8182f550df170790d225296b05a9643",
       "membership_sha256": "f7af1976bafb4675b5d784d58453c068bd0cdf554ae462f4fceb591baab9f299",
       "payload_bytes": 218347,
       "payload_sha256": "0613cd076c0216226f9947dff71df1595de413e9cfffe205307144bf9f681924"
@@ -118,7 +118,7 @@
       "logical_part": 2,
       "data_records": 0,
       "bytes": 3174,
-      "sha256": "93d7cdf44096af5c8ad6582933de73e4333480b59ee5084188e8ab72cf173e17",
+      "sha256": "23ed89b0f20a56c970416f7ffecc729f5e3c90230c8c181c663f3c391c122f96",
       "membership_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "payload_bytes": 0,
       "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -130,9 +130,9 @@
     "reason": "Preserve the complete authored ledger below the repository's per-file review threshold without dropping decisions, histories, routes, or defaults.",
     "semantic_change": "NONE"
   },
-  "current_effective_state_sha256": "487fb8ab67fc915d1a6902682847522bd3a6d84009c05e2b4da7222b8d6f6e9b",
+  "current_effective_state_sha256": "80f9ee8f9af2529cfa6b59e0b894ee79d8d79691c8424fa0796f1fd290463328",
   "latest_state_transition": {
-    "operation": "T7S_B0003_FIDELITY_AUDIT",
+    "operation": "T7S_B0004_FIDELITY_AUDIT",
     "date": "2026-12-13",
     "moved_scenario_records": 0,
     "moved_supplemental_tranche_records": 0,
@@ -140,35 +140,35 @@
     "unchanged_other_effective_records": 1581,
     "historical_shard_transition_preserved": true,
     "admitted_narrative_horizon_changed": false,
-    "prior_effective_state_sha256": "011d4027f11b0d3bacfafd222beb279f999d0159e7485a9c5dbddc5638cab85b",
-    "prior_operation": "T7S_B0002_FIDELITY_AUDIT",
+    "prior_effective_state_sha256": "487fb8ab67fc915d1a6902682847522bd3a6d84009c05e2b4da7222b8d6f6e9b",
+    "prior_operation": "T7S_B0003_FIDELITY_AUDIT",
     "affected_members": [
-      "SCENARIO\u0000scout_002_01_01.json__8f8fabffc32c7073",
-      "SCENARIO\u0000scout_002_01_02.json__55676d2ad5ef2c13",
-      "SCENARIO\u0000scout_002_01_03.json__e5c20e5a610b1398",
-      "SCENARIO\u0000scout_002_02_02.json__ae4d824185f7e5e1",
-      "SCENARIO\u0000scout_002_02_03.json__a88429b28dcb9b8f",
-      "SCENARIO\u0000scout_002_03_02.json__e1393d21a142ba90",
-      "SCENARIO\u0000scout_002_03_03.json__8797358d3d63deb0",
-      "SCENARIO\u0000scout_002_04_02.json__a60aa85928f9212b",
-      "SCENARIO\u0000scout_002_04_03.json__1a497828ecc30a4f"
+      "SCENARIO\u0000scout_003_01_01.json__2261d2430958079b",
+      "SCENARIO\u0000scout_003_01_02.json__54e23a6e18820bf4",
+      "SCENARIO\u0000scout_003_01_03.json__b73499f303b4b1e4",
+      "SCENARIO\u0000scout_003_02_02.json__2e39ba53a1fd9136",
+      "SCENARIO\u0000scout_003_02_03.json__0a73394d981960b9",
+      "SCENARIO\u0000scout_003_03_02.json__4100baf0d22a17e9",
+      "SCENARIO\u0000scout_003_03_03.json__7522b65ee7406e0a",
+      "SCENARIO\u0000scout_003_04_02.json__3e25191da487f957",
+      "SCENARIO\u0000scout_003_04_03.json__ef9e6455cf6fa708"
     ]
   },
   "logical_role_headers": {
     "CURRENT_OR_CONSUMED": {
-      "utf8": "{\"record_type\":\"META\",\"schema\":\"t7s-analysis/coverage-routing/v2\",\"artifact_id\":\"T7S_COVERAGE_AND_ROUTING\",\"artifact_type\":\"analytical_coverage_ledger\",\"status\":\"canonical\",\"supersedes\":[],\"superseded_by\":[],\"do_not_use_as_current_authority\":false,\"do_not_use_as_literary_evidence\":true,\"source_lock\":\"T7S_SOURCE_LOCK.json\",\"corpus_alias\":\"c20260909-r484\",\"record_defaults\":{\"inventoried\":true,\"admitted_horizon\":null,\"screened\":false,\"narratively_reconstructed\":false,\"closely_analyzed\":false,\"integrated_into_state\":false,\"AV_review_state\":\"NOT_REVIEWED\",\"canonical_artifact_routes\":[],\"subject_integration\":[],\"consumed_ranges\":[],\"decision_history\":[]},\"record_types\":[\"META\",\"SCENARIO\",\"SUPPLEMENTAL_TRANCHE\"],\"initialization_decision\":\"INIT-20260909: exact metadata membership only; no semantic consumption\",\"remaining_obligation_meanings\":{\"MAIN_CLOSE_READING\":\"Complete causal blocks and synchronized handoffs\",\"SCREEN_AND_RECONSTRUCT\":\"Complete horizon-controlled screening then factual home and routed depth\",\"CLASSIFY_AND_ROUTE\":\"Classify exact additional resource; do not invent episode membership\",\"SCREEN_SUPPLEMENTAL_TRANCHE\":\"Complete scoped semantic screening and condition-aware routing\",\"RECONSTRUCT_AND_INTEGRATE\":\"Routing is closed; complete factual reconstruction, routed depth and cumulative integration\",\"PORTFOLIO_INTEGRATION\":\"Screening is closed; integrate occurrence-aware evidence into its assigned analytical portfolio\",\"NONE\":\"No further obligation within the declared operation\",\"NONE_FOR_2034\":\"No further obligation for the 2034 game-continuity release\",\"IDENTITY_RESOLUTION_IF_USED\":\"Excluded from load-bearing claims unless identity is independently resolved\",\"COMPLETE_BOUNDED_PORTFOLIO\":\"Complete presentation review, close factual handoff, and integrate the bounded portfolio\"},\"revision_contract\":\"Patch reviewed records; retain previous decisions with operation/date/reason/affected ranges; inherited defaults apply only to explicitly defined fields; split memberships require disjoint union proof\",\"latest_routing_operation\":\"T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT\",\"latest_analysis_operation\":\"T7S_B0003_FIDELITY_AUDIT\",\"version\":\"2.167\",\"logical_ledger_manifest\":\"T7S_COVERAGE_AND_ROUTING_MANIFEST.json\",\"shard_role\":\"CURRENT_OR_CONSUMED\",\"partition_rule\":\"CURRENT_OR_CONSUMED iff the pre-shard effective record has narratively_reconstructed=true or a non-empty consumed_ranges array; ROUTED_OR_UNCONSUMED is the exact complement.\",\"record_identity\":\"SCENARIO uses record_type plus script_id; SUPPLEMENTAL_TRANCHE uses record_type plus tranche_id. META records are shard headers, not data records.\",\"data_record_count\":1223}\n",
-      "sha256": "08bd3c16b2e7313f8c405e20fa94323e8fe5498eb0343afdf6f9be1d016e6460",
+      "utf8": "{\"record_type\":\"META\",\"schema\":\"t7s-analysis/coverage-routing/v2\",\"artifact_id\":\"T7S_COVERAGE_AND_ROUTING\",\"artifact_type\":\"analytical_coverage_ledger\",\"status\":\"canonical\",\"supersedes\":[],\"superseded_by\":[],\"do_not_use_as_current_authority\":false,\"do_not_use_as_literary_evidence\":true,\"source_lock\":\"T7S_SOURCE_LOCK.json\",\"corpus_alias\":\"c20260909-r484\",\"record_defaults\":{\"inventoried\":true,\"admitted_horizon\":null,\"screened\":false,\"narratively_reconstructed\":false,\"closely_analyzed\":false,\"integrated_into_state\":false,\"AV_review_state\":\"NOT_REVIEWED\",\"canonical_artifact_routes\":[],\"subject_integration\":[],\"consumed_ranges\":[],\"decision_history\":[]},\"record_types\":[\"META\",\"SCENARIO\",\"SUPPLEMENTAL_TRANCHE\"],\"initialization_decision\":\"INIT-20260909: exact metadata membership only; no semantic consumption\",\"remaining_obligation_meanings\":{\"MAIN_CLOSE_READING\":\"Complete causal blocks and synchronized handoffs\",\"SCREEN_AND_RECONSTRUCT\":\"Complete horizon-controlled screening then factual home and routed depth\",\"CLASSIFY_AND_ROUTE\":\"Classify exact additional resource; do not invent episode membership\",\"SCREEN_SUPPLEMENTAL_TRANCHE\":\"Complete scoped semantic screening and condition-aware routing\",\"RECONSTRUCT_AND_INTEGRATE\":\"Routing is closed; complete factual reconstruction, routed depth and cumulative integration\",\"PORTFOLIO_INTEGRATION\":\"Screening is closed; integrate occurrence-aware evidence into its assigned analytical portfolio\",\"NONE\":\"No further obligation within the declared operation\",\"NONE_FOR_2034\":\"No further obligation for the 2034 game-continuity release\",\"IDENTITY_RESOLUTION_IF_USED\":\"Excluded from load-bearing claims unless identity is independently resolved\",\"COMPLETE_BOUNDED_PORTFOLIO\":\"Complete presentation review, close factual handoff, and integrate the bounded portfolio\"},\"revision_contract\":\"Patch reviewed records; retain previous decisions with operation/date/reason/affected ranges; inherited defaults apply only to explicitly defined fields; split memberships require disjoint union proof\",\"latest_routing_operation\":\"T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT\",\"latest_analysis_operation\":\"T7S_B0004_FIDELITY_AUDIT\",\"version\":\"2.168\",\"logical_ledger_manifest\":\"T7S_COVERAGE_AND_ROUTING_MANIFEST.json\",\"shard_role\":\"CURRENT_OR_CONSUMED\",\"partition_rule\":\"CURRENT_OR_CONSUMED iff the pre-shard effective record has narratively_reconstructed=true or a non-empty consumed_ranges array; ROUTED_OR_UNCONSUMED is the exact complement.\",\"record_identity\":\"SCENARIO uses record_type plus script_id; SUPPLEMENTAL_TRANCHE uses record_type plus tranche_id. META records are shard headers, not data records.\",\"data_record_count\":1223}\n",
+      "sha256": "be792d5eb40333963871ddbe846fdabdd58421fa351bbe05f99d26de731162af",
       "data_records": 1223,
-      "logical_bytes": 2422735,
-      "logical_sha256": "df19b721317c8e1896843ea6a1633fc059ab165562e74288c8fbba830d259217",
+      "logical_bytes": 2429902,
+      "logical_sha256": "293bd061cc1c312578823142ec32a3cc46d3d449b40b2a2d23c4539a5936124d",
       "parts_count": 7
     },
     "ROUTED_OR_UNCONSUMED": {
-      "utf8": "{\"record_type\":\"META\",\"schema\":\"t7s-analysis/coverage-routing/v2\",\"artifact_id\":\"T7S_COVERAGE_AND_ROUTING_ROUTED\",\"artifact_type\":\"analytical_coverage_ledger_shard\",\"status\":\"canonical\",\"supersedes\":[],\"superseded_by\":[],\"do_not_use_as_current_authority\":false,\"do_not_use_as_literary_evidence\":true,\"source_lock\":\"T7S_SOURCE_LOCK.json\",\"corpus_alias\":\"c20260909-r484\",\"record_defaults\":{\"inventoried\":true,\"admitted_horizon\":\"T7S_STACK_2034_NON_MAIN\",\"screened\":true,\"narratively_reconstructed\":false,\"closely_analyzed\":false,\"integrated_into_state\":false,\"AV_review_state\":\"NOT_REVIEWED\",\"canonical_artifact_routes\":[\"09 Audits and Manifests/T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT.md\",\"02 Readings/T7S_2034_NON_MAIN_PORTFOLIO_INDEX.md\"],\"subject_integration\":[],\"consumed_ranges\":[],\"decision_history\":[{\"operation\":\"T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT\",\"date\":\"2026-09-24\",\"reason\":\"2034-eligible non-Main story screened at its complete native family envelope and assigned a conservative reconstruction home.\",\"disposition\":\"ORDINARY_LIFE_CASE\"}]},\"record_types\":[\"META\",\"SCENARIO\",\"SUPPLEMENTAL_TRANCHE\"],\"initialization_decision\":\"INIT-20260909: exact metadata membership only; no semantic consumption\",\"remaining_obligation_meanings\":{\"MAIN_CLOSE_READING\":\"Complete causal blocks and synchronized handoffs\",\"SCREEN_AND_RECONSTRUCT\":\"Complete horizon-controlled screening then factual home and routed depth\",\"CLASSIFY_AND_ROUTE\":\"Classify exact additional resource; do not invent episode membership\",\"SCREEN_SUPPLEMENTAL_TRANCHE\":\"Complete scoped semantic screening and condition-aware routing\",\"RECONSTRUCT_AND_INTEGRATE\":\"Routing is closed; complete factual reconstruction, routed depth and cumulative integration\",\"PORTFOLIO_INTEGRATION\":\"Screening is closed; integrate occurrence-aware evidence into its assigned analytical portfolio\",\"NONE\":\"No further obligation within the declared operation\",\"NONE_FOR_2034\":\"No further obligation for the 2034 game-continuity release\",\"IDENTITY_RESOLUTION_IF_USED\":\"Excluded from load-bearing claims unless identity is independently resolved\",\"COMPLETE_BOUNDED_PORTFOLIO\":\"Complete presentation review, close factual handoff, and integrate the bounded portfolio\"},\"revision_contract\":\"Patch reviewed records; retain previous decisions with operation/date/reason/affected ranges; inherited defaults apply only to explicitly defined fields; split memberships require disjoint union proof\",\"latest_routing_operation\":\"T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT\",\"latest_analysis_operation\":\"T7S_B0003_FIDELITY_AUDIT\",\"version\":\"2.166\",\"logical_ledger_manifest\":\"T7S_COVERAGE_AND_ROUTING_MANIFEST.json\",\"shard_role\":\"ROUTED_OR_UNCONSUMED\",\"partition_rule\":\"CURRENT_OR_CONSUMED iff the pre-shard effective record has narratively_reconstructed=true or a non-empty consumed_ranges array; ROUTED_OR_UNCONSUMED is the exact complement.\",\"record_identity\":\"SCENARIO uses record_type plus script_id; SUPPLEMENTAL_TRANCHE uses record_type plus tranche_id. META records are shard headers, not data records.\",\"data_record_count\":367}\n",
-      "sha256": "fa8927e8f520fb33f169c3efd21eec910cbfd0de5ffda76185dc8acd8835d84a",
+      "utf8": "{\"record_type\":\"META\",\"schema\":\"t7s-analysis/coverage-routing/v2\",\"artifact_id\":\"T7S_COVERAGE_AND_ROUTING_ROUTED\",\"artifact_type\":\"analytical_coverage_ledger_shard\",\"status\":\"canonical\",\"supersedes\":[],\"superseded_by\":[],\"do_not_use_as_current_authority\":false,\"do_not_use_as_literary_evidence\":true,\"source_lock\":\"T7S_SOURCE_LOCK.json\",\"corpus_alias\":\"c20260909-r484\",\"record_defaults\":{\"inventoried\":true,\"admitted_horizon\":\"T7S_STACK_2034_NON_MAIN\",\"screened\":true,\"narratively_reconstructed\":false,\"closely_analyzed\":false,\"integrated_into_state\":false,\"AV_review_state\":\"NOT_REVIEWED\",\"canonical_artifact_routes\":[\"09 Audits and Manifests/T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT.md\",\"02 Readings/T7S_2034_NON_MAIN_PORTFOLIO_INDEX.md\"],\"subject_integration\":[],\"consumed_ranges\":[],\"decision_history\":[{\"operation\":\"T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT\",\"date\":\"2026-09-24\",\"reason\":\"2034-eligible non-Main story screened at its complete native family envelope and assigned a conservative reconstruction home.\",\"disposition\":\"ORDINARY_LIFE_CASE\"}]},\"record_types\":[\"META\",\"SCENARIO\",\"SUPPLEMENTAL_TRANCHE\"],\"initialization_decision\":\"INIT-20260909: exact metadata membership only; no semantic consumption\",\"remaining_obligation_meanings\":{\"MAIN_CLOSE_READING\":\"Complete causal blocks and synchronized handoffs\",\"SCREEN_AND_RECONSTRUCT\":\"Complete horizon-controlled screening then factual home and routed depth\",\"CLASSIFY_AND_ROUTE\":\"Classify exact additional resource; do not invent episode membership\",\"SCREEN_SUPPLEMENTAL_TRANCHE\":\"Complete scoped semantic screening and condition-aware routing\",\"RECONSTRUCT_AND_INTEGRATE\":\"Routing is closed; complete factual reconstruction, routed depth and cumulative integration\",\"PORTFOLIO_INTEGRATION\":\"Screening is closed; integrate occurrence-aware evidence into its assigned analytical portfolio\",\"NONE\":\"No further obligation within the declared operation\",\"NONE_FOR_2034\":\"No further obligation for the 2034 game-continuity release\",\"IDENTITY_RESOLUTION_IF_USED\":\"Excluded from load-bearing claims unless identity is independently resolved\",\"COMPLETE_BOUNDED_PORTFOLIO\":\"Complete presentation review, close factual handoff, and integrate the bounded portfolio\"},\"revision_contract\":\"Patch reviewed records; retain previous decisions with operation/date/reason/affected ranges; inherited defaults apply only to explicitly defined fields; split memberships require disjoint union proof\",\"latest_routing_operation\":\"T7S_2034_NON_MAIN_ELIGIBILITY_AND_ROUTING_AUDIT\",\"latest_analysis_operation\":\"T7S_B0004_FIDELITY_AUDIT\",\"version\":\"2.167\",\"logical_ledger_manifest\":\"T7S_COVERAGE_AND_ROUTING_MANIFEST.json\",\"shard_role\":\"ROUTED_OR_UNCONSUMED\",\"partition_rule\":\"CURRENT_OR_CONSUMED iff the pre-shard effective record has narratively_reconstructed=true or a non-empty consumed_ranges array; ROUTED_OR_UNCONSUMED is the exact complement.\",\"record_identity\":\"SCENARIO uses record_type plus script_id; SUPPLEMENTAL_TRANCHE uses record_type plus tranche_id. META records are shard headers, not data records.\",\"data_record_count\":367}\n",
+      "sha256": "f2c2961f281f39b2cdaf44b40c44bbc1c410780818b2f12aa2c0d11bd8796dcf",
       "data_records": 367,
       "logical_bytes": 221440,
-      "logical_sha256": "3abacb33c732c27ec6b97c1064dbd2f4321d5c22b3dd83810ac0e75180e4f8bd",
+      "logical_sha256": "a642f536b854a60bf48f40b5765046afea13fa917845abdd35b3b6e70e608db8",
       "parts_count": 2
     }
   },

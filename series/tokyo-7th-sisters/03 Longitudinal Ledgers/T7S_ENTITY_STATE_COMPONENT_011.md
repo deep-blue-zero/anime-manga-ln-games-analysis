@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_COMPONENT_011
 artifact_type: entity_state_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.11"
+version: "1.12"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -962,4 +962,51 @@ These interval findings govern the [Musubi reading](../02%20Readings/T7S_B0003_D
 ### Readiness interval
 
 READY-0002 remains a dated B0003 R2 decision with no monograph or character promotion. Supplement its original evidence limits with the present direct dialogue and stage observations in AV-0244–AV-0260. The five continuation placements listed for that decision and the two earlier placements in AV-0006 have now been heard. The warning against inferring a stable persona from register still matters. Compare formal speech used to eject strangers, plead for discretion and specify training terms. Speech, visual samples and the local relationships gain evidence. Two voice fields, continuous embodiment, the songs, music, routine outside the shown situations, direct family testimony and wider chronology remain out of reach here. The later historical uses of this interval, including B0107 and B0203, retain their own limits. A recollection of early help or objection to exposure does not require that Musubi spoke the adjective or that she fainted.
+
+## B0004 Rona and her first listeners · 2026-12-13
+
+These qualifications govern the introduction interval in the [Rona reading](../02%20Readings/T7S_B0004_DEEP_READING.md) and its later uses. Apply the [Rona audit](../09%20Audits%20and%20Manifests/T7S_B0004_FIDELITY_AUDIT.md), AV-0261–0282 and REV-0110–0132. S20–28 are primary episodes 201000301–309 in order. P denotes primary page and log.
+
+### The name she gives the scouts
+
+**IDENTITY-0008 and CHAR-0008.** Keep つのもり from S20 P72, age sixteen at S21 P13 and the same person through the changes of address. The unusual donut first appears in one order. Rona calls out another order that pairs it with a different drink. The earlier 店員 has a separate label. She gets a response while stumbling, struggles to answer the scout, then makes the scouts attend to a wish of her own. A person who describes herself as clumsy can already perform routine service and notice work that needs doing at Nanasta. The glowing reports and her distress each have particular occasions.
+
+**KNOW-0010.** At S20 P7–8 there is a wish to support someone. At S23 P22 Rona says 私が. In between she has asked to be like Nicole and explained why she believes this opportunity is hers. Imitating a dance gained her praise. Learning from recordings still matters to her. Difference weighs heavily enough to discount reported improvement, even after strangers take an interest in the street performance. Her concern also involves timidity, embarrassment and the fear that she cannot do what she set out to do. Remove the exclusive measure of all worth.
+
+At S26 P43–47 one person names an actual benefit. Rona asks if she can do this for someone and then everyone, with herself in the emphatic position opposite Nicole. She has yet to answer her own question. Trying once more, needing reassurance and wanting her model's approval are compatible. Only 1=2 at S27 P16 explicitly keeps the goal. The last cry at S28 P48 approaches the old conclusion without finishing it. Avoid dating a cure, an exact reversion or a second departure.
+
+### What each person is prepared to say
+
+- **CHAR-0001 and KNOW-0002.** PLAYER objects to fear in the shop, then explains to Musubi that the girl asked to join. He does not prevent either pressured start. His private revival fantasy is evidence of ambition, his renewed invitation an actual offer and his use of ロナ a demonstrable response. At S22 P22–23 he still wonders about a meeting. At S28 P19 he notices the plural. He receives no explanation here. Preserve the much later voluntary disclosure on its own evidence.
+- **CHAR-0003 and KNOW-0012.** Coney claims that sudden Kansai speech secured a candidate. Two other voices question that. Her secret about her whereabouts survives. Her counterfactual about advice is expressly tentative. Credit the stated succession motive while leaving her expertise, ability to produce resemblance and possible other reasons open. Rona is first pictured joining this exchange at S28 P20. Neither receipt nor exclusion from earshot follows. No demonstrated management of the interruption.
+- **CHAR-0004 and KNOW-0005.** Keep REV-0075 at B0002. Haru now actually says the idol is before him at S22 P25, laughing into her explanation of the manager's incomprehension. The estimate of his understanding is hers. At S26 P37 she can still disclaim knowing much about Nicole or idols. Naming a person and claiming expertise about her are different acts. Haru's recurrent uncertainty is her own disclosure. The prospect she attaches to these companions is qualified twice.
+- **CHAR-0006 and KNOW-0011.** Musubi lets her criticism of the manager's perception trail off at S22 P24. Trust the implication within the exchange. Haru makes the more explicit statement. Rona begins an address and resists the denial, then later asks whether Nicole watched. Her exact reading of the cover remains open here. The subsequent corrected address, Mana's direct evidence and later 4U conduct each add something. Preserve the respective horizons in REV-0005, REV-0007 and REV-0009 and the literal speaker routes throughout.
+
+### Four pairs
+
+**REL-0021 · PLAYER to Rona.** A proposed departure makes space for her callback. The invitation back at S26 P54 comes after the manager corroborates a benefit to the group. Only the first S27 option directly reassures her. The second jokes about a wish for resemblance. He offers a practice of familiarity on both paths at S28 P33. He also laughs at how she speaks. Keep support and lapses in care together.
+
+**REL-0022 · Rona to PLAYER.** She corrects his assumption about the bill and gives the scouts a precise request. She takes part despite objections to particular demands. She thanks both searchers and later asks him specifically to drop the suffix, as he does for the other two. His compliance covers the name he uses for her. It does not make her own pronunciation a negotiated nickname.
+
+**REL-0023 · Coney to Rona.** Coney's public claim of aptitude reaches Rona. Heart eyes, laughter and panting respond to tears at S21 P20. A sexual motive is an interpretation beyond what the reaction establishes. Coney later praises the debut, repeats an extravagant reaction to the unusual address, then tries to stop the crying after the mishap. No proof that she first knew what weight Rona put on the approach or that she deliberately secured participation by trading on her prior name.
+
+**REL-0024 · Rona to Coney.** An avowed fan credits the invitation to Nicole. The person, the cover under which she works and an offer made in the capacity of the admired idol are separable. The first identification may well be right. An offer in that last capacity is neither established nor clearly disclaimed in a conversation the candidate is shown to understand. She has reasons to seek approval even after denial. A change in the address she uses in a later episode belongs there.
+
+**REL-0025 · Haru to Rona.** Her particular pleasure in dancing together precedes the search. She presses a contest on someone trying to object and cuts off a venue inquiry on both their behalf. Later she can name work, say what it gave her and ask Rona whether that is enough. She explicitly values time alone. No proof of physical removal, a measured shared silence or a private hearing boundary.
+
+**REL-0026 · Rona to Haru.** Staying for the errand matters before the decision to return. She receives thanks, listens to Haru's doubts and can ask a new question. S26 P30 and P42 have one identical recording of Haru's name in two contexts. No change of vocal tone between them. At P62–67 the girl whose return was uncertain can join a warning that someone else will be left behind.
+
+**REL-0027 · Musubi to Rona.** She admires singing, credits cleaning, takes up a broken promise in the plural and plans to wait. At S27 P2–4 she admits worry, denies anger and asks Rona to wipe her tears. No wiping by Musubi is shown. Limit the implied rebuke to option 2. She reports the pleasure of singing together on the shared route at S28 P22.
+
+**REL-0028 · Rona to Musubi.** The short affirmative to the joint invitation to try, the later ムスビちゃん and anxious apology and the renewed group response stand. Perceived anger and actual concern diverge. Nothing here establishes knowledge of Musubi's earlier confidence.
+
+### Membership and later comparisons
+
+**UNIT-0002.** Joint practice, Nanasta's cheer, the debut and the requested address support a working trio. The manager counts three and Rona claims membership separately. Contract, established billing and equal access to the managers' plans are open. Later institutional history stands.
+
+**CHAR-0008 after formation.** Read the formation premise of the AXiS row, the horizon at EV-B0075-002 and the earlier comparison in the private messages at EV-B0184-004 as pressure to match Nicole. Rona can later understand grief, distinguish effects from imposed signs, imagine seeing beyond a predecessor's view and offer care of her own without having earlier made resemblance the sole criterion. At KNOW-0142 retain the recollection of Haru's question and discovery of PLAYER. Its use to understand Musubi remains Rona's hypothesis. Preserve the stronger later refusal of exact copying at CL-B0146-001. These are additions at their own dates.
+
+### Readiness interval
+
+Keep READY-0003 at its original R2_STATE_BOUNDED decision, MONOGRAPH_NOT_READY. Revise the retrospective counterexamples and scope with KNOW-0010–0012 above. Six contrastive dialogue placements were resolved at AV-0008. The old capability cell says five. All six have now been heard. First lesson, street challenge and debut are three omitted performances. The present review adds matched dialogue, body and face comparisons, and ordinary work and interaction to the historical account. Distinguish the setback three days earlier from a daily record of attendance. No promotion of singing, observed movement, family or school routines, stable self-assessment under mistakes, exact chronology or negotiated professional terms. Further direct evidence remains necessary in each area.
 <!-- T7S ENTITY STATE PAYLOAD END -->

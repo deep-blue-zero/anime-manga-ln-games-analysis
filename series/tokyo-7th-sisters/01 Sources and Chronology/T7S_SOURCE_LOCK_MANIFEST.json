@@ -20,10 +20,10 @@
       "path": "01 Sources and Chronology/T7S_SOURCE_LOCK_COMPONENT_001.md",
       "artifact_id": "T7S_SOURCE_LOCK_COMPONENT_001",
       "bytes": 393697,
-      "sha256": "996781f4114ae9b115d9b1df263882cd8d1c239efbec028dbb28d1a4f8455ce8",
+      "sha256": "05cdfe5f9b62efa9cde7002e49b0e9989e8be37cb4faac4539bae9dbd534ac38",
       "payload_offset_bytes": 505,
       "payload_bytes": 393155,
-      "payload_sha256": "1a4d4a2e7f7bdb90df4ff0a6d3b43c6b4a444dea26685347b233bc2c73c254da",
+      "payload_sha256": "24141d302aaae0f014aa2d8ecc045e0c3a29eaf20a935ad536b95f6e89a3bd51",
       "logical_offset_bytes": 0
     },
     {
@@ -170,16 +170,16 @@
       "path": "01 Sources and Chronology/T7S_SOURCE_LOCK_COMPONENT_016.md",
       "artifact_id": "T7S_SOURCE_LOCK_COMPONENT_016",
       "bytes": 189515,
-      "sha256": "ac6421f72e289c087b756126a430dc6565965a3e50ea1f39d911a6ada9822ac8",
+      "sha256": "2114ac2c72e5d018bcf8ba1801258493b4f0a84984afb6a42a395f82a9a45e86",
       "payload_offset_bytes": 506,
       "payload_bytes": 188972,
-      "payload_sha256": "38ccab36263539ee6760e3e6bb787109336dc67d20528e87d8c608bb1e502e7a",
+      "payload_sha256": "108355c15fbe0b7c8907f06763e44751ced0c7b74dd548fca17e899d98ba57a6",
       "logical_offset_bytes": 5897702
     }
   ],
   "logical_bytes": 6086674,
-  "logical_sha256": "f6a30eb605c98187fb3509ae775b70ae7fcf5508c602ec92dc953e35cd1c2e0c",
-  "logical_version": "12.174",
+  "logical_sha256": "4183aa7d2f727a82a4e29ae94657e824842e40882d4fdf43c22ed2cc39da9f20",
+  "logical_version": "12.175",
   "source_high_water": "T7S_B0260",
   "reassembly": "Concatenate exact declared UTF8 byte payload intervals in order; physical wrappers are excluded. LogicalJSON is complete, including every older frozen integrity object.",
   "reader_projection_sha256": "4a7f37fef3ee4072d3694c3d055e2d8df51e2039f3bb8e40b26f43e2d7764f57",

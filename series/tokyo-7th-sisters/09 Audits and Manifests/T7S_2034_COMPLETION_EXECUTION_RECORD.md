@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.110"
+version: "1.111"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -201,7 +201,7 @@ av_reconciliation:
 
 ### Sequential review through B0003
 
-**2026-12-13 · B0003 passed with limits. Next is B0004.** Use the [Musubi audit](T7S_B0003_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13). Three source readers inspected S11–19 in full, including 401 pages, 384 text records and both S17 routes. The principal heard all 267 resolved voice placements in 264 WAVs and inspected previews on 126 pages. I heard 194 and saw 79, D heard 184 and saw 68. Two S18 assignments remain unresolved. See the separate registers for complete intervals, gaps, repeat uses and the physical source of every reviewed assignment. The B08 subsets count only principal inspections.
+**2026-12-13 · B0003 passed with limits. B0004 followed.** Use the [Musubi audit](T7S_B0003_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13). Three source readers inspected S11–19 in full, including 401 pages, 384 text records and both S17 routes. The principal heard all 267 resolved voice placements in 264 WAVs and inspected previews on 126 pages. I heard 194 and saw 79, D heard 184 and saw 68. Two S18 assignments remain unresolved. See the separate registers for complete intervals, gaps, repeat uses and the physical source of every reviewed assignment. The B08 subsets count only principal inspections.
 
 The ten inherited claims yield two preserved, three strengthened, four revised and one downgraded. Twelve additional passage decisions revise the reading or its ledger transfer. Seven new claims cover what Haru offers, who can share a confidence, a practical use for the bread, seeing and hearing, terms of address, errors about audibility and a recording shared across speakers. The retrospective decisions qualify both Episode 1.0 discussions. No historical prediction, original receipt or readiness decision changed.
 
@@ -235,6 +235,45 @@ av_reconciliation:
 | B09 story | 11.165 | `c57792696dc37961fb8ef7ff4b38d0af71c0b474109961d684c7933776316824` |
 | B10 entity | 11.167 | `71e9282e1348ab2b925f732cc267c1e2ac60cbe7989fa89cb4940fba2b01654f` |
 | B11 claims | 11.169 | `9560d1f04afd0dfa20da86a0893f229161eb19df46ec917cf1d8ff13ac6af786` |
+
+### Sequential review through B0004
+
+**2026-12-13 · B0004 passed with limits. Next is B0005.** Apply the [Rona audit](T7S_B0004_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md#what-rona-has-already-given), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0004-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0004-rona-and-her-first-listeners--2026-12-13). The three readers covered S20–28, 371 primary pages, 342 text records and both S27 choices. The principal heard 247 placements in 242 original WAVs and inspected stage previews on 183 pages plus the separate Nicole body. I heard 140 placements and inspected 60 stage pages. D heard 118 and inspected 57. Ten voice cues remain unresolved. S20 P24 was left unheard. Use the registers for every occurrence, pairing, repeat and gap. B08 records the principal's subsets.
+
+Of nine inherited claims, preserve three, strengthen one, revise four and downgrade one. Of fourteen linked assertions, strengthen one and revise thirteen. The eight new claims include effective speech through hesitation, how Musubi brings ordinary work to the manager's attention, a promise passed between speakers and what an identical recording can and cannot establish. Correct the B0004 comparisons through B0257 at their current homes. The two Episode 1.0 accounts and the topology carry the local consequences. The original readings and closures stand as dated.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED"
+  av_object: "T7S_B0004_FIDELITY_AUDIT, S20 through S28, both S27 paths"
+  aligned_object: null
+  clock_offset_seconds: null
+  calibration_anchors: "Japanese pages, whole matched takes, still pictures, within-take quiet intervals at three thresholds"
+  alignment_precision_seconds: null
+  effective_visual_sampling: "197 initial principal previews and 23 repeat checks on 183 pages with 151 distinct digests, plus one uncropped body"
+  blind_order_achieved: true
+  blind_scope: "I and D recorded independent readings before comparison release. Principal informed. Post-comparison inspections recorded separately."
+  queue_items: 23
+  transitions: {PRESERVE: 3, STRENGTHEN: 2, REVISE: 17, DOWNGRADE: 1, REJECT: 0, OPEN: 0}
+  new_findings_accepted: 8
+  contested_items: []
+  verification_routes: [native_page, both_choice_paths, matched_take, reused_wave, stage_layers, full_body, within_take_breaks, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["Ten cue assignments listed in the audit and unplayed S20 P24", "AV-0008 and three omitted performances", "Actual movement, contact, timing and reception"]
+```
+
+**Resulting records.** The narrative boundary remains B0260 with all 201 original integrity members intact. Nine B08 histories gain scoped reviews. The remaining 1,581 records are unchanged. Whole-record packing moves 17 physical placements with no change in logical order or membership. B09 and B10 retain all keys and 29 readiness decisions. B11 adds CL-B0004-010 through CL-B0004-017, AV-0261 through AV-0282 and REV-0110 through REV-0132. Totals reach 3,566 claims, 282 AV records, 132 revisions and seven predictions. The 73 outstanding Event documents and 26,622 supplemental obligations remain open.
+
+**Storage.** The separately reviewed placement contract `20766c1f83c53d8b842187848fef70a93dcf8652b31f3a07b2c831b1b1669f5b` retains component 007 for B09 and 011 for B10. Keeping B11 in 010 would require 488,891 bytes against the strict 460,800-byte threshold. Its 31,224-byte section starts component 011 at version 1.0, 31,990 bytes including header and terminator. All ten earlier claim components, heading routes and prior payloads remain intact. The B11 manifest binds the new component, the prior manifest and the earlier append and rollover receipts.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.175 | `4183aa7d2f727a82a4e29ae94657e824842e40882d4fdf43c22ed2cc39da9f20` |
+| B08 effective | 2.169 | `80f9ee8f9af2529cfa6b59e0b894ee79d8d79691c8424fa0796f1fd290463328` |
+| B09 story | 11.166 | `a8f399e437aa962c0f37008364a482d951eb9365dc6d58325123ab0d4140bc56` |
+| B10 entity | 11.168 | `e8ec7543c9892f3d6137c3e0623ff220bbee2286b5df94de3c92d56e095ba62d` |
+| B11 claims | 11.170 | `f8a44f85de98048f7612980e3a2e66bfc615a3735e1f1a4f43afd05ab468e6ec` |
 
 ## Release requirements and proof
 

@@ -4,7 +4,7 @@
   "artifact_type": "logical_story_causal_state_ledger_manifest",
   "series": "Tokyo 7th Sisters",
   "generation": "V1",
-  "version": "1.39",
+  "version": "1.40",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
@@ -18,10 +18,10 @@
   "last_source_high_water": "T7S_B0260",
   "owner": {
     "path": "03 Longitudinal Ledgers/T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER.md",
-    "physical_bytes": 83380,
-    "physical_sha256": "a7b9eabd4da313b951064f2a46c841a4c1fe7532c69611ff8fdf6c85df32d35f",
-    "logical_prefix_bytes": 39050,
-    "logical_prefix_sha256": "a985c017bed20698d7ba288cfda9b4ba742cde453e488a953462e44a035e3694",
+    "physical_bytes": 84237,
+    "physical_sha256": "dd1472f623f133a7095fa334155e5b075655f8b791ca8533e39352618fc9f2c1",
+    "logical_prefix_bytes": 39280,
+    "logical_prefix_sha256": "90ca62d3859fd242d8dcbcd24936165400e8da385b0910ebc8bc98ccfc8abb41",
     "route_marker": "<!-- T7S STORY CAUSAL STATE COMPONENT ROUTES -->"
   },
   "parts": [
@@ -118,11 +118,11 @@
     {
       "path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
       "artifact_id": "T7S_STORY_CAUSAL_STATE_COMPONENT_007",
-      "physical_bytes": 424550,
-      "physical_sha256": "0b42d208526df1d2765a9ee4a61ecda8f4f9353a8595c125f0340735f1ee972c",
-      "payload_offset_bytes": 761,
-      "payload_bytes": 423745,
-      "payload_sha256": "32184d1cf2c99db7daeb515505250ab5ed48e658fca2fe4c8ad37f3fc18750ce",
+      "physical_bytes": 431934,
+      "physical_sha256": "d22c2193c7094489704af2935e9bc7f5dd460752daeea3f824bbc264207f5b87",
+      "payload_offset_bytes": 762,
+      "payload_bytes": 431128,
+      "payload_sha256": "e0d236dfc6313e9f6db82ea4747b40bc85333cdbf1608817c9864f93da164628",
       "first_heading": "## B0254 common purpose and differentiated desire",
       "authority": "Canonical delegated component of one logical story ledger; no duplicated owner or independent interpretation",
       "payload_terminator": "<!-- T7S STORY CAUSAL STATE PAYLOAD END -->",
@@ -132,8 +132,8 @@
     }
   ],
   "parts_count": 7,
-  "logical_bytes": 2982835,
-  "logical_sha256": "c57792696dc37961fb8ef7ff4b38d0af71c0b474109961d684c7933776316824",
+  "logical_bytes": 2990448,
+  "logical_sha256": "a8f399e437aa962c0f37008364a482d951eb9365dc6d58325123ab0d4140bc56",
   "heading_routes": [
     {
       "original_anchor": "current-event-records",
@@ -1334,6 +1334,30 @@
       "component_path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
       "component_anchor": "who-decided-between-those-cuts",
       "heading": "Who decided between those cuts"
+    },
+    {
+      "original_anchor": "b0004-event-qualifications--2026-12-13",
+      "component_path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
+      "component_anchor": "b0004-event-qualifications--2026-12-13",
+      "heading": "B0004 event qualifications · 2026-12-13"
+    },
+    {
+      "original_anchor": "from-a-public-promise-to-a-private-comparison",
+      "component_path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
+      "component_anchor": "from-a-public-promise-to-a-private-comparison",
+      "heading": "From a public promise to a private comparison"
+    },
+    {
+      "original_anchor": "what-still-depends-on-what",
+      "component_path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
+      "component_anchor": "what-still-depends-on-what",
+      "heading": "What still depends on what"
+    },
+    {
+      "original_anchor": "continuing-threads",
+      "component_path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
+      "component_anchor": "continuing-threads",
+      "heading": "Continuing threads"
     }
   ],
   "storage_transition": {
@@ -1358,11 +1382,11 @@
   "latest_logical_append": {
     "source_high_water": "T7S_B0260",
     "date": "2026-12-13",
-    "logical_before_sha256": "0083fd969c2e412819ab5a7453e0d3844b5cb3c02a91108a88b4d15d125c1f80",
-    "logical_after_sha256": "c57792696dc37961fb8ef7ff4b38d0af71c0b474109961d684c7933776316824",
-    "addition_bytes": 6113,
-    "addition_sha256": "7f54036313e8f941b1fa61242b17dd5c76e0ba000748b5160759e07342c1ca54",
-    "unchanged_older_body_sha256": "d20e49af59750300241711ef6b9b23fab4d7e18201df55885e3fca07b3910e21",
+    "logical_before_sha256": "c57792696dc37961fb8ef7ff4b38d0af71c0b474109961d684c7933776316824",
+    "logical_after_sha256": "a8f399e437aa962c0f37008364a482d951eb9365dc6d58325123ab0d4140bc56",
+    "addition_bytes": 7383,
+    "addition_sha256": "58449bff27601cc543c0156557c95387d3227a8a5ab289ebdbffeb896431b991",
+    "unchanged_older_body_sha256": "b9b18064f576cd83584209fb1c5575860a2e20009213c79c0100e5b9a060a07e",
     "active_component": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md",
     "sealed_older_components_byte_exact": true
   },

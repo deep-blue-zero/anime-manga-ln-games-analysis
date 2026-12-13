@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_LEDGER
 artifact_type: entity_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.167"
+version: "11.168"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -37,6 +37,8 @@ Read the complete manifest-bound logical ledger before editing, including all or
 2026-12-13 · [B0002 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). Haru hears her brother challenge her blame. Her earlier request to audition already stands.
 
 2026-12-13 · [B0003 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13). Musubi accepts Haru's invitation. Coney gives the first audible wording of the confidence on the live stream.
+
+2026-12-13 · [B0004 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0004-rona-and-her-first-listeners--2026-12-13). Rona's wish to give precedes the search. The named recipient is Haru. Only one menu reply declares a continuing goal.
 
 ## Typed record contract
 
@@ -1593,3 +1595,29 @@ The active component also owns the subsequent reviewed append through T7S_B0260.
 <a id="readiness-interval"></a>
 
 [Readiness interval](T7S_ENTITY_STATE_COMPONENT_011.md#readiness-interval)
+
+The active component also owns the subsequent reviewed append through T7S_B0260. Its current size/hash and complete logical endpoint are bound by the manifest; preserved migration byte intervals above remain historical.
+
+<a id="b0004-rona-and-her-first-listeners--2026-12-13"></a>
+
+[B0004 Rona and her first listeners · 2026-12-13](T7S_ENTITY_STATE_COMPONENT_011.md#b0004-rona-and-her-first-listeners--2026-12-13)
+
+<a id="the-name-she-gives-the-scouts"></a>
+
+[The name she gives the scouts](T7S_ENTITY_STATE_COMPONENT_011.md#the-name-she-gives-the-scouts)
+
+<a id="what-each-person-is-prepared-to-say"></a>
+
+[What each person is prepared to say](T7S_ENTITY_STATE_COMPONENT_011.md#what-each-person-is-prepared-to-say)
+
+<a id="four-pairs"></a>
+
+[Four pairs](T7S_ENTITY_STATE_COMPONENT_011.md#four-pairs)
+
+<a id="membership-and-later-comparisons"></a>
+
+[Membership and later comparisons](T7S_ENTITY_STATE_COMPONENT_011.md#membership-and-later-comparisons)
+
+<a id="readiness-interval-1"></a>
+
+[Readiness interval](T7S_ENTITY_STATE_COMPONENT_011.md#readiness-interval-1)

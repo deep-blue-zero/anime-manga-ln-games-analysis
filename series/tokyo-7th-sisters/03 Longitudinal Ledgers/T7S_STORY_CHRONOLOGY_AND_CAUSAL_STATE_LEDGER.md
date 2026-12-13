@@ -4,7 +4,7 @@ artifact_id: T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER
 artifact_type: story_causal_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.165"
+version: "11.166"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -37,6 +37,8 @@ Read the [B0001 qualification](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-eve
 2026-12-13 · [B0002 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13). Haru's first chapter separates a working test, a personal wish, a public promise and an admission decision.
 
 2026-12-13 · [B0003 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13). Separate the gym, school contest and public test. Each performance has different witnesses and limits.
+
+2026-12-13 · [B0004 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0004-event-qualifications--2026-12-13). Haru challenges Rona and later asks her to judge what her help counts for. A return follows a new invitation.
 
 ## Event record contract
 
@@ -909,3 +911,19 @@ The complete current story ledger is the manifest-bound logical prefix plus ever
 <a id="who-decided-between-those-cuts"></a>
 
 [Who decided between those cuts](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#who-decided-between-those-cuts)
+
+<a id="b0004-event-qualifications--2026-12-13"></a>
+
+[B0004 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0004-event-qualifications--2026-12-13)
+
+<a id="from-a-public-promise-to-a-private-comparison"></a>
+
+[From a public promise to a private comparison](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#from-a-public-promise-to-a-private-comparison)
+
+<a id="what-still-depends-on-what"></a>
+
+[What still depends on what](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#what-still-depends-on-what)
+
+<a id="continuing-threads"></a>
+
+[Continuing threads](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#continuing-threads)

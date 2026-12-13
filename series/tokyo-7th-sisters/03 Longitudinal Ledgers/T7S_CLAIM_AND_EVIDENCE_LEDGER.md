@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_AND_EVIDENCE_LEDGER
 artifact_type: claim_evidence_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.169"
+version: "11.170"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -32,13 +32,15 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 
 `last_closed_block = T7S_B0260`
 
-`claims = 3558`; `revisions = 109`; `predictions = 7`; `AV_reviews = 260`; `literary_findings = 3558`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
+`claims = 3566`; `revisions = 132`; `predictions = 7`; `AV_reviews = 282`; `literary_findings = 3566`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
 
 Four solo-stage claims compare conditional text in a distinct supplemental scope.
 
 2026-12-13 · [B0002 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do). Nine inherited claims retested. Apply REV-0070 through REV-0087 to Haru's first chapter, including the qualification to REV-0001 at B0002 only.
 
 2026-12-13 · [B0003 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi). Ten inherited claims retested. Apply REV-0088 through REV-0109 to Musubi's introduction. PRED-0003 retains its original scope.
+
+2026-12-13 · [B0004 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#what-rona-has-already-given). Apply REV-0110 through REV-0132 to the nine claims and fourteen related formulations. Distinguish recognition from the significance of the invitation.
 
 ## Claim record contract
 
@@ -2264,3 +2266,195 @@ The complete current claim ledger is the manifest-bound logical prefix plus ever
 <a id="new-observations-tested-against-alternatives"></a>
 
 [New observations tested against alternatives](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#new-observations-tested-against-alternatives)
+
+<a id="what-rona-has-already-given"></a>
+
+[What Rona has already given](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#what-rona-has-already-given)
+
+<a id="av-0261--who-is-included"></a>
+
+[AV-0261 · Who is included](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0261--who-is-included)
+
+<a id="av-0262--a-call-that-works"></a>
+
+[AV-0262 · A call that works](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0262--a-call-that-works)
+
+<a id="av-0263--two-different-invitations"></a>
+
+[AV-0263 · Two different invitations](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0263--two-different-invitations)
+
+<a id="av-0264--the-defense-of-the-scout"></a>
+
+[AV-0264 · The defense of the scout](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0264--the-defense-of-the-scout)
+
+<a id="av-0265--what-is-usual"></a>
+
+[AV-0265 · What is usual](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0265--what-is-usual)
+
+<a id="av-0266--two-appraisals-one-account-of-practice"></a>
+
+[AV-0266 · Two appraisals, one account of practice](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0266--two-appraisals-one-account-of-practice)
+
+<a id="av-0267--who-names-whom"></a>
+
+[AV-0267 · Who names whom](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0267--who-names-whom)
+
+<a id="av-0268--credit-before-ambition"></a>
+
+[AV-0268 · Credit before ambition](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0268--credit-before-ambition)
+
+<a id="av-0269--a-verb-shared-out"></a>
+
+[AV-0269 · A verb shared out](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0269--a-verb-shared-out)
+
+<a id="av-0270--an-answer-after-the-answer"></a>
+
+[AV-0270 · An answer after the answer](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0270--an-answer-after-the-answer)
+
+<a id="av-0271--two-forecasts-of-absence"></a>
+
+[AV-0271 · Two forecasts of absence](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0271--two-forecasts-of-absence)
+
+<a id="av-0272--two-people-can-launch-a-performance"></a>
+
+[AV-0272 · Two people can launch a performance](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0272--two-people-can-launch-a-performance)
+
+<a id="av-0273--losing-a-possible-customer"></a>
+
+[AV-0273 · Losing a possible customer](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0273--losing-a-possible-customer)
+
+<a id="av-0274--a-promise-small-enough-to-keep"></a>
+
+[AV-0274 · A promise small enough to keep](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0274--a-promise-small-enough-to-keep)
+
+<a id="av-0275--repeating-a-name"></a>
+
+[AV-0275 · Repeating a name](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0275--repeating-a-name)
+
+<a id="av-0276--the-correction-inside-the-name"></a>
+
+[AV-0276 · The correction inside the name](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0276--the-correction-inside-the-name)
+
+<a id="av-0277--a-complete-verb-in-the-same-tears"></a>
+
+[AV-0277 · A complete verb in the same tears](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0277--a-complete-verb-in-the-same-tears)
+
+<a id="av-0278--different-answers-same-cheer"></a>
+
+[AV-0278 · Different answers, same cheer](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0278--different-answers-same-cheer)
+
+<a id="av-0279--two-directions-of-応援"></a>
+
+[AV-0279 · Two directions of 応援](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0279--two-directions-of-応援)
+
+<a id="av-0280--when-the-wink-comes"></a>
+
+[AV-0280 · When the wink comes](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0280--when-the-wink-comes)
+
+<a id="av-0281--one-request-one-surprise"></a>
+
+[AV-0281 · One request, one surprise](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0281--one-request-one-surprise)
+
+<a id="av-0282--what-the-hanger-tells-us"></a>
+
+[AV-0282 · What the hanger tells us](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0282--what-the-hanger-tells-us)
+
+<a id="rev-0110--preserve--cl-b0004-001"></a>
+
+[REV-0110 · PRESERVE · CL-B0004-001](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0110--preserve--cl-b0004-001)
+
+<a id="rev-0111--downgrade--cl-b0004-002"></a>
+
+[REV-0111 · DOWNGRADE · CL-B0004-002](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0111--downgrade--cl-b0004-002)
+
+<a id="rev-0112--revise--cl-b0004-003"></a>
+
+[REV-0112 · REVISE · CL-B0004-003](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0112--revise--cl-b0004-003)
+
+<a id="rev-0113--strengthen--cl-b0004-004"></a>
+
+[REV-0113 · STRENGTHEN · CL-B0004-004](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0113--strengthen--cl-b0004-004)
+
+<a id="rev-0114--preserve--cl-b0004-005"></a>
+
+[REV-0114 · PRESERVE · CL-B0004-005](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0114--preserve--cl-b0004-005)
+
+<a id="rev-0115--revise--cl-b0004-006"></a>
+
+[REV-0115 · REVISE · CL-B0004-006](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0115--revise--cl-b0004-006)
+
+<a id="rev-0116--revise--cl-b0004-007"></a>
+
+[REV-0116 · REVISE · CL-B0004-007](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0116--revise--cl-b0004-007)
+
+<a id="rev-0117--revise--cl-b0004-008"></a>
+
+[REV-0117 · REVISE · CL-B0004-008](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0117--revise--cl-b0004-008)
+
+<a id="rev-0118--preserve--cl-b0004-009"></a>
+
+[REV-0118 · PRESERVE · CL-B0004-009](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0118--preserve--cl-b0004-009)
+
+<a id="rev-0119--revise--the-occasion-and-the-offer"></a>
+
+[REV-0119 · REVISE · The occasion and the offer](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0119--revise--the-occasion-and-the-offer)
+
+<a id="rev-0120--revise--the-first-lesson"></a>
+
+[REV-0120 · REVISE · The first lesson](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0120--revise--the-first-lesson)
+
+<a id="rev-0121--revise--who-can-see-the-work"></a>
+
+[REV-0121 · REVISE · Who can see the work](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0121--revise--who-can-see-the-work)
+
+<a id="rev-0122--revise--three-days-later"></a>
+
+[REV-0122 · REVISE · Three days later](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0122--revise--three-days-later)
+
+<a id="rev-0123--revise--two-claims-made-on-ronas-behalf"></a>
+
+[REV-0123 · REVISE · Two claims made on Rona's behalf](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0123--revise--two-claims-made-on-ronas-behalf)
+
+<a id="rev-0124--strengthen--the-change-within-a-sentence"></a>
+
+[REV-0124 · STRENGTHEN · The change within a sentence](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0124--strengthen--the-change-within-a-sentence)
+
+<a id="rev-0125--revise--two-answers-to-the-same-worry"></a>
+
+[REV-0125 · REVISE · Two answers to the same worry](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0125--revise--two-answers-to-the-same-worry)
+
+<a id="rev-0126--revise--what-reaches-the-common-route"></a>
+
+[REV-0126 · REVISE · What reaches the common route](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0126--revise--what-reaches-the-common-route)
+
+<a id="rev-0127--revise--audience-and-pronoun"></a>
+
+[REV-0127 · REVISE · Audience and pronoun](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0127--revise--audience-and-pronoun)
+
+<a id="rev-0128--revise--a-reason-and-a-counterfactual"></a>
+
+[REV-0128 · REVISE · A reason and a counterfactual](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0128--revise--a-reason-and-a-counterfactual)
+
+<a id="rev-0129--revise--a-name-and-an-accident"></a>
+
+[REV-0129 · REVISE · A name and an accident](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0129--revise--a-name-and-an-accident)
+
+<a id="rev-0130--revise--what-the-pronoun-changes"></a>
+
+[REV-0130 · REVISE · What the pronoun changes](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0130--revise--what-the-pronoun-changes)
+
+<a id="rev-0131--revise--assets-and-elisions"></a>
+
+[REV-0131 · REVISE · Assets and elisions](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0131--revise--assets-and-elisions)
+
+<a id="rev-0132--revise--who-can-now-infer-an-identity"></a>
+
+[REV-0132 · REVISE · Who can now infer an identity](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0132--revise--who-can-now-infer-an-identity)
+
+<a id="later-references-governed-by-these-decisions"></a>
+
+[Later references governed by these decisions](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#later-references-governed-by-these-decisions)
+
+<a id="new-observations-tested-against-alternatives-1"></a>
+
+[New observations tested against alternatives](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#new-observations-tested-against-alternatives)
