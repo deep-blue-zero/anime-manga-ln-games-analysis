@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 340; `STALE` 17; `SUPERSEDED` 54
+- Recorded totals: `CANDIDATE` 342; `STALE` 16; `SUPERSEDED` 55
 
 ## Namespaces
 
@@ -31,11 +31,11 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
-| [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 8 |
+| [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
-| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 2 | 2 |
+| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 3 | 3 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
@@ -129,7 +129,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | [`fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `C` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
 | `fx-fighter-kurumi-chan:fukuga-kozue@manga` | [`fx-fighter-kurumi-chan-fukuga-kozue-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-kozue-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `fx-fighter-kurumi-chan:fukuga-kurumi@manga` | [`fx-fighter-kurumi-chan-fukuga-kurumi-manga-v01-v10-monograph-20261124-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-kurumi-manga-v01-v10-monograph-20261124-01) | `CANDIDATE` | `B` | `3c0ad39a204028c5ec402952fa16c203a788ddd7` |
-| `fx-fighter-kurumi-chan:kogane-mochiko@manga` | [`fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-20261124-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-20261124-01) | `STALE` | `B` | `d62c10a8f7dc216a0cb1ad1576e5cced9af81074` |
+| `fx-fighter-kurumi-chan:kogane-mochiko@manga` | [`fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-pactrih-20261213-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-pactrih-20261213-01) | `CANDIDATE` | `B` | `11840ba0ef5a24cd7bb051495f0726d8ee1b933e` |
+| `fx-fighter-kurumi-chan:kogane-mochiko@manga` | [`fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-20261124-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-kogane-mochiko-manga-v01-v10-monograph-20261124-01) | `SUPERSEDED` | `B` | `d62c10a8f7dc216a0cb1ad1576e5cced9af81074` |
 | `fx-fighter-kurumi-chan:takane-yasuko@manga` | [`fx-fighter-kurumi-chan-takane-yasuko-manga-v01-v10-monograph-20261124-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-takane-yasuko-manga-v01-v10-monograph-20261124-01) | `CANDIDATE` | `B` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |
 | `fx-fighter-kurumi-chan:tsukimori-kizuna@manga` | [`fx-fighter-kurumi-chan-tsukimori-kizuna-manga-v01-v10-monograph-20261126-02`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-tsukimori-kizuna-manga-v01-v10-monograph-20261126-02) | `CANDIDATE` | `C` | `538800b43315af6a5a62219346dbbfb8194d784e` |
 | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | [`fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
@@ -139,6 +140,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
+| `idoly-pride:suzumura-yu@v2-cross-media` | [`idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `11840ba0ef5a24cd7bb051495f0726d8ee1b933e` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01) | `SUPERSEDED` | `C` | `ba293c95436e3ebba51e57b144dedb59b802d19d` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
