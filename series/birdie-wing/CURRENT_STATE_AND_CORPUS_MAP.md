@@ -7,7 +7,7 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Canonical project routing, initiation state and admitted-source boundary"
-source_boundary: "BW-E01–BW-E24 (S01E01–S02E11) admitted"
+source_boundary: "BW-E01–BW-E25 (S01E01–S02E12) admitted"
 created: 2026-12-11
 last_updated: 2026-12-13
 supersedes: []
@@ -30,19 +30,19 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: open
-  next_permitted_operation: BW-E25
+  next_permitted_operation: NONE
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: BW-E01
   terminal_boundary: BW-E25
-  committed_high_water_mark: BW-E24
-  next_candidate_operation: BW-E25
+  committed_high_water_mark: BW-E25
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 ```
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint completed at the `BW-E13` season break (`v1.1`), and separate authorization required for remote publication. Season 1 (`BW-E01`–`BW-E13`, `S01E01`–`S01E13`) and Season 2 Episodes `BW-E14`–`BW-E24` (`S02E01`–`S02E11`) are completely admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E24`, native RTX 3080 Ti NVDEC HEVC 10-bit verified; `BW-E23` audio-first verified with explicit independent-text `OPEN` residuals preserved; Jimaku Japanese SRT resumed at `BW-E24`). Next permitted and final candidate operation is **`BW-E25` (`S02E12`)** (series finale). The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN (Run Completed at Terminal Boundary `BW-E25`).** The authorized `continuous_sequential` run across all `25` numbered episodes of *BIRDIE WING -Golf Girls' Story-* (`BW-E01` / `S01E01` through `BW-E25` / `S02E12`, with `confirmation_between_units: false` and the Season 1 Architecture Review Checkpoint completed at `BW-E13` `v1.1`) is **COMPLETE** (`committed_high_water_mark: BW-E25`, `run_state: completed`, `next_permitted_operation: NONE`, `next_candidate_operation: NONE`). All `25/25` episodes are completely admitted and reconciled across all three independent roles (`Principal & Integrator`, `Independent Specialist`, and two-stage blind-first `Critical Reviewer`), with `100%` native RTX 3080 Ti NVDEC HEVC 10-bit decoding across Season 2 (`BW-E14`–`BW-E25`), `BW-E23`'s audio-first verification & residual independent-text `OPEN` boundary preserved explicitly in `BW-CL-0075`, and full-series Initiation §5.5.1 per-subject monograph qualification decisions recorded in [BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md](BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md). Remote publication and the separate post-sequential synthesis/monograph phase require separate owner authorization. The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
 
 ## Shared execution profile
 
@@ -91,7 +91,8 @@ Source and locator administration uses `BOUNDED_STANDARD`. Episode reading, spec
 | `BW-E22` | `S02E09` | [Entering freeze](episodes/e22/BW_E22_ENTERING_FREEZE.md) | [Deep reading](episodes/e22/BW_E22_DEEP_READING.md) | [Checkpoint](episodes/e22/BW_E22_CHECKPOINT.md) |
 | `BW-E23` | `S02E10` | [Entering freeze](episodes/e23/BW_E23_ENTERING_FREEZE.md) | [Deep reading](episodes/e23/BW_E23_DEEP_READING.md) | [Checkpoint](episodes/e23/BW_E23_CHECKPOINT.md) |
 | `BW-E24` | `S02E11` | [Entering freeze](episodes/e24/BW_E24_ENTERING_FREEZE.md) | [Deep reading](episodes/e24/BW_E24_DEEP_READING.md) | [Checkpoint](episodes/e24/BW_E24_CHECKPOINT.md) |
+| `BW-E25` | `S02E12` | [Entering freeze](episodes/e25/BW_E25_ENTERING_FREEZE.md) | [Deep reading](episodes/e25/BW_E25_DEEP_READING.md) | [Checkpoint](episodes/e25/BW_E25_CHECKPOINT.md) |
 
 ## Active candidate operation
 
-Season 1 (`BW-E01`–`BW-E13`), the **Season 1 Architecture Review Checkpoint (`v1.1`)**, and Season 2 Episodes **`BW-E14`–`BW-E24` (`S02E01`–`S02E11`)** are complete (`committed_high_water_mark: BW-E24`). The active run's final candidate is **`BW-E25` (`S02E12`)**, continuing directly under `continuous_sequential` execution (`BW-E01`–`BW-E25`, `confirmation_between_units: false`). Before exposing any participant to `BW-E25` narrative material, resolve `BW-E25-W01` (`Moozzi2` HEVC 10-bit NVDEC probe + masked technical metadata + blind tail-preview check) and freeze `episodes/e25/BW_E25_ENTERING_FREEZE.md`. Upon accepting and committing `BW-E25`, close the run at the terminal boundary (`BW-E25`, `run_state: completed`).
+**NONE — Sequential Run Completed at `BW-E25` (`S02E12`).** All `25/25` numbered episodes (`BW-E01`–`BW-E25`, Season 1 + Season 1 Architecture Review Checkpoint `v1.1` + Season 2) are admitted, reconciled across three independent roles, and recorded at `committed_high_water_mark: BW-E25` with `run_state: completed`, `next_permitted_operation: NONE`, and `next_candidate_operation: NONE`. All sequential prerequisites for the separate post-sequential synthesis and character-monograph phase (`BW_SYNTHESIS_ARCHITECTURE.md`) are satisfied, including full-series per-subject Initiation §5.5.1 monograph qualification decisions in [BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md](BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md) (`19` `QUALIFIED_PENDING`, `18` grouped supporting/episodic figures `DEFERRED_EVIDENCE`). No further source admission or remote push is permitted without separate owner authorization.
