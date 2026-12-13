@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_AND_EVIDENCE_LEDGER
 artifact_type: claim_evidence_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.168"
+version: "11.169"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -32,11 +32,13 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 
 `last_closed_block = T7S_B0260`
 
-`claims = 3551`; `revisions = 87`; `predictions = 7`; `AV_reviews = 243`; `literary_findings = 3551`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
+`claims = 3558`; `revisions = 109`; `predictions = 7`; `AV_reviews = 260`; `literary_findings = 3558`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
 
 Four solo-stage claims compare conditional text in a distinct supplemental scope.
 
 2026-12-13 · [B0002 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do). Nine inherited claims retested. Apply REV-0070 through REV-0087 to Haru's first chapter, including the qualification to REV-0001 at B0002 only.
+
+2026-12-13 · [B0003 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi). Ten inherited claims retested. Apply REV-0088 through REV-0109 to Musubi's introduction. PRED-0003 retains its original scope.
 
 ## Claim record contract
 
@@ -2098,3 +2100,167 @@ The complete current claim ledger is the manifest-bound logical prefix plus ever
 <a id="additional-findings-for-harus-first-chapter"></a>
 
 [Additional findings for Haru's first chapter](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#additional-findings-for-harus-first-chapter)
+
+<a id="who-gets-to-introduce-musubi"></a>
+
+[Who gets to introduce Musubi](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi)
+
+<a id="av-0244--a-name-before-an-introduction"></a>
+
+[AV-0244 · A name before an introduction](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0244--a-name-before-an-introduction)
+
+<a id="av-0245--the-president-tries-three-orders"></a>
+
+[AV-0245 · The president tries three orders](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0245--the-president-tries-three-orders)
+
+<a id="av-0246--talking-for-everyone"></a>
+
+[AV-0246 · Talking for everyone](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0246--talking-for-everyone)
+
+<a id="av-0247--how-to-be-alone-with-other-people"></a>
+
+[AV-0247 · How to be alone with other people](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0247--how-to-be-alone-with-other-people)
+
+<a id="av-0248--who-supplies-the-confession"></a>
+
+[AV-0248 · Who supplies the confession](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0248--who-supplies-the-confession)
+
+<a id="av-0249--what-gets-started"></a>
+
+[AV-0249 · What gets started](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0249--what-gets-started)
+
+<a id="av-0250--the-witnesses-answer-different-questions"></a>
+
+[AV-0250 · The witnesses answer different questions](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0250--the-witnesses-answer-different-questions)
+
+<a id="av-0251--two-uses-of-breath"></a>
+
+[AV-0251 · Two uses of breath](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0251--two-uses-of-breath)
+
+<a id="av-0252--a-question-with-a-second-delivery"></a>
+
+[AV-0252 · A question with a second delivery](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0252--a-question-with-a-second-delivery)
+
+<a id="av-0253--a-mask-that-gives-something-away"></a>
+
+[AV-0253 · A mask that gives something away](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0253--a-mask-that-gives-something-away)
+
+<a id="av-0254--a-friendship-at-someone-elses-expense"></a>
+
+[AV-0254 · A friendship at someone else's expense](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0254--a-friendship-at-someone-elses-expense)
+
+<a id="av-0255--the-trainee-sets-a-rule"></a>
+
+[AV-0255 · The trainee sets a rule](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0255--the-trainee-sets-a-rule)
+
+<a id="av-0256--a-meal-break-without-the-meal"></a>
+
+[AV-0256 · A meal break without the meal](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0256--a-meal-break-without-the-meal)
+
+<a id="av-0257--who-is-surprised"></a>
+
+[AV-0257 · Who is surprised](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0257--who-is-surprised)
+
+<a id="av-0258--waiting-for-a-reason"></a>
+
+[AV-0258 · Waiting for a reason](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0258--waiting-for-a-reason)
+
+<a id="av-0259--asking-twice"></a>
+
+[AV-0259 · Asking twice](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0259--asking-twice)
+
+<a id="av-0260--who-can-hear"></a>
+
+[AV-0260 · Who can hear](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0260--who-can-hear)
+
+<a id="rev-0088--strengthen--cl-b0003-001"></a>
+
+[REV-0088 · STRENGTHEN · CL-B0003-001](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0088--strengthen--cl-b0003-001)
+
+<a id="rev-0089--downgrade--cl-b0003-002"></a>
+
+[REV-0089 · DOWNGRADE · CL-B0003-002](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0089--downgrade--cl-b0003-002)
+
+<a id="rev-0090--revise--cl-b0003-003"></a>
+
+[REV-0090 · REVISE · CL-B0003-003](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0090--revise--cl-b0003-003)
+
+<a id="rev-0091--preserve--cl-b0003-004"></a>
+
+[REV-0091 · PRESERVE · CL-B0003-004](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0091--preserve--cl-b0003-004)
+
+<a id="rev-0092--strengthen--cl-b0003-005"></a>
+
+[REV-0092 · STRENGTHEN · CL-B0003-005](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0092--strengthen--cl-b0003-005)
+
+<a id="rev-0093--revise--cl-b0003-006"></a>
+
+[REV-0093 · REVISE · CL-B0003-006](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0093--revise--cl-b0003-006)
+
+<a id="rev-0094--revise--cl-b0003-007"></a>
+
+[REV-0094 · REVISE · CL-B0003-007](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0094--revise--cl-b0003-007)
+
+<a id="rev-0095--strengthen--cl-b0003-008"></a>
+
+[REV-0095 · STRENGTHEN · CL-B0003-008](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0095--strengthen--cl-b0003-008)
+
+<a id="rev-0096--revise--cl-b0003-009"></a>
+
+[REV-0096 · REVISE · CL-B0003-009](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0096--revise--cl-b0003-009)
+
+<a id="rev-0097--preserve--cl-b0003-010"></a>
+
+[REV-0097 · PRESERVE · CL-B0003-010](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0097--preserve--cl-b0003-010)
+
+<a id="rev-0098--revise--gate-and-response"></a>
+
+[REV-0098 · REVISE · Gate and response](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0098--revise--gate-and-response)
+
+<a id="rev-0099--revise--discovery-in-the-gym"></a>
+
+[REV-0099 · REVISE · Discovery in the gym](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0099--revise--discovery-in-the-gym)
+
+<a id="rev-0100--revise--taking-and-bargaining"></a>
+
+[REV-0100 · REVISE · Taking and bargaining](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0100--revise--taking-and-bargaining)
+
+<a id="rev-0101--revise--who-issues-the-challenge"></a>
+
+[REV-0101 · REVISE · Who issues the challenge](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0101--revise--who-issues-the-challenge)
+
+<a id="rev-0102--revise--what-the-competitors-admire"></a>
+
+[REV-0102 · REVISE · What the competitors admire](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0102--revise--what-the-competitors-admire)
+
+<a id="rev-0103--revise--visitor-and-teacher"></a>
+
+[REV-0103 · REVISE · Visitor and teacher](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0103--revise--visitor-and-teacher)
+
+<a id="rev-0104--revise--the-two-replies"></a>
+
+[REV-0104 · REVISE · The two replies](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0104--revise--the-two-replies)
+
+<a id="rev-0105--revise--the-interrupted-appeal"></a>
+
+[REV-0105 · REVISE · The interrupted appeal](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0105--revise--the-interrupted-appeal)
+
+<a id="rev-0106--revise--looking-up"></a>
+
+[REV-0106 · REVISE · Looking up](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0106--revise--looking-up)
+
+<a id="rev-0107--revise--after-the-welcome"></a>
+
+[REV-0107 · REVISE · After the welcome](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0107--revise--after-the-welcome)
+
+<a id="rev-0108--revise--the-verdict-after-the-gym"></a>
+
+[REV-0108 · REVISE · The verdict after the gym](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0108--revise--the-verdict-after-the-gym)
+
+<a id="rev-0109--revise--who-acquires-the-confidence"></a>
+
+[REV-0109 · REVISE · Who acquires the confidence](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0109--revise--who-acquires-the-confidence)
+
+<a id="new-observations-tested-against-alternatives"></a>
+
+[New observations tested against alternatives](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#new-observations-tested-against-alternatives)

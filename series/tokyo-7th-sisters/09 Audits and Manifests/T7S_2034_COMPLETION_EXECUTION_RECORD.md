@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.109"
+version: "1.110"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -164,7 +164,7 @@ av_reconciliation:
 
 ### Sequential review through B0002
 
-**2026-12-13 · B0002 passed with limits. Next is B0003.** Apply the [Haru audit](T7S_B0002_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). All three readers covered S2–10, 515 primary pages including 488 text records and both S10 choices. The principal heard 341 placements in 331 original recordings and inspected 123 pages of reconstructed stage pictures. Independent readers I and D heard 205 and 194 placements and saw 65 and 74 pages respectively. There are 17 missing cues and nine available placements left unheard, including song. The audit retains the exact rows. Only the principal's verified subsets enter B08.
+**2026-12-13 · B0002 passed with limits. B0003 followed.** Apply the [Haru audit](T7S_B0002_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-work-haru-agrees-to-do), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). All three readers covered S2–10, 515 primary pages including 488 text records and both S10 choices. The principal heard 341 placements in 331 original recordings and inspected 123 pages of reconstructed stage pictures. Independent readers I and D heard 205 and 194 placements and saw 65 and 74 pages respectively. There are 17 missing cues and nine available placements left unheard, including song. The audit retains the exact rows. Only the principal's verified subsets enter B08.
 
 Of nine prior claims, two stand, one gains support, four change, one loses confidence and one remains open. Eight passage qualifications and a visual row repair complete the 18 decisions. Six new claims concern two offers, three acceptances of work, the brother's repeated wording, reused breathing, family memory and praise that answers a different question. The two Episode 1.0 readings reflect the corrections. No new evidence for earlier prediction authorship, mature character readiness, a continuous scene or a musical performance is claimed.
 
@@ -198,6 +198,43 @@ av_reconciliation:
 | B09 story | 11.164 | `0083fd969c2e412819ab5a7453e0d3844b5cb3c02a91108a88b4d15d125c1f80` |
 | B10 entity | 11.166 | `374450ba44887431b71e6e68c0de9175f2eb42a6344fab35dbfa71c08ca83604` |
 | B11 claims | 11.168 | `632f3424672e0437cef2f0f683c4f8cba5dc77a568c16af2635fd63717239b40` |
+
+### Sequential review through B0003
+
+**2026-12-13 · B0003 passed with limits. Next is B0004.** Use the [Musubi audit](T7S_B0003_FIDELITY_AUDIT.md), [B11 decisions](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi), [story qualifications](../03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13) and [entity qualifications](../03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13). Three source readers inspected S11–19 in full, including 401 pages, 384 text records and both S17 routes. The principal heard all 267 resolved voice placements in 264 WAVs and inspected previews on 126 pages. I heard 194 and saw 79, D heard 184 and saw 68. Two S18 assignments remain unresolved. See the separate registers for complete intervals, gaps, repeat uses and the physical source of every reviewed assignment. The B08 subsets count only principal inspections.
+
+The ten inherited claims yield two preserved, three strengthened, four revised and one downgraded. Twelve additional passage decisions revise the reading or its ledger transfer. Seven new claims cover what Haru offers, who can share a confidence, a practical use for the bread, seeing and hearing, terms of address, errors about audibility and a recording shared across speakers. The retrospective decisions qualify both Episode 1.0 discussions. No historical prediction, original receipt or readiness decision changed.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED"
+  av_object: "T7S_B0003_FIDELITY_AUDIT, S11 through S19, both S17 paths"
+  aligned_object: null
+  clock_offset_seconds: null
+  calibration_anchors: "Matched Japanese occurrences, whole takes and stage images. Within-take intervals only."
+  alignment_precision_seconds: null
+  effective_visual_sampling: "129 initial principal previews and 15 repeats on 126 pages with 121 distinct digests"
+  blind_order_achieved: true
+  blind_scope: "Separate source records for I and D before release. Principal informed, including short independent summaries after S13. Post-comparison checks separate."
+  queue_items: 22
+  transitions: {PRESERVE: 2, STRENGTHEN: 3, REVISE: 16, DOWNGRADE: 1, REJECT: 0, OPEN: 0}
+  new_findings_accepted: 7
+  contested_items: []
+  verification_routes: [native_page, both_choice_paths, matched_take, reused_wave, stage_layers, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["S18 P1 and P17 voice fields", "AV-0006, singing and music", "Unshown contact, transitions, stream reach and physical outcome"]
+```
+
+**Resulting records.** The narrative boundary remains B0260. SourceLock preserves 201 historical integrity entries. Nine B08 histories add scoped inspection results. All 1,581 other records remain equal. Whole-line packing changes the physical shard of 18 records without reordering the logical set. B09 and B10 keep existing keys and 29 readiness decisions. B11 adds CL-B0003-011–017, AV-0244–0260 and REV-0088–0109. The totals are 3,558 claims, 260 AV records, 109 revisions and seven predictions. No credit against the 73 outstanding Event documents or 26,622 supplemental obligations. The earlier calibration passages in B0008, B0009 and B0042 still need block review.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.174 | `f6a30eb605c98187fb3509ae775b70ae7fcf5508c602ec92dc953e35cd1c2e0c` |
+| B08 effective | 2.168 | `487fb8ab67fc915d1a6902682847522bd3a6d84009c05e2b4da7222b8d6f6e9b` |
+| B09 story | 11.165 | `c57792696dc37961fb8ef7ff4b38d0af71c0b474109961d684c7933776316824` |
+| B10 entity | 11.167 | `71e9282e1348ab2b925f732cc267c1e2ac60cbe7989fa89cb4940fba2b01654f` |
+| B11 claims | 11.169 | `9560d1f04afd0dfa20da86a0893f229161eb19df46ec917cf1d8ff13ac6af786` |
 
 ## Release requirements and proof
 

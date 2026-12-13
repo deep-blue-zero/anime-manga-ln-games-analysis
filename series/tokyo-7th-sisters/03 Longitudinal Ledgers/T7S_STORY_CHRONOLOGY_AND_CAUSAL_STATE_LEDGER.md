@@ -4,7 +4,7 @@ artifact_id: T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER
 artifact_type: story_causal_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.164"
+version: "11.165"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -35,6 +35,8 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 Read the [B0001 qualification](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-event-qualifications--2026-12-13) with EV-B0001-003 and EV-B0001-006 for the disputed authority, the handover and the limits of what was heard or shown.
 
 2026-12-13 · [B0002 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13). Haru's first chapter separates a working test, a personal wish, a public promise and an admission decision.
+
+2026-12-13 · [B0003 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13). Separate the gym, school contest and public test. Each performance has different witnesses and limits.
 
 ## Event record contract
 
@@ -895,3 +897,15 @@ The complete current story ledger is the manifest-bound logical prefix plus ever
 <a id="b0002-event-qualifications--2026-12-13"></a>
 
 [B0002 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13)
+
+<a id="b0003-event-qualifications--2026-12-13"></a>
+
+[B0003 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13)
+
+<a id="three-times-the-performance-goes-missing"></a>
+
+[Three times the performance goes missing](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#three-times-the-performance-goes-missing)
+
+<a id="who-decided-between-those-cuts"></a>
+
+[Who decided between those cuts](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#who-decided-between-those-cuts)

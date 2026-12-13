@@ -4,7 +4,7 @@ artifact_id: T7S_EPISODE_1_0_NARRATIVE_SYNTHESIS
 artifact_type: arc_era_narrative_synthesis
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.2"
+version: "1.3"
 status: canonical
 scope: "Native Main family layer 200030 / EPISODE 1.0"
 block_ids:
@@ -49,7 +49,7 @@ EPISODE 1.0 is a complete bounded formation story. It begins after Seven Sisters
 
 That achievement is ethically unstable. Coney—canonically spelled **Coney Rokusaki**, while literal Japanese dialogue uses `六咲コニー`—repeatedly perceives hidden or unarticulated possibility with extraordinary accuracy. She also converts perception into assumed authority through deception, surveillance, forced performance, hidden recording, rigged selection, public streaming, costume pressure, and wager logic. The Player alternates between resistance and participation. Peers gradually develop a vocabulary of boundaries and practical care, but Episode 1.0 never shows a durable procedure capable of constraining managerial overreach. The group becomes more capable faster than it becomes governable.
 
-This synthesis integrates the eleven bounded readings and their reconciled causal/entity/claim ledgers. It does not replace their episode-level reconstruction. The admitted unit contains exactly 91 Main episodes, 4,285 primary pages/logs, 4,068 text records, 217 command-only pages, 2,968 native voice references, and eleven authored choice groups with every branch retained. Static visual composites were reconstructed for selected characters at verified native face offsets. At first publication the representative voices had been matched and verified by hash alone. For the subsequent listening scope see the [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) and the [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md). Nearly every recruitment performance is elided; no technical singing, choreography, acoustic affect, or music claim is load-bearing here.
+This synthesis integrates the eleven bounded readings and their reconciled causal/entity/claim ledgers. It does not replace their episode-level reconstruction. The admitted unit contains exactly 91 Main episodes, 4,285 primary pages/logs, 4,068 text records, 217 command-only pages, 2,968 native voice references, and eleven authored choice groups with every branch retained. Static visual composites were reconstructed for selected characters at verified native face offsets. At first publication the representative voices had been matched and verified by hash alone. For the subsequent listening scope see the [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md), the [Haru audit](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md), the [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md) and the [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md). Nearly every recruitment performance is elided; no technical singing, choreography, acoustic affect, or music claim is load-bearing here.
 
 ## 1. Causal reconstruction
 
@@ -65,11 +65,11 @@ Haru wants a cleaning job. She knows what it is to have a career chosen for her.
 
 A desire can survive the institution that put it to use. Haru's yes matters because she has been allowed to say no and go. It cannot authorize the earlier pressure.
 
-### 1.3 Musubi moves from approval-managed perfection to chosen plurality
+### 1.3 Musubi answers a friend
 
-Musubi is publicly celebrated as the perfect St. Corsica student-council president and privately denies ordinary appetite and song. Coney and the school idol-club president expose those hidden practices through pressure and spectacle. Musubi eventually explains that achievement made others happy and that she feared affection would fail if she disappointed them. She chooses a public test, discovers that the shown peers can accept both cool authority and cute song, and enters Nanasta through Haru's invitation as a friend. [`EV-B0003-001`–`010`; `THREAD-0005`]
+Musubi's admirers give the scouts an account of a perfect president over her objections. She can order strangers out in the name of the school and still struggle to stop a chant of her own name. Coney bargains with a confidence about food, then works it into a costume. Twice Musubi objects to demands to sing. We learn about the singing from the people left to discuss it. When schoolmates hear, she seeks lessons at Nanasta. She wants to protect an image built through hard work because she remembers the pleasure her success gave others.
 
-Her transition is not the revelation that competent Musubi was false. It is a widening of permissible self-presentation. The final broadcast also exposes her private material, leaving the institution that welcomes plurality still unable to protect it reliably.
+Haru learns that Musubi likes singing and wants to try karaoke with friends. Musubi fears letting people hear her. Haru asks what they would see as she sings. Musubi agrees to go on under pressure. The students welcome a new side of her. They still chant her name. Haru tells her what she herself has seen, a smile of pleasure. She asks her to work alongside her as a friend. This is the invitation Musubi accepts. She objects immediately to revealing clothes, asks for secrecy and starts to explain. Coney's question takes the confidence further than she realizes. The stream is still live. The welcome is real. A privacy safeguard has yet to materialize. [B0003, evidence and qualifications](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md) · `EV-B0003-001`–`010` and `THREAD-0005`.
 
 ### 1.4 Rona preserves aspiration by refusing identity substitution
 
@@ -125,7 +125,7 @@ Sawara's final intervention is both perceptive and presumptive: Shinju has teste
 | --- | ---: | --- | --- |
 | B0001 | 0 | Player accepts non-replicative rebuilding with Coney | audience recovery, content, consent governance, HoloCom function |
 | B0002 | 1 | Haru chooses song alongside cleaner identity | repair of deceptive recruitment or stable labor |
-| B0003 | 2 | Musubi chooses plurality through friendship | privacy protection or freedom from approval management |
+| B0003 | 2 | Musubi accepts Haru's invitation as a friend | privacy protection or freedom from the need to please |
 | B0004 | 3 | Rona joins as herself while retaining Nicole aspiration | stable error tolerance or Coney disclosure |
 | B0005 | 4 | redistributed family/peer care makes Hime's addition possible | durable household equality or costume consent |
 | B0006 | 5 | Momoka joins through media-shaped effort | stable recurring-work assent or transparent motivation support |
@@ -161,7 +161,7 @@ Yet care remains unevenly governed. It can become paternalism when Sawara decide
 
 ### 3.5 Public media creates opportunity, solidarity, and exposure at once
 
-Streams and HoloComs repeatedly extend Nanasta's reach. They make local performances visible, connect dispersed people, support Hime's rehearsal, produce the airport opportunity, and let peers address Alessandra. The same infrastructure also reveals Musubi, secretly broadcasts Shizuka, and force-links an airport terminal. Episode 1.0 does not position technology as inherently emancipatory or exploitative. Its effects depend on who controls the transmission, whose knowledge is exposed, and whether the person made visible consented.
+Streams and HoloComs repeatedly extend Nanasta's reach. They make local performances visible, connect dispersed people, support Hime's rehearsal, produce the airport opportunity, and let peers address Alessandra. The same infrastructure also carries Coney's question about Musubi's confidence, secretly broadcasts Shizuka, and force-links an airport terminal. Episode 1.0 does not position technology as inherently emancipatory or exploitative. Its effects depend on who controls the transmission, whose knowledge is exposed, and whether the person made visible consented.
 
 ### 3.6 Peer relations partially counterbalance management
 
@@ -214,7 +214,7 @@ Coney explicitly says the opposite, and the institutional ledger agrees. Members
 
 Ten bounded visual reviews plus the B0011 sister review reconstruct selected exact body/face states across the formation line. They support continuity of presentation, alternate costumes, and bounded expression differences. They do not establish full runtime blocking, transitions, timing, camera behavior, continuous movement, outfit authorship, or performed emotion. The Alessandra crying page is a specific caution: the dialogue clearly records sobbing, while the static selected face does not independently show obvious tears.
 
-The original eleven review records document what remained unheard at closeout. The [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) has since checked all 101 assigned dialogue placements in B0001. The [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) also checked specific turns in B0008 and B0009. The arc contains 2,968 voice references. These local checks cannot settle an arc-wide question about delivery. Read Hime's downtown `オレ`, Sumire's `イミワカ`, Sui's `ボク`, Shizuka's formality and play, Alessandra's transnational phrasing and Shinju's precision as observations of language. The singing, music and mix remain unassessed here.
+The original eleven review records document what remained unheard at closeout. The [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) has since checked all 101 assigned dialogue placements in B0001. The [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) also checked specific turns in B0008 and B0009. The [Haru audit](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md) and the [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md) add 341 and 267 inspected voice placements respectively. Their evidence includes several uses of one recording in different circumstances. The arc contains 2,968 voice references. These local checks cannot settle an arc-wide question about delivery. Read Hime's downtown `オレ`, Sumire's `イミワカ`, Sui's `ボク`, Shizuka's formality and play, Alessandra's transnational phrasing and Shinju's precision as observations of language. The singing, music and mix remain unassessed here.
 
 ## 7. Closeout state and continuing obligations
 
@@ -234,7 +234,7 @@ No story outside native Main EPISODE 1.0 was read to produce this synthesis. Fut
 
 - [T7S_B0001_DEEP_READING.md](../02%20Readings/T7S_B0001_DEEP_READING.md) — opening succession and non-replication
 - [T7S_B0002_DEEP_READING.md](../02%20Readings/T7S_B0002_DEEP_READING.md) — Haru
-- [T7S_B0003_DEEP_READING.md](../02%20Readings/T7S_B0003_DEEP_READING.md) — Musubi
+- [T7S_B0003_DEEP_READING.md](../02%20Readings/T7S_B0003_DEEP_READING.md) — Musubi · [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md)
 - [T7S_B0004_DEEP_READING.md](../02%20Readings/T7S_B0004_DEEP_READING.md) — Rona
 - [T7S_B0005_DEEP_READING.md](../02%20Readings/T7S_B0005_DEEP_READING.md) — Hime
 - [T7S_B0006_DEEP_READING.md](../02%20Readings/T7S_B0006_DEEP_READING.md) — Momoka

@@ -4,7 +4,7 @@
   "artifact_type": "source_lock",
   "series": "Tokyo 7th Sisters",
   "generation": "V1",
-  "version": "12.173",
+  "version": "12.174",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
@@ -16,7 +16,7 @@
   "source_high_water": "T7S_B0260",
   "storage_representation": "manifest_bound_components_v1",
   "storage_manifest": "01 Sources and Chronology/T7S_SOURCE_LOCK_MANIFEST.json",
-  "storage_manifest_sha256": "5f27f68932cc72952b389f3b7c77eb0fb98df7c76ff9778232cf817cc02415cf",
+  "storage_manifest_sha256": "efbd08bc5ee956904dce6c14c83f3b61292121c35858e4c5a820666885bbba0e",
   "authority_contract": "This physical owner binds the complete logical SourceLock through its manifest. Read all ordered payload components before interpretation, capture, admission or updates. The wrapper alone is not the source lock.",
   "source_admission": "NONE; administrative physical representation only."
 }
