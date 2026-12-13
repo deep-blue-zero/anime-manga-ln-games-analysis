@@ -4,12 +4,12 @@ artifact_type: source_inventory
 scope: E01-E13
 analysis_generation: V2
 status: canonical
-source_boundary: Inventory of the Girls Band Cry TV-anime analysis bundles in the canonical primary-source Drive folder, cross-checked against the extraction manifest generated 2026-07-28
+source_boundary: Inventory of the Girls Band Cry TV-anime analysis bundles in the canonical primary-source Drive folder, cross-checked against the extraction manifest generated 2026-07-28, plus the two owner-supplied Japanese subtitle sets admitted retrospectively under Source Lock 1.0 §9
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Girls Band Cry - V2 Source Inventory
@@ -202,3 +202,56 @@ The strongest source configuration is:
 > Japanese analysis ASS + complete synchronized episode audio + dense screenshots/contact sheets, escalated to targeted full-motion clips when a motion-sensitive claim requires them.
 
 No missing episode blocks Phase 1.
+
+## 13. Supplemental Japanese subtitles
+
+**Owner authorization, 13 December 2026.** The owner supplied two sets of Japanese SRT files to help resolve disputed speakers. During review of PR #916 the owner retroactively admitted both sets under [Source Lock §9](GBC_SOURCE_LOCK.md#9-supplemental-source-admission-rule). The [9 December comparison](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#subtitle-and-owner-reinspection-update--2026-12-09) predates this authorization. The admission covers that use and the retrospective analyses that draw on it.
+
+Both are **secondary textual sources** for the same E01–E13 television scenes. Each archive contains one Japanese SRT per episode. The number in A08 or B08, for example, identifies E08.
+
+* **A · AT-X.** Intermittent names distinguish speakers when dialogue crosses a cut or several people speak in a single caption. Sound descriptions and wording variants also help locate passages for listening. A name applies only to the marked turn.
+* **B · Blu-ray.** The parallel text lacks those speaker labels. Its role is to match the dialogue and its order to the locked edition, locate alternative readings and check differences between clocks. Agreement with the bundle ASS carries little independent weight given their close textual overlap.
+
+**Boundary.** The supplement improves access to events already in the thirteen bundles. The Japanese program picture and sound retain priority, the selected ASS remains the navigation text and the Blu-ray program clock governs published locators. Neither set establishes delivery, exact synchronization or a new story event. The [§17 baseline](GBC_SOURCE_LOCK.md#17-change-control) is unchanged. The frozen readings retain their original knowledge boundaries. See [the clock comparison and attribution examples](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md#matching-the-subtitle-clocks).
+
+**Provenance and rights.** AT-X and Blu-ray identify the versions indicated by the supplied filenames. Their upstream preparation, official status and licensing have not been verified. The owner’s authorization concerns the evidentiary use described here. The subtitle files remain outside Git and are excluded from the repository license under the [third-party notices](../../../THIRD_PARTY_NOTICES.md). The material below identifies the copies examined and grants no redistribution rights.
+
+### Archive fingerprints
+
+| Set | Supplied archive | Bytes | SHA-256 |
+|---|---|---:|---|
+| A | `GIRLS BAND CRY(1).zip` | 143,023 | `8fd3068020166cc81d648cee2b775fd2d0c8bb2ce68f5b8e63b89aa434ba01a7` |
+| B | `GIRLS BAND CRY.zip` | 157,525 | `a4dcf5021514460ac8fa1c69b60f64c5c6c3c1a9d4806eb672b22fc2d2a02b06` |
+
+### Subtitle fingerprints
+
+On 13 December 2026 both archives passed ZIP integrity checks. The hashes above cover the original archives. Each hash below covers the uncompressed SRT bytes before decoding or normalization, including any byte order mark and original line endings. A has 4,862 numbered cues and B has 6,004. The counts use each file’s own numbering.
+
+| File | Bytes | Cues | SHA-256 |
+|---|---:|---:|---|
+| A01 | 29,759 | 367 | `331b1851f6f1e9f3410745ce731e9074c9da520d500eb0f3d2846f5c5369413d` |
+| A02 | 30,189 | 366 | `842c65c1d79291326192fb908b1e6babce4c76e639f92b48b0e594e86d53c748` |
+| A03 | 31,965 | 381 | `67b38acafbdc63fea28bfbd6544d9732f09527b3af5c3118352b6144a7a34b34` |
+| A04 | 31,587 | 376 | `44d6b695a517d35483d9080c590de74ab4a59c64169d366bf578654c683d8903` |
+| A05 | 32,051 | 377 | `b4047ae1de92fcad4f6517d997743970f6f8a50bd48878c404133dd98d42a85a` |
+| A06 | 31,873 | 378 | `60088a70da9007fd37f4ebd98a7c3239cc5a5170878151e4c5260bbb1bd3af20` |
+| A07 | 31,184 | 374 | `61761231d03d505108aacabe0d168544cb251dddb827d544a123b0707a09e593` |
+| A08 | 31,100 | 372 | `c833af44b93e60b76de91db83f2b618a578e3e0d97ceff9d6f514d3e2bea74ff` |
+| A09 | 29,664 | 365 | `97676e0a47dcbe99e174622fa0132f8b590f9a1dd79cf3128379f3ec625a2bd4` |
+| A10 | 28,339 | 356 | `ae14eaf8ccb7a32b5f7668b052c68e91540160bcd8770f4770cdc79c02a7e1fb` |
+| A11 | 30,349 | 360 | `ab560a16468f68300b30852c9224eec025934d786d11e99877eebcfd09c571ac` |
+| A12 | 33,972 | 393 | `1b1235f09678e7a4ff7d04f408f4718e3dd680daeaabb7311e48c2d9c385fc3b` |
+| A13 | 35,255 | 397 | `047908db3f3d47a55dcdcd6b5c5866973f9013125f53ff11196414da5596f8e0` |
+| B01 | 31,627 | 451 | `76e8e554031c2aa7fbacc2c3392ea5a13c65f96a973e83212bf1df77d2906861` |
+| B02 | 33,150 | 447 | `48fa4b8633930b149f7f085c8d294a0d3a0c0242c5fe7b8b197bcb14fccca05a` |
+| B03 | 32,810 | 444 | `2fd280d5f51f67fc3e614ad0d5149d87971f052102da12537fa70f9422ca160c` |
+| B04 | 34,237 | 470 | `b36bee71f596a64e28ddd5de183b5e10d83be5990e580cbca452872fb96ef6f2` |
+| B05 | 34,771 | 460 | `4f56b8566d484653f0ef267600f01639ab22a52e506e9a853fb1fc36977586ee` |
+| B06 | 35,020 | 468 | `241c2323a9cdd6f11e011f3ecd948fa8f49d8776a15d34d432edf38a964720d8` |
+| B07 | 34,369 | 478 | `587360634d87f309049f4cdd7b7ae3852aed2424771470dc0619342391270f92` |
+| B08 | 34,406 | 459 | `c7847d6ca287d986ed24c1bf23fb46b428f42c5715c2be74d16c0ea5d2de4298` |
+| B09 | 32,162 | 444 | `23c1f5dd0c0658f43cebb2e080a8cc8bcce5e2b14e9640b5e3437409b52f6c61` |
+| B10 | 31,557 | 429 | `b4f536e6c67fecc09a96b5074ffd13286da6529accc40effbb8b3a867dc74149` |
+| B11 | 31,972 | 431 | `57c7cd1d9e1f25d9ef64603852406ac493a3d3742bf11ee91c98350e1201ef04` |
+| B12 | 38,591 | 517 | `aa0f2e50a1cbae679746ae55d2edcdb5c47aacc83ae870e9c7c567bd155d0ad6` |
+| B13 | 39,036 | 506 | `c9fb3c237a54aa9de70c7693392bd4d74dd7c06f891c08ad3ed20c065bbe62af` |
