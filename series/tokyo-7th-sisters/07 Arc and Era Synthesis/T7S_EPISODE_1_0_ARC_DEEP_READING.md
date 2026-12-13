@@ -4,7 +4,7 @@ artifact_id: T7S_EPISODE_1_0_ARC_DEEP_READING
 artifact_type: arc_deep_reading
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -44,7 +44,7 @@ promotion_basis: "Whole-arc comparisons materially exceed the compact narrative 
 promoted_from_non_authoritative_experiment_sha256: a01b3acdcee11e14c84971f927df1c86a0c18a862582776ad05f5e28bf3db5d3
 narrative_synthesis_sha256_at_promotion: 119226d4bb5a90e15470dba2fd1902e0b94007a267548463a78c1776b9cac352
 created: 2026-09-10
-last_updated: 2026-09-10
+last_updated: 2026-12-13
 ---
 
 # Renewal without replacement: how twelve people make a successor before they make a governable institution
@@ -59,7 +59,7 @@ The line's governing principle is **renewal without replacement**. Seven Sisters
 
 That account is inseparable from an ethical contradiction. Coney repeatedly sees possibilities other characters cannot yet articulate. Her perceptions are often borne out. She also treats accuracy as authorization: she deceives, follows, exposes, forces songs, rigs a lottery, constructs wagers, manipulates motivational media, streams without permission, and applies costume pressure. The Player objects often enough to make these violations visible, but participates often enough that objection does not become governance. Later entry is usually explicit and narratively meaningful. It does not retroactively authorize the process that preceded it. EPISODE 1.0's institutional problem is therefore not a contest between benevolent success and malicious coercion. It is the coexistence of genuine care, real desire, productive opportunity, and recurrent control.
 
-This reading integrates the eleven bounded readings, the causal/entity/claim ledgers, all 91 category-qualified native Main episodes, and all eleven authored choice groups. It is downstream interpretation, not a replacement for episode-level reconstruction or the narrative synthesis. Static body and face layers were selectively resolved, hash-checked, and composited at verified native offsets. Representative voice assets were resolved and byte-verified but not listened to. Most songs and lives are elided between preparation and aftermath. The analysis can therefore establish decisions, reported effects, textual register, selected still presentation, and causal sequence. It cannot independently establish singing quality, choreography, acoustic affect, musical interpretation, continuous movement, or full runtime staging.
+This reading integrates the eleven bounded readings, the causal/entity/claim ledgers, all 91 category-qualified native Main episodes, and all eleven authored choice groups. It is downstream interpretation, not a replacement for episode-level reconstruction or the narrative synthesis. Static body and face layers were selectively resolved, hash-checked, and composited at verified native offsets. At first publication the representative voices had been matched and verified by hash alone. The [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) now checks all assigned speech in B0001. The [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) also reaches selected B0008 and B0009 passages. Limit acoustic inferences to the inspected turns. Most songs and lives are elided between preparation and aftermath. The analysis can therefore establish decisions, reported effects, textual register, selected still presentation, and causal sequence. It cannot independently establish singing quality, choreography, acoustic affect, musical interpretation, continuous movement, or full runtime staging.
 
 ## 1. Comparative chapter architecture: the causal formation of Nanasta
 
@@ -67,11 +67,11 @@ The narrative synthesis already owns the compact formation sequence and boundary
 
 ### 1.1 An ending becomes an obligation to begin differently
 
-The prologue first makes Seven Sisters monumental. Nicole tells the dissolution-live crowd that this ending is also a beginning, and a proleptic audience-facing movie presents future plurality before the Player can imagine it. The story then cuts to the underused Nanasta office, where he has been replaying the old live because there is little work to do. He recalls wanting to make a “second Seven Sisters” and concludes that girls like the old six will never appear again. Admiration has become a scarcity machine: because the present does not resemble the past, it looks empty.
+The prologue first makes Seven Sisters monumental. Nicole tells the crowd at the last concert that this ending is also a beginning. A movie offers the audience the sight of a possible ensemble before the Player and the first manager establish the vacancy at Nanasta. The prologue dates the dissolution two years back. It does not specify the interval from that concert to the dissolution or what the Player sees of the movie. The story then cuts to the underused Nanasta office, where he has been replaying the old live because there is little work to do. He recalls wanting to make a “second Seven Sisters” and concludes that girls like the old six will never appear again. Admiration has become a scarcity machine: because the present does not resemble the past, it looks empty.
 
-The first manager's departure exposes another inherited problem. He unilaterally appoints the Player as successor, assigns Coney as the more experienced practical support, hands over a supposedly legendary HoloCom, and leaves. Formal, practical, and incumbent authority separate. The Player has the title and local ethical resistance; Coney has momentum and hidden industry knowledge; the first manager exercises appointment power while abandoning operations. The resulting institution begins through an unconsented transfer even before its recruitment ethics are tested.
+The first manager's departure exposes another inherited problem. He unilaterally appoints the Player as successor, assigns Coney as practical support on the strength of his own account of her experience, hands over a supposedly legendary HoloCom, and leaves. Formal, practical, and incumbent authority separate. The Player has the title and raises objections. Coney can demand a better answer and close an uncomfortable exchange. The first manager can make the appointment and leave the running of the studio to someone else. The resulting institution begins through an unconsented transfer even before its recruitment ethics are tested.
 
-Coney's correction is temporal. If the old style no longer exists, make `新しい、『今』のアイドル像`: a new idol form needed by and born from the present. The Player's sole choice varies whether he answers from abundant love or damaged confidence, but both routes converge on a commitment to try. He does not become certain that the old summit can be reproduced. He stops making reproduction the condition of action. Nicole's “from here” and Coney's “now” become one succession doctrine: the past is honored by generating a future it cannot predetermine. [`T7S_B0001`]
+Coney's correction is temporal. If the old style no longer exists, make `新しい、『今』のアイドル像`, an idol form needed by and born from the present. The Player has begun to reconsider before the choice. In one answer he has love to spare if love is all she means. In the other, he lacks confidence and has to be pressed before he will promise to try. Only the latter brings Coney's promise in return. Both paths give the pair a shared reply to the departing manager. In both, Coney can close the prologue with a call to scout. The Player need no longer believe the old summit can be reproduced to take part. That makes it possible to hear Nicole's “from here” again in Coney's “now.” The past can be honored by working for a future it cannot predetermine. [`T7S_B0001`]
 
 ### 1.2 Haru recovers wanting from an institution that captured it
 
@@ -215,7 +215,7 @@ The distinction explains why “true self” is a poor synthesis category. Musub
 
 ### 2.6 Media joins opportunity to exposure
 
-EPISODE 1.0's media infrastructure is neither a neutral delivery mechanism nor a simple villain. The dissolution recording preserves an inheritance; the opening movie gives the audience future knowledge; HoloCom footage permits Hime's quiet imagined rehearsal; local streams reveal appetite in an alleged idol ice age; the secret Kuonji broadcast creates the airport opportunity; remote screens let peers address Alessandra; and Momoka's manual use shows technical knowledge distributed beyond management.
+EPISODE 1.0's media infrastructure is neither a neutral delivery mechanism nor a simple villain. The dissolution recording preserves an inheritance; the opening movie offers the audience a possible future; HoloCom footage permits Hime's quiet imagined rehearsal; local streams reveal appetite in an alleged idol ice age; the secret Kuonji broadcast creates the airport opportunity; remote screens let peers address Alessandra; and Momoka's manual use shows technical knowledge distributed beyond management.
 
 The same systems amplify control. Musubi's private statement remains live, Shizuka's performance is streamed against an explicit boundary, Alessandra is reached through a forced terminal link, and media is planted to condition Momoka's labor. The key variables are control, knowledge, and consent: who activates the transmission, who knows it is active, who becomes visible, who can interrupt it, and whose account is missing. Greater technical competence without governance increases the scale of both solidarity and violation.
 
@@ -277,7 +277,7 @@ This boundary prevents two opposite errors. This reading should not minimize per
 
 Presented Coney is Nicole for the audience by Episode 1.0's close. The proof develops in layers: interrupted `ナナサ…` disclosures, Haru's stage recognition, autobiographical third-person speech, Rona's confident identification, Coney's first-person `私たち` when discussing Seven Sisters, familiarity with Mana and the historic stage, and finally Mana's direct private `ニコちゃん`. The last item moves the audience proposition beyond visual hunch. It does not give the Player the fact, alter the literal dialogue name, or repair unresolved machine routing. Alessandra asks whether she knows Coney, but her own belief remains unknown.
 
-Other open propositions must remain similarly separated. The first manager says the inherited HoloCom has special contents; later function does not identify that object. Coney recalls an unnamed girl once called prince; generic later “prince” wording names no referent. An unidentified tofu customer seems familiar and publicly significant, but appearance and Coney's autograph remark do not supply a name. Alessandra's tears and call remain unexplained even though the departure inference is refuted. Shinju's qualified enjoyment and converged roster state establish current participation without a categorical dream or stable labor preference.
+Other open propositions must remain similarly separated. The first manager calls the inherited HoloCom exceptional and invites speculation about its contents. Later use of a similar device cannot identify that object. Coney recalls an unnamed girl once called prince; generic later “prince” wording names no referent. An unidentified tofu customer seems familiar and publicly significant, but appearance and Coney's autograph remark do not supply a name. Alessandra's tears and call remain unexplained even though the departure inference is refuted. Shinju's qualified enjoyment and converged roster state establish current participation without a categorical dream or stable labor preference.
 
 The boundary state can be summarized as follows:
 
