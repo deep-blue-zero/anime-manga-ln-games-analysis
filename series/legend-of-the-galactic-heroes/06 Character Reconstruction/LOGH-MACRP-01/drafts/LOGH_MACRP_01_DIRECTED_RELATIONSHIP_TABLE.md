@@ -28,6 +28,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It gathe
 
 **Tranche 18.** The two Mittermeyer → Evangeline rows follow their models' tranche 18 change (`[T18: ...]`); no other row changes and no row is added (`../tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md`, Section 5).
 
+**Revision 0.7 (U13).** Mechanically regenerated from the five reviewed drafts and 47 unchanged ones. Only rows drawn from the Yang, Attenborough, Mittermeyer and Poplin drafts change. The separate Evangeline and Hilda drafts retain their earlier wording. See the [U13 source dispositions](LOGH_MACRP_01_U13_DISPOSITION_RECORD.md).
+
 **How to read it.** Each block is one dyad. Rows are directed (A → B is how A behaves toward B; ↔ is a mutual pattern; A / B is a comparison the model draws). "Source" names the model the row comes from. Where two models describe the same direction, both rows are kept: agreement between them is not independent corroboration (both derive from the same frozen findings), and a difference between them is a review item.
 
 **Priority dyads.** Dyads are ordered by how many models describe them, so the most cross-referenced relationships come first. The prioritized dyads of the declared scope (Reinhard ↔ Kircheis, Reinhard ↔ Annerose, Reinhard ↔ Hilda, Reinhard ↔ Yang, Yang ↔ Julian, Yang ↔ Frederica, Mittermeyer ↔ Reuenthal, Schönkopf ↔ Karin) are all present; most appear in the first blocks, and Reinhard ↔ Yang, which only two models describe from each side, appears later.
@@ -110,8 +112,8 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent [T18: in one attested episode; see MH-5] | F-S06 O005, O011; MH-5 | MODEL_MITTERMEYER |
-| Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6); answers that his fairness is a virtue outside the military too (A-10) | — | MODEL_MITTERMEYER |
+| Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent to taking in Felix [T18 single episode, 0.6 U13 MM] | F-S06 O005, O011; MH-5 | MODEL_MITTERMEYER |
+| Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6). Calls his fairness a virtue even for someone outside politics. Leaves aptitude open [0.6 U13 MM] | M10-C01 §Ⅰ L55–63, A-10 as qualified | MODEL_MITTERMEYER |
 | Mittermeyer → Evangeline | decisive in battle, hesitant and inarticulate with her when the stakes are intimate: the proposal (M03-C02 §Ⅳ) and bringing Felix home (M09-C09 §Ⅳ); otherwise he speaks to her freely (M10-C01 §Ⅲ) (F-S04 O006) [0.4: condition restored (U5 G3-F07)]. In one attested episode he assumes her consent out of trust [T18: replaces "characteristic error" and the 0.3 note; see the mechanism bound]. She is the one person he consults on a political question (F-S13 O040). | — | COMPACT_EVANGELINE |
 
 ### Frederica ↔ Yang
@@ -143,7 +145,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
 | Julian → Yang | Personal loyalty; caretaking (drink less, eat vegetables; F-S13 O049); protective vigilance; one insult, regretted (F-S13 O051) | JH-1 to JH-5 | MODEL_JULIAN |
-| Yang → Julian | Parental; shares the anti-authoritarian check aloud only with him; protective withholding; never shouts | YH-1, YH-4; F-S12 O008 | MODEL_YANG |
+| Yang → Julian | Parental; shares the anti-authoritarian check aloud only with him; protective withholding; never shouts. Can teach by explaining an adversary's options. After the withdrawal he helped induce, he speaks of the bereaved and turns wry in answer to Julian. On another occasion he concedes an unfair deflection and admits poor odds [0.3 U13 Y] | YH-1, YH-4, YH-5. F-S12 O008. M05-C06 §Ⅱ L141–163, M05-C07 §Ⅰ L91–119 | MODEL_YANG |
 | Julian → Yang | Personal loyalty, not institutional ("I obey Yang alone", M05-C09 §Ⅳ); care through dose and vessel of drink (F-S03 M-J1) | Julian model (planned) | MODEL_YANG |
 
 ### Kesselring ↔ Rubinsky
@@ -336,7 +338,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
 | Poplin → Karin | Strict mentor; broker with Schönkopf | F-S13 O065 | COMPACT_KARIN |
-| Poplin → Karin | Strict mentor, no flirting; broker with Schönkopf | F-S09 §6; F-S13 O065, M12 | COMPACT_POPLIN |
+| Poplin → Karin | Flight instructor who encourages her (M-04) [0.2 U13 PO]. No flirting in the cited encounters. Broker with Schönkopf | F-S09 §6; F-S13 O065, M12 | COMPACT_POPLIN |
 
 ### Kempf ↔ Müller
 
@@ -526,7 +528,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Attenborough → Frederica | Credited with proposing her representation | A-16 | MODEL_ATTENBOROUGH |
+| Attenborough → Frederica | Argues to Julian for her as representative while she has yet to be asked. Her assent is a separate issue [0.2 U13 AT] | M08-C06 §Ⅴ L355–375, A-16 as qualified | MODEL_ATTENBOROUGH |
 
 ### Attenborough ↔ Julian
 
@@ -886,7 +888,7 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Poplin → Julian | Mentor in jest; outburst then formal reform; reframes him by rank | PO3; F-S13 O051 | COMPACT_POPLIN |
+| Poplin → Julian | Teaches him directly as well as teasing him (M-04) [0.2 U13 PO]. Outburst then formal reform; reframes him by rank | PO3; F-S13 O051 | COMPACT_POPLIN |
 
 ### Julian ↔ Reinhard
 

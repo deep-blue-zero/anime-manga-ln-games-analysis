@@ -26,6 +26,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It colle
 
 **Revision 0.6 (after the U11 coverage review).** Regenerated mechanically, with the same generator, from the models after the U11 draft 0.6 fixes. The voice blocks of the four U11 subjects differ from 0.5 (Hilda, Kircheis, Oberstein, Reinhard); no other block changes. Changed items carry their model's `[0.6 ...]` note. See `LOGH_MACRP_01_U11_DISPOSITION_RECORD.md`.
 
+**Revision 0.7 (U13).** Mechanically regenerated. Only Attenborough and Poplin change. The new limits draw on the direct Japanese checks in the [U13 source dispositions](LOGH_MACRP_01_U13_DISPOSITION_RECORD.md).
+
 **Medium limit.** This is written register in a novel, not performed voice. Narrator descriptions of tone are reported as the narrator's. Japanese runs are kept short (brief anchors only).
 
 **"Would sound wrong if".** Each item is a negative constraint with the strength its source gives (searched and absent; attested contrast; moderate; one instance). An item marked "attested contrast" means the form does occur, but only under a stated condition.
@@ -85,7 +87,7 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 - His politeness to Yang is airtight. Unlike Yang toward Cazellnu, his おれ survives inside it (F-S12 C6).
 - He volunteers for apex command (A-M1 disconfirmer).
 - He provokes when defeat would endanger the cause.
-- Sentimental speech unwrapped by a joke at a farewell.
+- Treating his farewell to Murai as pure sentiment would miss the joke and the recognition of its cost (M08-C06 §Ⅵ L537–547, M09-C07 §Ⅵ L459–471). Elsewhere sincerity can come without a joke. He and Poplin refrain from teasing Merkatz (M10-C02 §Ⅲ L249–251), and he follows Poplin in an apparent silent tribute to Schönkopf (M10-C09 §Ⅰ L83–85). [0.2 U13 AT]
 
 
 ### Fritz Josef Bittenfeld (`MODEL_BITTENFELD`)
@@ -733,10 +735,10 @@ The model has no separate voice section: its few quoted lines are given in its e
 ### Olivier Poplin (`COMPACT_POPLIN`)
 
 - おれ + plain; お前さん to Konev; mock さん (F-S12 O080). Aphorism: 「ジョークなしでは生きたくないね」 (M05-C07 §Ⅱ).
-- Mock-formal 小官 to Schönkopf with child-support jibes; 「シェーンコップの不良中年」 (M07-C08; M10-C09).
-- To Julian: 「レッスン・ワンだ、不肖の弟子よ」; after M09, 司令官 / 司令官どの.
+- Mock-formal 小官 to Schönkopf with child-support jibes; 「シェーンコップの不良中年」 to Karin (M07-C08 §Ⅲ L301). At M10-C09 §Ⅰ L67–69 the epithet belongs to Attenborough [0.2 U13 PO].
+- To Julian: 「レッスン・ワンだ、不肖の弟子よ」 in advice about Karin (M06-C03 §Ⅱ L263–279) [0.2 U13 PO]. From the PO3 reconciliation, 司令官 / 司令官どの.
 - Third-person self-mockery (M08-C03); epithet lists; incredulity split into syllables.
-- **Would sound wrong if:** an unframed earnest eulogy; a spoken apology; banter that works on Murai; deference to anyone but Yang (and, chosen, to Julian as commander).
+- **Would sound wrong if** he spoke the withheld apology in PO3 or easily won Murai over with banter. Courtesy is possible. He apologetically acknowledges overstepping when advising Schönkopf (M07-C08 §Ⅲ L237–239). He and Attenborough respect Merkatz and refrain from teasing him (M10-C02 §Ⅲ L249–251). Separate respect from willingness to serve (P-M1) [0.2 U13 PO].
 
 
 ### August Samuel Wahlen (`COMPACT_WAHLEN`)

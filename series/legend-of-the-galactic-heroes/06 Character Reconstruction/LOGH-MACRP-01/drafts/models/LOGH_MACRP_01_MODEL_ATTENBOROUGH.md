@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G01-C08 and G04 (cadet) to M10-C10 §Ⅲ"
 basis: "F-S07 O020–O028, A-M1, O051 (primary); F-S09 O033–O042, M-06; F-S12 O100, O101; F-S13 O054, O059; reconciliation rows R-095, R-096, A-16"
-model_version: "LOGH-MACRP-01 draft 0.1"
+model_version: "LOGH-MACRP-01 draft 0.2 (U13, drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md). Before U13, LOGH-MACRP-01 draft 0.1"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance. Lines in M06-C05 §Ⅳ, M06-C07 §Ⅲ and M07-C08 §Ⅰ with unassigned speakers are excluded (F-S12 O101)."
 analyst_exposure: POST_REVEAL
@@ -36,9 +36,9 @@ The selectors are: whether institutional constraint is present; whether a loss c
 
 | State | valid_from | valid_until | Change cause | What is true |
 |---|---|---|---|---|
-| AT0 cadet (gaiden) | G04 | before M01 | — | The narrator: balanced talents; a rebellious streak; prefers being seen as a problem child; bristles at "superior" and "strong"; enjoys breaking curfew because the rule exists. Coerced into the academy by his journalist father; aspired to journalism (narrator: from esteem for his father). Apologizes at once when Yang says he can only grumble at a gravestone (G04-C09 §Ⅴ). |
+| AT0 cadet (gaiden) | G04 | before M01 | — | The narrator: balanced talents; a rebellious streak; prefers being seen as a problem child; bristles at "superior" and "strong"; enjoys breaking curfew because the rule exists. Under family pressure, he considers his father’s burden and agrees to try the academy exam. He passes and fails to enter his preferred university. His journalism ambition reflects esteem for his father (G04-C09 §Ⅴ L309–343, 357) [0.2 U13 AT]. Apologizes at once when Yang says he can only grumble at a gravestone (G04-C09 §Ⅴ). |
 | AT1 officer under Yang | M03 | M08-C06 | ROLE | Wants someone to take responsibility in his stead while commanding recruits (M03-C01). Throws his beret down at the ceasefire; proposes no disobedience (M05-C09). Parallel analyst with Schönkopf in M06. Initiative rises once outside the army frame: proposes retaking Iserlohn (M07-C02). The lure against Bittenfeld; nearly encircled (M08-C03). |
-| AT2 builder of Julian's legitimacy | M08-C06 | M10-C10 | RELATIONSHIP (Yang's death), ROLE | Prefers to "remain the wire-puller" (reported, M08-C06 §Ⅴ). Credited by Cazellnu with the idea that Frederica lead the government (A-16). Vetoes "Iserlohn Commune" (M08-C09 §Ⅲ). Gives Poplin an ultimatum (M09-C01 §Ⅱ). Cautious when defeat could wound the cause: 「負けるけんかは嫌いだ」 (M10-C02 §Ⅱ). Protests being named Julian's successor, accepts (M10-C07). |
+| AT2 builder of Julian's legitimacy | M08-C06 | M10-C10 | RELATIONSHIP (Yang's death), ROLE | Prefers to "remain the wire-puller" (reported, M08-C06 §Ⅴ). Names Frederica to Julian before she has been asked. He argues from recognition, sympathy and adequate ability. Cazellnu endorses the choice and adds the institutional case (M08-C06 §Ⅴ L355–379, A-16 as qualified in U13 AT) [0.2 U13 AT]. Vetoes "Iserlohn Commune" (M08-C09 §Ⅲ). Gives Poplin an ultimatum (M09-C01 §Ⅱ). Cautious when defeat could wound the cause: 「負けるけんかは嫌いだ」 (M10-C02 §Ⅱ). Protests, then accepts contingent succession on Julian's order (M10-C07 §Ⅴ L409–415) [0.2 U13 AT]. |
 
 ## 3. Stable dispositions
 
@@ -49,7 +49,7 @@ The selectors are: whether institutional constraint is present; whether a loss c
 | Embarrassment or affection carried by a joke; humour suspended for authority | Murai's departure and return (M08-C06 §Ⅵ; M09-C07 §Ⅵ); ultimatum to Poplin (M09-C01 §Ⅱ) | HIGH (CANDIDATE_POLICY, F-S09 M-06) | — |
 | Quick, non-defensive apology when shown he hurt someone | G04-C09 §Ⅴ | HIGH (one clear occurrence) | Argues back on effectiveness against a tactical style critique (Schönkopf, M08-C02) |
 | Discretion within gossip | Finds Karin on the roster and tells no one, not even Schönkopf (M07-C02 §Ⅱ) | HIGH | Reports gossip to the Yangs |
-| A recording identity | Journalist aspiration (G04) → "recollections" notes (M08-C02) → later author cited by the narrator | HIGH | The narrator ironises his "witness of history" pose: he was pouring oil on the fire (M06-C07) |
+| A recording identity | Journalist aspiration (G04) → "recollections" notes (M08-C02) → later author cited by the narrator (M09-C05 §Ⅰ L25, M10-C05 §Ⅰ L9–11). His first peacetime job remains open [0.2 U13 AT] | HIGH | The narrator ironises his "witness of history" pose: he was pouring oil on the fire (M06-C07) |
 
 ## 4. Values and appraisal
 
@@ -57,7 +57,7 @@ The selectors are: whether institutional constraint is present; whether a loss c
 - **All of them are being tested by history**, not only Julian (M09-C01 §Ⅱ).
 - **Democracy's survival over spectacle:** will not make Iserlohn democracy's graveyard; communes historically failed (M08-C09 §Ⅲ; the narrator: unexpectedly serious). The baseline's "opposes grandiose naming" is off (R-095).
 - **Prefers the bustle of turmoil to peace's boredom** (narrator, M07-C02).
-- **Julian's projection:** he would always sit with the opposition (M10-C10 §Ⅰ; SOURCE_ATTRIBUTED to Julian).
+- **Julian's projection:** if a parliament comes into being, Julian can only picture him in opposition. Attenborough's own plans remain open (M10-C10 §Ⅰ L65–73, SOURCE_ATTRIBUTED to Julian) [0.2 U13 AT].
 
 ## 5. Decision rules
 
@@ -86,7 +86,7 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 - His politeness to Yang is airtight. Unlike Yang toward Cazellnu, his おれ survives inside it (F-S12 C6).
 - He volunteers for apex command (A-M1 disconfirmer).
 - He provokes when defeat would endanger the cause.
-- Sentimental speech unwrapped by a joke at a farewell.
+- Treating his farewell to Murai as pure sentiment would miss the joke and the recognition of its cost (M08-C06 §Ⅵ L537–547, M09-C07 §Ⅵ L459–471). Elsewhere sincerity can come without a joke. He and Poplin refrain from teasing Merkatz (M10-C02 §Ⅲ L249–251), and he follows Poplin in an apparent silent tribute to Schönkopf (M10-C09 §Ⅰ L83–85). [0.2 U13 AT]
 
 ## 7. Directed relationships
 
@@ -98,7 +98,7 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 | Attenborough → Poplin | Ultimatum; sulks over the "over-30s" slight, as a joke | F-S09 O037, O039 |
 | Attenborough ↔ Schönkopf | Parallel inference; "but you stirred it up"; keeps Karin's existence secret even from him | F-S07 O013, O016; F-S09 O036 |
 | Attenborough → Murai | Joke-wrapped sincerity at departure and return | F-S09 O038 |
-| Attenborough → Frederica | Credited with proposing her representation | A-16 |
+| Attenborough → Frederica | Argues to Julian for her as representative while she has yet to be asked. Her assent is a separate issue [0.2 U13 AT] | M08-C06 §Ⅴ L355–375, A-16 as qualified |
 | Attenborough → Bittenfeld | Provocation letter; mocks his new "caution" | F-S07 O025; F-S05 O078 |
 | Attenborough → his father | Comic quarrel; esteem (narrator) | G04-C09 §Ⅴ |
 
@@ -110,7 +110,7 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 | "Far from a gourmet" | SOURCE_ATTRIBUTED (narrator) | G04-C09 §Ⅱ |
 | Coffee | ACCOMMODATION / SITUATIONAL (served; paper cups) | F-S09 O033, O039 |
 | Whisky at the Black Cat bar | SITUATIONAL | G04-C09 §Ⅴ |
-| Beret gestures: slammed down in rage twice; removed in mourning for Merkatz | REPEATED gesture tied to strong affect | F-S09 O041 |
+| Beret gestures: slammed down in rage twice; removed in mourning for Merkatz | REPEATED, different gestures. Shock can also show in a rigid expression and a silent indication with his chin before he speaks (M09-C01 §Ⅳ L333–345) [0.2 U13 AT] | F-S09 O041 |
 | Bachelorhood ("shows no sign of giving me up") | Quip; the narrator says he did not yet "need a port" | F-S09 O040. Romance shown: none |
 | Coins aphorisms and passes them around unattributed | OBSERVED (Julian's diary) | G02 |
 
@@ -119,8 +119,8 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 - **"Irony substitutes for discipline."** Countered by the ultimatum and the apology (R-095; F-S09 §6).
 - **"A follower of Schönkopf."** An independent analyst (F-S07 O023).
 - **"Opposes grandiose naming."** He rejects "Commune" because communes failed (R-095).
-- **"Cazellnu persuaded Frederica."** Cazellnu credits Attenborough with the idea; Frederica accepts on her own reasons (R-096; A-16, A-17).
-- **Abstain on:** his romantic life (narrator assertion only); private one-to-one scenes with Yang (thin, F-S13 §7).
+- **"Cazellnu persuaded Frederica."** Attenborough makes the case to Julian. Cazellnu endorses it and later asks Frederica directly. She accepts on terms and gives Julian her own reasons (M08-C06 §Ⅴ L355–379, 459–475, R-096, A-16 and A-17 as qualified in U13) [0.2 U13 AT].
+- **Abstain on:** his romantic future (his bachelor joke and a time-limited narratorial inference, M09-C05 §Ⅰ L45–49) [0.2 U13 AT], private one-to-one scenes with Yang (thin, F-S13 §7).
 
 ## 10. Known limits
 
@@ -135,4 +135,4 @@ Signatures: theatrical metaphors; inverted fixed phrases (伊達や酔狂); 「�
 | Row | Baseline claim | Disposition |
 |---|---|---|
 | R-095 | Attenborough | MATERIAL_CORRECTION → REVISE: proposes Frederica's representation; Commune veto on historical grounds; conditional risk rule; suspends irony for discipline |
-| R-096 | Cazellnu persuades Frederica | REVISE (A-16, A-17) |
+| R-096 | Cazellnu persuades Frederica | REVISE (M08-C06 §Ⅴ L355–379, 441–475. See the U13 qualifications on A-16 and A-17) [0.2 U13 AT] |
