@@ -10,7 +10,7 @@ do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
 macrp_protocol_version: "1.0"
 created: '2026-12-09'
-updated: '2026-12-10'
+updated: '2026-12-13'
 ---
 
 # Maebashi Witches MACRP run MAEBASHI-MACRP-R-2026-12-A
@@ -19,17 +19,11 @@ This is operational provenance for one Multi-Agent Character Reconstruction Pass
 
 ## 1. Start here
 
-**Current stage and state:**
-- Stage 1 (configuration and baseline): `COMPLETED`. Tranche 1 (`4092a49db62fa369545e697be4c82841ce24868f`) passed the exact-head repository audit.
-- Stage 2 (independent findings): `COMPLETED` with this tranche. All seven specialist finding records are frozen and published under `findings/` (Section 7); the sealed probe digest is recorded before any revision (Section 10).
-- Stage 3 (drafts): `IN_PROGRESS` locally. The principal's reconciliation rulings are drafted; revised portraits, models and studies follow.
-- Stage 4: `PLANNED`.
+**Stage 3 completed.** The integrated Phase 2 work and original 17 manuscripts from PR #854 are present on main (merge 34bb2a7b165a6172534ac2679f0a67ce4244951c). The execution drift check against 7338fe241a2b875c5157479fd78fb47420c59ad3 found only the current map and this run’s record and findings added to the handoff within this title. The original baseline and the delta below remain historical facts.
 
-**Next authorized action:** wait for the exact-head repository audit of this tranche; meanwhile reconcile the findings and draft the revised portraits, models and studies (tranche 3).
+The owner reassigned the interrupted run from Claude Code to Codex on December 13. The 19 portraits, their 19 companion models and three specialist manuscripts are frozen for comparison. See the [review decisions](REVIEW_DECISIONS.md), [receipts](RECEIPTS.md) and [freeze table](FREEZE.md). Codex owns the remaining integration. Its original writing requires separate review.
 
-**Open blockers and holds:**
-- **Integration dependency.** The baseline is frozen on `main`. The Phase 2 corrections, the qualification record and the 17 provisional manuscripts are in the unintegrated delta of PR #854 (Section 3). No subject can be accepted until that delta is integrated or the run is refrozen on a `main` that contains it, with the drift check of Protocol Section 2.1 repeated.
-- **Acceptance is Codex's.** The owner handoff assigns the independent acceptance audit to Codex. This run submits candidates; it does not promote any draft.
+**Next authorized action** is to complete comparison and acceptance after the repository audit of this tranche. All manuscripts remain provisional.
 
 ```yaml
 macrp_run:
@@ -38,7 +32,7 @@ macrp_run:
     all_in_scope_subjects: MACRP-R   # retrospective reconciliation with bounded verification; no MACRP-T or MACRP-F
   pass_state: active
   accepted_subjects: []
-  next_stage: 3 drafts
+  next_stage: 4 tests and acceptance
   project_root: series/maebashi-witches
   canonical_entrypoint: series/maebashi-witches/MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md
   run_record_path: series/maebashi-witches/V2 Analysis/07 Audits and Manifests/MAEBASHI_MACRP_R_2026-12-A/MAEBASHI_MACRP_RUN_RECORD_2026-12-A.md
@@ -48,16 +42,17 @@ macrp_run:
     - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_ENSEMBLE_AND_DIRECTED_RELATIONSHIPS.md
     - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md
     - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md   # new
+    - series/maebashi-witches/V2 Analysis/05 Reconstruction Models/
     - series/maebashi-witches/V2 Analysis/06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md   # new
   governing_method: series/maebashi-witches/V2 Analysis/00 Frameworks/MAEBASHI_ANALYTICAL_METHOD_V2.md (V2, canonical)
   governing_architecture: series/maebashi-witches/V2 Analysis/00 Frameworks/MAEBASHI_SYNTHESIS_ARCHITECTURE_V2.md (V2, canonical)
   reconstruction_method: governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md (adopted; the title has no reconstruction method of its own)
   baseline_commit: b1eddff51081e3e24fd0ad840a9f17511b177050
-  unintegrated_dependency: PR #854 head e3c00bec6d33552ce006a4051eccdb23839d1054 (70 title files over main)
+  unintegrated_dependency: none
   publication_branch: series/maebashi-witches
-  pull_request: 854
-  last_audited_head: 4092a49db62fa369545e697be4c82841ce24868f   # tranche 1; exact-head repository audit passed
-  last_verified_checkpoint: tranche 1 (4092a49db62fa369545e697be4c82841ce24868f)
+  pull_request: pending new continuation PR
+  last_audited_head: 4384ca155475f8391be6f7747a1da552f5536902   # tranche 2
+  last_verified_checkpoint: tranche 2 (4384ca155475f8391be6f7747a1da552f5536902)
 ```
 
 ## 2. Authorization and scope
@@ -321,7 +316,7 @@ Every specialist met the uncited-source quota (at least one fifth). Independent 
 
 ## 8. Reconciliation register
 
-Tranche 3.
+The [decision table](REVIEW_DECISIONS.md) resolves the drafting departures and links the reader and source checks. The [initial rulings](reconciliation/PRINCIPAL_RULINGS.md) and [occurrence index](reconciliation/OCCURRENCES.md) retain the earlier reasoning. Review the [dispatch history](reconciliation/DISPATCH_LOG.md) together with the [returns](RECEIPTS.md).
 
 ## 9. Planned and delivered outputs
 
@@ -329,7 +324,7 @@ Tranche 3.
 |---|---|---|---|---|---|---|
 | 17 portraits | 17 subjects | `V2 Analysis/04 …/MAEBASHI_<ID>_TV_E01-E12_CHARACTER_MONOGRAPH.md` (existing) | Same path (already `draft_noncurrent`, `mutable_in_place`) | Revised | Current portrait, after Codex audit | Self-containment; fidelity; name-and-reference |
 | 2 portraits | Keroppe, Eiko | `…/MAEBASHI_KEROPPE_TV_E01-E12_CHARACTER_MONOGRAPH.md`, `…/MAEBASHI_EIKO_TV_E01-E12_CHARACTER_MONOGRAPH.md` | Same path, `draft_noncurrent` | New | As above | As above |
-| 19 reconstruction models | 19 subjects | Proposed `V2 Analysis/05 Reconstruction Models/` (needs an architecture amendment at acceptance; the architecture names no model home) | This run folder `models/` | New | Title-level model, no grade | Fidelity; adversarial; probe results |
+| 19 reconstruction models | 19 subjects | Proposed `V2 Analysis/05 Reconstruction Models/` (needs an architecture amendment at acceptance; the architecture names no model home) | Same stable path, provisional for link stability | New | Title-level model, no grade | Fidelity; adversarial; probe results |
 | Ensemble and directed relationships | Ensemble | `04 …/MAEBASHI_ENSEMBLE_AND_DIRECTED_RELATIONSHIPS.md` | Same path | Revised | Specialist synthesis | Fidelity |
 | Audiovisual form and musical dramaturgy | — | `04 …/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md` | Same path, `draft_noncurrent` | New | Specialist synthesis | Fidelity |
 | Magic, customers and institutional ethics | — | Argument incorporated into `04 …/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md` at acceptance, preserving evidence IDs | `04 …/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md` | Revised | Converged argument in the designated home | Fidelity |
@@ -340,7 +335,7 @@ Tranche 3.
 
 **Strategy.** Per full subject: A (counterfactual decision, 7 full + 2 bounded subjects), B (ensemble discrimination across the five apprentices), C (two shared scenarios answered by six subjects), D (one longitudinal-state probe), E (two voice/register probes per full subject, one per bounded subject where speech evidence allows), F (eight known-outcome or masked probes per full subject; five for Rinko, Yua, Choko's mother and Eiko's mother), G (two abstention probes each), and at least six untargeted probes. Control arms: monograph-only, provisional-baseline (the 9 December portrait), revised model, and a no-artifact control for a sample. Outcome exposure is recorded per probe; because the run is retrospective and participants are one model family, most probes are `SOURCE_KNOWN_RETROSPECTIVE` with latent knowledge `CANNOT_BE_EXCLUDED`.
 
-**Probe set:** designer PD; custodian: the principal holds the sealed file in the local working plane, unopened. Sealed `2026-12-10T01:39:11Z` as `MAEBASHI_MACRP_R_2026-12-A_PROBES.json`: SHA-256 `a82e0738399a8e0a63fc05f41f2755973e2a3525d9488736cd57d899e7c4cfad`, 255,850 bytes, 165 probes (A 9, B 5, C 2 with six answers each, D 1, E 26, F 76, G 38, untargeted 8), recorded in this tranche before any revision. The principal recomputed the digest from the file bytes without opening it. The full set is committed after the revised artifacts are frozen. Probe exposure: `SEALED_FROM_REVISERS`.
+**Probe set:** designer PD; custodian: the original author held the file in the local working plane. Codex verified the digest and opened it after the candidate freeze. Sealed `2026-12-10T01:39:11Z` as `MAEBASHI_MACRP_R_2026-12-A_PROBES.json`: SHA-256 `a82e0738399a8e0a63fc05f41f2755973e2a3525d9488736cd57d899e7c4cfad`, 255,850 bytes, 165 probes (A 9, B 5, C 2 with six answers each, D 1, E 26, F 76, G 38, untargeted 8), recorded in this tranche before any revision. The principal recomputed the digest from the file bytes without opening it. Publication of the set follows with testing. Probe exposure: `SEALED_FROM_REVISERS`.
 
 ## 11. Baseline comparison
 
@@ -348,7 +343,7 @@ Tranche 4.
 
 ## 12. Acceptance
 
-Not this run's authority. Submitted for Codex's independent acceptance audit.
+Pending comparison and the review of the new synthesis. No self-certification of editorial additions.
 
 ## 13. Completion, remaining gaps and leads
 
@@ -359,8 +354,8 @@ Pending.
 | Stage | Stage state | Commit | Audit (head and result) | Verified by | Next authorized action |
 |---|---|---|---|---|---|
 | 1 Configuration and baseline | COMPLETED | `4092a49db62fa369545e697be4c82841ce24868f` | `4092a49d` passed | GitHub `Repository integration audit` | Freeze and publish findings |
-| 2 Independent findings frozen | COMPLETED | this tranche | pending | — | Reconcile and draft |
-| 3 Drafts | PLANNED | | | | |
-| 4 Submission for acceptance audit | PLANNED | | | | |
+| 2 Independent findings frozen | COMPLETED | 4384ca155475f8391be6f7747a1da552f5536902 | passed, 527 tests | GitHub repository integration audit, recorded at handover | Prepare manuscripts |
+| 3 Drafts | COMPLETED | this tranche | pending | — | Compare frozen inputs and review synthesis |
+| 4 Acceptance | IN_PROGRESS | | | | |
 
-To resume: read Section 1, the dispatch log and the local working plane's `findings/` folder; do not open `sealed-probes/` before Stage 3 drafts are frozen.
+The historical configuration, packets, authoring decisions and assignments above describe their original dates. The state in section 1 controls resumption. The question set has now been revealed. Further changes must preserve the distinction between the measured versions and any later edits.
