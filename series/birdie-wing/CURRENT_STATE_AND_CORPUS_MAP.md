@@ -7,7 +7,7 @@ version: "1.0"
 status: canonical
 authority_generation: BW-INITIAL
 authority_scope: "Canonical project routing, initiation state and admitted-source boundary"
-source_boundary: "BW-E01–BW-E23 (S01E01–S02E10) admitted"
+source_boundary: "BW-E01–BW-E24 (S01E01–S02E11) admitted"
 created: 2026-12-11
 last_updated: 2026-12-13
 supersedes: []
@@ -30,19 +30,19 @@ project_initialization:
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: open
-  next_permitted_operation: BW-E24
+  next_permitted_operation: BW-E25
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: BW-E01
   terminal_boundary: BW-E25
-  committed_high_water_mark: BW-E23
-  next_candidate_operation: BW-E24
+  committed_high_water_mark: BW-E24
+  next_candidate_operation: BW-E25
   confirmation_between_units: false
   run_state: active
 ```
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint completed at the `BW-E13` season break (`v1.1`), and separate authorization required for remote publication. Season 1 (`BW-E01`–`BW-E13`, `S01E01`–`S01E13`) and Season 2 Episodes `BW-E14`–`BW-E23` (`S02E01`–`S02E10`) are completely admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E23`, native RTX 3080 Ti NVDEC HEVC 10-bit verified; `BW-E23` audio-first verified with explicit independent-text `OPEN` bounds preserved). Next permitted and candidate operation is **`BW-E24` (`S02E11`)** (Jimaku Japanese SRT resumes). The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner authorization is active for a `continuous_sequential` run across `BW-E01` (`S01E01`) through `BW-E25` (`S02E12`), with `confirmation_between_units: false`, an architecture review checkpoint completed at the `BW-E13` season break (`v1.1`), and separate authorization required for remote publication. Season 1 (`BW-E01`–`BW-E13`, `S01E01`–`S01E13`) and Season 2 Episodes `BW-E14`–`BW-E24` (`S02E01`–`S02E11`) are completely admitted and reconciled across all three independent roles (`committed_high_water_mark: BW-E24`, native RTX 3080 Ti NVDEC HEVC 10-bit verified; `BW-E23` audio-first verified with explicit independent-text `OPEN` residuals preserved; Jimaku Japanese SRT resumed at `BW-E24`). Next permitted and final candidate operation is **`BW-E25` (`S02E12`)** (series finale). The existing private E01 analysis remains historical and unreferenced outside this generation's admitted evidence.
 
 ## Shared execution profile
 
@@ -90,7 +90,8 @@ Source and locator administration uses `BOUNDED_STANDARD`. Episode reading, spec
 | `BW-E21` | `S02E08` | [Entering freeze](episodes/e21/BW_E21_ENTERING_FREEZE.md) | [Deep reading](episodes/e21/BW_E21_DEEP_READING.md) | [Checkpoint](episodes/e21/BW_E21_CHECKPOINT.md) |
 | `BW-E22` | `S02E09` | [Entering freeze](episodes/e22/BW_E22_ENTERING_FREEZE.md) | [Deep reading](episodes/e22/BW_E22_DEEP_READING.md) | [Checkpoint](episodes/e22/BW_E22_CHECKPOINT.md) |
 | `BW-E23` | `S02E10` | [Entering freeze](episodes/e23/BW_E23_ENTERING_FREEZE.md) | [Deep reading](episodes/e23/BW_E23_DEEP_READING.md) | [Checkpoint](episodes/e23/BW_E23_CHECKPOINT.md) |
+| `BW-E24` | `S02E11` | [Entering freeze](episodes/e24/BW_E24_ENTERING_FREEZE.md) | [Deep reading](episodes/e24/BW_E24_DEEP_READING.md) | [Checkpoint](episodes/e24/BW_E24_CHECKPOINT.md) |
 
 ## Active candidate operation
 
-Season 1 (`BW-E01`–`BW-E13`), the **Season 1 Architecture Review Checkpoint (`v1.1`)**, and Season 2 Episodes **`BW-E14`–`BW-E23` (`S02E01`–`S02E10`)** are complete (`committed_high_water_mark: BW-E23`). The active run's next candidate is **`BW-E24` (`S02E11`)**, continuing directly under `continuous_sequential` execution (`BW-E01`–`BW-E25`, `confirmation_between_units: false`). Before exposing any participant to `BW-E24` narrative material, resolve `BW-E24-W01` (`Moozzi2` HEVC 10-bit NVDEC probe + masked technical metadata + blind tail-preview check, Jimaku Japanese SRT resuming) and freeze `episodes/e24/BW_E24_ENTERING_FREEZE.md`.
+Season 1 (`BW-E01`–`BW-E13`), the **Season 1 Architecture Review Checkpoint (`v1.1`)**, and Season 2 Episodes **`BW-E14`–`BW-E24` (`S02E01`–`S02E11`)** are complete (`committed_high_water_mark: BW-E24`). The active run's final candidate is **`BW-E25` (`S02E12`)**, continuing directly under `continuous_sequential` execution (`BW-E01`–`BW-E25`, `confirmation_between_units: false`). Before exposing any participant to `BW-E25` narrative material, resolve `BW-E25-W01` (`Moozzi2` HEVC 10-bit NVDEC probe + masked technical metadata + blind tail-preview check) and freeze `episodes/e25/BW_E25_ENTERING_FREEZE.md`. Upon accepting and committing `BW-E25`, close the run at the terminal boundary (`BW-E25`, `run_state: completed`).
