@@ -1,0 +1,16 @@
+{
+  "series_id": "kaidanto",
+  "stable_slug": "kaidanto",
+  "canonical_title": "Kaidanto / いなくなれ、群青",
+  "media": [
+    "NOVEL"
+  ],
+  "repository_path": "series/kaidanto/",
+  "canonical_entrypoint": "series/kaidanto/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_KAIDANTO_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese prose-novel project for 河野裕's six 新潮文庫 volumes beginning with いなくなれ、群青, analyzing character decisions and development, directed relationships, presence and absence, knowledge and disclosure, the setting's claimed and demonstrated rules, narration and focalization, colour and recurring imagery, and Japanese register, without treating the series label, title wording, genre expectation, adaptations or outside summaries as source evidence."
+}

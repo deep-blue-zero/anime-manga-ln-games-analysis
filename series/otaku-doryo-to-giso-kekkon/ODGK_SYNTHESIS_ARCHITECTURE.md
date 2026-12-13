@@ -4,7 +4,7 @@ series: otaku-doryo-to-giso-kekkon
 artifact_id: ODGK_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: ODGK-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "INITIAL one-lane collected-volume manga longitudinal architecture and derived-use contract"
 source_boundary: "Japanese main-series volumes 01-04 import and Drive propagation metadata verified; no narrative admission or inspection"
@@ -31,7 +31,7 @@ Canonical authority is INITIAL procedure only. No literary finding, character mo
 
 The [source inventory](ODGK_SOURCE_INVENTORY.md) owns four witness aliases in one lane, witness verification and source gaps. Volumes 1–4 are prospective primary witnesses after authorized admission. Apparatus (covers, colour inserts, character introductions, afterwords, bonus pages, guest illustrations, publisher notices and previews) stays component-specific; a preview of a later volume is quarantined later-horizon material. The prose original, other adaptations, translations, serialization, blurbs and web synopses are excluded. A prose witness, if ever supplied, would form a second lane with its own `ODGK-LN-` aliases and horizon and would need the cross-source gate in §6 before any comparison.
 
-Day-one homes: method, architecture, source inventory, [person/relationship ledger](ODGK_PERSON_RELATIONSHIP_LEDGER.md), [arrangement and disclosure ledger](ODGK_ARRANGEMENT_AND_DISCLOSURE_LEDGER.md), [page-form and fandom ledger](ODGK_PAGE_FORM_AND_FANDOM_LEDGER.md), [claim ledger](ODGK_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](ODGK_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas, with workplace, household, hobby and staged-public situation classes. The arrangement ledger exists because the title names a pretended marriage as the premise: its layered state, its terms and a many-person map of who knows about the pretense and about each hobby identity recur across units and need their own retrieval. It is initialized on the title's cue and is confirmed, revised or retired at the first accepted reading. The page-form and fandom ledger exists because page composition recurs in every chapter and because in-world media references need one place where each named or drawn reference and its limits are recorded. None of these replaces full prose.
+Day-one homes: method, architecture, source inventory, [person/relationship ledger](ODGK_PERSON_RELATIONSHIP_LEDGER.md), [arrangement and disclosure ledger](ODGK_ARRANGEMENT_AND_DISCLOSURE_LEDGER.md), [page-form and fandom ledger](ODGK_PAGE_FORM_AND_FANDOM_LEDGER.md), [claim ledger](ODGK_CLAIM_REVISION_LEDGER.md), entrypoint, [producer review](ODGK_BOOTSTRAP_REVIEW.md) and routing descriptor. The person ledger holds typed identity, state, knowledge, directed-edge, expression and qualification schemas, with workplace, household, hobby and staged-public situation classes. The arrangement ledger exists because the title names a pretended marriage as the premise: its layered state, its terms and a many-person map of who knows about the pretense and about each hobby identity recur across units and need their own retrieval. At the first accepted reading, confirm, revise or retire the marriage-specific records suggested by the title. Keep the hobby knowledge and disclosure route independent of that decision. The page-form and fandom ledger exists because page composition recurs in every chapter and because in-world media references need one place where each named or drawn reference and its limits are recorded. None of these replaces full prose.
 
 Future `readings/` holds each volume's full argument. `checkpoints/` freezes actual tranches; `studies/` holds earned character, relationship, arrangement and formal arguments; `reconstruction/` holds evidence maps, models and tests; `audits/` holds real reviews. Create each folder with its first artifact.
 
@@ -64,7 +64,7 @@ Future `readings/` holds each volume's full argument. `checkpoints/` freezes act
 | Knowledge and chronology | Knowledge-event fields; arrangement knowledge map | Separate development from reader disclosure | initialized |
 | Directed relationships and felt relation | Independent edge events with frame field | Relational change and asymmetry mandatory; staged and private frames kept apart | initialized |
 | Arrangement layers and terms | Arrangement ledger marriage-layer and terms records | Account of the arrangement only as the pages establish it, layer by layer | initialized on the title's cue; confirmed or retired at first reading |
-| Pretense and hobby disclosure | Arrangement ledger knowledge-of-pretense and hobby-disclosure records | Per-audience disclosure history; near-discovery distinct from disclosure | initialized |
+| Pretense and hobby disclosure | Arrangement ledger: `ODGK-K` per knower and proposition in either domain; `ODGK-HD` for hobby disclosure or concealment | Distinguish individual knowledge from what was revealed or withheld for an audience; near-discovery is not disclosure | initialized |
 | Staged public performance | Arrangement ledger staged-performance records plus full prose | Performance, audience response and argued slippage with rival accounts | initialized |
 | Ordinary, workplace and household life | Contextual samples; household records | Baseline and counterexample coverage | initialized |
 | Otaku hobbies and in-world media | Page-form and fandom ledger reference records; HOBBY samples | Exact on-page references; outside identification labeled and bounded | initialized |
@@ -112,7 +112,7 @@ Production order: source binding and authorized OPEN run → ordered volume read
 | Bootstrap | Source-specific pair, controls and schemas; CLOSED, no run |
 | Admission | Exact witness and ordered map, adequate image/Japanese route, owner scope and OPEN state |
 | Unit completion | Full causal and counterreading prose, page coverage, required updates and exit freeze |
-| Arrangement confirmation | First accepted reading confirms, revises or retires the arrangement ledger with located evidence |
+| Arrangement confirmation | First accepted reading confirms, revises or retires the marriage-specific records with located evidence |
 | Sequential completion | Actual authorized coverage; latest supplied volume is not series completion |
 | Cross-source comparison | Only if a prose witness is supplied: separate lane, bound witness and accepted comparison scope before any shared claim |
 | Longitudinal reconciliation | Person, knowledge, edges, arrangement layers, disclosure map, expression, form patterns and claims align to one horizon |
@@ -141,7 +141,7 @@ Generated dialogue, scenes and predictions remain synthetic outputs, never sourc
 
 ## 8. Lifecycle and preserved history
 
-INITIAL. Review after the first accepted volume, at source-earned structural boundaries, on any new source, volume or edition, at sequential completion, before specialists and synthesis, and before release. The first accepted reading confirms or retires the arrangement ledger and the fandom reference records' relevance.
+INITIAL. Review after the first accepted volume, at source-earned structural boundaries, on any new source, volume or edition, at sequential completion, before specialists and synthesis, and before release. The first accepted reading reviews the marriage-specific records and the relevance of fandom references separately; neither decision removes the route for hobby knowledge and disclosure.
 
 Role-gap results use SATISFIED/PARTIALLY_SATISFIED/MISSING/MISROUTED/TOO_THIN/NOT_APPLICABLE with exact home, evidence, impact and repair owner. Extend only for independent recurring evidence or retrieval need; backfill material gaps, not cosmetic symmetry.
 
@@ -150,6 +150,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL one-lane collected-volume architecture; arrangement and disclosure ledger on the title's cue; prose original excluded with a reserved lane; no narrative claims |
+| 1.1 | 2026-12-12 | Distinguished each person's knowledge from hobby disclosure and preserved both routes independently of the marriage premise. |
 
 ## 9. Execution and retrieval
 

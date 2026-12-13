@@ -1,0 +1,463 @@
+{
+ "freeze_head": "1491d3a84302e270d84a40dc91b61e1edc72aa42",
+ "partition_seed": 20261208,
+ "exclusion_groups": {
+  "U12-1": {
+   "U12-1-X1": [
+    "U12-1-P01",
+    "U12-1-P08"
+   ],
+   "U12-1-X2": [
+    "U12-1-P02",
+    "U12-1-P10"
+   ],
+   "U12-1-X3": [
+    "U12-1-P06",
+    "U12-1-P09",
+    "U12-1-P12",
+    "U12-1-P16"
+   ]
+  },
+  "U12-2": {
+   "U12-2-X1": [
+    "U12-2-P01",
+    "U12-2-P09",
+    "U12-2-P14"
+   ],
+   "U12-2-X2": [
+    "U12-2-P03",
+    "U12-2-P11"
+   ],
+   "U12-2-X3": [
+    "U12-2-P05",
+    "U12-2-P12"
+   ]
+  }
+ },
+ "partition_cost": {
+  "U12-1": {
+   "main": [
+    0,
+    0,
+    9
+   ],
+   "control": [
+    0,
+    0,
+    6
+   ]
+  },
+  "U12-2": {
+   "main": [
+    0,
+    0,
+    9
+   ],
+   "control": [
+    0,
+    0,
+    6
+   ]
+  }
+ },
+ "control_rule": "every A and C probe (U12 plan, Section 4)",
+ "designer_control_flags_not_used": [
+  {
+   "probe_id": "U12-1-P01",
+   "test": "B",
+   "reason": "not an A or C probe; the plan gives the control arm A and C probes only"
+  }
+ ],
+ "batches": [
+  {
+   "batch_id": "REVISED-1-B1",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P01",
+    "U12-1-P12"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B1",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P01",
+    "U12-1-P12"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B2",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P02",
+    "U12-1-P13"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B2",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P02",
+    "U12-1-P13"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B3",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P03",
+    "U12-1-P11"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B3",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P03",
+    "U12-1-P11"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B4",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P04",
+    "U12-1-P09"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B4",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P04",
+    "U12-1-P09"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B5",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P05",
+    "U12-1-P10"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B5",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P05",
+    "U12-1-P10"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B6",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P06",
+    "U12-1-P08"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B6",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P06",
+    "U12-1-P08"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B7",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P07",
+    "U12-1-P15"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B7",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P07",
+    "U12-1-P15"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B8",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P14"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B8",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P14"
+   ]
+  },
+  {
+   "batch_id": "REVISED-1-B9",
+   "half": "U12-1",
+   "arm": "revised",
+   "probes": [
+    "U12-1-P16"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-1-B9",
+   "half": "U12-1",
+   "arm": "baseline",
+   "probes": [
+    "U12-1-P16"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-1-C1",
+   "half": "U12-1",
+   "arm": "control",
+   "probes": [
+    "U12-1-P03",
+    "U12-1-P15"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-1-C2",
+   "half": "U12-1",
+   "arm": "control",
+   "probes": [
+    "U12-1-P05",
+    "U12-1-P08"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-1-C3",
+   "half": "U12-1",
+   "arm": "control",
+   "probes": [
+    "U12-1-P09"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-1-C4",
+   "half": "U12-1",
+   "arm": "control",
+   "probes": [
+    "U12-1-P14"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-1-C5",
+   "half": "U12-1",
+   "arm": "control",
+   "probes": [
+    "U12-1-P16"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B1",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P02",
+    "U12-2-P11"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B1",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P02",
+    "U12-2-P11"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B2",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P03",
+    "U12-2-P12"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B2",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P03",
+    "U12-2-P12"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B3",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P04",
+    "U12-2-P13"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B3",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P04",
+    "U12-2-P13"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B4",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P05",
+    "U12-2-P09"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B4",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P05",
+    "U12-2-P09"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B5",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P06",
+    "U12-2-P10"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B5",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P06",
+    "U12-2-P10"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B6",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P07",
+    "U12-2-P08"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B6",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P07",
+    "U12-2-P08"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B7",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P01"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B7",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P01"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B8",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P14"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B8",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P14"
+   ]
+  },
+  {
+   "batch_id": "REVISED-2-B9",
+   "half": "U12-2",
+   "arm": "revised",
+   "probes": [
+    "U12-2-P15"
+   ]
+  },
+  {
+   "batch_id": "BASELINE-2-B9",
+   "half": "U12-2",
+   "arm": "baseline",
+   "probes": [
+    "U12-2-P15"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-2-C1",
+   "half": "U12-2",
+   "arm": "control",
+   "probes": [
+    "U12-2-P01",
+    "U12-2-P08"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-2-C2",
+   "half": "U12-2",
+   "arm": "control",
+   "probes": [
+    "U12-2-P02",
+    "U12-2-P09"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-2-C3",
+   "half": "U12-2",
+   "arm": "control",
+   "probes": [
+    "U12-2-P14"
+   ]
+  },
+  {
+   "batch_id": "CONTROL-2-C4",
+   "half": "U12-2",
+   "arm": "control",
+   "probes": [
+    "U12-2-P15"
+   ]
+  }
+ ]
+}

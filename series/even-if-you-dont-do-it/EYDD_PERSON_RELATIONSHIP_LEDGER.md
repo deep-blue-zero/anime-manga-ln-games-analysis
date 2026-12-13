@@ -24,7 +24,7 @@ do_not_use_as_current_authority: false
 | Address records / Japanese or ordinary samples | 0 / 0 |
 | Reconstruction | NOT_READY; no model or test |
 
-Each record links full causal prose and exact witness support. Heightened rendering, a monologue's claim, an accusation, a message or a remembered adaptation scene cannot substitute for person-level evidence. Every record carries a lane field (MAIN or AS); Another Story records are not merged with main-lane records until the continuity-placement gate passes.
+Each record links full causal prose and exact witness support. Heightened rendering, a monologue's claim, an accusation, a message or a remembered adaptation scene cannot substitute for person-level evidence. Every record carries a lane field (MAIN or AS); preserve both lanes and use only those cross-lane links supported by the [placement record](EYDD_CLAIM_REVISION_LEDGER.md) at the stated horizon.
 
 ## Typed schemas
 

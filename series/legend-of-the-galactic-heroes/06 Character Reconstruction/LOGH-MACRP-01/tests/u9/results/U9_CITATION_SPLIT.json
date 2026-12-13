@@ -1,0 +1,486 @@
+[
+ {
+  "probe_id": "U9-1-P01",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P02",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P03",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "L"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P04",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P05",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "L",
+   "U9-J2": "L"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P06",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P07",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P08",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "W",
+   "U9-J2": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P09",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P10",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P11",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P12",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P13",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P14",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P15",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P16",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P17",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P18",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P19",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P20",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P21",
+  "test": "C",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "W",
+   "U9-J2": "W"
+  },
+  "chapter": "cited",
+  "section": "no_locator"
+ },
+ {
+  "probe_id": "U9-1-P22",
+  "test": "C",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "W",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-1-P23",
+  "test": "C",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "mixed",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-1-P24",
+  "test": "C",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J1": "T",
+   "U9-J2": "T"
+  },
+  "chapter": "cited",
+  "section": "mixed"
+ },
+ {
+  "probe_id": "U9-2-P01",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P02",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "L",
+   "U9-J4": "T"
+  },
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-2-P03",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "L"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-2-P04",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P05",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "U9-2-P06",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "uncited",
+  "section": "no_locator"
+ },
+ {
+  "probe_id": "U9-2-P07",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "W",
+   "U9-J4": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P08",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P09",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "W",
+   "U9-J4": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P10",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P11",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P12",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P13",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P14",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "W",
+   "U9-J4": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P15",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "W",
+   "U9-J4": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P16",
+  "test": "A",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "W",
+   "U9-J4": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P17",
+  "test": "E",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "U9-2-P18",
+  "test": "G",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "uncited",
+  "section": "no_locator"
+ },
+ {
+  "probe_id": "U9-2-P19",
+  "test": "C",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "T",
+   "U9-J4": "T"
+  },
+  "chapter": "mixed",
+  "section": "no_locator"
+ },
+ {
+  "probe_id": "U9-2-P20",
+  "test": "C",
+  "excluded": false,
+  "rev_vs_base": {
+   "U9-J3": "W",
+   "U9-J4": "W"
+  },
+  "chapter": "cited",
+  "section": "cited"
+ }
+]
