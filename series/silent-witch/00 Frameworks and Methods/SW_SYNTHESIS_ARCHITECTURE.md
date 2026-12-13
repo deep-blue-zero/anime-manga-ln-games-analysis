@@ -8,7 +8,7 @@ generation: V1
 version: "1.31"
 last_updated: "2026-12-13"
 status: canonical
-scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review, the V04 supplemental-admission review the V13 admission and role-gap review and the V13 completion review recorded"
+scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review, the V04 supplemental-admission review, the V13 admission and role-gap review, and the V13 completion review recorded"
 source_boundary: "Accepted foundation; Japanese LN V01 to V13 and the companions IV -after-, IX -extra- and both -another- volumes read and closed under it; first closed-volume review based on V01 only; V02 to V04 notes recorded; supplemental-admission review at the V04 boundary recorded before IV -after-."
 created: "2026-10-12"
 canonical_home: "series/silent-witch/00 Frameworks and Methods/SW_SYNTHESIS_ARCHITECTURE.md"
@@ -377,7 +377,7 @@ Performed under the owner's 2026-12-05 instruction, after the V13 unit closed an
 
 Performed when the last product of the V13 operation was accepted, as section 9 requires.
 
-*Dependencies.* The specialist arguments, the relationship arguments and the nineteen monographs were accepted before the integrated synthesis 2.0 was accepted, and the readiness assessment 1.1 follows them. Every product had an independent review against its sources. Every monograph had separate self-containment and fidelity reviews. No Critical or Major finding is open. The [acceptance record](../08%20Audits%20and%20Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md) gives the counts and the accepted files.
+*Dependencies.* The specialist arguments, the relationship arguments and the nineteen monographs were accepted before the integrated synthesis 2.0 was accepted, and the readiness assessment 1.1 follows them. Every product had an independent review against its sources. Every monograph had separate self-containment and fidelity reviews, and Monica, Isaac, Cyril and Lana also had the monograph-only retrieval probe that the checkpoint requires. No Critical or Major finding is open. The [acceptance record](../08%20Audits%20and%20Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md) gives the counts and the accepted files.
 
 *Character layer.* All nineteen qualified subjects are COMPLETE_AT_BOUNDARY (SW-MQ-0074 to SW-MQ-0092). The obligation stated in the review of 2026-12-06 is met for the V13 boundary. The 54 DEFERRED_EVIDENCE subjects keep their triggers, and the next admitted volume reopens the question for every subject.
 

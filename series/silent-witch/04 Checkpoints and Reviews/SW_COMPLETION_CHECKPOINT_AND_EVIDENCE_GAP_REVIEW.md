@@ -479,13 +479,13 @@ Sections 2 to 13 describe the snapshot that production started from. This sectio
 
 | Matter | Starting state | State at installation |
 |---|---|---|
-| Nineteen qualified characters | QUALIFIED_PENDING | All nineteen monographs have passed a self-containment review and a fidelity review. Master ledger rows SW-MQ-0074 to SW-MQ-0092 record COMPLETE_AT_BOUNDARY and cite the rows they replace. No qualified character is outstanding at V13. |
+| Nineteen qualified characters | QUALIFIED_PENDING | All nineteen monographs have passed a self-containment review and a fidelity review, and those of Monica, Isaac, Cyril and Lana have also passed the retrieval probe required in section 8. Master ledger rows SW-MQ-0074 to SW-MQ-0092 record COMPLETE_AT_BOUNDARY and cite the rows they replace. No qualified character is outstanding at V13. |
 | Character layer | Incomplete | Complete at the V13 boundary for the characters found to qualify. The next admitted volume reopens the question for all of them, and the DEFERRED_EVIDENCE subjects keep their triggers. |
 | Specialist arguments | Three updates outstanding | Three updates reviewed and accepted. |
 | Relationship arguments | Successor outstanding | Version 2.0, with six pairs, reviewed and accepted. |
 | Full-series synthesis gate | Not met | Met at author level. The integrated synthesis 2.0 was written after the specialist arguments, the relationship arguments and the monographs, and was reviewed independently. |
 | Readiness assessment | Update outstanding | Version 1.1 reviewed and accepted. It awards no tier and changes no readiness state. |
-| Corrections found on the way | Errata SW-ERR-0001 to SW-ERR-0014 | Errata to SW-ERR-0039, claim events to SW-CR-0957, and corrections to the master ledger and the reconciliation, all installed with the products. |
+| Corrections found on the way | Errata SW-ERR-0001 to SW-ERR-0014 | Errata to SW-ERR-0042, claim events to SW-CR-0957, and corrections to the master ledger and the reconciliation, all installed with the products. |
 | Owner acceptance; release | Not claimed; none declared | Unchanged. |
 
 The Multi-Agent Character Reconstruction Pass (section 11) has not begun. Its baseline is frozen only after these products are on `main`.
