@@ -14,7 +14,7 @@ macrp_run_id: LOGH-MACRP-01
 
 The frozen release has no qualification record (run record Section 3). This draft assesses every target of the run against the qualification test of the initiation policy, Section 5.5.1: a character qualifies when the admitted evidence supports a differentiated personal portrait, resting on convergent evidence, meaningful variation across contexts or interlocutors, and constraints or counterexamples that rule out a generic sketch. Prominence does not decide it, and antagonists and supporting characters can qualify.
 
-**Status.** This is a draft (`draft_noncurrent`). It becomes the project's qualification record only through the owner-reviewed route (hold H2). The owner decided on 2026-12-06 (H2 decision D5) that it becomes the project's qualification home once it is updated for the acceptance results, U6's included. Section 5 records that update (tranche 10, updated for U9 in tranche 13 and for U12 in tranche 16). Adopting it is the last step of route A's promotion sequence. Until then the project has no current qualification record, and nothing here is a readiness claim.
+**Status.** This is a draft (`draft_noncurrent`). It becomes the project's qualification record only through the owner-reviewed route (hold H2). The owner decided on 2026-12-06 (H2 decision D5) that it becomes the project's qualification home once it is updated for the acceptance results, U6's included. Section 5 preserves the historical results through tranche 18. Section 6 records the decisions after U14. Adopting it is the last step of route A's promotion sequence. Until then the project has no current qualification record, and nothing here is a readiness claim.
 
 **Basis.** The thirteen frozen finding records and the run's draft models. A draft model is not a monograph: it is an operational model and does not satisfy the self-contained portrait standard. The record therefore lists no monograph path except the two frozen baseline monographs.
 
@@ -109,7 +109,7 @@ These characters were not targets. Each is neither qualified nor rejected. The s
 - Qualification is an evidenced analytical judgment, not an approval gate. A reviewer may reach a different judgment on the borderline cases (Müller, Bittenfeld, Kessler, Braunschweig, Wahlen, Franz von Mariendorf, Kümmel). Each rationale names the evidence that decided it.
 - No row predicts or assigns a reconstruction capability grade.
 
-## 5. Acceptance results (tranches 10, 13, 16 and 18, owner decision D5)
+## 5. Historical acceptance results (tranches 10, 13, 16 and 18, owner decision D5)
 
 This section updates the record for the per-subject acceptance results of run record Section 12.2, as they stand after U12 (`tests/LOGH_MACRP_01_U12_RESULTS_RECORD.md`). It was first written after U6, in tranche 10, and updated after U9, in tranche 13. U9 tested the drafts of the fourteen subjects that U6 left not accepted, as U8 revised them; thirteen had probes, and none could be designed for Littenheim. U12 tested draft 0.6 of four of the five that U9 left not accepted (Reinhard, Kircheis, Hilda and Oberstein), as the U11 coverage review revised them. Acceptance is read as the U12 plan fixed it for those four (`packets/u12/U12_TEST_PLAN.md`, Section 6), as the U9 plan fixed it for the other U9 subjects, and as the U6 plan fixed it for the rest. Tranche 18 corrects how losses were counted, on the owner's decision that the no-ground-truth ratings count (`tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md`): 42 subjects meet the run's acceptance criteria, and 10 do not. Annerose, Yang, Mittermeyer, Attenborough and Poplin, listed as accepted before, are not. U12 accepted none of the four, and its stop rule closes the run for them: no further review, revision or test of their drafts is proposed in this run.
 
@@ -149,3 +149,17 @@ This section updates the record for the per-subject acceptance results of run re
   - The example of a classical final ぬ, 「……と卿は思わぬか」 (M08-C08 §Ⅲ L367), ends in か; a true instance to a subordinate is 「変わらぬ。」 (M06-C05 §Ⅱ L213).
 
 **If the owner chooses another reading of U12** (plan Section 6, point 5), this section is updated to the accepted set that reading gives. Under the outcome-only reading, Reinhard, Kircheis and Oberstein would move to "Model accepted"; Hilda would not (U12-2-P07). Oberstein's move rests on the convention that no-ground-truth ratings enter no comparison (U12 results record, Section 4). Under the attributed reading nothing moves: the one U12 multi-character loss does not attach to Hilda, but her other U12 losses remain. The qualification outcomes would still not change.
+
+## 6. Acceptance after U14 (tranche 21, owner decision D5)
+
+The [bounded cycle](../tests/u14/RESULTS.md) updates the draft decisions for the 24 people in scope. 11 of 24 meet the criteria. With 23 accepted decisions carried forward, the total is 34 of 52. The remaining 18 drafts are withheld. The [run record](../LOGH_MACRP_01_RUN_RECORD.md) §12.2 and the [decision data](../tests/u14/results/decisions.json) give the reasons. Use this table for the latest draft decisions. Section 5 preserves the historical crosswalk. The earlier alternative readings do not apply to U14.
+
+| Qualification outcome | Accepted draft | Draft withheld |
+| --- | --- | --- |
+| `QUALIFIED_PENDING` (26) | **15** Annerose, Bittenfeld, Frederica, Julian, Karin, Kessler, Lang, Lennenkamp, Merkatz, Murai, Poplin, Reuenthal, Rubinsky, Schönkopf, Trunicht | **11** Attenborough, Braunschweig, Bucock, Cazellnu, Hilda, Kesselring, Kircheis, Lebello, Mittermeyer, Müller, Oberstein |
+| `REASSESS_AFTER_REVISION` (2) | 0 | **2** Reinhard, Yang |
+| `DEFERRED_EVIDENCE` (24) | **19** Andrew Fork, Bagdash, Boltik, Boris Konev, Dominique, Dwight Greenhill, Eisenach, Erwin Josef II, Evangeline Mittermeyer, Fahrenheit, Fischer, Franz von Mariendorf, Ivan Konev, Kempf, Kümmel, Lichtenlade, Lutz, Mashengo, Patrichev | **5** Benemünde, Jessica Edwards, Littenheim, Mecklinger, Wahlen |
+
+The assessment in §§1–4 stands. Qualification asks whether the source can sustain a differentiated portrait. Acceptance here asks whether a particular reconstruction draft clears its checks. Neither puts a model or a monograph into the release. No subject has been promoted.
+
+Cazellnu's §7 attribution and [Benemünde's evidence for register](../tests/u14/BLIND_SOURCE_CHECK.md) are separate source blockers. [A-17](../tests/u13_review/U13_VERIFICATION.md) is also a lead for the Frederica row outside this cycle. Her earlier decision carries forward without a new review. Littenheim remains untested at his last freeze. The U12 stop rule continues to apply to Reinhard, Kircheis, Hilda and Oberstein.
